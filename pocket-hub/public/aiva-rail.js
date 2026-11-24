@@ -321,6 +321,7 @@
           from: `${from.lat},${from.lon}`, to: `${to.lat},${to.lon}`, mode,
           fromName: from.name, toName: to.name, pax: el.pax.value, time: at.toISOString()
         });
+        st.qs = qs;
         const d = await api('/api/rail/search?' + qs, 60000);
         st.data = d;
         render();
@@ -377,7 +378,17 @@
       const toName = st.to?.name || d.stations?.to?.[0]?.name || 'your destination';
       setTag(list.some((i) => i.realtime) ? 'Live times' : 'Live timetables', false);
       if (!list.length) {
-        el.results.innerHTML = `<div class="rail-summary"><span>${esc(fromName)} → ${esc(toName)}</span></div><div class="empty">${esc(d.note || 'No journey was found.')}</div>`;
+        const alt = d.coverage?.suggest || '', altName = alt === 'metro' ? 'Aiva Metro' : alt === 'tram' ? 'Aiva Tram' : '';
+        el.results.innerHTML = `<div class="rail-summary"><span>${esc(fromName)} → ${esc(toName)}</span></div><div class="empty">${esc(d.note || 'No journey was found.')}${altName && st.qs ? `<div style="margin-top:10px"><button type="button" class="rail-go" data-rail-alt="${esc(alt)}">Search ${esc(altName)} instead</button></div>` : ''}</div>`;
+        const altBtn = el.results.querySelector('[data-rail-alt]');
+        if (altBtn) altBtn.onclick = async () => {
+          altBtn.disabled = true; altBtn.textContent = `Finding ${alt} journeys…`;
+          try {
+            const q = new URLSearchParams(st.qs); q.set('mode', alt);
+            st.data = await api('/api/rail/search?' + q, 60000);
+            render();
+          } catch (err) { altBtn.disabled = false; altBtn.textContent = err.message; }
+        };
         return;
       }
       const fares = sales.fares || [];
