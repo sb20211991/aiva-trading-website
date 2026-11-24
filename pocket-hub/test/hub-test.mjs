@@ -504,3 +504,55 @@ console.log('AIVA SEARCH CHECKS PASSED');
   assert.match(app, /function asBookHTML/); assert.match(app, /body\+=asBookHTML\(m\)/); assert.match(app, /asMapModes\(\)/); assert.match(app, /return;asTabs\(b\.dataset\.asMapmode\)/); assert.match(html, /id="asMapModes"/);
 }
 console.log('TRANSPORT BOOKING CHECKS PASSED');
+
+// Aiva Translate: 25 languages, recorded-voice fallback through Workers AI, and the English dictionary.
+{
+  const { TARGETS, SPEECH } = await import('../functions/_lib/languages.js');
+  assert.equal(TARGETS.size, 25);
+  for (const c of ['ckb', 'en', 'ar', 'tr', 'fa', 'de', 'fr', 'es', 'it', 'zh-CN', 'ru', 'pt']) assert.ok(TARGETS.has(c), c);
+  for (const c of Object.keys(SPEECH)) assert.ok(TARGETS.has(c), c);
+  assert.ok(!SPEECH.ckb && !SPEECH.ku);
+  const { onRequestPost: transcribe, MODEL } = await import('../functions/api/hub-transcribe.js');
+  const audio = new Uint8Array(4000).fill(7);
+  const aReq = (lang, type = 'audio/webm', body = audio, origin = 'https://app.aivatrading.uk') => new Request(`https://app.aivatrading.uk/api/hub-transcribe?lang=${lang}`,
+    { method: 'POST', headers: { 'Content-Type': type, Origin: origin }, body });
+  let seen;
+  const AI = { run: async (model, input) => { seen = { model, input }; return { text: ' Where is the station? ', transcription_info: { language: 'en' } }; } };
+  let r = await transcribe({ request: aReq('en'), env: { AI } });
+  assert.equal(r.status, 200);
+  assert.deepEqual(await r.json(), { text: 'Where is the station?', language: 'en' });
+  assert.equal(seen.model, MODEL);
+  assert.equal(seen.input.language, 'en');
+  assert.equal(atob(seen.input.audio).length, audio.length);
+  r = await transcribe({ request: aReq('zh-CN', 'audio/mp4'), env: { AI } });
+  assert.equal(r.status, 200); assert.equal(seen.input.language, 'zh');
+  r = await transcribe({ request: aReq('auto'), env: { AI } });
+  assert.equal(seen.input.language, undefined);
+  assert.equal((await transcribe({ request: aReq('ckb'), env: { AI } })).status, 400);
+  assert.equal((await transcribe({ request: aReq('en', 'text/plain'), env: { AI } })).status, 415);
+  assert.equal((await transcribe({ request: aReq('en'), env: {} })).status, 503);
+  assert.equal((await transcribe({ request: aReq('en', 'audio/webm', audio, 'https://evil.example') , env: { AI } })).status, 403);
+  assert.equal((await transcribe({ request: aReq('en', 'audio/webm', new Uint8Array(10)), env: { AI } })).status, 400);
+  assert.equal((await transcribe({ request: aReq('en', 'audio/webm', new Uint8Array(5 * 1024 * 1024 + 1)), env: { AI } })).status, 413);
+  assert.equal((await transcribe({ request: aReq('en'), env: { AI: { run: async () => { throw new Error('x'); } } } })).status, 502);
+
+  const { onRequestGet: dictionary } = await import('../functions/api/hub-dictionary.js');
+  const dReq = (w) => new Request(`https://app.aivatrading.uk/api/hub-dictionary?word=${encodeURIComponent(w)}`);
+  const entry = [{ word: 'hello', phonetic: '/həˈləʊ/', meanings: [{ partOfSpeech: 'noun', synonyms: ['greeting'], definitions: [{ definition: 'A greeting.', example: 'She said hello.' }] }] }];
+  let calledUrl;
+  r = await dictionary({ request: dReq('Hello') }, async (url) => { calledUrl = url; return new Response(JSON.stringify(entry)); });
+  assert.equal(r.status, 200);
+  assert.equal(calledUrl, 'https://api.dictionaryapi.dev/api/v2/entries/en/hello');
+  const d = await r.json();
+  assert.equal(d.word, 'hello'); assert.equal(d.meanings[0].definitions[0].definition, 'A greeting.');
+  assert.equal((await dictionary({ request: dReq('qzx') }, async () => new Response('{}', { status: 404 }))).status, 404);
+  assert.equal((await dictionary({ request: dReq('<script>') }, async () => { throw new Error('must not fetch'); })).status, 400);
+  assert.equal((await dictionary({ request: dReq('hello') }, async () => { throw new TypeError('down'); })).status, 502);
+
+  const app2 = readFileSync(pub('app.js'), 'utf8'), html2 = readFileSync(pub('index.html'), 'utf8');
+  assert.match(app2, /fetch\('\/api\/hub-transcribe\?lang='/);
+  assert.match(app2, /fetch\('\/api\/hub-dictionary\?word='/);
+  assert.match(html2, /id="defineWord"/); assert.match(html2, /id="dictionaryOutput"/);
+  assert.match(readFileSync(new URL('../wrangler.toml', import.meta.url), 'utf8'), /\[env\.production\.ai\]\s*binding = "AI"/);
+}
+console.log('translate, voice and dictionary: ok');

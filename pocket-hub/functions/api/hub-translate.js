@@ -30,7 +30,7 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {
   status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
 });
 
-function allowedOrigin(request) {
+export function allowedOrigin(request) {
   const origin = request.headers.get('Origin');
   if (!origin) return true;
   try {
