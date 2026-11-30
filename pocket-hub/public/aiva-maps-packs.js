@@ -148,23 +148,27 @@
   const getPack = (id) => tx('packs', 'readonly', (s) => req(s.get(id)));
   const allPacks = () => tx('packs', 'readonly', (s) => req(s.getAll()));
   const putPack = (p) => tx('packs', 'readwrite', (s) => req(s.put(p)));
-  const pieceKey = (p, i) => `${p.id}@${p.version}:${i}`;
+  /* A pack holds the map file (pieces "<id>@<version>:<n>") and, when it has one, the road graph ("...:r<n>"). */
+  const pieceKey = (p, i, tag = '') => `${p.id}@${p.version}:${tag}${i}`;
 
   /* Readers over stored pieces, with the most recent pieces kept at hand. */
   const readers = new Map(); const pieceCache = new Map();
-  function storedReader(p) {
-    const key = p.id + '@' + p.version; if (readers.has(key)) return readers.get(key);
+  function pieceRead(p, tag, cs) {
     const piece = async (i) => {
-      const k = pieceKey(p, i); if (pieceCache.has(k)) return pieceCache.get(k);
+      const k = pieceKey(p, i, tag); if (pieceCache.has(k)) return pieceCache.get(k);
       const blob = await tx('pieces', 'readonly', (s) => req(s.get(k))); if (!blob) throw new Error('A piece of this map pack is missing. Update or download it again.');
       pieceCache.set(k, blob); if (pieceCache.size > 24) pieceCache.delete(pieceCache.keys().next().value); return blob;
     };
-    const read = async (offset, length) => {
-      const cs = p.chunkSize, first = Math.floor(offset / cs), last = Math.floor((offset + length - 1) / cs), parts = [];
+    return async (offset, length) => {
+      if (!length) return new Uint8Array(0);
+      const first = Math.floor(offset / cs), last = Math.floor((offset + length - 1) / cs), parts = [];
       for (let i = first; i <= last; i++) { const b = await piece(i), s = i === first ? offset - i * cs : 0, e = i === last ? offset + length - i * cs : cs; parts.push(b.slice(s, e)); }
       return new Uint8Array(await new Blob(parts).arrayBuffer());
     };
-    const r = Reader(read); readers.set(key, r); return r;
+  }
+  function storedReader(p) {
+    const key = p.id + '@' + p.version; if (readers.has(key)) return readers.get(key);
+    const r = Reader(pieceRead(p, '', p.chunkSize)); readers.set(key, r); return r;
   }
 
   /* ---------- Installed packs, used by the map, search and routing ---------- */
@@ -201,6 +205,23 @@
     return out.sort((a, b) => a.score - b.score).slice(0, 12);
   }
 
+  /* ---------- Offline routing over a pack's road graph (aiva-maps-router.js) ---------- */
+  const graphs = new Map(); // one road graph in memory at a time: a country can take a few hundred MB
+  const inBox = (pt, b) => pt.lon >= b[0] - 0.05 && pt.lon <= b[2] + 0.05 && pt.lat >= b[1] - 0.05 && pt.lat <= b[3] + 0.05;
+  function routablePack(from, to) { return installed.find((p) => p.route && inBox(from, p.bbox) && inBox(to, p.bbox)) || null; }
+  async function routeGraph(p) {
+    const key = p.id + '@' + p.version; if (graphs.has(key)) return graphs.get(key);
+    if (!root.AivaMapsRouter) throw new Error('Offline router not loaded');
+    graphs.clear(); const g = root.AivaMapsRouter.open(pieceRead(p, 'r', p.route.chunkSize)); graphs.set(key, g);
+    try { return await g; } catch (e) { graphs.delete(key); throw e; }
+  }
+  /* Route between two points inside one downloaded pack with road data; null when no pack covers both. */
+  async function route(from, to, mode = 'car') {
+    await ready; const p = routablePack(from, to); if (!p) return null;
+    const g = await routeGraph(p), r = await g.route(from, to, mode);
+    return { ...r, pack: p.name };
+  }
+
   /* ---------- Catalogue and downloads ---------- */
   const API = '/api/maps/packs';
   let catalogueP = null;
@@ -232,31 +253,33 @@
   /* Download (or resume, or update) one pack from its catalogue entry. */
   async function download(entry, onProgress = () => {}) {
     if (jobs.has(entry.id)) return jobs.get(entry.id).promise;
-    const ctl = new AbortController(), job = { ctl, done: 0, total: entry.chunks.length, bytes: 0, state: 'downloading', error: '' };
+    const ctl = new AbortController(), job = { ctl, done: 0, total: entry.chunks.length + (entry.route?.chunks.length || 0), bytes: 0, state: 'downloading', error: '' };
     jobs.set(entry.id, job);
     const tell = () => { onProgress(job); notify(); };
     job.promise = (async () => {
       try {
         try { await navigator.storage?.persist?.(); } catch {}
         const prev = await getPack(entry.id);
-        const st = await storage(), need = entry.bytes + (entry.index?.bytes || 0) * 4;
+        const st = await storage(), need = entry.bytes + (entry.route?.bytes || 0) + (entry.index?.bytes || 0) * 4;
         if (st.quota && st.quota - st.usage < need * 1.05 && !(prev && prev.version === entry.version)) throw new Error(`Not enough free storage: this pack needs about ${(need / 1048576).toFixed(0)} MB.`);
         const p = { id: entry.id, name: entry.name, group: entry.group || '', version: entry.version, file: entry.file, bytes: entry.bytes, chunkSize: entry.chunkSize, chunks: entry.chunks.length,
           bbox: entry.bbox, minzoom: entry.minzoom ?? 0, maxzoom: entry.maxzoom ?? 14, osmDate: entry.osmDate || '', complete: false, started: Date.now(),
+          route: entry.route ? { bytes: entry.route.bytes, chunkSize: entry.route.chunkSize, chunks: entry.route.chunks.length, nodes: entry.route.nodes || 0 } : null,
           previous: prev && prev.complete && prev.version !== entry.version ? prev.version : prev?.previous || null };
         await putPack(p);
         const have = new Set(await tx('pieces', 'readonly', (s) => req(s.getAllKeys(IDBKeyRange.bound(`${p.id}@${p.version}:`, `${p.id}@${p.version}:￿`)))));
-        const url = `${API}/f/${encodeURIComponent(entry.file)}`, todo = [];
-        for (let i = 0; i < p.chunks; i++) { if (have.has(pieceKey(p, i))) { job.done++; job.bytes += Math.min(p.chunkSize, p.bytes - i * p.chunkSize); } else todo.push(i); }
+        const files = [{ tag: '', url: `${API}/f/${encodeURIComponent(entry.file)}`, bytes: p.bytes, cs: p.chunkSize, hashes: entry.chunks }], todo = [];
+        if (entry.route) files.push({ tag: 'r', url: `${API}/f/${encodeURIComponent(entry.route.file)}`, bytes: entry.route.bytes, cs: entry.route.chunkSize, hashes: entry.route.chunks });
+        for (const f of files) for (let i = 0; i < f.hashes.length; i++) { if (have.has(pieceKey(p, i, f.tag))) { job.done++; job.bytes += Math.min(f.cs, f.bytes - i * f.cs); } else todo.push([f, i]); }
         tell();
         let next = 0, stop = false;
         const worker = async () => {
           while (next < todo.length && !ctl.signal.aborted && !stop) {
-            const i = todo[next++], start = i * p.chunkSize, end = Math.min(p.bytes, start + p.chunkSize) - 1;
-            const bytes = await fetchRange(url, start, end, ctl.signal);
+            const [f, i] = todo[next++], start = i * f.cs, end = Math.min(f.bytes, start + f.cs) - 1;
+            const bytes = await fetchRange(f.url, start, end, ctl.signal);
             if (bytes.length !== end - start + 1) throw new Error('A download piece was incomplete. Try again.');
-            if ((await sha256(bytes)) !== entry.chunks[i]) throw new Error('A download piece failed its integrity check and was not saved. Try again.');
-            await tx('pieces', 'readwrite', (s) => req(s.put(new Blob([bytes]), pieceKey(p, i))));
+            if ((await sha256(bytes)) !== f.hashes[i]) throw new Error('A download piece failed its integrity check and was not saved. Try again.');
+            await tx('pieces', 'readwrite', (s) => req(s.put(new Blob([bytes]), pieceKey(p, i, f.tag))));
             job.done++; job.bytes += bytes.length; tell();
           }
         };
@@ -275,6 +298,7 @@
         await tx('index', 'readwrite', (s) => req(s.put(text, p.id + '@' + p.version)));
         readers.delete(p.id + '@' + p.version);
         const h = await storedReader(p).header(); if (h.maxZoom < 1) throw new Error('The downloaded map pack is not readable.');
+        if (p.route) { const hl = await pieceRead(p, 'r', p.route.chunkSize)(0, 4); if (hl.length !== 4) throw new Error('The downloaded road data is not readable.'); }
         p.complete = true; p.finished = Date.now(); p.places = text ? text.split('\n').length : 0; await putPack(p);
         if (p.previous) { await removeVersion(p.id, p.previous); p.previous = null; await putPack(p); }
         job.state = 'done'; tell(); await refresh();
@@ -354,5 +378,5 @@
     listeners.add(redraw); await draw();
   }
 
-  return { ...pure, ready, refresh, installed: () => installed, covering, tileResponse, search, catalogue, download, pause, remove, jobs, storage, manager, settings, STR, onChange: (f) => listeners.add(f) };
+  return { ...pure, ready, refresh, installed: () => installed, covering, tileResponse, search, route, routablePack, catalogue, download, pause, remove, jobs, storage, manager, settings, STR, onChange: (f) => listeners.add(f) };
 });
