@@ -35,9 +35,16 @@ async function connect() {
   }
   throw new Error('WebView did not appear');
 }
-const cdp = (method, params = {}) => new Promise((res, rej) => { const id = ++seq; pending.set(id, [res, rej]); ws.send(JSON.stringify({ id, method, params })); setTimeout(() => { if (pending.has(id)) { pending.delete(id); rej(new Error('timeout ' + method)); } }, 600000); });
-const js = async (expr) => { const r = await cdp('Runtime.evaluate', { expression: `(async () => { ${expr} })()`, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
-const until = async (expr, ms = 120000) => { const t = Date.now(); while (Date.now() - t < ms) { try { if (await js(`return !!(${expr})`)) return true; } catch {} await sleep(1500); } return false; };
+const cdp = (method, params = {}, timeout = 30_000) => new Promise((res, rej) => {
+  const id = ++seq;
+  const timer = setTimeout(() => { pending.delete(id); rej(new Error('timeout ' + method)); }, timeout);
+  const done = (finish) => (value) => { clearTimeout(timer); finish(value); };
+  pending.set(id, [done(res), done(rej)]);
+  try { ws.send(JSON.stringify({ id, method, params })); }
+  catch (e) { pending.delete(id); done(rej)(e); }
+});
+const js = async (expr, timeout) => { const r = await cdp('Runtime.evaluate', { expression: `(async () => { ${expr} })()`, awaitPromise: true, returnByValue: true }, timeout); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
+const until = async (expr, ms = 120000) => { const deadline = Date.now() + ms; while (Date.now() < deadline) { try { if (await js(`return !!(${expr})`, Math.min(5000, deadline - Date.now()))) return true; } catch {} await sleep(1500); } return false; };
 const launch = () => adb('shell', 'am', 'start', '-W', '-n', `${PKG}/.MainActivity`);
 
 const GRAYS = [51.4766, 0.3233], CHELMSFORD = [51.7356, 0.4685];
@@ -54,7 +61,7 @@ try {
   await js(`document.querySelector('[data-go="maps"]').click(); return true`);
   log('Maps opens with the map engine', await until(`document.getElementById('maps')?.dataset.mapReady === '1'`, 180000), {});
   const t0 = Date.now();
-  const dl = await js(`const c = await AivaMapPacks.catalogue(true); const e = c.packs.find((p) => p.id === 'essex'); if (!e) return { error: 'no essex in catalogue', ids: c.packs.map((p) => p.id) }; const j = await AivaMapPacks.download(e); const saved = await AivaMaps._cacheStyleFiles(null); const st = await AivaMapPacks.storage(); return { state: j.state, error: j.error, mapMB: Math.round(e.bytes / 1048576), roadMB: Math.round((e.route?.bytes || 0) / 1048576), places: e.index?.places, savedFiles: saved, persisted: st.persisted, usedMB: Math.round(st.usage / 1048576) }`);
+  const dl = await js(`const c = await AivaMapPacks.catalogue(true); const e = c.packs.find((p) => p.id === 'essex'); if (!e) return { error: 'no essex in catalogue', ids: c.packs.map((p) => p.id) }; const j = await AivaMapPacks.download(e); const saved = await AivaMaps._cacheStyleFiles(null); const st = await AivaMapPacks.storage(); return { state: j.state, error: j.error, mapMB: Math.round(e.bytes / 1048576), roadMB: Math.round((e.route?.bytes || 0) / 1048576), places: e.index?.places, savedFiles: saved, persisted: st.persisted, usedMB: Math.round(st.usage / 1048576) }`, 180_000);
   log('Essex test package downloaded and verified on the phone', dl.state === 'done', { ...dl, seconds: Math.round((Date.now() - t0) / 1000) });
   await js(`AivaMaps._state.map.jumpTo({ center: [${GRAYS[1]}, ${GRAYS[0]}], zoom: 14 }); return true`); await sleep(5000); shot('1-online-map-grays');
 
@@ -65,6 +72,7 @@ try {
   log('airplane mode: app starts with no connection (network unreachable)', cold, { onLine: cold ? await js('return navigator.onLine') : null, reached: cold ? await js(`try { await fetch('https://app.aivatrading.uk/api/maps/packs', { cache: 'no-store' }); return true; } catch { return false; }`) : null });
   await js(`document.querySelector('[data-go="maps"]').click(); return true`);
   const mapOff = await until(`document.getElementById('maps')?.dataset.mapReady === '1'`, 120000);
+  if (!mapOff) throw new Error('Offline map engine did not become ready');
   await js(`AivaMaps._state.map.jumpTo({ center: [${GRAYS[1]}, ${GRAYS[0]}], zoom: 15 }); return true`); await sleep(6000);
   const tiles = await js(`const r = await AivaMapPacks.tileResponse('https://tiles.openfreemap.org/planet/x/14/' + AivaMapsCore.lon2x(${GRAYS[1]}, 14) + '/' + AivaMapsCore.lat2y(${GRAYS[0]}, 14) + '.pbf'); return { status: r && r.status, src: r && r.headers.get('X-Aiva-Source'), installed: AivaMapPacks.installed().map((p) => p.id) }`);
   const badge = await js(`return document.getElementById('amBadge')?.textContent || ''`);

@@ -306,8 +306,24 @@
     turn_sharp_left: 'Turn sharp left', turn_sharp_left_onto: 'Turn sharp left onto {name}', turn_sharp_right: 'Turn sharp right', turn_sharp_right_onto: 'Turn sharp right onto {name}',
     in_dist: 'In {dist}, {instr}', then: 'Then {instr}', rerouting: 'Recalculating the route', offroute_offline: 'You are off the route. Calculating a new route offline'
   };
+  const CHINESE_VOICE = { 'zh-CN': {
+    depart: '开始导航', depart_on: '沿{name}出发', arrive: '已到达目的地', arrive_left: '目的地在左侧', arrive_right: '目的地在右侧',
+    roundabout_exit: '在环岛走第{n}个出口', roundabout_exit_onto: '在环岛走第{n}个出口，驶入{name}',
+    roundabout_leave: '驶出环岛', roundabout_leave_onto: '驶出环岛，进入{name}',
+    fork_left: '在岔路口靠左', fork_left_onto: '在岔路口靠左，驶入{name}', fork_right: '在岔路口靠右', fork_right_onto: '在岔路口靠右，驶入{name}',
+    merge: '汇入车流', merge_onto: '并入{name}', ramp_left: '驶入左侧匝道', ramp_left_onto: '经左侧匝道驶入{name}',
+    ramp_right: '驶入右侧匝道', ramp_right_onto: '经右侧匝道驶入{name}',
+    exit_left: '从左侧出口驶出', exit_left_towards: '从左侧出口驶向{dest}', exit_right: '从右侧出口驶出', exit_right_towards: '从右侧出口驶向{dest}',
+    end_left: '在道路尽头左转', end_left_onto: '在道路尽头左转进入{name}', end_right: '在道路尽头右转', end_right_onto: '在道路尽头右转进入{name}',
+    continue: '继续前行', continue_onto: '继续沿{name}前行', uturn: '掉头', straight: '直行', straight_onto: '直行进入{name}',
+    turn_left: '左转', turn_left_onto: '左转进入{name}', turn_right: '右转', turn_right_onto: '右转进入{name}',
+    turn_slight_left: '向左前方行驶', turn_slight_left_onto: '向左前方驶入{name}', turn_slight_right: '向右前方行驶', turn_slight_right_onto: '向右前方驶入{name}',
+    turn_sharp_left: '向左急转', turn_sharp_left_onto: '向左急转进入{name}', turn_sharp_right: '向右急转', turn_sharp_right_onto: '向右急转进入{name}',
+    in_dist: '{dist}后，{instr}', then: '随后，{instr}', rerouting: '正在重新规划路线', offroute_offline: '已偏离路线，正在离线重新规划',
+    metres: '米', kilometres: '公里', miles: '英里', yards: '码'
+  } };
   const fill = (tpl, vars) => tpl.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? ''));
-  function instruction(st, templates = TEMPLATES) { const { key, vars } = instructionParts(st); return fill(templates[key] || TEMPLATES[key] || '', vars).replace(/\s+/g, ' ').trim(); }
+  function instruction(st, templates = TEMPLATES) { const { key, vars } = instructionParts(st); if (vars.n && templates === CHINESE_VOICE['zh-CN']) vars.n = st.exit || 1; return fill(templates[key] || TEMPLATES[key] || '', vars).replace(/\s+/g, ' ').trim(); }
   function formatDistance(m, units = 'metric') {
     if (units === 'imperial') { const yd = m / 0.9144; if (yd < 300) return `${Math.max(10, Math.round(yd / 10) * 10)} yards`; const mi = m / 1609.344; return mi < 10 ? `${mi.toFixed(1).replace(/\.0$/, '')} ${mi.toFixed(1) === '1.0' ? 'mile' : 'miles'}` : `${Math.round(mi)} miles`; }
     if (m < 1000) return `${Math.max(10, Math.round(m / (m < 200 ? 10 : 50)) * (m < 200 ? 10 : 50))} metres`;
@@ -394,7 +410,7 @@
     haversine, bearing, turnAngle, cumulative, nearestOnLine, pointAlong, projector,
     lon2x, lat2y, x2lon, y2lat, tileRange, tilesFor, tileCount, tileBBox, decodeTile, tileToLonLat,
     buildGraph, nearestNode, astar, pathToRoute, edgeRule,
-    instructionParts, instruction, TEMPLATES, fill, formatDistance, formatDuration, laneGlyphs,
+    instructionParts, instruction, TEMPLATES, CHINESE_VOICE, fill, formatDistance, formatDuration, laneGlyphs,
     sunAltitude, isNight, CATEGORIES, categoryMatches, LABEL_FIELDS, labelExpression, nameIn, parseIntent
   };
 });

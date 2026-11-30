@@ -12,6 +12,14 @@ const reply = (body, status = 200) => new Response(JSON.stringify(body), { statu
 const stub = (routes, seen = []) => async (url) => { seen.push(String(url)); for (const [m, r] of routes) if (String(url).includes(m)) return typeof r === 'function' ? r(String(url)) : r.clone(); return reply({}, 404); };
 const req = (q, ip = '198.51.100.1') => new Request('https://app.aivatrading.uk' + q, { headers: { 'CF-Connecting-IP': ip } });
 
+/* Simplified Chinese instructions work without a translation provider. */
+{
+  const chinese = C.CHINESE_VOICE['zh-CN'];
+  for (const key of Object.keys(C.TEMPLATES)) assert.ok(chinese[key], `missing voice prompt: ${key}`);
+  assert.equal(C.instruction({ type: 'roundabout', exit: 3, name: '中山路' }, chinese), '在环岛走第3个出口，驶入中山路');
+  assert.equal(C.instruction({ type: 'turn', modifier: 'right', name: '和平路' }, chinese), '右转进入和平路');
+}
+
 /* ---------- Search: Photon first, Nominatim fallback, Chinese queries, honest failure ---------- */
 {
   const canton = { features: [{ type: 'Feature', properties: { osm_type: 'W', osm_id: 584204634, osm_key: 'man_made', osm_value: 'tower', name: 'Canton Tower', street: 'Yuejiang West Road', district: 'Chigang', city: 'Guangzhou', state: 'Guangdong Province', country: 'China', countrycode: 'CN' }, geometry: { type: 'Point', coordinates: [113.3191477, 23.1090145] } }] };

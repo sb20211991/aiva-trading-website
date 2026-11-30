@@ -79,7 +79,7 @@ jobs:
           arch: x86_64
           ram-size: 4096M
           disk-size: 6000M
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          emulator-options: -no-window -gpu software -no-snapshot -noaudio -no-boot-anim
           script: node pocket-hub/test/e2e/android-offline-nav.mjs pocket-hub/native/android/app/build/outputs/apk/debug/app-debug.apk android-evidence
       - uses: actions/upload-artifact@v4
         if: always() && github.event_name == 'pull_request'

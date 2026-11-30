@@ -68,9 +68,10 @@
   }
   async function loadDict(kind, lang, src) {
     if (!lang || lang === 'en') return null;
+    if (kind === 'tpl' && C.CHINESE_VOICE[lang]) return C.CHINESE_VOICE[lang];
     const key = `${kind}-${lang}-v2`, have = store.get(key, null);
     if (have) return have;
-    if (!navigator.onLine) return null;
+    if (mapOffline()) return null;
     try {
       const keys = Object.keys(src), lines = await translateLines(keys.map((k) => src[k]), lang);
       const dict = Object.fromEntries(keys.map((k, i) => [k, lines[i]])); store.set(key, dict); return dict;
@@ -81,6 +82,8 @@
   const CACHE = 'aiva-maps-offline-v1';
   const isTile = (u) => /\/\d+\/\d+\/\d+\.(pbf|png|jpg|webp)(\?|$)/.test(u);
   let missingOffline = 0;
+  const mapOffline = () => !navigator.onLine || Date.now() - (S.netFail || 0) < 30000;
+  const resourceSignal = (signal) => signal ? AbortSignal.any([signal, AbortSignal.timeout(8000)]) : AbortSignal.timeout(8000);
   async function cacheMatch(url) { try { const c = await caches.open(CACHE); return await c.match(url); } catch { return null; } }
   async function cachePut(url, res) { try { const c = await caches.open(CACHE); await c.put(url, res); } catch {} }
   /* Tiles are versioned and never change: cache first. Styles, tile lists, sprites and fonts: network first (stored, so
@@ -90,19 +93,19 @@
       const fromPack = async () => { const r = PK ? await PK.tileResponse(url) : null; if (r) S.lastSource = 'offline'; return r; };
       /* Some phones (and Android WebViews) still report "online" in airplane mode: after a failed request, downloaded
          maps are used first for 30 s, without waiting for the network each time. */
-      const down = !navigator.onLine || Date.now() - S.netFail < 30000;
+      const down = mapOffline();
       if (PK && (down || PK.settings.preferOffline)) { const r = await fromPack(); if (r && (r.status === 200 || down)) return r; }
       const hit = await cacheMatch(url);
       if (hit) { S.lastSource = 'offline'; return hit; }
       if (!navigator.onLine) { missingOffline++; throw new Error('offline'); }
       let res;
-      try { res = await fetch(url, { signal }); if (!res.ok && res.status !== 204) throw new Error('HTTP ' + res.status); }
+      try { res = await fetch(url, { signal: resourceSignal(signal) }); if (!res.ok && res.status !== 204) throw new Error('HTTP ' + res.status); }
       catch (e) { if (!signal?.aborted) { S.netFail = Date.now(); paintBadge(); } const r = !signal?.aborted && (await fromPack()); if (r) return r; throw e; }
       S.netFail = 0; S.lastSource = 'live'; return res;
     }
     if (navigator.onLine) {
       try {
-        const res = await fetch(url, { signal: signal || AbortSignal.timeout(8000) });
+        const res = await fetch(url, { signal: resourceSignal(signal) });
         if (res.ok) { cachePut(url, res.clone()); return res; }
       } catch {}
     }
@@ -298,7 +301,7 @@
   }
   function paintBadge() {
     const b = el('amBadge'); if (!b) return;
-    const off = !navigator.onLine || Date.now() - (S.netFail || 0) < 30000, inArea = S.map && areaCovering(S.map.getCenter());
+    const off = mapOffline(), inArea = S.map && areaCovering(S.map.getCenter());
     b.className = 'am-badge' + (off ? ' off' : '');
     b.textContent = off ? `● ${t('offlineMap')}` : inArea ? `● ${t('live')} · ${t('downloaded')}` : `● ${t('live')}`;
     const root = el('amRoot'); if (root) root.dataset.theme = S.styleTheme || 'day';
@@ -497,7 +500,7 @@
     return [{ ...r, source: `${t('offlineGraph')} · ${r.pack} (${(r.stats.ms / 1000).toFixed(1)} s)` }];
   }
   async function getRoutes(from, to, mode) {
-    if (navigator.onLine && !(Date.now() - (S.netFail || 0) < 30000)) {
+    if (!mapOffline()) {
       try { return await onlineRoute(from, to, mode); }
       catch (e) { if (e.status && e.status !== 503 && e.status !== 429) throw e; }
     }
@@ -566,20 +569,33 @@
   }
 
   /* ---------- Instructions and voice ---------- */
-  function instructionText(st) { return C.instruction(st, S.tpl ? { ...C.TEMPLATES, ...S.tpl } : C.TEMPLATES); }
+  function instructionText(st) { return C.instruction(st, S.tpl || C.TEMPLATES); }
   const ARROWS = { left: '⬅', right: '➡', 'slight left': '↖', 'slight right': '↗', 'sharp left': '↙', 'sharp right': '↘', uturn: '↩', straight: '⬆' };
   const arrowFor = (st) => (st.type === 'arrive' ? '🏁' : /roundabout|rotary/.test(st.type) ? '↻' : ARROWS[st.modifier] || '⬆');
   const VOICE_CODE = { en: 'en-GB', ckb: 'ckb', ar: 'ar', fa: 'fa-IR', tr: 'tr-TR', 'zh-CN': 'zh-CN', fr: 'fr-FR', de: 'de-DE', es: 'es-ES', ru: 'ru-RU', ja: 'ja-JP', hi: 'hi-IN' };
   let audio = null, warnedVoice = false;
-  function deviceVoice(lang) { const code = (VOICE_CODE[lang] || lang).toLowerCase(), base = code.split('-')[0]; const vs = window.speechSynthesis?.getVoices?.() || []; return vs.find((v) => v.lang.toLowerCase() === code) || vs.find((v) => v.lang.toLowerCase().startsWith(base)); }
+  function deviceVoice(lang, offline) {
+    const code = (VOICE_CODE[lang] || lang).toLowerCase(), base = code.split('-')[0];
+    const voices = (window.speechSynthesis?.getVoices?.() || []).filter((voice) => !offline || voice.localService);
+    return voices.find((voice) => voice.lang.toLowerCase() === code)
+      || voices.find((voice) => voice.lang.toLowerCase().split('-')[0] === base);
+  }
   async function speak(text) {
     if (!S.set.voice || !text) return;
-    const lang = S.set.voiceLang, v = deviceVoice(lang);
-    if (v && window.speechSynthesis) { const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; speechSynthesis.cancel(); speechSynthesis.speak(u); return; }
-    if (navigator.onLine) {
-      try { audio?.pause(); audio = new Audio('/api/hub-tts?' + new URLSearchParams({ lang, text })); await audio.play(); return; } catch {}
+    const offline = mapOffline();
+    const lang = S.tpl ? S.set.voiceLang : 'en', voice = deviceVoice(lang, offline);
+    audio?.pause();
+    if (voice) {
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.voice = voice;
+      utterance.lang = voice.lang;
+      speechSynthesis.cancel();
+      speechSynthesis.speak(utterance);
+      return;
     }
-    if (window.speechSynthesis && lang === 'en') { const u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; speechSynthesis.speak(u); return; }
+    if (!offline) {
+      try { audio = new Audio('/api/hub-tts?' + new URLSearchParams({ lang, text })); await audio.play(); return; } catch {}
+    }
     if (!warnedVoice) { warnedVoice = true; const n = el('amNavNote'); if (n) n.textContent = t('noVoice'); }
   }
   function spokenDistance(m) {
@@ -596,6 +612,7 @@
     S.tpl = await loadDict('tpl', S.set.voiceLang, { ...C.TEMPLATES, metres: 'metres', kilometres: 'kilometres', miles: 'miles', yards: 'yards' });
     const { cum, at } = stepAlong(S.route);
     S.nav = { route: S.route, cum, at, total: cum[cum.length - 1], spoken: new Set(), off: 0, lastReroute: 0, lastIdx: 0, simulate, started: Date.now(), speed: null };
+    warnedVoice = false;
     el('amNav').hidden = false; el('amNavBar').hidden = false; el('amNavNote').textContent = simulate ? t('simulated') : '';
     if (!el('amRoot').classList.contains('am-full')) toggleFull(true);
     try { S.wake = await navigator.wakeLock?.request('screen'); } catch {}
