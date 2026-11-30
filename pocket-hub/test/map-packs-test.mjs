@@ -63,7 +63,11 @@ const named = (name, extra = {}) => encodeTile({ place: [{ type: 1, props: { cla
   assert.equal(P.searchIndex(text, 'هەولێر')[0].lat, 36.191, 'Kurdish (Sorani) script');
   const ox = P.searchIndex(text, 'oxford', { lat: 51.75, lon: -1.26 });
   assert.equal(ox[0].lon, -1.2577, 'nearest Oxford Street first'); assert.equal(ox[ox.length - 1].name, 'Boxford', 'mid-word matches rank last');
-  assert.deepEqual(P.searchIndex(text, 'village'), [], 'never matches the kind or coordinate columns'); assert.deepEqual(P.searchIndex(text, '51.75'), []);
+  assert.equal(P.searchIndex(text, 'village')[0].name, 'Boxford', 'the kind is searchable (e.g. "pharmacy" finds Pharmacie du Rocher)');
+  assert.deepEqual(P.searchIndex(text, '51.75'), [], 'never matches the coordinate columns');
+  const kinds = P.indexLine('Pharmacie du Rocher', [], 'pharmacy', 7.42, 43.73) + '\n' + P.indexLine('Pharmacy Lane', [], 'street', 7.0, 43.0) + '\n' + P.indexLine('Gare de Monaco', [], 'bus_stop', 7.41, 43.73);
+  assert.deepEqual(P.searchIndex(kinds, 'pharmacy', { lat: 43.73, lon: 7.42 }).map((h) => h.name), ['Pharmacy Lane', 'Pharmacie du Rocher'], 'a name match ranks above a kind match, even further away');
+  assert.equal(P.searchIndex(kinds, 'bus stop')[0].name, 'Gare de Monaco');
   assert.deepEqual(P.searchIndex('', 'x'), []);
 }
 

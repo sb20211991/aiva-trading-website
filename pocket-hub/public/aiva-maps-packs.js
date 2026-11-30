@@ -105,23 +105,25 @@
     return { header, tile, rawTile, entries, metadata };
   }
 
-  /* ---------- Search index: one line per place, "key\tname\talternative names\tkind\tlon\tlat" ---------- */
+  /* ---------- Search index: one line per place, "key\tname\talternative names\tkind\tlon\tlat" ----------
+     The key holds every name, then " | " and the kind (pharmacy, hospital, station...), so "pharmacy" finds pharmacies
+     whatever they are called locally; a match in the names always ranks above a match on the kind. */
   const norm = (s) => String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[\t\n\r]+/g, ' ').trim();
   const clean = (s) => String(s || '').replace(/[\t\n\r]+/g, ' ').trim();
-  function indexLine(name, alts, kind, lon, lat) { return [norm(name + ' ' + alts.join(' ')), clean(name), alts.map(clean).join('|'), clean(kind), (+lon).toFixed(6), (+lat).toFixed(6)].join('\t'); }
+  function indexLine(name, alts, kind, lon, lat) { return [norm(name + ' ' + alts.join(' ')) + ' | ' + norm(String(kind || '').replace(/_/g, ' ')), clean(name), alts.map(clean).join('|'), clean(kind), (+lon).toFixed(6), (+lat).toFixed(6)].join('\t'); }
   const haversine = (a, b) => { const r = Math.PI / 180, dLat = (b[1] - a[1]) * r, dLon = (b[0] - a[0]) * r, s = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dLon / 2) ** 2; return 12742018 * Math.asin(Math.min(1, Math.sqrt(s))); };
   /* Substring search in the key column. Word starts rank above mid-word matches, then nearer places first. */
   function searchIndex(text, query, near = null, limit = 12) {
     const q = norm(query); if (!q || !text) return [];
     const hits = []; let pos = 0;
-    while (hits.length < 600 && (pos = text.indexOf(q, pos)) !== -1) {
+    while (hits.length < 3000 && (pos = text.indexOf(q, pos)) !== -1) {
       const ls = text.lastIndexOf('\n', pos) + 1; let le = text.indexOf('\n', pos); if (le < 0) le = text.length;
       const tab = text.indexOf('\t', ls);
       if (tab > pos) {
-        const [key, name, alts, kind, lon, lat] = text.slice(ls, le).split('\t'), at = pos - ls;
-        const word = at === 0 || key[at - 1] === ' ';
+        const [key, name, alts, kind, lon, lat] = text.slice(ls, le).split('\t'), at = pos - ls, bar = key.lastIndexOf(' | ');
+        const word = at === 0 || key[at - 1] === ' ', onKind = bar >= 0 && at > bar;
         hits.push({ name, label: [alts ? alts.split('|')[0] : '', kind].filter(Boolean).join(' · '), kind, lat: +lat, lon: +lon, offline: true,
-          score: (key.startsWith(q) ? 0 : word ? 1 : 2) + (near ? haversine([near.lon, near.lat], [+lon, +lat]) / 50000 : 0) });
+          score: (onKind ? 3 : key.startsWith(q) ? 0 : word ? 1 : 2) + (near ? haversine([near.lon, near.lat], [+lon, +lat]) / 50000 : 0) });
       }
       pos = le + 1;
     }
