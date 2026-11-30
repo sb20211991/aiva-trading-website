@@ -32,8 +32,6 @@ jobs:
           node-version: '22'
       - name: Vendor the MapLibre map engine for Aiva Maps (build step)
         run: node scripts/vendor-maplibre.mjs
-      - name: Print the vendored map engine for local testing (temporary)
-        run: tar -czf - -C public/vendor maplibre | base64 -w 0 | sed 's/^/VENDOR64:/' ; echo
       - name: Split Aiva Search fields (build step)
         run: node scripts/split-search-fields.mjs
       - name: Add the Aiva Train and Aiva Tram sections (build step)
@@ -62,7 +60,7 @@ jobs:
         run: |
           node scripts/verify-languages.mjs || echo "Language check unavailable, deploying with the original 14 languages"
       - name: Test
-        run: node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs
+        run: node test/maps-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs
       # Provider keys live in repository secrets and are pushed to the Pages project here, so no key is ever written to
       # a file, a log or the repository. TfL's anonymous quota is metered per IP, and Cloudflare's shared egress is
       # frequently over it, so a free TfL app key is what makes London live boards reliable. The car rental gateway is
@@ -239,6 +237,14 @@ jobs:
         if: github.event_name == 'pull_request'
         continue-on-error: true
         run: node scripts/flight-extras-sandbox.mjs "${{ steps.deploy.outputs.url }}"
+      # Aiva Maps against the real map, search and routing services, including an offline (airplane-mode) reload.
+      - name: Aiva Maps live browser test (preview only)
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1 >/dev/null
+          (cd "$RUNNER_TEMP/pw" && npx playwright install --with-deps chromium >/dev/null)
+          PW_DIR="$RUNNER_TEMP/pw/node_modules" node test/e2e/maps-live.mjs "${{ steps.deploy.outputs.url }}"
       - name: Register app.aivatrading.uk for Apple Pay with Stripe
         if: github.event_name != 'pull_request'
         env:

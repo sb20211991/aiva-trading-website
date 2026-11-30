@@ -1,0 +1,805 @@
+/* Aiva Maps: global vector maps, search, nearby places, directions, turn-by-turn navigation and offline maps.
+   Map engine: MapLibre GL JS (self-hosted, loaded only when Maps opens). Map data: © OpenStreetMap contributors,
+   tiles from OpenFreeMap (OpenMapTiles schema), terrain from the Terrain Tiles open dataset (AWS Open Data).
+   Search: Photon / Nominatim; routes: FOSSGIS OSRM, through /api/maps. Downloaded areas are kept in this device's
+   Cache Storage and are read through the "aivaofl" protocol: rendering, search, nearby places and routing then work
+   without a connection (the on-device router is in aiva-maps-core.js). Every result says where it came from. */
+(() => {
+  'use strict';
+  const panel = document.getElementById('maps');
+  const C = window.AivaMapsCore;
+  if (!panel || !C) return;
+
+  /* ---------- Settings and storage ---------- */
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem('aiva-maps-' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+    set(k, v) { try { localStorage.setItem('aiva-maps-' + k, JSON.stringify(v)); } catch {} }
+  };
+  const navLang = (navigator.language || 'en').toLowerCase();
+  const guessLabel = navLang.startsWith('zh') ? (/tw|hk|mo|hant/.test(navLang) ? 'zh-Hant' : 'zh-Hans') : C.LABEL_FIELDS[navLang.split('-')[0]] ? navLang.split('-')[0] : 'en';
+  const UI_LANGS = { en: 'English', ckb: 'کوردی (سۆرانی)', ar: 'العربية', fa: 'فارسی', tr: 'Türkçe', 'zh-CN': '简体中文', fr: 'Français', de: 'Deutsch', es: 'Español', ru: 'Русский', ja: '日本語', hi: 'हिन्दी' };
+  const LABEL_NAMES = { local: 'Local names', en: 'English', ckb: 'Kurdish (Sorani)', ar: 'Arabic', fa: 'Persian', tr: 'Turkish', 'zh-Hans': 'Chinese (Simplified)', 'zh-Hant': 'Chinese (Traditional)', fr: 'French', de: 'German', es: 'Spanish', ru: 'Russian', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', it: 'Italian', pt: 'Portuguese', nl: 'Dutch', pl: 'Polish', uk: 'Ukrainian', he: 'Hebrew', ur: 'Urdu', th: 'Thai', vi: 'Vietnamese', id: 'Indonesian', el: 'Greek', hy: 'Armenian', ka: 'Georgian', az: 'Azerbaijani' };
+  const DEFAULTS = { mapLang: guessLabel, bilingual: guessLabel !== 'en', uiLang: 'en', voiceLang: 'en', units: 'auto', theme: 'auto', buildings: true, terrain: false, voice: true, mode: 'car' };
+  const S = {
+    set: { ...DEFAULTS, ...store.get('settings', {}) }, map: null, engine: null, styleTheme: null, routes: [], sel: 0, route: null, nav: null, markers: [], here: null,
+    hereMarker: null, dest: null, origin: null, tileTemplate: store.get('tile-template', ''), lastSource: 'live', areas: store.get('areas', []), indexes: new Map(),
+    ui: null, tpl: null, downloading: null, watch: null, wake: null
+  };
+  const saveSettings = () => store.set('settings', S.set);
+  const units = () => (S.set.units !== 'auto' ? S.set.units : /^en-(us|gb)|^my/.test(navLang) ? 'imperial' : 'metric');
+  const RTL = new Set(['ar', 'ckb', 'fa', 'ur', 'he']);
+
+  /* ---------- Interface text (English source; other languages through Aiva Translate, cached on this device) ---------- */
+  const STR = {
+    search: 'Search places or ask Aiva', mic: 'Voice search', go: 'Search', locate: 'My location', layers: 'Map settings', offline: 'Offline maps', d3: '3D view', full: 'Full screen',
+    live: 'Live', offlineMap: 'Offline map', downloaded: 'Downloaded area', directions: 'Directions', start: 'Start', preview: 'Preview drive', end: 'End', from: 'From', to: 'To',
+    myLocation: 'My location', mapCentre: 'Map centre', car: 'Drive', bike: 'Cycle', foot: 'Walk', routes: 'Routes', steps: 'Steps', fastest: 'Fastest', alt: 'Alternative',
+    noRoute: 'No route found.', liveRoute: 'Live route · FOSSGIS OSRM · OpenStreetMap', offlineRoute: 'Offline route, calculated on this device from downloaded map data. One-way streets are respected; turn restrictions, live traffic and closures are not known.',
+    searching: 'Searching…', routing: 'Finding routes…', noResults: 'No places found.', liveSearch: 'Live search · OpenStreetMap', offlineSearch: 'Offline search in downloaded areas',
+    nearby: 'Nearby', mapData: 'OpenStreetMap map data', mapDataOffline: 'Downloaded OpenStreetMap map data', fromHere: 'away',
+    downloadArea: 'Download this map area', downloadHint: 'Saves the visible area (street level, zoom 14) for use without internet: map, place search, nearby places and routing.',
+    tooBig: 'This area is too large. Zoom in to a city or region and try again.', estimate: 'About {tiles} map tiles, roughly {mb} MB.', downloading: 'Downloading {done} of {total} tiles…',
+    cancel: 'Cancel', delete: 'Delete', update: 'Update', areas: 'Downloaded areas', none: 'No downloaded areas yet.', storage: 'Storage used by this app: {used} of {quota}.',
+    saved: 'Saved for offline use: {name} ({mb} MB, {n} searchable places).', updateAvailable: 'Newer map data is available.', settings: 'Map settings',
+    mapLang: 'Map labels', bilingual: 'Show local names as well', uiLang: 'Interface language', voiceLang: 'Voice language', unitsL: 'Units', themeL: 'Day / night',
+    auto: 'Automatic', day: 'Day', night: 'Night', metric: 'Kilometres', imperial: 'Miles', buildingsL: '3D buildings', terrainL: '3D terrain (online)', voiceL: 'Voice guidance',
+    arrived: 'You have arrived.', rerouting: 'Recalculating…', offRoute: 'Off route', remaining: 'remaining', eta: 'Arrival', mute: 'Mute', unmute: 'Unmute',
+    noGps: 'Location is not available. Allow location access, or the route starts from the map centre.', noVoice: 'No voice for this language on this device; instructions are shown on screen.',
+    weatherHere: 'Weather here', hotelsHere: 'Book hotels in Aiva Search', share: 'Share', saveArea: 'Save area offline', whereami: 'You are here:',
+    assistantHint: 'Try: “nearest pharmacy”, “take me to Canton Tower on foot”, “hotels near me”.', simulated: 'Preview: simulated movement along the route',
+    lanes: 'Lanes', speed: 'Speed', offlineNoArea: 'You are offline and this place is outside your downloaded areas.', close: 'Close', sources: 'Sources'
+  };
+  const t = (k, vars = {}) => C.fill((S.ui && S.ui[k]) || STR[k] || k, vars);
+  async function translateLines(lines, target) {
+    /* Placeholders are swapped for neutral tokens so names and numbers survive translation. */
+    const toks = [], enc = lines.map((l) => l.replace(/\{(\w+)\}/g, (m) => { let i = toks.indexOf(m); if (i < 0) { toks.push(m); i = toks.length - 1; } return `X${i}X`; }));
+    const res = await fetch('/api/hub-translate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text: enc.join('\n'), source: 'en', target }), signal: AbortSignal.timeout(20000) });
+    const d = await res.json(); if (!res.ok || !d.translation) throw new Error(d.error || 'translation failed');
+    const out = String(d.translation).split('\n').map((s) => s.trim());
+    if (out.length !== lines.length) throw new Error('translation line mismatch');
+    return out.map((l, i) => {
+      const back = l.replace(/X\s*(\d+)\s*X/gi, (_, n) => toks[+n] || '');
+      const need = (lines[i].match(/\{\w+\}/g) || []).every((m) => back.includes(m));
+      return need ? back : lines[i];
+    });
+  }
+  async function loadDict(kind, lang, src) {
+    if (!lang || lang === 'en') return null;
+    const key = `${kind}-${lang}-v1`, have = store.get(key, null);
+    if (have) return have;
+    if (!navigator.onLine) return null;
+    try {
+      const keys = Object.keys(src), lines = await translateLines(keys.map((k) => src[k]), lang);
+      const dict = Object.fromEntries(keys.map((k, i) => [k, lines[i]])); store.set(key, dict); return dict;
+    } catch { return null; }
+  }
+
+  /* ---------- Offline-aware loading: one cache for everything downloaded ---------- */
+  const CACHE = 'aiva-maps-offline-v1';
+  const isTile = (u) => /\/\d+\/\d+\/\d+\.(pbf|png|jpg|webp)(\?|$)/.test(u);
+  let missingOffline = 0;
+  async function cacheMatch(url) { try { const c = await caches.open(CACHE); return await c.match(url); } catch { return null; } }
+  async function cachePut(url, res) { try { const c = await caches.open(CACHE); await c.put(url, res); } catch {} }
+  /* Tiles are versioned and never change: cache first. Styles, tile lists, sprites and fonts: network first (stored, so
+     maps you have looked at keep their labels offline), cache when offline. */
+  async function getResource(url, signal) {
+    if (isTile(url)) {
+      const hit = await cacheMatch(url);
+      if (hit) { S.lastSource = 'offline'; return hit; }
+      if (!navigator.onLine) { missingOffline++; throw new Error('offline'); }
+      const res = await fetch(url, { signal }); if (!res.ok && res.status !== 204) throw new Error('HTTP ' + res.status);
+      S.lastSource = 'live'; return res;
+    }
+    if (navigator.onLine) {
+      try {
+        const res = await fetch(url, { signal: signal || AbortSignal.timeout(8000) });
+        if (res.ok) { cachePut(url, res.clone()); return res; }
+      } catch {}
+    }
+    const hit = await cacheMatch(url); if (hit) return hit;
+    throw new Error('Not available offline');
+  }
+  const viaProtocol = (u) => (typeof u === 'string' && /^https:\/\//.test(u) ? 'aivaofl://' + u.slice(8) : u);
+  async function protocolHandler(params, abort) {
+    const url = 'https://' + params.url.slice('aivaofl://'.length);
+    const res = await getResource(url, abort?.signal);
+    if (params.type === 'json') {
+      const data = await res.json();
+      if (Array.isArray(data.tiles)) { if (/openfreemap\.org\/planet/.test(url) || /openfreemap/.test(data.tiles[0])) { S.tileTemplate = data.tiles[0]; store.set('tile-template', S.tileTemplate); } data.tiles = data.tiles.map(viaProtocol); }
+      return { data };
+    }
+    if (res.status === 204) return { data: new ArrayBuffer(0) };
+    return { data: await res.arrayBuffer() };
+  }
+
+  /* ---------- Map engine ---------- */
+  function loadEngine() {
+    if (S.engine) return S.engine;
+    S.engine = new Promise((resolve, reject) => {
+      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/vendor/maplibre/maplibre-gl.css'; document.head.append(css);
+      const js = document.createElement('script'); js.src = '/vendor/maplibre/maplibre-gl.js'; js.async = true;
+      js.onload = () => window.maplibregl ? resolve(window.maplibregl) : reject(new Error('Map engine failed to start'));
+      js.onerror = () => reject(new Error('The map engine could not be loaded. Check your connection and open Maps again.'));
+      document.head.append(js);
+    });
+    return S.engine;
+  }
+  const STYLE_URL = { day: 'https://tiles.openfreemap.org/styles/liberty', night: 'https://tiles.openfreemap.org/styles/dark' };
+  const DEM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
+  function currentTheme() {
+    if (S.set.theme !== 'auto') return S.set.theme;
+    const c = S.map ? S.map.getCenter() : { lat: 51.5, lng: -0.12 };
+    return C.isNight(new Date(), c.lat, c.lng) ? 'night' : 'day';
+  }
+  async function buildStyle(theme) {
+    const res = await getResource(STYLE_URL[theme]);
+    const style = JSON.parse(JSON.stringify(await res.json()));
+    for (const src of Object.values(style.sources || {})) {
+      if (src.url) src.url = viaProtocol(src.url);
+      if (Array.isArray(src.tiles)) src.tiles = src.tiles.map(viaProtocol);
+    }
+    if (typeof style.sprite === 'string') style.sprite = viaProtocol(style.sprite);
+    else if (Array.isArray(style.sprite)) style.sprite = style.sprite.map((s) => ({ ...s, url: viaProtocol(s.url) }));
+    style.glyphs = viaProtocol(style.glyphs);
+    const label = C.labelExpression(S.set.mapLang, S.set.bilingual);
+    style.layers = style.layers.filter((l) => l.type !== 'fill-extrusion');
+    for (const l of style.layers) {
+      const tf = l.layout && l.layout['text-field'];
+      if (l.type === 'symbol' && tf && JSON.stringify(tf).includes('name')) l.layout['text-field'] = label;
+    }
+    /* 3D buildings from OpenStreetMap heights, under the labels. */
+    const firstSymbol = style.layers.findIndex((l) => l.type === 'symbol');
+    style.layers.splice(firstSymbol < 0 ? style.layers.length : firstSymbol, 0, {
+      id: 'am-3d', type: 'fill-extrusion', source: 'openmaptiles', 'source-layer': 'building', minzoom: 14, layout: { visibility: S.set.buildings ? 'visible' : 'none' },
+      filter: ['!=', ['get', 'hide_3d'], true],
+      paint: { 'fill-extrusion-color': theme === 'night' ? '#2b3446' : ['coalesce', ['get', 'colour'], '#e3ddd3'], 'fill-extrusion-height': ['coalesce', ['get', 'render_height'], 6], 'fill-extrusion-base': ['coalesce', ['get', 'render_min_height'], 0], 'fill-extrusion-opacity': 0.82 }
+    });
+    style.sources['am-dem'] = { type: 'raster-dem', tiles: [viaProtocol(DEM)], encoding: 'terrarium', tileSize: 256, maxzoom: 12, attribution: 'Terrain: Mapzen / AWS Terrain Tiles' };
+    style.layers.splice(1, 0, { id: 'am-hillshade', type: 'hillshade', source: 'am-dem', layout: { visibility: S.set.terrain ? 'visible' : 'none' }, paint: { 'hillshade-exaggeration': 0.35, 'hillshade-shadow-color': theme === 'night' ? '#000' : '#5a5a5a' } });
+    S.styleTheme = theme;
+    return style;
+  }
+  function addOverlays() {
+    const m = S.map;
+    if (!m.getSource('am-route')) m.addSource('am-route', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    const before = m.getLayer('am-3d') ? undefined : undefined;
+    if (!m.getLayer('am-route-alt')) m.addLayer({ id: 'am-route-alt', type: 'line', source: 'am-route', filter: ['!=', ['get', 'sel'], true], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#8a96ab', 'line-width': 6, 'line-opacity': 0.75 } }, before);
+    if (!m.getLayer('am-route-case')) m.addLayer({ id: 'am-route-case', type: 'line', source: 'am-route', filter: ['==', ['get', 'sel'], true], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#0b3d91', 'line-width': 10 } }, before);
+    if (!m.getLayer('am-route-line')) m.addLayer({ id: 'am-route-line', type: 'line', source: 'am-route', filter: ['==', ['get', 'sel'], true], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['case', ['get', 'offline'], '#c98a1a', '#2f7bf6'], 'line-width': 6 } }, before);
+    drawRoutes();
+    applyTerrain();
+  }
+  function applyTerrain() {
+    if (!S.map) return;
+    try { S.map.setTerrain(S.set.terrain && navigator.onLine ? { source: 'am-dem', exaggeration: 1.3 } : null); } catch {}
+  }
+  async function setTheme(force) {
+    const theme = force || currentTheme();
+    if (!S.map || theme === S.styleTheme) return;
+    const style = await buildStyle(theme);
+    S.map.setStyle(style, { diff: false });
+    S.map.once('style.load', addOverlays);
+    paintBadge();
+  }
+  async function ensureMap() {
+    if (S.map) return S.map;
+    const lib = await loadEngine();
+    try { lib.addProtocol('aivaofl', protocolHandler); } catch {}
+    try { if (lib.getRTLTextPluginStatus?.() === 'unavailable') lib.setRTLTextPlugin('/vendor/maplibre/mapbox-gl-rtl-text.js', true); } catch {}
+    const last = store.get('view', { center: [-0.1276, 51.5072], zoom: 12 });
+    const style = await buildStyle(S.set.theme === 'auto' ? (C.isNight(new Date(), last.center[1], last.center[0]) ? 'night' : 'day') : S.set.theme);
+    const map = new lib.Map({ container: el('amMap'), style, center: last.center, zoom: last.zoom, maxPitch: 75, attributionControl: { compact: true },
+      localIdeographFontFamily: "'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei','Noto Sans SC',sans-serif" });
+    S.map = map;
+    map.addControl(new lib.NavigationControl({ visualizePitch: true }), 'bottom-right');
+    map.addControl(new lib.ScaleControl({ unit: units() }), 'bottom-left');
+    map.on('load', () => { addOverlays(); panel.dataset.mapReady = '1'; });
+    map.on('moveend', () => { const c = map.getCenter(); store.set('view', { center: [+c.lng.toFixed(5), +c.lat.toFixed(5)], zoom: +map.getZoom().toFixed(2) }); paintBadge(); });
+    map.on('click', 'am-route-alt', (e) => { const i = e.features?.[0]?.properties?.i; if (Number.isInteger(i)) selectRoute(i); });
+    map.on('contextmenu', (e) => placeCard({ name: `${e.lngLat.lat.toFixed(5)}, ${e.lngLat.lng.toFixed(5)}`, lat: e.lngLat.lat, lon: e.lngLat.lng, label: '' }));
+    setInterval(() => { if (S.set.theme === 'auto') setTheme(); }, 5 * 60000);
+    return map;
+  }
+
+  /* ---------- UI ---------- */
+  const el = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const CSS = `
+  .am{position:relative;height:min(78vh,820px);min-height:460px;border-radius:18px;overflow:hidden;background:#dfe5ee;box-shadow:0 6px 22px #0b17341a}
+  .am.am-full{position:fixed;inset:0;height:auto;border-radius:0;z-index:60}
+  .am .am-map,.am .am-map.maplibregl-map{position:absolute;inset:0;width:100%;height:100%}
+  .am-top{position:absolute;top:10px;left:10px;right:10px;z-index:3;display:flex;flex-direction:column;gap:8px;pointer-events:none}
+  .am-top>*{pointer-events:auto}
+  .am-search{display:flex;gap:6px;background:#fff;border-radius:14px;padding:6px;box-shadow:0 4px 16px #0b173426;max-width:620px}
+  .am-search input{flex:1;min-width:0;border:0;outline:0;padding:10px;font-size:16px;background:transparent;color:#17223c}
+  .am-ib{min-width:44px;min-height:44px;border:0;border-radius:11px;background:#eef1f7;color:#1c2b4e;font-size:18px;display:grid;place-items:center}
+  .am-ib:focus-visible,.am-chip:focus-visible,.am-btn:focus-visible{outline:3px solid #e8bc68;outline-offset:2px}
+  .am-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100%;padding-bottom:2px}
+  .am-chip{flex:none;border:0;border-radius:99px;background:#fff;color:#1c2b4e;padding:8px 12px;font-size:13px;font-weight:700;box-shadow:0 2px 8px #0b17341f;min-height:36px}
+  .am-ctl{position:absolute;right:10px;top:122px;z-index:3;display:flex;flex-direction:column;gap:8px}
+  .am-ctl .am-ib{background:#fff;box-shadow:0 3px 12px #0b173426}
+  .am-ctl .am-ib[aria-pressed=true]{background:#1c2b4e;color:#fff}
+  .am-badge{position:absolute;left:10px;top:122px;z-index:3;background:#fff;border-radius:99px;padding:6px 10px;font-size:12px;font-weight:800;box-shadow:0 2px 8px #0b17341f;color:#12805d}
+  .am-badge.off{color:#a2620d}
+  .am-sheet{position:absolute;left:10px;right:10px;bottom:10px;z-index:4;max-height:52%;overflow:auto;background:#fff;border-radius:16px;box-shadow:0 8px 28px #0b173433;padding:14px;max-width:560px}
+  .am-sheet[hidden]{display:none}
+  .am-sheet h4{margin:0 0 8px;font-size:16px}
+  .am-x{float:right;border:0;background:#eef1f7;border-radius:9px;min-width:36px;min-height:36px}
+  .am-li{display:flex;gap:10px;align-items:flex-start;padding:10px 4px;border-bottom:1px solid #e8ebf0;width:100%;text-align:start;background:none;border-left:0;border-right:0;border-top:0;color:inherit}
+  .am-li b{display:block}.am-li small{color:#627089}
+  .am-src{font-size:11px;color:#627089;margin-top:8px}
+  .am-btn{border:0;border-radius:11px;padding:10px 14px;font-weight:750;background:#1c2b4e;color:#fff;min-height:44px}
+  .am-btn.light{background:#eef1f7;color:#1c2b4e}.am-btn.gold{background:#e8bc68;color:#1b2944}
+  .am-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+  .am-seg{display:inline-flex;background:#eef1f7;border-radius:11px;padding:3px}
+  .am-seg button{border:0;background:none;border-radius:9px;padding:8px 12px;font-weight:700;min-height:38px}
+  .am-seg button[aria-pressed=true]{background:#fff;box-shadow:0 1px 4px #0002}
+  .am-nav{position:absolute;top:10px;left:10px;right:10px;z-index:5;background:#0f5132;color:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 8px 24px #0006;max-width:620px}
+  .am-nav[hidden]{display:none}
+  .am-nav .big{display:flex;gap:12px;align-items:center}.am-nav .arrow{font-size:40px;line-height:1;min-width:46px;text-align:center}
+  .am-nav .dist{font-size:26px;font-weight:900}.am-nav .ins{font-size:17px;font-weight:700;line-height:1.3}
+  .am-lanes{display:flex;gap:4px;margin-top:8px}.am-lanes span{background:#ffffff26;border-radius:6px;padding:3px 7px;font-size:20px;opacity:.45}.am-lanes span.on{opacity:1;background:#fff;color:#0f5132}
+  .am-navbar{position:absolute;left:10px;right:10px;bottom:10px;z-index:5;background:#fff;border-radius:16px;padding:10px 14px;display:flex;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 6px 22px #0004;max-width:620px}
+  .am-navbar[hidden]{display:none}.am-navbar b{font-size:18px}
+  .am-speed{min-width:58px;height:58px;border-radius:50%;border:4px solid #1c2b4e;display:grid;place-items:center;font-weight:900;background:#fff;color:#1c2b4e;line-height:1;text-align:center;font-size:18px}
+  .am-prog{height:6px;background:#e8ebf0;border-radius:6px;overflow:hidden;margin-top:8px}.am-prog i{display:block;height:100%;background:#2f7bf6;width:0}
+  .am-field{display:flex;flex-direction:column;gap:4px;margin:8px 0}.am-field select{padding:9px;border-radius:10px;border:1px solid #dbe1eb;min-height:42px}
+  .am-me{width:22px;height:22px;border-radius:50%;background:#2f7bf6;border:3px solid #fff;box-shadow:0 0 0 6px #2f7bf633}
+  .am-pin{font-size:24px;filter:drop-shadow(0 2px 2px #0005);cursor:pointer}
+  .am[data-theme=night] .am-sheet,.am[data-theme=night] .am-search,.am[data-theme=night] .am-chip,.am[data-theme=night] .am-ctl .am-ib,.am[data-theme=night] .am-badge,.am[data-theme=night] .am-navbar{background:#18202e;color:#e8edf7}
+  .am[data-theme=night] .am-search input{color:#e8edf7}.am[data-theme=night] .am-ib{background:#252f42;color:#e8edf7}.am[data-theme=night] .am-li small,.am[data-theme=night] .am-src{color:#9aa7bd}
+  @media(max-width:540px){.am{height:calc(100dvh - 210px);min-height:420px;border-radius:14px}.am-sheet{max-height:58%}.am-nav .dist{font-size:22px}}
+  @media(prefers-reduced-motion:reduce){.am *{transition:none!important}}`;
+
+  const CHIPS = ['hospital', 'pharmacy', 'police', 'rail', 'bus', 'restaurant', 'cafe', 'hotel', 'supermarket', 'fuel', 'ev', 'parking', 'atm', 'toilets', 'mall', 'attraction', 'ferry', 'airport'];
+  function render() {
+    if (!document.getElementById('am-css')) { const st = document.createElement('style'); st.id = 'am-css'; st.textContent = CSS; document.head.append(st); }
+    const dir = RTL.has(S.set.uiLang) ? 'rtl' : 'ltr';
+    panel.innerHTML = `<div class="am" id="amRoot" dir="${dir}" lang="${esc(S.set.uiLang)}">
+      <div class="am-map" id="amMap" role="region" aria-label="Aiva Maps"></div>
+      <div class="am-top">
+        <form class="am-search" id="amForm" role="search"><input id="amQ" type="search" autocomplete="off" enterkeyhint="search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}">
+          <button type="button" class="am-ib" id="amMic" aria-label="${esc(t('mic'))}">🎤</button><button type="submit" class="am-ib" aria-label="${esc(t('go'))}">🔎</button></form>
+        <div class="am-chips" id="amChips">${CHIPS.map((id) => { const c = C.CATEGORIES.find((x) => x.id === id); return `<button type="button" class="am-chip" data-cat="${id}">${c.icon} ${esc(t('cat_' + id) !== 'cat_' + id ? t('cat_' + id) : c.label)}</button>`; }).join('')}</div>
+      </div>
+      <div class="am-badge" id="amBadge" aria-live="polite">● ${esc(t('live'))}</div>
+      <div class="am-ctl">
+        <button type="button" class="am-ib" id="amLocate" aria-label="${esc(t('locate'))}" title="${esc(t('locate'))}">📍</button>
+        <button type="button" class="am-ib" id="am3d" aria-pressed="false" aria-label="${esc(t('d3'))}" title="${esc(t('d3'))}">🏙️</button>
+        <button type="button" class="am-ib" id="amOff" aria-label="${esc(t('offline'))}" title="${esc(t('offline'))}">⬇️</button>
+        <button type="button" class="am-ib" id="amSet" aria-label="${esc(t('layers'))}" title="${esc(t('layers'))}">⚙️</button>
+        <button type="button" class="am-ib" id="amFull" aria-pressed="false" aria-label="${esc(t('full'))}" title="${esc(t('full'))}">⛶</button>
+      </div>
+      <div class="am-nav" id="amNav" hidden aria-live="assertive"><div class="big"><div class="arrow" id="amArrow">↑</div><div><div class="dist" id="amDist"></div><div class="ins" id="amIns"></div></div></div><div class="am-lanes" id="amLanes"></div><div class="mini" id="amThen" style="opacity:.85;margin-top:6px;font-size:13px"></div></div>
+      <div class="am-navbar" id="amNavBar" hidden><div class="am-speed" id="amSpeed" aria-label="${esc(t('speed'))}">–</div><div style="flex:1;min-width:0"><b id="amEta"></b><div class="mini" id="amRemain"></div><div class="am-prog"><i id="amProg"></i></div><div class="mini" id="amNavNote"></div></div>
+        <button type="button" class="am-ib" id="amMute" aria-label="${esc(t('mute'))}">🔊</button><button type="button" class="am-btn" id="amEnd">${esc(t('end'))}</button></div>
+      <div class="am-sheet" id="amSheet" hidden role="dialog" aria-label="${esc(t('settings'))}"></div>
+    </div>`;
+    bindUI();
+  }
+  function sheet(html, label = '') {
+    const s = el('amSheet'); s.hidden = false; s.setAttribute('aria-label', label || 'Aiva Maps');
+    s.innerHTML = `<button type="button" class="am-x" data-close aria-label="${esc(t('close'))}">✕</button>${html}`;
+    s.querySelector('[data-close]').onclick = () => { s.hidden = true; };
+    return s;
+  }
+  function paintBadge() {
+    const b = el('amBadge'); if (!b) return;
+    const off = !navigator.onLine, inArea = S.map && areaCovering(S.map.getCenter());
+    b.className = 'am-badge' + (off ? ' off' : '');
+    b.textContent = off ? `● ${t('offlineMap')}` : inArea ? `● ${t('live')} · ${t('downloaded')}` : `● ${t('live')}`;
+    const root = el('amRoot'); if (root) root.dataset.theme = S.styleTheme || 'day';
+  }
+  function areaCovering(c) { return S.areas.find((a) => c.lng >= a.bbox[0] && c.lng <= a.bbox[2] && c.lat >= a.bbox[1] && c.lat <= a.bbox[3]); }
+
+  /* ---------- Markers ---------- */
+  function clearMarkers() { S.markers.forEach((m) => m.remove()); S.markers = []; }
+  function pin(p, icon = '📍', onClick) {
+    const lib = window.maplibregl; if (!lib || !S.map) return;
+    const d = document.createElement('div'); d.className = 'am-pin'; d.textContent = icon; d.title = p.name || ''; d.setAttribute('role', 'button'); d.setAttribute('aria-label', p.name || 'Place');
+    if (onClick) d.addEventListener('click', (e) => { e.stopPropagation(); onClick(p); });
+    const m = new lib.Marker({ element: d, anchor: 'bottom' }).setLngLat([p.lon, p.lat]).addTo(S.map); S.markers.push(m); return m;
+  }
+  function showHere(p, heading = null) {
+    const lib = window.maplibregl; if (!lib || !S.map || !p) return;
+    if (!S.hereMarker) { const d = document.createElement('div'); d.className = 'am-me'; d.setAttribute('aria-label', t('myLocation')); S.hereMarker = new lib.Marker({ element: d, rotationAlignment: 'map' }).setLngLat([p.lon, p.lat]).addTo(S.map); }
+    S.hereMarker.setLngLat([p.lon, p.lat]);
+  }
+
+  /* ---------- Location ---------- */
+  function locate(timeout = 12000) {
+    return new Promise((resolve) => {
+      if (!navigator.geolocation) return resolve(null);
+      navigator.geolocation.getCurrentPosition((pos) => { S.here = { lat: pos.coords.latitude, lon: pos.coords.longitude, acc: pos.coords.accuracy }; showHere(S.here); resolve(S.here); },
+        () => resolve(null), { enableHighAccuracy: true, timeout, maximumAge: 30000 });
+    });
+  }
+  const center = () => { const c = S.map.getCenter(); return { lat: c.lat, lon: c.lng }; };
+  const distLabel = (m) => { const u = units(); if (u === 'imperial') return m < 300 * 0.9144 ? `${Math.round(m / 0.9144 / 10) * 10} yd` : `${(m / 1609.344).toFixed(1)} mi`; return m < 1000 ? `${Math.round(m / 10) * 10} m` : `${(m / 1000).toFixed(1)} km`; };
+
+  /* ---------- Search ---------- */
+  const norm = (s) => String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  async function areaIndex(a) {
+    if (S.indexes.has(a.id)) return S.indexes.get(a.id);
+    const r = await cacheMatch(`https://aiva-maps.offline/index/${a.id}.json`); const idx = r ? await r.json() : [];
+    S.indexes.set(a.id, idx); return idx;
+  }
+  async function offlineSearch(q, near) {
+    const n = norm(q); if (!n) return [];
+    const out = [];
+    for (const a of S.areas) for (const it of await areaIndex(a)) {
+      const hay = norm(it.n + ' ' + (it.a || ''));
+      const pos = hay.indexOf(n); if (pos < 0) continue;
+      out.push({ name: it.n, label: [it.a && it.a !== it.n ? it.a.split('|')[0] : '', it.c].filter(Boolean).join(' · '), lat: it.y, lon: it.x, kind: it.c, offline: true, score: (pos === 0 ? 0 : 1) + (near ? C.haversine([near.lon, near.lat], [it.x, it.y]) / 50000 : 0) });
+    }
+    return out.sort((a, b) => a.score - b.score).slice(0, 12);
+  }
+  async function liveSearch(q, near) {
+    const qs = new URLSearchParams({ q, lang: S.set.uiLang });
+    if (near) { qs.set('lat', near.lat.toFixed(3)); qs.set('lon', near.lon.toFixed(3)); }
+    const r = await fetch('/api/maps/search?' + qs, { signal: AbortSignal.timeout(15000) }); const d = await r.json();
+    if (!r.ok) throw new Error(d.error || 'Search failed'); return d.results || [];
+  }
+  async function findPlaces(q) {
+    const near = S.map ? center() : null;
+    let results = [], offline = false;
+    if (navigator.onLine) { try { results = await liveSearch(q, near); } catch { offline = true; } } else offline = true;
+    if (offline || !results.length) { const off = await offlineSearch(q, near); if (off.length) { results = off; offline = true; } }
+    return { results, offline };
+  }
+  function listResults(results, title, source) {
+    clearMarkers();
+    const s = sheet(`<h4>${esc(title)}</h4>${results.length ? results.map((r, i) => `<button type="button" class="am-li" data-i="${i}"><span style="font-size:20px">${r.icon || '📍'}</span><span><b>${esc(r.name)}</b><small>${esc([r.label, r.dist != null ? distLabel(r.dist) + ' ' + t('fromHere') : ''].filter(Boolean).join(' · '))}</small></span></button>`).join('') : `<p>${esc(t('noResults'))}</p>`}<div class="am-src">${esc(source)}</div>`, title);
+    s.querySelectorAll('[data-i]').forEach((b) => (b.onclick = () => placeCard(results[+b.dataset.i])));
+    results.slice(0, 40).forEach((r) => pin(r, r.icon || '📍', placeCard));
+    if (results.length && S.map) {
+      const lib = window.maplibregl, bb = new lib.LngLatBounds(); results.slice(0, 20).forEach((r) => bb.extend([r.lon, r.lat]));
+      if (results.length === 1) S.map.flyTo({ center: [results[0].lon, results[0].lat], zoom: 15 }); else S.map.fitBounds(bb, { padding: { top: 140, bottom: 260, left: 40, right: 70 }, maxZoom: 16, duration: 600 });
+    }
+  }
+  async function runQuery(text) {
+    text = String(text || '').trim(); if (!text) return;
+    await ensureMap();
+    const coord = /^\s*(-?\d+(?:\.\d+)?)\s*[, ]\s*(-?\d+(?:\.\d+)?)\s*$/.exec(text);
+    if (coord) return placeCard({ name: text, lat: +coord[1], lon: +coord[2], label: '' });
+    sheet(`<p>${esc(t('searching'))}</p>`);
+    /* The assistant reads English intents; other languages are translated first (online). Place names are searched
+       as typed, so Chinese, Arabic or Kurdish names still match local map data. */
+    let english = text;
+    if (!/^[\x00-\x7f]*$/.test(text) && navigator.onLine) { try { english = (await translateLines([text], 'en').catch(() => [text]))[0]; } catch {} }
+    const intent = C.parseIntent(english);
+    if (intent.type === 'nearby') return nearby(intent.category, intent.route ? intent.mode || S.set.mode : null);
+    if (intent.type === 'whereami') return whereAmI();
+    if (intent.type === 'weather') return weatherAt(center());
+    const q = intent.type === 'route' ? (english === text ? intent.place : text.replace(/^.*?(到|إلى|بۆ|to)\s*/i, '') || intent.place) : (english === text ? intent.place || text : text);
+    const { results, offline } = await findPlaces(q);
+    if (intent.type === 'route' && results[0]) { S.dest = results[0]; return directions(results[0], intent.mode || S.set.mode); }
+    if (!results.length && !navigator.onLine) return sheet(`<p>${esc(t('offlineNoArea'))}</p>`);
+    listResults(results, `${t('go')}: ${text}`, offline ? t('offlineSearch') : t('liveSearch'));
+  }
+
+  /* ---------- Nearby places, read from the map tiles themselves (works offline in downloaded areas) ---------- */
+  async function tileBytes(z, x, y) {
+    const tpl = S.tileTemplate || (await tileTemplate()); if (!tpl) throw new Error('no tiles');
+    const res = await getResource(tpl.replace('{z}', z).replace('{x}', x).replace('{y}', y));
+    return res.status === 204 ? new ArrayBuffer(0) : res.arrayBuffer();
+  }
+  async function tileTemplate() {
+    try { const r = await getResource('https://tiles.openfreemap.org/planet'); const d = await r.json(); S.tileTemplate = d.tiles[0]; store.set('tile-template', S.tileTemplate); return S.tileTemplate; } catch { return S.tileTemplate; }
+  }
+  async function nearby(catId, routeMode = null) {
+    await ensureMap();
+    const cat = C.CATEGORIES.find((c) => c.id === catId); if (!cat) return;
+    const origin = S.here || center(), z = 14, cx = C.lon2x(origin.lon, z), cy = C.lat2y(origin.lat, z);
+    sheet(`<p>${esc(t('searching'))}</p>`);
+    const found = [], layers = cat.layer ? [cat.layer] : ['poi'];
+    let fromCache = !navigator.onLine;
+    for (let ring = 1; ring <= 2 && found.length < 8; ring++) {
+      const jobs = [];
+      for (let dx = -ring; dx <= ring; dx++) for (let dy = -ring; dy <= ring; dy++) if (Math.max(Math.abs(dx), Math.abs(dy)) === ring || ring === 1) jobs.push([cx + dx, cy + dy]);
+      if (ring === 1) jobs.push([cx, cy]);
+      await Promise.all(jobs.map(async ([x, y]) => {
+        try {
+          const d = C.decodeTile(await tileBytes(z, x, y), layers), toLL = (ex) => C.tileToLonLat(z, x, y, ex);
+          for (const ln of layers) for (const f of d[ln]?.features || []) {
+            if (!(cat.layer || C.categoryMatches(cat, f.props))) continue;
+            const [px, py] = f.parts[0]?.[0] || []; if (px == null) continue;
+            if (px < 0 || py < 0 || px > d[ln].extent || py > d[ln].extent) continue;
+            const [lon, lat] = toLL(d[ln].extent)(px, py);
+            found.push({ name: C.nameIn(f.props, S.set.mapLang) || cat.label.replace(/s$/, ''), local: f.props.name, label: [f.props.subclass, f.props.name && C.nameIn(f.props, S.set.mapLang) !== f.props.name ? f.props.name : ''].filter(Boolean).join(' · '), lat, lon, icon: cat.icon, dist: C.haversine([origin.lon, origin.lat], [lon, lat]) });
+          }
+        } catch {}
+      }));
+    }
+    const seen = new Set(), list = found.sort((a, b) => a.dist - b.dist).filter((p) => { const k = p.name + Math.round(p.lat * 2000) + Math.round(p.lon * 2000); return !seen.has(k) && seen.add(k); }).slice(0, 25);
+    listResults(list, `${cat.icon} ${t('nearby')}: ${cat.label}`, `${fromCache || S.lastSource === 'offline' ? t('mapDataOffline') : t('mapData')} · ${list.length}`);
+    if (cat.id === 'hotel') el('amSheet').insertAdjacentHTML('beforeend', `<div class="am-row"><button type="button" class="am-btn gold" data-go="travel">${esc(t('hotelsHere'))}</button></div>`);
+    if (routeMode && list[0]) directions(list[0], routeMode);
+  }
+
+  /* ---------- Place card ---------- */
+  function placeCard(p) {
+    clearMarkers(); pin(p, p.icon || '📍');
+    S.map?.flyTo({ center: [p.lon, p.lat], zoom: Math.max(S.map.getZoom(), 15), duration: 600 });
+    const s = sheet(`<h4>${esc(p.icon || '📍')} ${esc(p.name)}</h4><div class="mini">${esc(p.label || '')}</div>
+      <div class="am-row"><button type="button" class="am-btn" data-a="dir">🧭 ${esc(t('directions'))}</button><button type="button" class="am-btn light" data-a="wx">🌦️ ${esc(t('weatherHere'))}</button>
+      <button type="button" class="am-btn light" data-a="save">⬇️ ${esc(t('saveArea'))}</button><button type="button" class="am-btn light" data-a="share">🔗 ${esc(t('share'))}</button></div>
+      <div class="am-src">${esc(p.offline ? t('offlineSearch') : p.source || t('mapData'))} · ${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}</div>`, p.name);
+    s.querySelector('[data-a=dir]').onclick = () => directions(p, S.set.mode);
+    s.querySelector('[data-a=wx]').onclick = () => weatherAt(p);
+    s.querySelector('[data-a=save]').onclick = () => { S.map.jumpTo({ center: [p.lon, p.lat], zoom: 12 }); offlineSheet(); };
+    s.querySelector('[data-a=share]').onclick = async () => {
+      const url = `${location.origin}/?aivaMap=${p.lat.toFixed(5)},${p.lon.toFixed(5)}#maps`;
+      try { if (navigator.share) await navigator.share({ title: p.name, url }); else { await navigator.clipboard.writeText(url); s.querySelector('[data-a=share]').textContent = '✓'; } } catch {}
+    };
+  }
+  function weatherAt(p) {
+    document.querySelector('[data-go="weather"]')?.click();
+    if (window.AivaWeather?.load) window.AivaWeather.load({ name: p.name || 'Map location', lat: +(+p.lat).toFixed(3), lon: +(+p.lon).toFixed(3), cc: p.cc || '', admin: '', country: '' });
+  }
+  async function whereAmI() {
+    const p = (await locate()) || center();
+    let name = `${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}`, label = '';
+    if (navigator.onLine) { try { const r = await fetch(`/api/maps/reverse?lat=${p.lat}&lon=${p.lon}&lang=${encodeURIComponent(S.set.uiLang)}`); const d = await r.json(); if (r.ok) { name = d.name || name; label = d.label; } } catch {} }
+    placeCard({ name: `${t('whereami')} ${name}`, label, lat: p.lat, lon: p.lon });
+  }
+
+  /* ---------- Directions ---------- */
+  async function onlineRoute(from, to, mode) {
+    const qs = new URLSearchParams({ from: `${from.lat},${from.lon}`, to: `${to.lat},${to.lon}`, mode });
+    const r = await fetch('/api/maps/route?' + qs, { signal: AbortSignal.timeout(20000) }); const d = await r.json();
+    if (!r.ok) throw Object.assign(new Error(d.error || t('noRoute')), { status: r.status });
+    return d.routes.map((x) => ({ ...x, offline: false, source: t('liveRoute') }));
+  }
+  async function offlineRoute(from, to, mode) {
+    const t0 = performance.now();
+    const w = Math.min(from.lon, to.lon), e = Math.max(from.lon, to.lon), s = Math.min(from.lat, to.lat), n = Math.max(from.lat, to.lat);
+    const m = Math.max(0.01, 0.25 * Math.max(e - w, n - s));
+    const tiles = C.tilesFor([w - m, s - m, e + m, n + m], 14, 14);
+    if (tiles.length > 900) throw new Error('This trip is too long to route on the device. Connect to the internet for a live route.');
+    const decoded = [];
+    await Promise.all(tiles.map(async ([z, x, y]) => { try { decoded.push({ z, x, y, layers: C.decodeTile(await tileBytes(z, x, y), ['transportation', 'transportation_name']) }); } catch {} }));
+    if (decoded.length < tiles.length * 0.6) throw new Error(t('offlineNoArea'));
+    const g = C.buildGraph(decoded, mode);
+    const a = C.nearestNode(g, [from.lon, from.lat]), b = C.nearestNode(g, [to.lon, to.lat]);
+    if (!a || !b) throw new Error(t('noRoute'));
+    const r = C.astar(g, a.id, b.id, mode === 'car' ? 110 : mode === 'bike' ? 20 : 6);
+    if (!r) throw new Error(t('noRoute'));
+    /* Street names from the transportation_name layer: the nearest named road within 25 m of each turn. */
+    const named = [];
+    for (const d of decoded) { const ln = d.layers.transportation_name; if (!ln) continue; const toLL = C.tileToLonLat(d.z, d.x, d.y, ln.extent); for (const f of ln.features) for (const part of f.parts) named.push({ props: f.props, line: part.map(([px, py]) => toLL(px, py)) }); }
+    const names = (p, q) => { const probe = q ? [(p[0] * 2 + q[0]) / 3, (p[1] * 2 + q[1]) / 3] : p; let best = null; for (const nl of named) { const hit = C.nearestOnLine(nl.line, probe); if (hit.dist < 25 && (!best || hit.dist < best.d)) best = { d: hit.dist, n: C.nameIn(nl.props, S.set.mapLang) }; } return best ? best.n : ''; };
+    const route = C.pathToRoute(g, r.path, r.seconds, names);
+    const ms = Math.round(performance.now() - t0);
+    return [{ ...route, profile: mode, offline: true, source: `${t('offlineRoute')} (${(ms / 1000).toFixed(1)} s, ${decoded.length} tiles)`, computeMs: ms }];
+  }
+  async function getRoutes(from, to, mode) {
+    if (navigator.onLine) {
+      try { return await onlineRoute(from, to, mode); }
+      catch (e) { if (e.status && e.status !== 503 && e.status !== 429) throw e; }
+    }
+    return offlineRoute(from, to, mode);
+  }
+  function drawRoutes() {
+    if (!S.map || !S.map.getSource('am-route')) return;
+    S.map.getSource('am-route').setData({ type: 'FeatureCollection', features: S.routes.map((r, i) => ({ type: 'Feature', properties: { i, sel: i === S.sel, offline: !!r.offline }, geometry: { type: 'LineString', coordinates: r.coords } })) });
+  }
+  function selectRoute(i) { S.sel = i; S.route = S.routes[i]; drawRoutes(); routeSheet(); }
+  async function directions(to, mode = S.set.mode) {
+    await ensureMap();
+    S.dest = to; S.set.mode = mode; saveSettings();
+    sheet(`<p>${esc(t('routing'))}</p>`);
+    let from = S.here || (await locate(8000));
+    let fromLabel = t('myLocation');
+    if (!from) { from = center(); fromLabel = t('mapCentre'); }
+    S.origin = { ...from, label: fromLabel };
+    try {
+      S.routes = await getRoutes(from, to, mode); S.sel = 0; S.route = S.routes[0];
+    } catch (e) { S.routes = []; drawRoutes(); return sheet(`<h4>${esc(t('directions'))}</h4><p>${esc(e.message)}</p>`); }
+    clearMarkers(); pin(to, '🏁');
+    drawRoutes();
+    const lib = window.maplibregl, bb = new lib.LngLatBounds(); S.route.coords.forEach((c) => bb.extend(c));
+    S.map.fitBounds(bb, { padding: { top: 150, bottom: 300, left: 40, right: 70 }, duration: 700 });
+    routeSheet();
+  }
+  function routeSheet() {
+    const r = S.route, to = S.dest; if (!r) return;
+    const modes = ['car', 'bike', 'foot'].map((m) => `<button type="button" data-mode="${m}" aria-pressed="${S.set.mode === m}">${{ car: '🚗', bike: '🚲', foot: '🚶' }[m]} ${esc(t(m))}</button>`).join('');
+    const opts = S.routes.map((x, i) => `<button type="button" class="am-li" data-r="${i}" aria-pressed="${i === S.sel}"><span>${i === S.sel ? '🔵' : '⚪'}</span><span><b>${C.formatDuration(x.duration)} · ${distLabel(x.distance)}</b><small>${esc(i === 0 ? t('fastest') : t('alt'))}${x.summary ? ' · ' + esc(x.summary) : ''}</small></span></button>`).join('');
+    const steps = r.steps.map((st) => `<li>${esc(instructionText(st))}${st.distance ? ` <small>· ${distLabel(st.distance)}</small>` : ''}${st.lanes ? ` <span aria-label="${esc(t('lanes'))}">${C.laneGlyphs(st.lanes).map((l) => (l.valid ? `<b>${l.glyph}</b>` : `<span style="opacity:.4">${l.glyph}</span>`)).join(' ')}</span>` : ''}</li>`).join('');
+    const s = sheet(`<h4>🧭 ${esc(to.name)}</h4><div class="mini">${esc(t('from'))}: ${esc(S.origin?.label || '')}</div>
+      <div class="am-row"><div class="am-seg" role="group">${modes}</div></div>${opts}
+      <div class="am-row"><button type="button" class="am-btn gold" id="amGo">▶ ${esc(t('start'))}</button><button type="button" class="am-btn light" id="amSim">${esc(t('preview'))}</button></div>
+      <details><summary>${esc(t('steps'))} (${r.steps.length})</summary><ol style="padding-inline-start:20px;line-height:1.6">${steps}</ol></details><div class="am-src">${esc(r.source)}</div>`, t('directions'));
+    s.querySelectorAll('[data-mode]').forEach((b) => (b.onclick = () => directions(to, b.dataset.mode)));
+    s.querySelectorAll('[data-r]').forEach((b) => (b.onclick = () => selectRoute(+b.dataset.r)));
+    el('amGo').onclick = () => startNav(false);
+    el('amSim').onclick = () => startNav(true);
+  }
+
+  /* ---------- Instructions and voice ---------- */
+  function instructionText(st) { return C.instruction(st, S.tpl ? { ...C.TEMPLATES, ...S.tpl } : C.TEMPLATES); }
+  const ARROWS = { left: '⬅', right: '➡', 'slight left': '↖', 'slight right': '↗', 'sharp left': '↙', 'sharp right': '↘', uturn: '↩', straight: '⬆' };
+  const arrowFor = (st) => (st.type === 'arrive' ? '🏁' : /roundabout|rotary/.test(st.type) ? '↻' : ARROWS[st.modifier] || '⬆');
+  const VOICE_CODE = { en: 'en-GB', ckb: 'ckb', ar: 'ar', fa: 'fa-IR', tr: 'tr-TR', 'zh-CN': 'zh-CN', fr: 'fr-FR', de: 'de-DE', es: 'es-ES', ru: 'ru-RU', ja: 'ja-JP', hi: 'hi-IN' };
+  let audio = null, warnedVoice = false;
+  function deviceVoice(lang) { const code = (VOICE_CODE[lang] || lang).toLowerCase(), base = code.split('-')[0]; const vs = window.speechSynthesis?.getVoices?.() || []; return vs.find((v) => v.lang.toLowerCase() === code) || vs.find((v) => v.lang.toLowerCase().startsWith(base)); }
+  async function speak(text) {
+    if (!S.set.voice || !text) return;
+    const lang = S.set.voiceLang, v = deviceVoice(lang);
+    if (v && window.speechSynthesis) { const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; speechSynthesis.cancel(); speechSynthesis.speak(u); return; }
+    if (navigator.onLine) {
+      try { audio?.pause(); audio = new Audio('/api/hub-tts?' + new URLSearchParams({ lang, text })); await audio.play(); return; } catch {}
+    }
+    if (window.speechSynthesis && lang === 'en') { const u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; speechSynthesis.speak(u); return; }
+    if (!warnedVoice) { warnedVoice = true; const n = el('amNavNote'); if (n) n.textContent = t('noVoice'); }
+  }
+  function spokenDistance(m) {
+    const u = units(), w = S.tpl || {};
+    if (u === 'imperial') { const yd = m / 0.9144; return yd < 300 ? `${Math.max(10, Math.round(yd / 10) * 10)} ${w.yards || 'yards'}` : `${(m / 1609.344).toFixed(1).replace(/\.0$/, '')} ${w.miles || 'miles'}`; }
+    return m < 1000 ? `${Math.max(10, Math.round(m / (m < 200 ? 10 : 50)) * (m < 200 ? 10 : 50))} ${w.metres || 'metres'}` : `${(m / 1000).toFixed(1).replace(/\.0$/, '')} ${w.kilometres || 'kilometres'}`;
+  }
+
+  /* ---------- Navigation ---------- */
+  function stepAlong(route) { const cum = C.cumulative(route.coords); return { cum, at: route.steps.map((s) => (s.location ? C.nearestOnLine(route.coords, s.location, cum).along : 0)) }; }
+  async function startNav(simulate) {
+    if (!S.route) return;
+    el('amSheet').hidden = true;
+    S.tpl = await loadDict('tpl', S.set.voiceLang, { ...C.TEMPLATES, metres: 'metres', kilometres: 'kilometres', miles: 'miles', yards: 'yards' });
+    const { cum, at } = stepAlong(S.route);
+    S.nav = { route: S.route, cum, at, total: cum[cum.length - 1], spoken: new Set(), off: 0, lastReroute: 0, lastIdx: 0, simulate, started: Date.now(), speed: null };
+    el('amNav').hidden = false; el('amNavBar').hidden = false; el('amNavNote').textContent = simulate ? t('simulated') : '';
+    if (!el('amRoot').classList.contains('am-full')) toggleFull(true);
+    try { S.wake = await navigator.wakeLock?.request('screen'); } catch {}
+    S.map.easeTo({ pitch: S.set.buildings ? 55 : 0, zoom: 17, duration: 600 });
+    speak(instructionText(S.route.steps[0]));
+    if (simulate) simulateAlong(); else if (navigator.geolocation) {
+      S.watch = navigator.geolocation.watchPosition((pos) => onPosition({ lat: pos.coords.latitude, lon: pos.coords.longitude, acc: pos.coords.accuracy, heading: pos.coords.heading, speed: pos.coords.speed }),
+        () => { el('amNavNote').textContent = t('noGps'); }, { enableHighAccuracy: true, maximumAge: 1000, timeout: 20000 });
+    }
+    updateBanner(0);
+  }
+  function simulateAlong() {
+    const kmh = { car: 45, bike: 16, foot: 5 }[S.route.profile] || 40, v = kmh / 3.6;
+    let s = 0, last = performance.now();
+    const tick = (now) => {
+      if (!S.nav || !S.nav.simulate) return;
+      s += v * Math.min(0.5, (now - last) / 1000) * (S.simFactor || 1); last = now;
+      const nav = S.nav, p = C.pointAlong(nav.route.coords, nav.cum, s), q = C.pointAlong(nav.route.coords, nav.cum, s + 5);
+      const offset = S.simOffset ? [p[0] + S.simOffset[0], p[1] + S.simOffset[1]] : p;
+      onPosition({ lat: offset[1], lon: offset[0], acc: 5, heading: C.bearing(p, q), speed: v });
+      if (S.nav && s < nav.total + 5) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+  function onPosition(p) {
+    const nav = S.nav; if (!nav) return;
+    S.here = p; showHere(p);
+    const coords = nav.route.coords, here = [p.lon, p.lat];
+    const snap = C.nearestOnLine(coords, here, nav.cum, Math.max(0, nav.lastIdx - 3), Math.min(coords.length - 1, nav.lastIdx + 60));
+    const snapAll = snap.dist > 30 ? C.nearestOnLine(coords, here, nav.cum) : snap, best = snapAll.dist < snap.dist ? snapAll : snap;
+    nav.lastIdx = best.index; nav.speed = p.speed;
+    const limit = Math.max(35, Math.min(80, (p.acc || 10) * 1.5));
+    if (best.dist > limit) {
+      nav.off++;
+      if (nav.off >= 3 && Date.now() - nav.lastReroute > 8000) { nav.lastReroute = Date.now(); reroute(p); }
+    } else nav.off = 0;
+    const along = best.along;
+    if (nav.total - along < 20) return arrive();
+    updateBanner(along);
+    const heading = Number.isFinite(p.heading) && p.speed > 1 ? p.heading : C.bearing(coords[best.index], coords[Math.min(coords.length - 1, best.index + 1)]);
+    const zoom = p.speed > 20 ? 15.5 : p.speed > 8 ? 16.3 : 17.2;
+    S.map.easeTo({ center: best.dist < limit ? best.point : here, bearing: heading, zoom, pitch: S.set.buildings ? 55 : 0, duration: 450, offset: [0, 90] });
+  }
+  function updateBanner(along) {
+    const nav = S.nav, steps = nav.route.steps;
+    let k = nav.at.findIndex((a, i) => i > 0 && a > along + 3); if (k < 0) k = steps.length - 1;
+    const st = steps[k], d = Math.max(0, nav.at[k] - along);
+    el('amArrow').textContent = arrowFor(st); el('amDist').textContent = distLabel(d); el('amIns').textContent = instructionText(st);
+    el('amLanes').innerHTML = st.lanes ? C.laneGlyphs(st.lanes).map((l) => `<span class="${l.valid ? 'on' : ''}">${l.glyph}</span>`).join('') : '';
+    const next = steps[k + 1]; el('amThen').textContent = next && nav.at[k + 1] - nav.at[k] < 150 ? C.fill(S.tpl?.then || C.TEMPLATES.then, { instr: instructionText(next) }) : '';
+    const remain = nav.total - along, secs = nav.route.duration * (remain / (nav.total || 1));
+    el('amEta').textContent = `${t('eta')} ${new Date(Date.now() + secs * 1000).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}`;
+    el('amRemain').textContent = `${C.formatDuration(secs)} · ${distLabel(remain)} ${t('remaining')}`;
+    el('amProg').style.width = `${Math.min(100, (along / (nav.total || 1)) * 100).toFixed(1)}%`;
+    const sp = nav.speed; el('amSpeed').textContent = Number.isFinite(sp) && sp >= 0 ? String(Math.round(units() === 'imperial' ? sp * 2.23694 : sp * 3.6)) : '–';
+    /* Voice: early, mid and final prompts depending on speed and mode. */
+    const fast = (sp || 0) > 16, marks = nav.route.profile === 'car' ? (fast ? [2000, 800, 250] : [500, 180, 40]) : [200, 60, 15];
+    for (const m of marks) {
+      const key = `${k}:${m}`;
+      if (d <= m && d > m * 0.4 && !nav.spoken.has(key)) {
+        nav.spoken.add(key); marks.filter((x) => x > m).forEach((x) => nav.spoken.add(`${k}:${x}`));
+        const ins = instructionText(st), final = m === marks[marks.length - 1];
+        speak(final ? ins : C.fill(S.tpl?.in_dist || C.TEMPLATES.in_dist, { dist: spokenDistance(d), instr: ins.charAt(0).toLowerCase() + ins.slice(1) }));
+        break;
+      }
+    }
+  }
+  async function reroute(p) {
+    const nav = S.nav; if (!nav) return;
+    el('amNavNote').textContent = t('rerouting'); panel.dataset.reroutes = String(+(panel.dataset.reroutes || 0) + 1);
+    speak(S.tpl?.rerouting || C.TEMPLATES.rerouting);
+    try {
+      const routes = await getRoutes({ lat: p.lat, lon: p.lon }, S.dest, nav.route.profile);
+      if (!S.nav) return;
+      S.routes = routes; S.sel = 0; S.route = routes[0]; drawRoutes();
+      const { cum, at } = stepAlong(S.route);
+      Object.assign(S.nav, { route: S.route, cum, at, total: cum[cum.length - 1], spoken: new Set(), off: 0, lastIdx: 0 });
+      el('amNavNote').textContent = S.route.offline ? t('offlineRoute').split('.')[0] : '';
+      if (S.nav.simulate) { S.simOffset = null; S.nav.simulate = true; simulateAlong(); }
+    } catch (e) { el('amNavNote').textContent = e.message; }
+  }
+  function arrive() { speak(S.tpl?.arrive || C.TEMPLATES.arrive); el('amIns').textContent = t('arrived'); el('amDist').textContent = ''; el('amArrow').textContent = '🏁'; panel.dataset.arrived = '1'; setTimeout(endNav, 2500); }
+  function endNav() {
+    if (S.watch != null) navigator.geolocation.clearWatch(S.watch); S.watch = null;
+    try { S.wake?.release(); } catch {} S.wake = null;
+    S.nav = null; el('amNav').hidden = true; el('amNavBar').hidden = true;
+    S.map?.easeTo({ pitch: 0, bearing: 0, duration: 500 });
+  }
+
+  /* ---------- Offline areas ---------- */
+  const GLYPH_RANGES = ['0-255', '256-511', '512-767', '768-1023', '1024-1279', '1280-1535', '1536-1791', '1792-2047', '8192-8447', '8448-8703', '64256-64511', '65024-65279', '65280-65535'];
+  const MAX_TILES = 16000;
+  async function offlineSheet() {
+    await ensureMap();
+    const b = S.map.getBounds(), bbox = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()].map((v) => +v.toFixed(5)), n = C.tileCount(bbox, 0, 14);
+    let est = ''; try { const e = await navigator.storage.estimate(); est = t('storage', { used: `${(e.usage / 1048576).toFixed(0)} MB`, quota: `${(e.quota / 1073741824).toFixed(1)} GB` }); } catch {}
+    const areas = S.areas.map((a) => `<div class="am-li"><span>🗺️</span><span style="flex:1"><b>${esc(a.name)}</b><small>${(a.bytes / 1048576).toFixed(1)} MB · ${a.tiles} tiles · ${a.places} places · ${new Date(a.created).toLocaleDateString()}${S.tileTemplate && a.version !== S.tileTemplate && navigator.onLine ? ' · ' + esc(t('updateAvailable')) : ''}</small></span>
+      ${S.tileTemplate && a.version !== S.tileTemplate && navigator.onLine ? `<button type="button" class="am-btn light" data-up="${a.id}">${esc(t('update'))}</button>` : ''}<button type="button" class="am-btn light" data-del="${a.id}">${esc(t('delete'))}</button></div>`).join('');
+    const s = sheet(`<h4>⬇️ ${esc(t('offline'))}</h4><p class="mini">${esc(t('downloadHint'))}</p>
+      ${n > MAX_TILES ? `<p>${esc(t('tooBig'))}</p>` : `<p class="mini">${esc(t('estimate', { tiles: n, mb: Math.max(1, Math.round(n * 0.032)) }))}</p><div class="am-row"><button type="button" class="am-btn gold" id="amDl">⬇️ ${esc(t('downloadArea'))}</button></div>`}
+      <div id="amDlState" class="mini" aria-live="polite"></div><h4 style="margin-top:12px">${esc(t('areas'))}</h4>${areas || `<p class="mini">${esc(t('none'))}</p>`}<div class="am-src">${esc(est)}</div>`, t('offline'));
+    const dl = el('amDl'); if (dl) dl.onclick = () => downloadArea(bbox);
+    s.querySelectorAll('[data-del]').forEach((x) => (x.onclick = () => deleteArea(x.dataset.del).then(offlineSheet)));
+    s.querySelectorAll('[data-up]').forEach((x) => (x.onclick = () => { const a = S.areas.find((y) => y.id === x.dataset.up); if (a) downloadArea(a.bbox, a); }));
+  }
+  async function pool(items, limit, fn, signal) { let i = 0; const run = async () => { while (i < items.length && !signal.aborted) { const k = i++; await fn(items[k], k); } }; await Promise.all(Array.from({ length: limit }, run)); }
+  async function fetchStore(url, signal, tries = 3) {
+    for (let a = 0; a < tries; a++) {
+      try { const r = await fetch(url, { signal }); if (r.ok || r.status === 204) { const buf = await r.arrayBuffer(); await cachePut(url, new Response(buf, { status: r.status === 204 ? 200 : r.status, headers: { 'Content-Type': r.headers.get('Content-Type') || 'application/octet-stream' } })); return buf; } }
+      catch (e) { if (signal.aborted) throw e; }
+      await new Promise((res) => setTimeout(res, 400 * (a + 1)));
+    }
+    throw new Error('Download failed: ' + url);
+  }
+  async function downloadArea(bbox, existing = null) {
+    if (S.downloading) return;
+    const ctl = new AbortController(); S.downloading = ctl;
+    const state = el('amDlState'), started = performance.now();
+    try {
+      try { await navigator.storage?.persist?.(); } catch {}
+      const tpl = await tileTemplate(); if (!tpl) throw new Error('Map data is not reachable right now.');
+      /* Styles, sprites and fonts for both day and night maps. */
+      const extras = new Set(['https://tiles.openfreemap.org/planet', STYLE_URL.day, STYLE_URL.night]);
+      for (const th of ['day', 'night']) {
+        const st = await (await getResource(STYLE_URL[th])).json();
+        const sprites = typeof st.sprite === 'string' ? [st.sprite] : (st.sprite || []).map((s) => s.url);
+        for (const sp of sprites) for (const sfx of ['.json', '.png', '@2x.json', '@2x.png']) extras.add(sp + sfx);
+        const fonts = new Set(); for (const l of st.layers) { const f = l.layout?.['text-font']; if (Array.isArray(f) && typeof f[0] === 'string') fonts.add(f.join(',')); }
+        for (const f of fonts) for (const r of GLYPH_RANGES) extras.add(st.glyphs.replace('{fontstack}', encodeURIComponent(f)).replace('{range}', r));
+        for (const src of Object.values(st.sources)) if (src.type === 'raster' && src.tiles) for (const [z, x, y] of C.tilesFor(bbox, 0, Math.min(6, src.maxzoom || 6))) extras.add(src.tiles[0].replace('{z}', z).replace('{x}', x).replace('{y}', y));
+      }
+      const tiles = C.tilesFor(bbox, 0, 14), urls = tiles.map(([z, x, y]) => tpl.replace('{z}', z).replace('{x}', x).replace('{y}', y));
+      let done = 0, bytes = 0; const total = urls.length + extras.size;
+      const tick = () => { if (state) state.innerHTML = `${esc(t('downloading', { done, total }))} <button type="button" class="am-btn light" id="amCancel">${esc(t('cancel'))}</button>`; const c = el('amCancel'); if (c) c.onclick = () => ctl.abort(); };
+      tick();
+      await pool([...extras], 4, async (u) => { try { bytes += (await fetchStore(u, ctl.signal, 2)).byteLength; } catch {} done++; if (done % 10 === 0) tick(); }, ctl.signal);
+      const index = new Map();
+      await pool(urls, 8, async (u, k) => {
+        const buf = await fetchStore(u, ctl.signal); bytes += buf.byteLength; done++;
+        if (tiles[k][0] === 14 && buf.byteLength) indexTile(tiles[k], buf, index);
+        if (done % 25 === 0) tick();
+      }, ctl.signal);
+      if (ctl.signal.aborted) throw new Error('Download cancelled.');
+      const id = existing?.id || 'a' + Date.now().toString(36);
+      const places = [...index.values()];
+      await cachePut(`https://aiva-maps.offline/index/${id}.json`, new Response(JSON.stringify(places), { headers: { 'Content-Type': 'application/json' } }));
+      S.indexes.delete(id);
+      let name = existing?.name;
+      if (!name) { const c = [(bbox[0] + bbox[2]) / 2, (bbox[1] + bbox[3]) / 2]; name = `${c[1].toFixed(3)}, ${c[0].toFixed(3)}`; try { const r = await fetch(`/api/maps/reverse?lat=${c[1]}&lon=${c[0]}&lang=${S.set.uiLang}`); const d = await r.json(); if (r.ok) name = [d.label?.split(',').slice(-3, -1).join(',').trim() || d.name].filter(Boolean)[0] || name; } catch {} }
+      const old = existing ? { ...existing } : null;
+      const area = { id, name, bbox, tiles: urls.length, bytes, places: places.length, created: Date.now(), version: tpl, seconds: Math.round((performance.now() - started) / 100) / 10 };
+      S.areas = [...S.areas.filter((a) => a.id !== id), area]; store.set('areas', S.areas);
+      if (old && old.version !== tpl) await deleteTiles(old, true);
+      if (state) state.textContent = t('saved', { name, mb: (bytes / 1048576).toFixed(1), n: places.length });
+      panel.dataset.lastDownload = JSON.stringify({ tiles: urls.length, bytes, seconds: area.seconds, places: places.length });
+      paintBadge();
+    } catch (e) { if (state) state.textContent = e.message; }
+    finally { S.downloading = null; }
+  }
+  /* Search index: named places, streets, stations and points of interest from a street-level tile. */
+  function indexTile([z, x, y], buf, index) {
+    try {
+      const d = C.decodeTile(buf, ['poi', 'place', 'transportation_name', 'aerodrome_label', 'water_name', 'park', 'mountain_peak']);
+      for (const [ln, layer] of Object.entries(d)) {
+        const toLL = C.tileToLonLat(z, x, y, layer.extent);
+        for (const f of layer.features) {
+          const pr = f.props; if (!pr.name) continue;
+          const pts = f.parts[0] || []; const mid = pts[Math.floor(pts.length / 2)]; if (!mid || mid[0] < 0 || mid[1] < 0 || mid[0] > layer.extent || mid[1] > layer.extent) continue;
+          const [lon, lat] = toLL(mid[0], mid[1]);
+          const key = pr.name + '|' + Math.round(lat * 500) + '|' + Math.round(lon * 500);
+          if (index.has(key)) continue;
+          const alts = [...new Set(['name:en', 'name:zh-Hans', 'name:zh-Hant', 'name:zh', 'name:ar', 'name:ku', 'name:fa', 'name:tr', 'name:fr', 'name:de', 'name:es', 'name:ru', 'name:ja', 'name:latin'].map((k) => pr[k]).filter((v) => v && v !== pr.name))].join('|');
+          index.set(key, { n: pr.name, a: alts, c: ln === 'transportation_name' ? 'street' : pr.subclass || pr.class || ln, x: +lon.toFixed(6), y: +lat.toFixed(6) });
+        }
+      }
+    } catch {}
+  }
+  async function deleteTiles(area, onlyVersion = false) {
+    const keep = new Set();
+    for (const a of S.areas) if (a.id !== area.id || onlyVersion) { if (onlyVersion && a.id === area.id) continue; for (const [z, x, y] of C.tilesFor(a.bbox, 0, 14)) keep.add(a.version.replace('{z}', z).replace('{x}', x).replace('{y}', y)); }
+    const c = await caches.open(CACHE);
+    await Promise.all(C.tilesFor(area.bbox, 0, 14).map(([z, x, y]) => { const u = area.version.replace('{z}', z).replace('{x}', x).replace('{y}', y); return keep.has(u) ? null : c.delete(u); }));
+  }
+  async function deleteArea(id) {
+    const a = S.areas.find((x) => x.id === id); if (!a) return;
+    S.areas = S.areas.filter((x) => x.id !== id); store.set('areas', S.areas);
+    await deleteTiles(a); try { (await caches.open(CACHE)).delete(`https://aiva-maps.offline/index/${id}.json`); } catch {}
+    S.indexes.delete(id); paintBadge();
+  }
+
+  /* ---------- Settings ---------- */
+  function settingsSheet() {
+    const opt = (list, cur) => Object.entries(list).map(([k, v]) => `<option value="${esc(k)}"${k === cur ? ' selected' : ''}>${esc(v)}</option>`).join('');
+    const s = sheet(`<h4>⚙️ ${esc(t('settings'))}</h4>
+      <label class="am-field">${esc(t('mapLang'))}<select data-k="mapLang">${opt(LABEL_NAMES, S.set.mapLang)}</select></label>
+      <label class="am-row"><input type="checkbox" data-k="bilingual"${S.set.bilingual ? ' checked' : ''}> ${esc(t('bilingual'))}</label>
+      <label class="am-field">${esc(t('uiLang'))}<select data-k="uiLang">${opt(UI_LANGS, S.set.uiLang)}</select></label>
+      <label class="am-field">${esc(t('voiceLang'))}<select data-k="voiceLang">${opt(UI_LANGS, S.set.voiceLang)}</select></label>
+      <label class="am-field">${esc(t('themeL'))}<select data-k="theme">${opt({ auto: t('auto'), day: t('day'), night: t('night') }, S.set.theme)}</select></label>
+      <label class="am-field">${esc(t('unitsL'))}<select data-k="units">${opt({ auto: t('auto'), metric: t('metric'), imperial: t('imperial') }, S.set.units)}</select></label>
+      <label class="am-row"><input type="checkbox" data-k="buildings"${S.set.buildings ? ' checked' : ''}> ${esc(t('buildingsL'))}</label>
+      <label class="am-row"><input type="checkbox" data-k="terrain"${S.set.terrain ? ' checked' : ''}> ${esc(t('terrainL'))}</label>
+      <label class="am-row"><input type="checkbox" data-k="voice"${S.set.voice ? ' checked' : ''}> ${esc(t('voiceL'))}</label>
+      <div class="am-src">${esc(t('sources'))}: © OpenStreetMap contributors (ODbL) · OpenFreeMap · OpenMapTiles · Photon (komoot) · Nominatim · FOSSGIS OSRM · Terrain Tiles (AWS Open Data) · MapLibre GL JS</div>`, t('settings'));
+    s.querySelectorAll('[data-k]').forEach((inp) => (inp.onchange = async () => {
+      const k = inp.dataset.k, v = inp.type === 'checkbox' ? inp.checked : inp.value; S.set[k] = v; saveSettings();
+      if (k === 'uiLang') { S.ui = await loadDict('ui', v, STR); render(); await mountMap(); settingsSheet(); return; }
+      if (k === 'voiceLang') { S.tpl = await loadDict('tpl', v, { ...C.TEMPLATES, metres: 'metres', kilometres: 'kilometres', miles: 'miles', yards: 'yards' }); return; }
+      if (k === 'buildings') { S.map.setLayoutProperty('am-3d', 'visibility', v ? 'visible' : 'none'); return; }
+      if (k === 'terrain') { S.map.setLayoutProperty('am-hillshade', 'visibility', v ? 'visible' : 'none'); applyTerrain(); return; }
+      if (k === 'mapLang' || k === 'bilingual' || k === 'theme') { const th = currentTheme(); S.styleTheme = null; await setTheme(th); }
+    }));
+  }
+
+  /* ---------- Wiring ---------- */
+  function toggleFull(on) {
+    const r = el('amRoot'), want = on ?? !r.classList.contains('am-full');
+    r.classList.toggle('am-full', want); el('amFull').setAttribute('aria-pressed', String(want)); setTimeout(() => S.map?.resize(), 50);
+  }
+  function bindUI() {
+    el('amForm').onsubmit = (e) => { e.preventDefault(); runQuery(el('amQ').value); };
+    el('amChips').onclick = (e) => { const b = e.target.closest('[data-cat]'); if (b) nearby(b.dataset.cat); };
+    el('amLocate').onclick = async () => { const p = await locate(); if (p) S.map?.flyTo({ center: [p.lon, p.lat], zoom: 16 }); else sheet(`<p>${esc(t('noGps'))}</p>`); };
+    el('am3d').onclick = () => { const on = S.map.getPitch() < 20; S.map.easeTo({ pitch: on ? 60 : 0, bearing: on ? S.map.getBearing() || -20 : 0, zoom: on ? Math.max(S.map.getZoom(), 16) : S.map.getZoom(), duration: 700 }); el('am3d').setAttribute('aria-pressed', String(on)); };
+    el('amOff').onclick = offlineSheet; el('amSet').onclick = settingsSheet; el('amFull').onclick = () => toggleFull();
+    el('amEnd').onclick = endNav;
+    el('amMute').onclick = () => { S.set.voice = !S.set.voice; saveSettings(); el('amMute').textContent = S.set.voice ? '🔊' : '🔇'; el('amMute').setAttribute('aria-label', S.set.voice ? t('mute') : t('unmute')); if (!S.set.voice) window.speechSynthesis?.cancel(); };
+    const Rec = window.SpeechRecognition || window.webkitSpeechRecognition, mic = el('amMic');
+    if (!Rec) mic.hidden = true;
+    else mic.onclick = () => { const r = new Rec(); r.lang = VOICE_CODE[S.set.uiLang] || 'en-GB'; r.interimResults = false; r.onresult = (e) => { const q = e.results[0][0].transcript; el('amQ').value = q; runQuery(q); }; mic.textContent = '⏺'; r.onend = () => { mic.textContent = '🎤'; }; try { r.start(); } catch {} };
+    if (!el('amQ').title) el('amQ').title = t('assistantHint');
+  }
+  async function mountMap() {
+    if (S.map) { const old = S.map; S.map = null; S.hereMarker = null; S.markers = []; try { old.remove(); } catch {} }
+    try { await ensureMap(); paintBadge(); } catch (e) { el('amMap').innerHTML = `<div style="padding:24px">${esc(e.message)}</div>`; }
+  }
+  window.addEventListener('online', () => { paintBadge(); applyTerrain(); });
+  window.addEventListener('offline', () => { paintBadge(); applyTerrain(); });
+
+  let started = false;
+  async function open() {
+    if (!started) { started = true; S.ui = await loadDict('ui', S.set.uiLang, STR); render(); await mountMap(); }
+    else setTimeout(() => S.map?.resize(), 60);
+  }
+  const obs = new MutationObserver(() => { if (panel.classList.contains('active')) open(); });
+  obs.observe(panel, { attributes: true, attributeFilter: ['class'] });
+  if (panel.classList.contains('active')) open();
+  /* For other Aiva sections: open Maps at a place, or with directions to it. */
+  window.AivaMaps = {
+    async show(p) { document.querySelector('[data-go="maps"]')?.click(); await open(); await ensureMap(); placeCard(p); },
+    async directions(p, mode) { document.querySelector('[data-go="maps"]')?.click(); await open(); return directions(p, mode); },
+    /* Test and support hooks (no effect on normal use). */
+    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch
+  };
+})();

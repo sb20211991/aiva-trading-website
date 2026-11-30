@@ -8,8 +8,8 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 
 const PKGS = [
-  { name: 'maplibre-gl', version: process.env.MAPLIBRE_VERSION || '5', files: ['dist/maplibre-gl.js', 'dist/maplibre-gl.css', 'LICENSE.txt'], dir: 'maplibre' },
-  { name: '@mapbox/mapbox-gl-rtl-text', version: '0.3', files: ['dist/mapbox-gl-rtl-text.js', 'LICENSE.md'], dir: 'maplibre', optional: ['LICENSE.md'] },
+  { name: 'maplibre-gl', version: '5.24.1', integrity: 'sha512-HyiYBwtsbk3L1n1EPLJHWqdoyMiF80n7tEYXFZyu2m1TjvaNx6KMLiFeDdmszt1/mq2zvsR1TJuX/NMu5BonXQ==', files: ['dist/maplibre-gl.js', 'dist/maplibre-gl.css', 'LICENSE.txt'], dir: 'maplibre' },
+  { name: '@mapbox/mapbox-gl-rtl-text', version: '0.3.0', integrity: 'sha512-OwQplFqAAEYRobrTKm2wiVP+wcpUVlgXXiUMNQ8tcm5gPN5SQRXFADmITdQOaec4LhDhuuFchS7TS8ua8dUl4w==', files: ['dist/mapbox-gl-rtl-text.js', 'LICENSE.md'], dir: 'maplibre', optional: ['LICENSE.md'] },
 ];
 const out = new URL('../public/vendor/', import.meta.url).pathname;
 const manifest = {};
@@ -20,7 +20,7 @@ for (const p of PKGS) {
   const version = pick.version, integrity = pick['dist.integrity'];
   const tgz = execFileSync('npm', ['pack', `${p.name}@${version}`, '--silent'], { cwd: tmp, encoding: 'utf8' }).trim().split('\n').pop();
   const digest = 'sha512-' + createHash('sha512').update(readFileSync(join(tmp, tgz))).digest('base64');
-  if (digest !== integrity) throw new Error(`${p.name}@${version}: integrity mismatch`);
+  if (digest !== integrity || (p.integrity && digest !== p.integrity)) throw new Error(`${p.name}@${version}: integrity mismatch`);
   execFileSync('tar', ['-xzf', tgz], { cwd: tmp });
   mkdirSync(join(out, p.dir), { recursive: true });
   for (const f of p.files) {
