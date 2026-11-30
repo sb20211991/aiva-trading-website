@@ -216,6 +216,9 @@ const omReply = () => {
   /* GIBS serves the 2 km geostationary infrared layers only as GoogleMapsCompatible_Level6 (Level7 is HTTP 400). */
   for (const part of sat.parts) assert.match(part.url, /GoogleMapsCompatible_Level6\/\{z\}\/\{y\}\/\{x\}\.png$/);
   assert.equal(sat.maxNative, 6);
+  /* 15:34 UTC -> 14:40 slot: GOES keeps it, Himawari (no 14:40 scan) uses 14:30. */
+  const hk = mapLayers(new Date('2026-11-30T15:34:00Z')).layers.find((l) => l.id === 'satellite').parts;
+  assert.match(hk[0].url, /2026-11-30T14:40:00Z/); assert.match(hk[2].url, /Himawari.*2026-11-30T14:30:00Z/);
   assert.match(m.layers.find((l) => l.id === 'precip-sat').parts[0].url, /\/IMERG_Precipitation_Rate_30min\/default\//);
   assert.equal(m.layers.find((l) => l.id === 'truecolor').time, '2026-11-29');
   assert.equal(m.grid.available, false); assert.equal(mapLayers(new Date(), { OPEN_METEO_API_KEY: 'k' }).grid.available, true);

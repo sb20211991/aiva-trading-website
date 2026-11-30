@@ -533,6 +533,8 @@ export async function storms(fetcher = fetch) {
 export function mapLayers(now = new Date(), env = {}) {
   const iso = (ms) => new Date(ms).toISOString().replace(/\.\d{3}Z$/, 'Z');
   const geoTime = iso(Math.floor((now.getTime() - 50 * 60000) / 600000) * 600000);
+  /* Himawari skips its full-disk scan at 02:40 and 14:40 UTC every day (housekeeping), so those slots have no image. */
+  const himTime = /T(02|14):40:00Z$/.test(geoTime) ? iso(Date.parse(geoTime) - 600000) : geoTime;
   const imergTime = iso(Math.floor((now.getTime() - 6 * 3600e3) / 1800000) * 1800000);
   const yesterday = new Date(now.getTime() - 864e5).toISOString().slice(0, 10);
   const gibs = (layer, time, level, ext = 'png') => `https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/${layer}/default/${time}/GoogleMapsCompatible_Level${level}/{z}/{y}/{x}.${ext}`;
@@ -542,7 +544,7 @@ export function mapLayers(now = new Date(), env = {}) {
       parts: [
         { url: gibs('GOES-East_ABI_Band13_Clean_Infrared', geoTime, 6), boxes: [[-75, -106, 75, -15]] },
         { url: gibs('GOES-West_ABI_Band13_Clean_Infrared', geoTime, 6), boxes: [[-75, -180, 75, -106], [-75, 165, 75, 180]] },
-        { url: gibs('Himawari_AHI_Band13_Clean_Infrared', geoTime, 6), boxes: [[-75, 75, 75, 165]] }],
+        { url: gibs('Himawari_AHI_Band13_Clean_Infrared', himTime, 6), boxes: [[-75, 75, 75, 165]] }],
       note: 'Geostationary satellites GOES-East, GOES-West and Himawari. Europe, Africa and the Indian Ocean are covered by the daily true-colour layer.',
       attribution: 'NASA GIBS / NOAA / JMA' },
     { id: 'truecolor', group: 'satellite', label: 'Satellite (true colour, daily)', kind: 'observed', time: yesterday, opacity: 1, maxNative: 9,
