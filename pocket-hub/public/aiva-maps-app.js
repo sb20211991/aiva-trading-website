@@ -287,7 +287,7 @@
         <button type="button" class="am-ib" id="amFull" aria-pressed="false" aria-label="${esc(t('full'))}" title="${esc(t('full'))}">⛶</button>
       </div>
       <div class="am-nav" id="amNav" hidden aria-live="assertive"><div class="big"><div class="arrow" id="amArrow">↑</div><div><div class="dist" id="amDist"></div><div class="ins" id="amIns"></div></div></div><div class="am-lanes" id="amLanes"></div><div class="mini" id="amThen" style="opacity:.85;margin-top:6px;font-size:13px"></div></div>
-      <div class="am-navbar" id="amNavBar" hidden><div class="am-speed" id="amSpeed" aria-label="${esc(t('speed'))}">–</div><div style="flex:1;min-width:0"><b id="amEta"></b><div class="mini" id="amRemain"></div><div class="am-prog"><i id="amProg"></i></div><div class="mini" id="amNavNote"></div></div>
+      <div class="am-navbar" id="amNavBar" hidden><div class="am-speed" id="amSpeed" aria-label="${esc(t('speed'))}">–</div><div style="flex:1;min-width:0"><b id="amEta"></b><div class="mini" id="amRemain"></div><div class="am-prog"><i id="amProg"></i></div><div class="mini" id="amNavNote" role="status"></div></div>
         <button type="button" class="am-ib" id="amMute" aria-label="${esc(t('mute'))}">🔊</button><button type="button" class="am-btn" id="amEnd">${esc(t('end'))}</button></div>
       <div class="am-sheet" id="amSheet" hidden role="dialog" aria-label="${esc(t('settings'))}"></div>
     </div>`;
@@ -359,8 +359,8 @@
   }
   async function findPlaces(q) {
     const near = S.map ? center() : null;
-    let results = [], offline = false;
-    if (navigator.onLine) { try { results = await liveSearch(q, near); } catch { offline = true; } } else offline = true;
+    let results = [], offline = mapOffline();
+    if (!offline) { try { results = await liveSearch(q, near); } catch { offline = true; } }
     if (offline || !results.length) { const off = await offlineSearch(q, near); if (off.length) { results = off; offline = true; } }
     return { results, offline };
   }
@@ -383,7 +383,7 @@
     /* The assistant reads English intents; other languages are translated first (online). Place names are searched
        as typed, so Chinese, Arabic or Kurdish names still match local map data. */
     let english = text;
-    if (!/^[\x00-\x7f]*$/.test(text) && navigator.onLine) { try { english = (await translateLines([text], 'en').catch(() => [text]))[0]; } catch {} }
+    if (!/^[\x00-\x7f]*$/.test(text) && !mapOffline()) { try { english = (await translateLines([text], 'en').catch(() => [text]))[0]; } catch {} }
     const intent = C.parseIntent(english);
     if (intent.type === 'nearby') return nearby(intent.category, intent.route ? intent.mode || S.set.mode : null);
     if (intent.type === 'whereami') return whereAmI();
@@ -573,18 +573,40 @@
   const ARROWS = { left: '⬅', right: '➡', 'slight left': '↖', 'slight right': '↗', 'sharp left': '↙', 'sharp right': '↘', uturn: '↩', straight: '⬆' };
   const arrowFor = (st) => (st.type === 'arrive' ? '🏁' : /roundabout|rotary/.test(st.type) ? '↻' : ARROWS[st.modifier] || '⬆');
   const VOICE_CODE = { en: 'en-GB', ckb: 'ckb', ar: 'ar', fa: 'fa-IR', tr: 'tr-TR', 'zh-CN': 'zh-CN', fr: 'fr-FR', de: 'de-DE', es: 'es-ES', ru: 'ru-RU', ja: 'ja-JP', hi: 'hi-IN' };
-  let audio = null, warnedVoice = false;
-  function deviceVoice(lang, offline) {
+  let audio = null, warnedVoice = false, speechRequest = 0;
+  const nativeSpeech = () => window.Capacitor?.isNativePlatform?.() && window.Capacitor.Plugins?.TextToSpeech;
+  function voiceIndex(voices, lang, offline) {
     const code = (VOICE_CODE[lang] || lang).toLowerCase(), base = code.split('-')[0];
-    const voices = (window.speechSynthesis?.getVoices?.() || []).filter((voice) => !offline || voice.localService);
-    return voices.find((voice) => voice.lang.toLowerCase() === code)
-      || voices.find((voice) => voice.lang.toLowerCase().split('-')[0] === base);
+    const usable = (voice) => !offline || voice.localService;
+    const exact = voices.findIndex((voice) => usable(voice) && voice.lang.toLowerCase() === code);
+    return exact >= 0 ? exact : voices.findIndex((voice) => usable(voice) && voice.lang.toLowerCase().split('-')[0] === base);
+  }
+  function stopVoice() {
+    speechRequest++;
+    audio?.pause();
+    window.speechSynthesis?.cancel();
+    nativeSpeech()?.stop().catch(() => {});
   }
   async function speak(text) {
     if (!S.set.voice || !text) return;
-    const offline = mapOffline();
-    const lang = S.tpl ? S.set.voiceLang : 'en', voice = deviceVoice(lang, offline);
+    const request = ++speechRequest, offline = mapOffline();
+    const lang = S.tpl ? S.set.voiceLang : 'en', native = nativeSpeech();
     audio?.pause();
+    if (native) {
+      try {
+        const { voices } = await native.getSupportedVoices();
+        if (request !== speechRequest) return;
+        const index = voiceIndex(voices, lang, offline);
+        if (index >= 0) {
+          await native.speak({ text, lang: voices[index].lang, voice: index, category: 'playback' });
+          return;
+        }
+      } catch {
+        if (request !== speechRequest) return;
+      }
+    }
+    const voices = window.speechSynthesis?.getVoices?.() || [];
+    const voice = voices[voiceIndex(voices, lang, offline)];
     if (voice) {
       const utterance = new SpeechSynthesisUtterance(text);
       utterance.voice = voice;
@@ -596,7 +618,7 @@
     if (!offline) {
       try { audio = new Audio('/api/hub-tts?' + new URLSearchParams({ lang, text })); await audio.play(); return; } catch {}
     }
-    if (!warnedVoice) { warnedVoice = true; const n = el('amNavNote'); if (n) n.textContent = t('noVoice'); }
+    if (request === speechRequest && !warnedVoice) { warnedVoice = true; const n = el('amNavNote'); if (n) n.textContent = t('noVoice'); }
   }
   function spokenDistance(m) {
     const u = units(), w = S.tpl || {};
@@ -717,6 +739,8 @@
   }
   function arrive() { speak(S.tpl?.arrive || C.TEMPLATES.arrive); el('amIns').textContent = t('arrived'); el('amDist').textContent = ''; el('amArrow').textContent = '🏁'; panel.dataset.arrived = '1'; setTimeout(endNav, 2500); }
   function endNav() {
+    if (panel.dataset.arrived !== '1') stopVoice();
+    delete panel.dataset.arrived;
     if (S.watch != null) navigator.geolocation.clearWatch(S.watch); S.watch = null;
     if (S.bgWatch != null) { try { window.Capacitor.Plugins.BackgroundGeolocation.removeWatcher({ id: S.bgWatch }); } catch {} S.bgWatch = null; }
     try { S.wake?.release(); } catch {} S.wake = null;
@@ -890,7 +914,7 @@
     el('am3d').onclick = () => { const on = S.map.getPitch() < 20; S.map.easeTo({ pitch: on ? 60 : 0, bearing: on ? S.map.getBearing() || -20 : 0, zoom: on ? Math.max(S.map.getZoom(), 16) : S.map.getZoom(), duration: 700 }); el('am3d').setAttribute('aria-pressed', String(on)); };
     el('amOff').onclick = offlineSheet; el('amSet').onclick = settingsSheet; el('amFull').onclick = () => toggleFull();
     el('amEnd').onclick = endNav;
-    el('amMute').onclick = () => { S.set.voice = !S.set.voice; saveSettings(); el('amMute').textContent = S.set.voice ? '🔊' : '🔇'; el('amMute').setAttribute('aria-label', S.set.voice ? t('mute') : t('unmute')); if (!S.set.voice) window.speechSynthesis?.cancel(); };
+    el('amMute').onclick = () => { S.set.voice = !S.set.voice; saveSettings(); el('amMute').textContent = S.set.voice ? '🔊' : '🔇'; el('amMute').setAttribute('aria-label', S.set.voice ? t('mute') : t('unmute')); if (!S.set.voice) stopVoice(); };
     const Rec = window.SpeechRecognition || window.webkitSpeechRecognition, mic = el('amMic');
     if (!Rec) mic.hidden = true;
     else mic.onclick = () => { const r = new Rec(); r.lang = VOICE_CODE[S.set.uiLang] || 'en-GB'; r.interimResults = false; r.onresult = (e) => { const q = e.results[0][0].transcript; el('amQ').value = q; runQuery(q); }; mic.textContent = '⏺'; r.onend = () => { mic.textContent = '🎤'; }; try { r.start(); } catch {} };
