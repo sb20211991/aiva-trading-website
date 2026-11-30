@@ -46,7 +46,7 @@ jobs:
           REGIONS: ${{ inputs.regions || 'monaco,essex' }}
         run: |
           set -euo pipefail
-          curl -fsSL --retry 4 -o index.json https://download.geofabrik.de/index-v1-nogeom.json
+          curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 -o index.json https://download.geofabrik.de/index-v1-nogeom.json
           python3 - <<'PY'
           import json, os, re
           feats = {f['properties']['id']: f['properties'] for f in json.load(open('index.json'))['features']}
@@ -154,7 +154,7 @@ jobs:
           set -euo pipefail
           sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool >/dev/null
           U=https://download.geofabrik.de/europe/great-britain-latest.osm.pbf
-          curl -fL --retry 5 -s -o gb.osm.pbf "$U"; curl -fsSL "$U.md5" | awk '{print $1"  gb.osm.pbf"}' | md5sum -c -
+          curl -fL --retry 6 --retry-all-errors --retry-delay 10 -s -o gb.osm.pbf "$U"; curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 "$U.md5" | awk '{print $1"  gb.osm.pbf"}' | md5sum -c -
           ls -l gb.osm.pbf
           osmium tags-filter gb.osm.pbf w/highway r/type=restriction -o roads.osm.pbf --overwrite && rm gb.osm.pbf
           osmium cat roads.osm.pbf -f opl,add_metadata=false -o roads.opl --overwrite && ls -l roads.opl

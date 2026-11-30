@@ -11,8 +11,8 @@ mkdir -p "$WORK" "$OUT"; cd "$WORK"
 [ -f planetiler.jar ] || gh release download "${PLANETILER_VERSION:-v0.10.2}" -R onthegomap/planetiler -p planetiler.jar
 [ -x pmtiles ] || { gh release download "${PMTILES_VERSION:-v1.31.2}" -R protomaps/go-pmtiles -p '*Linux_x86_64.tar.gz' --clobber && tar xzf go-pmtiles*_Linux_x86_64.tar.gz pmtiles; }
 command -v osmium >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool >/dev/null; }
-curl -fL --retry 5 -s -o region.osm.pbf "$PBF"
-curl -fsSL --retry 5 "$PBF.md5" | awk '{print $1"  region.osm.pbf"}' | md5sum -c -
+curl -fL --retry 6 --retry-all-errors --retry-delay 10 -s -o region.osm.pbf "$PBF"
+curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 "$PBF.md5" | awk '{print $1"  region.osm.pbf"}' | md5sum -c -
 echo "== $ID: $(du -h region.osm.pbf | cut -f1) of OpenStreetMap data"
 t=$(date +%s)
 java -Xmx"${JAVA_GB:-11}"g -jar planetiler.jar --osm-path=region.osm.pbf --output=region.pmtiles --download --force --maxzoom=14 \

@@ -51,7 +51,7 @@
   };
   /* Whole countries and regions (aiva-maps-packs.js): its interface text is translated with the rest. */
   const PK = window.AivaMapPacks;
-  if (PK) Object.assign(STR, PK.STR, { countries: 'Countries and regions', offlineGraph: 'Offline route calculated on this device from downloaded road data (speed limits, one-way streets and turn restrictions included; no live traffic)', limit: 'Speed limit' });
+  if (PK) Object.assign(STR, PK.STR, { countries: 'Countries and regions', bgNav: 'Navigating. Directions continue with the screen off.', offlineGraph: 'Offline route calculated on this device from downloaded road data (speed limits, one-way streets and turn restrictions included; no live traffic)', limit: 'Speed limit' });
   const t = (k, vars = {}) => C.fill((S.ui && S.ui[k]) || STR[k] || k, vars);
   async function translateLines(lines, target) {
     /* Placeholders are swapped for neutral tokens so names and numbers survive translation. */
@@ -574,7 +574,17 @@
     try { S.wake = await navigator.wakeLock?.request('screen'); } catch {}
     S.map.easeTo({ pitch: S.set.buildings ? 55 : 0, zoom: 17, duration: 600 });
     speak(instructionText(S.route.steps[0]));
-    if (simulate) simulateAlong(); else if (navigator.geolocation) {
+    /* Inside the native Aiva app (Capacitor), GPS keeps running with the screen off or another app open, through an
+       Android foreground service / iOS background location; in a browser the web GPS is used. */
+    const BG = window.Capacitor?.isNativePlatform?.() && window.Capacitor.Plugins?.BackgroundGeolocation;
+    if (simulate) simulateAlong(); else if (BG) {
+      panel.dataset.gps = 'native-background'; S.bgFixes = 0;
+      S.bgWatch = await BG.addWatcher({ backgroundTitle: 'Aiva Maps', backgroundMessage: t('bgNav'), requestPermissions: true, stale: false, distanceFilter: 3 }, (loc, err) => {
+        if (err) { el('amNavNote').textContent = err.code === 'NOT_AUTHORIZED' ? t('noGps') : err.message; return; }
+        if (loc) { S.bgFixes++; panel.dataset.bgFixes = String(S.bgFixes); onPosition({ lat: loc.latitude, lon: loc.longitude, acc: loc.accuracy, heading: loc.bearing, speed: loc.speed }); }
+      });
+    } else if (navigator.geolocation) {
+      panel.dataset.gps = 'web';
       S.watch = navigator.geolocation.watchPosition((pos) => onPosition({ lat: pos.coords.latitude, lon: pos.coords.longitude, acc: pos.coords.accuracy, heading: pos.coords.heading, speed: pos.coords.speed }),
         () => { el('amNavNote').textContent = t('noGps'); }, { enableHighAccuracy: true, maximumAge: 1000, timeout: 20000 });
     }
@@ -664,6 +674,7 @@
   function arrive() { speak(S.tpl?.arrive || C.TEMPLATES.arrive); el('amIns').textContent = t('arrived'); el('amDist').textContent = ''; el('amArrow').textContent = '🏁'; panel.dataset.arrived = '1'; setTimeout(endNav, 2500); }
   function endNav() {
     if (S.watch != null) navigator.geolocation.clearWatch(S.watch); S.watch = null;
+    if (S.bgWatch != null) { try { window.Capacitor.Plugins.BackgroundGeolocation.removeWatcher({ id: S.bgWatch }); } catch {} S.bgWatch = null; }
     try { S.wake?.release(); } catch {} S.wake = null;
     S.nav = null; el('amNav').hidden = true; el('amNavBar').hidden = true;
     S.map?.easeTo({ pitch: 0, bearing: 0, duration: 500 });
@@ -861,6 +872,6 @@
     async show(p) { document.querySelector('[data-go="maps"]')?.click(); await open(); await ensureMap(); placeCard(p); },
     async directions(p, mode) { document.querySelector('[data-go="maps"]')?.click(); await open(); return directions(p, mode); },
     /* Test and support hooks (no effect on normal use). */
-    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch, _packsSheet: packsSheet, _cacheStyleFiles: cacheStyleFiles, _getRoutes: getRoutes
+    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch, _packsSheet: packsSheet, _cacheStyleFiles: cacheStyleFiles, _getRoutes: getRoutes, _startNav: startNav, _endNav: endNav
   };
 })();
