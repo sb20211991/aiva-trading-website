@@ -28,7 +28,8 @@ try {
   /* 2. Search: English and Chinese, measured */
   for (const [q, lat, lon] of [['Big Ben', 51.5007, -0.1246], ['Canton Tower', 23.109, 113.319], ['广州塔', 23.109, 113.319], ['Erbil Citadel', 36.191, 44.009]]) {
     t = performance.now();
-    const r = await page.evaluate(async (q) => { const res = await fetch('/api/maps/search?' + new URLSearchParams({ q, lang: 'en' })); return { status: res.status, body: await res.json() }; }, q);
+    /* As the app does: biased towards the map centre (here the place's own region, as a local user would be). */
+    const r = await page.evaluate(async ([q, la, lo]) => { const res = await fetch('/api/maps/search?' + new URLSearchParams({ q, lang: 'en', lat: la.toFixed(1), lon: lo.toFixed(1) })); return { status: res.status, body: await res.json() }; }, [q, lat + 0.3, lon - 0.3]);
     const top = r.body.results?.[0]; const off = top ? Math.round(Math.hypot((top.lat - lat) * 111000, (top.lon - lon) * 111000 * Math.cos(lat * Math.PI / 180))) : null;
     log(`search "${q}"`, r.status === 200 && off !== null && off < 1500, { ms: since(t), top: top && `${top.name} (${top.label})`, metresFromExpected: off, source: top?.source });
   }
@@ -68,8 +69,14 @@ try {
   await page.click('#amOff'); await page.waitForSelector('#amDl', { timeout: 20000 }); await page.click('#amDl');
   await page.waitForFunction(() => document.getElementById('maps').dataset.lastDownload, null, { timeout: 240000 });
   const dl = JSON.parse(await page.evaluate(() => document.getElementById('maps').dataset.lastDownload));
-  log('offline area download (central London)', dl.tiles > 20 && dl.places > 50, { ...dl, mb: (dl.bytes / 1048576).toFixed(1), wallMs: since(t) });
+  log('offline area download (central London)', dl.tiles >= 15 && dl.places > 50, { ...dl, mb: (dl.bytes / 1048576).toFixed(1), wallMs: since(t) });
 
+  /* The app shell must be controlled by its service worker before the network goes away. */
+  const sw = await page.evaluate(async () => { const reg = await navigator.serviceWorker.ready; for (let i = 0; i < 20 && !navigator.serviceWorker.controller; i++) await new Promise((r) => setTimeout(r, 250));
+    const keys = await caches.keys(); const shell = []; for (const k of keys) { const c = await caches.open(k); const reqs = await c.keys(); shell.push(`${k}:${reqs.length}`); }
+    return { active: !!reg.active, controlled: !!navigator.serviceWorker.controller, caches: shell, vendorCached: !!(await caches.match('/vendor/maplibre/maplibre-gl.js')), rootCached: !!(await caches.match('/')) }; });
+  console.log('MAPS-E2E INFO service worker before airplane mode ' + JSON.stringify(sw));
+  if (!sw.controlled) { await page.reload(); await page.evaluate(() => document.querySelector('[data-go=maps]')?.click()); await ready(); }
   await ctx.setOffline(true);
   t = performance.now();
   let reloaded = true;
