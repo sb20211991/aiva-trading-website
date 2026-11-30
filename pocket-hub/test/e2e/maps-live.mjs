@@ -72,7 +72,7 @@ try {
   log('offline area download (central London)', dl.tiles >= 15 && dl.places > 50, { ...dl, mb: (dl.bytes / 1048576).toFixed(1), wallMs: since(t) });
 
   /* The app shell must be controlled by its service worker before the network goes away. */
-  const sw = await page.evaluate(async () => { const reg = await navigator.serviceWorker.ready; for (let i = 0; i < 20 && !navigator.serviceWorker.controller; i++) await new Promise((r) => setTimeout(r, 250));
+  const sw = await page.evaluate(async () => { const reg = await Promise.race([navigator.serviceWorker.ready, new Promise((r) => setTimeout(() => r({ active: null }), 15000))]); for (let i = 0; i < 20 && !navigator.serviceWorker.controller; i++) await new Promise((r) => setTimeout(r, 250));
     const keys = await caches.keys(); const shell = []; for (const k of keys) { const c = await caches.open(k); const reqs = await c.keys(); shell.push(`${k}:${reqs.length}`); }
     return { active: !!reg.active, controlled: !!navigator.serviceWorker.controller, caches: shell, vendorCached: !!(await caches.match('/vendor/maplibre/maplibre-gl.js')), rootCached: !!(await caches.match('/')) }; });
   console.log('MAPS-E2E INFO service worker before airplane mode ' + JSON.stringify(sw));

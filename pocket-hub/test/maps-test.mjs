@@ -136,4 +136,24 @@ const req = (q, ip = '198.51.100.1') => new Request('https://app.aivatrading.uk'
   assert.match(js, /© OpenStreetMap contributors/); assert.match(js, /OpenFreeMap/);
   assert.match(readFileSync(new URL('../scripts/vendor-maplibre.mjs', import.meta.url), 'utf8'), /integrity mismatch/);
 }
+/* ---------- Service worker: valid script, keeps downloaded maps, opens offline ---------- */
+{
+  const vm = await import('node:vm');
+  const sw = readFileSync(new URL('../public/service-worker.js', import.meta.url), 'utf8');
+  assert.doesNotThrow(() => new vm.Script(sw), 'service-worker.js must be valid JavaScript (a syntax error disables offline use entirely)');
+  for (const f of ['aiva-maps-app.js', 'aiva-maps-core.js', 'app.js', 'aiva-weather.js']) assert.doesNotThrow(() => new vm.Script(readFileSync(new URL('../public/' + f, import.meta.url), 'utf8')), f);
+  /* Run it: install caches the shell, activate removes only old app-shell caches, offline navigation falls back to index.html. */
+  const handlers = {}, store = new Map([['aiva-pocket-hub-v1', new Map()], ['aiva-maps-offline-v1', new Map([['tile', 'x']])], ['other-app', new Map()]]);
+  const cachesApi = { open: async (k) => { if (!store.has(k)) store.set(k, new Map()); const m = store.get(k); return { addAll: async (a) => a.forEach((u) => m.set(new URL(u, 'https://app.aivatrading.uk/').href, 'shell')), put: async (r, v) => m.set(r.url || r, v), keys: async () => [...m.keys()] }; },
+    keys: async () => [...store.keys()], delete: async (k) => store.delete(k),
+    match: async (r) => { const u = new URL(typeof r === 'string' ? r : r.url, 'https://app.aivatrading.uk/').href.split('#')[0]; for (const m of store.values()) if (m.has(u)) return m.get(u); return undefined; } };
+  const self = { location: { origin: 'https://app.aivatrading.uk' }, addEventListener: (t, f) => (handlers[t] = f), skipWaiting() {}, clients: { claim() {} } };
+  vm.runInNewContext(sw, { self, caches: cachesApi, fetch: async () => { throw new Error('offline'); }, URL, Promise });
+  let wait; handlers.install({ waitUntil: (p) => (wait = p) }); await wait;
+  handlers.activate({ waitUntil: (p) => (wait = p) }); await wait;
+  assert.ok(store.has('aiva-maps-offline-v1'), 'downloaded offline maps survive an app update'); assert.ok(store.has('other-app'));
+  assert.ok(!store.has('aiva-pocket-hub-v1'), 'old app-shell caches are removed');
+  let resp; handlers.fetch({ request: { method: 'GET', url: 'https://app.aivatrading.uk/?aivaMap=51.5,-0.1', mode: 'navigate' }, respondWith: (p) => (resp = p) });
+  assert.equal(await resp, 'shell', 'offline navigation (even with a query string) opens the app');
+}
 console.log('maps tests passed');
