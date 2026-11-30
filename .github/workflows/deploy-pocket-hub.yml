@@ -60,7 +60,22 @@ jobs:
         run: |
           node scripts/verify-languages.mjs || echo "Language check unavailable, deploying with the original 14 languages"
       - name: Test
-        run: node test/maps-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs
+        run: node test/maps-test.mjs && node test/map-packs-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs
+      # Aiva Maps whole-country packs in a real Chrome: verified piece downloads, pause/resume, a corrupted piece refused,
+      # then the network switched off (Chrome offline mode and the server stopped): tiles, search and an on-device route.
+      - name: Aiva Maps offline country packs in a real browser
+        run: node test/e2e/map-packs-browser.mjs "$(command -v google-chrome || command -v chromium)"
+      # Country and region packs are kept in Aiva's own R2 bucket. The binding is added only once the repository variable
+      # MAP_PACKS_BUCKET names a bucket that exists (a missing bucket would stop the deploy). Until then the app says
+      # country downloads are being prepared, and visible-area downloads keep working.
+      - name: Bind the Aiva Maps pack storage (when configured)
+        env:
+          BUCKET: ${{ vars.MAP_PACKS_BUCKET }}
+        run: |
+          set -euo pipefail
+          if [ -z "${BUCKET:-}" ]; then echo "MAP_PACKS_BUCKET not set: country/region packs stay closed"; exit 0; fi
+          printf '\n[[r2_buckets]]\nbinding = "MAP_PACKS"\nbucket_name = "%s"\n\n[[env.production.r2_buckets]]\nbinding = "MAP_PACKS"\nbucket_name = "%s"\n' "$BUCKET" "$BUCKET" >> wrangler.toml
+          echo "MAP_PACKS bound to R2 bucket $BUCKET"
       # Provider keys live in repository secrets and are pushed to the Pages project here, so no key is ever written to
       # a file, a log or the repository. TfL's anonymous quota is metered per IP, and Cloudflare's shared egress is
       # frequently over it, so a free TfL app key is what makes London live boards reliable. The car rental gateway is
@@ -229,6 +244,14 @@ jobs:
                   print('gibs layer', ident.group(1), tms, 'latest', vals[-1][-60:] if vals else None)
           PY
                     U="$U" python3 ../scripts/pocket-hub-health.py
+      - name: Verify the Aiva Maps packs API
+        run: |
+          set -euo pipefail
+          U="${{ steps.deploy.outputs.url }}"; [ "${{ github.event_name }}" = "pull_request" ] || U="https://$PROJECT.pages.dev"
+          code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U/aiva-maps-packs.js"); echo "/aiva-maps-packs.js $code"; [ "$code" = '200' ] || exit 1
+          for i in 1 2 3 4 5; do curl -sf -m 30 -o "$RUNNER_TEMP/packs.json" "$U/api/maps/packs" && break; sleep 6; done
+          python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('packs api: configured',d['configured'],'packs',[(p['id'],p['version'],round(p['bytes']/1048576),'MB') for p in d['packs']]);sys.exit(0 if 'configured' in d else 1)" "$RUNNER_TEMP/packs.json"
+          code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U/api/maps/packs/f/..%2Fmanifest.json"); echo "unsafe file name -> $code"; [ "$code" = '404' ] || exit 1
       # Apple Pay on Aiva's own Stripe account: register app.aivatrading.uk as a payment method domain (Stripe serves
       # the Apple Pay domain verification itself; the association file is also hosted under /.well-known). Idempotent,
       # skipped without a Stripe key, and never fails the release.

@@ -49,6 +49,9 @@
     assistantHint: 'Try: “nearest pharmacy”, “take me to Canton Tower on foot”, “hotels near me”.', simulated: 'Preview: simulated movement along the route',
     lanes: 'Lanes', speed: 'Speed', offlineNoArea: 'You are offline and this place is outside your downloaded areas.', close: 'Close', sources: 'Sources'
   };
+  /* Whole countries and regions (aiva-maps-packs.js): its interface text is translated with the rest. */
+  const PK = window.AivaMapPacks;
+  if (PK) Object.assign(STR, PK.STR, { countries: 'Countries and regions' });
   const t = (k, vars = {}) => C.fill((S.ui && S.ui[k]) || STR[k] || k, vars);
   async function translateLines(lines, target) {
     /* Placeholders are swapped for neutral tokens so names and numbers survive translation. */
@@ -65,7 +68,7 @@
   }
   async function loadDict(kind, lang, src) {
     if (!lang || lang === 'en') return null;
-    const key = `${kind}-${lang}-v1`, have = store.get(key, null);
+    const key = `${kind}-${lang}-v2`, have = store.get(key, null);
     if (have) return have;
     if (!navigator.onLine) return null;
     try {
@@ -84,10 +87,14 @@
      maps you have looked at keep their labels offline), cache when offline. */
   async function getResource(url, signal) {
     if (isTile(url)) {
+      const fromPack = async () => { const r = PK ? await PK.tileResponse(url) : null; if (r) S.lastSource = 'offline'; return r; };
+      if (PK && (!navigator.onLine || PK.settings.preferOffline)) { const r = await fromPack(); if (r && (r.status === 200 || !navigator.onLine)) return r; }
       const hit = await cacheMatch(url);
       if (hit) { S.lastSource = 'offline'; return hit; }
       if (!navigator.onLine) { missingOffline++; throw new Error('offline'); }
-      const res = await fetch(url, { signal }); if (!res.ok && res.status !== 204) throw new Error('HTTP ' + res.status);
+      let res;
+      try { res = await fetch(url, { signal }); if (!res.ok && res.status !== 204) throw new Error('HTTP ' + res.status); }
+      catch (e) { const r = !signal?.aborted && (await fromPack()); if (r) return r; throw e; }
       S.lastSource = 'live'; return res;
     }
     if (navigator.onLine) {
@@ -293,7 +300,7 @@
     b.textContent = off ? `● ${t('offlineMap')}` : inArea ? `● ${t('live')} · ${t('downloaded')}` : `● ${t('live')}`;
     const root = el('amRoot'); if (root) root.dataset.theme = S.styleTheme || 'day';
   }
-  function areaCovering(c) { return S.areas.find((a) => c.lng >= a.bbox[0] && c.lng <= a.bbox[2] && c.lat >= a.bbox[1] && c.lat <= a.bbox[3]); }
+  function areaCovering(c) { return S.areas.find((a) => c.lng >= a.bbox[0] && c.lng <= a.bbox[2] && c.lat >= a.bbox[1] && c.lat <= a.bbox[3]) || PK?.covering(c.lng, c.lat); }
 
   /* ---------- Markers ---------- */
   function clearMarkers() { S.markers.forEach((m) => m.remove()); S.markers = []; }
@@ -335,6 +342,7 @@
       const pos = hay.indexOf(n); if (pos < 0) continue;
       out.push({ name: it.n, label: [it.a && it.a !== it.n ? it.a.split('|')[0] : '', it.c].filter(Boolean).join(' · '), lat: it.y, lon: it.x, kind: it.c, offline: true, score: (pos === 0 ? 0 : 1) + (near ? C.haversine([near.lon, near.lat], [it.x, it.y]) / 50000 : 0) });
     }
+    if (PK) try { out.push(...(await PK.search(q, near))); } catch {}
     return out.sort((a, b) => a.score - b.score).slice(0, 12);
   }
   async function liveSearch(q, near) {
@@ -655,9 +663,33 @@
     const s = sheet(`<h4>⬇️ ${esc(t('offline'))}</h4><p class="mini">${esc(t('downloadHint'))}</p>
       ${n > MAX_TILES ? `<p>${esc(t('tooBig'))}</p>` : `<p class="mini">${esc(t('estimate', { tiles: n, mb: Math.max(1, Math.round(n * 0.032)) }))}</p><div class="am-row"><button type="button" class="am-btn gold" id="amDl">⬇️ ${esc(t('downloadArea'))}</button></div>`}
       <div id="amDlState" class="mini" aria-live="polite"></div><h4 style="margin-top:12px">${esc(t('areas'))}</h4>${areas || `<p class="mini">${esc(t('none'))}</p>`}<div class="am-src">${esc(est)}</div>`, t('offline'));
+    if (PK) { s.insertAdjacentHTML('afterbegin', `<div class="am-row"><button type="button" class="am-btn gold" id="amPacks">🌍 ${esc(t('countries'))}</button></div>`); el('amPacks').onclick = packsSheet; }
     const dl = el('amDl'); if (dl) dl.onclick = () => downloadArea(bbox);
     s.querySelectorAll('[data-del]').forEach((x) => (x.onclick = () => deleteArea(x.dataset.del).then(offlineSheet)));
     s.querySelectorAll('[data-up]').forEach((x) => (x.onclick = () => { const a = S.areas.find((y) => y.id === x.dataset.up); if (a) downloadArea(a.bbox, a); }));
+  }
+  /* Whole countries and regions: the manager from aiva-maps-packs.js inside the Maps sheet. Labels and icons need the
+     map's style, sprite and font files offline too, so those are saved (once) as soon as the sheet opens online. */
+  async function packsSheet() {
+    const s = sheet('<div id="amPk"></div>', t('countries'));
+    PK.onChange(paintBadge);
+    if (navigator.onLine) cacheStyleFiles(null).catch(() => {});
+    await PK.manager(s.querySelector('#amPk'), { t: (k, v) => (STR[k] ? t(k, v) : '') });
+  }
+  async function cacheStyleFiles(bbox, signal = AbortSignal.timeout(120000)) {
+    const extras = new Set([STYLE_URL.day, STYLE_URL.night]);
+    for (const th of ['day', 'night']) {
+      const st = await (await getResource(STYLE_URL[th])).json();
+      const sprites = typeof st.sprite === 'string' ? [st.sprite] : (st.sprite || []).map((x) => x.url);
+      for (const sp of sprites) for (const sfx of ['.json', '.png', '@2x.json', '@2x.png']) extras.add(sp + sfx);
+      const fonts = new Set(); for (const l of st.layers) { const f = l.layout?.['text-font']; if (Array.isArray(f) && typeof f[0] === 'string') fonts.add(f.join(',')); }
+      for (const f of fonts) for (const r of GLYPH_RANGES) extras.add(st.glyphs.replace('{fontstack}', encodeURIComponent(f)).replace('{range}', r));
+      for (const src of Object.values(st.sources)) if (src.url && /openfreemap/.test(src.url)) extras.add(src.url);
+      if (bbox) for (const src of Object.values(st.sources)) if (src.type === 'raster' && src.tiles) for (const [z, x, y] of C.tilesFor(bbox, 0, Math.min(6, src.maxzoom || 6))) extras.add(src.tiles[0].replace('{z}', z).replace('{x}', x).replace('{y}', y));
+    }
+    const todo = []; for (const u of extras) if (!(await cacheMatch(u))) todo.push(u);
+    await pool(todo, 4, async (u) => { try { await fetchStore(u, signal, 2); } catch {} }, signal);
+    return todo.length;
   }
   async function pool(items, limit, fn, signal) { let i = 0; const run = async () => { while (i < items.length && !signal.aborted) { const k = i++; await fn(items[k], k); } }; await Promise.all(Array.from({ length: limit }, run)); }
   async function fetchStore(url, signal, tries = 3) {
@@ -809,6 +841,6 @@
     async show(p) { document.querySelector('[data-go="maps"]')?.click(); await open(); await ensureMap(); placeCard(p); },
     async directions(p, mode) { document.querySelector('[data-go="maps"]')?.click(); await open(); return directions(p, mode); },
     /* Test and support hooks (no effect on normal use). */
-    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch
+    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch, _packsSheet: packsSheet, _cacheStyleFiles: cacheStyleFiles
   };
 })();
