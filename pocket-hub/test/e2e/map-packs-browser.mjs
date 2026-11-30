@@ -15,6 +15,8 @@ import { packsHandler } from '../../functions/_lib/map-packs.js';
 import { build } from '../../scripts/map-pack-tools.mjs';
 import { buildGraph, serialize } from '../../scripts/map-route-graph.mjs';
 import { oplLines, ML, step, LON0, LAT0, DX, DY } from '../route-fixture.mjs';
+import { writeGtfs } from '../gtfs-fixture.mjs';
+import { buildTransit, serializeTransit } from '../../scripts/map-transit-pack.mjs';
 await import('../../public/aiva-maps-core.js');
 const C = globalThis.AivaMapsCore;
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../public');
@@ -34,8 +36,11 @@ const tl = C.tileToLonLat(z, x0, y0, 4096)(0, 0), br = C.tileToLonLat(z, x0 + 4,
 await (await import('node:fs/promises')).writeFile(path.join(work, 'in.pmtiles'), writePmtiles(tiles, { leafSize: 5, bbox: [-0.2, 50.9, 1.85, 51.6], metadata: { 'planetiler:osm:osmosisreplicationtime': '2026-11-29T00:00:00Z' } }));
 /* Road graph from the shared test network (town grid near Thurrock, a roundabout, a 120 km motorway). */
 await (await import('node:fs/promises')).writeFile(path.join(work, 'roads.route.bin'), serialize(await buildGraph(oplLines())));
-const entry = await build({ in: path.join(work, 'in.pmtiles'), id: 'central-london', name: 'Central London', group: 'Europe', out: path.join(work, 'out'), chunk: String(16 * 1024), route: path.join(work, 'roads.route.bin') });
-const objects = new Map([['manifest.json', Buffer.from(JSON.stringify({ packs: [entry] }))], [entry.file, await readFile(path.join(work, 'out', entry.file))], [entry.index.file, await readFile(path.join(work, 'out', entry.index.file))], [entry.route.file, await readFile(path.join(work, 'out', entry.route.file))]]);
+/* Timetable from the shared GTFS test feed (bus 100 + train), valid from today for 35 days. */
+const gtfs = path.join(work, 'gtfs'); await (await import('node:fs/promises')).mkdir(gtfs); await writeGtfs(gtfs);
+const today = new Date(); await (await import('node:fs/promises')).writeFile(path.join(work, 'tt.transit.bin'), serializeTransit(await buildTransit(gtfs, { bbox: [-0.2, 50.9, 1.85, 51.6], days: 35, start: new Date(Date.UTC(today.getFullYear(), today.getMonth(), today.getDate())) }), { source: 'test GTFS', licence: 'OGL v3' }));
+const entry = await build({ in: path.join(work, 'in.pmtiles'), id: 'central-london', name: 'Central London', group: 'Europe', out: path.join(work, 'out'), chunk: String(16 * 1024), route: path.join(work, 'roads.route.bin'), transit: path.join(work, 'tt.transit.bin') });
+const objects = new Map([['manifest.json', Buffer.from(JSON.stringify({ packs: [entry] }))], [entry.file, await readFile(path.join(work, 'out', entry.file))], [entry.index.file, await readFile(path.join(work, 'out', entry.index.file))], [entry.route.file, await readFile(path.join(work, 'out', entry.route.file))], [entry.transit.file, await readFile(path.join(work, 'out', entry.transit.file))]]);
 const bucket = { async head(k) { const b = objects.get(k); return b && { size: b.length, httpEtag: '"t"' }; }, async get(k, o) { const b = objects.get(k); if (!b) return null; const s = o?.range ? b.subarray(o.range.offset, o.range.offset + o.range.length) : b; return { body: s, text: async () => s.toString() }; } };
 
 /* Local server: the real packs handler plus static files. Knobs: slow pieces, one corrupted piece. */
@@ -131,6 +136,11 @@ try {
   log('offline: 124 km motorway route from the pack road graph (no distance limit)', long.ok && long.graph && long.km > 115 && long.steps.includes('off ramp') && long.limits.includes(113), long);
   const town = await js(`const r = (await AivaMaps._getRoutes({ lat: ${LAT0 + 2 * DY}, lon: ${LON0 + 0.2 * DX} }, { lat: ${LAT0 + 2.6 * DY}, lon: ${LON0 + 2 * DX} }, 'car'))[0]; await import('/aiva-maps-core.js').catch(() => {}); return { graph: !!r.graph, text: r.steps.map((s) => AivaMapsCore.instruction(s)), lanes: (r.steps.find((s) => s.lanes) || {}).lanes, limits: r.limits.map((l) => l.kmh) }`);
   log('offline: turn-by-turn with lane guidance and speed limits', town.graph && town.text.includes('Turn left onto Col 2 Road') && town.lanes?.[0]?.valid === true && town.limits.join() === '48,32', town);
+  /* Offline public transport from the pack timetable: next weekday at 07:55, bus 100 then the train. */
+  const tt = await js(`const d = new Date(); do { d.setDate(d.getDate() + 1); } while ([0, 6].includes(d.getDay()) || (d.getMonth() === 11 && d.getDate() === 25)); d.setHours(7, 55, 0, 0);
+    const r = await AivaMapPacks.journeys({ lat: 51.4762, lon: 0.3225 }, { lat: 51.5682, lon: 0.4572 }, d), dep = await AivaMapPacks.departures({ lat: 51.4761, lon: 0.3221 }, new Date(d.getTime() + 15 * 60000));
+    const j = r.journeys[0]; return { journeys: r.journeys.length, depart: j && j.departText, arrive: j && j.arriveText, changes: j && j.changes, rides: j && j.legs.filter((l) => l.type === 'ride').map((l) => l.mode + ' ' + l.line + ' ' + l.depText + ' ' + l.from.name + ' -> ' + l.to.name), board: dep.stops[0] && dep.stops[0].name + ': ' + dep.stops[0].departures.map((x) => x.line + ' ' + x.depText).join(', '), licence: r.licence }`);
+  log('offline: public transport journey (bus, walk, train) and departure board from the pack timetable', tt.journeys === 1 && tt.changes === 1 && tt.rides?.[0] === 'bus 100 08:00 Grays Station -> Lakeside Bus Station' && /Grays Station: 100 08:30/.test(tt.board || ''), tt);
   const appSearch = await js(`const r = await AivaMaps._offlineSearch('伦敦', { lat: 51.51, lon: -0.12 }); return r.slice(0, 2).map((x) => [x.name, x.offline])`);
   log("offline: the app's own search finds pack places", appSearch[0]?.[0] === 'London' && appSearch[0][1] === true, appSearch);
   const del = await js(`await AivaMapPacks.remove('central-london'); const est = await navigator.storage.estimate(); return { installed: AivaMapPacks.installed().length, tile: await AivaMapPacks.tileResponse('https://tiles.openfreemap.org/planet/x/${z}/${x0}/${y0}.pbf'), usageMB: Math.round(est.usage / 1048576) }`);

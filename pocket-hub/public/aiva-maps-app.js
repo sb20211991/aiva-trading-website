@@ -51,7 +51,7 @@
   };
   /* Whole countries and regions (aiva-maps-packs.js): its interface text is translated with the rest. */
   const PK = window.AivaMapPacks;
-  if (PK) Object.assign(STR, PK.STR, { countries: 'Countries and regions', bgNav: 'Navigating. Directions continue with the screen off.', offlineGraph: 'Offline route calculated on this device from downloaded road data (speed limits, one-way streets and turn restrictions included; no live traffic)', limit: 'Speed limit' });
+  if (PK) Object.assign(STR, PK.STR, { countries: 'Countries and regions', bgNav: 'Navigating. Directions continue with the screen off.', transit: 'Public transport', noTimetable: 'No downloaded timetable covers this trip. Download the area under Countries and regions, or use Aiva Search online.', noJourney: 'No journey found for this time in the downloaded timetable.', stopsWord: 'stops', change: 'change', changes: 'changes', direct: 'direct', walkAll: 'Walk all the way', departuresNear: 'Next departures near you', timetableNote: 'Planned times from the downloaded timetable (no live delays offline)', offlineGraph: 'Offline route calculated on this device from downloaded road data (speed limits, one-way streets and turn restrictions included; no live traffic)', limit: 'Speed limit' });
   const t = (k, vars = {}) => C.fill((S.ui && S.ui[k]) || STR[k] || k, vars);
   async function translateLines(lines, target) {
     /* Placeholders are swapped for neutral tokens so names and numbers survive translation. */
@@ -88,14 +88,17 @@
   async function getResource(url, signal) {
     if (isTile(url)) {
       const fromPack = async () => { const r = PK ? await PK.tileResponse(url) : null; if (r) S.lastSource = 'offline'; return r; };
-      if (PK && (!navigator.onLine || PK.settings.preferOffline)) { const r = await fromPack(); if (r && (r.status === 200 || !navigator.onLine)) return r; }
+      /* Some phones (and Android WebViews) still report "online" in airplane mode: after a failed request, downloaded
+         maps are used first for 30 s, without waiting for the network each time. */
+      const down = !navigator.onLine || Date.now() - S.netFail < 30000;
+      if (PK && (down || PK.settings.preferOffline)) { const r = await fromPack(); if (r && (r.status === 200 || down)) return r; }
       const hit = await cacheMatch(url);
       if (hit) { S.lastSource = 'offline'; return hit; }
       if (!navigator.onLine) { missingOffline++; throw new Error('offline'); }
       let res;
       try { res = await fetch(url, { signal }); if (!res.ok && res.status !== 204) throw new Error('HTTP ' + res.status); }
-      catch (e) { const r = !signal?.aborted && (await fromPack()); if (r) return r; throw e; }
-      S.lastSource = 'live'; return res;
+      catch (e) { if (!signal?.aborted) { S.netFail = Date.now(); paintBadge(); } const r = !signal?.aborted && (await fromPack()); if (r) return r; throw e; }
+      S.netFail = 0; S.lastSource = 'live'; return res;
     }
     if (navigator.onLine) {
       try {
@@ -295,7 +298,7 @@
   }
   function paintBadge() {
     const b = el('amBadge'); if (!b) return;
-    const off = !navigator.onLine, inArea = S.map && areaCovering(S.map.getCenter());
+    const off = !navigator.onLine || Date.now() - (S.netFail || 0) < 30000, inArea = S.map && areaCovering(S.map.getCenter());
     b.className = 'am-badge' + (off ? ' off' : '');
     b.textContent = off ? `● ${t('offlineMap')}` : inArea ? `● ${t('live')} · ${t('downloaded')}` : `● ${t('live')}`;
     const root = el('amRoot'); if (root) root.dataset.theme = S.styleTheme || 'day';
@@ -494,7 +497,7 @@
     return [{ ...r, source: `${t('offlineGraph')} · ${r.pack} (${(r.stats.ms / 1000).toFixed(1)} s)` }];
   }
   async function getRoutes(from, to, mode) {
-    if (navigator.onLine) {
+    if (navigator.onLine && !(Date.now() - (S.netFail || 0) < 30000)) {
       try { return await onlineRoute(from, to, mode); }
       catch (e) { if (e.status && e.status !== 503 && e.status !== 429) throw e; }
     }
@@ -533,9 +536,33 @@
       <div class="am-row"><button type="button" class="am-btn gold" id="amGo">▶ ${esc(t('start'))}</button><button type="button" class="am-btn light" id="amSim">${esc(t('preview'))}</button></div>
       <details><summary>${esc(t('steps'))} (${r.steps.length})</summary><ol style="padding-inline-start:20px;line-height:1.6">${steps}</ol></details><div class="am-src">${esc(r.source)}</div>`, t('directions'));
     s.querySelectorAll('[data-mode]').forEach((b) => (b.onclick = () => directions(to, b.dataset.mode)));
+    if (PK) { s.querySelector('.am-seg')?.insertAdjacentHTML('beforeend', `<button type="button" data-transit>🚌 ${esc(t('transit'))}</button>`); s.querySelector('[data-transit]').onclick = () => transitSheet(to); }
     s.querySelectorAll('[data-r]').forEach((b) => (b.onclick = () => selectRoute(+b.dataset.r)));
     el('amGo').onclick = () => startNav(false);
     el('amSim').onclick = () => startNav(true);
+  }
+
+  /* ---------- Public transport from downloaded timetables (works offline) ---------- */
+  const MODE_ICON = { bus: '🚌', coach: '🚌', trolleybus: '🚎', tram: '🚊', metro: '🚇', train: '🚆', ferry: '⛴️', 'cable car': '🚡', gondola: '🚠', funicular: '🚞', monorail: '🚝' };
+  async function transitSheet(to, when = new Date()) {
+    const from = S.origin || S.here || center();
+    sheet(`<p>${esc(t('routing'))}</p>`);
+    let r, d;
+    try { [r, d] = await Promise.all([PK.journeys(from, to, when), PK.departures(from, when)]); }
+    catch (e) { return sheet(`<h4>🚌 ${esc(t('transit'))}</h4><p>${esc(e.message)}</p>`, t('transit')); }
+    if (!r) return sheet(`<h4>🚌 ${esc(t('transit'))}</h4><p>${esc(t('noTimetable'))}</p>`, t('transit'));
+    const leg = (l) => (l.type === 'walk' ? `🚶 ${l.minutes} min${l.to.name ? ' → ' + esc(l.to.name) : ''}` : `${MODE_ICON[l.mode] || '🚌'} <b>${esc(l.line)}</b> ${esc(l.headsign || l.name)} · ${esc(l.depText)} ${esc(l.from.name)} → ${esc(l.arrText)} ${esc(l.to.name)} <small>(${l.stops} ${esc(t('stopsWord'))}${l.operator ? ' · ' + esc(l.operator) : ''})</small>`);
+    const list = r.journeys.map((j, i) => `<div class="am-li" data-j="${i}" style="display:block"><b>${esc(j.departText)} → ${esc(j.arriveText)} · ${j.minutes} min · ${j.changes ? `${j.changes} ${esc(t(j.changes > 1 ? 'changes' : 'change'))}` : esc(t('direct'))}</b><ol style="padding-inline-start:20px;margin:6px 0;line-height:1.6">${j.legs.map((l) => `<li>${leg(l)}</li>`).join('')}</ol></div>`).join('');
+    const deps = (d?.stops || []).filter((x) => x.departures.length).slice(0, 3).map((st) => `<div class="am-li" style="display:block"><b>🚏 ${esc(st.name)}${st.code ? ' (' + esc(st.code) + ')' : ''}</b> <small>${st.metres} m</small><div class="mini">${st.departures.slice(0, 5).map((x) => `${MODE_ICON[x.mode] || '🚌'} ${esc(x.line)} ${esc(x.headsign)} · ${esc(x.depText)}`).join('<br>')}</div></div>`).join('');
+    const s = sheet(`<h4>🚌 ${esc(to.name || t('transit'))}</h4><div class="mini">${esc(t('from'))}: ${esc(S.origin?.label || t('myLocation'))} · ${esc(when.toLocaleString([], { weekday: 'short', hour: '2-digit', minute: '2-digit' }))}</div>
+      ${list || `<p>${esc(t('noJourney'))}</p>`}${r.walk ? `<p class="mini">🚶 ${esc(t('walkAll'))}: ${r.walk.minutes} min</p>` : ''}
+      ${deps ? `<h4 style="margin-top:10px">${esc(t('departuresNear'))}</h4>${deps}` : ''}
+      <div class="am-src">${esc(t('timetableNote'))} · ${esc(r.source || '')}${r.licence ? ' · ' + esc(r.licence) : ''}</div>`, t('transit'));
+    const draw = (j) => { if (!S.map?.getSource('am-route')) return; S.map.getSource('am-route').setData({ type: 'FeatureCollection', features: j.legs.filter((l) => l.type === 'ride').map((l) => ({ type: 'Feature', properties: { sel: true, offline: true }, geometry: { type: 'LineString', coordinates: l.path } })) }); };
+    if (r.journeys[0]) draw(r.journeys[0]);
+    s.querySelectorAll('[data-j]').forEach((b) => (b.onclick = () => draw(r.journeys[+b.dataset.j])));
+    panel.dataset.lastTransit = JSON.stringify({ journeys: r.journeys.length, first: r.journeys[0] && [r.journeys[0].departText, r.journeys[0].arriveText, r.journeys[0].changes] });
+    return r;
   }
 
   /* ---------- Instructions and voice ---------- */
@@ -683,7 +710,7 @@
   /* ---------- Offline areas ---------- */
   const GLYPH_RANGES = ['0-255', '256-511', '512-767', '768-1023', '1024-1279', '1280-1535', '1536-1791', '1792-2047', '8192-8447', '8448-8703', '64256-64511', '65024-65279', '65280-65535'];
   const MAX_TILES = 16000;
-  const ENGINE_FILES = ['/vendor/maplibre/maplibre-gl.js', '/vendor/maplibre/maplibre-gl.css', '/vendor/maplibre/mapbox-gl-rtl-text.js', '/aiva-maps-core.js', '/aiva-maps-packs.js', '/aiva-maps-router.js', '/aiva-maps-app.js', '/'];
+  const ENGINE_FILES = ['/vendor/maplibre/maplibre-gl.js', '/vendor/maplibre/maplibre-gl.css', '/vendor/maplibre/mapbox-gl-rtl-text.js', '/aiva-maps-core.js', '/aiva-maps-packs.js', '/aiva-maps-router.js', '/aiva-maps-transit.js', '/aiva-maps-app.js', '/'];
   async function offlineSheet() {
     await ensureMap();
     const b = S.map.getBounds(), bbox = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()].map((v) => +v.toFixed(5)), n = C.tileCount(bbox, 0, 14);
@@ -872,6 +899,6 @@
     async show(p) { document.querySelector('[data-go="maps"]')?.click(); await open(); await ensureMap(); placeCard(p); },
     async directions(p, mode) { document.querySelector('[data-go="maps"]')?.click(); await open(); return directions(p, mode); },
     /* Test and support hooks (no effect on normal use). */
-    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch, _packsSheet: packsSheet, _cacheStyleFiles: cacheStyleFiles, _getRoutes: getRoutes, _startNav: startNav, _endNav: endNav
+    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch, _packsSheet: packsSheet, _cacheStyleFiles: cacheStyleFiles, _getRoutes: getRoutes, _startNav: startNav, _endNav: endNav, _transitSheet: transitSheet
   };
 })();

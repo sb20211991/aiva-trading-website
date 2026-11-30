@@ -60,7 +60,7 @@ jobs:
         run: |
           node scripts/verify-languages.mjs || echo "Language check unavailable, deploying with the original 14 languages"
       - name: Test
-        run: node test/maps-test.mjs && node test/map-packs-test.mjs && node test/map-router-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs
+        run: node test/maps-test.mjs && node test/map-packs-test.mjs && node test/map-router-test.mjs && node test/map-transit-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs
       # Aiva Maps whole-country packs in a real Chrome: verified piece downloads, pause/resume, a corrupted piece refused,
       # then the network switched off (Chrome offline mode and the server stopped): tiles, search and an on-device route.
       - name: Aiva Maps offline country packs in a real browser
@@ -88,7 +88,7 @@ jobs:
         if: vars.MAP_PACKS_BUCKET == ''
         with:
           path: ${{ runner.temp }}/testpack/out
-          key: aiva-maps-testpack-essex-v1-${{ steps.tp.outputs.week }}-${{ hashFiles('pocket-hub/scripts/map-route-graph.mjs', 'pocket-hub/scripts/map-pack-tools.mjs', 'pocket-hub/scripts/build-region-pack.sh') }}
+          key: aiva-maps-testpack-essex-v2-${{ steps.tp.outputs.week }}-${{ hashFiles('pocket-hub/scripts/map-route-graph.mjs', 'pocket-hub/scripts/map-transit-pack.mjs', 'pocket-hub/scripts/map-pack-tools.mjs', 'pocket-hub/scripts/build-region-pack.sh') }}
       - uses: actions/cache@v4
         if: vars.MAP_PACKS_BUCKET == '' && steps.tpcache.outputs.cache-hit != 'true'
         with:
@@ -103,7 +103,7 @@ jobs:
         if: vars.MAP_PACKS_BUCKET == '' && steps.tpcache.outputs.cache-hit != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash scripts/build-region-pack.sh essex 'Essex (test package)' Europe https://download.geofabrik.de/europe/united-kingdom/england/essex-latest.osm.pbf "$RUNNER_TEMP/testpack/out" "$RUNNER_TEMP/testpack/work"
+        run: bash scripts/build-region-pack.sh essex 'Essex (test package)' Europe https://download.geofabrik.de/europe/united-kingdom/england/essex-latest.osm.pbf "$RUNNER_TEMP/testpack/out" "$RUNNER_TEMP/testpack/work" https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_anglia/ 'Bus Open Data Service (DfT), Open Government Licence v3' 
       - name: Ship the test package inside the deployment (16 MB parts)
         if: vars.MAP_PACKS_BUCKET == ''
         run: |
@@ -113,7 +113,7 @@ jobs:
           src, dst = sys.argv[1], sys.argv[2]; os.makedirs(dst, exist_ok=True)
           entry = json.load(open(glob.glob(os.path.join(src, '*.entry.json'))[0]))
           files, PART = {}, 16 * 1024 * 1024
-          names = [entry['file'], entry['index']['file']] + ([entry['route']['file']] if entry.get('route') else [])
+          names = [entry['file'], entry['index']['file']] + [entry[k]['file'] for k in ('route', 'transit') if entry.get(k)]
           for name in names:
               data = open(os.path.join(src, name), 'rb').read()
               for k in range(0, max(1, -(-len(data) // PART))):

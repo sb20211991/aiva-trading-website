@@ -60,19 +60,22 @@ try {
   adb('shell', 'cmd', 'connectivity', 'airplane-mode', 'enable'); await sleep(4000);
   adb('shell', 'am', 'force-stop', PKG); await sleep(1500); launch(); await connect(); await cdp('Runtime.enable');
   const cold = await until('window.AivaMaps && window.AivaMapPacks', 120000);
-  log('airplane mode: app starts with no connection', cold, { onLine: cold ? await js('return navigator.onLine') : null, reached: cold ? await js(`try { await fetch('https://app.aivatrading.uk/api/maps/packs', { cache: 'no-store' }); return true; } catch { return false; }`) : null });
+  log('airplane mode: app starts with no connection (network unreachable)', cold, { onLine: cold ? await js('return navigator.onLine') : null, reached: cold ? await js(`try { await fetch('https://app.aivatrading.uk/api/maps/packs', { cache: 'no-store' }); return true; } catch { return false; }`) : null });
   await js(`document.querySelector('[data-go="maps"]').click(); return true`);
   const mapOff = await until(`document.getElementById('maps')?.dataset.mapReady === '1'`, 120000);
   await js(`AivaMaps._state.map.jumpTo({ center: [${GRAYS[1]}, ${GRAYS[0]}], zoom: 15 }); return true`); await sleep(6000);
   const tiles = await js(`const r = await AivaMapPacks.tileResponse('https://tiles.openfreemap.org/planet/x/14/' + AivaMapsCore.lon2x(${GRAYS[1]}, 14) + '/' + AivaMapsCore.lat2y(${GRAYS[0]}, 14) + '.pbf'); return { status: r && r.status, src: r && r.headers.get('X-Aiva-Source'), installed: AivaMapPacks.installed().map((p) => p.id) }`);
-  log('airplane mode: map renders from the downloaded pack', mapOff && tiles.status === 200, { mapReady: mapOff, ...tiles, badge: await js(`return document.getElementById('amBadge')?.textContent || ''`) });
+  const badge = await js(`return document.getElementById('amBadge')?.textContent || ''`);
+  log('airplane mode: map renders from the downloaded pack and says so', mapOff && tiles.status === 200 && /Offline/.test(badge), { mapReady: mapOff, ...tiles, badge });
   shot('2-airplane-map-grays');
 
   /* 3. Offline search, long route, navigation with native background GPS. */
   const search = await js(`const r = await AivaMaps._offlineSearch('Chelmsford', { lat: ${GRAYS[0]}, lon: ${GRAYS[1]} }); return r.slice(0, 3).map((x) => x.name + ' (' + x.kind + ')')`);
-  log('airplane mode: place search', search.length > 0 && /Chelmsford/.test(search[0]), { results: search });
+  log('airplane mode: place search finds the city first', search.length > 0 && /^Chelmsford \((city|town)\)$/.test(search[0]), { results: search });
   const route = await js(`const t = performance.now(); const r = (await AivaMaps._getRoutes({ lat: ${GRAYS[0]}, lon: ${GRAYS[1]} }, { lat: ${CHELMSFORD[0]}, lon: ${CHELMSFORD[1]} }, 'car'))[0]; return { graph: !!r.graph, km: +(r.distance / 1000).toFixed(1), min: Math.round(r.duration / 60), ms: Math.round(performance.now() - t), steps: r.steps.length, first: r.steps.slice(0, 4).map((s) => AivaMapsCore.instruction(s)), limits: r.limits.filter((l) => l.kmh).length }`);
-  log('airplane mode: 35 km offline route Grays -> Chelmsford on the phone', route.graph && route.km > 25 && route.km < 60, route);
+  log('airplane mode: offline route Grays -> Chelmsford on the phone (road graph)', route.graph && route.km > 25 && route.km < 60, route);
+  const bus = await js(`const d = new Date(); d.setHours(10, 0, 0, 0); if ([0, 6].includes(d.getDay())) d.setDate(d.getDate() + (d.getDay() === 6 ? 2 : 1)); try { const r = await AivaMapPacks.journeys({ lat: ${GRAYS[0]}, lon: ${GRAYS[1]} }, { lat: 51.5761, lon: 0.4886 }, d); const b = await AivaMapPacks.departures({ lat: ${GRAYS[0]}, lon: ${GRAYS[1]} }, d); return r ? { journeys: r.journeys.length, first: r.journeys[0] && [r.journeys[0].departText, r.journeys[0].arriveText, r.journeys[0].legs.filter((l) => l.type === 'ride').map((l) => l.mode + ' ' + l.line + ' ' + l.from.name + ' -> ' + l.to.name)], board: b && b.stops.slice(0, 2).map((s) => s.name + ': ' + s.departures.slice(0, 3).map((x) => x.line + ' ' + x.depText).join(', ')), licence: r.licence } : { timetable: 'not in this pack' }; } catch (e) { return { error: e.message }; }`);
+  console.log('ANDROID-E2E INFO airplane mode: buses Grays -> Basildon from the pack timetable ' + JSON.stringify(bus));
   await js(`await AivaMaps.directions({ lat: ${CHELMSFORD[0]}, lon: ${CHELMSFORD[1]}, name: 'Chelmsford' }, 'car'); await AivaMaps._startNav(false); return true`);
   await sleep(3000);
   const nav = await js(`return { gps: document.getElementById('maps').dataset.gps, offline: !!AivaMaps._state.route?.offline, banner: document.getElementById('amIns')?.textContent || '' }`);

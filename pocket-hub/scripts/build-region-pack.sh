@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # Builds one Aiva Maps region pack: map tiles (Planetiler, OpenMapTiles schema), the offline road graph (osmium +
 # map-route-graph.mjs), the search index, piece checksums, and a byte-for-byte check against Protomaps' pmtiles CLI.
-# Usage: build-region-pack.sh <id> <name> <group> <geofabrik .osm.pbf URL> <out dir> <work dir>
+# Usage: build-region-pack.sh <id> <name> <group> <geofabrik .osm.pbf URL> <out dir> <work dir> [<GTFS zip URL> <GTFS source and licence>]
+# The optional GTFS timetable (open data only, e.g. England's Bus Open Data Service, OGL v3) is cut to the pack area.
 # Needs: java 21, node 22, gh (GH_TOKEN) for the pinned tool releases; installs osmium-tool if missing.
 # Map data © OpenStreetMap contributors (ODbL), from Geofabrik's free extracts.
 set -euo pipefail
-ID=$1; NAME=$2; GROUP=$3; PBF=$4; OUT=$(realpath -m "$5"); WORK=$(realpath -m "$6")
+ID=$1; NAME=$2; GROUP=$3; PBF=$4; OUT=$(realpath -m "$5"); WORK=$(realpath -m "$6"); GTFS=${7:-}; GTFS_SOURCE=${8:-}
 HERE=$(cd "$(dirname "$0")" && pwd)
 mkdir -p "$WORK" "$OUT"; cd "$WORK"
 [ -f planetiler.jar ] || gh release download "${PLANETILER_VERSION:-v0.10.2}" -R onthegomap/planetiler -p planetiler.jar
@@ -25,5 +26,13 @@ osmium cat roads.osm.pbf -f opl,add_metadata=false -o roads.opl --overwrite
 node --max-old-space-size=12000 "$HERE/map-route-graph.mjs" --in roads.opl --out region.route.bin
 rm -f roads.opl
 echo "== road graph in $(( $(date +%s) - t )) s"
-node "$HERE/map-pack-tools.mjs" build --in region.pmtiles --route region.route.bin --id "$ID" --name "$NAME" --group "$GROUP" --out "$OUT" --source "$PBF"
+TRANSIT=()
+if [ -n "$GTFS" ]; then
+  BBOX=$(node --input-type=module -e "import { open } from 'node:fs/promises'; await import('$HERE/../public/aiva-maps-packs.js'); const f = await open('region.pmtiles'); const b = Buffer.alloc(127); await f.read(b, 0, 127, 0); console.log(globalThis.AivaMapPacks.parseHeader(new Uint8Array(b)).bbox.join(','))")
+  if curl -fL --retry 6 --retry-all-errors --retry-delay 10 -s -o gtfs.zip "$GTFS" && rm -rf gtfs && mkdir gtfs && unzip -q -o gtfs.zip -d gtfs; then
+    node --max-old-space-size=12000 "$HERE/map-transit-pack.mjs" --gtfs gtfs --bbox "$BBOX" --out region.transit.bin --days 35 --source "$GTFS_SOURCE" --licence "$GTFS_SOURCE" && TRANSIT=(--transit region.transit.bin)
+  else echo "::warning::timetable download failed ($GTFS): pack built without public transport"; fi
+  rm -rf gtfs gtfs.zip
+fi
+node "$HERE/map-pack-tools.mjs" build --in region.pmtiles --route region.route.bin "${TRANSIT[@]}" --id "$ID" --name "$NAME" --group "$GROUP" --out "$OUT" --source "$PBF"
 node "$HERE/map-pack-tools.mjs" verify --in region.pmtiles --cli ./pmtiles --samples 60

@@ -8,7 +8,7 @@
    Nothing is fetched from public tile servers here. */
 import { json } from './emergency.js';
 
-const FILE = /^[a-z0-9][a-z0-9._-]{0,150}\.(pmtiles|tsv\.gz|route\.bin)$/;
+const FILE = /^[a-z0-9][a-z0-9._-]{0,150}\.(pmtiles|tsv\.gz|route\.bin|transit\.bin)$/;
 const TYPES = { pmtiles: 'application/vnd.pmtiles', gz: 'application/gzip', bin: 'application/octet-stream' };
 
 /* "bytes=a-b", "bytes=a-" or "bytes=-n" -> { offset, length } within size; null = whole file; false = unsatisfiable. */
@@ -28,8 +28,8 @@ export function validManifest(m) {
   return m.packs.every((p) => p && typeof p.id === 'string' && FILE.test(p.file) && Number.isSafeInteger(p.bytes) && p.bytes > 127 && Number.isSafeInteger(p.chunkSize) && p.chunkSize > 0
     && Array.isArray(p.chunks) && p.chunks.length === Math.ceil(p.bytes / p.chunkSize) && p.chunks.every((h) => /^[0-9a-f]{64}$/.test(h))
     && Array.isArray(p.bbox) && p.bbox.length === 4 && p.bbox.every(Number.isFinite) && (!p.index || (FILE.test(p.index.file) && /^[0-9a-f]{64}$/.test(p.index.sha256)))
-    && (!p.route || (FILE.test(p.route.file) && Number.isSafeInteger(p.route.bytes) && Number.isSafeInteger(p.route.chunkSize) && p.route.chunkSize > 0
-      && Array.isArray(p.route.chunks) && p.route.chunks.length === Math.ceil(p.route.bytes / p.route.chunkSize) && p.route.chunks.every((h) => /^[0-9a-f]{64}$/.test(h)))));
+    && [p.route, p.transit].every((x) => !x || (FILE.test(x.file) && Number.isSafeInteger(x.bytes) && Number.isSafeInteger(x.chunkSize) && x.chunkSize > 0
+      && Array.isArray(x.chunks) && x.chunks.length === Math.ceil(x.bytes / x.chunkSize) && x.chunks.every((h) => /^[0-9a-f]{64}$/.test(h)))));
 }
 
 /* The deployment's own test package as an R2-like bucket: head(name) and get(name, { range }) over 16 MB parts. */

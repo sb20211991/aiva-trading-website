@@ -113,6 +113,8 @@
   function indexLine(name, alts, kind, lon, lat) { return [norm(name + ' ' + alts.join(' ')) + ' | ' + norm(String(kind || '').replace(/_/g, ' ')), clean(name), alts.map(clean).join('|'), clean(kind), (+lon).toFixed(6), (+lat).toFixed(6)].join('\t'); }
   const haversine = (a, b) => { const r = Math.PI / 180, dLat = (b[1] - a[1]) * r, dLon = (b[0] - a[0]) * r, s = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dLon / 2) ** 2; return 12742018 * Math.asin(Math.min(1, Math.sqrt(s))); };
   /* Substring search in the key column. Word starts rank above mid-word matches, then nearer places first. */
+  /* A town or city whose name is exactly what was typed comes first ("Chelmsford" is the city, not Chelmsford Road). */
+  const PLACE_KINDS = new Set(['city', 'town', 'village', 'hamlet', 'suburb', 'borough', 'quarter', 'neighbourhood', 'state', 'province', 'country', 'island']);
   function searchIndex(text, query, near = null, limit = 12) {
     const q = norm(query); if (!q || !text) return [];
     const hits = []; let pos = 0;
@@ -121,9 +123,9 @@
       const tab = text.indexOf('\t', ls);
       if (tab > pos) {
         const [key, name, alts, kind, lon, lat] = text.slice(ls, le).split('\t'), at = pos - ls, bar = key.lastIndexOf(' | ');
-        const word = at === 0 || key[at - 1] === ' ', onKind = bar >= 0 && at > bar;
+        const word = at === 0 || key[at - 1] === ' ', onKind = bar >= 0 && at > bar, exact = norm(name) === q, settlement = PLACE_KINDS.has(kind);
         hits.push({ name, label: [alts ? alts.split('|')[0] : '', kind].filter(Boolean).join(' · '), kind, lat: +lat, lon: +lon, offline: true,
-          score: (onKind ? 3 : key.startsWith(q) ? 0 : word ? 1 : 2) + (near ? haversine([near.lon, near.lat], [+lon, +lat]) / 50000 : 0) });
+          score: (onKind ? 3 : key.startsWith(q) ? 0 : word ? 1 : 2) - (exact ? 1 : 0) - (exact && settlement ? 1.5 : 0) + (near ? haversine([near.lon, near.lat], [+lon, +lat]) / 50000 : 0) });
       }
       pos = le + 1;
     }
@@ -222,6 +224,24 @@
     return { ...r, pack: p.name };
   }
 
+  /* ---------- Offline public transport over a pack's timetable (aiva-maps-transit.js) ---------- */
+  const timetables = new Map();
+  async function timetable(p) {
+    const key = p.id + '@' + p.version; if (timetables.has(key)) return timetables.get(key);
+    if (!root.AivaMapsTransit) throw new Error('Offline timetables not loaded');
+    const t = root.AivaMapsTransit.open(pieceRead(p, 't', p.transit.chunkSize)); timetables.set(key, t);
+    try { return await t; } catch (e) { timetables.delete(key); throw e; }
+  }
+  /* Journeys between two points inside one pack with a timetable; null when none covers both. */
+  async function journeys(from, to, when = new Date()) {
+    await ready; const p = installed.find((x) => x.transit && inBox(from, x.bbox) && inBox(to, x.bbox)); if (!p) return null;
+    return { ...(await timetable(p)).journeys(from, to, when), pack: p.name };
+  }
+  async function departures(place, when = new Date()) {
+    await ready; const p = installed.find((x) => x.transit && inBox(place, x.bbox)); if (!p) return null;
+    return { ...(await timetable(p)).departures(place, when), pack: p.name };
+  }
+
   /* ---------- Catalogue and downloads ---------- */
   const API = '/api/maps/packs';
   let catalogueP = null;
@@ -253,23 +273,25 @@
   /* Download (or resume, or update) one pack from its catalogue entry. */
   async function download(entry, onProgress = () => {}) {
     if (jobs.has(entry.id)) return jobs.get(entry.id).promise;
-    const ctl = new AbortController(), job = { ctl, done: 0, total: entry.chunks.length + (entry.route?.chunks.length || 0), bytes: 0, state: 'downloading', error: '' };
+    const ctl = new AbortController(), job = { ctl, done: 0, total: entry.chunks.length + (entry.route?.chunks.length || 0) + (entry.transit?.chunks.length || 0), bytes: 0, state: 'downloading', error: '' };
     jobs.set(entry.id, job);
     const tell = () => { onProgress(job); notify(); };
     job.promise = (async () => {
       try {
         try { await navigator.storage?.persist?.(); } catch {}
         const prev = await getPack(entry.id);
-        const st = await storage(), need = entry.bytes + (entry.route?.bytes || 0) + (entry.index?.bytes || 0) * 4;
+        const st = await storage(), need = entry.bytes + (entry.route?.bytes || 0) + (entry.transit?.bytes || 0) + (entry.index?.bytes || 0) * 4;
         if (st.quota && st.quota - st.usage < need * 1.05 && !(prev && prev.version === entry.version)) throw new Error(`Not enough free storage: this pack needs about ${(need / 1048576).toFixed(0)} MB.`);
         const p = { id: entry.id, name: entry.name, group: entry.group || '', version: entry.version, file: entry.file, bytes: entry.bytes, chunkSize: entry.chunkSize, chunks: entry.chunks.length,
           bbox: entry.bbox, minzoom: entry.minzoom ?? 0, maxzoom: entry.maxzoom ?? 14, osmDate: entry.osmDate || '', complete: false, started: Date.now(),
           route: entry.route ? { bytes: entry.route.bytes, chunkSize: entry.route.chunkSize, chunks: entry.route.chunks.length, nodes: entry.route.nodes || 0 } : null,
+          transit: entry.transit ? { bytes: entry.transit.bytes, chunkSize: entry.transit.chunkSize, chunks: entry.transit.chunks.length, stops: entry.transit.stops, start: entry.transit.start, days: entry.transit.days, licence: entry.transit.licence || '', source: entry.transit.source || '' } : null,
           previous: prev && prev.complete && prev.version !== entry.version ? prev.version : prev?.previous || null };
         await putPack(p);
         const have = new Set(await tx('pieces', 'readonly', (s) => req(s.getAllKeys(IDBKeyRange.bound(`${p.id}@${p.version}:`, `${p.id}@${p.version}:￿`)))));
         const files = [{ tag: '', url: `${API}/f/${encodeURIComponent(entry.file)}`, bytes: p.bytes, cs: p.chunkSize, hashes: entry.chunks }], todo = [];
         if (entry.route) files.push({ tag: 'r', url: `${API}/f/${encodeURIComponent(entry.route.file)}`, bytes: entry.route.bytes, cs: entry.route.chunkSize, hashes: entry.route.chunks });
+        if (entry.transit) files.push({ tag: 't', url: `${API}/f/${encodeURIComponent(entry.transit.file)}`, bytes: entry.transit.bytes, cs: entry.transit.chunkSize, hashes: entry.transit.chunks });
         for (const f of files) for (let i = 0; i < f.hashes.length; i++) { if (have.has(pieceKey(p, i, f.tag))) { job.done++; job.bytes += Math.min(f.cs, f.bytes - i * f.cs); } else todo.push([f, i]); }
         tell();
         let next = 0, stop = false;
@@ -378,5 +400,5 @@
     listeners.add(redraw); await draw();
   }
 
-  return { ...pure, ready, refresh, installed: () => installed, covering, tileResponse, search, route, routablePack, catalogue, download, pause, remove, jobs, storage, manager, settings, STR, onChange: (f) => listeners.add(f) };
+  return { ...pure, ready, refresh, installed: () => installed, covering, tileResponse, search, route, routablePack, journeys, departures, catalogue, download, pause, remove, jobs, storage, manager, settings, STR, onChange: (f) => listeners.add(f) };
 });

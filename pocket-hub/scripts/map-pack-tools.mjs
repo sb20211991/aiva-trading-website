@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* Aiva Maps region pack tools (used by .github/workflows/maps-region-packs.yml).
-     build  --in region.pmtiles --id great-britain --name "Great Britain" --group Europe --out dir [--route region.route.bin] [--chunk 8388608] [--source URL]
+     build  --in region.pmtiles --id great-britain --name "Great Britain" --group Europe --out dir [--route region.route.bin] [--transit region.transit.bin] [--chunk 8388608] [--source URL]
             -> dir/<id>-<version>.pmtiles, dir/<id>-<version>.tsv.gz (search index) and dir/<id>.entry.json (catalogue entry
                with the SHA-256 of every 8 MB piece, which the app checks before it stores a piece)
      verify --in region.pmtiles --cli /path/to/pmtiles [--samples 40]
@@ -96,8 +96,14 @@ export async function build(o) {
       if (rh.format !== 'aiva-route') throw new Error('not an Aiva route graph: ' + o.route);
       entry.route = { file: rf, bytes: rb.length, chunkSize: chunk, chunks: await chunkHashes(path.join(o.out, rf), chunk), nodes: rh.nodes, edges: rh.edges, restrictions: rh.restrictions };
     }
+    if (o.transit) {
+      const tf = base + '.transit.bin'; await copyFile(o.transit, path.join(o.out, tf));
+      const tb = await readFile(path.join(o.out, tf)), th = JSON.parse(tb.subarray(4, 4 + tb.readUInt32LE(0)).toString());
+      if (th.format !== 'aiva-transit') throw new Error('not an Aiva timetable: ' + o.transit);
+      entry.transit = { file: tf, bytes: tb.length, chunkSize: chunk, chunks: await chunkHashes(path.join(o.out, tf), chunk), stops: th.stops, trips: th.trips, start: th.start, days: th.days, source: th.source, licence: th.licence, operators: th.agencies };
+    }
     await writeFile(path.join(o.out, id + '.entry.json'), JSON.stringify(entry, null, 1));
-    console.log(`pack ${id}: ${(bytes / 1048576).toFixed(1)} MB map${entry.route ? ` + ${(entry.route.bytes / 1048576).toFixed(1)} MB road graph (${entry.route.nodes} junctions, ${entry.route.restrictions} turn restrictions)` : ''}, ${entry.chunks.length} pieces, zoom ${h.minZoom}-${h.maxZoom}, bbox ${entry.bbox}, ${idx.places} searchable places from ${idx.tiles} street-level tiles, data ${osm || 'unknown date'}`);
+    console.log(`pack ${id}: ${(bytes / 1048576).toFixed(1)} MB map${entry.route ? ` + ${(entry.route.bytes / 1048576).toFixed(1)} MB road graph (${entry.route.nodes} junctions, ${entry.route.restrictions} turn restrictions)` : ''}${entry.transit ? ` + ${(entry.transit.bytes / 1048576).toFixed(1)} MB timetable (${entry.transit.stops} stops, ${entry.transit.trips} trips)` : ''}, ${entry.chunks.length} pieces, zoom ${h.minZoom}-${h.maxZoom}, bbox ${entry.bbox}, ${idx.places} searchable places from ${idx.tiles} street-level tiles, data ${osm || 'unknown date'}`);
     return entry;
   } finally { await close(); }
 }
@@ -129,7 +135,7 @@ export function merge(current, entries) {
   return { updated: new Date().toISOString(), packs: [...byId.values()].sort((a, b) => (a.group || '').localeCompare(b.group || '') || a.name.localeCompare(b.name)) };
 }
 export function unreferenced(keys, ...manifests) {
-  const keep = new Set(['manifest.json']); for (const m of manifests) for (const p of m?.packs || []) { keep.add(p.file); if (p.index) keep.add(p.index.file); if (p.route) keep.add(p.route.file); }
+  const keep = new Set(['manifest.json']); for (const m of manifests) for (const p of m?.packs || []) { keep.add(p.file); if (p.index) keep.add(p.index.file); if (p.route) keep.add(p.route.file); if (p.transit) keep.add(p.transit.file); }
   return keys.filter((k) => k && !keep.has(k));
 }
 
