@@ -459,7 +459,9 @@
     if (tiles.length > 900) throw new Error('This trip is too long to route on the device. Connect to the internet for a live route.');
     const decoded = [];
     await Promise.all(tiles.map(async ([z, x, y]) => { try { decoded.push({ z, x, y, layers: C.decodeTile(await tileBytes(z, x, y), ['transportation', 'transportation_name']) }); } catch {} }));
-    if (decoded.length < tiles.length * 0.6) throw new Error(t('offlineNoArea'));
+    /* The start and the destination must be in downloaded map data; the route may use any other downloaded roads. */
+    const has = (p) => decoded.some((d) => d.x === C.lon2x(p.lon, 14) && d.y === C.lat2y(p.lat, 14));
+    if (!has(from) || !has(to)) throw new Error(t('offlineNoArea'));
     const g = C.buildGraph(decoded, mode);
     const a = C.nearestNode(g, [from.lon, from.lat]), b = C.nearestNode(g, [to.lon, to.lat]);
     if (!a || !b) throw new Error(t('noRoute'));
@@ -640,6 +642,7 @@
   /* ---------- Offline areas ---------- */
   const GLYPH_RANGES = ['0-255', '256-511', '512-767', '768-1023', '1024-1279', '1280-1535', '1536-1791', '1792-2047', '8192-8447', '8448-8703', '64256-64511', '65024-65279', '65280-65535'];
   const MAX_TILES = 16000;
+  const ENGINE_FILES = ['/vendor/maplibre/maplibre-gl.js', '/vendor/maplibre/maplibre-gl.css', '/vendor/maplibre/mapbox-gl-rtl-text.js', '/aiva-maps-core.js', '/aiva-maps-app.js', '/'];
   async function offlineSheet() {
     await ensureMap();
     const b = S.map.getBounds(), bbox = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()].map((v) => +v.toFixed(5)), n = C.tileCount(bbox, 0, 14);
@@ -671,6 +674,9 @@
       const tpl = await tileTemplate(); if (!tpl) throw new Error('Map data is not reachable right now.');
       /* Styles, sprites and fonts for both day and night maps. */
       const extras = new Set(['https://tiles.openfreemap.org/planet', STYLE_URL.day, STYLE_URL.night]);
+      /* The map engine and Maps code too, so Maps opens with no connection even if the app was first loaded before
+         its offline cache was ready (the app's service worker finds them in this cache). */
+      for (const f of ENGINE_FILES) extras.add(new URL(f, location.origin).href);
       for (const th of ['day', 'night']) {
         const st = await (await getResource(STYLE_URL[th])).json();
         const sprites = typeof st.sprite === 'string' ? [st.sprite] : (st.sprite || []).map((s) => s.url);
