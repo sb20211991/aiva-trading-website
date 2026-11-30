@@ -33,6 +33,8 @@
   const STR = {
     search: 'Search places or ask Aiva', mic: 'Voice search', go: 'Search', locate: 'My location', layers: 'Map settings', offline: 'Offline maps', d3: '3D view', full: 'Full screen',
     live: 'Live', offlineMap: 'Offline map', downloaded: 'Downloaded area', directions: 'Directions', start: 'Start', preview: 'Preview drive', end: 'End', from: 'From', to: 'To',
+    planRoute: 'Plan a route', findRoute: 'Find route', editRoute: 'Edit route', chooseStops: 'Choose a start and destination from the search results.',
+    offlineRoutePlaces: 'Search within your downloaded map areas.', noRouteGps: 'Your location is unavailable. Search for a starting point instead.',
     myLocation: 'My location', mapCentre: 'Map centre', car: 'Drive', bike: 'Cycle', foot: 'Walk', routes: 'Routes', steps: 'Steps', fastest: 'Fastest', alt: 'Alternative',
     noRoute: 'No route found.', liveRoute: 'Live route · FOSSGIS OSRM · OpenStreetMap', offlineRoute: 'Offline route, calculated on this device from downloaded map data. One-way streets are respected; turn restrictions, live traffic and closures are not known.',
     searching: 'Searching…', routing: 'Finding routes…', noResults: 'No places found.', liveSearch: 'Live search · OpenStreetMap', offlineSearch: 'Offline search in downloaded areas',
@@ -49,6 +51,9 @@
     assistantHint: 'Try: “nearest pharmacy”, “take me to Canton Tower on foot”, “hotels near me”.', simulated: 'Preview: simulated movement along the route',
     lanes: 'Lanes', speed: 'Speed', offlineNoArea: 'You are offline and this place is outside your downloaded areas.', close: 'Close', sources: 'Sources'
   };
+  /* Whole countries and regions (aiva-maps-packs.js): its interface text is translated with the rest. */
+  const PK = window.AivaMapPacks;
+  if (PK) Object.assign(STR, PK.STR, { countries: 'Countries and regions', bgNav: 'Navigating. Directions continue with the screen off.', transit: 'Public transport', noTimetable: 'No downloaded timetable covers this trip. Download the area under Countries and regions, or use Aiva Search online.', noJourney: 'No journey found for this time in the downloaded timetable.', stopsWord: 'stops', change: 'change', changes: 'changes', direct: 'direct', walkAll: 'Walk all the way', departuresNear: 'Next departures near you', timetableNote: 'Planned times from the downloaded timetable (no live delays offline)', offlineGraph: 'Offline route calculated on this device from downloaded road data (speed limits, one-way streets and turn restrictions included; no live traffic)', limit: 'Speed limit' });
   const t = (k, vars = {}) => C.fill((S.ui && S.ui[k]) || STR[k] || k, vars);
   async function translateLines(lines, target) {
     /* Placeholders are swapped for neutral tokens so names and numbers survive translation. */
@@ -65,9 +70,10 @@
   }
   async function loadDict(kind, lang, src) {
     if (!lang || lang === 'en') return null;
-    const key = `${kind}-${lang}-v1`, have = store.get(key, null);
+    if (kind === 'tpl' && C.CHINESE_VOICE[lang]) return C.CHINESE_VOICE[lang];
+    const key = `${kind}-${lang}-v2`, have = store.get(key, null);
     if (have) return have;
-    if (!navigator.onLine) return null;
+    if (mapOffline()) return null;
     try {
       const keys = Object.keys(src), lines = await translateLines(keys.map((k) => src[k]), lang);
       const dict = Object.fromEntries(keys.map((k, i) => [k, lines[i]])); store.set(key, dict); return dict;
@@ -78,21 +84,30 @@
   const CACHE = 'aiva-maps-offline-v1';
   const isTile = (u) => /\/\d+\/\d+\/\d+\.(pbf|png|jpg|webp)(\?|$)/.test(u);
   let missingOffline = 0;
+  const mapOffline = () => !navigator.onLine || Date.now() - (S.netFail || 0) < 30000;
+  const resourceSignal = (signal) => signal ? AbortSignal.any([signal, AbortSignal.timeout(8000)]) : AbortSignal.timeout(8000);
   async function cacheMatch(url) { try { const c = await caches.open(CACHE); return await c.match(url); } catch { return null; } }
   async function cachePut(url, res) { try { const c = await caches.open(CACHE); await c.put(url, res); } catch {} }
   /* Tiles are versioned and never change: cache first. Styles, tile lists, sprites and fonts: network first (stored, so
      maps you have looked at keep their labels offline), cache when offline. */
   async function getResource(url, signal) {
     if (isTile(url)) {
+      const fromPack = async () => { const r = PK ? await PK.tileResponse(url) : null; if (r) S.lastSource = 'offline'; return r; };
+      /* Some phones (and Android WebViews) still report "online" in airplane mode: after a failed request, downloaded
+         maps are used first for 30 s, without waiting for the network each time. */
+      const down = mapOffline();
+      if (PK && (down || PK.settings.preferOffline)) { const r = await fromPack(); if (r && (r.status === 200 || down)) return r; }
       const hit = await cacheMatch(url);
       if (hit) { S.lastSource = 'offline'; return hit; }
       if (!navigator.onLine) { missingOffline++; throw new Error('offline'); }
-      const res = await fetch(url, { signal }); if (!res.ok && res.status !== 204) throw new Error('HTTP ' + res.status);
-      S.lastSource = 'live'; return res;
+      let res;
+      try { res = await fetch(url, { signal: resourceSignal(signal) }); if (!res.ok && res.status !== 204) throw new Error('HTTP ' + res.status); }
+      catch (e) { if (!signal?.aborted) { S.netFail = Date.now(); paintBadge(); } const r = !signal?.aborted && (await fromPack()); if (r) return r; throw e; }
+      S.netFail = 0; S.lastSource = 'live'; return res;
     }
     if (navigator.onLine) {
       try {
-        const res = await fetch(url, { signal: signal || AbortSignal.timeout(8000) });
+        const res = await fetch(url, { signal: resourceSignal(signal) });
         if (res.ok) { cachePut(url, res.clone()); return res; }
       } catch {}
     }
@@ -246,6 +261,10 @@
   .am-navbar[hidden]{display:none}.am-navbar b{font-size:18px}
   .am-speed{min-width:58px;height:58px;border-radius:50%;border:4px solid #1c2b4e;display:grid;place-items:center;font-weight:900;background:#fff;color:#1c2b4e;line-height:1;text-align:center;font-size:18px}
   .am-prog{height:6px;background:#e8ebf0;border-radius:6px;overflow:hidden;margin-top:8px}.am-prog i{display:block;height:100%;background:#2f7bf6;width:0}
+  .am-planner{display:grid;gap:8px}
+  .am-endpoint{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:end}
+  .am-endpoint label{display:grid;gap:4px;font-weight:700}.am-endpoint input{width:100%;min-width:0;min-height:44px;padding:8px;border:1px solid #929fb3;border-radius:10px;font:inherit;font-size:16px;background:transparent;color:inherit}
+  .am-endpoint-results{max-height:150px;overflow:auto}.am-endpoint-results:empty{display:none}
   .am-field{display:flex;flex-direction:column;gap:4px;margin:8px 0}.am-field select{padding:9px;border-radius:10px;border:1px solid #dbe1eb;min-height:42px}
   .am-me{width:22px;height:22px;border-radius:50%;background:#2f7bf6;border:3px solid #fff;box-shadow:0 0 0 6px #2f7bf633}
   .am-pin{font-size:24px;filter:drop-shadow(0 2px 2px #0005);cursor:pointer}
@@ -263,7 +282,7 @@
       <div class="am-top">
         <form class="am-search" id="amForm" role="search"><input id="amQ" type="search" autocomplete="off" enterkeyhint="search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}">
           <button type="button" class="am-ib" id="amMic" aria-label="${esc(t('mic'))}">🎤</button><button type="submit" class="am-ib" aria-label="${esc(t('go'))}">🔎</button></form>
-        <div class="am-chips" id="amChips">${CHIPS.map((id) => { const c = C.CATEGORIES.find((x) => x.id === id); return `<button type="button" class="am-chip" data-cat="${id}">${c.icon} ${esc(t('cat_' + id) !== 'cat_' + id ? t('cat_' + id) : c.label)}</button>`; }).join('')}</div>
+        <div class="am-chips" id="amChips"><button type="button" class="am-chip" id="amPlan">🧭 ${esc(t('planRoute'))}</button>${CHIPS.map((id) => { const c = C.CATEGORIES.find((x) => x.id === id); return `<button type="button" class="am-chip" data-cat="${id}">${c.icon} ${esc(t('cat_' + id) !== 'cat_' + id ? t('cat_' + id) : c.label)}</button>`; }).join('')}</div>
       </div>
       <div class="am-badge" id="amBadge" aria-live="polite">● ${esc(t('live'))}</div>
       <div class="am-ctl">
@@ -274,7 +293,7 @@
         <button type="button" class="am-ib" id="amFull" aria-pressed="false" aria-label="${esc(t('full'))}" title="${esc(t('full'))}">⛶</button>
       </div>
       <div class="am-nav" id="amNav" hidden aria-live="assertive"><div class="big"><div class="arrow" id="amArrow">↑</div><div><div class="dist" id="amDist"></div><div class="ins" id="amIns"></div></div></div><div class="am-lanes" id="amLanes"></div><div class="mini" id="amThen" style="opacity:.85;margin-top:6px;font-size:13px"></div></div>
-      <div class="am-navbar" id="amNavBar" hidden><div class="am-speed" id="amSpeed" aria-label="${esc(t('speed'))}">–</div><div style="flex:1;min-width:0"><b id="amEta"></b><div class="mini" id="amRemain"></div><div class="am-prog"><i id="amProg"></i></div><div class="mini" id="amNavNote"></div></div>
+      <div class="am-navbar" id="amNavBar" hidden><div class="am-speed" id="amSpeed" aria-label="${esc(t('speed'))}">–</div><div style="flex:1;min-width:0"><b id="amEta"></b><div class="mini" id="amRemain"></div><div class="am-prog"><i id="amProg"></i></div><div class="mini" id="amNavNote" role="status"></div></div>
         <button type="button" class="am-ib" id="amMute" aria-label="${esc(t('mute'))}">🔊</button><button type="button" class="am-btn" id="amEnd">${esc(t('end'))}</button></div>
       <div class="am-sheet" id="amSheet" hidden role="dialog" aria-label="${esc(t('settings'))}"></div>
     </div>`;
@@ -288,12 +307,12 @@
   }
   function paintBadge() {
     const b = el('amBadge'); if (!b) return;
-    const off = !navigator.onLine, inArea = S.map && areaCovering(S.map.getCenter());
+    const off = mapOffline(), inArea = S.map && areaCovering(S.map.getCenter());
     b.className = 'am-badge' + (off ? ' off' : '');
     b.textContent = off ? `● ${t('offlineMap')}` : inArea ? `● ${t('live')} · ${t('downloaded')}` : `● ${t('live')}`;
     const root = el('amRoot'); if (root) root.dataset.theme = S.styleTheme || 'day';
   }
-  function areaCovering(c) { return S.areas.find((a) => c.lng >= a.bbox[0] && c.lng <= a.bbox[2] && c.lat >= a.bbox[1] && c.lat <= a.bbox[3]); }
+  function areaCovering(c) { return S.areas.find((a) => c.lng >= a.bbox[0] && c.lng <= a.bbox[2] && c.lat >= a.bbox[1] && c.lat <= a.bbox[3]) || PK?.covering(c.lng, c.lat); }
 
   /* ---------- Markers ---------- */
   function clearMarkers() { S.markers.forEach((m) => m.remove()); S.markers = []; }
@@ -335,6 +354,7 @@
       const pos = hay.indexOf(n); if (pos < 0) continue;
       out.push({ name: it.n, label: [it.a && it.a !== it.n ? it.a.split('|')[0] : '', it.c].filter(Boolean).join(' · '), lat: it.y, lon: it.x, kind: it.c, offline: true, score: (pos === 0 ? 0 : 1) + (near ? C.haversine([near.lon, near.lat], [it.x, it.y]) / 50000 : 0) });
     }
+    if (PK) try { out.push(...(await PK.search(q, near))); } catch {}
     return out.sort((a, b) => a.score - b.score).slice(0, 12);
   }
   async function liveSearch(q, near) {
@@ -345,8 +365,8 @@
   }
   async function findPlaces(q) {
     const near = S.map ? center() : null;
-    let results = [], offline = false;
-    if (navigator.onLine) { try { results = await liveSearch(q, near); } catch { offline = true; } } else offline = true;
+    let results = [], offline = mapOffline();
+    if (!offline) { try { results = await liveSearch(q, near); } catch { offline = true; } }
     if (offline || !results.length) { const off = await offlineSearch(q, near); if (off.length) { results = off; offline = true; } }
     return { results, offline };
   }
@@ -369,7 +389,7 @@
     /* The assistant reads English intents; other languages are translated first (online). Place names are searched
        as typed, so Chinese, Arabic or Kurdish names still match local map data. */
     let english = text;
-    if (!/^[\x00-\x7f]*$/.test(text) && navigator.onLine) { try { english = (await translateLines([text], 'en').catch(() => [text]))[0]; } catch {} }
+    if (!/^[\x00-\x7f]*$/.test(text) && !mapOffline()) { try { english = (await translateLines([text], 'en').catch(() => [text]))[0]; } catch {} }
     const intent = C.parseIntent(english);
     if (intent.type === 'nearby') return nearby(intent.category, intent.route ? intent.mode || S.set.mode : null);
     if (intent.type === 'whereami') return whereAmI();
@@ -478,11 +498,19 @@
     const ms = Math.round(performance.now() - t0);
     return [{ ...route, profile: mode, offline: true, source: `${t('offlineRoute')} (${(ms / 1000).toFixed(1)} s, ${decoded.length} tiles)`, computeMs: ms }];
   }
+  /* Whole-country offline route from a downloaded pack's road graph (any distance, speed limits, turn restrictions,
+     lanes); null when no downloaded pack with road data covers both ends. */
+  async function packRoute(from, to, mode) {
+    if (!PK) return null;
+    const r = await PK.route(from, to, mode); if (!r) return null;
+    return [{ ...r, source: `${t('offlineGraph')} · ${r.pack} (${(r.stats.ms / 1000).toFixed(1)} s)` }];
+  }
   async function getRoutes(from, to, mode) {
-    if (navigator.onLine) {
+    if (!mapOffline()) {
       try { return await onlineRoute(from, to, mode); }
       catch (e) { if (e.status && e.status !== 503 && e.status !== 429) throw e; }
     }
+    try { const r = await packRoute(from, to, mode); if (r) return r; } catch (e) { if (e.code !== 'snap') throw e; }
     return offlineRoute(from, to, mode);
   }
   function drawRoutes() {
@@ -490,17 +518,89 @@
     S.map.getSource('am-route').setData({ type: 'FeatureCollection', features: S.routes.map((r, i) => ({ type: 'Feature', properties: { i, sel: i === S.sel, offline: !!r.offline }, geometry: { type: 'LineString', coordinates: r.coords } })) });
   }
   function selectRoute(i) { S.sel = i; S.route = S.routes[i]; drawRoutes(); routeSheet(); }
-  async function directions(to, mode = S.set.mode) {
+  function routePlanner(initialFrom = null, initialTo = null, error = '') {
+    const field = (key) => `<form class="am-endpoint" data-endpoint="${key}">
+      <label>${esc(t(key))}<input type="search" name="place" value="${esc(picked[key]?.label || '')}" autocomplete="off" enterkeyhint="search" required></label>
+      <button type="submit" class="am-btn light">${esc(t('go'))}</button></form>
+      <div class="am-endpoint-results" data-results="${key}" aria-live="polite"></div>`;
+    const named = (p) => p && { ...p, label: p.name || p.label || t('myLocation') };
+    const picked = { from: named(initialFrom), to: named(initialTo) };
+    const result = sheet(`<h4>${esc(t('planRoute'))}</h4><div class="am-planner">
+      ${field('from')}<div><button type="button" class="am-btn light" data-use-gps>${esc(t('myLocation'))}</button></div>
+      ${field('to')}
+      <label class="am-field"><select data-route-mode aria-label="${esc(t('directions'))}">${['car', 'foot', 'bike'].map((mode) => `<option value="${mode}"${mode === S.set.mode ? ' selected' : ''}>${esc(t(mode))}</option>`).join('')}</select></label>
+      <div class="mini" role="status" data-route-status>${esc(error || (mapOffline() ? t('offlineRoutePlaces') : ''))}</div>
+      <button type="button" class="am-btn gold" data-find-route>${esc(t('findRoute'))}</button></div>`, t('planRoute'));
+    const status = result.querySelector('[data-route-status]');
+    const fieldFrom = result.querySelector('[data-endpoint="from"]');
+    const epochs = { from: 0, to: 0 };
+    const active = () => status.isConnected && !result.hidden;
+    for (const form of result.querySelectorAll('[data-endpoint]')) {
+      const key = form.dataset.endpoint;
+      const input = form.elements.place, list = result.querySelector(`[data-results="${key}"]`);
+      input.oninput = () => { picked[key] = null; epochs[key]++; list.textContent = ''; status.textContent = ''; };
+      form.onsubmit = async (event) => {
+        event.preventDefault();
+        const query = input.value.trim();
+        if (!query) return;
+        const epoch = ++epochs[key];
+        picked[key] = null;
+        list.textContent = t('searching');
+        try {
+          const { results } = await findPlaces(query);
+          if (!active() || epochs[key] !== epoch) return;
+          const choices = results.slice(0, 6);
+          list.innerHTML = choices.map((place, index) => `<button type="button" class="am-li" data-choice="${index}"><span><b>${esc(place.name)}</b><small>${esc(place.label || '')}</small></span></button>`).join('');
+          if (!choices.length) list.textContent = t('noResults');
+          list.querySelectorAll('[data-choice]').forEach((button) => {
+            button.onclick = () => {
+              picked[key] = named(choices[Number(button.dataset.choice)]);
+              input.value = picked[key].label;
+              list.textContent = '';
+              status.textContent = '';
+              input.focus();
+            };
+          });
+        } catch {
+          if (active() && epochs[key] === epoch) list.textContent = t('noResults');
+        }
+      };
+    }
+    result.querySelector('[data-use-gps]').onclick = async () => {
+      const epoch = ++epochs.from;
+      const list = result.querySelector('[data-results="from"]');
+      list.textContent = '';
+      picked.from = null;
+      status.textContent = t('searching');
+      const fix = await locate(8000);
+      if (!active() || epoch !== epochs.from) return;
+      status.textContent = fix ? '' : t('noRouteGps');
+      if (!fix) return;
+      picked.from = { ...fix, label: t('myLocation') };
+      fieldFrom.elements.place.value = picked.from.label;
+    };
+    result.querySelector('[data-find-route]').onclick = () => {
+      if (!picked.from || !picked.to) { status.textContent = t('chooseStops'); return; }
+      directions(picked.to, result.querySelector('[data-route-mode]').value, picked.from);
+    };
+  }
+  async function directions(to, mode = S.set.mode, origin = null) {
     await ensureMap();
     S.dest = to; S.set.mode = mode; saveSettings();
-    sheet(`<p>${esc(t('routing'))}</p>`);
-    let from = S.here || (await locate(8000));
-    let fromLabel = t('myLocation');
-    if (!from) { from = center(); fromLabel = t('mapCentre'); }
-    S.origin = { ...from, label: fromLabel };
+    const loading = sheet(`<p>${esc(t('routing'))}</p>`).querySelector('p');
+    const from = origin || S.here || (await locate(8000));
+    const start = from ? { ...from, label: from.label || t('myLocation') } : { ...center(), label: t('mapCentre') };
+    if (!loading.isConnected || loading.parentElement.hidden) return;
+    S.origin = start;
     try {
-      S.routes = await getRoutes(from, to, mode); S.sel = 0; S.route = S.routes[0];
-    } catch (e) { S.routes = []; drawRoutes(); return sheet(`<h4>${esc(t('directions'))}</h4><p>${esc(e.message)}</p>`); }
+      const routes = await getRoutes(start, to, mode);
+      if (!loading.isConnected || loading.parentElement.hidden) return;
+      S.routes = routes; S.sel = 0; S.route = routes[0];
+    } catch (e) {
+      if (!loading.isConnected || loading.parentElement.hidden) return;
+      S.routes = []; S.route = null; drawRoutes();
+      return routePlanner(start, to, e.message);
+    }
     clearMarkers(); pin(to, '🏁');
     drawRoutes();
     const lib = window.maplibregl, bb = new lib.LngLatBounds(); S.route.coords.forEach((c) => bb.extend(c));
@@ -513,31 +613,91 @@
     const opts = S.routes.map((x, i) => `<button type="button" class="am-li" data-r="${i}" aria-pressed="${i === S.sel}"><span>${i === S.sel ? '🔵' : '⚪'}</span><span><b>${C.formatDuration(x.duration)} · ${distLabel(x.distance)}</b><small>${esc(i === 0 ? t('fastest') : t('alt'))}${x.summary ? ' · ' + esc(x.summary) : ''}</small></span></button>`).join('');
     const steps = r.steps.map((st) => `<li>${esc(instructionText(st))}${st.distance ? ` <small>· ${distLabel(st.distance)}</small>` : ''}${st.lanes ? ` <span aria-label="${esc(t('lanes'))}">${C.laneGlyphs(st.lanes).map((l) => (l.valid ? `<b>${l.glyph}</b>` : `<span style="opacity:.4">${l.glyph}</span>`)).join(' ')}</span>` : ''}</li>`).join('');
     const s = sheet(`<h4>🧭 ${esc(to.name)}</h4><div class="mini">${esc(t('from'))}: ${esc(S.origin?.label || '')}</div>
-      <div class="am-row"><div class="am-seg" role="group">${modes}</div></div>${opts}
+      <div class="am-row"><div class="am-seg" role="group">${modes}</div><button type="button" class="am-btn light" data-edit-route>${esc(t('editRoute'))}</button></div>${opts}
       <div class="am-row"><button type="button" class="am-btn gold" id="amGo">▶ ${esc(t('start'))}</button><button type="button" class="am-btn light" id="amSim">${esc(t('preview'))}</button></div>
       <details><summary>${esc(t('steps'))} (${r.steps.length})</summary><ol style="padding-inline-start:20px;line-height:1.6">${steps}</ol></details><div class="am-src">${esc(r.source)}</div>`, t('directions'));
-    s.querySelectorAll('[data-mode]').forEach((b) => (b.onclick = () => directions(to, b.dataset.mode)));
+    s.querySelectorAll('[data-mode]').forEach((b) => (b.onclick = () => directions(to, b.dataset.mode, S.origin)));
+    s.querySelector('[data-edit-route]').onclick = () => routePlanner(S.origin, to);
+    if (PK) { s.querySelector('.am-seg')?.insertAdjacentHTML('beforeend', `<button type="button" data-transit>🚌 ${esc(t('transit'))}</button>`); s.querySelector('[data-transit]').onclick = () => transitSheet(to); }
     s.querySelectorAll('[data-r]').forEach((b) => (b.onclick = () => selectRoute(+b.dataset.r)));
     el('amGo').onclick = () => startNav(false);
     el('amSim').onclick = () => startNav(true);
   }
 
+  /* ---------- Public transport from downloaded timetables (works offline) ---------- */
+  const MODE_ICON = { bus: '🚌', coach: '🚌', trolleybus: '🚎', tram: '🚊', metro: '🚇', train: '🚆', ferry: '⛴️', 'cable car': '🚡', gondola: '🚠', funicular: '🚞', monorail: '🚝' };
+  async function transitSheet(to, when = new Date()) {
+    const from = S.origin || S.here || center();
+    sheet(`<p>${esc(t('routing'))}</p>`);
+    let r, d;
+    try { [r, d] = await Promise.all([PK.journeys(from, to, when), PK.departures(from, when)]); }
+    catch (e) { return sheet(`<h4>🚌 ${esc(t('transit'))}</h4><p>${esc(e.message)}</p>`, t('transit')); }
+    if (!r) return sheet(`<h4>🚌 ${esc(t('transit'))}</h4><p>${esc(t('noTimetable'))}</p>`, t('transit'));
+    const leg = (l) => (l.type === 'walk' ? `🚶 ${l.minutes} min${l.to.name ? ' → ' + esc(l.to.name) : ''}` : `${MODE_ICON[l.mode] || '🚌'} <b>${esc(l.line)}</b> ${esc(l.headsign || l.name)} · ${esc(l.depText)} ${esc(l.from.name)} → ${esc(l.arrText)} ${esc(l.to.name)} <small>(${l.stops} ${esc(t('stopsWord'))}${l.operator ? ' · ' + esc(l.operator) : ''})</small>`);
+    const list = r.journeys.map((j, i) => `<div class="am-li" data-j="${i}" style="display:block"><b>${esc(j.departText)} → ${esc(j.arriveText)} · ${j.minutes} min · ${j.changes ? `${j.changes} ${esc(t(j.changes > 1 ? 'changes' : 'change'))}` : esc(t('direct'))}</b><ol style="padding-inline-start:20px;margin:6px 0;line-height:1.6">${j.legs.map((l) => `<li>${leg(l)}</li>`).join('')}</ol></div>`).join('');
+    const deps = (d?.stops || []).filter((x) => x.departures.length).slice(0, 3).map((st) => `<div class="am-li" style="display:block"><b>🚏 ${esc(st.name)}${st.code ? ' (' + esc(st.code) + ')' : ''}</b> <small>${st.metres} m</small><div class="mini">${st.departures.slice(0, 5).map((x) => `${MODE_ICON[x.mode] || '🚌'} ${esc(x.line)} ${esc(x.headsign)} · ${esc(x.depText)}`).join('<br>')}</div></div>`).join('');
+    const s = sheet(`<h4>🚌 ${esc(to.name || t('transit'))}</h4><div class="mini">${esc(t('from'))}: ${esc(S.origin?.label || t('myLocation'))} · ${esc(when.toLocaleString([], { weekday: 'short', hour: '2-digit', minute: '2-digit' }))}</div>
+      ${list || `<p>${esc(t('noJourney'))}</p>`}${r.walk ? `<p class="mini">🚶 ${esc(t('walkAll'))}: ${r.walk.minutes} min</p>` : ''}
+      ${deps ? `<h4 style="margin-top:10px">${esc(t('departuresNear'))}</h4>${deps}` : ''}
+      <div class="am-src">${esc(t('timetableNote'))} · ${esc(r.source || '')}${r.licence ? ' · ' + esc(r.licence) : ''}</div>`, t('transit'));
+    const draw = (j) => { if (!S.map?.getSource('am-route')) return; S.map.getSource('am-route').setData({ type: 'FeatureCollection', features: j.legs.filter((l) => l.type === 'ride').map((l) => ({ type: 'Feature', properties: { sel: true, offline: true }, geometry: { type: 'LineString', coordinates: l.path } })) }); };
+    if (r.journeys[0]) draw(r.journeys[0]);
+    s.querySelectorAll('[data-j]').forEach((b) => (b.onclick = () => draw(r.journeys[+b.dataset.j])));
+    panel.dataset.lastTransit = JSON.stringify({ journeys: r.journeys.length, first: r.journeys[0] && [r.journeys[0].departText, r.journeys[0].arriveText, r.journeys[0].changes] });
+    return r;
+  }
+
   /* ---------- Instructions and voice ---------- */
-  function instructionText(st) { return C.instruction(st, S.tpl ? { ...C.TEMPLATES, ...S.tpl } : C.TEMPLATES); }
+  function instructionText(st) { return C.instruction(st, S.tpl || C.TEMPLATES); }
   const ARROWS = { left: '⬅', right: '➡', 'slight left': '↖', 'slight right': '↗', 'sharp left': '↙', 'sharp right': '↘', uturn: '↩', straight: '⬆' };
   const arrowFor = (st) => (st.type === 'arrive' ? '🏁' : /roundabout|rotary/.test(st.type) ? '↻' : ARROWS[st.modifier] || '⬆');
   const VOICE_CODE = { en: 'en-GB', ckb: 'ckb', ar: 'ar', fa: 'fa-IR', tr: 'tr-TR', 'zh-CN': 'zh-CN', fr: 'fr-FR', de: 'de-DE', es: 'es-ES', ru: 'ru-RU', ja: 'ja-JP', hi: 'hi-IN' };
-  let audio = null, warnedVoice = false;
-  function deviceVoice(lang) { const code = (VOICE_CODE[lang] || lang).toLowerCase(), base = code.split('-')[0]; const vs = window.speechSynthesis?.getVoices?.() || []; return vs.find((v) => v.lang.toLowerCase() === code) || vs.find((v) => v.lang.toLowerCase().startsWith(base)); }
+  let audio = null, warnedVoice = false, speechRequest = 0;
+  const nativeSpeech = () => window.Capacitor?.isNativePlatform?.() ? window.Capacitor.Plugins?.TextToSpeech : undefined;
+  function voiceIndex(voices, lang, offline) {
+    const code = (VOICE_CODE[lang] || lang).toLowerCase(), base = code.split('-')[0];
+    const usable = (voice) => !offline || voice.localService;
+    const exact = voices.findIndex((voice) => usable(voice) && voice.lang.toLowerCase() === code);
+    return exact >= 0 ? exact : voices.findIndex((voice) => usable(voice) && voice.lang.toLowerCase().split('-')[0] === base);
+  }
+  function stopVoice() {
+    speechRequest++;
+    audio?.pause();
+    window.speechSynthesis?.cancel();
+    nativeSpeech()?.stop().catch(() => {});
+  }
   async function speak(text) {
     if (!S.set.voice || !text) return;
-    const lang = S.set.voiceLang, v = deviceVoice(lang);
-    if (v && window.speechSynthesis) { const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; speechSynthesis.cancel(); speechSynthesis.speak(u); return; }
-    if (navigator.onLine) {
-      try { audio?.pause(); audio = new Audio('/api/hub-tts?' + new URLSearchParams({ lang, text })); await audio.play(); return; } catch {}
+    const request = ++speechRequest, offline = mapOffline();
+    const lang = S.tpl ? S.set.voiceLang : 'en', native = nativeSpeech();
+    audio?.pause();
+    if (native) {
+      try {
+        const { voices } = await native.getSupportedVoices();
+        if (request !== speechRequest) return;
+        const index = voiceIndex(voices, lang, offline);
+        if (index >= 0) {
+          await native.speak({ text, lang: voices[index].lang, voice: index, category: 'playback' });
+          return;
+        }
+      } catch {
+        if (request !== speechRequest) return;
+      }
     }
-    if (window.speechSynthesis && lang === 'en') { const u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; speechSynthesis.speak(u); return; }
-    if (!warnedVoice) { warnedVoice = true; const n = el('amNavNote'); if (n) n.textContent = t('noVoice'); }
+    const voices = window.speechSynthesis?.getVoices?.() || [];
+    const voice = voices[voiceIndex(voices, lang, offline)];
+    if (voice) {
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.voice = voice;
+      utterance.lang = voice.lang;
+      speechSynthesis.cancel();
+      speechSynthesis.speak(utterance);
+      return;
+    }
+    if (!offline) {
+      try { audio = new Audio('/api/hub-tts?' + new URLSearchParams({ lang, text })); await audio.play(); return; } catch {}
+    }
+    if (request === speechRequest && !warnedVoice) { warnedVoice = true; const n = el('amNavNote'); if (n) n.textContent = t('noVoice'); }
   }
   function spokenDistance(m) {
     const u = units(), w = S.tpl || {};
@@ -553,12 +713,23 @@
     S.tpl = await loadDict('tpl', S.set.voiceLang, { ...C.TEMPLATES, metres: 'metres', kilometres: 'kilometres', miles: 'miles', yards: 'yards' });
     const { cum, at } = stepAlong(S.route);
     S.nav = { route: S.route, cum, at, total: cum[cum.length - 1], spoken: new Set(), off: 0, lastReroute: 0, lastIdx: 0, simulate, started: Date.now(), speed: null };
+    warnedVoice = false;
     el('amNav').hidden = false; el('amNavBar').hidden = false; el('amNavNote').textContent = simulate ? t('simulated') : '';
     if (!el('amRoot').classList.contains('am-full')) toggleFull(true);
     try { S.wake = await navigator.wakeLock?.request('screen'); } catch {}
     S.map.easeTo({ pitch: S.set.buildings ? 55 : 0, zoom: 17, duration: 600 });
     speak(instructionText(S.route.steps[0]));
-    if (simulate) simulateAlong(); else if (navigator.geolocation) {
+    /* Inside the native Aiva app (Capacitor), GPS keeps running with the screen off or another app open, through an
+       Android foreground service / iOS background location; in a browser the web GPS is used. */
+    const BG = window.Capacitor?.isNativePlatform?.() && window.Capacitor.Plugins?.BackgroundGeolocation;
+    if (simulate) simulateAlong(); else if (BG) {
+      panel.dataset.gps = 'native-background'; S.bgFixes = 0;
+      S.bgWatch = await BG.addWatcher({ backgroundTitle: 'Aiva Maps', backgroundMessage: t('bgNav'), requestPermissions: true, stale: false, distanceFilter: 3 }, (loc, err) => {
+        if (err) { el('amNavNote').textContent = err.code === 'NOT_AUTHORIZED' ? t('noGps') : err.message; return; }
+        if (loc) { S.bgFixes++; panel.dataset.bgFixes = String(S.bgFixes); onPosition({ lat: loc.latitude, lon: loc.longitude, acc: loc.accuracy, heading: loc.bearing, speed: loc.speed }); }
+      });
+    } else if (navigator.geolocation) {
+      panel.dataset.gps = 'web';
       S.watch = navigator.geolocation.watchPosition((pos) => onPosition({ lat: pos.coords.latitude, lon: pos.coords.longitude, acc: pos.coords.accuracy, heading: pos.coords.heading, speed: pos.coords.speed }),
         () => { el('amNavNote').textContent = t('noGps'); }, { enableHighAccuracy: true, maximumAge: 1000, timeout: 20000 });
     }
@@ -608,6 +779,7 @@
     el('amRemain').textContent = `${C.formatDuration(secs)} · ${distLabel(remain)} ${t('remaining')}`;
     el('amProg').style.width = `${Math.min(100, (along / (nav.total || 1)) * 100).toFixed(1)}%`;
     const sp = nav.speed; el('amSpeed').textContent = Number.isFinite(sp) && sp >= 0 ? String(Math.round(units() === 'imperial' ? sp * 2.23694 : sp * 3.6)) : '–';
+    showLimit(nav);
     /* Voice: early, mid and final prompts depending on speed and mode. */
     const fast = (sp || 0) > 16, marks = nav.route.profile === 'car' ? (fast ? [2000, 800, 250] : [500, 180, 40]) : [200, 60, 15];
     for (const m of marks) {
@@ -619,6 +791,16 @@
         break;
       }
     }
+  }
+  /* Posted speed limit at the current position (offline road graph routes carry them), as a road-sign circle. */
+  function showLimit(nav) {
+    const lims = nav.route.limits; let sign = el('amLimit');
+    if (!sign) { el('amSpeed').insertAdjacentHTML('afterend', `<div id="amLimit" class="am-speed" style="border-color:#d32f2f;margin-left:6px" aria-label="${esc(t('limit'))}" hidden></div>`); sign = el('amLimit'); }
+    if (!Array.isArray(lims) || !lims.length) { sign.hidden = true; return; }
+    let cur = lims[0]; for (const l of lims) if (l.index <= nav.lastIdx) cur = l;
+    if (!cur.kmh) { sign.hidden = true; return; }
+    sign.hidden = false; sign.textContent = String(units() === 'imperial' ? Math.round(cur.kmh / 1.609344 / 5) * 5 : cur.kmh);
+    const sp = nav.speed; sign.style.background = Number.isFinite(sp) && sp * 3.6 > cur.kmh + 3 ? '#ffe3e3' : '#fff';
   }
   async function reroute(p) {
     const nav = S.nav; if (!nav) return;
@@ -636,7 +818,10 @@
   }
   function arrive() { speak(S.tpl?.arrive || C.TEMPLATES.arrive); el('amIns').textContent = t('arrived'); el('amDist').textContent = ''; el('amArrow').textContent = '🏁'; panel.dataset.arrived = '1'; setTimeout(endNav, 2500); }
   function endNav() {
+    if (panel.dataset.arrived !== '1') stopVoice();
+    delete panel.dataset.arrived;
     if (S.watch != null) navigator.geolocation.clearWatch(S.watch); S.watch = null;
+    if (S.bgWatch != null) { try { window.Capacitor.Plugins.BackgroundGeolocation.removeWatcher({ id: S.bgWatch }); } catch {} S.bgWatch = null; }
     try { S.wake?.release(); } catch {} S.wake = null;
     S.nav = null; el('amNav').hidden = true; el('amNavBar').hidden = true;
     S.map?.easeTo({ pitch: 0, bearing: 0, duration: 500 });
@@ -645,7 +830,7 @@
   /* ---------- Offline areas ---------- */
   const GLYPH_RANGES = ['0-255', '256-511', '512-767', '768-1023', '1024-1279', '1280-1535', '1536-1791', '1792-2047', '8192-8447', '8448-8703', '64256-64511', '65024-65279', '65280-65535'];
   const MAX_TILES = 16000;
-  const ENGINE_FILES = ['/vendor/maplibre/maplibre-gl.js', '/vendor/maplibre/maplibre-gl.css', '/vendor/maplibre/mapbox-gl-rtl-text.js', '/aiva-maps-core.js', '/aiva-maps-app.js', '/'];
+  const ENGINE_FILES = ['/vendor/maplibre/maplibre-gl.js', '/vendor/maplibre/maplibre-gl.css', '/vendor/maplibre/mapbox-gl-rtl-text.js', '/aiva-maps-core.js', '/aiva-maps-packs.js', '/aiva-maps-router.js', '/aiva-maps-transit.js', '/aiva-maps-app.js', '/'];
   async function offlineSheet() {
     await ensureMap();
     const b = S.map.getBounds(), bbox = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()].map((v) => +v.toFixed(5)), n = C.tileCount(bbox, 0, 14);
@@ -655,9 +840,34 @@
     const s = sheet(`<h4>⬇️ ${esc(t('offline'))}</h4><p class="mini">${esc(t('downloadHint'))}</p>
       ${n > MAX_TILES ? `<p>${esc(t('tooBig'))}</p>` : `<p class="mini">${esc(t('estimate', { tiles: n, mb: Math.max(1, Math.round(n * 0.032)) }))}</p><div class="am-row"><button type="button" class="am-btn gold" id="amDl">⬇️ ${esc(t('downloadArea'))}</button></div>`}
       <div id="amDlState" class="mini" aria-live="polite"></div><h4 style="margin-top:12px">${esc(t('areas'))}</h4>${areas || `<p class="mini">${esc(t('none'))}</p>`}<div class="am-src">${esc(est)}</div>`, t('offline'));
+    if (PK) { s.insertAdjacentHTML('afterbegin', `<div class="am-row"><button type="button" class="am-btn gold" id="amPacks">🌍 ${esc(t('countries'))}</button></div>`); el('amPacks').onclick = packsSheet; }
     const dl = el('amDl'); if (dl) dl.onclick = () => downloadArea(bbox);
     s.querySelectorAll('[data-del]').forEach((x) => (x.onclick = () => deleteArea(x.dataset.del).then(offlineSheet)));
     s.querySelectorAll('[data-up]').forEach((x) => (x.onclick = () => { const a = S.areas.find((y) => y.id === x.dataset.up); if (a) downloadArea(a.bbox, a); }));
+  }
+  /* Whole countries and regions: the manager from aiva-maps-packs.js inside the Maps sheet. Labels and icons need the
+     map's style, sprite and font files offline too, and Maps needs its engine, so those are saved as soon as the sheet
+     opens online. */
+  async function packsSheet() {
+    const s = sheet('<div id="amPk"></div>', t('countries'));
+    PK.onChange(paintBadge);
+    if (navigator.onLine) cacheStyleFiles(null).catch(() => {});
+    await PK.manager(s.querySelector('#amPk'), { t: (k, v) => (STR[k] ? t(k, v) : '') });
+  }
+  async function cacheStyleFiles(bbox, signal = AbortSignal.timeout(120000)) {
+    const extras = new Set([STYLE_URL.day, STYLE_URL.night, ...ENGINE_FILES.map((f) => new URL(f, location.origin).href)]);
+    for (const th of ['day', 'night']) {
+      const st = await (await getResource(STYLE_URL[th])).json();
+      const sprites = typeof st.sprite === 'string' ? [st.sprite] : (st.sprite || []).map((x) => x.url);
+      for (const sp of sprites) for (const sfx of ['.json', '.png', '@2x.json', '@2x.png']) extras.add(sp + sfx);
+      const fonts = new Set(); for (const l of st.layers) { const f = l.layout?.['text-font']; if (Array.isArray(f) && typeof f[0] === 'string') fonts.add(f.join(',')); }
+      for (const f of fonts) for (const r of GLYPH_RANGES) extras.add(st.glyphs.replace('{fontstack}', encodeURIComponent(f)).replace('{range}', r));
+      for (const src of Object.values(st.sources)) if (src.url && /openfreemap/.test(src.url)) extras.add(src.url);
+      if (bbox) for (const src of Object.values(st.sources)) if (src.type === 'raster' && src.tiles) for (const [z, x, y] of C.tilesFor(bbox, 0, Math.min(6, src.maxzoom || 6))) extras.add(src.tiles[0].replace('{z}', z).replace('{x}', x).replace('{y}', y));
+    }
+    const todo = []; for (const u of extras) if (!(await cacheMatch(u))) todo.push(u);
+    await pool(todo, 4, async (u) => { try { await fetchStore(u, signal, 2); } catch {} }, signal);
+    return todo.length;
   }
   async function pool(items, limit, fn, signal) { let i = 0; const run = async () => { while (i < items.length && !signal.aborted) { const k = i++; await fn(items[k], k); } }; await Promise.all(Array.from({ length: limit }, run)); }
   async function fetchStore(url, signal, tries = 3) {
@@ -778,12 +988,13 @@
   }
   function bindUI() {
     el('amForm').onsubmit = (e) => { e.preventDefault(); runQuery(el('amQ').value); };
+    el('amPlan').onclick = () => routePlanner();
     el('amChips').onclick = (e) => { const b = e.target.closest('[data-cat]'); if (b) nearby(b.dataset.cat); };
     el('amLocate').onclick = async () => { const p = await locate(); if (p) S.map?.flyTo({ center: [p.lon, p.lat], zoom: 16 }); else sheet(`<p>${esc(t('noGps'))}</p>`); };
     el('am3d').onclick = () => { const on = S.map.getPitch() < 20; S.map.easeTo({ pitch: on ? 60 : 0, bearing: on ? S.map.getBearing() || -20 : 0, zoom: on ? Math.max(S.map.getZoom(), 16) : S.map.getZoom(), duration: 700 }); el('am3d').setAttribute('aria-pressed', String(on)); };
     el('amOff').onclick = offlineSheet; el('amSet').onclick = settingsSheet; el('amFull').onclick = () => toggleFull();
     el('amEnd').onclick = endNav;
-    el('amMute').onclick = () => { S.set.voice = !S.set.voice; saveSettings(); el('amMute').textContent = S.set.voice ? '🔊' : '🔇'; el('amMute').setAttribute('aria-label', S.set.voice ? t('mute') : t('unmute')); if (!S.set.voice) window.speechSynthesis?.cancel(); };
+    el('amMute').onclick = () => { S.set.voice = !S.set.voice; saveSettings(); el('amMute').textContent = S.set.voice ? '🔊' : '🔇'; el('amMute').setAttribute('aria-label', S.set.voice ? t('mute') : t('unmute')); if (!S.set.voice) stopVoice(); };
     const Rec = window.SpeechRecognition || window.webkitSpeechRecognition, mic = el('amMic');
     if (!Rec) mic.hidden = true;
     else mic.onclick = () => { const r = new Rec(); r.lang = VOICE_CODE[S.set.uiLang] || 'en-GB'; r.interimResults = false; r.onresult = (e) => { const q = e.results[0][0].transcript; el('amQ').value = q; runQuery(q); }; mic.textContent = '⏺'; r.onend = () => { mic.textContent = '🎤'; }; try { r.start(); } catch {} };
@@ -809,6 +1020,6 @@
     async show(p) { document.querySelector('[data-go="maps"]')?.click(); await open(); await ensureMap(); placeCard(p); },
     async directions(p, mode) { document.querySelector('[data-go="maps"]')?.click(); await open(); return directions(p, mode); },
     /* Test and support hooks (no effect on normal use). */
-    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch
+    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch, _packsSheet: packsSheet, _cacheStyleFiles: cacheStyleFiles, _getRoutes: getRoutes, _startNav: startNav, _endNav: endNav, _transitSheet: transitSheet
   };
 })();
