@@ -30,8 +30,15 @@ N(3300, 0.01, ML + 0.01); N(3301, 24 * step - 0.01, ML + 0.01);
 W(3202, { highway: 'motorway_link' }, [3100, 3300, 3001]);
 W(3203, { highway: 'motorway_link', destination: 'Dover' }, [3023, 3301, 3124]);
 W(3204, { highway: 'unclassified', name: 'Back Lane' }, [3101, 3001]); // a second, minor way onto the motorway area (two-way)
+/* A station forecourt: 64 footpath junctions with a road 300 m south (the nearest 40 junctions are all footpaths). */
+const ST = [0.40, 51.50];
+for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) N(4000 + i * 8 + j, ST[0] + (i - 3.5) * 0.0003, ST[1] + (j - 3.5) * 0.0002);
+for (let i = 0; i < 8; i++) { W(4100 + i, { highway: 'footway' }, Array.from({ length: 8 }, (_, j) => 4000 + i * 8 + j)); W(4200 + i, { highway: 'footway' }, Array.from({ length: 8 }, (_, j) => 4000 + j * 8 + i)); }
+N(4300, ST[0] - 0.006, ST[1] - 0.0027); N(4301, ST[0] + 0.006, ST[1] - 0.0027);
+W(4302, { highway: 'residential', name: 'Station Approach' }, [4300, 4301]);
+W(4303, { highway: 'footway' }, [4000, 4300]); // forecourt joined to the road
 const rel = [`r9001 Ttype=restriction,restriction=no_left_turn Mw1020@from,n${g(2, 3)}@via,w1113@to`, 'r9002 Ttype=restriction,restriction=no_u_turn,except=motorcar Mw1,n1@via,w2@to'];
 const opl = [...[...nodes].sort((a, b) => a[0] - b[0]).map(([id, [x, y]]) => `n${id} T x${x.toFixed(7)} y${y.toFixed(7)}`), ...lines, ...rel];
 
 export async function* oplLines() { for (const l of opl) yield l; }
-export { opl, g, LON0, LAT0, DX, DY, RC, RR, ML, step };
+export { opl, g, LON0, LAT0, DX, DY, RC, RR, ML, step, ST };

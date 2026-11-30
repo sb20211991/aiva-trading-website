@@ -44,3 +44,15 @@ try {
   assert.throws(() => T.journeys({ lat: 52.9, lon: 0.9 }, { lat: 51.5682, lon: 0.4572 }, at(1, 8, 0)), /No public transport stops/);
 } finally { await rm(dir, { recursive: true, force: true }); }
 console.log('map transit tests passed');
+/* Two feeds merged (ids kept apart): everything doubles, journeys still work. */
+{
+  const { mkdtemp, rm, mkdir } = await import('node:fs/promises');
+  const base = await mkdtemp(path.join(tmpdir(), 'aiva-gtfs2-')); await mkdir(path.join(base, 'a')); await mkdir(path.join(base, 'b'));
+  await writeGtfs(path.join(base, 'a')); await writeGtfs(path.join(base, 'b'));
+  const two = await buildTransit(`${path.join(base, 'a')},${path.join(base, 'b')}`, { bbox: [0, 51, 1, 52], days: 35, start: new Date('2026-12-01T00:00:00Z') });
+  assert.equal(two.stats.stops, 10); assert.equal(two.stats.trips, 10); assert.equal(two.stats.routes, 4);
+  const T2 = await TR.open(async (o, l) => serializeTransit(two).subarray(o, o + l));
+  assert.equal(T2.journeys({ lat: 51.4762, lon: 0.3225 }, { lat: 51.5682, lon: 0.4572 }, new Date(2026, 11, 1, 7, 55)).journeys[0].changes, 1);
+  await rm(base, { recursive: true, force: true });
+  console.log('merged feeds checks passed');
+}

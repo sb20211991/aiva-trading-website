@@ -38,7 +38,7 @@
   async function open(read) {
     const hl = new DataView(copy(await read(0, 4)).buffer).getUint32(0, true);
     const h = JSON.parse(new TextDecoder().decode(await read(4, hl)));
-    if (h.format !== 'aiva-route' || h.version !== 1) throw new Error('Unsupported route data');
+    if (h.format !== 'aiva-route' || h.version !== 2) throw new Error('This road data is from an older version. Update the map pack.');
     const S = {};
     for (const [key, [off, len, t]] of Object.entries(h.sections)) {
       if (h.lazy.includes(key)) continue;
@@ -49,23 +49,32 @@
 
   function graph(h, S, read) {
     const N = h.nodes, lon = (i) => S.nodeLon[i] / E7, lat = (i) => S.nodeLat[i] / E7;
-    /* Spatial index: nodes sorted by 0.01° cell. */
-    const CELL = 0.01, cellOf = (x, y) => (Math.floor((x + 180) / CELL) * 18000 + Math.floor((y + 90) / CELL));
-    const packed = new Float64Array(N); for (let i = 0; i < N; i++) packed[i] = cellOf(lon(i), lat(i)) * 8388608 + i; packed.sort();
-    const cellKey = new Float64Array(N), cellNode = new Uint32Array(N); for (let i = 0; i < N; i++) { cellKey[i] = Math.floor(packed[i] / 8388608); cellNode[i] = packed[i] - cellKey[i] * 8388608; }
-    const lowerBound = (key) => { let lo = 0, hi = N; while (lo < hi) { const m = (lo + hi) >> 1; if (cellKey[m] < key) lo = m + 1; else hi = m; } return lo; };
-    function nodesNear(x, y, rings) { const cx = Math.floor((x + 180) / CELL), cy = Math.floor((y + 90) / CELL), out = []; for (let dx = -rings; dx <= rings; dx++) for (let dy = -rings; dy <= rings; dy++) { const key = (cx + dx) * 18000 + cy + dy; for (let i = lowerBound(key); i < N && cellKey[i] === key; i++) out.push(cellNode[i]); } return out; }
+    /* Junctions are stored in 0.01° cells (sorted): the cell table gives each cell's junction range. */
+    const CELL = 0.01;
+    const cellRange = (key) => { let lo = 0, hi = S.cellKeys.length - 1; while (lo <= hi) { const m = (lo + hi) >> 1, v = S.cellKeys[m]; if (v < key) lo = m + 1; else if (v > key) hi = m - 1; else return [S.cellStart[m], S.cellStart[m + 1]]; } return null; };
+    function nodesNear(x, y, rings) { const cx = Math.floor((x + 180) / CELL), cy = Math.floor((y + 90) / CELL), out = []; for (let dx = -rings; dx <= rings; dx++) for (let dy = -rings; dy <= rings; dy++) { const r = cellRange((cx + dx) * 18000 + cy + dy); if (r) for (let i = r[0]; i < r[1]; i++) out.push(i); } return out; }
 
-    /* Lazy road shapes and names. */
+    /* Road names, signs, lanes and shapes stay in storage; read through a 16 KB page cache only for chosen roads. */
+    const PAGE = 16384, pages = new Map(), fileEnd = Math.max(...Object.values(h.sections).map(([o, n, t]) => o + n * TYPED[t].BYTES_PER_ELEMENT));
+    async function bytes(off, len) {
+      const out = new Uint8Array(len); let w = 0;
+      while (w < len) {
+        const p = Math.floor((off + w) / PAGE); let pg = pages.get(p);
+        if (!pg) { pg = copy(await read(p * PAGE, Math.min(PAGE, fileEnd - p * PAGE))); pages.set(p, pg); if (pages.size > 2048) pages.delete(pages.keys().next().value); }
+        const at = off + w - p * PAGE, n = Math.min(len - w, pg.length - at); if (n <= 0) throw new Error('Road data is incomplete'); out.set(pg.subarray(at, at + n), w); w += n;
+      }
+      return out;
+    }
+    const u32 = async (k, i) => { const b = await bytes(h.sections[k][0] + i * 4, 4); return (b[0] | (b[1] << 8) | (b[2] << 16) | (b[3] << 24)) >>> 0; };
     const [gOff] = h.sections.geom, [sOff] = h.sections.strData, shapes = new Map();
     async function shape(e) {
       if (shapes.has(e)) return shapes.get(e);
-      const a = S.edgeGeom[e], b = S.edgeGeom[e + 1], raw = new Int32Array(copy(await read(gOff + a * 8, (b - a) * 8)).buffer), pts = [];
+      const a = await u32('edgeGeom', e), b = await u32('edgeGeom', e + 1), raw = new Int32Array((await bytes(gOff + a * 8, (b - a) * 8)).buffer), pts = [];
       for (let i = 0; i < raw.length; i += 2) pts.push([raw[i] / E7, raw[i + 1] / E7]);
       shapes.set(e, pts); if (shapes.size > 4000) shapes.delete(shapes.keys().next().value); return pts;
     }
     const strCache = new Map();
-    async function str(i) { if (!i) return ''; if (strCache.has(i)) return strCache.get(i); const a = S.strOff[i], b = S.strOff[i + 1], s = new TextDecoder().decode(await read(sOff + a, b - a)); strCache.set(i, s); return s; }
+    async function str(i) { if (!i) return ''; if (strCache.has(i)) return strCache.get(i); const a = await u32('strOff', i), b = await u32('strOff', i + 1), s = new TextDecoder().decode(await bytes(sOff + a, b - a)); strCache.set(i, s); if (strCache.size > 20000) strCache.delete(strCache.keys().next().value); return s; }
 
     const speedOf = (e, mode) => (mode === 'car' ? S.edgeSpeed[e] / 3.6 : mode === 'bike' ? (16 / 3.6) * (BIKE[S.edgeCls[e]] ?? 1) : (5 / 3.6) * (FOOT[S.edgeCls[e]] ?? 1));
     const costOf = (e, mode) => { const v = speedOf(e, mode); return v > 0 ? S.edgeLen[e] / v : Infinity; };
@@ -84,22 +93,31 @@
       }
       best.t = total ? best.alongM / total : 0; return best;
     }
+    /* Junctions nearest first, widening until roads this mode may use are found (a station or a park can be
+       surrounded by footpaths only), then the closest point on those roads. Each road's two junctions are kept. */
     async function snap(p, mode, maxM = 3000) {
       let cand = [];
-      for (let rings = 1; rings <= 4 && cand.length < 8; rings++) cand = nodesNear(p[0], p[1], rings);
-      cand.sort((a, b) => hav(p[0], p[1], lon(a), lat(a)) - hav(p[0], p[1], lon(b), lat(b)));
-      const edges = new Set();
-      for (const n of cand.slice(0, 40)) for (let k = S.firstOut[n]; k < S.firstOut[n + 1]; k++) if (allowed(S.arcEdge[k], mode) || allowed((S.arcEdge[k] ^ 0x80000000) >>> 0, mode)) edges.add(S.arcEdge[k] & 0x7fffffff);
+      for (let rings = 1; rings <= 3 && cand.length < 30; rings++) cand = nodesNear(p[0], p[1], rings);
+      const dist = (n) => hav(p[0], p[1], lon(n), lat(n));
+      cand = cand.map((n) => [n, dist(n)]).sort((a, b) => a[1] - b[1]);
+      const edges = new Map(); let firstD = -1;
+      for (const [n, d] of cand.slice(0, 4000)) {
+        if (d > maxM) break;
+        if (firstD >= 0 && edges.size >= 6 && d > firstD * 1.5 + 60) break;
+        for (let k = S.firstOut[n]; k < S.firstOut[n + 1]; k++) {
+          const raw = S.arcEdge[k], e = raw & 0x7fffffff; if (edges.has(e)) continue;
+          if (!allowed(raw, mode) && !allowed((raw ^ 0x80000000) >>> 0, mode)) continue;
+          edges.set(e, raw >>> 31 ? [S.arcTo[k], n] : [n, S.arcTo[k]]); if (firstD < 0) firstD = d;
+        }
+      }
       let best = null;
-      for (const e of edges) { const pr = project(await shape(e), p); if (!best || pr.dist < best.dist) best = { ...pr, e }; }
+      for (const [e, ends] of edges) { const pr = project(await shape(e), p); if (!best || pr.dist < best.dist) best = { ...pr, e, ends }; }
       return best && best.dist <= maxM ? best : null;
     }
-    /* Both ends of every road (from its links): a = start of the road's shape, b = its end. */
-    const E = h.edges, edgeA = new Int32Array(E).fill(-1), edgeB = new Int32Array(E).fill(-1);
-    for (let n = 0; n < N; n++) for (let k = S.firstOut[n]; k < S.firstOut[n + 1]; k++) { const raw = S.arcEdge[k], e = raw & 0x7fffffff; if (raw >>> 31) { edgeB[e] = n; edgeA[e] = S.arcTo[k]; } else { edgeA[e] = n; edgeB[e] = S.arcTo[k]; } }
-    const endsOf = (e) => [edgeA[e], edgeB[e]];
+    /* The junction an arc leaves from (arcs are grouped by junction). */
+    const arcFrom = (k) => { let lo = 0, hi = N; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (S.firstOut[m] <= k) lo = m; else hi = m - 1; } return lo; };
 
-    const gArr = new Float64Array(N).fill(Infinity), prevArc = new Int32Array(N).fill(-1), done = new Uint8Array(N), touched = [];
+    const gArr = new Float32Array(N).fill(Infinity), prevArc = new Int32Array(N).fill(-1), done = new Uint8Array(N), touched = [];
     function reset() { for (const n of touched) { gArr[n] = Infinity; prevArc[n] = -1; done[n] = 0; } touched.length = 0; }
     const vmax = { car: Math.max(30, h.maxSpeed || 110) / 3.6, bike: (16 * 1.15) / 3.6, foot: (5 * 1.1) / 3.6 };
     /* Turn restrictions bind vehicles (cars and bicycles), not people on foot. */
@@ -118,7 +136,7 @@
       const t0 = Date.now(); if (!MODE[mode]) throw new Error('Unknown travel mode');
       const src = await snap([from.lon, from.lat], mode), dst = await snap([to.lon, to.lat], mode);
       if (!src || !dst) throw Object.assign(new Error('No road found near the ' + (!src ? 'start' : 'destination') + ' in the downloaded map.'), { code: 'snap' });
-      const [sa, sb] = endsOf(src.e), [ta, tb] = endsOf(dst.e);
+      const [sa, sb] = src.ends, [ta, tb] = dst.ends;
       const straight = hav(from.lon, from.lat, to.lon, to.lat), prune = mode === 'car' && opts.prune !== false && straight > 45000 ? 20000 : 0;
       const tx = dst.point[0], ty = dst.point[1], sx = src.point[0], sy = src.point[1], v = vmax[mode];
       let attempt = await search(prune);
@@ -155,7 +173,7 @@
         }
         if (!bestEnd) return null;
         const arcs = [];
-        if (!bestEnd.direct) { let n = bestEnd.node; while (prevArc[n] >= 0) { const k = prevArc[n], raw = S.arcEdge[k], e = raw & 0x7fffffff; arcs.push(k); n = raw >>> 31 ? edgeB[e] : edgeA[e]; } arcs.reverse(); arcs.startNode = n; }
+        if (!bestEnd.direct) { let n = bestEnd.node; while (prevArc[n] >= 0) { const k = prevArc[n]; arcs.push(k); n = arcFrom(k); } arcs.reverse(); arcs.startNode = n; }
         return { arcs, cost: best, end: bestEnd, settled, pruned: !!pruneM };
       }
     }
@@ -167,7 +185,7 @@
         const pts = r.end.forward ? [src.point, ...srcPts.slice(src.i + 1, dst.i + 1), dst.point] : [src.point, ...srcPts.slice(dst.i + 1, src.i + 1).reverse(), dst.point];
         legs.push({ e: src.e, rev: !r.end.forward, pts });
       } else {
-        const first = r.arcs.startNode, fromB = first === edgeB[src.e];
+        const first = r.arcs.startNode, fromB = first === src.ends[1];
         legs.push({ e: src.e, rev: !fromB, pts: fromB ? [src.point, ...srcPts.slice(src.i + 1)] : [src.point, ...srcPts.slice(0, src.i + 1).reverse()], node: first });
         for (const k of r.arcs) { const raw = S.arcEdge[k], e = raw & 0x7fffffff, rev = raw >>> 31 === 1, p = await shape(e); legs.push({ e, rev, pts: rev ? [...p].reverse() : p, node: S.arcTo[k] }); }
         legs.push({ e: dst.e, rev: r.end.rev, pts: r.end.rev ? [...dstPts.slice(dst.i + 1).reverse(), dst.point] : [...dstPts.slice(0, dst.i + 1), dst.point] });
@@ -176,7 +194,7 @@
       const coords = [], startIdx = [];
       for (const L of legs) { startIdx.push(Math.max(0, coords.length - 1)); for (const p of L.pts) { const q = coords[coords.length - 1]; if (!q || q[0] !== p[0] || q[1] !== p[1]) coords.push(p); } }
       const cum = [0]; for (let i = 1; i < coords.length; i++) cum.push(cum[i - 1] + hav(coords[i - 1][0], coords[i - 1][1], coords[i][0], coords[i][1]));
-      for (const L of legs) { L.name = await str(S.edgeName[L.e]); L.ref = await str(S.edgeRef[L.e]); L.cls = S.edgeCls[L.e]; L.flags = S.edgeFlags[L.e]; L.limit = S.edgeLimit[L.e]; L.lanes = await str(L.rev ? S.edgeLanesB[L.e] : S.edgeLanesF[L.e]); L.dest = L.rev ? '' : await str(S.edgeDest[L.e]); }
+      for (const L of legs) { L.name = await str(await u32('edgeName', L.e)); L.ref = await str(await u32('edgeRef', L.e)); L.cls = S.edgeCls[L.e]; L.flags = S.edgeFlags[L.e]; L.limit = S.edgeLimit[L.e]; L.lanes = await str(await u32(L.rev ? 'edgeLanesB' : 'edgeLanesF', L.e)); L.dest = L.rev ? '' : await str(await u32('edgeDest', L.e)); }
       const steps = await buildSteps(legs, startIdx, coords, mode);
       for (let k = 0; k < steps.length; k++) { const end = k + 1 < steps.length ? steps[k + 1].index : steps[k].index; steps[k].distance = Math.round(cum[end] - cum[steps[k].index]); }
       const limits = []; legs.forEach((L, j) => { const kmh = L.limit || 0; if (!limits.length || limits[limits.length - 1].kmh !== kmh) limits.push({ index: startIdx[j], kmh }); });
@@ -229,7 +247,7 @@
       return steps.filter((s, k) => !(k > 0 && s.type === 'new name' && k + 1 < steps.length && steps[k + 1].index - s.index < 2));
     }
 
-    return { header: h, nodes: N, route, snap, lon, lat, memoryBytes: Object.values(S).reduce((a, x) => a + x.byteLength, 0) + N * 22 + E * 8 };
+    return { header: h, nodes: N, route, snap, lon, lat, memoryBytes: Object.values(S).reduce((a, x) => a + x.byteLength, 0) + N * 9 };
   }
 
   return { open, hav };

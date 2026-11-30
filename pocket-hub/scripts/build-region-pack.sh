@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds one Aiva Maps region pack: map tiles (Planetiler, OpenMapTiles schema), the offline road graph (osmium +
 # map-route-graph.mjs), the search index, piece checksums, and a byte-for-byte check against Protomaps' pmtiles CLI.
-# Usage: build-region-pack.sh <id> <name> <group> <geofabrik .osm.pbf URL> <out dir> <work dir> [<GTFS zip URL> <GTFS source and licence>]
+# Usage: build-region-pack.sh <id> <name> <group> <geofabrik .osm.pbf URL> <out dir> <work dir> [<GTFS zip URL(s), space separated> <GTFS source and licence>]
 # The optional GTFS timetable (open data only, e.g. England's Bus Open Data Service, OGL v3) is cut to the pack area.
 # Needs: java 21, node 22, gh (GH_TOKEN) for the pinned tool releases; installs osmium-tool if missing.
 # Map data © OpenStreetMap contributors (ODbL), from Geofabrik's free extracts.
@@ -29,10 +29,17 @@ echo "== road graph in $(( $(date +%s) - t )) s"
 TRANSIT=()
 if [ -n "$GTFS" ]; then
   BBOX=$(node --input-type=module -e "import { open } from 'node:fs/promises'; await import('$HERE/../public/aiva-maps-packs.js'); const f = await open('region.pmtiles'); const b = Buffer.alloc(127); await f.read(b, 0, 127, 0); console.log(globalThis.AivaMapPacks.parseHeader(new Uint8Array(b)).bbox.join(','))")
-  if curl -fL --retry 6 --retry-all-errors --retry-delay 10 -s -o gtfs.zip "$GTFS" && rm -rf gtfs && mkdir gtfs && unzip -q -o gtfs.zip -d gtfs; then
-    node --max-old-space-size=12000 "$HERE/map-transit-pack.mjs" --gtfs gtfs --bbox "$BBOX" --out region.transit.bin --days 35 --source "$GTFS_SOURCE" --licence "$GTFS_SOURCE" && TRANSIT=(--transit region.transit.bin)
-  else echo "::warning::timetable download failed ($GTFS): pack built without public transport"; fi
-  rm -rf gtfs gtfs.zip
+  # Several feeds may be given, separated by spaces; each is unzipped into its own folder and merged.
+  rm -rf gtfs; mkdir gtfs; DIRS=(); n=0
+  for U in $GTFS; do
+    n=$((n + 1))
+    if curl -fL --retry 6 --retry-all-errors --retry-delay 10 -s -o "gtfs/$n.zip" "$U" && unzip -q -o "gtfs/$n.zip" -d "gtfs/$n"; then DIRS+=("gtfs/$n"); echo "timetable feed $n: $(du -h "gtfs/$n.zip" | cut -f1) from $U"
+    else echo "::warning::timetable download failed ($U): skipped"; fi
+  done
+  if [ ${#DIRS[@]} -gt 0 ]; then
+    node --max-old-space-size=12000 "$HERE/map-transit-pack.mjs" --gtfs "$(IFS=,; echo "${DIRS[*]}")" --bbox "$BBOX" --out region.transit.bin --days 35 --source "$GTFS_SOURCE" --licence "$GTFS_SOURCE" && TRANSIT=(--transit region.transit.bin)
+  else echo "::warning::no timetable could be downloaded: pack built without public transport"; fi
+  rm -rf gtfs
 fi
 node "$HERE/map-pack-tools.mjs" build --in region.pmtiles --route region.route.bin "${TRANSIT[@]}" --id "$ID" --name "$NAME" --group "$GROUP" --out "$OUT" --source "$PBF"
 node "$HERE/map-pack-tools.mjs" verify --in region.pmtiles --cli ./pmtiles --samples 60

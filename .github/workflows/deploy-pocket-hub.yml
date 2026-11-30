@@ -88,7 +88,7 @@ jobs:
         if: vars.MAP_PACKS_BUCKET == ''
         with:
           path: ${{ runner.temp }}/testpack/out
-          key: aiva-maps-testpack-essex-v2-${{ steps.tp.outputs.week }}-${{ hashFiles('pocket-hub/scripts/map-route-graph.mjs', 'pocket-hub/scripts/map-transit-pack.mjs', 'pocket-hub/scripts/map-pack-tools.mjs', 'pocket-hub/scripts/build-region-pack.sh') }}
+          key: aiva-maps-testpack-essex-v3-${{ steps.tp.outputs.week }}-${{ hashFiles('pocket-hub/scripts/map-route-graph.mjs', 'pocket-hub/scripts/map-transit-pack.mjs', 'pocket-hub/scripts/map-pack-tools.mjs', 'pocket-hub/scripts/build-region-pack.sh') }}
       - uses: actions/cache@v4
         if: vars.MAP_PACKS_BUCKET == '' && steps.tpcache.outputs.cache-hit != 'true'
         with:
@@ -103,7 +103,7 @@ jobs:
         if: vars.MAP_PACKS_BUCKET == '' && steps.tpcache.outputs.cache-hit != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash scripts/build-region-pack.sh essex 'Essex (test package)' Europe https://download.geofabrik.de/europe/united-kingdom/england/essex-latest.osm.pbf "$RUNNER_TEMP/testpack/out" "$RUNNER_TEMP/testpack/work" https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_anglia/ 'Bus Open Data Service (DfT), Open Government Licence v3' 
+        run: bash scripts/build-region-pack.sh essex 'Essex (test package)' Europe https://download.geofabrik.de/europe/united-kingdom/england/essex-latest.osm.pbf "$RUNNER_TEMP/testpack/out" "$RUNNER_TEMP/testpack/work" 'https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_anglia/ https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/south_east/' 'Bus Open Data Service (DfT), Open Government Licence v3' 
       - name: Ship the test package inside the deployment (16 MB parts)
         if: vars.MAP_PACKS_BUCKET == ''
         run: |

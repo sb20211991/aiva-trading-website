@@ -43,10 +43,12 @@ jobs:
       - name: Resolve regions against the Geofabrik index
         id: resolve
         env:
-          REGIONS: ${{ inputs.regions || 'monaco,essex' }}
+          REGIONS: ${{ inputs.regions || 'europe/monaco,europe/united-kingdom/england/essex' }}
         run: |
           set -euo pipefail
-          curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 -o index.json https://download.geofabrik.de/index-v1-nogeom.json
+          # Ids ("essex") are looked up in Geofabrik's index; paths ("europe/united-kingdom/england/essex") also work when
+          # the index cannot be reached from the runner.
+          curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 -o index.json https://download.geofabrik.de/index-v1-nogeom.json || echo '{"features":[]}' > index.json
           python3 - <<'PY'
           import json, os, re
           feats = {f['properties']['id']: f['properties'] for f in json.load(open('index.json'))['features']}
@@ -55,12 +57,18 @@ jobs:
               while feats.get(pid, {}).get('parent'): pid = feats[pid]['parent']
               return names.get(pid, pid)
           out = []
-          for rid in [r.strip().lower() for r in os.environ['REGIONS'].split(',') if r.strip()]:
-              if not re.fullmatch(r'[a-z0-9-]+', rid) or rid not in feats: raise SystemExit(f'Unknown Geofabrik region id: {rid}')
-              p = feats[rid]; pbf = p.get('urls', {}).get('pbf')
-              if not pbf: raise SystemExit(f'{rid} has no .osm.pbf download')
-              out.append({'id': rid, 'name': p.get('name', rid), 'group': continent(p.get('parent') or rid), 'pbf': pbf})
-              print(f"{rid}: {p.get('name')} ({continent(p.get('parent') or rid)}) <- {pbf}")
+          for rid in [r.strip().lower().strip('/') for r in os.environ['REGIONS'].split(',') if r.strip()]:
+              if not re.fullmatch(r'[a-z0-9-]+(/[a-z0-9-]+)*', rid): raise SystemExit(f'Bad region: {rid}')
+              if '/' in rid:
+                  parts = rid.split('/'); key = parts[-1]
+                  p = feats.get(key, {}); pbf = f'https://download.geofabrik.de/{rid}-latest.osm.pbf'
+                  out.append({'id': key, 'name': p.get('name') or key.replace('-', ' ').title(), 'group': continent(p.get('parent')) if p else parts[0].replace('-', ' ').title(), 'pbf': pbf})
+              else:
+                  if rid not in feats: raise SystemExit(f'Unknown Geofabrik region id (or index unreachable; give the path, e.g. europe/monaco): {rid}')
+                  p = feats[rid]; pbf = p.get('urls', {}).get('pbf')
+                  if not pbf: raise SystemExit(f'{rid} has no .osm.pbf download')
+                  out.append({'id': rid, 'name': p.get('name', rid), 'group': continent(p.get('parent') or rid), 'pbf': pbf})
+              print(out[-1])
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f: f.write('matrix=' + json.dumps(out) + '\n')
           PY
 

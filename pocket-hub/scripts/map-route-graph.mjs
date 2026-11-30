@@ -125,8 +125,18 @@ export async function buildGraph(oplLines) {
   for (const r of restr) { const k = find(r.via); if (k >= 0) use[k] = 3; }
   const junction = new Int32Array(N0).fill(-1); let N = 0;
   for (let i = 0; i < N0; i++) if (use[i] >= 2) junction[i] = N++;
-  const lon = new Int32Array(N), lat = new Int32Array(N);
-  for (let i = 0; i < N0; i++) if (junction[i] >= 0) { lon[junction[i]] = nodeLon.a[i]; lat[junction[i]] = nodeLat.a[i]; }
+  /* Junctions are numbered in 0.01° cells (sorted), so the phone finds the nearest roads from a small cell table
+     instead of building a spatial index, and nearby junctions sit together in memory and in storage. */
+  const cellOf = (x, y) => Math.floor((x / 1e7 + 180) / 0.01) * 18000 + Math.floor((y / 1e7 + 90) / 0.01);
+  const M = 33554432; let minKey = Infinity, maxKey = -Infinity;
+  for (let i = 0; i < N0; i++) if (junction[i] >= 0) { const k = cellOf(nodeLon.a[i], nodeLat.a[i]); if (k < minKey) minKey = k; if (k > maxKey) maxKey = k; }
+  if (N >= M || (maxKey - minKey + 1) * M > Number.MAX_SAFE_INTEGER) throw new Error('Region too large for one road graph: build it as smaller regions');
+  const packed = new Float64Array(N); { let j = 0; for (let i = 0; i < N0; i++) if (junction[i] >= 0) packed[j++] = (cellOf(nodeLon.a[i], nodeLat.a[i]) - minKey) * M + junction[i]; }
+  packed.sort();
+  const rank = new Int32Array(N), lon = new Int32Array(N), lat = new Int32Array(N), cellKeys = new Grow(Uint32Array), cellStart = new Grow(Uint32Array);
+  for (let r = 0; r < N; r++) { const kr = Math.floor(packed[r] / M), old = packed[r] - kr * M, key = kr + minKey; rank[old] = r; if (!cellKeys.n || cellKeys.a[cellKeys.n - 1] !== key) { cellKeys.push(key); cellStart.push(r); } }
+  cellStart.push(N);
+  for (let i = 0; i < N0; i++) if (junction[i] >= 0) { const r = rank[junction[i]]; junction[i] = r; lon[r] = nodeLon.a[i]; lat[r] = nodeLat.a[i]; }
   /* Strings. */
   const strings = [''], strIdx = new Map([['', 0]]); const sid = (s) => { if (!s) return 0; let i = strIdx.get(s); if (i == null) { i = strings.length; strings.push(s); strIdx.set(s, i); } return i; };
   /* Edges between consecutive junctions of each way. */
@@ -176,7 +186,7 @@ export async function buildGraph(oplLines) {
   for (let i = 0; i < strings.length; i++) strOff[i + 1] = strOff[i] + strBytes[i].length;
   const strData = new Uint8Array(strOff[strings.length]); strBytes.forEach((b, i) => strData.set(b, strOff[i]));
   const sections = {
-    nodeLon: lon, nodeLat: lat, firstOut, arcTo, arcEdge, edgeLen: eLen.view, edgeFlags: eFlags.view, edgeCls: eCls.view, edgeSpeed: eSpeed.view, edgeLimit: eLimit.view,
+    nodeLon: lon, nodeLat: lat, cellKeys: cellKeys.view, cellStart: cellStart.view, firstOut, arcTo, arcEdge, edgeLen: eLen.view, edgeFlags: eFlags.view, edgeCls: eCls.view, edgeSpeed: eSpeed.view, edgeLimit: eLimit.view,
     edgeName: eName.view, edgeRef: eRef.view, edgeDest: eDest.view, edgeLanesF: eLanesF.view, edgeLanesB: eLanesB.view, edgeGeom: eGeom.view, strOff,
     restrVia: Uint32Array.from(rs, (r) => r[0]), restrFrom: Uint32Array.from(rs, (r) => r[1]), restrTo: Uint32Array.from(rs, (r) => r[2]), restrOnly: Uint8Array.from(rs, (r) => r[3]),
     geom: geom.view, strData
@@ -188,7 +198,8 @@ export async function buildGraph(oplLines) {
 /* File: u32 header length, JSON header, then each section 8-byte aligned. Lazily read sections are listed in "lazy". */
 const TYPES = { Int32Array: 'i32', Uint32Array: 'u32', Float32Array: 'f32', Uint16Array: 'u16', Uint8Array: 'u8' };
 export function serialize({ sections, stats }) {
-  const order = Object.keys(sections), header = { format: 'aiva-route', version: 1, ...stats, lazy: ['geom', 'strData'], sections: {} };
+  /* Lazy sections stay in storage and are read for the roads on the chosen route only (names, lanes, signs, shapes). */
+  const order = Object.keys(sections), header = { format: 'aiva-route', version: 2, ...stats, lazy: ['edgeName', 'edgeRef', 'edgeDest', 'edgeLanesF', 'edgeLanesB', 'edgeGeom', 'strOff', 'geom', 'strData'], sections: {} };
   let json, off;
   for (let pass = 0; pass < 2; pass++) {
     json = new TextEncoder().encode(JSON.stringify(header)); off = Math.ceil((4 + json.length + 64) / 8) * 8;

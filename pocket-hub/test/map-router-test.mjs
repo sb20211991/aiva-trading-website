@@ -20,7 +20,7 @@ assert.equal(wayRule({ highway: 'primary', maxspeed: '40 mph' }).limit, 64);
 assert.equal(wayRule({ highway: 'trunk', oneway: 'yes', 'turn:lanes': 'left|through' }).lanesF, 'left|through');
 assert.equal(wayRule({ highway: 'primary', 'turn:lanes': 'left|through' }).lanesF, '', 'two-way road: plain turn:lanes has no clear direction');
 
-import { oplLines, g, LON0, LAT0, DX, DY, RC, ML, step } from './route-fixture.mjs';
+import { oplLines, g, LON0, LAT0, DX, DY, RC, ML, step, ST } from './route-fixture.mjs';
 const built = await buildGraph(oplLines());
 assert.equal(built.stats.restrictions, 1, 'the no-left-turn is kept; the except=motorcar one is ignored');
 const bin = serialize(built);
@@ -75,6 +75,13 @@ const km = (r) => r.distance / 1000;
   assert.ok(types.includes('on ramp') && types.includes('merge') && types.includes('off ramp'), types.join(',')); assert.equal(r.steps.find((s) => s.type === 'off ramp').destinations, 'Dover');
   assert.ok(r.limits.some((l) => l.kmh === 113), 'motorway limit 70 mph');
   const bike = await G.route(from, to, 'bike'); assert.ok(bike.coords.every(([, y]) => y > ML + 0.005), 'cycles never use the motorway');
+}
+/* A destination inside a station forecourt of footpaths: cars are taken to the nearest road, walkers inside. */
+{
+  const car = await G.route(P(ST[0] - 0.005, ST[1] - 0.0027), P(ST[0], ST[1]), 'car');
+  assert.ok(car.coords.at(-1)[1] < ST[1] - 0.002, 'car route ends on Station Approach');
+  const walk = await G.route(P(ST[0] - 0.005, ST[1] - 0.0027), P(ST[0], ST[1]), 'foot');
+  assert.ok(Math.abs(walk.coords.at(-1)[1] - ST[1]) < 0.0003, 'walking route ends in the forecourt');
 }
 /* Errors and reuse. */
 {
