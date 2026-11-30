@@ -20,42 +20,8 @@ assert.equal(wayRule({ highway: 'primary', maxspeed: '40 mph' }).limit, 64);
 assert.equal(wayRule({ highway: 'trunk', oneway: 'yes', 'turn:lanes': 'left|through' }).lanesF, 'left|through');
 assert.equal(wayRule({ highway: 'primary', 'turn:lanes': 'left|through' }).lanesF, '', 'two-way road: plain turn:lanes has no clear direction');
 
-/* ---------- A test map in OSM OPL, as osmium writes it ---------- */
-const esc = (s) => String(s).replace(/[^A-Za-z0-9_:.\-;|]/gu, (c) => `%${c.codePointAt(0).toString(16)}%`);
-const lines = [], nodes = new Map();
-const N = (id, lon, lat) => { nodes.set(id, [lon, lat]); };
-const W = (id, tags, ids) => lines.push(`w${id} T${Object.entries(tags).map(([k, v]) => `${esc(k)}=${esc(v)}`).join(',')} N${ids.map((n) => 'n' + n).join(',')}`);
-/* Town grid 5x5 near Thurrock, ~140 m blocks. id = 100 + 10*row + col (row 0 = south). */
-const g = (r, c) => 100 + 10 * r + c, LON0 = 0.30, LAT0 = 51.46, DX = 0.002, DY = 0.0013;
-for (let r = 0; r < 5; r++) for (let c = 0; c < 5; c++) N(g(r, c), LON0 + c * DX, LAT0 + r * DY);
-for (const r of [0, 1, 3, 4]) W(1000 + r, { highway: 'residential', name: `Row ${r} Street` }, [0, 1, 2, 3, 4].map((c) => g(r, c)));
-W(1020, { highway: 'primary', name: 'High Street', maxspeed: '30 mph', oneway: 'no', 'turn:lanes:forward': 'left|through|through;right' }, [0, 1, 2, 3].map((c) => g(2, c)));
-W(1021, { highway: 'primary', name: 'High Street', maxspeed: '30 mph' }, [g(2, 3), g(2, 4)]);
-for (const c of [0, 2, 4]) W(1100 + c, { highway: 'residential', name: `Col ${c} Road`, maxspeed: '20 mph' }, [0, 1, 2, 3, 4].map((r) => g(r, c)));
-W(1101, { highway: 'residential', name: 'Col 1 Road', oneway: 'yes' }, [0, 1, 2, 3, 4].map((r) => g(r, 1))); // northbound only
-W(1103, { highway: 'residential', name: 'Col 3 Road' }, [0, 1, 2].map((r) => g(r, 3)));
-W(1113, { highway: 'residential', name: 'Col 3 North' }, [2, 3, 4].map((r) => g(r, 3)));
-/* Roundabout (clockwise, as in the UK): west, north, east, south, with four arms. */
-const RC = [0.35, 51.47], RR = 0.0004;
-N(201, RC[0] - RR, RC[1]); N(202, RC[0], RC[1] + RR * 0.65); N(203, RC[0] + RR, RC[1]); N(204, RC[0], RC[1] - RR * 0.65);
-N(211, RC[0] - 0.003, RC[1]); N(212, RC[0], RC[1] + 0.002); N(213, RC[0] + 0.003, RC[1]); N(214, RC[0], RC[1] - 0.002);
-W(2000, { highway: 'primary', junction: 'roundabout' }, [201, 202, 203, 204, 201]);
-W(2001, { highway: 'primary', name: 'West Arm' }, [211, 201]); W(2002, { highway: 'primary', name: 'North Arm' }, [202, 212]);
-W(2003, { highway: 'primary', name: 'East Arm' }, [203, 213]); W(2004, { highway: 'primary', name: 'South Arm' }, [204, 214]);
-/* 120 km motorway (A-road alongside), joined by slip roads at both ends. */
-const ML = 51.0, step = 0.0715; // ~5 km
-for (let i = 0; i <= 24; i++) { N(3000 + i, 0 + i * step, ML); N(3100 + i, 0 + i * step, ML + 0.03); }
-W(3200, { highway: 'motorway', ref: 'M99', maxspeed: '70 mph' }, Array.from({ length: 25 }, (_, i) => 3000 + i));
-W(3201, { highway: 'unclassified', name: 'Old Road' }, Array.from({ length: 25 }, (_, i) => 3100 + i));
-N(3300, 0.01, ML + 0.01); N(3301, 24 * step - 0.01, ML + 0.01);
-W(3202, { highway: 'motorway_link' }, [3100, 3300, 3001]);
-W(3203, { highway: 'motorway_link', destination: 'Dover' }, [3023, 3301, 3124]);
-W(3204, { highway: 'unclassified', name: 'Back Lane' }, [3101, 3001]); // a second, minor way onto the motorway area (two-way)
-const rel = [`r9001 Ttype=restriction,restriction=no_left_turn Mw1020@from,n${g(2, 3)}@via,w1113@to`, 'r9002 Ttype=restriction,restriction=no_u_turn,except=motorcar Mw1,n1@via,w2@to'];
-const opl = [...[...nodes].sort((a, b) => a[0] - b[0]).map(([id, [x, y]]) => `n${id} T x${x.toFixed(7)} y${y.toFixed(7)}`), ...lines, ...rel];
-async function* gen(ls) { for (const l of ls) yield l; }
-
-const built = await buildGraph(gen(opl));
+import { oplLines, g, LON0, LAT0, DX, DY, RC, ML, step } from './route-fixture.mjs';
+const built = await buildGraph(oplLines());
 assert.equal(built.stats.restrictions, 1, 'the no-left-turn is kept; the except=motorcar one is ignored');
 const bin = serialize(built);
 const read = async (o, l) => bin.subarray(o, o + l);

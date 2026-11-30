@@ -51,7 +51,7 @@
   };
   /* Whole countries and regions (aiva-maps-packs.js): its interface text is translated with the rest. */
   const PK = window.AivaMapPacks;
-  if (PK) Object.assign(STR, PK.STR, { countries: 'Countries and regions' });
+  if (PK) Object.assign(STR, PK.STR, { countries: 'Countries and regions', offlineGraph: 'Offline route calculated on this device from downloaded road data (speed limits, one-way streets and turn restrictions included; no live traffic)', limit: 'Speed limit' });
   const t = (k, vars = {}) => C.fill((S.ui && S.ui[k]) || STR[k] || k, vars);
   async function translateLines(lines, target) {
     /* Placeholders are swapped for neutral tokens so names and numbers survive translation. */
@@ -486,11 +486,19 @@
     const ms = Math.round(performance.now() - t0);
     return [{ ...route, profile: mode, offline: true, source: `${t('offlineRoute')} (${(ms / 1000).toFixed(1)} s, ${decoded.length} tiles)`, computeMs: ms }];
   }
+  /* Whole-country offline route from a downloaded pack's road graph (any distance, speed limits, turn restrictions,
+     lanes); null when no downloaded pack with road data covers both ends. */
+  async function packRoute(from, to, mode) {
+    if (!PK) return null;
+    const r = await PK.route(from, to, mode); if (!r) return null;
+    return [{ ...r, source: `${t('offlineGraph')} · ${r.pack} (${(r.stats.ms / 1000).toFixed(1)} s)` }];
+  }
   async function getRoutes(from, to, mode) {
     if (navigator.onLine) {
       try { return await onlineRoute(from, to, mode); }
       catch (e) { if (e.status && e.status !== 503 && e.status !== 429) throw e; }
     }
+    try { const r = await packRoute(from, to, mode); if (r) return r; } catch (e) { if (e.code !== 'snap') throw e; }
     return offlineRoute(from, to, mode);
   }
   function drawRoutes() {
@@ -616,6 +624,7 @@
     el('amRemain').textContent = `${C.formatDuration(secs)} · ${distLabel(remain)} ${t('remaining')}`;
     el('amProg').style.width = `${Math.min(100, (along / (nav.total || 1)) * 100).toFixed(1)}%`;
     const sp = nav.speed; el('amSpeed').textContent = Number.isFinite(sp) && sp >= 0 ? String(Math.round(units() === 'imperial' ? sp * 2.23694 : sp * 3.6)) : '–';
+    showLimit(nav);
     /* Voice: early, mid and final prompts depending on speed and mode. */
     const fast = (sp || 0) > 16, marks = nav.route.profile === 'car' ? (fast ? [2000, 800, 250] : [500, 180, 40]) : [200, 60, 15];
     for (const m of marks) {
@@ -627,6 +636,16 @@
         break;
       }
     }
+  }
+  /* Posted speed limit at the current position (offline road graph routes carry them), as a road-sign circle. */
+  function showLimit(nav) {
+    const lims = nav.route.limits; let sign = el('amLimit');
+    if (!sign) { el('amSpeed').insertAdjacentHTML('afterend', `<div id="amLimit" class="am-speed" style="border-color:#d32f2f;margin-left:6px" aria-label="${esc(t('limit'))}" hidden></div>`); sign = el('amLimit'); }
+    if (!Array.isArray(lims) || !lims.length) { sign.hidden = true; return; }
+    let cur = lims[0]; for (const l of lims) if (l.index <= nav.lastIdx) cur = l;
+    if (!cur.kmh) { sign.hidden = true; return; }
+    sign.hidden = false; sign.textContent = String(units() === 'imperial' ? Math.round(cur.kmh / 1.609344 / 5) * 5 : cur.kmh);
+    const sp = nav.speed; sign.style.background = Number.isFinite(sp) && sp * 3.6 > cur.kmh + 3 ? '#ffe3e3' : '#fff';
   }
   async function reroute(p) {
     const nav = S.nav; if (!nav) return;
@@ -653,7 +672,7 @@
   /* ---------- Offline areas ---------- */
   const GLYPH_RANGES = ['0-255', '256-511', '512-767', '768-1023', '1024-1279', '1280-1535', '1536-1791', '1792-2047', '8192-8447', '8448-8703', '64256-64511', '65024-65279', '65280-65535'];
   const MAX_TILES = 16000;
-  const ENGINE_FILES = ['/vendor/maplibre/maplibre-gl.js', '/vendor/maplibre/maplibre-gl.css', '/vendor/maplibre/mapbox-gl-rtl-text.js', '/aiva-maps-core.js', '/aiva-maps-packs.js', '/aiva-maps-app.js', '/'];
+  const ENGINE_FILES = ['/vendor/maplibre/maplibre-gl.js', '/vendor/maplibre/maplibre-gl.css', '/vendor/maplibre/mapbox-gl-rtl-text.js', '/aiva-maps-core.js', '/aiva-maps-packs.js', '/aiva-maps-router.js', '/aiva-maps-app.js', '/'];
   async function offlineSheet() {
     await ensureMap();
     const b = S.map.getBounds(), bbox = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()].map((v) => +v.toFixed(5)), n = C.tileCount(bbox, 0, 14);
@@ -842,6 +861,6 @@
     async show(p) { document.querySelector('[data-go="maps"]')?.click(); await open(); await ensureMap(); placeCard(p); },
     async directions(p, mode) { document.querySelector('[data-go="maps"]')?.click(); await open(); return directions(p, mode); },
     /* Test and support hooks (no effect on normal use). */
-    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch, _packsSheet: packsSheet, _cacheStyleFiles: cacheStyleFiles
+    _state: S, _simulate(factor = 1, offset = null) { S.simFactor = factor; S.simOffset = offset; }, _offlineRoute: offlineRoute, _download: downloadArea, _offlineSearch: offlineSearch, _packsSheet: packsSheet, _cacheStyleFiles: cacheStyleFiles, _getRoutes: getRoutes
   };
 })();

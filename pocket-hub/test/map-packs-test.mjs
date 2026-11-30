@@ -158,3 +158,28 @@ try {
 }
 
 console.log('map packs tests passed');
+
+/* ---------- The deployment's own test package (no R2): files split into parts, joined per range ---------- */
+{
+  const { assetBucket } = await import('../functions/_lib/map-packs.js');
+  const data = new Uint8Array(70_000); for (let i = 0; i < data.length; i++) data[i] = (i * 7) % 251;
+  const partSize = 32_768, parts = new Map();
+  for (let k = 0; k * partSize < data.length; k++) parts.set(`t-1.pmtiles.p${String(k).padStart(3, '0')}`, data.subarray(k * partSize, (k + 1) * partSize));
+  const entryT = { id: 't', name: 'T', file: 't-1.pmtiles', bytes: data.length, chunkSize: 16384, chunks: Array.from({ length: Math.ceil(data.length / 16384) }, () => 'a'.repeat(64)), bbox: [0, 0, 1, 1] };
+  const files = { 'manifest.json': new TextEncoder().encode(JSON.stringify({ updated: 'x', packs: [entryT], files: { 't-1.pmtiles': { size: data.length, partSize } } })), ...Object.fromEntries(parts) };
+  for (const honoursRange of [true, false]) {
+    const calls = [];
+    const assets = { async fetch(req) { const name = new URL(req.url).pathname.replace('/packs/', ''); calls.push(name); const b = files[name]; if (!b) return new Response('no', { status: 404 });
+      const m = /bytes=(\d+)-(\d+)/.exec(req.headers.get('Range') || ''); if (m && honoursRange) return new Response(b.subarray(+m[1], +m[2] + 1), { status: 206 }); return new Response(b, { status: 200 }); } };
+    const env = { ASSETS: assets }, call = (p, h = {}) => packsHandler(new Request('https://app.aivatrading.uk' + p, { headers: h }), env);
+    const cat = await (await call('/api/maps/packs')).json(); assert.equal(cat.configured, true); assert.equal(cat.packs[0].id, 't');
+    const r = await call('/api/maps/packs/f/t-1.pmtiles', { Range: 'bytes=30000-40000' }); assert.equal(r.status, 206);
+    assert.deepEqual(new Uint8Array(await r.arrayBuffer()), data.subarray(30000, 40001), `a range across two parts is joined (asset range ${honoursRange})`);
+    assert.ok(calls.includes('t-1.pmtiles.p000') && calls.includes('t-1.pmtiles.p001'));
+    const all = await call('/api/maps/packs/f/t-1.pmtiles'); assert.deepEqual(new Uint8Array(await all.arrayBuffer()), data);
+    assert.equal((await call('/api/maps/packs/f/t-1.pmtiles', { Range: 'bytes=70000-' })).status, 416);
+  }
+  const none = await packsHandler(new Request('https://app.aivatrading.uk/api/maps/packs'), { ASSETS: { fetch: async () => new Response('', { status: 404 }) } });
+  assert.equal((await none.json()).configured, false, 'no test package and no bucket: honestly not configured');
+  console.log('test package (parts) checks passed');
+}

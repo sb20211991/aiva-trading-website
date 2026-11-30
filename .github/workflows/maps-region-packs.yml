@@ -21,9 +21,10 @@ on:
         description: 'Publish to the app (R2) after verification'
         type: boolean
         default: true
-  # On pull requests that change the pack code: build and verify a small real region (Monaco), never publish.
+  # On pull requests that change the pack code: build and verify Monaco and Essex, and benchmark whole-Great-Britain
+  # offline routing against the live router. Never publishes.
   pull_request:
-    paths: ['pocket-hub/scripts/map-pack-tools.mjs', 'pocket-hub/public/aiva-maps-packs.js', '.github/workflows/maps-region-packs.yml']
+    paths: ['pocket-hub/scripts/map-pack-tools.mjs', 'pocket-hub/scripts/map-route-graph.mjs', 'pocket-hub/scripts/build-region-pack.sh', 'pocket-hub/scripts/route-benchmark.mjs', 'pocket-hub/public/aiva-maps-packs.js', 'pocket-hub/public/aiva-maps-router.js', '.github/workflows/maps-region-packs.yml']
 permissions:
   contents: read
 concurrency:
@@ -42,7 +43,7 @@ jobs:
       - name: Resolve regions against the Geofabrik index
         id: resolve
         env:
-          REGIONS: ${{ inputs.regions || 'monaco' }}
+          REGIONS: ${{ inputs.regions || 'monaco,essex' }}
         run: |
           set -euo pipefail
           curl -fsSL --retry 4 -o index.json https://download.geofabrik.de/index-v1-nogeom.json
@@ -98,38 +99,12 @@ jobs:
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
           df -h "$RUNNER_TEMP" | tail -1
-      - name: Tools (pinned releases)
+      - name: Build the pack (map tiles, road graph, search index, checksums, CLI cross-check)
         env:
           GH_TOKEN: ${{ github.token }}
-        working-directory: ${{ runner.temp }}
-        run: |
-          set -euo pipefail
-          gh release download "$PLANETILER_VERSION" -R onthegomap/planetiler -p planetiler.jar
-          gh release download "$PMTILES_VERSION" -R protomaps/go-pmtiles -p '*Linux_x86_64.tar.gz'
-          tar xzf go-pmtiles*_Linux_x86_64.tar.gz pmtiles
-          ./pmtiles version || true
-      - name: OpenStreetMap extract from Geofabrik (checksum verified)
-        working-directory: ${{ runner.temp }}
-        run: |
-          set -euo pipefail
-          curl -fL --retry 5 -o region.osm.pbf "$PBF"
-          curl -fsSL --retry 5 "$PBF.md5" | awk '{print $1"  region.osm.pbf"}' | md5sum -c -
-          ls -l region.osm.pbf
-      - name: Tile with Planetiler (OpenMapTiles schema, zoom 0-14)
-        working-directory: ${{ runner.temp }}
-        run: |
-          set -euo pipefail
-          java -Xmx11g -jar planetiler.jar --osm-path=region.osm.pbf --output=region.pmtiles --download --force --maxzoom=14 \
-            --languages=en,ar,ckb,ku,fa,tr,zh,zh-Hans,zh-Hant,fr,de,es,ru,ja,ko,hi,ur,it,pt,nl,pl,uk,he,th,vi,id,el,hy,ka,az \
-            --nodemap-type=sparsearray --storage=mmap 2>&1 | tail -60
-          ls -l region.pmtiles
-      - name: Build the pack (pieces, checksums, search index)
-        run: node pocket-hub/scripts/map-pack-tools.mjs build --in "$RUNNER_TEMP/region.pmtiles" --id "$ID" --name "$NAME" --group "$GROUP" --out "$RUNNER_TEMP/out" --source "$PBF"
-      - name: Verify the pack against Protomaps' pmtiles CLI
-        run: |
-          set -euo pipefail
-          node pocket-hub/scripts/map-pack-tools.mjs verify --in "$RUNNER_TEMP/region.pmtiles" --cli "$RUNNER_TEMP/pmtiles" --samples 60
-          "$RUNNER_TEMP/pmtiles" show "$RUNNER_TEMP/region.pmtiles" | head -30
+        run: bash pocket-hub/scripts/build-region-pack.sh "$ID" "$NAME" "$GROUP" "$PBF" "$RUNNER_TEMP/out" "$RUNNER_TEMP/work"
+      - name: Route on the built pack (evidence; trips outside the region are skipped)
+        run: node pocket-hub/scripts/route-benchmark.mjs --graph "$RUNNER_TEMP/work/region.route.bin" --compare --steps || true
       - name: Search the built pack like the app does (evidence)
         run: |
           node --input-type=module -e "
@@ -152,12 +127,41 @@ jobs:
           IDX=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['index']['file'])" "$E")
           aws s3 cp "$RUNNER_TEMP/out/$FILE" "s3://$BUCKET/$FILE" --endpoint-url "$R2_ENDPOINT" --content-type application/vnd.pmtiles --only-show-errors
           aws s3 cp "$RUNNER_TEMP/out/$IDX" "s3://$BUCKET/$IDX" --endpoint-url "$R2_ENDPOINT" --content-type application/gzip --only-show-errors
-          echo "uploaded $FILE and $IDX"
+          ROUTE=$(python3 -c "import json,sys;print((json.load(open(sys.argv[1])).get('route') or {}).get('file',''))" "$E")
+          [ -z "$ROUTE" ] || aws s3 cp "$RUNNER_TEMP/out/$ROUTE" "s3://$BUCKET/$ROUTE" --endpoint-url "$R2_ENDPOINT" --content-type application/octet-stream --only-show-errors
+          echo "uploaded $FILE $IDX $ROUTE"
       - uses: actions/upload-artifact@v4
         with:
           name: pack-entry-${{ matrix.region.id }}
           path: ${{ runner.temp }}/out/*.entry.json
           retention-days: 14
+
+  # Whole-country offline routing on real data: all of Great Britain, long trips, compared with the live router.
+  gb-route-benchmark:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Make room on the runner
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true; df -h "$RUNNER_TEMP" | tail -1
+      - name: Great Britain road graph from Geofabrik (checksum verified)
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool >/dev/null
+          U=https://download.geofabrik.de/europe/great-britain-latest.osm.pbf
+          curl -fL --retry 5 -s -o gb.osm.pbf "$U"; curl -fsSL "$U.md5" | awk '{print $1"  gb.osm.pbf"}' | md5sum -c -
+          ls -l gb.osm.pbf
+          osmium tags-filter gb.osm.pbf w/highway r/type=restriction -o roads.osm.pbf --overwrite && rm gb.osm.pbf
+          osmium cat roads.osm.pbf -f opl,add_metadata=false -o roads.opl --overwrite && ls -l roads.opl
+          /usr/bin/time -v node --max-old-space-size=14000 "$GITHUB_WORKSPACE/pocket-hub/scripts/map-route-graph.mjs" --in roads.opl --out gb.route.bin 2> time.txt
+          grep -E 'Maximum resident|Elapsed' time.txt; rm roads.opl
+      - name: Long trips offline vs the live router
+        run: /usr/bin/time -v node pocket-hub/scripts/route-benchmark.mjs --graph "$RUNNER_TEMP/gb.route.bin" --compare --steps 2> "$RUNNER_TEMP/bench-time.txt"; grep -E 'Maximum resident' "$RUNNER_TEMP/bench-time.txt"
 
   publish:
     needs: build

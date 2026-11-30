@@ -2,8 +2,10 @@
    Packs live in Aiva's own Cloudflare R2 bucket, bound as MAP_PACKS (see docs/aiva-maps-offline.md). Files are
    served with HTTP range support, so the app downloads them in verified 8 MB pieces and can resume. File names carry
    the data version, so they never change and can be cached for a year.
-   Without the bucket the catalogue answers honestly ({ configured: false }) and the app keeps offering visible-area
-   downloads only. Nothing is fetched from public tile servers here. */
+   Without the bucket, a test package built into the deployment itself is used when there is one: public/packs/ holds
+   manifest.json and each file split into 16 MB parts (Pages serves files of up to 25 MB), joined here per request.
+   Otherwise the catalogue answers honestly ({ configured: false }) and the app keeps offering visible-area downloads.
+   Nothing is fetched from public tile servers here. */
 import { json } from './emergency.js';
 
 const FILE = /^[a-z0-9][a-z0-9._-]{0,150}\.(pmtiles|tsv\.gz|route\.bin)$/;
@@ -30,9 +32,34 @@ export function validManifest(m) {
       && Array.isArray(p.route.chunks) && p.route.chunks.length === Math.ceil(p.route.bytes / p.route.chunkSize) && p.route.chunks.every((h) => /^[0-9a-f]{64}$/.test(h)))));
 }
 
+/* The deployment's own test package as an R2-like bucket: head(name) and get(name, { range }) over 16 MB parts. */
+export function assetBucket(assets, origin) {
+  let manifestP = null;
+  const asset = async (p, range) => { const r = await assets.fetch(new Request(origin + '/packs/' + p, range ? { headers: { Range: `bytes=${range[0]}-${range[1]}` } } : {})); return r.ok ? r : null; };
+  const manifest = () => (manifestP ||= asset('manifest.json').then((r) => (r ? r.json() : null)).catch(() => null));
+  const fileOf = async (name) => { const m = await manifest(); return m?.files?.[name] || null; };
+  return {
+    async exists() { return !!(await manifest()); },
+    async head(name) { if (name === 'manifest.json') return (await manifest()) ? { size: 0, httpEtag: '"m"' } : null; const f = await fileOf(name); return f ? { size: f.size, httpEtag: `"${f.etag || f.size}"` } : null; },
+    async get(name, opts) {
+      if (name === 'manifest.json') { const m = await manifest(); return m && { text: async () => JSON.stringify({ updated: m.updated, packs: m.packs }) }; }
+      const f = await fileOf(name); if (!f) return null;
+      const off = opts?.range?.offset ?? 0, len = opts?.range?.length ?? f.size, out = new Uint8Array(len);
+      for (let w = 0; w < len;) {
+        const pos = off + w, k = Math.floor(pos / f.partSize), inPart = pos - k * f.partSize, n = Math.min(len - w, f.partSize - inPart);
+        const r = await asset(`${name}.p${String(k).padStart(3, '0')}`, [inPart, inPart + n - 1]); if (!r) return null;
+        let b = new Uint8Array(await r.arrayBuffer()); if (r.status === 200) b = b.subarray(inPart, inPart + n); // asset server ignored the range
+        if (b.length !== n) return null; out.set(b, w); w += n;
+      }
+      return { body: out, text: async () => new TextDecoder().decode(out) };
+    }
+  };
+}
+
 export async function packsHandler(request, env = {}) {
   const url = new URL(request.url), rest = url.pathname.replace(/^\/api\/maps\/packs\/?/, '');
-  const bucket = env.MAP_PACKS;
+  let bucket = env.MAP_PACKS;
+  if (!bucket && env.ASSETS) { const a = assetBucket(env.ASSETS, url.origin); if (await a.exists()) bucket = a; }
   if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'Method not allowed' }, 405);
   if (rest === '' || rest === 'manifest.json') {
     if (!bucket) return json({ configured: false, packs: [], reason: 'Country and region downloads are being prepared.' }, 200, 300);

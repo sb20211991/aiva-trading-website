@@ -13,6 +13,8 @@ import { encodeTile } from '../mvt-encode.mjs';
 import { writePmtiles } from '../pmtiles-write.mjs';
 import { packsHandler } from '../../functions/_lib/map-packs.js';
 import { build } from '../../scripts/map-pack-tools.mjs';
+import { buildGraph, serialize } from '../../scripts/map-route-graph.mjs';
+import { oplLines, ML, step, LON0, LAT0, DX, DY } from '../route-fixture.mjs';
 await import('../../public/aiva-maps-core.js');
 const C = globalThis.AivaMapsCore;
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../public');
@@ -29,9 +31,11 @@ for (let dx = 0; dx < 4; dx++) for (let dy = 0; dy < 4; dy++) tiles.push({ z, x:
   transportation: [{ type: 2, props: { class: 'primary' }, points: [[0, 2048], [4096, 2048]] }],
   place: dx === 1 && dy === 1 ? [{ type: 1, props: { class: 'city', name: 'London', 'name:ckb': 'لەندەن', 'name:zh-Hans': '伦敦' }, points: [[2048, 2048]] }] : [] }) });
 const tl = C.tileToLonLat(z, x0, y0, 4096)(0, 0), br = C.tileToLonLat(z, x0 + 4, y0 + 4, 4096)(0, 0);
-await (await import('node:fs/promises')).writeFile(path.join(work, 'in.pmtiles'), writePmtiles(tiles, { leafSize: 5, bbox: [tl[0], br[1], br[0] + 0.02, tl[1]], metadata: { 'planetiler:osm:osmosisreplicationtime': '2026-11-29T00:00:00Z' } }));
-const entry = await build({ in: path.join(work, 'in.pmtiles'), id: 'central-london', name: 'Central London', group: 'Europe', out: path.join(work, 'out'), chunk: String(16 * 1024) });
-const objects = new Map([['manifest.json', Buffer.from(JSON.stringify({ packs: [entry] }))], [entry.file, await readFile(path.join(work, 'out', entry.file))], [entry.index.file, await readFile(path.join(work, 'out', entry.index.file))]]);
+await (await import('node:fs/promises')).writeFile(path.join(work, 'in.pmtiles'), writePmtiles(tiles, { leafSize: 5, bbox: [-0.2, 50.9, 1.85, 51.6], metadata: { 'planetiler:osm:osmosisreplicationtime': '2026-11-29T00:00:00Z' } }));
+/* Road graph from the shared test network (town grid near Thurrock, a roundabout, a 120 km motorway). */
+await (await import('node:fs/promises')).writeFile(path.join(work, 'roads.route.bin'), serialize(await buildGraph(oplLines())));
+const entry = await build({ in: path.join(work, 'in.pmtiles'), id: 'central-london', name: 'Central London', group: 'Europe', out: path.join(work, 'out'), chunk: String(16 * 1024), route: path.join(work, 'roads.route.bin') });
+const objects = new Map([['manifest.json', Buffer.from(JSON.stringify({ packs: [entry] }))], [entry.file, await readFile(path.join(work, 'out', entry.file))], [entry.index.file, await readFile(path.join(work, 'out', entry.index.file))], [entry.route.file, await readFile(path.join(work, 'out', entry.route.file))]]);
 const bucket = { async head(k) { const b = objects.get(k); return b && { size: b.length, httpEtag: '"t"' }; }, async get(k, o) { const b = objects.get(k); if (!b) return null; const s = o?.range ? b.subarray(o.range.offset, o.range.offset + o.range.length) : b; return { body: s, text: async () => s.toString() }; } };
 
 /* Local server: the real packs handler plus static files. Knobs: slow pieces, one corrupted piece. */
@@ -122,6 +126,11 @@ try {
   /* The router snaps to the street's nodes (the ends of each tile's segment), so the route is the street's length. */
   const expectKm = C.haversine(ll(x0, 0), ll(x0 + 4, 0)) / 1000;
   log('offline: driving route calculated on the device from the pack', route.ok && route.offline && Math.abs(route.km - expectKm) < 0.1, { ...route, streetKm: +expectKm.toFixed(2) });
+  /* Whole-pack road graph: 120 km by motorway and a town trip with a banned turn, through the app's own getRoutes. */
+  const long = await js(`const t = performance.now(); try { const r = (await AivaMaps._getRoutes({ lat: ${ML + 0.03}, lon: 0.002 }, { lat: ${ML + 0.03}, lon: ${24 * step - 0.002} }, 'car'))[0]; return { ok: true, graph: !!r.graph, km: +(r.distance / 1000).toFixed(1), min: Math.round(r.duration / 60), steps: r.steps.map((s) => s.type), limits: r.limits.map((l) => l.kmh), ms: Math.round(performance.now() - t), source: r.source }; } catch (e) { return { ok: false, error: e.message }; }`);
+  log('offline: 124 km motorway route from the pack road graph (no distance limit)', long.ok && long.graph && long.km > 115 && long.steps.includes('off ramp') && long.limits.includes(113), long);
+  const town = await js(`const r = (await AivaMaps._getRoutes({ lat: ${LAT0 + 2 * DY}, lon: ${LON0 + 0.2 * DX} }, { lat: ${LAT0 + 2.6 * DY}, lon: ${LON0 + 2 * DX} }, 'car'))[0]; await import('/aiva-maps-core.js').catch(() => {}); return { graph: !!r.graph, text: r.steps.map((s) => AivaMapsCore.instruction(s)), lanes: (r.steps.find((s) => s.lanes) || {}).lanes, limits: r.limits.map((l) => l.kmh) }`);
+  log('offline: turn-by-turn with lane guidance and speed limits', town.graph && town.text.includes('Turn left onto Col 2 Road') && town.lanes?.[0]?.valid === true && town.limits.join() === '48,32', town);
   const appSearch = await js(`const r = await AivaMaps._offlineSearch('伦敦', { lat: 51.51, lon: -0.12 }); return r.slice(0, 2).map((x) => [x.name, x.offline])`);
   log("offline: the app's own search finds pack places", appSearch[0]?.[0] === 'London' && appSearch[0][1] === true, appSearch);
   const del = await js(`await AivaMapPacks.remove('central-london'); const est = await navigator.storage.estimate(); return { installed: AivaMapPacks.installed().length, tile: await AivaMapPacks.tileResponse('https://tiles.openfreemap.org/planet/x/${z}/${x0}/${y0}.pbf'), usageMB: Math.round(est.usage / 1048576) }`);
