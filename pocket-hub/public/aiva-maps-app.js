@@ -574,7 +574,7 @@
   const arrowFor = (st) => (st.type === 'arrive' ? '🏁' : /roundabout|rotary/.test(st.type) ? '↻' : ARROWS[st.modifier] || '⬆');
   const VOICE_CODE = { en: 'en-GB', ckb: 'ckb', ar: 'ar', fa: 'fa-IR', tr: 'tr-TR', 'zh-CN': 'zh-CN', fr: 'fr-FR', de: 'de-DE', es: 'es-ES', ru: 'ru-RU', ja: 'ja-JP', hi: 'hi-IN' };
   let audio = null, warnedVoice = false, speechRequest = 0;
-  const nativeSpeech = () => window.Capacitor?.isNativePlatform?.() && window.Capacitor.Plugins?.TextToSpeech;
+  const nativeSpeech = () => window.Capacitor?.isNativePlatform?.() ? window.Capacitor.Plugins?.TextToSpeech : undefined;
   function voiceIndex(voices, lang, offline) {
     const code = (VOICE_CODE[lang] || lang).toLowerCase(), base = code.split('-')[0];
     const usable = (voice) => !offline || voice.localService;
