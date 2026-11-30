@@ -8,11 +8,12 @@
      merge  --manifest current.json --out manifest.json entry.json...   (replaces entries by id)
      prune  --manifest new.json --previous old.json --keys keys.txt    (prints stored files referenced by neither)
    Map data © OpenStreetMap contributors (ODbL); tiles in the OpenMapTiles schema (© OpenMapTiles). */
-import { open, copyFile, readFile, writeFile, mkdir } from 'node:fs/promises';
+import { open, copyFile, readFile, writeFile, mkdir, stat } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { gunzipSync, gzipSync } from 'node:zlib';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
+import { validManifest } from '../functions/_lib/map-packs.js';
 
 await import('../public/aiva-maps-packs.js');
 await import('../public/aiva-maps-core.js');
@@ -75,7 +76,7 @@ export async function build(o) {
   try {
     const h = await reader.header(), meta = await reader.metadata().catch(() => ({}));
     const osm = String(meta['planetiler:osm:osmosisreplicationtime'] || meta['osm:timestamp'] || '').slice(0, 10);
-    const version = (o.version || osm.replace(/-/g, '') || new Date().toISOString().slice(0, 10).replace(/-/g, '')).replace(/[^0-9a-z]/gi, '').toLowerCase();
+    const version = (o.version || process.env.AIVA_PACK_VERSION || osm.replace(/-/g, '') || new Date().toISOString().slice(0, 10).replace(/-/g, '')).replace(/[^0-9a-z]/gi, '').toLowerCase();
     const id = String(o.id).toLowerCase().replace(/[^a-z0-9-]+/g, '-'), base = `${id}-${version}`;
     await mkdir(o.out, { recursive: true });
     const file = base + '.pmtiles', idxFile = base + '.tsv.gz', chunk = Number(o.chunk || CHUNK);
@@ -83,7 +84,7 @@ export async function build(o) {
     const idx = await buildIndex(reader, read);
     const gz = gzipSync(Buffer.from(idx.text), { level: 9 });
     await writeFile(path.join(o.out, idxFile), gz);
-    const bytes = (await readFile(path.join(o.out, file))).length;
+    const { size: bytes } = await stat(path.join(o.out, file));
     const entry = {
       id, name: o.name || id, group: o.group || '', version, osmDate: osm, built: new Date().toISOString(), source: o.source || '', file, bytes, chunkSize: chunk,
       chunks: await chunkHashes(path.join(o.out, file), chunk), bbox: h.bbox.map((v) => +v.toFixed(5)), minzoom: h.minZoom, maxzoom: h.maxZoom,
@@ -144,7 +145,14 @@ if (process.argv[1] && import.meta.url === new URL('file://' + path.resolve(proc
   const readJSON = async (f) => { try { return JSON.parse(await readFile(f, 'utf8')); } catch { return null; } };
   if (cmd === 'build') await build(o);
   else if (cmd === 'verify') await verify(o);
-  else if (cmd === 'merge') { const m = merge(await readJSON(o.manifest), await Promise.all(o._.map((f) => readJSON(f)))); await writeFile(o.out, JSON.stringify(m)); console.log(`catalogue: ${m.packs.length} packs`); }
+  else if (cmd === 'merge') {
+    const current = await readJSON(o.manifest);
+    const entries = await Promise.all(o._.map(readJSON));
+    if (!validManifest(current) || !validManifest({ packs: entries })) throw new Error('Invalid catalogue or pack entry; existing catalogue left intact');
+    const manifest = merge(current, entries);
+    await writeFile(o.out, JSON.stringify(manifest));
+    console.log(`catalogue: ${manifest.packs.length} packs`);
+  }
   else if (cmd === 'prune') { const keys = (await readFile(o.keys, 'utf8')).split('\n').map((s) => s.trim()); console.log(unreferenced(keys, await readJSON(o.manifest), await readJSON(o.previous)).join('\n')); }
   else { console.error('usage: map-pack-tools.mjs build|verify|merge|prune ...'); process.exit(2); }
 }

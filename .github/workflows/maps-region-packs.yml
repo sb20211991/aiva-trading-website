@@ -1,15 +1,15 @@
 name: Aiva Maps region packs (build and publish)
 # Builds whole-country / whole-region offline map packs for Aiva Maps and publishes them to Aiva's own Cloudflare R2
 # bucket, which the app reads through /api/maps/packs on app.aivatrading.uk. Run by hand (Actions -> this workflow ->
-# Run workflow) with Geofabrik region ids, e.g. "great-britain,iraq,turkey,iran" or "china" or "germany".
+# Run workflow) with Geofabrik region ids, e.g. "great-britain,iraq,turkey,iran" or "germany".
 #
-# Sources, all free and legally usable: OpenStreetMap data as Geofabrik's daily extracts (ODbL), tiled with Planetiler
+# Sources for supported regions: OpenStreetMap data as Geofabrik's daily extracts (ODbL), tiled with Planetiler
 # (Apache-2.0) in the OpenMapTiles schema that Aiva Maps already renders and routes on. Nothing is downloaded from
 # public OpenStreetMap or OpenFreeMap tile servers. Every pack is cross-checked against Protomaps' own pmtiles CLI.
 #
 # Needs (see pocket-hub/docs/aiva-maps-offline.md): repository variable MAP_PACKS_BUCKET, and secrets
 # R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY (an R2 API token with Object Read & Write on that bucket) plus the existing
-# CLOUDFLARE_ACCOUNT_ID. Without them packs are still built and verified, and the run says publishing was skipped.
+# CLOUDFLARE_ACCOUNT_ID. Select build-only to verify packs without storage credentials.
 on:
   workflow_dispatch:
     inputs:
@@ -28,7 +28,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: maps-region-packs-${{ github.event_name }}-${{ github.ref }}
+  group: ${{ inputs.publish && 'maps-region-packs-publish' || format('maps-region-packs-{0}-{1}', github.event_name, github.ref) }}
   cancel-in-progress: false
 env:
   PLANETILER_VERSION: v0.10.2
@@ -68,6 +68,9 @@ jobs:
                   p = feats[rid]; pbf = p.get('urls', {}).get('pbf')
                   if not pbf: raise SystemExit(f'{rid} has no .osm.pbf download')
                   out.append({'id': rid, 'name': p.get('name', rid), 'group': continent(p.get('parent') or rid), 'pbf': pbf})
+              source_path = out[-1]['pbf'].split('download.geofabrik.de/', 1)[-1]
+              if re.search(r'(^|/)china(?:/|-)', source_path) or source_path == 'asia-latest.osm.pbf':
+                  raise SystemExit('Mainland China packs require a licensed data source and approval to distribute.')
               print(out[-1])
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f: f.write('matrix=' + json.dumps(out) + '\n')
           PY
@@ -86,14 +89,6 @@ jobs:
       NAME: ${{ matrix.region.name }}
       GROUP: ${{ matrix.region.group }}
       PBF: ${{ matrix.region.pbf }}
-      BUCKET: ${{ vars.MAP_PACKS_BUCKET }}
-      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-      AWS_DEFAULT_REGION: auto
-      # R2 does not take the newer default checksum headers of aws-cli v2.23+.
-      AWS_REQUEST_CHECKSUM_CALCULATION: when_required
-      AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
-      R2_ENDPOINT: https://${{ secrets.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -110,6 +105,7 @@ jobs:
       - name: Build the pack (map tiles, road graph, search index, checksums, CLI cross-check)
         env:
           GH_TOKEN: ${{ github.token }}
+          AIVA_PACK_VERSION: ${{ github.run_id }}r${{ github.run_attempt }}
         run: bash pocket-hub/scripts/build-region-pack.sh "$ID" "$NAME" "$GROUP" "$PBF" "$RUNNER_TEMP/out" "$RUNNER_TEMP/work"
       - name: Route on the built pack (evidence; trips outside the region are skipped)
         run: node pocket-hub/scripts/route-benchmark.mjs --graph "$RUNNER_TEMP/work/region.route.bin" --compare --steps || true
@@ -125,19 +121,31 @@ jobs:
           console.log('pack', e.id, (e.bytes / 1048576).toFixed(1) + ' MB', e.chunks.length, 'pieces', e.index.places, 'places', 'zoom', e.minzoom + '-' + e.maxzoom, 'data', e.osmDate);"
       - name: Upload the pack to Aiva's storage (R2)
         if: inputs.publish
+        env:
+          BUCKET: ${{ vars.MAP_PACKS_BUCKET }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          # R2 does not take the newer default checksum headers of aws-cli v2.23+.
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+          R2_ENDPOINT: https://${{ secrets.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
         run: |
           set -euo pipefail
-          if [ -z "${BUCKET:-}" ] || [ -z "${AWS_ACCESS_KEY_ID:-}" ] || [ -z "${AWS_SECRET_ACCESS_KEY:-}" ]; then
-            echo "::warning::MAP_PACKS_BUCKET / R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY not set: pack built and verified, not published."; exit 0
+          if [ -z "${BUCKET:-}" ] || [ -z "${AWS_ACCESS_KEY_ID:-}" ] || [ -z "${AWS_SECRET_ACCESS_KEY:-}" ] || [ "$R2_ENDPOINT" = "https://.r2.cloudflarestorage.com" ]; then
+            echo "::error::Set MAP_PACKS_BUCKET and the R2 and Cloudflare account secrets before requesting publication."
+            exit 1
           fi
           E="$RUNNER_TEMP/out/$ID.entry.json"
           FILE=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['file'])" "$E")
           IDX=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['index']['file'])" "$E")
           aws s3 cp "$RUNNER_TEMP/out/$FILE" "s3://$BUCKET/$FILE" --endpoint-url "$R2_ENDPOINT" --content-type application/vnd.pmtiles --only-show-errors
           aws s3 cp "$RUNNER_TEMP/out/$IDX" "s3://$BUCKET/$IDX" --endpoint-url "$R2_ENDPOINT" --content-type application/gzip --only-show-errors
-          ROUTE=$(python3 -c "import json,sys;print((json.load(open(sys.argv[1])).get('route') or {}).get('file',''))" "$E")
-          [ -z "$ROUTE" ] || aws s3 cp "$RUNNER_TEMP/out/$ROUTE" "s3://$BUCKET/$ROUTE" --endpoint-url "$R2_ENDPOINT" --content-type application/octet-stream --only-show-errors
-          echo "uploaded $FILE $IDX $ROUTE"
+          for component in route transit; do
+            PART=$(python3 -c "import json,sys;print((json.load(open(sys.argv[1])).get(sys.argv[2]) or {}).get('file',''))" "$E" "$component")
+            [ -z "$PART" ] || aws s3 cp "$RUNNER_TEMP/out/$PART" "s3://$BUCKET/$PART" --endpoint-url "$R2_ENDPOINT" --content-type application/octet-stream --only-show-errors
+          done
+          echo "uploaded components for $ID"
       - uses: actions/upload-artifact@v4
         with:
           name: pack-entry-${{ matrix.region.id }}
@@ -173,7 +181,7 @@ jobs:
 
   publish:
     needs: build
-    if: inputs.publish && !cancelled()
+    if: inputs.publish && success()
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -197,12 +205,12 @@ jobs:
       - name: Update the catalogue the app reads (keeps the previous version of each pack for devices mid-download)
         run: |
           set -euo pipefail
-          if [ -z "${BUCKET:-}" ] || [ -z "${AWS_ACCESS_KEY_ID:-}" ]; then echo "::warning::R2 not configured: catalogue not published."; exit 0; fi
           ls entries/*.entry.json >/dev/null 2>&1 || { echo "no packs were built"; exit 1; }
-          aws s3 cp "s3://$BUCKET/manifest.json" old.json --endpoint-url "$R2_ENDPOINT" --only-show-errors || echo '{"packs":[]}' > old.json
+          if ! aws s3api get-object --bucket "$BUCKET" --key manifest.json --endpoint-url "$R2_ENDPOINT" old.json > /dev/null 2> manifest-error.txt; then
+            if ! grep -q '(NoSuchKey)' manifest-error.txt; then cat manifest-error.txt >&2; exit 1; fi
+            echo '{"packs":[]}' > old.json
+          fi
           node pocket-hub/scripts/map-pack-tools.mjs merge --manifest old.json --out manifest.json entries/*.entry.json
           aws s3 cp manifest.json "s3://$BUCKET/manifest.json" --endpoint-url "$R2_ENDPOINT" --content-type application/json --cache-control 'max-age=60' --only-show-errors
           python3 -c "import json;[print('published:',p['id'],p['version'],round(p['bytes']/1048576),'MB',p['index']['places'],'places') for p in json.load(open('manifest.json'))['packs']]"
-          aws s3 ls "s3://$BUCKET/" --endpoint-url "$R2_ENDPOINT" | awk '{print $4}' > keys.txt
-          node pocket-hub/scripts/map-pack-tools.mjs prune --manifest manifest.json --previous old.json --keys keys.txt > stale.txt
-          while read -r k; do [ -n "$k" ] && aws s3 rm "s3://$BUCKET/$k" --endpoint-url "$R2_ENDPOINT" --only-show-errors && echo "removed old file $k"; done < stale.txt
+          # Keep older files available for devices resuming a download from a cached catalogue.

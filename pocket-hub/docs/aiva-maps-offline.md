@@ -30,10 +30,10 @@ The road graph covers:
 
 - **Route source:** offline routes come from the pack's road graph whenever no live router is reachable. After any failed request, the app treats itself as offline for 30 seconds, because some WebViews still report "online" in airplane mode.
 - **Rerouting:** works offline too.
-- **Voice:** spoken by the phone's own voices in the chosen language. Prompts are translated once online and cached.
+- **Voice:** spoken by the phone's own voices in the chosen language. Simplified Chinese prompts are bundled. Other non-English prompts can be translated and cached while online.
 - **Background GPS:** the native app keeps GPS running in the background (Android foreground service, iOS background location).
 
-## Data sources and licences (all free for commercial use)
+## Data sources and licences
 
 - **Map and roads:** OpenStreetMap contributors (ODbL), as Geofabrik daily extracts. Attribution is shown in the app.
 - **Map schema:** OpenMapTiles (CC-BY). The tiler is Planetiler (Apache-2.0); the map engine is MapLibre GL JS (BSD).
@@ -77,17 +77,20 @@ The road graph covers:
 | Cloudflare R2 bucket + API token | Publish country packs (the Essex test package works without it) | Free up to 10 GB; then about US$0.015/GB-month; no download fees | https://dash.cloudflare.com/?to=/:account/r2/overview |
 | Apple Developer Program | Install the native app on real iPhones (TestFlight) and publish it; needed for background navigation on iPhone | US$99/year | https://developer.apple.com/programs/enroll/ |
 | Google Play Console (optional) | Publish the native Android app (sideloading the test APK needs nothing) | US$25 once | https://play.google.com/console/signup |
-| Amap (高德) technical service licence (optional, China) | Licensed maps inside mainland China | ¥50,000/year basic, ¥100,000 advanced | https://lbs.amap.com (business: https://lbs.amap.com/upgrade#business) |
-| Baidu Maps technical service licence (optional, China) | Same, alternative to Amap | ¥50,000/year basic, ¥100,000 premium; 180 days free for verified start-ups | https://lbsyun.baidu.com/cashier/auth |
+| Mainland China map provider | Approved data and distribution rights | Obtain a quote covering offline use | https://lbs.amap.com / https://lbsyun.baidu.com |
 | Live traffic (optional) | Traffic and incidents online | Paid providers (e.g. TomTom, HERE); free tiers exist but are limited | approval needed |
 
-### Mainland China (Amap / Baidu)
+### Cloudflare R2 publishing
 
-- **Who can sign:** both licences are sold only to companies, and the platforms require Chinese company verification and a Chinese mobile number.
-- **Map content:** maps shown to users in China must carry a map review number (审图号). Using the provider's SDK and map display covers that; OSM-based packs do not.
-- **App stores:** distributing an app in Chinese app stores also needs ICP/app filing.
-- **Recommended route:** a Chinese partner or subsidiary signs the licence. Aiva then switches its map provider to Amap's SDK for users inside mainland China. The provider's coordinates are GCJ-02, so conversion code is needed where WGS-84 GPS is mixed in.
-- **Visitors:** OSM packs remain available for visitors who download before travelling. OSM coverage in China is thin outside the big cities.
+The Pages app uses the `MAP_PACKS` bucket binding. The S3 credentials belong only in the GitHub Actions publisher. In the repository's **Settings → Secrets and variables → Actions**, set `MAP_PACKS_BUCKET` under **Variables**, and enter the replacement Access Key ID and Secret Access Key under **Secrets** as `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`. The workflow also uses the existing `CLOUDFLARE_ACCOUNT_ID` secret. Use a Cloudflare R2 token scoped to Object Read & Write on the maps bucket. Production DNS does not need to be changed. Preview deployments ship the Essex test pack independently of the production bucket.
+
+Once the workflow is on the default branch, start with a small supported region and check its entry and a byte-range download against the catalogue's SHA-256. Retire the previous token after a successful verification and after checking for other consumers. The publisher retains old, versioned components for downloads that started using an older catalogue.
+
+### Mainland China
+
+The pack builder excludes mainland China from the public pipeline. Confirm an approved data source and written rights for offline downloads, search, routing and redistribution before enabling mainland coverage. The [State Council's map-management regulation](https://xzfg.moj.gov.cn/front/law/detail?LawID=421) covers map review and internet map services. Confirm applicable licensing and hosting requirements with the provider and local counsel.
+
+The app includes Simplified Chinese guidance prompts. A compatible installed device voice is needed for audio in airplane mode. Test mainland coverage and voice on physical phones when a compliant package is available.
 
 ## Limitations (honest list)
 
