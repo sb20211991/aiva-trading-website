@@ -47,7 +47,7 @@
      about CONFIG_POLL. */
   const CONFIG_POLL = 2 * 60000, CONFIG_TTL = 5 * 60000, VOICE_GRACE = 3000;
   const st = { config: null, configAt: 0, configChecking: null, filled: new Set(), session: 0, lastAt: 0, inflight: 0, scriptLoaded: false,
-    seen: new Set(), media: new Set(), voiceAt: 0, voicePoll: null };
+    seen: new Set(), media: new Set(), voiceAt: 0, voicePoll: null, client: '' };
   const readDay = () => { try { const d = JSON.parse(root.localStorage.getItem(STORE) || '{}'); return d.day === dayKey(Date.now()) ? d.n || 0 : 0; } catch { return 0; } };
   const bumpDay = () => { try { root.localStorage.setItem(STORE, JSON.stringify({ day: dayKey(Date.now()), n: readDay() + 1 })); } catch {} };
 
@@ -119,7 +119,7 @@
     st.scriptLoaded = true;
     const s = doc.createElement('script');
     s.async = true; s.crossOrigin = 'anonymous';
-    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(st.config.client);
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(st.client);
     doc.head.appendChild(s);
   }
 
@@ -189,7 +189,8 @@
        cap reached, Settings opened first) it is loaded here only for consent: no ad slot is requested and no limit
        is charged. The message opens when Google's consent API reports it is ready. */
     btn.onclick = () => {
-      if (!st.config || !st.config.client) return;
+      /* Works after ads are switched off too: people can still review or withdraw consent given earlier. */
+      if (!st.client) return;
       msg.hidden = false; msg.textContent = 'Opening your privacy choices…';
       let opened = false;
       const timer = root.setTimeout(() => { if (!opened) msg.textContent = 'Google\'s privacy message could not be loaded just now (it can be blocked by content blockers). Please try again later.'; }, 12000);
@@ -218,13 +219,13 @@
     if (st.configChecking) return st.configChecking;
     st.configChecking = fetchConfig().then((c) => {
       if (!c || !c.enabled) { st.config = c || { enabled: false }; st.configAt = Date.now(); removeAll(); return; }
-      st.config = c; st.configAt = Date.now(); update();
+      st.config = c; st.configAt = Date.now(); if (c.client) st.client = c.client; update();
     }, () => {}).finally(() => { st.configChecking = null; });
     return st.configChecking;
   }
 
   async function start() {
-    try { st.config = await fetchConfig(); st.configAt = Date.now(); } catch { st.config = null; }
+    try { st.config = await fetchConfig(); st.configAt = Date.now(); st.client = (st.config && st.config.client) || ''; } catch { st.config = null; }
     if (!st.config || !st.config.enabled) return;
     style(); privacyButton();
     const main = doc.querySelector('main') || doc.body;

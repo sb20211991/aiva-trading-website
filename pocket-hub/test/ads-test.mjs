@@ -133,4 +133,8 @@ async function page({ cfg, panel, recording = false, webdriver = false }) {
   assert.match(js, /speechSynthesis/, 'device speech is observed');
   assert.doesNotMatch(readFileSync(pub('aiva-voice.js'), 'utf8'), /AivaAds|aiva-ads/, 'the voice engine is not changed by ads');
 }
+{
+  const js = readFileSync(pub('aiva-ads.js'), 'utf8');
+  assert.match(js, /if \(!st\.client\) return;/, 'privacy choices stay available after ads are switched off');
+}
 console.log('ads-test: ok');
