@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Aiva Weather on aivatrading.uk: the page, links and permissions are in place, and the packaged Function runs the
+/* Aiva Weather on aivatrading.uk: the page, links and permissions are in place, and the website Function runs the
    same library as the app. Run after build:pages. Offline: no provider is contacted (the layers request needs none). */
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
@@ -20,12 +20,10 @@ assert.match(read('sitemap.xml'), /weather\.html/);
 assert.match(read('_headers'), /geolocation=\(self\)/, 'my-location needs geolocation on our own origin');
 assert.match(read('_headers'), /camera=\(\)/, 'other permissions unchanged');
 
-for (const f of ['weather.html', 'assets/aiva-weather.js', 'functions/api/weather/[[path]].js', 'functions/_lib/aiva-weather/weather.js', 'functions/_lib/aiva-weather/emergency.js'])
-  assert.ok(existsSync(join(out, f)), 'missing from upload: ' + f);
+for (const f of ['weather.html', 'assets/aiva-weather.js']) assert.ok(existsSync(join(out, f)), 'missing from upload: ' + f);
 assert.equal(readFileSync(join(out, 'assets/aiva-weather.js'), 'utf8'), read('pocket-hub/public/aiva-weather.js'), 'website and app must ship the same weather script');
-assert.equal(readFileSync(join(out, 'functions/_lib/aiva-weather/weather.js'), 'utf8'), read('pocket-hub/functions/_lib/weather.js'));
-
-const route = await import(pathToFileURL(join(out, 'functions/api/weather/[[path]].js')).href);
+// Wrangler bundles Functions from the repository's functions/ directory: the route must resolve from there.
+const route = await import(pathToFileURL(join(root, 'functions/api/weather/[[path]].js')).href);
 const r = await route.onRequestGet({ request: new Request('https://aivatrading.uk/api/weather/layers'), env: {} });
 assert.equal(r.status, 200);
 const d = await r.json();
