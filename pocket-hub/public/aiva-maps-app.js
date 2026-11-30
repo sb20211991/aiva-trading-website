@@ -653,7 +653,7 @@
   /* ---------- Offline areas ---------- */
   const GLYPH_RANGES = ['0-255', '256-511', '512-767', '768-1023', '1024-1279', '1280-1535', '1536-1791', '1792-2047', '8192-8447', '8448-8703', '64256-64511', '65024-65279', '65280-65535'];
   const MAX_TILES = 16000;
-  const ENGINE_FILES = ['/vendor/maplibre/maplibre-gl.js', '/vendor/maplibre/maplibre-gl.css', '/vendor/maplibre/mapbox-gl-rtl-text.js', '/aiva-maps-core.js', '/aiva-maps-app.js', '/'];
+  const ENGINE_FILES = ['/vendor/maplibre/maplibre-gl.js', '/vendor/maplibre/maplibre-gl.css', '/vendor/maplibre/mapbox-gl-rtl-text.js', '/aiva-maps-core.js', '/aiva-maps-packs.js', '/aiva-maps-app.js', '/'];
   async function offlineSheet() {
     await ensureMap();
     const b = S.map.getBounds(), bbox = [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()].map((v) => +v.toFixed(5)), n = C.tileCount(bbox, 0, 14);
@@ -669,7 +669,8 @@
     s.querySelectorAll('[data-up]').forEach((x) => (x.onclick = () => { const a = S.areas.find((y) => y.id === x.dataset.up); if (a) downloadArea(a.bbox, a); }));
   }
   /* Whole countries and regions: the manager from aiva-maps-packs.js inside the Maps sheet. Labels and icons need the
-     map's style, sprite and font files offline too, so those are saved (once) as soon as the sheet opens online. */
+     map's style, sprite and font files offline too, and Maps needs its engine, so those are saved as soon as the sheet
+     opens online. */
   async function packsSheet() {
     const s = sheet('<div id="amPk"></div>', t('countries'));
     PK.onChange(paintBadge);
@@ -677,7 +678,7 @@
     await PK.manager(s.querySelector('#amPk'), { t: (k, v) => (STR[k] ? t(k, v) : '') });
   }
   async function cacheStyleFiles(bbox, signal = AbortSignal.timeout(120000)) {
-    const extras = new Set([STYLE_URL.day, STYLE_URL.night]);
+    const extras = new Set([STYLE_URL.day, STYLE_URL.night, ...ENGINE_FILES.map((f) => new URL(f, location.origin).href)]);
     for (const th of ['day', 'night']) {
       const st = await (await getResource(STYLE_URL[th])).json();
       const sprites = typeof st.sprite === 'string' ? [st.sprite] : (st.sprite || []).map((x) => x.url);
