@@ -27,6 +27,12 @@ records or a translation, voice, booking or payment request is running, and show
    `app.aivatrading.uk`; preview deployments always stay in test mode.
 
 Optional limits: `AIVA_ADS_MAX_PER_SESSION` (default 3), `AIVA_ADS_MAX_PER_DAY` (12), `AIVA_ADS_MIN_GAP_SECONDS` (45).
-To switch everything off at once, set `AIVA_ADS_ENABLED = "false"`.
+To switch everything off at once, set `AIVA_ADS_ENABLED = "false"` and redeploy (Pages variables apply to the next
+deployment). Open apps re-check `/api/ads-config` every 2 minutes and when they come back to the foreground; once it
+says off, ads already on screen are removed. If the check cannot be reached for 5 minutes, no new ads are requested.
+
+The "Review ad privacy choices" button in Settings loads Google's consent message on request, even before any ad has
+been shown or after the daily limit; it never requests an ad slot or counts towards the limits. While Read aloud is
+playing (also after leaving Languages), ads are hidden and none are requested.
 
 Never click your own ads or ask anyone to. Revenue, RPM and invalid-traffic deductions are reported in AdSense.

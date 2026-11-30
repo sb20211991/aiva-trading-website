@@ -120,4 +120,17 @@ async function page({ cfg, panel, recording = false, webdriver = false }) {
   assert.doesNotMatch(html, /adsbygoogle|googlesyndication/, 'no hard-coded ad tag in the page');
   assert.doesNotMatch(readFileSync(pub('app.js'), 'utf8'), /adsbygoogle/);
 }
+// ---- Review fixes: consent on request, kill switch for open sessions, Read aloud playback counts as busy.
+{
+  const js = readFileSync(pub('aiva-ads.js'), 'utf8');
+  const r = onRequestGet({ request: new Request('https://app.aivatrading.uk/api/ads-config'), env: {} });
+  assert.equal(r.headers.get('Cache-Control'), 'no-store', 'the off switch must not be held in any cache');
+  assert.match(js, /CONSENT_API_READY/, 'consent opens when Google reports its consent API is ready');
+  assert.match(js, /showRevocationMessage/);
+  assert.match(js, /CONFIG_POLL = 2 \* 60000, CONFIG_TTL = 5 \* 60000/, 'config re-checked every 2 min; no new ads after 5 min unverified');
+  assert.match(js, /removeAll\(\)/, 'turning ads off removes ads already shown');
+  assert.match(js, /HTMLMediaElement/, 'audio playback (Read aloud) is observed');
+  assert.match(js, /speechSynthesis/, 'device speech is observed');
+  assert.doesNotMatch(readFileSync(pub('aiva-voice.js'), 'utf8'), /AivaAds|aiva-ads/, 'the voice engine is not changed by ads');
+}
 console.log('ads-test: ok');

@@ -5,7 +5,8 @@ import { adsConfig } from '../_lib/ads.js';
 export function onRequestGet({ request, env = {} }) {
   const body = adsConfig(env, new URL(request.url).hostname);
   return new Response(JSON.stringify(body), {
-    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=300' }
+    /* Never cached: open apps re-check this every couple of minutes, so switching ads off takes effect quickly. */
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
   });
 }
 

@@ -42,7 +42,12 @@
   const dayKey = (d) => new Date(d).toISOString().slice(0, 10);
   if (!doc) { root.AivaAds = { _test: { decide, dayKey, ALLOWED, BUSY_API } }; return; }
 
-  const st = { config: null, filled: new Set(), session: 0, lastAt: 0, inflight: 0, scriptLoaded: false, seen: new Set() };
+  /* Kill switch: the configuration is re-checked while the app is open. New ads are only requested while the last
+     successful check is recent (CONFIG_TTL); when the owner turns ads off, open sessions remove their ads within
+     about CONFIG_POLL. */
+  const CONFIG_POLL = 2 * 60000, CONFIG_TTL = 5 * 60000, VOICE_GRACE = 3000;
+  const st = { config: null, configAt: 0, configChecking: null, filled: new Set(), session: 0, lastAt: 0, inflight: 0, scriptLoaded: false,
+    seen: new Set(), media: new Set(), voiceAt: 0, voicePoll: null };
   const readDay = () => { try { const d = JSON.parse(root.localStorage.getItem(STORE) || '{}'); return d.day === dayKey(Date.now()) ? d.n || 0 : 0; } catch { return 0; } };
   const bumpDay = () => { try { root.localStorage.setItem(STORE, JSON.stringify({ day: dayKey(Date.now()), n: readDay() + 1 })); } catch {} };
 
@@ -61,17 +66,56 @@
     };
   }
 
+  /* Read aloud (Languages) plays through an off-screen Audio element or the device's speech engine and can keep
+     playing after the person leaves Languages. Both are observed here without changing the voice engine: from the
+     moment play() is called (including loading) until playback ends, plus a short grace between chunks. */
+  const markVoice = () => { st.voiceAt = Date.now(); };
+  const media = root.HTMLMediaElement && root.HTMLMediaElement.prototype;
+  if (media && typeof media.play === 'function') {
+    const origPlay = media.play;
+    media.play = function () {
+      const m = this, EVS = ['pause', 'ended', 'error', 'emptied', 'abort'];
+      const off = () => { if (!st.media.delete(m)) return; markVoice(); for (const ev of EVS) m.removeEventListener(ev, off); root.setTimeout(update, VOICE_GRACE + 50); };
+      if (!st.media.has(m)) { st.media.add(m); for (const ev of EVS) m.addEventListener(ev, off); }
+      markVoice(); update();
+      const r = origPlay.apply(m, arguments);
+      /* A refused play() (autoplay blocked, bad source) fires no pause event: release it here. */
+      if (r && typeof r.then === 'function') r.then(null, off);
+      return r;
+    };
+  }
+  const synthBusy = () => { const sy = root.speechSynthesis; return !!(sy && (sy.speaking || sy.pending)); };
+  if (root.speechSynthesis && typeof root.speechSynthesis.speak === 'function') {
+    const sy = root.speechSynthesis, origSpeak = sy.speak.bind(sy);
+    sy.speak = function (u) {
+      markVoice(); update();
+      /* Device speech has no global "finished" event: poll while it is speaking so ads come back afterwards. */
+      if (!st.voicePoll) st.voicePoll = root.setInterval(() => { if (synthBusy()) markVoice(); else if (Date.now() - st.voiceAt > VOICE_GRACE) { root.clearInterval(st.voicePoll); st.voicePoll = null; update(); } }, 1000);
+      return origSpeak(u);
+    };
+  }
+  const voiceBusy = () => {
+    /* Playing, or still loading shortly after play() was called. */
+    for (const m of st.media) if (!m.paused || (m.readyState < 3 && Date.now() - st.voiceAt < 20000)) return true;
+    if (synthBusy()) { markVoice(); return true; }
+    return Date.now() - st.voiceAt < VOICE_GRACE;
+  };
+
   const activePanel = () => (doc.querySelector('.panel.active') || {}).id || '';
   function busy() {
-    if (st.inflight > 0) return true;
+    if (st.inflight > 0 || voiceBusy()) return true;
     return !!doc.querySelector('.recording,[aria-pressed="true"].mic-start');
   }
-  const state = (panel) => ({ config: st.config, panel, busy: busy(), hidden: doc.visibilityState === 'hidden',
+  const fresh = () => !!(st.config && st.config.enabled && Date.now() - st.configAt < CONFIG_TTL);
+  const state = (panel) => ({ config: fresh() ? st.config : null, panel, busy: busy(), hidden: doc.visibilityState === 'hidden',
     webdriver: !!(root.navigator && root.navigator.webdriver), filled: st.filled, session: st.session, day: readDay(),
     lastAt: st.lastAt, now: Date.now() });
 
+  /* Google's consent API queue: created before the ad script so the CMP's ready signal is never missed. */
+  const fcQueue = () => { root.googlefc = root.googlefc || {}; root.googlefc.callbackQueue = root.googlefc.callbackQueue || []; return root.googlefc.callbackQueue; };
   function loadScript() {
     if (st.scriptLoaded) return;
+    fcQueue();
     st.scriptLoaded = true;
     const s = doc.createElement('script');
     s.async = true; s.crossOrigin = 'anonymous';
@@ -115,8 +159,14 @@
     }
   }, { threshold: 0.5 }) : null;
 
+  function removeAll() {
+    for (const box of doc.querySelectorAll('.aiva-ad')) { if (io) io.unobserve(box); box.remove(); }
+    st.seen.clear();
+  }
   function update() {
     if (!st.config || !st.config.enabled) return;
+    if (Date.now() - st.configAt > CONFIG_POLL) refreshConfig();
+    if (!fresh()) { for (const box of doc.querySelectorAll('.aiva-ad.on')) box.style.visibility = 'hidden'; return; }
     const b = busy();
     for (const box of doc.querySelectorAll('.aiva-ad.on')) box.style.visibility = b ? 'hidden' : '';
     const panel = activePanel();
@@ -135,12 +185,19 @@
     settings.appendChild(card);
     const btn = card.querySelector('#aivaAdChoices'), msg = card.querySelector('#aivaAdChoicesMsg');
     if (!btn || !msg) return;
+    /* Opens Google's consent message on request. If the ad script is not loaded yet (no ad shown this visit, daily
+       cap reached, Settings opened first) it is loaded here only for consent: no ad slot is requested and no limit
+       is charged. The message opens when Google's consent API reports it is ready. */
     btn.onclick = () => {
-      const fc = root.googlefc;
-      if (fc && fc.callbackQueue && typeof fc.showRevocationMessage === 'function') { fc.callbackQueue.push(fc.showRevocationMessage); msg.hidden = true; return; }
-      msg.hidden = false;
-      msg.textContent = st.scriptLoaded ? 'Your privacy choices will open here once Google\'s consent message has loaded. Please try again in a moment.'
-        : 'No ads have been shown on this device yet, so there is nothing to change. Your choices will appear here once ads are active.';
+      if (!st.config || !st.config.client) return;
+      msg.hidden = false; msg.textContent = 'Opening your privacy choices…';
+      let opened = false;
+      const timer = root.setTimeout(() => { if (!opened) msg.textContent = 'Google\'s privacy message could not be loaded just now (it can be blocked by content blockers). Please try again later.'; }, 12000);
+      fcQueue().push({ CONSENT_API_READY: () => {
+        const fc = root.googlefc;
+        if (fc && typeof fc.showRevocationMessage === 'function') { opened = true; root.clearTimeout(timer); msg.hidden = true; fc.showRevocationMessage(); }
+      } });
+      loadScript();
     };
   }
 
@@ -150,17 +207,30 @@
     doc.head.appendChild(s);
   }
 
+  async function fetchConfig() {
+    const AS = root.AbortSignal;
+    const res = await root.fetch('/api/ads-config', { cache: 'no-store', signal: AS && AS.timeout ? AS.timeout(8000) : undefined });
+    if (!res.ok) throw new Error('ads-config ' + res.status);
+    return res.json();
+  }
+  /* Re-check the owner's switch. Turned off: every ad is removed now. Unreachable: no new ads once CONFIG_TTL passes. */
+  function refreshConfig() {
+    if (st.configChecking) return st.configChecking;
+    st.configChecking = fetchConfig().then((c) => {
+      if (!c || !c.enabled) { st.config = c || { enabled: false }; st.configAt = Date.now(); removeAll(); return; }
+      st.config = c; st.configAt = Date.now(); update();
+    }, () => {}).finally(() => { st.configChecking = null; });
+    return st.configChecking;
+  }
+
   async function start() {
-    try {
-      const AS = root.AbortSignal;
-      const res = await root.fetch('/api/ads-config', { signal: AS && AS.timeout ? AS.timeout(8000) : undefined });
-      st.config = res.ok ? await res.json() : null;
-    } catch { st.config = null; }
+    try { st.config = await fetchConfig(); st.configAt = Date.now(); } catch { st.config = null; }
     if (!st.config || !st.config.enabled) return;
     style(); privacyButton();
     const main = doc.querySelector('main') || doc.body;
     new root.MutationObserver(update).observe(main, { subtree: true, attributes: true, attributeFilter: ['class', 'aria-pressed'] });
-    doc.addEventListener('visibilitychange', update);
+    doc.addEventListener('visibilitychange', () => { if (doc.visibilityState === 'visible') refreshConfig(); update(); });
+    root.setInterval(() => { if (doc.visibilityState !== 'hidden') refreshConfig(); }, CONFIG_POLL);
     // Re-checks slots waiting on the minimum gap; does nothing when every slot is filled or capped.
     root.setInterval(update, 15000);
     update();
