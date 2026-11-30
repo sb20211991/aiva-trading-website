@@ -64,8 +64,13 @@ const BASE = `http://127.0.0.1:${server.address().port}`;
 
 /* Chrome over the DevTools protocol. */
 const profile = await mkdtemp(path.join(tmpdir(), 'aiva-chrome-'));
-const chrome = spawn(CHROME, ['--headless=new', '--no-sandbox', '--disable-gpu', '--remote-debugging-port=0', `--user-data-dir=${profile}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
-const wsUrl = await new Promise((res, rej) => { let buf = ''; chrome.stderr.on('data', (d) => { buf += d; const m = /DevTools listening on (ws:\/\/\S+)/.exec(buf); if (m) res(m[1]); }); chrome.on('exit', () => rej(new Error('Chrome exited: ' + buf.slice(-400)))); setTimeout(() => rej(new Error('Chrome did not start')), 20000); });
+/* Chrome can be slow to start on a busy CI machine: up to 60 s, and one more try. */
+let chrome, wsUrl;
+for (let attempt = 1; attempt <= 2 && !wsUrl; attempt++) {
+  chrome = spawn(CHROME, ['--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--remote-debugging-port=0', `--user-data-dir=${profile}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+  try { wsUrl = await new Promise((res, rej) => { let buf = ''; chrome.stderr.on('data', (d) => { buf += d; const m = /DevTools listening on (ws:\/\/\S+)/.exec(buf); if (m) res(m[1]); }); chrome.on('exit', () => rej(new Error('Chrome exited: ' + buf.slice(-400)))); setTimeout(() => rej(new Error('Chrome did not start within 60 s')), 60000); }); }
+  catch (e) { console.log(`PACKS-E2E INFO Chrome start attempt ${attempt}: ${e.message}`); try { chrome.kill('SIGKILL'); } catch {} if (attempt === 2) throw e; }
+}
 const ws = new WebSocket(wsUrl); await new Promise((r) => ws.addEventListener('open', r, { once: true }));
 let seq = 0; const pending = new Map();
 const pageErrors = [];
