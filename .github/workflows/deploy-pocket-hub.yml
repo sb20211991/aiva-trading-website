@@ -58,7 +58,7 @@ jobs:
         run: |
           node scripts/verify-languages.mjs || echo "Language check unavailable, deploying with the original 14 languages"
       - name: Test
-        run: node test/ads-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs
+        run: node test/ads-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs
       # Provider keys live in repository secrets and are pushed to the Pages project here, so no key is ever written to
       # a file, a log or the repository. TfL's anonymous quota is metered per IP, and Cloudflare's shared egress is
       # frequently over it, so a free TfL app key is what makes London live boards reliable. The car rental gateway is
@@ -79,9 +79,13 @@ jobs:
           # Aiva Translate premium natural voice (optional). Without it the keyless neural voice and device voices are used.
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          # Aiva Weather (optional): Open-Meteo commercial API key (16-day forecasts, air quality, forecast maps) and WeatherAPI.com.
+          # Without them Aiva Weather uses MET Norway (free for commercial use) and labels what is not available.
+          OPEN_METEO_API_KEY: ${{ secrets.OPEN_METEO_API_KEY }}
+          WEATHERAPI_KEY: ${{ secrets.WEATHERAPI_KEY }}
         run: |
           set -euo pipefail
-          for name in TFL_APP_KEY RAIL_DATA_LDB_KEY CAR_RENTAL_GATEWAY_URL CAR_RENTAL_GATEWAY_KEY CAR_RENTAL_PROVIDER COINGECKO_API_KEY STRIPE_SECRET_KEY BITPAY_TOKEN BITPAY_ENV OPENAI_API_KEY GOOGLE_TTS_API_KEY; do
+          for name in TFL_APP_KEY RAIL_DATA_LDB_KEY CAR_RENTAL_GATEWAY_URL CAR_RENTAL_GATEWAY_KEY CAR_RENTAL_PROVIDER COINGECKO_API_KEY STRIPE_SECRET_KEY BITPAY_TOKEN BITPAY_ENV OPENAI_API_KEY GOOGLE_TTS_API_KEY OPEN_METEO_API_KEY WEATHERAPI_KEY; do
             value="${!name:-}"
             if [ -z "$value" ]; then echo "$name: not set in repository secrets, skipping"; continue; fi
             printf '%s' "$value" | npx --yes wrangler@4 pages secret put "$name" --project-name="$PROJECT" > /dev/null
@@ -174,6 +178,54 @@ jobs:
           curl -sf -m 30 -o "$RUNNER_TEMP/langs.json" "$U/api/hub-languages" && python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d['counts'];print('languages:',c,'providers',d['providers'],'verified',d['verifiedAt']);sys.exit(0 if c['text']>=14 and not d['signLanguage'] else 1)" "$RUNNER_TEMP/langs.json"
           for p in /aiva-langs.js /aiva-video.js; do code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U$p"); printf '%s %s\n' "$p" "$code"; [ "$code" = '200' ] || exit 1; done
           curl -sf -m 30 "$U/api/hub-stt?info=1" | head -c 300; echo
+          # Aiva Weather: the module is served and real provider replies come back through the deployed functions (London,
+          # Erbil, New York). Values are printed as evidence; a provider outage is reported, never replaced by invented data.
+          code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U/aiva-weather.js"); echo "/aiva-weather.js $code"; [ "$code" = '200' ] || exit 1
+          grep -q 'id="weather"' "$RUNNER_TEMP/app.html" && grep -q 'src="aiva-weather.js"' "$RUNNER_TEMP/app.html"
+          wx_api() {
+            curl -sf -m 40 -o "$RUNNER_TEMP/wx.json" "$U/api/weather/forecast?lat=$1&lon=$2&cc=$3" || return 1
+            python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d['current'];print('weather',sys.argv[2],'provider',d['provider']['name'],'temp',c['temp'],'C',c['condition'],'days',len(d['daily']),'tz',d['timezone'],'tried',[(a['provider'],a['ok']) for a in d['attempts']]);sys.exit(0 if c['temp'] is not None and len(d['daily'])>=7 else 1)" "$RUNNER_TEMP/wx.json" "$3"
+          }
+          retry 'weather forecast London' 3 wx_api 51.507 -0.128 gb || echo 'weather providers unreachable from the edge right now'
+          retry 'weather forecast Erbil' 2 wx_api 36.191 44.009 iq || true
+          retry 'weather forecast New York' 2 wx_api 40.713 -74.006 us || true
+          for q in 'observations?lat=51.507&lon=-0.128' 'alerts?lat=51.507&lon=-0.128&cc=gb&regions=England|London' 'alerts?lat=40.713&lon=-74.006&cc=us' 'search?q=Guangzhou' 'storms' 'layers' 'air?lat=51.5&lon=-0.13'; do
+            # Downloaded to a file first: piping into head would close the pipe early and, under pipefail, fail the step.
+            code=$(curl -s -m 40 -o "$RUNNER_TEMP/wxq.json" -w '%{http_code}' "$U/api/weather/$q" || echo 000)
+            printf 'weather %s -> HTTP %s ' "${q%%\?*}" "$code"; head -c 400 "$RUNNER_TEMP/wxq.json" 2>/dev/null || true; echo
+          done
+          # Map tiles: every satellite/radar layer the app offers must answer with an image (informational evidence).
+          curl -s -m 30 -o "$RUNNER_TEMP/wxlayers.json" "$U/api/weather/layers" || true
+          python3 - "$RUNNER_TEMP/wxlayers.json" > "$RUNNER_TEMP/tiles.txt" <<'PY' || true
+          import json, math, sys
+          # One tile at zoom 3 from the centre of each part's coverage box (or Europe/Atlantic when unbounded).
+          def tile(lat, lon, z=3):
+              n = 2 ** z; x = int((lon + 180) / 360 * n)
+              y = int((1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n)
+              return z, min(n - 1, x), min(n - 1, y)
+          for l in json.load(open(sys.argv[1]))['layers']:
+              for p in l['parts']:
+                  b = (p.get('boxes') or [[20, -40, 60, 40]])[0]
+                  z, x, y = tile((b[0] + b[2]) / 2, (b[1] + b[3]) / 2)
+                  name = p['url'].split('/best/')[1].split('/')[0] if '/best/' in p['url'] else l['id']
+                  print(l['id'] + ':' + name, p['url'].replace('{z}', str(z)).replace('{x}', str(x)).replace('{y}', str(y)))
+          PY
+          while read -r id tile; do
+            res=$(curl -s -m 30 -o /dev/null -w '%{http_code} %{content_type}' "$tile" || echo '000 -')
+            echo "map tile $id -> $res"
+          done < "$RUNNER_TEMP/tiles.txt"
+          # What NASA GIBS publishes for the geostationary infrared layers (matrix set and latest time), as evidence.
+          curl -s -m 60 -o "$RUNNER_TEMP/gibs.xml" 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/WMTSCapabilities.xml' || true
+          python3 - "$RUNNER_TEMP/gibs.xml" <<'PY' || true
+          import re, sys
+          x = open(sys.argv[1], encoding='utf-8', errors='replace').read()
+          for blk in re.findall(r'<Layer>.*?</Layer>', x, re.S):
+              ident = re.search(r'<ows:Identifier>([^<]+)</ows:Identifier>', blk)
+              if ident and re.search(r'Band13_Clean_Infrared$', ident.group(1)):
+                  tms = re.findall(r'<TileMatrixSet>([^<]+)</TileMatrixSet>', blk)
+                  vals = re.findall(r'<Value>([^<]+)</Value>', blk)
+                  print('gibs layer', ident.group(1), tms, 'latest', vals[-1][-60:] if vals else None)
+          PY
                     U="$U" python3 ../scripts/pocket-hub-health.py
       # Apple Pay on Aiva's own Stripe account: register app.aivatrading.uk as a payment method domain (Stripe serves
       # the Apple Pay domain verification itself; the association file is also hosted under /.well-known). Idempotent,
