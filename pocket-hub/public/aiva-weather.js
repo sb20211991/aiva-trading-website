@@ -667,7 +667,7 @@
           else try { const d = await api('stations', { bbox: box.join(',') }, 300e3); if (my === M.reqSeq) M.stations = d.stations; } catch (e) { M.stationsMsg = e.message; }
         } else M.stations = null;
         if (gr && M.layers?.grid.available) {
-          try { const d = await api('grid', { bbox: box.join(','), kind: DATA_LAYERS[gr].g, hour: M.gridHour }, 900e3); if (my === M.reqSeq) M.grid = { ...d, box }; } catch (e) { M.grid = null; M.note.textContent = e.message; }
+          try { const d = await api('grid', { bbox: box.join(','), kind: DATA_LAYERS[gr].g, hour: M.gridHour }, 900e3); if (my === M.reqSeq) M.grid = { ...d, box: Array.isArray(d.box) && d.box.length === 4 ? d.box : box }; } catch (e) { M.grid = null; M.note.textContent = e.message; }
         } else M.grid = null;
         if (my === M.reqSeq) { legend(); drawCanvas(); drawMarkers(); }
       }, 450);
@@ -815,7 +815,14 @@
         <div class="aw-scroll" style="display:flex;gap:8px;margin-top:10px">${(inRange ? f.daily.filter((d) => d.date >= depart).slice(0, 7) : days).map((d) => `<div class="aw-cell" style="min-width:86px;text-align:center${d.date === depart ? ';outline:2px solid var(--aw-accent)' : ''}"><small>${esc(dayLbl(d.date))}</small>${icon(d.condition, true, 34)}<b>${temp(d.max)}</b> <span class="aw-mini">${temp(d.min)}</span><em>${d.pop === null ? '' : '💧' + Math.round(d.pop) + '%'}</em></div>`).join('')}</div>
         ${depart && !inRange ? `<p class="aw-mini">${esc(t('beyond', { n: f.daily.length }))}</p>` : ''}<p class="aw-mini">${esc(t('model'))}</p>
         <button type="button" class="aw-btn" data-go="weather" id="awDestOpen">${esc(t('open'))} →</button></div>`;
-      $('awDestOpen').addEventListener('click', () => { if (root) { load(p); MAP.focus(p, 8); } });
+      /* Add the destination's administrative areas (same reverse lookup as "My location"), so official warnings that
+         name only the region (no boundary published) can still be matched to it. */
+      $('awDestOpen').addEventListener('click', async () => {
+        if (!root) return;
+        let q = p;
+        try { const r = await api('place', { lat: p.lat, lon: p.lon }, 864e5); q = { ...p, admin: r.admin || '', country: r.country || '', cc: r.cc || p.cc, regions: [...(r.regions || []), p.name].filter(Boolean) }; } catch {}
+        load(q); MAP.focus(q, 8);
+      });
     } catch (e) { if (my === destSeq) card.innerHTML = `<div class="aw-card"><h3 class="aw-h3">🌦️ ${esc(t('destination'))}</h3><p class="aw-mini">${esc(e.message)}</p></div>`; }
   }
 

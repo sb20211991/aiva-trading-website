@@ -193,6 +193,20 @@ const omReply = () => {
   }
   assert.equal(capContains({ areaDesc: 'x' }, 1, 1), null);
 }
+// Alerts cache: two points in the same 0.01° cell on opposite sides of a warning boundary each get their own answer.
+{
+  const store = new Map();
+  globalThis.caches = { default: { match: async (r) => (store.has(r.url) ? new Response(store.get(r.url)) : undefined), put: async (r, res) => { store.set(r.url, await res.text()); } } };
+  const future = new Date(now + 864e5).toISOString();
+  /* Boundary at longitude -3.8875: 51.918,-3.886 is inside, 51.919,-3.889 is outside. */
+  const feed = { warnings: [{ uuid: 'wales-rain', alert: { info: [{ language: 'en-GB', event: 'Rain', headline: 'Amber rain', severity: 'Severe', expires: future,
+    area: [{ areaDesc: 'Wales', polygon: '51.5,-3.8875 52.5,-3.8875 52.5,-3.0 51.5,-3.0 51.5,-3.8875' }] }] } }] };
+  const f = stub([['meteoalarm', reply(feed)], ['gdacs', reply({ features: [] })]]);
+  const q = (lat, lon) => weatherHandler(req(`/api/weather/alerts?lat=${lat}&lon=${lon}&cc=gb&regions=Powys`), {}, f, true).then((r) => r.json());
+  const outside = await q(51.919, -3.889), inside = await q(51.918, -3.886);
+  assert.equal(outside.alerts[0].matched, false); assert.equal(inside.alerts[0].matched, true, 'a cached neighbour never decides another point');
+  delete globalThis.caches;
+}
 // GDACS hazards near the place only; storms merge NHC and GDACS without duplicates.
 {
   const g = reply({ features: [
@@ -236,6 +250,10 @@ const omReply = () => {
   let last; for (let i = 0; i < 21; i++) last = await weatherHandler(visitor(`bbox=40,${-10 + i * 0.01},60,10&kind=temperature`), keyEnv, gridStub, false);
   assert.equal(last.status, 429); assert.equal(calls.length, 20);
   assert.equal((await weatherHandler(visitor('bbox=40,-10,60,10&kind=bogus'), keyEnv, gridStub, false)).status, 400);
+  /* The reply names the bounds that were actually sampled, so the map draws each sample where it belongs. */
+  const aligned = await weatherHandler(new Request('https://app.aivatrading.uk/api/weather/grid?bbox=51.23,-0.71,51.81,0.33&kind=temperature', { headers: { 'CF-Connecting-IP': '192.0.2.44' } }), keyEnv, gridStub, false);
+  const ad = await aligned.json(); assert.deepEqual(ad.box, [51, -1, 52, 0.5]); assert.equal(ad.points.length, 81);
+  assert.ok(ad.points.every((pt) => pt.lat > 51 && pt.lat < 52 && pt.lon > -1 && pt.lon < 0.5));
   const seen = [];
   const g1 = await grid([40, -10, 60, 10], 'wind', { env: { OPEN_METEO_API_KEY: 'k' }, n: 2, fetcher: stub([['customer-api', reply([1, 2, 3, 4].map((v) => ({ hourly: { time: ['2026-11-30T07:00'], wind_speed_10m: [v * 10], wind_direction_10m: [90] } })))]], seen) });
   assert.equal(g1.points.length, 4); assert.equal(g1.points[3].value, 40); assert.equal(g1.model, true); assert.match(seen[0].url, /latitude=45,45,55,55/);

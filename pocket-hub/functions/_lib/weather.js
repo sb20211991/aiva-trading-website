@@ -579,7 +579,7 @@ export async function grid(box, kind, { env = {}, fetcher = fetch, n = 9, hourOf
   const list = Array.isArray(d) ? d : [d];
   const points = list.map((p, i) => ({ lat: lats[i], lon: lons[i], value: num(p?.hourly?.[v]?.[hourOffset]), dir: kind === 'wind' ? num(p?.hourly?.wind_direction_10m?.[hourOffset]) : undefined }))
     .filter((p) => p.value !== null);
-  return { available: true, kind, n, points, time: list[0]?.hourly?.time?.[hourOffset] ? list[0].hourly.time[hourOffset] + 'Z' : null, source: 'Open-Meteo', model: true };
+  return { available: true, kind, n, box: [s, w, nn, e], points, time: list[0]?.hourly?.time?.[hourOffset] ? list[0].hourly.time[hourOffset] + 'Z' : null, source: 'Open-Meteo', model: true };
 }
 
 /* ---------- HTTP handlers ---------- */
@@ -663,7 +663,8 @@ export async function weatherHandler(request, env = {}, fetcher = fetch, useCach
     if (action === 'air') return json(await memo(`aq-${lat}-${lon}`, 1800, () => airQuality(lat, lon, { env, fetcher })), 200, 900);
     if (action === 'alerts') {
       const regions = (url.searchParams.get('regions') || '').split('|').map((s) => s.trim()).filter(Boolean).slice(0, 6);
-      const out = await memo(`al-${cc}-${lang}-${lat.toFixed(2)}-${lon.toFixed(2)}-${encodeURIComponent(regions.join('|')).slice(0, 120)}`, 300, () => alertsFor(lat, lon, { fetcher, cc, regions, lang }));
+      /* Keyed on the exact (3-decimal) point that is classified against warning boundaries, never a coarser cell. */
+      const out = await memo(`al2-${cc}-${lang}-${lat}-${lon}-${encodeURIComponent(regions.join('|')).slice(0, 120)}`, 300, () => alertsFor(lat, lon, { fetcher, cc, regions, lang }));
       return json({ ...out, fetched: new Date().toISOString() }, 200, 120);
     }
     if (action === 'forecast') {
