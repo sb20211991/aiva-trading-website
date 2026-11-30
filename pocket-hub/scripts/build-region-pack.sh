@@ -12,8 +12,8 @@ mkdir -p "$WORK" "$OUT"; cd "$WORK"
 [ -f planetiler.jar ] || gh release download "${PLANETILER_VERSION:-v0.10.2}" -R onthegomap/planetiler -p planetiler.jar
 [ -x pmtiles ] || { gh release download "${PMTILES_VERSION:-v1.31.2}" -R protomaps/go-pmtiles -p '*Linux_x86_64.tar.gz' --clobber && tar xzf go-pmtiles*_Linux_x86_64.tar.gz pmtiles; }
 command -v osmium >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool >/dev/null; }
-curl -fL --retry 6 --retry-all-errors --retry-delay 10 -s -o region.osm.pbf "$PBF"
-curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 "$PBF.md5" | awk '{print $1"  region.osm.pbf"}' | md5sum -c -
+curl -fL --retry 12 --retry-all-errors --retry-delay 30 --connect-timeout 30 -s -o region.osm.pbf "$PBF"
+curl -fsSL --retry 12 --retry-all-errors --retry-delay 30 --connect-timeout 30 "$PBF.md5" | awk '{print $1"  region.osm.pbf"}' | md5sum -c -
 echo "== $ID: $(du -h region.osm.pbf | cut -f1) of OpenStreetMap data"
 t=$(date +%s)
 java -Xmx"${JAVA_GB:-11}"g -jar planetiler.jar --osm-path=region.osm.pbf --output=region.pmtiles --download --force --maxzoom=14 \
@@ -33,7 +33,7 @@ if [ -n "$GTFS" ]; then
   rm -rf gtfs; mkdir gtfs; DIRS=(); n=0
   for U in $GTFS; do
     n=$((n + 1))
-    if curl -fL --retry 6 --retry-all-errors --retry-delay 10 -s -o "gtfs/$n.zip" "$U" && unzip -q -o "gtfs/$n.zip" -d "gtfs/$n"; then DIRS+=("gtfs/$n"); echo "timetable feed $n: $(du -h "gtfs/$n.zip" | cut -f1) from $U"
+    if curl -fL --retry 12 --retry-all-errors --retry-delay 30 --connect-timeout 30 -s -o "gtfs/$n.zip" "$U" && unzip -q -o "gtfs/$n.zip" -d "gtfs/$n"; then DIRS+=("gtfs/$n"); echo "timetable feed $n: $(du -h "gtfs/$n.zip" | cut -f1) from $U"
     else echo "::warning::timetable download failed ($U): skipped"; fi
   done
   if [ ${#DIRS[@]} -gt 0 ]; then
