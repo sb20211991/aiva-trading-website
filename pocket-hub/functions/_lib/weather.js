@@ -30,7 +30,10 @@ export const WEATHERAPI = 'https://api.weatherapi.com/v1/forecast.json';
 export const AWC_METAR = 'https://aviationweather.gov/api/data/metar';
 export const NWS = 'https://api.weather.gov';
 export const METEOALARM = 'https://feeds.meteoalarm.org/api/v1/warnings/feeds-';
-export const GDACS = 'https://www.gdacs.org/gdacsapi/api/events/geteventlist/MAP';
+/* GDACS documented search API (GDACS API quick start): current events of every hazard type from the last 14 days. */
+export const GDACS = 'https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH';
+export const gdacsUrl = (now = new Date()) => `${GDACS}?eventlist=EQ;TC;FL;VO;DR;WF&fromdate=${new Date(now.getTime() - 14 * 864e5).toISOString().slice(0, 10)}`
+  + `&todate=${now.toISOString().slice(0, 10)}&alertlevel=green;orange;red`;
 export const NHC = 'https://www.nhc.noaa.gov/CurrentStorms.json';
 
 const H = { 'User-Agent': WEATHER_UA };
@@ -441,7 +444,7 @@ export async function meteoAlarm(cc, regions, lang, fetcher) {
 const GDACS_RADIUS = { TC: 1200, EQ: 400, FL: 300, VO: 250, WF: 150, DR: 500, TS: 800 };
 const GDACS_NAMES = { TC: 'Tropical cyclone', EQ: 'Earthquake', FL: 'Flood', VO: 'Volcanic activity', WF: 'Wildfire', DR: 'Drought', TS: 'Tsunami' };
 export async function gdacsEvents(fetcher) {
-  const d = await get(GDACS, fetcher, 12000);
+  const d = await get(gdacsUrl(), fetcher, 15000);
   return (d?.features || []).map((f) => {
     const p = f.properties || {}, g = f.geometry || {};
     const [lon, lat] = g.type === 'Point' && Array.isArray(g.coordinates) ? g.coordinates : [num(p.longitude), num(p.latitude)];

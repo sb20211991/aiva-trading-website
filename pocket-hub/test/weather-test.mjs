@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import {
   weatherHandler, forecast, metNorway, openMeteo, weatherApi, fromWmo, fromMetSymbol, fromWeatherApi, apparentTemperature, sunTimes,
-  timezoneFor, parseMetar, observationsNear, alertsFor, storms, mapLayers, grid, geocode, CONDITIONS, METEOALARM_COUNTRIES, providerOrder
+  timezoneFor, gdacsUrl, parseMetar, observationsNear, alertsFor, storms, mapLayers, grid, geocode, CONDITIONS, METEOALARM_COUNTRIES, providerOrder
 } from '../functions/_lib/weather.js';
 
 const reply = (body, status = 200) => new Response(typeof body === 'string' ? body : JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
@@ -176,6 +176,7 @@ const omReply = () => {
     { geometry: { type: 'Point', coordinates: [130, 15] }, properties: { eventtype: 'TC', eventid: 4, alertlevel: 'Green', name: 'FUNG-WONG', iscurrent: 'true' } }] });
   const a = await alertsFor(36.19, 44.01, { fetcher: stub([['gdacs', g]]), cc: 'iq' });
   assert.equal(a.alerts.length, 1); assert.match(a.alerts[0].headline, /Earthquake.*Orange/); assert.ok(a.alerts[0].distanceKm < 100);
+  assert.match(gdacsUrl(new Date('2026-11-30T08:00:00Z')), /geteventlist\/SEARCH\?eventlist=EQ;TC;FL;VO;DR;WF&fromdate=2026-11-16&todate=2026-11-30&alertlevel=green;orange;red$/);
   const s = await storms(stub([['nhc.noaa.gov', reply({ activeStorms: [{ id: 'al132026', name: 'Melissa', classification: 'HU', intensity: '120', pressure: '950', latitudeNumeric: 20.2, longitudeNumeric: -60.3, movementDir: 290, movementSpeed: 12, publicAdvisory: { url: 'https://www.nhc.noaa.gov/text/MIATCPAT3.shtml' } }] })], ['gdacs', g]]));
   assert.deepEqual(s.storms.map((x) => x.name), ['Melissa', 'FUNG-WONG']); assert.equal(s.storms[0].windKt, 120);
 }
