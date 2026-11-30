@@ -33,6 +33,8 @@
   const STR = {
     search: 'Search places or ask Aiva', mic: 'Voice search', go: 'Search', locate: 'My location', layers: 'Map settings', offline: 'Offline maps', d3: '3D view', full: 'Full screen',
     live: 'Live', offlineMap: 'Offline map', downloaded: 'Downloaded area', directions: 'Directions', start: 'Start', preview: 'Preview drive', end: 'End', from: 'From', to: 'To',
+    planRoute: 'Plan a route', findRoute: 'Find route', editRoute: 'Edit route', chooseStops: 'Choose a start and destination from the search results.',
+    offlineRoutePlaces: 'Search within your downloaded map areas.', noRouteGps: 'Your location is unavailable. Search for a starting point instead.',
     myLocation: 'My location', mapCentre: 'Map centre', car: 'Drive', bike: 'Cycle', foot: 'Walk', routes: 'Routes', steps: 'Steps', fastest: 'Fastest', alt: 'Alternative',
     noRoute: 'No route found.', liveRoute: 'Live route · FOSSGIS OSRM · OpenStreetMap', offlineRoute: 'Offline route, calculated on this device from downloaded map data. One-way streets are respected; turn restrictions, live traffic and closures are not known.',
     searching: 'Searching…', routing: 'Finding routes…', noResults: 'No places found.', liveSearch: 'Live search · OpenStreetMap', offlineSearch: 'Offline search in downloaded areas',
@@ -259,6 +261,10 @@
   .am-navbar[hidden]{display:none}.am-navbar b{font-size:18px}
   .am-speed{min-width:58px;height:58px;border-radius:50%;border:4px solid #1c2b4e;display:grid;place-items:center;font-weight:900;background:#fff;color:#1c2b4e;line-height:1;text-align:center;font-size:18px}
   .am-prog{height:6px;background:#e8ebf0;border-radius:6px;overflow:hidden;margin-top:8px}.am-prog i{display:block;height:100%;background:#2f7bf6;width:0}
+  .am-planner{display:grid;gap:8px}
+  .am-endpoint{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:end}
+  .am-endpoint label{display:grid;gap:4px;font-weight:700}.am-endpoint input{width:100%;min-width:0;min-height:44px;padding:8px;border:1px solid #929fb3;border-radius:10px;font:inherit;font-size:16px;background:transparent;color:inherit}
+  .am-endpoint-results{max-height:150px;overflow:auto}.am-endpoint-results:empty{display:none}
   .am-field{display:flex;flex-direction:column;gap:4px;margin:8px 0}.am-field select{padding:9px;border-radius:10px;border:1px solid #dbe1eb;min-height:42px}
   .am-me{width:22px;height:22px;border-radius:50%;background:#2f7bf6;border:3px solid #fff;box-shadow:0 0 0 6px #2f7bf633}
   .am-pin{font-size:24px;filter:drop-shadow(0 2px 2px #0005);cursor:pointer}
@@ -276,7 +282,7 @@
       <div class="am-top">
         <form class="am-search" id="amForm" role="search"><input id="amQ" type="search" autocomplete="off" enterkeyhint="search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}">
           <button type="button" class="am-ib" id="amMic" aria-label="${esc(t('mic'))}">🎤</button><button type="submit" class="am-ib" aria-label="${esc(t('go'))}">🔎</button></form>
-        <div class="am-chips" id="amChips">${CHIPS.map((id) => { const c = C.CATEGORIES.find((x) => x.id === id); return `<button type="button" class="am-chip" data-cat="${id}">${c.icon} ${esc(t('cat_' + id) !== 'cat_' + id ? t('cat_' + id) : c.label)}</button>`; }).join('')}</div>
+        <div class="am-chips" id="amChips"><button type="button" class="am-chip" id="amPlan">🧭 ${esc(t('planRoute'))}</button>${CHIPS.map((id) => { const c = C.CATEGORIES.find((x) => x.id === id); return `<button type="button" class="am-chip" data-cat="${id}">${c.icon} ${esc(t('cat_' + id) !== 'cat_' + id ? t('cat_' + id) : c.label)}</button>`; }).join('')}</div>
       </div>
       <div class="am-badge" id="amBadge" aria-live="polite">● ${esc(t('live'))}</div>
       <div class="am-ctl">
@@ -512,17 +518,89 @@
     S.map.getSource('am-route').setData({ type: 'FeatureCollection', features: S.routes.map((r, i) => ({ type: 'Feature', properties: { i, sel: i === S.sel, offline: !!r.offline }, geometry: { type: 'LineString', coordinates: r.coords } })) });
   }
   function selectRoute(i) { S.sel = i; S.route = S.routes[i]; drawRoutes(); routeSheet(); }
-  async function directions(to, mode = S.set.mode) {
+  function routePlanner(initialFrom = null, initialTo = null, error = '') {
+    const field = (key) => `<form class="am-endpoint" data-endpoint="${key}">
+      <label>${esc(t(key))}<input type="search" name="place" value="${esc(picked[key]?.label || '')}" autocomplete="off" enterkeyhint="search" required></label>
+      <button type="submit" class="am-btn light">${esc(t('go'))}</button></form>
+      <div class="am-endpoint-results" data-results="${key}" aria-live="polite"></div>`;
+    const named = (p) => p && { ...p, label: p.name || p.label || t('myLocation') };
+    const picked = { from: named(initialFrom), to: named(initialTo) };
+    const result = sheet(`<h4>${esc(t('planRoute'))}</h4><div class="am-planner">
+      ${field('from')}<div><button type="button" class="am-btn light" data-use-gps>${esc(t('myLocation'))}</button></div>
+      ${field('to')}
+      <label class="am-field"><select data-route-mode aria-label="${esc(t('directions'))}">${['car', 'foot', 'bike'].map((mode) => `<option value="${mode}"${mode === S.set.mode ? ' selected' : ''}>${esc(t(mode))}</option>`).join('')}</select></label>
+      <div class="mini" role="status" data-route-status>${esc(error || (mapOffline() ? t('offlineRoutePlaces') : ''))}</div>
+      <button type="button" class="am-btn gold" data-find-route>${esc(t('findRoute'))}</button></div>`, t('planRoute'));
+    const status = result.querySelector('[data-route-status]');
+    const fieldFrom = result.querySelector('[data-endpoint="from"]');
+    const epochs = { from: 0, to: 0 };
+    const active = () => status.isConnected && !result.hidden;
+    for (const form of result.querySelectorAll('[data-endpoint]')) {
+      const key = form.dataset.endpoint;
+      const input = form.elements.place, list = result.querySelector(`[data-results="${key}"]`);
+      input.oninput = () => { picked[key] = null; epochs[key]++; list.textContent = ''; status.textContent = ''; };
+      form.onsubmit = async (event) => {
+        event.preventDefault();
+        const query = input.value.trim();
+        if (!query) return;
+        const epoch = ++epochs[key];
+        picked[key] = null;
+        list.textContent = t('searching');
+        try {
+          const { results } = await findPlaces(query);
+          if (!active() || epochs[key] !== epoch) return;
+          const choices = results.slice(0, 6);
+          list.innerHTML = choices.map((place, index) => `<button type="button" class="am-li" data-choice="${index}"><span><b>${esc(place.name)}</b><small>${esc(place.label || '')}</small></span></button>`).join('');
+          if (!choices.length) list.textContent = t('noResults');
+          list.querySelectorAll('[data-choice]').forEach((button) => {
+            button.onclick = () => {
+              picked[key] = named(choices[Number(button.dataset.choice)]);
+              input.value = picked[key].label;
+              list.textContent = '';
+              status.textContent = '';
+              input.focus();
+            };
+          });
+        } catch {
+          if (active() && epochs[key] === epoch) list.textContent = t('noResults');
+        }
+      };
+    }
+    result.querySelector('[data-use-gps]').onclick = async () => {
+      const epoch = ++epochs.from;
+      const list = result.querySelector('[data-results="from"]');
+      list.textContent = '';
+      picked.from = null;
+      status.textContent = t('searching');
+      const fix = await locate(8000);
+      if (!active() || epoch !== epochs.from) return;
+      status.textContent = fix ? '' : t('noRouteGps');
+      if (!fix) return;
+      picked.from = { ...fix, label: t('myLocation') };
+      fieldFrom.elements.place.value = picked.from.label;
+    };
+    result.querySelector('[data-find-route]').onclick = () => {
+      if (!picked.from || !picked.to) { status.textContent = t('chooseStops'); return; }
+      directions(picked.to, result.querySelector('[data-route-mode]').value, picked.from);
+    };
+  }
+  async function directions(to, mode = S.set.mode, origin = null) {
     await ensureMap();
     S.dest = to; S.set.mode = mode; saveSettings();
-    sheet(`<p>${esc(t('routing'))}</p>`);
-    let from = S.here || (await locate(8000));
-    let fromLabel = t('myLocation');
-    if (!from) { from = center(); fromLabel = t('mapCentre'); }
-    S.origin = { ...from, label: fromLabel };
+    const loading = sheet(`<p>${esc(t('routing'))}</p>`).querySelector('p');
+    const from = origin || S.here || (await locate(8000));
+    const start = from ? { ...from, label: from.label || t('myLocation') } : { ...center(), label: t('mapCentre') };
+    if (!loading.isConnected || loading.parentElement.hidden) return;
+    S.origin = start;
     try {
-      S.routes = await getRoutes(from, to, mode); S.sel = 0; S.route = S.routes[0];
-    } catch (e) { S.routes = []; drawRoutes(); return sheet(`<h4>${esc(t('directions'))}</h4><p>${esc(e.message)}</p>`); }
+      const routes = await getRoutes(start, to, mode);
+      if (!loading.isConnected || loading.parentElement.hidden) return;
+      S.routes = routes; S.sel = 0; S.route = routes[0];
+    } catch (e) {
+      if (!loading.isConnected || loading.parentElement.hidden) return;
+      S.routes = []; S.route = null; drawRoutes();
+      return routePlanner(start, to, e.message);
+    }
     clearMarkers(); pin(to, '🏁');
     drawRoutes();
     const lib = window.maplibregl, bb = new lib.LngLatBounds(); S.route.coords.forEach((c) => bb.extend(c));
@@ -535,10 +613,11 @@
     const opts = S.routes.map((x, i) => `<button type="button" class="am-li" data-r="${i}" aria-pressed="${i === S.sel}"><span>${i === S.sel ? '🔵' : '⚪'}</span><span><b>${C.formatDuration(x.duration)} · ${distLabel(x.distance)}</b><small>${esc(i === 0 ? t('fastest') : t('alt'))}${x.summary ? ' · ' + esc(x.summary) : ''}</small></span></button>`).join('');
     const steps = r.steps.map((st) => `<li>${esc(instructionText(st))}${st.distance ? ` <small>· ${distLabel(st.distance)}</small>` : ''}${st.lanes ? ` <span aria-label="${esc(t('lanes'))}">${C.laneGlyphs(st.lanes).map((l) => (l.valid ? `<b>${l.glyph}</b>` : `<span style="opacity:.4">${l.glyph}</span>`)).join(' ')}</span>` : ''}</li>`).join('');
     const s = sheet(`<h4>🧭 ${esc(to.name)}</h4><div class="mini">${esc(t('from'))}: ${esc(S.origin?.label || '')}</div>
-      <div class="am-row"><div class="am-seg" role="group">${modes}</div></div>${opts}
+      <div class="am-row"><div class="am-seg" role="group">${modes}</div><button type="button" class="am-btn light" data-edit-route>${esc(t('editRoute'))}</button></div>${opts}
       <div class="am-row"><button type="button" class="am-btn gold" id="amGo">▶ ${esc(t('start'))}</button><button type="button" class="am-btn light" id="amSim">${esc(t('preview'))}</button></div>
       <details><summary>${esc(t('steps'))} (${r.steps.length})</summary><ol style="padding-inline-start:20px;line-height:1.6">${steps}</ol></details><div class="am-src">${esc(r.source)}</div>`, t('directions'));
-    s.querySelectorAll('[data-mode]').forEach((b) => (b.onclick = () => directions(to, b.dataset.mode)));
+    s.querySelectorAll('[data-mode]').forEach((b) => (b.onclick = () => directions(to, b.dataset.mode, S.origin)));
+    s.querySelector('[data-edit-route]').onclick = () => routePlanner(S.origin, to);
     if (PK) { s.querySelector('.am-seg')?.insertAdjacentHTML('beforeend', `<button type="button" data-transit>🚌 ${esc(t('transit'))}</button>`); s.querySelector('[data-transit]').onclick = () => transitSheet(to); }
     s.querySelectorAll('[data-r]').forEach((b) => (b.onclick = () => selectRoute(+b.dataset.r)));
     el('amGo').onclick = () => startNav(false);
@@ -909,6 +988,7 @@
   }
   function bindUI() {
     el('amForm').onsubmit = (e) => { e.preventDefault(); runQuery(el('amQ').value); };
+    el('amPlan').onclick = () => routePlanner();
     el('amChips').onclick = (e) => { const b = e.target.closest('[data-cat]'); if (b) nearby(b.dataset.cat); };
     el('amLocate').onclick = async () => { const p = await locate(); if (p) S.map?.flyTo({ center: [p.lon, p.lat], zoom: 16 }); else sheet(`<p>${esc(t('noGps'))}</p>`); };
     el('am3d').onclick = () => { const on = S.map.getPitch() < 20; S.map.easeTo({ pitch: on ? 60 : 0, bearing: on ? S.map.getBearing() || -20 : 0, zoom: on ? Math.max(S.map.getZoom(), 16) : S.map.getZoom(), duration: 700 }); el('am3d').setAttribute('aria-pressed', String(on)); };
