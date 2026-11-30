@@ -105,7 +105,7 @@
     const res = await getResource(url, abort?.signal);
     if (params.type === 'json') {
       const data = await res.json();
-      if (Array.isArray(data.tiles)) { if (/openfreemap\.org\/planet/.test(url) || /openfreemap/.test(data.tiles[0])) { S.tileTemplate = data.tiles[0]; store.set('tile-template', S.tileTemplate); } data.tiles = data.tiles.map(viaProtocol); }
+      if (Array.isArray(data.tiles)) { if (url === 'https://tiles.openfreemap.org/planet') { S.tileTemplate = data.tiles[0]; store.set('tile-template', S.tileTemplate); } data.tiles = data.tiles.map(viaProtocol); }
       return { data };
     }
     if (res.status === 204) return { data: new ArrayBuffer(0) };
@@ -135,6 +135,9 @@
     const res = await getResource(STYLE_URL[theme]);
     const style = JSON.parse(JSON.stringify(await res.json()));
     for (const src of Object.values(style.sources || {})) {
+      /* Day and night styles must read the same tiles, so one download serves both (the night style points at
+         OpenFreeMap's mirror, "backup_planet"). */
+      if (src.url && /^https:\/\/tiles\.openfreemap\.org\/backup_planet\b/.test(src.url)) src.url = 'https://tiles.openfreemap.org/planet';
       if (src.url) src.url = viaProtocol(src.url);
       if (Array.isArray(src.tiles)) src.tiles = src.tiles.map(viaProtocol);
     }

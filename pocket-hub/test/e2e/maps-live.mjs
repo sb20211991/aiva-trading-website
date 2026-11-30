@@ -84,7 +84,8 @@ try {
   catch (e) { reloaded = false; log('airplane mode: app reloads from the device', false, { error: String(e).slice(0, 160) }); }
   if (reloaded) {
     await page.waitForTimeout(3000);
-    log('airplane mode: app reloads and map renders from the device', (await page.locator('#amBadge').innerText()).includes('Offline'), { ms: since(t), colours: await page.evaluate(PIXELS), badge: await page.locator('#amBadge').innerText() });
+    const colours = await page.evaluate(PIXELS);
+    log('airplane mode: app reloads and map renders from the device', (await page.locator('#amBadge').innerText()).includes('Offline') && colours > 3, { ms: since(t), colours, theme: await page.evaluate(() => AivaMaps._state.styleTheme), badge: await page.locator('#amBadge').innerText() });
     t = performance.now(); await page.fill('#amQ', 'Charing Cross'); await page.press('#amQ', 'Enter'); await page.waitForSelector('#amSheet .am-li', { timeout: 20000 });
     log('airplane mode: place search', (await sheet()).includes('Offline search'), { ms: since(t), first: (await page.locator('#amSheet .am-li').first().innerText()).slice(0, 80) });
     for (const mode of ['car', 'foot']) {
@@ -93,6 +94,11 @@ try {
     }
     t = performance.now(); await page.click('[data-cat=pharmacy]'); await page.waitForFunction(() => document.querySelector('#amSheet')?.innerText.includes('Nearby'), null, { timeout: 20000 });
     log('airplane mode: nearby pharmacies', (await page.locator('#amSheet .am-li').count()) > 0, { ms: since(t), found: await page.locator('#amSheet .am-li').count() });
+    /* Night style offline too (both styles must read the downloaded tiles). */
+    await page.click('#amSet'); await page.selectOption('select[data-k=theme]', 'night'); await page.waitForTimeout(3000);
+    const nightColours = await page.evaluate(PIXELS);
+    await page.selectOption('select[data-k=theme]', 'day'); await page.waitForTimeout(3000);
+    log('airplane mode: day and night maps both render', nightColours > 3 && (await page.evaluate(PIXELS)) > 3, { nightColours });
   }
   await ctx.setOffline(false);
 } catch (e) { log('unexpected failure', false, { error: String(e).slice(0, 300) }); }
