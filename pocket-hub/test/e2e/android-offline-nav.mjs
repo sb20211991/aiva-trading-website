@@ -46,7 +46,9 @@ try {
   for (const p of ['ACCESS_FINE_LOCATION', 'ACCESS_COARSE_LOCATION', 'POST_NOTIFICATIONS']) { try { adb('shell', 'pm', 'grant', PKG, 'android.permission.' + p); } catch {} }
   adb('shell', 'cmd', 'connectivity', 'airplane-mode', 'disable'); geo(...GRAYS);
   launch(); const url = await connect(); await cdp('Runtime.enable');
-  log('native app opens Aiva', await until('window.AivaMaps && window.AivaMapPacks && window.Capacitor', 180000), { url, native: await js('return !!window.Capacitor?.isNativePlatform?.()'), bgPlugin: await js('return !!window.Capacitor?.Plugins?.BackgroundGeolocation') });
+  const opened = await until('window.AivaMaps && window.AivaMapPacks && window.Capacitor', 180000);
+  log('native app opens Aiva', opened, { url, native: await js('return !!window.Capacitor?.isNativePlatform?.()'), bgPlugin: await js('return !!window.Capacitor?.Plugins?.BackgroundGeolocation'), page: await js(`return { href: location.href, title: document.title, ready: document.readyState, maps: !!document.getElementById('maps'), scripts: [...document.scripts].length }`) });
+  if (!opened) throw new Error('the app did not start');
 
   /* 1. Online: open Maps, download the Essex package, save the engine and map styles. */
   await js(`document.querySelector('[data-go="maps"]').click(); return true`);
