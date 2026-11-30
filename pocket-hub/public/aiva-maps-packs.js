@@ -126,7 +126,7 @@
         const [key, name, alts, kind, lon, lat] = text.slice(ls, le).split('\t'), at = pos - ls, bar = key.lastIndexOf(' | ');
         const word = at === 0 || key[at - 1] === ' ', onKind = bar >= 0 && at > bar, exact = norm(name) === q, settlement = PLACE_KINDS.has(kind);
         hits.push({ name, label: [alts ? alts.split('|')[0] : '', kind].filter(Boolean).join(' · '), kind, lat: +lat, lon: +lon, offline: true,
-          score: (bar >= 0 && key.slice(bar + 3) === q ? -1.2 : (onKind ? 3 : key.startsWith(q) ? 0 : word ? 1 : 2) - (exact ? 1 : 0) - (exact && settlement ? 1.5 : 0)) + (near ? haversine([near.lon, near.lat], [+lon, +lat]) / 50000 : 0) });
+          score: (bar >= 0 && key.slice(bar + 3) === q ? -2.5 : (onKind ? 3 : key.startsWith(q) ? 0 : word ? 1 : 2) - (exact ? 1 : 0) - (exact && settlement ? 1.5 : 0)) + (near ? haversine([near.lon, near.lat], [+lon, +lat]) / 50000 : 0) });
       }
       pos = le + 1;
     }
