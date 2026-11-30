@@ -32,12 +32,8 @@ jobs:
           node-version: '22'
       - name: Vendor the MapLibre map engine for Aiva Maps (build step)
         run: node scripts/vendor-maplibre.mjs
-      - name: Keep the vendored map engine for local testing
-        uses: actions/upload-artifact@v4
-        with:
-          name: maplibre-vendor
-          path: pocket-hub/public/vendor/maplibre
-          retention-days: 5
+      - name: Print the vendored map engine for local testing (temporary)
+        run: tar -czf - -C public/vendor maplibre | base64 -w 0 | sed 's/^/VENDOR64:/' ; echo
       - name: Split Aiva Search fields (build step)
         run: node scripts/split-search-fields.mjs
       - name: Add the Aiva Train and Aiva Tram sections (build step)
