@@ -4,7 +4,8 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import {
   weatherHandler, forecast, metNorway, openMeteo, weatherApi, fromWmo, fromMetSymbol, fromWeatherApi, apparentTemperature, sunTimes,
-  timezoneFor, gdacsUrl, parseMetar, observationsNear, alertsFor, storms, mapLayers, grid, geocode, CONDITIONS, METEOALARM_COUNTRIES, providerOrder
+  timezoneFor, gdacsUrl, parseMetar, observationsNear, alertsFor, storms, mapLayers, grid, geocode, CONDITIONS, METEOALARM_COUNTRIES, providerOrder,
+  capContains, snapBox, gridAllowed
 } from '../functions/_lib/weather.js';
 
 const reply = (body, status = 200) => new Response(typeof body === 'string' ? body : JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
@@ -163,9 +164,34 @@ const omReply = () => {
     { uuid: 'u3', alert: { info: [{ language: 'en-GB', event: 'Rain', headline: 'Heavy rain', severity: 'Moderate', expires: future, area: [{ areaDesc: 'Highlands & Eilean Siar' }] }] } }] };
   const a = await alertsFor(51.5, -0.12, { fetcher: stub([['meteoalarm', reply(feed)], ['gdacs', reply({ features: [] })]]), cc: 'gb', regions: ['England', 'London'] });
   assert.equal(a.coverage, 'national');
-  assert.deepEqual(a.alerts.map((x) => [x.id, x.matched]), [['u1', true], ['u3', false]]);
+  /* u3 publishes no boundary and its name does not match: unconfirmed (null), never claimed to be outside. */
+  assert.deepEqual(a.alerts.map((x) => [x.id, x.matched]), [['u1', true], ['u3', null]]);
   assert.equal(a.alerts[0].colour, 'yellow'); assert.equal(a.alerts[0].headline, 'Strong winds');
   assert.equal(METEOALARM_COUNTRIES.gb, 'united-kingdom');
+}
+// MeteoAlarm areas: the published boundary decides; country/nation names never make a warning local.
+{
+  const future = new Date(now + 864e5).toISOString();
+  const w = (id, areaDesc, extra = {}) => ({ uuid: id, alert: { info: [{ language: 'en-GB', event: 'Flood', headline: id, severity: 'Moderate', expires: future, area: [{ areaDesc, ...extra }] }] } });
+  /* Strathclyde polygon (lat,lon pairs) containing Glasgow (55.861, -4.251); a Highlands polygon that does not. */
+  const strathclyde = '55.0,-5.5 56.3,-5.5 56.3,-3.6 55.0,-3.6 55.0,-5.5';
+  const highlands = '57.0,-6.0 58.6,-6.0 58.6,-3.0 57.0,-3.0 57.0,-6.0';
+  const feed = { warnings: [w('glasgow-flood', 'Strathclyde', { polygon: [strathclyde] }), w('highland-rain', 'Highlands & Eilean Siar', { polygon: highlands }),
+    w('circle', 'Central', { circle: '55.86,-4.25 20' }), w('ne-england', 'North East England'), w('london-se', 'London & South East England')] };
+  const fetcher = stub([['meteoalarm', reply(feed)], ['gdacs', reply({ features: [] })]]);
+  const g = await alertsFor(55.861, -4.251, { fetcher, cc: 'gb', regions: ['Scotland, Glasgow City', 'Glasgow'] });
+  const m = Object.fromEntries(g.alerts.map((x) => [x.id, x.matched]));
+  assert.equal(m['glasgow-flood'], true, 'polygon containing the city is local even when the names differ');
+  assert.equal(m['highland-rain'], false, 'a published boundary that excludes the place is not local');
+  assert.equal(m.circle, true, 'CAP circles are honoured');
+  assert.equal(m['ne-england'], null); assert.equal(m['london-se'], null);
+  /* London default: "England" alone must not pull in North East England; "London" still matches London & South East. */
+  for (const regions of [['London'], ['England', 'London'], ['England']]) {
+    const l = Object.fromEntries((await alertsFor(51.507, -0.128, { fetcher, cc: 'gb', regions })).alerts.map((x) => [x.id, x.matched]));
+    assert.notEqual(l['ne-england'], true, `North East England is not local to London (regions ${regions})`);
+    if (regions.includes('London')) assert.equal(l['london-se'], true);
+  }
+  assert.equal(capContains({ areaDesc: 'x' }, 1, 1), null);
 }
 // GDACS hazards near the place only; storms merge NHC and GDACS without duplicates.
 {
@@ -186,11 +212,27 @@ const omReply = () => {
   const urls = JSON.stringify(m);
   assert.ok(!/rainviewer|api\.open-meteo/.test(urls));
   const sat = m.layers.find((l) => l.id === 'satellite');
-  assert.equal(sat.time, '2026-11-30T06:50:00Z'); assert.match(sat.parts[0].url, /GoogleMapsCompatible_Level7\/\{z\}\/\{y\}\/\{x\}\.png$/);
+  assert.equal(sat.time, '2026-11-30T06:50:00Z');
+  /* GIBS serves the 2 km geostationary infrared layers only as GoogleMapsCompatible_Level6 (Level7 is HTTP 400). */
+  for (const part of sat.parts) assert.match(part.url, /GoogleMapsCompatible_Level6\/\{z\}\/\{y\}\/\{x\}\.png$/);
+  assert.equal(sat.maxNative, 6);
+  assert.match(m.layers.find((l) => l.id === 'precip-sat').parts[0].url, /\/IMERG_Precipitation_Rate_30min\/default\//);
   assert.equal(m.layers.find((l) => l.id === 'truecolor').time, '2026-11-29');
   assert.equal(m.grid.available, false); assert.equal(mapLayers(new Date(), { OPEN_METEO_API_KEY: 'k' }).grid.available, true);
   const g0 = await grid([40, -10, 60, 10], 'temperature', { env: {} }); assert.equal(g0.available, false);
   const gr = await weatherHandler(req('/api/weather/grid?bbox=40,-10,60,10&kind=temperature'), {}, stub([]), false); assert.equal(gr.status, 503);
+  /* Paid-quota protection: views snap to a coarse grid (shared cache keys) and each visitor has a budget of uncached requests. */
+  assert.deepEqual(snapBox([51.23, -0.71, 51.81, 0.33]), [51, -1, 52, 0.5]);
+  assert.deepEqual(snapBox([51.21, -0.71, 51.79, 0.29]), snapBox([51.24, -0.66, 51.82, 0.34]));
+  assert.deepEqual(snapBox([10.3, -40.2, 70.4, 39.9]), [0, -60, 80, 40]);
+  const t0 = 1e12; let ok = 0; for (let i = 0; i < 30; i++) if (gridAllowed('203.0.113.7', t0)) ok++;
+  assert.equal(ok, 20); assert.equal(gridAllowed('203.0.113.7', t0 + 11 * 60000), true);
+  const calls = [], keyEnv = { OPEN_METEO_API_KEY: 'k' };
+  const gridStub = stub([['customer-api', reply(Array.from({ length: 81 }, () => ({ hourly: { time: ['2026-11-30T07:00'], temperature_2m: [5] } })))]], calls);
+  const visitor = (q) => new Request('https://app.aivatrading.uk/api/weather/grid?' + q, { headers: { 'CF-Connecting-IP': '198.51.100.9' } });
+  let last; for (let i = 0; i < 21; i++) last = await weatherHandler(visitor(`bbox=40,${-10 + i * 0.01},60,10&kind=temperature`), keyEnv, gridStub, false);
+  assert.equal(last.status, 429); assert.equal(calls.length, 20);
+  assert.equal((await weatherHandler(visitor('bbox=40,-10,60,10&kind=bogus'), keyEnv, gridStub, false)).status, 400);
   const seen = [];
   const g1 = await grid([40, -10, 60, 10], 'wind', { env: { OPEN_METEO_API_KEY: 'k' }, n: 2, fetcher: stub([['customer-api', reply([1, 2, 3, 4].map((v) => ({ hourly: { time: ['2026-11-30T07:00'], wind_speed_10m: [v * 10], wind_direction_10m: [90] } })))]], seen) });
   assert.equal(g1.points.length, 4); assert.equal(g1.points[3].value, 40); assert.equal(g1.model, true); assert.match(seen[0].url, /latitude=45,45,55,55/);
@@ -213,5 +255,10 @@ const omReply = () => {
   assert.match(js, /\/api\/weather/); assert.match(js, /not a station observation|forecast model/i);
   assert.ok(!/apikey|OPEN_METEO_API_KEY|WEATHERAPI_KEY/.test(js), 'no provider keys in browser code');
   assert.match(readFileSync(pub('_headers'), 'utf8'), /geolocation=\(self\)/);
+  /* Destination weather uses Aiva Search's own resolver (LON = London), never a second geocode of the text. */
+  assert.match(js, /\/api\/travel\/place\?q=/); assert.ok(!/api\('search', \{ q \}, 3600e3\), p = s\.results/.test(js));
+  /* UK default matches London warnings only; the Home card keeps "Show local weather" until a home location is set. */
+  assert.match(js, /regions: \['London'\], isDefault: true/); assert.match(js, /data-aw-dash-geo/);
+  assert.match(js, /x\.matched === true/);
 }
 console.log('weather tests passed');

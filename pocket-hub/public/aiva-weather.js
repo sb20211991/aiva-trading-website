@@ -23,6 +23,8 @@
       noStation: 'No reporting weather station within 60 km in the last 3 hours.', hourly: 'Next 48 hours', daily: '{n}-day forecast', today: 'Today',
       air: 'Air quality', airNone: 'Air-quality data is not connected yet. It will appear here once Aiva’s licensed air-quality source is switched on.',
       alerts: 'Weather warnings', noAlerts: 'No active warnings from {s} for this area.', alertsFailed: 'Could not reach {s} just now. Check the official service before travelling.',
+      alertsUnsure: '{n} warning(s) from {s} are in force elsewhere in the country, and the official area does not say whether it includes this place. Open them below to check the area.',
+      alertsOther: 'Other warnings from {s}',
       alertsGlobal: 'Official national warnings for this country are not connected yet — check the local meteorological service. Global hazards (GDACS) were checked: none nearby.',
       until: 'until', from: 'from', official: 'Official details', saved: 'Saved places', save: 'Save place', saveDone: 'Saved', remove: 'Remove', compare: 'Compare saved places',
       compareEmpty: 'Save places with ☆ to compare their weather side by side.', place: 'Place', hiLo: 'High / low', map: 'World weather map', updated: 'Updated {t}',
@@ -107,7 +109,7 @@
     return ok(store.get('aiva-weather-lang', null)) || ok(site) || ok(document.documentElement.lang) || ok(navigator.language) || 'en';
   };
   /* UK by default: London until the customer picks a place, saves one or allows their location. Nothing else is preloaded. */
-  const UK_DEFAULT = { name: 'London', admin: 'England', country: 'United Kingdom', cc: 'GB', lat: 51.507, lon: -0.128, tz: 'Europe/London', isDefault: true };
+  const UK_DEFAULT = { name: 'London', admin: 'England', country: 'United Kingdom', cc: 'GB', lat: 51.507, lon: -0.128, tz: 'Europe/London', regions: ['London'], isDefault: true };
   const S = {
     lang: pickLang(), units: store.get('aiva-weather-units', null) || (/^en-US|^en-LR|^my/.test(navigator.language || '') ? 'f' : 'c'),
     wind: store.get('aiva-weather-wind', null), theme: store.get('aiva-weather-theme', 'auto'),
@@ -326,32 +328,46 @@
     }, (err) => { if (st) st.textContent = err.code === 1 ? t('locDenied') : t('locNone'); }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 });
   }
 
-  /* Load everything for a place. Each part fails on its own, with its own honest message. */
+  /* Load everything for a place. Each part fails on its own, with its own honest message, and every result is
+     kept with the place it was asked for: a stale forecast is only reused for that same place. */
+  const samePlace = (a, b) => !!a && !!b && Math.abs(a.lat - b.lat) < 0.005 && Math.abs(a.lon - b.lon) < 0.005;
   async function load(p, { force = false } = {}) {
     if (!p || !root) return;
+    const changed = !samePlace(S.place, p);
     S.place = p; store.set('aiva-weather-place', p);
+    /* Without a home location the Home card follows the chosen place, so its Open button never brings back an older one. */
+    if (changed && !store.get('aiva-weather-home', null)) renderDash();
     const my = ++S.seq;
-    if (!S.data || S.data.place !== p || force) { $('awNow').innerHTML = `<div class="aw-card"><div class="aw-sk" style="width:40%"></div><div class="aw-sk" style="height:60px;width:60%"></div><div class="aw-sk"></div></div>`; }
+    const same = !!S.data && samePlace(S.data.place, p);
+    if (!same || force) { $('awNow').innerHTML = `<div class="aw-card"><div class="aw-sk" style="width:40%"></div><div class="aw-sk" style="height:60px;width:60%"></div><div class="aw-sk"></div></div>`; }
+    if (!same) { $('awAlerts').innerHTML = $('awAir').innerHTML = ''; }
     const age = force ? 0 : 120e3;
     const fc = api('forecast', fcParams(p), age);
     const obs = api('observations', { lat: p.lat, lon: p.lon }, age).catch((e) => ({ error: e.message }));
     const regions = (p.regions || [p.admin, p.name]).filter(Boolean).join('|');
     const al = api('alerts', { lat: p.lat, lon: p.lon, cc: p.cc || '', regions }, age).catch((e) => ({ error: e.message }));
     const aq = api('air', { lat: p.lat, lon: p.lon }, age).catch(() => ({ available: false, reason: 'provider-error' }));
-    try {
-      const forecast = await fc; if (my !== S.seq) return;
+    let forecast = null, fcError = null;
+    try { forecast = await fc; } catch (e) { fcError = e; }
+    if (my !== S.seq) return;
+    if (forecast) {
       S.data = { place: p, forecast, obs: null, alerts: null, air: null, at: new Date().toISOString() }; S.lastOk = S.data.at;
       renderNow(); renderHourly(); renderDaily(); renderSources();
       $('awStatus').textContent = '';
-    } catch (e) {
-      if (my !== S.seq) return;
-      if (S.data?.place === p) $('awStatus').textContent = t('stale', { t: hm(new Date().toISOString(), null), u: hm(S.lastOk, null) });
-      else { $('awNow').innerHTML = `<div class="aw-card"><b>${esc(placeName(p))}</b><p class="aw-mini">${esc(e.message || t('error'))}</p></div>`; $('awHourly').innerHTML = $('awDaily').innerHTML = ''; }
+    } else if (same && S.data.forecast) {
+      /* Same place: keep the last good forecast on screen and say how old it is. */
+      $('awStatus').textContent = t('stale', { t: hm(new Date().toISOString(), null), u: hm(S.lastOk, null) });
+    } else {
+      /* New place: no forecast to show, but its warnings, observations and air quality still load below. */
+      S.data = { place: p, forecast: null, obs: null, alerts: null, air: null, at: new Date().toISOString() };
+      $('awNow').innerHTML = `<div class="aw-card"><b>${esc(placeName(p))}</b><p class="aw-mini">${esc(fcError?.message || t('error'))}</p></div>`;
+      $('awHourly').innerHTML = $('awDaily').innerHTML = '';
     }
     const [o, a, q] = await Promise.all([obs, al, aq]);
-    if (my !== S.seq || !S.data) return;
+    if (my !== S.seq || !S.data || !samePlace(S.data.place, p)) return;
     S.data.obs = o; S.data.alerts = a; S.data.air = q;
-    renderNow(); renderAlerts(); renderAir();
+    if (S.data.forecast) renderNow();
+    renderAlerts(); renderAir();
     MAP.pin(p);
     schedule();
   }
@@ -371,7 +387,7 @@
   }
 
   function renderNow() {
-    const d = S.data; if (!d) return;
+    const d = S.data; if (!d || !d.forecast) return;
     const f = d.forecast, c = f.current, today = f.daily[0] || {};
     const station = Array.isArray(d.obs?.stations) ? d.obs.stations[0] : null;
     const cell = (k, v, note) => `<div class="aw-cell"><small>${esc(t(k))}</small><b>${v}</b>${note ? `<em>${esc(note)}</em>` : ''}</div>`;
@@ -437,14 +453,17 @@
     const a = S.data?.alerts, box = $('awAlerts'); if (!box) return;
     if (!a) { box.innerHTML = ''; return; }
     if (a.error) { box.innerHTML = `<div class="aw-card"><h3 class="aw-h3">⚠️ ${esc(t('alerts'))}</h3><p class="aw-mini">${esc(t('alertsFailed', { s: 'Aiva alerts' }))}</p></div>`; return; }
-    const local = a.alerts.filter((x) => x.matched !== false), other = a.alerts.filter((x) => x.matched === false);
+    /* matched: true = the authority's area covers this place; null = not confirmed either way; false = outside. */
+    const local = a.alerts.filter((x) => x.matched === true), unsure = a.alerts.filter((x) => x.matched === null || x.matched === undefined),
+      other = [...unsure, ...a.alerts.filter((x) => x.matched === false)];
     const one = (x) => `<div class="aw-alert ${esc(x.severity)} ${esc(x.colour || '')}"><b>${esc(x.headline)}</b><span class="aw-mini">${esc(x.area)}${x.onset ? ' · ' + esc(t('from')) + ' ' + esc(fmt(x.onset, { weekday: 'short', hour: '2-digit', minute: '2-digit' })) : ''}${x.expires ? ' · ' + esc(t('until')) + ' ' + esc(fmt(x.expires, { weekday: 'short', hour: '2-digit', minute: '2-digit' })) : ''}${x.distanceKm ? ' · ' + esc(dist(x.distanceKm)) : ''}</span>
       ${x.description || x.instruction ? `<details><summary>${esc(x.event || '')}</summary>${esc(x.description)}${x.instruction ? '\n\n' + esc(x.instruction) : ''}</details>` : ''}
       <div class="aw-mini">${esc(x.source)}${x.sender ? ' · ' + esc(x.sender) : ''}${x.link ? ` · <a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer">${esc(t('official'))} ↗</a>` : ''}</div></div>`;
     let status = '';
-    if (!local.length) status = a.coverage === 'national' ? t('noAlerts', { s: a.authority }) : a.coverage === 'failed' ? t('alertsFailed', { s: a.authority }) : t('alertsGlobal');
+    if (!local.length) status = a.coverage === 'failed' ? t('alertsFailed', { s: a.authority }) : unsure.length ? t('alertsUnsure', { n: unsure.length, s: a.authority || 'GDACS' })
+      : a.coverage === 'national' ? t('noAlerts', { s: a.authority }) : t('alertsGlobal');
     box.innerHTML = `<div class="aw-card"><h3 class="aw-h3">⚠️ ${esc(t('alerts'))}<span class="aw-mini">${esc(t('updated', { t: hm(a.fetched, null) }))}</span></h3>${local.map(one).join('')}
-      ${status ? `<p class="aw-mini" style="margin:0">${esc(status)}</p>` : ''}${other.length ? `<details class="aw-mini"><summary>${other.length} × ${esc(a.authority || '')}</summary>${other.map(one).join('')}</details>` : ''}</div>`;
+      ${status ? `<p class="aw-mini" style="margin:0">${esc(status)}</p>` : ''}${other.length ? `<details class="aw-mini"${!local.length && unsure.length ? ' open' : ''}><summary>${esc(t('alertsOther', { s: a.authority || 'GDACS' }))} (${other.length})</summary>${other.map(one).join('')}</details>` : ''}</div>`;
   }
 
   function renderAir() {
@@ -716,6 +735,20 @@
   })();
 
   /* ---------- Dashboard card (app home) ---------- */
+  /* Asks for the device location only after an explicit tap, then makes it the home location. */
+  function dashLocate(card) {
+    const note = card.querySelector('[data-aw-dash-note]');
+    if (!navigator.geolocation) { if (note) note.textContent = t('locNone'); return; }
+    if (note) note.textContent = t('locating');
+    navigator.geolocation.getCurrentPosition(async (pos) => {
+      const lat = Math.round(pos.coords.latitude * 1000) / 1000, lon = Math.round(pos.coords.longitude * 1000) / 1000;
+      let q = { name: `${lat}, ${lon}`, lat, lon, cc: '', mine: true };
+      try { q = { ...(await api('place', { lat, lon }, 864e5)), lat, lon, mine: true }; } catch {}
+      try { q.tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch {}
+      store.set('aiva-weather-home', q); renderDash(q);
+    }, (err) => { if (note) note.textContent = err.code === 1 ? t('locDenied') : t('locNone'); }, { timeout: 15000, maximumAge: 600000 });
+  }
+  let dashSeq = 0;
   async function renderDash(pIn) {
     const home = $('home'); if (!home || $('weather')?.contains(home)) return;
     let card = $('awDash');
@@ -724,32 +757,28 @@
       const anchor = home.querySelector('.section-head'); home.insertBefore(card, anchor || null);
     }
     applyTheme(card); applyLang(card);
-    const p = pIn || store.get('aiva-weather-home', null) || store.get('aiva-weather-place', null) || UK_DEFAULT;
-    if (!p) {
-      card.innerHTML = `<div class="aw-card aw-dash"><span style="font-size:34px">🌦️</span><div style="flex:1"><b>${esc(t('title'))}</b><div class="aw-mini">${esc(t('dashboardHint'))}</div></div>
-        <button type="button" class="aw-btn gold" id="awDashGeo">📍 ${esc(t('show'))}</button><button type="button" class="aw-btn" data-go="weather">${esc(t('open'))} →</button></div>`;
-      $('awDashGeo').onclick = () => {
-        if (!navigator.geolocation) return;
-        navigator.geolocation.getCurrentPosition(async (pos) => {
-          const lat = Math.round(pos.coords.latitude * 1000) / 1000, lon = Math.round(pos.coords.longitude * 1000) / 1000;
-          let q = { name: `${lat}, ${lon}`, lat, lon, cc: '', mine: true };
-          try { q = { ...(await api('place', { lat, lon }, 864e5)), lat, lon, mine: true }; } catch {}
-          try { q.tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch {}
-          store.set('aiva-weather-home', q); renderDash(q);
-        }, (err) => { card.querySelector('.aw-mini').textContent = err.code === 1 ? t('locDenied') : t('locNone'); }, { timeout: 15000, maximumAge: 600000 });
-      };
-      return;
-    }
+    const homeLoc = store.get('aiva-weather-home', null);
+    const p = pIn || homeLoc || store.get('aiva-weather-place', null) || UK_DEFAULT;
+    /* No home location yet: the card still shows a forecast (UK by default) and keeps the local-weather button. */
+    const locBtn = pIn || homeLoc ? '' : `<button type="button" class="aw-btn gold" data-aw-dash-geo>📍 ${esc(t('show'))}</button>`;
+    const my = ++dashSeq;
     card.innerHTML = `<div class="aw-card"><div class="aw-sk" style="width:50%"></div><div class="aw-sk"></div></div>`;
     try {
       const f = await api('forecast', fcParams(p), 300e3), c = f.current, d0 = f.daily[0] || {};
+      if (my !== dashSeq) return;
       const zone = f.timezone;
       card.innerHTML = `<div class="aw-card aw-dash">${icon(c.condition, c.isDay, 64)}<div><div class="aw-temp">${temp(c.temp)} <span class="aw-feels">${esc(t('feels'))} ${temp(c.feels)}</span></div></div>
         <div style="flex:1;min-width:150px"><b>📍 ${esc(placeName(p))}</b><div>${esc(cond(c.condition))} · ${esc(t('hiLo'))} ${temp(d0.max)} / ${temp(d0.min)}</div>
         <div class="aw-mini">${esc(t('feels'))} ${temp(c.feels)} · ${esc(t('rainChance'))} ${pct(d0.pop)} · ${esc(t('wind'))} ${esc(wind(c.wind))}</div>
-        <div class="aw-mini">${esc(f.provider.name)} · ${esc(t('updated', { t: hm(f.fetched, zone) }))}</div></div><button type="button" class="aw-btn" data-go="weather" id="awDashOpen">${esc(t('open'))} →</button></div>`;
+        <div class="aw-mini">${esc(f.provider.name)} · ${esc(t('updated', { t: hm(f.fetched, zone) }))}</div><div class="aw-mini" data-aw-dash-note></div></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">${locBtn}<button type="button" class="aw-btn" data-go="weather" id="awDashOpen">${esc(t('open'))} →</button></div></div>`;
       $('awDashOpen').addEventListener('click', () => { if (root) load(p); });
-    } catch (e) { card.innerHTML = `<div class="aw-card"><b>🌦️ ${esc(placeName(p))}</b><p class="aw-mini">${esc(e.message)}</p></div>`; }
+    } catch (e) {
+      if (my !== dashSeq) return;
+      card.innerHTML = `<div class="aw-card aw-dash"><span style="font-size:34px">🌦️</span><div style="flex:1"><b>${esc(placeName(p))}</b><p class="aw-mini" style="margin:0">${esc(e.message)}</p><div class="aw-mini" data-aw-dash-note></div></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">${locBtn}<button type="button" class="aw-btn" data-go="weather">${esc(t('open'))} →</button></div></div>`;
+    }
+    const geo = card.querySelector('[data-aw-dash-geo]'); if (geo) geo.onclick = () => dashLocate(card);
   }
 
   /* ---------- Aiva Search: weather at the destination ---------- */
@@ -757,6 +786,7 @@
     const form = $('asForm'); if (!form) return;
     form.addEventListener('submit', () => setTimeout(destination, 50));
   }
+  let destSeq = 0;
   async function destination() {
     const raw = ($('asTo')?.value || '').trim(); if (raw.length < 2) return;
     const q = raw.replace(/\([A-Z]{3}\)/g, '').replace(/\s+(airport|all airports)$/i, '').trim();
@@ -767,10 +797,18 @@
     }
     applyTheme(card); applyLang(card);
     card.innerHTML = `<div class="aw-card"><h3 class="aw-h3">🌦️ ${esc(t('destination'))}</h3><div class="aw-sk"></div></div>`;
+    const my = ++destSeq;
     try {
-      const s = await api('search', { q }, 3600e3), p = s.results?.[0];
-      if (!p) { card.innerHTML = ''; return; }
+      /* Same resolver as Aiva Search (/api/travel/place), so airport and city codes such as LON or NYC mean the trip's
+         destination, never a different place with a similar name. */
+      const r = await fetch('/api/travel/place?q=' + encodeURIComponent(raw), { signal: AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined });
+      const d = await r.json().catch(() => ({}));
+      if (my !== destSeq) return;
+      if (!r.ok || !Number.isFinite(Number(d.lat)) || !Number.isFinite(Number(d.lon))) { card.innerHTML = ''; return; }
+      const p = { name: d.city || q, admin: '', country: '', cc: String(d.countryCode || '').toLowerCase(), lat: Math.round(Number(d.lat) * 1000) / 1000,
+        lon: Math.round(Number(d.lon) * 1000) / 1000, label: d.label || '' };
       const f = await api('forecast', fcParams(p), 300e3), c = f.current, depart = $('asDepart')?.value || '';
+      if (my !== destSeq) return;
       const days = f.daily.slice(0, 7), inRange = f.daily.some((d) => d.date === depart);
       card.innerHTML = `<div class="aw-card"><h3 class="aw-h3">🌦️ ${esc(t('destination'))}: ${esc(placeName(p))}<span class="aw-mini">${esc(f.provider.name)}</span></h3>
         <div class="aw-dash">${icon(c.condition, c.isDay, 56)}<div class="aw-temp" style="font-size:38px">${temp(c.temp)} <span class="aw-feels">${esc(t('feels'))} ${temp(c.feels)}</span></div><div>${esc(cond(c.condition))}<div class="aw-mini">${esc(t('feels'))} ${temp(c.feels)} · ${esc(t('wind'))} ${esc(wind(c.wind))}</div></div></div>
@@ -778,7 +816,7 @@
         ${depart && !inRange ? `<p class="aw-mini">${esc(t('beyond', { n: f.daily.length }))}</p>` : ''}<p class="aw-mini">${esc(t('model'))}</p>
         <button type="button" class="aw-btn" data-go="weather" id="awDestOpen">${esc(t('open'))} →</button></div>`;
       $('awDestOpen').addEventListener('click', () => { if (root) { load(p); MAP.focus(p, 8); } });
-    } catch (e) { card.innerHTML = `<div class="aw-card"><h3 class="aw-h3">🌦️ ${esc(t('destination'))}</h3><p class="aw-mini">${esc(e.message)}</p></div>`; }
+    } catch (e) { if (my === destSeq) card.innerHTML = `<div class="aw-card"><h3 class="aw-h3">🌦️ ${esc(t('destination'))}</h3><p class="aw-mini">${esc(e.message)}</p></div>`; }
   }
 
   /* ---------- Boot ---------- */

@@ -420,10 +420,33 @@ export async function nwsAlerts(lat, lon, fetcher) {
     onset: p.onset || p.effective || null, expires: p.ends || p.expires || null, area: p.areaDesc || '', sender: p.senderName || 'NWS', matched: true,
     link: p['@id'] || null }));
 }
-export async function meteoAlarm(cc, regions, lang, fetcher) {
+/* CAP geometry: polygon "lat,lon lat,lon ..." (one string or a list) and circle "lat,lon radiusKm". */
+const capList = (v) => (Array.isArray(v) ? v : v ? [v] : []).map(String);
+export function capContains(area, lat, lon) {
+  const polys = capList(area.polygon).map((s) => s.trim().split(/\s+/).map((pt) => pt.split(',').map(Number)).filter((p) => p.length === 2 && p.every(Number.isFinite)))
+    .filter((p) => p.length >= 3);
+  const circles = capList(area.circle).map((s) => { const [c, r] = s.trim().split(/\s+/); const [a, b] = String(c).split(',').map(Number); return [a, b, Number(r)]; })
+    .filter((c) => c.every(Number.isFinite));
+  if (!polys.length && !circles.length) return null;
+  const inPoly = (poly) => {
+    let inside = false;
+    for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      const [yi, xi] = poly[i], [yj, xj] = poly[j];
+      if ((yi > lat) !== (yj > lat) && lon < ((xj - xi) * (lat - yi)) / (yj - yi) + xi) inside = !inside;
+    }
+    return inside;
+  };
+  return polys.some(inPoly) || circles.some(([a, b, r]) => distanceM({ lat, lon }, { lat: a, lon: b }) <= r * 1000);
+}
+/* Names that cover a whole country or nation never prove a warning is local ("England" is in "North East England"). */
+const NATION_NAMES = { gb: ['united kingdom', 'great britain', 'england', 'scotland', 'wales', 'northern ireland', 'uk'] };
+
+export async function meteoAlarm(cc, regions, lang, fetcher, lat = null, lon = null) {
   const slug = METEOALARM_COUNTRIES[cc];
   const d = await get(`${METEOALARM}${slug}`, fetcher, 12000);
-  const now = Date.now(), wanted = regions.map(norm).filter((r) => r.length > 2);
+  const nations = new Set([norm(slug), ...(NATION_NAMES[cc] || [])]);
+  const now = Date.now(), wanted = regions.map(norm).filter((r) => r.length > 2 && !nations.has(r));
+  const hasPoint = Number.isFinite(lat) && Number.isFinite(lon);
   const out = [];
   for (const w of d?.warnings || []) {
     const infos = w.alert?.info || [];
@@ -432,8 +455,13 @@ export async function meteoAlarm(cc, regions, lang, fetcher) {
     if (i.expires && Date.parse(i.expires) < now) continue;
     const params = Object.fromEntries((i.parameter || []).map((p) => [p.valueName, p.value]));
     const level = String(params.awareness_level || '').split(';').map((s) => s.trim());
-    const areas = (i.area || []).map((a) => a.areaDesc).filter(Boolean);
-    const matched = !wanted.length ? null : areas.some((a) => { const n = norm(a); return wanted.some((r) => n.includes(r) || r.includes(n)); });
+    const areaList = i.area || [];
+    const areas = areaList.map((a) => a.areaDesc).filter(Boolean);
+    /* The authority's own boundary decides when it is published; names are only used without geometry.
+       matched: true = covers this place, false = published boundary excludes it, null = could not be confirmed. */
+    const geo = hasPoint ? areaList.map((a) => capContains(a, lat, lon)).filter((v) => v !== null) : [];
+    const byName = wanted.length && areas.some((a) => { const n = norm(a); return wanted.some((r) => n.includes(r) || (n.length > 2 && r.includes(n) && !nations.has(n))); });
+    const matched = geo.length ? geo.some(Boolean) : byName ? true : null;
     out.push({ id: w.uuid || w.alert?.identifier, source: 'MeteoAlarm (EUMETNET)', sourceUrl: 'https://meteoalarm.org/', event: i.event || String(params.awareness_type || '').split(';')[1]?.trim() || 'Weather warning',
       headline: i.headline || i.event || 'Weather warning', description: i.description || '', instruction: i.instruction || '',
       severity: i.severity || level[2] || 'Unknown', colour: level[1] || null, urgency: i.urgency, certainty: i.certainty, onset: i.onset || i.effective || null,
@@ -459,7 +487,7 @@ export async function alertsFor(lat, lon, { fetcher = fetch, cc = '', regions = 
   const run = async (name, fn) => { try { const list = await fn(); checks.push({ source: name, ok: true, count: list.length }); alerts.push(...list); } catch (e) { checks.push({ source: name, ok: false, reason: String(e.message || e).slice(0, 80) }); } };
   const tasks = [];
   if (cc === 'us' || cc === 'pr' || cc === 'gu') tasks.push(run('US National Weather Service', () => nwsAlerts(lat, lon, fetcher)));
-  if (METEOALARM_COUNTRIES[cc]) tasks.push(run('MeteoAlarm (EUMETNET)', () => meteoAlarm(cc, regions, lang, fetcher)));
+  if (METEOALARM_COUNTRIES[cc]) tasks.push(run('MeteoAlarm (EUMETNET)', () => meteoAlarm(cc, regions, lang, fetcher, lat, lon)));
   tasks.push(run('GDACS (UN / European Commission)', async () => (await gdacsEvents(fetcher))
     .map((e) => ({ ...e, distanceKm: round(distanceM({ lat, lon }, { lat: e.lat, lon: e.lon }) / 1000, 0) }))
     .filter((e) => e.distanceKm <= (GDACS_RADIUS[e.type] || 300) && e.alertLevel !== '')
@@ -509,17 +537,18 @@ export function mapLayers(now = new Date(), env = {}) {
   const yesterday = new Date(now.getTime() - 864e5).toISOString().slice(0, 10);
   const gibs = (layer, time, level, ext = 'png') => `https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/${layer}/default/${time}/GoogleMapsCompatible_Level${level}/{z}/{y}/{x}.${ext}`;
   const layers = [
-    { id: 'satellite', group: 'satellite', label: 'Satellite (infrared, live)', kind: 'observed', time: geoTime, opacity: 0.75, maxNative: 7,
+    { id: 'satellite', group: 'satellite', label: 'Satellite (infrared, live)', kind: 'observed', time: geoTime, opacity: 0.75, maxNative: 6,
+      /* GIBS publishes these 2 km geostationary layers only in the GoogleMapsCompatible_Level6 matrix set (Level7 answers HTTP 400). */
       parts: [
-        { url: gibs('GOES-East_ABI_Band13_Clean_Infrared', geoTime, 7), boxes: [[-75, -106, 75, -15]] },
-        { url: gibs('GOES-West_ABI_Band13_Clean_Infrared', geoTime, 7), boxes: [[-75, -180, 75, -106], [-75, 165, 75, 180]] },
-        { url: gibs('Himawari_AHI_Band13_Clean_Infrared', geoTime, 7), boxes: [[-75, 75, 75, 165]] }],
+        { url: gibs('GOES-East_ABI_Band13_Clean_Infrared', geoTime, 6), boxes: [[-75, -106, 75, -15]] },
+        { url: gibs('GOES-West_ABI_Band13_Clean_Infrared', geoTime, 6), boxes: [[-75, -180, 75, -106], [-75, 165, 75, 180]] },
+        { url: gibs('Himawari_AHI_Band13_Clean_Infrared', geoTime, 6), boxes: [[-75, 75, 75, 165]] }],
       note: 'Geostationary satellites GOES-East, GOES-West and Himawari. Europe, Africa and the Indian Ocean are covered by the daily true-colour layer.',
       attribution: 'NASA GIBS / NOAA / JMA' },
     { id: 'truecolor', group: 'satellite', label: 'Satellite (true colour, daily)', kind: 'observed', time: yesterday, opacity: 1, maxNative: 9,
       parts: [{ url: gibs('VIIRS_NOAA20_CorrectedReflectance_TrueColor', yesterday, 9, 'jpg') }], attribution: 'NASA GIBS / NOAA-20 VIIRS' },
     { id: 'precip-sat', group: 'precip', label: 'Rainfall rate (satellite estimate)', kind: 'observed-estimate', time: imergTime, opacity: 0.8, maxNative: 6,
-      parts: [{ url: gibs('IMERG_Precipitation_Rate', imergTime, 6) }], note: 'NASA IMERG half-hourly estimate, about 4–6 hours behind real time.',
+      parts: [{ url: gibs('IMERG_Precipitation_Rate_30min', imergTime, 6) }], note: 'NASA IMERG half-hourly estimate, about 4–6 hours behind real time.',
       attribution: 'NASA GIBS / GPM IMERG' },
     { id: 'radar-us', group: 'precip', label: 'Weather radar (USA)', kind: 'observed', time: iso(Math.floor(now.getTime() / 300000) * 300000), opacity: 0.7, maxNative: 12,
       parts: [{ url: 'https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/nexrad-n0q-900913/{z}/{x}/{y}.png', boxes: [[20, -130, 55, -60]] }],
@@ -557,6 +586,22 @@ const parseBox = (s) => {
   if (b.length !== 4 || b.some((v) => !Number.isFinite(v)) || b[0] >= b[2] || b[1] >= b[3] || Math.abs(b[0]) > 90 || Math.abs(b[2]) > 90) return null;
   return [Math.max(-85, b[0]), Math.max(-180, b[1]), Math.min(85, b[2]), Math.min(180, b[3])];
 };
+/* Expand a view outward to a coarse grid: larger views snap to larger steps, so the number of distinct (cacheable)
+   requests stays small whatever boxes callers send. */
+export function snapBox([s, w, n, e]) {
+  const span = Math.max(n - s, e - w);
+  const step = span >= 60 ? 20 : span >= 20 ? 10 : span >= 6 ? 5 : span >= 2 ? 1 : 0.5;
+  const dn = (v) => Math.floor(v / step) * step, up = (v) => Math.ceil(v / step) * step;
+  return [Math.max(-85, dn(s)), Math.max(-180, dn(w)), Math.min(85, up(n)), Math.min(180, up(e))];
+}
+/* Per-visitor budget of uncached grid requests (per edge isolate; best effort on top of the shared cache). */
+const GRID_BUDGET = { max: 20, windowMs: 10 * 60000 }, gridUse = new Map();
+export function gridAllowed(ip, now = Date.now()) {
+  const u = gridUse.get(ip);
+  if (!u || now > u.reset) { if (gridUse.size > 5000) gridUse.clear(); gridUse.set(ip, { n: 1, reset: now + GRID_BUDGET.windowMs }); return true; }
+  if (u.n >= GRID_BUDGET.max) return false;
+  u.n++; return true;
+}
 const langOf = (url) => (String(url.searchParams.get('lang') || 'en').toLowerCase().match(/^[a-z]{2,3}/) || ['en'])[0];
 const latLonOf = (url) => {
   const lat = Number(url.searchParams.get('lat')), lon = Number(url.searchParams.get('lon'));
@@ -587,11 +632,20 @@ export async function weatherHandler(request, env = {}, fetcher = fetch, useCach
       return json({ stations, kind: 'observed', source: 'aviationweather.gov (NOAA) METAR', fetched: new Date().toISOString() }, 200, 300);
     }
     if (action === 'grid') {
-      const box = parseBox(url.searchParams.get('bbox')), kind = url.searchParams.get('kind') || 'temperature';
-      if (!box) return json({ error: 'bbox must be south,west,north,east' }, 400);
-      const hours = Math.max(0, Math.min(48, Number(url.searchParams.get('hour')) || 0));
-      const key = box.map((v) => Math.round(v)).join('_');
-      const g = await memo(`grid-${kind}-${hours}-${key}`, 1800, () => grid(box, kind, { env, fetcher, hourOffset: hours }));
+      const raw = parseBox(url.searchParams.get('bbox')), kind = url.searchParams.get('kind') || 'temperature';
+      if (!raw) return json({ error: 'bbox must be south,west,north,east' }, 400);
+      if (!GRID_VARS[kind]) return json({ error: 'Unknown map layer' }, 400);
+      if (!env.OPEN_METEO_API_KEY) return json({ available: false, reason: 'not-configured' }, 503);
+      const hours = Math.max(0, Math.min(48, Math.round(Number(url.searchParams.get('hour')) || 0)));
+      /* The paid key is shared by everyone: views are snapped to a coarse grid so nearby views share one cached
+         request, and each visitor gets a limited number of uncached requests. */
+      const box = snapBox(raw), key = box.join('_');
+      const ip = request.headers.get('CF-Connecting-IP') || request.headers.get('X-Forwarded-For') || 'anon';
+      /* A refusal is thrown, so it is never stored in the shared cache; only real provider grids are. */
+      const g = await memo(`grid-${kind}-${hours}-${key}`, 1800, () => {
+        if (!gridAllowed(ip)) throw Object.assign(new Error('Too many map requests. Please wait a few minutes.'), { status: 429 });
+        return grid(box, kind, { env, fetcher, hourOffset: hours });
+      });
       return json(g, g.available ? 200 : 503, g.available ? 900 : 0);
     }
     const pos = latLonOf(url);
@@ -616,6 +670,6 @@ export async function weatherHandler(request, env = {}, fetcher = fetch, useCach
     }
     return json({ error: 'Unknown weather request' }, 404);
   } catch (e) {
-    return json({ error: e.status === 400 ? e.message : 'Weather data is not available right now. Please try again shortly.', attempts: e.attempts || undefined }, e.status && e.status < 500 ? e.status : 502);
+    return json({ error: e.status === 400 || e.status === 429 ? e.message :'Weather data is not available right now. Please try again shortly.', attempts: e.attempts || undefined }, e.status && e.status < 500 ? e.status : 502);
   }
 }

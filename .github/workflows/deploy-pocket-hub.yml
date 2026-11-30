@@ -190,8 +190,22 @@ jobs:
           retry 'weather forecast Erbil' 2 wx_api 36.191 44.009 iq || true
           retry 'weather forecast New York' 2 wx_api 40.713 -74.006 us || true
           for q in 'observations?lat=51.507&lon=-0.128' 'alerts?lat=51.507&lon=-0.128&cc=gb&regions=England|London' 'alerts?lat=40.713&lon=-74.006&cc=us' 'search?q=Guangzhou' 'storms' 'layers' 'air?lat=51.5&lon=-0.13'; do
-            printf 'weather %s -> ' "${q%%\?*}"; curl -s -m 40 "$U/api/weather/$q" | head -c 400; echo
+            # Downloaded to a file first: piping into head would close the pipe early and, under pipefail, fail the step.
+            code=$(curl -s -m 40 -o "$RUNNER_TEMP/wxq.json" -w '%{http_code}' "$U/api/weather/$q" || echo 000)
+            printf 'weather %s -> HTTP %s ' "${q%%\?*}" "$code"; head -c 400 "$RUNNER_TEMP/wxq.json" 2>/dev/null || true; echo
           done
+          # Map tiles: every satellite/radar layer the app offers must answer with an image (informational evidence).
+          curl -s -m 30 -o "$RUNNER_TEMP/wxlayers.json" "$U/api/weather/layers" || true
+          python3 - "$RUNNER_TEMP/wxlayers.json" > "$RUNNER_TEMP/tiles.txt" <<'PY' || true
+          import json, sys
+          for l in json.load(open(sys.argv[1]))['layers']:
+              for p in l['parts']:
+                  print(l['id'], p['url'].replace('{z}', '2').replace('{x}', '1').replace('{y}', '1'))
+          PY
+          while read -r id tile; do
+            res=$(curl -s -m 30 -o /dev/null -w '%{http_code} %{content_type}' "$tile" || echo '000 -')
+            echo "map tile $id -> $res"
+          done < "$RUNNER_TEMP/tiles.txt"
                     U="$U" python3 ../scripts/pocket-hub-health.py
       # Apple Pay on Aiva's own Stripe account: register app.aivatrading.uk as a payment method domain (Stripe serves
       # the Apple Pay domain verification itself; the association file is also hosted under /.well-known). Idempotent,
