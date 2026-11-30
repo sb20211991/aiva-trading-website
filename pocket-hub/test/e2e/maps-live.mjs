@@ -95,6 +95,7 @@ try {
     t = performance.now(); await page.click('[data-cat=pharmacy]'); await page.waitForFunction(() => document.querySelector('#amSheet')?.innerText.includes('Nearby'), null, { timeout: 20000 });
     log('airplane mode: nearby pharmacies', (await page.locator('#amSheet .am-li').count()) > 0, { ms: since(t), found: await page.locator('#amSheet .am-li').count() });
     /* Night style offline too (both styles must read the downloaded tiles). */
+    await page.locator('#amSheet [data-close]').click().catch(() => {});
     await page.click('#amSet'); await page.selectOption('select[data-k=theme]', 'night'); await page.waitForTimeout(3000);
     const nightColours = await page.evaluate(PIXELS);
     await page.selectOption('select[data-k=theme]', 'day'); await page.waitForTimeout(3000);
