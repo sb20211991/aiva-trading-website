@@ -106,10 +106,12 @@
     let site = null; try { site = localStorage.getItem('aiva-translate-lang'); } catch {}
     return ok(store.get('aiva-weather-lang', null)) || ok(site) || ok(document.documentElement.lang) || ok(navigator.language) || 'en';
   };
+  /* UK by default: London until the customer picks a place, saves one or allows their location. Nothing else is preloaded. */
+  const UK_DEFAULT = { name: 'London', admin: 'England', country: 'United Kingdom', cc: 'GB', lat: 51.507, lon: -0.128, tz: 'Europe/London', isDefault: true };
   const S = {
     lang: pickLang(), units: store.get('aiva-weather-units', null) || (/^en-US|^en-LR|^my/.test(navigator.language || '') ? 'f' : 'c'),
     wind: store.get('aiva-weather-wind', null), theme: store.get('aiva-weather-theme', 'auto'),
-    place: store.get('aiva-weather-place', null), saved: store.get('aiva-weather-saved', []), data: null, seq: 0, timer: null, lastOk: null
+    place: store.get('aiva-weather-place', null) || UK_DEFAULT, saved: store.get('aiva-weather-saved', []), data: null, seq: 0, timer: null, lastOk: null
   };
   if (!S.wind) S.wind = S.units === 'f' ? 'mph' : 'kmh';
   const t = (k, vars) => { let s = (T[S.lang] && T[S.lang][k]) ?? T.en[k] ?? k; if (vars) for (const [a, b] of Object.entries(vars)) s = s.replace('{' + a + '}', b); return s; };
@@ -230,7 +232,7 @@
 .aw-attr a{color:inherit}.aw-pop{position:absolute;z-index:4;left:10px;bottom:28px;max-width:290px;background:#fff;color:#10182b;border-radius:12px;padding:10px 12px;box-shadow:0 8px 24px #0004;font-size:13px}
 .aw-chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.aw-chip{border:1px solid var(--aw-line);background:var(--aw-card);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:700;cursor:pointer;min-height:40px}
 .aw-chip[aria-pressed="true"]{background:var(--aw-navy);color:#fff;border-color:var(--aw-navy)}.aw-dark .aw-chip[aria-pressed="true"]{background:var(--aw-accent);color:#0b1222}
-.aw-chip[disabled]{opacity:.45;cursor:not-allowed}.aw-settings summary{list-style:none;display:inline-flex;align-items:center;gap:6px}.aw-settings summary::-webkit-details-marker{display:none}.aw-rl .aw-mini{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 6px;min-width:0}.aw-head:empty{display:none}.aw-settings[open]{flex-basis:100%}
+.aw-chip[disabled]{opacity:.45;cursor:not-allowed}.aw-settings summary{list-style:none;display:inline-flex;align-items:center;gap:6px}.aw-settings summary::-webkit-details-marker{display:none}.aw-rl .aw-mini{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 6px;min-width:0}.aw-head:empty{display:none}.aw-feels{font-size:.38em;font-weight:600;opacity:.85;white-space:nowrap;vertical-align:middle}.aw-settings[open]{flex-basis:100%}
 .aw-legend{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--aw-muted);flex-wrap:wrap}.aw-legend i{display:inline-block;width:160px;height:9px;border-radius:9px}
 .aw-dash{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.aw-dash .aw-temp{font-size:44px}
 .aw-sk{background:linear-gradient(90deg,var(--aw-soft),var(--aw-line),var(--aw-soft));background-size:200% 100%;animation:aw-sh 1.3s infinite;border-radius:12px;height:16px;margin:8px 0}
@@ -388,8 +390,8 @@
     else obsHtml = '';
     const saved = isSaved(d.place);
     $('awNow').innerHTML = `<div class="aw-card"><div class="aw-place">${d.place.mine ? '📍' : ''} ${esc(placeName(d.place))}<button type="button" class="aw-star" id="awStar" aria-pressed="${saved}" aria-label="${esc(saved ? t('remove') : t('save'))}" title="${esc(saved ? t('saveDone') : t('save'))}">${saved ? '★' : '☆'}</button></div>
-      <div class="aw-now">${icon(c.condition, c.isDay, 96)}<div><div class="aw-temp">${temp(c.temp)}</div><div class="aw-cond">${esc(cond(c.condition))}</div>
-      <div class="aw-mini">${esc(t('feels'))} ${temp(c.feels)}${c.feelsSource === 'calculated' ? ` (${esc(t('feelsCalc'))})` : ''} · ${esc(t('hiLo'))} ${temp(today.max)} / ${temp(today.min)}</div></div></div>
+      <div class="aw-now">${icon(c.condition, c.isDay, 96)}<div><div class="aw-temp">${temp(c.temp)} <span class="aw-feels">${esc(t('feels'))} ${temp(c.feels)}</span></div><div class="aw-cond">${esc(cond(c.condition))}</div>
+      <div class="aw-mini">${c.feelsSource === 'calculated' ? `${esc(t('feels'))}: ${esc(t('feelsCalc'))} · ` : ''}${esc(t('hiLo'))} ${temp(today.max)} / ${temp(today.min)}</div></div></div>
       <p style="margin:8px 0 0"><span class="aw-tag">${esc(t('model'))}</span></p>
       <div class="aw-grid">${cell('humidity', pct(c.humidity))}${cell('pressure', press(c.pressure))}${cell('wind', arrow(c.dir) + esc(wind(c.wind)) + ' ' + esc(compass(c.dir)))}
       ${cell('gusts', esc(wind(c.gust)))}${cell('visibility', c.visibility === null || c.visibility === undefined ? '—' : esc(dist(c.visibility)), c.visibility === null || c.visibility === undefined ? t('notProvided') : '')}
@@ -722,7 +724,7 @@
       const anchor = home.querySelector('.section-head'); home.insertBefore(card, anchor || null);
     }
     applyTheme(card); applyLang(card);
-    const p = pIn || store.get('aiva-weather-home', null);
+    const p = pIn || store.get('aiva-weather-home', null) || store.get('aiva-weather-place', null) || UK_DEFAULT;
     if (!p) {
       card.innerHTML = `<div class="aw-card aw-dash"><span style="font-size:34px">🌦️</span><div style="flex:1"><b>${esc(t('title'))}</b><div class="aw-mini">${esc(t('dashboardHint'))}</div></div>
         <button type="button" class="aw-btn gold" id="awDashGeo">📍 ${esc(t('show'))}</button><button type="button" class="aw-btn" data-go="weather">${esc(t('open'))} →</button></div>`;
@@ -742,7 +744,7 @@
     try {
       const f = await api('forecast', fcParams(p), 300e3), c = f.current, d0 = f.daily[0] || {};
       const zone = f.timezone;
-      card.innerHTML = `<div class="aw-card aw-dash">${icon(c.condition, c.isDay, 64)}<div><div class="aw-temp">${temp(c.temp)}</div></div>
+      card.innerHTML = `<div class="aw-card aw-dash">${icon(c.condition, c.isDay, 64)}<div><div class="aw-temp">${temp(c.temp)} <span class="aw-feels">${esc(t('feels'))} ${temp(c.feels)}</span></div></div>
         <div style="flex:1;min-width:150px"><b>📍 ${esc(placeName(p))}</b><div>${esc(cond(c.condition))} · ${esc(t('hiLo'))} ${temp(d0.max)} / ${temp(d0.min)}</div>
         <div class="aw-mini">${esc(t('feels'))} ${temp(c.feels)} · ${esc(t('rainChance'))} ${pct(d0.pop)} · ${esc(t('wind'))} ${esc(wind(c.wind))}</div>
         <div class="aw-mini">${esc(f.provider.name)} · ${esc(t('updated', { t: hm(f.fetched, zone) }))}</div></div><button type="button" class="aw-btn" data-go="weather" id="awDashOpen">${esc(t('open'))} →</button></div>`;
@@ -771,7 +773,7 @@
       const f = await api('forecast', fcParams(p), 300e3), c = f.current, depart = $('asDepart')?.value || '';
       const days = f.daily.slice(0, 7), inRange = f.daily.some((d) => d.date === depart);
       card.innerHTML = `<div class="aw-card"><h3 class="aw-h3">🌦️ ${esc(t('destination'))}: ${esc(placeName(p))}<span class="aw-mini">${esc(f.provider.name)}</span></h3>
-        <div class="aw-dash">${icon(c.condition, c.isDay, 56)}<div class="aw-temp" style="font-size:38px">${temp(c.temp)}</div><div>${esc(cond(c.condition))}<div class="aw-mini">${esc(t('feels'))} ${temp(c.feels)} · ${esc(t('wind'))} ${esc(wind(c.wind))}</div></div></div>
+        <div class="aw-dash">${icon(c.condition, c.isDay, 56)}<div class="aw-temp" style="font-size:38px">${temp(c.temp)} <span class="aw-feels">${esc(t('feels'))} ${temp(c.feels)}</span></div><div>${esc(cond(c.condition))}<div class="aw-mini">${esc(t('feels'))} ${temp(c.feels)} · ${esc(t('wind'))} ${esc(wind(c.wind))}</div></div></div>
         <div class="aw-scroll" style="display:flex;gap:8px;margin-top:10px">${(inRange ? f.daily.filter((d) => d.date >= depart).slice(0, 7) : days).map((d) => `<div class="aw-cell" style="min-width:86px;text-align:center${d.date === depart ? ';outline:2px solid var(--aw-accent)' : ''}"><small>${esc(dayLbl(d.date))}</small>${icon(d.condition, true, 34)}<b>${temp(d.max)}</b> <span class="aw-mini">${temp(d.min)}</span><em>${d.pop === null ? '' : '💧' + Math.round(d.pop) + '%'}</em></div>`).join('')}</div>
         ${depart && !inRange ? `<p class="aw-mini">${esc(t('beyond', { n: f.daily.length }))}</p>` : ''}<p class="aw-mini">${esc(t('model'))}</p>
         <button type="button" class="aw-btn" data-go="weather" id="awDestOpen">${esc(t('open'))} →</button></div>`;
