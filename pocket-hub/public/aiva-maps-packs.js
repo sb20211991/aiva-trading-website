@@ -113,7 +113,8 @@
   function indexLine(name, alts, kind, lon, lat) { return [norm(name + ' ' + alts.join(' ')) + ' | ' + norm(String(kind || '').replace(/_/g, ' ')), clean(name), alts.map(clean).join('|'), clean(kind), (+lon).toFixed(6), (+lat).toFixed(6)].join('\t'); }
   const haversine = (a, b) => { const r = Math.PI / 180, dLat = (b[1] - a[1]) * r, dLon = (b[0] - a[0]) * r, s = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dLon / 2) ** 2; return 12742018 * Math.asin(Math.min(1, Math.sqrt(s))); };
   /* Substring search in the key column. Word starts rank above mid-word matches, then nearer places first. */
-  /* A town or city whose name is exactly what was typed comes first ("Chelmsford" is the city, not Chelmsford Road). */
+  /* A town or city whose name is exactly what was typed comes first ("Chelmsford" is the city, not Chelmsford Road),
+     and typing a kind of place ("hospital", "station") lists places of that kind before things merely named so. */
   const PLACE_KINDS = new Set(['city', 'town', 'village', 'hamlet', 'suburb', 'borough', 'quarter', 'neighbourhood', 'state', 'province', 'country', 'island']);
   function searchIndex(text, query, near = null, limit = 12) {
     const q = norm(query); if (!q || !text) return [];
@@ -125,7 +126,7 @@
         const [key, name, alts, kind, lon, lat] = text.slice(ls, le).split('\t'), at = pos - ls, bar = key.lastIndexOf(' | ');
         const word = at === 0 || key[at - 1] === ' ', onKind = bar >= 0 && at > bar, exact = norm(name) === q, settlement = PLACE_KINDS.has(kind);
         hits.push({ name, label: [alts ? alts.split('|')[0] : '', kind].filter(Boolean).join(' · '), kind, lat: +lat, lon: +lon, offline: true,
-          score: (onKind ? 3 : key.startsWith(q) ? 0 : word ? 1 : 2) - (exact ? 1 : 0) - (exact && settlement ? 1.5 : 0) + (near ? haversine([near.lon, near.lat], [+lon, +lat]) / 50000 : 0) });
+          score: (bar >= 0 && key.slice(bar + 3) === q ? -1.2 : (onKind ? 3 : key.startsWith(q) ? 0 : word ? 1 : 2) - (exact ? 1 : 0) - (exact && settlement ? 1.5 : 0)) + (near ? haversine([near.lon, near.lat], [+lon, +lat]) / 50000 : 0) });
       }
       pos = le + 1;
     }

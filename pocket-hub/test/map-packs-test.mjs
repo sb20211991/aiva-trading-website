@@ -66,10 +66,12 @@ const named = (name, extra = {}) => encodeTile({ place: [{ type: 1, props: { cla
   assert.equal(P.searchIndex(text, 'village')[0].name, 'Boxford', 'the kind is searchable (e.g. "pharmacy" finds Pharmacie du Rocher)');
   assert.deepEqual(P.searchIndex(text, '51.75'), [], 'never matches the coordinate columns');
   const kinds = P.indexLine('Pharmacie du Rocher', [], 'pharmacy', 7.42, 43.73) + '\n' + P.indexLine('Pharmacy Lane', [], 'street', 7.0, 43.0) + '\n' + P.indexLine('Gare de Monaco', [], 'bus_stop', 7.41, 43.73);
-  assert.deepEqual(P.searchIndex(kinds, 'pharmacy', { lat: 43.73, lon: 7.42 }).map((h) => h.name), ['Pharmacy Lane', 'Pharmacie du Rocher'], 'a name match ranks above a kind match, even further away');
+  assert.deepEqual(P.searchIndex(kinds, 'pharmacy', { lat: 43.73, lon: 7.42 }).map((h) => h.name), ['Pharmacie du Rocher', 'Pharmacy Lane'], 'typing a kind of place lists that kind first, then other names');
   assert.equal(P.searchIndex(kinds, 'bus stop')[0].name, 'Gare de Monaco');
   const towns = [P.indexLine('Chelmsford Road', [], 'street', 0.33, 51.48), P.indexLine('Chelmsford', [], 'city', 0.4685, 51.7356), P.indexLine('Chelmsford Avenue', [], 'street', 0.32, 51.47)].join('\n');
   assert.equal(P.searchIndex(towns, 'Chelmsford', { lat: 51.4766, lon: 0.3233 })[0].kind, 'city', 'the city ranks above nearer streets named after it');
+  const hosp = [P.indexLine('Hospital', [], 'bus_stop', 0.33, 51.48), P.indexLine('Basildon University Hospital', [], 'hospital', 0.45, 51.56), P.indexLine('Hospital Road', [], 'street', 0.331, 51.481)].join('\n');
+  assert.equal(P.searchIndex(hosp, 'hospital', { lat: 51.48, lon: 0.33 })[0].kind, 'hospital', 'a real hospital before a bus stop called Hospital');
   assert.deepEqual(P.searchIndex('', 'x'), []);
 }
 
