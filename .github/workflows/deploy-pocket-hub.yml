@@ -260,7 +260,9 @@ jobs:
           curl -sf -m 30 -o "$RUNNER_TEMP/aiva-finance.js" "$U/aiva-finance.js" && grep -q 'afCcFrom' "$RUNNER_TEMP/aiva-finance.js"
           # Aiva eSIM and Finance additions: API, indexable pages and sitemap answer on the deployment.
           for p in /api/esim/status /api/esim/countries "/api/finance/chart?kind=crypto&id=bitcoin&currency=GBP&range=1d" /esim /esim/japan /currency/usd /sitemap.xml /aiva-esim.js /aiva-markets.js; do
-            code=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "$U$p"); echo "$p $code"; case "$p" in /api/finance/chart*) ;; *) [ "$code" = '200' ] || exit 1;; esac
+            # New routes can take a minute to reach every Cloudflare location after a deploy: retry before failing.
+            for n in 1 2 3 4 5 6; do code=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "$U$p"); [ "$code" = '200' ] && break; sleep 15; done
+            echo "$p $code"; case "$p" in /api/finance/chart*) ;; *) [ "$code" = '200' ] || exit 1;; esac
           done
           python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('fx options:',d['count'],d.get('counts'))" "$RUNNER_TEMP/fx.json"
           # Aiva Pay: the checkout script is served and every method reports its real state (never an error page).

@@ -312,7 +312,11 @@
     if (!mapStarting) mapStarting = createMap().finally(() => { mapStarting = null; });
     return mapStarting;
   }
+  /* Maps are drawn with WebGL. Some in-app browsers, old phones and locked-down computers switch it off: say so
+     plainly instead of showing the engine's technical error. */
+  function webglOk() { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch { return false; } }
   async function createMap() {
+    if (!webglOk()) throw new Error('This browser cannot draw maps because 3D graphics (WebGL) is switched off. Open Aiva in Chrome or Safari, or turn on hardware acceleration in your browser settings. Search, directions, offline downloads and turn-by-turn instructions still work.');
     const lib = await loadEngine();
     try { lib.addProtocol('aivaofl', protocolHandler); } catch {}
     try { if (lib.getRTLTextPluginStatus?.() === 'unavailable') lib.setRTLTextPlugin('/vendor/maplibre/mapbox-gl-rtl-text.js', true); } catch {}
@@ -1350,7 +1354,7 @@
   }
   async function mountMap() {
     if (S.map) { const old = S.map; S.map = null; S.hereMarker = null; S.markers = []; try { old.remove(); } catch {} }
-    try { await ensureMap(); paintBadge(); } catch (e) { el('amMap').innerHTML = `<div style="padding:24px">${esc(e.message)}</div>`; }
+    try { await ensureMap(); paintBadge(); } catch (e) { const m = /webgl/i.test(String(e?.message || e)) && !/switched off/.test(String(e?.message)) ? 'This browser cannot draw maps because 3D graphics (WebGL) is unavailable. Open Aiva in Chrome or Safari, or turn on hardware acceleration.' : e.message; el('amMap').innerHTML = `<div style="padding:24px;padding-top:calc(var(--am-top,200px) + 90px);max-width:520px;line-height:1.5">${esc(m)}</div>`; }
   }
   const onNet = async () => { paintBadge(); if (navigator.onLine) await loadConfig(); if (S.map && viewState().view !== S.styleView) await setTheme(currentTheme(), true); applyTerrain(); };
   window.addEventListener('online', onNet);
