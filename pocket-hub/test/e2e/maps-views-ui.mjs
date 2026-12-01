@@ -1,0 +1,141 @@
+/* Aiva Maps views and route bar: browser test without network. The map engine is replaced by a recording stand-in, so
+   this checks what Aiva asks the engine to draw (layers, sources, camera) and the phone interface, not pixels.
+   Usage: node test/e2e/maps-views-ui.mjs <url serving pocket-hub/public>   (PW_DIR = folder with playwright installed) */
+import { createRequire } from 'node:module';
+const require = createRequire(process.env.PW_DIR + '/');
+const { chromium } = require('playwright');
+const BASE = process.argv[2].replace(/\/$/, '');
+const SHOTS = process.env.SHOTS || '';
+const results = [];
+const log = (name, ok, data = {}) => { results.push(ok); console.log(`VIEWS-UI ${ok ? 'PASS' : 'FAIL'} ${name} ${JSON.stringify(data)}`); };
+
+const FAKE_ENGINE = `(() => {
+  class Evented { constructor() { this.h = {}; } on(e, a, b) { (this.h[e] ||= []).push(b || a); return this; } once(e, f) { const g = (...x) => { this.h[e] = this.h[e].filter((y) => y !== g); f(...x); }; return this.on(e, g); } fire(e, x) { (this.h[e] || []).slice().forEach((f) => f(x)); } }
+  class Map extends Evented {
+    constructor(o) { super(); this.style = o.style; this.c = { lng: o.center[0], lat: o.center[1] }; this.z = o.zoom; this.p = 0; this.b = 0; this.camera = []; this.terrain = null; this.sky = null; this.extra = {};
+      const c = document.createElement('canvas'); o.container.append(c); this.canvas = c; setTimeout(() => { this.fire('style.load'); this.fire('load'); }, 30); }
+    addControl() {} getCanvas() { return this.canvas; } resize() {} remove() {}
+    getCenter() { return this.c; } getZoom() { return this.z; } getPitch() { return this.p; } getBearing() { return this.b; }
+    easeTo(o) { this.camera.push(o); if (o.pitch != null) this.p = o.pitch; if (o.bearing != null) this.b = o.bearing; if (o.zoom != null) this.z = o.zoom; } flyTo(o) { this.easeTo(o); } jumpTo(o) { this.easeTo(o); } fitBounds() {}
+    setStyle(s) { this.style = s; setTimeout(() => this.fire('style.load'), 20); }
+    getStyle() { return this.style; }
+    addSource(id, s) { this.extra[id] = s; } getSource(id) { return this.extra[id] || this.style.sources[id] ? { setData() {} } : undefined; }
+    getLayer(id) { return this.style.layers.find((l) => l.id === id) || this.extra['layer:' + id]; } addLayer(l) { this.extra['layer:' + l.id] = l; }
+    setLayoutProperty(id, k, v) { const l = this.getLayer(id); if (l) l.layout = { ...(l.layout || {}), [k]: v }; }
+    setTerrain(t) { this.terrain = t; } setSky(s) { this.sky = s; } areTilesLoaded() { return true; }
+  }
+  class Marker { constructor(o = {}) { this.el = o.element || document.createElement('div'); } setLngLat(p) { this.p = p; return this; } addTo() { return this; } remove() {} getElement() { return this.el; } setRotation() { return this; } }
+  class LngLatBounds { extend() { return this; } }
+  window.maplibregl = { Map, Marker, LngLatBounds, NavigationControl: class {}, ScaleControl: class {}, addProtocol() {}, getRTLTextPluginStatus: () => 'deferred', setRTLTextPlugin() {} };
+})();`;
+const STYLE = (dark) => ({
+  version: 8, sources: { openmaptiles: { type: 'vector', url: 'https://tiles.openfreemap.org/planet' } }, sprite: 'https://tiles.openfreemap.org/sprites/x', glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+  layers: [
+    { id: 'background', type: 'background', paint: { 'background-color': dark ? '#111' : '#f8f4f0' } },
+    { id: 'water', type: 'fill', source: 'openmaptiles', 'source-layer': 'water', paint: {} },
+    { id: 'road', type: 'line', source: 'openmaptiles', 'source-layer': 'transportation', paint: {} },
+    { id: 'river', type: 'line', source: 'openmaptiles', 'source-layer': 'waterway', paint: {} },
+    { id: 'building', type: 'fill', source: 'openmaptiles', 'source-layer': 'building', paint: {} },
+    { id: 'label', type: 'symbol', source: 'openmaptiles', 'source-layer': 'place', layout: { 'text-field': '{name}' }, paint: {} }
+  ]
+});
+const ESRI = { imagery: { provider: 'esri', name: 'Esri World Imagery', tiles: ['https://ibasemaps-api.arcgis.com/x/{z}/{y}/{x}?token=t'], tileSize: 256, maxzoom: 19, attribution: 'Imagery: Esri' }, streetLevel: null, photorealistic: null };
+
+const browser = await chromium.launch();
+const run = async (config, name) => {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark', geolocation: { latitude: 51.5072, longitude: -0.1276 }, permissions: ['geolocation'], locale: 'en-GB', isMobile: true, hasTouch: true, serviceWorkers: 'block' });
+  const page = await ctx.newPage();
+  const errors = []; page.on('pageerror', (e) => errors.push(String(e).slice(0, 300)));
+  /* Playwright tries the most recently added route first: the catch-all goes first. */
+  await page.route(/^https:\/\/(?!127\.0\.0\.1|localhost).*/, (r) => r.abort());
+  await page.route('**/vendor/maplibre/**', (r) => r.fulfill({ body: '' }));
+  await page.route('**/vendor/maplibre/maplibre-gl.js', (r) => r.fulfill({ contentType: 'text/javascript', body: FAKE_ENGINE }));
+  await page.route('https://tiles.openfreemap.org/styles/liberty', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(STYLE(false)) }));
+  await page.route('https://tiles.openfreemap.org/styles/dark', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(STYLE(true)) }));
+  await page.route('**/api/maps/config', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(config) }));
+  await page.route('**/api/maps/search**', (r) => { const q = new URL(r.request().url()).searchParams.get('q'); r.fulfill({ contentType: 'application/json', body: JSON.stringify({ results: [{ name: q.includes('Bridge') ? 'London Bridge' : 'Charing Cross', label: 'London', lat: q.includes('Bridge') ? 51.5049 : 51.508, lon: q.includes('Bridge') ? -0.0864 : -0.1247 }] }) }); });
+  await page.route('**/api/maps/route**', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify({ routes: [{ profile: 'car', distance: 3200, duration: 600, coords: [[-0.1247, 51.508], [-0.0864, 51.5049]], steps: [{ type: 'depart', modifier: '', distance: 3200, location: [-0.1247, 51.508], name: 'Strand' }, { type: 'roundabout', exit: 2, distance: 0, location: [-0.09, 51.505], name: '', side: 'left' }, { type: 'arrive', distance: 0, location: [-0.0864, 51.5049] }] }], source: 'test' }) }));
+  await page.goto(`${BASE}/#maps`);
+  await page.evaluate(() => document.querySelector('[data-go="maps"]')?.click());
+  await page.waitForFunction(() => document.getElementById('maps')?.dataset.mapReady === '1', null, { timeout: 20000 });
+  return { ctx, page, errors };
+};
+const S = (page, f) => page.evaluate(f);
+try {
+  /* 1. Without licences: light by default even with the phone in dark mode; From/To visible on the main screen */
+  let { ctx, page, errors } = await run({ imagery: null, streetLevel: null, photorealistic: null });
+  const first = await S(page, () => ({ theme: AivaMaps._state.styleTheme, view: AivaMaps._state.set.view, from: !!document.getElementById('amFrom')?.offsetParent, to: !!document.getElementById('amQ')?.offsetParent, find: !!document.getElementById('amFind')?.offsetParent, modes: [...document.querySelectorAll('[data-top-mode]')].map((b) => b.dataset.topMode) }));
+  log('light map by default with the phone in dark mode; From, To, modes and Find route visible', first.theme === 'day' && first.view === 'standard' && first.from && first.to && first.find && first.modes.join() === 'foot,car,bike,transit', first);
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/1-main.png` });
+
+  /* An old "Automatic" setting is moved to light once */
+  await S(page, () => { localStorage.setItem('aiva-maps-settings', JSON.stringify({ theme: 'auto' })); localStorage.removeItem('aiva-maps-light-default-v1'); });
+  await page.reload(); await page.evaluate(() => document.querySelector('[data-go="maps"]')?.click());
+  await page.waitForFunction(() => document.getElementById('maps')?.dataset.mapReady === '1', null, { timeout: 20000 }).catch(async (e) => { console.log(errors, await page.evaluate(() => document.getElementById('maps').innerText.slice(0, 300))); throw e; });
+  log('earlier automatic (dark at night) setting migrated to light', await S(page, () => AivaMaps._state.set.theme === 'day'));
+
+  /* 2. Style selector lists all eight views; satellite falls back honestly without a licence */
+  await page.click('#amStyle');
+  const views = await S(page, () => [...document.querySelectorAll('#amSheet [data-view]')].map((b) => b.dataset.view));
+  log('style selector offers eight views', views.join() === 'standard,photo3d,satellite,hybrid,city3d,street,terrain,dark', { views });
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/2-styles.png` });
+  await page.click('#amSheet [data-view=satellite]'); await page.waitForTimeout(150);
+  const sat = await S(page, () => ({ drawn: AivaMaps._state.styleView, hasSat: !!AivaMaps._state.map.style.sources['am-sat'], note: document.querySelector('#amSheet .am-note')?.innerText || '' }));
+  log('satellite without a licence: standard map and a clear note, no unlicensed imagery', sat.drawn === 'standard' && !sat.hasSat && /not switched on/.test(sat.note), sat);
+
+  /* 3. Photorealistic 3D: real-height buildings, tilted camera, sky */
+  await page.click('#amSheet [data-view=photo3d]'); await page.waitForTimeout(150);
+  const p3 = await S(page, () => { const m = AivaMaps._state.map, b = m.style.layers.find((l) => l.id === 'am-3d'); return { view: AivaMaps._state.styleView, visible: b.layout.visibility, gradient: b.paint['fill-extrusion-vertical-gradient'], pitch: m.getPitch(), zoom: m.getZoom(), sky: !!m.sky }; });
+  log('photorealistic 3D view: buildings with heights, 62° camera, sky', p3.view === 'photo3d' && p3.visible === 'visible' && p3.gradient === true && p3.pitch === 62 && p3.zoom >= 16 && p3.sky, p3);
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/3-photo3d.png` });
+
+  /* 4. From/To: suggestions, swap, Find route; navigation hides the bar and uses the 3D driver camera */
+  await page.click('[data-close]');
+  await page.fill('#amFrom', 'Charing'); await page.waitForSelector('#amSugg [data-sg]', { timeout: 5000 }); await page.click('#amSugg [data-sg]');
+  await page.fill('#amQ', 'London Bridge'); await page.waitForSelector('#amSugg [data-sg]', { timeout: 5000 }); await page.click('#amSugg [data-sg]');
+  await page.click('#amSwap');
+  const swapped = await S(page, () => [document.getElementById('amFrom').value, document.getElementById('amQ').value]);
+  await page.click('#amSwap');
+  log('suggestions fill From and To; swap exchanges them', swapped[0] === 'London Bridge' && swapped[1] === 'Charing Cross', { swapped });
+  await page.click('[data-top-mode=car]'); await page.click('#amFind'); await page.waitForSelector('#amGo', { timeout: 8000 });
+  const routed = await S(page, () => ({ origin: AivaMaps._state.origin?.name, dest: AivaMaps._state.dest?.name, mode: AivaMaps._state.set.mode }));
+  log('Find route plans Charing Cross → London Bridge by car', routed.origin === 'Charing Cross' && routed.dest === 'London Bridge' && routed.mode === 'car', routed);
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/4-route.png` });
+  await S(page, () => AivaMaps._startNav(true)); await page.waitForTimeout(300);
+  const nav = await S(page, () => ({ hidden: getComputedStyle(document.querySelector('.am-top')).display === 'none', pitch: AivaMaps._state.map.getPitch() }));
+  log('navigation: full-screen 3D driver view (65°), route bar out of the way', nav.hidden && nav.pitch === 65, nav);
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/5-nav.png` });
+  await S(page, () => AivaMaps._endNav());
+  const after = await S(page, () => ({ shown: getComputedStyle(document.querySelector('.am-top')).display !== 'none', pitch: AivaMaps._state.map.getPitch() }));
+  log('ending navigation brings the route bar back', after.shown && after.pitch === 62, after);
+
+  /* 5. Filters: customer's categories present */
+  const chips = await S(page, () => [...document.querySelectorAll('[data-cat]')].map((b) => b.dataset.cat));
+  const want = ['hotel', 'restaurant', 'cafe', 'supermarket', 'mall', 'hospital', 'pharmacy', 'fuel', 'ev', 'parking', 'airport', 'rail', 'metro', 'tram', 'bus', 'attraction', 'toilets'];
+  log('location filters include every requested category', want.every((c) => chips.includes(c)), { chips });
+
+  /* 6. Dark is a choice, and Light comes back with Standard */
+  await page.click('#amStyle'); await page.click('#amSheet [data-view=dark]'); await page.waitForTimeout(150);
+  const dk = await S(page, () => AivaMaps._state.styleTheme);
+  await page.click('#amSheet [data-view=standard]'); await page.waitForTimeout(150);
+  log('dark mode optional; standard returns to light', dk === 'night' && (await S(page, () => AivaMaps._state.styleTheme)) === 'day', { dk });
+  log('no page errors (without licences)', !errors.length, { errors });
+  await ctx.close();
+
+  /* 7. With a licensed imagery key configured: satellite and hybrid draw it, and say whose it is */
+  ({ ctx, page, errors } = await run(ESRI));
+  await page.click('#amStyle'); await page.click('#amSheet [data-view=hybrid]'); await page.waitForTimeout(200);
+  const hy = await S(page, () => { const st = AivaMaps._state.map.style, v = (id) => st.layers.find((l) => l.id === id)?.layout?.visibility || 'visible'; return { view: AivaMaps._state.styleView, sat: st.sources['am-sat']?.attribution, road: v('road'), label: v('label'), water: v('water'), river: v('river'), order: st.layers.slice(0, 3).map((l) => l.id) }; });
+  log('hybrid with a licensed key: imagery under roads and names', hy.view === 'hybrid' && hy.sat === 'Imagery: Esri' && hy.road === 'visible' && hy.label === 'visible' && hy.water === 'none' && hy.river === 'none' && hy.order[1] === 'am-sat', hy);
+  await page.click('#amSheet [data-view=satellite]'); await page.waitForTimeout(200);
+  const sa = await S(page, () => { const st = AivaMaps._state.map.style; return st.layers.filter((l) => !['background', 'am-sat', 'am-hillshade'].includes(l.id)).every((l) => l.layout?.visibility === 'none'); });
+  log('satellite with a licensed key: imagery only', sa);
+  await S(page, () => { Object.defineProperty(navigator, 'onLine', { get: () => false, configurable: true }); window.dispatchEvent(new Event('offline')); }); await page.waitForTimeout(250);
+  log('satellite falls back to the standard (downloadable) map offline', await S(page, () => AivaMaps._state.styleView === 'standard'));
+  log('no page errors (with licences)', !errors.length, { errors });
+  await ctx.close();
+} catch (e) { log('unexpected error', false, { error: String(e).slice(0, 400) }); }
+await browser.close();
+const failed = results.filter((x) => !x).length;
+console.log(`VIEWS-UI ${results.length - failed}/${results.length} passed`);
+process.exit(failed ? 1 : 0);

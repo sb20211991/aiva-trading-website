@@ -65,6 +65,15 @@ jobs:
       # then the network switched off (Chrome offline mode and the server stopped): tiles, search and an on-device route.
       - name: Aiva Maps offline country packs in a real browser
         run: node test/e2e/map-packs-browser.mjs "$(command -v google-chrome || command -v chromium)"
+      # Map styles (light default, photorealistic 3D, satellite/hybrid fallbacks), the From/To bar and filters, on a phone-sized
+      # page with the map engine replaced by a recorder (checks what is drawn, offline and without provider keys).
+      - name: Aiva Maps views and route bar in a browser
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pwv" playwright@1 >/dev/null
+          (cd "$RUNNER_TEMP/pwv" && npx playwright install --with-deps chromium >/dev/null)
+          (cd public && python3 -m http.server 8765 >/dev/null 2>&1 &)
+          sleep 2
+          PW_DIR="$RUNNER_TEMP/pwv/node_modules" node test/e2e/maps-views-ui.mjs http://127.0.0.1:8765
       # Country and region packs are kept in Aiva's own R2 bucket. The binding is added only once the repository variable
       # MAP_PACKS_BUCKET names a bucket that exists (a missing bucket would stop the deploy). Until then the app says
       # country downloads are being prepared, and visible-area downloads keep working.
@@ -147,9 +156,15 @@ jobs:
           # Without them Aiva Weather uses MET Norway (free for commercial use) and labels what is not available.
           OPEN_METEO_API_KEY: ${{ secrets.OPEN_METEO_API_KEY }}
           WEATHERAPI_KEY: ${{ secrets.WEATHERAPI_KEY }}
+          # Aiva Maps (optional, owner-approved only): licensed satellite imagery (MAPS_IMAGERY_PROVIDER = esri or maptiler,
+          # with that provider's browser key restricted to app.aivatrading.uk) and Mapillary street-level coverage.
+          # Without them the Satellite and Hybrid views say they are not switched on and show the standard map.
+          MAPS_IMAGERY_PROVIDER: ${{ secrets.MAPS_IMAGERY_PROVIDER }}
+          MAPS_IMAGERY_KEY: ${{ secrets.MAPS_IMAGERY_KEY }}
+          MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
         run: |
           set -euo pipefail
-          for name in TFL_APP_KEY RAIL_DATA_LDB_KEY CAR_RENTAL_GATEWAY_URL CAR_RENTAL_GATEWAY_KEY CAR_RENTAL_PROVIDER COINGECKO_API_KEY STRIPE_SECRET_KEY BITPAY_TOKEN BITPAY_ENV OPENAI_API_KEY GOOGLE_TTS_API_KEY OPEN_METEO_API_KEY WEATHERAPI_KEY; do
+          for name in TFL_APP_KEY RAIL_DATA_LDB_KEY CAR_RENTAL_GATEWAY_URL CAR_RENTAL_GATEWAY_KEY CAR_RENTAL_PROVIDER COINGECKO_API_KEY STRIPE_SECRET_KEY BITPAY_TOKEN BITPAY_ENV OPENAI_API_KEY GOOGLE_TTS_API_KEY OPEN_METEO_API_KEY WEATHERAPI_KEY MAPS_IMAGERY_PROVIDER MAPS_IMAGERY_KEY MAPILLARY_TOKEN; do
             value="${!name:-}"
             if [ -z "$value" ]; then echo "$name: not set in repository secrets, skipping"; continue; fi
             printf '%s' "$value" | npx --yes wrangler@4 pages secret put "$name" --project-name="$PROJECT" > /dev/null
