@@ -92,6 +92,34 @@ The pack builder excludes mainland China from the public pipeline. Confirm an ap
 
 The app includes Simplified Chinese guidance prompts. A compatible installed device voice is needed for audio in airplane mode. Test mainland coverage and voice on physical phones when a compliant package is available.
 
+## Map views and the main screen (light by default)
+
+- **Light by default:** Maps opens on the light map whatever the phone's dark-mode setting. Earlier versions switched to the dark map after sunset ("Automatic"); everyone is moved to Light once. Dark and Automatic remain in the style selector and settings.
+- **From and To on the main screen:** From (blank = My location, 📍 resets it), To, swap (⇅), voice search, Walk / Drive / Cycle / Transit and **Find route**. Suggestions appear as you type and come from downloaded areas when offline. Enter in To still runs the assistant ("nearest pharmacy", "take me to … on foot").
+- **Filters:** hotels, restaurants, cafés, supermarkets, shopping centres, hospitals, pharmacies, fuel, EV charging, parking, airports, rail, metro, tram, bus, attractions and toilets (plus police, ATMs, ferries). They read the map tiles, so they work offline in downloaded areas.
+- **Driving side:** roundabout symbols and directions follow each country's side of the road (OpenStreetMap's `driving_side` on live routes; known left-hand-traffic regions on offline routes).
+
+| View (🗺️ button, 13 in all) | What it draws | Offline | Needs |
+|---|---|---|---|
+| Standard (light) | OpenFreeMap / OpenMapTiles | Yes, in downloaded areas | Nothing |
+| Photorealistic 3D navigation | 3D buildings with OpenStreetMap heights and colours, 3D terrain, sky, 62–65° driver camera; licensed imagery underneath when configured | Buildings yes; terrain and imagery online only | Nothing (imagery optional) |
+| Satellite / Hybrid | Licensed aerial imagery (Hybrid adds roads and names) | No — falls back to Standard | `MAPS_IMAGERY_PROVIDER` + `MAPS_IMAGERY_KEY` |
+| 3D city | 3D buildings, tilted camera | Yes | Nothing |
+| Street level | Tap a spot: opens Mapillary or Google Street View in a new tab; green Mapillary coverage on the map with a token | No | Optional `MAPILLARY_TOKEN` (free) |
+| Terrain | Hillshade and 3D terrain (AWS Terrain Tiles) | No | Nothing |
+| Earth from space | NASA Blue Marble satellite colours (free, city-level detail), streets fade in as you zoom | No | Nothing |
+| 3D globe | Round, spinnable Earth (MapLibre globe) with NASA imagery | Map yes; imagery online | Nothing |
+| Earth at night | NASA Black Marble city lights on the dark map | No | Nothing |
+| Bright / Minimal | OpenFreeMap Bright and Positron designs on the same tiles | Yes, once viewed online | Nothing |
+| Dark | OpenFreeMap dark | Yes | Nothing |
+
+Provider keys are repository secrets, applied to the Pages project at deploy. Nothing paid is switched on by the code.
+
+- **Satellite imagery (choose one):** Esri World Imagery through ArcGIS Location Platform (`MAPS_IMAGERY_PROVIDER=esri`; 2 million basemap tiles a month free, then pay-as-you-go), or MapTiler Satellite (`maptiler`; check that your plan allows commercial use). Restrict the key to `app.aivatrading.uk`, because the browser needs it.
+- **Street level:** Mapillary client token from the Mapillary developer dashboard (free, imagery CC BY-SA, attribution shown).
+- **True photographic 3D city models** (Google Photorealistic 3D Tiles) are **not** included: they are an Enterprise-priced Google Map Tiles API product (1,000 free root requests a month, then billed), need a Google billing account, must be drawn by a separate 3D Tiles renderer (CesiumJS or deck.gl) and cannot be stored for offline use. The Photorealistic 3D view uses OpenStreetMap buildings and terrain instead and says so.
+- **Evidence:** `test/e2e/maps-views-ui.mjs` (phone-sized Chrome, phone in dark mode, CI on every change) checks the light default and the migration, the eight views, the satellite fallback without a key and offline, imagery with a key, the 3D camera in navigation, From/To suggestions, swap and Find route, and the filters.
+
 ## Limitations (honest list)
 
 - **Real phones:** not yet tested on a real iPhone or Android. The emulator and desktop Chrome tests above are the closest available here. A step-by-step real-phone test is in the pull request.

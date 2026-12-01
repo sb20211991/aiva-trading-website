@@ -165,3 +165,29 @@ const req = (q, ip = '198.51.100.1') => new Request('https://app.aivatrading.uk'
   assert.equal(await resp, 'shell', 'offline navigation (even with a query string) opens the app');
 }
 console.log('maps tests passed');
+
+/* ---------- Map views: licensed providers stay off until configured; driving side; transport filters ---------- */
+{
+  const { mapConfig, shapeStep } = await import('../functions/_lib/maps.js');
+  assert.deepEqual(mapConfig({}), { imagery: null, streetLevel: null, photorealistic: null });
+  assert.equal(mapConfig({ MAPS_IMAGERY_PROVIDER: 'esri' }).imagery, null, 'no key, no imagery');
+  assert.equal(mapConfig({ MAPS_IMAGERY_PROVIDER: 'unknown', MAPS_IMAGERY_KEY: 'k' }).imagery, null);
+  const esri = mapConfig({ MAPS_IMAGERY_PROVIDER: 'ESRI', MAPS_IMAGERY_KEY: 'a b' }).imagery;
+  assert.match(esri.tiles[0], /World_Imagery\/MapServer\/tile\/\{z\}\/\{y\}\/\{x\}\?token=a%20b$/); assert.match(esri.attribution, /Esri/);
+  assert.match(mapConfig({ MAPS_IMAGERY_PROVIDER: 'maptiler', MAPS_IMAGERY_KEY: 'k' }).imagery.tiles[0], /satellite-v2/);
+  assert.match(mapConfig({ MAPILLARY_TOKEN: 'MLY|1' }).streetLevel.tiles[0], /mly1_public.*access_token=MLY%7C1/);
+  const res = await mapsHandler(req('/api/maps/config'), { MAPILLARY_TOKEN: 'MLY|1' }, stub([]), false);
+  assert.equal(res.status, 200); assert.ok((await res.json()).streetLevel);
+  assert.equal(shapeStep({ maneuver: { type: 'roundabout' }, driving_side: 'left' }).side, 'left');
+  assert.equal(shapeStep({ maneuver: { type: 'turn' } }).side, '');
+  assert.ok(C.drivesLeftAt(-0.12, 51.5), 'London'); assert.ok(C.drivesLeftAt(139.7, 35.7), 'Tokyo'); assert.ok(C.drivesLeftAt(114.17, 22.3), 'Hong Kong');
+  assert.ok(!C.drivesLeftAt(2.35, 48.86), 'Paris'); assert.ok(!C.drivesLeftAt(113.32, 23.11), 'Guangzhou'); assert.ok(!C.drivesLeftAt(-74, 40.7), 'New York'); assert.ok(!C.drivesLeftAt(44.0, 36.19), 'Erbil');
+  assert.equal(C.roundaboutGlyph('left'), '↻'); assert.equal(C.roundaboutGlyph('right'), '↺');
+  for (const id of ['hotel', 'restaurant', 'cafe', 'supermarket', 'mall', 'hospital', 'pharmacy', 'fuel', 'ev', 'parking', 'airport', 'rail', 'metro', 'tram', 'bus', 'attraction', 'toilets']) assert.ok(C.CATEGORIES.some((c) => c.id === id), id);
+  assert.equal(C.parseIntent('nearest metro station').category, 'metro');
+  assert.equal(C.parseIntent('nearest train station').category, 'rail');
+  assert.equal(C.parseIntent('tram stop near me').category, 'tram');
+  assert.equal(C.parseIntent('will it rain tomorrow').type, 'weather');
+  assert.equal(C.categoryMatches(C.CATEGORIES.find((c) => c.id === 'tram'), { class: 'railway', subclass: 'tram_stop' }), true);
+}
+console.log('map views ok');

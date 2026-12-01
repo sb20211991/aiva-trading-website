@@ -19,13 +19,19 @@
   const guessLabel = navLang.startsWith('zh') ? (/tw|hk|mo|hant/.test(navLang) ? 'zh-Hant' : 'zh-Hans') : C.LABEL_FIELDS[navLang.split('-')[0]] ? navLang.split('-')[0] : 'en';
   const UI_LANGS = { en: 'English', ckb: 'کوردی (سۆرانی)', ar: 'العربية', fa: 'فارسی', tr: 'Türkçe', 'zh-CN': '简体中文', fr: 'Français', de: 'Deutsch', es: 'Español', ru: 'Русский', ja: '日本語', hi: 'हिन्दी' };
   const LABEL_NAMES = { local: 'Local names', en: 'English', ckb: 'Kurdish (Sorani)', ar: 'Arabic', fa: 'Persian', tr: 'Turkish', 'zh-Hans': 'Chinese (Simplified)', 'zh-Hant': 'Chinese (Traditional)', fr: 'French', de: 'German', es: 'Spanish', ru: 'Russian', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', it: 'Italian', pt: 'Portuguese', nl: 'Dutch', pl: 'Polish', uk: 'Ukrainian', he: 'Hebrew', ur: 'Urdu', th: 'Thai', vi: 'Vietnamese', id: 'Indonesian', el: 'Greek', hy: 'Armenian', ka: 'Georgian', az: 'Azerbaijani' };
-  const DEFAULTS = { mapLang: guessLabel, bilingual: guessLabel !== 'en', uiLang: 'en', voiceLang: 'en', units: 'auto', theme: 'auto', buildings: true, terrain: false, voice: true, mode: 'car' };
+  const DEFAULTS = { mapLang: guessLabel, bilingual: guessLabel !== 'en', uiLang: 'en', voiceLang: 'en', units: 'auto', theme: 'day', view: 'standard', buildings: true, terrain: false, voice: true, mode: 'car' };
+  /* Map views offered in the style selector. Light is the default whatever the phone's appearance setting. */
+  const VIEWS = ['standard', 'photo3d', 'satellite', 'hybrid', 'earth', 'globe', 'city3d', 'street', 'terrain', 'night', 'bright', 'minimal', 'dark'];
   const S = {
     set: { ...DEFAULTS, ...store.get('settings', {}) }, map: null, engine: null, styleTheme: null, routes: [], sel: 0, route: null, nav: null, markers: [], here: null,
     hereMarker: null, dest: null, origin: null, tileTemplate: store.get('tile-template', ''), lastSource: 'live', areas: store.get('areas', []), indexes: new Map(),
     ui: null, tpl: null, downloading: null, watch: null, wake: null
   };
   const saveSettings = () => store.set('settings', S.set);
+  /* Earlier versions followed sunset ("Automatic"), which turned the whole Maps screen dark in the evening. Everyone
+     starts on the light map once; Dark and Automatic stay available in the style selector and settings. */
+  if (!store.get('light-default-v1', false)) { S.set.theme = 'day'; store.set('light-default-v1', true); saveSettings(); }
+  if (!VIEWS.includes(S.set.view)) S.set.view = 'standard';
   const units = () => (S.set.units !== 'auto' ? S.set.units : /^en-(us|gb)|^my/.test(navLang) ? 'imperial' : 'metric');
   const RTL = new Set(['ar', 'ckb', 'fa', 'ur', 'he']);
 
@@ -53,6 +59,25 @@
     noGps: 'Location is not available. Allow location access, or the route starts from the map centre.', noVoice: 'No voice for this language on this device; instructions are shown on screen.',
     weatherHere: 'Weather here', hotelsHere: 'Book hotels in Aiva Search', share: 'Share', saveArea: 'Save area offline', whereami: 'You are here:',
     assistantHint: 'Try: “nearest pharmacy”, “take me to Canton Tower on foot”, “hotels near me”.', simulated: 'Preview: simulated movement along the route',
+    meBtn: 'My location', finding: 'Finding your location…', youAreHere: 'You are here', accuracy: 'accurate to about {m}',
+    gpsOffline: 'GPS works without internet. This place is outside your downloaded maps, so streets cannot be drawn here: download this area under Offline maps (before you travel).',
+    gpsOfflineOk: 'No internet: showing your downloaded map. GPS works without internet.',
+    gpsDenied: 'Location is switched off for Aiva. Allow location access in your phone settings (Settings → Privacy → Location), then press My location again.',
+    fromYou: 'from you', walkMin: 'about {n} min walk', driveMin: 'about {n} min drive', following: 'Following your location. Move the map to stop.',
+    mapStyle: 'Map style', offlineOk: 'Works offline in downloaded areas', fromPh: 'From: My location', toPh: 'To: destination, address or landmark', swap: 'Swap start and destination', transitMode: 'Transit',
+    v_standard: 'Standard (light)', v_photo3d: 'Photorealistic 3D navigation', v_satellite: 'Satellite', v_hybrid: 'Hybrid', v_city3d: '3D city', v_street: 'Street level', v_terrain: 'Terrain', v_dark: 'Dark',
+    vd_standard: 'Clear light map. Works offline in downloaded areas.', vd_photo3d: 'Preferred for navigation: 3D buildings with real heights, terrain and a driver’s-eye camera. Buildings work offline; terrain and imagery need internet.',
+    vd_satellite: 'Aerial imagery. Online only.', vd_hybrid: 'Aerial imagery with roads and names. Online only.', vd_city3d: '3D buildings from OpenStreetMap heights. Works offline in downloaded areas.',
+    v_earth: 'Earth from space (free satellite)', v_globe: '3D globe', v_night: 'Earth at night', v_bright: 'Bright', v_minimal: 'Minimal',
+    vd_earth: 'Free NASA satellite picture of the whole planet; streets appear as you zoom in. Detail to city level, not individual buildings.',
+    vd_globe: 'The map as a round 3D Earth you can spin, with NASA satellite colours.', vd_night: 'City lights from space (NASA Black Marble), with names and roads.',
+    vd_bright: 'Colourful map with strong road colours.', vd_minimal: 'Calm, pale map that makes routes and pins stand out.',
+    freeNasa: 'Free · needs internet', 
+    vd_street: 'Tap the map to open street-level photos of that spot. Online only; coverage varies.', vd_terrain: 'Hills, mountains and valleys in 3D. Online only.', vd_dark: 'Dark map for night use.',
+    needsImagery: 'Satellite imagery needs a licensed imagery provider, which is not switched on yet. Showing the standard map.', viewOffline: 'This view needs internet. Showing the downloaded map instead.',
+    photoNote: 'Built from OpenStreetMap building heights and open terrain data. Photographic 3D city models need a paid licence and are not switched on.',
+    streetHere: 'Street-level photos here', openMapillary: 'Open Mapillary street-level photos', openStreetView: 'Open Google Street View', streetNote: 'Opens in a new tab. Coverage depends on where photos have been taken.',
+    tapForStreet: 'Tap any spot on the map to see street-level photos.', light: 'Light', autoDayNight: 'Automatic (day and night)',
     lanes: 'Lanes', speed: 'Speed', offlineNoArea: 'You are offline and this place is outside your downloaded areas.', close: 'Close', sources: 'Sources'
   };
   /* Whole countries and regions (aiva-maps-packs.js): its interface text is translated with the rest. */
@@ -144,14 +169,50 @@
     return S.engine;
   }
   const STYLE_URL = { day: 'https://tiles.openfreemap.org/styles/liberty', night: 'https://tiles.openfreemap.org/styles/dark' };
+  /* Extra free styles on the same OpenFreeMap tiles (so downloaded areas still draw them once the style has been seen). */
+  const ALT_STYLE = { bright: 'https://tiles.openfreemap.org/styles/bright', minimal: 'https://tiles.openfreemap.org/styles/positron' };
+  /* Free satellite views of the whole Earth from NASA GIBS (public NASA imagery, free for any use; acknowledgement shown).
+     Detail reaches country and city scale only, so the street map fades in as you zoom closer. */
+  const GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best';
+  const NASA = {
+    earth: { tiles: [`${GIBS}/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg`], tileSize: 256, maxzoom: 8, attribution: 'Imagery: NASA Blue Marble, NASA Global Imagery Browse Services (GIBS)' },
+    night: { tiles: [`${GIBS}/VIIRS_Black_Marble/default/2016-01-01/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png`], tileSize: 256, maxzoom: 8, attribution: 'Imagery: NASA Black Marble (VIIRS), NASA Global Imagery Browse Services (GIBS)' }
+  };
   const DEM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
-  function currentTheme() {
-    if (S.set.theme !== 'auto') return S.set.theme;
-    const c = S.map ? S.map.getCenter() : { lat: 51.5, lng: -0.12 };
+  function currentTheme(at = null) {
+    if (S.set.view === 'dark' || S.set.view === 'night') return 'night';
+    if (ALT_STYLE[S.set.view]) return 'day';
+    if (S.set.theme !== 'auto') return S.set.theme === 'night' ? 'night' : 'day';
+    const c = at || (S.map ? S.map.getCenter() : { lat: 51.5, lng: -0.12 });
     return C.isNight(new Date(), c.lat, c.lng) ? 'night' : 'day';
   }
+  /* Which view can be drawn right now: imagery needs its licence and a connection; anything else always draws. */
+  const online = () => navigator.onLine && !mapOffline();
+  function viewState(v = S.set.view) {
+    if (v === 'satellite' || v === 'hybrid') {
+      if (!S.cfg?.imagery) return { view: 'standard', note: t('needsImagery') };
+      if (!online()) return { view: 'standard', note: t('viewOffline') };
+    }
+    if (['terrain', 'street', 'earth', 'globe', 'night'].includes(v) && !online()) return { view: v, note: t('viewOffline') };
+    return { view: v, note: '' };
+  }
+  const is3dView = (v = viewState().view) => v === 'photo3d' || v === 'city3d';
+  const wantsTerrain = (v = viewState().view) => S.set.terrain || v === 'terrain' || v === 'photo3d';
+  /* Licensed providers are configured on the server (see functions/_lib/maps.js); the last answer is kept so the
+     selector still knows what is available offline. */
+  async function loadConfig() {
+    if (!S.cfg) S.cfg = store.get('config', { imagery: null, streetLevel: null, photorealistic: null });
+    if (navigator.onLine && !S.cfgFetched) {
+      S.cfgFetched = true;
+      try { const r = await fetch('/api/maps/config', { signal: AbortSignal.timeout(6000) }); if (r.ok) { S.cfg = await r.json(); store.set('config', S.cfg); } } catch {}
+    }
+    return S.cfg;
+  }
   async function buildStyle(theme) {
-    const res = await getResource(STYLE_URL[theme]);
+    const alt = ALT_STYLE[S.set.view];
+    let res;
+    if (alt) { try { res = await getResource(alt); } catch { res = null; } }
+    if (!res) res = await getResource(STYLE_URL[theme]);
     const style = JSON.parse(JSON.stringify(await res.json()));
     for (const src of Object.values(style.sources || {})) {
       /* Day and night styles must read the same tiles, so one download serves both (the night style points at
@@ -177,9 +238,47 @@
       paint: { 'fill-extrusion-color': theme === 'night' ? '#2b3446' : ['coalesce', ['get', 'colour'], '#e3ddd3'], 'fill-extrusion-height': ['coalesce', ['get', 'render_height'], 6], 'fill-extrusion-base': ['coalesce', ['get', 'render_min_height'], 0], 'fill-extrusion-opacity': 0.82 }
     });
     style.sources['am-dem'] = { type: 'raster-dem', tiles: [viaProtocol(DEM)], encoding: 'terrarium', tileSize: 256, maxzoom: 12, attribution: 'Terrain: Mapzen / AWS Terrain Tiles' };
-    style.layers.splice(1, 0, { id: 'am-hillshade', type: 'hillshade', source: 'am-dem', layout: { visibility: S.set.terrain ? 'visible' : 'none' }, paint: { 'hillshade-exaggeration': 0.35, 'hillshade-shadow-color': theme === 'night' ? '#000' : '#5a5a5a' } });
-    S.styleTheme = theme;
+    const { view } = viewState();
+    style.layers.splice(1, 0, { id: 'am-hillshade', type: 'hillshade', source: 'am-dem', layout: { visibility: wantsTerrain(view) ? 'visible' : 'none' }, paint: { 'hillshade-exaggeration': view === 'terrain' ? 0.55 : 0.35, 'hillshade-shadow-color': theme === 'night' ? '#000' : '#5a5a5a' } });
+    applyViewToStyle(style, view, theme);
+    S.styleTheme = theme; S.styleView = view;
     return style;
+  }
+  /* Map views on top of the OpenMapTiles style: realistic 3D buildings, licensed aerial imagery, street-level coverage. */
+  function applyViewToStyle(style, view, theme) {
+    const b3d = style.layers.find((l) => l.id === 'am-3d');
+    b3d.layout.visibility = S.set.buildings || is3dView(view) ? 'visible' : 'none';
+    if (is3dView(view) && theme !== 'night') {
+      /* OpenStreetMap colours where mapped; otherwise stone and glass tones that deepen with height, lit from above. */
+      b3d.paint['fill-extrusion-color'] = ['coalesce', ['get', 'colour'], ['interpolate', ['linear'], ['coalesce', ['get', 'render_height'], 6], 0, '#ece5d8', 12, '#e2d9ca', 40, '#d3d6dc', 120, '#bac7d6', 300, '#a9b9cc']];
+      b3d.paint['fill-extrusion-opacity'] = 0.96; b3d.paint['fill-extrusion-vertical-gradient'] = true; b3d.minzoom = 13;
+    }
+    const img = S.cfg?.imagery;
+    if (img && (view === 'satellite' || view === 'hybrid' || (view === 'photo3d' && online()))) {
+      style.sources['am-sat'] = { type: 'raster', tiles: img.tiles, tileSize: img.tileSize || 256, maxzoom: img.maxzoom || 19, attribution: img.attribution };
+      const keep = (l) => l.id === 'am-3d' && view === 'photo3d' || l.type === 'symbol' && view !== 'satellite' || l.type === 'line' && view !== 'satellite' && /transportation|boundary/.test(l['source-layer'] || '');
+      for (const l of style.layers) {
+        if (l.type === 'background' || l.id === 'am-hillshade') continue;
+        if (!keep(l)) { l.layout = { ...(l.layout || {}), visibility: 'none' }; continue; }
+        if (l.type === 'line') l.paint = { ...(l.paint || {}), 'line-opacity': 0.7 };
+        if (l.type === 'symbol') l.paint = { ...(l.paint || {}), 'text-color': '#ffffff', 'text-halo-color': '#000000b3', 'text-halo-width': 1.4 };
+      }
+      style.layers.splice(1, 0, { id: 'am-sat', type: 'raster', source: 'am-sat', paint: { 'raster-fade-duration': 150 } });
+    }
+    const nasa = view === 'globe' ? NASA.earth : NASA[view];
+    if (nasa && online()) {
+      style.sources['am-nasa'] = { type: 'raster', tiles: nasa.tiles, tileSize: nasa.tileSize, maxzoom: nasa.maxzoom, attribution: nasa.attribution };
+      /* Under roads and names; fades out from zoom 9 to 12 so streets take over close up. */
+      const at = style.layers.findIndex((l) => l.type === 'line' && /transportation/.test(l['source-layer'] || ''));
+      style.layers.splice(at < 0 ? style.layers.length : at, 0, { id: 'am-nasa', type: 'raster', source: 'am-nasa', paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 9, view === 'night' ? 0.95 : 1, 12, 0], 'raster-fade-duration': 150 } });
+    }
+    style.projection = { type: view === 'globe' ? 'globe' : 'mercator' };
+    const sl = S.cfg?.streetLevel;
+    if (sl && view === 'street' && online()) {
+      style.sources['am-mly'] = { type: 'vector', tiles: sl.tiles, minzoom: 6, maxzoom: 14, attribution: '<a href="https://www.mapillary.com" target="_blank" rel="noopener">Mapillary</a>' };
+      style.layers.push({ id: 'am-mly-seq', type: 'line', source: 'am-mly', 'source-layer': 'sequence', minzoom: 6, layout: { 'line-cap': 'round' }, paint: { 'line-color': '#05cb63', 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 1, 16, 4], 'line-opacity': 0.8 } });
+      style.layers.push({ id: 'am-mly-img', type: 'circle', source: 'am-mly', 'source-layer': 'image', minzoom: 15, paint: { 'circle-color': '#05cb63', 'circle-radius': 4, 'circle-stroke-color': '#fff', 'circle-stroke-width': 1 } });
+    }
   }
   function addOverlays() {
     const m = S.map;
@@ -190,14 +289,17 @@
     if (!m.getLayer('am-route-line')) m.addLayer({ id: 'am-route-line', type: 'line', source: 'am-route', filter: ['==', ['get', 'sel'], true], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['case', ['get', 'offline'], '#c98a1a', '#2f7bf6'], 'line-width': 6 } }, before);
     drawRoutes();
     applyTerrain();
+    /* A soft sky behind tilted 3D views. */
+    try { m.setProjection?.({ type: viewState().view === 'globe' ? 'globe' : 'mercator' }); } catch {}
+    try { m.setSky(is3dView() || ['terrain', 'globe'].includes(viewState().view) ? (S.styleTheme === 'night' ? { 'sky-color': '#0b1430', 'horizon-color': '#24324f', 'fog-color': '#18202e', 'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.5, 'fog-ground-blend': 0.7 } : { 'sky-color': '#8fc2f2', 'horizon-color': '#e4eef8', 'fog-color': '#f2f5f9', 'sky-horizon-blend': 0.55, 'horizon-fog-blend': 0.6, 'fog-ground-blend': 0.75 }) : undefined); } catch {}
   }
   function applyTerrain() {
     if (!S.map) return;
-    try { S.map.setTerrain(S.set.terrain && navigator.onLine ? { source: 'am-dem', exaggeration: 1.3 } : null); } catch {}
+    try { S.map.setTerrain(wantsTerrain() && navigator.onLine ? { source: 'am-dem', exaggeration: viewState().view === 'terrain' ? 1.6 : 1.3 } : null); } catch {}
   }
-  async function setTheme(force) {
+  async function setTheme(force, rebuild = false) {
     const theme = force || currentTheme();
-    if (!S.map || theme === S.styleTheme) return;
+    if (!S.map || (!rebuild && theme === S.styleTheme && viewState().view === S.styleView)) return;
     const style = await buildStyle(theme);
     S.map.setStyle(style, { diff: false });
     S.map.once('style.load', addOverlays);
@@ -215,7 +317,8 @@
     try { lib.addProtocol('aivaofl', protocolHandler); } catch {}
     try { if (lib.getRTLTextPluginStatus?.() === 'unavailable') lib.setRTLTextPlugin('/vendor/maplibre/mapbox-gl-rtl-text.js', true); } catch {}
     const last = store.get('view', { center: [-0.1276, 51.5072], zoom: 12 });
-    const style = await buildStyle(S.set.theme === 'auto' ? (C.isNight(new Date(), last.center[1], last.center[0]) ? 'night' : 'day') : S.set.theme);
+    await loadConfig();
+    const style = await buildStyle(currentTheme({ lat: last.center[1], lng: last.center[0] }));
     const map = new lib.Map({ container: el('amMap'), style, center: last.center, zoom: last.zoom, maxPitch: 75, attributionControl: { compact: true },
       localIdeographFontFamily: "'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei','Noto Sans SC',sans-serif" });
     S.map = map;
@@ -224,6 +327,7 @@
     map.on('load', () => { addOverlays(); panel.dataset.mapReady = '1'; });
     map.on('moveend', () => { const c = map.getCenter(); store.set('view', { center: [+c.lng.toFixed(5), +c.lat.toFixed(5)], zoom: +map.getZoom().toFixed(2) }); paintBadge(); });
     map.on('click', 'am-route-alt', (e) => { const i = e.features?.[0]?.properties?.i; if (Number.isInteger(i)) selectRoute(i); });
+    map.on('click', (e) => { if (S.set.view === 'street' && !S.nav && !e.originalEvent?.defaultPrevented) streetSheet({ lat: e.lngLat.lat, lon: e.lngLat.lng }); });
     map.on('contextmenu', (e) => placeCard({ name: `${e.lngLat.lat.toFixed(5)}, ${e.lngLat.lng.toFixed(5)}`, lat: e.lngLat.lat, lon: e.lngLat.lng, label: '' }));
     setInterval(() => { if (S.set.theme === 'auto') setTheme(); }, 5 * 60000);
     return map;
@@ -242,12 +346,35 @@
   .am-search input{flex:1;min-width:0;border:0;outline:0;padding:10px;font-size:16px;background:transparent;color:#17223c}
   .am-ib{min-width:44px;min-height:44px;border:0;border-radius:11px;background:#eef1f7;color:#1c2b4e;font-size:18px;display:grid;place-items:center}
   .am-ib:focus-visible,.am-chip:focus-visible,.am-btn:focus-visible{outline:3px solid #e8bc68;outline-offset:2px}
+  .am-rt{position:relative;background:#fff;border-radius:16px;padding:8px;box-shadow:0 4px 16px #0b173426;max-width:620px;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:6px 6px;color:#17223c}
+  .am-rf{display:flex;align-items:center;gap:6px;background:#f3f5f9;border-radius:12px;padding:2px 4px 2px 10px;min-width:0;grid-column:1}
+  .am-rf input{flex:1;min-width:0;border:0;outline:0;padding:10px 4px;font-size:16px;background:transparent;color:#17223c}
+  .am-rf input::placeholder{color:#5d6a80}
+  .am-dot{font-size:12px;line-height:1}.am-dot.from{color:#2f7bf6}.am-dot.to{color:#d93a3a}
+  .am-swap{grid-column:2;grid-row:1/span 2;border:0;border-radius:12px;background:#eef1f7;color:#1c2b4e;font-size:20px;min-height:44px}
+  .am-rbar{grid-column:1/-1;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .am-rbar .am-seg{flex:1 1 auto;display:grid;grid-template-columns:repeat(4,1fr);min-width:0}.am-rbar .am-seg button{padding:6px 4px;font-size:13px;min-height:40px;color:#1c2b4e}
+  .am-rbar .am-find{flex:1 0 auto;width:auto;min-height:44px;font-size:15px}
+  .am-ib.sm{min-width:40px;min-height:40px;background:transparent}
+  .am-sugg{grid-column:1/-1;max-height:min(42vh,320px);overflow:auto;border-top:1px solid #e8ebf0}
+  .am-sugg[hidden]{display:none}
+  .am-views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .am-view{border:2px solid #e3e8f0;background:#fff;border-radius:14px;padding:10px;text-align:start;color:#17223c;min-height:44px;display:grid;gap:3px}
+  .am-view[aria-pressed=true]{border-color:#2f7bf6;box-shadow:0 0 0 3px #2f7bf633}.am-view b{font-size:14px}.am-view small{color:#53617a;font-size:12px;line-height:1.35}
+  .am-view .tag{font-size:11px;font-weight:800;color:#12805d}.am-view .tag.no{color:#a2620d}
+  .am-note{background:#fff6e8;color:#6d4a10;border-radius:10px;padding:8px 10px;font-size:12px;margin:8px 0}
+  .am-mebtn{position:absolute;left:10px;top:calc(var(--am-top,122px) + 18px);z-index:3;border:0;border-radius:99px;background:#2f7bf6;color:#fff;font-weight:800;font-size:15px;padding:0 16px;min-height:44px;box-shadow:0 4px 14px #0b173440;display:flex;align-items:center;gap:6px}
+  .am-mebtn[aria-busy=true]{opacity:.75}.am-mebtn:focus-visible{outline:3px solid #e8bc68;outline-offset:2px}
+  .am-badge{margin-top:54px}
+  .am-acc{border-radius:50%;background:#2f7bf622;border:1px solid #2f7bf655;pointer-events:none}
+  .am.am-navigating .am-mebtn{display:none}
+  .am.am-navigating .am-top{display:none}.am.am-navigating .am-ctl,.am.am-navigating .am-badge{top:150px}
   .am-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100%;padding-bottom:2px}
   .am-chip{flex:none;border:0;border-radius:99px;background:#fff;color:#1c2b4e;padding:8px 12px;font-size:13px;font-weight:700;box-shadow:0 2px 8px #0b17341f;min-height:36px}
-  .am-ctl{position:absolute;right:10px;top:122px;z-index:3;display:flex;flex-direction:column;gap:8px}
+  .am-ctl{position:absolute;right:10px;top:calc(var(--am-top,122px) + 18px);z-index:3;display:flex;flex-direction:column;gap:8px}
   .am-ctl .am-ib{background:#fff;box-shadow:0 3px 12px #0b173426}
   .am-ctl .am-ib[aria-pressed=true]{background:#1c2b4e;color:#fff}
-  .am-badge{position:absolute;left:10px;top:122px;z-index:3;background:#fff;border-radius:99px;padding:6px 10px;font-size:12px;font-weight:800;box-shadow:0 2px 8px #0b17341f;color:#12805d}
+  .am-badge{position:absolute;left:10px;top:calc(var(--am-top,122px) + 18px);z-index:3;background:#fff;border-radius:99px;padding:6px 10px;font-size:12px;font-weight:800;box-shadow:0 2px 8px #0b17341f;color:#12805d}
   .am-badge.off{color:#a2620d}
   .am-sheet{position:absolute;left:10px;right:10px;bottom:10px;z-index:4;max-height:52%;overflow:auto;background:#fff;border-radius:16px;box-shadow:0 8px 28px #0b173433;padding:14px;max-width:560px}
   .am-sheet[hidden]{display:none}
@@ -283,24 +410,37 @@
   .am-me{width:22px;height:22px;border-radius:50%;background:#2f7bf6;border:3px solid #fff;box-shadow:0 0 0 6px #2f7bf633}
   .am-pin{font-size:24px;filter:drop-shadow(0 2px 2px #0005);cursor:pointer}
   .am[data-theme=night] .am-sheet,.am[data-theme=night] .am-search,.am[data-theme=night] .am-chip,.am[data-theme=night] .am-ctl .am-ib,.am[data-theme=night] .am-badge,.am[data-theme=night] .am-navbar{background:#18202e;color:#e8edf7}
+  .am[data-theme=night] .am-rt,.am[data-theme=night] .am-view{background:#18202e;color:#e8edf7}.am[data-theme=night] .am-rf{background:#252f42}.am[data-theme=night] .am-rf input,.am[data-theme=night] .am-rbar .am-seg button{color:#e8edf7}.am[data-theme=night] .am-rf input::placeholder{color:#aab6ca}
   .am[data-theme=night] .am-search input{color:#e8edf7}.am[data-theme=night] .am-ib{background:#252f42;color:#e8edf7}.am[data-theme=night] .am-li small,.am[data-theme=night] .am-src{color:#9aa7bd}
-  @media(max-width:540px){.am{height:calc(100dvh - 210px);min-height:420px;border-radius:14px}.am-sheet{max-height:58%}.am-nav .dist{font-size:22px}}
+  @media(max-width:540px){.am{height:calc(100dvh - 150px);min-height:520px;border-radius:14px}.am-ctl{z-index:5}.am-sheet{right:62px}.am-ctl .am-ib{min-width:44px;min-height:44px}.am-rt{padding:6px}.am-rf input{padding:8px 2px}.am-views{grid-template-columns:1fr}.am-sheet{max-height:58%}.am-nav .dist{font-size:22px}}
   @media(prefers-reduced-motion:reduce){.am *{transition:none!important}}`;
 
-  const CHIPS = ['hospital', 'pharmacy', 'police', 'rail', 'bus', 'restaurant', 'cafe', 'hotel', 'supermarket', 'fuel', 'ev', 'parking', 'atm', 'toilets', 'mall', 'attraction', 'ferry', 'airport'];
+  const CHIPS = ['hotel', 'restaurant', 'cafe', 'supermarket', 'mall', 'hospital', 'pharmacy', 'fuel', 'ev', 'parking', 'airport', 'rail', 'metro', 'tram', 'bus', 'attraction', 'toilets', 'police', 'atm', 'ferry'];
+  const TOP_MODES = [['foot', '🚶'], ['car', '🚗'], ['bike', '🚲'], ['transit', '🚆']];
+  const topMode = () => S.topMode || (['foot', 'car', 'bike'].includes(S.set.mode) ? S.set.mode : 'car');
   function render() {
     if (!document.getElementById('am-css')) { const st = document.createElement('style'); st.id = 'am-css'; st.textContent = CSS; document.head.append(st); }
     const dir = RTL.has(S.set.uiLang) ? 'rtl' : 'ltr';
     panel.innerHTML = `<div class="am" id="amRoot" dir="${dir}" lang="${esc(S.set.uiLang)}">
       <div class="am-map" id="amMap" role="region" aria-label="Aiva Maps"></div>
       <div class="am-top">
-        <form class="am-search" id="amForm" role="search"><input id="amQ" type="search" autocomplete="off" enterkeyhint="search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}">
-          <button type="button" class="am-ib" id="amMic" aria-label="${esc(t('mic'))}">🎤</button><button type="submit" class="am-ib" aria-label="${esc(t('go'))}">🔎</button></form>
+        <div class="am-rt" id="amRoute">
+          <div class="am-rf"><span class="am-dot from" aria-hidden="true">●</span><input id="amFrom" type="search" autocomplete="off" enterkeyhint="next" placeholder="${esc(t('fromPh'))}" aria-label="${esc(t('from'))}">
+            <button type="button" class="am-ib sm" id="amFromGps" aria-label="${esc(t('myLocation'))}" title="${esc(t('myLocation'))}">📍</button></div>
+          <button type="button" class="am-swap" id="amSwap" aria-label="${esc(t('swap'))}" title="${esc(t('swap'))}">⇅</button>
+          <form class="am-rf" id="amForm" role="search"><span class="am-dot to" aria-hidden="true">●</span><input id="amQ" type="search" autocomplete="off" enterkeyhint="search" placeholder="${esc(t('toPh'))}" aria-label="${esc(t('to'))}">
+            <button type="button" class="am-ib sm" id="amMic" aria-label="${esc(t('mic'))}">🎤</button></form>
+          <div class="am-rbar"><div class="am-seg" id="amModes" role="group" aria-label="${esc(t('travelBy'))}">${TOP_MODES.map(([m, icon]) => `<button type="button" data-top-mode="${m}" aria-pressed="${m === topMode()}">${icon} ${esc(t(m === 'transit' ? 'transitMode' : m))}</button>`).join('')}</div>
+            <button type="button" class="am-btn gold am-find" id="amFind">${esc(t('findRoute'))}</button></div>
+          <div class="am-sugg" id="amSugg" hidden aria-live="polite"></div>
+        </div>
         <div class="am-chips" id="amChips"><button type="button" class="am-chip" id="amPlan">🧭 ${esc(t('planRoute'))}</button><button type="button" class="am-chip" id="amOffChip">⬇️ ${esc(t('offlineChip'))}</button>${CHIPS.map((id) => { const c = C.CATEGORIES.find((x) => x.id === id); return `<button type="button" class="am-chip" data-cat="${id}">${c.icon} ${esc(t('cat_' + id) !== 'cat_' + id ? t('cat_' + id) : c.label)}</button>`; }).join('')}</div>
       </div>
+      <button type="button" class="am-mebtn" id="amMe" aria-label="${esc(t('meBtn'))}">📍 ${esc(t('meBtn'))}</button>
       <div class="am-badge" id="amBadge" aria-live="polite">● ${esc(t('live'))}</div>
       <div class="am-ctl">
         <button type="button" class="am-ib" id="amLocate" aria-label="${esc(t('locate'))}" title="${esc(t('locate'))}">📍</button>
+        <button type="button" class="am-ib" id="amStyle" aria-label="${esc(t('mapStyle'))}" title="${esc(t('mapStyle'))}">🗺️</button>
         <button type="button" class="am-ib" id="am3d" aria-pressed="false" aria-label="${esc(t('d3'))}" title="${esc(t('d3'))}">🏙️</button>
         <button type="button" class="am-ib" id="amOff" aria-label="${esc(t('offline'))}" title="${esc(t('offline'))}">⬇️</button>
         <button type="button" class="am-ib" id="amSet" aria-label="${esc(t('layers'))}" title="${esc(t('layers'))}">⚙️</button>
@@ -312,6 +452,8 @@
       <div class="am-sheet" id="amSheet" hidden role="dialog" aria-label="${esc(t('settings'))}"></div>
     </div>`;
     bindUI();
+    const top = panel.querySelector('.am-top');
+    if (window.ResizeObserver && top) new ResizeObserver(() => el('amRoot')?.style.setProperty('--am-top', `${top.offsetHeight}px`)).observe(top);
   }
   function sheet(html, label = '') {
     const s = el('amSheet'); s.hidden = false; s.setAttribute('aria-label', label || 'Aiva Maps');
@@ -457,13 +599,20 @@
   /* ---------- Place card ---------- */
   function placeCard(p) {
     clearMarkers(); pin(p, p.icon || '📍');
-    S.map?.flyTo({ center: [p.lon, p.lat], zoom: Math.max(S.map.getZoom(), 15), duration: 600 });
+    /* With your position known, the map shows you and the place together, and the card says how far it is. */
+    const me = S.here, far = me ? C.haversine([me.lon, me.lat], [p.lon, p.lat]) : null;
+    if (S.map && me && far > 30 && far < 60000 && window.maplibregl) {
+      showHere(me);
+      S.map.fitBounds(new window.maplibregl.LngLatBounds().extend([me.lon, me.lat]).extend([p.lon, p.lat]), { padding: { top: 120, bottom: 280, left: 50, right: 80 }, maxZoom: 17, duration: 600 });
+    } else S.map?.flyTo({ center: [p.lon, p.lat], zoom: Math.max(S.map.getZoom(), 15), duration: 600 });
+    if (far != null) p = { ...p, label: [p.label, `${distLabel(far)} ${t('fromYou')} · ${far < 2500 ? t('walkMin', { n: Math.max(1, Math.round(far * 1.25 / 80)) }) : t('driveMin', { n: Math.max(1, Math.round(far * 1.3 / 500)) })}`].filter(Boolean).join(' · ') };
     const s = sheet(`<h4>${esc(p.icon || '📍')} ${esc(p.name)}</h4><div class="mini">${esc(p.label || '')}</div>
       <div class="am-row"><button type="button" class="am-btn" data-a="dir">🧭 ${esc(t('directions'))}</button><button type="button" class="am-btn light" data-a="wx">🌦️ ${esc(t('weatherHere'))}</button>
-      <button type="button" class="am-btn light" data-a="save">⬇️ ${esc(t('saveArea'))}</button><button type="button" class="am-btn light" data-a="share">🔗 ${esc(t('share'))}</button></div>
+      <button type="button" class="am-btn light" data-a="save">⬇️ ${esc(t('saveArea'))}</button><button type="button" class="am-btn light" data-a="share">🔗 ${esc(t('share'))}</button><button type="button" class="am-btn light" data-a="street">👁️ ${esc(t('v_street'))}</button></div>
       <div class="am-src">${esc(p.offline ? t('offlineSearch') : p.source || t('mapData'))} · ${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}</div>`, p.name);
     s.querySelector('[data-a=dir]').onclick = () => directions(p, S.set.mode);
     s.querySelector('[data-a=wx]').onclick = () => weatherAt(p);
+    s.querySelector('[data-a=street]').onclick = () => streetSheet(p);
     s.querySelector('[data-a=save]').onclick = () => { S.map.jumpTo({ center: [p.lon, p.lat], zoom: 12 }); offlineSheet(); };
     s.querySelector('[data-a=share]').onclick = async () => {
       const url = `${location.origin}/?aivaMap=${p.lat.toFixed(5)},${p.lon.toFixed(5)}#maps`;
@@ -693,7 +842,9 @@
   /* ---------- Instructions and voice ---------- */
   function instructionText(st) { return C.instruction(st, S.tpl || C.TEMPLATES); }
   const ARROWS = { left: '⬅', right: '➡', 'slight left': '↖', 'slight right': '↗', 'sharp left': '↙', 'sharp right': '↘', uturn: '↩', straight: '⬆' };
-  const arrowFor = (st) => (st.type === 'arrive' ? '🏁' : /roundabout|rotary/.test(st.type) ? '↻' : ARROWS[st.modifier] || '⬆');
+  /* Roundabouts turn clockwise where traffic keeps left (UK, Japan, Australia…) and anticlockwise elsewhere. */
+  const sideOf = (st) => st.side || (st.location ? (C.drivesLeftAt(st.location[0], st.location[1]) ? 'left' : 'right') : S.here && C.drivesLeftAt(S.here.lon, S.here.lat) ? 'left' : 'right');
+  const arrowFor = (st) => (st.type === 'arrive' ? '🏁' : /roundabout|rotary/.test(st.type) ? C.roundaboutGlyph(sideOf(st)) : ARROWS[st.modifier] || '⬆');
   const VOICE_CODE = { en: 'en-GB', ckb: 'ckb', ar: 'ar', fa: 'fa-IR', tr: 'tr-TR', 'zh-CN': 'zh-CN', fr: 'fr-FR', de: 'de-DE', es: 'es-ES', ru: 'ru-RU', ja: 'ja-JP', hi: 'hi-IN' };
   let audio = null, warnedVoice = false, speechRequest = 0;
   const nativeSpeech = () => window.Capacitor?.isNativePlatform?.() ? window.Capacitor.Plugins?.TextToSpeech : undefined;
@@ -760,7 +911,8 @@
     el('amNav').hidden = false; el('amNavBar').hidden = false; el('amNavNote').textContent = simulate ? t('simulated') : '';
     if (!el('amRoot').classList.contains('am-full')) toggleFull(true);
     try { S.wake = await navigator.wakeLock?.request('screen'); } catch {}
-    S.map.easeTo({ pitch: S.set.buildings ? 55 : 0, zoom: 17, duration: 600 });
+    el('amRoot').classList.add('am-navigating');
+    S.map.easeTo({ pitch: navPitch(), zoom: is3dView() ? 17.5 : 17, duration: 600 });
     speak(instructionText(S.route.steps[0]));
     /* Inside the native Aiva app (Capacitor), GPS keeps running with the screen off or another app open, through an
        Android foreground service / iOS background location; in a browser the web GPS is used. */
@@ -808,7 +960,7 @@
     updateBanner(along);
     const heading = Number.isFinite(p.heading) && p.speed > 1 ? p.heading : C.bearing(coords[best.index], coords[Math.min(coords.length - 1, best.index + 1)]);
     const zoom = p.speed > 20 ? 15.5 : p.speed > 8 ? 16.3 : 17.2;
-    S.map.easeTo({ center: best.dist < limit ? best.point : here, bearing: heading, zoom, pitch: S.set.buildings ? 55 : 0, duration: 450, offset: [0, 90] });
+    S.map.easeTo({ center: best.dist < limit ? best.point : here, bearing: heading, zoom, pitch: navPitch(), duration: 450, offset: [0, is3dView() ? 140 : 90] });
   }
   function updateBanner(along) {
     const nav = S.nav, steps = nav.route.steps;
@@ -866,8 +1018,8 @@
     if (S.watch != null) navigator.geolocation.clearWatch(S.watch); S.watch = null;
     if (S.bgWatch != null) { try { window.Capacitor.Plugins.BackgroundGeolocation.removeWatcher({ id: S.bgWatch }); } catch {} S.bgWatch = null; }
     try { S.wake?.release(); } catch {} S.wake = null;
-    S.nav = null; el('amNav').hidden = true; el('amNavBar').hidden = true;
-    S.map?.easeTo({ pitch: 0, bearing: 0, duration: 500 });
+    S.nav = null; el('amNav').hidden = true; el('amNavBar').hidden = true; el('amRoot')?.classList.remove('am-navigating');
+    S.map?.easeTo({ pitch: viewPitch(), bearing: 0, duration: 500 });
   }
 
   /* ---------- Offline areas ---------- */
@@ -1010,20 +1162,167 @@
       <label class="am-row"><input type="checkbox" data-k="bilingual"${S.set.bilingual ? ' checked' : ''}> ${esc(t('bilingual'))}</label>
       <label class="am-field">${esc(t('uiLang'))}<select data-k="uiLang">${opt(UI_LANGS, S.set.uiLang)}</select></label>
       <label class="am-field">${esc(t('voiceLang'))}<select data-k="voiceLang">${opt(UI_LANGS, S.set.voiceLang)}</select></label>
-      <label class="am-field">${esc(t('themeL'))}<select data-k="theme">${opt({ auto: t('auto'), day: t('day'), night: t('night') }, S.set.theme)}</select></label>
+      <label class="am-field">${esc(t('themeL'))}<select data-k="theme">${opt({ day: t('light'), night: t('v_dark'), auto: t('autoDayNight') }, S.set.theme)}</select></label>
       <label class="am-field">${esc(t('unitsL'))}<select data-k="units">${opt({ auto: t('auto'), metric: t('metric'), imperial: t('imperial') }, S.set.units)}</select></label>
       <label class="am-row"><input type="checkbox" data-k="buildings"${S.set.buildings ? ' checked' : ''}> ${esc(t('buildingsL'))}</label>
       <label class="am-row"><input type="checkbox" data-k="terrain"${S.set.terrain ? ' checked' : ''}> ${esc(t('terrainL'))}</label>
       <label class="am-row"><input type="checkbox" data-k="voice"${S.set.voice ? ' checked' : ''}> ${esc(t('voiceL'))}</label>
-      <div class="am-src">${esc(t('sources'))}: © OpenStreetMap contributors (ODbL) · OpenFreeMap · OpenMapTiles · Photon (komoot) · Nominatim · FOSSGIS OSRM · Terrain Tiles (AWS Open Data) · MapLibre GL JS</div>`, t('settings'));
+      <div class="am-src">${esc(t('sources'))}: © OpenStreetMap contributors (ODbL) · OpenFreeMap · OpenMapTiles · Photon (komoot) · Nominatim · FOSSGIS OSRM · Terrain Tiles (AWS Open Data) · MapLibre GL JS · NASA GIBS (Blue Marble, Black Marble)${S.cfg?.imagery ? ' · ' + esc(S.cfg.imagery.attribution) : ''}${S.cfg?.streetLevel ? ' · Mapillary (CC BY-SA)' : ''}</div>`, t('settings'));
     s.querySelectorAll('[data-k]').forEach((inp) => (inp.onchange = async () => {
       const k = inp.dataset.k, v = inp.type === 'checkbox' ? inp.checked : inp.value; S.set[k] = v; saveSettings();
       if (k === 'uiLang') { S.ui = await loadDict('ui', v, STR); render(); await mountMap(); settingsSheet(); return; }
       if (k === 'voiceLang') { S.tpl = await loadDict('tpl', v, { ...C.TEMPLATES, metres: 'metres', kilometres: 'kilometres', miles: 'miles', yards: 'yards' }); return; }
       if (k === 'buildings') { S.map.setLayoutProperty('am-3d', 'visibility', v ? 'visible' : 'none'); return; }
       if (k === 'terrain') { S.map.setLayoutProperty('am-hillshade', 'visibility', v ? 'visible' : 'none'); applyTerrain(); return; }
-      if (k === 'mapLang' || k === 'bilingual' || k === 'theme') { const th = currentTheme(); S.styleTheme = null; await setTheme(th); }
+      if (k === 'theme' && S.set.view === 'dark' && v !== 'night') { S.set.view = 'standard'; saveSettings(); }
+      if (k === 'mapLang' || k === 'bilingual' || k === 'theme') { const th = currentTheme(); S.styleTheme = null; await setTheme(th, true); }
     }));
+  }
+
+  /* ---------- My location (GPS needs no internet) ---------- */
+  function locateErr(timeout = 15000) {
+    return new Promise((resolve) => {
+      if (!navigator.geolocation) return resolve({ err: 'unavailable' });
+      navigator.geolocation.getCurrentPosition((pos) => { S.here = { lat: pos.coords.latitude, lon: pos.coords.longitude, acc: pos.coords.accuracy }; showHere(S.here); resolve({ p: S.here }); },
+        (e) => resolve({ err: e && e.code === 1 ? 'denied' : 'timeout' }), { enableHighAccuracy: true, timeout, maximumAge: 10000 });
+    });
+  }
+  /* Keeps the blue dot moving with you while Maps is open (stops while navigating, which has its own GPS watch). */
+  function followMe() {
+    if (S.meWatch != null || !navigator.geolocation) return;
+    S.following = true;
+    S.meWatch = navigator.geolocation.watchPosition((pos) => {
+      if (S.nav) return;
+      S.here = { lat: pos.coords.latitude, lon: pos.coords.longitude, acc: pos.coords.accuracy }; showHere(S.here);
+      if (S.following && S.map) S.map.easeTo({ center: [S.here.lon, S.here.lat], duration: 400 });
+    }, () => {}, { enableHighAccuracy: true, maximumAge: 5000 });
+  }
+  async function myLocation() {
+    const b = el('amMe'); b.setAttribute('aria-busy', 'true'); b.textContent = `📍 ${t('finding')}`;
+    await ensureMap();
+    const { p, err } = await locateErr();
+    b.removeAttribute('aria-busy'); b.textContent = `📍 ${t('meBtn')}`;
+    if (!p) return sheet(`<h4>📍 ${esc(t('meBtn'))}</h4><p>${esc(err === 'denied' ? t('gpsDenied') : t('noGps'))}</p>`, t('meBtn'));
+    S.map.flyTo({ center: [p.lon, p.lat], zoom: Math.max(S.map.getZoom(), 16), duration: 700 });
+    followMe();
+    S.map.once('dragstart', () => { S.following = false; });
+    const off = mapOffline(), covered = areaCovering({ lng: p.lon, lat: p.lat });
+    let name = '', label = '';
+    if (!off) { try { const r = await fetch(`/api/maps/reverse?lat=${p.lat}&lon=${p.lon}&lang=${encodeURIComponent(S.set.uiLang)}`, { signal: AbortSignal.timeout(6000) }); const d = await r.json(); if (r.ok) { name = d.name || ''; label = d.label || ''; } } catch {} }
+    const acc = Number.isFinite(p.acc) && p.acc >= 1 ? t('accuracy', { m: distLabel(p.acc) }) : '';
+    const note = off ? (covered ? t('gpsOfflineOk') : t('gpsOffline')) : '';
+    const s = sheet(`<h4>🔵 ${esc(t('youAreHere'))}</h4>${name ? `<div><b>${esc(name)}</b></div>` : ''}<div class="mini">${esc([label, acc].filter(Boolean).join(' · '))}</div>
+      ${note ? `<div class="am-note" role="status">${esc(note)}</div>` : ''}
+      <div class="am-row"><button type="button" class="am-btn light" data-a="share">🔗 ${esc(t('share'))}</button><button type="button" class="am-btn light" data-a="nearhotel">🏨 ${esc(C.CATEGORIES.find((c) => c.id === 'hotel').label)}</button>${off && !covered ? `<button type="button" class="am-btn gold" data-a="dl">⬇️ ${esc(t('offline'))}</button>` : ''}</div>
+      <div class="am-src">${p.lat.toFixed(5)}, ${p.lon.toFixed(5)} · ${esc(t('following'))}</div>`, t('youAreHere'));
+    s.querySelector('[data-a=nearhotel]').onclick = () => nearby('hotel');
+    s.querySelector('[data-a=dl]')?.addEventListener('click', () => offlineSheet());
+    s.querySelector('[data-a=share]').onclick = async () => { const url = `${location.origin}/?aivaMap=${p.lat.toFixed(5)},${p.lon.toFixed(5)}#maps`; try { if (navigator.share) await navigator.share({ title: t('youAreHere'), url }); else await navigator.clipboard.writeText(url); } catch {} };
+  }
+
+  /* ---------- Map style selector ---------- */
+  const VIEW_ICON = { standard: '🗺️', photo3d: '🏙️', satellite: '🛰️', hybrid: '🛰️', earth: '🌍', globe: '🌐', city3d: '🏢', street: '👁️', terrain: '⛰️', night: '🌃', bright: '🎨', minimal: '⬜', dark: '🌙' };
+  function viewAvailability(v) {
+    if (v === 'satellite' || v === 'hybrid') return S.cfg?.imagery ? [true, `${S.cfg.imagery.name} · ${t('needsNet')}`] : [false, t('needsImagery').split('.')[0]];
+    if (v === 'street') return [true, S.cfg?.streetLevel ? `Mapillary · ${t('needsNet')}` : t('needsNet')];
+    if (v === 'terrain') return [true, t('needsNet')];
+    if (v === 'earth' || v === 'globe' || v === 'night') return [true, t('freeNasa')];
+    return [true, t('offlineOk')];
+  }
+  const viewPitch = (v = viewState().view) => (is3dView(v) ? 62 : v === 'terrain' ? 50 : 0);
+  const navPitch = () => (is3dView() ? 65 : S.set.buildings ? 55 : 0);
+  function styleSheet() {
+    const cards = VIEWS.map((v) => { const [ok, tag] = viewAvailability(v); return `<button type="button" class="am-view" data-view="${v}" aria-pressed="${v === S.set.view}"><b>${VIEW_ICON[v]} ${esc(t('v_' + v))}</b><small>${esc(t('vd_' + v))}</small><span class="tag${ok ? '' : ' no'}">${esc(tag)}</span></button>`; }).join('');
+    const note = viewState().note;
+    const s = sheet(`<h4>🗺️ ${esc(t('mapStyle'))}</h4>${note ? `<div class="am-note" role="status">${esc(note)}</div>` : ''}<div class="am-views">${cards}</div>${S.set.view === 'photo3d' ? `<div class="am-src">${esc(t('photoNote'))}</div>` : ''}`, t('mapStyle'));
+    s.querySelectorAll('[data-view]').forEach((b) => (b.onclick = async () => { await setView(b.dataset.view); styleSheet(); }));
+  }
+  async function setView(v) {
+    if (!VIEWS.includes(v)) return;
+    S.set.view = v;
+    if (v === 'dark') S.set.theme = 'night'; else if (S.set.theme === 'night' && v !== 'night') S.set.theme = 'day';
+    saveSettings();
+    await ensureMap(); await loadConfig();
+    await setTheme(currentTheme(), true);
+    const z = S.map.getZoom(), wide = { globe: 1.8, earth: 4, night: 4 }[v];
+    S.map.easeTo({ pitch: S.nav ? navPitch() : viewPitch(), bearing: is3dView() && !S.map.getBearing() ? -20 : S.map.getBearing(), zoom: is3dView() && z < 15.5 ? 16.2 : wide && z > wide + 2 ? wide : z, duration: 900 });
+    el('am3d')?.setAttribute('aria-pressed', String(is3dView()));
+    if (v === 'street') sheet(`<p>👁️ ${esc(t('tapForStreet'))}</p>`, t('v_street'));
+  }
+  /* Street-level photos open in the provider's own viewer (Mapillary: free, CC BY-SA; Google Street View: a free
+     Maps URL with no API key), so no imagery is copied into Aiva. */
+  function streetSheet(p) {
+    const lat = (+p.lat).toFixed(6), lon = (+p.lon).toFixed(6);
+    const mly = `https://www.mapillary.com/app/?lat=${lat}&lng=${lon}&z=17`;
+    const gsv = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lon}`;
+    sheet(`<h4>👁️ ${esc(t('streetHere'))}</h4><div class="mini">${lat}, ${lon}</div>
+      <div class="am-row"><a class="am-btn" href="${mly}" target="_blank" rel="noopener">${esc(t('openMapillary'))} ↗</a><a class="am-btn light" href="${gsv}" target="_blank" rel="noopener">${esc(t('openStreetView'))} ↗</a></div>
+      <div class="am-src">${esc(t('streetNote'))}</div>`, t('streetHere'));
+  }
+
+  /* ---------- From and To on the main screen ---------- */
+  function bindRouteBar() {
+    const picked = { from: null, to: null }, timers = {}, epochs = { from: 0, to: 0 };
+    const input = { from: el('amFrom'), to: el('amQ') }, sugg = el('amSugg');
+    let active = null;
+    /* Hiding also cancels a pending suggestion, so a list never reappears after Search was pressed. */
+    const hide = () => { for (const k of ['from', 'to']) { clearTimeout(timers[k]); epochs[k]++; } sugg.hidden = true; sugg.innerHTML = ''; active = null; };
+    const show = (key, html) => { active = key; sugg.hidden = false; sugg.innerHTML = html; };
+    async function suggest(key, query) {
+      const epoch = ++epochs[key];
+      show(key, `<div class="am-li"><small>${esc(t('searching'))}</small></div>`);
+      let res = { results: [], offline: false };
+      try { res = await findPlaces(query); } catch {}
+      if (epochs[key] !== epoch || active !== key) return;
+      const list = res.results.slice(0, 6);
+      if (!list.length) return show(key, `<div class="am-li"><small>${esc(t('noResults'))}</small></div>`);
+      show(key, list.map((r, i) => `<button type="button" class="am-li" data-sg="${i}"><span>${esc(r.icon || '📍')}</span><span><b>${esc(r.name)}</b><small>${esc(r.label || '')}</small></span></button>`).join('') + `<div class="am-src">${esc(res.offline ? t('offlineSearch') : t('liveSearch'))}</div>`);
+      sugg.querySelectorAll('[data-sg]').forEach((b) => (b.onclick = () => {
+        picked[key] = list[+b.dataset.sg]; input[key].value = picked[key].name; hide();
+        if (key === 'from') input.to.focus(); else el('amFind').focus();
+      }));
+    }
+    for (const key of ['from', 'to']) {
+      input[key].addEventListener('input', () => {
+        picked[key] = null; clearTimeout(timers[key]);
+        const q = input[key].value.trim();
+        if (q.length < 2) return hide();
+        timers[key] = setTimeout(() => suggest(key, q), 400);
+      });
+      input[key].addEventListener('keydown', (e) => { if (e.key === 'Escape') hide(); });
+    }
+    input.from.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); input.to.focus(); } });
+    /* Enter in To keeps the assistant: "nearest pharmacy", "take me to Canton Tower on foot", or a place search. */
+    el('amForm').onsubmit = (e) => { e.preventDefault(); hide(); runQuery(input.to.value); };
+    el('amFromGps').onclick = () => { picked.from = null; input.from.value = ''; input.from.placeholder = t('fromPh'); hide(); };
+    el('amSwap').onclick = () => {
+      [picked.from, picked.to] = [picked.to, picked.from];
+      const a = input.from.value, b = input.to.value; input.from.value = b; input.to.value = a; hide();
+    };
+    el('amModes').onclick = (e) => {
+      const b = e.target.closest('[data-top-mode]'); if (!b) return;
+      S.topMode = b.dataset.topMode; if (S.topMode !== 'transit') { S.set.mode = S.topMode; saveSettings(); }
+      el('amModes').querySelectorAll('[data-top-mode]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    };
+    const resolve = async (key) => {
+      if (picked[key]) return picked[key];
+      const q = input[key].value.trim(); if (!q) return null;
+      const { results } = await findPlaces(q).catch(() => ({ results: [] }));
+      if (results[0]) { picked[key] = results[0]; input[key].value = results[0].name; }
+      return picked[key];
+    };
+    el('amFind').onclick = async () => {
+      hide();
+      const toText = input.to.value.trim();
+      if (!toText) { input.to.focus(); return sheet(`<p>${esc(t('chooseStops'))}</p>`); }
+      sheet(`<p>${esc(t('searching'))}</p>`);
+      const [from, to] = [await resolve('from'), await resolve('to')];
+      if (input.from.value.trim() && !from) return sheet(`<p>${esc(t('noResults'))}: ${esc(input.from.value)}</p>`);
+      if (!to) return sheet(`<p>${esc(mapOffline() ? t('offlineNoArea') : t('noResults'))}: ${esc(toText)}</p>`);
+      if (topMode() === 'transit') { S.origin = from || null; S.dest = to; return PK ? transitSheet(to) : sheet(`<p>${esc(t('noTimetable'))}</p>`); }
+      directions(to, topMode(), from ? { ...from, label: from.name } : null);
+    };
+    document.addEventListener('click', (e) => { if (active && !e.target.closest('#amRoute')) hide(); });
   }
 
   /* ---------- Wiring ---------- */
@@ -1032,11 +1331,14 @@
     r.classList.toggle('am-full', want); el('amFull').setAttribute('aria-pressed', String(want)); setTimeout(() => S.map?.resize(), 50);
   }
   function bindUI() {
-    el('amForm').onsubmit = (e) => { e.preventDefault(); runQuery(el('amQ').value); };
+    bindRouteBar();
+    el('amStyle').onclick = styleSheet;
     el('amPlan').onclick = () => routePlanner();
     el('amOffChip').onclick = () => offlineSheet();
     el('amChips').onclick = (e) => { const b = e.target.closest('[data-cat]'); if (b) nearby(b.dataset.cat); };
-    el('amLocate').onclick = async () => { const p = await locate(); if (p) S.map?.flyTo({ center: [p.lon, p.lat], zoom: 16 }); else sheet(`<p>${esc(t('noGps'))}</p>`); };
+    el('amLocate').onclick = () => myLocation();
+    el('amMe').onclick = () => myLocation();
+    el('am3d').setAttribute('aria-pressed', String(is3dView()));
     el('am3d').onclick = () => { const on = S.map.getPitch() < 20; S.map.easeTo({ pitch: on ? 60 : 0, bearing: on ? S.map.getBearing() || -20 : 0, zoom: on ? Math.max(S.map.getZoom(), 16) : S.map.getZoom(), duration: 700 }); el('am3d').setAttribute('aria-pressed', String(on)); };
     el('amOff').onclick = offlineSheet; el('amSet').onclick = settingsSheet; el('amFull').onclick = () => toggleFull();
     el('amEnd').onclick = endNav;
@@ -1050,8 +1352,9 @@
     if (S.map) { const old = S.map; S.map = null; S.hereMarker = null; S.markers = []; try { old.remove(); } catch {} }
     try { await ensureMap(); paintBadge(); } catch (e) { el('amMap').innerHTML = `<div style="padding:24px">${esc(e.message)}</div>`; }
   }
-  window.addEventListener('online', () => { paintBadge(); applyTerrain(); });
-  window.addEventListener('offline', () => { paintBadge(); applyTerrain(); });
+  const onNet = async () => { paintBadge(); if (navigator.onLine) await loadConfig(); if (S.map && viewState().view !== S.styleView) await setTheme(currentTheme(), true); applyTerrain(); };
+  window.addEventListener('online', onNet);
+  window.addEventListener('offline', onNet);
 
   /* Draws the Maps screen once; every caller waits for the same drawing. The map itself keeps loading in the background,
      so the planner and the offline sheet open straight away even on a slow connection. */

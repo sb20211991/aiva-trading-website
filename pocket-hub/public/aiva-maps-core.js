@@ -359,12 +359,29 @@
     { id: 'hotel', icon: '🏨', label: 'Hotels', match: { class: ['lodging'], subclass: ['hotel', 'motel', 'hostel', 'guest_house', 'apartment'] } },
     { id: 'atm', icon: '🏧', label: 'ATMs & banks', match: { class: ['bank'], subclass: ['atm', 'bank', 'bureau_de_change'] } },
     { id: 'rail', icon: '🚆', label: 'Stations', match: { class: ['railway'], subclass: ['station', 'halt', 'subway', 'tram_stop', 'subway_entrance'] } },
+    { id: 'metro', icon: '🚇', label: 'Metro', match: { subclass: ['subway', 'subway_entrance'] } },
+    { id: 'tram', icon: '🚊', label: 'Tram stops', match: { subclass: ['tram_stop'] } },
     { id: 'bus', icon: '🚌', label: 'Bus stops', match: { class: ['bus'], subclass: ['bus_stop', 'bus_station'] } },
     { id: 'ferry', icon: '⛴️', label: 'Ferry terminals', match: { class: ['ferry_terminal'], subclass: ['ferry_terminal'] } },
     { id: 'mall', icon: '🛍️', label: 'Shopping centres', match: { subclass: ['mall', 'department_store'] } },
     { id: 'attraction', icon: '🏛️', label: 'Attractions', match: { class: ['attraction', 'museum', 'monument', 'castle', 'art_gallery', 'theatre', 'zoo'], subclass: ['attraction', 'museum', 'viewpoint', 'monument', 'castle', 'gallery', 'theme_park', 'zoo'] } },
     { id: 'airport', icon: '✈️', label: 'Airports', match: { subclass: ['aerodrome', 'airport', 'terminal'] }, layer: 'aerodrome_label' }
   ];
+  /* ---------- Driving side ----------
+     Live routes carry OpenStreetMap's driving side per step (OSRM "driving_side"). Offline routes use these regions,
+     drawn only around left-hand-traffic countries whose neighbours also drive on the left (or are sea), so a wrong
+     answer is unlikely; anywhere else is right-hand traffic. */
+  const LEFT_HAND = [
+    [-10.7, 49.85, 1.9, 60.95], /* Great Britain, Ireland, Isle of Man */ [122.9, 24.0, 146.0, 45.6], /* Japan */
+    [112.9, -44.0, 154.0, -10.0], /* Australia */ [165.8, -47.4, 179.0, -34.0], /* New Zealand */
+    [72.5, 8.0, 89.0, 28.5], /* India, Nepal, Bangladesh */ [79.5, 5.8, 82.0, 9.9], /* Sri Lanka */
+    [16.0, -35.0, 33.0, -22.0], /* South Africa, Lesotho, Eswatini, Botswana, Namibia (south) */
+    [31.0, -11.8, 41.9, 4.6], /* Kenya, Tanzania, Uganda */ [113.8, 22.1, 114.5, 22.6], /* Hong Kong, Macau */
+    [103.6, 1.15, 104.1, 1.48], /* Singapore */ [100.0, 0.85, 104.4, 6.7], /* Peninsular Malaysia */ [-61.0, 10.0, -60.5, 10.9] /* Trinidad */
+  ];
+  const drivesLeftAt = (lon, lat) => LEFT_HAND.some(([w, s, e, n]) => lon >= w && lon <= e && lat >= s && lat <= n);
+  /* Roundabout symbol: clockwise where traffic keeps left, anticlockwise where it keeps right. */
+  const roundaboutGlyph = (side) => (side === 'left' ? '↻' : '↺');
   const categoryMatches = (cat, props) => (cat.match.class || []).includes(props.class) || (cat.match.subclass || []).includes(props.subclass);
 
   /* ---------- Label languages ---------- */
@@ -392,7 +409,7 @@
   const CATEGORY_WORDS = {
     hospital: /hospital|a&e|emergency room|clinic|doctor/, pharmacy: /pharmac|chemist|drugstore|medicine/, police: /police/, toilets: /toilet|restroom|bathroom|\bwc\b|loo/,
     fuel: /petrol|gas station|fuel/, ev: /charg|\bev\b|electric car/, parking: /park(ing)?\b|car park/, supermarket: /supermarket|grocer|food shop/, restaurant: /restaurant|eat|food|dinner|lunch/,
-    cafe: /caf[eé]|coffee/, hotel: /hotel|hostel|stay|accommodation/, atm: /\batm\b|cash|bank|money/, rail: /train|station|metro|subway|underground|tram/, bus: /\bbus/, ferry: /ferry/,
+    cafe: /caf[eé]|coffee/, hotel: /hotel|hostel|stay|accommodation/, atm: /\batm\b|cash|bank|money/, metro: /metro|subway|underground/, tram: /\btram/, rail: /train|station/, bus: /\bbus/, ferry: /ferry/,
     mall: /mall|shopping cent/, attraction: /attraction|sight|museum|things to (do|see)|tourist/, airport: /airport/
   };
   function parseIntent(text) {
@@ -401,7 +418,7 @@
     const to = /(?:directions?|route|way|navigate|take me|get|go|drive|walk|cycle)\s+(?:me\s+)?to\s+(.+?)(?:\s+by\s+\w+|\s+on foot)?[?.!]*$/.exec(t) || /^to\s+(.+)$/.exec(t);
     if (to && to[1] && !/^(the )?(nearest|closest)\b/.test(to[1])) return { type: 'route', place: to[1].trim(), mode };
     if (/where am i|my location|current location/.test(t)) return { type: 'whereami' };
-    if (/weather|forecast|rain|temperature/.test(t)) return { type: 'weather' };
+    if (/weather|forecast|\brain(ing|y)?\b|temperature/.test(t)) return { type: 'weather' };
     for (const [id, re] of Object.entries(CATEGORY_WORDS)) if (re.test(t)) return { type: 'nearby', category: id, route: /nearest|closest|take me|directions|route/.test(t), mode };
     return { type: 'search', place: t.replace(/^(find|search for|search|show( me)?|where is|where's)\s+/, '').replace(/[?.!]+$/, '') };
   }
@@ -411,6 +428,6 @@
     lon2x, lat2y, x2lon, y2lat, tileRange, tilesFor, tileCount, tileBBox, decodeTile, tileToLonLat,
     buildGraph, nearestNode, astar, pathToRoute, edgeRule,
     instructionParts, instruction, TEMPLATES, CHINESE_VOICE, fill, formatDistance, formatDuration, laneGlyphs,
-    sunAltitude, isNight, CATEGORIES, categoryMatches, LABEL_FIELDS, labelExpression, nameIn, parseIntent
+    sunAltitude, isNight, CATEGORIES, categoryMatches, drivesLeftAt, roundaboutGlyph, LABEL_FIELDS, labelExpression, nameIn, parseIntent
   };
 });

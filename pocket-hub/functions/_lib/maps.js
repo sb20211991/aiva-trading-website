@@ -101,7 +101,7 @@ export function shapeStep(st) {
     location: Array.isArray(m.location) ? [round(m.location[0]), round(m.location[1])] : null,
     name: st.name || '', ref: st.ref || '', destinations: st.destinations || '', exits: st.exits || '', rotary: st.rotary_name || '',
     distance: Math.round(st.distance || 0), duration: Math.round(st.duration || 0), mode: st.mode || '', lanes: lanesOf(st),
-    junctions: (st.intersections || []).length
+    junctions: (st.intersections || []).length, side: st.driving_side === 'left' || st.driving_side === 'right' ? st.driving_side : ''
   };
 }
 export function shapeRoute(r, profile) {
@@ -129,6 +129,27 @@ export async function route(points, profile, { alternatives = true, fetcher = fe
   return { profile, routes, source: 'FOSSGIS OSRM (OpenStreetMap)', fetched: new Date().toISOString() };
 }
 
+/* ---------- Licensed map views (configuration only; nothing is enabled until the owner adds a key) ----------
+   Satellite and hybrid imagery: Esri World Imagery through ArcGIS Location Platform (MAPS_IMAGERY_PROVIDER=esri) or
+   MapTiler Satellite (MAPS_IMAGERY_PROVIDER=maptiler), with the provider's browser key in MAPS_IMAGERY_KEY. Restrict
+   that key to app.aivatrading.uk in the provider's console: it is sent to the browser, as each provider requires.
+   Street-level imagery: Mapillary coverage, with a client token in MAPILLARY_TOKEN (free; CC BY-SA imagery).
+   Photorealistic 3D meshes (Google Map Tiles API) are not offered: they need a billed Google account and a separate
+   3D Tiles renderer, so the app shows its own 3D view from OpenStreetMap buildings and terrain instead. */
+const IMAGERY = {
+  esri: (key) => ({ provider: 'esri', name: 'Esri World Imagery', tiles: [`https://ibasemaps-api.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}?token=${encodeURIComponent(key)}`], tileSize: 256, maxzoom: 19, attribution: 'Imagery: Esri, Maxar, Earthstar Geographics, and the GIS User Community' }),
+  maptiler: (key) => ({ provider: 'maptiler', name: 'MapTiler Satellite', tiles: [`https://api.maptiler.com/tiles/satellite-v2/{z}/{x}/{y}.jpg?key=${encodeURIComponent(key)}`], tileSize: 512, maxzoom: 20, attribution: '© MapTiler © OpenStreetMap contributors' })
+};
+export function mapConfig(env = {}) {
+  const provider = String(env.MAPS_IMAGERY_PROVIDER || '').toLowerCase().trim(), key = String(env.MAPS_IMAGERY_KEY || '').trim();
+  const token = String(env.MAPILLARY_TOKEN || '').trim();
+  return {
+    imagery: IMAGERY[provider] && key ? IMAGERY[provider](key) : null,
+    streetLevel: token ? { provider: 'mapillary', tiles: [`https://tiles.mapillary.com/maps/vtp/mly1_public/2/{z}/{x}/{y}?access_token=${encodeURIComponent(token)}`], attribution: 'Street-level coverage: Mapillary (CC BY-SA)' } : null,
+    photorealistic: null
+  };
+}
+
 /* ---------- Fair use: per-visitor budgets (per edge isolate, on top of the shared cache) ---------- */
 const BUDGET = { route: { max: 60, windowMs: 10 * 60000 }, search: { max: 120, windowMs: 10 * 60000 } }, use = new Map();
 export function allowed(kind, ip, now = Date.now()) {
@@ -145,6 +166,7 @@ export async function mapsHandler(request, env = {}, fetcher = fetch, useCache =
   const lang = (url.searchParams.get('lang') || 'en').slice(0, 10);
   const limitErr = () => json({ error: 'Too many requests. Please wait a few minutes.' }, 429);
   try {
+    if (action === 'config') return json(mapConfig(env), 200, 300);
     if (action === 'search') {
       const q = (url.searchParams.get('q') || '').trim().slice(0, 200);
       if (q.length < 2) return json({ error: 'Type at least two characters.' }, 400);
