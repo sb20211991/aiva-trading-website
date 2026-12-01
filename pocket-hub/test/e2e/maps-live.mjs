@@ -49,7 +49,8 @@ try {
   const near = await page.locator('#amSheet .am-li').count(); log('nearby pharmacies from map data (London)', near > 0, { ms: since(t), found: near });
   t = performance.now(); await page.fill('#amQ', 'take me to London Bridge station on foot'); await page.press('#amQ', 'Enter'); await page.waitForSelector('#amGo', { timeout: 30000 });
   log('assistant: "take me to London Bridge station on foot"', (await sheet()).includes('Live route'), { ms: since(t), sheet: (await sheet()).slice(0, 120) });
-  await page.evaluate(() => AivaMaps._simulate(40)); await page.click('#amSim');
+  /* Walking 3–4 km at 40× took 58–64 s, right at the 60 s limit, so the result depended on which London Bridge the search picked. */
+  await page.evaluate(() => AivaMaps._simulate(80)); await page.click('#amSim');
   await page.waitForFunction(() => document.getElementById('maps').dataset.arrived === '1', null, { timeout: 60000 });
   log('turn-by-turn preview reaches the destination', true, { banner: (await page.locator('#amNav').innerText()).slice(0, 80) });
   await page.waitForTimeout(3000);
