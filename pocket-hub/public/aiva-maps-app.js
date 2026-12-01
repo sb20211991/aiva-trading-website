@@ -59,6 +59,11 @@
     noGps: 'Location is not available. Allow location access, or the route starts from the map centre.', noVoice: 'No voice for this language on this device; instructions are shown on screen.',
     weatherHere: 'Weather here', hotelsHere: 'Book hotels in Aiva Search', share: 'Share', saveArea: 'Save area offline', whereami: 'You are here:',
     assistantHint: 'Try: “nearest pharmacy”, “take me to Canton Tower on foot”, “hotels near me”.', simulated: 'Preview: simulated movement along the route',
+    meBtn: 'My location', finding: 'Finding your location…', youAreHere: 'You are here', accuracy: 'accurate to about {m}',
+    gpsOffline: 'GPS works without internet. This place is outside your downloaded maps, so streets cannot be drawn here: download this area under Offline maps (before you travel).',
+    gpsOfflineOk: 'No internet: showing your downloaded map. GPS works without internet.',
+    gpsDenied: 'Location is switched off for Aiva. Allow location access in your phone settings (Settings → Privacy → Location), then press My location again.',
+    fromYou: 'from you', walkMin: 'about {n} min walk', driveMin: 'about {n} min drive', following: 'Following your location. Move the map to stop.',
     mapStyle: 'Map style', offlineOk: 'Works offline in downloaded areas', fromPh: 'From: My location', toPh: 'To: destination, address or landmark', swap: 'Swap start and destination', transitMode: 'Transit',
     v_standard: 'Standard (light)', v_photo3d: 'Photorealistic 3D navigation', v_satellite: 'Satellite', v_hybrid: 'Hybrid', v_city3d: '3D city', v_street: 'Street level', v_terrain: 'Terrain', v_dark: 'Dark',
     vd_standard: 'Clear light map. Works offline in downloaded areas.', vd_photo3d: 'Preferred for navigation: 3D buildings with real heights, terrain and a driver’s-eye camera. Buildings work offline; terrain and imagery need internet.',
@@ -331,6 +336,11 @@
   .am-view[aria-pressed=true]{border-color:#2f7bf6;box-shadow:0 0 0 3px #2f7bf633}.am-view b{font-size:14px}.am-view small{color:#53617a;font-size:12px;line-height:1.35}
   .am-view .tag{font-size:11px;font-weight:800;color:#12805d}.am-view .tag.no{color:#a2620d}
   .am-note{background:#fff6e8;color:#6d4a10;border-radius:10px;padding:8px 10px;font-size:12px;margin:8px 0}
+  .am-mebtn{position:absolute;left:10px;top:calc(var(--am-top,122px) + 18px);z-index:5;border:0;border-radius:99px;background:#2f7bf6;color:#fff;font-weight:800;font-size:15px;padding:0 16px;min-height:44px;box-shadow:0 4px 14px #0b173440;display:flex;align-items:center;gap:6px}
+  .am-mebtn[aria-busy=true]{opacity:.75}.am-mebtn:focus-visible{outline:3px solid #e8bc68;outline-offset:2px}
+  .am-badge{margin-top:54px}
+  .am-acc{border-radius:50%;background:#2f7bf622;border:1px solid #2f7bf655;pointer-events:none}
+  .am.am-navigating .am-mebtn{display:none}
   .am.am-navigating .am-top{display:none}.am.am-navigating .am-ctl,.am.am-navigating .am-badge{top:150px}
   .am-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100%;padding-bottom:2px}
   .am-chip{flex:none;border:0;border-radius:99px;background:#fff;color:#1c2b4e;padding:8px 12px;font-size:13px;font-weight:700;box-shadow:0 2px 8px #0b17341f;min-height:36px}
@@ -399,6 +409,7 @@
         </div>
         <div class="am-chips" id="amChips"><button type="button" class="am-chip" id="amPlan">🧭 ${esc(t('planRoute'))}</button><button type="button" class="am-chip" id="amOffChip">⬇️ ${esc(t('offlineChip'))}</button>${CHIPS.map((id) => { const c = C.CATEGORIES.find((x) => x.id === id); return `<button type="button" class="am-chip" data-cat="${id}">${c.icon} ${esc(t('cat_' + id) !== 'cat_' + id ? t('cat_' + id) : c.label)}</button>`; }).join('')}</div>
       </div>
+      <button type="button" class="am-mebtn" id="amMe" aria-label="${esc(t('meBtn'))}">📍 ${esc(t('meBtn'))}</button>
       <div class="am-badge" id="amBadge" aria-live="polite">● ${esc(t('live'))}</div>
       <div class="am-ctl">
         <button type="button" class="am-ib" id="amLocate" aria-label="${esc(t('locate'))}" title="${esc(t('locate'))}">📍</button>
@@ -561,7 +572,13 @@
   /* ---------- Place card ---------- */
   function placeCard(p) {
     clearMarkers(); pin(p, p.icon || '📍');
-    S.map?.flyTo({ center: [p.lon, p.lat], zoom: Math.max(S.map.getZoom(), 15), duration: 600 });
+    /* With your position known, the map shows you and the place together, and the card says how far it is. */
+    const me = S.here, far = me ? C.haversine([me.lon, me.lat], [p.lon, p.lat]) : null;
+    if (S.map && me && far > 30 && far < 60000 && window.maplibregl) {
+      showHere(me);
+      S.map.fitBounds(new window.maplibregl.LngLatBounds().extend([me.lon, me.lat]).extend([p.lon, p.lat]), { padding: { top: 120, bottom: 280, left: 50, right: 80 }, maxZoom: 17, duration: 600 });
+    } else S.map?.flyTo({ center: [p.lon, p.lat], zoom: Math.max(S.map.getZoom(), 15), duration: 600 });
+    if (far != null) p = { ...p, label: [p.label, `${distLabel(far)} ${t('fromYou')} · ${far < 2500 ? t('walkMin', { n: Math.max(1, Math.round(far * 1.25 / 80)) }) : t('driveMin', { n: Math.max(1, Math.round(far * 1.3 / 500)) })}`].filter(Boolean).join(' · ') };
     const s = sheet(`<h4>${esc(p.icon || '📍')} ${esc(p.name)}</h4><div class="mini">${esc(p.label || '')}</div>
       <div class="am-row"><button type="button" class="am-btn" data-a="dir">🧭 ${esc(t('directions'))}</button><button type="button" class="am-btn light" data-a="wx">🌦️ ${esc(t('weatherHere'))}</button>
       <button type="button" class="am-btn light" data-a="save">⬇️ ${esc(t('saveArea'))}</button><button type="button" class="am-btn light" data-a="share">🔗 ${esc(t('share'))}</button><button type="button" class="am-btn light" data-a="street">👁️ ${esc(t('v_street'))}</button></div>
@@ -1135,6 +1152,47 @@
     }));
   }
 
+  /* ---------- My location (GPS needs no internet) ---------- */
+  function locateErr(timeout = 15000) {
+    return new Promise((resolve) => {
+      if (!navigator.geolocation) return resolve({ err: 'unavailable' });
+      navigator.geolocation.getCurrentPosition((pos) => { S.here = { lat: pos.coords.latitude, lon: pos.coords.longitude, acc: pos.coords.accuracy }; showHere(S.here); resolve({ p: S.here }); },
+        (e) => resolve({ err: e && e.code === 1 ? 'denied' : 'timeout' }), { enableHighAccuracy: true, timeout, maximumAge: 10000 });
+    });
+  }
+  /* Keeps the blue dot moving with you while Maps is open (stops while navigating, which has its own GPS watch). */
+  function followMe() {
+    if (S.meWatch != null || !navigator.geolocation) return;
+    S.following = true;
+    S.meWatch = navigator.geolocation.watchPosition((pos) => {
+      if (S.nav) return;
+      S.here = { lat: pos.coords.latitude, lon: pos.coords.longitude, acc: pos.coords.accuracy }; showHere(S.here);
+      if (S.following && S.map) S.map.easeTo({ center: [S.here.lon, S.here.lat], duration: 400 });
+    }, () => {}, { enableHighAccuracy: true, maximumAge: 5000 });
+  }
+  async function myLocation() {
+    const b = el('amMe'); b.setAttribute('aria-busy', 'true'); b.textContent = `📍 ${t('finding')}`;
+    await ensureMap();
+    const { p, err } = await locateErr();
+    b.removeAttribute('aria-busy'); b.textContent = `📍 ${t('meBtn')}`;
+    if (!p) return sheet(`<h4>📍 ${esc(t('meBtn'))}</h4><p>${esc(err === 'denied' ? t('gpsDenied') : t('noGps'))}</p>`, t('meBtn'));
+    S.map.flyTo({ center: [p.lon, p.lat], zoom: Math.max(S.map.getZoom(), 16), duration: 700 });
+    followMe();
+    S.map.once('dragstart', () => { S.following = false; });
+    const off = mapOffline(), covered = areaCovering({ lng: p.lon, lat: p.lat });
+    let name = '', label = '';
+    if (!off) { try { const r = await fetch(`/api/maps/reverse?lat=${p.lat}&lon=${p.lon}&lang=${encodeURIComponent(S.set.uiLang)}`, { signal: AbortSignal.timeout(6000) }); const d = await r.json(); if (r.ok) { name = d.name || ''; label = d.label || ''; } } catch {} }
+    const acc = Number.isFinite(p.acc) && p.acc >= 1 ? t('accuracy', { m: distLabel(p.acc) }) : '';
+    const note = off ? (covered ? t('gpsOfflineOk') : t('gpsOffline')) : '';
+    const s = sheet(`<h4>🔵 ${esc(t('youAreHere'))}</h4>${name ? `<div><b>${esc(name)}</b></div>` : ''}<div class="mini">${esc([label, acc].filter(Boolean).join(' · '))}</div>
+      ${note ? `<div class="am-note" role="status">${esc(note)}</div>` : ''}
+      <div class="am-row"><button type="button" class="am-btn light" data-a="share">🔗 ${esc(t('share'))}</button><button type="button" class="am-btn light" data-a="nearhotel">🏨 ${esc(C.CATEGORIES.find((c) => c.id === 'hotel').label)}</button>${off && !covered ? `<button type="button" class="am-btn gold" data-a="dl">⬇️ ${esc(t('offline'))}</button>` : ''}</div>
+      <div class="am-src">${p.lat.toFixed(5)}, ${p.lon.toFixed(5)} · ${esc(t('following'))}</div>`, t('youAreHere'));
+    s.querySelector('[data-a=nearhotel]').onclick = () => nearby('hotel');
+    s.querySelector('[data-a=dl]')?.addEventListener('click', () => offlineSheet());
+    s.querySelector('[data-a=share]').onclick = async () => { const url = `${location.origin}/?aivaMap=${p.lat.toFixed(5)},${p.lon.toFixed(5)}#maps`; try { if (navigator.share) await navigator.share({ title: t('youAreHere'), url }); else await navigator.clipboard.writeText(url); } catch {} };
+  }
+
   /* ---------- Map style selector ---------- */
   const VIEW_ICON = { standard: '🗺️', photo3d: '🏙️', satellite: '🛰️', hybrid: '🛰️', city3d: '🏢', street: '👁️', terrain: '⛰️', dark: '🌙' };
   function viewAvailability(v) {
@@ -1249,7 +1307,8 @@
     el('amPlan').onclick = () => routePlanner();
     el('amOffChip').onclick = () => offlineSheet();
     el('amChips').onclick = (e) => { const b = e.target.closest('[data-cat]'); if (b) nearby(b.dataset.cat); };
-    el('amLocate').onclick = async () => { const p = await locate(); if (p) S.map?.flyTo({ center: [p.lon, p.lat], zoom: 16 }); else sheet(`<p>${esc(t('noGps'))}</p>`); };
+    el('amLocate').onclick = () => myLocation();
+    el('amMe').onclick = () => myLocation();
     el('am3d').setAttribute('aria-pressed', String(is3dView()));
     el('am3d').onclick = () => { const on = S.map.getPitch() < 20; S.map.easeTo({ pitch: on ? 60 : 0, bearing: on ? S.map.getBearing() || -20 : 0, zoom: on ? Math.max(S.map.getZoom(), 16) : S.map.getZoom(), duration: 700 }); el('am3d').setAttribute('aria-pressed', String(on)); };
     el('amOff').onclick = offlineSheet; el('amSet').onclick = settingsSheet; el('amFull').onclick = () => toggleFull();

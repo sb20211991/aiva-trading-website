@@ -54,6 +54,7 @@ const run = async (config, name) => {
   await page.route('https://tiles.openfreemap.org/styles/dark', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(STYLE(true)) }));
   await page.route('**/api/maps/config', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(config) }));
   await page.route('**/api/maps/search**', (r) => { const q = new URL(r.request().url()).searchParams.get('q'); r.fulfill({ contentType: 'application/json', body: JSON.stringify({ results: [{ name: q.includes('Bridge') ? 'London Bridge' : 'Charing Cross', label: 'London', lat: q.includes('Bridge') ? 51.5049 : 51.508, lon: q.includes('Bridge') ? -0.0864 : -0.1247 }] }) }); });
+  await page.route('**/api/maps/reverse**', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify({ name: 'Trafalgar Square', label: 'Westminster, London' }) }));
   await page.route('**/api/maps/route**', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify({ routes: [{ profile: 'car', distance: 3200, duration: 600, coords: [[-0.1247, 51.508], [-0.0864, 51.5049]], steps: [{ type: 'depart', modifier: '', distance: 3200, location: [-0.1247, 51.508], name: 'Strand' }, { type: 'roundabout', exit: 2, distance: 0, location: [-0.09, 51.505], name: '', side: 'left' }, { type: 'arrive', distance: 0, location: [-0.0864, 51.5049] }] }], source: 'test' }) }));
   await page.goto(`${BASE}/#maps`);
   await page.evaluate(() => document.querySelector('[data-go="maps"]')?.click());
@@ -81,6 +82,23 @@ try {
   await page.click('#amOff'); await page.waitForSelector('#amSheet #amDl', { timeout: 5000 }).catch(() => {});
   log('offline maps button opens downloads with settings open', await S(page, () => !!document.querySelector('#amSheet #amDl')));
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/1b-panel.png` });
+  await page.click('#amSheet [data-close]');
+
+  /* My location: labelled button, blue dot, address; offline it still finds you and explains the map */
+  const meVisible = await S(page, () => { const b = document.getElementById('amMe'), r = b.getBoundingClientRect(), top = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return !!top?.closest('#amMe') && b.innerText.includes('My location'); });
+  await page.click('#amMe'); await page.waitForFunction(() => document.querySelector('#amSheet')?.innerText.includes('You are here'), null, { timeout: 8000 });
+  const me = await S(page, () => ({ text: document.querySelector('#amSheet').innerText, dot: !!AivaMaps._state.hereMarker, here: AivaMaps._state.here }));
+  log('My location button visible and shows you on the map with the address', meVisible && me.dot && /Trafalgar Square/.test(me.text) && Math.abs(me.here.lat - 51.5072) < 0.001, { text: me.text.slice(0, 90) });
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/1c-me.png` });
+  await S(page, () => AivaMaps.show({ name: 'Savoy Hotel', icon: '🏨', lat: 51.5104, lon: -0.1204, label: 'Strand' })); await page.waitForTimeout(300);
+  const hotel = await S(page, () => document.querySelector('#amSheet').innerText);
+  log('choosing a hotel shows its distance and time from you', /Savoy Hotel/.test(hotel) && /from you/.test(hotel) && /min walk/.test(hotel), { hotel: hotel.slice(0, 120) });
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/1d-hotel.png` });
+  await ctx.setOffline(true); await S(page, () => { Object.defineProperty(navigator, 'onLine', { get: () => false, configurable: true }); window.dispatchEvent(new Event('offline')); });
+  await page.click('#amMe'); await page.waitForFunction(() => document.querySelector('#amSheet')?.innerText.includes('You are here'), null, { timeout: 8000 });
+  const offTxt = await S(page, () => document.querySelector('#amSheet').innerText);
+  log('My location with no internet: GPS position shown and the offline map explained', /GPS works without internet/.test(offTxt), { text: offTxt.slice(0, 160) });
+  await ctx.setOffline(false); await S(page, () => { Object.defineProperty(navigator, 'onLine', { get: () => true, configurable: true }); window.dispatchEvent(new Event('online')); });
   await page.click('#amSheet [data-close]');
 
   /* 2. Style selector lists all eight views; satellite falls back honestly without a licence */
