@@ -25,6 +25,10 @@ try {
   await page.goto(`${BASE}/#maps`); await ready(); await page.waitForFunction(() => AivaMaps._state.map.areTilesLoaded(), null, { timeout: 45000 });
   log('map ready with London tiles loaded', true, { ms: since(t), tiles, colours: await page.evaluate(PIXELS) });
 
+  /* 1b. Free NASA imagery used by the Earth, Globe and Night views answers with real images */
+  const gibs = await page.evaluate(async () => Promise.all(['BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/2/1/2.jpeg', 'VIIRS_Black_Marble/default/2016-01-01/GoogleMapsCompatible_Level8/2/1/2.png'].map(async (f) => { try { const r = await fetch('https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/' + f); return [r.status, r.headers.get('content-type'), (await r.arrayBuffer()).byteLength]; } catch (e) { return [0, String(e).slice(0, 60), 0]; } })));
+  log('NASA Blue Marble and Black Marble tiles load (Earth, Globe, Night views)', gibs.every(([st, ct, n]) => st === 200 && /image/.test(ct || '') && n > 1000), { gibs });
+
   /* 2. Search: English and Chinese, measured */
   for (const [q, lat, lon] of [['Big Ben', 51.5007, -0.1246], ['Canton Tower', 23.109, 113.319], ['广州塔', 23.109, 113.319], ['Erbil Citadel', 36.191, 44.009]]) {
     t = performance.now();

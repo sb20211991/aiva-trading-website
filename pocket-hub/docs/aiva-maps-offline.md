@@ -99,7 +99,7 @@ The app includes Simplified Chinese guidance prompts. A compatible installed dev
 - **Filters:** hotels, restaurants, cafés, supermarkets, shopping centres, hospitals, pharmacies, fuel, EV charging, parking, airports, rail, metro, tram, bus, attractions and toilets (plus police, ATMs, ferries). They read the map tiles, so they work offline in downloaded areas.
 - **Driving side:** roundabout symbols and directions follow each country's side of the road (OpenStreetMap's `driving_side` on live routes; known left-hand-traffic regions on offline routes).
 
-| View (🗺️ button) | What it draws | Offline | Needs |
+| View (🗺️ button, 13 in all) | What it draws | Offline | Needs |
 |---|---|---|---|
 | Standard (light) | OpenFreeMap / OpenMapTiles | Yes, in downloaded areas | Nothing |
 | Photorealistic 3D navigation | 3D buildings with OpenStreetMap heights and colours, 3D terrain, sky, 62–65° driver camera; licensed imagery underneath when configured | Buildings yes; terrain and imagery online only | Nothing (imagery optional) |
@@ -107,6 +107,10 @@ The app includes Simplified Chinese guidance prompts. A compatible installed dev
 | 3D city | 3D buildings, tilted camera | Yes | Nothing |
 | Street level | Tap a spot: opens Mapillary or Google Street View in a new tab; green Mapillary coverage on the map with a token | No | Optional `MAPILLARY_TOKEN` (free) |
 | Terrain | Hillshade and 3D terrain (AWS Terrain Tiles) | No | Nothing |
+| Earth from space | NASA Blue Marble satellite colours (free, city-level detail), streets fade in as you zoom | No | Nothing |
+| 3D globe | Round, spinnable Earth (MapLibre globe) with NASA imagery | Map yes; imagery online | Nothing |
+| Earth at night | NASA Black Marble city lights on the dark map | No | Nothing |
+| Bright / Minimal | OpenFreeMap Bright and Positron designs on the same tiles | Yes, once viewed online | Nothing |
 | Dark | OpenFreeMap dark | Yes | Nothing |
 
 Provider keys are repository secrets, applied to the Pages project at deploy. Nothing paid is switched on by the code.

@@ -51,6 +51,7 @@ const run = async (config, name) => {
   await page.route('**/vendor/maplibre/**', (r) => r.fulfill({ body: '' }));
   await page.route('**/vendor/maplibre/maplibre-gl.js', (r) => r.fulfill({ contentType: 'text/javascript', body: FAKE_ENGINE }));
   await page.route('https://tiles.openfreemap.org/styles/liberty', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(STYLE(false)) }));
+  await page.route(/tiles\.openfreemap\.org\/styles\/(bright|positron)$/, (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(STYLE(false)) }));
   await page.route('https://tiles.openfreemap.org/styles/dark', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(STYLE(true)) }));
   await page.route('**/api/maps/config', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(config) }));
   await page.route('**/api/maps/search**', (r) => { const q = new URL(r.request().url()).searchParams.get('q'); r.fulfill({ contentType: 'application/json', body: JSON.stringify({ results: [{ name: q.includes('Bridge') ? 'London Bridge' : 'Charing Cross', label: 'London', lat: q.includes('Bridge') ? 51.5049 : 51.508, lon: q.includes('Bridge') ? -0.0864 : -0.1247 }] }) }); });
@@ -104,7 +105,7 @@ try {
   /* 2. Style selector lists all eight views; satellite falls back honestly without a licence */
   await page.click('#amStyle');
   const views = await S(page, () => [...document.querySelectorAll('#amSheet [data-view]')].map((b) => b.dataset.view));
-  log('style selector offers eight views', views.join() === 'standard,photo3d,satellite,hybrid,city3d,street,terrain,dark', { views });
+  log('style selector offers thirteen views', views.join() === 'standard,photo3d,satellite,hybrid,earth,globe,city3d,street,terrain,night,bright,minimal,dark', { views });
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/2-styles.png` });
   await page.click('#amSheet [data-view=satellite]'); await page.waitForTimeout(150);
   const sat = await S(page, () => ({ drawn: AivaMaps._state.styleView, hasSat: !!AivaMaps._state.map.style.sources['am-sat'], note: document.querySelector('#amSheet .am-note')?.innerText || '' }));
@@ -115,6 +116,18 @@ try {
   const p3 = await S(page, () => { const m = AivaMaps._state.map, b = m.style.layers.find((l) => l.id === 'am-3d'); return { view: AivaMaps._state.styleView, visible: b.layout.visibility, gradient: b.paint['fill-extrusion-vertical-gradient'], pitch: m.getPitch(), zoom: m.getZoom(), sky: !!m.sky }; });
   log('photorealistic 3D view: buildings with heights, 62° camera, sky', p3.view === 'photo3d' && p3.visible === 'visible' && p3.gradient === true && p3.pitch === 62 && p3.zoom >= 16 && p3.sky, p3);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/3-photo3d.png` });
+
+  /* Free NASA views: Earth from space, 3D globe, Earth at night; Bright and Minimal styles */
+  await page.click('#amStyle'); await page.click('#amSheet [data-view=globe]'); await page.waitForTimeout(200);
+  const gl = await S(page, () => { const st = AivaMaps._state.map.style; return { proj: st.projection?.type, nasa: st.sources['am-nasa']?.tiles[0], zoom: AivaMaps._state.map.getZoom(), i: st.layers.findIndex((l) => l.id === 'am-nasa'), road: st.layers.findIndex((l) => l.id === 'road') }; });
+  log('3D globe: round Earth with NASA imagery under the roads', gl.proj === 'globe' && /BlueMarble_NextGeneration/.test(gl.nasa) && gl.i >= 0 && gl.i < gl.road && gl.zoom <= 2, gl);
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/3b-styles-more.png` });
+  await page.click('#amSheet [data-view=night]'); await page.waitForTimeout(200);
+  const nt = await S(page, () => ({ theme: AivaMaps._state.styleTheme, nasa: AivaMaps._state.map.style.sources['am-nasa']?.tiles[0], proj: AivaMaps._state.map.style.projection?.type }));
+  log('Earth at night: dark map with NASA city lights, flat map again', nt.theme === 'night' && /VIIRS_Black_Marble/.test(nt.nasa) && nt.proj === 'mercator', nt);
+  await page.click('#amSheet [data-view=minimal]'); await page.waitForTimeout(200);
+  log('minimal style loads its own map design in light', await S(page, () => AivaMaps._state.styleTheme === 'day' && !AivaMaps._state.map.style.sources['am-nasa']));
+  await page.click('#amSheet [data-view=photo3d]'); await page.waitForTimeout(200);
 
   /* 4. From/To: suggestions, swap, Find route; navigation hides the bar and uses the 3D driver camera */
   await page.click('[data-close]');

@@ -21,7 +21,7 @@
   const LABEL_NAMES = { local: 'Local names', en: 'English', ckb: 'Kurdish (Sorani)', ar: 'Arabic', fa: 'Persian', tr: 'Turkish', 'zh-Hans': 'Chinese (Simplified)', 'zh-Hant': 'Chinese (Traditional)', fr: 'French', de: 'German', es: 'Spanish', ru: 'Russian', ja: 'Japanese', ko: 'Korean', hi: 'Hindi', it: 'Italian', pt: 'Portuguese', nl: 'Dutch', pl: 'Polish', uk: 'Ukrainian', he: 'Hebrew', ur: 'Urdu', th: 'Thai', vi: 'Vietnamese', id: 'Indonesian', el: 'Greek', hy: 'Armenian', ka: 'Georgian', az: 'Azerbaijani' };
   const DEFAULTS = { mapLang: guessLabel, bilingual: guessLabel !== 'en', uiLang: 'en', voiceLang: 'en', units: 'auto', theme: 'day', view: 'standard', buildings: true, terrain: false, voice: true, mode: 'car' };
   /* Map views offered in the style selector. Light is the default whatever the phone's appearance setting. */
-  const VIEWS = ['standard', 'photo3d', 'satellite', 'hybrid', 'city3d', 'street', 'terrain', 'dark'];
+  const VIEWS = ['standard', 'photo3d', 'satellite', 'hybrid', 'earth', 'globe', 'city3d', 'street', 'terrain', 'night', 'bright', 'minimal', 'dark'];
   const S = {
     set: { ...DEFAULTS, ...store.get('settings', {}) }, map: null, engine: null, styleTheme: null, routes: [], sel: 0, route: null, nav: null, markers: [], here: null,
     hereMarker: null, dest: null, origin: null, tileTemplate: store.get('tile-template', ''), lastSource: 'live', areas: store.get('areas', []), indexes: new Map(),
@@ -68,6 +68,11 @@
     v_standard: 'Standard (light)', v_photo3d: 'Photorealistic 3D navigation', v_satellite: 'Satellite', v_hybrid: 'Hybrid', v_city3d: '3D city', v_street: 'Street level', v_terrain: 'Terrain', v_dark: 'Dark',
     vd_standard: 'Clear light map. Works offline in downloaded areas.', vd_photo3d: 'Preferred for navigation: 3D buildings with real heights, terrain and a driver’s-eye camera. Buildings work offline; terrain and imagery need internet.',
     vd_satellite: 'Aerial imagery. Online only.', vd_hybrid: 'Aerial imagery with roads and names. Online only.', vd_city3d: '3D buildings from OpenStreetMap heights. Works offline in downloaded areas.',
+    v_earth: 'Earth from space (free satellite)', v_globe: '3D globe', v_night: 'Earth at night', v_bright: 'Bright', v_minimal: 'Minimal',
+    vd_earth: 'Free NASA satellite picture of the whole planet; streets appear as you zoom in. Detail to city level, not individual buildings.',
+    vd_globe: 'The map as a round 3D Earth you can spin, with NASA satellite colours.', vd_night: 'City lights from space (NASA Black Marble), with names and roads.',
+    vd_bright: 'Colourful map with strong road colours.', vd_minimal: 'Calm, pale map that makes routes and pins stand out.',
+    freeNasa: 'Free · needs internet', 
     vd_street: 'Tap the map to open street-level photos of that spot. Online only; coverage varies.', vd_terrain: 'Hills, mountains and valleys in 3D. Online only.', vd_dark: 'Dark map for night use.',
     needsImagery: 'Satellite imagery needs a licensed imagery provider, which is not switched on yet. Showing the standard map.', viewOffline: 'This view needs internet. Showing the downloaded map instead.',
     photoNote: 'Built from OpenStreetMap building heights and open terrain data. Photographic 3D city models need a paid licence and are not switched on.',
@@ -164,9 +169,19 @@
     return S.engine;
   }
   const STYLE_URL = { day: 'https://tiles.openfreemap.org/styles/liberty', night: 'https://tiles.openfreemap.org/styles/dark' };
+  /* Extra free styles on the same OpenFreeMap tiles (so downloaded areas still draw them once the style has been seen). */
+  const ALT_STYLE = { bright: 'https://tiles.openfreemap.org/styles/bright', minimal: 'https://tiles.openfreemap.org/styles/positron' };
+  /* Free satellite views of the whole Earth from NASA GIBS (public NASA imagery, free for any use; acknowledgement shown).
+     Detail reaches country and city scale only, so the street map fades in as you zoom closer. */
+  const GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best';
+  const NASA = {
+    earth: { tiles: [`${GIBS}/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg`], tileSize: 256, maxzoom: 8, attribution: 'Imagery: NASA Blue Marble, NASA Global Imagery Browse Services (GIBS)' },
+    night: { tiles: [`${GIBS}/VIIRS_Black_Marble/default/2016-01-01/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png`], tileSize: 256, maxzoom: 8, attribution: 'Imagery: NASA Black Marble (VIIRS), NASA Global Imagery Browse Services (GIBS)' }
+  };
   const DEM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
   function currentTheme(at = null) {
-    if (S.set.view === 'dark') return 'night';
+    if (S.set.view === 'dark' || S.set.view === 'night') return 'night';
+    if (ALT_STYLE[S.set.view]) return 'day';
     if (S.set.theme !== 'auto') return S.set.theme === 'night' ? 'night' : 'day';
     const c = at || (S.map ? S.map.getCenter() : { lat: 51.5, lng: -0.12 });
     return C.isNight(new Date(), c.lat, c.lng) ? 'night' : 'day';
@@ -178,7 +193,7 @@
       if (!S.cfg?.imagery) return { view: 'standard', note: t('needsImagery') };
       if (!online()) return { view: 'standard', note: t('viewOffline') };
     }
-    if ((v === 'terrain' || v === 'street') && !online()) return { view: v, note: t('viewOffline') };
+    if (['terrain', 'street', 'earth', 'globe', 'night'].includes(v) && !online()) return { view: v, note: t('viewOffline') };
     return { view: v, note: '' };
   }
   const is3dView = (v = viewState().view) => v === 'photo3d' || v === 'city3d';
@@ -194,7 +209,10 @@
     return S.cfg;
   }
   async function buildStyle(theme) {
-    const res = await getResource(STYLE_URL[theme]);
+    const alt = ALT_STYLE[S.set.view];
+    let res;
+    if (alt) { try { res = await getResource(alt); } catch { res = null; } }
+    if (!res) res = await getResource(STYLE_URL[theme]);
     const style = JSON.parse(JSON.stringify(await res.json()));
     for (const src of Object.values(style.sources || {})) {
       /* Day and night styles must read the same tiles, so one download serves both (the night style points at
@@ -247,6 +265,14 @@
       }
       style.layers.splice(1, 0, { id: 'am-sat', type: 'raster', source: 'am-sat', paint: { 'raster-fade-duration': 150 } });
     }
+    const nasa = view === 'globe' ? NASA.earth : NASA[view];
+    if (nasa && online()) {
+      style.sources['am-nasa'] = { type: 'raster', tiles: nasa.tiles, tileSize: nasa.tileSize, maxzoom: nasa.maxzoom, attribution: nasa.attribution };
+      /* Under roads and names; fades out from zoom 9 to 12 so streets take over close up. */
+      const at = style.layers.findIndex((l) => l.type === 'line' && /transportation/.test(l['source-layer'] || ''));
+      style.layers.splice(at < 0 ? style.layers.length : at, 0, { id: 'am-nasa', type: 'raster', source: 'am-nasa', paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 9, view === 'night' ? 0.95 : 1, 12, 0], 'raster-fade-duration': 150 } });
+    }
+    style.projection = { type: view === 'globe' ? 'globe' : 'mercator' };
     const sl = S.cfg?.streetLevel;
     if (sl && view === 'street' && online()) {
       style.sources['am-mly'] = { type: 'vector', tiles: sl.tiles, minzoom: 6, maxzoom: 14, attribution: '<a href="https://www.mapillary.com" target="_blank" rel="noopener">Mapillary</a>' };
@@ -264,7 +290,8 @@
     drawRoutes();
     applyTerrain();
     /* A soft sky behind tilted 3D views. */
-    try { m.setSky(is3dView() || viewState().view === 'terrain' ? (S.styleTheme === 'night' ? { 'sky-color': '#0b1430', 'horizon-color': '#24324f', 'fog-color': '#18202e', 'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.5, 'fog-ground-blend': 0.7 } : { 'sky-color': '#8fc2f2', 'horizon-color': '#e4eef8', 'fog-color': '#f2f5f9', 'sky-horizon-blend': 0.55, 'horizon-fog-blend': 0.6, 'fog-ground-blend': 0.75 }) : undefined); } catch {}
+    try { m.setProjection?.({ type: viewState().view === 'globe' ? 'globe' : 'mercator' }); } catch {}
+    try { m.setSky(is3dView() || ['terrain', 'globe'].includes(viewState().view) ? (S.styleTheme === 'night' ? { 'sky-color': '#0b1430', 'horizon-color': '#24324f', 'fog-color': '#18202e', 'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.5, 'fog-ground-blend': 0.7 } : { 'sky-color': '#8fc2f2', 'horizon-color': '#e4eef8', 'fog-color': '#f2f5f9', 'sky-horizon-blend': 0.55, 'horizon-fog-blend': 0.6, 'fog-ground-blend': 0.75 }) : undefined); } catch {}
   }
   function applyTerrain() {
     if (!S.map) return;
@@ -336,7 +363,7 @@
   .am-view[aria-pressed=true]{border-color:#2f7bf6;box-shadow:0 0 0 3px #2f7bf633}.am-view b{font-size:14px}.am-view small{color:#53617a;font-size:12px;line-height:1.35}
   .am-view .tag{font-size:11px;font-weight:800;color:#12805d}.am-view .tag.no{color:#a2620d}
   .am-note{background:#fff6e8;color:#6d4a10;border-radius:10px;padding:8px 10px;font-size:12px;margin:8px 0}
-  .am-mebtn{position:absolute;left:10px;top:calc(var(--am-top,122px) + 18px);z-index:5;border:0;border-radius:99px;background:#2f7bf6;color:#fff;font-weight:800;font-size:15px;padding:0 16px;min-height:44px;box-shadow:0 4px 14px #0b173440;display:flex;align-items:center;gap:6px}
+  .am-mebtn{position:absolute;left:10px;top:calc(var(--am-top,122px) + 18px);z-index:3;border:0;border-radius:99px;background:#2f7bf6;color:#fff;font-weight:800;font-size:15px;padding:0 16px;min-height:44px;box-shadow:0 4px 14px #0b173440;display:flex;align-items:center;gap:6px}
   .am-mebtn[aria-busy=true]{opacity:.75}.am-mebtn:focus-visible{outline:3px solid #e8bc68;outline-offset:2px}
   .am-badge{margin-top:54px}
   .am-acc{border-radius:50%;background:#2f7bf622;border:1px solid #2f7bf655;pointer-events:none}
@@ -1140,7 +1167,7 @@
       <label class="am-row"><input type="checkbox" data-k="buildings"${S.set.buildings ? ' checked' : ''}> ${esc(t('buildingsL'))}</label>
       <label class="am-row"><input type="checkbox" data-k="terrain"${S.set.terrain ? ' checked' : ''}> ${esc(t('terrainL'))}</label>
       <label class="am-row"><input type="checkbox" data-k="voice"${S.set.voice ? ' checked' : ''}> ${esc(t('voiceL'))}</label>
-      <div class="am-src">${esc(t('sources'))}: © OpenStreetMap contributors (ODbL) · OpenFreeMap · OpenMapTiles · Photon (komoot) · Nominatim · FOSSGIS OSRM · Terrain Tiles (AWS Open Data) · MapLibre GL JS${S.cfg?.imagery ? ' · ' + esc(S.cfg.imagery.attribution) : ''}${S.cfg?.streetLevel ? ' · Mapillary (CC BY-SA)' : ''}</div>`, t('settings'));
+      <div class="am-src">${esc(t('sources'))}: © OpenStreetMap contributors (ODbL) · OpenFreeMap · OpenMapTiles · Photon (komoot) · Nominatim · FOSSGIS OSRM · Terrain Tiles (AWS Open Data) · MapLibre GL JS · NASA GIBS (Blue Marble, Black Marble)${S.cfg?.imagery ? ' · ' + esc(S.cfg.imagery.attribution) : ''}${S.cfg?.streetLevel ? ' · Mapillary (CC BY-SA)' : ''}</div>`, t('settings'));
     s.querySelectorAll('[data-k]').forEach((inp) => (inp.onchange = async () => {
       const k = inp.dataset.k, v = inp.type === 'checkbox' ? inp.checked : inp.value; S.set[k] = v; saveSettings();
       if (k === 'uiLang') { S.ui = await loadDict('ui', v, STR); render(); await mountMap(); settingsSheet(); return; }
@@ -1194,11 +1221,12 @@
   }
 
   /* ---------- Map style selector ---------- */
-  const VIEW_ICON = { standard: '🗺️', photo3d: '🏙️', satellite: '🛰️', hybrid: '🛰️', city3d: '🏢', street: '👁️', terrain: '⛰️', dark: '🌙' };
+  const VIEW_ICON = { standard: '🗺️', photo3d: '🏙️', satellite: '🛰️', hybrid: '🛰️', earth: '🌍', globe: '🌐', city3d: '🏢', street: '👁️', terrain: '⛰️', night: '🌃', bright: '🎨', minimal: '⬜', dark: '🌙' };
   function viewAvailability(v) {
     if (v === 'satellite' || v === 'hybrid') return S.cfg?.imagery ? [true, `${S.cfg.imagery.name} · ${t('needsNet')}`] : [false, t('needsImagery').split('.')[0]];
     if (v === 'street') return [true, S.cfg?.streetLevel ? `Mapillary · ${t('needsNet')}` : t('needsNet')];
     if (v === 'terrain') return [true, t('needsNet')];
+    if (v === 'earth' || v === 'globe' || v === 'night') return [true, t('freeNasa')];
     return [true, t('offlineOk')];
   }
   const viewPitch = (v = viewState().view) => (is3dView(v) ? 62 : v === 'terrain' ? 50 : 0);
@@ -1212,12 +1240,12 @@
   async function setView(v) {
     if (!VIEWS.includes(v)) return;
     S.set.view = v;
-    if (v === 'dark') S.set.theme = 'night'; else if (S.set.theme === 'night') S.set.theme = 'day';
+    if (v === 'dark') S.set.theme = 'night'; else if (S.set.theme === 'night' && v !== 'night') S.set.theme = 'day';
     saveSettings();
     await ensureMap(); await loadConfig();
     await setTheme(currentTheme(), true);
-    const z = S.map.getZoom();
-    S.map.easeTo({ pitch: S.nav ? navPitch() : viewPitch(), bearing: is3dView() && !S.map.getBearing() ? -20 : S.map.getBearing(), zoom: is3dView() && z < 15.5 ? 16.2 : z, duration: 800 });
+    const z = S.map.getZoom(), wide = { globe: 1.8, earth: 4, night: 4 }[v];
+    S.map.easeTo({ pitch: S.nav ? navPitch() : viewPitch(), bearing: is3dView() && !S.map.getBearing() ? -20 : S.map.getBearing(), zoom: is3dView() && z < 15.5 ? 16.2 : wide && z > wide + 2 ? wide : z, duration: 900 });
     el('am3d')?.setAttribute('aria-pressed', String(is3dView()));
     if (v === 'street') sheet(`<p>👁️ ${esc(t('tapForStreet'))}</p>`, t('v_street'));
   }
@@ -1237,7 +1265,8 @@
     const picked = { from: null, to: null }, timers = {}, epochs = { from: 0, to: 0 };
     const input = { from: el('amFrom'), to: el('amQ') }, sugg = el('amSugg');
     let active = null;
-    const hide = () => { sugg.hidden = true; sugg.innerHTML = ''; active = null; };
+    /* Hiding also cancels a pending suggestion, so a list never reappears after Search was pressed. */
+    const hide = () => { for (const k of ['from', 'to']) { clearTimeout(timers[k]); epochs[k]++; } sugg.hidden = true; sugg.innerHTML = ''; active = null; };
     const show = (key, html) => { active = key; sugg.hidden = false; sugg.innerHTML = html; };
     async function suggest(key, query) {
       const epoch = ++epochs[key];
