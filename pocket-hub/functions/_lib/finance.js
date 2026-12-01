@@ -143,7 +143,7 @@ export async function fxHandler(request, fetcher = fetch, useCache = true) {
   if (!isCurrency(base)) return json({ error: 'Choose a three-letter currency code, for example GBP' }, 400);
   const symbols = (url.searchParams.get('symbols') || '').toUpperCase().split(',').filter(isUnit);
   try {
-    const all = useCache ? await cached(`aiva-fx-v3-${base}`, 300, () => ratesFor(base, fetcher)) : await ratesFor(base, fetcher);
+    const all = useCache ? await cached(`aiva-fx-v3-${base}`, 60, () => ratesFor(base, fetcher)) : await ratesFor(base, fetcher);
     const pick = symbols.length ? symbols : Object.keys(all.rates);
     const rates = {}, sources = {}, kinds = {};
     for (const c of pick) if (c in all.rates) { rates[c] = all.rates[c]; sources[c] = all.sources[c]; kinds[c] = all.kinds?.[c] || 'fiat'; }
@@ -162,11 +162,15 @@ export async function fxHandler(request, fetcher = fetch, useCache = true) {
 export async function cryptoPrices(vs, fetcher = fetch, limit = 50, key = '') {
   const v = vs.toLowerCase(), cg = key ? { headers: { 'x-cg-demo-api-key': key } } : {};
   try {
-    const m = await fetchJSON(`${COINGECKO}/coins/markets?vs_currency=${v}&order=market_cap_desc&per_page=${limit}&page=1&price_change_percentage=24h`, cg, fetcher, 10000);
+    const m = await fetchJSON(`${COINGECKO}/coins/markets?vs_currency=${v}&order=market_cap_desc&per_page=${limit}&page=1&price_change_percentage=1h,24h,7d`, cg, fetcher, 10000);
     const coins = (Array.isArray(m) ? m : []).filter((c) => finite(c?.current_price) && c.id && c.symbol).map((c) => ({
       id: String(c.id).slice(0, 60), symbol: String(c.symbol).toUpperCase().slice(0, 12), name: String(c.name || c.symbol).slice(0, 60),
       price: c.current_price, change24h: Number.isFinite(c.price_change_percentage_24h) ? c.price_change_percentage_24h : null,
       marketCap: finite(c.market_cap) ? c.market_cap : null, rank: Number.isFinite(c.market_cap_rank) ? c.market_cap_rank : null,
+      change1h: Number.isFinite(c.price_change_percentage_1h_in_currency) ? c.price_change_percentage_1h_in_currency : null,
+      change7d: Number.isFinite(c.price_change_percentage_7d_in_currency) ? c.price_change_percentage_7d_in_currency : null,
+      high24h: finite(c.high_24h) ? c.high_24h : null, low24h: finite(c.low_24h) ? c.low_24h : null, volume: finite(c.total_volume) ? c.total_volume : null,
+      image: /^https:\/\/(coin-images|assets)\.coingecko\.com\//.test(c.image || '') ? c.image : null,
       updated: c.last_updated || null }));
     if (coins.length) return { currency: vs, coins, source: 'CoinGecko' };
   } catch {}
@@ -206,9 +210,65 @@ export async function cryptoHandler(request, fetcher = fetch, useCache = true, e
   const limit = Math.min(100, Math.max(10, Number(u.searchParams.get('limit')) || 50));
   if (!isCurrency(vs)) return json({ error: 'Choose a three-letter currency code, for example GBP' }, 400);
   try {
-    const data = useCache ? await cached(`aiva-crypto-v2-${vs}-${limit}`, 60, () => cryptoPrices(vs, fetcher, limit, env.COINGECKO_API_KEY)) : await cryptoPrices(vs, fetcher, limit, env.COINGECKO_API_KEY);
-    return json({ ...data, note: 'Indicative market prices. Aiva does not buy, sell, hold or exchange cryptocurrency.' }, 200, 60);
+    const data = useCache ? await cached(`aiva-crypto-v3-${vs}-${limit}`, 20, () => cryptoPrices(vs, fetcher, limit, env.COINGECKO_API_KEY)) : await cryptoPrices(vs, fetcher, limit, env.COINGECKO_API_KEY);
+    return json({ ...data, note: 'Indicative market prices. Aiva does not buy, sell, hold or exchange cryptocurrency.' }, 200, 15);
   } catch (err) {
     return json({ error: err.message || 'Crypto prices are unavailable right now' }, err.status || 502);
   }
+}
+
+/* ---------- Price history for charts ----------
+   Crypto: CoinGecko market_chart (5-minute points for a day, hourly for up to 90 days, daily beyond).
+   Currencies: European Central Bank daily reference rates (Frankfurter) for a week, a month or a year; free feeds
+   publish no intraday currency history, so 1H and 1D are not offered for currencies (the app says so). */
+export const RANGES = { '1h': 1, '1d': 1, '7d': 7, '30d': 30, '1y': 365 };
+export async function history({ kind, id, base, quote, currency, range }, fetcher = fetch, key = '') {
+  if (!RANGES[range]) throw Object.assign(new Error('Choose 1h, 1d, 7d, 30d or 1y'), { status: 400 });
+  if (kind === 'crypto') {
+    if (!/^[a-z0-9-]{2,60}$/.test(id || '') || !isCurrency(currency)) throw Object.assign(new Error('Choose a coin and a currency'), { status: 400 });
+    const cg = key ? { headers: { 'x-cg-demo-api-key': key } } : {};
+    const d = await fetchJSON(`${COINGECKO}/coins/${id}/market_chart?vs_currency=${currency.toLowerCase()}&days=${RANGES[range]}`, cg, fetcher, 12000);
+    let pts = (d?.prices || []).filter((p) => Array.isArray(p) && finite(p[1])).map(([t, v]) => [Math.round(t), v]);
+    if (range === '1h') { const cut = Date.now() - 3600e3; pts = pts.filter(([t]) => t >= cut); }
+    if (pts.length < 2) throw Object.assign(new Error('No price history for this coin'), { status: 404 });
+    return { kind, id, currency, range, points: pts, source: 'CoinGecko', interval: range === '1h' || range === '1d' ? '5 minutes' : range === '1y' ? '1 day' : '1 hour' };
+  }
+  if (kind === 'fx') {
+    if (!isCurrency(base) || !isCurrency(quote)) throw Object.assign(new Error('Choose two currencies'), { status: 400 });
+    if (range === '1h' || range === '1d') throw Object.assign(new Error('Intraday history is not published for currencies by the free reference feeds; choose 1W, 1M or 1Y'), { status: 422 });
+    const end = new Date(), start = new Date(end.getTime() - RANGES[range] * 86400e3), day = (x) => x.toISOString().slice(0, 10);
+    const d = await fetchJSON(`${FRANKFURTER}/${day(start)}..${day(end)}?base=${base}&symbols=${quote}`, {}, fetcher, 12000);
+    const pts = Object.entries(d?.rates || {}).map(([dt, r]) => [Date.parse(dt + 'T16:00:00Z'), Number(r?.[quote])]).filter(([, v]) => finite(v)).sort((a, b) => a[0] - b[0]);
+    if (pts.length < 2) throw Object.assign(new Error(`The European Central Bank does not publish ${base}/${quote}`), { status: 404 });
+    return { kind, base, quote, range, points: pts, source: 'European Central Bank reference rates (Frankfurter)', interval: '1 working day' };
+  }
+  throw Object.assign(new Error('Charts are available for cryptocurrencies and currencies'), { status: 400 });
+}
+export async function chartHandler(request, fetcher = fetch, useCache = true, env = {}) {
+  const u = new URL(request.url), g = (k) => (u.searchParams.get(k) || '').trim();
+  const q = { kind: g('kind'), id: g('id').toLowerCase(), base: g('base').toUpperCase(), quote: g('quote').toUpperCase(), currency: (g('currency') || 'GBP').toUpperCase(), range: g('range') || '1d' };
+  const ttl = { '1h': 60, '1d': 120, '7d': 900, '30d': 3600, '1y': 21600 }[q.range] || 300;
+  try {
+    const key = `aiva-chart-v1-${q.kind}-${q.id || q.base + q.quote}-${q.currency}-${q.range}`;
+    const d = useCache ? await cached(key, ttl, () => history(q, fetcher, env.COINGECKO_API_KEY)) : await history(q, fetcher, env.COINGECKO_API_KEY);
+    return json(d, 200, Math.min(ttl, 300));
+  } catch (err) { return json({ error: err.message || 'History unavailable' }, err.status || 502); }
+}
+
+/* Day-on-day change of the ECB reference rates against `base` (about 30 currencies), for gainers and losers. */
+export async function fxDayChange(base, fetcher = fetch) {
+  const end = new Date(), start = new Date(end.getTime() - 8 * 86400e3), day = (x) => x.toISOString().slice(0, 10);
+  const d = await fetchJSON(`${FRANKFURTER}/${day(start)}..${day(end)}?base=${base}`, {}, fetcher, 12000);
+  const dates = Object.keys(d?.rates || {}).sort();
+  if (dates.length < 2) throw Object.assign(new Error('No reference rates'), { status: 502 });
+  const a = d.rates[dates[dates.length - 2]], b = d.rates[dates[dates.length - 1]], change = {};
+  /* Percent change in the value of each currency measured in `base` (rates are units per 1 base, so invert). */
+  for (const c of Object.keys(b)) if (finite(a[c]) && finite(b[c])) change[c] = ((a[c] / b[c]) - 1) * 100;
+  return { base, from: dates[dates.length - 2], to: dates[dates.length - 1], change, source: 'European Central Bank reference rates (Frankfurter)' };
+}
+export async function fxChangeHandler(request, fetcher = fetch, useCache = true) {
+  const base = (new URL(request.url).searchParams.get('base') || 'GBP').toUpperCase();
+  if (!isCurrency(base)) return json({ error: 'Choose a three-letter currency code' }, 400);
+  try { return json(useCache ? await cached(`aiva-fxday-v1-${base}`, 1800, () => fxDayChange(base, fetcher)) : await fxDayChange(base, fetcher), 200, 900); }
+  catch (err) { return json({ error: err.message || 'Unavailable' }, err.status || 502); }
 }
