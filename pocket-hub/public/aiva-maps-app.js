@@ -375,7 +375,7 @@
   .am[data-theme=night] .am-sheet,.am[data-theme=night] .am-search,.am[data-theme=night] .am-chip,.am[data-theme=night] .am-ctl .am-ib,.am[data-theme=night] .am-badge,.am[data-theme=night] .am-navbar{background:#18202e;color:#e8edf7}
   .am[data-theme=night] .am-rt,.am[data-theme=night] .am-view{background:#18202e;color:#e8edf7}.am[data-theme=night] .am-rf{background:#252f42}.am[data-theme=night] .am-rf input,.am[data-theme=night] .am-rbar .am-seg button{color:#e8edf7}.am[data-theme=night] .am-rf input::placeholder{color:#aab6ca}
   .am[data-theme=night] .am-search input{color:#e8edf7}.am[data-theme=night] .am-ib{background:#252f42;color:#e8edf7}.am[data-theme=night] .am-li small,.am[data-theme=night] .am-src{color:#9aa7bd}
-  @media(max-width:540px){.am{height:calc(100dvh - 150px);min-height:520px;border-radius:14px}.am-rt{padding:6px}.am-rf input{padding:8px 2px}.am-views{grid-template-columns:1fr}.am-sheet{max-height:58%}.am-nav .dist{font-size:22px}}
+  @media(max-width:540px){.am{height:calc(100dvh - 150px);min-height:520px;border-radius:14px}.am-ctl{z-index:5}.am-sheet{right:62px}.am-ctl .am-ib{min-width:44px;min-height:44px}.am-rt{padding:6px}.am-rf input{padding:8px 2px}.am-views{grid-template-columns:1fr}.am-sheet{max-height:58%}.am-nav .dist{font-size:22px}}
   @media(prefers-reduced-motion:reduce){.am *{transition:none!important}}`;
 
   const CHIPS = ['hotel', 'restaurant', 'cafe', 'supermarket', 'mall', 'hospital', 'pharmacy', 'fuel', 'ev', 'parking', 'airport', 'rail', 'metro', 'tram', 'bus', 'attraction', 'toilets', 'police', 'atm', 'ferry'];

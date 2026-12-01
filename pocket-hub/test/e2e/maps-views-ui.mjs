@@ -22,7 +22,7 @@ const FAKE_ENGINE = `(() => {
     addSource(id, s) { this.extra[id] = s; } getSource(id) { return this.extra[id] || this.style.sources[id] ? { setData() {} } : undefined; }
     getLayer(id) { return this.style.layers.find((l) => l.id === id) || this.extra['layer:' + id]; } addLayer(l) { this.extra['layer:' + l.id] = l; }
     setLayoutProperty(id, k, v) { const l = this.getLayer(id); if (l) l.layout = { ...(l.layout || {}), [k]: v }; }
-    setTerrain(t) { this.terrain = t; } setSky(s) { this.sky = s; } areTilesLoaded() { return true; }
+    getBounds() { const c = this.c; return { getWest: () => c.lng - 0.01, getEast: () => c.lng + 0.01, getSouth: () => c.lat - 0.01, getNorth: () => c.lat + 0.01, toArray: () => [[c.lng - 0.01, c.lat - 0.01], [c.lng + 0.01, c.lat + 0.01]] }; } setTerrain(t) { this.terrain = t; } setSky(s) { this.sky = s; } areTilesLoaded() { return true; }
   }
   class Marker { constructor(o = {}) { this.el = o.element || document.createElement('div'); } setLngLat(p) { this.p = p; return this; } addTo() { return this; } remove() {} getElement() { return this.el; } setRotation() { return this; } }
   class LngLatBounds { extend() { return this; } }
@@ -73,6 +73,15 @@ try {
   await page.reload(); await page.evaluate(() => document.querySelector('[data-go="maps"]')?.click());
   await page.waitForFunction(() => document.getElementById('maps')?.dataset.mapReady === '1', null, { timeout: 20000 }).catch(async (e) => { console.log(errors, await page.evaluate(() => document.getElementById('maps').innerText.slice(0, 300))); throw e; });
   log('earlier automatic (dark at night) setting migrated to light', await S(page, () => AivaMaps._state.set.theme === 'day'));
+
+  /* Map buttons stay usable on a phone while a panel is open (the taller route bar pushes them down) */
+  await page.click('#amSet'); await page.waitForSelector('#amSheet select[data-k=mapLang]');
+  const tap = await S(page, () => ['amLocate', 'amStyle', 'am3d', 'amOff', 'amSet', 'amFull'].map((id) => { const r = document.getElementById(id).getBoundingClientRect(); const top = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return [id, !!top && (top.id === id || !!top.closest('#' + id))]; }));
+  log('map buttons not covered by an open panel', tap.every(([, ok]) => ok), { tap });
+  await page.click('#amOff'); await page.waitForSelector('#amSheet #amDl', { timeout: 5000 }).catch(() => {});
+  log('offline maps button opens downloads with settings open', await S(page, () => !!document.querySelector('#amSheet #amDl')));
+  if (SHOTS) await page.screenshot({ path: `${SHOTS}/1b-panel.png` });
+  await page.click('#amSheet [data-close]');
 
   /* 2. Style selector lists all eight views; satellite falls back honestly without a licence */
   await page.click('#amStyle');
