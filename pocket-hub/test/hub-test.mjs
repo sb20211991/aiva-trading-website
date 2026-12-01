@@ -27,7 +27,8 @@ const html = readFileSync(pub('index.html'), 'utf8');
 assert.match(html, /<meta name="application-name" content="Aiva"><meta name="apple-mobile-web-app-title" content="Aiva"><title>Aiva<\/title>/);
 assert.equal(JSON.parse(readFileSync(pub('manifest.webmanifest'), 'utf8')).name, 'Aiva');
 for (const id of ['home', 'translate', 'trade', 'calculator', 'travel', 'finance', 'emergency', 'settings']) assert.match(html, new RegExp(`id="${id}"`));
-assert.deepEqual(JSON.parse(readFileSync(pub('_routes.json'), 'utf8')).include, ['/api/*']);
+/* Functions run only for the API and the server-rendered search pages (eSIM, currencies, sitemap); the app itself stays static. */
+assert.deepEqual(JSON.parse(readFileSync(pub('_routes.json'), 'utf8')).include, ['/api/*', '/esim', '/esim/*', '/currency', '/currency/*', '/sitemap.xml']);
 assert.match(readFileSync(new URL('../wrangler.toml', import.meta.url), 'utf8'), /^name = "aiva-pocket-hub"$/m);
 
 // In-app translation endpoint: server-side engine call, validation, error handling.

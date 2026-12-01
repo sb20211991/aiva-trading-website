@@ -60,11 +60,19 @@ jobs:
         run: |
           node scripts/verify-languages.mjs || echo "Language check unavailable, deploying with the original 14 languages"
       - name: Test
-        run: node test/maps-test.mjs && node test/map-packs-test.mjs && node test/map-router-test.mjs && node test/map-transit-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs
+        run: node test/esim-test.mjs && node test/maps-test.mjs && node test/map-packs-test.mjs && node test/map-router-test.mjs && node test/map-transit-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs
       # Aiva Maps whole-country packs in a real Chrome: verified piece downloads, pause/resume, a corrupted piece refused,
       # then the network switched off (Chrome offline mode and the server stopped): tiles, search and an on-device route.
       - name: Aiva Maps offline country packs in a real browser
         run: node test/e2e/map-packs-browser.mjs "$(command -v google-chrome || command -v chromium)"
+      # Aiva Finance markets board and Aiva eSIM (search, filters, same-tab checkout, QR install, usage) on a phone-sized page.
+      - name: Aiva Finance and Aiva eSIM in a browser
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pwf" playwright@1 >/dev/null
+          (cd "$RUNNER_TEMP/pwf" && npx playwright install --with-deps chromium >/dev/null)
+          (cd public && python3 -m http.server 8766 >/dev/null 2>&1 &)
+          sleep 2
+          PW_DIR="$RUNNER_TEMP/pwf/node_modules" node test/e2e/finance-esim-ui.mjs http://127.0.0.1:8766
       # Map styles (light default, photorealistic 3D, satellite/hybrid fallbacks), the From/To bar and filters, on a phone-sized
       # page with the map engine replaced by a recorder (checks what is drawn, offline and without provider keys).
       - name: Aiva Maps views and route bar in a browser
@@ -162,9 +170,28 @@ jobs:
           MAPS_IMAGERY_PROVIDER: ${{ secrets.MAPS_IMAGERY_PROVIDER }}
           MAPS_IMAGERY_KEY: ${{ secrets.MAPS_IMAGERY_KEY }}
           MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+          # Aiva eSIM (optional until each provider approves Aiva): reseller APIs, affiliate links, margin, live-sales switch, owner dashboard.
+          AIRALO_CLIENT_ID: ${{ secrets.AIRALO_CLIENT_ID }}
+          AIRALO_CLIENT_SECRET: ${{ secrets.AIRALO_CLIENT_SECRET }}
+          AIRALO_ENV: ${{ secrets.AIRALO_ENV }}
+          ESIMGO_API_KEY: ${{ secrets.ESIMGO_API_KEY }}
+          ESIMGO_CURRENCY: ${{ secrets.ESIMGO_CURRENCY }}
+          ESIM_MARGIN_PERCENT: ${{ secrets.ESIM_MARGIN_PERCENT }}
+          ESIM_SALES_LIVE: ${{ secrets.ESIM_SALES_LIVE }}
+          STRIPE_ESIM_WEBHOOK_SECRET: ${{ secrets.STRIPE_ESIM_WEBHOOK_SECRET }}
+          AIVA_ADMIN_TOKEN: ${{ secrets.AIVA_ADMIN_TOKEN }}
+          ESIM_AFFILIATE_AIRALO: ${{ secrets.ESIM_AFFILIATE_AIRALO }}
+          ESIM_AFFILIATE_HOLAFLY: ${{ secrets.ESIM_AFFILIATE_HOLAFLY }}
+          ESIM_AFFILIATE_NOMAD: ${{ secrets.ESIM_AFFILIATE_NOMAD }}
+          ESIM_AFFILIATE_SAILY: ${{ secrets.ESIM_AFFILIATE_SAILY }}
+          ESIM_AFFILIATE_UBIGI: ${{ secrets.ESIM_AFFILIATE_UBIGI }}
+          ESIM_AFFILIATE_YESIM: ${{ secrets.ESIM_AFFILIATE_YESIM }}
+          ESIM_AFFILIATE_GIGSKY: ${{ secrets.ESIM_AFFILIATE_GIGSKY }}
+          ESIM_AFFILIATE_ALOSIM: ${{ secrets.ESIM_AFFILIATE_ALOSIM }}
+          ESIM_AFFILIATE_MAYA: ${{ secrets.ESIM_AFFILIATE_MAYA }}
         run: |
           set -euo pipefail
-          for name in TFL_APP_KEY RAIL_DATA_LDB_KEY CAR_RENTAL_GATEWAY_URL CAR_RENTAL_GATEWAY_KEY CAR_RENTAL_PROVIDER COINGECKO_API_KEY STRIPE_SECRET_KEY BITPAY_TOKEN BITPAY_ENV OPENAI_API_KEY GOOGLE_TTS_API_KEY OPEN_METEO_API_KEY WEATHERAPI_KEY MAPS_IMAGERY_PROVIDER MAPS_IMAGERY_KEY MAPILLARY_TOKEN; do
+          for name in TFL_APP_KEY RAIL_DATA_LDB_KEY CAR_RENTAL_GATEWAY_URL CAR_RENTAL_GATEWAY_KEY CAR_RENTAL_PROVIDER COINGECKO_API_KEY STRIPE_SECRET_KEY BITPAY_TOKEN BITPAY_ENV OPENAI_API_KEY GOOGLE_TTS_API_KEY OPEN_METEO_API_KEY WEATHERAPI_KEY MAPS_IMAGERY_PROVIDER MAPS_IMAGERY_KEY MAPILLARY_TOKEN AIRALO_CLIENT_ID AIRALO_CLIENT_SECRET AIRALO_ENV ESIMGO_API_KEY ESIMGO_CURRENCY ESIM_MARGIN_PERCENT ESIM_SALES_LIVE STRIPE_ESIM_WEBHOOK_SECRET AIVA_ADMIN_TOKEN ESIM_AFFILIATE_AIRALO ESIM_AFFILIATE_HOLAFLY ESIM_AFFILIATE_NOMAD ESIM_AFFILIATE_SAILY ESIM_AFFILIATE_UBIGI ESIM_AFFILIATE_YESIM ESIM_AFFILIATE_GIGSKY ESIM_AFFILIATE_ALOSIM ESIM_AFFILIATE_MAYA; do
             value="${!name:-}"
             if [ -z "$value" ]; then echo "$name: not set in repository secrets, skipping"; continue; fi
             printf '%s' "$value" | npx --yes wrangler@4 pages secret put "$name" --project-name="$PROJECT" > /dev/null
@@ -231,6 +258,12 @@ jobs:
           }
           retry 'finance crypto api' 4 crypto_api
           curl -sf -m 30 -o "$RUNNER_TEMP/aiva-finance.js" "$U/aiva-finance.js" && grep -q 'afCcFrom' "$RUNNER_TEMP/aiva-finance.js"
+          # Aiva eSIM and Finance additions: API, indexable pages and sitemap answer on the deployment.
+          for p in /api/esim/status /api/esim/countries "/api/finance/chart?kind=crypto&id=bitcoin&currency=GBP&range=1d" /esim /esim/japan /currency/usd /sitemap.xml /aiva-esim.js /aiva-markets.js; do
+            # New routes can take a minute to reach every Cloudflare location after a deploy: retry before failing.
+            for n in 1 2 3 4 5 6; do code=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "$U$p"); [ "$code" = '200' ] && break; sleep 15; done
+            echo "$p $code"; case "$p" in /api/finance/chart*) ;; *) [ "$code" = '200' ] || exit 1;; esac
+          done
           python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('fx options:',d['count'],d.get('counts'))" "$RUNNER_TEMP/fx.json"
           # Aiva Pay: the checkout script is served and every method reports its real state (never an error page).
           curl -sf -m 30 -o "$RUNNER_TEMP/aiva-pay.js" "$U/aiva-pay.js" && grep -q 'data-ap-method' "$RUNNER_TEMP/aiva-pay.js"
