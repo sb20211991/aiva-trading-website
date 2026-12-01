@@ -54,6 +54,17 @@ try {
   log('turn-by-turn preview reaches the destination', true, { banner: (await page.locator('#amNav').innerText()).slice(0, 80) });
   await page.waitForTimeout(3000);
 
+  /* 4b. Route planner as a customer uses it: Home -> Plan a route -> My location -> search destination -> Walk -> Find route */
+  t = performance.now();
+  await page.goto(`${BASE}/`); await page.click('[data-am-home=plan]'); await page.waitForSelector('[data-find-route]', { timeout: 45000 });
+  await page.click('[data-use-gps]'); await page.waitForFunction(() => document.querySelector('[data-endpoint=from] input')?.value === 'My location', null, { timeout: 20000 });
+  await page.fill('[data-endpoint=to] input', 'London Bridge station'); await page.waitForSelector('[data-results=to] .am-li', { timeout: 20000 });
+  await page.click('[data-results=to] .am-li'); await page.click('[data-route-pick=foot]'); await page.click('[data-find-route]'); await page.waitForSelector('#amGo', { timeout: 30000 });
+  log('planner from Home: My location -> searched destination, Walk, Find route', (await sheet()).includes('Live route') && (await page.getAttribute('[data-mode=foot]', 'aria-pressed')) === 'true', { ms: since(t), hash: await page.evaluate(() => location.hash), sheet: (await sheet()).slice(0, 100) });
+  await page.click('#amOffChip'); await page.waitForFunction(() => document.querySelector('#amSheet')?.innerText.includes('Works without internet'), null, { timeout: 20000 });
+  log('Offline maps chip opens downloads with the works-offline list', true, {});
+  await page.locator('#amSheet [data-close]').click().catch(() => {});
+
   /* 5. Guangzhou renders (China coverage from OpenStreetMap) with Chinese labels */
   await page.click('#amSet'); await page.selectOption('select[data-k=mapLang]', 'zh-Hans'); await page.waitForTimeout(1500);
   tiles = 0; t = performance.now();
@@ -94,6 +105,12 @@ try {
     }
     t = performance.now(); await page.click('[data-cat=pharmacy]'); await page.waitForFunction(() => document.querySelector('#amSheet')?.innerText.includes('Nearby'), null, { timeout: 20000 });
     log('airplane mode: nearby pharmacies', (await page.locator('#amSheet .am-li').count()) > 0, { ms: since(t), found: await page.locator('#amSheet .am-li').count() });
+    /* The planner offline: typed start and destination (best match taken), Cycle, Find route, all on the device. */
+    await page.locator('#amSheet [data-close]').click().catch(() => {});
+    t = performance.now(); await page.click('#amPlan'); await page.waitForSelector('[data-find-route]', { timeout: 10000 });
+    await page.fill('[data-endpoint=from] input', 'Charing Cross'); await page.fill('[data-endpoint=to] input', 'Covent Garden');
+    await page.click('[data-route-pick=bike]'); await page.click('[data-find-route]'); await page.waitForSelector('#amGo', { timeout: 30000 });
+    log('airplane mode: planner (typed From and To, Cycle, Find route)', /Offline route/.test(await sheet()), { ms: since(t), sheet: (await sheet()).slice(0, 120) });
     /* Night style offline too (both styles must read the downloaded tiles). */
     await page.locator('#amSheet [data-close]').click().catch(() => {});
     await page.click('#amSet'); await page.selectOption('select[data-k=theme]', 'night'); await page.waitForTimeout(3000);

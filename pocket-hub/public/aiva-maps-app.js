@@ -33,7 +33,11 @@
   const STR = {
     search: 'Search places or ask Aiva', mic: 'Voice search', go: 'Search', locate: 'My location', layers: 'Map settings', offline: 'Offline maps', d3: '3D view', full: 'Full screen',
     live: 'Live', offlineMap: 'Offline map', downloaded: 'Downloaded area', directions: 'Directions', start: 'Start', preview: 'Preview drive', end: 'End', from: 'From', to: 'To',
-    planRoute: 'Plan a route', findRoute: 'Find route', editRoute: 'Edit route', chooseStops: 'Choose a start and destination from the search results.',
+    planRoute: 'Plan a route', findRoute: 'Find route', editRoute: 'Edit route', chooseStops: 'Enter a start and a destination.', fromHint: 'Start: place or address', toHint: 'Destination: place or address', travelBy: 'Travel by',
+    worksOffline: 'use without internet', offlineChip: 'Offline maps', worksTitle: 'Works without internet in a downloaded area', needsNet: 'Needs internet',
+    worksList: 'The map itself, zoomed in to street level|Place and address search, and nearby places|Walk, Drive and Cycle routes, calculated on this phone|Turn-by-turn directions with your location (GPS works without internet)|Spoken directions, where this phone has a voice installed for your language|Bus, train and tram timetables, with a country or region download',
+    needsList: 'Live traffic, road closures and live delays|Places outside the areas you downloaded|3D terrain and satellite-style detail|Map updates: tap Update when a newer map is offered',
+    homeTitle: 'Aiva Maps', homeSub: 'Directions on foot, by car or by bike, and maps that work without internet.',
     offlineRoutePlaces: 'Search within your downloaded map areas.', noRouteGps: 'Your location is unavailable. Search for a starting point instead.',
     myLocation: 'My location', mapCentre: 'Map centre', car: 'Drive', bike: 'Cycle', foot: 'Walk', routes: 'Routes', steps: 'Steps', fastest: 'Fastest', alt: 'Alternative',
     noRoute: 'No route found.', liveRoute: 'Live route · FOSSGIS OSRM · OpenStreetMap', offlineRoute: 'Offline route, calculated on this device from downloaded map data. One-way streets are respected; turn restrictions, live traffic and closures are not known.',
@@ -199,8 +203,14 @@
     S.map.once('style.load', addOverlays);
     paintBadge();
   }
-  async function ensureMap() {
-    if (S.map) return S.map;
+  /* One map at a time: callers arriving while it is still loading share the same start-up. */
+  let mapStarting = null;
+  function ensureMap() {
+    if (S.map) return Promise.resolve(S.map);
+    if (!mapStarting) mapStarting = createMap().finally(() => { mapStarting = null; });
+    return mapStarting;
+  }
+  async function createMap() {
     const lib = await loadEngine();
     try { lib.addProtocol('aivaofl', protocolHandler); } catch {}
     try { if (lib.getRTLTextPluginStatus?.() === 'unavailable') lib.setRTLTextPlugin('/vendor/maplibre/mapbox-gl-rtl-text.js', true); } catch {}
@@ -262,6 +272,10 @@
   .am-speed{min-width:58px;height:58px;border-radius:50%;border:4px solid #1c2b4e;display:grid;place-items:center;font-weight:900;background:#fff;color:#1c2b4e;line-height:1;text-align:center;font-size:18px}
   .am-prog{height:6px;background:#e8ebf0;border-radius:6px;overflow:hidden;margin-top:8px}.am-prog i{display:block;height:100%;background:#2f7bf6;width:0}
   .am-planner{display:grid;gap:8px}
+  .am-plan-modes{display:grid!important;grid-template-columns:repeat(3,1fr)}.am-plan-modes button{min-height:46px;font-size:16px}
+  .am-find{min-height:50px;font-size:17px;width:100%}
+  .am-link{background:none;border:0;padding:8px 2px;color:#2f7bf6;font:inherit;font-weight:700;text-align:start;cursor:pointer;min-height:44px}
+  .am-works{margin:6px 0 2px;padding-inline-start:20px;line-height:1.55}.am-works.no{opacity:.8}
   .am-endpoint{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:end}
   .am-endpoint label{display:grid;gap:4px;font-weight:700}.am-endpoint input{width:100%;min-width:0;min-height:44px;padding:8px;border:1px solid #929fb3;border-radius:10px;font:inherit;font-size:16px;background:transparent;color:inherit}
   .am-endpoint-results{max-height:150px;overflow:auto}.am-endpoint-results:empty{display:none}
@@ -282,7 +296,7 @@
       <div class="am-top">
         <form class="am-search" id="amForm" role="search"><input id="amQ" type="search" autocomplete="off" enterkeyhint="search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}">
           <button type="button" class="am-ib" id="amMic" aria-label="${esc(t('mic'))}">🎤</button><button type="submit" class="am-ib" aria-label="${esc(t('go'))}">🔎</button></form>
-        <div class="am-chips" id="amChips"><button type="button" class="am-chip" id="amPlan">🧭 ${esc(t('planRoute'))}</button>${CHIPS.map((id) => { const c = C.CATEGORIES.find((x) => x.id === id); return `<button type="button" class="am-chip" data-cat="${id}">${c.icon} ${esc(t('cat_' + id) !== 'cat_' + id ? t('cat_' + id) : c.label)}</button>`; }).join('')}</div>
+        <div class="am-chips" id="amChips"><button type="button" class="am-chip" id="amPlan">🧭 ${esc(t('planRoute'))}</button><button type="button" class="am-chip" id="amOffChip">⬇️ ${esc(t('offlineChip'))}</button>${CHIPS.map((id) => { const c = C.CATEGORIES.find((x) => x.id === id); return `<button type="button" class="am-chip" data-cat="${id}">${c.icon} ${esc(t('cat_' + id) !== 'cat_' + id ? t('cat_' + id) : c.label)}</button>`; }).join('')}</div>
       </div>
       <div class="am-badge" id="amBadge" aria-live="polite">● ${esc(t('live'))}</div>
       <div class="am-ctl">
@@ -518,58 +532,78 @@
     S.map.getSource('am-route').setData({ type: 'FeatureCollection', features: S.routes.map((r, i) => ({ type: 'Feature', properties: { i, sel: i === S.sel, offline: !!r.offline }, geometry: { type: 'LineString', coordinates: r.coords } })) });
   }
   function selectRoute(i) { S.sel = i; S.route = S.routes[i]; drawRoutes(); routeSheet(); }
+  /* From and To planner, built for phones: My location or a searched start, a searched destination (results appear as
+     you type), Walk / Drive / Cycle, then Find route. Works offline inside downloaded areas and country packs. */
+  const PLAN_MODES = [['foot', '🚶'], ['car', '🚗'], ['bike', '🚲']];
   function routePlanner(initialFrom = null, initialTo = null, error = '') {
-    const field = (key) => `<form class="am-endpoint" data-endpoint="${key}">
-      <label>${esc(t(key))}<input type="search" name="place" value="${esc(picked[key]?.label || '')}" autocomplete="off" enterkeyhint="search" required></label>
-      <button type="submit" class="am-btn light">${esc(t('go'))}</button></form>
-      <div class="am-endpoint-results" data-results="${key}" aria-live="polite"></div>`;
     const named = (p) => p && { ...p, label: p.name || p.label || t('myLocation') };
     const picked = { from: named(initialFrom), to: named(initialTo) };
-    const result = sheet(`<h4>${esc(t('planRoute'))}</h4><div class="am-planner">
-      ${field('from')}<div><button type="button" class="am-btn light" data-use-gps>${esc(t('myLocation'))}</button></div>
+    /* A phone usually starts where it is: use the known position unless the customer chose something else. */
+    if (!picked.from && S.here) picked.from = { ...S.here, label: t('myLocation') };
+    let mode = PLAN_MODES.some(([m]) => m === S.set.mode) ? S.set.mode : 'foot';
+    const field = (key) => `<form class="am-endpoint" data-endpoint="${key}">
+      <label>${esc(t(key))}<input type="search" name="place" value="${esc(picked[key]?.label || '')}" placeholder="${esc(t(key === 'from' ? 'fromHint' : 'toHint'))}" autocomplete="off" enterkeyhint="search"></label>
+      ${key === 'from' ? `<button type="button" class="am-btn light" data-use-gps aria-label="${esc(t('myLocation'))}">📍 ${esc(t('myLocation'))}</button>` : `<button type="submit" class="am-btn light">${esc(t('go'))}</button>`}</form>
+      <div class="am-endpoint-results" data-results="${key}" aria-live="polite"></div>`;
+    const modeBtns = PLAN_MODES.map(([m, icon]) => `<button type="button" data-route-pick="${m}" aria-pressed="${m === mode}">${icon} ${esc(t(m))}</button>`).join('');
+    const result = sheet(`<h4>🧭 ${esc(t('planRoute'))}</h4><div class="am-planner">
+      ${field('from')}
       ${field('to')}
-      <label class="am-field"><select data-route-mode aria-label="${esc(t('directions'))}">${['car', 'foot', 'bike'].map((mode) => `<option value="${mode}"${mode === S.set.mode ? ' selected' : ''}>${esc(t(mode))}</option>`).join('')}</select></label>
+      <div class="am-seg am-plan-modes" role="group" aria-label="${esc(t('travelBy'))}">${modeBtns}</div>
       <div class="mini" role="status" data-route-status>${esc(error || (mapOffline() ? t('offlineRoutePlaces') : ''))}</div>
-      <button type="button" class="am-btn gold" data-find-route>${esc(t('findRoute'))}</button></div>`, t('planRoute'));
+      <button type="button" class="am-btn gold am-find" data-find-route>${esc(t('findRoute'))}</button>
+      <button type="button" class="am-link" data-open-offline>⬇️ ${esc(t('offline'))} · ${esc(t('worksOffline'))}</button></div>`, t('planRoute'));
     const status = result.querySelector('[data-route-status]');
     const fieldFrom = result.querySelector('[data-endpoint="from"]');
-    const epochs = { from: 0, to: 0 };
+    const epochs = { from: 0, to: 0 }, timers = {};
     const active = () => status.isConnected && !result.hidden;
+    const search = async (key, query, auto = false) => {
+      const list = result.querySelector(`[data-results="${key}"]`), input = result.querySelector(`[data-endpoint="${key}"]`).elements.place;
+      const epoch = ++epochs[key];
+      picked[key] = null;
+      list.textContent = t('searching');
+      try {
+        const { results } = await findPlaces(query);
+        if (!active() || epochs[key] !== epoch) return null;
+        const choices = results.slice(0, 6);
+        list.innerHTML = choices.map((place, index) => `<button type="button" class="am-li" data-choice="${index}"><span><b>${esc(place.name)}</b><small>${esc(place.label || '')}</small></span></button>`).join('');
+        if (!choices.length) list.textContent = t('noResults');
+        list.querySelectorAll('[data-choice]').forEach((button) => {
+          button.onclick = () => {
+            picked[key] = named(choices[Number(button.dataset.choice)]);
+            input.value = picked[key].label;
+            list.textContent = '';
+            status.textContent = '';
+            if (key === 'from' && !picked.to) result.querySelector('[data-endpoint="to"]').elements.place.focus();
+          };
+        });
+        if (auto && choices[0]) { picked[key] = named(choices[0]); input.value = picked[key].label; list.textContent = ''; }
+        return picked[key];
+      } catch {
+        if (active() && epochs[key] === epoch) list.textContent = t('noResults');
+        return null;
+      }
+    };
     for (const form of result.querySelectorAll('[data-endpoint]')) {
-      const key = form.dataset.endpoint;
-      const input = form.elements.place, list = result.querySelector(`[data-results="${key}"]`);
-      input.oninput = () => { picked[key] = null; epochs[key]++; list.textContent = ''; status.textContent = ''; };
-      form.onsubmit = async (event) => {
-        event.preventDefault();
+      const key = form.dataset.endpoint, input = form.elements.place;
+      input.oninput = () => {
+        picked[key] = null; epochs[key]++; status.textContent = '';
+        const list = result.querySelector(`[data-results="${key}"]`); list.textContent = '';
+        clearTimeout(timers[key]);
         const query = input.value.trim();
-        if (!query) return;
-        const epoch = ++epochs[key];
-        picked[key] = null;
-        list.textContent = t('searching');
-        try {
-          const { results } = await findPlaces(query);
-          if (!active() || epochs[key] !== epoch) return;
-          const choices = results.slice(0, 6);
-          list.innerHTML = choices.map((place, index) => `<button type="button" class="am-li" data-choice="${index}"><span><b>${esc(place.name)}</b><small>${esc(place.label || '')}</small></span></button>`).join('');
-          if (!choices.length) list.textContent = t('noResults');
-          list.querySelectorAll('[data-choice]').forEach((button) => {
-            button.onclick = () => {
-              picked[key] = named(choices[Number(button.dataset.choice)]);
-              input.value = picked[key].label;
-              list.textContent = '';
-              status.textContent = '';
-              input.focus();
-            };
-          });
-        } catch {
-          if (active() && epochs[key] === epoch) list.textContent = t('noResults');
-        }
+        if (query.length >= 2) timers[key] = setTimeout(() => search(key, query), 450);
       };
+      input.onfocus = () => { if (key === 'from' && picked.from && !picked.from.name) input.select(); };
+      form.onsubmit = (event) => { event.preventDefault(); clearTimeout(timers[key]); const query = input.value.trim(); if (query) search(key, query); };
     }
+    result.querySelectorAll('[data-route-pick]').forEach((b) => (b.onclick = () => {
+      mode = b.dataset.routePick;
+      result.querySelectorAll('[data-route-pick]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    }));
     result.querySelector('[data-use-gps]').onclick = async () => {
       const epoch = ++epochs.from;
-      const list = result.querySelector('[data-results="from"]');
-      list.textContent = '';
+      clearTimeout(timers.from);
+      result.querySelector('[data-results="from"]').textContent = '';
       picked.from = null;
       status.textContent = t('searching');
       const fix = await locate(8000);
@@ -578,11 +612,20 @@
       if (!fix) return;
       picked.from = { ...fix, label: t('myLocation') };
       fieldFrom.elements.place.value = picked.from.label;
+      if (!picked.to) result.querySelector('[data-endpoint="to"]').elements.place.focus();
     };
-    result.querySelector('[data-find-route]').onclick = () => {
+    result.querySelector('[data-open-offline]').onclick = () => offlineSheet();
+    result.querySelector('[data-find-route]').onclick = async () => {
+      /* Typed but not chosen: take the best match, as a phone keyboard's Search key would. */
+      for (const key of ['from', 'to']) {
+        const text = result.querySelector(`[data-endpoint="${key}"]`).elements.place.value.trim();
+        if (!picked[key] && text) { clearTimeout(timers[key]); status.textContent = t('searching'); await search(key, text, true); if (!active()) return; }
+      }
       if (!picked.from || !picked.to) { status.textContent = t('chooseStops'); return; }
-      directions(picked.to, result.querySelector('[data-route-mode]').value, picked.from);
+      status.textContent = t('routing');
+      directions(picked.to, mode, picked.from);
     };
+    if (!picked.to) setTimeout(() => { if (active()) result.querySelector(`[data-endpoint="${picked.from ? 'to' : 'from'}"]`).elements.place.focus({ preventScroll: true }); }, 50);
   }
   async function directions(to, mode = S.set.mode, origin = null) {
     await ensureMap();
@@ -609,7 +652,7 @@
   }
   function routeSheet() {
     const r = S.route, to = S.dest; if (!r) return;
-    const modes = ['car', 'bike', 'foot'].map((m) => `<button type="button" data-mode="${m}" aria-pressed="${S.set.mode === m}">${{ car: '🚗', bike: '🚲', foot: '🚶' }[m]} ${esc(t(m))}</button>`).join('');
+    const modes = PLAN_MODES.map(([m, icon]) => `<button type="button" data-mode="${m}" aria-pressed="${S.set.mode === m}">${icon} ${esc(t(m))}</button>`).join('');
     const opts = S.routes.map((x, i) => `<button type="button" class="am-li" data-r="${i}" aria-pressed="${i === S.sel}"><span>${i === S.sel ? '🔵' : '⚪'}</span><span><b>${C.formatDuration(x.duration)} · ${distLabel(x.distance)}</b><small>${esc(i === 0 ? t('fastest') : t('alt'))}${x.summary ? ' · ' + esc(x.summary) : ''}</small></span></button>`).join('');
     const steps = r.steps.map((st) => `<li>${esc(instructionText(st))}${st.distance ? ` <small>· ${distLabel(st.distance)}</small>` : ''}${st.lanes ? ` <span aria-label="${esc(t('lanes'))}">${C.laneGlyphs(st.lanes).map((l) => (l.valid ? `<b>${l.glyph}</b>` : `<span style="opacity:.4">${l.glyph}</span>`)).join(' ')}</span>` : ''}</li>`).join('');
     const s = sheet(`<h4>🧭 ${esc(to.name)}</h4><div class="mini">${esc(t('from'))}: ${esc(S.origin?.label || '')}</div>
@@ -837,7 +880,9 @@
     let est = ''; try { const e = await navigator.storage.estimate(); est = t('storage', { used: `${(e.usage / 1048576).toFixed(0)} MB`, quota: `${(e.quota / 1073741824).toFixed(1)} GB` }); } catch {}
     const areas = S.areas.map((a) => `<div class="am-li"><span>🗺️</span><span style="flex:1"><b>${esc(a.name)}</b><small>${(a.bytes / 1048576).toFixed(1)} MB · ${a.tiles} tiles · ${a.places} places · ${new Date(a.created).toLocaleDateString()}${S.tileTemplate && a.version !== S.tileTemplate && navigator.onLine ? ' · ' + esc(t('updateAvailable')) : ''}</small></span>
       ${S.tileTemplate && a.version !== S.tileTemplate && navigator.onLine ? `<button type="button" class="am-btn light" data-up="${a.id}">${esc(t('update'))}</button>` : ''}<button type="button" class="am-btn light" data-del="${a.id}">${esc(t('delete'))}</button></div>`).join('');
-    const s = sheet(`<h4>⬇️ ${esc(t('offline'))}</h4><p class="mini">${esc(t('downloadHint'))}</p>
+    const works = `<details class="am-worksbox"${S.areas.length || (PK && PK.installed().length) ? '' : ' open'}><summary><b>✅ ${esc(t('worksTitle'))}</b></summary><ul class="am-works">${t('worksList').split('|').map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+      <b>🌐 ${esc(t('needsNet'))}</b><ul class="am-works no">${t('needsList').split('|').map((x) => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
+    const s = sheet(`<h4>⬇️ ${esc(t('offline'))}</h4>${works}<p class="mini">${esc(t('downloadHint'))}</p>
       ${n > MAX_TILES ? `<p>${esc(t('tooBig'))}</p>` : `<p class="mini">${esc(t('estimate', { tiles: n, mb: Math.max(1, Math.round(n * 0.032)) }))}</p><div class="am-row"><button type="button" class="am-btn gold" id="amDl">⬇️ ${esc(t('downloadArea'))}</button></div>`}
       <div id="amDlState" class="mini" aria-live="polite"></div><h4 style="margin-top:12px">${esc(t('areas'))}</h4>${areas || `<p class="mini">${esc(t('none'))}</p>`}<div class="am-src">${esc(est)}</div>`, t('offline'));
     if (PK) { s.insertAdjacentHTML('afterbegin', `<div class="am-row"><button type="button" class="am-btn gold" id="amPacks">🌍 ${esc(t('countries'))}</button></div>`); el('amPacks').onclick = packsSheet; }
@@ -989,6 +1034,7 @@
   function bindUI() {
     el('amForm').onsubmit = (e) => { e.preventDefault(); runQuery(el('amQ').value); };
     el('amPlan').onclick = () => routePlanner();
+    el('amOffChip').onclick = () => offlineSheet();
     el('amChips').onclick = (e) => { const b = e.target.closest('[data-cat]'); if (b) nearby(b.dataset.cat); };
     el('amLocate').onclick = async () => { const p = await locate(); if (p) S.map?.flyTo({ center: [p.lon, p.lat], zoom: 16 }); else sheet(`<p>${esc(t('noGps'))}</p>`); };
     el('am3d').onclick = () => { const on = S.map.getPitch() < 20; S.map.easeTo({ pitch: on ? 60 : 0, bearing: on ? S.map.getBearing() || -20 : 0, zoom: on ? Math.max(S.map.getZoom(), 16) : S.map.getZoom(), duration: 700 }); el('am3d').setAttribute('aria-pressed', String(on)); };
@@ -1007,16 +1053,33 @@
   window.addEventListener('online', () => { paintBadge(); applyTerrain(); });
   window.addEventListener('offline', () => { paintBadge(); applyTerrain(); });
 
-  let started = false;
-  async function open() {
-    if (!started) { started = true; S.ui = await loadDict('ui', S.set.uiLang, STR); render(); await mountMap(); }
+  /* Draws the Maps screen once; every caller waits for the same drawing. The map itself keeps loading in the background,
+     so the planner and the offline sheet open straight away even on a slow connection. */
+  let opening = null;
+  function open() {
+    if (!opening) opening = (async () => { S.ui = await loadDict('ui', S.set.uiLang, STR); render(); S.mounting = mountMap(); })();
     else setTimeout(() => S.map?.resize(), 60);
+    return opening;
   }
   const obs = new MutationObserver(() => { if (panel.classList.contains('active')) open(); });
   obs.observe(panel, { attributes: true, attributeFilter: ['class'] });
   if (panel.classList.contains('active')) open();
   /* For other Aiva sections: open Maps at a place, or with directions to it. */
+  /* Home dashboard shortcut: one tap to the route planner or to offline downloads. */
+  function homeCard() {
+    const home = document.getElementById('home'); if (!home || document.getElementById('amHome')) return;
+    const card = document.createElement('div'); card.id = 'amHome'; card.className = 'card';
+    card.style.cssText = 'display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:14px 0';
+    card.innerHTML = `<span style="font-size:34px" aria-hidden="true">🗺️</span><div style="flex:1;min-width:180px"><b>${esc(STR.homeTitle)}</b><p class="helper" style="margin:2px 0 0">${esc(STR.homeSub)}</p></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn gold" data-am-home="plan">🧭 ${esc(STR.planRoute)}</button><button type="button" class="btn light" data-am-home="offline">⬇️ ${esc(STR.offline)}</button></div>`;
+    const anchor = home.querySelector('.section-head'); home.insertBefore(card, anchor || null);
+    card.querySelectorAll('[data-am-home]').forEach((b) => (b.onclick = () => (b.dataset.amHome === 'plan' ? window.AivaMaps.plan() : window.AivaMaps.offline())));
+  }
+  homeCard();
+  async function openMaps() { document.querySelector('[data-go="maps"]')?.click(); if (location.hash !== '#maps') try { history.replaceState(null, '', '#maps'); } catch {} await open(); }
   window.AivaMaps = {
+    async plan(from = null, to = null) { await openMaps(); routePlanner(from, to); },
+    async offline() { await openMaps(); return offlineSheet(); },
     async show(p) { document.querySelector('[data-go="maps"]')?.click(); await open(); await ensureMap(); placeCard(p); },
     async directions(p, mode) { document.querySelector('[data-go="maps"]')?.click(); await open(); return directions(p, mode); },
     /* Test and support hooks (no effect on normal use). */
