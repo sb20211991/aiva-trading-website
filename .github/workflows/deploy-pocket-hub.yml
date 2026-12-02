@@ -209,6 +209,9 @@ jobs:
       # project alias catches up, so probes retry with a cap. Files are fetched to disk rather than piped into
       # grep -q: under pipefail, grep closing the pipe early makes curl exit 23 and would fail a passing check.
       - name: Verify deployment
+        env:
+          # Used only to prove the key never appears in a public reply; GitHub masks it in the log.
+          CG_KEY: ${{ secrets.COINGECKO_API_KEY }}
         run: |
           set -euo pipefail
           U="${{ steps.deploy.outputs.url }}"; [ "${{ github.event_name }}" = "pull_request" ] || U="https://$PROJECT.pages.dev"
@@ -258,8 +261,33 @@ jobs:
           }
           retry 'finance crypto api' 4 crypto_api
           curl -sf -m 30 -o "$RUNNER_TEMP/aiva-finance.js" "$U/aiva-finance.js" && grep -q 'afCcFrom' "$RUNNER_TEMP/aiva-finance.js"
+          # CoinGecko through the edge (key held as a Pages secret, never in a reply). On main the key must be configured,
+          # accepted and connected; previews do not receive production secrets, so there it is evidence only. The reply
+          # is checked so that it never contains the key.
+          cg_status() {
+            curl -sf -m 30 -o "$RUNNER_TEMP/cg.json" "$U/api/finance/crypto-status" || return 1
+            python3 - "$RUNNER_TEMP/cg.json" "${{ github.ref }}" <<'PYCG'
+          import json, os, sys
+          raw = open(sys.argv[1]).read(); d = json.loads(raw); main = sys.argv[2] == 'refs/heads/main'
+          print('coingecko: key configured', d['keyConfigured'], '| accepted', d['keyAccepted'], '| plan', d['plan'], '| connected', d['connected'],
+                '| native currencies', d['currencies']['coingecko'], '| rate limit', d['rateLimit'])
+          key = os.environ.get('CG_KEY', '')
+          if key and key in raw: print('KEY LEAKED IN REPLY'); sys.exit(2)
+          sys.exit(0 if (not main) or (d['keyConfigured'] and d['keyAccepted'] and d['connected']) else 1)
+          PYCG
+          }
+          retry 'coingecko connection' 4 cg_status
+          for cur in GBP USD EUR IQD; do
+            curl -s -m 30 -o "$RUNNER_TEMP/c.json" "$U/api/finance/crypto?currency=$cur&limit=10"
+            python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d.get('coins') or [{}];b=next((x for x in c if x.get('symbol')=='BTC'),c[0]);print('crypto',sys.argv[2],'| source',d.get('source'),'| BTC',b.get('price'),'| 24h',b.get('change24h'),'| converted',bool(d.get('converted')),'| stale',d.get('stale',False))" "$RUNNER_TEMP/c.json" "$cur" || true
+          done
+          search_api() {
+            curl -sf -m 30 -o "$RUNNER_TEMP/cs.json" "$U/api/finance/crypto-search?q=pepe&currency=GBP" || return 1
+            python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d['coins'];print('crypto search pepe:',[(x['symbol'],x.get('price')) for x in c[:4]],'source',d['source']);sys.exit(0 if any(x['symbol']=='PEPE' for x in c) else 1)" "$RUNNER_TEMP/cs.json"
+          }
+          retry 'crypto search api' 3 search_api
           # Aiva eSIM and Finance additions: API, indexable pages and sitemap answer on the deployment.
-          for p in /api/esim/status /api/esim/countries "/api/finance/chart?kind=crypto&id=bitcoin&currency=GBP&range=1d" /esim /esim/japan /currency/usd /sitemap.xml /aiva-esim.js /aiva-markets.js; do
+          for p in /api/esim/status /api/esim/countries /api/finance/crypto-status "/api/finance/chart?kind=crypto&id=bitcoin&currency=GBP&range=1d" /esim /esim/japan /currency/usd /sitemap.xml /aiva-esim.js /aiva-markets.js; do
             # New routes can take a minute to reach every Cloudflare location after a deploy: retry before failing.
             for n in 1 2 3 4 5 6; do code=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "$U$p"); [ "$code" = '200' ] && break; sleep 15; done
             echo "$p $code"; case "$p" in /api/finance/chart*) ;; *) [ "$code" = '200' ] || exit 1;; esac
