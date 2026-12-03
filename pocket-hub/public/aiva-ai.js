@@ -204,6 +204,20 @@
     return 'mailto:' + TEAM_EMAIL + '?subject=' + encodeURIComponent('Help request from Aiva AI in the Aiva app') + '&body=' + encodeURIComponent(body);
   }
 
+  // Recent turns that always fit the server limits (12 messages, 2,000 characters each, 12,000 in total),
+  // so long conversations never block a follow-up question.
+  function history() {
+    var out = [], total = 0;
+    for (var i = messages.length - 1; i >= 0 && out.length < 12; i--) {
+      var c = String(messages[i].content || '').slice(0, 2000);
+      if (total + c.length > 12000) break;
+      total += c.length;
+      out.unshift({ role: messages[i].role, content: c });
+    }
+    while (out.length && out[0].role !== 'user') out.shift();
+    return out;
+  }
+
   async function stream(bubble) {
     controller = new AbortController();
     var text = '', failed = null;
@@ -211,7 +225,7 @@
     try {
       res = await fetch(API, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: controller.signal,
-        body: JSON.stringify({ messages: messages.slice(-12), lang: lang(), section: section() })
+        body: JSON.stringify({ messages: history(), lang: lang(), section: section() })
       });
     } catch (e) {
       return { text: '', error: e.name === 'AbortError' ? 'stopped' : 'network' };
@@ -252,6 +266,7 @@
   };
 
   async function run() {
+    var ok = false;
     setBusy(true);
     var bubble = botRow('<span class="aai-typing" aria-label="Aiva AI is typing"><i></i><i></i><i></i></span>');
     scrollDown();
@@ -265,6 +280,7 @@
       bubble.innerHTML = render(text);
       actionsRow(text, true);
       clearOldRegenerate();
+      ok = true;
     } else if (result.error === 'stopped') {
       bubble.parentNode.remove();
     } else {
@@ -277,6 +293,7 @@
     }
     setBusy(false);
     scrollDown();
+    return ok;
   }
   function clearOldRegenerate() {
     var all = log.querySelectorAll('.aai-again');
@@ -295,12 +312,13 @@
     grow();
     run();
   }
-  function regenerate() {
+  async function regenerate() {
     if (busy || !messages.length || messages[messages.length - 1].role !== 'assistant') return;
-    messages.pop();
+    var previous = messages.pop();
     save();
     drawAll();
-    run();
+    var ok = await run();
+    if (!ok) { messages.push(previous); save(); drawAll(); scrollDown(); }
   }
 
   var lastFocus = null;
@@ -308,6 +326,7 @@
     lastFocus = document.activeElement;
     root.classList.add('aai-open');
     launch.setAttribute('aria-expanded', 'true');
+    if (topBtn) topBtn.setAttribute('aria-expanded', 'true');
     panel.setAttribute('aria-hidden', 'false');
     if (!log.childNodes.length) drawAll();
     grow();
@@ -317,10 +336,11 @@
   function close() {
     root.classList.remove('aai-open');
     launch.setAttribute('aria-expanded', 'false');
+    if (topBtn) topBtn.setAttribute('aria-expanded', 'false');
     panel.setAttribute('aria-hidden', 'true');
     document.documentElement.style.overflow = '';
     hideMenu();
-    (lastFocus && lastFocus.focus ? lastFocus : launch).focus();
+    (lastFocus && lastFocus.focus ? lastFocus : (topBtn || launch)).focus();
   }
 
   // ---------- Window size, drag-resize and text zoom ----------
@@ -452,6 +472,35 @@
     root.classList.toggle('aai-raised', !!(bar && getComputedStyle(bar).display !== 'none'));
   }
 
+  // Small gold "A" icon (like the app icon) at the top of every screen, beside the "Aiva Pocket Hub" badge.
+  var topBtn = null;
+  function mountTop() {
+    var top = document.querySelector('.main > .top') || document.querySelector('.top');
+    if (!top) return;
+    topBtn = document.createElement('button');
+    topBtn.type = 'button';
+    topBtn.className = 'aai-top';
+    topBtn.title = 'Ask Aiva AI';
+    topBtn.setAttribute('aria-label', 'Ask Aiva AI');
+    topBtn.setAttribute('aria-haspopup', 'dialog');
+    topBtn.setAttribute('aria-expanded', 'false');
+    topBtn.setAttribute('translate', 'no');
+    topBtn.innerHTML = '<span class="aai-top-mark" aria-hidden="true">A</span><span class="aai-top-dot" aria-hidden="true"></span>';
+    var wrap = document.createElement('div');
+    wrap.className = 'aai-top-wrap';
+    var pill = top.querySelector(':scope > .pill');
+    if (pill) { top.insertBefore(wrap, pill); wrap.appendChild(pill); } else top.appendChild(wrap);
+    wrap.appendChild(topBtn);
+    topBtn.addEventListener('click', function () { if (root.classList.contains('aai-open')) close(); else open(); });
+    root.classList.add('aai-has-top');
+    // Keep it at the top while scrolling: once the header scrolls away, the icon is pinned to the top-right corner.
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        topBtn.classList.toggle('aai-pinned', !entries[0].isIntersecting);
+      }, { threshold: 0 }).observe(top);
+    }
+  }
+
   function mount() {
     if (!document.querySelector('link[href="aiva-ai.css"]')) {
       var css = document.createElement('link');
@@ -459,6 +508,7 @@
       document.head.appendChild(css);
     }
     document.body.appendChild(root);
+    mountTop();
     placeLauncher();
     window.addEventListener('resize', placeLauncher, { passive: true });
     fetch(API, { headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (s) {

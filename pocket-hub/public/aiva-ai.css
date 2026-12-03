@@ -9,6 +9,19 @@
 .aai-launch .aai-orb{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#ffe0a0,#b17a28);color:var(--aai-ink);flex:none}
 .aai-launch .aai-orb svg{width:22px;height:22px}
 .aai-launch .aai-dot{position:absolute;top:8px;left:38px;width:11px;height:11px;border-radius:50%;background:#3ccf8e;border:2px solid var(--aai-ink)}
+.aai-root.aai-has-top .aai-launch{display:none}
+/* Top icon beside the "Aiva Pocket Hub" badge. Lives outside .aai-root, so colours are literal (app gold #e8bc68, navy #0c1530). */
+.aai-top-wrap{display:flex;align-items:center;gap:10px;flex:none}
+.aai-top{position:relative;flex:none;display:inline-grid;place-items:center;width:42px;height:42px;padding:0;border-radius:12px;border:0;
+  background:linear-gradient(145deg,#f3d79c,#e8bc68 65%,#d8a24c);color:#0c1530;cursor:pointer;box-shadow:0 4px 12px rgba(12,21,48,.22);transition:transform .15s,box-shadow .15s}
+.aai-top:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(12,21,48,.28)}
+.aai-top:focus-visible{outline:3px solid #0c1530;outline-offset:2px}
+.aai-top-mark{font:800 22px/1 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.aai-top-dot{position:absolute;top:-4px;right:-4px;width:12px;height:12px;border-radius:50%;background:#3ccf8e;border:2px solid #fff}
+@media (max-width:540px){.aai-top-wrap{gap:8px}.aai-top{width:40px;height:40px;border-radius:11px}.aai-top-mark{font-size:20px}}
+/* Pinned to the top-right while the page header is scrolled out of view. Sits under full-screen maps and pop-up sheets. */
+.aai-top.aai-pinned{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;z-index:50;width:42px;height:42px}
+@media print{.aai-top{display:none!important}}
 .aai-root.aai-raised .aai-launch{bottom:calc(80px + env(safe-area-inset-bottom))}
 .aai-root.aai-open .aai-launch{opacity:0;pointer-events:none;transform:scale(.9)}
 .aai-panel{position:fixed;right:22px;bottom:22px;z-index:2147481001;width:min(var(--aai-w,380px),calc(100vw - 32px));height:min(var(--aai-h,540px),calc(100vh - 44px));min-width:300px;min-height:360px;display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;

@@ -35,9 +35,22 @@ const enabled = (env) => String(env.AIVA_AI_ENABLED ?? 'true').toLowerCase() !==
 async function readBody(request) {
   const declared = Number(request.headers.get('Content-Length') || 0);
   if (declared > LIMITS.body) return { tooLarge: true };
-  const text = await request.text();
-  if (text.length > LIMITS.body) return { tooLarge: true };
-  return { text };
+  // Read in chunks and stop as soon as the limit is passed, so oversized bodies are never fully buffered.
+  if (!request.body) return { text: '' };
+  const reader = request.body.getReader();
+  const chunks = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > LIMITS.body) { try { await reader.cancel(); } catch {} return { tooLarge: true }; }
+    chunks.push(value);
+  }
+  const buf = new Uint8Array(size);
+  let at = 0;
+  for (const c of chunks) { buf.set(c, at); at += c.byteLength; }
+  return { text: new TextDecoder().decode(buf) };
 }
 
 export async function onRequestGet({ env }) {
