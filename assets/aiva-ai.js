@@ -471,7 +471,7 @@
     topBtn.setAttribute('aria-expanded', 'false');
     topBtn.setAttribute('aria-label', 'Ask Aiva AI');
     topBtn.setAttribute('translate', 'no');
-    topBtn.innerHTML = '<span class="aai-top-mark" aria-hidden="true">A</span><span class="aai-top-dot" aria-hidden="true"></span>';
+    topBtn.innerHTML = '<span class="aai-top-orb" aria-hidden="true">' + ICON.spark + '</span><span class="aai-top-dot" aria-hidden="true"></span>';
     // On the top line, right after Contact (same row as Menu and Contact on phones).
     if (anchor && anchor.parentNode === header) header.insertBefore(topBtn, anchor.nextSibling);
     else header.appendChild(topBtn);

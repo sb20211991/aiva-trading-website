@@ -74,8 +74,8 @@ for (const [id] of SECTIONS) assert.ok(widget.includes(`'${id}'`), `widget links
 
 // App shell wiring
 const html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
-assert.match(widget, /href = 'aiva-ai\.css'/);
-assert.match(html, /<script src="aiva-ai.js" defer><\/script>/);
+assert.match(widget, /href = 'aiva-ai\.css(\?v=\d+)?'/);
+assert.match(html, /<script src="aiva-ai.js(\?v=\d+)?" defer><\/script>/);
 const sw = readFileSync(new URL('../public/service-worker.js', import.meta.url), 'utf8');
 assert.match(sw, /'\.\/aiva-ai\.js'/);
 assert.match(sw, /'\.\/aiva-ai\.css'/);
