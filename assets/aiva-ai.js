@@ -16,9 +16,24 @@
     mail: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.8"/></svg>',
     send: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5L4 12z" fill="currentColor"/></svg>',
     stop: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor"/></svg>',
+    size: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    min: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 12h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
     copy: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" stroke="currentColor" stroke-width="1.8"/></svg>',
     again: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
   };
+
+  var PREFS = 'aiva-ai-view-v1';
+  var SIZES = { s: 'Small', m: 'Medium', l: 'Large', full: 'Full screen' };
+  var ZOOMS = [0.9, 1, 1.15, 1.3, 1.5];
+  var view = loadView();
+  function loadView() {
+    var v = { size: 'm', zoom: 1, w: 0, h: 0, mh: 0 };
+    try { var o = JSON.parse(localStorage.getItem(PREFS) || '{}'); for (var k in v) if (o[k] != null) v[k] = o[k]; } catch (e) {}
+    if (!SIZES[v.size] && v.size !== 'custom') v.size = 'm';
+    if (ZOOMS.indexOf(v.zoom) < 0) v.zoom = 1;
+    return v;
+  }
+  function saveView() { try { localStorage.setItem(PREFS, JSON.stringify(view)); } catch (e) {} }
 
   var messages = load();
   var busy = false, controller = null, online = true;
@@ -83,7 +98,15 @@
     '<div class="aai-title"><strong>Aiva AI</strong><span class="aai-status">Online now</span></div>' +
     '<button type="button" class="aai-icon aai-new" title="New chat" aria-label="Start a new chat">' + ICON.reset + '</button>' +
     '<button type="button" class="aai-icon aai-mail" title="Email our team" aria-label="Email our team">' + ICON.mail + '</button>' +
-    '<button type="button" class="aai-icon aai-close" title="Close" aria-label="Close Aiva AI">' + ICON.close + '</button></div>' +
+    '<button type="button" class="aai-icon aai-sizer" title="Window size and text size" aria-label="Change window size and text size" aria-haspopup="true" aria-expanded="false">' + ICON.size + '</button>' +
+    '<button type="button" class="aai-icon aai-close" title="Minimise (your chat is kept)" aria-label="Minimise Aiva AI">' + ICON.min + '</button>' +
+    '<div class="aai-menu" role="menu" aria-label="Window size">' +
+    '<h4>Window size</h4>' +
+    Object.keys(SIZES).map(function (k) { return '<button type="button" class="aai-opt" role="menuitemradio" data-size="' + k + '"><i aria-hidden="true"></i>' + SIZES[k] + '</button>'; }).join('') +
+    '<h4>Text size</h4><div class="aai-zoom"><button type="button" class="aai-zoom-out" aria-label="Smaller text">A−</button><output aria-live="polite">100%</output><button type="button" class="aai-zoom-in" aria-label="Larger text">A+</button></div>' +
+    '</div></div>' +
+    '<button type="button" class="aai-grip" aria-label="Resize: drag, or use arrow keys" title="Drag to resize"></button>' +
+    '<button type="button" class="aai-bar" aria-label="Drag to resize the chat" title="Drag to resize"></button>' +
     '<div class="aai-log" role="log" aria-live="polite" aria-relevant="additions" translate="no"></div>' +
     '<div class="aai-foot"><form class="aai-form" novalidate>' +
     '<label class="aai-sr" for="aai-input">Message Aiva AI</label>' +
@@ -279,15 +302,106 @@
     if (!log.childNodes.length) drawAll();
     grow();
     setTimeout(function () { if (window.matchMedia('(min-width:561px)').matches) input.focus(); else panel.querySelector('.aai-close').focus(); scrollDown(); }, 60);
-    if (window.matchMedia('(max-width:560px)').matches) document.documentElement.style.overflow = 'hidden';
+    lockScroll();
   }
   function close() {
     root.classList.remove('aai-open');
     launch.setAttribute('aria-expanded', 'false');
     panel.setAttribute('aria-hidden', 'true');
     document.documentElement.style.overflow = '';
+    hideMenu();
     (lastFocus && lastFocus.focus ? lastFocus : launch).focus();
   }
+
+  // ---------- Window size, drag-resize and text zoom ----------
+  var menu = panel.querySelector('.aai-menu');
+  var sizer = panel.querySelector('.aai-sizer');
+  var zoomOut = panel.querySelector('.aai-zoom-out'), zoomIn = panel.querySelector('.aai-zoom-in');
+  var zoomLabel = panel.querySelector('.aai-zoom output');
+  var phone = window.matchMedia('(max-width:560px)');
+  function lockScroll() {
+    document.documentElement.style.overflow = root.classList.contains('aai-open') && view.size === 'full' ? 'hidden' : '';
+  }
+  function applyView() {
+    ['s', 'm', 'l', 'full', 'custom'].forEach(function (k) { root.classList.toggle('aai-size-' + k, view.size === k); });
+    panel.style.removeProperty('--aai-w'); panel.style.removeProperty('--aai-h'); panel.style.removeProperty('--aai-mh');
+    if (view.size === 'custom') {
+      if (view.w) panel.style.setProperty('--aai-w', view.w + 'px');
+      if (view.h) panel.style.setProperty('--aai-h', view.h + 'px');
+      if (view.mh) panel.style.setProperty('--aai-mh', view.mh + 'vh');
+    }
+    root.style.setProperty('--aai-zoom', view.zoom);
+    zoomLabel.textContent = Math.round(view.zoom * 100) + '%';
+    zoomOut.disabled = view.zoom <= ZOOMS[0];
+    zoomIn.disabled = view.zoom >= ZOOMS[ZOOMS.length - 1];
+    var opts = menu.querySelectorAll('.aai-opt');
+    for (var i = 0; i < opts.length; i++) opts[i].setAttribute('aria-checked', String(opts[i].getAttribute('data-size') === view.size));
+    lockScroll();
+  }
+  function hideMenu() { menu.classList.remove('aai-show'); sizer.setAttribute('aria-expanded', 'false'); }
+  sizer.addEventListener('click', function (e) {
+    e.stopPropagation();
+    var show = !menu.classList.contains('aai-show');
+    menu.classList.toggle('aai-show', show);
+    sizer.setAttribute('aria-expanded', String(show));
+    if (show) { var cur = menu.querySelector('[aria-checked=true]') || menu.querySelector('.aai-opt'); cur.focus(); }
+  });
+  menu.addEventListener('click', function (e) {
+    e.stopPropagation();
+    var opt = e.target.closest('.aai-opt');
+    if (opt) { view.size = opt.getAttribute('data-size'); view.w = view.h = view.mh = 0; saveView(); applyView(); hideMenu(); sizer.focus(); scrollDown(); }
+  });
+  zoomOut.addEventListener('click', function () { var i = ZOOMS.indexOf(view.zoom); if (i > 0) { view.zoom = ZOOMS[i - 1]; saveView(); applyView(); } });
+  zoomIn.addEventListener('click', function () { var i = ZOOMS.indexOf(view.zoom); if (i < ZOOMS.length - 1) { view.zoom = ZOOMS[i + 1]; saveView(); applyView(); } });
+  document.addEventListener('click', function (e) { if (!menu.contains(e.target)) hideMenu(); });
+
+  function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+  function startDrag(e, mode) {
+    if (e.button != null && e.button !== 0) return;
+    e.preventDefault();
+    var rect = panel.getBoundingClientRect();
+    var sx = e.clientX, sy = e.clientY;
+    var handle = e.currentTarget;
+    try { handle.setPointerCapture(e.pointerId); } catch (x) {}
+    panel.style.transition = 'none';
+    function move(ev) {
+      view.size = 'custom';
+      if (mode === 'corner') {
+        view.w = Math.round(clamp(rect.width + (sx - ev.clientX), 300, window.innerWidth - 32));
+        view.h = Math.round(clamp(rect.height + (sy - ev.clientY), 360, window.innerHeight - 44));
+      } else {
+        view.mh = Math.round(clamp((rect.height + (sy - ev.clientY)) / window.innerHeight * 100, 30, 100));
+      }
+      applyView();
+    }
+    function up() {
+      handle.removeEventListener('pointermove', move);
+      handle.removeEventListener('pointerup', up);
+      handle.removeEventListener('pointercancel', up);
+      panel.style.transition = '';
+      if (mode === 'bar' && view.mh >= 96) { view.size = 'full'; view.mh = 0; applyView(); }
+      saveView();
+      scrollDown();
+    }
+    handle.addEventListener('pointermove', move);
+    handle.addEventListener('pointerup', up);
+    handle.addEventListener('pointercancel', up);
+  }
+  var grip = panel.querySelector('.aai-grip'), bar = panel.querySelector('.aai-bar');
+  grip.addEventListener('pointerdown', function (e) { startDrag(e, 'corner'); });
+  bar.addEventListener('pointerdown', function (e) { startDrag(e, 'bar'); });
+  // Keyboard resizing for accessibility: arrow keys on the grip.
+  grip.addEventListener('keydown', function (e) {
+    var d = { ArrowLeft: [20, 0], ArrowRight: [-20, 0], ArrowUp: [0, 20], ArrowDown: [0, -20] }[e.key];
+    if (!d) return;
+    e.preventDefault();
+    var r = panel.getBoundingClientRect();
+    view.size = 'custom';
+    view.w = Math.round(clamp(r.width + d[0], 300, window.innerWidth - 32));
+    view.h = Math.round(clamp(r.height + d[1], 360, window.innerHeight - 44));
+    saveView(); applyView();
+  });
+  applyView();
 
   launch.addEventListener('click', open);
   panel.querySelector('.aai-close').addEventListener('click', close);
@@ -297,7 +411,7 @@
   });
   panel.querySelector('.aai-mail').addEventListener('click', function () { location.href = teamLink(); });
   panel.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') { e.preventDefault(); close(); return; }
+    if (e.key === 'Escape') { e.preventDefault(); if (menu.classList.contains('aai-show')) { hideMenu(); sizer.focus(); } else close(); return; }
     if (e.key === 'Tab') {
       var f = panel.querySelectorAll('button:not([disabled]),textarea,a[href]');
       if (!f.length) return;
@@ -331,6 +445,6 @@
     }).catch(function () {});
     if (/[?&#]aiva-ai(=|&|$)/.test(location.search + location.hash)) open();
   }
-  window.AivaAI = { open: open, close: close, ask: function (t) { open(); ask(t); } };
+  window.AivaAI = { open: open, close: close, size: function (k) { if (SIZES[k]) { view.size = k; saveView(); applyView(); } }, ask: function (t) { open(); ask(t); } };
   if (document.body) mount(); else document.addEventListener('DOMContentLoaded', mount);
 })();
