@@ -35,8 +35,24 @@ export function resetRateLimit() { hits.clear(); }
 
 const enabled = (env) => String(env.AIVA_AI_ENABLED ?? 'true').toLowerCase() !== 'false';
 
+// Availability is confirmed by a real, tiny provider request, cached for a minute per isolate, so the green
+// indicator only shows while the AI service actually answers.
+let probe = { at: 0, ok: false };
+async function providerAnswers(env) {
+  if (Date.now() - probe.at < 60000) return probe.ok;
+  let ok = false;
+  try {
+    const s = await startStream(env, 'Reply with the single word OK.', [{ role: 'user', content: 'ping' }]);
+    ok = true;
+    try { await s.deltas.return?.(); } catch (e) {}
+  } catch (e) { ok = false; }
+  probe = { at: Date.now(), ok };
+  return ok;
+}
+
 export async function onRequestGet({ env }) {
-  return json({ enabled: enabled(env) && !!providerFor(env) });
+  const configured = enabled(env) && !!providerFor(env);
+  return json({ enabled: configured && await providerAnswers(env) });
 }
 
 export async function onRequestPost({ request, env }) {
