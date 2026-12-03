@@ -461,6 +461,10 @@ export async function handlePayCheckout(request, env) {
   if (!Number.isSafeInteger(amount) || amount < MIN_PENCE || amount > maxPence(env)) {
     return respond({ error: `Enter an amount between £${pounds(MIN_PENCE)} and £${pounds(maxPence(env))}.` }, 400);
   }
+  /* The customer must explicitly confirm the exact amount and payee before a checkout is created. */
+  if (data?.confirmed !== true || data?.confirmedAmountPence !== amount) {
+    return respond({ error: `Please confirm that you are paying £${pounds(amount)} to Aiva Trading Limited.`, confirmAmountPence: amount }, 422);
+  }
   const email = str(data?.email).toLowerCase();
   if (email && !validEmail(email)) return respond({ error: 'Enter a valid email address or leave it blank.' }, 400);
 
@@ -487,9 +491,11 @@ export async function handlePayCheckout(request, env) {
     console.error('pay provider error', chosen.provider, String(e));
   }
   if (!made) return respond({ error: 'The secure payment page could not be opened. Please try again or choose another method.' }, 502);
-
   const t = now();
-  const items = [{ kind: 'aiva-pay', name: itemName, reference, requestId, method, quantity: 1, unitPence: amount }];
+
+  const items = [{ kind: 'aiva-pay', name: itemName, reference, requestId, method, quantity: 1, unitPence: amount,
+    amountSource: requestId && amount === (await db.prepare('SELECT amount FROM pay_requests WHERE id=?').bind(requestId).first())?.amount ? 'payment_request' : 'customer_entered',
+    customerConfirmedAt: t }];
   await db.batch([
     db.prepare(`INSERT OR IGNORE INTO orders (session_id,last_event_id,payment_status,amount_total,expected_total,currency,customer_email,line_items_json,payment_link_id,mode,provider,provider_order_ref,test_order,created_at,updated_at)
       VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(made.orderId, 'aiva_pay_created', 'pending', amount, amount, 'gbp', email || null, JSON.stringify(items),

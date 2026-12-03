@@ -132,7 +132,9 @@ const call = async (handler, pathq, { method = 'GET', body, headers = {}, raw } 
   return { status: res.status, location: res.headers.get('Location'), data: ct.includes('json') ? await res.json() : null };
 };
 const key = () => crypto.randomUUID();
-const checkout = (body) => call(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', body, headers: { Origin: base } });
+const confirmFor = (body) => ({ confirmed: true, confirmedAmountPence: body.requestId && reqAmounts[body.requestId] ? reqAmounts[body.requestId] : body.amountPence, ...body });
+const reqAmounts = {};
+const checkout = (body) => call(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', body: confirmFor(body), headers: { Origin: base } });
 const status = async (id) => (await call(pay.handlePayStatus, '/api/pay-status?id=' + id)).data;
 const admin = { Authorization: 'Bearer ' + ADMIN };
 
@@ -171,6 +173,8 @@ assert.equal(s.status, 'paid');
 assert.equal(s.amountPence, 2500);
 const row = env.ORDERS_DB.raw.prepare('SELECT * FROM orders WHERE session_id=?').get(sqOrder);
 assert.equal(row.review_reason, null, 'no stock review for a payment');
+assert.equal(JSON.parse(row.line_items_json)[0].amountSource, 'customer_entered');
+assert.ok(JSON.parse(row.line_items_json)[0].customerConfirmedAt > 0, 'confirmation recorded');
 assert.equal(env.ORDERS_DB.raw.prepare("SELECT COUNT(*) n FROM inventory").get().n, 0, 'payments never touch stock');
 r = await checkout({ method: 'card', amountPence: 2500, key: k1 });
 assert.equal(r.status, 409, 'completed session cannot be paid twice');
@@ -183,6 +187,9 @@ assert.equal((await call(pay.handleAdminPayRequests, '/api/admin-pay-requests'))
 r = await call(pay.handleAdminPayRequests, '/api/admin-pay-requests', { method: 'POST', headers: admin, body: { amountPence: 12000, reference: 'ORDER-77', description: 'Sample order', expiresInDays: 30 } });
 assert.equal(r.status, 200, JSON.stringify(r.data));
 const reqId = r.data.request.id;
+reqAmounts[reqId] = 12000;
+assert.equal((await call(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', body: { method: 'card', requestId: reqId, key: key(), confirmed: true, confirmedAmountPence: 1 }, headers: { Origin: base } })).status, 422, 'confirmation must match the server amount, not a tampered one');
+assert.equal((await call(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', body: { method: 'card', amountPence: 2500, key: key() }, headers: { Origin: base } })).status, 422, 'unconfirmed amount refused');
 assert.match(reqId, /^AP[A-Z0-9]{10}$/);
 assert.equal(r.data.url, base + '/pay?r=' + reqId);
 const pub = (await call(pay.handlePayRequest, '/api/pay-request?id=' + reqId)).data;
@@ -195,6 +202,7 @@ const stOrder = r.data.orderId;
 const session = Object.values(state.stripeSessions).find((x) => x.metadata.aiva_order_id === stOrder);
 assert.equal(session.amount_total, 12000, 'request amount wins over browser amount');
 assert.deepEqual(session.payment_method_types, ['alipay']);
+assert.equal(JSON.parse(env.ORDERS_DB.raw.prepare('SELECT line_items_json j FROM orders WHERE session_id=?').get(stOrder).j)[0].amountSource, 'payment_request');
 r = await checkout({ method: 'wechat_pay', requestId: reqId, key: key() });
 assert.equal(Object.values(state.stripeSessions).at(-1).wechat, 'web');
 const stripeSend = async (event, secret = env.STRIPE_WEBHOOK_SECRET) => {
@@ -298,7 +306,7 @@ r = await callL(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST
 assert.equal(r.status, 200, JSON.stringify(r.data));
 assert.equal(r.data.report.paypal.mode, 'live');
 assert.deepEqual((await callL(pay.handlePayMethods, '/api/pay-methods')).data.methods.map((m) => m.id), ['card', 'alipay', 'wechat_pay', 'pay_by_bank', 'paypal'], 'Klarna hidden while Stripe reports it pending');
-r = await callL(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', headers: { Origin: base }, body: { method: 'pay_by_bank', amountPence: 5000, key: key() } });
+r = await callL(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', headers: { Origin: base }, body: { method: 'pay_by_bank', amountPence: 5000, key: key(), confirmed: true, confirmedAmountPence: 5000 } });
 assert.equal(r.status, 200, JSON.stringify(r.data));
 const liveOrder = r.data.orderId;
 const liveSession = Object.values(state.stripeSessions).find((x) => x.metadata.aiva_order_id === liveOrder);
