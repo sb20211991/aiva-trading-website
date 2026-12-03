@@ -59,3 +59,5 @@
 @media (max-width:420px){.ap-methods{grid-template-columns:1fr}.ap-actions{grid-template-columns:1fr 1fr}}
 @media print{html[data-aiva-pay] header,html[data-aiva-pay] footer,html[data-aiva-pay] .aiva-language,html[data-aiva-pay] .skip,html[data-aiva-pay] [class*=aiva-ai],.ap-no-print{display:none!important}.aiva-pay{padding:0}.ap-card{box-shadow:none;border:0}.ap-grid{display:block}.ap-print-only{display:block!important}html[data-aiva-pay=pay] .aiva-pay>h1,html[data-aiva-pay=pay] .aiva-pay>.lead,html[data-aiva-pay=pay] .aiva-pay>.eyebrow,html[data-aiva-pay=pay] .ap-grid>section{display:none!important}}
 .ap-print-only{display:none}
+.ap-confirm{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;padding:12px 14px;border:1.5px solid var(--gold);border-radius:12px;background:#fffdf7;font-weight:650;font-size:15px;cursor:pointer}
+.ap-confirm input{width:22px;height:22px;flex:0 0 22px;margin:0;accent-color:#173d33}

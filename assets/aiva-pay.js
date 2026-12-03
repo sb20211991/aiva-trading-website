@@ -70,8 +70,9 @@
     bindShare();
     renderQR(ORIGIN + '/pay');
 
-    if (q.get('amount') && /^\d{1,6}(\.\d{1,2})?$/.test(q.get('amount'))) { amountEl.value = Number(q.get('amount')).toFixed(2); amountEl.readOnly = true; }
-    if (q.get('ref')) { refEl.value = q.get('ref').replace(/[^A-Za-z0-9 _./#-]/g, '').slice(0, 40); refEl.readOnly = true; }
+    /* ?amount= / ?ref= only pre-fill the form: the customer checks and confirms them. Fixed amounts come only from payment requests. */
+    if (q.get('amount') && /^\d{1,6}(\.\d{1,2})?$/.test(q.get('amount'))) amountEl.value = Number(q.get('amount')).toFixed(2);
+    if (q.get('ref')) refEl.value = q.get('ref').replace(/[^A-Za-z0-9 _./#-]/g, '').slice(0, 40);
     if (q.get('email')) emailEl.value = q.get('email').slice(0, 254);
 
     function pence() {
@@ -80,20 +81,15 @@
       if (!/^\d{1,6}(\.\d{1,2})?$/.test(v)) return NaN;
       return Math.round(Number(v) * 100);
     }
-    var qrTimer;
-    function refreshQR() {
-      clearTimeout(qrTimer);
-      qrTimer = setTimeout(function () {
-        if (requestId) return;
-        var p = pence(), ref = refEl.value.trim(), parts = [];
-        if (p >= 100) parts.push('amount=' + (p / 100).toFixed(2));
-        if (ref) parts.push('ref=' + encodeURIComponent(ref));
-        renderQR(ORIGIN + '/pay' + (parts.length ? '?' + parts.join('&') : ''),
-          parts.length ? 'QR for ' + (p >= 100 ? gbp(p) : 'any amount') + (ref ? ' · ' + ref : '') : 'Universal Aiva Pay QR code');
-      }, 250);
+    /* Public QR codes are only the universal link or an opaque payment-request link; amounts are never encoded in them. */
+    var confirmEl = $('#ap-confirm'), confirmText = $('#ap-confirm-text');
+    function refreshConfirm() {
+      var p = pence();
+      confirmText.textContent = (p >= 100 ? 'I confirm I am paying ' + gbp(p) : 'I confirm the amount above') + ' to Aiva Trading Limited' + (refEl.value.trim() ? ' for ' + refEl.value.trim() : '') + '.';
+      confirmEl.checked = false;
     }
-    amountEl.addEventListener('input', function () { refreshQR(); quote(); });
-    refEl.addEventListener('input', refreshQR);
+    amountEl.addEventListener('input', function () { refreshConfirm(); quote(); });
+    refEl.addEventListener('input', refreshConfirm);
 
     var config = null, quoteTimer;
     function quote() {
@@ -148,9 +144,11 @@
       }
       if (r.reference) { refEl.value = r.reference; refEl.readOnly = true; }
       renderQR(ORIGIN + '/pay?r=' + r.id, 'QR for payment request ' + r.id + (r.amountPence ? ' · ' + gbp(r.amountPence) : ''));
+      refreshConfirm();
     }) : Promise.resolve();
+    refreshConfirm();
 
-    Promise.all([getJSON('/api/pay-methods'), loadRequest]).then(function (res) { renderMethods(res[0]); refreshQR(); },
+    Promise.all([getJSON('/api/pay-methods'), loadRequest]).then(function (res) { renderMethods(res[0]); },
       function () { msg('Payment options could not be loaded. Check your connection and reload.', 'error'); });
 
     function sessionKey(sig) {
@@ -171,7 +169,9 @@
       if (!fixedPence && !(p >= config.minPence && p <= config.maxPence)) {
         msg('Enter an amount between ' + gbp(config.minPence) + ' and ' + gbp(config.maxPence) + '.', 'error'); amountEl.focus(); return;
       }
-      var body = { method: sel.value, amountPence: p, reference: refEl.value.trim(), email: emailEl.value.trim(), requestId: requestId || undefined };
+      if (!confirmEl.checked) { msg('Please tick the box to confirm the amount and payee.', 'error'); confirmEl.focus(); return; }
+      var body = { method: sel.value, amountPence: p, reference: refEl.value.trim(), email: emailEl.value.trim(), requestId: requestId || undefined,
+        confirmed: true, confirmedAmountPence: p };
       body.key = sessionKey([body.method, p, body.reference, requestId, body.email].join('|'));
       btn.disabled = true; msg('Opening the secure payment page…');
       fetch('/api/pay-checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
@@ -212,6 +212,9 @@
         '<dt>Date</dt><dd>' + new Date((d.paidAt || d.createdAt) * 1000).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }) + '</dd>' +
         '<dt>Paid to</dt><dd>Aiva Trading Limited (Company No. 17485509)</dd></dl>';
       $('#ap-retry').hidden = !(s === 'failed' || s === 'expired');
+      var paid = s === 'paid' || s === 'refunded';
+      $('#ap-title').textContent = paid ? 'Payment receipt' : 'Payment status';
+      $('#ap-print').hidden = !paid;
       if (d.requestId) $('#ap-retry').href = '/pay?r=' + encodeURIComponent(d.requestId);
       return s === 'pending' || s === 'confirming';
     }
