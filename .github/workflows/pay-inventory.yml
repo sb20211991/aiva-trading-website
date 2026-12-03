@@ -1,0 +1,33 @@
+name: Aiva Pay credential inventory (names only)
+# Read-only: lists which payment variable NAMES exist on the aiva-trading Pages project. Never prints values.
+on:
+  push:
+    branches: [aiva-pay/inventory]
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - name: List payment variable names
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          a, t = os.environ["CLOUDFLARE_ACCOUNT_ID"].strip(), os.environ["CLOUDFLARE_API_TOKEN"].strip()
+          req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{a}/pages/projects/aiva-trading", headers={"Authorization": "Bearer " + t})
+          p = json.load(urllib.request.urlopen(req, timeout=20))["result"]
+          pat = re.compile(r"^(SQUARE|STRIPE|PAYPAL|BITPAY|KLARNA|CLEARPAY|COINBASE|AIVA_PAY|MERCHANT|SHOPIFY|PAYMENT|TRUELAYER|ALIPAY|WECHAT)")
+          for envname in ("production", "preview"):
+              v = (p.get("deployment_configs") or {}).get(envname, {}).get("env_vars") or {}
+              print("==", envname)
+              for k in sorted(v):
+                  if pat.match(k):
+                      info = v[k] or {}
+                      val = info.get("value") if info.get("type") == "plain_text" else None
+                      shown = val if val in ("true", "false", "live", "sandbox", "production", "prod", "test") else ("set" if info else "")
+                      print(f"  {k}: {info.get('type')} {shown}")
+          PY
