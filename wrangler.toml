@@ -21,6 +21,12 @@ SHOPIFY_LIVE_PAYMENTS_APPROVED = "false"
 SHOPIFY_TEST_GATEWAY_CONFIRMED = "false"
 SQUARE_WEBHOOK_NOTIFICATION_URL = "https://app.aivatrading.uk/api/square-webhook"
 MERCHANT_SUPPORT_EMAIL = "Aivatradingltd2026@gmail.com"
+AIVA_AI_ENABLED = "true"
+
+# Aiva AI website assistant (/api/aiva-ai). Workers AI is used unless OPENAI_API_KEY and AIVA_AI_MODEL are set
+# as Pages secrets/variables. Set AIVA_AI_ENABLED = "false" to switch the assistant off instantly.
+[ai]
+binding = "AI"
 
 [[d1_databases]]
 binding = "ORDERS_DB"
