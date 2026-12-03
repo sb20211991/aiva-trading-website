@@ -195,6 +195,20 @@
     return 'mailto:' + TEAM_EMAIL + '?subject=' + encodeURIComponent('Help request from the Aiva AI chat') + '&body=' + encodeURIComponent(body);
   }
 
+  // Recent turns that always fit the server limits (12 messages, 2,000 characters each, 12,000 in total),
+  // so long conversations never block a follow-up question.
+  function history() {
+    var out = [], total = 0;
+    for (var i = messages.length - 1; i >= 0 && out.length < 12; i--) {
+      var c = String(messages[i].content || '').slice(0, 2000);
+      if (total + c.length > 12000) break;
+      total += c.length;
+      out.unshift({ role: messages[i].role, content: c });
+    }
+    while (out.length && out[0].role !== 'user') out.shift();
+    return out;
+  }
+
   async function stream(bubble) {
     controller = new AbortController();
     var text = '', failed = null;
@@ -202,7 +216,7 @@
     try {
       res = await fetch(API, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: controller.signal,
-        body: JSON.stringify({ messages: messages.slice(-12), lang: lang(), page: location.pathname })
+        body: JSON.stringify({ messages: history(), lang: lang(), page: location.pathname })
       });
     } catch (e) {
       return { text: '', error: e.name === 'AbortError' ? 'stopped' : 'network' };
@@ -243,6 +257,7 @@
   };
 
   async function run() {
+    var ok = false;
     setBusy(true);
     var bubble = botRow('<span class="aai-typing" aria-label="Aiva AI is typing"><i></i><i></i><i></i></span>');
     scrollDown();
@@ -256,6 +271,7 @@
       bubble.innerHTML = render(text);
       actionsRow(text, true);
       clearOldRegenerate();
+      ok = true;
     } else if (result.error === 'stopped') {
       bubble.parentNode.remove();
     } else {
@@ -268,6 +284,7 @@
     }
     setBusy(false);
     scrollDown();
+    return ok;
   }
   function clearOldRegenerate() {
     var all = log.querySelectorAll('.aai-again');
@@ -286,12 +303,13 @@
     grow();
     run();
   }
-  function regenerate() {
+  async function regenerate() {
     if (busy || !messages.length || messages[messages.length - 1].role !== 'assistant') return;
-    messages.pop();
+    var previous = messages.pop();
     save();
     drawAll();
-    run();
+    var ok = await run();
+    if (!ok) { messages.push(previous); save(); drawAll(); scrollDown(); }
   }
 
   var lastFocus = null;
@@ -444,8 +462,7 @@
   function mountTop() {
     var header = document.querySelector('body > header, header');
     if (!header) return;
-    var lang = header.querySelector('.aiva-language');
-    var anchor = header.querySelector('a.button.small');
+    var anchor = header.querySelector('a.button.small') || header.querySelector('.aiva-language');
     topBtn = document.createElement('button');
     topBtn.type = 'button';
     topBtn.className = 'aai-top';
@@ -455,12 +472,18 @@
     topBtn.setAttribute('aria-label', 'Ask Aiva AI');
     topBtn.setAttribute('translate', 'no');
     topBtn.innerHTML = '<span class="aai-top-mark" aria-hidden="true">A</span><span class="aai-top-dot" aria-hidden="true"></span>';
-    // Sit right after the language button (or Contact), without changing either of them.
-    var after = lang || anchor;
-    if (after && after.parentNode === header) header.insertBefore(topBtn, after.nextSibling);
+    // On the top line, right after Contact (same row as Menu and Contact on phones).
+    if (anchor && anchor.parentNode === header) header.insertBefore(topBtn, anchor.nextSibling);
     else header.appendChild(topBtn);
+    header.classList.add('aai-header');
     topBtn.addEventListener('click', function () { if (root.classList.contains('aai-open')) close(); else open(); });
     root.classList.add('aai-has-top');
+    // Keep it at the top while scrolling: once the header scrolls away, the icon is pinned to the top-right corner.
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        topBtn.classList.toggle('aai-pinned', !entries[0].isIntersecting);
+      }, { threshold: 0 }).observe(header);
+    }
   }
 
   function mount() {

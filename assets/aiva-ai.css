@@ -17,7 +17,14 @@
 .aai-top:focus-visible{outline:3px solid #c09649;outline-offset:2px}
 .aai-top-mark{font:800 21px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 .aai-top-dot{position:absolute;top:-4px;right:-4px;width:11px;height:11px;border-radius:50%;background:#3ccf8e;border:2px solid #fff}
-@media (max-width:560px){.aai-top{width:38px;height:38px;border-radius:11px;margin:0 0 0 4px}.aai-top-mark{font-size:19px}}
+@media (max-width:560px){
+  /* Phones: the header grid gets one extra narrow column so the icon sits on the top line with Menu and Contact. */
+  header.aai-header{grid-template-columns:minmax(0,1fr) auto auto auto!important}
+  .aai-top{width:40px;height:40px;border-radius:11px;margin:0;align-self:center}.aai-top-mark{font-size:20px}
+}
+@media (max-width:370px){header.aai-header{column-gap:6px!important}header.aai-header .brand-caption{white-space:nowrap;letter-spacing:.14em}.aai-top{width:38px;height:38px}}
+/* Pinned to the top-right while the page header is scrolled out of view. Sits under full-screen maps and pop-up sheets. */
+.aai-top.aai-pinned{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;z-index:50;width:42px;height:42px}
 @media print{.aai-top{display:none!important}}
 .aai-root.aai-open .aai-launch{opacity:0;pointer-events:none;transform:scale(.9)}
 .aai-panel{position:fixed;right:22px;bottom:22px;z-index:2147481001;width:min(var(--aai-w,380px),calc(100vw - 32px));height:min(var(--aai-h,540px),calc(100vh - 44px));min-width:300px;min-height:360px;display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;
