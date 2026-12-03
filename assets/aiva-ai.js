@@ -159,7 +159,7 @@
     sendBtn.setAttribute('aria-label', on ? 'Stop reply' : 'Send message');
     sendBtn.disabled = !on && !input.value.trim();
   }
-  function grow() { if (!input.value) { input.style.height = ''; return; } input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 120) + 'px'; }
+  function grow() { if (!input.value) { input.style.height = ''; return; } input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 120) + 'px'; input.classList.toggle('aai-scroll', input.scrollHeight > 120); }
   function lang() {
     try { return localStorage.getItem('aiva-translate-lang') || (navigator.language || 'en').split('-')[0]; } catch (e) { return 'en'; }
   }

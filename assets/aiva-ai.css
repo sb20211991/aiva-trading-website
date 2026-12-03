@@ -53,7 +53,9 @@
 .aai-foot{padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--aai-line)}
 .aai-form{display:flex;align-items:flex-end;gap:8px;border:1.5px solid #cfd8cf;border-radius:16px;padding:6px 6px 6px 14px;background:#fff;transition:border-color .15s,box-shadow .15s}
 .aai-form:focus-within{border-color:var(--aai-ink);box-shadow:0 0 0 3px rgba(192,150,73,.25)}
-.aai-input{flex:1;border:0;outline:0;resize:none;font:16px/1.4 inherit;font-family:inherit;color:var(--aai-ink);background:transparent;height:38px;max-height:120px;min-height:24px;padding:8px 0;overflow-y:auto}
+.aai-input{flex:1;border:0;outline:0;resize:none;font:16px/1.4 inherit;font-family:inherit;color:var(--aai-ink);background:transparent;height:38px;max-height:120px;min-height:24px;padding:8px 0;overflow-y:hidden;box-shadow:none;border-radius:0;-webkit-appearance:none;appearance:none}
+.aai-root .aai-input:focus,.aai-root .aai-input:focus-visible{outline:none!important;box-shadow:none!important}
+.aai-root .aai-input.aai-scroll{overflow-y:auto}
 .aai-input::placeholder{color:#7d8a82}
 .aai-send{width:40px;height:40px;border:0;border-radius:12px;background:var(--aai-ink);color:#fff;display:grid;place-items:center;cursor:pointer;flex:none;transition:background .15s}
 .aai-send:hover{background:#285244}
