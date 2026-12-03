@@ -84,7 +84,7 @@ function stripeMethods(env) {
 export function paypalState(env) {
   const id = str(env.PAYPAL_CLIENT_ID), secret = str(env.PAYPAL_CLIENT_SECRET), hook = str(env.PAYPAL_WEBHOOK_ID);
   if (!id || !secret || !hook) return { mode: 'disabled' };
-  const live = str(env.PAYPAL_ENVIRONMENT).toLowerCase() === 'live';
+  const live = (str(env.PAYPAL_ENVIRONMENT) || 'live').toLowerCase() === 'live';
   if (live) return yes(env.PAYPAL_LIVE_PAYMENTS_APPROVED) ? { mode: 'live', id, secret, hook, base: 'https://api-m.paypal.com' } : { mode: 'disabled' };
   return yes(env.AIVA_PAY_TEST_MODE) ? { mode: 'test', id, secret, hook, base: 'https://api-m.sandbox.paypal.com' } : { mode: 'disabled' };
 }
@@ -92,7 +92,7 @@ export function paypalState(env) {
 export function bitpayState(env) {
   const token = str(env.BITPAY_API_TOKEN);
   if (!token) return { mode: 'disabled' };
-  const live = ['prod', 'production', 'live'].includes(str(env.BITPAY_ENVIRONMENT).toLowerCase());
+  const live = ['prod', 'production', 'live'].includes((str(env.BITPAY_ENVIRONMENT) || 'prod').toLowerCase());
   const currencies = (csv(env.BITPAY_CURRENCIES || 'BTC,ETH,USDC').map((c) => c.toUpperCase()).filter((c) => /^[A-Z0-9_]{2,12}$/.test(c))).slice(0, 20);
   if (live) return yes(env.BITPAY_LIVE_PAYMENTS_APPROVED) ? { mode: 'live', token, base: 'https://bitpay.com', currencies } : { mode: 'disabled' };
   return yes(env.AIVA_PAY_TEST_MODE) ? { mode: 'test', token, base: 'https://test.bitpay.com', currencies } : { mode: 'disabled' };
@@ -127,15 +127,42 @@ export async function activeMethods(env) {
 
 /* ---------------- Payment requests (merchant-issued QR codes for orders/invoices) ---------------- */
 
+const payReady = new WeakSet();
 async function ensurePaySchema(env) {
+  if (payReady.has(env.ORDERS_DB)) return;
   await ensureSchema(env);
   await env.ORDERS_DB.batch([
+    env.ORDERS_DB.prepare('CREATE TABLE IF NOT EXISTS pay_config (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_at INTEGER NOT NULL)'),
     env.ORDERS_DB.prepare(`CREATE TABLE IF NOT EXISTS pay_requests (id TEXT PRIMARY KEY, amount INTEGER, currency TEXT NOT NULL DEFAULT 'GBP',
       reference TEXT, description TEXT, single_use INTEGER NOT NULL DEFAULT 1, status TEXT NOT NULL DEFAULT 'open',
       paid_order_id TEXT, expires_at INTEGER, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL)`),
     env.ORDERS_DB.prepare(`CREATE TABLE IF NOT EXISTS pay_sessions (client_key TEXT PRIMARY KEY, order_id TEXT NOT NULL, method TEXT NOT NULL,
       amount INTEGER NOT NULL, url TEXT NOT NULL, created_at INTEGER NOT NULL)`)
   ]);
+  payReady.add(env.ORDERS_DB);
+}
+
+/* Settings written by the merchant dashboard (webhook ids/secrets created through the provider APIs, go-live switches,
+   methods confirmed active on the provider account). Cloudflare variables, when set, always take precedence. */
+const STORED_KEYS = ['STRIPE_LIVE_WEBHOOK_SECRET', 'STRIPE_PAY_METHODS', 'STRIPE_LIVE_PAYMENTS_APPROVED', 'PAYPAL_WEBHOOK_ID',
+  'PAYPAL_LIVE_PAYMENTS_APPROVED', 'BITPAY_LIVE_PAYMENTS_APPROVED', 'BITPAY_CURRENCIES', 'SQUARE_CLEARPAY_ENABLED'];
+export async function payEnv(env) {
+  if (!hasDb(env)) return env;
+  try {
+    await ensurePaySchema(env);
+    const { results } = await env.ORDERS_DB.prepare('SELECT key, value FROM pay_config').all();
+    const out = { ...env };
+    for (const r of results || []) if (STORED_KEYS.includes(r.key) && !str(env[r.key])) out[r.key] = r.value;
+    return out;
+  } catch (e) {
+    console.error('pay config', String(e));
+    return env;
+  }
+}
+async function setConfig(env, values) {
+  const t = now();
+  await env.ORDERS_DB.batch(Object.entries(values).map(([k, v]) =>
+    env.ORDERS_DB.prepare('INSERT INTO pay_config (key, value, updated_at) VALUES (?,?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value, updated_at=excluded.updated_at').bind(k, String(v), t)));
 }
 
 function newRequestId() {
@@ -206,6 +233,7 @@ export async function handleAdminPayRequests(request, env) {
 /* ---------------- Methods endpoint ---------------- */
 
 export async function handlePayMethods(request, env) {
+  env = await payEnv(env);
   if (request.method !== 'GET') return respond({ error: 'Method not allowed.' }, 405);
   try {
     const a = await activeMethods(env);
@@ -222,6 +250,7 @@ export async function handlePayMethods(request, env) {
 /* Indicative crypto amounts (the binding amount is fixed by BitPay's invoice at checkout). */
 let rateCache = { at: 0, rates: {} };
 export async function handleCryptoQuote(request, env) {
+  env = await payEnv(env);
   if (request.method !== 'GET') return respond({ error: 'Method not allowed.' }, 405);
   const bp = bitpayState(env);
   if (bp.mode === 'disabled') return respond({ error: 'Cryptocurrency payments are not enabled.' }, 503);
@@ -393,6 +422,7 @@ async function createBitpay(env, ctx) {
 }
 
 export async function handlePayCheckout(request, env) {
+  env = await payEnv(env);
   if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
   const site = new URL(request.url);
   const origin = request.headers.get('Origin');
@@ -531,6 +561,7 @@ async function stripeSessionPaid(env, s, eventId) {
   });
 }
 export async function handleStripePayWebhook(request, env) {
+  env = await payEnv(env);
   if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
   if (!hasDb(env)) return respond({ error: 'Not configured.' }, 503);
   let raw;
@@ -604,6 +635,7 @@ async function capturePaypal(env, orderId, paypalOrderId, eventId) {
   return { pending: true };
 }
 export async function handlePaypalReturn(request, env) {
+  env = await payEnv(env);
   const url = new URL(request.url);
   const orderId = str(url.searchParams.get('id'));
   const token = str(url.searchParams.get('token'));
@@ -616,6 +648,7 @@ export async function handlePaypalReturn(request, env) {
   return receipt(orderId);
 }
 export async function handlePaypalWebhook(request, env) {
+  env = await payEnv(env);
   if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
   const pp = paypalState(env);
   if (pp.mode === 'disabled' || !hasDb(env)) return respond({ error: 'Not configured.' }, 503);
@@ -686,6 +719,7 @@ async function applyBitpayInvoice(env, inv, eventId) {
   return { pending: true };
 }
 export async function handleBitpayIpn(request, env) {
+  env = await payEnv(env);
   if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
   const bp = bitpayState(env);
   if (bp.mode === 'disabled' || !hasDb(env)) return respond({ error: 'Not configured.' }, 503);
@@ -711,6 +745,7 @@ export async function handleBitpayIpn(request, env) {
 /* ---------------- Status for the receipt page ---------------- */
 
 export async function handlePayStatus(request, env) {
+  env = await payEnv(env);
   if (request.method !== 'GET') return respond({ error: 'Method not allowed.' }, 405);
   const params = new URL(request.url).searchParams;
   const id = str(params.get('id') || params.get('orderId'));
@@ -761,4 +796,178 @@ export async function handlePayStatus(request, env) {
     amountPence: Number(row.expected_total), currency: 'GBP', refundedPence: Number(row.refunded_total) || 0, test: row.mode === 'test',
     createdAt: row.created_at, paidAt: row.paid_at || null, crypto: /crypto:|awaiting_confirmations:/.test(reason) ? reason.split(':')[1] : null
   });
+}
+
+/* ---------------- Merchant activation: connect webhooks, verify accounts, go live ---------------- */
+
+const STRIPE_EVENTS = ['checkout.session.completed', 'checkout.session.async_payment_succeeded', 'checkout.session.async_payment_failed',
+  'checkout.session.expired', 'charge.refunded'];
+const PAYPAL_EVENTS = ['CHECKOUT.ORDER.APPROVED', 'PAYMENT.CAPTURE.COMPLETED', 'PAYMENT.CAPTURE.DENIED', 'PAYMENT.CAPTURE.DECLINED',
+  'PAYMENT.CAPTURE.REFUNDED', 'PAYMENT.CAPTURE.REVERSED'];
+/* Stripe account capability → /pay method id. Only capabilities Stripe reports as "active" are offered. */
+const STRIPE_CAPS = { card_payments: 'card', alipay_payments: 'alipay', wechat_pay_payments: 'wechat_pay', klarna_payments: 'klarna',
+  afterpay_clearpay_payments: 'afterpay_clearpay', pay_by_bank_payments: 'pay_by_bank' };
+
+function stripeLiveKey(env) {
+  const k = str(env.STRIPE_LIVE_SECRET_KEY);
+  return /^(sk|rk)_live_/.test(k) ? k : '';
+}
+async function stripeAccountCheck(key) {
+  const r = await stripeApi({ key }, '/v1/account');
+  if (!r.ok) return { ok: false, error: r.data?.error?.message || 'Stripe rejected the API key.' };
+  const caps = r.data.capabilities || {};
+  const methods = Object.entries(STRIPE_CAPS).filter(([c]) => caps[c] === 'active').map(([, m]) => m);
+  if (methods.includes('card')) methods.push('apple_pay', 'google_pay');
+  return { ok: true, chargesEnabled: r.data.charges_enabled === true, payoutsEnabled: r.data.payouts_enabled === true,
+    country: r.data.country, methods, pending: Object.entries(STRIPE_CAPS).filter(([c]) => caps[c] && caps[c] !== 'active').map(([c, m]) => `${m}:${caps[c]}`) };
+}
+
+async function providerReport(env, origin) {
+  const sq = await squareState(env);
+  const out = {
+    square: { mode: sq.mode, credentials: squareConfigured(withSquareCredentials(env)), clearpay: yes(env.SQUARE_CLEARPAY_ENABLED) },
+    stripe: { mode: stripeState(env).mode, credentials: !!stripeLiveKey(env), webhook: str(env.STRIPE_LIVE_WEBHOOK_SECRET).startsWith('whsec_'),
+      approved: yes(env.STRIPE_LIVE_PAYMENTS_APPROVED), methods: csv(env.STRIPE_PAY_METHODS) },
+    paypal: { mode: paypalState(env).mode, credentials: !!(str(env.PAYPAL_CLIENT_ID) && str(env.PAYPAL_CLIENT_SECRET)), webhook: !!str(env.PAYPAL_WEBHOOK_ID),
+      approved: yes(env.PAYPAL_LIVE_PAYMENTS_APPROVED), environment: (str(env.PAYPAL_ENVIRONMENT) || 'live').toLowerCase() },
+    bitpay: { mode: bitpayState(env).mode, credentials: !!str(env.BITPAY_API_TOKEN), approved: yes(env.BITPAY_LIVE_PAYMENTS_APPROVED),
+      currencies: csv(env.BITPAY_CURRENCIES || 'BTC,ETH,USDC') },
+    webhookUrls: { stripe: origin + '/api/stripe-pay-webhook', paypal: origin + '/api/paypal-webhook', bitpay: origin + '/api/bitpay-ipn', square: str(env.SQUARE_WEBHOOK_NOTIFICATION_URL) }
+  };
+  if (out.stripe.credentials) {
+    try { out.stripe.account = await stripeAccountCheck(stripeLiveKey(env)); } catch { out.stripe.account = { ok: false, error: 'Stripe could not be reached.' }; }
+  }
+  return out;
+}
+
+async function connectStripe(env, origin) {
+  const key = stripeLiveKey(env);
+  if (!key) return { ok: false, error: 'Add STRIPE_LIVE_SECRET_KEY (sk_live_… or a restricted rk_live_… key) in Cloudflare first.' };
+  const acct = await stripeAccountCheck(key);
+  if (!acct.ok) return acct;
+  if (!acct.chargesEnabled) return { ok: false, error: 'Stripe has not enabled live charges yet. Finish activation in the Stripe Dashboard.', account: acct };
+  if (!acct.methods.length) return { ok: false, error: 'No Stripe payment method is active yet.', account: acct };
+  const url = origin + '/api/stripe-pay-webhook';
+  const st = { key };
+  const list = await stripeApi(st, '/v1/webhook_endpoints?limit=100');
+  /* A signing secret is only returned on creation, so an existing endpoint for this URL is replaced. */
+  for (const w of list.data?.data || []) if (w.url === url) await stripeApi(st, '/v1/webhook_endpoints/' + w.id, { method: 'DELETE' });
+  const created = await stripeApi(st, '/v1/webhook_endpoints', { method: 'POST', idem: 'aivapay_wh_' + crypto.randomUUID(),
+    body: { url, description: 'Aiva Pay (aivatrading.uk/pay)', enabled_events: Object.fromEntries(STRIPE_EVENTS.map((e, i) => [i, e])) } });
+  if (!created.ok || !str(created.data?.secret).startsWith('whsec_')) return { ok: false, error: 'Stripe webhook could not be created: ' + (created.data?.error?.message || created.status) };
+  await setConfig(env, { STRIPE_LIVE_WEBHOOK_SECRET: created.data.secret, STRIPE_PAY_METHODS: acct.methods.join(',') });
+  return { ok: true, methods: acct.methods, pending: acct.pending };
+}
+
+async function connectPaypal(env, origin) {
+  if (!str(env.PAYPAL_CLIENT_ID) || !str(env.PAYPAL_CLIENT_SECRET)) return { ok: false, error: 'Add PAYPAL_CLIENT_ID and PAYPAL_CLIENT_SECRET in Cloudflare first.' };
+  const live = (str(env.PAYPAL_ENVIRONMENT) || 'live').toLowerCase() === 'live';
+  const pp = { id: str(env.PAYPAL_CLIENT_ID), secret: str(env.PAYPAL_CLIENT_SECRET), base: live ? 'https://api-m.paypal.com' : 'https://api-m.sandbox.paypal.com' };
+  let list;
+  try { list = await paypalApi(pp, '/v1/notifications/webhooks'); } catch { return { ok: false, error: 'PayPal rejected the client ID / secret (check they are the Live app credentials).' }; }
+  const url = origin + '/api/paypal-webhook';
+  let hook = (list.data?.webhooks || []).find((w) => w.url === url);
+  if (!hook) {
+    const c = await paypalApi(pp, '/v1/notifications/webhooks', { method: 'POST', body: { url, event_types: PAYPAL_EVENTS.map((name) => ({ name })) } });
+    if (!c.ok || !c.data?.id) return { ok: false, error: 'PayPal webhook could not be created: ' + (c.data?.message || c.status) };
+    hook = c.data;
+  }
+  await setConfig(env, { PAYPAL_WEBHOOK_ID: hook.id });
+  return { ok: true, webhookId: hook.id, environment: live ? 'live' : 'sandbox' };
+}
+
+async function checkBitpay(env, origin) {
+  const token = str(env.BITPAY_API_TOKEN);
+  if (!token) return { ok: false, error: 'Add BITPAY_API_TOKEN (Point-of-Sale token) in Cloudflare first.' };
+  const base = ['test', 'testnet', 'sandbox'].includes(str(env.BITPAY_ENVIRONMENT).toLowerCase()) ? 'https://test.bitpay.com' : 'https://bitpay.com';
+  /* A £1 invoice proves the token can create invoices; it is never paid and expires by itself. */
+  const res = await timedFetch(base + '/invoices', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Accept-Version': '2.0.0' },
+    body: JSON.stringify({ token, price: 1, currency: 'GBP', orderId: 'aiva-pay-connection-check', itemDesc: 'Aiva Pay connection check (not payable)', notificationURL: origin + '/api/bitpay-ipn' }) });
+  const d = (await jsonOf(res))?.data;
+  if (!res.ok || !d?.id) return { ok: false, error: 'BitPay rejected the token. Use a Point-of-Sale (pos) facade token from an approved merchant account.' };
+  return { ok: true };
+}
+
+export async function handleAdminPaySetup(request, env) {
+  if (!merchantAuthorised(request, env)) return respond({ error: 'Unauthorized.' }, 401);
+  if (!hasDb(env)) return respond({ error: 'Order database not configured.' }, 503);
+  const origin = new URL(request.url).origin;
+  env = await payEnv(env);
+  if (request.method === 'GET') return respond(await providerReport(env, origin));
+  if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
+  let data;
+  try { data = JSON.parse(await readLimitedText(request, 2048)); } catch { return respond({ error: 'Invalid JSON.' }, 400); }
+  const provider = str(data?.provider), action = str(data?.action);
+  let result;
+  try {
+    if (provider === 'square' && action === 'clearpay') {
+      await setConfig(env, { SQUARE_CLEARPAY_ENABLED: data.enabled === true ? 'true' : 'false' });
+      result = { ok: true };
+    } else if (action === 'deactivate' && ['stripe', 'paypal', 'bitpay'].includes(provider)) {
+      await setConfig(env, { [provider.toUpperCase() + '_LIVE_PAYMENTS_APPROVED']: 'false' });
+      result = { ok: true };
+    } else if (action === 'activate' && provider === 'stripe') {
+      result = await connectStripe(env, origin);
+      if (result.ok) await setConfig(env, { STRIPE_LIVE_PAYMENTS_APPROVED: 'true' });
+    } else if (action === 'activate' && provider === 'paypal') {
+      result = await connectPaypal(env, origin);
+      if (result.ok && result.environment === 'live') await setConfig(env, { PAYPAL_LIVE_PAYMENTS_APPROVED: 'true' });
+    } else if (action === 'activate' && provider === 'bitpay') {
+      result = await checkBitpay(env, origin);
+      if (result.ok) await setConfig(env, { BITPAY_LIVE_PAYMENTS_APPROVED: 'true' });
+    } else {
+      return respond({ error: 'Unknown action.' }, 400);
+    }
+  } catch (e) {
+    console.error('pay setup', provider, String(e));
+    result = { ok: false, error: 'The provider could not be reached. Try again.' };
+  }
+  const report = await providerReport(await payEnv(env), origin);
+  return respond({ ...result, report }, result.ok ? 200 : 409);
+}
+
+/* ---------------- Refunds from the merchant dashboard ---------------- */
+
+export async function handlePayRefund(request, env, squareRefund) {
+  if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
+  if (!merchantAuthorised(request, env)) return respond({ error: 'Unauthorized.' }, 401);
+  if (!hasDb(env)) return respond({ error: 'Order database not configured.' }, 503);
+  env = await payEnv(env);
+  let raw, data;
+  try { raw = await readLimitedText(request, 4096); data = JSON.parse(raw); } catch { return respond({ error: 'Invalid JSON.' }, 400); }
+  const orderId = str(data?.orderId);
+  if (!ORDER_ID.test(orderId)) return respond({ error: 'A valid orderId is required.' }, 400);
+  const row = await env.ORDERS_DB.prepare('SELECT provider, payment_id, amount_total, refunded_total, payment_status FROM orders WHERE session_id=?').bind(orderId).first();
+  if (!row) return respond({ error: 'Unknown payment.' }, 404);
+  const prov = row.provider || 'square';
+  if (prov === 'square') {
+    return squareRefund(new Request(request.url, { method: 'POST', headers: request.headers, body: raw }), env);
+  }
+  if (row.payment_status !== 'paid' || !row.payment_id) return respond({ error: 'Only completed payments can be refunded.' }, 409);
+  const remaining = Number(row.amount_total) - (Number(row.refunded_total) || 0);
+  const amount = data?.amountPence === undefined ? remaining : data.amountPence;
+  if (!Number.isSafeInteger(amount) || amount < 1 || amount > remaining) return respond({ error: 'Invalid refund amount.' }, 400);
+  const idem = `aivarefund_${orderId}_${Number(row.refunded_total) || 0}_${amount}`;
+  if (prov === 'stripe') {
+    const st = stripeState(env);
+    if (st.mode === 'disabled') return respond({ error: 'Stripe is not connected.' }, 503);
+    const r = await stripeApi(st, '/v1/refunds', { method: 'POST', idem, body: { payment_intent: row.payment_id, amount, reason: 'requested_by_customer', metadata: { aiva_order_id: orderId } } });
+    if (!r.ok || !r.data?.id) return respond({ error: 'Stripe refund failed: ' + (r.data?.error?.message || r.status) }, 502);
+    const ch = await stripeApi(st, '/v1/charges/' + encodeURIComponent(r.data.charge));
+    const total = Number(ch.data?.amount_refunded);
+    if (ch.ok && Number.isSafeInteger(total) && total > 0) {
+      await recordRefund(env.ORDERS_DB, 'stripe_total_' + str(ch.data.id), row.payment_id, total, r.data.status === 'succeeded' ? 'COMPLETED' : 'PENDING', true);
+    }
+    return respond({ ok: true, refundId: r.data.id, status: r.data.status, amountPence: amount });
+  }
+  if (prov === 'paypal') {
+    const pp = paypalState(env);
+    if (pp.mode === 'disabled') return respond({ error: 'PayPal is not connected.' }, 503);
+    const r = await paypalApi(pp, `/v2/payments/captures/${encodeURIComponent(row.payment_id)}/refund`, { method: 'POST', requestId: idem,
+      body: { amount: { value: pounds(amount), currency_code: 'GBP' }, note_to_payer: 'Refund from Aiva Trading Limited' } });
+    if (!r.ok || !r.data?.id) return respond({ error: 'PayPal refund failed: ' + (r.data?.details?.[0]?.issue || r.data?.message || r.status) }, 502);
+    await recordRefund(env.ORDERS_DB, 'paypal_' + str(r.data.id), row.payment_id, amount, r.data.status === 'COMPLETED' ? 'COMPLETED' : 'PENDING', true);
+    return respond({ ok: true, refundId: r.data.id, status: r.data.status, amountPence: amount });
+  }
+  return respond({ error: 'Cryptocurrency refunds need the customer’s wallet address, so they are made in the BitPay dashboard (Payments → select invoice → Refund).' }, 409);
 }
