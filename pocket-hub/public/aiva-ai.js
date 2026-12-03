@@ -485,7 +485,7 @@
     topBtn.setAttribute('aria-haspopup', 'dialog');
     topBtn.setAttribute('aria-expanded', 'false');
     topBtn.setAttribute('translate', 'no');
-    topBtn.innerHTML = '<span class="aai-top-mark" aria-hidden="true">A</span><span class="aai-top-dot" aria-hidden="true"></span>';
+    topBtn.innerHTML = '<span class="aai-top-orb" aria-hidden="true">' + ICON.spark + '</span><span class="aai-top-dot" aria-hidden="true"></span>';
     var wrap = document.createElement('div');
     wrap.className = 'aai-top-wrap';
     var pill = top.querySelector(':scope > .pill');
@@ -502,9 +502,9 @@
   }
 
   function mount() {
-    if (!document.querySelector('link[href="aiva-ai.css"]')) {
+    if (!document.querySelector('link[href^="aiva-ai.css"]')) {
       var css = document.createElement('link');
-      css.rel = 'stylesheet'; css.href = 'aiva-ai.css';
+      css.rel = 'stylesheet'; css.href = 'aiva-ai.css?v=2';
       document.head.appendChild(css);
     }
     document.body.appendChild(root);
