@@ -9,6 +9,16 @@
 .aai-launch .aai-mark{font:800 28px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.02em}
 .aai-launch .aai-dot{position:absolute;top:-4px;right:-4px;width:14px;height:14px;border-radius:50%;background:#3ccf8e;border:2.5px solid #fff}
 .aai-root.aai-raised .aai-launch{bottom:calc(92px + env(safe-area-inset-bottom))}
+.aai-root.aai-has-top .aai-launch{display:none}
+/* Header icon (beside Contact / language). Lives outside .aai-root, so colours are literal. */
+.aai-top{position:relative;flex:none;display:inline-grid;place-items:center;width:42px;height:42px;padding:0;margin:0 0 0 2px;border-radius:12px;border:1.5px solid #102e29;
+  background:linear-gradient(145deg,#ecd29b,#c09649 70%);color:#102e29;cursor:pointer;box-shadow:0 3px 10px rgba(16,46,41,.18);transition:transform .15s,box-shadow .15s;align-self:center;justify-self:start}
+.aai-top:hover{transform:translateY(-1px);box-shadow:0 6px 14px rgba(16,46,41,.25)}
+.aai-top:focus-visible{outline:3px solid #c09649;outline-offset:2px}
+.aai-top-mark{font:800 21px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.aai-top-dot{position:absolute;top:-4px;right:-4px;width:11px;height:11px;border-radius:50%;background:#3ccf8e;border:2px solid #fff}
+@media (max-width:560px){.aai-top{width:38px;height:38px;border-radius:11px;margin:0 0 0 4px}.aai-top-mark{font-size:19px}}
+@media print{.aai-top{display:none!important}}
 .aai-root.aai-open .aai-launch{opacity:0;pointer-events:none;transform:scale(.9)}
 .aai-panel{position:fixed;right:22px;bottom:22px;z-index:2147481001;width:min(var(--aai-w,380px),calc(100vw - 32px));height:min(var(--aai-h,540px),calc(100vh - 44px));min-width:300px;min-height:360px;display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;
   box-shadow:0 24px 70px rgba(16,46,41,.28),0 4px 14px rgba(16,46,41,.12);border:1px solid rgba(16,46,41,.08);opacity:0;transform:translateY(16px) scale(.98);pointer-events:none;visibility:hidden;transition:opacity .2s,transform .2s,visibility 0s .2s}
