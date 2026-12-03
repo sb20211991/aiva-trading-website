@@ -63,7 +63,7 @@
     gpsOffline: 'GPS works without internet. This place is outside your downloaded maps, so streets cannot be drawn here: download this area under Offline maps (before you travel).',
     gpsOfflineOk: 'No internet: showing your downloaded map. GPS works without internet.',
     gpsDenied: 'Location is switched off for Aiva. Allow location access in your phone settings (Settings → Privacy → Location), then press My location again.',
-    fromYou: 'from you', walkMin: 'about {n} min walk', driveMin: 'about {n} min drive', following: 'Following your location. Move the map to stop.',
+    fromYou: 'from you', walkMin: 'about {n} min walk', driveMin: 'about {n} min drive', following: 'Following your location. Move the map to stop.', recenter: 'Recenter', fullRoute: 'View full route', exploring: 'Exploring the map. Navigation continues. Tap Recenter to follow again.',
     mapStyle: 'Map style', offlineOk: 'Works offline in downloaded areas', fromPh: 'From: My location', toPh: 'To: destination, address or landmark', swap: 'Swap start and destination', transitMode: 'Transit',
     v_standard: 'Standard (light)', v_photo3d: 'Photorealistic 3D navigation', v_satellite: 'Satellite', v_hybrid: 'Hybrid', v_city3d: '3D city', v_street: 'Street level', v_terrain: 'Terrain', v_dark: 'Dark',
     vd_standard: 'Clear light map. Works offline in downloaded areas.', vd_photo3d: 'Preferred for navigation: 3D buildings with real heights, terrain and a driver’s-eye camera. Buildings work offline; terrain and imagery need internet.',
@@ -323,12 +323,19 @@
     const last = store.get('view', { center: [-0.1276, 51.5072], zoom: 12 });
     await loadConfig();
     const style = await buildStyle(currentTheme({ lat: last.center[1], lng: last.center[0] }));
-    const map = new lib.Map({ container: el('amMap'), style, center: last.center, zoom: last.zoom, maxPitch: 75, attributionControl: { compact: true },
+    const map = new lib.Map({ container: el('amMap'), style, center: last.center, zoom: last.zoom, maxPitch: 75, dragRotate: true, touchZoomRotate: true, touchPitch: true, pitchWithRotate: true, keyboard: true, doubleClickZoom: true, renderWorldCopies: true, fadeDuration: 150, attributionControl: { compact: true },
       localIdeographFontFamily: "'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei','Noto Sans SC',sans-serif" });
     S.map = map;
     map.addControl(new lib.NavigationControl({ visualizePitch: true }), 'bottom-right');
     map.addControl(new lib.ScaleControl({ unit: units() }), 'bottom-left');
     map.on('load', () => { addOverlays(); panel.dataset.mapReady = '1'; });
+    /* Any camera move started by the person (pinch, drag, rotate, tilt, wheel, zoom buttons, keyboard) pauses GPS follow.
+       Moves made by Aiva itself carry no originalEvent, so they never pause it. */
+    for (const ev of ['dragstart', 'zoomstart', 'rotatestart', 'pitchstart', 'movestart']) map.on(ev, (e) => { if (e && e.originalEvent) pauseFollow(); });
+    /* While a finger or mouse button is down, GPS never moves the camera, so it cannot fight a gesture in progress. */
+    const cc = map.getCanvasContainer?.() || map.getCanvas?.() || el('amMap'), down = (e) => { S.camGesture = true; if (e.touches && e.touches.length > 1) pauseFollow(); }, up = (e) => { if (!e.touches || !e.touches.length) S.camGesture = false; };
+    cc.addEventListener('touchstart', down, { passive: true }); cc.addEventListener('touchend', up, { passive: true }); cc.addEventListener('touchcancel', up, { passive: true });
+    cc.addEventListener('pointerdown', (e) => { if (e.pointerType === 'mouse') S.camGesture = true; }); window.addEventListener('pointerup', (e) => { if (e.pointerType === 'mouse') S.camGesture = false; });
     map.on('moveend', () => { const c = map.getCenter(); store.set('view', { center: [+c.lng.toFixed(5), +c.lat.toFixed(5)], zoom: +map.getZoom().toFixed(2) }); paintBadge(); });
     map.on('click', 'am-route-alt', (e) => { const i = e.features?.[0]?.properties?.i; if (Number.isInteger(i)) selectRoute(i); });
     map.on('click', (e) => { if (S.set.view === 'street' && !S.nav && !e.originalEvent?.defaultPrevented) streetSheet({ lat: e.lngLat.lat, lon: e.lngLat.lng }); });
@@ -402,6 +409,11 @@
   .am-navbar[hidden]{display:none}.am-navbar b{font-size:18px}
   .am-speed{min-width:58px;height:58px;border-radius:50%;border:4px solid #1c2b4e;display:grid;place-items:center;font-weight:900;background:#fff;color:#1c2b4e;line-height:1;text-align:center;font-size:18px}
   .am-prog{height:6px;background:#e8ebf0;border-radius:6px;overflow:hidden;margin-top:8px}.am-prog i{display:block;height:100%;background:#2f7bf6;width:0}
+  .am-camctl{position:absolute;left:10px;bottom:96px;z-index:5;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none}
+  .am-camctl>*{pointer-events:auto}.am-camctl [hidden]{display:none}
+  .am-camctl .am-btn{box-shadow:0 4px 14px #0b173440}
+  .am-recenter{background:#2f7bf6!important;color:#fff!important}
+  .am:not(.am-navigating) .am-camctl{bottom:20px}
   .am-planner{display:grid;gap:8px}
   .am-plan-modes{display:grid!important;grid-template-columns:repeat(3,1fr)}.am-plan-modes button{min-height:46px;font-size:16px}
   .am-find{min-height:50px;font-size:17px;width:100%}
@@ -453,6 +465,7 @@
       <div class="am-nav" id="amNav" hidden aria-live="assertive"><div class="big"><div class="arrow" id="amArrow">↑</div><div><div class="dist" id="amDist"></div><div class="ins" id="amIns"></div></div></div><div class="am-lanes" id="amLanes"></div><div class="mini" id="amThen" style="opacity:.85;margin-top:6px;font-size:13px"></div></div>
       <div class="am-navbar" id="amNavBar" hidden><div class="am-speed" id="amSpeed" aria-label="${esc(t('speed'))}">–</div><div style="flex:1;min-width:0"><b id="amEta"></b><div class="mini" id="amRemain"></div><div class="am-prog"><i id="amProg"></i></div><div class="mini" id="amNavNote" role="status"></div></div>
         <button type="button" class="am-ib" id="amMute" aria-label="${esc(t('mute'))}">🔊</button><button type="button" class="am-btn" id="amEnd">${esc(t('end'))}</button></div>
+      <div class="am-camctl"><button type="button" class="am-btn am-recenter" id="amRecenter" hidden aria-label="${esc(t('recenter'))}">➤ ${esc(t('recenter'))}</button><button type="button" class="am-btn light" id="amOverview" hidden aria-label="${esc(t('fullRoute'))}">🗺️ ${esc(t('fullRoute'))}</button></div>
       <div class="am-sheet" id="amSheet" hidden role="dialog" aria-label="${esc(t('settings'))}"></div>
     </div>`;
     bindUI();
@@ -911,6 +924,7 @@
     S.tpl = await loadDict('tpl', S.set.voiceLang, { ...C.TEMPLATES, metres: 'metres', kilometres: 'kilometres', miles: 'miles', yards: 'yards' });
     const { cum, at } = stepAlong(S.route);
     S.nav = { route: S.route, cum, at, total: cum[cum.length - 1], spoken: new Set(), off: 0, lastReroute: 0, lastIdx: 0, simulate, started: Date.now(), speed: null };
+    S.camFollow = true; S.navCam = null; paintCamButtons();
     warnedVoice = false;
     el('amNav').hidden = false; el('amNavBar').hidden = false; el('amNavNote').textContent = simulate ? t('simulated') : '';
     if (!el('amRoot').classList.contains('am-full')) toggleFull(true);
@@ -964,7 +978,40 @@
     updateBanner(along);
     const heading = Number.isFinite(p.heading) && p.speed > 1 ? p.heading : C.bearing(coords[best.index], coords[Math.min(coords.length - 1, best.index + 1)]);
     const zoom = p.speed > 20 ? 15.5 : p.speed > 8 ? 16.3 : 17.2;
-    S.map.easeTo({ center: best.dist < limit ? best.point : here, bearing: heading, zoom, pitch: navPitch(), duration: 450, offset: [0, is3dView() ? 140 : 90] });
+    S.navCam = { center: best.dist < limit ? best.point : here, bearing: heading, zoom, pitch: navPitch(), offset: [0, is3dView() ? 140 : 90] };
+    /* GPS keeps updating the dot, banner, voice and rerouting, but only moves the camera while follow is on. */
+    if (S.camFollow && !S.camGesture) S.map.easeTo({ ...S.navCam, duration: 450 });
+  }
+  /* ---------- Camera follow / recenter / overview ---------- */
+  function paintCamButtons() {
+    const rc = el('amRecenter'), ov = el('amOverview'); if (!rc || !ov) return;
+    rc.hidden = S.nav ? !!S.camFollow : !(S.meWatch != null && !S.following);
+    ov.hidden = !S.nav;
+    panel.dataset.camFollow = String(S.nav ? !!S.camFollow : !!S.following);
+    if (S.nav) el('amNavNote').textContent = S.camFollow ? (S.nav.simulate ? t('simulated') : '') : t('exploring');
+  }
+  function pauseFollow() {
+    if (S.nav) { if (!S.camFollow) return; S.camFollow = false; }
+    else { if (!S.following) return; S.following = false; }
+    paintCamButtons();
+  }
+  function recenter() {
+    if (S.nav) {
+      S.camFollow = true; paintCamButtons();
+      if (S.navCam) S.map.easeTo({ ...S.navCam, duration: 700 });
+      else if (S.here) S.map.easeTo({ center: [S.here.lon, S.here.lat], zoom: 17, pitch: navPitch(), duration: 700 });
+    } else {
+      S.following = true; paintCamButtons();
+      if (S.here) S.map.easeTo({ center: [S.here.lon, S.here.lat], zoom: Math.max(S.map.getZoom(), 16), duration: 600 });
+      followMe();
+    }
+  }
+  function viewFullRoute() {
+    const r = S.nav?.route || S.route; if (!r || !S.map) return;
+    S.camFollow = false; if (!S.nav) S.following = false; paintCamButtons();
+    const bb = new window.maplibregl.LngLatBounds(); r.coords.forEach((c) => bb.extend(c)); if (S.here) bb.extend([S.here.lon, S.here.lat]);
+    const nav = S.nav ? { top: 170, bottom: 170, left: 40, right: 70 } : { top: 150, bottom: 300, left: 40, right: 70 };
+    S.map.fitBounds(bb, { padding: nav, bearing: 0, pitch: 0, maxZoom: 17, duration: 800 });
   }
   function updateBanner(along) {
     const nav = S.nav, steps = nav.route.steps;
@@ -1022,7 +1069,7 @@
     if (S.watch != null) navigator.geolocation.clearWatch(S.watch); S.watch = null;
     if (S.bgWatch != null) { try { window.Capacitor.Plugins.BackgroundGeolocation.removeWatcher({ id: S.bgWatch }); } catch {} S.bgWatch = null; }
     try { S.wake?.release(); } catch {} S.wake = null;
-    S.nav = null; el('amNav').hidden = true; el('amNavBar').hidden = true; el('amRoot')?.classList.remove('am-navigating');
+    S.nav = null; S.camFollow = false; S.navCam = null; el('amNav').hidden = true; el('amNavBar').hidden = true; el('amRoot')?.classList.remove('am-navigating'); paintCamButtons();
     S.map?.easeTo({ pitch: viewPitch(), bearing: 0, duration: 500 });
   }
 
@@ -1193,12 +1240,13 @@
   }
   /* Keeps the blue dot moving with you while Maps is open (stops while navigating, which has its own GPS watch). */
   function followMe() {
-    if (S.meWatch != null || !navigator.geolocation) return;
-    S.following = true;
+    if (!navigator.geolocation) return;
+    S.following = true; paintCamButtons();
+    if (S.meWatch != null) return;
     S.meWatch = navigator.geolocation.watchPosition((pos) => {
       if (S.nav) return;
       S.here = { lat: pos.coords.latitude, lon: pos.coords.longitude, acc: pos.coords.accuracy }; showHere(S.here);
-      if (S.following && S.map) S.map.easeTo({ center: [S.here.lon, S.here.lat], duration: 400 });
+      if (S.following && !S.camGesture && S.map) S.map.easeTo({ center: [S.here.lon, S.here.lat], duration: 400 });
     }, () => {}, { enableHighAccuracy: true, maximumAge: 5000 });
   }
   async function myLocation() {
@@ -1209,7 +1257,6 @@
     if (!p) return sheet(`<h4>📍 ${esc(t('meBtn'))}</h4><p>${esc(err === 'denied' ? t('gpsDenied') : t('noGps'))}</p>`, t('meBtn'));
     S.map.flyTo({ center: [p.lon, p.lat], zoom: Math.max(S.map.getZoom(), 16), duration: 700 });
     followMe();
-    S.map.once('dragstart', () => { S.following = false; });
     const off = mapOffline(), covered = areaCovering({ lng: p.lon, lat: p.lat });
     let name = '', label = '';
     if (!off) { try { const r = await fetch(`/api/maps/reverse?lat=${p.lat}&lon=${p.lon}&lang=${encodeURIComponent(S.set.uiLang)}`, { signal: AbortSignal.timeout(6000) }); const d = await r.json(); if (r.ok) { name = d.name || ''; label = d.label || ''; } } catch {} }
@@ -1346,6 +1393,7 @@
     el('am3d').onclick = () => { const on = S.map.getPitch() < 20; S.map.easeTo({ pitch: on ? 60 : 0, bearing: on ? S.map.getBearing() || -20 : 0, zoom: on ? Math.max(S.map.getZoom(), 16) : S.map.getZoom(), duration: 700 }); el('am3d').setAttribute('aria-pressed', String(on)); };
     el('amOff').onclick = offlineSheet; el('amSet').onclick = settingsSheet; el('amFull').onclick = () => toggleFull();
     el('amEnd').onclick = endNav;
+    el('amRecenter').onclick = recenter; el('amOverview').onclick = viewFullRoute;
     el('amMute').onclick = () => { S.set.voice = !S.set.voice; saveSettings(); el('amMute').textContent = S.set.voice ? '🔊' : '🔇'; el('amMute').setAttribute('aria-label', S.set.voice ? t('mute') : t('unmute')); if (!S.set.voice) stopVoice(); };
     const Rec = window.SpeechRecognition || window.webkitSpeechRecognition, mic = el('amMic');
     if (!Rec) mic.hidden = true;

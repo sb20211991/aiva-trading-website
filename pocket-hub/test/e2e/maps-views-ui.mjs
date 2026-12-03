@@ -3,7 +3,7 @@
    Usage: node test/e2e/maps-views-ui.mjs <url serving pocket-hub/public>   (PW_DIR = folder with playwright installed) */
 import { createRequire } from 'node:module';
 const require = createRequire(process.env.PW_DIR + '/');
-const { chromium } = require('playwright');
+const { chromium } = require("playwright");
 const BASE = process.argv[2].replace(/\/$/, '');
 const SHOTS = process.env.SHOTS || '';
 const results = [];
@@ -14,9 +14,9 @@ const FAKE_ENGINE = `(() => {
   class Map extends Evented {
     constructor(o) { super(); this.style = o.style; this.c = { lng: o.center[0], lat: o.center[1] }; this.z = o.zoom; this.p = 0; this.b = 0; this.camera = []; this.terrain = null; this.sky = null; this.extra = {};
       const c = document.createElement('canvas'); o.container.append(c); this.canvas = c; setTimeout(() => { this.fire('style.load'); this.fire('load'); }, 30); }
-    addControl() {} getCanvas() { return this.canvas; } resize() {} remove() {}
+    addControl() {} getCanvas() { return this.canvas; } getCanvasContainer() { return this.canvas; } resize() {} remove() {}
     getCenter() { return this.c; } getZoom() { return this.z; } getPitch() { return this.p; } getBearing() { return this.b; }
-    easeTo(o) { this.camera.push(o); if (o.pitch != null) this.p = o.pitch; if (o.bearing != null) this.b = o.bearing; if (o.zoom != null) this.z = o.zoom; } flyTo(o) { this.easeTo(o); } jumpTo(o) { this.easeTo(o); } fitBounds() {}
+    easeTo(o) { this.camera.push(o); if (o.pitch != null) this.p = o.pitch; if (o.bearing != null) this.b = o.bearing; if (o.zoom != null) this.z = o.zoom; } flyTo(o) { this.easeTo(o); } jumpTo(o) { this.easeTo(o); } fitBounds(b, o) { this.camera.push({ fit: true, ...o }); }
     setStyle(s) { this.style = s; setTimeout(() => this.fire('style.load'), 20); }
     getStyle() { return this.style; }
     addSource(id, s) { this.extra[id] = s; } getSource(id) { return this.extra[id] || this.style.sources[id] ? { setData() {} } : undefined; }
@@ -41,7 +41,7 @@ const STYLE = (dark) => ({
 });
 const ESRI = { imagery: { provider: 'esri', name: 'Esri World Imagery', tiles: ['https://ibasemaps-api.arcgis.com/x/{z}/{y}/{x}?token=t'], tileSize: 256, maxzoom: 19, attribution: 'Imagery: Esri' }, streetLevel: null, photorealistic: null };
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
 const run = async (config, name) => {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark', geolocation: { latitude: 51.5072, longitude: -0.1276 }, permissions: ['geolocation'], locale: 'en-GB', isMobile: true, hasTouch: true, serviceWorkers: 'block' });
   const page = await ctx.newPage();
@@ -62,7 +62,7 @@ const run = async (config, name) => {
   await page.waitForFunction(() => document.getElementById('maps')?.dataset.mapReady === '1', null, { timeout: 20000 });
   return { ctx, page, errors };
 };
-const S = (page, f) => page.evaluate(f);
+const S = (page, f, arg) => page.evaluate(f, arg);
 try {
   /* 1. Without licences: light by default even with the phone in dark mode; From/To visible on the main screen */
   let { ctx, page, errors } = await run({ imagery: null, streetLevel: null, photorealistic: null });
@@ -145,6 +145,27 @@ try {
   const nav = await S(page, () => ({ hidden: getComputedStyle(document.querySelector('.am-top')).display === 'none', pitch: AivaMaps._state.map.getPitch() }));
   log('navigation: full-screen 3D driver view (65°), route bar out of the way', nav.hidden && nav.pitch === 65, nav);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/5-nav.png` });
+  /* 4b. Manual camera during navigation: a gesture pauses GPS follow, GPS keeps updating the banner, Recenter resumes,
+     View full route shows the whole route. Same code path online and offline (the camera never touches the network). */
+  await page.waitForTimeout(200);
+  const cam0 = await S(page, () => ({ follow: AivaMaps._state.camFollow, rc: document.getElementById('amRecenter').hidden, ov: document.getElementById('amOverview').hidden }));
+  log('navigation starts following GPS; View full route shown, Recenter hidden', cam0.follow === true && cam0.rc === true && cam0.ov === false, cam0);
+  const gestures = [];
+  for (const ev of ['zoomstart', 'dragstart', 'rotatestart', 'pitchstart']) {
+    const r = await S(page, (ev) => { const st = AivaMaps._state, m = st.map; st.camFollow = true; m.fire(ev, { originalEvent: new Event('touchmove') });
+      const n = m.camera.length, dist = document.getElementById('amDist').textContent; AivaMaps._simulate(30); return new Promise((res) => setTimeout(() => res({ ev, follow: st.camFollow, moved: m.camera.length - n, rc: !document.getElementById('amRecenter').hidden, banner: dist !== document.getElementById('amDist').textContent || !!document.getElementById('amEta').textContent }), 250)); }, ev);
+    await S(page, () => AivaMaps._simulate(1)); gestures.push(r);
+  }
+  log('pinch-zoom, drag, rotate and tilt each pause GPS follow; GPS never moves the camera afterwards; banner keeps updating', gestures.every((g) => !g.follow && g.moved === 0 && g.rc && g.banner), gestures);
+  const code = await S(page, () => { const st = AivaMaps._state; st.camFollow = true; st.map.fire('movestart', {}); return st.camFollow; });
+  log('Aiva’s own camera moves (no gesture) do not pause follow', code === true, { code });
+  const ov = await S(page, () => { const m = AivaMaps._state.map; document.getElementById('amOverview').click(); const last = m.camera[m.camera.length - 1]; return { fit: !!last.fit, follow: AivaMaps._state.camFollow, rc: !document.getElementById('amRecenter').hidden, nav: !!AivaMaps._state.nav }; });
+  log('View full route fits the whole route, keeps navigating, offers Recenter', ov.fit && ov.follow === false && ov.rc && ov.nav, ov);
+  const rc = await S(page, () => { const m = AivaMaps._state.map, n = m.camera.length; document.getElementById('amRecenter').click(); return { follow: AivaMaps._state.camFollow, moved: m.camera.length > n, hidden: document.getElementById('amRecenter').hidden }; });
+  log('Recenter resumes GPS follow and hides itself', rc.follow && rc.moved && rc.hidden, rc);
+  const resumed = await S(page, () => { const m = AivaMaps._state.map, n = m.camera.length; AivaMaps._simulate(30); return new Promise((res) => setTimeout(() => res({ moved: m.camera.length - n }), 250)); });
+  await S(page, () => AivaMaps._simulate(1));
+  log('after Recenter, GPS drives the camera again', resumed.moved > 0, resumed);
   await S(page, () => AivaMaps._endNav());
   const after = await S(page, () => ({ shown: getComputedStyle(document.querySelector('.am-top')).display !== 'none', pitch: AivaMaps._state.map.getPitch() }));
   log('ending navigation brings the route bar back', after.shown && after.pitch === 62, after);
