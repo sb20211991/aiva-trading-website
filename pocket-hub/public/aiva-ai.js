@@ -6,6 +6,8 @@
   'use strict';
   if (window.AivaAI || !window.fetch || !window.ReadableStream) return;
   var API = '/api/aiva-ai';
+  var ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-app-ai-chat-v1';
   var TEAM_EMAIL = 'Aivatradingltd2026@gmail.com';
   var WELCOME = "Hello, I'm **Aiva AI**, your assistant in the Aiva app. Ask me anything: how to book flights and hotels, translate, use offline maps, get an eSIM, check weather or currencies, or stay safe abroad. I reply in your language.";
@@ -101,7 +103,7 @@
   panel.setAttribute('aria-hidden', 'true');
   panel.innerHTML =
     '<div class="aai-head"><span class="aai-orb">' + ICON.spark + '</span>' +
-    '<div class="aai-title"><strong>Aiva AI</strong><span class="aai-status">Online now</span></div>' +
+    '<div class="aai-title"><strong>Aiva AI</strong><span class="aai-status">Checking…</span></div>' +
     '<button type="button" class="aai-icon aai-new" title="New chat" aria-label="Start a new chat">' + ICON.reset + '</button>' +
     '<button type="button" class="aai-icon aai-mail" title="Email our team" aria-label="Email our team">' + ICON.mail + '</button>' +
     '<button type="button" class="aai-icon aai-sizer" title="Window size and text size" aria-label="Change window size and text size" aria-haspopup="true" aria-expanded="false">' + ICON.size + '</button>' +
@@ -117,6 +119,7 @@
     '<div class="aai-foot"><form class="aai-form" novalidate>' +
     '<label class="aai-sr" for="aai-input">Message Aiva AI</label>' +
     '<textarea id="aai-input" class="aai-input" rows="1" maxlength="2000" placeholder="Ask anything, in any language…" autocomplete="off"></textarea>' +
+    '<button type="button" class="aai-mic" aria-label="Speak your message" title="Speak your message" hidden>' + ICON_MIC + '</button>' +
     '<button type="submit" class="aai-send" aria-label="Send message" disabled>' + ICON.send + '</button></form>' +
     '<p class="aai-note">Aiva AI can make mistakes; check important details. In an emergency call the local emergency number. Never share card or bank details in chat. <a href="https://aivatrading.uk/privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a></p></div>';
   root.appendChild(launch);
@@ -127,6 +130,96 @@
   var input = panel.querySelector('.aai-input');
   var sendBtn = panel.querySelector('.aai-send');
   var statusEl = panel.querySelector('.aai-status');
+
+  var topBtn = null;
+  // Availability: the green indicator shows only while the AI service has actually answered as available.
+  function setAvailability(state) {
+    online = state !== 'down';
+    root.classList.toggle('aai-offline', state === 'down');
+    root.classList.toggle('aai-ok', state === 'ok');
+    statusEl.textContent = state === 'ok' ? 'Online now' : state === 'down' ? 'Offline · email our team' : 'Checking…';
+    if (topBtn) topBtn.classList.toggle('aai-ok', state === 'ok');
+  }
+  function checkAvailability() {
+    return fetch(API, { headers: { Accept: 'application/json' }, cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : { enabled: false }; })
+      .then(function (st) { setAvailability(st && st.enabled === true ? 'ok' : 'down'); })
+      .catch(function () { setAvailability('down'); });
+  }
+  // A visible message instead of a silent failure if the window cannot open.
+  function showFailure() {
+    var t = document.createElement('div');
+    t.className = 'aai-toast'; t.setAttribute('role', 'alert');
+    t.innerHTML = 'Aiva AI could not open here. <a href="' + esc(teamLink()) + '">Email our team</a>';
+    root.appendChild(t);
+    setTimeout(function () { if (t.parentNode) t.parentNode.removeChild(t); }, 9000);
+  }
+  // Activate on touch release as well as click (some phone browsers drop the click); a short guard stops a double fire.
+  function activate(btn, fn) {
+    var last = 0;
+    function fire(e) {
+      var now = Date.now();
+      if (now - last < 600) return;
+      last = now;
+      try { fn(e); } catch (err) { showFailure(); }
+    }
+    btn.addEventListener('click', fire);
+    btn.addEventListener('pointerup', function (e) { if (e.pointerType === 'touch' || e.pointerType === 'pen') fire(e); });
+  }
+
+  // ---------- Voice: speak a question (where the browser supports it) and listen to answers ----------
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var micBtn = panel.querySelector('.aai-mic');
+  var rec = null, listening = false;
+  function speechLang() {
+    var l = lang();
+    if (l === 'en') return navigator.language && /^en/i.test(navigator.language) ? navigator.language : 'en-GB';
+    return { zh: 'zh-CN', yue: 'yue-Hant-HK', ckb: 'ckb-IQ', ku: 'ku-TR', fil: 'fil-PH' }[l] || l;
+  }
+  function voiceNote(text) { var b = botRow(render(text)); b.parentNode.classList.add('aai-error'); scrollDown(); }
+  function setMic(on) {
+    listening = on;
+    micBtn.classList.toggle('aai-listening', on);
+    micBtn.setAttribute('aria-label', on ? 'Stop listening' : 'Speak your message');
+    micBtn.setAttribute('aria-pressed', String(on));
+  }
+  if (SR && micBtn) {
+    micBtn.hidden = false;
+    micBtn.addEventListener('click', function () {
+      if (listening && rec) { try { rec.stop(); } catch (e) {} return; }
+      try {
+        rec = new SR();
+        rec.lang = speechLang(); rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+        var base = input.value ? input.value.replace(/\s+$/, '') + ' ' : '';
+        rec.onresult = function (e) {
+          var t = '';
+          for (var i = 0; i < e.results.length; i++) t += e.results[i][0].transcript;
+          input.value = base + t; grow(); sendBtn.disabled = busy ? false : !input.value.trim();
+        };
+        rec.onerror = function (e) {
+          setMic(false);
+          if (e.error === 'not-allowed' || e.error === 'service-not-allowed') voiceNote('The microphone is blocked for this site. Allow it in your browser settings, or type your question.');
+          else if (e.error === 'language-not-supported') voiceNote('Voice input is not available in this language on your device. Please type your question.');
+          else if (e.error !== 'aborted' && e.error !== 'no-speech') voiceNote('Voice input did not work just now. Please type your question.');
+        };
+        rec.onend = function () { setMic(false); input.focus(); };
+        rec.start(); setMic(true);
+      } catch (err) { setMic(false); voiceNote('Voice input is not available on this device. Please type your question.'); }
+    });
+  }
+  function plain(t) { return String(t).replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`#>]/g, '').replace(/\s+/g, ' ').trim(); }
+  function stopSpeaking() { try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} var on = log.querySelectorAll('.aai-speak.aai-on'); for (var i = 0; i < on.length; i++) { on[i].classList.remove('aai-on'); on[i].lastChild.textContent = 'Listen'; } }
+  function speak(text, btn) {
+    if (btn.classList.contains('aai-on')) { stopSpeaking(); return; }
+    stopSpeaking();
+    try {
+      var u = new SpeechSynthesisUtterance(plain(text));
+      u.lang = speechLang();
+      u.onend = u.onerror = function () { btn.classList.remove('aai-on'); btn.lastChild.textContent = 'Listen'; };
+      btn.classList.add('aai-on'); btn.lastChild.textContent = 'Stop';
+      window.speechSynthesis.speak(u);
+    } catch (e) { btn.classList.remove('aai-on'); }
+  }
 
   function scrollDown() { log.scrollTop = log.scrollHeight; }
   function botRow(html, extraCls) {
@@ -152,6 +245,12 @@
       try { navigator.clipboard.writeText(text).then(function () { copy.lastChild.textContent = 'Copied'; setTimeout(function () { copy.lastChild.textContent = 'Copy'; }, 1500); }); } catch (e) {}
     });
     row.appendChild(copy);
+    if (window.speechSynthesis && window.SpeechSynthesisUtterance) {
+      var say = el('button', 'aai-speak', ICON_SPEAK + '<span>Listen</span>');
+      say.type = 'button';
+      say.addEventListener('click', function () { speak(text, say); });
+      row.appendChild(say);
+    }
     if (canRegenerate) {
       var again = el('button', 'aai-again', ICON.again + '<span>Regenerate</span>');
       again.type = 'button';
@@ -281,6 +380,7 @@
       actionsRow(text, true);
       clearOldRegenerate();
       ok = true;
+      if (!root.classList.contains('aai-ok')) setAvailability('ok');
     } else if (result.error === 'stopped') {
       bubble.parentNode.remove();
     } else {
@@ -289,7 +389,7 @@
       bubble.innerHTML = render(ERRORS[kind]) + '<p><a href="' + esc(teamLink()) + '">Email our team</a> · <a href="#" class="aai-retry">Try again</a></p>';
       var retry = bubble.querySelector('.aai-retry');
       retry.addEventListener('click', function (e) { e.preventDefault(); bubble.parentNode.remove(); run(); });
-      if (kind === 'unavailable') { online = false; root.classList.add('aai-offline'); statusEl.textContent = 'Offline · email our team'; }
+      if (kind === 'unavailable' || kind === 'network') setAvailability('down');
     }
     setBusy(false);
     scrollDown();
@@ -332,8 +432,11 @@
     grow();
     setTimeout(function () { if (window.matchMedia('(min-width:561px)').matches) input.focus(); else panel.querySelector('.aai-close').focus(); scrollDown(); }, 60);
     lockScroll();
+    checkAvailability();
   }
   function close() {
+    stopSpeaking();
+    if (listening && rec) { try { rec.stop(); } catch (e) {} }
     root.classList.remove('aai-open');
     launch.setAttribute('aria-expanded', 'false');
     if (topBtn) topBtn.setAttribute('aria-expanded', 'false');
@@ -433,7 +536,7 @@
   });
   applyView();
 
-  launch.addEventListener('click', open);
+  activate(launch, open);
   panel.querySelector('.aai-close').addEventListener('click', close);
   panel.querySelector('.aai-new').addEventListener('click', function () {
     if (controller) controller.abort();
@@ -473,7 +576,6 @@
   }
 
   // Small gold "A" icon (like the app icon) at the top of every screen, beside the "Aiva Pocket Hub" badge.
-  var topBtn = null;
   function mountTop() {
     var top = document.querySelector('.main > .top') || document.querySelector('.top');
     if (!top) return;
@@ -491,29 +593,34 @@
     var pill = top.querySelector(':scope > .pill');
     if (pill) { top.insertBefore(wrap, pill); wrap.appendChild(pill); } else top.appendChild(wrap);
     wrap.appendChild(topBtn);
-    topBtn.addEventListener('click', function () { if (root.classList.contains('aai-open')) close(); else open(); });
+    activate(topBtn, function () { if (root.classList.contains('aai-open')) close(); else open(); });
     root.classList.add('aai-has-top');
     // Keep it at the top while scrolling: once the header scrolls away, the icon is pinned to the top-right corner.
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) {
-        topBtn.classList.toggle('aai-pinned', !entries[0].isIntersecting);
-      }, { threshold: 0 }).observe(top);
+    // Pinned as soon as the icon's own place has scrolled off the top (measured from the icon, not the whole header).
+    var offset = 0, tick = false;
+    function pinCheck() {
+      tick = false;
+      var hr = top.getBoundingClientRect();
+      if (!topBtn.classList.contains('aai-pinned')) offset = topBtn.getBoundingClientRect().top - hr.top;
+      topBtn.classList.toggle('aai-pinned', hr.top + offset < -8);
     }
+    function schedulePin() { if (!tick) { tick = true; (window.requestAnimationFrame || setTimeout)(pinCheck); } }
+    window.addEventListener('scroll', schedulePin, { passive: true });
+    window.addEventListener('resize', schedulePin);
+    pinCheck();
   }
 
   function mount() {
     if (!document.querySelector('link[href^="aiva-ai.css"]')) {
       var css = document.createElement('link');
-      css.rel = 'stylesheet'; css.href = 'aiva-ai.css?v=2';
+      css.rel = 'stylesheet'; css.href = 'aiva-ai.css?v=3';
       document.head.appendChild(css);
     }
     document.body.appendChild(root);
     mountTop();
     placeLauncher();
     window.addEventListener('resize', placeLauncher, { passive: true });
-    fetch(API, { headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (s) {
-      if (s && s.enabled === false) { online = false; root.classList.add('aai-offline'); statusEl.textContent = 'Offline · email our team'; }
-    }).catch(function () {});
+    checkAvailability();
     if (/[?&#]aiva-ai(=|&|$)/.test(location.search + location.hash)) open();
   }
   window.AivaAI = { open: open, close: close, size: function (k) { if (SIZES[k]) { view.size = k; saveView(); applyView(); } }, ask: function (t) { open(); ask(t); } };
