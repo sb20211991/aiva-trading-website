@@ -299,6 +299,7 @@
     lastFocus = document.activeElement;
     root.classList.add('aai-open');
     launch.setAttribute('aria-expanded', 'true');
+    if (topBtn) topBtn.setAttribute('aria-expanded', 'true');
     panel.setAttribute('aria-hidden', 'false');
     if (!log.childNodes.length) drawAll();
     grow();
@@ -308,10 +309,11 @@
   function close() {
     root.classList.remove('aai-open');
     launch.setAttribute('aria-expanded', 'false');
+    if (topBtn) topBtn.setAttribute('aria-expanded', 'false');
     panel.setAttribute('aria-hidden', 'true');
     document.documentElement.style.overflow = '';
     hideMenu();
-    (lastFocus && lastFocus.focus ? lastFocus : launch).focus();
+    (lastFocus && lastFocus.focus ? lastFocus : (topBtn || launch)).focus();
   }
 
   // ---------- Window size, drag-resize and text zoom ----------
@@ -437,8 +439,33 @@
     root.classList.toggle('aai-raised', !!(bar && getComputedStyle(bar).display !== 'none'));
   }
 
+  // Small app-style icon in the page header, beside Contact and the language button, so visitors see it straight away.
+  var topBtn = null;
+  function mountTop() {
+    var header = document.querySelector('body > header, header');
+    if (!header) return;
+    var lang = header.querySelector('.aiva-language');
+    var anchor = header.querySelector('a.button.small');
+    topBtn = document.createElement('button');
+    topBtn.type = 'button';
+    topBtn.className = 'aai-top';
+    topBtn.title = 'Ask Aiva AI';
+    topBtn.setAttribute('aria-haspopup', 'dialog');
+    topBtn.setAttribute('aria-expanded', 'false');
+    topBtn.setAttribute('aria-label', 'Ask Aiva AI');
+    topBtn.setAttribute('translate', 'no');
+    topBtn.innerHTML = '<span class="aai-top-mark" aria-hidden="true">A</span><span class="aai-top-dot" aria-hidden="true"></span>';
+    // Sit right after the language button (or Contact), without changing either of them.
+    var after = lang || anchor;
+    if (after && after.parentNode === header) header.insertBefore(topBtn, after.nextSibling);
+    else header.appendChild(topBtn);
+    topBtn.addEventListener('click', function () { if (root.classList.contains('aai-open')) close(); else open(); });
+    root.classList.add('aai-has-top');
+  }
+
   function mount() {
     document.body.appendChild(root);
+    mountTop();
     placeLauncher();
     window.addEventListener('resize', placeLauncher, { passive: true });
     fetch(API, { headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (s) {
