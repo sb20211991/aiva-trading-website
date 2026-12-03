@@ -85,8 +85,9 @@
   // ---------- UI ----------
   var root = el('div', 'aai-root');
   root.setAttribute('data-aiva-ai', '');
-  var launch = el('button', 'aai-launch', '<span class="aai-orb">' + ICON.spark + '</span><span class="aai-dot" aria-hidden="true"></span><span>Ask Aiva AI</span>');
+  var launch = el('button', 'aai-launch', '<span class="aai-mark" aria-hidden="true">A</span><span class="aai-dot" aria-hidden="true"></span><span class="aai-sr">Ask Aiva AI</span>');
   launch.type = 'button';
+  launch.title = 'Ask Aiva AI';
   launch.setAttribute('aria-haspopup', 'dialog');
   launch.setAttribute('aria-expanded', 'false');
   var panel = el('section', 'aai-panel');

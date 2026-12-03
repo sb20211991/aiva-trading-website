@@ -2,13 +2,12 @@
 .aai-root{--aai-ink:#102e29;--aai-ink2:#183b31;--aai-gold:#c09649;--aai-gold2:#e5cc99;--aai-paper:#f7f5ee;--aai-line:#e1dccd;--aai-muted:#5d6b63;
   font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--aai-ink);-webkit-font-smoothing:antialiased}
 .aai-root *,.aai-root *::before,.aai-root *::after{box-sizing:border-box}
-.aai-launch{position:fixed;right:22px;bottom:22px;z-index:2147481000;display:flex;align-items:center;gap:10px;height:56px;padding:0 20px 0 8px;border:0;border-radius:999px;
-  background:var(--aai-ink);color:#fff;font:600 15px/1 inherit;border:1.5px solid rgba(229,204,153,.7);font-family:inherit;cursor:pointer;box-shadow:0 10px 30px rgba(16,46,41,.32),0 2px 6px rgba(16,46,41,.2);transition:transform .18s,box-shadow .18s,opacity .2s}
-.aai-launch:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(16,46,41,.38)}
+.aai-launch{position:fixed;right:22px;bottom:22px;z-index:2147481000;display:grid;place-items:center;width:56px;height:56px;padding:0;border-radius:16px;
+  background:linear-gradient(145deg,#ecd29b,var(--aai-gold) 70%);color:var(--aai-ink);border:2px solid var(--aai-ink);font-family:inherit;cursor:pointer;box-shadow:0 10px 26px rgba(16,46,41,.32),0 2px 6px rgba(16,46,41,.2);transition:transform .18s,box-shadow .18s,opacity .2s}
+.aai-launch:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(16,46,41,.38)}
 .aai-launch:focus-visible{outline:3px solid var(--aai-gold);outline-offset:3px}
-.aai-launch .aai-orb{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#f3dfae,var(--aai-gold) 60%,#8a6a2e);color:var(--aai-ink);flex:none}
-.aai-launch .aai-orb svg{width:22px;height:22px}
-.aai-launch .aai-dot{position:absolute;top:8px;left:38px;width:11px;height:11px;border-radius:50%;background:#3ccf8e;border:2px solid var(--aai-ink)}
+.aai-launch .aai-mark{font:800 28px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.02em}
+.aai-launch .aai-dot{position:absolute;top:-4px;right:-4px;width:14px;height:14px;border-radius:50%;background:#3ccf8e;border:2.5px solid #fff}
 .aai-root.aai-raised .aai-launch{bottom:calc(92px + env(safe-area-inset-bottom))}
 .aai-root.aai-open .aai-launch{opacity:0;pointer-events:none;transform:scale(.9)}
 .aai-panel{position:fixed;right:22px;bottom:22px;z-index:2147481001;width:min(var(--aai-w,380px),calc(100vw - 32px));height:min(var(--aai-h,540px),calc(100vh - 44px));min-width:300px;min-height:360px;display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;
@@ -94,8 +93,8 @@
 .aai-zoom button:disabled{opacity:.4;cursor:default}
 .aai-zoom output{min-width:46px;text-align:center;font:600 13px/1 inherit;font-family:inherit;color:var(--aai-muted)}
 @media (max-width:560px){
-  .aai-launch{right:14px;bottom:14px;height:52px;padding:0 16px 0 6px;font-size:14px}
-  .aai-launch .aai-dot{left:34px}
+  .aai-launch{right:14px;bottom:14px;width:50px;height:50px;border-radius:14px}
+  .aai-launch .aai-mark{font-size:25px}
   /* Phones: a bottom sheet that leaves the page visible; customers can drag it taller or shorter. */
   /* Phones: a compact window in the bottom-right corner; customers can drag it taller or pick a bigger size. */
   .aai-panel{left:auto;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));top:auto;width:min(340px,calc(100vw - 20px));min-width:0;min-height:0;height:var(--aai-mh,52vh);max-height:calc(100dvh - 20px);border-radius:18px;border:1px solid rgba(16,46,41,.1);box-shadow:0 14px 44px rgba(16,46,41,.3)}
