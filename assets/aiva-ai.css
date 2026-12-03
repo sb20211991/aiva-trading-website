@@ -97,9 +97,11 @@
   .aai-launch{right:14px;bottom:14px;height:52px;padding:0 16px 0 6px;font-size:14px}
   .aai-launch .aai-dot{left:34px}
   /* Phones: a bottom sheet that leaves the page visible; customers can drag it taller or shorter. */
-  .aai-panel{left:0;right:0;bottom:0;top:auto;width:100%;min-width:0;min-height:0;height:var(--aai-mh,62vh);max-height:100dvh;border-radius:20px 20px 0 0;border:0;box-shadow:0 -12px 40px rgba(16,46,41,.28)}
-  .aai-root.aai-size-s{--aai-mh:45vh}.aai-root.aai-size-m{--aai-mh:62vh}.aai-root.aai-size-l{--aai-mh:85vh}
-  .aai-root.aai-size-full .aai-panel{top:0;height:100dvh;border-radius:0}
+  /* Phones: a compact window in the bottom-right corner; customers can drag it taller or pick a bigger size. */
+  .aai-panel{left:auto;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));top:auto;width:min(340px,calc(100vw - 20px));min-width:0;min-height:0;height:var(--aai-mh,52vh);max-height:calc(100dvh - 20px);border-radius:18px;border:1px solid rgba(16,46,41,.1);box-shadow:0 14px 44px rgba(16,46,41,.3)}
+  .aai-root.aai-size-s{--aai-mh:52vh}.aai-root.aai-size-m .aai-panel,.aai-root.aai-size-l .aai-panel,.aai-root.aai-size-custom .aai-panel{width:calc(100vw - 20px)}.aai-root.aai-size-m{--aai-mh:65vh}.aai-root.aai-size-l{--aai-mh:85vh}
+  .aai-root.aai-size-full .aai-panel{right:0;bottom:0}
+  .aai-root.aai-size-full .aai-panel{top:0;left:0;width:100%;height:100dvh;max-height:none;border-radius:0;border:0}
   .aai-grip{display:none}
   .aai-bar{display:block;position:absolute;z-index:3;top:0;left:0;right:0;height:16px;cursor:ns-resize;touch-action:none;border:0;background:transparent;padding:0}
   .aai-bar::before{content:"";position:absolute;top:6px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:4px;background:rgba(255,255,255,.55)}

@@ -22,14 +22,14 @@
     again: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
   };
 
-  var PREFS = 'aiva-ai-view-v1';
+  var PREFS = 'aiva-ai-view-v2';
   var SIZES = { s: 'Small', m: 'Medium', l: 'Large', full: 'Full screen' };
   var ZOOMS = [0.9, 1, 1.15, 1.3, 1.5];
   var view = loadView();
   function loadView() {
-    var v = { size: 'm', zoom: 1, w: 0, h: 0, mh: 0 };
+    var v = { size: 's', zoom: 1, w: 0, h: 0, mh: 0 };
     try { var o = JSON.parse(localStorage.getItem(PREFS) || '{}'); for (var k in v) if (o[k] != null) v[k] = o[k]; } catch (e) {}
-    if (!SIZES[v.size] && v.size !== 'custom') v.size = 'm';
+    if (!SIZES[v.size] && v.size !== 'custom') v.size = 's';
     if (ZOOMS.indexOf(v.zoom) < 0) v.zoom = 1;
     return v;
   }
