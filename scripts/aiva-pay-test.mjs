@@ -56,7 +56,16 @@ globalThis.fetch = async (input, init = {}) => {
     return json({ errors: [{ code: 'NOT_FOUND' }] }, 404);
   }
   if (url.startsWith('https://api.stripe.com/')) {
-    assert.match(init.headers.Authorization, /^Bearer sk_test_/, 'Stripe test key only');
+    assert.match(init.headers.Authorization, /^Bearer sk_(test|live)_/);
+    if (url.endsWith('/v1/account')) return json({ charges_enabled: true, payouts_enabled: true, country: 'GB',
+      capabilities: { card_payments: 'active', alipay_payments: 'active', wechat_pay_payments: 'active', klarna_payments: 'pending', pay_by_bank_payments: 'active' } });
+    if (url.includes('/v1/webhook_endpoints')) {
+      if (init.method === 'POST') { const p = new URLSearchParams(init.body); assert.equal(p.get('url'), base + '/api/stripe-pay-webhook'); state.hooks = (state.hooks || 0) + 1; return json({ id: 'we_' + state.hooks, secret: 'whsec_live_' + state.hooks }); }
+      if (init.method === 'DELETE') { state.deleted = (state.deleted || 0) + 1; return json({ deleted: true }); }
+      return json({ data: state.hooks ? [{ id: 'we_' + state.hooks, url: base + '/api/stripe-pay-webhook' }] : [] });
+    }
+    if (url.endsWith('/v1/refunds')) { const p = new URLSearchParams(init.body); state.stripeRefunded = (state.stripeRefunded || 0) + Number(p.get('amount')); return json({ id: 're_' + (++seq), status: 'succeeded', charge: 'ch_live_1' }); }
+    if (url.includes('/v1/charges/')) return json({ id: 'ch_live_1', amount_refunded: state.stripeRefunded });
     if (url.endsWith('/v1/checkout/sessions') && init.method === 'POST') {
       const p = new URLSearchParams(init.body);
       assert.equal(p.get('mode'), 'payment');
@@ -70,6 +79,13 @@ globalThis.fetch = async (input, init = {}) => {
     }
     const m = url.match(/\/v1\/checkout\/sessions\/(\w+)$/);
     if (m) return json(state.stripeSessions[m[1]]);
+  }
+  if (url.startsWith('https://api-m.paypal.com/')) {
+    if (url.endsWith('/v1/oauth2/token')) return json({ access_token: 'A21_LIVE' });
+    if (url.endsWith('/v1/notifications/webhooks') && init.method === 'POST') return json({ id: 'WH-LIVE-1', url: base + '/api/paypal-webhook' }, 201);
+    if (url.endsWith('/v1/notifications/webhooks')) return json({ webhooks: [] });
+    const rf = url.match(/\/v2\/payments\/captures\/(\w+)\/refund$/);
+    if (rf) return json({ id: 'RFLIVE' + (++seq), status: 'COMPLETED' }, 201);
   }
   if (url.startsWith('https://api-m.sandbox.paypal.com/')) {
     if (url.endsWith('/v1/oauth2/token')) return json({ access_token: 'A21_TEST' });
@@ -258,4 +274,51 @@ assert.match(env.ORDERS_DB.raw.prepare('SELECT review_reason r FROM orders WHERE
 const hist = (await call(commerce.handleAdminOrders, '/api/admin-orders?limit=200', { headers: admin })).data.orders;
 assert.deepEqual([...new Set(hist.map((o) => o.provider))].sort(), ['bitpay', 'paypal', 'square', 'stripe']);
 assert.ok(!JSON.stringify(hist).match(/\b4[0-9]{15}\b/), 'no card numbers stored');
+/* 7. Live activation from the merchant dashboard: webhooks created through the provider APIs, only active capabilities offered. */
+const live = { ASSETS: env.ASSETS, ORDERS_DB: d1(), MERCHANT_ADMIN_KEY: ADMIN, SQUARE_ACCESS_TOKEN: 'sandbox-token', SQUARE_LOCATION_ID: 'LOC_TEST', SQUARE_ENVIRONMENT: 'sandbox',
+  SQUARE_WEBHOOK_SIGNATURE_KEY: 'test-signature-key-123456', SQUARE_WEBHOOK_NOTIFICATION_URL: base + '/api/square-webhook',
+  STRIPE_LIVE_SECRET_KEY: 'sk_live_abc', PAYPAL_CLIENT_ID: 'live-id', PAYPAL_CLIENT_SECRET: 'live-secret' };
+const callL = async (handler, pathq, opts = {}) => {
+  const req = new Request(base + pathq, { method: opts.method || 'GET', headers: { ...(opts.body || opts.raw ? { 'Content-Type': 'application/json' } : {}), ...(opts.headers || {}) },
+    body: opts.raw ?? (opts.body ? JSON.stringify(opts.body) : undefined) });
+  const res = await handler(req, live, commerce.handleCreateRefund);
+  return { status: res.status, data: await res.json() };
+};
+assert.deepEqual((await callL(pay.handlePayMethods, '/api/pay-methods')).data.methods.map((m) => m.id), ['card'], 'unapproved providers stay hidden');
+let rep = (await callL(pay.handleAdminPaySetup, '/api/admin-pay-setup', { headers: admin })).data;
+assert.equal(rep.stripe.credentials, true);
+assert.equal(rep.stripe.mode, 'disabled');
+assert.deepEqual(rep.stripe.account.methods, ['card', 'alipay', 'wechat_pay', 'pay_by_bank', 'apple_pay', 'google_pay']);
+r = await callL(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers: admin, body: { provider: 'stripe', action: 'activate' } });
+assert.equal(r.status, 200, JSON.stringify(r.data));
+assert.equal(r.data.report.stripe.mode, 'live');
+r = await callL(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers: admin, body: { provider: 'stripe', action: 'activate' } });
+assert.equal(state.deleted, 1, 'reconnecting replaces the old endpoint');
+r = await callL(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers: admin, body: { provider: 'paypal', action: 'activate' } });
+assert.equal(r.status, 200, JSON.stringify(r.data));
+assert.equal(r.data.report.paypal.mode, 'live');
+assert.deepEqual((await callL(pay.handlePayMethods, '/api/pay-methods')).data.methods.map((m) => m.id), ['card', 'alipay', 'wechat_pay', 'pay_by_bank', 'paypal'], 'Klarna hidden while Stripe reports it pending');
+r = await callL(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', headers: { Origin: base }, body: { method: 'pay_by_bank', amountPence: 5000, key: key() } });
+assert.equal(r.status, 200, JSON.stringify(r.data));
+const liveOrder = r.data.orderId;
+const liveSession = Object.values(state.stripeSessions).find((x) => x.metadata.aiva_order_id === liveOrder);
+{
+  const raw = JSON.stringify({ id: 'evt_live_1', type: 'checkout.session.completed', livemode: true, data: { object: { ...liveSession, payment_status: 'paid', payment_intent: 'pi_live_1' } } });
+  const t = Math.floor(Date.now() / 1000);
+  const sig = await pay.stripeSignature('whsec_live_2', t, raw);
+  r = await callL(pay.handleStripePayWebhook, '/api/stripe-pay-webhook', { method: 'POST', raw, headers: { 'Stripe-Signature': `t=${t},v1=${sig}` } });
+  assert.equal(r.data.paid, true, 'webhook verified with the secret created by activation');
+}
+assert.equal((await callL(pay.handlePayRefund, '/api/pay-refund', { method: 'POST', body: { orderId: liveOrder } })).status, 401);
+r = await callL(pay.handlePayRefund, '/api/pay-refund', { method: 'POST', headers: admin, body: { orderId: liveOrder, amountPence: 2000 } });
+assert.equal(r.status, 200, JSON.stringify(r.data));
+r = await callL(pay.handlePayRefund, '/api/pay-refund', { method: 'POST', headers: admin, body: { orderId: liveOrder, amountPence: 3001 } });
+assert.equal(r.status, 400, 'cannot refund more than remains');
+r = await callL(pay.handlePayRefund, '/api/pay-refund', { method: 'POST', headers: admin, body: { orderId: liveOrder } });
+assert.equal(r.data.amountPence, 3000);
+let lr = live.ORDERS_DB.raw.prepare('SELECT payment_status, refunded_total FROM orders WHERE session_id=?').get(liveOrder);
+assert.deepEqual({ ...lr }, { payment_status: 'refunded', refunded_total: 5000 });
+r = await callL(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers: admin, body: { provider: 'stripe', action: 'deactivate' } });
+assert.deepEqual((await callL(pay.handlePayMethods, '/api/pay-methods')).data.methods.map((m) => m.id), ['card', 'paypal'], 'deactivation hides Stripe methods immediately');
+
 console.log(`Aiva Pay tests passed: Square, Stripe (Alipay/WeChat), PayPal, BitPay, requests, webhooks, refunds (${calls.length} mocked API calls).`);

@@ -15,7 +15,7 @@
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:18px 0}
 .kpi{background:#fff;border:1px solid #d5ddd5;border-radius:14px;padding:14px 16px}.kpi b{display:block;font-size:24px}.kpi span{color:#4b625a;font-size:13px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}.row .ap-field{margin:0;min-width:150px;flex:1}
-.row select{min-height:50px;border:1px solid #a9bbb3;border-radius:12px;padding:8px 12px;background:#fff;font-size:15px}
+.row select{min-height:50px;border:1px solid #a9bbb3;border-radius:12px;padding:8px 12px;background:#fff;font-size:15px;color:#173d33;font-weight:400;appearance:auto;-webkit-appearance:menulist}
 .tabs{display:flex;gap:8px;margin:20px 0 6px}.tabs button{border:1px solid #a9bbb3;background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}
 .tabs button[aria-selected=true]{background:#173d33;color:#fff;border-color:#173d33}
 .qr-mini{width:96px;border:1px solid #d5ddd5;border-radius:8px;padding:3px;background:#fff}.qr-mini svg{display:block;width:100%}
@@ -39,7 +39,7 @@
 <div id="app" hidden>
   <p class="small">Active payment providers right now:</p>
   <div id="providers" class="methods-state"></div>
-  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="history">Payment history</button><button role="tab" aria-selected="false" data-tab="requests">QR payment requests</button></div>
+  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="history">Payment history</button><button role="tab" aria-selected="false" data-tab="requests">QR payment requests</button><button role="tab" aria-selected="false" data-tab="providers">Payment providers</button></div>
 
   <section id="tab-history">
     <div class="kpis" id="kpis"></div>
@@ -49,8 +49,8 @@
       <label class="ap-field">Search<input id="f-q" placeholder="Reference, email, ID"></label>
       <button type="button" class="ap-btn2" id="reload">Refresh</button><button type="button" class="ap-btn2" id="csv">Export CSV</button>
     </div>
-    <div class="tbl"><table><thead><tr><th>Date</th><th>Status</th><th>Amount</th><th>Provider / method</th><th>Reference</th><th>Customer</th><th>Payment ID</th><th>Notes</th></tr></thead><tbody id="rows"></tbody></table></div>
-    <p class="small">Refunds: Square payments can be refunded in <a href="refund.html">Orders &amp; refunds</a>. Stripe, PayPal and BitPay payments are refunded in that provider’s dashboard; Stripe and PayPal refunds are recorded here automatically through verified webhooks.</p>
+    <div class="tbl"><table><thead><tr><th>Date</th><th>Status</th><th>Amount</th><th>Provider / method</th><th>Reference</th><th>Customer</th><th>Payment ID</th><th>Notes</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+    <p class="small">Refund buttons work for Square, Stripe and PayPal payments (full or partial). Cryptocurrency refunds need the customer’s wallet address, so they are made in the BitPay dashboard. Refunds made in any provider dashboard are recorded here automatically through verified webhooks.</p>
   </section>
 
   <section id="tab-requests" hidden>
@@ -65,6 +65,12 @@
       <button class="ap-pay-btn" style="width:auto;padding:0 22px" type="submit">Create QR</button>
     </form>
     <div class="tbl"><table><thead><tr><th>QR</th><th>Request</th><th>Amount</th><th>Status</th><th>Link</th><th>Actions</th></tr></thead><tbody id="req-rows"></tbody></table></div>
+  </section>
+
+  <section id="tab-providers" hidden>
+    <h2>Payment providers</h2>
+    <p class="small">After a provider approves your account and its key is saved in Cloudflare, press <b>Connect &amp; go live</b>. Aiva checks the account with the provider, creates the webhook automatically and shows only the payment methods the provider reports as active.</p>
+    <div id="prov-cards" class="kpis" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))"></div>
   </section>
 </div>
 </main>
@@ -113,12 +119,26 @@
       const i = info(o), tr = document.createElement('tr'), st = statusOf(o);
       const badge = el('span', st, 'ap-status'); badge.dataset.s = st;
       const td = (x, cls) => { const c = el('td', null, cls); if (x instanceof Node) c.append(x); else c.textContent = x ?? ''; return c; };
+      const act = el('td');
+      if (o.payment_status === 'paid' && o.payment_id && (o.provider || 'square') !== 'bitpay' && (o.provider || 'square') !== 'shopify') {
+        const rb = el('button', 'Refund', 'ap-btn2'); rb.type = 'button';
+        rb.onclick = async () => {
+          const left = (o.amount_total || 0) - (o.refunded_total || 0);
+          const v = prompt('Refund amount in £ (maximum ' + (left / 100).toFixed(2) + '):', (left / 100).toFixed(2));
+          if (!v) return;
+          if (!/^\d{1,6}(\.\d{1,2})?$/.test(v.trim())) { alert('Enter an amount like 12.50'); return; }
+          if (!confirm('Refund ' + money(Math.round(Number(v) * 100)) + ' to the customer? This cannot be undone.')) return;
+          try { await api('/api/pay-refund', { orderId: o.orderId, amountPence: Math.round(Number(v) * 100), reason: 'Customer refund' }); out.textContent = 'Refund submitted.'; out.removeAttribute('data-kind'); loadHistory(); }
+          catch (e) { out.textContent = e.message; out.dataset.kind = 'error'; }
+        };
+        act.append(rb);
+      }
       tr.append(td(when(o.paid_at || o.created_at)), td(badge), td(money(o.amount_total) + (o.refunded_total ? ' (−' + money(o.refunded_total) + ')' : '')),
         td((o.provider || 'square') + ' · ' + i.method + (o.mode === 'test' || o.test_order ? ' · TEST' : '')), td(i.kind + (i.reference ? ': ' + i.reference : '')),
-        td([o.customer_name, o.customer_email].filter(Boolean).join(' · ')), td(o.payment_id || o.orderId, 'mono'), td(o.review_reason || ''));
+        td([o.customer_name, o.customer_email].filter(Boolean).join(' · ')), td(o.payment_id || o.orderId, 'mono'), td(o.review_reason || ''), act);
       tb.append(tr);
     }
-    if (!list.length) { const tr = document.createElement('tr'); const c = el('td', 'No payments match.'); c.colSpan = 8; tr.append(c); tb.append(tr); }
+    if (!list.length) { const tr = document.createElement('tr'); const c = el('td', 'No payments match.'); c.colSpan = 9; tr.append(c); tb.append(tr); }
   }
   async function loadHistory() {
     const d = await api('/api/admin-orders?limit=200');
@@ -169,8 +189,39 @@
   };
   document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => {
     document.querySelectorAll('.tabs button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
-    $('#tab-history').hidden = b.dataset.tab !== 'history'; $('#tab-requests').hidden = b.dataset.tab !== 'requests';
+    for (const t of ['history', 'requests', 'providers']) $('#tab-' + t).hidden = b.dataset.tab !== t;
+    if (b.dataset.tab === 'providers') loadSetup();
   }));
+  const MODE = { live: 'LIVE', test: 'TEST', disabled: 'Not active' };
+  function card(title, mode, lines, buttons) {
+    const d = el('div', null, 'kpi');
+    const h = el('b', title); h.style.fontSize = '19px';
+    const m = el('span', MODE[mode] || mode, 'ap-status'); m.dataset.s = mode === 'live' ? 'paid' : mode === 'test' ? 'pending' : 'failed';
+    d.append(h, m);
+    for (const l of lines) d.append(el('div', l, 'small'));
+    const row = el('div'); row.style.marginTop = '10px'; for (const b of buttons) row.append(b); d.append(row);
+    return d;
+  }
+  const btn = (t, f) => { const b = el('button', t, 'ap-btn2'); b.type = 'button'; b.style.margin = '3px'; b.onclick = f; return b; };
+  async function act(body) {
+    out.textContent = 'Contacting ' + body.provider + '…'; out.removeAttribute('data-kind');
+    try { const d = await api('/api/admin-pay-setup', body); out.textContent = 'Done: ' + body.provider + ' ' + body.action + (d.methods ? ' — active methods: ' + d.methods.join(', ') : '') + '.'; renderSetup(d.report); loadProviders(); }
+    catch (e) { out.textContent = e.message; out.dataset.kind = 'error'; loadSetup(); }
+  }
+  function renderSetup(r) {
+    const yesno = (v) => v ? '✓' : '✗';
+    const c = $('#prov-cards'); c.replaceChildren(
+      card('Square', r.square.mode, ['Cards (Visa, Mastercard, Amex), Apple Pay, Google Pay', 'Credentials ' + yesno(r.square.credentials), 'Clearpay via Square: ' + (r.square.clearpay ? 'on' : 'off')],
+        [btn(r.square.clearpay ? 'Turn Clearpay off' : 'Turn Clearpay on', () => { if (r.square.clearpay || confirm('Only turn this on if Square Dashboard → Settings → Payments shows Clearpay as enabled for your account. Continue?')) act({ provider: 'square', action: 'clearpay', enabled: !r.square.clearpay }); })]),
+      card('Stripe', r.stripe.mode, ['Alipay, WeChat Pay, Klarna, Clearpay, Pay by Bank (+ cards)', 'Live key ' + yesno(r.stripe.credentials) + ' · webhook ' + yesno(r.stripe.webhook),
+        r.stripe.account ? (r.stripe.account.ok ? 'Charges ' + (r.stripe.account.chargesEnabled ? 'enabled' : 'NOT enabled yet') + ' · active: ' + (r.stripe.account.methods.join(', ') || 'none') + (r.stripe.account.pending.length ? ' · awaiting Stripe: ' + r.stripe.account.pending.join(', ') : '') : r.stripe.account.error) : 'Waiting for STRIPE_LIVE_SECRET_KEY'],
+        r.stripe.credentials ? [btn(r.stripe.mode === 'live' ? 'Reconnect / refresh methods' : 'Connect & go live', () => act({ provider: 'stripe', action: 'activate' })), ...(r.stripe.mode === 'live' ? [btn('Turn off', () => act({ provider: 'stripe', action: 'deactivate' }))] : [])] : []),
+      card('PayPal', r.paypal.mode, ['PayPal wallet', 'Live app credentials ' + yesno(r.paypal.credentials) + ' · webhook ' + yesno(r.paypal.webhook)],
+        r.paypal.credentials ? [btn(r.paypal.mode === 'live' ? 'Reconnect' : 'Connect & go live', () => act({ provider: 'paypal', action: 'activate' })), ...(r.paypal.mode === 'live' ? [btn('Turn off', () => act({ provider: 'paypal', action: 'deactivate' }))] : [])] : []),
+      card('BitPay (crypto)', r.bitpay.mode, [r.bitpay.currencies.join(', ') + ' · GBP settlement', 'POS token ' + yesno(r.bitpay.credentials), 'Notifications go to ' + r.webhookUrls.bitpay],
+        r.bitpay.credentials ? [btn(r.bitpay.mode === 'live' ? 'Re-check' : 'Check & go live', () => act({ provider: 'bitpay', action: 'activate' })), ...(r.bitpay.mode === 'live' ? [btn('Turn off', () => act({ provider: 'bitpay', action: 'deactivate' }))] : [])] : []));
+  }
+  async function loadSetup() { try { renderSetup(await api('/api/admin-pay-setup')); } catch (e) { out.textContent = e.message; out.dataset.kind = 'error'; } }
   $('#req-form').addEventListener('submit', async (e) => {
     e.preventDefault();
     const a = $('#r-amount').value.replace(/[£,\s]/g, '');
