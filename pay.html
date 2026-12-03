@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB" data-aiva-pay="pay">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aiva Pay — secure payment | Aiva Trading Limited</title>
+<meta name="description" content="Pay Aiva Trading Limited securely by card, Apple Pay, Google Pay and other activated payment methods. Scan the Aiva Pay QR code or open aivatrading.uk/pay.">
+<link rel="canonical" href="https://aivatrading.uk/pay">
+<meta property="og:title" content="Aiva Pay — pay Aiva Trading Limited securely"><meta property="og:description" content="One secure checkout for every activated payment method."><meta property="og:url" content="https://aivatrading.uk/pay"><meta property="og:image" content="https://aivatrading.uk/assets/aiva-pay-qr.png">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/style.css?v=trade-10"><link rel="stylesheet" href="assets/premium.css?v=2"><link rel="stylesheet" href="assets/signature.css?v=3"><link rel="stylesheet" href="assets/upgrade-v19.css"><link rel="stylesheet" href="assets/aiva-pay.css?v=1"><link rel="stylesheet" href="assets/language-switcher.css?v=tx50-2"><script>try{var l=localStorage.getItem('aiva-translate-lang');if(l?l!=='en':/[?&]lang=(?!en\b)\w/.test(location.search)||!/^en\b/i.test(navigator.language||'en'))document.documentElement.classList.add('aiva-tx-pending')}catch(e){}</script><link rel="stylesheet" href="/assets/aiva-ai.css?v=10"><script defer src="/assets/aiva-ai.js?v=10"></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="./"><span class="brand-wordmark"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="#967334"/><path d="M12 34 24 12l12 22M18 26h12" stroke="#183b31" stroke-width="2"/></svg>AIVA</span><span class="brand-caption">TRADING LIMITED</span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>Menu <span aria-hidden="true">☰</span></button><nav id="site-navigation" aria-label="Main navigation"><a href="pay">Aiva Pay</a><a href="index.html#products">Products</a><a href="shop.html">Shop</a><a href="index.html#approach">How sourcing works</a><a href="company.html">Company</a><a href="buying-guide.html">Buying guide</a><a href="index.html#suppliers">For suppliers</a></nav>
+<a class="button small" href="pay">Aiva Pay</a><div class="aiva-language" translate="no" data-aiva-translate><button class="aiva-translate-trigger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="Aiva Translate — language: English. Change language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.6 3.9 9.2s-1.3 6.6-3.9 9.2c-2.6-2.6-3.9-5.6-3.9-9.2S9.4 5.4 12 2.8z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="aiva-translate-current">English</span><span class="aiva-translate-caret" aria-hidden="true"></span></button></div></header>
+<main id="main" class="aiva-pay">
+<p class="eyebrow">AIVA PAY · SECURE PAYMENT</p>
+<h1>Pay Aiva Trading Limited</h1>
+<p class="lead">One secure checkout for orders, invoices and agreed amounts. Choose a payment method and you will complete payment on the provider’s secure page.</p>
+<div class="ap-grid">
+<section class="ap-card" aria-labelledby="ap-pay-title">
+<h2 id="ap-pay-title">Payment details</h2>
+<p>Amounts are in pounds sterling (GBP).</p>
+<form id="ap-form" novalidate>
+<div id="ap-fixed" class="ap-fixed" hidden><div><span>Amount due</span><br><strong id="ap-fixed-amount"></strong></div><span id="ap-fixed-ref"></span></div>
+<label class="ap-field" id="ap-amount-field">Amount<span class="ap-amount"><span aria-hidden="true">£</span><input id="ap-amount" name="amount" inputmode="decimal" autocomplete="off" placeholder="0.00" aria-describedby="ap-amount-help"></span><small id="ap-amount-help">Enter the amount agreed with Aiva.</small></label>
+<label class="ap-field">Order or invoice reference <small>(optional)</small><input id="ap-ref" name="reference" maxlength="40" autocomplete="off" placeholder="e.g. INV-1001"></label>
+<label class="ap-field">Email for your receipt <small>(optional)</small><input id="ap-email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com"></label>
+<div class="ap-pay-area">
+<fieldset id="ap-methods" class="ap-methods" aria-live="polite"><legend>Choose how to pay</legend><p>Loading payment options…</p></fieldset>
+<div id="ap-crypto" class="ap-crypto" hidden aria-live="polite"></div>
+<button id="ap-pay" class="ap-pay-btn" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Continue to secure payment</button>
+</div>
+<p id="ap-unavailable" class="ap-msg" data-kind="error" hidden>Online payment is temporarily unavailable. Please email <a href="mailto:Aivatradingltd2026@gmail.com?subject=Aiva%20Pay">Aivatradingltd2026@gmail.com</a> and we will help you pay.</p>
+<p id="ap-msg" class="ap-msg" role="status" aria-live="polite"></p>
+</form>
+<p class="ap-secure"><svg viewBox="0 0 24 24" fill="none" stroke="#173d33" stroke-width="2" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>Card, wallet, bank and crypto details are entered only on the secure pages of our payment providers (Square, Stripe, PayPal or BitPay, depending on the method). Aiva never sees or stores your card details. A payment is treated as paid only after the provider confirms it.</span></p>
+</section>
+<aside class="ap-card ap-qr ap-qr-card" aria-labelledby="ap-qr-title">
+<h2 id="ap-qr-title">Scan, save or share</h2>
+<p id="ap-qr-label">Universal Aiva Pay QR code</p>
+<p class="ap-print-only" id="ap-print-label">Scan to pay Aiva Trading Limited</p>
+<div id="ap-qr-box" class="ap-qr-box"><img src="assets/aiva-pay-qr.svg" alt="Aiva Pay QR code for aivatrading.uk/pay" width="290" height="290"></div>
+<p id="ap-qr-url" class="ap-qr-url" translate="no">aivatrading.uk/pay</p>
+<div class="ap-actions ap-no-print"><button type="button" id="ap-copy">Copy link</button><button type="button" id="ap-share">Share</button><button type="button" id="ap-png">Download PNG</button><button type="button" id="ap-svg">Download SVG</button><button type="button" id="ap-print" style="grid-column:1/-1">Print QR code</button></div>
+<ol class="ap-steps"><li><b>1</b>Scan with your phone camera.</li><li><b>2</b>Enter or confirm the amount.</li><li><b>3</b>Pay on the provider’s secure page and get your receipt.</li></ol>
+</aside>
+</div>
+</main>
+<footer><a class="brand" href="./"><span class="brand-wordmark"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="#967334"/><path d="M12 34 24 12l12 22M18 26h12" stroke="#183b31" stroke-width="2"/></svg>AIVA</span><span class="brand-caption">TRADING LIMITED</span></a><a href="privacy.html">Privacy information</a><a href="buying-guide.html">Buying guide</a><a href="company.html">Company profile</a><div class="company-registration"><div class="registration-line"><strong>Aiva Trading Ltd</strong> <span aria-hidden="true">|</span> <span>Company No. <a href="https://find-and-update.company-information.service.gov.uk/company/17485509" target="_blank" rel="noopener noreferrer">17485509</a></span> <span aria-hidden="true">|</span> <span>Registered in England &amp; Wales</span></div><span class="registered-address">153 Whitehill Road, Gravesend, DA12 5LS</span><span>Director: Chia Sabir</span></div></footer>
+<script defer src="assets/aiva-qr.js?v=1"></script><script defer src="assets/aiva-pay.js?v=1"></script><script defer src="assets/language-switcher.js?v=tx50-2"></script></body></html>

@@ -1,0 +1,764 @@
+/* Aiva Pay — universal payment checkout for aivatrading.uk (/pay).
+   One page, one QR code, every activated provider:
+     Square  — Visa, Mastercard, Amex, Apple Pay, Google Pay (+ Clearpay when the owner enables it)
+     Stripe  — cards, Alipay, WeChat Pay, Klarna, Clearpay, Pay by Bank (only the methods the owner lists)
+     PayPal  — PayPal wallet (Orders v2, hosted approval)
+     BitPay  — Bitcoin, Ethereum, USDC and other BitPay currencies, GBP settlement
+   A provider is offered only when its credentials, webhook verification and go-live approval are all present.
+   Amounts are always decided on the server (payment request record or validated customer entry).
+   Every payment is one row in the shared `orders` table, so one history covers all providers.
+   No card data ever reaches this server: all payment details are entered on the provider's hosted page. */
+import {
+  respond, ensureSchema, hasDb, withSquareCredentials, squareConfigured, squareEnvName, webhookConfigured as squareWebhookConfigured,
+  squareFetch, liveLocationReady, isTrustedCheckoutUrl, timingSafeEqual, merchantAuthorised, recordRefund,
+  settlePayRequest, ORDER_SOURCE
+} from './commerce.js';
+import { readLimitedText, BodyTooLarge } from './body.js';
+
+const str = (x) => (typeof x === 'string' ? x.trim() : '');
+const now = () => Math.floor(Date.now() / 1000);
+const MIN_PENCE = 100;
+const DEFAULT_MAX_PENCE = 1000000; // £10,000 unless AIVA_PAY_MAX_PENCE says otherwise
+const ORDER_ID = /^[A-Za-z0-9_-]{8,191}$/;
+const REQUEST_ID = /^AP[A-Z0-9]{10}$/;
+const CLIENT_KEY = /^[A-Za-z0-9-]{16,64}$/;
+
+export function maxPence(env) {
+  const n = parseInt(str(env.AIVA_PAY_MAX_PENCE), 10);
+  return Number.isSafeInteger(n) && n >= MIN_PENCE && n <= 100000000 ? n : DEFAULT_MAX_PENCE;
+}
+export function cleanReference(v) {
+  return str(v).replace(/[^A-Za-z0-9 _./#-]/g, '').replace(/\s+/g, ' ').slice(0, 40).trim();
+}
+const cleanText = (v, max) => str(v).replace(/[\u0000-\u001f<>]/g, '').slice(0, max).trim();
+const validEmail = (e) => e.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+const pounds = (p) => (p / 100).toFixed(2);
+const yes = (v) => str(v).toLowerCase() === 'true';
+const csv = (v) => str(v).split(',').map((x) => x.trim()).filter(Boolean);
+
+async function timedFetch(url, init = {}, ms = 12000) {
+  const ctl = new AbortController();
+  const t = setTimeout(() => ctl.abort(), ms);
+  try { return await fetch(url, { ...init, signal: ctl.signal }); } finally { clearTimeout(t); }
+}
+async function jsonOf(res) {
+  try { return await res.json(); } catch { return {}; }
+}
+
+/* ---------------- Provider configuration ---------------- */
+
+/* Method ids shown on /pay. Logos are drawn by the page for these ids only. */
+const STRIPE_METHODS = ['card', 'apple_pay', 'google_pay', 'alipay', 'wechat_pay', 'klarna', 'afterpay_clearpay', 'pay_by_bank'];
+
+let squareReadyCache = { at: 0, ok: false, key: '' };
+async function squareState(env) {
+  const e = withSquareCredentials(env);
+  if (!squareConfigured(e) || !squareWebhookConfigured(e) || !hasDb(e)) return { mode: 'disabled', env: e };
+  if (squareEnvName(e) === 'production') {
+    if (!yes(e.SQUARE_LIVE_PAYMENTS_APPROVED)) return { mode: 'disabled', env: e };
+    const key = str(e.SQUARE_LOCATION_ID);
+    if (squareReadyCache.key !== key || Date.now() - squareReadyCache.at > 300000) {
+      squareReadyCache = { at: Date.now(), ok: await liveLocationReady(e), key };
+    }
+    return { mode: squareReadyCache.ok ? 'live' : 'disabled', env: e };
+  }
+  return { mode: 'test', env: e };
+}
+
+export function stripeState(env) {
+  const liveKey = str(env.STRIPE_LIVE_SECRET_KEY);
+  if (yes(env.STRIPE_LIVE_PAYMENTS_APPROVED) && /^(sk|rk)_live_/.test(liveKey) && str(env.STRIPE_LIVE_WEBHOOK_SECRET).startsWith('whsec_')) {
+    return { mode: 'live', key: liveKey, secret: str(env.STRIPE_LIVE_WEBHOOK_SECRET) };
+  }
+  const testKey = str(env.STRIPE_SECRET_KEY);
+  if (yes(env.AIVA_PAY_TEST_MODE) && /^(sk|rk)_test_/.test(testKey) && str(env.STRIPE_WEBHOOK_SECRET).startsWith('whsec_')) {
+    return { mode: 'test', key: testKey, secret: str(env.STRIPE_WEBHOOK_SECRET) };
+  }
+  return { mode: 'disabled' };
+}
+function stripeMethods(env) {
+  const list = csv(env.STRIPE_PAY_METHODS || 'card').map((m) => m.toLowerCase()).filter((m) => STRIPE_METHODS.includes(m));
+  return list.length ? list : ['card'];
+}
+
+export function paypalState(env) {
+  const id = str(env.PAYPAL_CLIENT_ID), secret = str(env.PAYPAL_CLIENT_SECRET), hook = str(env.PAYPAL_WEBHOOK_ID);
+  if (!id || !secret || !hook) return { mode: 'disabled' };
+  const live = str(env.PAYPAL_ENVIRONMENT).toLowerCase() === 'live';
+  if (live) return yes(env.PAYPAL_LIVE_PAYMENTS_APPROVED) ? { mode: 'live', id, secret, hook, base: 'https://api-m.paypal.com' } : { mode: 'disabled' };
+  return yes(env.AIVA_PAY_TEST_MODE) ? { mode: 'test', id, secret, hook, base: 'https://api-m.sandbox.paypal.com' } : { mode: 'disabled' };
+}
+
+export function bitpayState(env) {
+  const token = str(env.BITPAY_API_TOKEN);
+  if (!token) return { mode: 'disabled' };
+  const live = ['prod', 'production', 'live'].includes(str(env.BITPAY_ENVIRONMENT).toLowerCase());
+  const currencies = (csv(env.BITPAY_CURRENCIES || 'BTC,ETH,USDC').map((c) => c.toUpperCase()).filter((c) => /^[A-Z0-9_]{2,12}$/.test(c))).slice(0, 20);
+  if (live) return yes(env.BITPAY_LIVE_PAYMENTS_APPROVED) ? { mode: 'live', token, base: 'https://bitpay.com', currencies } : { mode: 'disabled' };
+  return yes(env.AIVA_PAY_TEST_MODE) ? { mode: 'test', token, base: 'https://test.bitpay.com', currencies } : { mode: 'disabled' };
+}
+
+/* Which payment methods /pay may show, and which provider takes each one. Square keeps cards and wallets
+   (the existing, working integration); Stripe adds the methods Square does not offer. */
+export async function activeMethods(env) {
+  const sq = await squareState(env);
+  const st = stripeState(env), pp = paypalState(env), bp = bitpayState(env);
+  const methods = [];
+  const add = (id, provider, mode) => {
+    if (mode !== 'disabled' && !methods.some((m) => m.id === id)) methods.push({ id, provider, mode });
+  };
+  const sMethods = st.mode !== 'disabled' ? stripeMethods(env) : [];
+  add('card', 'square', sq.mode);
+  if (sq.mode !== 'disabled' && yes(env.SQUARE_CLEARPAY_ENABLED)) add('afterpay_clearpay', 'square', sq.mode);
+  for (const m of sMethods) {
+    if ((m === 'apple_pay' || m === 'google_pay') && sq.mode !== 'disabled') continue; // shown inside Square's card checkout
+    add(m === 'apple_pay' || m === 'google_pay' ? 'card' : m, 'stripe', st.mode);
+  }
+  add('paypal', 'paypal', pp.mode);
+  add('crypto', 'bitpay', bp.mode);
+  const wallets = (sq.mode !== 'disabled') || sMethods.includes('apple_pay') || sMethods.includes('google_pay');
+  return {
+    methods,
+    wallets: wallets ? ['apple_pay', 'google_pay'] : [],
+    cryptoCurrencies: bp.mode !== 'disabled' ? bp.currencies : [],
+    states: { square: sq.mode, stripe: st.mode, paypal: pp.mode, bitpay: bp.mode }
+  };
+}
+
+/* ---------------- Payment requests (merchant-issued QR codes for orders/invoices) ---------------- */
+
+async function ensurePaySchema(env) {
+  await ensureSchema(env);
+  await env.ORDERS_DB.batch([
+    env.ORDERS_DB.prepare(`CREATE TABLE IF NOT EXISTS pay_requests (id TEXT PRIMARY KEY, amount INTEGER, currency TEXT NOT NULL DEFAULT 'GBP',
+      reference TEXT, description TEXT, single_use INTEGER NOT NULL DEFAULT 1, status TEXT NOT NULL DEFAULT 'open',
+      paid_order_id TEXT, expires_at INTEGER, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL)`),
+    env.ORDERS_DB.prepare(`CREATE TABLE IF NOT EXISTS pay_sessions (client_key TEXT PRIMARY KEY, order_id TEXT NOT NULL, method TEXT NOT NULL,
+      amount INTEGER NOT NULL, url TEXT NOT NULL, created_at INTEGER NOT NULL)`)
+  ]);
+}
+
+function newRequestId() {
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const bytes = crypto.getRandomValues(new Uint8Array(10));
+  return 'AP' + Array.from(bytes, (b) => alphabet[b % alphabet.length]).join('');
+}
+
+function publicRequest(r) {
+  const expired = r.expires_at && r.expires_at < now();
+  return {
+    id: r.id, amountPence: r.amount ?? null, currency: r.currency || 'GBP', reference: r.reference || '', description: r.description || '',
+    singleUse: r.single_use === 1, status: r.status === 'open' && expired ? 'expired' : r.status, expiresAt: r.expires_at || null
+  };
+}
+
+export async function handlePayRequest(request, env) {
+  if (request.method !== 'GET') return respond({ error: 'Method not allowed.' }, 405);
+  if (!hasDb(env)) return respond({ error: 'Payments are not configured.' }, 503);
+  const id = str(new URL(request.url).searchParams.get('id')).toUpperCase();
+  if (!REQUEST_ID.test(id)) return respond({ error: 'Invalid payment request.' }, 400);
+  await ensurePaySchema(env);
+  const r = await env.ORDERS_DB.prepare('SELECT * FROM pay_requests WHERE id=?').bind(id).first();
+  if (!r) return respond({ error: 'Payment request not found.' }, 404);
+  return respond(publicRequest(r));
+}
+
+export async function handleAdminPayRequests(request, env) {
+  if (!merchantAuthorised(request, env)) return respond({ error: 'Unauthorized.' }, 401);
+  if (!hasDb(env)) return respond({ error: 'Order database not configured.' }, 503);
+  await ensurePaySchema(env);
+  const db = env.ORDERS_DB;
+  if (request.method === 'GET') {
+    const { results } = await db.prepare('SELECT * FROM pay_requests ORDER BY created_at DESC LIMIT 200').all();
+    return respond({ requests: (results || []).map((r) => ({ ...publicRequest(r), paidOrderId: r.paid_order_id || null, createdAt: r.created_at })) });
+  }
+  if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
+  let data;
+  try { data = JSON.parse(await readLimitedText(request, 4096)); } catch { return respond({ error: 'Invalid JSON.' }, 400); }
+  if (data?.action === 'cancel') {
+    const id = str(data.id).toUpperCase();
+    if (!REQUEST_ID.test(id)) return respond({ error: 'Invalid id.' }, 400);
+    const r = await db.prepare(`UPDATE pay_requests SET status='cancelled', updated_at=? WHERE id=? AND status='open'`).bind(now(), id).run();
+    return respond({ ok: !!r.meta?.changes });
+  }
+  const amount = data?.amountPence === null || data?.amountPence === undefined || data?.amountPence === '' ? null : data.amountPence;
+  if (amount !== null && (!Number.isSafeInteger(amount) || amount < MIN_PENCE || amount > maxPence(env))) {
+    return respond({ error: `Amount must be between £${pounds(MIN_PENCE)} and £${pounds(maxPence(env))}.` }, 400);
+  }
+  const reference = cleanReference(data?.reference);
+  const description = cleanText(data?.description, 140);
+  const days = data?.expiresInDays === undefined || data?.expiresInDays === null || data?.expiresInDays === '' ? null : Number(data.expiresInDays);
+  if (days !== null && (!Number.isInteger(days) || days < 1 || days > 365)) return respond({ error: 'Expiry must be 1–365 days.' }, 400);
+  const single = data?.singleUse === false ? 0 : 1;
+  const t = now();
+  for (let i = 0; i < 3; i++) {
+    const id = newRequestId();
+    const r = await db.prepare(`INSERT OR IGNORE INTO pay_requests (id, amount, currency, reference, description, single_use, status, expires_at, created_at, updated_at)
+      VALUES (?,?,?,?,?,?,?,?,?,?)`).bind(id, amount, 'GBP', reference || null, description || null, single, 'open', days ? t + days * 86400 : null, t, t).run();
+    if (r.meta?.changes) {
+      const origin = new URL(request.url).origin;
+      return respond({ ok: true, request: publicRequest({ id, amount, currency: 'GBP', reference, description, single_use: single, status: 'open', expires_at: days ? t + days * 86400 : null }), url: `${origin}/pay?r=${id}` });
+    }
+  }
+  return respond({ error: 'Could not create a payment request.' }, 500);
+}
+
+/* ---------------- Methods endpoint ---------------- */
+
+export async function handlePayMethods(request, env) {
+  if (request.method !== 'GET') return respond({ error: 'Method not allowed.' }, 405);
+  try {
+    const a = await activeMethods(env);
+    return respond({
+      ready: a.methods.length > 0, currency: 'GBP', minPence: MIN_PENCE, maxPence: maxPence(env),
+      methods: a.methods.map(({ id, mode }) => ({ id, test: mode === 'test' })), wallets: a.wallets, cryptoCurrencies: a.cryptoCurrencies
+    });
+  } catch (e) {
+    console.error('pay methods', String(e));
+    return respond({ ready: false, methods: [], wallets: [], cryptoCurrencies: [] });
+  }
+}
+
+/* Indicative crypto amounts (the binding amount is fixed by BitPay's invoice at checkout). */
+let rateCache = { at: 0, rates: {} };
+export async function handleCryptoQuote(request, env) {
+  if (request.method !== 'GET') return respond({ error: 'Method not allowed.' }, 405);
+  const bp = bitpayState(env);
+  if (bp.mode === 'disabled') return respond({ error: 'Cryptocurrency payments are not enabled.' }, 503);
+  const amount = Number(new URL(request.url).searchParams.get('amountPence'));
+  if (!Number.isSafeInteger(amount) || amount < MIN_PENCE || amount > maxPence(env)) return respond({ error: 'Invalid amount.' }, 400);
+  if (Date.now() - rateCache.at > 60000) {
+    const rates = {};
+    await Promise.all(bp.currencies.map(async (c) => {
+      try {
+        const r = await timedFetch(`${bp.base}/rates/${c}/GBP`, { headers: { 'X-Accept-Version': '2.0.0' } }, 6000);
+        const rate = Number((await jsonOf(r))?.data?.rate);
+        if (r.ok && rate > 0) rates[c] = rate;
+      } catch { /* skip currency */ }
+    }));
+    rateCache = { at: Date.now(), rates };
+  }
+  const quotes = Object.entries(rateCache.rates).map(([c, rate]) => ({ currency: c, gbpPerUnit: rate, amount: Number((amount / 100 / rate).toPrecision(8)) }));
+  return respond({ amountPence: amount, quotes, at: new Date(rateCache.at).toISOString(), indicative: true });
+}
+
+/* ---------------- Create a payment ---------------- */
+
+async function createSquare(env, ctx) {
+  const e = ctx.square.env;
+  const body = {
+    idempotency_key: 'aivapay_' + ctx.key,
+    description: 'Aiva Pay ' + (ctx.reference || ''),
+    order: {
+      location_id: str(e.SQUARE_LOCATION_ID),
+      reference_id: (ctx.reference || ORDER_SOURCE).slice(0, 40),
+      line_items: [{ name: ctx.itemName.slice(0, 512), quantity: '1', item_type: 'ITEM', base_price_money: { amount: ctx.amount, currency: 'GBP' } }],
+      metadata: { source: ORDER_SOURCE, channel: 'aiva-pay', ...(ctx.requestId ? { pay_request: ctx.requestId } : {}) }
+    },
+    checkout_options: {
+      redirect_url: ctx.origin + '/pay-receipt.html',
+      ask_for_shipping_address: false,
+      merchant_support_email: str(e.MERCHANT_SUPPORT_EMAIL) || undefined,
+      accepted_payment_methods: { apple_pay: true, google_pay: true, cash_app_pay: false, afterpay_clearpay: ctx.method === 'afterpay_clearpay' }
+    },
+    ...(ctx.email ? { pre_populated_data: { buyer_email: ctx.email } } : {}),
+    payment_note: 'Aiva Pay ' + (ctx.reference || '')
+  };
+  const r = await squareFetch(e, '/v2/online-checkout/payment-links', { method: 'POST', body: JSON.stringify(body) });
+  const link = r.data?.payment_link;
+  const orderId = str(link?.order_id || r.data?.related_resources?.orders?.[0]?.id);
+  if (!r.ok || !link?.url || !isTrustedCheckoutUrl(link.url) || !ORDER_ID.test(orderId)) {
+    console.error('Square pay link failed', r.status, r.data?.errors?.[0]?.code);
+    return null;
+  }
+  return { orderId, url: link.url, linkId: str(link.id) || null, providerRef: null };
+}
+
+function form(obj, prefix = '', out = new URLSearchParams()) {
+  for (const [k, v] of Object.entries(obj)) {
+    if (v === undefined || v === null) continue;
+    const key = prefix ? `${prefix}[${k}]` : k;
+    if (typeof v === 'object') form(v, key, out); else out.append(key, String(v));
+  }
+  return out;
+}
+async function stripeApi(st, path, { method = 'GET', body, idem } = {}) {
+  const res = await timedFetch('https://api.stripe.com' + path, {
+    method,
+    headers: {
+      Authorization: 'Bearer ' + st.key,
+      ...(body ? { 'Content-Type': 'application/x-www-form-urlencoded' } : {}), ...(idem ? { 'Idempotency-Key': idem } : {})
+    },
+    body: body ? form(body).toString() : undefined
+  });
+  return { ok: res.ok, status: res.status, data: await jsonOf(res) };
+}
+async function createStripe(env, ctx) {
+  const st = stripeState(env);
+  const configured = stripeMethods(env);
+  /* A chosen non-card method opens Checkout on that method; "card" lets Checkout offer card + wallets. */
+  const types = ctx.method === 'card' ? ['card'] : [ctx.method];
+  const body = {
+    mode: 'payment',
+    client_reference_id: ctx.orderId,
+    success_url: `${ctx.origin}/pay-receipt.html?id=${ctx.orderId}`,
+    cancel_url: `${ctx.origin}/pay${ctx.requestId ? '?r=' + ctx.requestId : ''}`,
+    line_items: { 0: { quantity: 1, price_data: { currency: 'gbp', unit_amount: ctx.amount, product_data: { name: ctx.itemName.slice(0, 250) } } } },
+    payment_method_types: Object.fromEntries(types.map((t, i) => [i, t])),
+    ...(types.includes('wechat_pay') ? { payment_method_options: { wechat_pay: { client: 'web' } } } : {}),
+    adaptive_pricing: { enabled: false },
+    ...(ctx.email ? { customer_email: ctx.email } : {}),
+    expires_at: now() + 3600,
+    metadata: { aiva_order_id: ctx.orderId, source: ORDER_SOURCE, ...(ctx.requestId ? { pay_request: ctx.requestId } : {}) },
+    payment_intent_data: { description: ctx.itemName.slice(0, 250), metadata: { aiva_order_id: ctx.orderId }, ...(ctx.email ? { receipt_email: ctx.email } : {}) }
+  };
+  if (!configured.includes(ctx.method) && ctx.method !== 'card') return null;
+  const r = await stripeApi(st, '/v1/checkout/sessions', { method: 'POST', body, idem: 'aivapay_' + ctx.key });
+  if (!r.ok || !/^https:\/\/checkout\.stripe\.com\//.test(str(r.data?.url))) {
+    console.error('Stripe session failed', r.status, r.data?.error?.code);
+    return null;
+  }
+  return { orderId: ctx.orderId, url: r.data.url, linkId: str(r.data.id), providerRef: str(r.data.id) };
+}
+
+async function paypalToken(pp) {
+  const res = await timedFetch(pp.base + '/v1/oauth2/token', {
+    method: 'POST',
+    headers: { Authorization: 'Basic ' + btoa(pp.id + ':' + pp.secret), 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: 'grant_type=client_credentials'
+  });
+  const d = await jsonOf(res);
+  if (!res.ok || !d.access_token) throw Error('PAYPAL_AUTH');
+  return d.access_token;
+}
+async function paypalApi(pp, path, { method = 'GET', body, requestId } = {}) {
+  const token = await paypalToken(pp);
+  const res = await timedFetch(pp.base + path, {
+    method,
+    headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json', ...(requestId ? { 'PayPal-Request-Id': requestId } : {}) },
+    body: body ? JSON.stringify(body) : undefined
+  });
+  return { ok: res.ok, status: res.status, data: await jsonOf(res) };
+}
+async function createPaypal(env, ctx) {
+  const pp = paypalState(env);
+  const r = await paypalApi(pp, '/v2/checkout/orders', {
+    method: 'POST', requestId: 'aivapay_' + ctx.key,
+    body: {
+      intent: 'CAPTURE',
+      purchase_units: [{
+        reference_id: ctx.orderId, custom_id: ctx.orderId, invoice_id: ctx.orderId,
+        description: ctx.itemName.slice(0, 127), amount: { currency_code: 'GBP', value: pounds(ctx.amount) }
+      }],
+      payment_source: { paypal: { experience_context: {
+        brand_name: 'Aiva Trading Limited', user_action: 'PAY_NOW', shipping_preference: 'NO_SHIPPING', locale: 'en-GB',
+        return_url: `${ctx.origin}/api/paypal-return?id=${ctx.orderId}`, cancel_url: `${ctx.origin}/pay${ctx.requestId ? '?r=' + ctx.requestId : ''}`
+      } } }
+    }
+  });
+  const approve = (r.data?.links || []).find((l) => l.rel === 'payer-action' || l.rel === 'approve')?.href;
+  if (!r.ok || !str(r.data?.id) || !/^https:\/\/www\.(sandbox\.)?paypal\.com\//.test(str(approve))) {
+    console.error('PayPal order failed', r.status, r.data?.name);
+    return null;
+  }
+  return { orderId: ctx.orderId, url: approve, linkId: null, providerRef: str(r.data.id) };
+}
+
+async function bitpayInvoice(bp, id) {
+  const res = await timedFetch(`${bp.base}/invoices/${encodeURIComponent(id)}?token=${encodeURIComponent(bp.token)}`, {
+    headers: { 'X-Accept-Version': '2.0.0', 'Content-Type': 'application/json' }
+  });
+  return { ok: res.ok, data: (await jsonOf(res))?.data };
+}
+async function createBitpay(env, ctx) {
+  const bp = bitpayState(env);
+  const res = await timedFetch(bp.base + '/invoices', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-Accept-Version': '2.0.0' },
+    body: JSON.stringify({
+      token: bp.token, price: Number(pounds(ctx.amount)), currency: 'GBP', orderId: ctx.orderId, itemDesc: ctx.itemName.slice(0, 100),
+      notificationURL: ctx.origin + '/api/bitpay-ipn', extendedNotifications: true,
+      redirectURL: `${ctx.origin}/pay-receipt.html?id=${ctx.orderId}`, closeURL: `${ctx.origin}/pay${ctx.requestId ? '?r=' + ctx.requestId : ''}`,
+      autoRedirect: true, transactionSpeed: 'medium', paymentCurrencies: bp.currencies,
+      ...(ctx.email ? { buyer: { email: ctx.email, notify: true } } : {}),
+      posData: JSON.stringify({ aiva_order_id: ctx.orderId })
+    })
+  });
+  const d = (await jsonOf(res))?.data;
+  if (!res.ok || !str(d?.id) || !/^https:\/\/(test\.)?bitpay\.com\//.test(str(d?.url))) {
+    console.error('BitPay invoice failed', res.status);
+    return null;
+  }
+  return { orderId: ctx.orderId, url: d.url, linkId: null, providerRef: str(d.id) };
+}
+
+export async function handlePayCheckout(request, env) {
+  if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
+  const site = new URL(request.url);
+  const origin = request.headers.get('Origin');
+  if (origin && origin !== site.origin) return respond({ error: 'Untrusted request origin.' }, 403);
+  if (!/application\/json/i.test(request.headers.get('Content-Type') || '')) return respond({ error: 'Send JSON.' }, 415);
+  if (!hasDb(env)) return respond({ error: 'Payments are temporarily unavailable.' }, 503);
+  let data;
+  try { data = JSON.parse(await readLimitedText(request, 4096)); } catch (e) {
+    return respond({ error: e instanceof BodyTooLarge ? 'Request too large.' : 'Invalid request.' }, e instanceof BodyTooLarge ? 413 : 400);
+  }
+  const method = str(data?.method);
+  const key = str(data?.key);
+  if (!CLIENT_KEY.test(key)) return respond({ error: 'Invalid payment session. Reload the page.' }, 400);
+  const active = await activeMethods(env);
+  const chosen = active.methods.find((m) => m.id === method);
+  if (!chosen) return respond({ error: 'This payment method is not available.' }, 400);
+  await ensurePaySchema(env);
+  const db = env.ORDERS_DB;
+
+  /* Amount: fixed by a payment request, or entered by the customer within limits. */
+  let amount = data?.amountPence, reference = cleanReference(data?.reference), description = '', requestId = null;
+  if (data?.requestId) {
+    requestId = str(data.requestId).toUpperCase();
+    if (!REQUEST_ID.test(requestId)) return respond({ error: 'Invalid payment request.' }, 400);
+    const r = await db.prepare('SELECT * FROM pay_requests WHERE id=?').bind(requestId).first();
+    const pr = r && publicRequest(r);
+    if (!pr || pr.status !== 'open') return respond({ error: pr?.status === 'paid' ? 'This payment request has already been paid.' : 'This payment request is no longer available.' }, 409);
+    if (pr.amountPence !== null) amount = pr.amountPence;
+    reference = pr.reference || reference;
+    description = pr.description;
+    if (pr.singleUse) {
+      const paid = await db.prepare(`SELECT 1 FROM orders WHERE payment_status IN ('paid','refunded') AND line_items_json LIKE ?`).bind(`%"requestId":"${requestId}"%`).first();
+      if (paid) return respond({ error: 'This payment request has already been paid.' }, 409);
+    }
+  }
+  if (!Number.isSafeInteger(amount) || amount < MIN_PENCE || amount > maxPence(env)) {
+    return respond({ error: `Enter an amount between £${pounds(MIN_PENCE)} and £${pounds(maxPence(env))}.` }, 400);
+  }
+  const email = str(data?.email).toLowerCase();
+  if (email && !validEmail(email)) return respond({ error: 'Enter a valid email address or leave it blank.' }, 400);
+
+  /* Double-click / refresh protection: the same browser session and method returns the same checkout. */
+  const existing = await db.prepare('SELECT s.*, o.payment_status FROM pay_sessions s LEFT JOIN orders o ON o.session_id=s.order_id WHERE s.client_key=?').bind(key).first();
+  if (existing) {
+    if (existing.payment_status === 'paid' || existing.payment_status === 'refunded') return respond({ error: 'This payment is already complete.', orderId: existing.order_id, paid: true }, 409);
+    if (existing.method === method && existing.amount === amount && existing.payment_status === 'pending' && now() - existing.created_at < 1800) {
+      return respond({ url: existing.url, orderId: existing.order_id, reused: true });
+    }
+    return respond({ error: 'Payment details changed. Reload the page to start again.' }, 409);
+  }
+
+  const orderId = 'ap_' + crypto.randomUUID().replace(/-/g, '');
+  const itemName = 'Aiva Pay' + (reference ? ' — ' + reference : '') + (description ? ' — ' + description : '');
+  const ctx = { origin: site.origin, amount, reference, description, requestId, email, method, key, orderId, itemName };
+  let made = null;
+  try {
+    if (chosen.provider === 'square') made = await createSquare(env, { ...ctx, square: await squareState(env) });
+    else if (chosen.provider === 'stripe') made = await createStripe(env, ctx);
+    else if (chosen.provider === 'paypal') made = await createPaypal(env, ctx);
+    else if (chosen.provider === 'bitpay') made = await createBitpay(env, ctx);
+  } catch (e) {
+    console.error('pay provider error', chosen.provider, String(e));
+  }
+  if (!made) return respond({ error: 'The secure payment page could not be opened. Please try again or choose another method.' }, 502);
+
+  const t = now();
+  const items = [{ kind: 'aiva-pay', name: itemName, reference, requestId, method, quantity: 1, unitPence: amount }];
+  await db.batch([
+    db.prepare(`INSERT OR IGNORE INTO orders (session_id,last_event_id,payment_status,amount_total,expected_total,currency,customer_email,line_items_json,payment_link_id,mode,provider,provider_order_ref,test_order,created_at,updated_at)
+      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(made.orderId, 'aiva_pay_created', 'pending', amount, amount, 'gbp', email || null, JSON.stringify(items),
+      made.linkId, chosen.mode, chosen.provider, made.providerRef, chosen.mode === 'test' ? 1 : 0, t, t),
+    db.prepare('INSERT OR IGNORE INTO pay_sessions (client_key, order_id, method, amount, url, created_at) VALUES (?,?,?,?,?,?)').bind(key, made.orderId, method, amount, made.url, t)
+  ]);
+  return respond({ url: made.url, orderId: made.orderId, provider: chosen.provider, test: chosen.mode === 'test' });
+}
+
+/* ---------------- Shared settlement ---------------- */
+
+async function claimEvent(db, eventId) {
+  const r = await db.prepare('INSERT OR IGNORE INTO payment_events (event_id, processed_at) VALUES (?,?)').bind(eventId, now()).run();
+  return !!r.meta?.changes;
+}
+const releaseEvent = (db, eventId) => db.prepare('DELETE FROM payment_events WHERE event_id=?').bind(eventId).run();
+
+/* Marks an Aiva Pay order paid exactly once, only when provider, amount and currency match what was issued. */
+export async function markPaid(env, orderId, p) {
+  const db = env.ORDERS_DB;
+  const row = await db.prepare('SELECT provider, expected_total, payment_status FROM orders WHERE session_id=?').bind(orderId).first();
+  if (!row) return { ignored: 'unknown_order' };
+  if (row.provider !== p.provider) return { ignored: 'provider_mismatch' };
+  if (!Number.isSafeInteger(p.amount) || str(p.currency).toUpperCase() !== 'GBP' || p.amount !== Number(row.expected_total)) {
+    await db.prepare(`UPDATE orders SET review_reason='amount_mismatch', last_event_id=?, updated_at=? WHERE session_id=? AND payment_status IN ('pending','failed')`)
+      .bind(p.eventId, now(), orderId).run();
+    return { ignored: 'amount_mismatch' };
+  }
+  const t = now();
+  const r = await db.prepare(`UPDATE orders SET payment_status='paid', payment_id=?, amount_total=?, customer_email=COALESCE(NULLIF(?,''),customer_email),
+      customer_name=COALESCE(NULLIF(?,''),customer_name), provider_order_ref=COALESCE(?,provider_order_ref), review_reason=?,
+      last_event_id=?, paid_at=?, updated_at=?, stock_applied=1
+    WHERE session_id=? AND payment_status IN ('pending','failed')`)
+    .bind(str(p.paymentId), p.amount, str(p.email).slice(0, 320), str(p.name).slice(0, 160), p.providerRef || null, p.note || null, p.eventId, t, t, orderId).run();
+  if (r.meta?.changes) { await settlePayRequest(db, orderId); return { paid: true }; }
+  return { duplicate: true };
+}
+async function markFailed(env, orderId, provider, reason, eventId) {
+  await env.ORDERS_DB.prepare(`UPDATE orders SET payment_status='failed', review_reason=?, last_event_id=?, updated_at=? WHERE session_id=? AND provider=? AND payment_status='pending'`)
+    .bind(reason, eventId, now(), orderId, provider).run();
+}
+async function markNote(env, orderId, provider, note, eventId) {
+  await env.ORDERS_DB.prepare(`UPDATE orders SET review_reason=?, last_event_id=?, updated_at=? WHERE session_id=? AND provider=? AND payment_status='pending'`)
+    .bind(note, eventId, now(), orderId, provider).run();
+}
+
+/* ---------------- Stripe webhook ---------------- */
+
+const hex = (buf) => Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, '0')).join('');
+export async function stripeSignature(secret, t, raw) {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  return hex(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(`${t}.${raw}`)));
+}
+async function verifyStripe(raw, header, secret) {
+  const parts = str(header).split(',').map((s) => s.split('='));
+  const t = parts.find(([k]) => k === 't')?.[1];
+  const sigs = parts.filter(([k]) => k === 'v1').map(([, v]) => v);
+  if (!/^\d+$/.test(t || '') || Math.abs(now() - Number(t)) > 300 || !sigs.length) return false;
+  const expected = await stripeSignature(secret, t, raw);
+  return sigs.some((s) => timingSafeEqual(s, expected));
+}
+async function stripeSessionPaid(env, s, eventId) {
+  const orderId = str(s?.metadata?.aiva_order_id || s?.client_reference_id);
+  if (!ORDER_ID.test(orderId)) return { ignored: 'not_aiva_pay' };
+  return markPaid(env, orderId, {
+    provider: 'stripe', amount: Number(s.amount_total), currency: s.currency, paymentId: str(s.payment_intent?.id || s.payment_intent),
+    email: str(s.customer_details?.email), name: str(s.customer_details?.name), providerRef: str(s.id),
+    note: Array.isArray(s.payment_method_types) ? 'method:' + s.payment_method_types.join('+') : null, eventId
+  });
+}
+export async function handleStripePayWebhook(request, env) {
+  if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
+  if (!hasDb(env)) return respond({ error: 'Not configured.' }, 503);
+  let raw;
+  try { raw = await readLimitedText(request, 256000); } catch { return respond({ error: 'Payload too large.' }, 413); }
+  const header = request.headers.get('Stripe-Signature');
+  const secrets = [str(env.STRIPE_LIVE_WEBHOOK_SECRET), str(env.STRIPE_WEBHOOK_SECRET)].filter((s) => s.startsWith('whsec_'));
+  let ok = false;
+  for (const s of secrets) if (await verifyStripe(raw, header, s)) { ok = true; break; }
+  if (!ok) return respond({ error: 'Invalid signature.' }, 401);
+  let event;
+  try { event = JSON.parse(raw); } catch { return respond({ error: 'Invalid JSON.' }, 400); }
+  const st = stripeState(env);
+  if (st.mode === 'disabled' || (event.livemode === true) !== (st.mode === 'live')) return respond({ received: true, ignored: 'mode' });
+  const eventId = 'stripe_' + str(event.id);
+  if (eventId.length < 10 || eventId.length > 191) return respond({ error: 'Invalid event.' }, 400);
+  await ensurePaySchema(env);
+  const db = env.ORDERS_DB;
+  if (!(await claimEvent(db, eventId))) return respond({ received: true, duplicate: true });
+  try {
+    const obj = event.data?.object || {};
+    const orderId = str(obj?.metadata?.aiva_order_id || obj?.client_reference_id);
+    switch (event.type) {
+      case 'checkout.session.completed':
+        if (obj.payment_status === 'paid') return respond({ received: true, ...(await stripeSessionPaid(env, obj, eventId)) });
+        if (ORDER_ID.test(orderId)) await markNote(env, orderId, 'stripe', 'awaiting_bank_confirmation', eventId);
+        return respond({ received: true });
+      case 'checkout.session.async_payment_succeeded':
+        return respond({ received: true, ...(await stripeSessionPaid(env, obj, eventId)) });
+      case 'checkout.session.async_payment_failed':
+        if (ORDER_ID.test(orderId)) await markFailed(env, orderId, 'stripe', 'payment_failed', eventId);
+        return respond({ received: true });
+      case 'checkout.session.expired':
+        if (ORDER_ID.test(orderId)) await markFailed(env, orderId, 'stripe', 'expired', eventId);
+        return respond({ received: true });
+      case 'charge.refunded': {
+        const pi = str(obj.payment_intent);
+        const amt = Number(obj.amount_refunded);
+        if (pi && Number.isSafeInteger(amt) && amt > 0) await recordRefund(db, 'stripe_total_' + str(obj.id), pi, amt, 'COMPLETED', true);
+        return respond({ received: true });
+      }
+      default:
+        return respond({ received: true });
+    }
+  } catch (e) {
+    await releaseEvent(db, eventId);
+    console.error('Stripe pay webhook failed', String(e));
+    return respond({ error: 'Temporary processing error.' }, 500);
+  }
+}
+
+/* ---------------- PayPal: return (capture) and webhook ---------------- */
+
+async function capturePaypal(env, orderId, paypalOrderId, eventId) {
+  const pp = paypalState(env);
+  if (pp.mode === 'disabled') return { ignored: 'disabled' };
+  let r = await paypalApi(pp, `/v2/checkout/orders/${encodeURIComponent(paypalOrderId)}/capture`, { method: 'POST', requestId: 'cap_' + paypalOrderId, body: {} });
+  if (!r.ok && r.data?.details?.[0]?.issue === 'ORDER_ALREADY_CAPTURED') r = await paypalApi(pp, `/v2/checkout/orders/${encodeURIComponent(paypalOrderId)}`);
+  const unit = r.data?.purchase_units?.[0];
+  const cap = unit?.payments?.captures?.[0];
+  if (!r.ok || !cap) return { ignored: 'capture_failed' };
+  if (str(unit.custom_id || unit.reference_id) !== orderId) return { ignored: 'order_mismatch' };
+  if (cap.status === 'COMPLETED') {
+    return markPaid(env, orderId, {
+      provider: 'paypal', amount: Math.round(Number(cap.amount?.value) * 100), currency: cap.amount?.currency_code, paymentId: str(cap.id),
+      email: str(r.data?.payer?.email_address), name: str([r.data?.payer?.name?.given_name, r.data?.payer?.name?.surname].filter(Boolean).join(' ')),
+      providerRef: paypalOrderId, eventId
+    });
+  }
+  if (cap.status === 'PENDING') { await markNote(env, orderId, 'paypal', 'paypal_pending_review', eventId); return { pending: true }; }
+  if (cap.status === 'DECLINED' || cap.status === 'FAILED') { await markFailed(env, orderId, 'paypal', 'declined', eventId); return { failed: true }; }
+  return { pending: true };
+}
+export async function handlePaypalReturn(request, env) {
+  const url = new URL(request.url);
+  const orderId = str(url.searchParams.get('id'));
+  const token = str(url.searchParams.get('token'));
+  const receipt = (id) => Response.redirect(`${url.origin}/pay-receipt.html?id=${encodeURIComponent(id)}`, 303);
+  if (!ORDER_ID.test(orderId) || !/^[A-Z0-9]{10,40}$/.test(token) || !hasDb(env)) return Response.redirect(url.origin + '/pay', 303);
+  await ensurePaySchema(env);
+  const row = await env.ORDERS_DB.prepare('SELECT provider, provider_order_ref FROM orders WHERE session_id=?').bind(orderId).first();
+  if (!row || row.provider !== 'paypal' || row.provider_order_ref !== token) return Response.redirect(url.origin + '/pay', 303);
+  try { await capturePaypal(env, orderId, token, 'paypal_return_' + token); } catch (e) { console.error('PayPal capture', String(e)); }
+  return receipt(orderId);
+}
+export async function handlePaypalWebhook(request, env) {
+  if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
+  const pp = paypalState(env);
+  if (pp.mode === 'disabled' || !hasDb(env)) return respond({ error: 'Not configured.' }, 503);
+  let raw;
+  try { raw = await readLimitedText(request, 256000); } catch { return respond({ error: 'Payload too large.' }, 413); }
+  let event;
+  try { event = JSON.parse(raw); } catch { return respond({ error: 'Invalid JSON.' }, 400); }
+  const h = (n) => str(request.headers.get(n));
+  const v = await paypalApi(pp, '/v1/notifications/verify-webhook-signature', { method: 'POST', body: {
+    auth_algo: h('paypal-auth-algo'), cert_url: h('paypal-cert-url'), transmission_id: h('paypal-transmission-id'),
+    transmission_sig: h('paypal-transmission-sig'), transmission_time: h('paypal-transmission-time'), webhook_id: pp.hook, webhook_event: event
+  } });
+  if (!v.ok || v.data?.verification_status !== 'SUCCESS') return respond({ error: 'Invalid signature.' }, 401);
+  const eventId = 'paypal_' + str(event.id);
+  await ensurePaySchema(env);
+  const db = env.ORDERS_DB;
+  if (!(await claimEvent(db, eventId))) return respond({ received: true, duplicate: true });
+  try {
+    const res = event.resource || {};
+    if (event.event_type === 'CHECKOUT.ORDER.APPROVED') {
+      const orderId = str(res.purchase_units?.[0]?.custom_id);
+      if (ORDER_ID.test(orderId)) return respond({ received: true, ...(await capturePaypal(env, orderId, str(res.id), eventId)) });
+    } else if (event.event_type === 'PAYMENT.CAPTURE.COMPLETED') {
+      const orderId = str(res.custom_id);
+      if (ORDER_ID.test(orderId)) {
+        return respond({ received: true, ...(await markPaid(env, orderId, {
+          provider: 'paypal', amount: Math.round(Number(res.amount?.value) * 100), currency: res.amount?.currency_code, paymentId: str(res.id),
+          providerRef: str(res.supplementary_data?.related_ids?.order_id) || null, eventId
+        })) });
+      }
+    } else if (event.event_type === 'PAYMENT.CAPTURE.DENIED' || event.event_type === 'PAYMENT.CAPTURE.DECLINED') {
+      const orderId = str(res.custom_id);
+      if (ORDER_ID.test(orderId)) await markFailed(env, orderId, 'paypal', 'declined', eventId);
+    } else if (event.event_type === 'PAYMENT.CAPTURE.REFUNDED' || event.event_type === 'PAYMENT.CAPTURE.REVERSED') {
+      const up = (res.links || []).find((l) => l.rel === 'up')?.href || '';
+      const captureId = (up.match(/captures\/([A-Z0-9]+)/) || [])[1];
+      const amt = Math.round(Number(res.amount?.value) * 100);
+      if (captureId && Number.isSafeInteger(amt) && amt > 0) await recordRefund(db, 'paypal_' + str(res.id), captureId, amt, res.status === 'COMPLETED' || event.event_type.endsWith('REVERSED') ? 'COMPLETED' : 'PENDING', true);
+    }
+    return respond({ received: true });
+  } catch (e) {
+    await releaseEvent(db, eventId);
+    console.error('PayPal webhook failed', String(e));
+    return respond({ error: 'Temporary processing error.' }, 500);
+  }
+}
+
+/* ---------------- BitPay IPN (unsigned by design: every notification is re-verified with BitPay's API) ---------------- */
+
+async function applyBitpayInvoice(env, inv, eventId) {
+  const orderId = str(inv?.orderId);
+  if (!ORDER_ID.test(orderId)) return { ignored: 'not_aiva_pay' };
+  const row = await env.ORDERS_DB.prepare('SELECT provider, provider_order_ref FROM orders WHERE session_id=?').bind(orderId).first();
+  if (!row || row.provider !== 'bitpay' || row.provider_order_ref !== str(inv.id)) return { ignored: 'invoice_mismatch' };
+  const status = str(inv.status), ex = str(inv.exceptionStatus);
+  const paidCcy = str(inv.transactionCurrency);
+  if (status === 'confirmed' || status === 'complete') {
+    return markPaid(env, orderId, {
+      provider: 'bitpay', amount: Math.round(Number(inv.price) * 100), currency: inv.currency, paymentId: str(inv.id),
+      email: str(inv.buyer?.email || inv.buyerProvidedEmail), providerRef: str(inv.id),
+      note: paidCcy ? `crypto:${paidCcy}` : null, eventId
+    });
+  }
+  if (status === 'paid') { await markNote(env, orderId, 'bitpay', 'awaiting_confirmations' + (paidCcy ? ':' + paidCcy : ''), eventId); return { pending: true }; }
+  if (status === 'expired') { await markFailed(env, orderId, 'bitpay', ex === 'paidPartial' ? 'underpaid_expired' : 'expired', eventId); return { expired: true }; }
+  if (status === 'invalid' || status === 'declined') { await markFailed(env, orderId, 'bitpay', status, eventId); return { failed: true }; }
+  if (ex === 'paidPartial') await markNote(env, orderId, 'bitpay', 'underpaid', eventId);
+  return { pending: true };
+}
+export async function handleBitpayIpn(request, env) {
+  if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
+  const bp = bitpayState(env);
+  if (bp.mode === 'disabled' || !hasDb(env)) return respond({ error: 'Not configured.' }, 503);
+  let body;
+  try { body = JSON.parse(await readLimitedText(request, 64000)); } catch { return respond({ error: 'Invalid JSON.' }, 400); }
+  const id = str(body?.data?.id || body?.id);
+  if (!/^[A-Za-z0-9]{8,64}$/.test(id)) return respond({ error: 'Invalid invoice.' }, 400);
+  const { ok, data } = await bitpayInvoice(bp, id);
+  if (!ok || !data || str(data.id) !== id) return respond({ error: 'Invoice could not be verified.' }, 502);
+  await ensurePaySchema(env);
+  const eventId = `bitpay_${id}_${str(data.status)}`;
+  const db = env.ORDERS_DB;
+  if (!(await claimEvent(db, eventId))) return respond({ received: true, duplicate: true });
+  try {
+    return respond({ received: true, ...(await applyBitpayInvoice(env, data, eventId)) });
+  } catch (e) {
+    await releaseEvent(db, eventId);
+    console.error('BitPay IPN failed', String(e));
+    return respond({ error: 'Temporary processing error.' }, 500);
+  }
+}
+
+/* ---------------- Status for the receipt page ---------------- */
+
+export async function handlePayStatus(request, env) {
+  if (request.method !== 'GET') return respond({ error: 'Method not allowed.' }, 405);
+  const params = new URL(request.url).searchParams;
+  const id = str(params.get('id') || params.get('orderId'));
+  if (!ORDER_ID.test(id)) return respond({ error: 'Invalid payment reference.' }, 400);
+  if (!hasDb(env)) return respond({ error: 'Payments are not configured.' }, 503);
+  await ensurePaySchema(env);
+  const db = env.ORDERS_DB;
+  const read = () => db.prepare('SELECT session_id, provider, provider_order_ref, payment_status, review_reason, amount_total, expected_total, refunded_total, line_items_json, mode, created_at, paid_at FROM orders WHERE session_id=?').bind(id).first();
+  let row = await read();
+  if (!row) return respond({ error: 'Payment not found.' }, 404);
+  let items = [];
+  try { items = JSON.parse(row.line_items_json || '[]'); } catch { items = []; }
+  const pay = items.find((i) => i?.kind === 'aiva-pay');
+  if (!pay) return respond({ error: 'Payment not found.' }, 404);
+  let confirming = false;
+  /* While a payment is pending, ask the provider directly (authenticated) so the receipt updates even if a webhook is delayed. */
+  if (row.payment_status === 'pending') {
+    try {
+      if (row.provider === 'stripe' && row.provider_order_ref) {
+        const st = stripeState(env);
+        if (st.mode !== 'disabled') {
+          const r = await stripeApi(st, '/v1/checkout/sessions/' + encodeURIComponent(row.provider_order_ref));
+          if (r.ok && r.data?.payment_status === 'paid') await stripeSessionPaid(env, r.data, 'stripe_poll_' + row.provider_order_ref);
+        }
+      } else if (row.provider === 'bitpay' && row.provider_order_ref) {
+        const bp = bitpayState(env);
+        if (bp.mode !== 'disabled') {
+          const r = await bitpayInvoice(bp, row.provider_order_ref);
+          if (r.ok && r.data) await applyBitpayInvoice(env, r.data, `bitpay_poll_${row.provider_order_ref}_${str(r.data.status)}_${now()}`);
+        }
+      } else if (row.provider === 'square') {
+        const sq = await squareState(env);
+        if (sq.mode !== 'disabled') {
+          const r = await squareFetch(sq.env, '/v2/orders/' + encodeURIComponent(id));
+          const o = r.data?.order;
+          confirming = !!(r.ok && o?.metadata?.source === ORDER_SOURCE && (o.state === 'COMPLETED' || (Array.isArray(o.tenders) && o.tenders.length)));
+        }
+      }
+    } catch (e) { console.error('pay status provider check', String(e)); }
+    row = await read();
+  }
+  const reason = str(row.review_reason);
+  let status = row.payment_status;
+  if (status === 'failed' && /expired/.test(reason)) status = 'expired';
+  if (status === 'pending' && (confirming || /^awaiting|pending_review/.test(reason))) status = 'confirming';
+  return respond({
+    id: row.session_id, status, provider: row.provider, method: pay.method, reference: pay.reference || '', requestId: pay.requestId || null,
+    amountPence: Number(row.expected_total), currency: 'GBP', refundedPence: Number(row.refunded_total) || 0, test: row.mode === 'test',
+    createdAt: row.created_at, paidAt: row.paid_at || null, crypto: /crypto:|awaiting_confirmations:/.test(reason) ? reason.split(':')[1] : null
+  });
+}

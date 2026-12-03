@@ -13,7 +13,7 @@ const JSON_HEADERS = {
   'X-Content-Type-Options': 'nosniff'
 };
 const SQUARE_VERSION = '2025-10-16';
-const ORDER_SOURCE = 'aivatrading.uk';
+export const ORDER_SOURCE = 'aivatrading.uk';
 export const respond = (obj, status = 200) =>
   new Response(JSON.stringify(obj), { status, headers: JSON_HEADERS });
 const str = (x) => (typeof x === 'string' ? x.trim() : '');
@@ -29,14 +29,14 @@ export function provider(env) {
   return str(env.CHECKOUT_PROVIDER).toLowerCase() === 'shopify' ? 'shopify' : 'square';
 }
 const toMinor = (v) => minorFromMajor(typeof v === 'number' ? v.toFixed(2) : String(v ?? ''), 'GBP');
-function squareEnvName(env) {
+export function squareEnvName(env) {
   const v = str(env.SQUARE_ENVIRONMENT).toLowerCase();
   if (v === 'production') return 'production';
   if (v === 'sandbox') return 'sandbox';
   return '';
 }
 /* Production credentials are staged under SQUARE_PRODUCTION_* so the sandbox keeps working until go-live. */
-function withSquareCredentials(env) {
+export function withSquareCredentials(env) {
   if (squareEnvName(env) !== 'production') return env;
   return {
     ...env,
@@ -45,10 +45,10 @@ function withSquareCredentials(env) {
     SQUARE_WEBHOOK_SIGNATURE_KEY: str(env.SQUARE_PRODUCTION_WEBHOOK_SIGNATURE_KEY)
   };
 }
-function squareConfigured(env) {
+export function squareConfigured(env) {
   return !!(str(env.SQUARE_ACCESS_TOKEN) && str(env.SQUARE_LOCATION_ID) && squareEnvName(env));
 }
-function hasDb(env) {
+export function hasDb(env) {
   return !!env.ORDERS_DB && typeof env.ORDERS_DB.prepare === 'function';
 }
 /* Self-migrating schema: older order tables (no payment_id, payment_status CHECK without 'refunded')
@@ -63,7 +63,7 @@ const ORDER_COLUMNS = `session_id TEXT PRIMARY KEY, last_event_id TEXT NOT NULL,
 const ORDER_COLUMN_NAMES = ORDER_COLUMNS.split(/,\s*(?![^()]*\))/).map((c) => c.trim().split(/\s+/)[0]);
 const EXTRA_ORDER_COLUMNS = [['provider', 'TEXT'], ['provider_order_ref', 'TEXT'], ['test_order', 'INTEGER']];
 const schemaReady = new WeakSet();
-async function ensureSchema(env) {
+export async function ensureSchema(env) {
   const db = env.ORDERS_DB;
   if (schemaReady.has(db)) return;
   await db.batch([
@@ -103,7 +103,7 @@ async function ensureSchema(env) {
   }
   schemaReady.add(db);
 }
-function webhookConfigured(env) {
+export function webhookConfigured(env) {
   if (provider(env) === 'shopify') return shopifyWebhookConfigured(env);
   return str(env.SQUARE_WEBHOOK_SIGNATURE_KEY).length >= 16 && !!str(env.SQUARE_WEBHOOK_NOTIFICATION_URL);
 }
@@ -127,7 +127,7 @@ function getMode(env) {
 function squareApiBase(env) {
   return squareEnvName(env) === 'production' ? 'https://connect.squareup.com' : 'https://connect.squareupsandbox.com';
 }
-async function squareFetch(env, path, init = {}) {
+export async function squareFetch(env, path, init = {}) {
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), 10000);
   try {
@@ -148,7 +148,7 @@ async function squareFetch(env, path, init = {}) {
   }
 }
 
-async function liveLocationReady(env) {
+export async function liveLocationReady(env) {
   try {
     const { ok, data } = await squareFetch(env, '/v2/locations/' + encodeURIComponent(str(env.SQUARE_LOCATION_ID)));
     const loc = data?.location;
@@ -214,7 +214,7 @@ async function getCatalogue(request, env) {
   return cat;
 }
 
-function isTrustedCheckoutUrl(value) {
+export function isTrustedCheckoutUrl(value) {
   try {
     const url = new URL(value);
     const host = url.hostname.toLowerCase();
@@ -430,7 +430,7 @@ export async function handleOrderStatus(request, env) {
   }
 }
 
-function timingSafeEqual(a, b) {
+export function timingSafeEqual(a, b) {
   if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false;
   let diff = 0;
   for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
@@ -500,7 +500,25 @@ async function applyPaid(env, origin, orderId, paid, eventId) {
   const results = await db.batch(stmts);
   /* Also on retries, in case reconciliation failed after the paid batch committed. */
   if (paid.paymentId) await reconcileRefunds(db, str(paid.paymentId));
-  return results.at(-1)?.meta?.changes ? { paid: true } : { duplicate: true };
+  if (results.at(-1)?.meta?.changes) {
+    await settlePayRequest(db, orderId);
+    return { paid: true };
+  }
+  return { duplicate: true };
+}
+/* Aiva Pay: a paid order that belongs to a single-use payment request closes that request (idempotent). */
+export async function settlePayRequest(db, orderId) {
+  try {
+    const row = await db.prepare('SELECT line_items_json FROM orders WHERE session_id=?').bind(orderId).first();
+    let items = [];
+    try { items = JSON.parse(row?.line_items_json || '[]'); } catch { items = []; }
+    const requestId = items.find((i) => i && i.kind === 'aiva-pay')?.requestId;
+    if (typeof requestId !== 'string' || !/^AP[A-Z0-9]{10}$/.test(requestId)) return;
+    await db.prepare(`UPDATE pay_requests SET status='paid', paid_order_id=?, updated_at=? WHERE id=? AND status='open' AND single_use=1`)
+      .bind(orderId, now(), requestId).run();
+  } catch (e) {
+    if (!/no such table/i.test(String(e))) console.error('Pay request settle failed', String(e));
+  }
 }
 async function getCatalogueForStock(env, origin) {
   try {
@@ -638,7 +656,7 @@ function shopifyLinesMatch(storedJson, lineItems) {
   return got.size === want.length && want.every((it) => got.get(it.variantId) === it.quantity);
 }
 
-function merchantAuthorised(request, env) {
+export function merchantAuthorised(request, env) {
   const secret = str(env.MERCHANT_ADMIN_KEY || env.MERCHANT_REFUND_SECRET);
   const auth = str(request.headers.get('Authorization')).replace(/^Bearer\s+/i, '');
   return secret.length >= 24 && timingSafeEqual(secret, auth);
@@ -693,7 +711,7 @@ async function reconcileRefunds(db, paymentId) {
      WHERE payment_id=? AND payment_status IN ('paid','refunded')`
   ).bind(paymentId, paymentId, paymentId, paymentId, t, paymentId).run();
 }
-async function recordRefund(db, refundId, paymentId, amount, status, fromWebhook) {
+export async function recordRefund(db, refundId, paymentId, amount, status, fromWebhook) {
   const t = now();
   await db.prepare(
     fromWebhook
