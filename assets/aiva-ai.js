@@ -412,6 +412,10 @@
       clearTimeout(timeout);
     }
     controller = null;
+    if (!bubble.isConnected) {
+      setBusy(false);
+      return false;
+    }
     var text = result.text.trim();
     if (text && (!result.error || result.error === 'stopped')) {
       if (result.error === 'stopped') text += ' …';
@@ -456,11 +460,12 @@
   }
   async function regenerate() {
     if (busy || !messages.length || messages[messages.length - 1].role !== 'assistant') return;
+    var conversation = messages;
     var previous = messages.pop();
     save();
     drawAll();
     var ok = await run();
-    if (!ok) { messages.push(previous); save(); drawAll(); scrollDown(); }
+    if (!ok && messages === conversation) { messages.push(previous); save(); drawAll(); scrollDown(); }
   }
 
   var lastFocus = null;
