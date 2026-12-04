@@ -2,7 +2,8 @@
 /* Aiva AI website assistant tests — no network, no real AI calls. */
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { onRequestPost, onRequestGet, resetRateLimit, rateLimited } from '../functions/api/aiva-ai.js';
+import { onRequestPost, onRequestGet, resetRateLimit, rateLimited, resetAiState } from '../functions/api/aiva-ai.js';
+import { fallbackReply, knowledgeFacts } from '../functions/_lib/aiva-ai-fallback.js';
 import { catalogueText, cleanMessages, pageText, resetKnowledgeCache, systemPrompt } from '../functions/_lib/aiva-ai.js';
 
 const ORIGIN = 'https://aivatrading.uk';
@@ -56,18 +57,46 @@ assert.equal(res.status, 413);
 assert.equal(cleanMessages([{ role: 'user', content: 'a' }, { role: 'assistant', content: 'b' }]), null, 'Last message must be from the user');
 assert.equal(cleanMessages([{ role: 'user', content: 'x'.repeat(5000) }])[0].content.length, 2000);
 
-// Kill switch and missing provider.
+// Kill switch, and no AI provider: built-in website answers instead of a failure.
 res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ AIVA_AI_ENABLED: 'false' }) });
 assert.equal(res.status, 503);
-res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: { ASSETS: assets } });
-assert.equal(res.status, 503);
-assert.deepEqual(await (await onRequestGet({ env: env() })).json(), { enabled: true });
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'How do I contact you?' }] }), env: { ASSETS: assets } });
+assert.equal(res.status, 200);
+let reply = (await read(res)).map((e) => e.delta || '').join('');
+assert.match(reply, /Quick-answer mode/); assert.match(reply, /Aivatradingltd2026@gmail\.com/);
+resetAiState();
+assert.deepEqual(await (await onRequestGet({ env: env() })).json(), { enabled: true, ai: true });
 assert.deepEqual(await (await onRequestGet({ env: env({ AIVA_AI_ENABLED: 'false' }) })).json(), { enabled: false });
+let runs = 0;
+await onRequestGet({ env: env({ AI: { run: async () => { runs++; return sseOf(['OK']); } } }) });
+assert.equal(runs, 0, 'Availability checks must not spend AI allowance');
 
-// Provider failure → graceful 503, no stack traces.
-res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ AI: { run: async () => { throw new Error('quota'); } } }) });
-assert.equal(res.status, 503);
-assert.deepEqual(Object.keys(await res.json()).sort(), ['error', 'unavailable']);
+// AI allowance used up / outage → still answers (200), from the website, with no internal error text.
+const quota = { run: async () => { throw new Error('4006: you have used up your daily free allocation of 10,000 neurons'); } };
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'What products do you offer?' }] }), env: env({ AI: quota }) });
+assert.equal(res.status, 200);
+let evs = await read(res);
+reply = evs.map((e) => e.delta || '').join('');
+assert.ok(evs.at(-1).done);
+assert.match(reply, /Smart home & security/); assert.match(reply, /sourcing brief planner/);
+assert.doesNotMatch(reply, /4006|neurons|allocation/);
+assert.deepEqual(await (await onRequestGet({ env: env() })).json(), { enabled: true, ai: false }, 'Monitoring sees the AI outage');
+// Empty AI stream → built-in answer, not an empty bubble.
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'I am a manufacturer' }] }), env: env({ AI: { run: async () => sseOf([]) } }) });
+assert.match((await read(res)).map((e) => e.delta || '').join(''), /supplier offer form/);
+// Stream breaks after some text → keeps the text and says it was cut short.
+let pulls = 0;
+const breaking = { run: async () => new ReadableStream({ pull(c) { if (pulls++) c.error(new Error('reset')); else c.enqueue(new TextEncoder().encode('data: {"response":"Part one"}\n\n')); } }) };
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ AI: breaking }) });
+evs = await read(res);
+assert.match(evs.map((e) => e.delta || '').join(''), /^Part one[\s\S]*cut short/); assert.ok(evs.at(-1).done);
+// Built-in answers: topics, live delivery/returns, and card-detail warnings.
+const k = 'Delivery (summary; final cost): UK delivery only.\nReturns (summary): Cancel within 14 days.\n';
+assert.equal(knowledgeFacts(k).delivery, 'UK delivery only.');
+assert.match(fallbackReply([{ role: 'user', content: 'How does delivery and returns work?' }], k), /UK delivery only[\s\S]*14 days/);
+assert.match(fallbackReply([{ role: 'user', content: 'my card is 4242 4242 4242 4242' }]), /don't share card/);
+assert.match(fallbackReply([{ role: 'user', content: 'Who are you?' }]), /17485509/);
+assert.match(fallbackReply([{ role: 'user', content: 'zzz' }]), /product ranges/);
 
 // OpenAI is preferred when configured, and falls back to Workers AI if it fails.
 const realFetch = globalThis.fetch;

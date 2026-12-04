@@ -1,7 +1,8 @@
 /* Aiva AI in-app assistant: endpoint, origin and rate limits, streaming, prompt rules and the app shell wiring. Offline. */
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { onRequestGet, onRequestPost, allowedOrigin, rateLimited, resetRateLimit } from '../functions/api/aiva-ai.js';
+import { onRequestGet, onRequestPost, allowedOrigin, rateLimited, resetRateLimit, resetAiState } from '../functions/api/aiva-ai.js';
+import { fallbackReply } from '../functions/_lib/aiva-ai-fallback.js';
 import { cleanMessages, systemPrompt, providerFor, SECTIONS } from '../functions/_lib/aiva-ai.js';
 
 const sseBody = (events) => new ReadableStream({ start(c) { for (const e of events) c.enqueue(new TextEncoder().encode(`data: ${JSON.stringify(e)}\n\n`)); c.close(); } });
@@ -13,9 +14,12 @@ const post = (body, origin = 'https://app.aivatrading.uk', ip = '1.1.1.1') => ne
 });
 
 // Availability
-assert.deepEqual(await (await onRequestGet({ env })).json(), { enabled: true });
+resetAiState();
+assert.deepEqual(await (await onRequestGet({ env })).json(), { enabled: true, ai: true });
 assert.deepEqual(await (await onRequestGet({ env: { ...env, AIVA_AI_ENABLED: 'false' } })).json(), { enabled: false });
-assert.deepEqual(await (await onRequestGet({ env: {} })).json(), { enabled: false });
+let probeRuns = 0;
+await onRequestGet({ env: { AI: { run: async () => { probeRuns++; return sseBody([{ response: 'OK' }]); } } } });
+assert.equal(probeRuns, 0, 'Availability checks must not spend AI allowance');
 assert.equal(providerFor({ OPENAI_API_KEY: 'k', AIVA_AI_MODEL: 'm' }), 'openai');
 
 // Origins
@@ -47,9 +51,22 @@ assert.equal((await onRequestPost({ request: post({ messages: [{ role: 'assistan
 assert.equal((await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'x'.repeat(40000) }] }), env })).status, 413);
 assert.equal((await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: { ...env, AIVA_AI_ENABLED: 'false' } })).status, 503);
 const broken = { AI: { run: async () => { throw new Error('down'); } } };
-const down = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: broken });
-assert.equal(down.status, 503);
-assert.equal((await down.json()).unavailable, true);
+// AI allowance used up / outage / no provider → still answers from the app guide, never "unavailable".
+const reply = async (res) => (await res.text()).split('\n\n').filter(Boolean).map((l) => JSON.parse(l.slice(6)));
+resetRateLimit();
+let evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'How do I book a hotel?' }] }), env: broken }));
+let said = evs.map((e) => e.delta || '').join('');
+assert.match(said, /Quick-answer mode/); assert.match(said, /\(#travel\)/); assert.ok(evs.at(-1).done);
+assert.doesNotMatch(said, /down/);
+assert.deepEqual(await (await onRequestGet({ env })).json(), { enabled: true, ai: false });
+evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hello' }] }), env: {} }));
+assert.match(evs.map((e) => e.delta || '').join(''), /\(#maps\)[\s\S]*\(#esim\)/, 'No provider → overview of the app');
+evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'maps?' }] }), env: { AI: { run: async () => sseBody([]) } } }));
+assert.match(evs.map((e) => e.delta || '').join(''), /Offline maps/, 'Empty AI stream → built-in answer');
+assert.match(fallbackReply([{ role: 'user', content: 'There has been an accident' }]), /call the local emergency number now/);
+assert.match(fallbackReply([{ role: 'user', content: 'Which eSIM for Turkey?' }]), /\(#esim\)/);
+assert.match(fallbackReply([{ role: 'user', content: 'card 4111 1111 1111 1111' }]), /don't share card/);
+resetRateLimit();
 
 // Rate limit
 resetRateLimit();

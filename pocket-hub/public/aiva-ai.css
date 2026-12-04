@@ -39,7 +39,7 @@
 .aai-icon:hover{background:rgba(255,255,255,.12)}
 .aai-icon:focus-visible{outline:2px solid var(--aai-gold2);outline-offset:1px}
 .aai-icon svg{width:20px;height:20px}
-.aai-log{flex:1;overflow-y:auto;padding:18px 16px 8px;background:var(--aai-paper);scroll-behavior:smooth;overscroll-behavior:contain}
+.aai-log{flex:1;overflow-y:auto;overflow-x:hidden;padding:18px 16px 8px;background:var(--aai-paper);scroll-behavior:smooth;overscroll-behavior:contain}
 .aai-msg{display:flex;gap:8px;margin:0 0 14px;align-items:flex-end}
 .aai-msg .aai-bubble{max-width:84%;padding:11px 14px;border-radius:16px;font-size:calc(14.5px * var(--aai-zoom,1));line-height:1.55;overflow-wrap:anywhere;white-space:normal}
 .aai-msg.aai-bot .aai-bubble{background:#fff;border:1px solid var(--aai-line);border-bottom-left-radius:5px;color:#19233a;box-shadow:0 1px 2px rgba(12,21,48,.04)}
@@ -59,7 +59,7 @@
 .aai-chip{border:1px solid #d3d9e4;background:#fff;color:var(--aai-ink);border-radius:999px;padding:8px 13px;font:500 13px/1.2 inherit;font-family:inherit;cursor:pointer;text-align:left}
 .aai-chip:hover{border-color:var(--aai-ink);background:#eef1f7}
 .aai-chip:focus-visible{outline:2px solid var(--aai-gold);outline-offset:2px}
-.aai-actions{display:flex;gap:6px;margin:-6px 0 14px 34px}
+.aai-actions{display:flex;flex-wrap:wrap;gap:6px;margin:-6px 0 14px 34px}
 .aai-actions button{border:0;background:transparent;color:var(--aai-muted);font:500 12px/1 inherit;font-family:inherit;padding:6px 8px;border-radius:8px;cursor:pointer;display:inline-flex;gap:5px;align-items:center}
 .aai-actions button:hover{background:#e9ecf5;color:var(--aai-ink)}
 .aai-actions svg{width:14px;height:14px}
