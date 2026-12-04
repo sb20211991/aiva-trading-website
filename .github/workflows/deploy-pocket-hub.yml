@@ -83,15 +83,15 @@ jobs:
           sleep 2
           PW_DIR="$RUNNER_TEMP/pwv/node_modules" node test/e2e/maps-views-ui.mjs http://127.0.0.1:8765
       # Country and region packs are kept in Aiva's own R2 bucket. The binding is added only once the repository variable
-      # MAP_PACKS_BUCKET names a bucket that exists (a missing bucket would stop the deploy). Until then the app says
+      # MAP_PACKS_BUCKET (or, as a fallback, MAP_PACK_BUCKET) names a bucket that exists (a missing bucket would stop the deploy). Until then the app says
       # country downloads are being prepared, and visible-area downloads keep working.
       - name: Bind the Aiva Maps pack storage (production only)
         if: github.ref == 'refs/heads/main'
         env:
-          BUCKET: ${{ vars.MAP_PACKS_BUCKET }}
+          BUCKET: ${{ vars.MAP_PACKS_BUCKET || vars.MAP_PACK_BUCKET }}
         run: |
           set -euo pipefail
-          if [ -z "${BUCKET:-}" ]; then echo "MAP_PACKS_BUCKET not set: country/region packs stay closed"; exit 0; fi
+          if [ -z "${BUCKET:-}" ]; then echo "MAP_PACKS_BUCKET (or MAP_PACK_BUCKET) not set: country/region packs stay closed"; exit 0; fi
           printf '\n[[r2_buckets]]\nbinding = "MAP_PACKS"\nbucket_name = "%s"\n\n[[env.production.r2_buckets]]\nbinding = "MAP_PACKS"\nbucket_name = "%s"\n' "$BUCKET" "$BUCKET" >> wrangler.toml
           echo "MAP_PACKS bound to R2 bucket $BUCKET"
       # Aiva Maps test package: until Aiva's own pack storage (R2) is configured, a real Essex pack (map, road graph for
@@ -99,31 +99,31 @@ jobs:
       # deployment in 16 MB parts, so offline navigation can be tested on real phones. Rebuilt weekly (cached).
       - name: Aiva Maps test package week
         id: tp
-        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '')
+        if: (github.ref != 'refs/heads/main' || (vars.MAP_PACKS_BUCKET || vars.MAP_PACK_BUCKET) == '')
         run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v4
         id: tpcache
-        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '')
+        if: (github.ref != 'refs/heads/main' || (vars.MAP_PACKS_BUCKET || vars.MAP_PACK_BUCKET) == '')
         with:
           path: ${{ runner.temp }}/testpack/out
           key: aiva-maps-testpack-essex-v3-${{ steps.tp.outputs.week }}-${{ hashFiles('pocket-hub/scripts/map-route-graph.mjs', 'pocket-hub/scripts/map-transit-pack.mjs', 'pocket-hub/scripts/map-pack-tools.mjs', 'pocket-hub/scripts/build-region-pack.sh') }}
       - uses: actions/cache@v4
-        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '') && steps.tpcache.outputs.cache-hit != 'true'
+        if: (github.ref != 'refs/heads/main' || (vars.MAP_PACKS_BUCKET || vars.MAP_PACK_BUCKET) == '') && steps.tpcache.outputs.cache-hit != 'true'
         with:
           path: ${{ runner.temp }}/testpack/work/data/sources
           key: planetiler-sources-v0.10.2
       - uses: actions/setup-java@v4
-        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '') && steps.tpcache.outputs.cache-hit != 'true'
+        if: (github.ref != 'refs/heads/main' || (vars.MAP_PACKS_BUCKET || vars.MAP_PACK_BUCKET) == '') && steps.tpcache.outputs.cache-hit != 'true'
         with:
           distribution: temurin
           java-version: '21'
       - name: Build the Aiva Maps test package (Essex)
-        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '') && steps.tpcache.outputs.cache-hit != 'true'
+        if: (github.ref != 'refs/heads/main' || (vars.MAP_PACKS_BUCKET || vars.MAP_PACK_BUCKET) == '') && steps.tpcache.outputs.cache-hit != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/build-region-pack.sh essex 'Essex (test package)' Europe https://download.geofabrik.de/europe/united-kingdom/england/essex-latest.osm.pbf "$RUNNER_TEMP/testpack/out" "$RUNNER_TEMP/testpack/work" 'https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_anglia/ https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/south_east/' 'Bus Open Data Service (DfT), Open Government Licence v3' 
       - name: Ship the test package inside the deployment (16 MB parts)
-        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '')
+        if: (github.ref != 'refs/heads/main' || (vars.MAP_PACKS_BUCKET || vars.MAP_PACK_BUCKET) == '')
         run: |
           set -euo pipefail
           python3 - "$RUNNER_TEMP/testpack/out" public/packs <<'PY2'
