@@ -97,4 +97,13 @@ const sw = readFileSync(new URL('../public/service-worker.js', import.meta.url),
 assert.match(sw, /'\.\/aiva-ai\.js'/);
 assert.match(sw, /'\.\/aiva-ai\.css'/);
 
+// Workers AI sends number-only tokens as JSON numbers; every digit must reach the user.
+{
+  resetRateLimit();
+  const raw = ['data: {"response":"Call "}', 'data: {"response":999}', 'data: {"response":" or "}', 'data: {"response":112,"p":"x"}', 'data: [DONE]'];
+  const numeric = { AI: { run: async () => new ReadableStream({ start(c) { for (const l of raw) c.enqueue(new TextEncoder().encode(l + '\n\n')); c.close(); } }) } };
+  const t = await (await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'emergency number?' }] }), env: numeric })).text();
+  assert.equal(t.split('\n\n').filter(Boolean).map((l) => JSON.parse(l.slice(6)).delta || '').join(''), 'Call 999 or 112');
+}
+
 console.log('aiva-ai tests passed');
