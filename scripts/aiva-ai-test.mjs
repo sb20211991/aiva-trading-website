@@ -115,6 +115,11 @@ assert.equal((await read(res)).map((e) => e.delta || '').join(''), 'Hi from Open
 globalThis.fetch = async () => new Response('nope', { status: 500 });
 res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ OPENAI_API_KEY: 'k', AIVA_AI_MODEL: 'test-model' }) });
 assert.equal((await read(res)).map((e) => e.delta || '').join(''), 'Hello from Aiva', 'Falls back to Workers AI');
+globalThis.fetch = async () => new Response('data: [DONE]\n\n', {
+  headers: { 'Content-Type': 'text/event-stream' }
+});
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ OPENAI_API_KEY: 'k', AIVA_AI_MODEL: 'test-model' }) });
+assert.equal((await read(res)).map((e) => e.delta || '').join(''), 'Hello from Aiva', 'Falls back if the preferred provider returns an empty stream');
 globalThis.fetch = realFetch;
 
 // Rate limit.
