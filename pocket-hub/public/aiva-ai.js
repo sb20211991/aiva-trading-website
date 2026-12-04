@@ -40,7 +40,7 @@
   function saveView() { try { localStorage.setItem(PREFS, JSON.stringify(view)); } catch (e) {} }
 
   var messages = load();
-  var busy = false, controller = null, online = true;
+  var busy = false, controller = null, availabilityCheck = null;
 
   function load() {
     try { var m = JSON.parse(sessionStorage.getItem(STORE) || '[]'); return Array.isArray(m) ? m.slice(-30) : []; } catch (e) { return []; }
@@ -116,7 +116,17 @@
     '<button type="button" class="aai-grip" aria-label="Resize: drag, or use arrow keys" title="Drag to resize"></button>' +
     '<button type="button" class="aai-bar" aria-label="Drag to resize the chat" title="Drag to resize"></button>' +
     '<div class="aai-log" role="log" aria-live="polite" aria-relevant="additions" translate="no"></div>' +
-    '<div class="aai-foot"><form class="aai-form" novalidate>' +
+    '<div class="aai-foot">' +
+    '<details class="aai-help"><summary>Device and app help</summary><div class="aai-help-body">' +
+    '<p><strong>Microphone</strong> Check for a muted input, allow the microphone in this site’s browser permissions, and choose the correct input in your device settings.</p>' +
+    '<button type="button" class="aai-mic-check">Check microphone access</button><p class="aai-mic-result" role="status"></p>' +
+    '<p><strong>Stuck or closed tab</strong> Reload the tab. To reopen a closed tab, press Ctrl+Shift+T (Windows/Linux) or Cmd+Shift+T (Mac).</p>' +
+    '<p><strong>YouTube won’t load</strong> Try a private window, then check the connection or try another browser.</p>' +
+    '<p><strong>Gmail cleanup</strong> Search and review the matches in Gmail. Select the results, choose “Select all conversations that match this search” if offered, then use the Trash button.</p>' +
+    '<p><a href="https://mail.google.com/" target="_blank" rel="noopener noreferrer">Open Gmail</a> · ' +
+    '<a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Open Facebook</a> · ' +
+    '<a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Open YouTube</a></p>' +
+    '</div></details><form class="aai-form" novalidate>' +
     '<label class="aai-sr" for="aai-input">Message Aiva AI</label>' +
     '<textarea id="aai-input" class="aai-input" rows="1" maxlength="2000" placeholder="Ask anything, in any language…" autocomplete="off"></textarea>' +
     '<button type="button" class="aai-mic" aria-label="Speak your message" title="Speak your message" hidden>' + ICON_MIC + '</button>' +
@@ -130,21 +140,49 @@
   var input = panel.querySelector('.aai-input');
   var sendBtn = panel.querySelector('.aai-send');
   var statusEl = panel.querySelector('.aai-status');
+  var micCheck = panel.querySelector('.aai-mic-check');
+  var micResult = panel.querySelector('.aai-mic-result');
+  micCheck.addEventListener('click', async function () {
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      micResult.textContent = 'Microphone access is unavailable here. Open Aiva in a secure browser tab.';
+      return;
+    }
+    micCheck.disabled = true;
+    micResult.textContent = 'Waiting for browser permission…';
+    try {
+      var audio = await navigator.mediaDevices.getUserMedia({ audio: true });
+      audio.getTracks().forEach(function (track) { track.stop(); });
+      micResult.textContent = 'The browser can open your microphone. Speech recognition may need separate permission.';
+    } catch (e) {
+      var hints = {
+        NotAllowedError: 'Microphone permission was denied. Check browser and system privacy settings.',
+        NotFoundError: 'No microphone was found. Connect an input device and try again.',
+        NotReadableError: 'The microphone could not start. Close other apps using it and try again.'
+      };
+      micResult.textContent = hints[e.name] || 'The microphone could not start. Check your input settings and try again.';
+    } finally {
+      micCheck.disabled = false;
+    }
+  });
 
   var topBtn = null;
   // Availability: the green indicator shows only while the AI service has actually answered as available.
   function setAvailability(state) {
-    online = state !== 'down';
     root.classList.toggle('aai-offline', state === 'down');
     root.classList.toggle('aai-ok', state === 'ok');
-    statusEl.textContent = state === 'ok' ? 'Online now' : state === 'down' ? 'Offline · email our team' : 'Checking…';
+    statusEl.textContent = state === 'ok' ? 'Online now' : state === 'down' ? 'Chat unavailable · device help available' : 'Checking…';
     if (topBtn) topBtn.classList.toggle('aai-ok', state === 'ok');
   }
   function checkAvailability() {
-    return fetch(API, { headers: { Accept: 'application/json' }, cache: 'no-store' })
+    if (availabilityCheck) return availabilityCheck;
+    availabilityCheck = fetch(API, {
+      headers: { Accept: 'application/json' }, cache: 'no-store', signal: AbortSignal.timeout(12000)
+    })
       .then(function (r) { return r.ok ? r.json() : { enabled: false }; })
       .then(function (st) { setAvailability(st && st.enabled === true ? 'ok' : 'down'); })
-      .catch(function () { setAvailability('down'); });
+      .catch(function () { setAvailability('down'); })
+      .finally(function () { availabilityCheck = null; });
+    return availabilityCheck;
   }
   // A visible message instead of a silent failure if the window cannot open.
   function showFailure() {
@@ -319,7 +357,7 @@
 
   async function stream(bubble) {
     controller = new AbortController();
-    var text = '', failed = null;
+    var text = '', failed = null, complete = false;
     var res;
     try {
       res = await fetch(API, {
@@ -327,7 +365,7 @@
         body: JSON.stringify({ messages: history(), lang: lang(), section: section() })
       });
     } catch (e) {
-      return { text: '', error: e.name === 'AbortError' ? 'stopped' : 'network' };
+      return { text: '', error: controller.signal.reason === 'timeout' ? 'timeout' : controller.signal.aborted ? 'stopped' : 'network' };
     }
     if (!res.ok || !res.body) {
       var info = {};
@@ -349,15 +387,17 @@
           try { ev = JSON.parse(line.slice(5)); } catch (e) { continue; }
           if (ev.delta) { text += ev.delta; bubble.innerHTML = render(text); scrollDown(); }
           if (ev.error) failed = 'server';
+          if (ev.done === true) complete = true;
         }
       }
     } catch (e) {
-      failed = e.name === 'AbortError' ? 'stopped' : 'network';
+      failed = controller.signal.reason === 'timeout' ? 'timeout' : controller.signal.aborted ? 'stopped' : 'network';
     }
-    return { text: text, error: failed };
+    return { text: text, error: failed || (complete ? null : 'network') };
   }
 
   var ERRORS = {
+    timeout: 'The reply took too long. Try again.',
     network: "I couldn't connect just now. Please check your internet connection and try again.",
     busy: "You've sent a lot of messages in a short time. Please wait a few minutes and try again.",
     unavailable: 'Aiva AI is temporarily unavailable. Our team is happy to help by email.',
@@ -369,10 +409,20 @@
     setBusy(true);
     var bubble = botRow('<span class="aai-typing" aria-label="Aiva AI is typing"><i></i><i></i><i></i></span>');
     scrollDown();
-    var result = await stream(bubble);
+    var timeout = setTimeout(function () {
+      if (controller) controller.abort('timeout');
+    }, 60000);
+    var result;
+    try {
+      result = await stream(bubble);
+    } catch (e) {
+      result = { text: '', error: 'server' };
+    } finally {
+      clearTimeout(timeout);
+    }
     controller = null;
     var text = result.text.trim();
-    if (text) {
+    if (text && (!result.error || result.error === 'stopped')) {
       if (result.error === 'stopped') text += ' …';
       messages.push({ role: 'assistant', content: text });
       save();
@@ -387,8 +437,9 @@
       var kind = result.error || 'server';
       bubble.parentNode.classList.add('aai-error');
       bubble.innerHTML = render(ERRORS[kind]) + '<p><a href="' + esc(teamLink()) + '">Email our team</a> · <a href="#" class="aai-retry">Try again</a></p>';
+      var latest = messages.at(-1);
       var retry = bubble.querySelector('.aai-retry');
-      retry.addEventListener('click', function (e) { e.preventDefault(); bubble.parentNode.remove(); run(); });
+      retry.addEventListener('click', function (e) { e.preventDefault(); if (busy || messages.at(-1) !== latest) return; bubble.parentNode.remove(); run(); });
       if (kind === 'unavailable' || kind === 'network') setAvailability('down');
     }
     setBusy(false);
