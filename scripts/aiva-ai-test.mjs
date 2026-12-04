@@ -137,3 +137,13 @@ for (const f of readdirSync('merchant-tools').filter((n) => n.endsWith('.html'))
 }
 assert.match(readFileSync('wrangler.toml', 'utf8'), /\[ai\]\s*\nbinding = "AI"/);
 console.log('AIVA AI TESTS PASSED');
+
+// Workers AI sends number-only tokens as JSON numbers; every digit must reach the customer (company no. 17485509).
+{
+  const raw = ['data: {"response":"Company No. ","p":"ab"}', 'data: {"response":174}', 'data: {"response":855,"p":"x"}', 'data: {"response":"09"}', 'data: {"response":0.5}', 'data: [DONE]'];
+  const numeric = { run: async () => new ReadableStream({ start(c) { for (const l of raw) c.enqueue(new TextEncoder().encode(l + '\n\n')); c.close(); } }) };
+  resetRateLimit();
+  const r = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'company number?' }] }), env: env({ AI: numeric }) });
+  assert.equal((await read(r)).map((e) => e.delta || '').join(''), 'Company No. 174855090.5');
+  console.log('NUMBER TOKENS OK');
+}

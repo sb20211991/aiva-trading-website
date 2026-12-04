@@ -143,7 +143,8 @@ async function* sse(stream) {
         if (!line.startsWith('data:')) continue;
         const data = line.slice(5).trim();
         if (!data || data === '[DONE]') continue;
-        try { yield JSON.parse(data); } catch {}
+        // Workers AI sends number-only tokens (e.g. "174", "855") as JSON numbers; keep their exact digits as text.
+        try { yield JSON.parse(data.replace(/("response"\s*:\s*)(-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)(?=\s*[,}])/, '$1"$2"')); } catch {}
       }
     }
   } finally { reader.releaseLock(); }
