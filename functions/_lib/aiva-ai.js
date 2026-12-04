@@ -130,7 +130,7 @@ export function cleanMessages(input) {
 async function* sse(stream) {
   const reader = stream.getReader();
   const decoder = new TextDecoder();
-  let buffer = '';
+  let buffer = '', tail = '';
   try {
     for (;;) {
       const { done, value } = await reader.read();
@@ -143,8 +143,16 @@ async function* sse(stream) {
         if (!line.startsWith('data:')) continue;
         const data = line.slice(5).trim();
         if (!data || data === '[DONE]') continue;
-        // Workers AI sends number-only tokens (e.g. "174", "855") as JSON numbers; keep their exact digits as text.
-        try { yield JSON.parse(data.replace(/("response"\s*:\s*)(-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)(?=\s*[,}])/, '$1"$2"')); } catch {}
+        // Workers AI sends number-only tokens (e.g. " 174", "855") as JSON numbers, which keeps the digits but drops a
+        // leading space. Keep the exact digits as text, and put the space back when a number follows a word
+        // ("number is 17485509", not "is17485509").
+        let ev;
+        try { ev = JSON.parse(data.replace(/("response"\s*:\s*)(-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)(?=\s*[,}])/, '$1"$2","aivaNum":1')); } catch { continue; }
+        if (typeof ev.response === 'string') {
+          if (ev.aivaNum && /[A-Za-z]{2}$/.test(tail)) ev.response = ' ' + ev.response;
+          tail = (tail + ev.response).slice(-16);
+        }
+        yield ev;
       }
     }
   } finally { reader.releaseLock(); }

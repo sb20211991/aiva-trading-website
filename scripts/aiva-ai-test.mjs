@@ -145,5 +145,9 @@ console.log('AIVA AI TESTS PASSED');
   resetRateLimit();
   const r = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'company number?' }] }), env: env({ AI: numeric }) });
   assert.equal((await read(r)).map((e) => e.delta || '').join(''), 'Company No. 174855090.5');
+  const spaced = ['data: {"response":"Our number is"}', 'data: {"response":174}', 'data: {"response":855}', 'data: {"response":"09, call +"}', 'data: {"response":44}', 'data: {"response":" "}', 'data: {"response":783}', 'data: {"response":"3 or Q"}', 'data: {"response":1}', 'data: [DONE]'];
+  resetRateLimit();
+  const r2 = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'number?' }] }), env: env({ AI: { run: async () => new ReadableStream({ start(c) { for (const l of spaced) c.enqueue(new TextEncoder().encode(l + '\n\n')); c.close(); } }) } }) });
+  assert.equal((await read(r2)).map((e) => e.delta || '').join(''), 'Our number is 17485509, call +44 7833 or Q1');
   console.log('NUMBER TOKENS OK');
 }
