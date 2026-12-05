@@ -8,6 +8,7 @@ let q;
 const counts = (...n) => async (url, init) => { q = init?.body ? new URLSearchParams(init.body).get('data') : ''; return new Response(JSON.stringify({ elements: n.map((t) => ({ type: 'count', tags: { total: String(t) } })) })); };
 const net = await networkCoverage({ lat: 52.37, lon: 4.89 }, { lat: 52.31, lon: 4.76 }, { fetcher: counts(12, 0, 3, 2) });
 assert.deepEqual(net, { tram: { from: true, to: false }, metro: { from: true, to: true } });
+assert.match(q, /\);\)->\.s0;\.s0 out count;/, 'each set is closed before it is named'); assert.doesNotMatch(q, /\bway\b|nwr/, 'points only: track ways time out');
 assert.match(q, /railway=tram_stop/); assert.match(q, /station=subway/); assert.equal((q.match(/out count;/g) || []).length, 4);
 assert.equal(await networkCoverage({ lat: 1, lon: 1 }, { lat: 2, lon: 2 }, { fetcher: async () => { throw new Error('down'); } }), null);
 assert.equal(await networkCoverage({ lat: 1, lon: 1 }, { lat: 2, lon: 2 }, { fetcher: counts(1, 2) }), null, 'a partial answer is not trusted');

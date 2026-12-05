@@ -138,12 +138,13 @@ export async function stopBoard(stopId, { fetcher = fetch, n = 10, mode = '', no
    whether or not the operator publishes an open timetable, so an empty search can say which of these is true:
    no network here at all, or a network exists but its operator publishes no timetable Aiva can use.
    One Overpass request; "out count" answers come back in query order. Returns null if Overpass is unreachable. */
-export const NETWORK_RADIUS = 6000;
-const TRAM_Q = (r, p) => `(node(around:${r},${p.lat},${p.lon})[railway=tram_stop];way(around:${r},${p.lat},${p.lon})[railway=tram];)`;
-const METRO_Q = (r, p) => `(nwr(around:${r},${p.lat},${p.lon})[station=subway];way(around:${r},${p.lat},${p.lon})[railway=subway];)`;
+export const NETWORK_RADIUS = 5000;
+/* Points only (stops, stations, entrances): searching tram or subway track ways is far slower and timed out in production. */
+const TRAM_Q = (r, p) => `(node[railway=tram_stop](around:${r},${p.lat},${p.lon});node[public_transport=stop_position][tram=yes](around:${r},${p.lat},${p.lon});)`;
+const METRO_Q = (r, p) => `(node[station=subway](around:${r},${p.lat},${p.lon});node[railway=subway_entrance](around:${r},${p.lat},${p.lon});node[railway=station][subway=yes](around:${r},${p.lat},${p.lon});)`;
 export async function networkCoverage(from, to, { fetcher = fetch, radius = NETWORK_RADIUS } = {}) {
   const sets = [TRAM_Q(radius, from), TRAM_Q(radius, to), METRO_Q(radius, from), METRO_Q(radius, to)];
-  const query = `[out:json][timeout:12];${sets.map((q, i) => `${q}->.s${i};.s${i} out count;`).join('')}`;
+  const query = `[out:json][timeout:10];${sets.map((q, i) => `${q}->.s${i};.s${i} out count;`).join('')}`;
   let elements;
   try { elements = await overpass(query, fetcher); } catch { return null; }
   const counts = elements.filter((e) => e?.type === 'count').map((e) => Number(e.tags?.total) || 0);
