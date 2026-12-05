@@ -5,9 +5,12 @@
      offered in the prebook reply (servicesAttachable) and returns the new transactionId, payment secret and total.
    {action:'book', prebookId, transactionId} -> booking reference and airline status (after the SDK payment; idempotent per prebook).
    {action:'status', bookingId, email} -> latest airline status and PNR (the booking's contact email must match).
+   {action:'cancelQuote'|'cancel', bookingId, email, token} -> the airline's refund quote (refund, penalty, void window, e-ticket
+     numbers), then the cancellation. token comes from the book reply, so only the device that booked can cancel, and the
+     booking's contact email must also match. Refunds follow the fare rules; Aiva never promises more than the airline quotes.
    Sandbox keys make test bookings only. A production key books for real only when FLIGHT_BOOKING_LIVE is "true". */
 import { isSandboxKey } from '../../_lib/travel.js';
-import { json, allowedOrigin, clean, id, email, readinessCheck } from './hotel-book.js';
+import { json, allowedOrigin, clean, id, email, readinessCheck, cancelToken } from './hotel-book.js';
 
 const API = 'https://api.liteapi.travel/v3.0';
 const day = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || '') && Number.isFinite(Date.parse(s)) ? s : '';
@@ -43,7 +46,7 @@ export const shapeFlightBooking = (raw) => {
   const b = raw?.booking || raw || {}, p = b.journey?.pricing?.display || b.pricing?.display || {};
   return { bookingId: b.bookingId || '', bookingRef: b.bookingRef || '', status: b.status || '', pnr: b.pnr || findKey(b, 'pnr'),
     price: Number(p.total ?? b.price), currency: p.currency || b.currency || '', segments: segs(b.journey), paymentScheduledAt: b.paymentScheduledAt || '',
-    services: bookedServices(b) };
+    services: bookedServices(b), ticketedAt: b.ticketData?.ticketedAt || '', ticketId: b.ticketData?.confirmationId || '' };
 };
 /* Seats and extra bags the airline offers for this prebook (Nuitee servicesAttachable). Only what the airline returned
    is shown, with its own price; an empty list means the airline offers no paid extras through this channel. */
@@ -165,6 +168,27 @@ async function servicesOf(bookingId, env, fetcher) {
     return { services, shape, sample: JSON.stringify(r?.locks ?? null).slice(0, 700) };
   } catch (e) { return { services: [], shape: [`error ${e.status || ''}`] }; }
 }
+/* ---------- Cancellation (LiteAPI GET/POST /flights/bookings/{bookingId}/cancellations) ---------- */
+const amountOf = (v) => (v === null || v === undefined || v === '' || !Number.isFinite(Number(v)) ? null : Number(v));
+const displayAmount = (o) => amountOf(o?.display?.amount);
+export const shapeCancelQuote = (q) => ({
+  confidence: ['confirmed', 'estimated', 'heuristic'].includes(q?.confidence) ? q.confidence : 'unknown',
+  refundable: typeof q?.isRefundable === 'boolean' ? q.isRefundable : null, voidable: typeof q?.isVoidable === 'boolean' ? q.isVoidable : null,
+  refund: displayAmount(q?.refund), penalty: displayAmount(q?.penalty), currency: String(q?.refund?.display?.currency || q?.penalty?.display?.currency || '').slice(0, 3),
+  penalties: (Array.isArray(q?.penalties) ? q.penalties : []).slice(0, 10).map((x) => ({ type: clean(x?.type, 40), description: clean(x?.description, 200), amount: displayAmount(x?.pricing) })),
+  tickets: (Array.isArray(q?.tickets) ? q.tickets : []).slice(0, 18).map((t) => ({ number: clean(t?.ticketNumber, 30), status: clean(t?.status, 30) })).filter((t) => t.number)
+});
+export const flightCancelToken = (bookingId, env) => cancelToken(`flight:${bookingId}`, env);
+async function ownedBooking(body, env, fetcher) {
+  const bookingId = id(body.bookingId), mail = email(clean(body.email, 254));
+  if (!bookingId || !mail) return { error: json({ error: 'Enter the booking reference and the email used to book.' }, 400) };
+  if (typeof body.token !== 'string' || body.token !== await flightCancelToken(bookingId, env))
+    return { error: json({ error: 'This booking can only be cancelled from the device it was booked on, or through Aiva support.' }, 403) };
+  const raw = await call('GET', `/flights/bookings/${encodeURIComponent(bookingId)}`, null, env, fetcher, 20000);
+  if (findKey(raw, 'email').toLowerCase() !== mail.toLowerCase()) return { error: json({ error: 'No booking found for this reference and email.' }, 404) };
+  return { bookingId, booking: shapeFlightBooking(raw) };
+}
+
 export async function onRequestPost({ request, env }, fetcher = fetch) {
   if (!allowedOrigin(request)) return json({ error: 'Origin not allowed' }, 403);
   if (!env?.LITEAPI_KEY) return json({ error: 'Flight booking is not connected yet (Nuitee key missing).' }, 503);
@@ -216,7 +240,7 @@ export async function onRequestPost({ request, env }, fetcher = fetch) {
       if (!s.bookingId) return json({ error: 'The airline did not confirm the booking. Check "My bookings" and contact Aiva before paying again.' }, 503);
       const extra = await servicesOf(s.bookingId, env, fetcher);
       if (!s.services.length && extra.services.length) s.services = extra.services;
-      return json({ ...s, testMode, ...(testMode ? { servicesReplyShape: extra.shape, servicesReplyLocks: extra.sample } : {}) });
+      return json({ ...s, cancelToken: await flightCancelToken(s.bookingId, env), testMode, ...(testMode ? { servicesReplyShape: extra.shape, servicesReplyLocks: extra.sample } : {}) });
     }
     if (body?.action === 'status') {
       const bookingId = id(body.bookingId), mail = email(clean(body.email, 254));
@@ -226,6 +250,18 @@ export async function onRequestPost({ request, env }, fetcher = fetch) {
       const s = shapeFlightBooking(raw);
       if (!s.services.length) s.services = (await servicesOf(s.bookingId || bookingId, env, fetcher)).services;
       return json({ ...s, testMode });
+    }
+    if (body?.action === 'cancelQuote' || body?.action === 'cancel') {
+      const o = await ownedBooking(body, env, fetcher);
+      if (o.error) return o.error;
+      if (/CANCEL/.test(o.booking.status)) return json({ bookingId: o.bookingId, status: o.booking.status, already: true, testMode });
+      const path = `/flights/bookings/${encodeURIComponent(o.bookingId)}/cancellations`;
+      if (body.action === 'cancelQuote') return json({ bookingId: o.bookingId, ...shapeCancelQuote(await call('GET', path, null, env, fetcher, 30000)), testMode });
+      const c = await call('POST', path, null, env, fetcher, 60000);
+      const pending = c?.status === 'CONFIRMED'; /* 202: the airline accepted the request but has not confirmed it yet */
+      return json({ bookingId: o.bookingId, status: pending ? 'CANCEL_PENDING' : (c?.status || 'CANCELLED'), pending,
+        fee: amountOf(c?.cancellation_fee), refund: amountOf(c?.refund_amount), currency: String(c?.currency || '').slice(0, 3), destination: String(c?.destination || ''),
+        vouchers: (Array.isArray(c?.vouchers) ? c.vouchers : []).slice(0, 9).map((v) => ({ code: clean(v?.code, 40), airline: clean(v?.airline, 3), amount: displayAmount(v?.pricing), expires: clean(v?.expiresAt, 10) })), testMode });
     }
     return json({ error: 'Unknown action' }, 400);
   } catch (e) {

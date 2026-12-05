@@ -1,5 +1,5 @@
-/* GET /api/rail/stations?q=<station, hotel or address>&mode=train|tram&limit=6
-   GET /api/rail/stations?lat=&lon=&radius=3000&mode=train|tram
+/* GET /api/rail/stations?q=<station, hotel or address>&mode=train|tram|metro&limit=6
+   GET /api/rail/stations?lat=&lon=&radius=3000&mode=train|tram|metro
    Stations by name, or the nearest stations to a point (current location, apartment, hotel or any address).
    Addresses and hotels are returned as places so a journey can start at the door; no station is invented. */
 import { json } from '../../_lib/emergency.js';
@@ -7,7 +7,7 @@ import { findStations, findPlaces, SOURCE } from '../../_lib/rail.js';
 
 export async function onRequestGet({ request }, fetcher = fetch) {
   const u = new URL(request.url).searchParams;
-  const mode = u.get('mode') === 'tram' ? 'tram' : u.get('mode') === 'train' ? 'train' : '';
+  const mode = ['tram', 'metro', 'train'].includes(u.get('mode')) ? u.get('mode') : '';
   const q = String(u.get('q') || '').trim().slice(0, 120);
   const lat = Number(u.get('lat')), lon = Number(u.get('lon'));
   const hasPoint = u.has('lat') && u.has('lon') && Number.isFinite(lat) && Number.isFinite(lon) && Math.abs(lat) <= 90 && Math.abs(lon) <= 180;
