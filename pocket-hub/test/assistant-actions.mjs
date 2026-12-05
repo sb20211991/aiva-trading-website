@@ -9,6 +9,9 @@ function run(text, context = {}) {
 assert.deepEqual((await streamEvents(await run('Open Aiva Maps')))[0], { action: { type: 'navigate', target: 'maps' } });
 assert.deepEqual((await streamEvents(await run('Open Aiva Maps', { surface: 'website' })))[0],
   { action: { type: 'navigate', target: 'https://app.aivatrading.uk/#maps' } });
+assert.deepEqual((await streamEvents(await run('Ouvre la boutique', { surface: 'website', lang: 'fr' })))[0],
+  { action: { type: 'navigate', target: '/shop.html' } });
+assert.equal((await streamEvents(await run('افتح الخرائط', { lang: 'ar' })))[0].action.target, 'maps');
 assert.deepEqual((await streamEvents(await run('Test my microphone')))[0], { action: { type: 'diagnose' } });
 assert.equal(await run('Do not open Maps'), null);
 assert.equal(await run('Move emails from newsletter@example.com to a label'), null);
@@ -17,7 +20,7 @@ assert.deepEqual(trash, { type: 'external', action: 'gmail.trash', args: { query
 const send = (await streamEvents(await run('Send email to person@example.com subject: Meeting\nbody: Confirming 10 am.')))[0].action;
 assert.deepEqual(send.args, { to: 'person@example.com', subject: 'Meeting', body: 'Confirming 10 am.' });
 assert.equal(await run('Abra Gmail', { lang: 'es', env: { AI: { run: async () => ({ response: { kind: 'external', action: 'gmail.trash', args: { query: 'all' } } }) } } }), null);
-const localized = await run('Ouvre la carte', { lang: 'fr', env: { AI: { run: async () => ({ response: '{"kind":"navigate","target":"maps"}' }) } } });
+const localized = await run('Emmène-moi à la carte', { lang: 'fr', env: { AI: { run: async () => ({ response: '{"kind":"navigate","target":"maps"}' }) } } });
 assert.equal((await streamEvents(localized))[0].action.target, 'maps');
 
 const calls = [];

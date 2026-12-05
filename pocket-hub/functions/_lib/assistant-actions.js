@@ -18,6 +18,13 @@ const normalize = (value) => value.normalize('NFKC').trim().toLocaleLowerCase().
 const languageCodes = new Map([...CORE, ...WORLD, ...VARIANTS].flatMap(([code, name]) => (
   [[normalize(code), code], [normalize(name), code]]
 )));
+const navigationAliases = {
+  boutique: 'shop', tienda: 'shop', geschäft: 'shop', المتجر: 'shop',
+  carte: 'maps', cartes: 'maps', mapa: 'maps', mapas: 'maps', karte: 'maps', الخريطة: 'maps', الخرائط: 'maps',
+  voyages: 'travel', viajes: 'travel', reisen: 'travel', السفر: 'travel',
+  traduction: 'translate', traducción: 'translate', übersetzung: 'translate', الترجمة: 'translate',
+  paramètres: 'settings', configuración: 'settings', einstellungen: 'settings', الإعدادات: 'settings'
+};
 
 const bounded = (value, length) => typeof value === 'string' && value.trim().length <= length ? value.trim() : '';
 const date = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value))
@@ -27,10 +34,12 @@ const requestText = (value) => value.trim().replace(pattern, '');
 
 function command(input) {
   const text = requestText(input);
-  let m = /^(?:open|go to|take me to|navigate to)\s+(.+?)[.!]?$/i.exec(text);
+  let m = /^(?:open|go to|take me to|navigate to|ouvre(?:z)?|va(?:s)? à|abre|ve a|öffne|geh zu|افتح|اذهب إلى)\s+(.+?)[.!؟]?$/iu.exec(text);
   if (m) {
-    const target = normalize(m[1]).replace(/^the\s+/, '').replace(/\s+(?:page|section)$/, '');
-    const id = Object.keys(TARGETS).find((key) => TARGETS[key].slice(1).includes(target));
+    const target = normalize(m[1]).replace(/^(?:(?:the|le|la|les|el|los|las|die|das|den|zu)\s+|l['’])/u, '')
+      .replace(/\s+(?:page|section)$/, '');
+    const id = Object.keys(TARGETS).find((key) => TARGETS[key].slice(1).includes(target))
+      || (Object.hasOwn(navigationAliases, target) ? navigationAliases[target] : '');
     if (id) return { kind: 'navigate', target: id };
   }
   if (/^(?:run\s+)?(?:browser|device)(?:\s+and\s+app)?\s+diagnostics[.!]?$/i.test(text)
@@ -85,7 +94,7 @@ async function classify(input, env, mode) {
   const looksLikeCommand = /^(?:please\s+)?(?:open|go to|take me|navigate|translate|find|search|show|list|check|test|run|book|look for|can you)\b/i.test(input);
   if (!looksLikeCommand && mode === 'en' && /^[\x00-\x7F]*$/.test(input)) return null;
   try {
-    const out = await env.AI.run('@cf/meta/llama-3.1-8b-instruct', {
+    const out = await env.AI.run(env.AIVA_AI_WORKERS_MODEL || '@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
       messages: [{ role: 'system', content: PLANNER }, { role: 'user', content: input }],
       response_format: { type: 'json_object' }, max_tokens: 280, temperature: 0
     });
