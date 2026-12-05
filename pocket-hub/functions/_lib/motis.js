@@ -55,7 +55,10 @@ export function normalise(itinerary) {
       minutes: Math.max(1, Math.round((l.duration || 0) / 60)),
       distance: walk ? Math.round(l.distance || 0) : null,
       stops: Array.isArray(l.intermediateStops) ? l.intermediateStops.length : null,
-      realtime: !!l.realTime, cancelled: !!(l.cancelled || a.cancelled || b.cancelled)
+      realtime: !!l.realTime, cancelled: !!(l.cancelled || a.cancelled || b.cancelled),
+      /* GTFS bikes_allowed: MOTIS sends true only when the operator publishes that bikes are allowed. false covers
+         both "not allowed" and "no information", so it is never shown as a ban. */
+      bikes: walk ? null : l.bikesAllowed === true
     };
   });
   const ride = legs.filter((l) => l.kind !== 'walk');
@@ -71,7 +74,21 @@ export function normalise(itinerary) {
   };
 }
 
-export async function motisPlan(from, to, { fetcher = fetch, time, arriveBy = false, modes = [], numItineraries = 5, maxTransfers = 4, directOnly = false } = {}) {
+/* Transitous is a community service: an occasional request times out or drops while the next one answers at once.
+   One quick retry on a timeout, a dropped connection, 429 or 5xx keeps a single blip from blanking the timetables.
+   Real answers (including 4xx such as a bad request) are never retried. */
+export const transientError = (e) => !e?.status || e.status === 429 || (Number(e.status) >= 500 && Number(e.status) <= 599);
+export async function planWithRetry(url, fetcher, wait = (ms) => new Promise((r) => setTimeout(r, ms))) {
+  try {
+    return await fetchJSON(url, {}, fetcher, 10000);
+  } catch (e) {
+    if (!transientError(e)) throw e;
+    await wait(600);
+    return fetchJSON(url, {}, fetcher, 12000);
+  }
+}
+
+export async function motisPlan(from, to, { fetcher = fetch, time, arriveBy = false, modes = [], numItineraries = 5, maxTransfers = 4, directOnly = false, requireBikes = false } = {}) {
   const transit = directOnly ? [] : modes.length ? [...new Set(modes.flatMap((m) => GROUPS[m] || []))] : ALL_MODES;
   const q = new URLSearchParams({
     fromPlace: `${from.lat},${from.lon}`, toPlace: `${to.lat},${to.lon}`,
@@ -79,12 +96,13 @@ export async function motisPlan(from, to, { fetcher = fetch, time, arriveBy = fa
     arriveBy: arriveBy ? 'true' : 'false'
   });
   const t = Date.parse(time || '');
+  if (requireBikes) q.set('requireBikeTransport', 'true');
   if (Number.isFinite(t)) q.set('time', new Date(t).toISOString().replace(/\.\d{3}Z$/, 'Z'));
   if (transit.length) q.set('transitModes', transit.join(','));
   /* Walking-only request: an empty transitModes tells MOTIS to consider no transit at all, so the whole
      journey is walked. Without it MOTIS falls back to every mode and returns train/bus itineraries. */
   else { q.set('transitModes', ''); q.set('directModes', 'WALK'); }
-  const data = await fetchJSON(`${TRANSITOUS}/plan?${q}`, {}, fetcher, 15000);
+  const data = await planWithRetry(`${TRANSITOUS}/plan?${q}`, fetcher);
   if (data?.error) throw Object.assign(new Error(String(data.error).slice(0, 140)), { status: 'motis-error' });
   const raw = [...(data?.itineraries || []), ...(transit.length ? [] : data?.direct || [])];
   return raw.map(normalise).filter((i) => i.legs.length).sort((a, b) => Date.parse(a.departs) - Date.parse(b.departs));

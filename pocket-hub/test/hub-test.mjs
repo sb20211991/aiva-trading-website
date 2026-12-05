@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { onRequest as forward } from '../functions/api/[[path]].js';
 import { onRequestPost as hubTranslate } from '../functions/api/hub-translate.js';
-import { SOURCES } from '../functions/_lib/languages.js';
+import { CORE_CODES } from '../functions/_lib/languages.js';
 
 const realFetch = globalThis.fetch;
 let seen;
@@ -27,7 +27,8 @@ const html = readFileSync(pub('index.html'), 'utf8');
 assert.match(html, /<meta name="application-name" content="Aiva"><meta name="apple-mobile-web-app-title" content="Aiva"><title>Aiva<\/title>/);
 assert.equal(JSON.parse(readFileSync(pub('manifest.webmanifest'), 'utf8')).name, 'Aiva');
 for (const id of ['home', 'translate', 'trade', 'calculator', 'travel', 'finance', 'emergency', 'settings']) assert.match(html, new RegExp(`id="${id}"`));
-assert.deepEqual(JSON.parse(readFileSync(pub('_routes.json'), 'utf8')).include, ['/api/*']);
+/* Functions run only for the API and the server-rendered search pages (eSIM, currencies, sitemap); the app itself stays static. */
+assert.deepEqual(JSON.parse(readFileSync(pub('_routes.json'), 'utf8')).include, ['/api/*', '/esim', '/esim/*', '/currency', '/currency/*', '/sitemap.xml']);
 assert.match(readFileSync(new URL('../wrangler.toml', import.meta.url), 'utf8'), /^name = "aiva-pocket-hub"$/m);
 
 // In-app translation endpoint: server-side engine call, validation, error handling.
@@ -36,11 +37,11 @@ const tReq = (body, origin = 'https://app.aivatrading.uk') => new Request('https
 let call;
 const engine = (reply, ok = true) => async (url, init) => { call = { url, body: String(init.body) }; return new Response(JSON.stringify(reply), { status: ok ? 200 : 503 }); };
 let r = await hubTranslate({ request: tReq({ text: ' Hello ', source: 'auto', target: 'ckb' }) }, engine([['سڵاو', 'en']]));
-assert.equal(r.status, 200); assert.deepEqual(await r.json(), { translation: 'سڵاو', detected: 'en' });
+assert.equal(r.status, 200); assert.deepEqual(await r.json(), { translation: 'سڵاو', detected: 'en', provider: 'google' });
 assert.match(call.url, /^https:\/\/translate\.googleapis\.com\/translate_a\/t\?client=gtx&sl=auto&tl=ckb&format=text$/);
 assert.equal(new URLSearchParams(call.body).get('q'), 'Hello');
 r = await hubTranslate({ request: tReq({ text: 'كم السعر؟', source: 'ar', target: 'en' }) }, engine(['How much is the price?']));
-assert.deepEqual(await r.json(), { translation: 'How much is the price?', detected: 'ar' });
+assert.deepEqual(await r.json(), { translation: 'How much is the price?', detected: 'ar', provider: 'google' });
 assert.equal((await hubTranslate({ request: tReq({ text: 'x', source: 'en', target: 'xx' }) }, engine([]))).status, 400);
 assert.equal((await hubTranslate({ request: tReq({ text: '   ', target: 'ar' }) }, engine([]))).status, 400);
 assert.equal((await hubTranslate({ request: tReq({ text: 'a'.repeat(5001), target: 'ar' }) }, engine([]))).status, 413);
@@ -54,8 +55,14 @@ assert.equal((await hubTranslate({ request: tReq({ text: 'hi', target: 'ar' }) }
 const app = readFileSync(pub('app.js'), 'utf8');
 assert.doesNotMatch(app + html, /translate\.google\.com/);
 assert.match(app, /fetch\('\/api\/hub-translate'/);
+// Aiva Trading Website tab: a plain link to the unchanged website (it forbids framing), plus a way back to the dashboard.
+assert.match(app, /\['website','🏢','Aiva Trading Website',/);
+assert.match(html, /<section id="website" class="panel">/);
+assert.match(html, /<a class="btn gold" id="openWebsite" href="https:\/\/aivatrading\.uk" target="_blank" rel="noopener">/);
+assert.match(html, /id="website"[^]*?data-go="home">← Back to dashboard</);
+assert.doesNotMatch(html, /<iframe[^>]*aivatrading\.uk/);
 const appLangs = [...app.match(/const LANG=\[(.*?)\];/)[1].matchAll(/\['([^']+)'/g)].map((m) => m[1]);
-assert.deepEqual(appLangs.sort(), [...SOURCES].sort());
+assert.deepEqual(appLangs.sort(), ['auto', ...CORE_CODES].sort()); // the original 14; the rest load from /api/hub-languages
 for (const id of ['langFrom', 'langTo', 'swapLang', 'sourceText', 'openTranslate', 'speakInput', 'voiceStatus', 'translationOutput']) assert.match(html, new RegExp(`id="${id}"`));
 
 // Emergency section: opening hours, places, live TfL transport, timetables. All upstream calls are mocked.
@@ -235,6 +242,37 @@ console.log('POCKET HUB CHECKS PASSED');
     [/hotels\/rates/, { data: [{ hotelId: 'h1', roomTypes: [{ offerRetailRate: { amount: 432, currency: 'GBP' }, rates: [{ name: 'Deluxe King' }] }] }] }]]));
   d = await r.json();
   assert.equal(d.priced, true); assert.equal(d.hotels[0].name, 'Langham Place Guangzhou'); assert.equal(d.hotels[0].price.total, 432); assert.equal(d.hotels[1].available, false);
+  // Keep unrated inventory, include the budget supplement, and scope exact filters at discovery.
+  for (const [lat, lon] of [[51.5, -0.12], [36.19, 44.01], [35.68, 139.69]]) {
+    const lists = [];
+    const fixture = async (url, init) => {
+      const { pathname, searchParams } = new URL(url);
+      let data;
+      if (pathname.endsWith('/hotelTypes')) data = [{ id: 9, name: 'Serviced Apartment' }];
+      else if (pathname.endsWith('/hotels')) {
+        lists.push(searchParams);
+        const cheap = searchParams.has('starRating');
+        data = [{ id: cheap ? 'budget' : 'unrated', name: cheap ? 'Budget House' : 'Unrated House',
+          stars: cheap ? 2 : null, hotelTypeId: 9, latitude: lat, longitude: lon }];
+      } else {
+        data = JSON.parse(init.body).hotelIds.map(hotelId => ({
+          hotelId, roomTypes: [{ offerId: hotelId, offerRetailRate: { amount: hotelId === 'budget' ? 24 : 70 } }]
+        }));
+      }
+      return Response.json({ data });
+    };
+    const destination = 'hotels?lat=' + lat + '&lon=' + lon + '&checkin=2027-02-10&checkout=2027-02-12';
+    const search = async filters => (await hotels({ request: rq(destination + filters), env: { LITEAPI_KEY: 'test' } }, fixture)).json();
+    const broad = await search('');
+    assert.deepEqual(broad.hotels.map(h => h.id), ['budget', 'unrated']);
+    assert.ok(lists.every(q => +q.get('latitude') === lat && +q.get('longitude') === lon));
+    assert.deepEqual(lists.map(q => q.get('starRating')).sort(), ['1.0,1.5', '2.0,2.5', '3.0', null]);
+    lists.length = 0;
+    await search('&stars=exact-2&type=Aparthotel');
+    assert.equal(lists.length, 1);
+    assert.equal(lists[0].get('starRating'), '2.0');
+    assert.equal(lists[0].get('hotelTypeIds'), '9');
+  }
   r = await hotels({ request: rq('hotels?lat=23.13&lon=113.26'), env: {} }, fk([[/overpass/, { elements: [{ type: 'node', id: 1, lat: 23.13, lon: 113.27, tags: { tourism: 'hotel', name: 'White Swan', stars: '5', wikimedia_commons: 'File:Swan.jpg' } }] }]]));
   d = await r.json();
   assert.equal(d.priced, false); assert.equal(d.hotels[0].price, null); assert.match(d.hotels[0].image, /Special:FilePath\/Swan\.jpg/);
@@ -382,7 +420,7 @@ console.log('POCKET HUB CHECKS PASSED');
   const { onRequestPost: fb, passengers } = await import('../functions/api/travel/flight-book.js');
   const req = (b, origin = 'https://app.aivatrading.uk') => new Request('https://app.aivatrading.uk/api/travel/flight-book', { method: 'POST', body: JSON.stringify(b), headers: { Origin: origin, 'content-type': 'application/json' } });
   let sent;
-  const up = (reply, status = 200) => async (url, init) => { sent = { url: String(url), method: init.method, body: init.body ? JSON.parse(init.body) : null, key: init.headers['X-API-Key'] }; return new Response(JSON.stringify(reply), { status }); };
+  const up = (reply, status = 200) => async (url, init) => { if (init.method === 'GET' && String(url).endsWith('/services')) return new Response('{"data":{}}', { status: 200 }); /* booked-services lookup after a booking */ sent = { url: String(url), method: init.method, body: init.body ? JSON.parse(init.body) : null, key: init.headers['X-API-Key'] }; return new Response(JSON.stringify(reply), { status }); };
   const sb = { LITEAPI_KEY: 'sand_x' };
   const contact = { firstName: 'Ada', lastName: 'Lovelace', email: 'ada@example.com', phoneCountryCode: '+44', phoneNumber: '07700 900123' };
   const pax = [{ passengerType: 0, firstName: 'Ada', lastName: 'Lovelace', birthday: '1990-01-02', gender: 'F', nationality: 'gb', documentNumber: 'ab 123456', documentExpiry: '2031-01-01', documentIssueCountry: 'GB' }];
@@ -392,7 +430,7 @@ console.log('POCKET HUB CHECKS PASSED');
   r = await fb({ request: req({ action: 'prebook', offerId: 'off_123', contact, passengers: pax }), env: sb }, up({ data: [{ prebookId: 'PB12345', transactionId: 'tr_12345', secretKey: 'pi_s', price: 39.6, currency: 'GBP', booking: { journey: { segments: [{ originCode: 'LHR', destinationCode: 'CDG', departureTime: '2026-12-23T11:40:00', carrier: { marketingCode: 'BA', marketingName: 'British Airways' }, flight: { marketingNumber: '304' } }] } } }] }));
   d = await r.json();
   assert.equal(r.status, 200); assert.equal(sent.url, 'https://api.liteapi.travel/v3.0/flights/prebooks');
-  assert.deepEqual(sent.body.contact, { firstName: 'Ada', lastName: 'Lovelace', email: 'ada@example.com', phoneCountryCode: '44', phoneNumber: '07700900123' });
+  assert.deepEqual(sent.body.contact, { firstName: 'Ada', lastName: 'Lovelace', email: 'ada@example.com', phoneCountryCode: '44', phoneNumber: '7700900123' }); // international form: trunk 0 dropped after +44
   assert.equal(sent.body.usePaymentSdk, true); assert.equal(sent.body.passengers[0].nationality, 'GB'); assert.equal(sent.body.passengers[0].documentNumber, 'AB123456');
   assert.deepEqual([d.prebookId, d.secretKey, d.paymentEnv, d.segments[0].flight], ['PB12345', 'pi_s', 'sandbox', 'BA304']);
   r = await fb({ request: req({ action: 'book', prebookId: 'PB12345', transactionId: 'tr_12345' }), env: sb }, up({ data: { booking: { bookingId: 'BK9', bookingRef: 'FH-1', status: 'PENDING_CONFIRMATION', journey: { pricing: { display: { total: 39.6, currency: 'GBP' } }, segments: [{ pnr: 'ABC123' }] } } } }, 201));
@@ -504,194 +542,3 @@ console.log('AIVA SEARCH CHECKS PASSED');
   assert.match(app, /function asBookHTML/); assert.match(app, /body\+=asBookHTML\(m\)/); assert.match(app, /asMapModes\(\)/); assert.match(app, /return;asTabs\(b\.dataset\.asMapmode\)/); assert.match(html, /id="asMapModes"/);
 }
 console.log('TRANSPORT BOOKING CHECKS PASSED');
-
-// Aiva Translate: 25 languages, recorded-voice fallback through Workers AI, and the English dictionary.
-{
-  const { TARGETS, SPEECH } = await import('../functions/_lib/languages.js');
-  assert.equal(TARGETS.size, 25);
-  for (const c of ['ckb', 'en', 'ar', 'tr', 'fa', 'de', 'fr', 'es', 'it', 'zh-CN', 'ru', 'pt']) assert.ok(TARGETS.has(c), c);
-  for (const c of Object.keys(SPEECH)) assert.ok(TARGETS.has(c), c);
-  assert.ok(!SPEECH.ckb && !SPEECH.ku);
-  const { onRequestPost: transcribe, MODEL } = await import('../functions/api/hub-transcribe.js');
-  const audio = new Uint8Array(4000).fill(7);
-  const aReq = (lang, type = 'audio/webm', body = audio, origin = 'https://app.aivatrading.uk') => new Request(`https://app.aivatrading.uk/api/hub-transcribe?lang=${lang}`,
-    { method: 'POST', headers: { 'Content-Type': type, Origin: origin }, body });
-  let seen;
-  const AI = { run: async (model, input) => { seen = { model, input }; return { text: ' Where is the station? ', transcription_info: { language: 'en' } }; } };
-  let r = await transcribe({ request: aReq('en'), env: { AI } });
-  assert.equal(r.status, 200);
-  assert.deepEqual(await r.json(), { text: 'Where is the station?', language: 'en' });
-  assert.equal(seen.model, MODEL);
-  assert.equal(seen.input.language, 'en');
-  assert.equal(atob(seen.input.audio).length, audio.length);
-  r = await transcribe({ request: aReq('zh-CN', 'audio/mp4'), env: { AI } });
-  assert.equal(r.status, 200); assert.equal(seen.input.language, 'zh');
-  r = await transcribe({ request: aReq('auto'), env: { AI } });
-  assert.equal(seen.input.language, undefined);
-  assert.equal((await transcribe({ request: aReq('ckb'), env: { AI } })).status, 400);
-  assert.equal((await transcribe({ request: aReq('en', 'text/plain'), env: { AI } })).status, 415);
-  assert.equal((await transcribe({ request: aReq('en'), env: {} })).status, 503);
-  assert.equal((await transcribe({ request: aReq('en', 'audio/webm', audio, 'https://evil.example') , env: { AI } })).status, 403);
-  assert.equal((await transcribe({ request: aReq('en', 'audio/webm', new Uint8Array(10)), env: { AI } })).status, 400);
-  assert.equal((await transcribe({ request: aReq('en', 'audio/webm', new Uint8Array(5 * 1024 * 1024 + 1)), env: { AI } })).status, 413);
-  assert.equal((await transcribe({ request: aReq('en'), env: { AI: { run: async () => { throw new Error('x'); } } } })).status, 502);
-
-  const { onRequestGet: dictionary } = await import('../functions/api/hub-dictionary.js');
-  const dReq = (w) => new Request(`https://app.aivatrading.uk/api/hub-dictionary?word=${encodeURIComponent(w)}`);
-  const entry = [{ word: 'hello', phonetic: '/həˈləʊ/', meanings: [{ partOfSpeech: 'noun', synonyms: ['greeting'], definitions: [{ definition: 'A greeting.', example: 'She said hello.' }] }] }];
-  let calledUrl;
-  r = await dictionary({ request: dReq('Hello') }, async (url) => { calledUrl = url; return new Response(JSON.stringify(entry)); });
-  assert.equal(r.status, 200);
-  assert.equal(calledUrl, 'https://api.dictionaryapi.dev/api/v2/entries/en/hello');
-  const d = await r.json();
-  assert.equal(d.word, 'hello'); assert.equal(d.meanings[0].definitions[0].definition, 'A greeting.');
-  assert.equal((await dictionary({ request: dReq('qzx') }, async () => new Response('{}', { status: 404 }))).status, 404);
-  assert.equal((await dictionary({ request: dReq('<script>') }, async () => { throw new Error('must not fetch'); })).status, 400);
-  assert.equal((await dictionary({ request: dReq('hello') }, async () => { throw new TypeError('down'); })).status, 502);
-
-  const app2 = readFileSync(pub('app.js'), 'utf8'), html2 = readFileSync(pub('index.html'), 'utf8');
-  assert.match(app2, /fetch\('\/api\/hub-transcribe\?lang='/);
-  assert.match(app2, /fetch\('\/api\/hub-dictionary\?word='/);
-  assert.match(html2, /id="defineWord"/); assert.match(html2, /id="dictionaryOutput"/);
-  assert.match(readFileSync(new URL('../wrangler.toml', import.meta.url), 'utf8'), /\[env\.production\.ai\]\s*binding = "AI"/);
-}
-console.log('translate, voice and dictionary: ok');
-
-// Aiva Flights extras (LiteAPI servicesAttachable -> /flights/prebooks/{id}/services) and cancellation with a refund quote.
-{
-  const { onRequestPost: fb, shapeServices, selectedServices, flightCancelToken } = await import('../functions/api/travel/flight-book.js');
-  const req = (b) => new Request('https://app.aivatrading.uk/api/travel/flight-book', { method: 'POST', body: JSON.stringify(b), headers: { Origin: 'https://app.aivatrading.uk', 'content-type': 'application/json' } });
-  const calls = [];
-  const up = (...replies) => async (url, init) => { calls.push({ url: String(url), method: init.method, body: init.body ? JSON.parse(init.body) : null }); const [reply, status = 200] = replies.shift(); return new Response(JSON.stringify(reply), { status }); };
-  const sb = { LITEAPI_KEY: 'sand_x' };
-  const sa = { expiresAt: '2026-12-01T10:00:00Z', metadata: { ancillaryExclusions: [{ type: 'selectOne', scope: 'perPassenger', reason: 'Pick one bag option', serviceIds: ['BAG23', 'BAG32'] }] },
-    groups: [
-      { category: 'seat', label: 'Seats', available: true, services: [
-        { serviceId: 'SEAT7A', name: 'Seat 7A', category: 'seat', passengerType: 'ADT', segmentKey: 'S1', pricing: { display: { amount: 12.5, currency: 'GBP' } }, metadata: { seat: { available: true, position: 'window', seatColumn: 'A', seatNumber: '7A', seatRow: 7, seatType: 'standard' } } },
-        { serviceId: 'SEAT7B', name: 'Seat 7B', category: 'seat', passengerType: 'ALL', segmentKey: 'S1', pricing: { display: { amount: 0, currency: 'GBP' } }, metadata: { seat: { available: false, seatColumn: 'B', seatNumber: '7B', seatRow: 7 } } },
-        { serviceId: 'bad id with spaces', name: 'x', pricing: { display: { amount: 1 } } }] },
-      { category: 'baggage', label: 'Checked bags', services: [
-        { serviceId: 'BAG23', name: '1 checked bag 23 kg', passengerType: 'ALL', segmentKey: 'S1', pricing: { display: { amount: 35, currency: 'GBP' } }, metadata: { baggage: { bagType: 'checked', pieces: 1, weightKg: 23, maxQuantity: 3 } } },
-        { serviceId: 'BAG32', name: '1 checked bag 32 kg', passengerType: 'ALL', segmentKey: 'S1', pricing: { display: { amount: 50, currency: 'GBP' } }, metadata: { baggage: { bagType: 'checked', pieces: 1, weightKg: 32 } } }] },
-      { category: 'priority', label: 'Priority boarding', services: [{ serviceId: 'PRIO1', name: 'Priority boarding', passengerType: 'ALL', segmentKey: 'S1', pricing: { display: { amount: 8, currency: 'GBP' } } }] },
-      { category: 'insurance_upsell', label: 'Unknown', services: [{ serviceId: 'INS1', name: 'x', pricing: { display: { amount: 5 } } }] },
-      { category: 'meal', label: 'Meals', services: [{ serviceId: 'MEAL1', name: 'Vegetarian meal' }] }] };
-  const S = shapeServices(sa, [{ segmentKey: 'S1', originCode: 'LHR', destinationCode: 'CDG' }]);
-  assert.deepEqual(S.groups.map((g) => g.category), ['seat', 'baggage', 'priority'], 'unknown categories and unpriced services are dropped');
-  assert.equal(S.groups[0].services.length, 2, 'invalid service ids are dropped');
-  assert.deepEqual(S.groups[0].services[0].seat, { row: 7, column: 'A', number: '7A', position: 'window', type: 'standard', available: true });
-  assert.equal(S.groups[0].services[1].seat.available, false); assert.equal(S.groups[0].services[1].price, 0);
-  assert.equal(S.groups[0].services[0].route, 'LHR→CDG');
-  assert.deepEqual(S.groups[1].services[0].bag, { type: 'checked', pieces: 1, weightKg: 23, max: 3 });
-  assert.deepEqual(S.rules[0].ids, ['BAG23', 'BAG32']);
-  assert.equal(shapeServices(null), null); assert.equal(shapeServices({ groups: [] }), null);
-  assert.equal(selectedServices([{ passengerIndex: 0, serviceId: 'SEAT7A' }])[0].quantity, 1);
-  assert.equal(selectedServices([{ passengerIndex: 9, serviceId: 'SEAT7A' }]), null);
-  assert.equal(selectedServices([{ passengerIndex: 0, serviceId: 'SEAT7A', quantity: 0 }]), null);
-  assert.equal(selectedServices('x'), null); assert.deepEqual(selectedServices([]), []);
-
-  // Prebook returns the extras and the price breakdown.
-  const contact = { firstName: 'Ada', lastName: 'Lovelace', email: 'ada@example.com', phoneCountryCode: '44', phoneNumber: '07700900123' };
-  const pax = [{ passengerType: 0, firstName: 'Ada', lastName: 'Lovelace', birthday: '1990-01-02', gender: 'F', nationality: 'GB' }];
-  let r = await fb({ request: req({ action: 'prebook', offerId: 'off_1', contact, passengers: pax }), env: sb },
-    up([{ data: [{ prebookId: 'PB1234', transactionId: 'tr_1', secretKey: 'pi_1', price: 120, currency: 'GBP', servicesAttachable: sa,
-      booking: { journey: { pricing: { display: { base: 80, taxes: 30, fees: 2, total: 120, currency: 'GBP' } }, segments: [{ segmentKey: 'S1', originCode: 'LHR', destinationCode: 'CDG' }] } } }] }]));
-  let d = await r.json();
-  assert.equal(r.status, 200);
-  assert.deepEqual(d.breakdown, { base: 80, taxes: 30, fees: 2, total: 120, currency: 'GBP' });
-  assert.equal(d.services.groups.length, 3);
-
-  // Attaching extras returns a new payment intent for the new total.
-  calls.length = 0;
-  r = await fb({ request: req({ action: 'services', prebookId: 'PB1234', selected: [{ passengerIndex: 0, serviceId: 'SEAT7A', quantity: 1 }, { passengerIndex: 0, serviceId: 'BAG23', quantity: 2 }] }), env: sb },
-    up([{ data: [{ prebookId: 'PB1234', transactionId: 'tr_2', secretKey: 'pi_2', price: 202.5, currency: 'GBP',
-      booking: { bookedServices: [{ serviceId: 'SEAT7A', name: 'Seat 7A', category: 'seat', passengerIndex: 0, quantity: 1, pricing: { display: { amount: 12.5, currency: 'GBP' } } }], journey: { pricing: { display: { total: 202.5, currency: 'GBP' } } } } }] }]));
-  d = await r.json();
-  assert.equal(r.status, 200);
-  assert.equal(calls[0].url, 'https://api.liteapi.travel/v3.0/flights/prebooks/PB1234/services'); assert.equal(calls[0].method, 'POST');
-  assert.deepEqual(calls[0].body, { selectedServices: [{ passengerIndex: 0, serviceId: 'SEAT7A', quantity: 1 }, { passengerIndex: 0, serviceId: 'BAG23', quantity: 2 }] });
-  assert.deepEqual([d.transactionId, d.secretKey, d.price, d.attached[0].name], ['tr_2', 'pi_2', 202.5, 'Seat 7A']);
-  r = await fb({ request: req({ action: 'services', prebookId: 'PB1234', selected: [{ passengerIndex: 0, serviceId: 'BAG23' }, { passengerIndex: 0, serviceId: 'BAG32' }] }), env: sb },
-    up([{ error: { message: 'These options are alternatives - select at most one.' } }, 400]));
-  assert.equal(r.status, 409); assert.match((await r.json()).error, /alternatives/);
-  assert.equal((await fb({ request: req({ action: 'services', prebookId: 'PB1234', selected: 'all' }), env: sb }, up())).status, 400);
-
-  // Book returns ticket data, booked extras and a device cancel token.
-  r = await fb({ request: req({ action: 'book', prebookId: 'PB1234', transactionId: 'tr_2' }), env: sb },
-    up([{ data: { booking: { bookingId: 'BK77', status: 'CONFIRMED', pnr: 'QQ1234', ticketData: { confirmationId: 'TK-1', ticketedAt: '2026-11-25T10:00:00Z' },
-      bookedServices: [{ serviceId: 'SEAT7A', name: 'Seat 7A', category: 'seat', passengerIndex: 0, pricing: { display: { amount: 12.5, currency: 'GBP' } } }], journey: { pricing: { display: { total: 202.5, currency: 'GBP' } } } } } }]));
-  d = await r.json();
-  assert.deepEqual([d.ticketId, d.ticketedAt, d.services[0].name], ['TK-1', '2026-11-25T10:00:00Z', 'Seat 7A']);
-  const token = await flightCancelToken('BK77', sb);
-  assert.equal(d.cancelToken, token);
-
-  // Cancellation: token + email ownership, quote then cancel.
-  const owner = [{ data: { bookingId: 'BK77', status: 'CONFIRMED', contact: { email: 'ada@example.com' } } }];
-  assert.equal((await fb({ request: req({ action: 'cancelQuote', bookingId: 'BK77', email: 'ada@example.com', token: 'forged' }), env: sb }, up())).status, 403);
-  assert.equal((await fb({ request: req({ action: 'cancelQuote', bookingId: 'BK77', email: 'eve@example.com', token }), env: sb }, up(owner))).status, 404);
-  calls.length = 0;
-  r = await fb({ request: req({ action: 'cancelQuote', bookingId: 'BK77', email: 'ada@example.com', token }), env: sb },
-    up(owner, [{ data: [{ confidence: 'confirmed', isRefundable: true, isVoidable: false, refund: { display: { amount: 150, currency: 'GBP' } }, penalty: { display: { amount: 52.5, currency: 'GBP' } },
-      penalties: [{ type: 'cancellation_fee', description: 'Airline cancellation fee', pricing: { display: { amount: 52.5 } } }], tickets: [{ ticketNumber: '125-1234567890', status: 'OPEN' }] }] }]));
-  d = await r.json();
-  assert.equal(calls[1].url, 'https://api.liteapi.travel/v3.0/flights/bookings/BK77/cancellations'); assert.equal(calls[1].method, 'GET');
-  assert.deepEqual([d.refundable, d.refund, d.penalty, d.currency, d.tickets[0].number], [true, 150, 52.5, 'GBP', '125-1234567890']);
-  calls.length = 0;
-  r = await fb({ request: req({ action: 'cancel', bookingId: 'BK77', email: 'ada@example.com', token }), env: sb },
-    up(owner, [{ data: { bookingId: 'BK77', status: 'CANCELLED_WITH_CHARGES', cancellation_fee: 52.5, refund_amount: 150, currency: 'GBP', destination: 'original_payment' } }]));
-  d = await r.json();
-  assert.equal(calls[1].method, 'POST'); assert.equal(calls[1].body, null);
-  assert.deepEqual([d.status, d.refund, d.fee, d.destination, d.pending], ['CANCELLED_WITH_CHARGES', 150, 52.5, 'original_payment', false]);
-  r = await fb({ request: req({ action: 'cancel', bookingId: 'BK77', email: 'ada@example.com', token }), env: sb },
-    up(owner, [{ data: { bookingId: 'BK77', status: 'CONFIRMED', cancellation_fee: 0, refund_amount: 0, currency: 'GBP' } }, 202]));
-  d = await r.json(); assert.deepEqual([d.status, d.pending], ['CANCEL_PENDING', true]);
-  r = await fb({ request: req({ action: 'cancel', bookingId: 'BK77', email: 'ada@example.com', token }), env: sb },
-    up([{ data: { bookingId: 'BK77', status: 'CANCELLED', contact: { email: 'ada@example.com' } } }]));
-  d = await r.json(); assert.equal(d.already, true);
-  assert.equal((await fb({ request: req({ action: 'cancel', bookingId: 'BK77', email: 'ada@example.com', token }), env: { LITEAPI_KEY: 'prod_x' } }, up())).status, 403, 'live cancel needs FLIGHT_BOOKING_LIVE');
-  const app3 = readFileSync(pub('app.js'), 'utf8');
-  for (const fn of ['asFExtras', 'asFXApply', 'asFPayNow', 'asFPriceHTML']) assert.match(app3, new RegExp(`function ${fn}\\(`));
-  assert.match(app3, /action:'services'/); assert.match(app3, /action:'cancelQuote'/); assert.match(app3, /data-fcancel=/);
-}
-console.log('flight extras and cancellation: ok');
-
-// Aiva Tram / Aiva Metro: an empty search says whether there is no network, or a network without open timetables.
-{
-  const { networkCoverage, coverageNote } = await import('../functions/_lib/rail.js');
-  const { onRequestGet: railSearch } = await import('../functions/api/rail/search.js');
-  let q;
-  const counts = (...n) => async (url, init) => { q = init?.body ? new URLSearchParams(init.body).get('data') : ''; return new Response(JSON.stringify({ elements: n.map((t) => ({ type: 'count', tags: { total: String(t) } })) })); };
-  const net = await networkCoverage({ lat: 52.37, lon: 4.89 }, { lat: 52.31, lon: 4.76 }, { fetcher: counts(12, 0, 3, 2) });
-  assert.deepEqual(net, { tram: { from: true, to: false }, metro: { from: true, to: true } });
-  assert.match(q, /railway=tram_stop/); assert.match(q, /station=subway/); assert.equal((q.match(/out count;/g) || []).length, 4);
-  assert.equal(await networkCoverage({ lat: 1, lon: 1 }, { lat: 2, lon: 2 }, { fetcher: async () => { throw new Error('down'); } }), null);
-  const st = [{ id: 'x' }];
-  let c = coverageNote('tram', { tram: { from: false, to: false }, metro: { from: false, to: false } }, { from: [], to: [] }, { from: 'Leeds', to: 'York' });
-  assert.equal(c.from, 'none'); assert.match(c.text, /no tram network near Leeds or York/); assert.equal(c.suggest, '');
-  c = coverageNote('tram', { tram: { from: true, to: true }, metro: { from: true, to: true } }, { from: [], to: st }, { from: 'A', to: 'B' });
-  assert.equal(c.from, 'no-data'); assert.match(c.text, /does not publish open timetables/); assert.equal(c.suggest, 'metro');
-  c = coverageNote('tram', { tram: { from: true, to: true }, metro: { from: false, to: false } }, { from: st, to: st });
-  assert.match(c.text, /no tram journey connects them/);
-  c = coverageNote('metro', { tram: { from: true, to: true }, metro: { from: false, to: true } }, { from: [], to: st }, { from: 'Nice', to: 'Paris' });
-  assert.match(c.text, /no metro network near Nice/); assert.equal(c.suggest, 'tram');
-  assert.equal(coverageNote('train', net, {}), null); assert.equal(coverageNote('tram', null, {}), null);
-
-  // Search: an empty tram plan is explained; metro is a mode of its own.
-  const seen = [];
-  const fx = async (url, init) => {
-    const u = String(url); seen.push(u);
-    if (/overpass|kumi|openstreetmap\.fr|interpreter/.test(u)) return new Response(JSON.stringify({ elements: [0, 0, 1, 1].map((t) => ({ type: 'count', tags: { total: String(t) } })) }));
-    if (/\/plan/.test(u)) return new Response(JSON.stringify({ itineraries: [] }));
-    return new Response(JSON.stringify([]));
-  };
-  const r = await railSearch({ request: new Request('https://app.aivatrading.uk/api/rail/search?from=48.86,2.35&to=48.85,2.30&mode=tram&fromName=Louvre&toName=Eiffel%20Tower&time=2026-12-02T08:00:00Z'), env: {} }, fx);
-  const d = await r.json();
-  assert.equal(r.status, 200); assert.equal(d.itineraries.length, 0);
-  assert.equal(d.coverage.from, 'none'); assert.equal(d.coverage.suggest, 'metro');
-  assert.match(d.note, /no tram network near Louvre or Eiffel Tower/); assert.match(d.note, /search the metro instead/);
-  const r2 = await railSearch({ request: new Request('https://app.aivatrading.uk/api/rail/search?from=48.86,2.35&to=48.85,2.30&mode=metro&time=2026-12-02T08:01:00Z'), env: {} }, fx);
-  const d2 = await r2.json(); assert.equal(d2.mode, 'metro');
-  assert.ok(seen.some((u) => /transitModes=[^&]*SUBWAY/.test(decodeURIComponent(u)) || /SUBWAY/.test(decodeURIComponent(u))), 'metro plans with SUBWAY');
-  assert.match(readFileSync(pub('aiva-rail.js'), 'utf8'), /data-rail-alt=/);
-}
-console.log('tram and metro coverage: ok');

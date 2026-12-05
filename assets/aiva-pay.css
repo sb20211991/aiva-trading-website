@@ -1,0 +1,63 @@
+/* Aiva Pay — /pay checkout, receipt and QR. Emerald-and-gold Aiva brand, mobile first. */
+.aiva-pay{--ink:#173d33;--deep:#102d25;--gold:#b08a47;--line:#d5ddd5;--muted:#4b625a;--soft:#f8faf7;max-width:1180px;margin:0 auto;padding:clamp(10px,3vw,30px) 5% 60px;color:var(--ink)}
+.aiva-pay *{box-sizing:border-box}
+.aiva-pay h1{font-size:clamp(34px,5vw,58px);letter-spacing:-1.5px;margin:0 0 12px;line-height:1.08}
+.aiva-pay .lead{max-width:640px;color:var(--muted);font-size:17px;margin:0 0 26px}
+.ap-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start}
+.ap-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,30px);box-shadow:0 10px 30px rgba(16,45,37,.06)}
+.ap-card h2{font-size:21px;margin:0 0 6px;letter-spacing:-.3px}
+.ap-card>p{margin:0 0 16px;color:var(--muted)}
+.ap-field{display:flex;flex-direction:column;gap:6px;margin:0 0 14px;font-weight:650;font-size:15px}
+.ap-field small{font-weight:400;color:var(--muted)}
+.ap-field input{min-height:50px;border:1px solid #a9bbb3;border-radius:12px;padding:10px 14px;font-size:17px;color:var(--deep);background:#fff;width:100%}
+.ap-field input:focus{outline:3px solid rgba(176,138,71,.45);border-color:var(--gold)}
+.ap-field input[readonly]{background:#f2f5f1;color:var(--ink)}
+.ap-amount{position:relative}.ap-amount span{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:700;color:var(--ink)}
+.ap-amount input{padding-left:36px;font-size:24px;font-weight:700}
+.ap-fixed{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:16px 18px;border-radius:14px;background:linear-gradient(135deg,#123a30,#1d4c3f);color:#fff;margin:0 0 16px}
+.ap-fixed strong{font-size:30px;letter-spacing:-.5px}.ap-fixed span{color:#e9d8ad;font-size:14px}
+.ap-methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:6px 0 16px;border:0;padding:0}
+.ap-methods legend{font-weight:650;margin:0 0 8px;padding:0}
+.ap-method{position:relative;display:flex;flex-direction:column;gap:7px;padding:13px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;cursor:pointer;min-height:84px;transition:border-color .15s,box-shadow .15s}
+.ap-method:hover{border-color:#9db4a8}
+.ap-method input{position:absolute;opacity:0;pointer-events:none}
+.ap-method:has(input:checked){border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,138,71,.22);background:#fffdf7}
+.ap-method:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+.ap-method b{font-size:15px}.ap-method em{font-style:normal;font-family:inherit;color:var(--muted);font-size:12.5px;line-height:1.35}
+.ap-marks{display:flex;flex-wrap:wrap;gap:5px}
+.ap-mark{display:inline-flex;align-items:center;height:24px;padding:0 7px;border:1px solid #d7ded9;border-radius:5px;background:#fff;font:700 11px/1 Arial,sans-serif;color:#1d2b3a;letter-spacing:.2px;white-space:nowrap}
+.ap-mark img{height:16px;width:auto;display:block}
+.ap-test{position:absolute;top:8px;right:8px;font:700 10px/1 Arial;background:#fff2cf;color:#7a5410;padding:4px 6px;border-radius:5px}
+.ap-crypto{margin:-4px 0 16px;padding:12px 14px;border-radius:12px;background:#f4f7f3;border:1px solid var(--line);font-size:14px}
+.ap-crypto ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+.ap-crypto li{background:#fff;border:1px solid #dde5df;border-radius:9px;padding:7px 10px}
+.ap-pay-btn{width:100%;min-height:56px;border:0;border-radius:14px;background:var(--ink);color:#fff;font-size:17px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px}
+.ap-pay-btn:hover{background:#215445}.ap-pay-btn[disabled]{opacity:.55;cursor:wait}
+.ap-pay-btn svg{width:18px;height:18px}
+.ap-msg{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#edf2ee;border:1px solid var(--line);font-size:14.5px}
+.ap-msg[data-kind=error]{background:#fff1ee;border-color:#e7b9ad;color:#7d2a17}.ap-msg:empty{display:none}
+.ap-secure{display:flex;gap:10px;align-items:flex-start;margin:16px 0 0;font-size:13px;color:var(--muted);line-height:1.5}
+.ap-secure svg{flex:0 0 18px;margin-top:2px}
+.ap-qr{text-align:center}
+.ap-qr-box{width:min(100%,290px);margin:6px auto 12px;padding:14px;border-radius:18px;background:#fff;border:2px solid var(--gold);box-shadow:0 8px 24px rgba(16,45,37,.08)}
+.ap-qr-box svg{display:block;width:100%;height:auto}
+.ap-qr-url{font:600 13px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;color:var(--ink);background:#f4f7f3;border-radius:9px;padding:8px 10px;margin:0 0 12px}
+.ap-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ap-actions button,.ap-btn2{min-height:44px;border:1px solid #a9bbb3;border-radius:11px;background:#fff;color:var(--ink);font-weight:650;cursor:pointer;font-size:14px;padding:8px 10px}
+.ap-actions button:hover,.ap-btn2:hover{border-color:var(--gold)}
+.ap-steps{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px;text-align:left;font-size:14px;color:var(--muted)}
+.ap-steps li{display:flex;gap:10px}.ap-steps b{flex:0 0 24px;height:24px;border-radius:50%;background:var(--ink);color:#e9d8ad;display:grid;place-items:center;font-size:12px}
+.ap-receipt dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:16px 0}.ap-receipt dt{color:var(--muted)}.ap-receipt dd{margin:0;font-weight:650;word-break:break-word}
+.ap-status{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-weight:700;font-size:14px;background:#edf2ee}
+.ap-status[data-s=paid]{background:#e3f4e8;color:#14532d}.ap-status[data-s=failed],.ap-status[data-s=expired]{background:#fdecea;color:#7d2a17}
+.ap-status[data-s=pending],.ap-status[data-s=confirming]{background:#fff6e0;color:#7a5410}.ap-status[data-s=refunded]{background:#eef0f6;color:#2c3a62}
+.ap-banner{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:28px 0;padding:18px 22px;border-radius:18px;background:linear-gradient(135deg,#102d25,#1d4c3f);color:#fff}
+.ap-banner p{margin:0;color:#e9d8ad}.ap-banner strong{display:block;font-size:20px;color:#fff}
+.ap-banner a{background:#b08a47;color:#102d25;font-weight:700;border-radius:10px;padding:12px 18px;white-space:nowrap}
+.ap-banner img{width:84px;height:84px;background:#fff;border-radius:10px;padding:5px}
+@media (max-width:860px){.ap-grid{grid-template-columns:1fr}.ap-qr-card{order:2}}
+@media (max-width:420px){.ap-methods{grid-template-columns:1fr}.ap-actions{grid-template-columns:1fr 1fr}}
+@media print{html[data-aiva-pay] header,html[data-aiva-pay] footer,html[data-aiva-pay] .aiva-language,html[data-aiva-pay] .skip,html[data-aiva-pay] [class*=aiva-ai],.ap-no-print{display:none!important}.aiva-pay{padding:0}.ap-card{box-shadow:none;border:0}.ap-grid{display:block}.ap-print-only{display:block!important}html[data-aiva-pay=pay] .aiva-pay>h1,html[data-aiva-pay=pay] .aiva-pay>.lead,html[data-aiva-pay=pay] .aiva-pay>.eyebrow,html[data-aiva-pay=pay] .ap-grid>section{display:none!important}}
+.ap-print-only{display:none}
+.ap-confirm{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;padding:12px 14px;border:1.5px solid var(--gold);border-radius:12px;background:#fffdf7;font-weight:650;font-size:15px;cursor:pointer}
+.ap-confirm input{width:22px;height:22px;flex:0 0 22px;margin:0;accent-color:#173d33}

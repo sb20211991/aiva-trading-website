@@ -1,0 +1,102 @@
+/* POST /api/aiva-ai — Aiva AI website assistant (streamed reply, text/event-stream).
+   GET  /api/aiva-ai — availability check for the chat widget.
+   Website chat plus the shared Aiva action planner.
+   Switch off at any time with the Pages variable AIVA_AI_ENABLED = "false". */
+import { readLimitedText, BodyTooLarge } from '../_lib/body.js';
+import { LIMITS, cleanMessages, loadKnowledge, providerFor, startStream, systemPrompt } from '../_lib/aiva-ai.js';
+import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
+import { assistantAction } from '../../pocket-hub/functions/_lib/assistant-actions.js';
+
+const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body), {
+  status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra }
+});
+
+export function allowedOrigin(request) {
+  const origin = request.headers.get('Origin');
+  if (!origin) return false;
+  try {
+    const { protocol, hostname } = new URL(origin);
+    if (hostname === new URL(request.url).hostname) return true;
+    if (protocol === 'https:' && /^(?:www\.)?aivatrading\.uk$|\.aiva-trading\.pages\.dev$|^aiva-trading\.pages\.dev$/.test(hostname)) return true;
+    return protocol === 'http:' && (hostname === 'localhost' || hostname === '127.0.0.1');
+  } catch { return false; }
+}
+
+// Per-isolate rate limit (abuse brake; keeps AI usage costs predictable).
+const WINDOW_MS = 10 * 60 * 1000;
+const hits = new Map();
+export function rateLimited(ip, max = 20, now = Date.now()) {
+  const list = (hits.get(ip) || []).filter((t) => now - t < WINDOW_MS);
+  if (list.length >= max) { hits.set(ip, list); return true; }
+  list.push(now);
+  hits.set(ip, list);
+  if (hits.size > 5000) hits.clear();
+  return false;
+}
+export function resetRateLimit() { hits.clear(); }
+
+const enabled = (env) => String(env.AIVA_AI_ENABLED ?? 'true').toLowerCase() !== 'false';
+
+// Availability no longer spends AI allowance: the assistant always answers (from the AI, or from built-in website
+// answers when the AI service is out of allowance or down), so it is available whenever it is switched on.
+// `ai` reports how the most recent reply in this isolate was produced, for monitoring only.
+let lastAi = { at: 0, ok: true };
+export function resetAiState() { lastAi = { at: 0, ok: true }; }
+
+export async function onRequestGet({ env }) {
+  return json(enabled(env) ? { enabled: true, ai: lastAi.ok } : { enabled: false });
+}
+
+export async function onRequestPost({ request, env }) {
+  if (!allowedOrigin(request)) return json({ error: 'Origin not allowed' }, 403);
+  if (!enabled(env)) return json({ error: 'Aiva AI is switched off', unavailable: true }, 503);
+  const ip = request.headers.get('CF-Connecting-IP') || 'local';
+  if (rateLimited(ip, Number(env.AIVA_AI_RATE_LIMIT) || 20)) return json({ error: 'Too many messages. Please wait a few minutes.' }, 429, { 'Retry-After': '300' });
+
+  let body;
+  try { body = JSON.parse(await readLimitedText(request, LIMITS.body)); } catch (e) {
+    return json({ error: e instanceof BodyTooLarge ? 'Request too large' : 'Invalid JSON' }, e instanceof BodyTooLarge ? 413 : 400);
+  }
+  const messages = cleanMessages(body?.messages);
+  if (!messages) return json({ error: 'Invalid messages' }, 400);
+  const lang = typeof body?.lang === 'string' && /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/.test(body.lang) ? body.lang : 'en';
+  const action = await assistantAction(messages, {
+    env, lang, surface: 'website',
+    fetcher: (url, init) => url.hostname === 'aivatrading.uk' && env.ASSETS?.fetch
+      ? env.ASSETS.fetch(new Request(new URL(url.pathname, request.url), init)) : fetch(url, init)
+  });
+  if (action) return action;
+
+  const knowledge = await loadKnowledge(env, new URL(request.url).origin);
+  // If no AI provider can start a reply, answer from the website instead of failing.
+  let stream = null;
+  if (providerFor(env)) {
+    try { stream = await startStream(env, systemPrompt(knowledge, lang), messages); } catch (e) {
+      console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
+    }
+  }
+  lastAi = { at: Date.now(), ok: !!stream };
+
+  const encoder = new TextEncoder();
+  const out = new ReadableStream({
+    async start(controller) {
+      const send = (obj) => controller.enqueue(encoder.encode(`data: ${JSON.stringify(obj)}\n\n`));
+      const builtIn = () => { for (const c of chunks(fallbackReply(messages, knowledge))) send({ delta: c }); };
+      let any = false;
+      if (stream) {
+        try {
+          for await (const delta of stream.deltas) { any = true; send({ delta }); }
+        } catch (e) {
+          console.log('aiva-ai stream interrupted', String(e?.message || e).slice(0, 200));
+          if (any) send({ delta: '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
+        }
+      }
+      if (!any) { lastAi = { at: Date.now(), ok: false }; builtIn(); }
+      send({ done: true });
+      controller.close();
+    }
+  });
+  return new Response(out, { headers: {
+    'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff'
+  } });
+}

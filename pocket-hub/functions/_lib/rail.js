@@ -4,13 +4,12 @@
    cancellations, operators and walking access legs. Open feeds do not publish fares or seat inventory, so
    nothing here estimates a price or a seat. Fares and ticket sales come only from an authorised rail
    distributor through _lib/rail-sales.js. */
-import { fetchJSON, distanceM, validTz, overpass } from './emergency.js';
+import { fetchJSON, distanceM, validTz } from './emergency.js';
 import { TRANSITOUS, motisPlan } from './motis.js';
 
 export const RAIL_MODES = ['RAIL', 'HIGHSPEED_RAIL', 'LONG_DISTANCE', 'NIGHT_RAIL', 'REGIONAL_FAST_RAIL', 'REGIONAL_RAIL', 'SUBURBAN'];
 export const TRAM_MODES = ['TRAM'];
-export const METRO_MODES = ['SUBWAY', 'METRO'];
-export const MODE_GROUPS = { train: RAIL_MODES, tram: TRAM_MODES, metro: METRO_MODES };
+export const MODE_GROUPS = { train: RAIL_MODES, tram: TRAM_MODES };
 export const SOURCE = 'Timetables: Transitous (MOTIS) · open GTFS and GTFS-real-time feeds · © OpenStreetMap contributors';
 
 /* MOTIS stop modes -> the names Aiva uses. An unknown mode is dropped rather than guessed. */
@@ -105,9 +104,9 @@ export async function findPlaces({ q, near, mode = '', limit = 4, fetcher = fetc
 
 /* Rail-only or tram-only journeys: MOTIS is asked for the mode group, then any itinerary that does not
    actually use that mode is dropped (for example a replacement bus on a rail request). */
-export async function planRail({ from, to, mode, time, arriveBy = false, fetcher = fetch, results = 5 } = {}) {
+export async function planRail({ from, to, mode, time, arriveBy = false, fetcher = fetch, results = 5, requireBikes = false } = {}) {
   const list = await motisPlan(from, to, {
-    fetcher, time, arriveBy, modes: [mode], numItineraries: Math.min(8, Math.max(2, results + 3)), maxTransfers: 3
+    fetcher, time, arriveBy, requireBikes, modes: [mode], numItineraries: Math.min(8, Math.max(2, results + 3)), maxTransfers: 3
   });
   return list.filter((i) => i.legs.some((l) => l.kind === mode && !(l.cancelled))).slice(0, Math.max(1, results));
 }
@@ -132,37 +131,4 @@ export async function stopBoard(stopId, { fetcher = fetch, n = 10, mode = '', no
   }).filter((d) => Number.isFinite(d.minutes) && (!mode || d.mode === mode)).sort((a, b) => a.minutes - b.minutes).slice(0, 12);
   const place = data?.place || {};
   return { stop: { id: stopId, name: String(place.name || '').slice(0, 120), tz: validTz(place.tz) ? place.tz : '' }, departures };
-}
-
-/* Does a tram or metro network exist near each end? OpenStreetMap maps tram stops and metro stations worldwide,
-   whether or not the operator publishes an open timetable, so an empty search can say which of these is true:
-   no network here at all, or a network exists but its operator publishes no timetable Aiva can use.
-   One Overpass request; "out count" answers come back in query order. Returns null if Overpass is unreachable. */
-export const NETWORK_RADIUS = 6000;
-const TRAM_Q = (r, p) => `(node(around:${r},${p.lat},${p.lon})[railway=tram_stop];way(around:${r},${p.lat},${p.lon})[railway=tram];)`;
-const METRO_Q = (r, p) => `(nwr(around:${r},${p.lat},${p.lon})[station=subway];way(around:${r},${p.lat},${p.lon})[railway=subway];)`;
-export async function networkCoverage(from, to, { fetcher = fetch, radius = NETWORK_RADIUS } = {}) {
-  const sets = [TRAM_Q(radius, from), TRAM_Q(radius, to), METRO_Q(radius, from), METRO_Q(radius, to)];
-  const query = `[out:json][timeout:12];${sets.map((q, i) => `${q}->.s${i};.s${i} out count;`).join('')}`;
-  let elements;
-  try { elements = await overpass(query, fetcher); } catch { return null; }
-  const counts = elements.filter((e) => e?.type === 'count').map((e) => Number(e.tags?.total) || 0);
-  if (counts.length !== 4) return null;
-  return { tram: { from: counts[0] > 0, to: counts[1] > 0 }, metro: { from: counts[2] > 0, to: counts[3] > 0 } };
-}
-/* Plain-language reason for an empty tram or metro search. `stations` are the GTFS stations of that mode near each end. */
-export function coverageNote(mode, net, stations, names = {}) {
-  if (!net || !['tram', 'metro'].includes(mode)) return null;
-  const word = mode === 'tram' ? 'tram' : 'metro', other = mode === 'tram' ? 'metro' : 'tram';
-  const at = { from: names.from || 'your starting point', to: names.to || 'your destination' };
-  const state = (end) => (!net[mode][end] ? 'none' : (stations?.[end]?.length ? 'ok' : 'no-data'));
-  const s = { from: state('from'), to: state('to') };
-  const both = (x) => s.from === x && s.to === x;
-  let text;
-  if (both('none')) text = `There is no ${word} network near ${at.from} or ${at.to}.`;
-  else if (s.from === 'none' || s.to === 'none') text = `There is no ${word} network near ${s.from === 'none' ? at.from : at.to}, so no ${word} journey can be made between these places.`;
-  else if (s.from === 'no-data' || s.to === 'no-data') text = `There is a ${word} network near ${s.from === 'no-data' ? at.from : at.to}, but its operator does not publish open timetables, so Aiva cannot show its routes or times yet.`;
-  else text = `Both places have ${word} stops with open timetables, but no ${word} journey connects them at this time. They may be on separate networks, or the service may not run at this hour.`;
-  const alt = net[other].from && net[other].to;
-  return { from: s.from, to: s.to, suggest: alt && s.from !== 'ok' ? other : (alt && s.to !== 'ok' ? other : ''), text: alt && (s.from !== 'ok' || s.to !== 'ok') ? `${text} ${other === 'metro' ? 'A metro' : 'A tram'} runs near both places — you can search the ${other} instead.` : text };
 }

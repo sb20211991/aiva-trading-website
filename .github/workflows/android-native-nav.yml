@@ -1,0 +1,113 @@
+name: Aiva native test builds (Android emulator test, iOS simulator build)
+# Builds the native Aiva Maps test app (Capacitor shell, pocket-hub/native) for Android: background GPS through a
+# foreground service (@capacitor-community/background-geolocation, MIT) and app storage that Android does not clear.
+# It installs BESIDE the existing Aiva app (package uk.aivatrading.nav) and never touches the Play/TWA build.
+# On pull requests the app points at that PR's preview and is tested in an Android emulator: airplane mode, cold start,
+# offline map, search, route, navigation, and GPS with the app in the background. APK and screenshots are artifacts.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'Site the app opens'
+        default: 'https://app.aivatrading.uk'
+  pull_request:
+    paths: ['pocket-hub/native/**', 'pocket-hub/native/setup-ios.py', 'pocket-hub/public/aiva-maps-*.js', 'pocket-hub/test/e2e/android-offline-nav.mjs', '.github/workflows/android-native-nav.yml']
+permissions:
+  contents: read
+concurrency:
+  group: android-native-nav-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      SITE: ${{ github.event_name == 'pull_request' && format('https://pr-{0}.aiva-pocket-hub.pages.dev', github.event.pull_request.number) || inputs.url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Build the native app (debug APK)
+        working-directory: pocket-hub/native
+        run: |
+          set -euo pipefail
+          python3 - "$SITE" <<'PY'
+          import json, sys
+          c = json.load(open('capacitor.config.json')); c['server']['url'] = sys.argv[1]; json.dump(c, open('capacitor.config.json', 'w'), indent=2)
+          print('app opens', sys.argv[1])
+          PY
+          npm install --no-audit --no-fund --legacy-peer-deps
+          npx cap add android
+          python3 setup-android.py
+          npx cap sync android
+          cd android && ./gradlew --no-daemon -q assembleDebug
+          ls -l app/build/outputs/apk/debug/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aiva-maps-native-test-apk
+          path: pocket-hub/native/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30
+      # The emulator test needs this PR's preview to be serving this commit (deployed by "Deploy Aiva Pocket Hub").
+      - name: Wait for this commit's preview
+        if: github.event_name == 'pull_request'
+        run: |
+          # Every Aiva Maps script on the preview must be this commit's (the deploy runs in another workflow).
+          files=$(cd pocket-hub/public && ls aiva-maps*.js service-worker.js)
+          want=$(cd pocket-hub/public && cat $files | sha256sum | cut -d' ' -f1)
+          for i in $(seq 1 100); do
+            got=$(for f in $files; do curl -s -m 20 -H 'Cache-Control: no-cache' "$SITE/$f?v=$GITHUB_SHA"; done | sha256sum | cut -d' ' -f1)
+            if [ "$got" = "$want" ] && curl -s -m 30 "$SITE/api/maps/packs" | grep -q '"essex"'; then echo "preview ready"; sleep 20; exit 0; fi
+            sleep 30
+          done
+          echo "preview did not become ready"; exit 1
+      - name: Enable KVM
+        if: github.event_name == 'pull_request'
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Android emulator - airplane mode and background navigation
+        if: github.event_name == 'pull_request'
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          ram-size: 4096M
+          disk-size: 6000M
+          emulator-options: -no-window -gpu software -no-snapshot -noaudio -no-boot-anim
+          script: node pocket-hub/test/e2e/android-offline-nav.mjs pocket-hub/native/android/app/build/outputs/apk/debug/app-debug.apk android-evidence
+      - uses: actions/upload-artifact@v4
+        if: always() && github.event_name == 'pull_request'
+        with:
+          name: android-emulator-evidence
+          path: android-evidence
+          retention-days: 30
+
+  # iPhone: the same shell compiled for the iOS Simulator (unsigned). Installing on a real iPhone needs Aiva's Apple
+  # Developer account for signing (see pocket-hub/docs/aiva-maps-offline.md).
+  ios-simulator-build:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build for the iOS Simulator (unsigned)
+        working-directory: pocket-hub/native
+        run: |
+          set -euo pipefail
+          npm install --no-audit --no-fund --legacy-peer-deps
+          npx cap add ios
+          python3 setup-ios.py
+          npx cap sync ios
+          cd ios/App
+          if [ -d App.xcworkspace ]; then TARGET=(-workspace App.xcworkspace); else TARGET=(-project App.xcodeproj); fi
+          xcodebuild "${TARGET[@]}" -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO -derivedDataPath build -quiet build
+          find build -name 'App.app' -maxdepth 6 | head -1 | xargs -I{} sh -c 'du -sh "{}"; /usr/libexec/PlistBuddy -c "Print :UIBackgroundModes" "{}/Info.plist"'

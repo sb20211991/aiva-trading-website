@@ -16,3 +16,16 @@ jobs:
         run: curl -sf -m 30 https://app.aivatrading.uk/ | grep -q 'id="asForm"'
       - name: Travel endpoints
         run: U=https://app.aivatrading.uk python3 scripts/pocket-hub-health.py
+      # Aiva AI on both domains: the chat script is on the page and the assistant is switched on. These checks spend
+      # no AI allowance. "ai":false only means the last reply used the built-in answers (allowance used up or AI outage).
+      - name: Aiva AI assistants (website + app)
+        run: |
+          set -euo pipefail
+          curl -sf -m 30 https://aivatrading.uk/ | grep -q '/assets/aiva-ai.js'
+          curl -sf -m 30 https://app.aivatrading.uk/ | grep -q 'aiva-ai.js'
+          for u in https://aivatrading.uk https://app.aivatrading.uk; do
+            s=$(curl -sf -m 30 -H 'Cache-Control: no-cache' "$u/api/aiva-ai")
+            echo "$u: $s"
+            echo "$s" | grep -q '"enabled":true'
+            if echo "$s" | grep -q '"ai":false'; then echo "::warning::$u Aiva AI is answering from built-in answers (AI allowance used up or AI outage)"; fi
+          done

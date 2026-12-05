@@ -17,7 +17,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       PROJECT: aiva-pocket-hub
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -30,18 +30,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      # Aiva Train and Aiva Tram draw a ticket QR code on the device. The generator is a pinned, MIT-licensed
-      # dependency vendored here at build time, so every deploy uses the same version and the repository keeps no
-      # minified third-party blob. It is created before the tests, which check that it still renders a matrix.
-      - name: Vendor the offline QR generator (qrcode-generator 1.4.4, MIT)
-        run: |
-          set -euo pipefail
-          mkdir -p public/vendor
-          npm pack qrcode-generator@1.4.4 --silent >/dev/null
-          tar -xzf qrcode-generator-1.4.4.tgz
-          { printf '%s\n' '/* qrcode-generator 1.4.4 - MIT licence, Copyright (c) 2009 Kazuhiko Arase (http://www.d-project.com/).' '   Vendored so Aiva draws a ticket QR code on the device, with no third-party image service. */'; cat package/qrcode.js; } > public/vendor/qrcode.js
-          rm -rf package qrcode-generator-1.4.4.tgz
-          test -s public/vendor/qrcode.js
+      - name: Vendor the MapLibre map engine for Aiva Maps (build step)
+        run: node scripts/vendor-maplibre.mjs
       - name: Split Aiva Search fields (build step)
         run: node scripts/split-search-fields.mjs
       - name: Add the Aiva Train and Aiva Tram sections (build step)
@@ -57,9 +47,101 @@ jobs:
         run: |
           set -euo pipefail
           gunzip -c pocket-hub/scripts/rail-checkout-ui.patch.gz > "$RUNNER_TEMP/rail-checkout-ui.patch"
-          git apply "$RUNNER_TEMP/rail-checkout-ui.patch"
+          # Idempotent: the patch's result is committed in the repository, so skip when it is already applied.
+          if git apply --reverse --check "$RUNNER_TEMP/rail-checkout-ui.patch" 2>/dev/null; then
+            echo "rail checkout patch already applied"
+          else
+            git apply "$RUNNER_TEMP/rail-checkout-ui.patch"
+          fi
+      # Aiva Translate: every catalogue language is checked against the live translation and voice engines, and only
+      # the ones that really translate (and, separately, really speak) are offered. If the engines cannot be reached
+      # the committed status is kept and the app offers its original 14 languages: nothing unverified is advertised.
+      - name: Verify Aiva Translate languages against the live engines (build step)
+        run: |
+          node scripts/verify-languages.mjs || echo "Language check unavailable, deploying with the original 14 languages"
       - name: Test
-        run: node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs
+        run: node test/esim-test.mjs && node test/maps-test.mjs && node test/map-packs-test.mjs && node test/map-router-test.mjs && node test/map-transit-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs && node test/aiva-ai-test.mjs
+      - name: Verify assistant account connections and provider actions
+        run: node --test test/aiva-accounts-test.mjs test/aiva-social-test.mjs test/assistant-provision-test.mjs
+      # Aiva Maps whole-country packs in a real Chrome: verified piece downloads, pause/resume, a corrupted piece refused,
+      # then the network switched off (Chrome offline mode and the server stopped): tiles, search and an on-device route.
+      - name: Aiva Maps offline country packs in a real browser
+        run: node test/e2e/map-packs-browser.mjs "$(command -v google-chrome || command -v chromium)"
+      # Aiva Finance markets board and Aiva eSIM (search, filters, same-tab checkout, QR install, usage) on a phone-sized page.
+      - name: Aiva Finance and Aiva eSIM in a browser
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pwf" playwright@1 >/dev/null
+          (cd "$RUNNER_TEMP/pwf" && npx playwright install --with-deps chromium >/dev/null)
+          (cd public && python3 -m http.server 8766 >/dev/null 2>&1 &)
+          sleep 2
+          PW_DIR="$RUNNER_TEMP/pwf/node_modules" node test/e2e/finance-esim-ui.mjs http://127.0.0.1:8766
+      # Map styles (light default, photorealistic 3D, satellite/hybrid fallbacks), the From/To bar and filters, on a phone-sized
+      # page with the map engine replaced by a recorder (checks what is drawn, offline and without provider keys).
+      - name: Aiva Maps views and route bar in a browser
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pwv" playwright@1 >/dev/null
+          (cd "$RUNNER_TEMP/pwv" && npx playwright install --with-deps chromium >/dev/null)
+          (cd public && python3 -m http.server 8765 >/dev/null 2>&1 &)
+          sleep 2
+          PW_DIR="$RUNNER_TEMP/pwv/node_modules" node test/e2e/maps-views-ui.mjs http://127.0.0.1:8765
+      # Country and region packs are kept in Aiva's own R2 bucket. The binding is added only once the repository variable
+      # MAP_PACKS_BUCKET names a bucket that exists (a missing bucket would stop the deploy). Until then the app says
+      # country downloads are being prepared, and visible-area downloads keep working.
+      - name: Bind the Aiva Maps pack storage (production only)
+        if: github.ref == 'refs/heads/main'
+        env:
+          BUCKET: ${{ vars.MAP_PACKS_BUCKET }}
+        run: |
+          set -euo pipefail
+          if [ -z "${BUCKET:-}" ]; then echo "MAP_PACKS_BUCKET not set: country/region packs stay closed"; exit 0; fi
+          printf '\n[[r2_buckets]]\nbinding = "MAP_PACKS"\nbucket_name = "%s"\n\n[[env.production.r2_buckets]]\nbinding = "MAP_PACKS"\nbucket_name = "%s"\n' "$BUCKET" "$BUCKET" >> wrangler.toml
+          echo "MAP_PACKS bound to R2 bucket $BUCKET"
+      # Aiva Maps test package: until Aiva's own pack storage (R2) is configured, a real Essex pack (map, road graph for
+      # whole-county offline navigation, search) is built from Geofabrik's OpenStreetMap extract and shipped inside the
+      # deployment in 16 MB parts, so offline navigation can be tested on real phones. Rebuilt weekly (cached).
+      - name: Aiva Maps test package week
+        id: tp
+        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '')
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: tpcache
+        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '')
+        with:
+          path: ${{ runner.temp }}/testpack/out
+          key: aiva-maps-testpack-essex-v3-${{ steps.tp.outputs.week }}-${{ hashFiles('pocket-hub/scripts/map-route-graph.mjs', 'pocket-hub/scripts/map-transit-pack.mjs', 'pocket-hub/scripts/map-pack-tools.mjs', 'pocket-hub/scripts/build-region-pack.sh') }}
+      - uses: actions/cache@v4
+        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '') && steps.tpcache.outputs.cache-hit != 'true'
+        with:
+          path: ${{ runner.temp }}/testpack/work/data/sources
+          key: planetiler-sources-v0.10.2
+      - uses: actions/setup-java@v4
+        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '') && steps.tpcache.outputs.cache-hit != 'true'
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Build the Aiva Maps test package (Essex)
+        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '') && steps.tpcache.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/build-region-pack.sh essex 'Essex (test package)' Europe https://download.geofabrik.de/europe/united-kingdom/england/essex-latest.osm.pbf "$RUNNER_TEMP/testpack/out" "$RUNNER_TEMP/testpack/work" 'https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_anglia/ https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/south_east/' 'Bus Open Data Service (DfT), Open Government Licence v3' 
+      - name: Ship the test package inside the deployment (16 MB parts)
+        if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '')
+        run: |
+          set -euo pipefail
+          python3 - "$RUNNER_TEMP/testpack/out" public/packs <<'PY2'
+          import json, os, sys, glob, datetime
+          src, dst = sys.argv[1], sys.argv[2]; os.makedirs(dst, exist_ok=True)
+          entry = json.load(open(glob.glob(os.path.join(src, '*.entry.json'))[0]))
+          files, PART = {}, 16 * 1024 * 1024
+          names = [entry['file'], entry['index']['file']] + [entry[k]['file'] for k in ('route', 'transit') if entry.get(k)]
+          for name in names:
+              data = open(os.path.join(src, name), 'rb').read()
+              for k in range(0, max(1, -(-len(data) // PART))):
+                  open(os.path.join(dst, f'{name}.p{k:03d}'), 'wb').write(data[k * PART:(k + 1) * PART])
+              files[name] = {'size': len(data), 'partSize': PART}
+          json.dump({'updated': datetime.datetime.utcnow().isoformat() + 'Z', 'packs': [entry], 'files': files}, open(os.path.join(dst, 'manifest.json'), 'w'))
+          print('test package:', entry['name'], {n: round(f['size'] / 1048576, 1) for n, f in files.items()}, 'MB;', len(os.listdir(dst)) - 1, 'parts')
+          PY2
       # Provider keys live in repository secrets and are pushed to the Pages project here, so no key is ever written to
       # a file, a log or the repository. TfL's anonymous quota is metered per IP, and Cloudflare's shared egress is
       # frequently over it, so a free TfL app key is what makes London live boards reliable. The car rental gateway is
@@ -72,13 +154,70 @@ jobs:
           CAR_RENTAL_GATEWAY_URL: ${{ secrets.CAR_RENTAL_GATEWAY_URL }}
           CAR_RENTAL_GATEWAY_KEY: ${{ secrets.CAR_RENTAL_GATEWAY_KEY }}
           CAR_RENTAL_PROVIDER: ${{ secrets.CAR_RENTAL_PROVIDER }}
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          # Aiva Pay: Stripe (card, Apple Pay, Google Pay, Alipay, WeChat Pay) and BitPay (Bitcoin and crypto).
+          STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+          BITPAY_TOKEN: ${{ secrets.BITPAY_TOKEN }}
+          BITPAY_ENV: ${{ secrets.BITPAY_ENV }}
+          # Aiva Translate premium natural voice (optional). Without it the keyless neural voice and device voices are used.
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          # Aiva Weather (optional): Open-Meteo commercial API key (16-day forecasts, air quality, forecast maps) and WeatherAPI.com.
+          # Without them Aiva Weather uses MET Norway (free for commercial use) and labels what is not available.
+          OPEN_METEO_API_KEY: ${{ secrets.OPEN_METEO_API_KEY }}
+          WEATHERAPI_KEY: ${{ secrets.WEATHERAPI_KEY }}
+          # Aiva Maps (optional, owner-approved only): licensed satellite imagery (MAPS_IMAGERY_PROVIDER = esri or maptiler,
+          # with that provider's browser key restricted to app.aivatrading.uk) and Mapillary street-level coverage.
+          # Without them the Satellite and Hybrid views say they are not switched on and show the standard map.
+          MAPS_IMAGERY_PROVIDER: ${{ secrets.MAPS_IMAGERY_PROVIDER }}
+          MAPS_IMAGERY_KEY: ${{ secrets.MAPS_IMAGERY_KEY }}
+          MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+          # Aiva eSIM (optional until each provider approves Aiva): reseller APIs, affiliate links, margin, live-sales switch, owner dashboard.
+          AIRALO_CLIENT_ID: ${{ secrets.AIRALO_CLIENT_ID }}
+          AIRALO_CLIENT_SECRET: ${{ secrets.AIRALO_CLIENT_SECRET }}
+          AIRALO_ENV: ${{ secrets.AIRALO_ENV }}
+          ESIMGO_API_KEY: ${{ secrets.ESIMGO_API_KEY }}
+          ESIMGO_CURRENCY: ${{ secrets.ESIMGO_CURRENCY }}
+          ESIM_MARGIN_PERCENT: ${{ secrets.ESIM_MARGIN_PERCENT }}
+          ESIM_SALES_LIVE: ${{ secrets.ESIM_SALES_LIVE }}
+          STRIPE_ESIM_WEBHOOK_SECRET: ${{ secrets.STRIPE_ESIM_WEBHOOK_SECRET }}
+          AIVA_ADMIN_TOKEN: ${{ secrets.AIVA_ADMIN_TOKEN }}
+          ESIM_AFFILIATE_AIRALO: ${{ secrets.ESIM_AFFILIATE_AIRALO }}
+          ESIM_AFFILIATE_HOLAFLY: ${{ secrets.ESIM_AFFILIATE_HOLAFLY }}
+          ESIM_AFFILIATE_NOMAD: ${{ secrets.ESIM_AFFILIATE_NOMAD }}
+          ESIM_AFFILIATE_SAILY: ${{ secrets.ESIM_AFFILIATE_SAILY }}
+          ESIM_AFFILIATE_UBIGI: ${{ secrets.ESIM_AFFILIATE_UBIGI }}
+          ESIM_AFFILIATE_YESIM: ${{ secrets.ESIM_AFFILIATE_YESIM }}
+          ESIM_AFFILIATE_GIGSKY: ${{ secrets.ESIM_AFFILIATE_GIGSKY }}
+          ESIM_AFFILIATE_ALOSIM: ${{ secrets.ESIM_AFFILIATE_ALOSIM }}
+          ESIM_AFFILIATE_MAYA: ${{ secrets.ESIM_AFFILIATE_MAYA }}
         run: |
           set -euo pipefail
-          for name in TFL_APP_KEY RAIL_DATA_LDB_KEY CAR_RENTAL_GATEWAY_URL CAR_RENTAL_GATEWAY_KEY CAR_RENTAL_PROVIDER; do
+          for name in TFL_APP_KEY RAIL_DATA_LDB_KEY CAR_RENTAL_GATEWAY_URL CAR_RENTAL_GATEWAY_KEY CAR_RENTAL_PROVIDER COINGECKO_API_KEY STRIPE_SECRET_KEY BITPAY_TOKEN BITPAY_ENV OPENAI_API_KEY GOOGLE_TTS_API_KEY OPEN_METEO_API_KEY WEATHERAPI_KEY MAPS_IMAGERY_PROVIDER MAPS_IMAGERY_KEY MAPILLARY_TOKEN AIRALO_CLIENT_ID AIRALO_CLIENT_SECRET AIRALO_ENV ESIMGO_API_KEY ESIMGO_CURRENCY ESIM_MARGIN_PERCENT ESIM_SALES_LIVE STRIPE_ESIM_WEBHOOK_SECRET AIVA_ADMIN_TOKEN ESIM_AFFILIATE_AIRALO ESIM_AFFILIATE_HOLAFLY ESIM_AFFILIATE_NOMAD ESIM_AFFILIATE_SAILY ESIM_AFFILIATE_UBIGI ESIM_AFFILIATE_YESIM ESIM_AFFILIATE_GIGSKY ESIM_AFFILIATE_ALOSIM ESIM_AFFILIATE_MAYA; do
             value="${!name:-}"
             if [ -z "$value" ]; then echo "$name: not set in repository secrets, skipping"; continue; fi
             printf '%s' "$value" | npx --yes wrangler@4 pages secret put "$name" --project-name="$PROJECT" > /dev/null
             echo "$name: applied to the Cloudflare Pages project"
+          done
+      - name: Configure connected accounts and apply the assistant migration
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          DATABASE_ID: ${{ vars.AIVA_ASSISTANT_DB_ID }}
+          AIVA_ACCOUNT_ENCRYPTION_KEY: ${{ secrets.AIVA_ACCOUNT_ENCRYPTION_KEY }}
+          GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
+          GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
+          AIVA_YOUTUBE_API_KEY: ${{ secrets.AIVA_YOUTUBE_API_KEY }}
+          AIVA_META_APP_ID: ${{ secrets.AIVA_META_APP_ID }}
+          AIVA_META_APP_SECRET: ${{ secrets.AIVA_META_APP_SECRET }}
+        run: |
+          set -euo pipefail
+          node scripts/provision-assistant.mjs
+          for name in GOOGLE_OAUTH_CLIENT_ID GOOGLE_OAUTH_CLIENT_SECRET AIVA_YOUTUBE_API_KEY AIVA_META_APP_ID AIVA_META_APP_SECRET; do
+            value="${!name:-}"
+            if [ -z "$value" ]; then continue; fi
+            if ! printf '%s' "$value" | npx --yes wrangler@4 pages secret put "$name" --project-name="$PROJECT" > /dev/null 2>&1; then
+              echo "::warning::Could not update $name in Pocket Hub Pages."
+            fi
           done
       - name: Deploy
         id: deploy
@@ -110,7 +249,7 @@ jobs:
           grep -q 'id="asRailTrain"' "$RUNNER_TEMP/app.html"
           grep -q 'id="asCar"' "$RUNNER_TEMP/app.html"
           grep -q 'src="aiva-car.js"' "$RUNNER_TEMP/app.html"
-          for p in /app.js /aiva-rail.js /aiva-car.js /vendor/qrcode.js /service-worker.js /manifest.webmanifest /icon-192.png; do
+          for p in /app.js /aiva-voice.js /aiva-rail.js /aiva-car.js /vendor/qrcode.js /service-worker.js /manifest.webmanifest /icon-192.png; do
             code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U$p")
             printf '%s %s\n' "$p" "$code"
             [ "$code" = '200' ] || { echo "$p is $code"; exit 1; }
@@ -128,7 +267,154 @@ jobs:
             case "$body" in *'"available":false'*) return 0 ;; *) echo "car api: $body" | head -c 300; return 1 ;; esac
           }
           retry 'car rental api' 4 car_api
-          U="$U" python3 ../scripts/pocket-hub-health.py
+          # Aiva Finance: real provider replies through the deployed functions. Currencies must cover the world
+          # (100+ codes, IQD included); crypto must list priced coins. Values are never invented.
+          fx_api() {
+            curl -sf -m 30 -o "$RUNNER_TEMP/fx.json" "$U/api/finance/fx?base=GBP" || return 1
+            python3 -c "import json,sys;d=json.load(open(sys.argv[1]));n=len(d['rates']);s={v for v in d['sources'].values()};print('fx:',n,'currencies, sources',sorted(s),'live',d.get('live'));sys.exit(0 if n>=100 and 'IQD' in d['rates'] and 'USD' in d['rates'] else 1)" "$RUNNER_TEMP/fx.json"
+          }
+          retry 'finance fx api' 4 fx_api
+          crypto_api() {
+            curl -sf -m 30 -o "$RUNNER_TEMP/crypto.json" "$U/api/finance/crypto?currency=GBP&limit=50" || return 1
+            python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d['coins'];print('crypto:',len(c),'coins from',d['source'],'BTC',next((x['price'] for x in c if x['symbol']=='BTC'),None));sys.exit(0 if len(c)>=10 and c[0]['price']>0 else 1)" "$RUNNER_TEMP/crypto.json"
+          }
+          retry 'finance crypto api' 4 crypto_api
+          curl -sf -m 30 -o "$RUNNER_TEMP/aiva-finance.js" "$U/aiva-finance.js" && grep -q 'afCcFrom' "$RUNNER_TEMP/aiva-finance.js"
+          # Aiva eSIM and Finance additions: API, indexable pages and sitemap answer on the deployment.
+          for p in /api/esim/status /api/esim/countries "/api/finance/chart?kind=crypto&id=bitcoin&currency=GBP&range=1d" /esim /esim/japan /currency/usd /sitemap.xml /aiva-esim.js /aiva-markets.js; do
+            # New routes can take a minute to reach every Cloudflare location after a deploy: retry before failing.
+            for n in 1 2 3 4 5 6; do code=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "$U$p"); [ "$code" = '200' ] && break; sleep 15; done
+            echo "$p $code"; case "$p" in /api/finance/chart*) ;; *) [ "$code" = '200' ] || exit 1;; esac
+          done
+          python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('fx options:',d['count'],d.get('counts'))" "$RUNNER_TEMP/fx.json"
+          # Aiva Pay: the checkout script is served and every method reports its real state (never an error page).
+          curl -sf -m 30 -o "$RUNNER_TEMP/aiva-pay.js" "$U/aiva-pay.js" && grep -q 'data-ap-method' "$RUNNER_TEMP/aiva-pay.js"
+          pay_api() {
+            curl -sf -m 30 -o "$RUNNER_TEMP/pay.json" "$U/api/pay/methods" || return 1
+            python3 -c "import json,sys;d=json.load(open(sys.argv[1]));m=d['methods'];print('pay: open',d['open'],'products',len(d['products']));[print(' ',x['id'],'available' if x['available'] else 'off: '+x['reason']) for x in m];sys.exit(0 if len(m)==6 else 1)" "$RUNNER_TEMP/pay.json"
+          }
+          retry 'aiva pay methods api' 4 pay_api
+          # Aiva Translate voice: the engine is served and the natural voice endpoint answers with real audio.
+          grep -q 'src="aiva-voice.js"' "$RUNNER_TEMP/app.html" && grep -q 'id="convoMicA"' "$RUNNER_TEMP/app.html"
+          curl -sf -m 30 -o "$RUNNER_TEMP/tts.json" "$U/api/hub-tts?info=1" && python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('voice: premium',d['premium'],'natural voices',d['voices'],'premium voices',d.get('premiumVoices'))" "$RUNNER_TEMP/tts.json"
+          tts_api() { curl -sf -m 30 -o "$RUNNER_TEMP/tts.mp3" -w 'voice audio %{http_code} %{content_type} %{size_download} bytes\n' "$U/api/hub-tts?lang=en&text=Hello%20from%20Aiva" && [ "$(stat -c%s "$RUNNER_TEMP/tts.mp3")" -gt 1000 ]; }
+          retry 'natural voice api' 3 tts_api || echo 'natural voice provider unreachable from the edge right now: the app falls back to device voices'
+          # Aiva six-month price calendar: the script is served and one real calendar day answers honestly (a live price,
+          # "none" or "unavailable"; never an invented fare).
+          code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U/aiva-fare-calendar.js"); echo "/aiva-fare-calendar.js $code"; [ "$code" = '200' ] || exit 1
+          D=$(date -u -d '+45 days' +%F)
+          curl -s -m 60 "$U/api/travel/flight-calendar?from=LHR&to=DUB&dates=$D" | python3 -c "import json,sys;d=json.load(sys.stdin);print('calendar:',d.get('provider'),[(x['date'],x['status'],x.get('price')) for x in d.get('days',[])]);sys.exit(0 if all(x['status'] in ('live','none','unavailable') for x in d.get('days',[])) else 1)" || echo 'calendar check could not reach the flight provider'
+          # Aiva Ferry: a ferry-only search of the open feeds (Helsinki - Tallinn, Fintraffic GTFS). Informational: the open
+          # feeds can be slow, and an empty reply is reported, never invented.
+          D=$(date -u -d '+3 days' +%F)
+          curl -s -m 90 "$U/api/travel/transfers?from=60.1652,24.9551&to=59.4442,24.7658&day=$D&ferry=1" | python3 -c "import json,sys;d=json.load(sys.stdin)['modes']['ferry'];print('ferry:',d.get('available'),len(d.get('routes',[])),'crossings',[s.get('operator') for r in d.get('routes',[]) for s in r['steps'] if s['kind']=='ferry'][:3])" || echo 'ferry check could not reach the open feeds'
+          # Aiva Translate world languages: the list endpoint, the new scripts and the speech recogniser state.
+          curl -sf -m 30 -o "$RUNNER_TEMP/langs.json" "$U/api/hub-languages" && python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d['counts'];print('languages:',c,'providers',d['providers'],'verified',d['verifiedAt']);sys.exit(0 if c['text']>=14 and not d['signLanguage'] else 1)" "$RUNNER_TEMP/langs.json"
+          for p in /aiva-langs.js /aiva-video.js; do code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U$p"); printf '%s %s\n' "$p" "$code"; [ "$code" = '200' ] || exit 1; done
+          curl -sf -m 30 "$U/api/hub-stt?info=1" | head -c 300; echo
+          # Aiva Weather: the module is served and real provider replies come back through the deployed functions (London,
+          # Erbil, New York). Values are printed as evidence; a provider outage is reported, never replaced by invented data.
+          code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U/aiva-weather.js"); echo "/aiva-weather.js $code"; [ "$code" = '200' ] || exit 1
+          grep -q 'id="weather"' "$RUNNER_TEMP/app.html" && grep -q 'src="aiva-weather.js"' "$RUNNER_TEMP/app.html"
+          wx_api() {
+            curl -sf -m 40 -o "$RUNNER_TEMP/wx.json" "$U/api/weather/forecast?lat=$1&lon=$2&cc=$3" || return 1
+            python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d['current'];print('weather',sys.argv[2],'provider',d['provider']['name'],'temp',c['temp'],'C',c['condition'],'days',len(d['daily']),'tz',d['timezone'],'tried',[(a['provider'],a['ok']) for a in d['attempts']]);sys.exit(0 if c['temp'] is not None and len(d['daily'])>=7 else 1)" "$RUNNER_TEMP/wx.json" "$3"
+          }
+          retry 'weather forecast London' 3 wx_api 51.507 -0.128 gb || echo 'weather providers unreachable from the edge right now'
+          retry 'weather forecast Erbil' 2 wx_api 36.191 44.009 iq || true
+          retry 'weather forecast New York' 2 wx_api 40.713 -74.006 us || true
+          for q in 'observations?lat=51.507&lon=-0.128' 'alerts?lat=51.507&lon=-0.128&cc=gb&regions=England|London' 'alerts?lat=40.713&lon=-74.006&cc=us' 'search?q=Guangzhou' 'storms' 'layers' 'air?lat=51.5&lon=-0.13'; do
+            # Downloaded to a file first: piping into head would close the pipe early and, under pipefail, fail the step.
+            code=$(curl -s -m 40 -o "$RUNNER_TEMP/wxq.json" -w '%{http_code}' "$U/api/weather/$q" || echo 000)
+            printf 'weather %s -> HTTP %s ' "${q%%\?*}" "$code"; head -c 400 "$RUNNER_TEMP/wxq.json" 2>/dev/null || true; echo
+          done
+          # Map tiles: every satellite/radar layer the app offers must answer with an image (informational evidence).
+          curl -s -m 30 -o "$RUNNER_TEMP/wxlayers.json" "$U/api/weather/layers" || true
+          python3 - "$RUNNER_TEMP/wxlayers.json" > "$RUNNER_TEMP/tiles.txt" <<'PY' || true
+          import json, math, sys
+          # One tile at zoom 3 from the centre of each part's coverage box (or Europe/Atlantic when unbounded).
+          def tile(lat, lon, z=3):
+              n = 2 ** z; x = int((lon + 180) / 360 * n)
+              y = int((1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n)
+              return z, min(n - 1, x), min(n - 1, y)
+          for l in json.load(open(sys.argv[1]))['layers']:
+              for p in l['parts']:
+                  b = (p.get('boxes') or [[20, -40, 60, 40]])[0]
+                  z, x, y = tile((b[0] + b[2]) / 2, (b[1] + b[3]) / 2)
+                  name = p['url'].split('/best/')[1].split('/')[0] if '/best/' in p['url'] else l['id']
+                  print(l['id'] + ':' + name, p['url'].replace('{z}', str(z)).replace('{x}', str(x)).replace('{y}', str(y)))
+          PY
+          while read -r id tile; do
+            res=$(curl -s -m 30 -o /dev/null -w '%{http_code} %{content_type}' "$tile" || echo '000 -')
+            echo "map tile $id -> $res"
+          done < "$RUNNER_TEMP/tiles.txt"
+          # What NASA GIBS publishes for the geostationary infrared layers (matrix set and latest time), as evidence.
+          curl -s -m 60 -o "$RUNNER_TEMP/gibs.xml" 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/1.0.0/WMTSCapabilities.xml' || true
+          python3 - "$RUNNER_TEMP/gibs.xml" <<'PY' || true
+          import re, sys
+          x = open(sys.argv[1], encoding='utf-8', errors='replace').read()
+          for blk in re.findall(r'<Layer>.*?</Layer>', x, re.S):
+              ident = re.search(r'<ows:Identifier>([^<]+)</ows:Identifier>', blk)
+              if ident and re.search(r'Band13_Clean_Infrared$', ident.group(1)):
+                  tms = re.findall(r'<TileMatrixSet>([^<]+)</TileMatrixSet>', blk)
+                  vals = re.findall(r'<Value>([^<]+)</Value>', blk)
+                  print('gibs layer', ident.group(1), tms, 'latest', vals[-1][-60:] if vals else None)
+          PY
+                    U="$U" python3 ../scripts/pocket-hub-health.py
+      - name: Verify the Aiva Maps packs API
+        run: |
+          set -euo pipefail
+          U="${{ steps.deploy.outputs.url }}"; [ "${{ github.event_name }}" = "pull_request" ] || U="https://$PROJECT.pages.dev"
+          code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U/aiva-maps-packs.js"); echo "/aiva-maps-packs.js $code"; [ "$code" = '200' ] || exit 1
+          for i in 1 2 3 4 5; do curl -sf -m 30 -o "$RUNNER_TEMP/packs.json" "$U/api/maps/packs" && break; sleep 6; done
+          python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('packs api: configured',d['configured'],'packs',[(p['id'],p['version'],round(p['bytes']/1048576),'MB') for p in d['packs']]);sys.exit(0 if 'configured' in d else 1)" "$RUNNER_TEMP/packs.json"
+          code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U/api/maps/packs/f/..%2Fmanifest.json"); echo "unsafe file name -> $code"; [ "$code" = '404' ] || exit 1
+          # When a pack is offered: download its first and last pieces exactly as a phone does and check their SHA-256.
+          python3 - "$RUNNER_TEMP/packs.json" "$U" <<'PY2'
+          import json, sys, hashlib, urllib.request
+          d, U = json.load(open(sys.argv[1])), sys.argv[2]
+          for p in d['packs'][:2]:
+              for f, hashes, size, cs in [(p['file'], p['chunks'], p['bytes'], p['chunkSize'])] + ([(p['route']['file'], p['route']['chunks'], p['route']['bytes'], p['route']['chunkSize'])] if p.get('route') else []):
+                  for i in sorted({0, len(hashes) - 1}):
+                      a, b = i * cs, min(size, (i + 1) * cs) - 1
+                      req = urllib.request.Request(f'{U}/api/maps/packs/f/{f}', headers={'Range': f'bytes={a}-{b}', 'User-Agent': 'aiva-deploy-check'})
+                      with urllib.request.urlopen(req, timeout=120) as r: body, status = r.read(), r.status
+                      ok = status == 206 and hashlib.sha256(body).hexdigest() == hashes[i]
+                      print(f"pack {p['id']} {f} piece {i}: HTTP {status}, {len(body)} bytes, sha256 {'OK' if ok else 'MISMATCH'}")
+                      if not ok: sys.exit(1)
+          PY2
+      # Apple Pay on Aiva's own Stripe account: register app.aivatrading.uk as a payment method domain (Stripe serves
+      # the Apple Pay domain verification itself; the association file is also hosted under /.well-known). Idempotent,
+      # skipped without a Stripe key, and never fails the release.
+      # Nuitee SANDBOX run of flight baggage / seats / services on the preview (sandbox key: test bookings, never charged).
+      - name: Flight extras sandbox run (preview only)
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        run: node scripts/flight-extras-sandbox.mjs "${{ steps.deploy.outputs.url }}"
+      # Aiva Maps against the real map, search and routing services, including an offline (airplane-mode) reload.
+      - name: Aiva Maps live browser test (preview only)
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1 >/dev/null
+          (cd "$RUNNER_TEMP/pw" && npx playwright install --with-deps chromium >/dev/null)
+          PW_DIR="$RUNNER_TEMP/pw/node_modules" node test/e2e/maps-live.mjs "${{ steps.deploy.outputs.url }}"
+      - name: Register app.aivatrading.uk for Apple Pay with Stripe
+        if: github.event_name != 'pull_request'
+        env:
+          STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+        run: |
+          set -uo pipefail
+          if [ -z "${STRIPE_SECRET_KEY:-}" ]; then echo "STRIPE_SECRET_KEY not set: Apple Pay domain registration skipped"; exit 0; fi
+          A=(-s -m 30 -u "$STRIPE_SECRET_KEY:" -H 'Stripe-Version: 2024-06-20')
+          id=$(curl "${A[@]}" "https://api.stripe.com/v1/payment_method_domains?domain_name=app.aivatrading.uk" | python3 -c "import json,sys;d=json.load(sys.stdin).get('data') or [];print(d[0]['id'] if d else '')")
+          if [ -z "$id" ]; then
+            id=$(curl "${A[@]}" -X POST https://api.stripe.com/v1/payment_method_domains -d domain_name=app.aivatrading.uk -d enabled=true | python3 -c "import json,sys;print(json.load(sys.stdin).get('id',''))")
+          fi
+          [ -n "$id" ] || { echo "Stripe did not register the domain (check the Stripe Dashboard)"; exit 0; }
+          curl "${A[@]}" -X POST "https://api.stripe.com/v1/payment_method_domains/$id/validate" | python3 -c "import json,sys;d=json.load(sys.stdin);print('Apple Pay domain:',d.get('domain_name'),(d.get('apple_pay') or {}).get('status'),(d.get('apple_pay') or {}).get('status_details') or '');print('Google Pay:',(d.get('google_pay') or {}).get('status'))"
+          exit 0
       - name: Move app.aivatrading.uk to Pocket Hub (with rollback)
         if: github.event_name != 'pull_request'
         run: python3 scripts/move-app-domain.py

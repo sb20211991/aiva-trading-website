@@ -1,0 +1,7 @@
+{
+  "appId": "uk.aivatrading.nav",
+  "appName": "Aiva Maps (test)",
+  "webDir": "www",
+  "server": { "url": "https://app.aivatrading.uk", "errorPath": "offline.html" },
+  "android": { "useLegacyBridge": true, "webContentsDebuggingEnabled": true }
+}

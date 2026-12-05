@@ -12,7 +12,13 @@ on:
         default: false
   push:
     branches: [main]
-    paths-ignore: ['deploy/**', 'pocket-hub/**', '.github/workflows/deploy-pocket-hub.yml']
+    paths:
+      - '**'
+      - '!deploy/**'
+      - '!pocket-hub/**'
+      - pocket-hub/functions/_lib/assistant-actions.js
+      - pocket-hub/functions/_lib/language-catalog.js
+      - '!.github/workflows/deploy-pocket-hub.yml'
 permissions:
   contents: read
 concurrency:
@@ -84,6 +90,7 @@ jobs:
           sleep 20
           for h in aivatrading.uk www.aivatrading.uk app.aivatrading.uk aiva-trading.pages.dev; do
             echo "== $h"; curl -s -m 20 -o /tmp/r -w "HTTP %{http_code} %{content_type}\n" "https://$h/api/shop-status"; head -c 700 /tmp/r; echo
+            printf 'weather page %s · weather api ' "$(curl -s -m 20 -o /dev/null -w '%{http_code}' "https://$h/weather.html")"; curl -s -m 40 "https://$h/api/weather/forecast?lat=51.507&lon=-0.128&cc=gb" | head -c 240; echo
             for p in /functions/_lib/commerce.js /wrangler.toml /ORDER-DATABASE-SETUP.sql /_worker.js /scripts/d1-migrate.sh; do
               printf '%s %s\n' "$p" "$(curl -s -m 15 -o /dev/null -w '%{http_code} %{content_type}' "https://$h$p")"
             done

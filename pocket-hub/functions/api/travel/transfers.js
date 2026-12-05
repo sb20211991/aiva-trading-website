@@ -6,6 +6,16 @@ import { json, point, localToUTC, googleRoutes, osrm, airportServices, cached } 
 import { openTransit, transitZone, lateSummary } from '../../_lib/transit.js';
 import { rideHailing } from '../../_lib/rides.js';
 import { transportLinks } from '../../_lib/transport-links.js';
+import { motisPlan, asRoutes } from '../../_lib/motis.js';
+
+/* Ferry crossings from the open timetable feeds (Transitous / MOTIS, ferry mode only). Itineraries far slower than the
+   quickest one (for example a detour through a third port) are dropped, and nothing is returned beyond 48 hours. */
+export async function ferryCrossings(from, to, fetcher, time) {
+  const its = await motisPlan(from, to, { fetcher, time, modes: ['ferry'], numItineraries: 6, maxTransfers: 2 });
+  const routes = asRoutes(its).filter((r) => r.steps.some((s) => s.kind === 'ferry') && r.minutes > 0 && r.minutes <= 48 * 60);
+  const quickest = Math.min(...routes.map((r) => r.minutes));
+  return routes.filter((r) => r.minutes <= Math.max(quickest * 2, quickest + 120)).slice(0, 5);
+}
 
 /* Open transport feeds publish a few weeks ahead at most, so "no journey" a long way out is a data horizon, not a missing
    route or an outage. Say which one it is instead of leaving the traveller guessing. */
@@ -25,9 +35,12 @@ const dayAt = (day, hm, tz, lon) => localToUTC(`${day}T${hm}:00`, tz, lon);
 export async function onRequestGet({ request, env }, fetcher = fetch) {
   const u = new URL(request.url).searchParams, from = point(u.get('from')), to = point(u.get('to'));
   if (!from || !to) return json({ error: 'Airport and destination locations are required' }, 400);
-  const utc = localToUTC(u.get('time'), u.get('tz'), from.lon), time = utc && Date.parse(utc) > Date.now() ? utc : undefined;
+  const utc = localToUTC(u.get('time'), u.get('tz'), from.lon);
+  let time = utc && Date.parse(utc) > Date.now() ? utc : undefined;
   const tz = u.get('tz') || transitZone(from, to), cc = String(u.get('cc') || '').toLowerCase().slice(0, 2);
   const today = new Date().toISOString().slice(0, 10), day = /^\d{4}-\d{2}-\d{2}$/.test(u.get('day') || '') && u.get('day') >= today ? u.get('day') : (u.get('time') || '').slice(0, 10) >= today ? u.get('time').slice(0, 10) : today;
+  /* A requested day without a clock time (the Ferries form sends a sailing date) plans from 08:00 local that day. */
+  if (!time && u.get('day') && day > today) { const at = dayAt(day, '08:00', tz, from.lon); if (at && Date.parse(at) > Date.now()) time = at; }
   const errors = [], google = !!env?.GOOGLE_MAPS_API_KEY, soft = (tag) => (e) => { errors.push(`${tag}-${e.status || 'error'}`); return null; };
   let lateDay = day, lateAt = dayAt(day, '22:00', tz, from.lon);
   if (lateAt && Date.parse(lateAt) <= Date.now()) { lateDay = new Date(Date.parse(day) + 864e5).toISOString().slice(0, 10); lateAt = dayAt(lateDay, '22:00', tz, from.lon); }
@@ -59,6 +72,16 @@ export async function onRequestGet({ request, env }, fetcher = fetch) {
     const places = k === 'bus' ? s.busStations : k === 'train' || k === 'metro' || k === 'tram' ? s.stations : [];
     modes[k] = { available: rs.length ? true : timetabled ? false : null, routes: rs, places, late: lateBy[k] || null };
   }
+  /* Ferries: crossings found by the main search, plus (for a ferry search, ferry=1) a ferry-only search of the open feeds,
+     because a mixed search prefers a train or bus when one exists. Absence from open data is reported as unknown (null)
+     for routes the open feeds do not cover, never as "no ferry". */
+  const ferryTimetable = google ? Array.isArray(transit) : !!open && open !== 'Transitous';
+  const found = routes.filter((route) => route.steps.some((step) => step.kind === 'ferry'));
+  let openFerries = null;
+  if (u.get('ferry') === '1' && !google) openFerries = await ferryCrossings(start, to, fetcher, time).catch(soft('open-ferry'));
+  const seen = new Set(), crossings = [...found, ...(openFerries || [])].filter((r) => { const k = r.steps.map((x) => `${x.kind}${x.line}${x.departs}`).join('|'); return !seen.has(k) && seen.add(k); })
+    .sort((a, b) => String(a.steps.find((x) => x.kind === 'ferry')?.departs || '').localeCompare(String(b.steps.find((x) => x.kind === 'ferry')?.departs || '')));
+  modes.ferry = { available: crossings.length ? true : ferryTimetable ? false : null, routes: crossings, source: openFerries?.length ? 'Transitous (MOTIS) · open GTFS ferry timetables' : '' };
   Object.assign(modes, {
     taxi: { available: drive ? true : null, minutes: drive?.minutes ?? null, distance: drive?.distance ?? null, places: s.taxiRanks },
     car: { available: s.carRental.length || drive ? true : null, minutes: drive?.minutes ?? null, distance: drive?.distance ?? null, places: s.carRental },
@@ -66,7 +89,7 @@ export async function onRequestGet({ request, env }, fetcher = fetch) {
     ride: { available: drive ? (rideHailing(cc).length ? true : null) : null, minutes: drive?.minutes ?? null, distance: drive?.distance ?? null, services: rideHailing(cc) }
   });
   const links = transportLinks(cc, from, to, { from: (u.get('fromName') || '').slice(0, 80), to: (u.get('toName') || '').slice(0, 80) }, rideHailing(cc));
-  for (const k of Object.keys(links)) if (modes[k]) Object.assign(modes[k], links[k]);
+  for (const k of Object.keys(links)) if (modes[k] && k !== 'ferry') Object.assign(modes[k], links[k]);
   const sources = [google ? 'Google Maps · Walking routes: FOSSGIS OSRM' : 'Road and walking routes: FOSSGIS OSRM (routing.openstreetmap.de)',
     ...(open ? [`Train, metro, tram and bus timetables: ${open === 'Entur' ? 'Entur (Norway)' : open === 'Transitous' ? 'Transitous (MOTIS) · open GTFS/GTFS-RT feeds' : 'transport.opendata.ch (Switzerland)'}`] : []),
     'Stations, taxi ranks and car hire: © OpenStreetMap contributors'];
