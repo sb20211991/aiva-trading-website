@@ -46,3 +46,6 @@ html[dir="rtl"] header .aiva-language{margin-left:0}
 html[dir="rtl"] .brand,html[dir="rtl"] .brand-wordmark,html[dir="rtl"] [translate="no"]:not(.aiva-language){direction:ltr}
 html[dir="rtl"] .arrow{transform:scaleX(-1)}
 html.aiva-translated{-webkit-text-size-adjust:100%}
+/* Laptops (1101–1440px): the header row (logo, menu, Contact, Aiva AI, language) is wider than the screen, which pushed
+   the Aiva AI and language buttons off the right edge. Put the menu on its own row, as on tablets, so both stay visible. */
+@media(min-width:761px) and (max-width:1440px){header{flex-wrap:wrap}header nav{order:3;width:100%;justify-content:center}header .aiva-language{margin-left:0}}
