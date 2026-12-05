@@ -61,6 +61,8 @@ jobs:
           node scripts/verify-languages.mjs || echo "Language check unavailable, deploying with the original 14 languages"
       - name: Test
         run: node test/esim-test.mjs && node test/maps-test.mjs && node test/map-packs-test.mjs && node test/map-router-test.mjs && node test/map-transit-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs && node test/aiva-ai-test.mjs
+      - name: Verify assistant account connections and provider actions
+        run: node --test test/aiva-accounts-test.mjs test/aiva-social-test.mjs
       # Aiva Maps whole-country packs in a real Chrome: verified piece downloads, pause/resume, a corrupted piece refused,
       # then the network switched off (Chrome offline mode and the server stopped): tiles, search and an on-device route.
       - name: Aiva Maps offline country packs in a real browser
@@ -196,6 +198,30 @@ jobs:
             if [ -z "$value" ]; then echo "$name: not set in repository secrets, skipping"; continue; fi
             printf '%s' "$value" | npx --yes wrangler@4 pages secret put "$name" --project-name="$PROJECT" > /dev/null
             echo "$name: applied to the Cloudflare Pages project"
+          done
+      - name: Configure connected accounts and apply the assistant migration
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          DATABASE_ID: ${{ vars.AIVA_ASSISTANT_DB_ID }}
+          AIVA_ACCOUNT_ENCRYPTION_KEY: ${{ secrets.AIVA_ACCOUNT_ENCRYPTION_KEY }}
+          GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
+          GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
+          AIVA_YOUTUBE_API_KEY: ${{ secrets.AIVA_YOUTUBE_API_KEY }}
+          AIVA_META_APP_ID: ${{ secrets.AIVA_META_APP_ID }}
+          AIVA_META_APP_SECRET: ${{ secrets.AIVA_META_APP_SECRET }}
+        run: |
+          set -euo pipefail
+          if [ -z "$DATABASE_ID" ]; then
+            echo "No assistant D1 binding configured. Connected accounts remain unavailable."
+          else
+            [[ "$DATABASE_ID" =~ ^[[:xdigit:]]{8}(-[[:xdigit:]]{4}){3}-[[:xdigit:]]{12}$ ]]
+            printf '\n[[env.production.d1_databases]]\nbinding = "AIVA_ASSISTANT_DB"\ndatabase_name = "aiva_assistant"\ndatabase_id = "%s"\nmigrations_dir = "migrations"\n' "$DATABASE_ID" >> wrangler.toml
+            npx --yes wrangler@4 d1 migrations apply AIVA_ASSISTANT_DB --env production --remote
+          fi
+          for name in AIVA_ACCOUNT_ENCRYPTION_KEY GOOGLE_OAUTH_CLIENT_ID GOOGLE_OAUTH_CLIENT_SECRET AIVA_YOUTUBE_API_KEY AIVA_META_APP_ID AIVA_META_APP_SECRET; do
+            value="${!name:-}"
+            if [ -z "$value" ]; then continue; fi
+            printf '%s' "$value" | npx --yes wrangler@4 pages secret put "$name" --project-name="$PROJECT" > /dev/null
           done
       - name: Deploy
         id: deploy

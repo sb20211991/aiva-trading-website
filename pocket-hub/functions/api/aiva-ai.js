@@ -3,6 +3,16 @@
    Handled here (not forwarded to the website). Switch off at any time with the Pages variable AIVA_AI_ENABLED = "false". */
 import { LIMITS, cleanMessages, providerFor, startStream, systemPrompt, SECTIONS } from '../_lib/aiva-ai.js';
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
+import { assistantAction } from '../_lib/assistant-actions.js';
+import { onRequestPost as translate } from './hub-translate.js';
+import { onRequestGet as flights } from './travel/flights.js';
+import { onRequestGet as hotels } from './travel/hotels.js';
+import { onRequestGet as place } from './travel/place.js';
+
+const actionRoutes = new Map([
+  ['/api/hub-translate', translate], ['/api/travel/flights', flights],
+  ['/api/travel/hotels', hotels], ['/api/travel/place', place]
+]);
 
 const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body), {
   status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra }
@@ -64,7 +74,8 @@ export async function onRequestGet({ env }) {
   return json(enabled(env) ? { enabled: true, ai: lastAi.ok } : { enabled: false });
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost(context) {
+  const { request, env } = context;
   if (!allowedOrigin(request)) return json({ error: 'Origin not allowed' }, 403);
   if (!enabled(env)) return json({ error: 'Aiva AI is switched off', unavailable: true }, 503);
   const ip = request.headers.get('CF-Connecting-IP') || 'local';
@@ -78,6 +89,14 @@ export async function onRequestPost({ request, env }) {
   if (!messages) return json({ error: 'Invalid messages' }, 400);
   const lang = typeof body?.lang === 'string' && /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/.test(body.lang) ? body.lang : 'en';
   const section = SECTIONS.some(([id]) => id === body?.section) ? body.section : '';
+  const action = await assistantAction(messages, {
+    env, lang, surface: 'app',
+    fetcher: (url, init) => {
+      const handler = url.hostname === 'app.aivatrading.uk' && actionRoutes.get(url.pathname);
+      return handler ? handler({ ...context, request: new Request(url, init) }) : fetch(url, init);
+    }
+  });
+  if (action) return action;
 
   // If no AI provider can start a reply, answer from the app guide instead of failing.
   let stream = null;

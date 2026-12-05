@@ -6,6 +6,13 @@ export async function onRequest({ request, env }) {
   const target = new URL(incoming.pathname + incoming.search, env.WEBSITE_ORIGIN || 'https://aiva-trading.pages.dev');
   const headers = new Headers(request.headers);
   headers.delete('host');
+  const cookies = headers.get('cookie');
+  if (cookies) {
+    const forwarded = cookies.split(';').map((cookie) => cookie.trim())
+      .filter((cookie) => !cookie.startsWith('__Host-aiva_assistant=')).join('; ');
+    if (forwarded) headers.set('cookie', forwarded);
+    else headers.delete('cookie');
+  }
   headers.set('X-Forwarded-Host', incoming.host);
   const init = { method: request.method, headers, redirect: 'manual' };
   if (!['GET', 'HEAD'].includes(request.method)) init.body = await request.arrayBuffer();

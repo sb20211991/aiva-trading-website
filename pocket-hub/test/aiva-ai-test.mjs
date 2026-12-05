@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { onRequestGet, onRequestPost, allowedOrigin, rateLimited, resetRateLimit, resetAiState } from '../functions/api/aiva-ai.js';
 import { fallbackReply } from '../functions/_lib/aiva-ai-fallback.js';
 import { cleanMessages, systemPrompt, providerFor, SECTIONS } from '../functions/_lib/aiva-ai.js';
+import './assistant-actions.mjs';
 
 const sseBody = (events) => new ReadableStream({ start(c) { for (const e of events) c.enqueue(new TextEncoder().encode(`data: ${JSON.stringify(e)}\n\n`)); c.close(); } });
 let seenRun;
@@ -79,7 +80,7 @@ assert.equal(cleanMessages([]), null);
 assert.deepEqual(cleanMessages([{ role: 'assistant', content: 'a' }, { role: 'user', content: ' b ' }]), [{ role: 'user', content: 'b' }]);
 const sys = systemPrompt('en', '');
 for (const [id] of SECTIONS) assert.ok(sys.includes(`(#${id})`), id);
-assert.match(sys, /cannot search, book, pay/);
+assert.match(sys, /Do not claim to have executed an action/);
 assert.match(sys, /emergency number/);
 assert.match(sys, /Never ask for or accept card numbers/);
 
