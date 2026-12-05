@@ -1,0 +1,216 @@
+import { CORE, WORLD, VARIANTS } from './language-catalog.js';
+
+const APP = 'https://app.aivatrading.uk';
+const SITE = 'https://aivatrading.uk';
+const TARGETS = {
+  home: ['/', 'home'], maps: [APP + '/#maps', 'maps', 'aiva maps', 'directions'],
+  travel: [APP + '/#travel', 'travel', 'flights', 'hotels', 'aiva search'],
+  translate: [APP + '/#translate', 'translation', 'translate', 'languages', 'aiva translate'],
+  esim: [APP + '/#esim', 'esim', 'aiva esim'], finance: [APP + '/#finance', 'finance', 'aiva finance'],
+  weather: ['/weather.html', 'weather', 'aiva weather'], trade: [APP + '/#trade', 'trade'],
+  calculator: [APP + '/#calculator', 'calculator'], emergency: [APP + '/#emergency', 'emergency'],
+  settings: [APP + '/#settings', 'settings'], website: [SITE + '/', 'website', 'aiva trading website'],
+  shop: ['/shop.html', 'shop', 'store', 'shopping'], company: ['/company.html', 'company'],
+  buying: ['/buying-guide.html', 'buying guide'], enquiry: ['/#enquiry', 'enquiry', 'sourcing brief planner']
+};
+const SECTION_IDS = new Set(['home', 'translate', 'trade', 'calculator', 'travel', 'weather', 'maps', 'esim', 'finance', 'emergency', 'settings']);
+const normalize = (value) => value.normalize('NFKC').trim().toLocaleLowerCase().replace(/\s+/g, ' ');
+const languageCodes = new Map([...CORE, ...WORLD, ...VARIANTS].flatMap(([code, name]) => (
+  [[normalize(code), code], [normalize(name), code]]
+)));
+
+const bounded = (value, length) => typeof value === 'string' && value.trim().length <= length ? value.trim() : '';
+const date = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value))
+  && new Date(value).toISOString().slice(0, 10) === value;
+const pattern = /^please\s+/i;
+const requestText = (value) => value.trim().replace(pattern, '');
+
+function command(input) {
+  const text = requestText(input);
+  let m = /^(?:open|go to|take me to|navigate to)\s+(.+?)[.!]?$/i.exec(text);
+  if (m) {
+    const target = normalize(m[1]).replace(/^the\s+/, '').replace(/\s+(?:page|section)$/, '');
+    const id = Object.keys(TARGETS).find((key) => TARGETS[key].slice(1).includes(target));
+    if (id) return { kind: 'navigate', target: id };
+  }
+  if (/^(?:run\s+)?(?:browser|device)(?:\s+and\s+app)?\s+diagnostics[.!]?$/i.test(text)
+    || /^(?:check|test) (?:my |the )?(?:browser|microphone|internet|connection)[.!]?$/i.test(text)) return { kind: 'diagnose' };
+  if ((m = /^translate\s+([\s\S]+?)\s+(?:into|to)\s+([\p{L}][\p{L}\s()\-\d]{0,45})[.!?]?$/iu.exec(text))) {
+    const target = languageCodes.get(normalize(m[2]));
+    if (target) return { kind: 'translate', text: m[1].replace(/^["“]|["”]$/g, ''), target };
+  }
+  if ((m = /^(?:find|search(?:\s+for)?|show(?:\s+me)?)\s+(?:one-way\s+)?flights?\s+(?:from\s+)?(.+?)\s+to\s+(.+?)\s+on\s+(\d{4}-\d{2}-\d{2})(?:\s+(?:return(?:ing)?(?:\s+on)?)\s+(\d{4}-\d{2}-\d{2}))?(?:\s+for\s+([1-9])\s+adults?)?[.!?]?$/i.exec(text))) {
+    return { kind: 'flights', from: m[1], to: m[2], depart: m[3], returnDate: m[4], adults: Number(m[5] || 1) };
+  }
+  if ((m = /^(?:find|search(?:\s+for)?|show(?:\s+me)?)\s+hotels?\s+in\s+(.+?)\s+(?:from|check-in)\s+(\d{4}-\d{2}-\d{2})\s+(?:to|check-out)\s+(\d{4}-\d{2}-\d{2})(?:\s+for\s+([1-9])\s+adults?)?[.!?]?$/i.exec(text))) {
+    return { kind: 'hotels', place: m[1], checkin: m[2], checkout: m[3], adults: Number(m[4] || 1) };
+  }
+  if ((m = /^(?:search(?:\s+the)?\s+(?:aiva\s+)?(?:shop|catalogue|catalog)\s+for|find(?:\s+me)?\s+(?:products|items)\s+for)\s+(.+)$/i.exec(text))) {
+    return { kind: 'shop', query: m[1] };
+  }
+  if ((m = /^(?:search(?:\s+(?:my|in))?\s+gmail\s+(?:for\s+)?|find\s+gmail\s+(?:emails?|messages?)\s+(?:matching\s+)?)(.+)$/i.exec(text))) {
+    return { kind: 'external', action: 'gmail.search', args: { query: m[1] } };
+  }
+  if ((m = /^(move|trash|delete|archive)\s+(?:(?:all|my|the)\s+)?(?:gmail\s+)?(?:emails?|messages?)\s+(matching|from)\s+(.+)$/i.exec(text))) {
+    const destination = /\s+to\s+(?:the\s+)?trash[.!]?$/i;
+    if (/^move$/i.test(m[1]) && !destination.test(m[3])) return null;
+    const match = m[3].replace(destination, '');
+    const query = /^from$/i.test(m[2]) ? 'from:' + match : match;
+    return { kind: 'external', action: /^archive$/i.test(m[1]) ? 'gmail.archive' : 'gmail.trash', args: { query } };
+  }
+  if ((m = /^label\s+gmail\s+(?:emails?|messages?)\s+matching\s+(.+?)\s+(?:as|with)\s+(.+)$/i.exec(text))) {
+    return { kind: 'external', action: 'gmail.label', args: { query: m[1], label: m[2] } };
+  }
+  if ((m = /^send\s+(?:(?:a|an)\s+)?(?:gmail(?:\s+message)?|email(?:\s+(?:via|with)\s+gmail)?)\s+to\s+([^\s,]+)[,\s]+subject:\s*([^\n]+?)(?:\n|,\s*)body:\s*([\s\S]+)$/i.exec(text))) {
+    return { kind: 'external', action: 'gmail.send', args: { to: m[1], subject: m[2], body: m[3] } };
+  }
+  if ((m = /^(?:search\s+youtube\s+for|find\s+(?:videos?\s+)?on\s+youtube\s+(?:about|for))\s+(.+)$/i.exec(text))) {
+    return { kind: 'external', action: 'youtube.search', args: { query: m[1] } };
+  }
+  if (/^(?:show|list|find)\s+(?:me\s+)?(?:my\s+)?youtube\s+channels?[.!?]?$/i.test(text)) return { kind: 'external', action: 'youtube.channels', args: {} };
+  if (/^(?:show|list|find)\s+(?:me\s+)?(?:my\s+)?facebook\s+pages?[.!?]?$/i.test(text)) return { kind: 'external', action: 'facebook.pages', args: {} };
+  if ((m = /^(?:show|list|find)\s+(?:me\s+)?(?:recent\s+)?facebook\s+(?:page\s+)?posts(?:\s+(?:on|for|from)\s+(?:page\s+)?(\d{1,30}))?[.!?]?$/i.exec(text))) {
+    return { kind: 'external', action: 'facebook.posts', args: m[1] ? { pageId: m[1] } : {} };
+  }
+  if ((m = /^connect\s+(?:(?:my|to)\s+)?(gmail|youtube|facebook)(?:\s+account)?[.!?]?$/i.exec(text))) return { kind: 'connect', provider: m[1].toLowerCase() };
+  return null;
+}
+
+const PLANNER = 'Classify only an explicit request for an Aiva tool. Output one JSON object only. For a question, ambiguous, negated, hypothetical, quoted or unsupported request return {"kind":"none"}. Never invent missing values or dates. Latest user message only. Tools: navigate {target:home,maps,travel,translate,esim,finance,weather,trade,calculator,emergency,settings,website,shop,company,buying,enquiry}; translate {text,target (BCP47 code)}; flights {from,to,depart (YYYY-MM-DD),returnDate (optional),adults}; hotels {place,checkin,checkout,adults}; shop {query}; diagnose {}; external {action:gmail.search|youtube.search|youtube.channels|facebook.pages|facebook.posts,args:{query or pageId where applicable}}. For incomplete explicit flight/hotel requests choose the corresponding kind with empty missing fields. Do not plan external writes.';
+
+async function classify(input, env, mode) {
+  // Non-English commands and more flexible phrasing can use the configured model.
+  // Mail text, recipient addresses and mutation requests stay out of this classifier.
+  if (!env.AI?.run || /\b(?:e-?mail|mail|send|forward|reply|subject|body|enviar|envoyer)\b|@|[\w.-]+\.[a-z]{2,}\b/i.test(input)) return null;
+  const looksLikeCommand = /^(?:please\s+)?(?:open|go to|take me|navigate|translate|find|search|show|list|check|test|run|book|look for|can you)\b/i.test(input);
+  if (!looksLikeCommand && mode === 'en' && /^[\x00-\x7F]*$/.test(input)) return null;
+  try {
+    const out = await env.AI.run('@cf/meta/llama-3.1-8b-instruct', {
+      messages: [{ role: 'system', content: PLANNER }, { role: 'user', content: input }],
+      response_format: { type: 'json_object' }, max_tokens: 280, temperature: 0
+    });
+    return typeof out?.response === 'string' ? JSON.parse(out.response) : out?.response;
+  } catch { return null; }
+}
+
+function response(delta, event) {
+  const events = [...(delta ? [{ delta }] : []), ...(event ? [event] : []), { done: true }];
+  return new Response(events.map((entry) => 'data: ' + JSON.stringify(entry) + '\n\n').join(''), {
+    headers: { 'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' }
+  });
+}
+
+async function loadJson(path, host, fetcher, params, body) {
+  const url = new URL(path, host);
+  if (params) for (const [key, value] of Object.entries(params)) if (value !== undefined && value !== '') url.searchParams.set(key, value);
+  const res = await fetcher(url, {
+    signal: AbortSignal.timeout(22000),
+    ...(body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {})
+  });
+  const data = await res.json();
+  return res.ok ? data : { error: data.error || 'The service could not complete the request.' };
+}
+
+const money = (amount, currency) => {
+  if (typeof amount !== 'number' || !Number.isFinite(amount) || !/^[A-Z]{3}$/.test(currency || '')) return '';
+  try { return new Intl.NumberFormat('en-GB', { style: 'currency', currency }).format(amount); } catch { return ''; }
+};
+
+const result = (kind, title, items, summary) => response(summary, { result: { kind, title, items } });
+
+async function travel(plan, fetcher) {
+  const adults = Number.isInteger(plan.adults) && plan.adults >= 1 && plan.adults <= 9 ? plan.adults : 1;
+  const place = (name) => loadJson('/api/travel/place', APP, fetcher, { q: name });
+  if (plan.kind === 'flights') {
+    const from = bounded(plan.from, 100), to = bounded(plan.to, 100);
+    if (!from || !to || !date(plan.depart) || (plan.returnDate && (!date(plan.returnDate) || plan.returnDate < plan.depart))) {
+      return response('Give me the departure and destination cities or airport codes, a departure date (YYYY-MM-DD), and a return date if needed.');
+    }
+    const [origin, destination] = await Promise.all([place(from), place(to)]);
+    if (!origin.code || !destination.code) return response('I could not identify both airports. Try the airport codes, such as LHR and JFK.');
+    const data = await loadJson('/api/travel/flights', APP, fetcher, {
+      from: origin.code, to: destination.code, depart: plan.depart, return: plan.returnDate, adults
+    });
+    if (data.error || data.configured === false) return response(data.error || 'Live flight searches are currently unavailable.');
+    const items = (Array.isArray(data.offers) ? data.offers : []).slice(0, 6).map((offer) => ({
+      title: (offer.airline || offer.carrier || `${origin.code} to ${destination.code}`).toString(),
+      detail: [money(offer.price, offer.currency), offer.slices?.[0]?.departing].filter(Boolean).join(' · '),
+      url: APP + '/#travel'
+    }));
+    return result('flights', `${origin.code} to ${destination.code}`, items,
+      items.length ? (data.testMode ? 'These are sandbox fares. Open Aiva Search for booking availability.' : 'Flight offers from Aiva Search. Recheck the fare before booking.') : 'Aiva Search returned no flight offers.');
+  }
+  const destination = bounded(plan.place, 100);
+  if (!destination || !date(plan.checkin) || !date(plan.checkout) || plan.checkout <= plan.checkin) {
+    return response('Give me the destination city, check-in date and check-out date (YYYY-MM-DD).');
+  }
+  const location = await place(destination);
+  if (!Number.isFinite(location.lat) || !Number.isFinite(location.lon)) return response('I could not find that destination. Try adding the country.');
+  const data = await loadJson('/api/travel/hotels', APP, fetcher, {
+    lat: location.lat, lon: location.lon, checkin: plan.checkin, checkout: plan.checkout, adults
+  });
+  if (data.error) return response(data.error);
+  const items = (Array.isArray(data.hotels) ? data.hotels : []).slice(0, 6).map((hotel) => ({
+    title: hotel.name || 'Hotel',
+    detail: [data.priced ? money(hotel.price?.total, hotel.price?.currency) : '', hotel.address].filter(Boolean).join(' · '),
+    url: APP + '/#travel'
+  }));
+  return result('hotels', location.label || destination, items,
+    items.length ? (data.testMode ? 'These are sandbox rates.' : data.priced ? 'Hotel results from Aiva Search.' : 'I found these hotels. Live room rates are currently unavailable.') : 'Aiva Search returned no hotels.');
+}
+
+const externalArgs = {
+  'gmail.search': { query: 500 }, 'gmail.archive': { query: 500 }, 'gmail.trash': { query: 500 },
+  'gmail.label': { query: 500, label: 100 }, 'gmail.send': { to: 254, subject: 160, body: 1600 },
+  'youtube.search': { query: 150 }, 'youtube.channels': {},
+  'facebook.pages': {}, 'facebook.posts': { pageId: 32 }
+};
+
+export async function assistantAction(messages, { env, lang, surface, fetcher = fetch }) {
+  const input = messages.at(-1).content;
+  const localPlan = command(input);
+  const plan = localPlan || await classify(input, env, lang);
+  if (!plan || typeof plan !== 'object') return null;
+  try {
+    if (plan.kind === 'navigate' && Object.hasOwn(TARGETS, plan.target)) {
+      const path = TARGETS[plan.target][0];
+      const target = surface === 'app' && SECTION_IDS.has(plan.target) ? plan.target
+        : surface === 'app' && path.startsWith('/') ? SITE + path : path;
+      return response('', { action: { type: 'navigate', target } });
+    }
+    if (plan.kind === 'diagnose') return response('', { action: { type: 'diagnose' } });
+    if (plan.kind === 'connect' && ['gmail', 'youtube', 'facebook'].includes(plan.provider)) {
+      return response('', { action: { type: 'connect', provider: plan.provider } });
+    }
+    if (plan.kind === 'external' && Object.hasOwn(externalArgs, plan.action)) {
+      if (!localPlan && !['gmail.search', 'youtube.search', 'youtube.channels', 'facebook.pages', 'facebook.posts'].includes(plan.action)) return null;
+      const spec = Object.entries(externalArgs[plan.action]).filter(([key]) => key !== 'pageId' || plan.args?.pageId);
+      const args = Object.fromEntries(spec.map(([key, max]) => [key, bounded(plan.args?.[key], max)]));
+      if (Object.values(args).some((value) => !value)) return response('The request needs a more specific search or the full message details.');
+      return response('', { action: { type: 'external', action: plan.action, args } });
+    }
+    if (plan.kind === 'translate') {
+      const text = bounded(plan.text, 2000);
+      const target = languageCodes.get(normalize(bounded(plan.target, 50)));
+      if (!text || !target) return response('Tell me what to translate and the target language.');
+      const data = await loadJson('/api/hub-translate', APP, fetcher, null, { text, target, source: 'auto' });
+      return response(typeof data.translation === 'string' ? data.translation : data.error || 'Translation is temporarily unavailable.');
+    }
+    if (plan.kind === 'flights' || plan.kind === 'hotels') return await travel(plan, fetcher);
+    if (plan.kind === 'shop') {
+      const query = bounded(plan.query, 120);
+      if (!query) return response('What product should I look for in the Aiva shop?');
+      const data = await loadJson('/data/aiva-products.json', SITE, fetcher);
+      if (data.error || !Array.isArray(data.products)) return response('The Aiva shop catalogue is temporarily unavailable.');
+      const words = normalize(query).split(/\s+/);
+      const items = data.products.filter((product) => product && !product.hidden && product.available !== false && typeof product.name === 'string'
+        && words.every((word) => normalize([product.name, product.category, product.description].join(' ')).includes(word)))
+        .slice(0, 8).map((product) => ({
+          title: product.name, detail: [money(product.pricePence / 100, data.currency || 'GBP'), product.category].filter(Boolean).join(' · '),
+          url: SITE + '/shop.html'
+        }));
+      return result('shop', 'Aiva shop', items, items.length ? 'Results from the Aiva catalogue.' : 'No matching public listings. You can send a sourcing enquiry to Aiva.');
+    }
+  } catch { return response('The connected service did not respond. Please try again.'); }
+  return null;
+}

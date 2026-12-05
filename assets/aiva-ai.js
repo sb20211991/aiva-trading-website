@@ -1,10 +1,13 @@
 /* Aiva AI — website assistant widget for aivatrading.uk.
    Floating launcher + chat panel. Replies stream from /api/aiva-ai. The conversation lives only in this browser tab
-   (sessionStorage) and is cleared with "New chat" or when the tab closes. */
+   (sessionStorage), except connected-account results, and is cleared with "New chat" or when the tab closes. */
 (function () {
   'use strict';
-  if (window.AivaAI || !window.fetch || !window.ReadableStream) return;
+  if (window.AivaAI || !window.fetch) return;
   var API = '/api/aiva-ai';
+  var ACCOUNTS = 'https://app.aivatrading.uk/api/aiva-accounts';
+  var PROVIDERS = { gmail: 'Gmail', youtube: 'YouTube', facebook: 'Facebook' };
+  var LANGUAGES = 'ar bg bn ca ckb cs da de el en en-GB en-US es fa fi fil fr he hi hr hu id is it ja ko ku lt lv ms nl no pa pl pt pt-BR ro ru sk sl sr sv sw ta th tr uk ur vi yue zh-CN zh-TW'.split(' ');
   var ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-ai-chat-v1';
@@ -39,11 +42,13 @@
 
   var messages = load();
   var busy = false, controller = null, availabilityCheck = null;
+  var pendingConfirmation = null, connectionStatus = null, voiceMode = false;
+  var activeSpeech = null;
 
   function load() {
     try { var m = JSON.parse(sessionStorage.getItem(STORE) || '[]'); return Array.isArray(m) ? m.slice(-30) : []; } catch (e) { return []; }
   }
-  function save() { try { sessionStorage.setItem(STORE, JSON.stringify(messages.slice(-30))); } catch (e) {} }
+  function save() { try { sessionStorage.setItem(STORE, JSON.stringify(messages.filter(function (m) { return !m.private; }).slice(-30))); } catch (e) {} }
   function el(tag, cls, html) { var n = document.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
 
@@ -112,18 +117,18 @@
     '<button type="button" class="aai-bar" aria-label="Drag to resize the chat" title="Drag to resize"></button>' +
     '<div class="aai-log" role="log" aria-live="polite" aria-relevant="additions" translate="no"></div>' +
     '<div class="aai-foot">' +
-    '<details class="aai-help"><summary>Device and app help</summary><div class="aai-help-body">' +
+    '<div class="aai-options"><details class="aai-help aai-connections"><summary>Connected accounts</summary><div class="aai-help-body aai-accounts" aria-live="polite"></div></details>' +
+    '<details class="aai-help aai-language-choice"><summary>Language and voice</summary><div class="aai-help-body">' +
+    '<label>Assistant language <select class="aai-lang"></select></label>' +
+    '<label class="aai-voice-mode" hidden><input type="checkbox"> Voice conversation</label></div></details>' +
+    '<details class="aai-help"><summary>Device help</summary><div class="aai-help-body">' +
     '<p><strong>Microphone</strong> Check for a muted input, allow the microphone in this site’s browser permissions, and choose the correct input in your device settings.</p>' +
     '<button type="button" class="aai-mic-check">Check microphone access</button><p class="aai-mic-result" role="status"></p>' +
     '<p><strong>Stuck or closed tab</strong> Reload the tab. To reopen a closed tab, press Ctrl+Shift+T (Windows/Linux) or Cmd+Shift+T (Mac).</p>' +
     '<p><strong>YouTube won’t load</strong> Try a private window, then check the connection or try another browser.</p>' +
-    '<p><strong>Gmail cleanup</strong> Search and review the matches in Gmail. Select the results, choose “Select all conversations that match this search” if offered, then use the Trash button.</p>' +
-    '<p><a href="https://mail.google.com/" target="_blank" rel="noopener noreferrer">Open Gmail</a> · ' +
-    '<a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Open Facebook</a> · ' +
-    '<a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Open YouTube</a></p>' +
-    '</div></details><form class="aai-form" novalidate>' +
+    '</div></details></div><form class="aai-form" novalidate>' +
     '<label class="aai-sr" for="aai-input">Message Aiva AI</label>' +
-    '<textarea id="aai-input" class="aai-input" rows="1" maxlength="2000" placeholder="Ask anything, in any language…" autocomplete="off"></textarea>' +
+    '<textarea id="aai-input" class="aai-input" dir="auto" rows="1" maxlength="2000" placeholder="Ask anything, in any language…" autocomplete="off"></textarea>' +
     '<button type="button" class="aai-mic" aria-label="Speak your message" title="Speak your message" hidden>' + ICON_MIC + '</button>' +
     '<button type="submit" class="aai-send" aria-label="Send message" disabled>' + ICON.send + '</button></form>' +
     '<p class="aai-note">Aiva AI can make mistakes; please confirm important details with our team. Never share card or bank details in chat. <a href="/privacy.html">Privacy</a></p></div>';
@@ -137,6 +142,18 @@
   var statusEl = panel.querySelector('.aai-status');
   var micCheck = panel.querySelector('.aai-mic-check');
   var micResult = panel.querySelector('.aai-mic-result');
+  var connections = panel.querySelector('.aai-connections');
+  var accountBox = panel.querySelector('.aai-accounts');
+  var languageChoice = panel.querySelector('.aai-lang');
+  var voiceOption = panel.querySelector('.aai-voice-mode');
+  var voiceToggle = voiceOption.querySelector('input');
+  setupLanguage();
+  connections.addEventListener('toggle', function () { if (connections.open) refreshAccounts(); });
+  panel.querySelectorAll('.aai-options details').forEach(function (details) {
+    details.addEventListener('toggle', function () {
+      if (details.open) panel.querySelectorAll('.aai-options details[open]').forEach(function (other) { if (other !== details) other.open = false; });
+    });
+  });
   micCheck.addEventListener('click', async function () {
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
       micResult.textContent = 'Microphone access is unavailable here. Open Aiva in a secure browser tab.';
@@ -168,11 +185,14 @@
     statusEl.textContent = state === 'ok' ? 'Online now' : state === 'down' ? 'Chat unavailable · device help available' : 'Checking…';
     if (topBtn) topBtn.classList.toggle('aai-ok', state === 'ok');
   }
+  function timeoutFetch(url, options, timeout) {
+    var abort = new AbortController();
+    var timer = setTimeout(function () { abort.abort(); }, timeout);
+    return fetch(url, Object.assign({}, options, { signal: abort.signal })).finally(function () { clearTimeout(timer); });
+  }
   function checkAvailability() {
     if (availabilityCheck) return availabilityCheck;
-    availabilityCheck = fetch(API, {
-      headers: { Accept: 'application/json' }, cache: 'no-store', signal: AbortSignal.timeout(12000)
-    })
+    availabilityCheck = timeoutFetch(API, { headers: { Accept: 'application/json' }, cache: 'no-store' }, 12000)
       .then(function (r) { return r.ok ? r.json() : { enabled: false }; })
       .then(function (st) { setAvailability(st && st.enabled === true ? 'ok' : 'down'); })
       .catch(function () { setAvailability('down'); })
@@ -187,26 +207,21 @@
     root.appendChild(t);
     setTimeout(function () { if (t.parentNode) t.parentNode.removeChild(t); }, 9000);
   }
-  // Activate on touch release as well as click (some phone browsers drop the click); a short guard stops a double fire.
-  function activate(btn, fn) {
-    var last = 0;
-    function fire(e) {
-      var now = Date.now();
-      if (now - last < 600) return;
-      last = now;
-      try { fn(e); } catch (err) { showFailure(); }
-    }
-    btn.addEventListener('click', fire);
-    btn.addEventListener('pointerup', function (e) { if (e.pointerType === 'touch' || e.pointerType === 'pen') fire(e); });
+  function activate(button, handle) {
+    button.addEventListener('click', function (event) {
+      try { handle(event); } catch (error) { showFailure(); }
+    });
   }
 
   // ---------- Voice: speak a question (where the browser supports it) and listen to answers ----------
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   var micBtn = panel.querySelector('.aai-mic');
   var rec = null, listening = false;
+  var canSpeak = !!(window.speechSynthesis && window.SpeechSynthesisUtterance);
+  voiceOption.hidden = !SR || !canSpeak;
   function speechLang() {
     var l = lang();
-    if (l === 'en') return navigator.language && /^en/i.test(navigator.language) ? navigator.language : 'en-GB';
+    if (l === 'en') return /^en\b/i.test(navigator.language || '') ? navigator.language : 'en-GB';
     return { zh: 'zh-CN', yue: 'yue-Hant-HK', ckb: 'ckb-IQ', ku: 'ku-TR', fil: 'fil-PH' }[l] || l;
   }
   function voiceNote(text) { var b = botRow(render(text)); b.parentNode.classList.add('aai-error'); scrollDown(); }
@@ -216,42 +231,291 @@
     micBtn.setAttribute('aria-label', on ? 'Stop listening' : 'Speak your message');
     micBtn.setAttribute('aria-pressed', String(on));
   }
-  if (SR && micBtn) {
-    micBtn.hidden = false;
-    micBtn.addEventListener('click', function () {
-      if (listening && rec) { try { rec.stop(); } catch (e) {} return; }
-      try {
-        rec = new SR();
-        rec.lang = speechLang(); rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
-        var base = input.value ? input.value.replace(/\s+$/, '') + ' ' : '';
-        rec.onresult = function (e) {
-          var t = '';
-          for (var i = 0; i < e.results.length; i++) t += e.results[i][0].transcript;
-          input.value = base + t; grow(); sendBtn.disabled = busy ? false : !input.value.trim();
-        };
-        rec.onerror = function (e) {
-          setMic(false);
-          if (e.error === 'not-allowed' || e.error === 'service-not-allowed') voiceNote('The microphone is blocked for this site. Allow it in your browser settings, or type your question.');
-          else if (e.error === 'language-not-supported') voiceNote('Voice input is not available in this language on your device. Please type your question.');
-          else if (e.error !== 'aborted' && e.error !== 'no-speech') voiceNote('Voice input did not work just now. Please type your question.');
-        };
-        rec.onend = function () { setMic(false); input.focus(); };
-        rec.start(); setMic(true);
-      } catch (err) { setMic(false); voiceNote('Voice input is not available on this device. Please type your question.'); }
-    });
+  function cancelListening() {
+    var old = rec;
+    rec = null;
+    if (old) { try { old.abort(); } catch (e) {} }
+    setMic(false);
   }
-  function plain(t) { return String(t).replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`#>]/g, '').replace(/\s+/g, ' ').trim(); }
-  function stopSpeaking() { try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} var on = log.querySelectorAll('.aai-speak.aai-on'); for (var i = 0; i < on.length; i++) { on[i].classList.remove('aai-on'); on[i].lastChild.textContent = 'Listen'; } }
-  function speak(text, btn) {
-    if (btn.classList.contains('aai-on')) { stopSpeaking(); return; }
+  function startListening() {
+    if (!SR || rec || busy || pendingConfirmation || !root.classList.contains('aai-open')) return;
     stopSpeaking();
     try {
-      var u = new SpeechSynthesisUtterance(plain(text));
-      u.lang = speechLang();
-      u.onend = u.onerror = function () { btn.classList.remove('aai-on'); btn.lastChild.textContent = 'Listen'; };
-      btn.classList.add('aai-on'); btn.lastChild.textContent = 'Stop';
-      window.speechSynthesis.speak(u);
-    } catch (e) { btn.classList.remove('aai-on'); }
+      var current = new SR();
+      rec = current;
+      var base = input.value ? input.value.replace(/\s+$/, '') + ' ' : '';
+      var finalText = '';
+      current.lang = speechLang();
+      current.interimResults = true;
+      current.continuous = false;
+      current.maxAlternatives = 1;
+      current.onresult = function (e) {
+        if (rec !== current) return;
+        var t = '';
+        for (var i = 0; i < e.results.length; i++) {
+          t += e.results[i][0].transcript;
+          if (e.results[i].isFinal) finalText = t;
+        }
+        input.value = base + t;
+        grow();
+        sendBtn.disabled = !input.value.trim();
+      };
+      current.onerror = function (e) {
+        if (rec !== current) return;
+        cancelListening();
+        if (e.error === 'not-allowed' || e.error === 'service-not-allowed') voiceNote('Allow microphone access in your browser to use voice input.');
+        else if (e.error === 'language-not-supported') voiceNote('Speech recognition is unavailable in this language on your device.');
+        else if (e.error !== 'aborted' && e.error !== 'no-speech') voiceNote('Voice input stopped. Try again or type your message.');
+      };
+      current.onend = function () {
+        if (rec !== current) return;
+        rec = null;
+        setMic(false);
+        if (voiceMode && finalText.trim()) ask(base + finalText);
+        else if (root.classList.contains('aai-open') && !voiceMode) input.focus();
+      };
+      current.start();
+      setMic(true);
+    } catch (e) { cancelListening(); voiceNote('Voice input is unavailable on this device.'); }
+  }
+  if (SR) {
+    micBtn.hidden = false;
+    micBtn.addEventListener('click', function () {
+      if (rec) { try { rec.stop(); } catch (e) { cancelListening(); } }
+      else startListening();
+    });
+  }
+  voiceToggle.addEventListener('change', function () {
+    voiceMode = voiceToggle.checked;
+    if (voiceMode) {
+      panel.querySelector('.aai-language-choice').open = false;
+      startListening();
+    } else { cancelListening(); stopSpeaking(); }
+  });
+  function plain(t) { return String(t).replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`#>]/g, '').replace(/\s+/g, ' ').trim(); }
+  function stopSpeaking() {
+    var active = activeSpeech;
+    activeSpeech = null;
+    if (active && active.button) {
+      active.button.classList.remove('aai-on');
+      active.button.lastChild.textContent = 'Listen';
+    }
+    try { if (active && canSpeak) window.speechSynthesis.cancel(); } catch (e) {}
+  }
+  function speak(text, btn, continueVoice, locale) {
+    var toggle = btn && btn.classList.contains('aai-on');
+    stopSpeaking();
+    if (toggle || !canSpeak || !plain(text)) return;
+    try {
+      var utterance = new window.SpeechSynthesisUtterance(plain(text));
+      utterance.lang = locale || speechLang();
+      var active = { utterance: utterance, button: btn };
+      activeSpeech = active;
+      utterance.onend = utterance.onerror = function (event) {
+        if (activeSpeech !== active) return;
+        stopSpeaking();
+        if (event.type === 'end' && continueVoice && voiceMode && !pendingConfirmation) startListening();
+      };
+      if (btn) { btn.classList.add('aai-on'); btn.lastChild.textContent = 'Stop'; }
+      window.speechSynthesis.speak(utterance);
+    } catch (e) { stopSpeaking(); }
+  }
+
+  async function accountRequest(body, signal) {
+    var options = { credentials: 'include', cache: 'no-store', headers: { Accept: 'application/json' } };
+    if (body) {
+      options.method = 'POST';
+      options.headers['Content-Type'] = 'application/json';
+      options.body = JSON.stringify(body);
+    }
+    var response = signal
+      ? await fetch(ACCOUNTS, Object.assign(options, { signal: signal }))
+      : await timeoutFetch(ACCOUNTS, options, 15000);
+    var data = await response.json();
+    if (!response.ok || data.error) {
+      var err = new Error('Aiva account request failed');
+      err.code = data.code;
+      err.provider = data.provider;
+      if (typeof data.error === 'string') err.publicMessage = data.error.slice(0, 300);
+      throw err;
+    }
+    return data;
+  }
+  function accountMessage(text) {
+    var status = el('p');
+    status.textContent = text;
+    accountBox.appendChild(status);
+  }
+  async function refreshAccounts() {
+    accountBox.replaceChildren();
+    if (connectionStatus) accountMessage(connectionStatus);
+    var progress = el('p');
+    progress.textContent = 'Checking connections…';
+    accountBox.appendChild(progress);
+    try {
+      var data = await accountRequest();
+      if (!progress.isConnected) return;
+      progress.remove();
+      Object.keys(PROVIDERS).forEach(function (id) {
+        var provider = data.providers && data.providers[id];
+        var row = el('div', 'aai-account-row');
+        var label = el('span');
+        label.textContent = PROVIDERS[id] + (provider && provider.connected && provider.accountLabel ? ' · ' + provider.accountLabel : '');
+        row.appendChild(label);
+        if (!provider || (!provider.available && !provider.connected)) {
+          var unavailable = el('span');
+          unavailable.textContent = 'Unavailable';
+          row.appendChild(unavailable);
+        } else {
+          var button = el('button', 'aai-chip');
+          button.type = 'button';
+          button.textContent = provider.connected ? 'Disconnect' : 'Connect';
+          button.setAttribute('aria-label', button.textContent + ' ' + PROVIDERS[id]);
+          button.addEventListener('click', function () { changeAccount(id, provider.connected, button); });
+          row.appendChild(button);
+        }
+        if (id === 'gmail' && provider && provider.available && !provider.connected) {
+          var disclosure = el('p', 'aai-gmail-disclosure');
+          disclosure.textContent = 'Aiva reads matching Gmail message details to search your mailbox and organizes or sends messages after your confirmation. It stores encrypted authorization so you can reuse the connection. Gmail results stay outside the AI model.';
+          var privacy = el('a');
+          privacy.href = 'https://aivatrading.uk/privacy.html#assistant-privacy';
+          privacy.target = '_blank';
+          privacy.rel = 'noopener noreferrer';
+          privacy.textContent = ' Assistant privacy policy';
+          disclosure.appendChild(privacy);
+          button.setAttribute('aria-describedby', 'aai-gmail-disclosure');
+          disclosure.id = 'aai-gmail-disclosure';
+          accountBox.appendChild(disclosure);
+        }
+        accountBox.appendChild(row);
+      });
+    } catch (e) {
+      progress.textContent = e.publicMessage || 'Connections are temporarily unavailable.';
+    }
+  }
+  async function changeAccount(id, disconnect, button) {
+    button.disabled = true;
+    try {
+      if (disconnect) {
+        var disconnected = await accountRequest({ operation: 'disconnect', provider: id });
+        connectionStatus = typeof disconnected.summary === 'string' ? disconnected.summary : PROVIDERS[id] + ' disconnected.';
+        refreshAccounts();
+        return;
+      }
+      var here = new URL(location.href);
+      here.searchParams.set('aiva-ai', '1');
+      var data = await accountRequest({ operation: 'connect', provider: id, returnTo: here.href });
+      var authorization = new URL(data.authorizeUrl);
+      if (authorization.protocol !== 'https:' || authorization.username || authorization.password || authorization.port || !/^(accounts\.google\.com|www\.facebook\.com)$/.test(authorization.hostname)) throw new Error('Invalid authorization URL');
+      location.assign(authorization.href);
+    } catch (e) {
+      button.disabled = false;
+      accountMessage(e.publicMessage || 'Could not update the connection. Try again.');
+    }
+  }
+  function dismissConfirmation() {
+    if (!pendingConfirmation) return;
+    pendingConfirmation.row.remove();
+    pendingConfirmation = null;
+  }
+  function showConfirmation(bubble, confirmation) {
+    if (typeof confirmation.id !== 'string' || typeof confirmation.summary !== 'string') return;
+    dismissConfirmation();
+    var row = el('div', 'aai-confirm');
+    var summary = el('p');
+    summary.textContent = confirmation.summary;
+    row.appendChild(summary);
+    var confirm = el('button', 'aai-chip');
+    confirm.type = 'button';
+    confirm.textContent = 'Confirm action';
+    row.appendChild(confirm);
+    var cancel = el('button', 'aai-chip');
+    cancel.type = 'button';
+    cancel.textContent = 'Cancel';
+    row.appendChild(cancel);
+    bubble.appendChild(row);
+    pendingConfirmation = { row: row };
+    confirm.addEventListener('click', function () {
+      if (busy || !pendingConfirmation || pendingConfirmation.row !== row) return;
+      dismissConfirmation();
+      stopSpeaking();
+      run(confirmation.id);
+    });
+    cancel.addEventListener('click', function () {
+      dismissConfirmation();
+      stopSpeaking();
+      bubble.appendChild(el('p')).textContent = 'Action cancelled.';
+    });
+  }
+  function resultLink(value) {
+    if (typeof value !== 'string') return null;
+    try {
+      var url = new URL(value, location.origin);
+      if (url.protocol !== 'https:' || url.username || url.password || url.port) return null;
+      var path = url.pathname;
+      if (url.hostname === 'www.youtube.com' && (path === '/watch' || /^\/channel\/[\w-]+$/.test(path))) return url.href;
+      if (url.hostname === 'www.facebook.com' && /^\/[\w.]+(?:\/posts\/[\w.]+)?\/?$/.test(path)) return url.href;
+      if (url.hostname === 'mail.google.com' && path.indexOf('/mail/') === 0) return url.href;
+      if (/^(www\.)?aivatrading\.uk$/.test(url.hostname) && /^\/(?:shop\.html)?$/.test(path)) return url.href;
+      if (url.hostname === 'app.aivatrading.uk' && path === '/' && /^#[a-z]+$/.test(url.hash)) return url.href;
+    } catch (e) {}
+    return null;
+  }
+  function addResult(bubble, result) {
+    if (!result || typeof result !== 'object') return;
+    if (typeof result.title === 'string') bubble.appendChild(el('p')).textContent = result.title;
+    if (!Array.isArray(result.items) || !result.items.length) return;
+    var list = el('ul', 'aai-results');
+    result.items.slice(0, 30).forEach(function (item) {
+      if (!item || typeof item !== 'object') return;
+      var title = item.title || item.label || item.subject;
+      var detail = item.detail || [item.from, item.date].filter(Boolean).join(' · ');
+      if (typeof title !== 'string' && !detail) return;
+      var li = el('li');
+      var url = resultLink(item.url);
+      var label = el(url ? 'a' : 'strong');
+      label.textContent = (typeof title === 'string' ? title : '(No subject)').slice(0, 500);
+      if (url) { label.href = url; label.target = '_blank'; label.rel = 'noopener noreferrer'; }
+      li.appendChild(label);
+      if (typeof detail === 'string' && detail) li.appendChild(el('div')).textContent = detail.slice(0, 1500);
+      list.appendChild(li);
+    });
+    bubble.appendChild(list);
+  }
+  async function diagnose() {
+    var status = await timeoutFetch(API, { cache: 'no-store' }, 4500)
+      .then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return null; });
+    var microphone = navigator.mediaDevices && navigator.mediaDevices.getUserMedia ? 'Microphone access is supported.' : 'Microphone access is unavailable in this browser.';
+    if (navigator.permissions && navigator.permissions.query && navigator.mediaDevices) {
+      try {
+        var permission = await navigator.permissions.query({ name: 'microphone' });
+        microphone = { granted: 'Microphone permission is allowed.', denied: 'Microphone permission is blocked.', prompt: 'Microphone permission has not been granted.' }[permission.state] || microphone;
+      } catch (e) {}
+    }
+    return { title: 'Browser diagnostics', items: [
+      { title: 'Connection', detail: navigator.onLine ? 'The browser reports it is connected.' : 'The browser reports it is offline.' },
+      { title: 'Aiva server', detail: status && status.enabled ? 'The assistant endpoint responded.' : 'The assistant endpoint did not report availability.' },
+      { title: 'Microphone', detail: microphone },
+      { title: 'Voice', detail: !SR ? 'Speech recognition is unavailable in this browser.' : canSpeak ? 'Speech recognition and playback are supported.' : 'Speech recognition is supported. Voice playback is unavailable.' }
+    ] };
+  }
+  var APP_SECTIONS = 'home translate trade calculator travel weather maps esim finance emergency website settings'.split(' ');
+  function navigate(target) {
+    if (typeof target !== 'string') return false;
+    var id = target.replace(/^\/?#/, '');
+    if (APP_SECTIONS.indexOf(id) >= 0) {
+      location.assign('https://app.aivatrading.uk/#' + id);
+      return true;
+    }
+    try {
+      var url = new URL(target, 'https://aivatrading.uk/');
+      if (url.protocol !== 'https:' || url.username || url.password || url.port || url.search) return false;
+      if (url.hostname === 'app.aivatrading.uk' && url.pathname === '/' && APP_SECTIONS.indexOf(url.hash.slice(1)) >= 0) return navigate(url.hash);
+      if (url.hostname !== 'aivatrading.uk' || !/^\/(?:index\.html|shop\.html|company\.html|buying-guide\.html|weather\.html|privacy\.html)?$/.test(url.pathname) || (url.hash && url.hash !== '#enquiry')) return false;
+      location.assign(url.pathname + url.hash);
+      close();
+      return true;
+    } catch (e) { return false; }
   }
 
   function scrollDown() { log.scrollTop = log.scrollHeight; }
@@ -259,6 +523,7 @@
     var row = el('div', 'aai-msg aai-bot' + (extraCls ? ' ' + extraCls : ''));
     row.appendChild(el('span', 'aai-mini', ICON.spark));
     var bubble = el('div', 'aai-bubble', html);
+    bubble.dir = 'auto';
     row.appendChild(bubble);
     log.appendChild(row);
     return bubble;
@@ -266,11 +531,12 @@
   function userRow(text) {
     var row = el('div', 'aai-msg aai-user');
     var bubble = el('div', 'aai-bubble');
+    bubble.dir = 'auto';
     bubble.textContent = text;
     row.appendChild(bubble);
     log.appendChild(row);
   }
-  function actionsRow(text, canRegenerate) {
+  function actionsRow(text, canRegenerate, locale) {
     var row = el('div', 'aai-actions');
     var copy = el('button', '', ICON.copy + '<span>Copy</span>');
     copy.type = 'button';
@@ -278,10 +544,10 @@
       try { navigator.clipboard.writeText(text).then(function () { copy.lastChild.textContent = 'Copied'; setTimeout(function () { copy.lastChild.textContent = 'Copy'; }, 1500); }); } catch (e) {}
     });
     row.appendChild(copy);
-    if (window.speechSynthesis && window.SpeechSynthesisUtterance) {
+    if (canSpeak) {
       var say = el('button', 'aai-speak', ICON_SPEAK + '<span>Listen</span>');
       say.type = 'button';
-      say.addEventListener('click', function () { speak(text, say); });
+      say.addEventListener('click', function () { speak(text, say, false, locale); });
       row.appendChild(say);
     }
     if (canRegenerate) {
@@ -309,7 +575,7 @@
     if (!messages.length) chips();
     messages.forEach(function (m, i) {
       if (m.role === 'user') userRow(m.content);
-      else { botRow(render(m.content)); actionsRow(m.content, i === messages.length - 1); }
+      else { botRow(render(m.content)); actionsRow(m.content, i === messages.length - 1 && !m.action, m.locale); }
     });
     scrollDown();
   }
@@ -319,17 +585,37 @@
     sendBtn.innerHTML = on ? ICON.stop : ICON.send;
     sendBtn.setAttribute('aria-label', on ? 'Stop reply' : 'Send message');
     sendBtn.disabled = !on && !input.value.trim();
+    micBtn.disabled = on;
   }
   function grow() { if (!input.value) { input.style.height = ''; return; } input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 120) + 'px'; input.classList.toggle('aai-scroll', input.scrollHeight > 120); }
+  function setupLanguage() {
+    var option = el('option');
+    option.value = '';
+    option.textContent = 'Use site or browser language';
+    languageChoice.appendChild(option);
+    LANGUAGES.forEach(function (code) {
+      var item = el('option');
+      item.value = code;
+      try { item.textContent = new Intl.DisplayNames([code], { type: 'language' }).of(code); }
+      catch (e) { item.textContent = code; }
+      languageChoice.appendChild(item);
+    });
+    try { languageChoice.value = localStorage.getItem('aiva-assistant-language') || ''; } catch (e) {}
+    languageChoice.addEventListener('change', function () {
+      cancelListening();
+      stopSpeaking();
+      try { localStorage.setItem('aiva-assistant-language', languageChoice.value); } catch (e) {}
+    });
+  }
   function lang() {
-    try { return localStorage.getItem('aiva-translate-lang') || (navigator.language || 'en').split('-')[0]; } catch (e) { return 'en'; }
+    if (languageChoice.value) return languageChoice.value;
+    var locale = navigator.language || 'en';
+    try { locale = localStorage.getItem('aiva-translate-lang') || locale; } catch (e) {}
+    return /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/i.test(locale) ? locale : locale.split('-')[0] || 'en';
   }
 
   function teamLink() {
-    var transcript = messages.slice(-8).map(function (m) { return (m.role === 'user' ? 'Me: ' : 'Aiva AI: ') + m.content; }).join('\n\n');
-    if (transcript.length > 1500) transcript = '…' + transcript.slice(-1500);
-    var body = 'Hello Aiva Trading team,\n\n[Please write your question here]\n\n' + (transcript ? '--- My chat with Aiva AI ---\n' + transcript : '');
-    return 'mailto:' + TEAM_EMAIL + '?subject=' + encodeURIComponent('Help request from the Aiva AI chat') + '&body=' + encodeURIComponent(body);
+    return 'mailto:' + TEAM_EMAIL + '?subject=' + encodeURIComponent('Help request from Aiva AI');
   }
 
   // Recent turns that always fit the server limits (12 messages, 2,000 characters each, 12,000 in total),
@@ -337,6 +623,7 @@
   function history() {
     var out = [], total = 0;
     for (var i = messages.length - 1; i >= 0 && out.length < 12; i--) {
+      if (messages[i].private) continue;
       var c = String(messages[i].content || '').slice(0, 2000);
       if (total + c.length > 12000) break;
       total += c.length;
@@ -347,44 +634,52 @@
   }
 
   async function stream(bubble) {
-    controller = new AbortController();
+    var signal = controller.signal;
     var text = '', failed = null, complete = false;
-    var res;
+    var action = null, result = null;
+    function consume(block) {
+      var lines = block.split('\n').filter(function (line) { return line.indexOf('data:') === 0; });
+      if (!lines.length) return;
+      var ev;
+      try { ev = JSON.parse(lines.map(function (line) { return line.slice(5).trim(); }).join('\n')); }
+      catch (e) { return; }
+      if (!ev || typeof ev !== 'object') return;
+      if (typeof ev.delta === 'string') { text += ev.delta; bubble.innerHTML = render(text); scrollDown(); }
+      if (ev.action) action = ev.action;
+      if (ev.result) result = ev.result;
+      if (ev.error) failed = 'server';
+      if (ev.done === true) complete = true;
+    }
     try {
-      res = await fetch(API, {
-        method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: controller.signal,
+      var res = await fetch(API, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: signal,
         body: JSON.stringify({ messages: history(), lang: lang(), page: location.pathname })
       });
-    } catch (e) {
-      return { text: '', error: controller.signal.reason === 'timeout' ? 'timeout' : controller.signal.aborted ? 'stopped' : 'network' };
-    }
-    if (!res.ok || !res.body) {
-      var info = {};
-      try { info = await res.json(); } catch (e) {}
-      return { text: '', error: res.status === 429 ? 'busy' : info.unavailable ? 'unavailable' : 'server' };
-    }
-    var reader = res.body.getReader(), decoder = new TextDecoder(), buffer = '';
-    try {
-      for (;;) {
-        var r = await reader.read();
-        if (r.done) break;
-        buffer += decoder.decode(r.value, { stream: true });
-        var i;
-        while ((i = buffer.indexOf('\n\n')) >= 0) {
-          var line = buffer.slice(0, i).trim();
-          buffer = buffer.slice(i + 2);
-          if (line.indexOf('data:') !== 0) continue;
-          var ev;
-          try { ev = JSON.parse(line.slice(5)); } catch (e) { continue; }
-          if (ev.delta) { text += ev.delta; bubble.innerHTML = render(text); scrollDown(); }
-          if (ev.error) failed = 'server';
-          if (ev.done === true) complete = true;
+      if (!res.ok) {
+        var info = {};
+        try { info = await res.json(); } catch (e) {}
+        return { text: '', error: res.status === 429 ? 'busy' : info.unavailable ? 'unavailable' : 'server' };
+      }
+      if (!res.body || !res.body.getReader) {
+        (await res.text()).replace(/\r\n/g, '\n').split('\n\n').forEach(consume);
+      } else {
+        var reader = res.body.getReader(), decoder = new TextDecoder(), buffer = '';
+        for (;;) {
+          var r = await reader.read();
+          buffer += (r.done ? decoder.decode() : decoder.decode(r.value, { stream: true })).replace(/\r\n/g, '\n');
+          buffer = buffer.replace(/\r\n/g, '\n');
+          var i;
+          while ((i = buffer.indexOf('\n\n')) >= 0) {
+            consume(buffer.slice(0, i));
+            buffer = buffer.slice(i + 2);
+          }
+          if (r.done) { if (buffer) consume(buffer); break; }
         }
       }
     } catch (e) {
-      failed = controller.signal.reason === 'timeout' ? 'timeout' : controller.signal.aborted ? 'stopped' : 'network';
+      failed = signal.reason === 'timeout' ? 'timeout' : signal.aborted ? 'stopped' : 'network';
     }
-    return { text: text, error: failed || (complete ? null : 'network') };
+    return { text: text, action: complete && !failed ? action : null, result: complete && !failed ? result : null, error: failed || (complete ? null : 'network') };
   }
 
   var ERRORS = {
@@ -395,71 +690,134 @@
     server: 'Something went wrong while I was replying. Please try again, or email our team.'
   };
 
-  async function run() {
+  async function run(confirmationId) {
     var ok = false;
     setBusy(true);
+    controller = new AbortController();
+    var locale = speechLang();
     var bubble = botRow('<span class="aai-typing" aria-label="Aiva AI is typing"><i></i><i></i><i></i></span>');
     scrollDown();
-    var timeout = setTimeout(function () {
-      if (controller) controller.abort('timeout');
-    }, 60000);
+    var timeout = setTimeout(function () { if (controller) controller.abort('timeout'); }, 60000);
     var result;
     try {
-      result = await stream(bubble);
+      if (confirmationId) {
+        var confirmed = await accountRequest({ operation: 'confirm', confirmationId: confirmationId }, controller.signal);
+        result = { text: confirmed.summary, items: confirmed.items, external: true };
+      } else {
+        result = await stream(bubble);
+        if (!result.error && result.action && result.action.type === 'external') {
+          var last = messages[messages.length - 1];
+          if (last && last.role === 'user') last.private = true;
+          var payload = await accountRequest({ operation: 'action', action: result.action.action, args: result.action.args }, controller.signal);
+          result = { text: payload.summary, items: payload.items, confirmation: payload.confirmation, external: true };
+        }
+      }
     } catch (e) {
-      result = { text: '', error: 'server' };
+      var aborted = controller.signal.aborted;
+      result = { text: '', detail: !aborted ? e : null, error: aborted ? 'stopped' : 'server' };
     } finally {
       clearTimeout(timeout);
+      controller = null;
     }
-    controller = null;
-    if (!bubble.isConnected) {
-      setBusy(false);
-      return false;
-    }
-    var text = result.text.trim();
-    if (text && (!result.error || result.error === 'stopped')) {
+    if (!bubble.isConnected) { setBusy(false); return false; }
+    var text = typeof result.text === 'string' ? result.text.trim() : '';
+    var spoken = '';
+    if ((text || result.action || result.result || result.confirmation || result.items) && (!result.error || result.error === 'stopped')) {
       if (result.error === 'stopped') text += ' …';
-      messages.push({ role: 'assistant', content: text });
-      save();
-      bubble.innerHTML = render(text);
-      actionsRow(text, true);
-      clearOldRegenerate();
+      var action = !!(result.action || result.result || result.external);
+      if (text) {
+        if (result.external) bubble.textContent = text;
+        else bubble.innerHTML = render(text);
+        if (!result.external) {
+          messages.push({ role: 'assistant', content: text, action: action, locale: locale });
+          save();
+          actionsRow(text, !action, locale);
+        }
+        spoken = text;
+      } else bubble.replaceChildren();
+      if (result.confirmation) {
+        showConfirmation(bubble, result.confirmation);
+        spoken = result.confirmation.summary || spoken;
+      }
+      if (result.items) addResult(bubble, { items: result.items });
+      if (result.result) {
+        addResult(bubble, result.result);
+        spoken = spoken || result.result.title || '';
+      }
+      if (result.action && result.action.type === 'diagnose') {
+        var diagnosis = await diagnose();
+        if (!bubble.isConnected) { setBusy(false); return false; }
+        addResult(bubble, diagnosis);
+        spoken = diagnosis.title + '. ' + diagnosis.items.map(function (item) { return item.detail; }).join(' ');
+      }
+      if (result.action && result.action.type === 'navigate') {
+        if (!navigate(result.action.target)) bubble.appendChild(el('p')).textContent = 'This destination is unavailable.';
+      }
+      if (!text && !bubble.childNodes.length) bubble.parentNode.remove();
+      clearOldRegenerate(action);
       ok = true;
       if (!root.classList.contains('aai-ok')) setAvailability('ok');
     } else if (result.error === 'stopped') {
-      bubble.parentNode.remove();
+      if (confirmationId) bubble.textContent = 'I could not verify whether the confirmed action completed. Check the connected service before submitting it again.';
+      else bubble.parentNode.remove();
     } else {
       var kind = result.error || 'server';
       bubble.parentNode.classList.add('aai-error');
-      bubble.innerHTML = render(ERRORS[kind]) + '<p><a href="' + esc(teamLink()) + '">Email our team</a> · <a href="#" class="aai-retry">Try again</a></p>';
-      var latest = messages.at(-1);
-      var retry = bubble.querySelector('.aai-retry');
-      retry.addEventListener('click', function (e) { e.preventDefault(); if (busy || messages.at(-1) !== latest) return; bubble.parentNode.remove(); run(); });
+      bubble.replaceChildren();
+      var message = el('p');
+      message.textContent = result.detail && result.detail.publicMessage || ERRORS[kind];
+      bubble.appendChild(message);
+      if (result.detail && /^(connection|reconnect)_required$/.test(result.detail.code)) {
+        var connect = el('button', 'aai-chip');
+        connect.type = 'button';
+        var reconnect = result.detail.code === 'reconnect_required' && Object.prototype.hasOwnProperty.call(PROVIDERS, result.detail.provider);
+        connect.textContent = reconnect ? 'Reconnect ' + PROVIDERS[result.detail.provider] : 'Connect an account';
+        connect.addEventListener('click', function () {
+          connections.open = true;
+          if (reconnect) changeAccount(result.detail.provider, false, connect);
+        });
+        bubble.appendChild(connect);
+      } else if (!confirmationId && !result.detail) {
+        var latest = messages[messages.length - 1];
+        var retry = el('button', 'aai-chip');
+        retry.type = 'button';
+        retry.textContent = 'Try again';
+        retry.addEventListener('click', function () {
+          if (busy || messages[messages.length - 1] !== latest) return;
+          bubble.parentNode.remove();
+          run();
+        });
+        bubble.appendChild(retry);
+      }
       if (kind === 'unavailable' || kind === 'network') setAvailability('down');
     }
     setBusy(false);
+    if (spoken && voiceMode && root.classList.contains('aai-open')) speak(spoken, null, true, locale);
     scrollDown();
     return ok;
   }
-  function clearOldRegenerate() {
+  function clearOldRegenerate(action) {
     var all = log.querySelectorAll('.aai-again');
-    for (var i = 0; i < all.length - 1; i++) all[i].remove();
+    for (var i = 0; i < all.length - (action ? 0 : 1); i++) all[i].remove();
   }
 
   function ask(text) {
     text = String(text || '').trim();
     if (!text || busy) return;
+    cancelListening();
+    stopSpeaking();
+    dismissConfirmation();
+    clearOldRegenerate(true);
     var c = log.querySelector('.aai-chips');
     if (c) c.remove();
     messages.push({ role: 'user', content: text.slice(0, 2000) });
-    save();
-    userRow(text);
+    userRow(text.slice(0, 2000));
     input.value = '';
     grow();
     run();
   }
   async function regenerate() {
-    if (busy || !messages.length || messages[messages.length - 1].role !== 'assistant') return;
+    if (busy || !messages.length || messages[messages.length - 1].role !== 'assistant' || messages[messages.length - 1].action) return;
     var conversation = messages;
     var previous = messages.pop();
     save();
@@ -470,6 +828,7 @@
 
   var lastFocus = null;
   function open() {
+    if (root.classList.contains('aai-open')) return;
     lastFocus = document.activeElement;
     root.classList.add('aai-open');
     launch.setAttribute('aria-expanded', 'true');
@@ -477,18 +836,25 @@
     panel.setAttribute('aria-hidden', 'false');
     if (!log.childNodes.length) drawAll();
     grow();
-    setTimeout(function () { if (window.matchMedia('(min-width:561px)').matches) input.focus(); else panel.querySelector('.aai-close').focus(); scrollDown(); }, 60);
+    setTimeout(function () {
+      if (!root.classList.contains('aai-open')) return;
+      if (window.matchMedia('(min-width:561px)').matches) input.focus();
+      else panel.querySelector('.aai-close').focus();
+      scrollDown();
+    }, 60);
     lockScroll();
     checkAvailability();
   }
   function close() {
     stopSpeaking();
-    if (listening && rec) { try { rec.stop(); } catch (e) {} }
+    voiceMode = false;
+    voiceToggle.checked = false;
+    cancelListening();
     root.classList.remove('aai-open');
     launch.setAttribute('aria-expanded', 'false');
     if (topBtn) topBtn.setAttribute('aria-expanded', 'false');
     panel.setAttribute('aria-hidden', 'true');
-    document.documentElement.style.overflow = '';
+    lockScroll();
     hideMenu();
     (lastFocus && lastFocus.focus ? lastFocus : (topBtn || launch)).focus();
   }
@@ -499,8 +865,15 @@
   var zoomOut = panel.querySelector('.aai-zoom-out'), zoomIn = panel.querySelector('.aai-zoom-in');
   var zoomLabel = panel.querySelector('.aai-zoom output');
   var phone = window.matchMedia('(max-width:560px)');
+  var previousOverflow = null;
   function lockScroll() {
-    document.documentElement.style.overflow = root.classList.contains('aai-open') && view.size === 'full' ? 'hidden' : '';
+    var style = document.documentElement.style;
+    if (root.classList.contains('aai-open') && view.size === 'full') {
+      if (previousOverflow === null) { previousOverflow = style.overflow; style.overflow = 'hidden'; }
+    } else if (previousOverflow !== null) {
+      if (style.overflow === 'hidden') style.overflow = previousOverflow;
+      previousOverflow = null;
+    }
   }
   function applyView() {
     ['s', 'm', 'l', 'full', 'custom'].forEach(function (k) { root.classList.toggle('aai-size-' + k, view.size === k); });
@@ -587,13 +960,16 @@
   panel.querySelector('.aai-close').addEventListener('click', close);
   panel.querySelector('.aai-new').addEventListener('click', function () {
     if (controller) controller.abort();
+    dismissConfirmation();
+    cancelListening();
+    stopSpeaking();
     messages = []; save(); drawAll(); input.focus();
   });
   panel.querySelector('.aai-mail').addEventListener('click', function () { location.href = teamLink(); });
   panel.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { e.preventDefault(); if (menu.classList.contains('aai-show')) { hideMenu(); sizer.focus(); } else close(); return; }
     if (e.key === 'Tab') {
-      var f = panel.querySelectorAll('button:not([disabled]),textarea,a[href]');
+      var f = Array.from(panel.querySelectorAll('button:not([disabled]),textarea,a[href],select,input,summary')).filter(function (element) { return element.getClientRects().length > 0; });
       if (!f.length) return;
       var first = f[0], last = f[f.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
@@ -657,7 +1033,17 @@
     placeLauncher();
     window.addEventListener('resize', placeLauncher, { passive: true });
     checkAvailability();
-    if (/[?&#]aiva-ai(=|&|$)/.test(location.search + location.hash)) open();
+    var params = new URL(location.href);
+    if (params.searchParams.has('aiva-ai') || location.hash === '#aiva-ai') open();
+    if (params.searchParams.has('aiva_connection')) {
+      var provider = PROVIDERS[params.searchParams.get('aiva_provider')] || 'Account';
+      var success = params.searchParams.get('aiva_connection') === 'connected';
+      connectionStatus = provider + (success ? ' connected.' : ' connection was unsuccessful. Try again.');
+      ['aiva-ai', 'aiva_connection', 'aiva_provider'].forEach(function (key) { params.searchParams.delete(key); });
+      window.history.replaceState(null, '', params.pathname + params.search + params.hash);
+      open();
+      connections.open = true;
+    }
   }
   window.AivaAI = { open: open, close: close, size: function (k) { if (SIZES[k]) { view.size = k; saveView(); applyView(); } }, ask: function (t) { open(); ask(t); } };
   if (document.body) mount(); else document.addEventListener('DOMContentLoaded', mount);

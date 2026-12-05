@@ -1,10 +1,11 @@
 /* POST /api/aiva-ai — Aiva AI website assistant (streamed reply, text/event-stream).
    GET  /api/aiva-ai — availability check for the chat widget.
-   Read-only: answers questions from the live website; it cannot order, pay, refund or send messages.
+   Website chat plus the shared Aiva action planner.
    Switch off at any time with the Pages variable AIVA_AI_ENABLED = "false". */
 import { readLimitedText, BodyTooLarge } from '../_lib/body.js';
 import { LIMITS, cleanMessages, loadKnowledge, providerFor, startStream, systemPrompt } from '../_lib/aiva-ai.js';
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
+import { assistantAction } from '../../pocket-hub/functions/_lib/assistant-actions.js';
 
 const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body), {
   status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra }
@@ -59,6 +60,12 @@ export async function onRequestPost({ request, env }) {
   const messages = cleanMessages(body?.messages);
   if (!messages) return json({ error: 'Invalid messages' }, 400);
   const lang = typeof body?.lang === 'string' && /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/.test(body.lang) ? body.lang : 'en';
+  const action = await assistantAction(messages, {
+    env, lang, surface: 'website',
+    fetcher: (url, init) => url.hostname === 'aivatrading.uk' && env.ASSETS?.fetch
+      ? env.ASSETS.fetch(new Request(new URL(url.pathname, request.url), init)) : fetch(url, init)
+  });
+  if (action) return action;
 
   const knowledge = await loadKnowledge(env, new URL(request.url).origin);
   // If no AI provider can start a reply, answer from the website instead of failing.
