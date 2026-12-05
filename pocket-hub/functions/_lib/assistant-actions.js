@@ -33,6 +33,75 @@ const date = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.
 const pattern = /^please\s+/i;
 const requestText = (value) => value.trim().replace(pattern, '');
 
+function gmailCommand(messages) {
+  const input = requestText(messages.at(-1).content);
+  const gmail = /(?<![\w@.])gmail\b(?!\.)/i;
+  const hasGmail = gmail.test(input);
+  const text = input
+    .replace(/^(?:(?:can|could|would|will) you(?: please)?|i (?:want|need) you to|i['’]d like you to)\s+/i, '')
+    .replace(/^(?:access|open|connect to) (?:my )?gmail(?: account)? and\s+/i, '')
+    .replace(/\s+(?:in|from|on) (?:my )?gmail(?: account)?[.!?]*$/i, '');
+  const panel = (intent) => ({ kind: 'connect', provider: 'gmail', intent });
+  if (/^(?:connect|link|access|open|give (?:you|aiva) access to)\s+(?:(?:my|to)\s+)?gmail(?: account)?[.!?]*$/i.test(text)) {
+    return panel();
+  }
+
+  let m;
+  if ((m = /^(?:search(?:\s+(?:my|in))?\s+gmail\s+(?:for\s+)?|find\s+gmail\s+(?:e-?mails?|messages?)\s+(?:matching\s+)?)(.+)$/i.exec(text))) {
+    const query = m[1].trim();
+    if (/^for[.!?]*$/i.test(query)) return panel('search');
+    return { kind: 'external', action: 'gmail.search', args: { query } };
+  }
+  if ((m = /^(move|trash|delete|remove|archive)\s+(?:(?:all|my|the)\s+)*(?:gmail\s+)?(?:e-?mails?|messages?)\s+(matching|from|with (?:the )?subject)\s+(.+)$/i.exec(text))) {
+    const destination = /\s+to\s+(?:the\s+)?trash[.!]?$/i;
+    if (/^move$/i.test(m[1]) && !destination.test(m[3])) return null;
+    const match = m[3].replace(destination, '').replace(/^["“]|["”]$/g, '').trim();
+    const intent = /^archive$/i.test(m[1]) ? 'archive' : 'trash';
+    let query = match;
+    if (/^from$/i.test(m[2])) {
+      const sender = dictatedAddress(match.replace(/[.!?]$/, ''));
+      if (!/^[^\s<>@]+@[^\s<>@]+\.[A-Za-z]{2,}$/.test(sender)) return panel(intent);
+      query = 'from:' + sender;
+    } else if (/^with /i.test(m[2])) {
+      query = 'subject:"' + match.replace(/["“”]/g, '') + '"';
+    }
+    return { kind: 'external', action: 'gmail.' + intent, args: { query } };
+  }
+  if ((m = /^label\s+(?:my\s+)?(?:gmail\s+)?(?:e-?mails?|messages?)\s+matching\s+(.+?)\s+(?:as|with)\s+(.+)$/i.exec(text))) {
+    return { kind: 'external', action: 'gmail.label', args: { query: m[1], label: m[2] } };
+  }
+  if ((m = /^send\s+(?:(?:a|an)\s+)?(?:gmail(?:\s+message)?|e-?mail(?:\s+(?:via|with)\s+gmail)?)\s+to\s+(.+?)[,\s]+subject(?:\s*:\s*|\s+)([^\n]+?)[,\s]+body(?:\s*:\s*|\s+)([\s\S]+)$/i.exec(text))) {
+    return { kind: 'external', action: 'gmail.send', args: { to: dictatedAddress(m[1]), subject: m[2], body: m[3] } };
+  }
+
+  const mailbox = hasGmail || /\b(?:e-?mails?|mailbox|inbox)\b/i.test(input);
+  if (mailbox) {
+    if (/\b(?:trash|delete|remove|clear|clean up)\b/i.test(input)) return panel('trash');
+    if (/\barchive\b/i.test(input)) return panel('archive');
+    if (/\b(?:label|organize|organise|sort)\b/i.test(input)) return panel('label');
+    if (/\b(?:send|draft|compose)\b/i.test(input)) return panel('send');
+    if (/\b(?:search|find|show|look for|read)\b/i.test(input)) return panel('search');
+    if (hasGmail && /\b(?:access|connect|sign in|log in|password|authorization|permission)\b/i.test(input)) return panel();
+  }
+
+  const recentGmail = messages.slice(-4, -1).some(({ content }) => gmail.test(content));
+  if (recentGmail && /\b(?:access|permission|authorize|authorise)\b/i.test(input)
+    && /^(?:ok(?:ay)?|yes|sure|i (?:can|will)|how do i|give|grant|connect|authorize|authorise)\b/i.test(input)) return panel();
+
+  const pending = /^Gmail criteria for (trash|archive|search)$/.exec(messages.at(-2)?.content || '');
+  if (pending) {
+    const sender = dictatedAddress(input.replace(/^from\s*[: ]\s*/i, '').replace(/[.!?]$/, ''));
+    const subject = /^(?:with (?:the )?)?subject[:\s]+["“]?([^"“”]+)["”]?[.!?]*$/i.exec(input);
+    const dated = /^(before|after)[:\s]+(\d{4}-\d{2}-\d{2})[.!?]*$/i.exec(input);
+    let query = '';
+    if (/^[^\s<>@]+@[^\s<>@]+\.[A-Za-z]{2,}$/.test(sender)) query = 'from:' + sender;
+    else if (subject) query = 'subject:"' + subject[1].trim() + '"';
+    else if (dated && date(dated[2])) query = dated[1].toLowerCase() + ':' + dated[2];
+    if (query) return { kind: 'external', action: 'gmail.' + pending[1], args: { query } };
+  }
+  return null;
+}
+
 function command(input) {
   const text = requestText(input);
   let m = /^(?:open|go to|take me to|navigate to|ouvre(?:z)?|va(?:s)? à|abre|ve a|öffne|geh zu|افتح|اذهب إلى)\s+(.+?)[.!؟]?$/iu.exec(text);
@@ -57,22 +126,6 @@ function command(input) {
   }
   if ((m = /^(?:search(?:\s+the)?\s+(?:aiva\s+)?(?:shop|catalogue|catalog)\s+for|find(?:\s+me)?\s+(?:products|items)\s+for)\s+(.+)$/i.exec(text))) {
     return { kind: 'shop', query: m[1] };
-  }
-  if ((m = /^(?:search(?:\s+(?:my|in))?\s+gmail\s+(?:for\s+)?|find\s+gmail\s+(?:emails?|messages?)\s+(?:matching\s+)?)(.+)$/i.exec(text))) {
-    return { kind: 'external', action: 'gmail.search', args: { query: m[1] } };
-  }
-  if ((m = /^(move|trash|delete|archive)\s+(?:(?:all|my|the)\s+)?(?:gmail\s+)?(?:emails?|messages?)\s+(matching|from)\s+(.+)$/i.exec(text))) {
-    const destination = /\s+to\s+(?:the\s+)?trash[.!]?$/i;
-    if (/^move$/i.test(m[1]) && !destination.test(m[3])) return null;
-    const match = m[3].replace(destination, '');
-    const query = /^from$/i.test(m[2]) ? 'from:' + dictatedAddress(match) : match;
-    return { kind: 'external', action: /^archive$/i.test(m[1]) ? 'gmail.archive' : 'gmail.trash', args: { query } };
-  }
-  if ((m = /^label\s+gmail\s+(?:emails?|messages?)\s+matching\s+(.+?)\s+(?:as|with)\s+(.+)$/i.exec(text))) {
-    return { kind: 'external', action: 'gmail.label', args: { query: m[1], label: m[2] } };
-  }
-  if ((m = /^send\s+(?:(?:a|an)\s+)?(?:gmail(?:\s+message)?|email(?:\s+(?:via|with)\s+gmail)?)\s+to\s+(.+?)[,\s]+subject(?:\s*:\s*|\s+)([^\n]+?)[,\s]+body(?:\s*:\s*|\s+)([\s\S]+)$/i.exec(text))) {
-    return { kind: 'external', action: 'gmail.send', args: { to: dictatedAddress(m[1]), subject: m[2], body: m[3] } };
   }
   if ((m = /^(?:search\s+youtube\s+for|find\s+(?:videos?\s+)?on\s+youtube\s+(?:about|for))\s+(.+)$/i.exec(text))) {
     return { kind: 'external', action: 'youtube.search', args: { query: m[1] } };
@@ -178,7 +231,7 @@ const externalArgs = {
 
 export async function assistantAction(messages, { env, lang, surface, fetcher = fetch }) {
   const input = messages.at(-1).content;
-  const localPlan = command(input);
+  const localPlan = command(input) || gmailCommand(messages);
   const plan = localPlan || await classify(input, env, lang);
   if (!plan || typeof plan !== 'object') return null;
   try {
@@ -190,7 +243,7 @@ export async function assistantAction(messages, { env, lang, surface, fetcher = 
     }
     if (plan.kind === 'diagnose') return response('', { action: { type: 'diagnose' } });
     if (plan.kind === 'connect' && ['gmail', 'youtube', 'facebook'].includes(plan.provider)) {
-      return response('', { action: { type: 'connect', provider: plan.provider } });
+      return response('', { action: { type: 'connect', provider: plan.provider, intent: localPlan?.intent } });
     }
     if (plan.kind === 'external' && Object.hasOwn(externalArgs, plan.action)) {
       if (!localPlan && !['gmail.search', 'youtube.search', 'youtube.channels', 'facebook.pages', 'facebook.posts'].includes(plan.action)) return null;

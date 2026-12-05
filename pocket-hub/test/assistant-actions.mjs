@@ -21,6 +21,26 @@ const send = (await streamEvents(await run('Send email to person@example.com sub
 assert.deepEqual(send.args, { to: 'person@example.com', subject: 'Meeting', body: 'Confirming 10 am.' });
 const dictated = (await streamEvents(await run('Send an email to person at example dot com subject Meeting body Confirming 10 am.')))[0].action;
 assert.deepEqual(dictated.args, send.args);
+const noModel = { AI: { run: async () => { assert.fail('Gmail requests must use the account flow'); } } };
+const emailHelp = (await streamEvents(await run('Can you access my Gmail and delete the emails I don’t want?', { env: noModel })))[0].action;
+assert.deepEqual(emailHelp, { type: 'connect', provider: 'gmail', intent: 'trash' });
+const details = (await streamEvents(await run('Could you delete all the emails from promotions@example.com in Gmail?', { env: noModel })))[0].action;
+assert.deepEqual(details, { type: 'external', action: 'gmail.trash', args: { query: 'from:promotions@example.com' } });
+const subject = (await streamEvents(await run('I want you to delete emails with the subject “Daily update” from Gmail.', { env: noModel })))[0].action;
+assert.equal(subject.args.query, 'subject:"Daily update"');
+const linked = await assistantAction([
+  { role: 'user', content: 'Can you delete emails from Gmail for me?' },
+  { role: 'assistant', content: 'Open Connected accounts to set up Gmail.' },
+  { role: 'user', content: 'Okay ask me I will give you as long as you do it as I will get you access you' }
+], { env: noModel, lang: 'en', surface: 'app' });
+assert.deepEqual((await streamEvents(linked))[0].action, { type: 'connect', provider: 'gmail' });
+const followup = await assistantAction([
+  { role: 'user', content: 'Gmail criteria for trash' },
+  { role: 'user', content: 'from promotions@example.com' }
+], { env: noModel, lang: 'en', surface: 'app' });
+assert.deepEqual((await streamEvents(followup))[0].action,
+  { type: 'external', action: 'gmail.trash', args: { query: 'from:promotions@example.com' } });
+assert.equal((await streamEvents(await run('Can you search Gmail for?', { env: noModel })))[0].action.intent, 'search');
 assert.equal(await run('Abra Gmail', { lang: 'es', env: { AI: { run: async () => ({ response: { kind: 'external', action: 'gmail.trash', args: { query: 'all' } } }) } } }), null);
 const localized = await run('Emmène-moi à la carte', { lang: 'fr', env: { AI: { run: async () => ({ response: '{"kind":"navigate","target":"maps"}' }) } } });
 assert.equal((await streamEvents(localized))[0].action.target, 'maps');

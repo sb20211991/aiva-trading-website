@@ -351,6 +351,58 @@
     status.textContent = text;
     accountBox.appendChild(status);
   }
+  function accountSetupMessage(id) {
+    return id === 'gmail'
+      ? 'The Aiva site owner needs to finish Google authorization before you can connect Gmail.'
+      : PROVIDERS[id] + ' account setup is still pending on Aiva.';
+  }
+  function gmailDisclosure(id) {
+    var disclosure = el('p', 'aai-gmail-disclosure');
+    disclosure.id = id;
+    disclosure.textContent = 'Aiva reads matching Gmail message details to search your mailbox and organizes or sends messages after your confirmation. It stores encrypted authorization so you can reuse the connection. Gmail results stay outside the AI model.';
+    var privacy = el('a');
+    privacy.href = 'https://aivatrading.uk/privacy.html#assistant-privacy';
+    privacy.target = '_blank';
+    privacy.rel = 'noopener noreferrer';
+    privacy.textContent = ' Assistant privacy policy';
+    disclosure.appendChild(privacy);
+    return disclosure;
+  }
+  var connectionPromptId = 0;
+  function showConnectionPrompt(bubble, id, status, intent, reconnect) {
+    var paragraph = el('p');
+    bubble.appendChild(paragraph);
+    if (!status || !status.available) {
+      paragraph.textContent = accountSetupMessage(id);
+      return paragraph.textContent;
+    }
+    if (status.connected && !reconnect) {
+      var criteria = {
+        trash: 'Which messages should I move to Trash? Give me a sender, subject, or date range.',
+        search: 'What messages should I look for? Give me a sender, subject, or search term.',
+        archive: 'Which messages should I archive? Give me a sender, subject, or date range.',
+        label: 'Which messages should I label, and what label should I apply?',
+        send: 'Who should receive the message? Give me the address, subject, and message.'
+      };
+      paragraph.textContent = PROVIDERS[id] + ' is connected.' + (Object.prototype.hasOwnProperty.call(criteria, intent) ? ' ' + criteria[intent] : '');
+      return paragraph.textContent;
+    }
+    var provider = id === 'facebook' ? 'Meta' : 'Google';
+    paragraph.textContent = (reconnect ? 'Reconnect' : 'Connect') + ' ' + PROVIDERS[id] + ' by approving access on ' + provider + '.';
+    var button = el('button', 'aai-chip');
+    button.type = 'button';
+    button.textContent = (reconnect ? 'Reconnect ' : 'Connect ') + PROVIDERS[id];
+    if (id === 'gmail') {
+      var disclosure = gmailDisclosure('aai-inline-gmail-disclosure-' + ++connectionPromptId);
+      button.setAttribute('aria-describedby', disclosure.id);
+      bubble.appendChild(disclosure);
+    }
+    button.addEventListener('click', function () {
+      changeAccount(id, false, button, function (text) { bubble.appendChild(el('p')).textContent = text; });
+    });
+    bubble.appendChild(button);
+    return paragraph.textContent;
+  }
   async function refreshAccounts() {
     accountBox.replaceChildren();
     if (connectionStatus) accountMessage(connectionStatus);
@@ -369,7 +421,7 @@
         row.appendChild(label);
         if (!provider || (!provider.available && !provider.connected)) {
           var unavailable = el('span');
-          unavailable.textContent = 'Unavailable';
+          unavailable.textContent = id === 'gmail' ? 'Google setup pending' : 'Unavailable';
           row.appendChild(unavailable);
         } else {
           var button = el('button', 'aai-chip');
@@ -380,17 +432,8 @@
           row.appendChild(button);
         }
         if (id === 'gmail' && provider && provider.available && !provider.connected) {
-          var disclosure = el('p', 'aai-gmail-disclosure');
-          disclosure.textContent = 'Aiva reads matching Gmail message details to search your mailbox and organizes or sends messages after your confirmation. It stores encrypted authorization so you can reuse the connection. Gmail results stay outside the AI model.';
-          var privacy = el('a');
-          privacy.href = 'https://aivatrading.uk/privacy.html#assistant-privacy';
-          privacy.target = '_blank';
-          privacy.rel = 'noopener noreferrer';
-          privacy.textContent = ' Assistant privacy policy';
-          disclosure.appendChild(privacy);
           button.setAttribute('aria-describedby', 'aai-gmail-disclosure');
-          disclosure.id = 'aai-gmail-disclosure';
-          accountBox.appendChild(disclosure);
+          accountBox.appendChild(gmailDisclosure('aai-gmail-disclosure'));
         }
         accountBox.appendChild(row);
       });
@@ -398,7 +441,7 @@
       progress.textContent = e.publicMessage || 'Connections are temporarily unavailable.';
     }
   }
-  async function changeAccount(id, disconnect, button) {
+  async function changeAccount(id, disconnect, button, showError) {
     button.disabled = true;
     try {
       if (disconnect) {
@@ -415,7 +458,7 @@
       location.assign(authorization.href);
     } catch (e) {
       button.disabled = false;
-      accountMessage(e.publicMessage || 'Could not update the connection. Try again.');
+      (showError || accountMessage)(e.publicMessage || 'Could not update the connection. Try again.');
     }
   }
   function dismissConfirmation() {
@@ -631,11 +674,20 @@
 
   // Recent turns that always fit the server limits (12 messages, 2,000 characters each, 12,000 in total),
   // so long conversations never block a follow-up question.
+  function keepAccountRequestPrivate(provider) {
+    var message = messages[messages.length - 1];
+    if (message && message.role === 'user') {
+      message.private = true;
+      message.accountContext = provider === 'gmail' ? 'Gmail connection' : '';
+    }
+  }
   function history() {
-    var out = [], total = 0;
+    var out = [], total = 0, sentContext = false;
     for (var i = messages.length - 1; i >= 0 && out.length < 12; i--) {
-      if (messages[i].private) continue;
-      var c = String(messages[i].content || '').slice(0, 2000);
+      var message = messages[i];
+      if (message.private && (!message.accountContext || sentContext)) continue;
+      var c = message.private ? message.accountContext : String(message.content || '').slice(0, 2000);
+      if (message.accountContext) sentContext = true;
       if (total + c.length > 12000) break;
       total += c.length;
       out.unshift({ role: messages[i].role, content: c });
@@ -717,10 +769,19 @@
       } else {
         result = await stream(bubble);
         if (!result.error && result.action && result.action.type === 'external') {
-          var last = messages[messages.length - 1];
-          if (last && last.role === 'user') last.private = true;
+          keepAccountRequestPrivate(String(result.action.action).split('.')[0]);
           var payload = await accountRequest({ operation: 'action', action: result.action.action, args: result.action.args }, controller.signal);
           result = { text: payload.summary, items: payload.items, confirmation: payload.confirmation, external: true };
+        } else if (!result.error && result.action && result.action.type === 'connect'
+            && Object.prototype.hasOwnProperty.call(PROVIDERS, result.action.provider)) {
+          keepAccountRequestPrivate(result.action.provider);
+          var status = await accountRequest(null, controller.signal);
+          result.connection = status.providers && status.providers[result.action.provider] || {};
+          var latest = messages[messages.length - 1];
+          if (latest && latest.accountContext && result.connection.connected && /^(trash|archive|search)$/.test(result.action.intent)) {
+            latest.accountContext = 'Gmail criteria for ' + result.action.intent;
+          }
+          result.external = true;
         }
       }
     } catch (e) {
@@ -755,6 +816,9 @@
         addResult(bubble, result.result);
         spoken = spoken || result.result.title || '';
       }
+      if (result.connection) {
+        spoken = showConnectionPrompt(bubble, result.action.provider, result.connection, result.action.intent, false);
+      }
       if (result.action && result.action.type === 'diagnose') {
         var diagnosis = await diagnose();
         if (!bubble.isConnected) { setBusy(false); return false; }
@@ -776,19 +840,16 @@
       bubble.parentNode.classList.add('aai-error');
       bubble.replaceChildren();
       var message = el('p');
-      message.textContent = result.detail && result.detail.publicMessage || ERRORS[kind];
-      bubble.appendChild(message);
-      if (result.detail && /^(connection|reconnect)_required$/.test(result.detail.code)) {
-        var connect = el('button', 'aai-chip');
-        connect.type = 'button';
-        var reconnect = result.detail.code === 'reconnect_required' && Object.prototype.hasOwnProperty.call(PROVIDERS, result.detail.provider);
-        connect.textContent = reconnect ? 'Reconnect ' + PROVIDERS[result.detail.provider] : 'Connect an account';
-        connect.addEventListener('click', function () {
-          connections.open = true;
-          if (reconnect) changeAccount(result.detail.provider, false, connect);
-        });
-        bubble.appendChild(connect);
-      } else if (!confirmationId && !result.detail) {
+      var issue = result.detail;
+      if (issue && /^(connection_required|reconnect_required|provider_unavailable)$/.test(issue.code)
+          && Object.prototype.hasOwnProperty.call(PROVIDERS, issue.provider)) {
+        if (issue.code === 'provider_unavailable') connections.open = true;
+        spoken = showConnectionPrompt(bubble, issue.provider, { available: issue.code !== 'provider_unavailable' }, '', issue.code === 'reconnect_required');
+      } else {
+        message.textContent = issue && issue.publicMessage || ERRORS[kind];
+        bubble.appendChild(message);
+      }
+      if (!confirmationId && !issue) {
         var latest = messages[messages.length - 1];
         var retry = el('button', 'aai-chip');
         retry.type = 'button';
@@ -818,6 +879,7 @@
     cancelListening();
     stopSpeaking();
     dismissConfirmation();
+    panel.querySelectorAll('.aai-options details[open]').forEach(function (detail) { detail.open = false; });
     clearOldRegenerate(true);
     var c = log.querySelector('.aai-chips');
     if (c) c.remove();
