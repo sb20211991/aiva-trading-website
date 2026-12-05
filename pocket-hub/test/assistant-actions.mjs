@@ -19,6 +19,8 @@ const trash = (await streamEvents(await run('Move emails from newsletter@example
 assert.deepEqual(trash, { type: 'external', action: 'gmail.trash', args: { query: 'from:newsletter@example.com' } });
 const send = (await streamEvents(await run('Send email to person@example.com subject: Meeting\nbody: Confirming 10 am.')))[0].action;
 assert.deepEqual(send.args, { to: 'person@example.com', subject: 'Meeting', body: 'Confirming 10 am.' });
+const dictated = (await streamEvents(await run('Send an email to person at example dot com subject Meeting body Confirming 10 am.')))[0].action;
+assert.deepEqual(dictated.args, send.args);
 assert.equal(await run('Abra Gmail', { lang: 'es', env: { AI: { run: async () => ({ response: { kind: 'external', action: 'gmail.trash', args: { query: 'all' } } }) } } }), null);
 const localized = await run('Emmène-moi à la carte', { lang: 'fr', env: { AI: { run: async () => ({ response: '{"kind":"navigate","target":"maps"}' }) } } });
 assert.equal((await streamEvents(localized))[0].action.target, 'maps');

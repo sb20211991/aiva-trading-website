@@ -27,6 +27,7 @@ const navigationAliases = {
 };
 
 const bounded = (value, length) => typeof value === 'string' && value.trim().length <= length ? value.trim() : '';
+const dictatedAddress = (value) => value.trim().replace(/\s+at\s+/gi, '@').replace(/\s+dot\s+/gi, '.');
 const date = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value))
   && new Date(value).toISOString().slice(0, 10) === value;
 const pattern = /^please\s+/i;
@@ -64,14 +65,14 @@ function command(input) {
     const destination = /\s+to\s+(?:the\s+)?trash[.!]?$/i;
     if (/^move$/i.test(m[1]) && !destination.test(m[3])) return null;
     const match = m[3].replace(destination, '');
-    const query = /^from$/i.test(m[2]) ? 'from:' + match : match;
+    const query = /^from$/i.test(m[2]) ? 'from:' + dictatedAddress(match) : match;
     return { kind: 'external', action: /^archive$/i.test(m[1]) ? 'gmail.archive' : 'gmail.trash', args: { query } };
   }
   if ((m = /^label\s+gmail\s+(?:emails?|messages?)\s+matching\s+(.+?)\s+(?:as|with)\s+(.+)$/i.exec(text))) {
     return { kind: 'external', action: 'gmail.label', args: { query: m[1], label: m[2] } };
   }
-  if ((m = /^send\s+(?:(?:a|an)\s+)?(?:gmail(?:\s+message)?|email(?:\s+(?:via|with)\s+gmail)?)\s+to\s+([^\s,]+)[,\s]+subject:\s*([^\n]+?)(?:\n|,\s*)body:\s*([\s\S]+)$/i.exec(text))) {
-    return { kind: 'external', action: 'gmail.send', args: { to: m[1], subject: m[2], body: m[3] } };
+  if ((m = /^send\s+(?:(?:a|an)\s+)?(?:gmail(?:\s+message)?|email(?:\s+(?:via|with)\s+gmail)?)\s+to\s+(.+?)[,\s]+subject(?:\s*:\s*|\s+)([^\n]+?)[,\s]+body(?:\s*:\s*|\s+)([\s\S]+)$/i.exec(text))) {
+    return { kind: 'external', action: 'gmail.send', args: { to: dictatedAddress(m[1]), subject: m[2], body: m[3] } };
   }
   if ((m = /^(?:search\s+youtube\s+for|find\s+(?:videos?\s+)?on\s+youtube\s+(?:about|for))\s+(.+)$/i.exec(text))) {
     return { kind: 'external', action: 'youtube.search', args: { query: m[1] } };

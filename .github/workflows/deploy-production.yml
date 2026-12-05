@@ -12,7 +12,13 @@ on:
         default: false
   push:
     branches: [main]
-    paths-ignore: ['deploy/**', 'pocket-hub/**', '.github/workflows/deploy-pocket-hub.yml']
+    paths:
+      - '**'
+      - '!deploy/**'
+      - '!pocket-hub/**'
+      - pocket-hub/functions/_lib/assistant-actions.js
+      - pocket-hub/functions/_lib/language-catalog.js
+      - '!.github/workflows/deploy-pocket-hub.yml'
 permissions:
   contents: read
 concurrency:
