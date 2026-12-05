@@ -1092,6 +1092,19 @@
   function mount() {
     document.body.appendChild(root);
     mountTop();
+    var preview = document.querySelector('.aai-preview-form');
+    if (preview) {
+      var prompt = preview.querySelector('input');
+      preview.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var question = prompt.value.trim();
+        open();
+        if (question && !busy) {
+          ask(question);
+          prompt.value = '';
+        }
+      });
+    }
     placeLauncher();
     window.addEventListener('resize', placeLauncher, { passive: true });
     checkAvailability();

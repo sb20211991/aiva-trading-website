@@ -1,4 +1,17 @@
 /* Aiva AI website assistant — floating launcher and chat panel. Brand: deep emerald #102e29, gold #c09649. */
+.aai-preview{box-sizing:border-box;width:min(100%,31rem);margin-block:0 20px;padding:14px;border:1px solid #c7b98f;border-radius:16px;background:#f9f6ed;color:#102e29;box-shadow:0 5px 18px #102e2910}
+.aai-preview-heading{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.aai-preview-mark{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#f3dfae,#c09649 65%,#8a6a2e);font-size:22px;line-height:1}
+.aai-preview-heading h2{margin:0;font:700 1rem/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;color:#102e29}
+.aai-preview-heading p{margin:2px 0 0;color:#40564e;font-size:.875rem;line-height:1.4}
+.aai-preview-form{display:flex;gap:8px;margin:0}
+.aai-preview-form .aai-preview-input{flex:1;min-width:0;width:100%;min-height:44px;margin:0;padding:8px 10px;border:1px solid #9caea3;border-radius:9px;background:white;color:#102e29;font-size:1rem}
+.aai-preview-form .aai-preview-input::placeholder{color:#55655d}
+.aai-preview-form button{flex:none;min-height:44px;padding:7px 12px;border:0;border-radius:9px;background:#102e29;color:white;font-size:.875rem;font-weight:700;cursor:pointer}
+.aai-preview-form button:hover{background:#285244}
+.aai-preview-form :focus-visible{outline:2px solid #815b22;outline-offset:2px}
+@media (max-width:380px){.aai-preview{padding:11px}.aai-preview-form button{padding-inline:9px}}
+@media print{.aai-preview{display:none}}
 .aai-root{--aai-ink:#102e29;--aai-ink2:#183b31;--aai-gold:#c09649;--aai-gold2:#e5cc99;--aai-paper:#f7f5ee;--aai-line:#e1dccd;--aai-muted:#5d6b63;
   font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--aai-ink);-webkit-font-smoothing:antialiased}
 .aai-root *,.aai-root *::before,.aai-root *::after{box-sizing:border-box}
