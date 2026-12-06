@@ -12,6 +12,17 @@ assert.match(q, /\);\)->\.s0;\.s0 out count;/, 'each set is closed before it is 
 assert.match(q, /railway=tram_stop/); assert.match(q, /station=subway/); assert.equal((q.match(/out count;/g) || []).length, 4);
 assert.equal(await networkCoverage({ lat: 1, lon: 1 }, { lat: 2, lon: 2 }, { fetcher: async () => { throw new Error('down'); } }), null);
 assert.equal(await networkCoverage({ lat: 1, lon: 1 }, { lat: 2, lon: 2 }, { fetcher: counts(1, 2) }), null, 'a partial answer is not trusted');
+{ // A day's cache per place pair: answers are kept, failures never are.
+  const store = new Map();
+  globalThis.caches = { default: { match: async (r) => store.get(r.url)?.clone(), put: async (r, res) => { store.set(r.url, res); } } };
+  const A = { lat: 40.4168, lon: -3.7038 }, B = { lat: 40.45, lon: -3.69 };
+  assert.equal(await networkCoverage(A, B, { fetcher: async () => { throw new Error('busy'); } }), null);
+  assert.equal(store.size, 0, 'a failure is not cached');
+  assert.deepEqual(await networkCoverage(A, B, { fetcher: counts(0, 0, 5, 7) }), { tram: { from: false, to: false }, metro: { from: true, to: true } });
+  assert.equal(store.size, 1);
+  assert.deepEqual(await networkCoverage(A, B, { fetcher: async () => { throw new Error('must use the cache'); } }), { tram: { from: false, to: false }, metro: { from: true, to: true } });
+  delete globalThis.caches;
+}
 const st = [{ id: 'x' }];
 let c = coverageNote('tram', { tram: { from: false, to: false }, metro: { from: false, to: false } }, { from: [], to: [] }, { from: 'Leeds', to: 'York' });
 assert.equal(c.from, 'none'); assert.match(c.text, /no tram network near Leeds or York/); assert.equal(c.suggest, '');
