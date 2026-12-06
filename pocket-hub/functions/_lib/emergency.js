@@ -3,7 +3,9 @@
    and TfL Unified API. Nothing here invents prices, timetables or availability. */
 
 export const UA = 'AivaPocketHub/1.1 (+https://app.aivatrading.uk; emergency section)';
-export const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter'];
+/* Public Overpass servers, tried in order. kumi.systems is a second, independent fallback: in December 2026
+   private.coffee answered every query with a database error and overpass-api.de often refused Cloudflare's shared egress. */
+export const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter'];
 export const NOMINATIM = 'https://nominatim.openstreetmap.org';
 export const TFL = 'https://api.tfl.gov.uk';
 

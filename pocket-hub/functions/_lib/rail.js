@@ -145,11 +145,17 @@ const METRO_Q = (r, p) => `(node[station=subway](around:${r},${p.lat},${p.lon});
 export async function networkCoverage(from, to, { fetcher = fetch, radius = NETWORK_RADIUS } = {}) {
   const sets = [TRAM_Q(radius, from), TRAM_Q(radius, to), METRO_Q(radius, from), METRO_Q(radius, to)];
   const query = `[out:json][timeout:10];${sets.map((q, i) => `${q}->.s${i};.s${i} out count;`).join('')}`;
+  /* Networks rarely change, so a known answer for these two places (to about 1 km) is kept for a day. Failures are never cached. */
+  const cache = globalThis.caches?.default, round = (p) => `${p.lat.toFixed(2)},${p.lon.toFixed(2)}`;
+  const key = new Request(`https://aiva-network-cache.internal/${radius}/${round(from)}/${round(to)}`);
+  if (cache) { try { const hit = await cache.match(key); if (hit) return await hit.json(); } catch {} }
   let elements;
   try { elements = await overpass(query, fetcher); } catch { return null; }
   const counts = elements.filter((e) => e?.type === 'count').map((e) => Number(e.tags?.total) || 0);
   if (counts.length !== 4) return null;
-  return { tram: { from: counts[0] > 0, to: counts[1] > 0 }, metro: { from: counts[2] > 0, to: counts[3] > 0 } };
+  const net = { tram: { from: counts[0] > 0, to: counts[1] > 0 }, metro: { from: counts[2] > 0, to: counts[3] > 0 } };
+  if (cache) { try { await cache.put(key, new Response(JSON.stringify(net), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'max-age=86400' } })); } catch {} }
+  return net;
 }
 /* Plain-language reason for an empty tram or metro search. `stations` are the GTFS stations of that mode near each end. */
 export function coverageNote(mode, net, stations, names = {}) {
