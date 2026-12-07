@@ -4,6 +4,8 @@ name: Aiva native test builds (Android emulator test, iOS simulator build)
 # It installs BESIDE the existing Aiva app (package uk.aivatrading.nav) and never touches the Play/TWA build.
 # On pull requests the app points at that PR's preview and is tested in an Android emulator: airplane mode, cold start,
 # offline map, search, route, navigation, and GPS with the app in the background. APK and screenshots are artifacts.
+# "Deploy Aiva Pocket Hub" only builds a preview when a PR changes pocket-hub/** (or its own workflow), so a PR that
+# changes only this file gets the APK build without the emulator test, instead of waiting 50 minutes and failing.
 on:
   workflow_dispatch:
     inputs:
@@ -14,6 +16,7 @@ on:
     paths: ['pocket-hub/native/**', 'pocket-hub/native/setup-ios.py', 'pocket-hub/public/aiva-maps-*.js', 'pocket-hub/test/e2e/android-offline-nav.mjs', '.github/workflows/android-native-nav.yml']
 permissions:
   contents: read
+  pull-requests: read
 concurrency:
   group: android-native-nav-${{ github.ref }}
   cancel-in-progress: true
@@ -25,6 +28,23 @@ jobs:
       SITE: ${{ github.event_name == 'pull_request' && format('https://pr-{0}.aiva-pocket-hub.pages.dev', github.event.pull_request.number) || inputs.url }}
     steps:
       - uses: actions/checkout@v4
+      # The same paths that make "Deploy Aiva Pocket Hub" build this PR's preview.
+      - name: Check whether this pull request gets a preview
+        id: preview
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          files=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --paginate --jq '.[].filename')
+          if grep -E '^(pocket-hub/|\.github/workflows/deploy-pocket-hub\.yml$)' <<<"$files" > /dev/null; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "this pull request changes app files, so it gets a preview"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Emulator test skipped::This pull request changes no pocket-hub files, so no preview is deployed for it. The APK is still built."
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -54,7 +74,7 @@ jobs:
           retention-days: 30
       # The emulator test needs this PR's preview to be serving this commit (deployed by "Deploy Aiva Pocket Hub").
       - name: Wait for this commit's preview
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && steps.preview.outputs.ready == 'true'
         run: |
           # Every Aiva Maps script on the preview must be this commit's (the deploy runs in another workflow).
           files=$(cd pocket-hub/public && ls aiva-maps*.js service-worker.js)
@@ -66,12 +86,12 @@ jobs:
           done
           echo "preview did not become ready"; exit 1
       - name: Enable KVM
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && steps.preview.outputs.ready == 'true'
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Android emulator - airplane mode and background navigation
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && steps.preview.outputs.ready == 'true'
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
@@ -82,7 +102,7 @@ jobs:
           emulator-options: -no-window -gpu software -no-snapshot -noaudio -no-boot-anim
           script: node pocket-hub/test/e2e/android-offline-nav.mjs pocket-hub/native/android/app/build/outputs/apk/debug/app-debug.apk android-evidence
       - uses: actions/upload-artifact@v4
-        if: always() && github.event_name == 'pull_request'
+        if: always() && github.event_name == 'pull_request' && steps.preview.outputs.ready == 'true'
         with:
           name: android-emulator-evidence
           path: android-evidence
