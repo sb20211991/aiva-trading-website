@@ -27,7 +27,7 @@ jobs:
     env:
       SITE: ${{ github.event_name == 'pull_request' && format('https://pr-{0}.aiva-pocket-hub.pages.dev', github.event.pull_request.number) || inputs.url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # The same paths that make "Deploy Aiva Pocket Hub" build this PR's preview.
       - name: Check whether this pull request gets a preview
         id: preview
@@ -45,10 +45,10 @@ jobs:
             echo "ready=false" >> "$GITHUB_OUTPUT"
             echo "::notice title=Emulator test skipped::This pull request changes no pocket-hub files, so no preview is deployed for it. The APK is still built."
           fi
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '21'
@@ -67,7 +67,7 @@ jobs:
           npx cap sync android
           cd android && ./gradlew --no-daemon -q assembleDebug
           ls -l app/build/outputs/apk/debug/
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: aiva-maps-native-test-apk
           path: pocket-hub/native/android/app/build/outputs/apk/debug/app-debug.apk
@@ -101,7 +101,7 @@ jobs:
           disk-size: 6000M
           emulator-options: -no-window -gpu software -no-snapshot -noaudio -no-boot-anim
           script: node pocket-hub/test/e2e/android-offline-nav.mjs pocket-hub/native/android/app/build/outputs/apk/debug/app-debug.apk android-evidence
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always() && github.event_name == 'pull_request' && steps.preview.outputs.ready == 'true'
         with:
           name: android-emulator-evidence
@@ -114,8 +114,8 @@ jobs:
     runs-on: macos-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Build for the iOS Simulator (unsigned)

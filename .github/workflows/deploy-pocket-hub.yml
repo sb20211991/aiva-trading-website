@@ -26,8 +26,8 @@ jobs:
       run:
         working-directory: pocket-hub
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Vendor the MapLibre map engine for Aiva Maps (build step)
@@ -103,18 +103,18 @@ jobs:
         id: tp
         if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '')
         run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: tpcache
         if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '')
         with:
           path: ${{ runner.temp }}/testpack/out
           key: aiva-maps-testpack-essex-v3-${{ steps.tp.outputs.week }}-${{ hashFiles('pocket-hub/scripts/map-route-graph.mjs', 'pocket-hub/scripts/map-transit-pack.mjs', 'pocket-hub/scripts/map-pack-tools.mjs', 'pocket-hub/scripts/build-region-pack.sh') }}
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '') && steps.tpcache.outputs.cache-hit != 'true'
         with:
           path: ${{ runner.temp }}/testpack/work/data/sources
           key: planetiler-sources-v0.10.2
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         if: (github.ref != 'refs/heads/main' || vars.MAP_PACKS_BUCKET == '') && steps.tpcache.outputs.cache-hit != 'true'
         with:
           distribution: temurin

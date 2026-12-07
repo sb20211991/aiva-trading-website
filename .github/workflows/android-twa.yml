@@ -18,11 +18,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '17'
@@ -37,7 +37,7 @@ jobs:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: bash build.sh
       - name: Upload signed app bundle and assetlinks
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: aiva-android-${{ github.run_number }}
           path: |
@@ -90,7 +90,7 @@ jobs:
       # Only on a first, keyless run: keep this keystore, it is the app's upload identity.
       - name: Upload the newly generated upload key
         if: env.KEYSTORE_STATUS == 'generated'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: aiva-android-upload-key
           path: pocket-hub/android/android.keystore
