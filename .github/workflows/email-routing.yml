@@ -55,7 +55,16 @@ jobs:
           # 1. Zone
           r=$(cf "$API/zones?name=$DOMAIN")
           ZONE=$(jq -r '.result[0].id // empty' <<<"$r")
-          [ -n "$ZONE" ] || stop "cannot read zone $DOMAIN (token needs Zone > Zone > Read): $(errs "$r")"
+          if [ -z "$ZONE" ]; then
+            ns=$(dig +short NS "$DOMAIN" | tr '\n' ' ')
+            mx=$(dig +short MX "$DOMAIN" | tr '\n' ' ')
+            say "name servers for $DOMAIN: ${ns:-none}"
+            say "current mail (MX) records: ${mx:-none}"
+            case "$ns" in
+              *ns.cloudflare.com*) stop "the domain is on Cloudflare, but this token cannot see it (add Zone > Zone > Read for $DOMAIN): $(errs "$r")" ;;
+              *) stop "$DOMAIN is not managed by Cloudflare DNS, so Cloudflare Email Routing cannot be used for it" ;;
+            esac
+          fi
           say "zone found"
 
           # 2. Existing mail records: never overwrite another provider's MX.

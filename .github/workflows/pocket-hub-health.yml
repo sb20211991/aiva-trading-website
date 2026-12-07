@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: App responds
-        run: curl -sf -m 30 https://app.aivatrading.uk/ | grep -q 'id="asForm"'
+        run: curl -sf -m 30 https://app.aivatrading.uk/ | grep -F 'id="asForm"' > /dev/null
       - name: Travel endpoints
         run: U=https://app.aivatrading.uk python3 scripts/pocket-hub-health.py
       # Aiva AI on both domains: the chat script is on the page and the assistant is switched on. These checks spend
@@ -21,8 +21,8 @@ jobs:
       - name: Aiva AI assistants (website + app)
         run: |
           set -euo pipefail
-          curl -sf -m 30 https://aivatrading.uk/ | grep -q '/assets/aiva-ai.js'
-          curl -sf -m 30 https://app.aivatrading.uk/ | grep -q 'aiva-ai.js'
+          curl -sf -m 30 https://aivatrading.uk/ | grep -F '/assets/aiva-ai.js' > /dev/null
+          curl -sf -m 30 https://app.aivatrading.uk/ | grep -F 'aiva-ai.js' > /dev/null
           for u in https://aivatrading.uk https://app.aivatrading.uk; do
             s=$(curl -sf -m 30 -H 'Cache-Control: no-cache' "$u/api/aiva-ai")
             echo "$u: $s"
