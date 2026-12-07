@@ -78,7 +78,7 @@ for (const rel of ['shop.html', 'buying-guide.html', 'order-success.html', 'asse
 
 const company = readFileSync(path.join(root, 'company.html'), 'utf8');
 assert.match(company, /Chia Sabir/);
-assert.match(company, /Aivatradingltd2026@gmail\.com/);
+assert.match(company, /chia@aivatrading\.uk/);
 
 const catalogue = JSON.parse(readFileSync(path.join(root, 'data/aiva-products.json'), 'utf8'));
 for (const p of catalogue.products) {

@@ -12,7 +12,7 @@
   var ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-app-ai-chat-v1';
-  var TEAM_EMAIL = 'Aivatradingltd2026@gmail.com';
+  var TEAM_EMAIL = 'chia@aivatrading.uk';
   var WELCOME = "Hello, I'm **Aiva AI**, your assistant in the Aiva app. Ask me anything: how to book flights and hotels, translate, use offline maps, get an eSIM, check weather or currencies, or stay safe abroad. I reply in your language.";
   var CHIPS = ['What can this app do?', 'How do I book a flight or hotel?', 'How do I download offline maps?', 'Which eSIM should I get for travel?'];
   var SECTIONS = ['home', 'translate', 'trade', 'calculator', 'travel', 'weather', 'maps', 'esim', 'finance', 'emergency', 'website', 'settings'];

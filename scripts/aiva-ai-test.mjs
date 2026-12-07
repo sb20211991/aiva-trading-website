@@ -63,7 +63,7 @@ assert.equal(res.status, 503);
 res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'How do I contact you?' }] }), env: { ASSETS: assets } });
 assert.equal(res.status, 200);
 let reply = (await read(res)).map((e) => e.delta || '').join('');
-assert.match(reply, /Quick-answer mode/); assert.match(reply, /Aivatradingltd2026@gmail\.com/);
+assert.match(reply, /Quick-answer mode/); assert.match(reply, /chia@aivatrading\.uk/);
 resetAiState();
 assert.deepEqual(await (await onRequestGet({ env: env() })).json(), { enabled: true, ai: true });
 assert.deepEqual(await (await onRequestGet({ env: env({ AIVA_AI_ENABLED: 'false' }) })).json(), { enabled: false });

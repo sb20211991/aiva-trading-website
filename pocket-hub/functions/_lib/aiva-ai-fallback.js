@@ -5,7 +5,7 @@
 import { SECTIONS } from './aiva-ai.js';
 
 export const QUICK_NOTE = '_Quick-answer mode: our AI service is busy, so this is a standard answer from the app guide. Ask again later for a full AI reply._';
-const SUPPORT = 'Need more help? Email [Aivatradingltd2026@gmail.com](mailto:Aivatradingltd2026@gmail.com).';
+const SUPPORT = 'Need more help? Email [chia@aivatrading.uk](mailto:chia@aivatrading.uk).';
 const link = (id) => { const s = SECTIONS.find(([x]) => x === id); return s ? `[${s[1]}](#${id})` : ''; };
 const about = (id) => (SECTIONS.find(([x]) => x === id) || [])[2] || '';
 
@@ -38,7 +38,7 @@ const TOPICS = [
   { id: 'install', re: /\b(install|download the app|home screen|iphone|android|update)\b/i,
     answer: () => 'Aiva works in any modern browser. To install it, open app.aivatrading.uk and choose **Add to Home Screen** (iPhone: Share button in Safari) or **Install app** (Android: browser menu).' },
   { id: 'company', re: /\b(company|aiva trading|website|who (made|are you)|contact|email|support)\b/i,
-    answer: () => `Aiva is published by Aiva Trading Limited, a UK company (Company No. 17485509, England & Wales). Website: [aivatrading.uk](https://aivatrading.uk). Support: [Aivatradingltd2026@gmail.com](mailto:Aivatradingltd2026@gmail.com).` }
+    answer: () => `Aiva is published by Aiva Trading Limited, a UK company (Company No. 17485509, England & Wales). Website: [aivatrading.uk](https://aivatrading.uk). Support: [chia@aivatrading.uk](mailto:chia@aivatrading.uk).` }
 ];
 
 function overview() {

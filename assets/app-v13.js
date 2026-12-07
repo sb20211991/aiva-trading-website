@@ -1,4 +1,4 @@
-const businessEmail = 'mailto:Aivatradingltd2026@gmail.com';
+const businessEmail = 'mailto:chia@aivatrading.uk';
 document.getElementById('year').textContent = new Date().getFullYear();
 
 const form = document.querySelector('#brief');
