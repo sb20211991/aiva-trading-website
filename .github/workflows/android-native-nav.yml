@@ -61,7 +61,7 @@ jobs:
           want=$(cd pocket-hub/public && cat $files | sha256sum | cut -d' ' -f1)
           for i in $(seq 1 100); do
             got=$(for f in $files; do curl -s -m 20 -H 'Cache-Control: no-cache' "$SITE/$f?v=$GITHUB_SHA"; done | sha256sum | cut -d' ' -f1)
-            if [ "$got" = "$want" ] && curl -s -m 30 "$SITE/api/maps/packs" | grep -q '"essex"'; then echo "preview ready"; sleep 20; exit 0; fi
+            if [ "$got" = "$want" ] && curl -s -m 30 "$SITE/api/maps/packs" | grep -F '"essex"' > /dev/null; then echo "preview ready"; sleep 20; exit 0; fi
             sleep 30
           done
           echo "preview did not become ready"; exit 1

@@ -1,0 +1,134 @@
+name: Email routing (aivatrading.uk)
+
+# Sets up free Cloudflare Email Routing so mail sent to an @aivatrading.uk
+# address is forwarded to the owner's existing inbox. Safe to re-run: every
+# step checks what already exists first. The repository is public, so this
+# workflow never prints an email address other than the public alias, and it
+# never replaces mail (MX) records that belong to another provider.
+#
+# Forwarding target, first one found:
+#   1. repository secret EMAIL_FORWARD_TO
+#   2. the email of the Cloudflare user that owns the API token
+#   3. the only verified destination already saved in Cloudflare
+
+on:
+  workflow_dispatch:
+    inputs:
+      alias:
+        description: Local part of the address (the part before @aivatrading.uk)
+        default: chia
+        required: true
+  push:
+    branches: [claude/aiva-pocket-hub-complete-6h1drn]
+    paths: [.github/workflows/email-routing.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: email-routing
+  cancel-in-progress: false
+
+jobs:
+  route:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      DOMAIN: aivatrading.uk
+      ALIAS: ${{ inputs.alias || 'chia' }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      EMAIL_FORWARD_TO: ${{ secrets.EMAIL_FORWARD_TO }}
+    steps:
+      - name: Configure Cloudflare Email Routing
+        run: |
+          set -uo pipefail
+          API=https://api.cloudflare.com/client/v4
+          cf() { curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H 'Content-Type: application/json' "$@"; }
+          errs() { jq -c '[.errors[]? | {code, message}]' <<<"$1"; }
+          say() { echo "$*"; echo "- $*" >> "$GITHUB_STEP_SUMMARY"; }
+          stop() { say "STOPPED: $*"; exit 1; }
+          if ! [[ "$ALIAS" =~ ^[a-z0-9][a-z0-9._-]{0,63}$ ]]; then stop "alias '$ALIAS' is not a valid mailbox name"; fi
+          ADDRESS="$ALIAS@$DOMAIN"
+          echo "## Email routing for $ADDRESS" >> "$GITHUB_STEP_SUMMARY"
+
+          # 1. Zone
+          r=$(cf "$API/zones?name=$DOMAIN")
+          ZONE=$(jq -r '.result[0].id // empty' <<<"$r")
+          if [ -z "$ZONE" ]; then
+            ns=$(dig +short NS "$DOMAIN" | tr '\n' ' ')
+            mx=$(dig +short MX "$DOMAIN" | tr '\n' ' ')
+            say "name servers for $DOMAIN: ${ns:-none}"
+            say "current mail (MX) records: ${mx:-none}"
+            case "$ns" in
+              *ns.cloudflare.com*) stop "the domain is on Cloudflare, but this token cannot see it (add Zone > Zone > Read for $DOMAIN): $(errs "$r")" ;;
+              *) stop "$DOMAIN is not managed by Cloudflare DNS, so Cloudflare Email Routing cannot be used for it" ;;
+            esac
+          fi
+          say "zone found"
+
+          # 2. Existing mail records: never overwrite another provider's MX.
+          r=$(cf "$API/zones/$ZONE/dns_records?type=MX&per_page=100")
+          if [ "$(jq -r '.success' <<<"$r")" = true ]; then
+            foreign=$(jq -r '[.result[] | select(.name == env.DOMAIN) | .content | select(test("mx\\.cloudflare\\.net$") | not)] | length' <<<"$r")
+            say "MX records on $DOMAIN: $(jq -r '[.result[] | select(.name == env.DOMAIN)] | length' <<<"$r") (non-Cloudflare: $foreign)"
+            [ "$foreign" = 0 ] || stop "$DOMAIN already receives mail through another provider; not replacing it"
+          else
+            say "could not list DNS records: $(errs "$r") (continuing; Cloudflare refuses to enable routing over conflicting MX)"
+          fi
+
+          # 3. Turn Email Routing on (adds and locks the MX and SPF records).
+          r=$(cf "$API/zones/$ZONE/email/routing")
+          [ "$(jq -r '.success' <<<"$r")" = true ] || stop "cannot read Email Routing settings (token needs Zone > Email Routing Rules > Edit): $(errs "$r")"
+          if [ "$(jq -r '.result.enabled' <<<"$r")" != true ]; then
+            e=$(cf -X POST "$API/zones/$ZONE/email/routing/dns" -d '{}')
+            if [ "$(jq -r '.success' <<<"$e")" != true ]; then
+              e=$(cf -X POST "$API/zones/$ZONE/email/routing/enable" -d '{}')
+            fi
+            [ "$(jq -r '.success' <<<"$e")" = true ] || stop "could not enable Email Routing: $(errs "$e")"
+            say "Email Routing enabled (MX and SPF records added)"
+          else
+            say "Email Routing already enabled"
+          fi
+
+          # 4. Forwarding target (kept out of the public log).
+          DEST="${EMAIL_FORWARD_TO:-}"
+          src="secret EMAIL_FORWARD_TO"
+          if [ -z "$DEST" ]; then
+            u=$(cf "$API/user"); DEST=$(jq -r '.result.email // empty' <<<"$u"); src="Cloudflare account email"
+          fi
+          list=$(cf "$API/accounts/$CLOUDFLARE_ACCOUNT_ID/email/routing/addresses?per_page=50")
+          [ "$(jq -r '.success' <<<"$list")" = true ] || stop "cannot read destination addresses (token needs Account > Email Routing Addresses > Edit): $(errs "$list")"
+          for e in $(jq -r '.result[].email' <<<"$list"); do echo "::add-mask::$e"; done
+          if [ -z "$DEST" ]; then
+            DEST=$(jq -r '[.result[] | select(.verified != null)] | if length == 1 then .[0].email else empty end' <<<"$list"); src="only verified destination"
+          fi
+          [ -n "$DEST" ] || stop "no forwarding address known; add repository secret EMAIL_FORWARD_TO"
+          echo "::add-mask::$DEST"
+          say "forwarding target taken from: $src"
+          state=$(DEST="$DEST" jq -r '[.result[] | select((.email | ascii_downcase) == (env.DEST | ascii_downcase))][0] | if . == null then "missing" elif .verified then "verified" else "pending" end' <<<"$list")
+          if [ "$state" = missing ]; then
+            a=$(cf -X POST "$API/accounts/$CLOUDFLARE_ACCOUNT_ID/email/routing/addresses" -d "$(jq -nc --arg e "$DEST" '{email: $e}')")
+            [ "$(jq -r '.success' <<<"$a")" = true ] || stop "could not add the destination address: $(errs "$a")"
+            state=pending
+            say "destination added; Cloudflare emailed a verification link to it"
+          fi
+          say "destination status: $state"
+
+          # 5. Rule: ALIAS@DOMAIN -> DEST
+          rules=$(cf "$API/zones/$ZONE/email/routing/rules?per_page=50")
+          [ "$(jq -r '.success' <<<"$rules")" = true ] || stop "cannot read routing rules: $(errs "$rules")"
+          rule=$(ADDRESS="$ADDRESS" jq -r '[.result[] | select(any(.matchers[]?; .field == "to" and ((.value // "") | ascii_downcase) == (env.ADDRESS | ascii_downcase)))][0].id // empty' <<<"$rules")
+          body=$(jq -nc --arg a "$ADDRESS" --arg d "$DEST" '{name: ("Forward " + $a), enabled: true, matchers: [{type: "literal", field: "to", value: $a}], actions: [{type: "forward", value: [$d]}]}')
+          if [ -n "$rule" ]; then
+            r=$(cf -X PUT "$API/zones/$ZONE/email/routing/rules/$rule" -d "$body"); verb=updated
+          else
+            r=$(cf -X POST "$API/zones/$ZONE/email/routing/rules" -d "$body"); verb=created
+          fi
+          [ "$(jq -r '.success' <<<"$r")" = true ] || stop "could not save the rule for $ADDRESS: $(errs "$r")"
+          say "rule $verb: $ADDRESS forwards to the owner's inbox"
+          if [ "$state" = verified ]; then
+            say "DONE: mail to $ADDRESS is being forwarded"
+          else
+            say "WAITING: open the Cloudflare verification email and tap the link; forwarding starts then"
+          fi
