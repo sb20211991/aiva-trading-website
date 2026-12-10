@@ -162,7 +162,12 @@
     };
   }
 
-  /* ---------- Owner dashboard (token kept for this browser session only) ---------- */
+  /* ---------- Owner dashboard (token kept for this browser session only) ----------
+     Hidden from customers: it only appears when the page is opened with ?owner in the address
+     (for example app.aivatrading.uk/?owner#esim) or after the owner has signed in during this session. */
+  function ownerMode() {
+    try { return new URLSearchParams(location.search).has('owner') || !!sessionStorage.getItem('aiva-admin'); } catch { return false; }
+  }
   async function admin() {
     const box = $('esAdmin'); let tok = ''; try { tok = sessionStorage.getItem('aiva-admin') || ''; } catch {}
     if (!tok) { box.innerHTML = '<form id="esAdmForm" class="row"><input id="esAdmTok" type="password" placeholder="Owner access token" autocomplete="current-password" style="flex:1;border:1px solid #dbe1eb;border-radius:10px;padding:10px"><button class="btn" type="submit">Open</button></form>'; $('esAdmForm').onsubmit = (e) => { e.preventDefault(); try { sessionStorage.setItem('aiva-admin', $('esAdmTok').value); } catch {} admin(); }; return; }
@@ -183,7 +188,7 @@
   /* ---------- Page ---------- */
   function render() {
     if (!$('es-css')) { const st = document.createElement('style'); st.id = 'es-css'; st.textContent = CSS; document.head.append(st); }
-    panel.innerHTML = `<div class="es-wrap"><div class="es-hero"><div class="eyebrow" style="color:#f3cf86">Aiva eSIM</div><h2>Mobile data in 200+ destinations</h2><p>Compare local, regional and global eSIMs from leading providers, buy in Aiva, and install with a QR code before you fly.</p>
+    panel.innerHTML = `<div class="es-wrap"><div class="es-hero"><div class="eyebrow" style="color:#f3cf86">Aiva eSIM</div><h2>Mobile data in 200+ destinations</h2><p>Compare local, regional and global eSIMs from leading providers and install with a QR code before you fly.</p>
       <form class="es-search" id="esForm" role="search"><input id="esCountry" list="esCountries" placeholder="Where are you going? e.g. Turkey, Japan, United States" autocomplete="off" aria-label="Destination"><button class="btn gold" type="submit">Find eSIMs</button></form><datalist id="esCountries"></datalist>
       <div class="es-scope" role="group" aria-label="Coverage">${[['local', 'One country'], ['regional', 'Regional'], ['global', 'Global']].map(([k, l]) => `<button type="button" data-scope="${k}" aria-pressed="${k === E.scope}">${l}</button>`).join('')}</div></div>
       <div class="card"><div class="es-filters">
@@ -196,7 +201,7 @@
       <div id="esResults"></div>
       <div class="section-head"><h3>My eSIMs</h3></div><div class="card" id="esMine"></div>
       <div class="section-head"><h3>Providers</h3></div><div class="card"><div id="esProviders"></div><p class="mini">Providers marked ✓ sell inside Aiva. Others open their own website in this tab; prices there are set by the provider.</p></div>
-      <details class="card"><summary><b>Owner dashboard</b></summary><div id="esAdmin" style="margin-top:10px"></div></details>
+      <details class="card"${ownerMode() ? '' : ' hidden'}><summary><b>Owner dashboard</b></summary><div id="esAdmin" style="margin-top:10px"></div></details>
       <div class="es-dlg" id="esDlg" hidden><div class="es-sheet" id="esSheet" role="dialog" aria-modal="true" aria-label="Aiva eSIM"></div></div></div>`;
     $('esCountries').innerHTML = E.countries.map((c) => `<option value="${esc(c.name)}">`).join('');
     if (E.country) $('esCountry').value = E.countries.find((c) => c.code === E.country)?.name || '';
