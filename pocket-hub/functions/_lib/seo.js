@@ -47,7 +47,7 @@ export async function esimPage(request, env, fetcher = fetch) {
   const table = local.length ? `<table><tr><th>Data</th><th>Valid for</th><th>Provider</th><th>Price</th></tr>${local.map((p) => `<tr><td>${esc(p.unlimited ? 'Unlimited' : fmtData(p.dataMB))}</td><td>${p.days} days</td><td>${esc(PROVIDERS.find((x) => x.id === p.provider)?.name)}</td><td><b>${gbp(p.price.amount)}</b></td></tr>`).join('')}</table><p class="mini">Live prices, ${new Date(d.updated).toUTCString()}.</p>`
     : `<p>Live plan prices for ${esc(name)} are shown in the app. Aiva compares ${PROVIDERS.map((p) => esc(p.name)).join(', ')}.</p>`;
   return page({ title: `eSIM for ${name} – data plans from ${local.length ? gbp(Math.min(...local.map((p) => p.price.amount))) : 'leading providers'} | Aiva`,
-    description: `Stay online in ${name} without roaming charges. Compare ${name} eSIM data plans, buy in Aiva and install with a QR code before you travel.`, path: `/esim/${slug}`,
+    description: `Stay online in ${name} without roaming charges. Compare ${name} eSIM data plans and install with a QR code before you travel.`, path: `/esim/${slug}`,
     body: `<h1>eSIM for ${esc(name)}</h1><p>Mobile data for your trip to ${esc(name)}, installed on your phone before you leave: no physical SIM and no roaming bill.</p><p><a class="btn" href="/?esim=${cc}#esim">Compare ${esc(name)} eSIMs in Aiva</a></p>
       <div class="card"><h2>${esc(name)} data plans</h2>${table}</div>
       <div class="card"><h2>How it works</h2><ol><li>Check your phone supports eSIM: dial *#06# and look for an EID.</li><li>Choose a plan for ${esc(name)} and pay securely.</li><li>Scan the QR code before you fly; the plan starts as described by the provider.</li></ol></div>

@@ -35,7 +35,7 @@ export function salesStatus(env) {
   }
   return {
     available: false, provider: '', paymentMethods: [],
-    reason: 'Ticket prices and sales need an authorised rail distributor. Trainline Partner Solutions and Distribusion are partner-only, so Aiva shows live times, platforms and changes without a price until that agreement and its API credentials exist.',
+    reason: 'Train tickets are coming soon: Aiva will show fares and sell tickets once an authorised rail distributor is connected. Until then, Aiva shows live times, platforms and changes without a price.',
     requirement: 'A signed distribution agreement and its API credentials, set as RAIL_SALES_GATEWAY_URL and the RAIL_SALES_GATEWAY_KEY secret.',
     distributors: DISTRIBUTORS
   };
