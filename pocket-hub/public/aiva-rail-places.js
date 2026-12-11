@@ -163,8 +163,8 @@ export function trainPlaces(value) {
   }
   const candidates = prefixes.size || hits.length ? [...prefixes.values()] : [...corrections.values()];
   // Offer ambiguous short station names without ever auto-selecting them.
-  if (['victoria', 'waterloo', 'paddington', 'euston'].includes(key)) {
-    hits.push(...stations.filter(s => s.keys.includes('london ' + key)));
+  if (['victoria', 'waterloo', 'paddington', 'euston'].includes(stationKey)) {
+    hits.push(...stations.filter(s => s.keys.includes('london ' + stationKey)));
   }
   // Only canonicalise known places. Pass names like "Roma Termini" intact.
   return { query: raw, local: [...candidates.slice(0, 3), ...hits.map(s => s.station)] };

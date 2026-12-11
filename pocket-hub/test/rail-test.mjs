@@ -52,7 +52,14 @@ const itin = (id, mode) => ({ id, duration: 7500, startTime: '2026-12-02T08:00:0
     assert.equal(trainPlaces(q).query, q);
   }
   assert.equal(exact('London Victoria').country, 'GB');
-  assert.equal(trainPlaces('Victoria').local[0].name, 'London Victoria');
+  for (const name of ['Victoria', 'Euston', 'Paddington', 'Waterloo']) {
+    for (const suffix of ['', ' Station', ' railway station', ' Train Station']) {
+      const match = trainPlaces(name + suffix);
+      assert.equal(match.local[0].name, 'London ' + name);
+      assert.equal(match.query, name + suffix);
+      assert.ok(!match.exact);
+    }
+  }
   assert.equal(exact('Londres, Inglaterra').name, 'London');
   assert.equal(exact('Newport, Wales').name, 'Newport');
   assert.equal(exact('Edinburgh, Scotland').name, 'Edinburgh');
