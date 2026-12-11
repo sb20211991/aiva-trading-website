@@ -1,6 +1,7 @@
 /* Dedicated ferry search. A schedule is never proof of inventory. Only compare a
    published transit fare if every vehicle on that journey is a ferry. */
 import { json, point, isDate, localToUTC, googleRoutes } from '../../_lib/travel.js';
+import { timezoneFor } from '../../_lib/weather.js';
 import { motisPlan } from '../../_lib/motis.js';
 
 function dateAt(iso, tz) {
@@ -17,8 +18,12 @@ export async function onRequestGet({ request, env }, fetcher = fetch) {
       !isDate(day) || new Date(day).toISOString().slice(0, 10) !== day) {
     return json({ error: 'Choose two different ports and a valid sailing date.' }, 400);
   }
-  const start = localToUTC(day + 'T00:00:00', q.get('tz'), from.lon);
-  const time = new Date(Math.max(Date.now(), Date.parse(start))).toISOString();
+  const { tz, source } = timezoneFor(from.lat, from.lon, q.get('cc'), q.get('tz'));
+  // A midnight departure can have an access walk starting on the previous day.
+  // Widen the window further when only a longitude estimate is available.
+  const start = localToUTC(day + 'T00:00:00', tz, from.lon);
+  const lookback = (source === 'longitude-estimate' ? 4 : 2) * 36e5;
+  const time = new Date(Math.max(Date.now(), Date.parse(start) - lookback)).toISOString();
   const [open, google] = await Promise.allSettled([
     motisPlan(from, to, { fetcher, time, modes: ['ferry'], numItineraries: 8, maxTransfers: 2 }),
     env?.GOOGLE_MAPS_API_KEY ? googleRoutes(from, to, 'TRANSIT', env, fetcher, time, true) : []
@@ -30,7 +35,7 @@ export async function onRequestGet({ request, env }, fetcher = fetch) {
   function add(steps, minutes, source, fare = null) {
     if (!steps.length || !minutes || steps.some(s => s.kind !== 'ferry' || s.cancelled)) return;
     const first = steps[0], last = steps.at(-1);
-    if (dateAt(first.start, first.zone) !== day || Date.parse(first.start) < Date.now()) return;
+    if (dateAt(first.start, first.zone || tz) !== day || Date.parse(first.start) < Date.now()) return;
     const key = [first.start, last.end, first.operator || first.line, first.from, last.to].join('|');
     const price = Number.isFinite(fare?.amount) && fare.amount > 0 && /^[A-Z]{3}$/.test(fare.currency) ? fare : null;
     if (!routes.has(key) || price) routes.set(key, { steps, minutes, source, fare: price });

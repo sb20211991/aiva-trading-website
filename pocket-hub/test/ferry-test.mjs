@@ -108,4 +108,22 @@ console.log('FERRY SALES GATE CHECKS PASSED');
   assert.equal((await onRequestGet({ request: new Request(request.url.replace(day, '2030-02-30')) }, mock)).status, 400);
   assert.equal((await onRequestGet({ request }, async () => Response.json({ error: 'down' }))).status, 503);
 }
+// A typed New York terminal in summer. The approach begins the evening before the sailing.
+{
+  const { onRequestGet } = await import('../functions/api/travel/sailings.js');
+  const day = (new Date().getUTCFullYear() + 1) + '-07-04';
+  const request = new Request('https://app.aivatrading.uk/api/travel/sailings?from=40.7,-74&to=40.6,-74.1&cc=us&day=' + day);
+  let start;
+  const fetcher = async url => {
+    start = new URL(url).searchParams.get('time');
+    const stamp = time => day + 'T' + time + ':00Z';
+    const leg = (mode, a, b) => ({ mode, startTime: stamp(a), endTime: stamp(b), duration: 900,
+      from: { name: 'A', tz: 'America/New_York' }, to: { name: 'B', tz: 'America/New_York' } });
+    return Response.json({ itineraries: [{ startTime: stamp('03:50'), endTime: stamp('04:20'), duration: 1800,
+      legs: [leg('WALK', '03:50', '04:05'), leg('FERRY', '04:05', '04:20')] }] });
+  };
+  const data = await (await onRequestGet({ request }, fetcher)).json();
+  assert.equal(start, day + 'T02:00:00Z');
+  assert.equal(data.routes[0].steps[0].departs, '00:05');
+}
 console.log('FERRY PARTNER AND SAILING TESTS PASSED');

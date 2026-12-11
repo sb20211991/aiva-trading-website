@@ -34,6 +34,13 @@ try {
     const send = json => route.fulfill({ json });
     if (path.endsWith('/ferry-options')) return send(seller);
     if (path.endsWith('/place')) return send({ lat: url.searchParams.get('q') === 'Dover' ? 51.1 : 50.9, lon: 1.4 });
+    if (path.endsWith('/emergency/plan')) return send({ itineraries: [
+      { ...journeys[0], modes: ['train'] },
+      { minutes: 100, transfers: 0, modes: ['ferry'], legs: [
+        { kind: 'ferry', from: 'Helsinki', to: 'Tallinn', departure: '01:00', arrival: '02:40',
+          departs: '2030-01-10T23:00:00Z', tzFrom: 'Europe/Helsinki' }
+      ] }
+    ] });
     if (path.endsWith('/sailings')) return failure ? route.fulfill({ status: 503, json: {} }) : send({ routes: sailings });
     if (path.endsWith('/rail/stations')) return send({ stations: [{ name: url.searchParams.get('q'), lat: 51, lon: 0.1 }] });
     if (path.endsWith('/rail/search')) return failure ? route.fulfill({ status: 503, json: {} }) :
@@ -123,6 +130,26 @@ try {
   await $('#railTramSeller select').selectOption('Edinburgh');
   await visible('#railTramSeller a[href^="https://tickets.edinburghtrams.com/"]');
   await fits();
+  for (const preference of ['depart', 'arrive']) {
+    await select('journeys');
+    await $('#asPlanFrom').fill('London');
+    await $('#asPlanTo').fill('Gravesend');
+    await $('#asPlanDate').fill(preference === 'depart' ? '2030-01-10' : '2030-01-12');
+    await $('#asPlanTime').fill('09:00');
+    await $('#asPlanWhen').selectOption(preference);
+    await $('#asPlanGo').click();
+    await visible('[data-aiva-rail="train"]');
+    await $('#asPlanOut [data-ticket-tab="ferries"]').click();
+    await visible('#ferryOut');
+    assert.equal(await $('#ferryOut').inputValue(), '2030-01-11');
+    await select('journeys');
+    await $('#asPlanWhen').selectOption(preference === 'arrive' ? 'depart' : 'arrive');
+    const request = page.waitForRequest('**/api/rail/search?*');
+    await $('[data-aiva-rail="train"]').click();
+    assert.equal(new URL((await request).url()).searchParams.get('arriveBy'), preference === 'arrive' ? '1' : null);
+    assert.equal(await $('#railTrainWhen').inputValue(), preference);
+    await visible('#railTrainResults .empty');
+  }
   for (const category of ['trains', 'trams']) {
     await page.goto(base + '/?tickets=' + category + '#travel');
     await visible('.asu-bar [data-asu="' + category + '"][aria-selected="true"]');

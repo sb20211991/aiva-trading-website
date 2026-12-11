@@ -175,7 +175,7 @@
       const ports = e.target.closest('[data-port-from]')?.dataset;
       if (ticket === 'ferries' && ports) {
         $('asFerries')?.dispatchEvent(new CustomEvent('aiva-sailing', {
-          detail: { from: ports.portFrom, to: ports.portTo, day: $('asPlanDate')?.value }
+          detail: { from: ports.portFrom, to: ports.portTo, day: ports.portDay }
         }));
       }
       apply(ticket, { focus: true });

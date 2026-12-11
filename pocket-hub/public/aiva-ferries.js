@@ -135,7 +135,8 @@
     section.addEventListener('aiva-sailing', e => {
       from.value = e.detail.from;
       to.value = e.detail.to;
-      if (e.detail.day >= today()) out.value = e.detail.day;
+      trip.value = 'single';
+      out.value = e.detail.day >= today() ? e.detail.day : today();
       reset();
     });
 
@@ -173,7 +174,7 @@
       try {
         const [p, q] = await places;
         const tz = Object.keys(zones).find(t => zones[t].split('|').includes(a)) || '';
-        const params = new URLSearchParams({ from: p, to: q, tz, day });
+        const params = new URLSearchParams({ from: p.point, to: q.point, cc: p.cc, tz, day });
         const res = await fetch('/api/travel/sailings?' + params, { signal });
         if (!res.ok) throw new Error();
         const { routes } = await res.json();
@@ -210,7 +211,7 @@
         if (!res.ok) throw new Error();
         const p = await res.json();
         if (!Number.isFinite(p.lat) || !Number.isFinite(p.lon)) throw new Error();
-        return p.lat + ',' + p.lon;
+        return { point: p.lat + ',' + p.lon, cc: p.countryCode || '' };
       };
       const places = Promise.all([lookup(a), lookup(b)]);
       const legs = [leg(a, b, out, 'Outbound', places, signal)];
