@@ -6,6 +6,7 @@
    distributor through _lib/rail-sales.js. */
 import { fetchJSON, distanceM, validTz, overpass } from './emergency.js';
 import { TRANSITOUS, motisPlan } from './motis.js';
+import { railText, trainPlaces } from '../../public/aiva-rail-places.js';
 
 export const RAIL_MODES = ['RAIL', 'HIGHSPEED_RAIL', 'LONG_DISTANCE', 'NIGHT_RAIL', 'REGIONAL_FAST_RAIL', 'REGIONAL_RAIL', 'SUBURBAN'];
 export const TRAM_MODES = ['TRAM'];
@@ -39,17 +40,19 @@ export async function findStations({ q, near, radius = 3000, mode = '', limit = 
   const want = MODE_GROUPS[mode] ? mode : '';
   const max = Math.min(8, Math.max(1, Number(limit) || 6));
   if (q && String(q).trim().length >= 2) {
-    const text = String(q).trim().slice(0, 120);
+    const raw = String(q).trim().slice(0, 120);
+    const match = want === 'train' ? trainPlaces(raw) : null;
+    const text = match?.exact?.kind === 'city' ? match.query : raw;
     const data = await fetchJSON(`${TRANSITOUS}/geocode?text=${encodeURIComponent(text)}&type=STOP&limit=${Math.min(50, Math.max(12, max * 4))}`, {}, fetcher, 15000);
     const seen = new Set();
-    /* A city name matches a single bus shelter as readily as the main station, and the geocoder's own order
-       can put the shelter first. Rank by how many transport modes a stop serves, then by how closely its name
-       matches what was typed, so “Paris” leads with a railway station rather than a roadside stop. */
-    const norm = (v) => String(v || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-    const needle = norm(text);
+    // Preserve non-Latin names. For train searches give an exact station name
+    // priority over a larger interchange with only a partial name match.
+    const needle = railText(text);
     const rank = (s) => {
-      const name = norm(s.name);
-      return [-(s.modes || []).length, name === needle ? 0 : name.startsWith(needle) ? 1 : name.includes(needle) ? 2 : 3, name.length];
+      const name = railText(s.name);
+      const score = name === needle ? 0 : name.startsWith(needle) ? 1 : name.includes(needle) ? 2 : 3;
+      const modes = -s.modes.length;
+      return want === 'train' ? [score, modes, name.length] : [modes, score, name.length];
     };
     const byRank = (x, y) => {
       const a = rank(x), b = rank(y);
@@ -57,7 +60,8 @@ export async function findStations({ q, near, radius = 3000, mode = '', limit = 
       return 0;
     };
     return (Array.isArray(data) ? data : []).map(stationShape).filter((s) => usable(s) && fitsMode(s, want))
-      .filter((s) => !seen.has(s.name) && seen.add(s.name)).sort(byRank).slice(0, max);
+      .filter(s => !match?.exact || !s.country || s.country === match.exact.country)
+      .sort(byRank).filter((s) => !seen.has(s.name) && seen.add(s.name)).slice(0, max);
   }
   if (!near || !Number.isFinite(near.lat) || !Number.isFinite(near.lon)) return [];
   const r = Math.min(10000, Math.max(400, Math.round(Number(radius) || 3000)));

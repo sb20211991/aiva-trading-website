@@ -167,17 +167,28 @@
     const body = $('rail' + key + 'Body');
     if (!body) return null;
     const noun = mode === 'tram' ? 'tram' : 'train';
-    body.innerHTML = `<form class="rail-form" id="rail${key}Form" autocomplete="off" novalidate>
-      <div class="rail-row">
-        <label class="rail-field">From
-          <span class="rail-input"><input id="rail${key}From" placeholder="Station, hotel or address" maxlength="120" aria-label="Travelling from">
-          <button type="button" class="rail-geo" data-rail-geo aria-label="Use my current location">${SVG.pin}</button></span>
-        </label>
-        <button type="button" class="rail-swap" data-rail-swap aria-label="Swap starting point and destination">${SVG.swap}</button>
-        <label class="rail-field">To
-          <input id="rail${key}To" placeholder="Station, hotel or address" maxlength="120" aria-label="Travelling to">
-        </label>
+    const train = mode === 'train';
+    let places;
+    const ready = train ? import('./aiva-rail-places.js').then(m => { places = m; }).catch(() => {}) : Promise.resolve();
+    const examples = [['London', 'Paris'], ['Paris', 'Lyon'], ['London', 'Manchester']];
+    const field = (id, label, hint) => `<div class="rail-end">
+      <label class="rail-field" for="rail${key}${id}">${label}</label>
+      <div class="rail-input">
+        <input id="rail${key}${id}" placeholder="${train ? hint : 'Station, hotel or address'}" maxlength="120"
+          aria-label="Travelling ${label.toLowerCase()}" role="combobox" aria-autocomplete="list" aria-expanded="false"
+          aria-controls="rail${key}Suggest" dir="auto" spellcheck="false" autocorrect="off" enterkeyhint="${id === 'From' ? 'next' : 'search'}">
+        ${id === 'From' ? `<button type="button" class="rail-geo" data-rail-geo aria-label="Use my current location">${SVG.pin}</button>` : ''}
       </div>
+    </div>`;
+    body.innerHTML = `<form class="rail-form" id="rail${key}Form" autocomplete="off" novalidate>
+      ${train ? '<p class="rail-hint">Try a city name like London, Londres or لندن.</p>' : ''}
+      <div class="rail-row rail-ends">
+        ${field('From', 'From', 'City or station, e.g. London')}
+        <button type="button" class="rail-swap" data-rail-swap aria-label="Swap starting point and destination">${SVG.swap}</button>
+        ${field('To', 'To', 'City or station, e.g. Paris')}
+      </div>
+      <div class="rail-suggest" id="rail${key}Suggest" role="listbox" aria-label="Matching cities, stations and places" hidden></div>
+      <span class="rail-announcement" role="status" aria-live="polite"></span>
       <div class="rail-row second">
         <label class="rail-field">Date<input id="rail${key}Date" type="date" aria-label="Travel date"></label>
         <label class="rail-field">Time preference<select id="rail${key}When"><option value="depart">Depart after</option><option value="arrive">Arrive by</option></select></label>
@@ -186,7 +197,9 @@
         <label class="rail-bike"><input type="checkbox" id="rail${key}Bike"> 🚲 Travelling with a bike</label>
         <button class="rail-go" id="rail${key}Go" type="submit">${SVG.search}Search ${noun}s</button>
       </div>
-      <div class="rail-suggest" id="rail${key}Suggest" role="listbox" aria-label="Matching stations and places" hidden></div>
+      ${train ? `<div class="rail-examples" aria-label="Popular routes" role="group">
+        ${examples.map(([a, b], i) => `<button type="button" data-rail-example="${i}">${a} → ${b}</button>`).join('')}
+      </div>` : ''}
     </form>
     <div id="rail${key}Seller"></div>
     <div class="rail-nearby" id="rail${key}Nearby" hidden></div>
@@ -194,7 +207,7 @@
     <div class="rail-results" id="rail${key}Results"><div class="rail-summary"><span>Search a route to see live ${noun} times.</span></div></div>
     <div class="rail-checkout" id="rail${key}Checkout" hidden></div>
     <div class="rail-tickets" id="rail${key}Tickets" hidden></div>
-    <p class="mini rail-attrib">Live ${noun} times, platforms, delays and cancellations: Transitous (MOTIS) over open GTFS and GTFS-real-time feeds · © OpenStreetMap contributors. Operators and carriers are named on every service. Fares and tickets are sold inside Aiva only through an authorised distributor.</p>`;
+    <p class="mini rail-attrib">Live ${noun} times, platforms, delays and cancellations: Transitous (MOTIS) over open GTFS and GTFS-real-time feeds · © OpenStreetMap contributors. Operators and carriers are named on every service.${train ? ' City names and centres adapted from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).' : ''} Fares and tickets are sold inside Aiva only through an authorised distributor.</p>`;
 
     const el = {
       form: $('rail' + key + 'Form'), from: $('rail' + key + 'From'), to: $('rail' + key + 'To'),
@@ -203,13 +216,23 @@
       msg: $('rail' + key + 'Msg'), results: $('rail' + key + 'Results'), checkout: $('rail' + key + 'Checkout'),
       tickets: $('rail' + key + 'Tickets'), tag: $('rail' + key + 'Tag')
     };
-    const st = { mode, key, el, from: null, to: null, active: '', timer: null, seq: 0, data: null, selected: -1, busy: false };
+    const st = { mode, key, el, from: null, to: null, active: '', timer: null, seq: 0, list: [], cursor: -1, data: null, selected: -1, busy: false };
     st.el.date.value = today();
     st.el.time.value = soon();
     const seller = $('rail' + key + 'Seller');
     const { railPanel, results } = window.AivaTickets;
+    function routeNames() {
+      const names = [el.from, el.to].map(input => {
+        const value = input.value.trim();
+        return places?.trainPlaces(value).exact?.name || value;
+      });
+      // Keep the city-pair seller link when its international terminals are
+      // chosen explicitly. The actual timetable query keeps both selections.
+      const route = names.map(n => n === 'London St Pancras International' ? 'London' : n === 'Paris Gare du Nord' ? 'Paris' : n);
+      return route.includes('London') && route.includes('Paris') ? route : names;
+    }
     function refresh(city = '') {
-      railPanel(seller, mode, el.from.value, el.to.value, [], city);
+      railPanel(seller, mode, ...routeNames(), [], city);
     }
     function changed(event) {
       st.version++;
@@ -223,6 +246,14 @@
     st.version = 0;
     refresh();
     el.form.addEventListener('input', changed);
+    if (train) el.form.querySelector('.rail-examples').addEventListener('click', e => {
+      const pair = examples[e.target.closest('[data-rail-example]')?.dataset.railExample];
+      if (!pair || st.busy) return;
+      [el.from.value, el.to.value] = pair;
+      st.from = st.to = null;
+      changed();
+      el.form.requestSubmit();
+    });
 
     const say = (text, kind) => {
       if (!text) { el.msg.hidden = true; el.msg.textContent = ''; return; }
@@ -241,53 +272,147 @@
       return data;
     }
 
-    function suggestions(which) {
-      const input = which === 'from' ? el.from : el.to;
-      const text = input.value.trim();
+    const announcement = el.form.querySelector('.rail-announcement');
+    function closeList() {
       clearTimeout(st.timer);
-      if (text.length < 2) { el.suggest.hidden = true; return; }
-      st.timer = setTimeout(async () => {
-        const mine = ++st.seq;
-        try {
-          const d = await api(`/api/rail/stations?q=${encodeURIComponent(text)}&mode=${mode}&limit=6`);
-          if (mine !== st.seq) return;
-          const list = [...(d.stations || []), ...(d.places || [])].slice(0, 7);
-          if (!list.length) { el.suggest.hidden = true; return; }
-          st.active = which;
-          el.suggest.hidden = false;
-          el.suggest.innerHTML = list.map((s, i) => `<button type="button" role="option" data-rail-pick="${i}">
-            ${s.kind === 'station' ? SVG[mode] : SVG.pin}
-            <span><b>${esc(s.name)}</b><small>${s.kind === 'station' ? esc((s.modes || []).join(' · ') || 'station') + (s.country ? ' · ' + esc(s.country) : '') : 'Address or place · walk to the nearest station'}</small></span>
-            <span class="rail-kind">${s.kind === 'station' ? esc(mode) : 'place'}</span></button>`).join('');
-          st.list = list;
-        } catch { if (mine === st.seq) el.suggest.hidden = true; }
-      }, 260);
-    }
-
-    function pick(i) {
-      const s = st.list?.[i];
-      if (!s) return;
-      st[st.active] = s;
-      (st.active === 'from' ? el.from : el.to).value = s.name;
+      ++st.seq;
+      st.cursor = -1;
+      st.list = [];
       el.suggest.hidden = true;
-      changed();
-      if (s.kind === 'station') {
-        say(`${s.name} selected${s.country ? ' · ' + s.country : ''}.`, 'ok');
-        if (st.active === 'from') board(s);
-      } else {
-        say(`${s.name} selected. Aiva will walk you to the nearest ${noun} station and show the live connection.`, 'ok');
+      announcement.textContent = '';
+      for (const input of [el.from, el.to]) {
+        input.setAttribute('aria-expanded', 'false');
+        input.removeAttribute('aria-activedescendant');
       }
     }
 
-    el.suggest.addEventListener('click', (e) => {
+    async function remotePlaces(text) {
+      const found = await api(`/api/rail/stations?q=${encodeURIComponent(text)}&mode=${mode}&limit=8`, 12000);
+      return [...(found.stations || []), ...(found.places || [])];
+    }
+
+    function showList(which, list, emptyMessage = '', keep = 0) {
+      const input = el[which];
+      st.active = which;
+      st.list = list;
+      if (!keep) input.closest('.rail-end').append(el.suggest);
+      el.suggest.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+      announcement.textContent = list.length ? `${list.length} suggestions for ${input.value}` : emptyMessage;
+      const html = list.length ? list.slice(keep).map((s, offset) => {
+        const i = keep + offset;
+        const type = s.kind === 'city' ? 'City' : s.kind === 'station' ? 'Station' : 'Place';
+        const country = places?.countryName(s.country) || s.country;
+        const alias = s.alias && s.alias !== s.name ? s.alias : '';
+        const detail = [s.correction ? 'Did you mean…' : '', alias, country].filter(Boolean).join(' · ');
+        return `<button type="button" role="option" tabindex="-1" aria-selected="${i === st.cursor}" id="${el.suggest.id}-${i}" data-rail-pick="${i}">
+          ${s.kind === 'station' ? SVG[mode] : SVG.pin}
+          <span><bdi>${esc(s.name)}</bdi><small>${esc(detail || (type === 'Place' ? 'Address or place' : noun))}</small></span>
+          <span class="rail-kind">${type}</span></button>`;
+      }).join('') : `<div class="rail-none" role="option" aria-disabled="true">${esc(emptyMessage)}</div>`;
+      // Append live matches without replacing the row under a finger or
+      // disrupting keyboard focus and scroll position.
+      if (keep) el.suggest.insertAdjacentHTML('beforeend', html);
+      else { el.suggest.innerHTML = html; el.suggest.scrollTop = 0; }
+    }
+
+    async function suggestions(which) {
+      closeList();
+      const input = el[which], text = input.value.trim();
+      if (text.length < 2 || document.activeElement !== input) return;
+      const mine = st.seq;
+      await ready;
+      if (mine !== st.seq) return;
+      const { local = [], query = text, exact } = places?.trainPlaces(text) || {};
+      showList(which, local, 'Looking for stations and places…');
+      st.timer = setTimeout(async () => {
+        try {
+          const rows = await remotePlaces(query);
+          if (mine !== st.seq) return;
+          const list = [...local];
+          for (const s of rows) {
+            if (exact && s.country && s.country !== exact.country) continue;
+            if (list.some(p => p.name === s.name && p.kind === s.kind ||
+              p.kind === 'station' && s.kind === 'station' && Math.hypot(p.lat - s.lat, p.lon - s.lon) < 0.002)) continue;
+            list.push(s);
+          }
+          showList(which, list.slice(0, local.length + 8), 'No matches. Try a nearby town, station or full address.', local.length);
+        } catch {
+          if (mine === st.seq && !local.length) showList(which, [], 'Station lookup is unavailable. Try a city or search again.');
+        }
+      }, 240);
+    }
+
+    function pick(i) {
+      const s = st.list[i], which = st.active;
+      if (!s) return;
+      closeList();
+      st[which] = s;
+      el[which].value = s.name;
+      changed();
+      if (s.kind === 'station') {
+        say(`${s.name} selected${s.country ? ' · ' + s.country : ''}.`, 'ok');
+        if (which === 'from') board(s);
+      } else if (s.kind === 'city') {
+        say(`${s.name}, ${places.countryName(s.country)} selected.`, 'ok');
+      } else {
+        say(`${s.name} selected. Aiva will include the walk to the nearest ${noun} station.`, 'ok');
+      }
+      if (which === 'from' && !el.to.value.trim()) el.to.focus();
+    }
+
+    el.suggest.addEventListener('mousedown', e => e.preventDefault());
+    el.suggest.addEventListener('click', e => {
       const b = e.target.closest('[data-rail-pick]');
       if (b) pick(Number(b.dataset.railPick));
     });
-
-    el.from.addEventListener('input', () => { st.from = null; suggestions('from'); });
-    el.to.addEventListener('input', () => { st.to = null; suggestions('to'); });
+    // Close on outside interaction, including a category change. Do not let a
+    // late response for one field reopen the list after selecting another.
+    document.addEventListener('click', e => {
+      if (!el.suggest.contains(e.target) && e.target !== el.from && e.target !== el.to) closeList();
+    });
+    for (const which of ['from', 'to']) {
+      const input = el[which];
+      input.addEventListener('focus', () => suggestions(which));
+      input.addEventListener('input', e => {
+        st[which] = null;
+        say('');
+        if (e.isComposing) closeList();
+        else suggestions(which);
+      });
+      input.addEventListener('compositionend', () => suggestions(which));
+      input.addEventListener('keydown', e => {
+        if (e.isComposing || e.keyCode === 229) return;
+        if (e.key === 'Escape' || e.key === 'Tab') { closeList(); return; }
+        if (e.key === 'Enter' && st.cursor >= 0) {
+          e.preventDefault();
+          pick(st.cursor);
+          return;
+        }
+        if (e.key === 'Enter' && which === 'from' && !el.to.value.trim()) {
+          e.preventDefault();
+          el.to.focus();
+          return;
+        }
+        if (!['ArrowUp', 'ArrowDown'].includes(e.key)) return;
+        e.preventDefault();
+        if (el.suggest.hidden) { suggestions(which); return; }
+        if (!st.list.length) return;
+        const n = st.list.length;
+        st.cursor = e.key === 'ArrowDown' ? (st.cursor + 1) % n : st.cursor <= 0 ? n - 1 : st.cursor - 1;
+        for (const option of el.suggest.querySelectorAll('[data-rail-pick]')) {
+          const active = Number(option.dataset.railPick) === st.cursor;
+          option.setAttribute('aria-selected', String(active));
+          if (active) {
+            input.setAttribute('aria-activedescendant', option.id);
+            option.scrollIntoView({ block: 'nearest' });
+          }
+        }
+      });
+    }
 
     body.querySelector('[data-rail-swap]').addEventListener('click', () => {
+      closeList();
       const a = st.from, b = st.to, at = el.from.value, bt = el.to.value;
       st.from = b; st.to = a; el.from.value = bt; el.to.value = at;
       changed();
@@ -295,6 +420,7 @@
     });
 
     body.querySelector('[data-rail-geo]').addEventListener('click', () => {
+      closeList();
       if (!navigator.geolocation) { say('This device cannot share its location. Type a station, hotel or address instead.', 'err'); return; }
       say('Finding the nearest ' + noun + ' stations…');
       navigator.geolocation.getCurrentPosition(async (pos) => {
@@ -328,9 +454,18 @@
     });
 
     async function board(station) {
-      if (!station?.id || station.kind !== 'station') return;
+      if (station?.kind !== 'station') return;
       try {
-        const d = await api(`/api/rail/departures?stopId=${encodeURIComponent(station.id)}&mode=${mode}&n=8`, 25000);
+        let id = station.id;
+        if (!id && places) {
+          const rows = await remotePlaces(station.name);
+          if (st.from !== station) return;
+          id = rows.find(s => s.kind === 'station' && places.railText(s.name) === places.railText(station.name)
+            && Math.hypot(s.lat - station.lat, s.lon - station.lon) < 0.01)?.id;
+        }
+        if (!id) return;
+        const d = await api(`/api/rail/departures?stopId=${encodeURIComponent(id)}&mode=${mode}&n=8`, 25000);
+        if (st.from !== station) return;
         const rows = d.departures || [];
         if (!rows.length) return;
         setTag(d.live ? 'Live now' : 'Live board');
@@ -350,9 +485,23 @@
       if (chosen && input.value.trim() === chosen.name) return chosen;
       const text = input.value.trim();
       if (text.length < 2) throw new Error(which === 'from' ? 'Enter where you are travelling from.' : 'Enter where you are travelling to.');
-      const d = await api(`/api/rail/stations?q=${encodeURIComponent(text)}&mode=${mode}&limit=6`);
-      const best = (d.stations || [])[0] || (d.places || [])[0];
-      if (!best) throw new Error(`Aiva could not find “${text}”. Try a station name, a town, a hotel or a full address.`);
+      const lookup = places?.trainPlaces(text);
+      let best = lookup?.exact;
+      if (!best) {
+        const typo = lookup?.local.find(s => s.correction);
+        const list = await remotePlaces(lookup?.query || text).catch(err => {
+          if (typo) return [];
+          throw err;
+        });
+        const exact = places && list.find(s => places.railText(s.name) === places.railText(text));
+        if (typo && !exact) {
+          const error = new Error(`Did you mean ${typo.name}? Choose the city under ${which === 'from' ? 'From' : 'To'}, or add a country.`);
+          error.suggestionField = which;
+          throw error;
+        }
+        best = exact || list[0];
+      }
+      if (!best) throw new Error(`Aiva could not find “${text}”. Try a city, station, hotel or address.`);
       if (version !== st.version) return;
       st[which] = best;
       input.value = best.name;
@@ -362,22 +511,27 @@
     el.form.addEventListener('submit', async (e) => {
       e.preventDefault();
       if (st.busy) return;
-      clearTimeout(st.timer);
-      el.suggest.hidden = true;
+      closeList();
       const version = ++st.version;
       st.busy = true;
       el.checkout.hidden = true;
       st.selected = -1;
       st.data = null;
       el.results.replaceChildren();
-      st.requested = [el.from.value, el.to.value];
+      st.requested = routeNames();
       st.city = seller.querySelector('select')?.value || '';
       railPanel(seller, mode, ...st.requested, [], st.city);
       el.go.disabled = true;
       say('Finding live ' + noun + ' journeys…');
       try {
-        const [from, to] = await Promise.all([resolve('from', version), resolve('to', version)]);
+        await ready;
         if (version !== st.version) return;
+        st.requested = routeNames();
+        const [a, b] = await Promise.all([resolve('from', version), resolve('to', version)]);
+        if (version !== st.version) return;
+        const from = places?.trainPoint(a, b) || a, to = places?.trainPoint(b, a) || b;
+        st.points = [from, to];
+        if (from.lat === to.lat && from.lon === to.lon && from.name === to.name) throw new Error('Choose two different cities or stations.');
         const date = el.date.value || today(), time = el.time.value || soon();
         const at = new Date(`${date}T${time}:00`);
         if (!Number.isFinite(at.getTime())) throw new Error('Choose a travel date and time.');
@@ -395,8 +549,12 @@
         say(el.bike?.checked ? 'Showing only journeys where every operator publishes that bikes are allowed. Space can be limited and some operators need a bike reservation: check with the operator before you travel.' : '');
       } catch (err) {
         if (version !== st.version) return;
-        el.results.innerHTML = `<div class="rail-summary"><span>${esc(err.message)}</span></div>`;
         say(err.message, 'err');
+        if (err.suggestionField) {
+          const input = el[err.suggestionField];
+          if (input === document.activeElement) suggestions(err.suggestionField);
+          else input.focus();
+        }
       } finally {
         if (version !== st.version) say('');
         st.busy = false;
@@ -447,8 +605,8 @@
       const version = st.version;
       const currentMode = d.mode || mode;
       railPanel(seller, currentMode, ...st.requested, list.flatMap(it => it.legs), st.city);
-      const fromName = st.from?.name || d.stations?.from?.[0]?.name || 'your starting point';
-      const toName = st.to?.name || d.stations?.to?.[0]?.name || 'your destination';
+      const fromName = st.points?.[0].name || st.from?.name || d.stations?.from?.[0]?.name || 'your starting point';
+      const toName = st.points?.[1].name || st.to?.name || d.stations?.to?.[0]?.name || 'your destination';
       setTag(list.some((i) => i.realtime) ? 'Live times' : 'Live timetables', false);
       if (!list.length) {
         const alt = d.coverage?.suggest || '', altName = alt === 'metro' ? 'Aiva Metro' : alt === 'tram' ? 'Aiva Tram' : '';
