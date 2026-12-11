@@ -125,5 +125,20 @@ console.log('FERRY SALES GATE CHECKS PASSED');
   const data = await (await onRequestGet({ request }, fetcher)).json();
   assert.equal(start, day + 'T02:00:00Z');
   assert.equal(data.routes[0].steps[0].departs, '00:05');
+  // A full response before midnight cannot crowd out tomorrow's results.
+  const starts = [];
+  const previous = async url => {
+    const start = new URL(url).searchParams.get('time');
+    starts.push(start);
+    const stamp = start === day + 'T04:00:00Z' ? '04:30' : '03:30';
+    const dep = day + 'T' + stamp + ':00Z', arr = day + 'T05:00:00Z';
+    return Response.json({ itineraries: [{ startTime: dep, endTime: arr, duration: 1800,
+      legs: [{ mode: 'FERRY', startTime: dep, endTime: arr, duration: 1800,
+        from: { name: 'A', tz: 'America/New_York' }, to: { name: 'B', tz: 'America/New_York' } }] }] });
+  };
+  const later = await (await onRequestGet({ request }, previous)).json();
+  assert.deepEqual(starts, [day + 'T02:00:00Z', day + 'T04:00:00Z']);
+  assert.equal(later.routes.length, 1);
+  assert.equal(later.routes[0].steps[0].departs, '00:30');
 }
 console.log('FERRY PARTNER AND SAILING TESTS PASSED');
