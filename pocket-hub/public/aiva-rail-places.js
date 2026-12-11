@@ -56,7 +56,7 @@ const terminals = [
 ];
 
 const countries = {
-  GB: 'UK|U K|Britain|Great Britain|England|Scotland|Wales|Angleterre|Inglaterra|بريطانيا|انگلستان',
+  GB: 'UK|U K|بريطانيا',
   FR: 'فرنسا|فەرەنسا|Франция|法国|フランス', US: 'USA|United States of America',
   DE: 'ألمانيا', IT: 'إيطاليا', ES: 'إسبانيا', NL: 'Holland', TR: 'Turkey|Türkiye'
 };
@@ -73,6 +73,21 @@ function countryKeys(code) {
       ...regionNames.map(r => r?.of(code))].filter(Boolean).map(railText)));
   }
   return regions.get(code);
+}
+
+// Match a home nation only to cities in that nation. In particular,
+// Newport, England must stay available to the live geocoder.
+const homeNations = [
+  ['Scotland|Écosse|Escocia|Schottland|Scozia', 'Aberdeen|Dundee|Edinburgh|Glasgow|Inverness|Stirling'],
+  ['Wales|Cymru|Pays de Galles|Gales|Galles', 'Cardiff|Newport|Swansea'],
+  ['Northern Ireland|Irlande du Nord|Irlanda del Norte', 'Belfast'],
+  ['England|Angleterre|Inglaterra|Inghilterra|انگلستان', 'London|Manchester|Birmingham|Leeds|Liverpool|Sheffield|Bristol|Nottingham|York|Oxford|Cambridge|Brighton|Gravesend|Ashford|Dover|Canterbury|Rochester|Newcastle upon Tyne|Southampton|Leicester|Coventry|Reading|Bournemouth|Bath|Milton Keynes|Exeter|Norwich|Plymouth|Preston|Durham|Portsmouth|Derby|Luton|Peterborough|Lancaster|Doncaster|Chester|Windsor|Winchester|Carlisle|Dartford|Gillingham|Maidstone|Folkestone']
+];
+const homeNationKeys = new Map();
+for (const [nations, names] of homeNations) {
+  const keys = new Set(nations.split('|').map(railText));
+  if (!keys.has('northern ireland')) { keys.add('great britain'); keys.add('britain'); }
+  for (const name of names.split('|')) homeNationKeys.set(name, keys);
 }
 
 const cityByName = new Map();
@@ -113,7 +128,7 @@ export function trainPlaces(value) {
   const raw = value.trim();
   const key = railText(raw);
   if (!key) return { query: raw, local: [] };
-  let query = raw, named = citiesByAlias.get(key);
+  let named = citiesByAlias.get(key);
   let stationKey = key.replace(/ (?:railway |train )?station$/, '');
   // A country qualifier must agree with the named city. "Paris, Texas"
   // and "London, Ontario" stay with the live geocoder.
@@ -123,10 +138,9 @@ export function trainPlaces(value) {
       const entry = citiesByAlias.get(words.slice(0, n).join(' '));
       if (!entry) continue;
       const tail = words.slice(n).join(' ');
-      if (countryKeys(entry.city.country).has(tail)) named = entry;
+      if (countryKeys(entry.city.country).has(tail) || homeNationKeys.get(entry.city.name)?.has(tail)) named = entry;
       else {
         stationKey = railText(entry.city.name + ' ' + tail).replace(/ (?:railway |train )?station$/, '');
-        if (entry.alias !== entry.city.name && !raw.includes(',')) query = entry.city.name + ' ' + tail;
       }
       break;
     }
@@ -148,7 +162,12 @@ export function trainPlaces(value) {
     }
   }
   const candidates = prefixes.size || hits.length ? [...prefixes.values()] : [...corrections.values()];
-  return { query, local: [...candidates.slice(0, 3), ...hits.map(s => s.station)] };
+  // Offer ambiguous short station names without ever auto-selecting them.
+  if (['victoria', 'waterloo', 'paddington', 'euston'].includes(key)) {
+    hits.push(...stations.filter(s => s.keys.includes('london ' + key)));
+  }
+  // Only canonicalise known places. Pass names like "Roma Termini" intact.
+  return { query: raw, local: [...candidates.slice(0, 3), ...hits.map(s => s.station)] };
 }
 
 const pairs = [

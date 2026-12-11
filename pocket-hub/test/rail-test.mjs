@@ -46,10 +46,17 @@ const itin = (id, mode) => ({ id, duration: 7500, startTime: '2026-12-02T08:00:0
     assert.ok(!exact(q));
     assert.ok(trainPlaces(q).local.some(s => s.correction && s.name === name), q);
   }
-  for (const q of ['Paris, Texas', 'London, Ontario', 'Hilton London Metropole']) {
+  for (const q of ['Paris, Texas', 'London, Ontario', 'Hilton London Metropole', 'Roma Termini',
+    'München Hbf', 'Victoria', 'Newport, England', 'London, Wales', 'Glasgow, England', 'Belfast, Scotland']) {
     assert.ok(!exact(q));
     assert.equal(trainPlaces(q).query, q);
   }
+  assert.equal(exact('London Victoria').country, 'GB');
+  assert.equal(trainPlaces('Victoria').local[0].name, 'London Victoria');
+  assert.equal(exact('Londres, Inglaterra').name, 'London');
+  assert.equal(exact('Newport, Wales').name, 'Newport');
+  assert.equal(exact('Edinburgh, Scotland').name, 'Edinburgh');
+  assert.equal(exact('Belfast, Northern Ireland').name, 'Belfast');
   const london = exact('Londres'), paris = exact('París'), station = exact('Gare de Lyon');
   assert.equal(trainPoint(london, paris).name, 'London St Pancras International');
   assert.equal(trainPoint(paris, london).name, 'Paris Gare du Nord');

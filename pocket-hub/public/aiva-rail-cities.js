@@ -290,7 +290,7 @@ export const cities = [
   ["Hangzhou","CN",30.29365,120.16142],
   ["Chengdu","CN",30.66667,104.06667,"Txengdu","Chengdú"],
   ["Taipei","TW",25.05306,121.52639,"Taipeh","Taipéi","Taipé"],
-  ["Hong Kong","HK",22.27832,114.17469,"Hongkong","Victoria"],
+  ["Hong Kong","HK",22.27832,114.17469,"Hongkong"],
   ["New Delhi","IN",28.62137,77.2148,"Nova Delhi","Neu-Delhi","Nueva Delhi","Nuova Delhi","Nova Deli"],
   ["Mumbai","IN",19.07283,72.88261],
   ["Chennai","IN",13.08784,80.27847],

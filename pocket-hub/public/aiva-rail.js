@@ -291,15 +291,16 @@
       return [...(found.stations || []), ...(found.places || [])];
     }
 
-    function showList(which, list, emptyMessage = '') {
+    function showList(which, list, emptyMessage = '', keep = 0) {
       const input = el[which];
       st.active = which;
       st.list = list;
-      input.closest('.rail-end').append(el.suggest);
+      if (!keep) input.closest('.rail-end').append(el.suggest);
       el.suggest.hidden = false;
       input.setAttribute('aria-expanded', 'true');
       announcement.textContent = list.length ? `${list.length} suggestions for ${input.value}` : emptyMessage;
-      el.suggest.innerHTML = list.length ? list.map((s, i) => {
+      const html = list.length ? list.slice(keep).map((s, offset) => {
+        const i = keep + offset;
         const type = s.kind === 'city' ? 'City' : s.kind === 'station' ? 'Station' : 'Place';
         const country = places?.countryName(s.country) || s.country;
         const alias = s.alias && s.alias !== s.name ? s.alias : '';
@@ -309,6 +310,10 @@
           <span><bdi>${esc(s.name)}</bdi><small>${esc(detail || (type === 'Place' ? 'Address or place' : noun))}</small></span>
           <span class="rail-kind">${type}</span></button>`;
       }).join('') : `<div class="rail-none" role="option" aria-disabled="true">${esc(emptyMessage)}</div>`;
+      // Append live matches without replacing the row under a finger or
+      // disrupting keyboard focus and scroll position.
+      if (keep) el.suggest.insertAdjacentHTML('beforeend', html);
+      else { el.suggest.innerHTML = html; el.suggest.scrollTop = 0; }
     }
 
     async function suggestions(which) {
@@ -320,11 +325,10 @@
       if (mine !== st.seq) return;
       const { local = [], query = text, exact } = places?.trainPlaces(text) || {};
       showList(which, local, 'Looking for stations and places…');
-      if (local.length >= 7) return;
       st.timer = setTimeout(async () => {
         try {
           const rows = await remotePlaces(query);
-          if (mine !== st.seq || st.cursor >= 0) return;
+          if (mine !== st.seq) return;
           const list = [...local];
           for (const s of rows) {
             if (exact && s.country && s.country !== exact.country) continue;
@@ -332,7 +336,7 @@
               p.kind === 'station' && s.kind === 'station' && Math.hypot(p.lat - s.lat, p.lon - s.lon) < 0.002)) continue;
             list.push(s);
           }
-          showList(which, list.slice(0, 8), 'No matches. Try a nearby town, station or full address.');
+          showList(which, list.slice(0, local.length + 8), 'No matches. Try a nearby town, station or full address.', local.length);
         } catch {
           if (mine === st.seq && !local.length) showList(which, [], 'Station lookup is unavailable. Try a city or search again.');
         }

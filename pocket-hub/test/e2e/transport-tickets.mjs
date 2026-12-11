@@ -42,7 +42,11 @@ try {
       ] }
     ] });
     if (path.endsWith('/sailings')) return failure ? route.fulfill({ status: 503, json: {} }) : send({ routes: sailings });
-    if (path.endsWith('/rail/stations')) return send({ stations: [{ name: url.searchParams.get('q'), lat: 51, lon: 0.1 }] });
+    if (path.endsWith('/rail/stations')) {
+      const query = url.searchParams.get('q');
+      if (query === 'London') return send({ stations: [{ name: 'London Charing Cross', country: 'GB', kind: 'station', lat: 51.508, lon: -0.125 }] });
+      return send({ stations: [{ name: query, lat: 51, lon: 0.1 }] });
+    }
     if (path.endsWith('/rail/search')) return failure ? route.fulfill({ status: 503, json: {} }) :
       send({ itineraries: rail, sales: { available: fares.length > 0, fares } });
     return route.fulfill({ status: 503, json: { error: 'offline' } });
@@ -106,6 +110,8 @@ try {
   await visible('#railTrainSuggest [data-rail-pick]');
   assert.match(await firstMatch.textContent(), /London.*Londres.*United Kingdom.*City/s);
   await from.press('ArrowDown');
+  await $('#railTrainSuggest').getByText('London Charing Cross').waitFor();
+  assert.equal(await firstMatch.getAttribute('aria-selected'), 'true');
   await from.press('Enter');
   assert.equal(await from.inputValue(), 'London');
   await to.fill('París, Francia');
@@ -132,6 +138,9 @@ try {
   await $('[data-rail-example="0"]').click();
   await visible('#railTrainMsg.err');
   assert.equal(await to.inputValue(), 'Paris');
+  await to.fill('Roma Termini');
+  await $('#railTrainSuggest').getByText('Roma Termini').waitFor();
+  assert.ok(requests.some(u => u.searchParams.get('q') === 'Roma Termini'));
   await $('#railTrainFrom').fill('London');
   await $('#railTrainTo').fill('Gravesend');
   await $('#railTrainWhen').selectOption('arrive');
