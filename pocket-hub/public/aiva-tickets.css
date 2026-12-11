@@ -1,0 +1,71 @@
+/* Ticket search and optional seller panels, scoped to Aiva Search. */
+#travel :is(.tk-provider,.tk-form,.tk-leg) {
+  min-width:0; padding:18px; margin:14px 0; border-radius:18px; background:#fff;
+  border:1px solid #dae6e1; color:#163f39; text-align:left; line-height:1.45; overflow-wrap:anywhere;
+}
+#travel .tk-provider {background:#eef8f4; border-color:#cde8db}
+#travel .tk-provider strong,#travel .tk-title h3,#travel .tk-leg h4 {
+  font-weight:750; line-height:1.3; font-family:inherit; font-size:18px; color:#153d37; margin:0;
+}
+#travel :is(.tk-provider,.tk-leg,.tk-form) p,#travel [data-summary],#travel #ferryMessage {
+  color:#536765; margin:6px 0; font-size:13px; line-height:1.5;
+}
+#travel #ferryMessage:empty {display:none}
+#travel :is(.tk-actions,.tk-filters,.tk-quick,.tk-dates,.tk-title) {
+  display:flex; align-items:flex-end; flex-wrap:wrap; min-width:0; gap:10px; margin:12px 0;
+}
+#travel .tk-title {align-items:center; justify-content:space-between; margin-top:0}
+#travel .tk-ports {display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:10px; align-items:end}
+#travel :is(.tk-dates,.tk-ports,.tk-provider,.tk-filters) label {
+  display:grid; flex:1 1 130px; gap:5px; font-weight:650; font-size:13px; min-width:0; color:#284943;
+}
+#travel :is(.tk-provider,.tk-form,.tk-filters) :is(input:not([type=checkbox]),select) {
+  font:500 16px/1.3 system-ui,sans-serif; min-width:0; width:100%; max-width:100%;
+  min-height:46px; border:1px solid #c4d6d1; color:#143b34; background:white;
+  padding:10px 11px; border-radius:11px; box-sizing:border-box; text-align:left;
+}
+#travel #ferryTrip {width:auto}
+#travel :is(.tk-actions a,.tk-filters button,.tk-form button,.tk-leg button,.tk-provider button) {
+  display:inline-flex; justify-content:center; align-items:center; gap:6px; min-height:46px;
+  background:white; color:#164d43; border:1px solid #bdd9cf; border-radius:11px; padding:10px 15px;
+  font:650 14px/1.3 system-ui,sans-serif; text-align:center; text-decoration:none; cursor:pointer;
+  max-width:100%; white-space:normal; box-sizing:border-box;
+}
+#travel #asFerries button.tk-primary,#travel .tk-provider .tk-actions a:first-child,#travel #asFerries .tk-actions a:first-child,#travel #asFerries .tk-days button[aria-pressed=true] {
+  background:#164d43; color:white; border-color:#164d43;
+}
+#travel #asFerries #ferrySwap {font-size:20px; padding:6px 13px}
+#travel .tk-filters label.tk-check {display:flex; flex-direction:row; min-height:44px; align-items:center; flex:0 1 auto}
+#travel .tk-filters input[type=checkbox] {width:18px; height:18px; margin:0; accent-color:#164d43}
+#travel .tk-filters {background:#f5f8f7; border-radius:13px; padding:12px}
+#travel #asFerries .tk-quick {gap:7px}
+#travel #asFerries .tk-quick button {min-height:38px; font-size:13px; border-radius:20px; padding:8px 12px; background:#f7fbf9}
+#travel .tk-days {display:flex; overflow:auto; gap:5px; padding:4px 1px 9px; margin:10px 0}
+#travel #asFerries .tk-days button {flex:1 0 68px; padding:7px 5px; font-size:13px}
+#travel #asFerries button:disabled {opacity:.42; cursor:default}
+#travel .tk-times {color:#324c48; font-size:14px}
+#travel .tk-crossing {display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding:15px 0; border-top:1px solid #dbe8e4}
+#travel .tk-crossing strong {display:block; margin-bottom:6px}
+#travel :is(.tk-actions a,.tk-filters button,.tk-form button,.tk-leg button,.tk-provider button):hover:not(:disabled) {box-shadow:0 0 0 2px #72aea1}
+#travel :is(#asFerries,.tk-provider,.tk-filters) :focus-visible {outline:3px solid #cb8519; outline-offset:2px}
+#travel #ferryWidget iframe {border:none; width:100%; height:min(75vh,680px); background:white}
+#travel [hidden]:is(#asFerries *, .tk-filters *) {display:none!important}
+@media(min-width:761px){
+  #travel .rail-row.second {grid-template-columns:repeat(4,minmax(0,1fr))}
+  #travel .rail-row.second .rail-bike {grid-column:1/3}
+  #travel .rail-row.second .rail-go {grid-column:3/5}
+}
+@media(max-width:650px){
+  #travel :is(.tk-provider,.tk-form,.tk-leg) {padding:13px; margin:10px 0; border-radius:15px}
+  #travel .tk-ports {grid-template-columns:minmax(0,1fr) auto; gap:6px 10px}
+  #travel .tk-ports label {grid-column:1}
+  #travel .tk-ports label:last-of-type {grid-row:2}
+  #travel #asFerries #ferrySwap {grid-row:1/3; grid-column:2; align-self:center; transform:rotate(90deg); width:46px}
+  #travel .tk-dates button,#travel .tk-actions>a,#travel .tk-actions>button,#travel .tk-actions>span:not(:empty) {flex:1 1 100%}
+  #travel .tk-actions>span a {width:100%}
+  #travel #asFerries .tk-quick button {flex:1 1 135px}
+  #travel .tk-filters label {flex:1 1 115px}
+  #travel .tk-form .tk-title h3 {font-size:16px}
+  #travel .tk-form .tk-title select {font-size:15px}
+  #travel .tk-days {display:grid; grid-template-columns:repeat(4,1fr)}
+}

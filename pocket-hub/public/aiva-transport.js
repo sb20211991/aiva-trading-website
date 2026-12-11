@@ -163,7 +163,7 @@
       const d = await res.json().catch(() => ({}));
       if (mine !== seq) return;
       if (!res.ok) throw new Error(d.error || 'Journey planning is unavailable right now.');
-      render(d, a, b);
+      render(d, a, b, { date, at, when: qs.get('arriveBy') === '1' ? 'arrive' : 'depart' });
       status('');
     } catch (err) {
       if (mine === seq) {
@@ -211,8 +211,18 @@
       + `<span class="mini">${esc(l.from)} → ${esc(l.to)}${meta ? ` · ${meta}` : ''}</span></span></div>`;
   }
 
+  function sailingDay(leg) {
+    try {
+      if (leg.tzFrom && leg.departs) return new Intl.DateTimeFormat('sv-SE', {
+        timeZone: leg.tzFrom
+      }).format(new Date(leg.departs));
+    } catch { /* Keep the original request date for incomplete timetables. */ }
+    return ends.date;
+  }
+
   function card(it, links) {
     const first = it.legs[0] || {}, last = it.legs[it.legs.length - 1] || {};
+    const ferry = it.legs.find(leg => leg.kind === 'ferry');
     const rail = HANDOFF.find((m) => (it.modes || []).includes(m)) || null;
     const badges = [
       it.transfers === 0 ? 'Direct' : `${it.transfers} change${it.transfers > 1 ? 's' : ''}`,
@@ -226,7 +236,8 @@
       + `<span>${dur(it.minutes)}</span>${badges.map((b) => `<span class="as-plan-badge">${esc(b)}</span>`).join('')}</div>`
       + `<div class="mini" style="margin:2px 0 4px">${esc(modes)}${first.tzFrom && last.tzTo && first.tzFrom !== last.tzTo ? ` · local time at each stop (${esc(first.tzFrom.split('/').pop())} → ${esc(last.tzTo.split('/').pop())})` : ''}</div>`
       + '<details><summary>Journey details</summary>' + it.legs.map(leg).join('') + '</details>'
-      + (rail || books.length || dirs ? `<div class="as-plan-links">`
+      + (rail || ferry || books.length || dirs ? `<div class="as-plan-links">`
+        + `${ferry ? `<button type="button" class="as-btn" data-ticket-tab="ferries" data-port-day="${esc(sailingDay(ferry))}" data-port-from="${esc(ferry.from)}" data-port-to="${esc(ferry.to)}">Find ferry tickets</button>` : ''}`
         + `${rail ? `<button type="button" class="as-btn" data-aiva-rail="${rail}">${rail === 'train' ? '🚆' : '🚊'} Search in Aiva ${rail === 'train' ? 'Train' : 'Tram'}</button>` : ''}`
         + `${books.map((l) => `<a class="as-btn" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`).join('')}`
         + `${dirs ? `<a class="as-btn ghost" href="${esc(dirs.url)}" target="_blank" rel="noopener noreferrer">Walking &amp; station directions ↗</a>` : ''}</div>` : '')
@@ -249,8 +260,10 @@
     }
     const dateEl = document.getElementById('rail' + key + 'Date');
     const timeEl = document.getElementById('rail' + key + 'Time');
-    if (dateEl && $('asPlanDate') && $('asPlanDate').value) dateEl.value = $('asPlanDate').value;
-    if (timeEl && $('asPlanTime') && $('asPlanTime').value) timeEl.value = $('asPlanTime').value;
+    const whenEl = document.getElementById('rail' + key + 'When');
+    if (dateEl) dateEl.value = ends.date;
+    if (timeEl) timeEl.value = ends.at || '00:00';
+    if (whenEl) whenEl.value = ends.when;
     cardEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
     if (/^my location$/i.test(from)) {
       /* The origin is the device's position, not a name: let Aiva ${key} use the same location. */
@@ -295,9 +308,10 @@
     }
   });
 
-  function render(d, a, b) {
+  function render(d, a, b, timing) {
     const list = d.itineraries || [], links = d.links || {};
     ends = {
+      ...timing,
       from: a.name || a.label || '', to: b.name || b.label || '',
       fromPt: { lat: a.lat, lon: a.lon }, toPt: { lat: b.lat, lon: b.lon }
     };

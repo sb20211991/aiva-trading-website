@@ -2,7 +2,7 @@
    Two dedicated sections inside Aiva Search: station and address search, nearby station detection from the
    device's location, live train and tram journeys with real platforms, delays and cancellations, and an
    in-app checkout that only appears when an authorised rail distributor can quote a fare and take payment.
-   Everything stays inside Aiva: no external page, no new tab, no link out to a carrier's website.
+   Optional seller links are independent of the in-app checkout and never imply an order.
    Data: /api/rail/* (Transitous / MOTIS over open GTFS and GTFS-realtime feeds). Fares and tickets: the
    distributor connected through /api/rail/order, never invented here. */
 (() => {
@@ -180,6 +180,7 @@
       </div>
       <div class="rail-row second">
         <label class="rail-field">Date<input id="rail${key}Date" type="date" aria-label="Travel date"></label>
+        <label class="rail-field">Time preference<select id="rail${key}When"><option value="depart">Depart after</option><option value="arrive">Arrive by</option></select></label>
         <label class="rail-field">Time<input id="rail${key}Time" type="time" aria-label="Travel time"></label>
         <label class="rail-field">Travellers<select id="rail${key}Pax" aria-label="Travellers">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `<option value="${n}">${n}</option>`).join('')}</select></label>
         <label class="rail-bike"><input type="checkbox" id="rail${key}Bike"> 🚲 Travelling with a bike</label>
@@ -187,6 +188,7 @@
       </div>
       <div class="rail-suggest" id="rail${key}Suggest" role="listbox" aria-label="Matching stations and places" hidden></div>
     </form>
+    <div id="rail${key}Seller"></div>
     <div class="rail-nearby" id="rail${key}Nearby" hidden></div>
     <div class="rail-msg" id="rail${key}Msg" role="status" aria-live="polite" hidden></div>
     <div class="rail-results" id="rail${key}Results"><div class="rail-summary"><span>Search a route to see live ${noun} times.</span></div></div>
@@ -204,6 +206,23 @@
     const st = { mode, key, el, from: null, to: null, active: '', timer: null, seq: 0, data: null, selected: -1, busy: false };
     st.el.date.value = today();
     st.el.time.value = soon();
+    const seller = $('rail' + key + 'Seller');
+    const { railPanel, results } = window.AivaTickets;
+    function refresh(city = '') {
+      railPanel(seller, mode, el.from.value, el.to.value, [], city);
+    }
+    function changed(event) {
+      st.version++;
+      st.data = null;
+      st.selected = -1;
+      el.checkout.hidden = true;
+      el.results.replaceChildren();
+      const preserve = event && event.target !== el.from && event.target !== el.to;
+      refresh(preserve ? seller.querySelector('select')?.value : '');
+    }
+    st.version = 0;
+    refresh();
+    el.form.addEventListener('input', changed);
 
     const say = (text, kind) => {
       if (!text) { el.msg.hidden = true; el.msg.textContent = ''; return; }
@@ -251,6 +270,7 @@
       st[st.active] = s;
       (st.active === 'from' ? el.from : el.to).value = s.name;
       el.suggest.hidden = true;
+      changed();
       if (s.kind === 'station') {
         say(`${s.name} selected${s.country ? ' · ' + s.country : ''}.`, 'ok');
         if (st.active === 'from') board(s);
@@ -270,6 +290,7 @@
     body.querySelector('[data-rail-swap]').addEventListener('click', () => {
       const a = st.from, b = st.to, at = el.from.value, bt = el.to.value;
       st.from = b; st.to = a; el.from.value = bt; el.to.value = at;
+      changed();
       say('Starting point and destination swapped.');
     });
 
@@ -284,6 +305,7 @@
           if (!list.length) { say(`No ${noun} station was found within a few kilometres. Search by station name instead.`, 'err'); return; }
           st.from = list[0];
           el.from.value = list[0].name;
+          changed();
           el.nearby.hidden = false;
           el.nearby.innerHTML = list.map((s, i) => `<button type="button" data-rail-near="${i}">${SVG[mode]}${esc(s.name)}${s.distance != null ? ' · ' + dist(s.distance) : ''}</button>`).join('');
           st.near = list;
@@ -300,6 +322,7 @@
       if (!s) return;
       st.from = s;
       el.from.value = s.name;
+      changed();
       say(`${s.name} selected as your starting station.`, 'ok');
       board(s);
     });
@@ -321,7 +344,7 @@
       } catch { /* the board is an extra: its failure must not disturb the search */ }
     }
 
-    async function resolve(which) {
+    async function resolve(which, version) {
       const input = which === 'from' ? el.from : el.to;
       const chosen = st[which];
       if (chosen && input.value.trim() === chosen.name) return chosen;
@@ -330,6 +353,7 @@
       const d = await api(`/api/rail/stations?q=${encodeURIComponent(text)}&mode=${mode}&limit=6`);
       const best = (d.stations || [])[0] || (d.places || [])[0];
       if (!best) throw new Error(`Aiva could not find “${text}”. Try a station name, a town, a hotel or a full address.`);
+      if (version !== st.version) return;
       st[which] = best;
       input.value = best.name;
       return best;
@@ -340,11 +364,20 @@
       if (st.busy) return;
       clearTimeout(st.timer);
       el.suggest.hidden = true;
+      const version = ++st.version;
       st.busy = true;
+      el.checkout.hidden = true;
+      st.selected = -1;
+      st.data = null;
+      el.results.replaceChildren();
+      st.requested = [el.from.value, el.to.value];
+      st.city = seller.querySelector('select')?.value || '';
+      railPanel(seller, mode, ...st.requested, [], st.city);
       el.go.disabled = true;
       say('Finding live ' + noun + ' journeys…');
       try {
-        const [from, to] = await Promise.all([resolve('from'), resolve('to')]);
+        const [from, to] = await Promise.all([resolve('from', version), resolve('to', version)]);
+        if (version !== st.version) return;
         const date = el.date.value || today(), time = el.time.value || soon();
         const at = new Date(`${date}T${time}:00`);
         if (!Number.isFinite(at.getTime())) throw new Error('Choose a travel date and time.');
@@ -352,24 +385,29 @@
           from: `${from.lat},${from.lon}`, to: `${to.lat},${to.lon}`, mode,
           fromName: from.name, toName: to.name, pax: el.pax.value, time: at.toISOString()
         });
+        if ($('rail' + key + 'When').value === 'arrive') qs.set('arriveBy', '1');
         if (el.bike?.checked) qs.set('bike', '1');
         st.qs = qs;
         const d = await api('/api/rail/search?' + qs, 60000);
+        if (version !== st.version) return;
         st.data = d;
         render();
         say(el.bike?.checked ? 'Showing only journeys where every operator publishes that bikes are allowed. Space can be limited and some operators need a bike reservation: check with the operator before you travel.' : '');
       } catch (err) {
+        if (version !== st.version) return;
         el.results.innerHTML = `<div class="rail-summary"><span>${esc(err.message)}</span></div>`;
         say(err.message, 'err');
       } finally {
+        if (version !== st.version) say('');
         st.busy = false;
         el.go.disabled = false;
       }
     });
 
     function fareFor(it) {
+      if (it.cancelled || !st.data?.sales?.available) return null;
       const fare = (st.data?.sales?.fares || []).find((f) => f.itineraryId === it.id);
-      return fare && Number.isFinite(fare.amount) ? fare : null;
+      return fare && Number.isFinite(fare.amount) && fare.amount >= 0 && /^[A-Z]{3}$/.test(fare.currency) ? fare : null;
     }
 
     function legRow(l) {
@@ -398,15 +436,17 @@
           ${it.legs.filter((l) => l.kind !== 'walk' || l.minutes >= 2).map(legRow).join('')}
         </div>
         <div class="rail-side">
-          ${fare ? `<div class="rail-price">${money(fare.amount, fare.currency)}<small>${esc(fare.description || 'per traveller')}</small></div>` : '<div class="rail-nofare">Fares not available</div>'}
-          <button type="button" class="rail-select" data-rail-trip="${i}">${fare ? 'Continue' : 'Journey details'}</button>
+          ${fare ? `<div class="rail-price">${money(fare.amount, fare.currency)}<small>${esc(fare.description || 'per traveller')}</small></div>` : '<div class="rail-nofare">Check fare with seller</div>'}
+          <button type="button" class="rail-select" data-rail-trip="${i}" ${it.cancelled ? 'disabled' : ''}>${it.cancelled ? 'Cancelled' : fare?.payment?.sessionId ? 'Continue' : 'Ticket options'}</button>
         </div>
       </div>`;
     }
 
     function render() {
       const d = st.data, list = d.itineraries || [];
-      const sales = d.sales || {};
+      const version = st.version;
+      const currentMode = d.mode || mode;
+      railPanel(seller, currentMode, ...st.requested, list.flatMap(it => it.legs), st.city);
       const fromName = st.from?.name || d.stations?.from?.[0]?.name || 'your starting point';
       const toName = st.to?.name || d.stations?.to?.[0]?.name || 'your destination';
       setTag(list.some((i) => i.realtime) ? 'Live times' : 'Live timetables', false);
@@ -418,27 +458,35 @@
           altBtn.disabled = true; altBtn.textContent = `Finding ${alt} journeys…`;
           try {
             const q = new URLSearchParams(st.qs); q.set('mode', alt);
-            st.data = await api('/api/rail/search?' + q, 60000);
+            const data = await api('/api/rail/search?' + q, 60000);
+            if (version !== st.version) return;
+            st.data = data;
             render();
           } catch (err) { altBtn.disabled = false; altBtn.textContent = err.message; }
         };
         return;
       }
-      const fares = sales.fares || [];
-      const order = list.map((it, i) => [it, i]).sort((a, b) => {
-        const fa = fares.find((f) => f.itineraryId === a[0].id), fb = fares.find((f) => f.itineraryId === b[0].id);
-        if (fa && fb) return fa.amount - fb.amount;
-        return Date.parse(a[0].departs) - Date.parse(b[0].departs);
-      });
-      const cheapest = fares.length ? Math.min(...fares.map((f) => f.amount)) : null;
-      const cheapestCur = fares[0]?.currency;
-      const head = `<div class="rail-summary"><span><b>${esc(fromName)} → ${esc(toName)}</b> · ${esc(dayLabel(d.itineraries[0].departs))} · ${order.length} journey${order.length > 1 ? 's' : ''}</span>
-        <span>${cheapest != null ? `Cheapest ${money(cheapest, cheapestCur)} · ` : ''}${d.live ? 'live updates' : 'scheduled times'}</span></div>`;
-      const fareNote = sales.available
-        ? (sales.fareError ? `<div class="rail-note warn">Fares are temporarily unavailable from the distributor: ${esc(sales.fareError)} Live times below are unaffected.</div>` : '')
-        : `<div class="rail-note"><b>Ticket sales are not enabled in Aiva yet.</b> ${esc(sales.reason || 'An authorised rail distributor is required before Aiva can quote or sell tickets.')} Live times, platforms, changes and cancellations below are real, and nothing is estimated or reserved.</div>`;
-      el.results.innerHTML = head + fareNote + order.map(([it, i]) => tripHTML(it, i, cheapest != null && fares.find((f) => f.itineraryId === it.id)?.amount === cheapest)).join('')
-        + `<p class="mini rail-attrib">${esc(d.source || '')}</p>`;
+      el.results.innerHTML = `<div class="rail-summary"><span><b>${esc(fromName)} → ${esc(toName)}</b> · ${esc(dayLabel(list[0].departs))}</span>
+        <span>${d.live ? 'Live updates' : 'Scheduled times'}</span></div>
+        <div data-rail-list></div><p class="mini rail-attrib">${esc(d.source || '')}</p>`;
+      const rows = list.map((it, index) => ({
+        index, fare: fareFor(it), direct: it.transfers === 0, minutes: it.minutes,
+        time: Date.parse(it.departs), clock: it.legs[0]?.departure, operators: it.legs.map(l => l.operator)
+      }));
+      results(el.results.querySelector('[data-rail-list]'), rows, (i, low) => tripHTML(list[i], i, low));
+    }
+
+    function ticketOptions(it, fare) {
+      st.selected = -1;
+      el.checkout.hidden = false;
+      el.checkout.innerHTML = `<div class="rail-checkout-head">
+        <h4>Ticket options · ${esc(dayLabel(it.departs))}</h4>
+        <button type="button" class="rail-close" data-rail-close aria-label="Close ticket options">${SVG.close}</button></div>
+        <div class="rail-checkout-body">${it.legs.map(legRow).join('')}
+        ${fare ? `<p>${esc(money(fare.amount, fare.currency))} · ${esc(fare.description)} ${esc(fare.conditions)}</p>` : ''}
+        <div data-options></div></div>`;
+      railPanel(el.checkout.querySelector('[data-options]'), st.data.mode || mode, ...st.requested, it.legs, seller.querySelector('select')?.value);
+      el.checkout.scrollIntoView({ block: 'start' });
     }
 
     el.results.addEventListener('click', (e) => {
@@ -459,8 +507,9 @@
 
     function openCheckout(i) {
       const it = st.data?.itineraries?.[i];
-      if (!it) return;
+      if (!it || it.cancelled) return;
       const fare = fareFor(it);
+      if (!fare?.payment?.sessionId) return ticketOptions(it, fare);
       const ride = it.legs.filter((l) => l.kind !== 'walk');
       const sales = st.data.sales || {};
       const from = ride[0]?.from || st.from?.name || '';

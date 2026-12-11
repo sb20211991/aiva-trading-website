@@ -72,6 +72,7 @@ const SCRIPT = [
 let html = readFileSync(file, 'utf8');
 
 for (const [label, from, to] of [['route fields', ...MARKUP], ['desktop styles', ...DESKTOP_CSS], ['mobile styles', ...MOBILE_CSS], ['button wrapping', ...BUTTON_WRAP], ['iOS icon', ...HEAD_ICON], ['attribution', ...ATTRIB], ['planner script', ...SCRIPT]]) {
+  if (label === 'planner script' && html.includes('src="aiva-transport.js"')) continue;
   if (html.includes(to)) { console.log(`split-search-fields: ${label} already split`); continue; }
   const hits = html.split(from).length - 1;
   if (hits !== 1) throw new Error(`split-search-fields: expected exactly one ${label} match in public/index.html, found ${hits}`);
