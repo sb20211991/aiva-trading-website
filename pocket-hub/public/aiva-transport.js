@@ -213,6 +213,7 @@
 
   function card(it, links) {
     const first = it.legs[0] || {}, last = it.legs[it.legs.length - 1] || {};
+    const ferry = it.legs.find(leg => leg.kind === 'ferry');
     const rail = HANDOFF.find((m) => (it.modes || []).includes(m)) || null;
     const badges = [
       it.transfers === 0 ? 'Direct' : `${it.transfers} change${it.transfers > 1 ? 's' : ''}`,
@@ -226,7 +227,8 @@
       + `<span>${dur(it.minutes)}</span>${badges.map((b) => `<span class="as-plan-badge">${esc(b)}</span>`).join('')}</div>`
       + `<div class="mini" style="margin:2px 0 4px">${esc(modes)}${first.tzFrom && last.tzTo && first.tzFrom !== last.tzTo ? ` · local time at each stop (${esc(first.tzFrom.split('/').pop())} → ${esc(last.tzTo.split('/').pop())})` : ''}</div>`
       + '<details><summary>Journey details</summary>' + it.legs.map(leg).join('') + '</details>'
-      + (rail || books.length || dirs ? `<div class="as-plan-links">`
+      + (rail || ferry || books.length || dirs ? `<div class="as-plan-links">`
+        + `${ferry ? `<button type="button" class="as-btn" data-ticket-tab="ferries" data-port-from="${esc(ferry.from)}" data-port-to="${esc(ferry.to)}">Find ferry tickets</button>` : ''}`
         + `${rail ? `<button type="button" class="as-btn" data-aiva-rail="${rail}">${rail === 'train' ? '🚆' : '🚊'} Search in Aiva ${rail === 'train' ? 'Train' : 'Tram'}</button>` : ''}`
         + `${books.map((l) => `<a class="as-btn" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`).join('')}`
         + `${dirs ? `<a class="as-btn ghost" href="${esc(dirs.url)}" target="_blank" rel="noopener noreferrer">Walking &amp; station directions ↗</a>` : ''}</div>` : '')

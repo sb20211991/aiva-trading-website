@@ -310,7 +310,7 @@ export function localClock(iso, loc) {
   try { if (loc?.timeZone) return new Intl.DateTimeFormat('en-GB', { timeZone: loc.timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date(iso)); } catch { /* fall through */ }
   return loc?.time?.text || String(iso).slice(11, 16);
 }
-export async function googleRoutes(from, to, mode, env, fetcher = fetch, departure) {
+export async function googleRoutes(from, to, mode, env, fetcher = fetch, departure, includeDates = false) {
   const body = { origin: { location: { latLng: { latitude: from.lat, longitude: from.lon } } }, destination: { location: { latLng: { latitude: to.lat, longitude: to.lon } } }, travelMode: mode, languageCode: 'en-GB', units: 'METRIC' };
   if (mode === 'TRANSIT') { body.computeAlternativeRoutes = true; if (departure) body.departureTime = departure; }
   if (mode === 'DRIVE') body.routingPreference = 'TRAFFIC_AWARE';
@@ -321,7 +321,9 @@ export async function googleRoutes(from, to, mode, env, fetcher = fetch, departu
     fare: r.travelAdvisory?.transitFare ? { amount: Number(r.travelAdvisory.transitFare.units || 0) + (r.travelAdvisory.transitFare.nanos || 0) / 1e9, currency: r.travelAdvisory.transitFare.currencyCode } : null,
     steps: (r.legs?.[0]?.steps || []).filter((s) => s.travelMode === 'TRANSIT' && s.transitDetails).map((s) => {
       const t = s.transitDetails, line = t.transitLine || {};
-      return { kind: VEHICLE[line.vehicle?.type] || 'transit', line: line.nameShort || line.name || '', operator: line.agencies?.[0]?.name || '', headsign: t.headsign || '',
+      return { ...(includeDates ? { start: t.stopDetails?.departureTime, end: t.stopDetails?.arrivalTime,
+          zone: t.localizedValues?.departureTime?.timeZone, endZone: t.localizedValues?.arrivalTime?.timeZone } : {}),
+        kind: VEHICLE[line.vehicle?.type] || 'transit', line: line.nameShort || line.name || '', operator: line.agencies?.[0]?.name || '', headsign: t.headsign || '',
         from: t.stopDetails?.departureStop?.name || '', to: t.stopDetails?.arrivalStop?.name || '', departs: localClock(t.stopDetails?.departureTime, t.localizedValues?.departureTime), arrives: localClock(t.stopDetails?.arrivalTime, t.localizedValues?.arrivalTime), stops: t.stopCount || 0 };
     })
   }));

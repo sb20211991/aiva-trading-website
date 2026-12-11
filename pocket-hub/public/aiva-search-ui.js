@@ -2,7 +2,7 @@
    Before this, the travel page opened five search forms at once (flights, journey planner, Aiva Train, Aiva Tram,
    Car Rental) and two extra tab bars repeated the Flights/Hotels switch and the airport-transfer modes.
    This script, loaded last, replaces those with one category bar and shows only the chosen category:
-     Flights · Hotels · Trains · Trams · Car rental · Journeys (planner: train, coach, metro, tram, ferry, walk) · SOS
+     Flights · Hotels · Ferries · Trains · Trams · Car rental · Journeys (planner: train, coach, metro, tram, ferry, walk) · SOS
    It renders, prices and books nothing. The original tab elements stay in the page (hidden) and are still used to
    switch the existing views, so all search, booking and payment code paths are unchanged:
      - airport transfers (taxi, car, train, metro, tram, bus, walk, ride) stay in the transfer card after a flight search;
@@ -41,8 +41,9 @@
   #asHotelFilters input[type="number"]{width:6em;min-height:38px;border:1px solid #dcd8e5;border-radius:8px;padding:6px;color:inherit;background:#fff}
   #travel .asu-filters{padding:0 14px 6px}
   #travel[data-asu] #asKind,#travel[data-asu] #asTabs{display:none!important}
-  #travel[data-asu]:not([data-asu="flights"]):not([data-asu="hotels"]):not([data-asu="ferries"]) :is(#asTripType,#asForm,#asMulti,.asu-more,#asStatus){display:none!important}
-  #travel[data-asu="ferries"] :is(#asOpts,.asu-more,#asPax,#asTripType,#asFlightFilters,#asFlexDays,#asGrid [data-as]:not([data-as="flights"])){display:none!important}
+  #travel[data-asu]:not([data-asu="flights"]):not([data-asu="hotels"]) :is(#asTripType,#asForm,#asMulti,.asu-more,#asStatus){display:none!important}
+  #travel:not([data-asu="ferries"]) #asFerries{display:none!important}
+  #travel:is([data-asu="ferries"],[data-asu="trains"],[data-asu="trams"]) :is(#asGrid,#asFReview,#asReview,#esTravelCard,#awDest){display:none!important}
   #travel:is([data-asu="trains"],[data-asu="trams"],[data-asu="car"]) #asGrid{display:none!important}
   #travel[data-asu]:not([data-asu="trains"]) #asRailTrain,#travel[data-asu]:not([data-asu="trams"]) #asRailTram,
   #travel[data-asu]:not([data-asu="car"]) #asCar{display:none!important}
@@ -72,8 +73,7 @@
     if (!IDS.includes(cat)) cat = 'flights';
     current = cat;
     section.dataset.asu = cat;
-    if (cat === 'ferries') { setKind(cat); tab('flights')?.click(); }
-    else if (cat === 'flights' || cat === 'hotels') { setKind(cat); tab(cat)?.click(); }
+    if (cat === 'flights' || cat === 'hotels') { setKind(cat); tab(cat)?.click(); }
     else if (cat === 'journeys' || cat === 'road') tab('transport')?.click();
     else if (cat === 'sos') tab('sos')?.click();
     for (const b of section.querySelectorAll('.asu-bar [role="tab"]')) {
@@ -83,12 +83,19 @@
       if (on && focus) b.focus();
     }
     section.dispatchEvent(new CustomEvent('aiva-category', { detail: cat }));
+    if (save && new URLSearchParams(location.search).has('tickets')) {
+      const url = new URL(location.href);
+      if (['trains', 'trams', 'ferries'].includes(cat)) url.searchParams.set('tickets', cat);
+      else url.searchParams.delete('tickets');
+      history.replaceState(history.state, '', url);
+    }
     if (save) { try { localStorage.setItem(KEY, cat); } catch { /* storage unavailable */ } }
   }
 
   /* Which category owns an element, or '' when it is shared or outside Aiva Search. */
   function owner(el) {
     if (!el || !section || !section.contains(el)) return '';
+    if (el.closest('#asFerries')) return 'ferries';
     if (el.closest('#asRailTrain')) return 'trains';
     if (el.closest('#asRailTram')) return 'trams';
     if (el.closest('#asCar')) return 'car';
@@ -97,7 +104,7 @@
     const as = card.dataset.as;
     if (as === 'sos') return 'sos';
     if (as === 'hotels') return 'hotels';
-    if (as === 'flights') return current === 'ferries' ? 'ferries' : 'flights';
+    if (as === 'flights') return 'flights';
     if (as === 'transport' || as === 'maps') return current === 'road' ? 'road' : 'journeys';
     if (as === 'transfers') return current === 'flights' ? '' : 'flights';
     if (as === 'trip') return current === 'flights' || current === 'hotels' ? '' : kind();
@@ -158,7 +165,24 @@
       return native.apply(this, args);
     };
 
-    let cat = '';
+    document.addEventListener('click', e => {
+      if (e.target.closest('[data-travel-start="flights"]')) apply('flights');
+    });
+    const ticketTabs = ['ferries', 'trains', 'trams'];
+    section.addEventListener('click', e => {
+      const ticket = e.target.closest('[data-ticket-tab]')?.dataset.ticketTab;
+      if (!ticketTabs.includes(ticket)) return;
+      const ports = e.target.closest('[data-port-from]')?.dataset;
+      if (ticket === 'ferries' && ports) {
+        $('asFerries')?.dispatchEvent(new CustomEvent('aiva-sailing', {
+          detail: { from: ports.portFrom, to: ports.portTo, day: $('asPlanDate')?.value }
+        }));
+      }
+      apply(ticket, { focus: true });
+      bar.scrollIntoView({ block: 'start' });
+    });
+    const requested = new URLSearchParams(location.search).get('tickets');
+    let cat = ticketTabs.includes(requested) ? requested : '';
     if (location.hash === '#car') cat = 'car';
     else if (new URLSearchParams(location.search).get('aivaMap')) cat = 'journeys';
     else if (($('asReview') && !$('asReview').hidden) || ($('asFReview') && !$('asFReview').hidden)) cat = kind();

@@ -61,3 +61,51 @@ assert.deepEqual(salesStatus({}).requiredData, FERRY_REQUIRED_DATA);
   assert.deepEqual(await ferryCrossings({ lat: 1, lon: 1 }, { lat: 2, lon: 2 }, none), []);
 }
 console.log('FERRY SALES GATE CHECKS PASSED');
+
+// Affiliate links are public destinations only. The reservation gateway remains private.
+{
+  const { onRequestGet } = await import('../functions/api/travel/ferry-options.js');
+  const options = (url, widget) => onRequestGet({ env: {
+    DIRECT_FERRIES_AFFILIATE_URL: url, DIRECT_FERRIES_WIDGET_URL: widget, FERRY_SALES_GATEWAY_KEY: 'private'
+  } }).json();
+  assert.deepEqual(await options(), { affiliate: '', widget: '' });
+  const landing = 'https://www.directferries.co.uk/?ref=example', frame = 'https://www.directferries.com/widget?site=example';
+  assert.deepEqual(await options(landing, frame), { affiliate: landing, widget: frame });
+  for (const invalid of ['https://notdirectferries.com/', 'https://directferries.com.example.com/', 'javascript:alert(1)',
+    'https://name:pw@directferries.com/', 'https://ww2.directferries.com/secure/affiliate/login.aspx',
+    'https://directferries.com/?resetToken=private', 'https://directferries.com/?email=me%40example.org', 'http://directferries.co.uk/']) {
+    assert.deepEqual(await options(invalid, invalid), { affiliate: '', widget: '' });
+  }
+}
+
+// Day and cancellation filtering use the port clock, including crossings at midnight.
+// A mixed bus + ferry price must not become a ferry fare.
+{
+  const { onRequestGet } = await import('../functions/api/travel/sailings.js');
+  const day = new Date(Date.now() + 7 * 864e5).toISOString().slice(0, 10);
+  const midnight = Date.parse(day + 'T00:00:00Z');
+  const at = hours => new Date(midnight + hours * 36e5).toISOString();
+  const it = (n, cancelled = false) => ({
+    startTime: at(n), endTime: at(n + 2), duration: 7200,
+    legs: [{ mode: 'FERRY', duration: 7200, agencyName: 'Test operator', cancelled,
+      from: { name: 'Tokyo', departure: at(n), tz: 'Asia/Tokyo' }, to: { name: 'Port', arrival: at(n + 2), tz: 'Asia/Tokyo' } }]
+  });
+  const step = (type, n) => ({ travelMode: 'TRANSIT', transitDetails: {
+    transitLine: { vehicle: { type }, agencies: [{ name: 'Local ferry' }] },
+    localizedValues: { departureTime: { timeZone: 'Asia/Tokyo' }, arrivalTime: { timeZone: 'Asia/Tokyo' } },
+    stopDetails: { departureStop: { name: 'A' }, arrivalStop: { name: 'B' }, departureTime: at(n), arrivalTime: at(n + 1) }
+  } });
+  const route = steps => ({ duration: '3600s', legs: [{ steps }], travelAdvisory: { transitFare: { currencyCode: 'JPY', units: '600' } } });
+  const mock = async url => String(url).includes('transitous')
+    ? Response.json({ itineraries: [it(-8), it(-8), it(15), it(-10), it(3, true)] })
+    : Response.json({ routes: [route([step('FERRY', 2)]), route([step('BUS', 7), step('FERRY', 8)])] });
+  const request = new Request('https://app.aivatrading.uk/api/travel/sailings?from=35,139&to=36,140&tz=Asia%2FTokyo&day=' + day);
+  const data = await (await onRequestGet({ request, env: { GOOGLE_MAPS_API_KEY: 'test' } }, mock)).json();
+  assert.equal(data.routes.length, 2);
+  assert.equal(data.routes[0].steps[0].departs, '01:00');
+  assert.equal(data.routes[0].fare, null);
+  assert.deepEqual(data.routes[1].fare, { currency: 'JPY', amount: 600 });
+  assert.equal((await onRequestGet({ request: new Request(request.url.replace(day, '2030-02-30')) }, mock)).status, 400);
+  assert.equal((await onRequestGet({ request }, async () => Response.json({ error: 'down' }))).status, 503);
+}
+console.log('FERRY PARTNER AND SAILING TESTS PASSED');
