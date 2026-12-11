@@ -26,6 +26,49 @@ const walk = (from, to) => ({ mode: 'WALK', duration: 300, distance: 240, startT
   from: { name: from, tz: 'Europe/London', departure: '2026-12-02T08:00:00Z' }, to: { name: to, tz: 'Europe/London', arrival: '2026-12-02T08:05:00Z' } });
 const itin = (id, mode) => ({ id, duration: 7500, startTime: '2026-12-02T08:00:00Z', endTime: '2026-12-02T10:05:00Z', transfers: 0, legs: [walk('START', 'London St. Pancras Int.'), leg(mode), walk('Paris Nord', 'END')] });
 
+// Multilingual city search, non-destructive spelling suggestions and explicit stations.
+{
+  const { trainPlaces, trainPoint } = await import('../public/aiva-rail-places.js');
+  const exact = q => trainPlaces(q).exact;
+  for (const q of ['Paris', 'PARÍS', 'París, Francia', 'Parigi', 'Parijs', 'Paryż', 'باريس', 'پاریس', '巴黎', 'パリ']) {
+    assert.equal(exact(q).name, 'Paris', q);
+    assert.equal(exact(q).country, 'FR');
+    assert.equal(trainPlaces(q).local[0].kind, 'city');
+  }
+  for (const q of ['London', 'Londres', 'Londres, Reino Unido', 'Londra', 'لندن', 'لەندەن', '伦敦']) {
+    assert.equal(exact(q).name, 'London', q);
+    assert.equal(exact(q).country, 'GB');
+  }
+  assert.equal(exact('Munchen').name, 'Munich');
+  assert.equal(exact('Bruxelles').name, 'Brussels');
+  assert.equal(exact('Roma').name, 'Rome');
+  for (const [q, name] of [['Pairs', 'Paris'], ['Pariss', 'Paris'], ['Londn', 'London'], ['Manchestr', 'Manchester']]) {
+    assert.ok(!exact(q));
+    assert.ok(trainPlaces(q).local.some(s => s.correction && s.name === name), q);
+  }
+  for (const q of ['Paris, Texas', 'London, Ontario', 'Hilton London Metropole']) {
+    assert.ok(!exact(q));
+    assert.equal(trainPlaces(q).query, q);
+  }
+  const london = exact('Londres'), paris = exact('París'), station = exact('Gare de Lyon');
+  assert.equal(trainPoint(london, paris).name, 'London St Pancras International');
+  assert.equal(trainPoint(paris, london).name, 'Paris Gare du Nord');
+  assert.equal(trainPoint(paris, exact('Lyon')).name, 'Paris Gare de Lyon');
+  assert.equal(trainPoint(station, london), station);
+  assert.equal(exact('Londres St Pancras').name, 'London St Pancras International');
+  assert.equal(trainPoint(london, exact('Roma')), london);
+  const { findStations } = await import('../functions/_lib/rail.js');
+  const stops = await findStations({ q: 'Londres', mode: 'train', fetcher: u => {
+    assert.equal(new URL(u).searchParams.get('text'), 'London');
+    return reply([STOP_A, { ...STOP_A, name: 'London', country: 'CA' }])();
+  } });
+  assert.deepEqual(stops.map(s => s.name), [STOP_A.name]);
+  const unicode = await findStations({ q: 'النجف', mode: 'train', fetcher: reply([
+    { ...STOP_A, name: 'النجف الجديدة' }, { ...STOP_A, name: 'النجف', modes: ['RAIL'] }
+  ]) });
+  assert.equal(unicode[0].name, 'النجف');
+}
+
 // ---- Stations: names, address fallback, nearby detection and the train/tram filter.
 {
   const { onRequestGet: stations } = await import('../functions/api/rail/stations.js');
