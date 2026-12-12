@@ -82,7 +82,7 @@ The road graph covers:
 
 ### Cloudflare R2 publishing
 
-The Pages app uses the `MAP_PACKS` bucket binding. The S3 credentials belong only in the GitHub Actions publisher. In the repository's **Settings → Secrets and variables → Actions**, set `MAP_PACKS_BUCKET` under **Variables**, and enter the replacement Access Key ID and Secret Access Key under **Secrets** as `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`. The workflow also uses the existing `CLOUDFLARE_ACCOUNT_ID` secret. Use a Cloudflare R2 token scoped to Object Read & Write on the maps bucket. Production DNS does not need to be changed. Preview deployments ship the Essex test pack independently of the production bucket.
+The Pages app uses the `MAP_PACKS` bucket binding. The S3 credentials belong only in the GitHub Actions publisher. In the repository's **Settings → Secrets and variables → Actions**, set `MAP_PACKS_BUCKET` under **Variables** (the workflows also accept `MAP_PACK_BUCKET` as a fallback when `MAP_PACKS_BUCKET` is not set), and enter the replacement Access Key ID and Secret Access Key under **Secrets** as `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`. The workflow also uses the existing `CLOUDFLARE_ACCOUNT_ID` secret. Use a Cloudflare R2 token scoped to Object Read & Write on the maps bucket. Production DNS does not need to be changed. Preview deployments ship the Essex test pack independently of the production bucket.
 
 Once the workflow is on the default branch, start with a small supported region and check its entry and a byte-range download against the catalogue's SHA-256. Retire the previous token after a successful verification and after checking for other consumers. The publisher retains old, versioned components for downloads that started using an older catalogue.
 
