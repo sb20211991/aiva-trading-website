@@ -213,6 +213,84 @@ const itin = (id, mode) => ({ id, duration: 7500, startTime: '2026-12-02T08:00:0
   assert.deepEqual(bad, []);
 }
 
+// ---- Refunds: only from the buying device (refund token) with the ticket email, and only after the
+//      traveller has seen the distributor's quote. Nothing is cancelled or invented without a distributor.
+{
+  const { onRequestPost: order } = await import('../functions/api/rail/order.js');
+  const { refundToken, shapeRefundQuote, shapeRefund, sameToken } = await import('../functions/_lib/ticket-refunds.js');
+  const req = (body, origin = 'https://app.aivatrading.uk') => new Request(url('/api/rail/order'), { method: 'POST', body: JSON.stringify(body), headers: { Origin: origin, 'content-type': 'application/json' } });
+  const env = { RAIL_SALES_GATEWAY_URL: 'https://rail.example', RAIL_SALES_GATEWAY_KEY: 'k' };
+
+  // The order reply carries the refund token, signed over the order reference with the gateway secret.
+  const issued = await (await order({ request: req({ action: 'order', quoteId: 'q1', paymentToken: 'tok', passengers: [{ firstName: 'Ada', lastName: 'Lovelace', email: 'ada@example.com' }] }), env },
+    reply({ orderId: 'ord_1', status: 'CONFIRMED', ticket: { barcode: 'BC' } }))).json();
+  const token = await refundToken('rail', 'ord_1', 'k');
+  assert.equal(issued.refundToken, token); assert.equal(token.length, 64);
+  assert.notEqual(token, await refundToken('rail', 'ord_2', 'k'));
+  assert.notEqual(token, await refundToken('rail', 'ord_1', 'another key'));
+  assert.equal(sameToken(token, token), true); assert.equal(sameToken(token.slice(1) + '0', token), false); assert.equal(sameToken(undefined, token), false);
+
+  const ask = (action, extra = {}) => req({ action, orderId: 'ord_1', email: 'ada@example.com', token, ...extra });
+  let r = await order({ request: ask('refundQuote'), env: {} });
+  assert.equal(r.status, 503); assert.match((await r.json()).error, /Nothing was changed/);
+
+  // Another device, another order, a bad email or a foreign page: refused before the distributor is called.
+  let calls = 0;
+  const never = async () => { calls++; return new Response('{}'); };
+  assert.equal((await order({ request: ask('refundQuote', { token: 'forged' }), env }, never)).status, 403);
+  assert.equal((await order({ request: ask('refundQuote', { token: undefined }), env }, never)).status, 403);
+  assert.equal((await order({ request: ask('refund', { orderId: 'ord_2', quoteId: 'rq_1' }), env }, never)).status, 403, 'a token opens only its own order');
+  assert.equal((await order({ request: ask('refundQuote', { email: 'not-an-email' }), env }, never)).status, 400);
+  assert.equal((await order({ request: ask('refundQuote', { orderId: '' }), env }, never)).status, 400);
+  assert.equal((await order({ request: req({ action: 'refundQuote', orderId: 'ord_1', email: 'ada@example.com', token }, 'https://evil.example'), env }, never)).status, 403);
+  assert.equal((await order({ request: ask('refund'), env }, never)).status, 400, 'a refund needs the accepted quote');
+  assert.equal(calls, 0);
+
+  let sent = [];
+  const gateway = (...replies) => async (u, init) => {
+    sent.push({ url: String(u), body: JSON.parse(init.body), key: init.headers['X-API-Key'] });
+    const [b, s = 200] = replies.shift();
+    return new Response(JSON.stringify(b), { status: s });
+  };
+  // Quote: the distributor's figures, asked with the email on the ticket. Nothing is cancelled.
+  r = await order({ request: ask('refundQuote'), env }, gateway([{ refundable: true, amount: 76.5, fee: 10, currency: 'gbp', quoteId: 'rq_1', conditions: 'Refundable until departure.', expires: '2026-12-02T08:00:00Z' }]));
+  let d = await r.json();
+  assert.equal(r.status, 200);
+  assert.equal(sent[0].url, 'https://rail.example/orders/ord_1/refund-quote'); assert.deepEqual(sent[0].body, { email: 'ada@example.com' }); assert.equal(sent[0].key, 'k');
+  assert.deepEqual([d.refundable, d.amount, d.fee, d.currency, d.quoteId, d.orderId], [true, 76.5, 10, 'GBP', 'rq_1', 'ord_1']);
+
+  // A "refundable" reply without the amount, the currency or the quote is never shown as money back.
+  assert.equal(shapeRefundQuote({ refundable: true, amount: 10, currency: 'GBP' }).refundable, false);
+  assert.equal(shapeRefundQuote({ refundable: true, currency: 'GBP', quoteId: 'x' }).unconfirmed, true);
+  assert.equal(shapeRefundQuote({ refundable: true, amount: -5, currency: 'GBP', quoteId: 'x' }).refundable, false);
+  assert.deepEqual([shapeRefundQuote({ refundable: false, amount: 50, currency: 'GBP', quoteId: 'x' }).amount, shapeRefundQuote({}).unconfirmed], [null, false]);
+
+  // Refund: sent with the accepted quote; the distributor's outcome is passed through as it is.
+  sent = [];
+  r = await order({ request: ask('refund', { quoteId: 'rq_1' }), env }, gateway([{ status: 'refunded', amount: 76.5, currency: 'GBP', reference: 'RF-9', destination: 'original_payment' }]));
+  d = await r.json();
+  assert.equal(sent[0].url, 'https://rail.example/orders/ord_1/refunds'); assert.deepEqual(sent[0].body, { email: 'ada@example.com', quoteId: 'rq_1' });
+  assert.deepEqual([d.status, d.amount, d.currency, d.reference, d.destination], ['REFUNDED', 76.5, 'GBP', 'RF-9', 'original_payment']);
+  assert.equal(shapeRefund({ status: 'pending' }).status, 'REFUND_PENDING');
+  assert.equal(shapeRefund({ status: 'DECLINED', reason: 'Ticket already used' }).reason, 'Ticket already used');
+  assert.equal(shapeRefund({ status: 'DECLINED' }).status, 'REJECTED');
+  assert.equal(shapeRefund({}).status, 'UNKNOWN');
+  r = await order({ request: ask('refund', { quoteId: 'rq_1' }), env }, gateway([{ error: { message: 'Refund quote expired' } }, 409]));
+  assert.equal(r.status, 409); assert.match((await r.json()).error, /Refund quote expired/);
+  assert.equal((await order({ request: ask('refundQuote'), env }, gateway([{ error: 'down' }, 502]))).status, 503);
+  // An order reference with special characters still reaches its own order, encoded.
+  const odd = 'AB/12 ?x', oddToken = await refundToken('rail', odd, 'k');
+  sent = [];
+  await order({ request: ask('refundQuote', { orderId: odd, token: oddToken }), env }, gateway([{ refundable: false }]));
+  assert.equal(sent[0].url, 'https://rail.example/orders/AB%2F12%20%3Fx/refund-quote');
+
+  // The app asks for the quote first, cancels only on confirmation, and offers seller refund steps.
+  const app = readFileSync(pub('aiva-rail.js'), 'utf8');
+  assert.match(app, /action: 'refundQuote'/); assert.match(app, /action: 'refund',/);
+  assert.match(app, /data-rail-refund-confirm/); assert.match(app, /Cancel or refund a \$\{noun\} ticket/);
+  assert.match(app, /email: mail/);
+}
+
 // ---- The sections ship in the app shell, with no external link anywhere in the booking journey.
 {
   const q = String.fromCharCode(34);
