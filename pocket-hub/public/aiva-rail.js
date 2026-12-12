@@ -147,22 +147,12 @@
   .rail-ticket small{display:block;color:#64708a;font-size:11.5px;margin-top:2px;line-height:1.4}
   .rail-ticket .pnr{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:800;letter-spacing:.06em;color:#1c2554}
   .rail-attrib{margin:14px 0 0;padding-top:10px;border-top:1px solid #eef1f7;color:#6b7791;line-height:1.5}
-  .rail-refund-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-  .rail-refund-btn,.rail-refund-keep,.rail-refund-confirm{border:1px solid #c9d3e6;background:#fff;color:#1c3260;border-radius:10px;padding:9px 13px;font:inherit;font-weight:800;font-size:12.5px;cursor:pointer;min-height:42px}
-  .rail-refund-confirm{border-color:#aa3246;background:#aa3246;color:#fff}
-  .rail-refund-row button:disabled{opacity:.55;cursor:default}
-  .rail-refund .rail-note{margin:8px 0 0}
-  .rail-refund-state{margin:6px 0 0;font-size:12px;font-weight:700;line-height:1.45;color:#5b6884}
-  .rail-refund-state.ok{color:#0f6b52}
-  .rail-refund-state.warn{color:#8a5a12}
-  .rail-refund-state a,.rail-refund a{color:inherit}
   @media(max-width:760px){.rail-row,.rail-row.second{grid-template-columns:1fr}.rail-swap{justify-self:start;width:100%}.rail-trip{grid-template-columns:1fr}.rail-side{flex-direction:row;align-items:center;justify-content:space-between;width:100%}.rail-nofare{text-align:left;max-width:none}
     .rail-pax{grid-template-columns:1fr;gap:10px}.rail-pax input{font-size:16px;padding:12px 13px;min-height:48px}
     .rail-checkout{margin:12px 0;border-radius:16px}.rail-checkout-head{padding:12px}.rail-close{width:40px;height:40px}
     .rail-checkout-body{padding:12px 12px 0}.rail-trip-summary{padding:11px 12px}
     .rail-paybar{padding:11px 12px calc(11px + env(safe-area-inset-bottom));box-shadow:0 -6px 18px #16213c0f}
-    .rail-total{font-size:19px}.rail-pay{min-height:52px;font-size:16px}
-    .rail-refund-row button{flex:1 1 100%;min-height:46px}}`;
+    .rail-total{font-size:19px}.rail-pay{min-height:52px;font-size:16px}}`;
 
   function style() {
     if (document.getElementById('aivaRailStyles')) return;
