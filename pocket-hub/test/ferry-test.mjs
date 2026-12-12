@@ -141,4 +141,15 @@ console.log('FERRY SALES GATE CHECKS PASSED');
   assert.equal(later.routes.length, 1);
   assert.equal(later.routes[0].steps[0].departs, '00:30');
 }
+// The ferry section always shows how to cancel and get a refund: Direct Ferries took the payment, so the card
+// opens Direct Ferries' own Manage booking. Aiva never claims to refund a booking it did not take payment for.
+{
+  const { readFileSync } = await import('node:fs');
+  const js = readFileSync(new URL('../public/aiva-ferries.js', import.meta.url), 'utf8');
+  assert.match(js, /id="ferryRefund"/);
+  assert.match(js, />Request a refund</);
+  assert.ok(js.includes("link(base + 'myaccount.htm', 'Manage booking & refund')"));
+  assert.match(js, /starts with DFP/);
+  assert.ok(!/fetch\([^)]*refund/i.test(js), 'the ferry refund card calls no API');
+}
 console.log('FERRY PARTNER AND SAILING TESTS PASSED');
