@@ -3,13 +3,15 @@
    Currencies: live mid-market rates from Coinbase's public exchange-rate feed (refreshed every few minutes) for every
    world currency it publishes; then Frankfurter (European Central Bank daily reference rates); then the open.er-api.com
    daily feed (160+ currencies, including IQD, AED, SAR) for anything else. Each rate is labelled with its source.
-   Crypto: CoinGecko market list (top coins by market cap), then CoinGecko simple prices, then Coinbase spot for BTC/ETH.
+   Crypto: CoinGecko (server-side key, plan auto-detected, rate-limit aware; see coingecko.js) for prices, 24h change,
+   charts and search, in every currency; Coinbase's public feeds only if CoinGecko is unavailable.
    Indicative only: no currency exchange, transfer or crypto purchase happens here. */
 import { json, fetchJSON, cached } from './emergency.js';
+import { cg, cachedStale, CG_STATE, newCgState, cgPlan, CG_FIAT_FALLBACK } from './coingecko.js';
 
 export const FRANKFURTER = 'https://api.frankfurter.dev/v1';
 export const ER_API = 'https://open.er-api.com/v6/latest';
-export const COINGECKO = 'https://api.coingecko.com/api/v3';
+export { CG_DEMO as COINGECKO } from './coingecko.js';
 export const COINBASE = 'https://api.coinbase.com/v2';
 
 /* English names for every ISO 4217 code, from the runtime's own Intl data; the curated list above wins. */
@@ -158,40 +160,84 @@ export async function fxHandler(request, fetcher = fetch, useCache = true) {
   }
 }
 
-/* Crypto prices in the chosen fiat currency. CoinGecko first; Coinbase spot for BTC and ETH if CoinGecko fails. */
-export async function cryptoPrices(vs, fetcher = fetch, limit = 50, key = '') {
-  const v = vs.toLowerCase(), cg = key ? { headers: { 'x-cg-demo-api-key': key } } : {};
+/* ---------- Cryptocurrency (CoinGecko through the edge; the key never leaves the server) ----------
+   Coins are priced natively in every currency CoinGecko quotes (GBP, USD, EUR and about 45 more). For any other
+   world currency (IQD, for example) the CoinGecko US-dollar price is converted at the live USD rate from ratesFor,
+   and the reply says so in `converted`. If CoinGecko is rate limited or down, the last good reply is served marked
+   `stale`; with nothing cached, Coinbase's public feeds price the main coins (no 24h change, and none is shown). */
+const envOf = (k) => (typeof k === 'string' ? { COINGECKO_API_KEY: k } : k || {});
+const stateFor = (useCache) => (useCache ? CG_STATE : newCgState());
+const freshSecs = (env) => Math.min(600, Math.max(30, Number(env.COINGECKO_CACHE_SECONDS) || 60));
+const num = (v) => (Number.isFinite(v) ? v : null);
+
+export function mapMarket(c) {
+  return {
+    id: String(c.id).slice(0, 60), symbol: String(c.symbol).toUpperCase().slice(0, 12), name: String(c.name || c.symbol).slice(0, 60),
+    price: c.current_price, change24h: num(c.price_change_percentage_24h_in_currency) ?? num(c.price_change_percentage_24h),
+    marketCap: finite(c.market_cap) ? c.market_cap : null, rank: Number.isFinite(c.market_cap_rank) ? c.market_cap_rank : null,
+    change1h: num(c.price_change_percentage_1h_in_currency), change7d: num(c.price_change_percentage_7d_in_currency),
+    high24h: finite(c.high_24h) ? c.high_24h : null, low24h: finite(c.low_24h) ? c.low_24h : null, volume: finite(c.total_volume) ? c.total_volume : null,
+    image: /^https:\/\/(coin-images|assets)\.coingecko\.com\//.test(c.image || '') ? c.image : null,
+    updated: c.last_updated || null
+  };
+}
+const MONEY_FIELDS = ['price', 'marketCap', 'high24h', 'low24h', 'volume'];
+const convertCoin = (c, rate) => { const o = { ...c }; for (const f of MONEY_FIELDS) if (finite(o[f])) o[f] = o[f] * rate; return o; };
+
+/* Currencies CoinGecko quotes natively (lower case). Live list, cached a day; built-in list if it cannot be fetched. */
+export async function cgCurrencies(env = {}, fetcher = fetch, useCache = true) {
+  const st = stateFor(useCache);
   try {
-    const m = await fetchJSON(`${COINGECKO}/coins/markets?vs_currency=${v}&order=market_cap_desc&per_page=${limit}&page=1&price_change_percentage=1h,24h,7d`, cg, fetcher, 10000);
-    const coins = (Array.isArray(m) ? m : []).filter((c) => finite(c?.current_price) && c.id && c.symbol).map((c) => ({
-      id: String(c.id).slice(0, 60), symbol: String(c.symbol).toUpperCase().slice(0, 12), name: String(c.name || c.symbol).slice(0, 60),
-      price: c.current_price, change24h: Number.isFinite(c.price_change_percentage_24h) ? c.price_change_percentage_24h : null,
-      marketCap: finite(c.market_cap) ? c.market_cap : null, rank: Number.isFinite(c.market_cap_rank) ? c.market_cap_rank : null,
-      change1h: Number.isFinite(c.price_change_percentage_1h_in_currency) ? c.price_change_percentage_1h_in_currency : null,
-      change7d: Number.isFinite(c.price_change_percentage_7d_in_currency) ? c.price_change_percentage_7d_in_currency : null,
-      high24h: finite(c.high_24h) ? c.high_24h : null, low24h: finite(c.low_24h) ? c.low_24h : null, volume: finite(c.total_volume) ? c.total_volume : null,
-      image: /^https:\/\/(coin-images|assets)\.coingecko\.com\//.test(c.image || '') ? c.image : null,
-      updated: c.last_updated || null }));
-    if (coins.length) return { currency: vs, coins, source: 'CoinGecko' };
-  } catch {}
+    const list = await cachedStale('cg-vs-v1', 86400, 7 * 86400, async () => {
+      const d = await cg('/simple/supported_vs_currencies', env, fetcher, { state: st });
+      if (!Array.isArray(d) || d.length < 10) throw Object.assign(new Error('Bad currency list'), { status: 502 });
+      return { list: d.map((x) => String(x).toLowerCase()) };
+    }, { state: st, useCache });
+    return new Set(list.list);
+  } catch { return new Set(CG_FIAT_FALLBACK); }
+}
+/* Native when CoinGecko quotes the currency; otherwise US dollars plus the live USD -> currency rate. */
+async function quoteBasis(vs, env, fetcher, useCache) {
+  const v = vs.toLowerCase();
+  if ((await cgCurrencies(env, fetcher, useCache)).has(v)) return { v, rate: 1, converted: null };
+  const r = await (useCache ? cached('aiva-fx-v3-USD', 60, () => ratesFor('USD', fetcher)) : ratesFor('USD', fetcher));
+  const rate = r.rates?.[vs];
+  if (!finite(rate)) throw Object.assign(new Error(`No live US dollar rate for ${vs}`), { status: 502 });
+  return { v: 'usd', rate, converted: { from: 'USD', rate, rateSource: r.sources?.[vs] || 'live', note: `CoinGecko does not quote ${vs} directly: US dollar prices converted at the live USD/${vs} rate. Percentage changes are measured in US dollars.` } };
+}
+
+export async function cryptoPrices(vs, fetcher = fetch, limit = 50, key = '', useCache = false) {
+  const env = envOf(key), st = stateFor(useCache);
+  const v0 = vs.toLowerCase();
   try {
-    const d = await fetchJSON(`${COINGECKO}/simple/price?ids=${COINS.map((c) => c.id).join(',')}&vs_currencies=${v}&include_24hr_change=true&include_market_cap=true&include_last_updated_at=true`, cg, fetcher, 10000);
-    const coins = COINS.filter((c) => finite(d?.[c.id]?.[v])).map((c) => ({
-      ...c, price: d[c.id][v],
-      change24h: Number.isFinite(d[c.id][`${v}_24h_change`]) ? d[c.id][`${v}_24h_change`] : null,
-      marketCap: finite(d[c.id][`${v}_market_cap`]) ? d[c.id][`${v}_market_cap`] : null,
+    const b = await quoteBasis(vs, env, fetcher, useCache);
+    const m = await cg(`/coins/markets?vs_currency=${b.v}&order=market_cap_desc&per_page=${limit}&page=1&price_change_percentage=1h,24h,7d`, env, fetcher, { state: st });
+    const coins = (Array.isArray(m) ? m : []).filter((c) => finite(c?.current_price) && c.id && c.symbol).map(mapMarket).map((c) => (b.rate === 1 ? c : convertCoin(c, b.rate)));
+    if (coins.length) return { currency: vs, coins, source: 'CoinGecko', ...(b.converted ? { converted: b.converted } : {}) };
+  } catch (err) { if (err.status === 429 && err.cooldown) return coinbaseCrypto(vs, fetcher, err); }
+  try {
+    const d = await cg(`/simple/price?ids=${COINS.map((c) => c.id).join(',')}&vs_currencies=${v0}&include_24hr_change=true&include_market_cap=true&include_last_updated_at=true`, env, fetcher, { state: st });
+    const coins = COINS.filter((c) => finite(d?.[c.id]?.[v0])).map((c) => ({
+      ...c, price: d[c.id][v0],
+      change24h: Number.isFinite(d[c.id][`${v0}_24h_change`]) ? d[c.id][`${v0}_24h_change`] : null,
+      marketCap: finite(d[c.id][`${v0}_market_cap`]) ? d[c.id][`${v0}_market_cap`] : null,
       updated: d[c.id].last_updated_at ? new Date(d[c.id].last_updated_at * 1000).toISOString() : null
     }));
     if (coins.length) return { currency: vs, coins, source: 'CoinGecko' };
-  } catch {}
-  /* Coinbase's public exchange-rate feed lists crypto against every fiat currency (units per 1 `vs`), so one call
-     prices the whole fallback list. No 24h change or market cap is available from it, and none is shown. */
+  } catch (err) { return coinbaseCrypto(vs, fetcher, err); }
+  return coinbaseCrypto(vs, fetcher, null);
+}
+
+/* Coinbase's public exchange-rate feed lists crypto against every fiat currency (units per 1 `vs`), so one call
+   prices the whole fallback list. No 24h change or market cap is available from it, and none is shown. */
+async function coinbaseCrypto(vs, fetcher, why) {
+  const fallback = why?.status === 429 ? { rateLimited: true } : {};
   try {
     const d = await fetchJSON(`${COINBASE}/exchange-rates?currency=${vs}`, {}, fetcher, 8000);
     const r = d?.data?.currency === vs ? d.data.rates || {} : {};
     const now = new Date().toISOString();
     const coins = COINS.filter((c) => finite(Number(r[c.symbol]))).map((c) => ({ ...c, price: 1 / Number(r[c.symbol]), change24h: null, marketCap: null, rank: null, updated: now }));
-    if (coins.length >= 3) return { currency: vs, coins, source: 'Coinbase exchange rates' };
+    if (coins.length >= 3) return { currency: vs, coins, source: 'Coinbase exchange rates', ...fallback };
   } catch {}
   const coins = [];
   for (const c of COINS.slice(0, 2)) {
@@ -201,20 +247,92 @@ export async function cryptoPrices(vs, fetcher = fetch, limit = 50, key = '') {
       if (finite(price)) coins.push({ ...c, price, change24h: null, marketCap: null, updated: new Date().toISOString() });
     } catch {}
   }
-  if (coins.length) return { currency: vs, coins, source: 'Coinbase spot price' };
+  if (coins.length) return { currency: vs, coins, source: 'Coinbase spot price', ...fallback };
   throw Object.assign(new Error(`Crypto prices in ${vs} are unavailable right now`), { status: 502 });
 }
 
+const NOTE = 'Indicative market prices. Aiva does not buy, sell, hold or exchange cryptocurrency.';
 export async function cryptoHandler(request, fetcher = fetch, useCache = true, env = {}) {
   const u = new URL(request.url), vs = (u.searchParams.get('currency') || 'GBP').toUpperCase();
   const limit = Math.min(100, Math.max(10, Number(u.searchParams.get('limit')) || 50));
   if (!isCurrency(vs)) return json({ error: 'Choose a three-letter currency code, for example GBP' }, 400);
   try {
-    const data = useCache ? await cached(`aiva-crypto-v3-${vs}-${limit}`, 20, () => cryptoPrices(vs, fetcher, limit, env.COINGECKO_API_KEY)) : await cryptoPrices(vs, fetcher, limit, env.COINGECKO_API_KEY);
-    return json({ ...data, note: 'Indicative market prices. Aiva does not buy, sell, hold or exchange cryptocurrency.' }, 200, 15);
+    const st = stateFor(useCache);
+    /* A Coinbase fallback is not stored as the fresh value, so CoinGecko is asked again once its cool-down ends. */
+    const data = await cachedStale(`cg-markets-v4-${vs}-${limit}`, freshSecs(env), 6 * 3600, async () => {
+      const d = await cryptoPrices(vs, fetcher, limit, env, useCache);
+      if (d.source !== 'CoinGecko') throw Object.assign(new Error('fallback'), { status: d.rateLimited ? 429 : 502, fallback: d });
+      return d;
+    }, { state: st, useCache }).catch((err) => { if (err.fallback) return err.fallback; throw err; });
+    return json({ ...data, note: NOTE }, 200, 15);
   } catch (err) {
     return json({ error: err.message || 'Crypto prices are unavailable right now' }, err.status || 502);
   }
+}
+
+/* Search every coin CoinGecko lists (thousands, not only the top 100), then price the best matches. */
+export async function searchCoins(q, vs, env = {}, fetcher = fetch, useCache = false) {
+  const st = stateFor(useCache);
+  const found = await cachedStale(`cg-search-v1-${q.toLowerCase()}`, 3600, 86400, async () => {
+    const d = await cg(`/search?query=${encodeURIComponent(q)}`, env, fetcher, { state: st });
+    return { coins: (Array.isArray(d?.coins) ? d.coins : []).filter((c) => c?.id && c.symbol).slice(0, 12).map((c) => ({
+      id: String(c.id).slice(0, 60), symbol: String(c.symbol).toUpperCase().slice(0, 12), name: String(c.name || c.symbol).slice(0, 60),
+      rank: Number.isFinite(c.market_cap_rank) ? c.market_cap_rank : null,
+      image: /^https:\/\/(coin-images|assets)\.coingecko\.com\//.test(c.large || c.thumb || '') ? c.large || c.thumb : null })) };
+  }, { state: st, useCache });
+  if (!found.coins.length) return { query: q, currency: vs, coins: [], source: 'CoinGecko', ...(found.stale ? { stale: true } : {}) };
+  const ids = found.coins.map((c) => c.id);
+  let priced = {}, converted = null, stale = !!found.stale;
+  try {
+    const p = await cachedStale(`cg-searchpx-v1-${vs}-${ids.join(',')}`, freshSecs(env), 6 * 3600, async () => {
+      const b = await quoteBasis(vs, env, fetcher, useCache);
+      const m = await cg(`/coins/markets?vs_currency=${b.v}&ids=${ids.map(encodeURIComponent).join(',')}&order=market_cap_desc&per_page=${ids.length}&page=1&price_change_percentage=1h,24h,7d`, env, fetcher, { state: st });
+      return { converted: b.converted, coins: (Array.isArray(m) ? m : []).filter((c) => finite(c?.current_price) && c.id).map(mapMarket).map((c) => (b.rate === 1 ? c : convertCoin(c, b.rate))) };
+    }, { state: st, useCache });
+    priced = Object.fromEntries(p.coins.map((c) => [c.id, c])); converted = p.converted || null; stale = stale || !!p.stale;
+  } catch {}
+  const coins = found.coins.map((c) => ({ ...c, ...(priced[c.id] || { price: null, change24h: null, change1h: null, change7d: null, marketCap: null, updated: null }), image: priced[c.id]?.image || c.image }));
+  return { query: q, currency: vs, coins, source: 'CoinGecko', ...(converted ? { converted } : {}), ...(stale ? { stale: true } : {}) };
+}
+export async function cryptoSearchHandler(request, fetcher = fetch, useCache = true, env = {}) {
+  const u = new URL(request.url), q = (u.searchParams.get('q') || '').trim().replace(/\s+/g, ' ');
+  const vs = (u.searchParams.get('currency') || 'GBP').toUpperCase();
+  if (!isCurrency(vs)) return json({ error: 'Choose a three-letter currency code, for example GBP' }, 400);
+  if (q.length < 1 || q.length > 50) return json({ error: 'Type between 1 and 50 characters to search' }, 400);
+  try { return json({ ...(await searchCoins(q, vs, env, fetcher, useCache)), note: NOTE }, 200, 30); }
+  catch (err) {
+    /* CoinGecko unavailable: search the built-in list of leading coins and price them from the usual fallbacks. */
+    const ql = q.toLowerCase(), local = COINS.filter((c) => c.symbol.toLowerCase().includes(ql) || c.name.toLowerCase().includes(ql) || c.id.includes(ql));
+    if (!local.length) return json({ query: q, currency: vs, coins: [], source: 'none', error: 'Coin search is unavailable right now' }, err.status === 429 ? 429 : 502);
+    try {
+      const d = await cryptoPrices(vs, fetcher, 100, env, useCache);
+      const by = Object.fromEntries(d.coins.map((c) => [c.id, c]));
+      return json({ query: q, currency: vs, coins: local.map((c) => by[c.id] || { ...c, price: null }), source: d.source, limited: true, note: NOTE }, 200, 15);
+    } catch { return json({ error: 'Coin search is unavailable right now' }, 502); }
+  }
+}
+
+/* Connection check for the owner and the deploy: whether the key is configured (never the key), which plan answered,
+   whether CoinGecko answers now, how many currencies it quotes, and the current rate-limit state. */
+export async function cryptoStatusHandler(request, fetcher = fetch, useCache = true, env = {}) {
+  const st = stateFor(useCache), key = !!String(env.COINGECKO_API_KEY || '').trim();
+  let ping = null, connected = false;
+  try {
+    ping = await cachedStale('cg-ping-v1', 60, 600, async () => {
+      const d = await cg('/ping', env, fetcher, { state: st, timeout: 8000 });
+      return { ok: !!d?.gecko_says, at: new Date().toISOString() };
+    }, { state: st, useCache });
+    connected = !!ping.ok && !ping.stale;
+  } catch {}
+  const vs = await cgCurrencies(env, fetcher, useCache);
+  const cooling = Date.now() < st.cooldownUntil;
+  return json({
+    provider: 'CoinGecko', keyConfigured: key, keyAccepted: key ? !st.keyRejected : null, plan: cgPlan(env, st), connected,
+    checkedAt: ping?.at || new Date().toISOString(),
+    currencies: { coingecko: [...vs].filter((c) => c.length === 3 && !['btc', 'eth', 'ltc', 'bch', 'bnb', 'eos', 'xrp', 'xlm', 'dot', 'sol', 'yfi', 'bits', 'sats', 'link', 'xdr', 'xag', 'xau'].includes(c)).length, others: 'every other world currency via the live US dollar rate' },
+    rateLimit: { coolingDown: cooling, until: cooling ? new Date(st.cooldownUntil).toISOString() : null, reason: cooling ? st.cooldownReason : null, limitedSinceStart: st.limited, callsSinceStart: st.calls, cacheSeconds: freshSecs(env) },
+    lastError: st.lastError ? { at: st.lastError.at, status: st.lastError.status } : null
+  }, 200, 0);
 }
 
 /* ---------- Price history for charts ----------
@@ -222,16 +340,17 @@ export async function cryptoHandler(request, fetcher = fetch, useCache = true, e
    Currencies: European Central Bank daily reference rates (Frankfurter) for a week, a month or a year; free feeds
    publish no intraday currency history, so 1H and 1D are not offered for currencies (the app says so). */
 export const RANGES = { '1h': 1, '1d': 1, '7d': 7, '30d': 30, '1y': 365 };
-export async function history({ kind, id, base, quote, currency, range }, fetcher = fetch, key = '') {
+export async function history({ kind, id, base, quote, currency, range }, fetcher = fetch, key = '', opts = {}) {
   if (!RANGES[range]) throw Object.assign(new Error('Choose 1h, 1d, 7d, 30d or 1y'), { status: 400 });
   if (kind === 'crypto') {
     if (!/^[a-z0-9-]{2,60}$/.test(id || '') || !isCurrency(currency)) throw Object.assign(new Error('Choose a coin and a currency'), { status: 400 });
-    const cg = key ? { headers: { 'x-cg-demo-api-key': key } } : {};
-    const d = await fetchJSON(`${COINGECKO}/coins/${id}/market_chart?vs_currency=${currency.toLowerCase()}&days=${RANGES[range]}`, cg, fetcher, 12000);
-    let pts = (d?.prices || []).filter((p) => Array.isArray(p) && finite(p[1])).map(([t, v]) => [Math.round(t), v]);
+    const env = envOf(key), useCache = !!opts.useCache;
+    const b = await quoteBasis(currency, env, fetcher, useCache);
+    const d = await cg(`/coins/${id}/market_chart?vs_currency=${b.v}&days=${RANGES[range]}`, env, fetcher, { state: stateFor(useCache), timeout: 12000 });
+    let pts = (d?.prices || []).filter((p) => Array.isArray(p) && finite(p[1])).map(([t, v]) => [Math.round(t), v * b.rate]);
     if (range === '1h') { const cut = Date.now() - 3600e3; pts = pts.filter(([t]) => t >= cut); }
     if (pts.length < 2) throw Object.assign(new Error('No price history for this coin'), { status: 404 });
-    return { kind, id, currency, range, points: pts, source: 'CoinGecko', interval: range === '1h' || range === '1d' ? '5 minutes' : range === '1y' ? '1 day' : '1 hour' };
+    return { kind, id, currency, range, points: pts, source: b.converted ? `CoinGecko (US dollars converted to ${currency} at today's live rate)` : 'CoinGecko', interval: range === '1h' || range === '1d' ? '5 minutes' : range === '1y' ? '1 day' : '1 hour', ...(b.converted ? { converted: b.converted } : {}) };
   }
   if (kind === 'fx') {
     if (!isCurrency(base) || !isCurrency(quote)) throw Object.assign(new Error('Choose two currencies'), { status: 400 });
@@ -247,10 +366,10 @@ export async function history({ kind, id, base, quote, currency, range }, fetche
 export async function chartHandler(request, fetcher = fetch, useCache = true, env = {}) {
   const u = new URL(request.url), g = (k) => (u.searchParams.get(k) || '').trim();
   const q = { kind: g('kind'), id: g('id').toLowerCase(), base: g('base').toUpperCase(), quote: g('quote').toUpperCase(), currency: (g('currency') || 'GBP').toUpperCase(), range: g('range') || '1d' };
-  const ttl = { '1h': 60, '1d': 120, '7d': 900, '30d': 3600, '1y': 21600 }[q.range] || 300;
+  const ttl = { '1h': 120, '1d': 300, '7d': 1800, '30d': 3600, '1y': 21600 }[q.range] || 300;
   try {
-    const key = `aiva-chart-v1-${q.kind}-${q.id || q.base + q.quote}-${q.currency}-${q.range}`;
-    const d = useCache ? await cached(key, ttl, () => history(q, fetcher, env.COINGECKO_API_KEY)) : await history(q, fetcher, env.COINGECKO_API_KEY);
+    const ck = `aiva-chart-v2-${q.kind}-${q.id || q.base + q.quote}-${q.currency}-${q.range}`;
+    const d = await cachedStale(ck, ttl, 24 * 3600, () => history(q, fetcher, env, { useCache }), { state: stateFor(useCache), useCache });
     return json(d, 200, Math.min(ttl, 300));
   } catch (err) { return json({ error: err.message || 'History unavailable' }, err.status || 502); }
 }
