@@ -1,0 +1,2971 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Yakami	JP	ml	28	
+Yakamia	AU	8d	16	
+Yakapınar	TR	c8	16	=yakapinar
+Yakasinek	TR	go	12	
+Yakassé	CI	3c	16	=yakasse
+Yakassé-Akidom	CI	3c	12	=yakasse akidom
+Yakassé-Attobrou	CI	31	24	=yakasse attobrou
+Yakassé-Feyassé	CI	3h	22	=yakasse feyasse
+Yakassémé	CI	31	23	=yakasseme
+Yakhnyky	UA	5h	12	
+Yakhroma	RU	2v	23	
+Yakima	US	1y	34	
+Yakimovo	BG	8x	16	
+Yakınca	TR	uh	26	=yakinca
+Yako	BF	p9	29	
+Yakoruda	BG	r0	20	
+Yakoucun	CN	7c	17	
+Yakovlevka	RU	9k	19	
+Yakovlevo	RU	gt	16	
+Yakovlevo	RU	7o	14	
+Yakovlevskoye	RU	2v	18	
+Yakovlivka	UA	4q	12	
+Yakpabo-Sakassou	CI	2i	13	=yakpabo sakassou
+Yaksatovo	RU	i6	17	
+Yakumo	JP	59	24	
+Yakuplu	TR	9n	27	
+Yakushyntsi	UA	az	15	
+Yakymivka	UA	7x	23	
+Yala	CI	1u	20	
+Yala	KE	190	17	
+Yalābād	IR	di	17	=yalabad
+Yalagüina	NI	186	16	=yalaguina
+Yalaha	US	k	12	
+Yalakdere	TR	mw	14	
+Yalankoz	TR	gi	13	
+Yalçınkaya	TR	j3	13	=yalcinkaya
+Yaldhurst	NZ	en	15	
+Yalding	GB	0	12	
+Yale	US	1k	14	
+Yale	US	3k	12	
+Yalga	RU	ja	20	
+Yalgo	BF	172	27	
+Yalí	CO	7p	19	=yali
+Yalıhüyük	TR	l5	21	=yalihuyuk
+Yalıköy	TR	a9	15	=yalikoy
+Yalıköy	TR	9n	13	=yalikoy
+Yalıntaş	TR	gv	20	=yalintas
+Yalizava	BY	iu	16	
+Yalkhoy-Mokhk	RU	b1	18	=yalkhoy mokhk
+Yalkoba	MX	4t	16	
+Yallahs	JM	18w	21	
+Yallingup	AU	8d	11	
+Yallourn North	AU	4w	13	
+Yaloké	CF	1fg	26	=yaloke
+Yālqūz Āghāj	IR	5c	17	=yalquz aghaj
+Yalta	UA	30	33	
+Yalta	UA	4q	19	
+Yaltem	MX	v	13	
+Yalutorovsk	RU	ib	28	
+Yalvaç	TR	vf	30	=yalvac
+Yam	RU	2v	17	
+Yamabuki	JP	bf	23	
+Yamachiche	CA	1p	12	
+Yamaçoba	TR	gi	11	=yamacoba
+Yamada	JP	ji	24	
+Yamada	JP	fa	23	
+Yamada	JP	cb	22	
+Yamae	JP	fa	17	
+Yamaga	JP	fa	31	
+Yamagata	JP	gx	27	
+Yamaguma	JP	cb	27	
+Yamakita	JP	f0	22	
+Yamakiya	JP	dh	23	
+Yamanaka	JP	ku	19	
+Yamanashi	JP	ku	29	
+Yamanobe	JP	j0	24	
+Yamaranguila	HN	17p	26	
+Yamarugley	ET	on	28	
+Yamasá	DO	15g	23	=yamasa
+Yamashita	JP	k5	28	
+Yamata	JP	av	25	
+Yamato-Takada	JP	ik	32	=yamato takada
+Yamatohama	JP	ec	12	
+Yamatokōriyama	JP	ik	33	=yamatokoriyama
+Yamazakichō-nakabirose	JP	ff	26	=yamazakicho nakabirose
+Yamba	AU	2j	20	
+Yambio	SS	1y0	33	
+Yambirno	RU	gj	13	
+Yāmchī	IR	5c	22	=yamchi
+Yame	JP	cb	32	
+Yamethin	MM	re	31	
+Yamhill	US	47	11	
+Yamjāl	IN	57	24	=yamjal
+Yamkino	RU	2v	14	
+Yamnytsia	UA	9o	17	
+Yamoto	JP	i1	28	
+Yampil	UA	az	22	
+Yampil’	UA	e4	20	=yampil
+Yampil’	UA	4q	15	=yampil
+Yampil	UA	f9	14	
+Yamrat	NG	nq	20	
+Yamuna Vihar	IN	87	22	
+Yan Besar	MY	8w	31	
+Yān Cheshmeh	IR	at	15	=yan cheshmeh
+Yan Nawa	TH	ct	33	
+Yana	MM	jo	12	
+Yanacancha	PE	134	26	
+Yanacancha	PE	14w	26	
+Yanagawa	JP	cb	32	
+Yanagawamachi-saiwaichō	JP	dh	26	=yanagawamachi saiwaicho
+Yanahuanca	PE	134	20	
+Yanai	JP	or	29	
+Yanaizu	JP	dh	17	
+Yanam	IN	3d	30	
+Yanamalakuduru	IN	3d	28	
+Yanantifla	CI	1u	15	
+Yan’anxiang	CN	20	24	=yananxiang
+Yanaoca	PE	gf	18	
+Yanase	JP	fa	18	
+Yanaul	RU	8m	27	
+Yanceyville	US	1i	15	
+Yanda Bayo	NG	nq	20	
+Yandev	NG	y6	21	
+Yandong	CN	96	22	
+Yandong	CN	i	21	
+Yandyki	RU	i6	17	
+Yanfolila	ML	xs	27	
+Yang Talat	TH	1ah	24	
+Yanga	MX	l	20	
+Ýaňgala	TM	f4	21	=yangala
+Yangambi	CD	1qz	31	
+Yangba	CN	20	23	
+Yangcun	CN	7f	31	
+Yangdian	CN	20	17	
+Yangezhuang	CN	7f	17	
+Yanggu	CN	54	32	
+Yanggu	KR	u3	26	
+Yanghe	CN	k7	31	
+Yanghe	CN	54	30	
+Yanghe	CN	20	23	
+Yanghou	CN	7c	15	
+Yangi Marg‘ilon	UZ	r5	24	=yangi marg ilon
+Yangī Qal‘ah	AF	1l0	22	=yangi qal ah
+Yangiobod	UZ	pe	26	=yangiabad
+Yangiobod	UZ	pe	26	=yangiabod
+Yangiobod	UZ	pe	26	
+Yangiqo‘rg‘on	UZ	z1	27	=yangiqo rg on
+Yangirabot	UZ	1f8	26	
+Yangiyer	UZ	1x1	29	
+Yangiyŭl	UZ	pe	31	=yangiyul
+Yangjiao	CN	i	24	
+Yangjiapo	CN	7f	16	
+Yangjiaying	CN	ro	25	
+Yangjinzhuang	CN	7f	14	
+Yangliujie	CN	96	22	
+Yangliuqing	CN	7f	32	
+Yanglong	CN	ly	15	
+Yango	CI	3c	14	
+Yangon Pauk	MM	38	15	
+Yangon Rubber Chan	MM	38	17	
+Yangor	NR	1yd	16	
+Yangp'yŏng	KR	l0	32	=yangpyong
+Yangri	CN	e1	22	
+Yangsha	CN	20	20	
+Yangshi	CN	i	22	
+Yangtou	CN	96	12	
+Yangtun	CN	5w	30	
+Yanguan	CN	20	29	
+Yanguileu	CI	10	14	
+Yangyong	CN	20	21	
+Yangzhong	CN	7c	17	
+Yangzhou	CN	kb	31	
+Yanhanshan	CN	4i	22	
+Yanhe	CN	i	19	
+Yaniklar	TR	jm	16	
+Yanino-1	RU	7o	18	=yanino 1
+Yanıqlı	AZ	1cg	15	=yaniqli
+Yanishpole	RU	g8	11	
+Yanışlı	TR	c5	13	=yanisli
+Yanis’yarvi	RU	g8	16	=yanisyarvi
+Yanjia	CN	20	21	
+Yanjing	CN	i	26	
+Yankton	US	ba	25	
+Yanliang	CN	kb	31	
+Yanmen	CN	7e	13	
+Yanoshi	UA	2s	14	
+Yanqi	CN	5j	28	
+Yanqul	OM	1rj	24	
+Yanshan	CN	i	22	
+Yanta	CN	54	32	
+Yantai	CN	i	27	
+Yantal’	RU	88	15	=yantal
+Yantarne	UA	30	15	
+Yantarnyy	RU	jj	19	
+Yantian	CN	7c	17	
+Yantikovo	RU	lg	17	
+Yantongshan	CN	eo	30	
+Yantzaza	EC	27e	22	
+Yanuah Jat	IL	6b	20	
+Yanuh-Jat	IL	6b	20	=yanuh jat
+Yanwan	CN	i	21	
+Yanwo	CN	i	27	
+Yanxi	CN	i	23	
+Yany Kapu	UA	30	28	
+Yanzibu	CN	5w	27	
+Yao	TD	1s0	21	
+Yaobou	CI	31	19	
+Yaogotouo	CI	10	15	
+Yaoji	CN	5w	31	
+Yaokimkroum	CI	3c	15	
+Yaokro	CI	3c	15	
+Yaokro	CI	2i	14	
+Yaonahuac	MX	m	18	
+Yaoshi	CN	7e	13	
+Yaoshi	CN	7e	12	
+Yaotsu	JP	gx	22	
+Yaou	CI	3h	22	
+Yaouda	CI	32	15	
+Yaoudé	CI	10	23	=yaoude
+Yaowan	CN	5w	31	
+Yapak	PH	1h	15	
+Yapeyú	AR	fn	15	=yapeyu
+Yaphank	US	c	20	
+Yaplassou	CI	2x	14	
+Yapleu	CI	10	21	
+Yapo-Gare	CI	31	15	=yapo gare
+Yapokoi	CI	31	13	
+Yapokpa	CI	31	13	
+Yaprakbaşı	TR	ca	13	=yaprakbasi
+Yapraklı	TR	yc	21	=yaprakli
+Yapton	GB	0	19	
+Yaqqir	PS	2d	15	
+Yar	RU	ke	20	
+Yar-Sale	RU	ph	19	=yar sale
+Yara	CU	yo	28	
+Yārāda	IN	3d	17	=yarada
+Yaransk	RU	by	25	
+Yardımlı	AZ	2nx	25	=yardimli
+Yardley	US	5	15	
+Yardville	US	x	20	
+Yarega	RU	fs	21	
+Yaremche	UA	9o	21	
+Yaremche	UA	9o	21	=yaremtche
+Yarensk	RU	de	18	
+Yaresky	UA	5h	18	
+Yarẖiv	IL	7u	11	=yarhiv
+Yarīm	YE	1ti	29	=yarim
+Yarımca	TR	wv	11	=yarimca
+Yaring	TH	1pl	28	
+Yāripur	IN	6n	23	=yaripur
+Yarışlı	TR	go	13	=yarisli
+Yarivka	UA	3s	12	
+Yarkovo	RU	ib	20	
+Yarkovo	RU	ed	19	
+Yarkoye	UA	30	14	
+Yarkoye Pole	UA	30	19	
+Yarm	GB	0	25	
+Yarma	TR	l5	16	
+Yarmolyntsi	UA	f9	22	
+al-Yarmūk	SY	20b	33	=yarmouk
+Yarmouth	US	1g	26	
+Yarmouth	CA	81	20	
+Yarmouth	US	3f	19	
+Yarmouth Port	US	1g	19	
+Yarnton	GB	0	15	
+Yaropolets	RU	2v	12	
+Yaroslavka	UA	2p	13	
+Yaroslavskaya	RU	3q	19	
+Yaroslavskiy	RU	9k	22	
+Yarove	UA	2p	12	
+Yarovoye	RU	7g	26	
+Yarqā	JO	1d3	18	=yarqa
+Yarragon	AU	4w	13	
+Yarram	AU	4w	14	
+Yarraman	AU	4c	11	
+Yarrawonga	AU	4w	21	
+Yarrow	CA	4d	17	
+Yarrow Point	US	1y	11	
+Yartsevo	RU	iz	30	
+Yaruchel	HN	te	11	
+Yarula	HN	ep	22	
+Yarumal	CO	7p	27	
+Yarumela	HN	ep	16	
+Yasenove Druhe	UA	2p	14	
+Yasenskaya	RU	3q	19	
+Ýasga	TM	id	13	=yasga
+Yasha	MX	v	14	
+Yashalta	RU	ua	18	
+Yashan	CN	f8	30	
+Yashanal	MX	v	14	
+Yashchykove	UA	6k	14	
+Yashikira	NG	xc	24	
+Yashio	JP	av	34	
+Yashiro	JP	ff	26	
+Yashkino	RU	bz	24	
+Yashkul’	RU	ua	20	=yashkul
+Yashresh	IL	7u	11	
+Yāşīd	PS	2d	15	=yasid
+Yasinya	UA	2s	21	=yasinia
+Yasinya	UA	2s	21	
+Yasky	UA	2p	18	=yasko
+Yasky	UA	2p	18	
+Ýaşlyk	TM	f4	21	=yaslyk
+Yasna Polyana	UA	4q	15	
+Yasnaya	RU	bv	21	
+Yasnaya Polyana	RU	7i	19	
+Yasnogorsk	RU	ef	25	
+Yasnogorsk	RU	bv	21	
+Yasnohirka	UA	4q	21	
+Yasnyy	RU	f2	25	
+Yasothon	TH	2nz	30	
+Yass	AU	2j	20	
+Yasségouiné	CI	10	18	=yassegouine
+Yasenove Druhe	UA	2p	14	=yassenove drouhe
+Yasynuvata	UA	4q	29	=yassynouvata
+Yastrubynove	UA	63	12	=yastroubynove
+Yastrubynove	UA	63	12	
+Yasu	JP	pd	31	
+Yasuda	JP	k5	16	
+Yāsūf	PS	2d	13	=yasuf
+Yasugichō	JP	qq	28	=yasugicho
+Yāsūkand	IR	mx	17	=yasukand
+Yasuoka	JP	bf	13	
+Ýaşyldepe	TM	f4	20	=yasyldepe
+Yasynivka	UA	4q	17	
+Yasynuvata	UA	4q	29	
+Yatağan	TR	jm	26	=yatagan
+Yataity del Norte	PY	ze	13	
+Yatayti Calle	AR	fn	15	
+Yate	GB	0	26	
+Yaté-Barrage	NC	114	14	=yate barrage
+Yateley	GB	0	25	
+Yates Center	US	4o	13	
+Yatmā	PS	2d	16	=yatma
+Yatomi	JP	dw	30	
+Yatou	CN	54	33	
+Yátova	ES	2t	14	=yatova
+Yatsuomachi-higashikumisaka	JP	op	26	=yatsuomachi higashikumisaka
+Yaţţā	PS	2d	29	=yatta
+Yatton	GB	0	22	
+Yatunpu	CN	7e	13	
+Yau Ma Tei	HK	sr	27	
+Yau Tong	HK	1as	28	
+Yau Yat Chuen	HK	iw	24	
+Yauco	PR	27c	29	
+Yauhquemehcan	MX	5k	19	
+Yaurel	PR	1m3	13	
+Yauri	PE	gf	26	
+Yauya	PE	wl	22	
+Yauyupe	HN	ma	12	
+Yāval	IN	w	28	=yaval
+Yavaros	MX	6d	17	
+Yavas	RU	ja	21	
+Yaviza	PA	1dn	14	
+Yavkyne	UA	63	13	
+Yavlenka	KZ	xh	19	
+Yavné	IL	7u	29	=yavne
+Yavne’el	IL	6b	18	=yavneel
+Yavoriv	UA	71	24	
+Yavornytske	UA	7z	21	
+Yavrudoğan	TR	7h	14	=yavrudogan
+Yavuzeli	TR	gi	22	
+Yavuzlu	TR	1ao	12	
+Yawa	CN	5j	28	
+Yawata	JP	l7	32	
+Yawatahama	JP	nt	29	
+Yaxcabá	MX	4t	17	=yaxcaba
+Yaxcopoil	MX	4t	12	
+Yaxe	MX	11	17	
+Yaxhachen	MX	4t	13	
+Yaxing	CN	k3	32	
+Yaxkukul	MX	4t	17	
+Yaxley	GB	0	22	
+Yaya	RU	bz	23	
+Yayas de Viajama	DO	y3	19	
+Yaycı	AZ	ui	21	=yayci
+Yaylacık	TR	gv	14	=yaylacik
+Yayladağı	TR	ez	22	=yayladagi
+Yayladere	TR	v4	18	
+Yayladüzü	TR	j3	14	=yayladuzu
+Yaylakonak	TR	j2	14	
+Yaylalı	TR	7h	12	=yaylali
+Yaylı	TR	bq	13	=yayli
+Yaypan	UZ	r5	27	
+Yayva	RU	a3	22	
+Yayvantepe	TR	bq	14	
+Yazdekān	IR	ae	15	=yazdekan
+Yazdel	IR	5u	15	
+Yazıhan	TR	uh	20	=yazihan
+Yazıkent	TR	a9	14	=yazikent
+Yazır	TR	7h	12	=yazir
+Yazman	PK	z	31	
+Yazoo City	US	4k	24	
+Yazykovo	RU	8m	20	
+Yazykovo	RU	h5	19	
+Ybbs an der Donau	AT	2o	18	
+Ybbsitz	AT	2o	14	
+Yby Yaú	PY	1i0	27	=yby yau
+Ybycuí	PY	10w	18	=ybycui
+Ychoux	FR	a	13	
+Ydes	FR	3	14	
+Ýdra	GR	6j	14	=ydra
+Ye	MM	z0	28	
+Ye Chaung	MM	38	13	
+Ye Mun	MM	38	19	
+Ye Su	MM	38	21	
+Ye-u	MM	jo	25	=ye u
+Yea	AU	4w	14	
+Yeadon	GB	0	28	
+Yeadon	US	5	23	
+Yeagertown	US	5	11	
+Yéalé	CI	10	13	=yeale
+Yealmpton	GB	0	13	
+Yeang	KH	13l	24	
+Yeang Dangkum	KH	1hf	21	
+Yebaishou	CN	eq	31	
+Yeban Norte	PH	43	17	
+Yebao	CN	20	27	
+Yébleron	FR	12	13	=yebleron
+Yeboué	CI	2x	12	=yeboue
+Yébouéblessou	CI	2i	13	=yeboueblessou
+Yecapixteca	MX	5m	11	
+Yecapixtla	MX	5m	24	
+Yechagām	IN	6n	21	=yechagam
+Yecheon	KR	qa	31	
+Yecla	ES	ad	28	
+Yécora	MX	6d	16	=yecora
+Yecuatla	MX	l	17	
+Yédandiékaha	CI	2x	11	=yedandiekaha
+Yedashe	MM	tw	26	
+Yedisu	TR	v4	15	
+Yedogon	RU	88	11	
+Yedrovo	RU	jc	12	
+Yedy-Kuyu	UA	30	22	=yedy kuyu
+Yeed	SO	1m8	21	
+Yefimovskiy	RU	7o	17	
+Yefremov	RU	ef	29	
+Yeghegnadzor	AM	uu	24	
+Yeghegnavan	AM	ao	13	
+Yeghegnut	AM	9y	15	
+Yeghvard	AM	g9	23	
+Yégolé	CI	10	12	=yegole
+Yegorlykskaya	RU	86	26	
+Yegor’yevsk	RU	2v	32	=yegoryevsk
+Yegyi	GH	1hk	27	
+Yehiapur	IN	3a	19	
+Yehualtepec	MX	m	21	
+Yehud Monosson	IL	7u	26	=yehud
+Yehud-Monosson	IL	w9	27	=yehud monosson
+Yehud Monosson	IL	7u	26	
+Yegyi	GH	1hk	27	=yeji
+Yekaterinoslavka	RU	gp	22	
+Yekaterinovka	RU	d3	20	
+Yekaterinovka	RU	9k	17	
+Yekeh Tūt	IR	64	13	=yekeh tut
+New Yekepa	LR	1fb	26	=yekepa
+Yekimovichi	RU	iz	13	
+Yékolo	CI	2x	14	=yekolo
+Yelabuga	RU	dm	31	
+Yelagiri	IN	4	18	
+Yelan’	RU	em	24	=yelan
+Yelan’-Koleno	RU	bh	19	=yelan koleno
+Yelan’-Kolenovskiy	RU	bh	18	=yelan kolenovskiy
+Yelandūr	IN	26	21	=yelandur
+Yelanets	UA	63	20	
+Yelanskiy	RU	6h	21	
+Yelantsy	RU	88	18	
+Yelat’ma	RU	gj	17	=yelatma
+Yelbarga	IN	26	24	
+Yel’digino	RU	2v	15	=yeldigino
+Yélé	CI	2c	15	=yele
+Yeles	ES	36	16	
+Yéleu	CI	10	18	=yeleu
+Yeliguan	CN	20	22	
+Yelizavetinka	RU	f2	13	
+Yelizavetino	RU	7o	16	
+Yelizavetinskaya	RU	3q	25	
+Yelizavetinskoye	RU	7i	17	
+Yelizovo	RU	vi	29	
+Yelkhovka	RU	cx	16	
+Yëlkino	RU	6h	12	=yelkino
+Yellandu	IN	57	29	
+Yellāpur	IN	26	25	=yellapur
+Yellāreddi	IN	57	24	=yellareddi
+Yellow Springs	US	r	17	
+Yellowknife	CA	1bh	29	
+Yellville	US	49	13	
+Yelm	US	1y	21	
+Yel’nya	RU	iz	22	=yelnya
+Yelovo	RU	a3	19	
+Yelpin	AM	uu	12	
+Yelshanka	RU	d3	15	
+Yel’sk	BY	l1	22	=yelsk
+Yelten	TR	7h	14	
+Yelur	IN	26	23	
+Yelverton	GB	0	17	
+Yelwa	NG	10x	23	
+Yelyzavethradka	UA	a0	12	
+Yelyzavetivka	UA	7z	15	
+Yemanzhelinka	RU	ag	18	
+Yemanzhelinsk	RU	ag	27	
+Yembayevo	RU	ib	18	
+Yemelyanovka	UA	30	13	
+Yemel’yanovo	RU	9p	22	=yemelyanovo
+Yemetsk	RU	de	23	
+Yemilchyne	UA	do	21	
+Yemişli	TR	h4	14	=yemisli
+Yemtsa	RU	de	13	
+Yemva	RU	fs	24	
+Yên Hòa	VN	bm	32	=yen hoa
+Yên Lộc	VN	hb	17	=yen loc
+Yên Nghĩa	VN	bm	30	=yen nghia
+Yên Phụ	VN	bm	26	=yen phu
+Yên Thượng	VN	uj	12	=yen thuong
+Yên Viên	VN	bm	24	=yen vien
+Yenakiyeve	UA	4q	32	
+Yenda	AU	2j	13	
+Yende Millimou	GN	10d	25	
+Yendi	GH	15m	31	
+Yengema	SL	9q	23	
+Yengī Emām	IR	j4	19	=yengi emam
+Yengī Kand	IR	5c	11	=yengi kand
+Yengī Kand-e Seyyedlar	IR	m4	12	=yengi kand e seyyedlar
+Yengibag	CN	5j	22	
+Yengījeh	IR	5c	15	=yengijeh
+Banājūy-e Shomālī	IR	5c	12	=yengikand e khaneh ye barq
+Yengī Kand	IR	5c	11	=yengikand e khusheh mehr
+Yengisar	CN	5j	27	
+Yengitam	CN	5j	26	
+Yeni Suraxanı	AZ	ky	24	=yeni suraxani
+Yenibağarası	TR	cu	18	=yenibagarasi
+Yenibaşlar	TR	v4	13	=yenibaslar
+Yeniçağa	TR	102	21	=yenicaga
+Yeniçağlar	TR	mq	13	=yenicaglar
+Yenice	TR	gv	17	
+Yenice	TR	gv	17	
+Yenicekent	TR	hp	15	
+Yeniçiftlik	TR	m7	11	=yeniciftlik
+Yenidoğan	TR	a9	19	=yenidogan
+Yenifakılı	TR	zp	24	=yenifakili
+Yenifoça	TR	cu	17	=yenifoca
+Yenikent	TR	ud	15	
+Yeniköy	TR	gv	18	=yenikoy
+Yeniköy	TR	mq	17	=yenikoy
+Yeniköy	TR	a9	14	=yenikoy
+Yeniköy	TR	h4	11	=yenikoy
+Yenipazar	TR	a9	21	
+Yenipazar	TR	11u	13	
+Yenipınar	TR	mq	11	=yenipinar
+Yenişakran	TR	cu	17	=yenisakran
+Yenişarbademli	TR	vf	20	=yenisarbademli
+Yenişehir	TR	gv	28	=yenisehir
+Yeniseysk	RU	9p	25	
+Yeniugou	CN	ly	16	
+Yenne	FR	3	16	
+Yinnon	IL	9e	12	=yenon
+Yenotayevka	RU	i6	21	
+Yenugonda	IN	57	22	
+Yenumalapalle	IN	3d	22	
+Yeola	IN	w	30	
+Yeongam	KR	r6	31	
+Yeongdong	KR	1bd	30	
+Yeonggwang	KR	r6	30	
+Yeongju	KR	qa	32	
+Yeonil	KR	qa	28	
+Yéouli	CI	33	11	=yeouli
+Yeovil	GB	0	30	
+Yepes	ES	36	18	
+Yepifan’	RU	ef	15	=yepifan
+Yépleu	CI	10	17	=yepleu
+Yépleu	CI	10	12	=yepleu
+Yepocapa	GT	t1	29	
+Yeppoon	AU	4c	20	
+Yeranos	AM	fv	19	
+Yeraskhahun	AM	9y	14	
+Yerazgavors	AM	hu	12	
+Yerba Buena	AR	xx	31	
+Yerbabuena	MX	19	21	
+Yerbabuena	MX	4u	11	
+Yerbas Buenas	CL	mz	17	
+Yerbogachen	RU	88	14	
+Yercaud	IN	4	23	
+Yérébaye	CI	3c	18	=yerebaye
+Yérétiélé	CI	3b	13	=yeretiele
+Yereymentau	KZ	n9	24	
+Yerington	US	cw	17	
+Yerkhera	IN	w	24	
+Yerköy	TR	zp	29	=yerkoy
+Yerky	UA	9i	17	
+Yermakovskoye	RU	9p	21	
+Yermekeyevo	RU	8m	18	
+Yermish’	RU	gj	18	=yermish
+Yermolayevo	RU	8m	20	
+Yermolino	RU	fq	22	
+Yermolino	RU	2v	12	
+Yerofey Pavlovich	RU	gp	19	
+Yeroẖam	IL	9e	22	=yeroham
+Yerrabalem	IN	3d	21	
+Yerres	FR	p	27	
+Yerri	ES	c0	13	
+Yerrinbool	AU	2j	12	
+Yerseke	NL	dv	20	
+Yershichi	RU	iz	17	
+Yershov	RU	d3	26	
+Yershovo	RU	2v	22	
+Yertarskiy	RU	6h	13	
+Yertsevo	RU	de	17	
+Yeroẖam	IL	9e	22	=yeruham
+Yerville	FR	12	15	
+Yërzovka	RU	em	20	=yerzovka
+Yesagyo	MM	12q	26	
+Yesan	KR	v8	29	
+Yesāqī	IR	cq	18	=yesaqi
+Yeşilalan	TR	bq	17	=yesilalan
+Yeşilbağ	TR	ca	11	=yesilbag
+Yeşildere	TR	gi	16	=yesildere
+Yeşilhisar	TR	vk	25	=yesilhisar
+Yeşilhisar	TR	go	13	=yesilhisar
+Yeşilköy	TR	c8	13	=yesilkoy
+Yeşilli	TR	bq	29	=yesilli
+Yeşilova	TR	c8	24	=yesilova
+Yeşilova	TR	pl	21	=yesilova
+Yeşilovacık	TR	c5	17	=yesilovacik
+Yeşilöz	TR	7h	12	=yesiloz
+Yeşiltepe	TR	c5	15	=yesiltepe
+Yeşilyayla	TR	7h	13	=yesilyayla
+Yeşilyurt	TR	uh	24	=yesilyurt
+Yeşilyurt	TR	118	20	=yesilyurt
+Yeşilyurt	TR	gi	18	=yesilyurt
+Yeşilyuva	TR	hp	17	=yesilyuva
+Yessentuki	RU	7i	32	
+Yessentukskaya	RU	7i	25	
+Yeste	ES	36	17	
+Yesud HaMa‘ala	IL	6b	14	=yesud hama ala
+Yetkul’	RU	ag	20	=yetkul
+Yetla	MX	1l	12	
+Yetla de Juárez	MX	11	12	=yetla de juarez
+Yetlancingo	MX	1l	12	
+Yetminster	GB	0	11	
+Yeung Uk Tsuen	HK	19b	24	
+Yevhenivka	UA	63	12	
+Yeola	IN	w	30	=yevla
+Yèvres	FR	1d	14	=yevres
+Yevsuh	UA	6k	14	
+Yew Tee	SG		29	
+Yextla	MX	1l	17	
+Yeysk	RU	3q	33	
+Yeyskoye Ukrepleniye	RU	3q	14	
+Yeyuan	CN	54	33	
+Yézimala	CI	3c	17	=yezimala
+Yezupil	UA	9o	16	=yezoupil
+Yezupil	UA	9o	16	
+Yffiniac	FR	s	18	
+Villa Ygatimí	PY	19w	16	=ygatimi
+Ygos-Saint-Saturnin	FR	a	12	=ygos saint saturnin
+Ygos-Saint-Saturnin	FR	a	12	=ygos st saturnin
+Yguazú	PY	11k	17	=yguazu
+Yhú	PY	yb	16	=yhu
+Yibeljoj	MX	v	12	
+Yicheng	CN	e1	31	
+Yif‘at	IL	6b	12	=yif at
+Yigai'erqi	CN	5j	27	=yigaierqi
+Yığınlı	TR	gi	13	=yiginli
+Yiğitçavuş	TR	ca	15	=yigitcavus
+Yigo Village	GU	1y2	29	
+Yigou	CN	g7	30	
+Yihe	CN	i	28	
+Yihe	CN	i	27	
+Yiju	CN	i	23	
+Yilan	TW	d4	34	
+Yilan	CN	ac	31	
+Yılanlı	TR	j3	15	=yilanli
+Yıldızeli	TR	rp	21	=yildizeli
+Yıldızlı	TR	rt	23	=yildizli
+Yıllarca	TR	ca	12	=yillarca
+Yılmazköy	TR	a9	11	=yilmazkoy
+Yimnón	GR	92	14	=yimnon
+Ying'airike	CN	5j	22	=yingairike
+Ying’awati	CN	5j	26	=yingawati
+Yingdu	CN	7c	19	
+Yingge	TW	xw	32	
+Yingge	TW	xw	32	=yingge districto
+Yinggen	CN	k3	29	
+Yingjiang	CN	76	32	
+Yingkiong	IN	kx	20	
+Yingli	CN	54	30	
+Yinglin	CN	7c	18	
+Yingpan	CN	76	28	
+Yingqiu	CN	54	33	
+Yingshang Chengguanzhen	CN	io	31	
+Yingwusitang	CN	5j	22	
+Yingwusitangcun	CN	5j	20	
+Yingye'er	CN	5j	23	=yingyeer
+Yinliu	CN	7f	11	
+Yinma	CN	54	32	
+Yinnon	IL	9e	12	
+Yinping	CN	i	25	
+Yinqiao Zhen	CN	76	27	
+Yinxingshu	CN	20	24	
+Yinzhu	CN	54	32	
+Yio Chu Kang	SG		27	
+Yıprak	TR	go	13	=yiprak
+Yirga ‘Alem	ET	1g2	32	=yirga alem
+Yirga Ch’efē	ET	nm	29	=yirga chefe
+Yirga ‘Alem	ET	1g2	32	=yirgalem
+Yirkā	IL	6b	25	=yirka
+Yirol	SS	22j	27	
+Yishan	CN	54	32	
+Yishikuli	CN	5j	27	
+Yisilamu'awati	CN	5j	25	=yisilamuawati
+Yitang	CN	5w	27	
+Yiẕhar	PS	2d	13	=yitzhar
+Yiu Tung Estate	HK	dr	24	
+Yiwa	CN	20	18	
+Yiẕhar	PS	2d	13	=yizhar
+Yizhivtsi	UA	3s	20	
+Yizhuang	CN	5w	28	
+Ylä-Malmi	FI	6v	20	=yla malmi
+Ylämaa	FI	py	13	=ylamaa
+Yläne	FI	f3	15	=ylane
+Ylästö	FI	6v	19	=ylasto
+Yli-Ii	FI	h3	15	=yli ii
+Ylihärmä	FI	n6	16	=yliharma
+Ylikiiminki	FI	h3	17	
+Ylitornio	FI	nw	17	
+Ylivieska	FI	h3	24	
+Ylöjärvi	FI	ia	28	=ylojarvi
+Ymare	FR	12	11	
+Ynysybwl	GB	39	17	
+Yo Creek	BZ	vy	14	
+Yoakum	US	9	20	
+Yobain	MX	4t	14	
+Yoboki	DJ	1i6	16	
+Yoboué-N'Zué	CI	2x	12	=yoboue nzue
+Yobouéagui	CI	33	14	=yoboueagui
+Yobouessou	CI	2i	16	
+Yŏch’im-dong	KP	14g	29	=yochim dong
+Yocón	HN	kq	23	=yocon
+Yodolo	CI	2c	13	
+Yoe	US	5	11	
+Yoe Gwa	MM	38	11	
+Yoff	SN	ws	32	
+Yogana	MX	11	13	
+Yogonon	CI	1u	17	
+Yoho	CI	1u	15	
+Yoichi	JP	59	25	
+Yokadouma	CM	t4	28	
+Yōkaichiba	JP	bo	28	=yokaichiba
+Yokkaichi	JP	rj	30	
+Yoko	CM	ig	19	
+Yokoboué	CI	32	20	=yokoboue
+Yokohama	JP	gq	18	
+Yokoréa II	CI	1u	17	=yokorea ii
+Yokose	JP	ml	19	
+Yokoshiba	JP	bo	26	
+Yokota	JP	8r	31	
+Yokote	JP	kh	33	
+Yokuts Valley	US	6	16	
+Yol	IN	bw	23	
+Yol Cantonment	IN	bw	23	
+Yol	IN	bw	23	=yol cantonment
+Yolağzı	TR	mq	16	=yolagzi
+Yolbaşı	TR	bq	19	=yolbasi
+Yoleu	CI	10	15	
+Yolmeh Khandān	IR	cq	12	=yolmeh khandan
+Yolmeh Sālīān	IR	cq	18	=yolmeh salian
+Yolombó	CO	7p	21	=yolombo
+Yolöten	TM	p6	28	=yoloten
+Yolotepec	MX	1s	15	
+Yoloxóchitl	MX	1l	17	=yoloxochitl
+Yomakrou	CI	3c	12	
+Yomala	AX	zu	19	
+Yoman Kouahipla	CI	3b	12	
+Yomian Kouadiokro	CI	2x	14	
+Yomidji	CI	31	16	
+Yomitan	JP	hd	29	
+Yŏmju	KP	z3	22	=yomju
+Yomogita	JP	gq	16	
+Yomou	GN	18n	22	
+Yomra	TR	rt	26	
+Yomya	CI	3c	13	
+Yona Village	GU	2o2	24	
+Yonabaru	JP	hd	25	
+Yonakuni	JP	hd	13	
+Yŏnan-ŭp	KP	qr	26	=yonan up
+Yonango	CI	3c	15	
+Yoncalla	US	47	11	
+Yondó	CO	7p	26	=yondo
+Yonezawa	JP	j0	34	
+Yong Peng	MY	8h	27	
+Yong’an	CN	i	27	=yongan
+Yongbei	CN	76	31	
+Yŏngbyŏn	KP	z3	22	=yongbyon
+Yongcheng	CN	i	25	
+Yongcong	CN	96	23	
+Yongdong	CN	i	21	
+Yongfeng	CN	7e	31	
+Yŏnggwang-ŭp	KP	113	26	=yonggwang up
+Yonghe	CN	7f	12	
+Yongjia	CN	i	26	
+Yongjian	CN	76	30	
+Yongjing	TW	d4	28	
+Yongle	CN	i	26	
+Yongning	CN	f8	31	
+Yongning	CN	76	26	
+Yongning	CN	20	22	
+Yongning	CN	7c	21	
+Yongping	CN	20	25	
+Yongping	CN	i	22	
+Yongqing	CN	20	30	
+Yongrong	CN	i	24	
+Yongsan-dong	KR	268	23	=yongsan dong
+Yongxi	CN	i	24	
+Yongxin	CN	i	30	
+Yongxing	CN	i	28	
+Yongxing	CN	20	26	
+Yonibana	SL	f1	17	
+Yŏnmu	KR	v8	26	=yonmu
+Yono	JP	fk	25	
+Yŏnsa-ŭp	KP	ne	28	=yonsa up
+Yoogali	AU	2j	12	
+Yook	PH	3z	16	
+Yopi	MX	m	11	
+Yopohua	CI	32	19	
+Yoqne‘am ‘Illit	IL	6b	26	=yoqne am illit
+Yoqneam	IL	6b	13	
+Yorba Linda	US	6	31	
+Yordaneshty	UA	3s	15	
+Yorii	JP	av	28	
+Yorii	JP	ml	18	
+Yorito	HN	gb	25	
+York	US	5	30	
+York	US	3i	22	
+York	US	7r	22	
+York	AU	8d	15	
+York	US	2r	15	
+York Beach	US	3f	23	
+York Harbor	US	3f	16	
+Yorketown	US	x	20	
+Yorklyn	US	5	14	
+Yorkshire	US	2f	21	
+Yorkshire	US	c	12	
+Yorkton	CA	cy	24	
+Yorktown	US	2e	23	
+Yorktown	US	9	15	
+Yorktown Heights	US	c	14	
+Yorkville	US	n	26	
+Yorkville	US	c	16	
+Yorkville	US	r	11	
+Yoro	HN	gb	28	
+Yorobodi	CI	3c	19	
+Yorodougou	CI	10	20	
+Yorosso	ML	xs	26	
+Yosemite Lakes	US	6	19	
+Yosemite Valley	US	6	11	
+Yoshib	MX	v	17	
+Yoshida-kasugachō	JP	h2	26	=yoshida kasugacho
+Yoshii	JP	hj	27	
+Yoshikawa	JP	av	33	
+Yoshino	JP	k5	20	
+Yoshino-chō	JP	ik	21	=yoshino cho
+Yoshinogawa	JP	ml	29	
+Yoshioka	JP	i1	27	
+Yoshitomi	JP	cb	20	
+Yosphí	MX	4n	13	=yosphi
+Yosypivka	UA	a0	13	
+Yosypivka	UA	2p	13	
+Yoténéré	CI	3c	12	=yotenere
+Yotholin	MX	4t	15	
+Yotoco	CO	gn	22	
+Yotsukaidō	JP	bo	34	=yotsukaido
+Yotsutsuji	JP	l7	25	
+Youampleu	CI	10	15	
+Youbou	CA	4d	12	
+Youchou	CN	i	25	
+Youghal	IE	a2	21	
+Yougu	PK	1a6	20	
+Youguzhuang	CN	7f	13	
+Youhao	CN	ac	32	
+Youhoulil	CI	31	17	
+Yuzhynets	UA	3s	12	=youjynets
+Youkou	CI	33	14	
+Youkounkoun	GN	v5	21	
+Youlgreave	GB	0	11	
+Youndouo	CI	3c	18	
+Young	UY	1q6	24	
+Young	AU	2j	22	
+Young Harris	US	25	12	
+Youngstown	US	r	32	
+Youngstown	US	k	18	
+Youngstown	US	c	14	
+Youngsville	US	35	23	
+Youngsville	US	5	14	
+Youngsville	US	5	13	
+Youngsville	US	1i	12	
+Youngtown	US	4h	20	
+Youngwood	US	5	16	
+Yountville	US	6	16	
+Youorédoula	CI	1u	18	=youoredoula
+Youri Kourtéré	NE	ut	27	=youri kourtere
+Yuryivka	UA	7z	16	=yourivka
+Yurkivtsi	UA	3s	14	=yourkivtsi
+Youssoufia	MA	fj	32	
+Yousuo	CN	76	30	
+Youting	CN	i	29	
+Youwasso	CI	33	15	
+Youx	FR	3	11	
+Youxi	CN	i	31	
+Youyupu	CN	96	12	
+Yovon	TJ	ko	26	
+Yoxall	GB	0	13	
+Yoya	CI	10	16	
+Tototepec	MX	1l	16	=yozononi
+Ypacarai	PY	t0	22	
+Ypäjä	FI	se	15	=ypaja
+Ypenburg	NL	6g	27	
+Ieper	BE	d	28	=ypern
+Yport	FR	12	11	
+Ieper	BE	d	28	=ypres
+Ypsilanti	US	1k	25	
+Ýpsonas	CY	vq	21	=ypsonas
+Yreka	US	6	22	
+Yrghyz	KZ	wj	18	
+Yrougouin	CI	10	12	
+Yrozon	CI	10	19	
+IJzendijke	NL	dv	14	=ysendyck
+Ysper	AT	2o	12	
+Ysselsteyn	NL	62	15	
+Yssingeaux	FR	3	20	
+Ystad	SE	7j	26	
+Ystalyfera	GB	39	22	
+Ytrac	FR	3	17	
+Ytre Arna	NO	el	16	
+Ytterby	AX	zu	20	
+Ytteresse	FI	oj	14	
+Ytyk-Kyuyël’	RU	ce	20	=ytyk kyuyel
+Yu Chui	HK	ol	24	
+Yuala	CI	1u	14	
+Yuanjue	CN	i	22	
+Yuanmen	CN	20	22	
+Yuanshang	CN	54	32	
+Yuanyang	CN	i	28	
+Yuanyang	CN	20	27	
+Yuasa	JP	kg	23	
+Yuba City	US	6	32	
+Yūbari	JP	59	22	=yubari
+Yubileyny	RU	2v	28	
+Yubileynyy	RU	a3	13	
+Yubilyeyny	BY	9x	16	
+Yubo	PH	1h	15	
+Yucaipa	US	6	30	
+Yucca Valley	US	6	26	
+Yücekapı	TR	j3	14	=yucekapi
+Yucheng	CN	54	31	
+Yuchi	CN	i	22	
+Yudi	CN	i	20	
+Yudomari	JP	ec	14	
+Yudong	CN	i	32	
+Yue Fai Court	HK	9e	16	
+Yue Kwong Chuen	HK	9e	16	
+Yue On Court	HK	9e	19	
+Yue Wan Estate	HK	dr	21	
+Yuehai	CN	4i	21	
+Yuehai Residential	CN	4i	22	
+Yuelai	CN	i	23	
+Yuelai	CN	i	22	
+Yuet Wu	HK	168	23	
+Yuexi	CN	i	29	
+Yuezhao	CN	20	18	
+Yufengshan	CN	i	26	
+Yufu	JP	rj	29	
+Yug	RU	a3	15	
+Yuganets	RU	84	16	
+Yugawara	JP	f0	26	
+Yugo-Kamskiy	RU	a3	21	=yugo kamskiy
+Yugorsk	RU	fg	27	
+Yuguan	CN	20	19	
+Yuguzhuang	CN	7f	13	
+Yuhe	CN	20	18	
+Yuhexin	CN	4i	15	
+Yu'hu Bay	CN	4i	19	=yuhu bay
+Yuhuang	CN	20	21	
+Yujia	CN	i	27	
+Yujing	TW	d4	24	
+Yukamenskoye	RU	ke	18	
+Yukarı Küpkıran	TR	j3	11	=yukari kupkiran
+Yukarı Taşyalak	TR	jy	12	=yukari tasyalak
+Yukarıçamurlu	TR	oy	12	=yukaricamurlu
+Yukarıgöçmez	TR	j3	13	=yukarigocmez
+Yukhari Dashkasan	AZ	20d	14	
+Dashkasan	AZ	20d	26	=yukhary dashkesan
+Yukhnov	RU	fq	21	
+Yūki	JP	e9	31	=yuki
+Yukon	US	3k	27	
+Yüksekova	TR	10g	32	=yuksekova
+Yuktae-dong	KP	113	32	=yuktae dong
+Yukuhashi	JP	cb	32	
+Yulara	AU	ri	15	
+Yulee	US	k	23	
+Yulei	CN	20	18	
+Yuli	CN	5j	26	
+Yuli	NG	nq	22	
+Yulin	CN	i	19	
+Yulinshi	CN	kb	33	
+Yulong	CN	i	24	
+Yulong	CN	20	24	
+Yuma	US	4h	34	
+Yuma	US	4g	17	
+Yumaguzino	RU	8m	19	
+Yumani	BO	ep	15	
+Yumare	VE	11c	25	
+Yumbe	UG	k9	30	
+Yumbel	CL	j5	23	
+Yumbing	PH	3u	19	
+Yumbo	CO	gn	32	
+Yùmén	CN	20	24	=yumen
+Yumurtalık	TR	c8	26	=yumurtalik
+Yunak	TR	l5	25	
+Yūnakī	IR	at	13	=yunaki
+Yunakivka	UA	e4	14	
+Yuncler	ES	36	15	
+Yuncos	ES	36	19	
+Yundum	GM	er	23	
+Yung Shue Wan	HK	x1	20	
+Yungaburra	AU	4c	12	
+Yungay	CL	td	23	
+Yungay	PE	wl	19	
+Yunguyo	PE	lp	23	
+Yuni	PH	1w	19	
+Yuni	JP	59	19	
+Yunji	CN	i	27	
+Yunjin	CN	be	30	
+Yunlong	CN	i	27	
+Yunmen	CN	i	31	
+Yunmeng Chengguanzhen	CN	e1	31	
+Yunnanyi	CN	76	33	
+Yunomae	JP	fa	18	
+Yunoo	JP	pp	22	
+Yunquera	ES	y	17	
+Yunquera de Henares	ES	36	15	
+Yunshan	CN	54	30	
+Yunshan	CN	20	24	
+Yuntai	CN	i	29	
+Yuntai	CN	20	22	
+Yunusoğlu	TR	c8	13	=yunusoglu
+Yunwu	CN	i	17	
+Yunyang	CN	g7	32	
+Yupan	CN	20	24	
+Yupiltepeque	GT	sc	17	
+Yuquanying	CN	k7	19	
+Yuqunweng	CN	5j	29	
+Yura	JP	qx	24	
+Yura	PE	kw	19	
+Yurécuaro	MX	1c	27	=yurecuaro
+Yüreğil	TR	go	13	=yuregil
+Yurgamysh	RU	l6	21	
+Yurginskoye	RU	ib	18	
+Yurigaoka	JP	cb	27	
+Yurihonjō	JP	kh	33	=yurihonjo
+Yurimaguas	PE	vr	29	
+Yurino	RU	my	18	
+Yuriria	MX	19	27	
+Yurivka	UA	6k	16	
+Yurkivka	UA	9i	16	
+Yurkivtsi	UA	3s	14	
+Yurla	RU	a3	18	
+Yurovka	RU	3q	17	
+Yurty	RU	88	19	
+Yur’yev-Pol’skiy	RU	dn	25	=yuryev polskiy
+Yur’yevets	RU	gy	23	=yuryevets
+Yuryivka	UA	7z	16	
+Yuryuzan’	RU	ag	23	=yuryuzan
+Yuscarán	HN	ma	19	=yuscaran
+Yūsef Reẕā	IR	6s	13	=yusef reza
+Yūsefābād	IR	6s	19	=yusefabad
+Yūsefābād-e Qavām	IR	6s	19	=yusefabad e qavam
+Yushala	RU	6h	18	
+Yushan	CN	i	27	
+Yushan	CN	7c	16	
+Yushkovo	RU	2v	26	
+Yushkozero	RU	g8	12	
+Yushu	CN	20	20	
+Yustis	MX	19	14	
+Yūsuf aṣ-Ṣiddīq	EG	1a2	26	=yusuf as siddiq
+Yusufeli	TR	11m	21	
+Yusuhara	JP	k5	17	
+Yutan	CN	7e	30	
+Yutan	US	7r	12	
+Yutanduchi de Guerrero	MX	11	12	=yutanduchi
+Yutanduchi de Guerrero	MX	11	12	
+Yūtenji	JP	8r	18	=yutenji
+Yuto	AR	qb	21	
+Yutsa	RU	7i	21	
+Yuty	PY	19u	18	
+Yutz	FR	e	24	
+Yuva	TR	st	12	
+Yuvaca	TR	a9	13	
+Yuvacık	TR	mw	21	=yuvacik
+Yuvallim	IL	6b	11	
+Yuvileyne	UA	7n	13	
+Ýuwangala	TM	id	12	=yuwangala
+Yuxarı Aran	AZ	1d6	13	=yuxari aran
+Yuxarı Salahlı	AZ	250	17	=yuxari salahli
+Yuxi	CN	i	24	
+Yuxia	CN	kb	31	
+Yuyama	JP	fa	14	
+Yuza	JP	j0	23	
+Yuzaixue	CN	4i	20	
+Yūzaki	JP	ik	21	=yuzaki
+Yuzawa	JP	kh	30	
+Yuzawa	JP	h2	21	
+Yūzbāsh Kandī	IR	5c	14	=yuzbash kandi
+Yüzbaşılar	TR	oy	14	=yuzbasilar
+Yuzha	RU	gy	24	
+Yuzhna Lomuvatka	UA	6k	17	
+Yuzhno-Kurilsk	RU	ht	21	=yuzhno kurilsk
+Yuzhno-Sukhokumsk	RU	6c	22	=yuzhno sukhokumsk
+Yuzhnoural’sk	RU	ag	29	=yuzhnouralsk
+Yuzhnyy	RU	7g	25	
+Yuzhnyy	RU	3q	18	
+Yuzhnyy	RU	3q	17	
+Yuzhnyy	RU	jj	16	
+Yuzhnyy-Kospashskiy	RU	a3	15	=yuzhnyy kospashskiy
+Yuzhou	CN	g7	32	
+Yuzhynets	UA	3s	12	
+Yuzvyn	UA	az	12	
+Yverdon-les-Bains	CH	b7	28	=yverdon les bains
+Yves	FR	a	12	
+Yves-Gomezée	BE	g	13	=yves gomezee
+Yvetot	FR	12	23	
+Yvignac-la-Tour	FR	s	12	=yvignac la tour
+Yvoir	BE	g	21	
+Yvonand	CH	b7	15	
+Yvrac	FR	a	15	
+Yvré-le-Pôlin	FR	t	14	=yvre le polin
+Ywar Tan Shey	MM	38	13	
+Ywar Thit Gyi	MM	38	13	
+Ywar Thit Ka Lay	MM	38	16	
+Yylanly	TM	109	28	
+Yzerfontein	ZA	6e	12	
+Yzernay	FR	t	13	
+Yzeure	FR	3	23	
+Yzeures-sur-Creuse	FR	1d	13	=yzeures sur creuse
+Yzgant	TM	f4	20	
+Za	CI	1u	14	
+Za Bougrine	MA	da	18	
+Za Hung	VN	gg	11	
+Za‘tarah	PS	2d	20	=za tarah
+Za Yat Kone	MM	38	12	
+Za Yat Kwin	MM	38	22	
+Zaadi	CI	32	22	
+Zaafarana	EG	rn	29	
+Zaafrane	TN	1e8	11	
+Zaakro	CI	2i	12	
+Zaamslag	NL	dv	16	
+Zaandam	NL	5n	31	
+Zaandijk	NL	5n	21	
+Zaaydarivka	UA	6k	13	
+Zăbala	RO	es	19	=zabala
+Žabalj	RS	4e	21	=zabalj
+Zabanandougou	CI	3b	12	
+Zabaykal’sk	RU	bv	22	=zabaykalsk
+Żabbar	MT	2ca	28	=zabbar
+Žabčice	CZ	46	13	=zabcice
+Záběhlice	CZ	ee	28	=zabehlice
+Zabelê	BR	42	15	=zabele
+Zabelê	BR	5a	13	=zabele
+Zabeltitz	DE	1f	16	
+Zaberfeld	DE	8	17	
+Saverne	FR	e	23	=zabern
+Żabia Wola	PL	3t	12	=zabia wola
+Żabianka-Wejhera-Jelitkowo-Tysiąclecia	PL	6f	24	=zabianka wejhera jelitkowo tysiaclecia
+Zabīd	YE	1lv	31	=zabid
+Żabieniec	PL	3t	12	=zabieniec
+Zabierzów	PL	28	18	=zabierzow
+Zabierzów Bocheński	PL	28	14	=zabierzow bochenski
+Ząbki	PL	3t	26	=zabki
+Ząbkowice Śląskie	PL	4j	24	=zabkowice slaskie
+Žabljak	ME	2ia	18	=zabljak
+Zabłocie	PL	2w	12	=zablocie
+Zabłudów	PL	cd	15	=zabludow
+Żabnica	PL	2w	16	=zabnica
+Żabno	PL	28	18	=zabno
+Zabok	HR	xa	18	
+Zabolotiv	UA	9o	18	
+Zabolotovka	RU	bh	17	
+Zabolottya	UA	b8	18	
+Zaborze	PL	28	15	
+Zaborze	PL	2w	11	
+Žabovřesky	CZ	46	25	=zabovresky
+Zăbrani	RO	8e	19	=zabrani
+Zabrat	AZ	ky	26	
+Zabré	BF	14f	26	=zabre
+Zabré	CI	33	21	=zabre
+Zábřeh	CZ	7a	23	=zabreh
+Zabrid	UA	2s	12	
+Zabrišće	BA	5p	18	=zabrisce
+Zabrod'	UA	2s	12	=zabrod
+Zabrušany	CZ	9h	12	=zabrusany
+Zabrzeg	PL	2w	16	
+Zabukovica	SI	1oz	11	
+Zacacoyuca	MX	1l	13	
+Zacacuautla	MX	1s	12	
+Zacalaca	MX	dc	11	
+Zacamixtle	MX	l	12	
+Zacamulpa	MX	7	20	
+Zacamulpa	MX	1s	11	
+Zacamulpa Tlalmimilolpan	MX	7	14	
+Zacango	MX	7	17	
+Zacaola	MX	m	16	
+Zacapala	MX	m	12	
+Zacapalco	MX	5m	14	
+Zacapechpan	MX	m	20	
+Zacapoaxtla	MX	m	21	
+Zacapu	MX	1c	31	
+Zacapuato	MX	1l	14	
+Zacarias	BR	u	16	
+Zacatal	MX	11	12	
+Zacate Colorado	MX	l	18	
+Zacate Colorado Segundo (Fraternidad)	MX	l	11	=zacate colorado segundo fraternidad
+Zacatecoluca	SV	ep	33	
+Zacatelco	MX	5k	29	
+Zacatepec	MX	m	22	
+Zacatepec	MX	11	19	
+Zacatepec	MX	11	15	
+Zacatepec de Hidalgo	MX	5m	27	
+Zacatla	MX	l	14	
+Zacatlán	MX	m	29	=zacatlan
+Zacatonal de Juárez	MX	v	12	=zacatonal de juarez
+Zacatula	MX	1l	12	
+Zacazonapan	MX	7	17	
+Zacháro	GR	9f	19	=zacharo
+Zachary	US	35	24	
+Zachenberg	DE	1	15	
+Zachepylivka	UA	79	18	=zachepilivka
+Zachepylivka	UA	79	18	
+Zacisze-Zalesie-Szczytniki	PL	4j	18	=zacisze zalesie szczytniki
+Žacléř	CZ	b3	16	=zacler
+Zacoalco de Torres	MX	1t	26	
+Zacoalpan	MX	1l	19	
+Zacualpa	GT	pv	23	
+Zacualpa	MX	v	11	
+Zacualpan	MX	7d	19	
+Zacualpan de Amilpas	MX	5m	17	=zacualpan
+Zacualpan	MX	7	17	
+Zacualpan	MX	1l	15	
+Zacualpan	MX	ip	14	
+Zacualpan de Amilpas	MX	5m	17	
+Zacualtipán	MX	1s	26	=zacualtipan
+Zacualtipanito	MX	1s	13	
+Zădăreni	RO	8e	15	=zadareni
+Zadawa	NG	nq	21	
+Zadiayo	CI	32	17	
+Zadioa	CI	1u	19	
+Zadní Mostek	CZ	b3	12	=zadni mostek
+Zadonsk	RU	l8	22	
+Zádveřice-Raková	CZ	8k	13	=zadverice rakova
+Zadvorsko	HR	rw	12	
+Zafar	UZ	pe	26	
+Zafarābād	IN	13	22	=zafarabad
+Zafarraya	ES	y	15	
+Zafarwal	PK	z	26	
+Zaffelare	BE	d	18	
+Zafferana Etnea	IT	1r	22	
+Zafra	ES	56	24	
+Zafreh	IR	5u	18	
+Zag	MA	12c	24	
+Żagań	PL	b5	27	=zagan
+Zagăr	RO	7q	13	=zagar
+Žagarė	LT	tm	12	=zagare
+Zagarise	IT	2k	13	
+Zagarolo	IT	2h	23	
+Zagavia	RO	5q	11	
+Zagersdorf	AT	9m	11	
+Zāgh Marz	IR	64	20	=zagh marz
+Tsaghkadzor	AM	g9	12	=zaghkadsor
+Zaghouan	TN	1gs	29	
+Zagkliveri	GR	3o	15	
+Zagnańsk	PL	ay	14	=zagnansk
+Zagné	CI	10	31	=zagne
+Zagon	RO	es	20	
+Zagora	MA	m9	29	
+Zagorá	GR	ah	15	=zagora
+Zagoréta	CI	1u	23	=zagoreta
+Zagorje ob Savi	SI	1v7	24	
+Zagórnik	PL	28	15	=zagornik
+Zagorochória	GR	fo	17	=zagorochoria
+Zagórów	PL	4a	16	=zagorow
+Zagorskie Dali	RU	2v	14	
+Zagoryanskiy	RU	2v	21	
+Zagórz	PL	3l	19	=zagorz
+Zagórze	PL	28	16	=zagorze
+Zagórzyce	PL	3l	17	=zagorzyce
+Zagoué	CI	10	13	=zagoue
+Zagoué-Guiané	CI	10	13	=zagoue guiane
+Zagra	RO	ap	18	
+Zagra	ES	y	11	
+Zagrodno	PL	4j	13	
+Zaguédia	CI	1u	12	=zaguedia
+Zaguiéta	CI	1u	23	=zaguieta
+Zaguinasso	CI	2c	20	
+Zagyvarékas	HU	g3	17	=zagyvarekas
+Zagyvaszántó	HU	eg	14	=zagyvaszanto
+Zahānah	TN	tx	17	=zahanah
+Zaḩar	JO	mc	18	=zahar
+Zahara	ES	y	13	
+Zahara de los Atunes	ES	y	12	
+Zahattia	UA	2s	16	
+Zahattia	UA	2s	16	=zahattya
+Zāhed Shahr	IR	5l	22	=zahed shahr
+Zaherpur	BD	tb	12	
+Zahesi	GE	12y	19	
+Zahia	CI	1u	19	
+Zahibohio	CI		15	
+Zahidougba	CI	32	12	
+Zahinos	ES	56	16	
+Zahir Pir	PK	z	32	
+Zahirābād	IN	57	31	=zahirabad
+Zahirogbeu	CI	1u	20	
+Zahna	DE	2b	17	
+Zahnitkiv	UA	2p	16	
+Záhony	HU	a4	20	=zahony
+Záhorovice	CZ	8k	11	=zahorovice
+Záhorská Ves	SK	bn	14	=zahorska ves
+Zahourayo	CI	33	17	
+Zahuatlán de Morelos (San José)	MX	m	14	=zahuatlan de morelos san jose
+Zahutyń	PL	3l	12	=zahutyn
+Zahvizdia	UA	9o	17	
+Zaïbo	CI	1u	25	=zaibo
+Zaida	PK	cc	28	
+Zaidín	ES	82	14	=zaidin
+Zaidpur	IN	13	28	
+Zaigrayevo	RU	dg	19	
+Zainsk	RU	dm	29	
+Zaïo	MA	ga	29	=zaio
+Zaïpobli	CI	10	16	=zaipobli
+Zaisenhausen	DE	8	14	
+Zaisho	JP	hd	12	
+Zaysan	KZ	ow	25	=zaissan
+Zaitseve	UA	4q	18	
+Zaitseve	UA	4q	12	
+Zaitseve	UA	7z	11	
+Zakharivka	UA	2p	20	=zajarivka
+Zajas	MK	1an	23	
+Zaječar	RS	67	31	=zajecar
+Zaječí	CZ	46	13	=zajeci
+Zaječov	CZ	3p	13	=zajecov
+Zákamenné	SK	ai	19	=zakamenne
+Zakamensk	RU	dg	23	
+Zakan-Yurt	RU	b1	19	=zakan yurt
+Zákányszék	HU	i7	16	=zakanyszek
+Zakarékro	CI	33	19	=zakarekro
+Zakharivka	UA	2p	20	
+Zakharovo	RU	gj	16	
+Zaki Biam	NG	y6	22	
+Zakīābād	IR	j4	12	=zakiabad
+Zākīyah	SY	ok	25	=zakiyah
+Zakliczyn	PL	28	13	
+Zaklików	PL	3l	16	=zaklikow
+Zakoa	CI	32	12	
+Zakogbeu	CI	1u	19	
+Zákopčie	SK	ai	14	=zakopcie
+Zakoua	CI	1u	12	
+Zakupne	UA	f9	13	=zakoupne
+Zakroczym	PL	3t	17	
+Zakroguhé	CI	1u	18	=zakroguhe
+Zakrzewo	PL	4a	13	
+Zakrzów	PL	28	12	=zakrzow
+Zakrzówek	PL	6u	13	=zakrzowek
+Zakuéoua	CI	33	19	=zakueoua
+Zakupne	UA	f9	13	
+Zákupy	CZ	dt	16	=zakupy
+Zala	AO	lr	23	
+Zala	CI	1u	15	
+Zalakaros	HU	pi	14	
+Zalakomár	HU	pi	16	=zalakomar
+Zalalövő	HU	pi	17	=zalalovo
+Zalamea	MX	1t	15	
+Zalamea de la Serena	ES	56	18	
+Zalamea la Real	ES	y	17	
+Zalanga	NG	nq	23	
+Zalari	RU	88	22	
+Zalas	PL	28	15	
+Zalaszentgrót	HU	pi	22	=zalaszentgrot
+Zalazzia	UA	b8	14	
+Žalec	SI	1oz	23	=zalec
+Zalegoshch’	RU	mi	19	=zalegoshch
+Zálesie	SK	bn	15	=zalesie
+Zálesie	SK	ci	15	=zalesie
+Zalesie	PL	3l	12	
+Zalesie Górne	PL	3t	16	=zalesie gorne
+Zalesovo	RU	7g	21	
+Zalesye	UA	30	11	
+Zaleszany	PL	3l	11	
+Zalewo	PL	a8	15	
+Zalha	RO	bl	13	
+Zalishchyky	UA	eb	22	=zalichchyky
+Zalinjay	SD	29q	32	=zalingi
+Zalinjay	SD	29q	32	
+Zaliohouan	CI	1u	27	
+Zalishchyky	UA	eb	22	
+Zalissia	UA	b8	12	
+Zalizne	UA	4q	19	
+Zaliznychne	UA	7x	11	=zaliznichne
+Zaliznychne	UA	2p	17	
+Zaliznychne	UA	7x	11	
+Zaliznychne	UA	2p	17	=zaliznytchne
+Zaliznychne	UA	7x	11	=zaliznytchne
+Zaliznytsia	UA	b8	13	
+Zaliznyy Port	UA	7n	13	
+Zaliztsi	UA	eb	15	
+Tsalka	GE	sf	19	=zalka
+Zall-Bastar	AL	zm	17	=zall bastar
+Zall-Dardhë	AL	122	11	=zall dardhe
+Zall-Herr	AL	zm	22	=zall herr
+Zalla	ES	94	21	
+Az Zallāq	BH	1qj	22	=zallaq
+Zalom	UA	2s	15	
+Zalţan	LY	1h3	24	=zaltan
+Zaltbommel	NL	50	27	
+Zalukokoazhe	RU	ea	22	
+Zalun	MM	sv	26	
+Zaluzhzhia	UA	2s	14	
+Zam	RO	bx	16	
+Zamachihue	MX	4u	13	
+Zamaka	CI	3h	18	
+Zamānābād	IR	6s	18	=zamanabad
+Zamānia	IN	13	28	=zamania
+Zamárdi	HU	je	15	=zamardi
+Zamarovce	SK	a7	12	
+Zamarski	PL	2w	12	
+Zambakro	CI	fd	22	
+Zambana	IT	4v	13	
+Žamberk	CZ	bd	19	=zamberk
+Zambezi	ZM	xj	27	=zambesi
+Zambezi	ZM	xj	27	=zambeze
+Zambezi	ZM	xj	27	
+Zambla	ML	xs	11	
+Zamboanguita	PH	23	20	
+Zambrano	CO	dx	23	
+Zambrano	HN	gh	17	
+Zâmbreasca	RO	6o	15	=zambreasca
+Zambrów	PL	cd	26	=zambrow
+Zambujeira do Mar	PT	ms	14	
+Zamch	PL	6u	13	
+Zamiin Uud	MN	1mz	23	
+Zamishevo	RU	dp	12	
+Zámoly	HU	ds	15	=zamoly
+Zamora	ES	3e	32	
+Zamora	EC	27e	28	
+Zamora	HN	ns	16	
+Zamora	MX	l	12	
+Zamora	MX	6d	11	
+Zamora Pico de Oro	MX	v	14	
+El Zamorano	MX	4n	14	=zamorano
+Zamość	PL	6u	32	=zamosc
+Zamostea	RO	5o	18	
+Zamostia	UA	3s	15	
+Zamostochye	BY	9x	15	
+Zamou	CI	3c	15	
+Zams	AT	5b	16	
+Zamudio	ES	94	17	
+Zámutov	SK	ci	17	=zamutov
+Zan Hounien	CI	10	13	
+Zanaga	CG	1u8	20	
+Zanakaha	CI	2c	13	
+Zanakaha	CI	2x	12	
+Zanandore	BI	1ij	27	
+Zanaplidougou	CI	2c	16	
+Zanasso	CI	2c	14	
+Zandak	RU	b1	17	
+Zandanakaha	CI	2c	16	
+Zandbergen	BE	d	14	
+Zandhoven	BE	d	23	
+Zandobbio	IT	2	15	
+Žandov	CZ	dt	14	=zandov
+Gantiadi	GE	fy	19	=zandrypsch
+Zandt	DE	1	14	
+Zandvoorde	BE	d	17	
+Zandvoort	NL	5n	24	
+Zanè	IT	o	20	=zane
+Zăneşti	RO	75	21	=zanesti
+Zanesville	US	r	27	
+Zanfouénou	CI	3h	20	=zanfouenou
+Zangagleu	CI	10	12	
+Zangakatun	AM	ao	12	
+Zangarro (Zangarro Nuevo)	MX	19	12	=zangarro zangarro nuevo
+Zangbawa	CN	20	21	
+Zangberg	DE	1	11	
+Zangboplé	CI	2c	14	=zangbople
+Zangguy	CN	5j	23	
+Zangīābād	IR	cs	21	=zangiabad
+Zangīābād	IR	5l	18	=zangiabad
+Zangilan	AZ	27f	25	
+Zangīyān	IR	bu	18	=zangiyan
+Zango	NG	qe	24	
+Zangohoba	CI	95	12	
+Zangokro	CI	2x	13	
+Sangüesa/Zangoza	ES	c0	19	=zangoza
+Zangué	CI	32	22	=zangue
+Zanica	IT	2	20	
+Zaniemyśl	PL	4a	15	=zaniemysl
+Zanikro	CI	2x	12	
+Zaniza	MX	11	12	
+Zanjīreh-ye ‘Olyā	IR	mb	16	=zanjireh ye olya
+Zánka	HU	le	11	=zanka
+Zănoaga	RO	6x	13	=zanoaga
+Zanoufla	CI	1u	17	
+Zantongouin	CI	10	16	
+Zanzansso	CI	2i	17	
+Zanzra	CI	1u	17	
+Zaodrou	CI	10	20	
+Zaojiacheng	CN	7f	20	
+Zaokskiy	RU	ef	20	
+Zaouia	DZ	o8	16	
+Zaouïa Aït Ishak	MA	gu	23	=zaouia ait ishak
+Zaouiat Djedidi	TN	n1	21	
+Zaouiet Azmour	TN	n1	19	
+Zaouiet ed Debarh	DZ	zl	19	
+Zaouiet Kountech	TN	iv	20	
+Zaouiet Medien	TN	16x	19	
+Zaouiet Sousse	TN	to	26	
+Zaoxia	CN	4i	21	
+Zaozerne	UA	30	18	
+Zaozërsk	RU	ij	23	=zaozersk
+Zaozyornyy	RU	9p	22	
+Zapadnaya Dvina	RU	d6	22	
+Zapala	AR	n3	28	
+Zapata	US	9	20	
+Zapatoca	CO	ey	21	
+Zaperedillia	UA	2s	11	
+Zapfendorf	DE	1	19	
+Zaplavnoye	RU	em	17	
+Zapoapan	MX	l	16	
+Zapoapan de Amapan	MX	l	11	
+Zapoapan de Cabañas	MX	l	13	=zapoapan de cabanas
+Zăpodeni	RO	8j	19	=zapodeni
+Zapolice	PL	8b	13	
+Zapolyarnyy	RU	ij	25	
+Zapolyarnyy	RU	fs	18	
+Zapopan2	MX	1t	16	
+Zaporizhzhya	UA	7x	11	
+Zaporizke	UA	7z	11	
+Zaporozhye	KZ	n9	14	
+Zapotán	MX	7d	12	=zapotan
+Zapotanito	MX	7d	12	
+Zapote de Barajas	MX	19	11	
+Zapote de Cestau	MX	19	12	=zapote de cestao
+Zapote de Cestau	MX	19	12	
+Zapote de Palomas	MX	19	11	
+Zapote de Peralta	MX	19	12	
+Zapotillo de Mogotes	MX	19	11	
+Zapotiltic	MX	1t	27	
+Zapotitán de Hidalgo	MX	1t	17	=zapotitan de hidalgo
+Zapotitlán	MX	m	17	=zapotitlan
+Zapotitlán	MX	m	14	=zapotitlan
+Zapotitlán	GT	sc	14	=zapotitlan
+Zapotitlán de Vadillo	MX	1t	18	=zapotitlan de vadillo
+Zapotitlán Lagunas	MX	11	13	=zapotitlan lagunas
+Zapotitlán Palmas	MX	11	13	=zapotitlan palmas
+Zapotitlán Tablas	MX	1l	14	=zapotitlan tablas
+Zapotlán	MX	7	16	=zapotlan
+Zapotlán de Juárez	MX	1s	20	=zapotlan de juarez
+Zapotlán del Rey	MX	1t	17	=zapotlan del rey
+Zapotlanejo	MX	1t	29	
+Zappendorf	DE	2b	13	
+Zapponeta	IT	2u	17	
+Zaprešić	HR	fe	26	=zapresic
+Zaprudnya	RU	2v	23	
+Zapson	UA	2s	14	
+Zapuyo	MX	4u	12	
+Zaqatala	AZ	1lq	32	
+Zar	AM	g9	13	
+Zara	TR	rp	24	
+Zārach	IR	n7	23	=zarach
+Zaragoua	CI	1u	12	
+Zaragoza	PH	1n	30	
+Zaragoza	CO	7p	27	
+Zaragoza	GT	t1	27	
+Zaragoza	MX	m	24	
+Zaragoza	SV	153	23	
+Zaragoza	MX	80	23	
+Zaragoza	MX	l	23	
+Zaragoza	PH	2y	21	
+Zaragoza	MX	5k	13	
+Zaragoza	MX	11	13	
+Zaragoza	MX	v	12	
+Ignacio Zaragoza	MX	73	11	=zaragoza
+Zaragoza de Guadalupe	MX	7	19	
+Zaragoza la Montaña	MX	v	12	=zaragoza la montana
+Zaragoza (Puerto de Medina)	MX	1c	13	=zaragoza puerto de medina
+Zaṟah Sharan	AF	1vx	21	=zarah sharan
+Zarala	CI	3c	13	
+Zarand	IR	cs	31	
+Zărand	RO	8e	17	=zarand
+Zaranj	AF	1fc	34	=zarandj
+Zarandona	ES	ad	20	
+Zaranj	AF	1fc	34	
+Zaranou	CI	3h	23	
+Zarasai	LT	1gm	21	
+Zarat	TN	wy	19	
+Zaratamo	ES	94	13	
+Zaratán	ES	3e	15	=zaratan
+Zárate	AR	58	34	=zarate
+Zarautz	ES	94	26	
+Zarautz	ES	94	26	=zarauz
+Zaraysk	RU	2v	26	
+Zaraza	VE	14r	33	
+Zarcero	CR	oa	17	
+Zardob	AZ	27g	26	
+Zarechnoye	UA	30	14	
+Zarechnoye	UA	30	14	
+Zarechnyy	RU	fw	31	
+Zarechnyy	RU	fw	31	
+Zarechnyy	RU	6h	27	
+Zarechnyy	RU	gj	16	
+Zarechnyy	RU	gy	12	
+Zarech’ye	RU	2v	20	=zarechye
+Zarech’ye	RU	fq	11	=zarechye
+Tsarevo	BG	ob	20	=zarewo
+Zargān-e Karāneh	IR	9d	21	=zargan e karaneh
+Zarghūn Shahr	AF	1vx	24	=zarghun shahr
+Zarhalol	TJ	ko	27	
+Zarichchia	UA	2s	18	
+Zarichchia	UA	9o	17	
+Zarichne	UA	e3	22	
+Zarichne	UA	7z	20	
+Zarichne	UA	4q	16	
+Zarichovo	UA	2s	15	
+Zarichne	UA	4q	16	=zaricne
+Zarih	UA	5h	11	
+Zarinsk	RU	7g	30	
+Zaritap	AM	uu	13	
+Zarichne	UA	4q	16	=zaritchne
+Zarichchia	UA	9o	17	=zaritchtchia
+Zarichne	UA	4q	16	=zaritsjne
+Zarjān	IR	5l	13	=zarjan
+Zarkesh	IR	7k	19	
+Żarki	PL	2w	18	=zarki
+Żarki	PL	28	17	=zarki
+Zarkī	IR	7k	11	=zarki
+Żarki-Letnisko	PL	2w	15	=zarki letnisko
+Zarlardinge	BE	d	11	
+Zarnaq	IR	5c	19	
+Zarnaq	IR	5c	15	
+Zărnești	RO	c3	27	=zarnesti
+Zărneşti	RO	78	20	=zarnesti
+Zărneștii de Slănic	RO	78	12	=zarnestii de slanic
+Žarnovica	SK	fz	20	=zarnovica
+Zarozhany	UA	3s	17	=zarojany
+Zaroko	CI	32	14	
+Zarós	GR	d0	15	=zaros
+Żarów	PL	4j	20	=zarow
+Zarozhany	UA	3s	17	
+Zarpen	DE	1x	13	
+Zarqān	IR	5l	28	=zarqan
+Zarraga	PH	1h	17	
+Zarren	BE	d	15	
+Zarrendorf	DE	3n	12	
+Zarrentin am Schaalsee	DE	3n	17	
+Zarrīn Shahr	IR	5u	31	=zarrin shahr
+Zarrīnābād	IR	m4	16	=zarrinabad
+Zarszyn	PL	3l	11	
+Zartonk	AM	9y	15	
+Zarubino	RU	9k	15	
+Zarubino	RU	jc	13	
+Zarudchi	UA	b8	12	
+Zaruma	EC	yj	23	
+Zarumilla	PE	1gh	25	
+Zarxoq	TJ	ks	15	
+Żary	PL	b5	29	=zary
+Zarya	RU	7g	14	
+Záryby	CZ	3p	12	=zaryby
+Zarza de Alange	ES	56	17	
+Zarza de Granadilla	ES	56	14	
+Zarza la Mayor	ES	56	13	
+Zarzal	CO	gn	28	
+Zarzalejo	ES	70	12	
+Zarzecze	PL	3l	15	
+Zarzecze	PL	3l	13	
+Zarzecze	PL	28	12	
+Zarzecze	PL	2w	12	
+Zarzir	IL	6b	21	
+Zarzis	TN	15d	32	
+Zasechnoye	RU	fw	18	
+Zashkiv	UA	71	13	
+Zasip	SI	23b	11	
+Zaslawye	BY	9x	25	
+Zásmuky	CZ	3p	14	=zasmuky
+Zasosna	RU	gt	18	
+Zašová	CZ	8k	16	=zasova
+Zaspa-Młyniec	PL	6f	23	=zaspa mlyniec
+Zaspa-Rozstaje	PL	6f	23	=zaspa rozstaje
+Zastávka	CZ	46	15	=zastavka
+Zastavna	UA	3s	22	
+Zastron	ZA	aa	25	
+Zasullia	UA	5h	18	
+Zata	CI	fd	22	
+Zachepylivka	UA	79	18	=zatchepylivka
+Žatec	CZ	9h	25	=zatec
+Zaterechnyy	RU	7i	21	
+Zatoka	UA	2p	14	
+Zaton	RU	7g	16	
+Zaton	HR	vb	11	
+Zator	PL	28	18	
+Zátor	CZ	5x	12	=zator
+Zătreni	RO	8y	19	=zatreni
+Zachepylivka	UA	79	18	=zatxepilivka
+Zatyshshya	UA	2p	17	=zatychchia
+Zatyshshya	UA	2p	17	
+Zau de Câmpie	RO	7q	16	=zau de campie
+Zăuan	RO	bl	12	=zauan
+Suchdol nad Odrou	CZ	5x	16	=zauchtel
+Aups	FR	1m	15	=zaups
+Zaural’skiy	RU	ag	20	=zauralskiy
+San Andrés Zautla	MX	11	14	=zautla
+Zavadka	UA	2s	11	
+Zăval	RO	6x	12	=zaval
+Zavallya	UA	a0	18	=zavallia
+Zavallya	UA	a0	18	
+Zavāraq	IR	5c	15	=zavaraq
+Z̄avāt-e Sharq	IR	64	12	=zavat e sharq
+Zaventem	BE	d	27	
+Zavet	BG	1bs	18	
+Zavet-Leninskiy	UA	30	15	=zavet leninskiy
+Zavetnoye	RU	86	21	
+Zavetnoye	RU	7i	18	
+Zavetnoye	UA	30	13	
+Zavetnoye	UA	30	12	
+Zavetnyy	RU	3q	18	
+Zavety Il’icha	RU	2v	25	=zavety ilicha
+Zavety Il’icha	RU	gz	22	=zavety ilicha
+Zavidovići	BA	5p	24	=zavidovici
+Zavidovo	RU	d6	21	
+Závišice	CZ	5x	12	=zavisice
+Zavitinsk	RU	gp	23	
+Zāviyeh	IR	di	20	=zaviyeh
+Zāvīyeh-e Ḩasan Khān	IR	ae	12	=zaviyeh e hasan khan
+Zăvoaia	RO	df	18	=zavoaia
+Závod	SK	bn	16	=zavod
+Zavodivka	UA	2p	12	
+Zavodoukovsk	RU	ib	27	=zavodo oekovsk
+Zavodoukovsk	RU	ib	27	=zavodooukovsk
+Zavodoukovsk	RU	ib	27	
+Zavodouspenskoye	RU	6h	13	
+Zavodske	UA	5h	21	
+Zavodske	UA	eb	17	
+Zavodskoy	RU	9k	24	
+Zavodskoy	KZ	n9	20	
+Zăvoi	RO	9z	19	=zavoi
+Zăvoiu	RO	5s	11	=zavoiu
+Zavolzhsk	RU	gy	23	=zavoljsk
+Zavolzhsk	RU	gy	23	
+Zavolzh’ye	RU	84	29	=zavolzhye
+Zavolzhsk	RU	gy	23	=zavolzsk
+Zavoronezhskoye	RU	jz	19	
+Zavorychi	UA	83	15	
+Zāvosht	IR	5c	18	=zavosht
+Zav’yalovo	RU	7g	22	=zavyalovo
+Zavydovo	UA	2s	13	
+Zawadzkie	PL	9r	21	
+Zawātā	PS	2d	14	=zawata
+Zawichost	PL	ay	14	
+Zawidów	PL	2w	18	=zawidow
+Zawiercie	PL	2w	31	
+Zawīlah	LY	1f2	18	=zawilah
+Zawlnuam	IN	lk	17	
+Zawoja	PL	28	20	
+Zawyat an Nwaçer	MA	gd	27	=zawyat an nwacer
+Zawyat ech Cheïkh	MA	gu	27	=zawyat ech cheikh
+Zāwyat Umm ar Rakham	EG	15b	16	=zawyat umm ar rakham
+Zaxo	IQ	wt	34	
+Zayam	AZ	13g	21	
+Zayda	MA	m9	21	
+Zayed City	AE	wi	31	
+Zaykovo	RU	6h	18	
+Zaymishche	RU	dp	19	
+Zaysan	KZ	ow	25	
+Zaytā	PS	2d	16	=zayta
+Zaytā Jammā‘īn	PS	2d	15	=zayta jamma in
+Zayukovo	RU	ea	22	
+Zaza del Medio	CU	110	21	
+Zāzerān	IR	5u	21	=zazeran
+Zäziwil	CH	5z	13	=zaziwil
+Zbarazh	UA	eb	25	=zbaraj
+Zbarazh	UA	eb	25	
+Zbąszyń	PL	4a	20	=zbaszyn
+Zbąszynek	PL	b5	19	=zbaszynek
+Zbehy	SK	7s	15	
+Zbiroh	CZ	9s	15	
+Zblewo	PL	6f	17	
+Zbójna	PL	cd	11	=zbojna
+Zborište	BA	5p	19	=zboriste
+Zboriv	UA	eb	21	
+Zborov	SK	ci	17	
+Zborov nad Bystricou	SK	ai	15	
+Zborovice	CZ	8k	13	
+Zbraslav	CZ	ee	22	
+Zbraslav	CZ	46	12	
+Zbraslavice	CZ	3p	13	
+Zbrosławice	PL	2w	15	=zbroslawice
+Zbůch	CZ	9s	14	=zbuch
+Zbuczyn	PL	3t	14	
+Zbuzany	CZ	3p	13	
+Zbýšov	CZ	46	17	=zbysov
+Zbýšov	CZ	46	17	=zbysov u brna
+Zbytków	PL	2w	12	=zbytkow
+Ždánice	CZ	46	15	=zdanice
+Žďár	CZ	3p	12	=zdar
+Žďár nad Sázavou	CZ	cl	25	=zdar nad sazavou
+Zdenci Brdovečki	HR	fe	12	=zdenci brdovecki
+Ždiar	SK	ci	12	=zdiar
+Zdiby	CZ	3p	18	
+Zdice	CZ	3p	18	
+Zdíkov	CZ	8t	13	=zdikov
+Ždírec nad Doubravou	CZ	cl	16	=zdirec nad doubravou
+Zdolbuniv	UA	e3	27	
+Zdorivka	UA	83	12	
+Zdounky	CZ	8k	14	
+Zdovbytsia	UA	e3	19	
+Ždralovi	HR	y7	12	=zdralovi
+Zdrapți	RO	bx	12	=zdrapti
+Zduńska Wola	PL	8b	30	=zdunska wola
+Zduny	PL	4a	18	
+Zdvinsk	RU	ed	19	
+Zdziechowice Drugie	PL	3l	11	
+Zdzieszowice	PL	9r	23	
+Zé	BJ	zy	25	=ze
+Zé	CI	10	12	=ze
+Zé Doca	BR	44	29	=ze doca
+Zea	VE	vw	22	
+Zéaglo	CI	10	24	=zeaglo
+Zéalé	CI	10	20	=zeale
+Zeanuri	ES	94	12	
+Żebbuġ	MT	2d6	18	=zebbug
+Zebegény	HU	6r	12	=zebegeny
+Zébénin	CI	95	12	=zebenin
+Zébénou	CI	3h	17	=zebenou
+Žebětín	CZ	46	19	=zebetin
+Zebil	RO	d5	14	
+Zébizékou	CI	32	13	=zebizekou
+Zębowice	PL	9r	13	=zebowice
+Zébra	CI	1u	19	=zebra
+Žebrák	CZ	3p	15	=zebrak
+Tsebrykove	UA	2p	16	=zebrykowed
+Zebrzydowice	PL	2w	19	
+Zebrzydowice	PL	28	14	
+Zebulon	US	1i	19	
+Zebulon	US	25	13	
+Zeccone	IT	2	13	
+Zeda Sakara	GE	s9	15	
+Zeddam	NL	50	15	
+Zeddiani	IT	37	11	
+Zédé-N'Drébo	CI	2x	11	=zede ndrebo
+Zédéguhé	CI	1u	12	=zedeguhe
+Zédékan	CI	2x	13	=zedekan
+Zedelgem	BE	d	26	
+Zee Hpyu Kone	MM	jo	19	
+Zee Kone	MM	38	26	
+Zee Pin Wea	MM	38	14	
+Zeebrugge	BE	d	17	=zeebruges
+Zeebrugge	BE	d	17	
+Zeeland	US	1k	19	
+Zeeland	NL	40	18	
+Zeerust	ZA	e2	25	
+Zeewolde	NL	q7	25	
+Zefreh	IR	5u	14	
+Zefyri	GR	6j	22	
+Zéga	CI	1u	22	=zega
+Zégata	CI	1u	12	=zegata
+Zegata-Gouro	CI	1u	12	=zegata gouro
+Zegban	CI	33	24	
+Zegbao	CI	95	13	
+Zegerscappel	FR	b	12	
+Zegge	NL	40	13	
+Zeghanghane	MA	ga	28	
+Zégo	CI	32	17	=zego
+Żegocina	PL	28	13	=zegocina
+Zégoua	ML	xs	27	=zegoua
+Zégréboué	CI	33	18	=zegreboue
+Zéguéré	CI	2c	12	=zeguere
+Zeguetiela	CI	95	15	
+Zegveld	NL	c2	15	
+Zehak	IR	bu	25	
+Zehdenick	DE	3y	24	
+Zéhiri	CI	32	17	=zehiri
+Zehkalūt	IR	cs	20	=zehkalut
+Žehra	SK	fh	16	=zehra
+Zehūkī	IR	am	18	=zehuki
+Zeigler	US	n	14	
+Zeil	DE	1	20	
+Saylac	SO	1h8	25	=zeila
+Saylac	SO	1h8	25	=zeilah
+Zeilarn	DE	1	15	
+Zeillern	AT	2o	14	
+Zeiselmauer	AT	2o	13	
+Zeiskam	DE	q	15	
+Zeist	NL	c2	31	
+Zeithain	DE	1f	19	
+Zeitlarn	DE	1	19	
+Zeitlofs	DE	1	15	
+Zéitouo	CI	10	11	=zeitouo
+Zeitz	DE	2b	27	
+Żejtun	MT	2d7	27	=zejtun
+Zekeriya	TR	9n	26	
+Zekharya	IL	l3	12	
+Zékrézinssou	CI	2i	21	=zekrezinssou
+Zelarino	IT	o	19	
+Żelazków	PL	4a	12	=zelazkow
+Zele	BE	d	25	
+Zélé	CI	10	18	=zele
+Želechovice nad Dřevnicí	CZ	8k	14	=zelechovice nad drevnici
+Żelechów	PL	3t	18	=zelechow
+Zelem	BE	d	16	
+Zelena	UA	3s	14	
+Zelenchukskaya	RU	k4	26	
+Zeleneč	CZ	3p	17	=zelenec
+Zeleneč	SK	8s	15	=zelenec
+Zelenets	RU	fs	16	
+Zelenikovo	MK	27h	22	
+Zelenikovo	MK	27h	11	
+Zelenivka	UA	7n	19	
+Zelenoborsk	RU	fg	15	
+Zelenoborskiy	RU	ij	20	
+Zelenodolsk	RU	dm	33	
+Zelenodolsk	UA	7z	23	
+Zelenogorsk	RU	9p	31	
+Zelenogorsk	RU	ld	24	
+Zelenogorskiy	RU	bz	19	
+Zelenogorskoye	UA	30	14	
+Zelenogradsk	RU	jj	25	
+Zelenogradskiy	RU	2v	15	
+Zelenohirske	UA	2p	13	
+Zelenokumsk	RU	7i	29	=zelenokoemsk
+Zelenokumsk	RU	7i	29	=zelenokoumsk
+Zelenokumsk	RU	7i	29	
+Zelenyy Hay	UA	3s	14	=zelenyi hai
+Zelenyi Hai	UA	63	12	
+Zelënyy Bor	RU	9p	16	=zelenyy bor
+Zelenyy Hay	UA	3s	14	
+Želešice	CZ	46	12	=zelesice
+Zélésso	CI	2c	16	=zelesso
+Želetava	CZ	cl	13	=zeletava
+Železná Ruda	CZ	9s	13	=zelezna ruda
+Železnice	CZ	b3	11	=zeleznice
+Železniki	SI	2hk	20	=zelezniki
+Železný Brod	CZ	dt	20	=zelezny brod
+Zelhem	NL	50	19	
+Zelienople	US	5	17	
+Želiezovce	SK	7s	20	=zeliezovce
+Zelino	MK	1lr	30	
+Zelyony Gorod	RU	84	14	=zeliony gorod
+Żelistrzewo	PL	6f	15	=zelistrzewo
+Želiv	CZ	cl	12	=zeliv
+Željezno Polje	BA	5p	19	=zeljezno polje
+Zell	DE	8	21	
+Zell	DE	q	18	
+Zell	AT	5b	15	
+Zell	CH	db	14	
+Zell im Fichtelgebirge	DE	1	14	=zell
+Zell am Main	DE	1	18	
+Zell am Ziller	AT	5b	14	
+Zell an der Pram	AT	4l	12	
+Zell-Arzberg	AT	2o	13	=zell arzberg
+Zell im Wiesental	DE	8	20	=zell en el valle del wiese
+Zell im Fichtelgebirge	DE	1	14	
+Zell im Wiesental	DE	8	20	
+Zell	CH	db	14	=zell lu
+Zell unter Aichelberg	DE	8	16	
+Zillah	LY	1lw	22	=zella
+Zella-Mehlis	DE	2l	23	=zella mehlis
+Zellerndorf	AT	2o	12	
+Zellik	BE	d	22	
+Zellingen	DE	1	20	
+Zellwood	US	k	16	
+Zelo Buon Persico	IT	2	20	
+Zelo Surrigone	IT	2	13	
+Zelocotitlán	MX	1l	11	=zelocotitlan
+Zelów	PL	8b	21	=zelow
+Zeltingen-Rachtig	DE	q	15	=zeltingen rachtig
+Zeltweg	AT	5r	18	
+Zel’va	BY	js	20	=zelva
+Zelyony Gorod	RU	84	14	
+Zelzate	BE	d	23	
+Žemaičių Naumiestis	LT	vl	12	=zemaiciu naumiestis
+Zemamra	MA	gd	24	
+Zembrzyce	PL	28	16	
+Zeme	IT	2	11	
+Zemen	BG	1fm	15	
+Zéménéfla	CI	1u	14	=zemenefla
+Zéménéfla	CI	1u	13	=zemenefla
+Zemer	IL	7u	20	
+Zemeş	RO	65	20	=zemes
+Zemetchino	RU	fw	23	
+Zemianska Olča	SK	7s	15	=zemianska olca
+Zemianske Kostoľany	SK	a7	14	=zemianske kostolany
+Zemio	CF	21e	25	
+Zemlianky	UA	4q	14	
+Zemlyansk	RU	bh	16	
+Zemmer	DE	q	16	
+Zemné	SK	7s	15	=zemne
+Zemo-Barghebi	GE	fy	12	=zemo barghebi
+Zemo Eshera	GE	fy	11	
+Zemo Gulripshi	GE	fy	11	
+Zémongokaha	CI	2c	18	=zemongokaha
+Zemoura	DZ	1bt	26	
+Zemplínska Široká	SK	fh	11	=zemplinska siroka
+Zempoala	MX	1s	21	
+Zempoala	MX	m	13	
+Zemst	BE	d	26	
+Zemunik Donji	HR	n8	14	
+Zena	US	c	11	
+Zendeh Jān	IR	7k	14	=zendeh jan
+Zengfu	CN	i	24	
+Zengjia	CN	be	12	
+Zenīvand	IR	64	13	=zenivand
+Zenson di Piave	IT	o	11	
+Zintan	LY	ys	28	=zentan
+Zenting	DE	1	12	
+Zentsujichó	JP	sd	29	=zentsujicho
+Zenzeli	RU	i6	16	
+Zéo	CI	10	16	=zeo
+Žepče	BA	5p	21	=zepce
+Zephyrhills	US	k	24	
+Zephyrhills North	US	k	16	
+Zephyrhills South	US	k	19	
+Zephyrhills West	US	k	19	
+Zépo	CI	3c	13	=zepo
+Zeppelinheim	DE	1z	12	
+Zepperen	BE	d	17	
+Zepponami	IT	2h	14	
+Zépréguhé	CI	1u	20	=zepreguhe
+Zepu	CN	5j	30	
+Zequentic	MX	v	12	
+Zerakpur	IN	z	33	
+Zeralda	DZ	ry	25	
+Zeramedine	TN	iv	24	=zeramdine
+Zeramedine	TN	iv	24	
+Zerarda	MA	da	18	
+Žeravice	CZ	46	11	=zeravice
+Zerbst	DE	2b	26	
+Zerbst	DE	2b	26	=zerbst anhalt
+Zérédoukou	CI	32	17	=zeredoukou
+Zérégbo	CI	10	23	=zeregbo
+Zérégouiné	CI	10	17	=zeregouine
+Zéréguhé	CI	1u	11	=zereguhe
+Zerf	DE	q	13	
+Zerfaliu	IT	37	12	
+Zergbeu	CI	33	16	
+Zeri	IT	29	13	
+Zéribéri	CI	33	20	=zeriberi
+Zeribet el Oued	DZ	1hh	26	
+Zérifla	CI	1u	16	=zerifla
+Zerind	RO	8e	14	
+Zerkegem	BE	d	14	
+Zerkegem	BE	d	14	=zerkeghem
+Żerków	PL	4a	15	=zerkow
+Zermeghedo	IT	o	12	
+Zernez	CH	ha	11	
+Żernica	PL	2w	17	=zernica
+Zernien	DE	j	14	
+Żerniki	PL	4j	18	=zerniki
+Żerniki Wrocławskie	PL	4j	13	=zerniki wroclawskie
+Zernograd	RU	86	28	
+Zernovoye	UA	30	11	
+Zero Branco	IT	o	19	
+Zérolé	CI	10	15	=zerole
+Zerqan	AL	122	18	
+Zerzavatçı	TR	9n	11	=zerzavatci
+Zesgehuchten	NL	40	17	
+Zestaponi	GE	s9	26	
+Zetan	IL	7u	11	
+Zetaquira	CO	ak	12	
+Zetea	RO	al	20	
+Zetel	DE	j	23	
+Zetland	AU	2j	15	
+Zétrozon	CI	10	12	=zetrozon
+Zétrud-Lumay	BE	g	12	=zetrud lumay
+Zetten	NL	50	16	
+Zeulenroda	DE	2l	24	
+Zeulenroda-Triebes	DE	2l	24	=zeulenroda triebes
+Zeuthen	DE	3y	22	
+Zeven	DE	j	23	
+Zevenaar	NL	50	27	
+Zevenbergschen Hoek	NL	40	12	
+Zeveneken	BE	d	15	
+Zevenhoven	NL	6g	15	
+Zevergem	BE	d	14	
+Zevgolateió	GR	8g	18	=zevgolateio
+Zevio	IT	o	23	
+Zey	TR	j2	18	
+Zey	TR	j2	18	
+Zeya	RU	gp	27	
+Zeyābar	IR	8n	17	=zeyabar
+Zeydābād	IR	cs	22	=zeydabad
+Zeynabī	IR	am	12	=zeynabi
+Zeyne	TR	c5	13	
+Zeytinbeli	TR	c8	13	
+Zeytindağ	TR	cu	17	=zeytindag
+Zeytinli	TR	c8	12	
+Zeytinliova	TR	lw	16	
+Zézayo	CI	1u	12	=zezayo
+Zézra	CI	1u	14	=zezra
+Zgierz	PL	8b	31	
+Zgłobień	PL	3l	13	=zglobien
+Zgornja Polskava	SI	1v5	12	
+Zgornje Bitnje	SI	1gk	13	
+Zgornje Pirniče	SI	23l	12	=zgornje pirnice
+Zgornji Duplek	SI	23d	14	
+Zgorzelec	PL	4j	29	
+Zhabagly	KZ	mm	14	
+Zhabari i Ultë	XK	15f	20	=zhabari i ulte
+Zhabinka	BY	j6	25	
+Zhadove	UA	d9	12	
+Zhadovka	RU	h5	15	
+Zhagulu	CN	20	20	
+Zhaishi Miaozu Dongzuxiang	CN	7e	17	
+Zhakou	CN	f8	27	
+Zhaksy	KZ	n9	19	
+Zhalagash	KZ	xd	24	
+Zhalghyztobe	KZ	ow	18	
+Zhaludok	BY	js	11	
+Zhamashi	CN	ly	17	
+Zhana-Omir	KZ	uw	16	=zhana omir
+Zhancheng	CN	5w	28	
+Zhan’erxiang	CN	20	18	=zhanerxiang
+Zhangaarqa	KZ	1ck	23	
+Zhangaqala	KZ	uw	20	
+Zhangaqorghan	KZ	xd	26	
+Zhangatas	KZ	tv	28	
+Zhangfeng	CN	76	30	
+Zhangji	CN	5w	31	
+Zhangjiachuan	CN	20	31	
+Zhangmianyi	CN	20	22	
+Zhangwan	CN	7c	20	
+Zhangzhai	CN	5w	32	
+Zhangzhuang	CN	5w	32	
+Zhangzi	CN	eq	24	
+Zhanhe	CN	76	26	
+Zhanibek	KZ	uw	21	
+Zhankhoteko	RU	ea	12	
+Zhanpu	CN	i	21	
+Zhaobaoshan	CN	hh	31	
+Zhaodun	CN	5w	32	
+Zhaogezhuang	CN	hc	32	
+Zhaogezhuang	CN	7f	15	
+Zhaoguli	CN	7f	14	
+Zhaojia	CN	i	29	
+Zhaojia	CN	i	17	
+Zhaoxing	CN	96	24	
+Zhaoyuan	CN	ac	33	
+Zhaozhuang	CN	5w	30	
+Zhar	UA	9i	11	
+Zharikovo	RU	9k	12	
+Zharkent	KZ	zr	28	
+Zharkovskiy	RU	d6	19	
+Zharrëz	AL	14o	19	=zharrez
+Zharyk	KZ	jk	16	
+Zhashkiv	UA	9i	24	
+Zhatay	RU	ce	21	
+Zhavoronki	RU	2v	16	
+Zhawa	CN	5j	30	
+Zhayou	CN	20	17	
+Zhdanivka	UA	4q	23	
+Zhdankovskiy	RU	ef	16	
+Zhdanovichy	BY	9x	19	
+Zhdany	UA	5h	11	
+Zhdeniyevo	UA	2s	11	
+Zhefang	CN	76	30	
+Zhelezinka	KZ	xl	19	
+Zheleznodorozhnyy	RU	88	21	
+Zheleznodorozhnyy	RU	ag	21	
+Zheleznodorozhnyy	RU	jj	16	
+Zheleznogorsk	RU	i9	33	
+Zheleznogorsk	RU	9p	33	
+Zheleznogorsk-Ilimskiy	RU	88	27	=zheleznogorsk ilimskiy
+Zheleznovodsk	RU	7i	26	
+Zhelou	CN	96	28	
+Zhelyabovka	UA	30	16	
+Zhemchug	RU	dg	14	
+Zhemtala	RU	ea	17	
+Zhen’an	CN	i	24	=zhenan
+Zhendong	CN	i	25	
+Zhengji	CN	5w	29	
+Zhengxing	CN	i	27	
+Zhengyang	CN	i	23	
+Zhenhaicun	CN	7c	13	
+Zhenlai	CN	eo	31	
+Zhenxi	CN	i	30	
+Zherdevka	RU	jz	24	
+Zherebkove	UA	2p	14	
+Zheshan	CN	54	27	
+Zheshart	RU	fs	22	
+Zhetybay	KZ	xf	23	
+Zhetysay	KZ	mm	28	
+Zhezkent	KZ	ss	21	
+Zhibek Zholy	KZ	mm	21	
+Zhicheng	CN	hh	31	
+Zhydachiv	UA	71	23	=zhidachiv
+Zhifang	CN	20	23	
+Zhifeng	CN	i	27	
+Zhigalovo	RU	88	19	
+Zhigansk	RU	ce	17	
+Zhigou	CN	54	29	
+Zhigulëvsk	RU	cx	30	=zhigulevsk
+Zhiguli	RU	cx	13	
+Zhiletovo	RU	fq	16	
+Zhilëvo	RU	2v	16	=zhilevo
+Zhinvali	GE	12y	16	
+Zhiping	CN	i	28	
+Zhiping	CN	i	17	
+Zhireken	RU	bv	17	
+Zhirnov	RU	86	20	
+Zhirnovsk	RU	em	25	
+Zhirovichi	BY	js	14	
+Zhiryatino	RU	dp	15	
+Zhisheng	CN	i	23	
+Zhitikara	KZ	rb	29	
+Zhitnevo	RU	2v	17	
+Zhizdra	RU	fq	19	
+Zhlobin	BY	l1	33	
+Zhmerynka	UA	az	29	
+Zhniatyno	UA	2s	15	
+Zhob	PK	gr	31	
+Zholymbet	KZ	n9	20	
+Zhong’ao	CN	i	27	=zhongao
+Zhongba	CN	20	24	
+Zhongchao	CN	96	26	
+Zhongdeng	CN	7f	15	
+Zhongduo	CN	i	33	
+Zhongfang	CN	7e	12	
+Zhongfang	CN	7c	12	
+Zhongfeng	CN	i	23	
+Zhonggang	CN	i	24	
+Zhonggulou	CN	i	32	
+Zhonghe	CN	i	29	
+Zhonghe	CN	76	28	
+Zhonghe	CN	k3	28	
+Zhongliang	CN	i	17	
+Zhongliao	TW	d4	22	
+Zhongling	CN	i	24	
+Zhongmiao	CN	20	23	
+Zhongping	CN	i	20	
+Zhongqiao	CN	i	21	
+Zhongshan	CN	20	27	
+Zhongshan	CN	i	25	
+Zhongshan	CN	4i	20	
+Zhongshang Garden	CN	4i	12	
+Zhongshu	CN	76	33	
+Zhongtang	CN	i	23	
+Zhongwu	CN	4i	18	
+Zhongxin	CN	76	30	
+Zhongxing	CN	5w	30	
+Zhongxing	CN	4i	20	
+Zhongxing New Village	TW	d4	30	=zhongxing neudorf
+Zhongxing New Village	TW	d4	30	
+Zhongxinqiao	CN	7f	14	
+Zhongyi	CN	i	19	
+Zhongzhai	CN	20	25	
+Zhongzhai	CN	7e	11	
+Zhosaly	KZ	xd	25	
+Zhoubai	CN	i	26	
+Zhoucheng	CN	54	31	
+Zhoujia	CN	i	28	
+Zhoujiaba	CN	i	32	
+Zhouqu Chengguanzhen	CN	20	26	
+Zhurivka	UA	83	20	=zhourivka
+Zhouxi	CN	96	24	
+Zhouxi	CN	i	19	
+Zhouzhuang	CN	5w	26	
+Zhovkva	UA	71	25	
+Zhovnyne	UA	9i	11	
+Zhovtantsi	UA	71	17	
+Zhovte	UA	7z	14	
+Zhovte	UA	6k	12	
+Zhovti Vody	UA	7z	29	
+Zhuangtou	CN	7f	15	
+Zhuangyuan	CN	54	32	
+Zhuantang	CN	i	26	
+Zhudong	TW	d4	33	
+Zhufo	CN	i	22	
+Zhuguang	CN	4i	11	
+Zhuhai	CN	i	29	
+Zhujiachang	CN	96	12	
+Zhujiajiao	CN	iy	31	
+Zhukov	RU	fq	23	
+Zhukovka	RU	dp	25	
+Zhukovka	RU	2v	16	
+Zhukovsky	RU	2v	33	
+Zhuky	UA	5h	11	
+Zhulyany	UA	152	20	
+Zhumysker	KZ		20	
+Zhuojiacun	MO	24k	26	
+Zhuoluo	CN	20	15	
+Zhuoshui	CN	i	25	
+Zhuoyang	CN	7c	16	
+Zhuqi	CN	7c	15	
+Zhuravka	UA	d9	16	
+Zhuravki	UA	30	16	
+Zhuravli	UA	30	13	
+Zhuravlivka	UA	az	12	
+Zhuravlykha	UA	83	12	
+Zhuravlyovka	UA	30	12	
+Zhuravno	UA	71	17	
+Zhuravychi	UA	b8	12	
+Zhurivka	UA	83	20	
+Zhushan	TW	d4	29	
+Zhushan	CN	i	24	
+Zhushan	CN	i	19	
+Zhushi	CN	7e	15	
+Zhutang	CN	76	28	
+Zhutuo	CN	i	30	
+Zhuxi	CN	i	28	
+Zhuxi	CN	i	26	
+Zhuxian	CN	i	18	
+Zhuyang	CN	i	27	
+Zhuyi	CN	i	30	
+Zhuyuan	CN	i	29	
+Zhuyuan	CN	4i	20	
+Zhuyuan	CN	20	19	
+Zhuzhai	CN	5w	30	
+Zhuzhoujiang Miaozuxiang	CN	7e	12	
+Zhuzilin	CN	4i	24	
+Zhvanets	UA	f9	13	
+Zhvyrka	UA	71	17	
+Zhydachiv	UA	71	23	
+Zhympity	KZ	uw	20	
+Zi Byu Gon	MM	38	19	
+Ẕīā’ābād	IR	fl	21	=ziaabad
+Ziama Mansouria	DZ	1nx	23	
+Ziano di Fiemme	IT	4v	13	
+Žiar nad Hronom	SK	fz	26	=ziar nad hronom
+Zīārān	IR	fl	17	=ziaran
+Zīārat	IR	bj	16	=ziarat
+Zīārat	IR	cq	15	=ziarat
+Zīārat ‘Alī	IR	am	16	=ziarat ali
+Ziasso	CI	2c	16	
+Ziauddin Pur	IN	87	31	
+Zībā Kenār	IR	8n	13	=ziba kenar
+Zibashahr	IR	5u	22	
+Zibido San Giacomo	IT	2	17	
+Zibihu	CN	76	30	
+Ciboure	FR	a	20	=ziburu
+Zichem	BE	d	20	
+Zichen-Zussen-Bolder	BE	d	17	=zichen zussen bolder
+Tsikhisdziri	GE	141	13	=zichisdsiri
+Zikhron Ya‘aqov	IL	g1	26	=zichron jaakow
+Zicuirán	MX	1c	17	=zicuiran
+Židenice	CZ	46	25	=zidenice
+Židlochovice	CZ	46	17	=zidlochovice
+Ziduri	RO	78	19	
+Zidurile	RO	5s	11	
+Ziéagui	CI	33	20	=zieagui
+Ziębice	PL	4j	22	=ziebice
+Ziédougou	CI	2c	12	=ziedougou
+Zielitz	DE	2b	15	
+Zielonka	PL	3t	25	
+Zielonki	PL	28	16	
+Ziemetshausen	DE	1	16	
+Zierbena	ES	94	22	
+Zierenberg	DE	1z	20	
+Zierikzee	NL	dv	22	
+Ziersdorf	AT	2o	13	
+Ziertheim	DE	1	11	
+Ziesar	DE	3y	16	
+Ziesendorf	DE	3n	12	
+Ziévaso	CI	95	12	=zievaso
+Žiežmariai	LT	pr	17	=ziezmariai
+Zighout Youcef	DZ	177	27	
+Zigon	MM	tw	24	
+Zigopa	CI	32	13	
+Zigrigbi	CI	32	11	
+Ziguédia	CI	1u	13	=ziguedia
+Žihárec	SK	7s	14	=ziharec
+Žihle	CZ	9s	12	=zihle
+Ixtapa-Zihuatanejo	MX	1l	31	=zihuatanejo
+Zihuateutla	MX	m	12	
+Zijtaart	NL	40	11	
+Zikhron Ya‘aqov	IL	g1	26	=zikhron ya aqov
+Ziki	CI	32	18	
+Zikisso	CI	32	20	
+Zilacayotitlán	MX	1l	11	=zilacayotitlan
+Zilair	RU	8m	19	
+Zile	TR	118	31	
+Zillah	LY	1lw	22	
+Zillah	US	1y	16	
+Zillebeke	BE	d	14	
+Zillingdorf	AT	2o	12	
+Zillisheim	FR	e	15	
+Tsil’na	RU	h5	18	=zilna
+Ziltendorf	DE	3y	13	
+Zilupe	LV	1ud	18	
+Zilwaukee	US	1k	13	
+Zilzie	AU	4c	16	
+Zima	RU	88	28	
+Zimandu Nou	RO	8e	19	
+Zimapán	MX	1s	23	=zimapan
+Zimatepec	MX	5k	21	
+Zimatlán de Álvarez	MX	11	23	=zimatlan de alvarez
+Zimbor	RO	bl	13	
+Zimino	UA	30	11	
+Zimmerman	US	2a	19	
+Zimmern ob Rottweil	DE	8	20	
+Zimmersheim	FR	e	11	
+Zimmi	SL	c1	18	
+Zimnicea	RO	6o	25	
+Zimnicele	RO	6o	12	
+Zymohirya	UA	6k	22	=zimogiria
+Zimovniki	RU	86	26	
+Zinacantán	MX	v	18	=zinacantan
+Zinacatepec	MX	m	25	
+Zináparo	MX	1c	15	=zinaparo
+Zinapécuaro de Figueroa	MX	1c	25	=zinapecuaro de figueroa
+Zindah Jān	AF	12g	23	=zindah jan
+Zingem	BE	d	20	
+Zingst	DE	3n	17	
+Zinguédéssé	BF	ig	25	=zinguedesse
+Ziniaré	BF	1k4	32	=ziniare
+Zinjibār	YE	1ri	29	=zinjebar
+Zinjibār	YE	1ri	29	=zinjibar
+Zinkiv	UA	5h	23	
+Zinna	DE	1f	14	
+Zintan	LY	ys	28	
+Zinvié	BJ	zy	25	=zinvie
+Zinjibār	YE	1ri	29	=zinyibar
+Zinzénou	CI	3h	18	=zinzenou
+Tsiolkovskiy	RU	gp	20	=ziolkowski
+Ziombli	CI	10	13	
+Zion	US	n	26	
+Zion	US	5	14	
+Ziondrou Zibo	CI	10	14	
+Zionsville	US	2e	27	
+Zipacón	CO	8v	14	=zipacon
+Zipári	GR	i3	16	=zipari
+Zipiajo	MX	1c	15	
+Ziplignan	CI	32	21	
+Ziquítaro	MX	1c	14	=ziquitaro
+Zīr Āb	IR	64	24	=zir ab
+Zira	IN	z	28	
+Zirahuato de los Bernal	MX	1c	14	
+Zirahuén	MX	1c	16	=zirahuen
+Zirándaro de los Chávez	MX	1l	18	=zirandaro de los chavez
+Žirany	SK	7s	12	=zirany
+Zirara	MA	hs	21	
+Zirc	HU	le	21	
+Zirefuxiati	CN	5j	22	
+Zirekli	TR	j3	12	
+Zirgan	RU	8m	18	
+Žiri	SI	2hl	21	=ziri
+Zirimícuaro	MX	1c	12	=zirimicuaro
+Ziriwa	CI	32	16	
+Cerklje na Gorenjskem	SI	2fr	18	=zirklach
+Zirl	AT	5b	21	
+Zirndorf	DE	1	27	
+Ziro	IN	kx	24	
+Ziroudani	KM	1b7	12	
+Žirovnice	CZ	cl	16	=zirovnice
+Zyrya	AZ	ky	22	=zirə
+Zishui	CN	i	25	
+Zistersdorf	AT	2o	16	
+Žitenice	CZ	9h	13	=zitenice
+Žitište	RS	4e	16	=zitiste
+Zitlala	MX	1l	21	
+Zitlaltépec	MX	5k	20	=zitlaltepec
+Žitoše	MK	1i8	15	=zitose
+Zitta	CI	1u	15	
+Zittau	DE	1f	26	
+Živinice	BA	5p	23	=zivinice
+Živinice	BA	9u	17	=zivinice
+Živinice	BA	9u	12	=zivinice
+Ziway	ET	an	33	
+Ziwayo	CI	33	14	
+Ziyang Chengguanzhen	CN	kb	28	
+Žiželice	CZ	3p	12	=zizelice
+Zizers	CH	ha	16	
+Zizhao	CN	i	21	
+Zizhuang	CN	5w	30	
+Zizicazapa	MX	1l	12	
+Ziziessou	CI	2i	14	
+Zizin	RO	c3	14	
+Žižkov	CZ	ee	30	=zizkov
+Zizur Mayor	ES	c0	23	
+Žujince	RS	67	12	=zjujince
+Zlatar	HR	xa	17	
+Zlatar bistrica	HR	xa	13	
+Zlătărei	RO	8y	13	=zlatarei
+Zlataritsa	BG	we	15	
+Zlaté Hory	CZ	7a	18	=zlate hory
+Zlaté Klasy	SK	8s	17	=zlate klasy
+Zlaté Moravce	SK	7s	24	=zlate moravce
+Zlatibor	RS	67	15	
+Zlatitsa	BG	kc	19	
+Zlatna	RO	90	22	
+Zlatni Pyasatsi	BG	wd	22	
+Zlatníky-Hodkovice	CZ	3p	13	=zlatniky hodkovice
+Zlatograd	BG	112	22	
+Zlatopil	UA	79	28	
+Zlătunoaia	RO	7l	15	=zlatunoaia
+Zlazne	UA	e3	13	
+Žleby	CZ	3p	12	=zleby
+Zlechov	CZ	8k	13	
+Zletovo	MK	24y	17	
+Zlíčín	CZ	ee	22	=zlicin
+Zliv	CZ	8t	17	
+Złocieniec	PL	99	23	=zlocieniec
+Złoczew	PL	8b	17	=zloczew
+Zlonice	CZ	3p	15	
+Zlonín	CZ	3p	13	=zlonin
+Złota	PL	28	12	=zlota
+Złota	PL	ay	12	=zlota
+Zlote Lany	PL	2w	23	
+Złotniki	PL	4a	11	=zlotniki
+Złotniki Kujawskie	PL	8o	15	=zlotniki kujawskie
+Złotoryja	PL	4j	24	=zlotoryja
+Złotów	PL	4a	25	=zlotow
+Złoty Stok	PL	4j	16	=zloty stok
+Žlutava	CZ	8k	12	=zlutava
+Žlutice	CZ	gc	15	=zlutice
+Zlynka	RU	dp	19	
+Zlynka	UA	a0	19	
+Zmajevo	RS	4e	18	
+Zmeinogorsk	RU	7g	23	
+Zmeu	RO	5q	12	
+Zmeyka	RU	7i	15	
+Zmeyskaya	RU	n4	20	
+Zmiennica	PL	3l	11	
+Żmigród	PL	4j	20	=zmigrod
+Zmijavci	HR	ck	14	
+Zminjak	RS	67	13	
+Zmiyëvka	RU	mi	20	=zmiyevka
+Zmiyiv	UA	79	25	
+Znojmo	CZ	46	29	=znaim
+Znamenka	RU	mi	23	
+Znamenka	RU	jz	21	
+Znamenka	BY	j6	12	
+Znamensk	RU	i6	28	
+Znamensk	RU	jj	18	
+Znamenskoye	RU	hr	23	
+Znamenskoye	RU	b1	22	
+Znamenskoye	RU	mi	14	
+Znamyanka	UA	a0	27	=znamianka
+Znamyanka	UA	2p	18	=znamianka
+Znamyanka Druha	UA	a0	19	=znamianka drouha
+Znamyanka	UA	a0	27	
+Znamyanka	UA	2p	18	
+Znamyanka Druha	UA	a0	19	
+Żnin	PL	8o	25	=znin
+Znob Novhorodske	UA	e4	14	
+Znojmo	CZ	46	29	
+Znyats’ovo	UA	2s	14	=znyatsovo
+Zoagli	IT	77	15	
+Zoandié	CI	10	16	=zoandie
+Zoar	ZA	6e	19	
+Zoatecpan	MX	m	15	
+Zoba	CI	10	15	
+Zobia	CI	1u	15	
+Zöblitz	DE	1f	13	=zoblitz
+Zoboua	CI	1u	14	
+Zocca	IT	1e	14	
+Zoccorino-Vergo	IT	2	15	=zoccorino vergo
+Zocoteaca de León	MX	11	12	=zocoteaca
+Zocoteaca de León	MX	11	12	=zocoteaca de leon
+Zodri	CI	10	11	
+Zubtsov	RU	d6	21	=zoebtsov
+Zoelen	NL	50	11	
+Zoerle-Parwijs	BE	d	15	=zoerle parwijs
+Zoersel	BE	d	22	
+Zoeterwoude-Dorp	NL	6g	18	=zoeterwoude dorp
+Zofingen	CH	89	24	
+Zofingen	CH	89	24	=zofingue
+Zofingen	CH	89	24	=zofinguen
+Zogbodoua	CI	33	19	
+Zogno	IT	2	19	
+Zogouiné	CI	10	17	=zogouine
+Zográfos	GR	6j	32	=zografos
+Zoh-Laguna	MX	bk	11	=zoh laguna
+Zohoa	CI	32	21	
+Zohor	SK	bn	17	
+Zohouéleu	CI	10	14	=zohoueleu
+Zokoguhé-Didéguhé	CI	1u	19	=zokoguhe dideguhe
+Zokolilié	CI	32	18	=zokolilie
+Zokoma	CI	10	12	
+Zokrodépié	CI	1u	12	=zokrodepie
+Zola Predosa	IT	1e	24	
+Zolakar	AM	fv	20	
+Zolder	BE	d	25	
+Zolé	CI	10	13	=zole
+Żołędowo	PL	8o	14	=zoledowo
+Zolfo Springs	US	k	14	
+Żoliborz	PL	3t	30	=zoliborz
+Zollikerberg	CH	6p	18	
+Zollikofen	CH	5z	22	
+Zollikon	CH	6p	19	
+Zolling	DE	1	18	
+Zollino	IT	2u	14	
+Zol’noye	RU	cx	13	=zolnoye
+Zolochiv	UA	71	27	
+Zolochiv	UA	79	22	
+Zolonquiapa	MX	m	12	
+Zolotarivka	UA	4q	12	
+Zolotarovo	UA	2s	18	
+Zolochiv	UA	71	27	=zolotchiv
+Zolochiv	UA	79	22	=zolotchiv
+Zolote	UA	6k	23	
+Zolotkovo	RU	dn	17	
+Zolotnyky	UA	eb	14	=zolotniki
+Zolotnyky	UA	eb	14	
+Zolotonosha	UA	9i	28	=zolotonocha
+Zolotonosha	UA	9i	28	
+Zolotoye Pole	UA	30	15	
+Zolotukhino	RU	i9	19	
+Zolotyi Potik	UA	eb	15	
+Żołynia	PL	3l	19	=zolynia
+Zomba	HU	k0	15	
+Zomergem	BE	d	21	
+Zomin Shaharchasi	UZ	17s	28	
+Zomplou	CI	10	14	
+Zona 179	IT	8u	15	
+Zona Colonial	DO	1v9	21	
+Zona Industriale	IT	4r	13	
+Zona Tenda	CV	nk	12	
+Zona Tenda	CV	nk	12	=zona tenda zona bela vista
+Zona Urbana Ejidal	MX	11	13	
+Zona Urbana Ejido Isla Mujeres	MX	dc	16	
+Zonal’noye	RU	7g	17	=zonalnoye
+Zongo	CD	1x9	30	
+Zongolica	MX	l	21	
+Zongopleu	CI	10	13	
+Zongozotla	MX	m	19	
+Zonhoven	BE	d	25	
+Zonianá	GR	d0	12	=zoniana
+Zonlé I	CI	10	20	=zonle i
+Zonnebeke	BE	d	23	
+Zonneu	CI	10	15	
+Zonno	GH	1r2	14	
+Zons	DE	1a	19	
+Zonūz	IR	5c	15	=zonuz
+Zonza	FR	f7	14	
+Zoola Danangoro	CI	1u	18	
+Zopilotepe	HN	kq	12	
+Zopoco	MX	1c	16	
+Zoppola	IT	53	15	
+Zoquiapa	MX	1l	13	
+Zoquiapan	MX	7	14	
+Zoquiopan	MX	m	12	
+Zóquite	MX	55	17	=zoquite
+Zoquitipán	MX	1s	12	=zoquitipan
+Zoquitlán	MX	m	17	=zoquitlan
+Zoquitlán	MX	1l	13	=zoquitlan
+Zorak	AM	ao	15	
+Zoravan	AM	g9	14	
+Żórawina	PL	4j	15	=zorawina
+Zörbig	DE	2b	18	=zorbig
+Zorești	RO	78	12	=zoresti
+Zorge	DE	j	12	
+Zorgo	BF	1k4	29	
+Zorya	UA	2p	19	=zoria
+Zorile	RO	93	11	
+Zorita	ES	56	14	
+Zorkino	UA	30	11	
+Zorleni	RO	8j	23	
+Zorlenţu Mare	RO	9z	13	=zorlentu mare
+Zorlesco	IT	2	13	
+Zorneding	DE	1	21	
+Zornheim	DE	q	17	
+Zorofla	CI	1u	18	
+Zoroyo	CI	33	22	
+Zorritos	PE	1gh	23	
+Zortéa	BR	2n	18	=zortea
+Żory	PL	2w	32	=zory
+Zorya	UA	2p	19	
+Zorynsk	UA	6k	20	
+Zorzor	LR	1u9	21	
+Zöschen	DE	2b	11	=zoschen
+Zossen	DE	3y	25	
+Zothé	MX	1s	13	=zothe
+Zotirpada	IN	w	17	
+Zotoltitlán	MX	1l	15	=zotoltitlan
+Zotoluca	MX	1s	11	
+Zotro Darra	CI	10	12	
+Zottegem	BE	d	26	
+Zou	CI	10	26	
+Zou-Yahi	CI	10	12	=zou yahi
+Zoualet	MA	da	22	
+Zouan	CI	10	23	
+Zouan-Hounien	CI	10	27	=zouan hounien
+Zouar	TD	1xh	12	
+Zuwarah	LY	1h3	32	=zouara
+Zouata	CI	10	16	
+Zubtsov	RU	d6	21	=zoubtsov
+Zug	CH	16j	31	=zoug
+Zougban	CI	2x	13	
+Zougounéfla	CI	1u	17	=zougounefla
+Zougounou	CI	fd	15	
+Zougourouta	CI	1u	15	
+Zougoussi	CI	2i	12	
+Zougoussou	CI	1u	15	
+Zougouzoa	CI	33	20	
+Zouhounou	CI	3h	20	
+Zuhres	UA	4q	25	=zouhres
+Zoukouboué	CI	1u	22	=zoukouboue
+Zoukoubré	CI	32	13	=zoukoubre
+Zoukougbeu	CI	1u	24	
+Zouma	CN	i	27	
+Zouma	CN	i	23	
+Zoumènè	CI	2c	13	=zoumene
+Zoumi	MA	i4	19	
+Zounké	BJ	1bk	21	=zounke
+Zoupangbeu	CI	1u	15	
+Zoupleu	CI	10	15	
+Zoutelande	NL	dv	12	
+Zoutkamp	NL	cr	12	
+Zoutleeuw	BE	d	21	
+Zouzhuang	CN	5w	29	
+Zouzoua	CI	1u	17	
+Zouzousso II	CI	10	14	
+Zovaber	AM	fv	13	
+Zovreti	GE	s9	13	
+Zovuni	AM	g9	21	
+Zoyatitla	MX	m	12	
+Zoyatlán	MX	1l	12	=zoyatlan
+Zoyotla	MX	m	11	
+Zozea	MX	1s	12	
+Zoziv	UA	az	14	
+Zozo Oliziriboué	CI	32	16	=zozo oliziriboue
+Zozocolco de Guerrero	MX	m	14	
+Zozocolco de Hidalgo	MX	l	18	
+Zozutla	MX	m	18	
+Zrabisséifla	CI	1u	15	=zrabisseifla
+Zraluo	CI	1u	19	
+Zrazkove	UA	6k	14	
+Zreče	SI	2hm	20	=zrece
+Zrenjanin	RS	4e	33	
+Zriba-Village	TN	1gs	23	=zriba village
+Zriglo	CI	33	17	
+Zrnovci	MK	2o7	21	
+Žrnovnica	HR	ck	17	=zrnovnica
+Žrnovo	HR	vb	13	=zrnovo
+Zro	CI	10	18	
+Zroninfla	CI	1u	12	
+Zrub-Komarivskyy	UA	3s	13	=zroub komarivskyi
+Zrub-Komarivskyy	UA	3s	13	=zrub komarivskyy
+Zruč nad Sázavou	CZ	3p	19	=zruc nad sazavou
+Zruč-Senec	CZ	9s	17	=zruc senec
+Zsámbék	HU	6r	19	=zsambek
+Zsámbok	HU	6r	15	=zsambok
+Zschadrass	DE	1f	17	
+Zschepplin	DE	1f	17	
+Zscherben	DE	2b	13	
+Zscherndorf	DE	2b	14	
+Zschopau	DE	1f	23	
+Zschorlau	DE	1f	20	
+Zschornewitz	DE	2b	16	
+Zschortau	DE	1f	15	
+Zsombó	HU	i7	17	=zsombo
+Zuwarah	LY	1h3	32	=zuara
+Zubtsov	RU	d6	21	=zubcov
+Zuberec	SK	ai	14	
+Zubia	ES	y	25	
+Zubin Potok	XK	15f	25	
+Zubivka	UA	5h	11	
+Zubova Polyana	RU	ja	22	
+Zubovo	RU	h6	15	
+Zubra	UA	71	18	
+Zubrets	UA	eb	13	
+Zubří	CZ	8k	19	=zubri
+Zubrohlava	SK	ai	15	
+Zubrets	UA	eb	13	=zubrzec
+Zubrzyca Dolna	PL	28	14	
+Zubrzyca Górna	PL	28	16	=zubrzyca gorna
+Zubtsov	RU	d6	21	
+Zubūbah	PS	2d	14	=zububah
+Zubutli-Miatli	RU	6c	19	=zubutli miatli
+Šušanj	ME	1ma	15	=zuccanegra
+Zuccoli	AU	ri	12	
+Zuce	RS	67	14	
+Zuchwil	CH	gl	22	
+Zlaté Hory	CZ	7a	18	=zuckmantel
+Zūdān	IR	5u	11	=zudan
+Zudilovo	RU	7g	16	
+Zuékokoré	CI	3h	18	=zuekokore
+Zuenda	CI	2x	11	
+Zuénoula	CI	1u	29	=zuenoula
+Zuera	ES	82	20	
+Zug	CH	16j	31	
+Zugdidi	GE	uq	33	
+Zugliano	IT	o	17	
+Zugliano-Terenzano-Cargnacco	IT	53	17	=zugliano terenzano cargnacco
+Zug	CH	16j	31	=zugo
+Zuhres	UA	4q	25	
+Zuid-Beijerland	NL	6g	16	=zuid beijerland
+Zuid-Berghuizen	NL	d2	18	=zuid berghuizen
+Zuid-Scharwoude	NL	5n	20	=zuid scharwoude
+Wervicq-Sud	FR	b	18	=zuid wervik
+Zuidbroek	NL	cr	15	
+Zuiderburen	NL	8a	19	
+Zuidhorn	NL	cr	20	
+Zuydcoote	FR	b	13	=zuidkote
+Zuidlaren	NL	dz	18	
+Zuidoostbeemster	NL	5n	18	
+Zuienkerke	BE	d	16	
+Zuilichem	NL	50	12	
+Zuitai	CN	20	27	
+Zuivtsi	UA	5h	12	
+Zújar	ES	y	16	=zujar
+Žujince	RS	67	12	=zujince
+Żukowo	PL	6f	20	=zukowo
+Žulová	CZ	7a	12	=zulova
+Zülpich	DE	1a	25	=zulpich
+Zulte	BE	d	24	
+Zumaia	ES	94	21	
+Zumarraga	PH	3m	24	
+Zumarraga	ES	94	22	
+Zumaia	ES	94	21	=zumaya
+Zumbi	BR	7t	14	
+Zumbrota	US	2a	17	
+Zumikon	CH	6p	18	
+Zumpahuacán	MX	7	19	=zumpahuacan
+Zumpahuacán	MX	7	18	=zumpahuacan
+Zumpango	MX	5k	12	
+Zumpango	MX	1l	12	
+Zumpango del Río	MX	1l	26	=zumpango del rio
+Zundert	NL	40	20	
+Zündorf	DE	1a	23	=zundorf
+Zungeru	NG	o0	26	
+Zungri	IT	2k	14	
+Zunheboto	IN	oh	28	
+Zuni	IT	17	19	
+Zuni Pueblo	US	69	20	
+Zunil	GT	ni	25	
+Zunilito	GT	qt	17	
+Zunzgen	CH	gs	16	
+Zuogaiduoma	CN	20	18	
+Zuogaimanma	CN	20	19	
+Zuolan	CN	i	19	
+Zuoz	CH	ha	12	
+Županja	HR	kf	23	=zupanja
+Župčany	SK	ci	14	=zupcany
+Zūrābād	IR	7k	14	=zurabad
+Souraïde	FR	a	12	=zuraide
+Żurawica	PL	3l	18	=zurawica
+Żurawiczki	PL	3l	12	=zurawiczki
+Zurgena	ES	y	15	
+Zurita	ES	f6	11	
+Zurndorf	AT	9m	15	
+Żuromin	PL	3t	23	=zuromin
+Zurow	DE	3n	13	
+Żurowa	PL	28	15	=zurowa
+Żurrieq	MT	2d8	26	=zurrieq
+Zuru	NG	r9	27	
+Zurumbeneo	MX	1c	16	
+Zusamaltheim	DE	1	12	
+Zushi	JP	f0	32	
+Zusmarshausen	DE	1	20	
+Züssow	DE	3n	12	=zussow
+Zutendaal	BE	d	20	
+Zutkerque	FR	b	14	
+Zutphen	NL	50	28	
+Zuun	BE	d	18	
+Zuunmod	MN	1mm	25	
+Zuwarah	LY	1h3	32	
+Zuya	UA	30	20	
+Zuydcoote	FR	b	13	
+Zuyevka	RU	by	23	
+Zuyivka	UA	4q	17	
+Žužemberk	SI	2hn	15	=zuzemberk
+Zuzenhausen	DE	8	15	
+Zuzwil	CH	br	18	
+Zuzwil	CH	br	18	=zuzwil sg
+Zvanivka	UA	4q	12	
+Zvečan	XK	15f	26	=zvecan
+Zvečka	RS	67	19	=zvecka
+Zvenigorod	RU	2v	24	
+Zvenigovo	RU	my	23	
+Zvenyhorod	UA	71	12	
+Zvenyhorodka	UA	9i	25	
+Zvenyhorodka	UA	a0	11	
+Zverevo	RU	86	26	
+Zverinogolovskoye	RU	l6	18	
+Zvëzdnyy	RU	a3	22	=zvezdnyy
+Zvëzdnyy	RU	88	12	=zvezdnyy
+Zvëzdnyy Gorodok	RU	2v	19	=zvezdnyy gorodok
+Zvyahel	UA	do	31	=zviahel
+Zvirove	UA	4q	11	
+Zvishavane	ZW	1ok	31	
+Zvole	CZ	3p	14	
+Zvolen	SK	fz	30	
+Zvončín	SK	8s	11	=zvoncin
+Zvoriştea	RO	5o	21	=zvoristea
+Zvornik	BA	9u	22	
+Zvyahel	UA	do	31	
+Zwaag	NL	5n	25	
+Zwaagdijk-Oost	NL	5n	13	=zwaagdijk oost
+Zwaanshoek	NL	5n	15	
+Zwanenburg	NL	5n	21	
+Zwartsluis	NL	d2	19	
+Zwätzen	DE	2l	17	=zwatzen
+Zwe Bar Kone Tan	MM	38	15	
+Zwedru	LR	2bt	32	
+Zweibrücken	DE	q	28	=zweibrucken
+Zweiflingen	DE	8	14	
+Zweisimmen	CH	5z	16	
+Zwenkau	DE	1f	21	
+Zwentendorf	AT	2o	11	
+Zwettl Stadt	AT	2o	19	=zwettl
+Zwettl Stadt	AT	2o	19	
+Zwevegem	BE	d	26	
+Zwevezele	BE	d	19	
+Zwickau	DE	1f	33	
+Zwiefalten	DE	8	15	
+Zwierzyń	PL	b5	12	=zwierzyn
+Zwierzyniec	PL	6u	17	
+Zwiesel	DE	1	22	
+Zwijnaarde	BE	d	21	
+Zwijndrecht	NL	6g	29	
+Zwijndrecht	BE	d	25	
+Zwingen	CH	gs	15	
+Zwingenberg	DE	1z	20	
+Tsvitkove	UA	9i	12	=zwitkowe
+Svitavy	CZ	bd	24	=zwittau
+Zwochau	DE	1f	12	
+Zwoleń	PL	3t	22	=zwolen
+Zwölfaxing	AT	2o	14	=zwolfaxing
+Zwolle	US	35	14	
+Zwönitz	DE	1f	23	=zwonitz
+Zwota	DE	1f	13	
+Zwötzen	DE	2l	18	=zwotzen
+Zybiny	UA	30	12	
+Tsybuleve	UA	a0	14	=zybulewe
+Tsybuliv	UA	9i	17	=zybuliw
+Żychlin	PL	8b	22	=zychlin
+Zhydachiv	UA	71	23	=zydaciv
+Zygós	GR	c4	13	=zygos
+Zykovo	RU	9p	19	
+Zykovo	RU	ja	11	
+Zymna Voda	UA	71	23	
+Zymohirya	UA	6k	22	=zymohiria
+Zymohirya	UA	6k	22	
+Zyndan	KG	sa	13	
+Zynhary	TM	ny	15	
+Zyogouiné	CI	10	18	=zyogouine
+Żyraków	PL	3l	13	=zyrakow
+Żyrardów	PL	3t	30	=zyrardow
+Zyryanka	RU	ce	17	=zyrianka
+Zyryanka	RU	ce	17	=zyrjanka
+Zyrya	AZ	ky	22	
+Zyryanka	RU	ce	17	
+Zyryanskoye	RU	m0	20	
+Żyrzyn	PL	6u	13	=zyrzyn
+Žytkavičy	BY	l1	25	=zytkavicy
+Zyukayka	RU	a3	18	
+Zyuzel’skiy	RU	6h	12	=zyuzelskiy
+Żywiec	PL	2w	28	=zywiec
+Zayam	AZ	13g	21	=zəyəm
+Ħamrun	MT	2ck	26	
+Żabbar	MT	2ca	28	=ħaz zabbar
+Abrakunis	AZ	ui	14	=əbrəqunus
+Əhmədbəyli	AZ	25i	25	
+‘Aiea	US	4x	22	=ʻaiea
+ʻEwa Beach-Iroquois Point	US	4x	26	=ʻewa beach iroquois point
+ʻEwa Gentry-West Loch	US	4x	28	=ʻewa gentry west loch
+Aalma ech Chaab	LB	193	11	=ʿalma asch schaʿb
+Арачиново	MK	286	27	
+Идризово	MK	q9	15	
+Октябрьский	BY	9x	15	=октябрьскии
+Петровец	MK	24q	25	
+Слупчане	MK	1ay	16	
+Старо Нагоричане	MK	2lu	22	
+Јурумлери	MK	q9	14	

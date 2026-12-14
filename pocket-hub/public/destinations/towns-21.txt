@@ -1,0 +1,4448 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Onawa	US	34	17	
+Onça de Pitangui	BR	f	16	=onca de pitangui
+Oncativo	AR	5g	24	
+Once de Abril	MX	v	12	
+Onceşti	RO	65	14	=oncesti
+Oncești	RO	8i	14	=oncesti
+Öncül	TR	jy	13	=oncul
+Onda	ES	2t	26	
+Onda	IN	ar	19	
+Onda Verde	BR	u	18	
+Ondangwa	NA	1vs	27	
+Ondangwa East	NA	1fi	19	
+Ondara	ES	2t	19	
+Ondarroa	ES	94	22	
+Ondes	FR	h	11	=ondas
+Ondéfidouo	CI	3c	19	=ondefidouo
+Onderdijk	NL	5n	14	
+Ondes	FR	h	11	
+Ondjahio	CI	32	15	
+Ondoy	PH	1h	14	
+Ondřejov	CZ	3p	11	=ondrejov
+Ondres	FR	a	18	
+Onè	IT	o	18	=one
+100 Mile House	CA	4d	14	=one hundred mile house
+One Kai Tak	HK	hy	16	
+Oneaga	RO	7l	14	
+Onega	RU	de	26	
+Onehunga	NZ	co	23	
+Oneida	US	c	23	
+Oneida	US	2z	17	
+Oneida	US	1q	12	
+O'Neill	US	7r	18	=oneill
+Onekawa	NZ	12f	20	
+Oneonta	US	c	24	
+Oneonta	US	2r	21	
+Onerahi	NZ	o1	20	
+Oneroa	NZ	co	12	
+Onesse-Laharie	FR	a	11	=onesse laharie
+Onex	CH	kk	25	
+Ông Do	VN	s3	22	=ong do
+Ông Yến	VN	s3	24	=ong yen
+Onga	HU	9c	18	
+Onga	GA	yp	12	
+Ongallur-I	IN	14	25	=ongallur i
+Ongallur-II	IN	14	27	=ongallur ii
+Ongandjera	NA	1fh	16	
+Ongjin	KP	qr	31	
+Ongkharak	TH	23x	24	
+Ongojou	YT	1i5	15	
+Ongoni	KM	h7	14	
+Onguday	RU	ot	19	
+Ongwediva	NA	1vs	26	
+Onhaye	BE	g	16	
+Oni	GE	1py	16	
+Oniceni	RO	75	18	
+Oniceni	RO	5o	11	
+Onigo	IT	o	14	
+Oniipa	NA	1fi	18	
+Onil	ES	2t	21	
+Ōnishi	JP	ik	17	=onishi
+Onkerzele	BE	d	16	
+Onna	JP	hd	22	
+Onnaing	FR	b	21	
+Önnestad	SE	7j	13	=onnestad
+Ono	JP	ff	30	
+Ono	JP	pp	29	
+Ōno	JP	ji	24	=ono
+Ōno-hara	JP	km	27	=ono hara
+Ono-niimachi	JP	dh	22	=ono niimachi
+Ono Salci	CI	3h	20	
+Ónod	HU	9c	15	=onod
+Onoda	JP	or	29	
+Onok	UA	2s	16	
+Onokhino	RU	ib	16	
+Onokhoy	RU	dg	22	
+Onokivtsi	UA	2s	15	
+Onokivtsi	UA	2s	15	=onokiwci
+Onokivtsi	UA	2s	15	=onokiwzi
+Onufriyivka	UA	a0	18	=onoufriivka
+Ons-en-Bray	FR	b	12	=ons en bray
+Onsala	SE	j7	23	
+Onset	US	1g	13	
+Onslow	AU	8d	12	
+Onsŏng	KP	ne	25	=onsong
+Onstwedde	NL	cr	14	
+Ontario	US	47	22	
+Ontario	US	r	20	
+Ontario	US	c	15	
+Ontinyent	ES	2t	28	=onteniente
+Ontígola	ES	36	14	=ontigola
+Ontinyent	ES	2t	28	
+Ontonagon	US	1k	13	
+Ontur	ES	36	15	
+Onufriyivka	UA	a0	18	
+Onuma	JP	ku	18	
+Onverwacht	SR	24m	19	
+Onverwacht	ZA	e0	14	
+Ony-Tabré	CI	32	11	=ony tabre
+Onyar	CN	5j	27	
+Onzaga	CO	ey	14	
+Onzain	FR	1d	17	
+Onze-Lieve-Vrouw-Waver	BE	d	19	=onze lieve vrouw waver
+Onzonilla	ES	3e	13	
+Oodi	BW	1c7	22	
+Oodweyne	SO	1qv	19	
+Oye-Plage	FR	b	19	=ooie
+Ooigem	BE	d	17	
+Ooij	NL	50	15	
+Oolitic	US	2e	12	
+Oologah	US	3k	12	
+Oorbeek	BE	d	12	
+Oordegem	BE	d	16	
+Oost-Souburg	NL	dv	22	=oost souburg
+Oost-Vlieland	NL	8a	11	=oost vlieland
+Oostakker	BE	d	21	
+Oostburg	NL	dv	18	
+Oostburg	US	1q	16	
+Oostduinkerke	BE	d	21	
+Oosteeklo	BE	d	16	
+Oosteind	NL	40	11	
+Oosteinde	NL	5n	22	
+Oostelbeers	NL	40	12	
+Ostend	BE	d	31	=oostende
+Oostendorp	NL	50	16	
+Oosterbeek	NL	50	23	
+Oosterblokker	NL	5n	13	
+Oosterhesselen	NL	dz	14	
+Oosterholt	NL	d2	12	
+Oosterhout	NL	40	30	
+Oosterhout	NL	50	15	
+Oosterland	NL	dv	14	
+Oosterwolde	NL	8a	22	
+Oosterzele	BE	d	23	
+Oostham	BE	d	19	
+Oosthuizen	NL	5n	17	
+Oostkamp	BE	d	26	
+Oostkapelle	NL	dv	13	
+Oostmalle	BE	d	20	
+Oostnieuwkerke	BE	d	17	
+Oostrozebeke	BE	d	21	
+Oostrum	NL	62	15	
+Oostvleteren	BE	d	12	
+Oostvoorne	NL	6g	18	
+Oostzaan	NL	5n	22	
+Ootischenia	CA	4d	12	
+Ootmarsum	NL	d2	18	
+Ooy	NL	50	11	
+Ooyerhoek	NL	50	15	
+Op-die-Berg	ZA	6e	14	=op die berg
+Opa-locka	US	k	24	=opa locka
+Opaheke	NZ	co	17	
+Opaka	BG	1l2	16	
+Opalenica	PL	4a	21	
+Opalikha	RU	2v	19	
+Ópályi	HU	a4	16	=opalyi
+Opařany	CZ	8t	12	=oparany
+Oparino	RU	by	19	
+Opatoro	HN	ep	21	
+Opatov	CZ	bd	11	
+Opatovce nad Nitrou	SK	a7	13	
+Opatovice nad Labem	CZ	bd	16	
+Opatów	PL	ay	21	=opatow
+Opatów	PL	2w	12	=opatow
+Opatów	PL	4a	12	=opatow
+Opatówek	PL	4a	17	=opatowek
+Opava	CZ	5x	30	
+Opbrakel	BE	d	13	
+Opdorp	BE	d	17	
+Opechenskiy Posad	RU	jc	14	
+Opeinde	NL	8a	13	
+Opelika	US	2r	28	
+Opelousas	US	35	25	
+Open Door	AR	58	19	
+Open Stage	MV	1yt	12	
+Opende	NL	cr	16	
+Opera	IT	2	23	
+Opfenbach	DE	1	15	
+Opfikon	CH	6p	26	
+Öpfingen	DE	8	15	=opfingen
+Opglabbeek	BE	d	22	
+Opgrimbie	BE	d	17	
+Ophain-Bois-Seigneur-Isaac	BE	g	18	=ophain bois seigneur isaac
+Ophasselt	BE	d	14	
+Ophemert	NL	50	13	
+Opheusden	NL	50	19	
+Ophoven	BE	d	16	
+Opi	NG	u1	23	
+Opichén	MX	4t	18	=opichen
+Opishnya	UA	5h	19	=opichnia
+Opicina	IT	53	21	
+Opijnen	NL	50	12	
+Opio	FR	1m	15	
+Opishnya	UA	5h	19	
+Opit	UG	k9	26	
+Opitter	BE	d	15	
+Opladen	DE	1a	26	
+Oplinter	BE	d	15	
+Oplotnica	SI	2go	16	
+Opmeer	NL	5n	15	
+Opochka	RU	la	24	
+Opočno	CZ	b3	17	=opocno
+Opoczno	PL	8b	27	
+Opoeteren	BE	d	18	
+Opol	PH	3u	17	
+Opole Lubelskie	PL	6u	22	
+Opopeo	MX	1c	22	
+Oporapa	CO	i8	24	
+Oporelu	RO	6a	13	
+Opotiki	NZ	mr	20	
+Opovo	RS	4e	18	
+Opp	US	2r	20	
+Oppach	DE	1f	16	
+Oppdal	NO	m1	19	
+Oppeano	IT	o	16	
+Oppède le Vieux	FR	1m	12	=oppede le vieux
+Oppenau	DE	8	19	
+Oppenheim	DE	q	20	
+Oppenhuizen	NL	8a	11	
+Oppenweiler	DE	8	18	
+Opperdoes	NL	5n	14	
+Oppido Lucano	IT	8u	17	
+Oppido Mamertina	IT	2k	17	
+Oppin	DE	2b	13	
+Opprebais	BE	g	13	
+Oppuurs	BE	d	14	=oppuers
+Oppurg	DE	2l	12	
+Oppuurs	BE	d	14	
+Oprişor	RO	ax	16	=oprisor
+Oprysheny	UA	3s	22	
+Ljubovija	RS	67	16	=opstina ljubovija
+Pećinci	RS	4e	15	=opstina pecinci
+Optaşi	RO	6a	17	=optasi
+Opua	NZ	o1	12	
+Opunake	NZ	tt	13	
+Ópusztaszer	HU	i7	15	=opusztaszer
+Opuwo	NA	1ef	26	
+Opuzen	HR	vb	16	
+Opvelp	BE	d	12	
+Opwijk	BE	d	23	
+Opytne	UA	4q	14	
+Oqqo‘rg‘on	UZ	pe	23	=oqqo rg on
+Oqtosh	UZ	xo	28	
+Oquawka	US	n	13	
+Oquirrh	US	5i	23	
+Őr	HU	a4	13	=or
+Or Akiva	IL	g1	25	
+Or Yehuda	IL	w9	28	=or jehuda
+Or Yehuda	IL	w9	28	
+Ora	IT	4v	17	
+Ora	IL	l3	12	
+Ora-dong	KR	14z	24	=ora dong
+Oracabessa	JM	18v	18	
+Orchha	IN	1b	23	=orachha
+Oracle	US	4h	17	
+Oracon	PH	1h	14	
+Oradell	US	x	21	
+Oradour-sur-Glane	FR	a	15	=orador de glana
+Oradour-sur-Glane	FR	a	15	=oradour sur glane
+Oradour-sur-Vayres	FR	a	14	=oradour sur vayres
+Orahovac	XK	u4	27	
+Orahovica	HR	16f	18	
+Orahovica Donja	BA	5p	19	
+Oraiókastro	GR	3o	26	=oraiokastro
+Oraison	FR	1m	18	
+Oran	IN	13	20	
+Oran	US	27	12	
+Ŏrang	KP	ne	32	=orang
+Orange	AU	2j	29	
+Orange	US	x	28	
+Orange	FR	1m	27	
+Orange	US	9	26	
+Orange	US	4z	24	
+Orange	US	2f	20	
+Orange	US	1g	18	
+Orange	US	r	17	
+Orange Bay	JM	1in	15	
+Orange Beach	US	2r	19	
+Orange City	US	k	23	
+Orange City	US	34	21	
+Orange City	US	k	23	=orange city florida
+Orange City	US	34	21	=orange city iowa
+Orange	US	4z	24	=orange connecticut
+Orange Cove	US	6	22	
+Orange Grove	US	9	12	
+Orange Lake	US	c	20	
+Orange Park	US	k	21	
+Orange	US	9	26	=orange texas
+Orange	US	2f	20	=orange virginia
+Orange Walk	BZ	vy	28	
+Orangeburg	US	3i	24	
+Orangeburg	US	c	18	
+Orangeburg	US	c	18	=orangeburg new york
+Orangeburg	US	3i	24	=orangeburg south carolina
+Orangetree	US	k	18	
+Orangevale	US	6	28	
+Orangeville	CA	2g	27	
+Orangeville	US	5i	13	
+Orani	PH	1n	29	
+Orani	IT	37	16	
+Orania	ZA	hl	14	
+Oranienbaum	DE	2b	17	
+Oranienburg	DE	3y	29	
+Oranit	PS	2d	21	
+Oranjemund	NA	x7	21	
+Oranjestad	BQ	2la	15	
+Oranjeville	ZA	aa	20	
+Oranjewoud	NL	8a	13	
+Oranmore	IE	gw	19	
+Oranzherei	RU	i6	18	
+Oraovica	MK	1w8	17	
+Orapa	BW	d8	21	
+Oras	PH	3m	22	
+Orășa	RO	65	11	=orasa
+Orašac	BA	5p	17	=orasac
+Diósd	HU	6r	20	=orasch
+Orășeni-Deal	RO	7l	11	=oraseni deal
+Orashac	MK		12	
+Orašje	BA	5p	18	=orasje
+Orăştie	RO	bx	26	=orastie
+Orăştioara de Sus	RO	bx	16	=orastioara de sus
+Oraşu Nou	RO	9t	21	=orasu nou
+Orathanadu	IN	4	22	
+Oratia	NZ	co	15	
+Orativ	UA	az	17	
+Oratorio	GT	w5	23	
+Oratórios	BR	f	19	=oratorios
+Oravais	FI	oj	15	
+Oraviţa	RO	9z	24	=oravita
+Oravská Lesná	SK	ai	17	=oravska lesna
+Oravská Polhora	SK	ai	18	=oravska polhora
+Oravské Veselé	SK	ai	16	=oravske vesele
+Oravský Podzámok	SK	ai	12	=oravsky podzamok
+Orazow	TM	f4	17	
+Orba	ES	2t	15	
+Orba (Infiernito)	MX	45	13	=orba infiernito
+Ørbæk	DK	85	14	=orbaek
+Orbaff	CI	31	18	
+Orbais	BE	g	12	
+Orbassano	IT	15	26	
+Orbe	CH	b7	19	
+Orbeasca de Jos	RO	6o	16	
+Orbeasca de Sus	RO	6o	21	
+Orbec	FR	12	16	
+Orbeni	RO	65	19	
+Orbetello	IT	29	19	
+Orbetello Scalo	IT	29	13	
+Orbey	FR	e	17	
+Orbost	AU	4w	15	
+Őrbottyán	HU	6r	19	=orbottyan
+Örbyhus	SE	jq	14	=orbyhus
+Orce	ES	y	12	
+Orcenico Inferiore	IT	53	14	
+Orcera	ES	y	15	
+Orcet	FR	3	16	
+Orchamps	FR	1j	11	
+Orchamps-Vennes	FR	1j	13	=orchamps vennes
+Orchard City	US	4g	16	
+Orchard Grass Hills	US	3g	14	
+Orchard Hills	US	5	14	
+Orchard Homes	US	8x	19	
+Orchard Lake	US	1k	15	
+Orchard Mesa	US	4g	20	
+Orchard Park	US	c	17	
+Orchards	US	1y	25	
+Orcheta	ES	2t	12	
+Orchha	IN	1b	23	
+Orchidlands Estates	US	4x	16	
+Orchies	FR	b	21	
+Orchomenós	GR	92	22	=orchomene
+Orchomenós	GR	92	22	=orchomenos
+Orchomenós	GR	92	22	=orchomenus
+Orchowo	PL	4a	12	
+Orciano di Pesaro	IT	4r	13	
+Orcines	FR	3	17	
+Orchomenós	GR	92	22	=orcomeno
+Orcopampa	PE	kw	19	
+Orcotuna	PE	lj	18	
+Orkoien	ES	c0	18	=orcoyen
+Orcq	BE	g	15	
+Orcutt	US	6	27	
+Ord	US	7r	15	
+Orda	RU	a3	19	
+Ordaklū	IR	5c	20	=ordaklu
+Ordes	ES	4b	23	
+Ordino	AD	2ib	20	
+Ordynskoye	RU	ed	22	=ordinskoe
+Ordnance Factory Itarsi	IN	1b	21	
+Ordona	IT	2u	16	
+Ordoñez	AR	5g	15	=ordonez
+Ordubad	AZ	ui	23	=ordoubad
+Ordubad	AZ	ui	23	
+Urduña / Orduña	ES	94	18	=orduna
+Orduña de Abajo	MX	19	13	=orduna de abajo
+Orduña de Arriba	MX	19	12	=orduna de arriba
+Ordway	US	4g	12	
+Ordynskoye	RU	ed	22	=ordynskoe
+Ordynskoye	RU	ed	22	=ordynskoie
+Ordynskoye	RU	ed	22	=ordynskoje
+Ordynskoye	RU	ed	22	
+Ordzhonikidze	RU	9p	13	
+Ordzhonikidzevskiy	RU	k4	17	
+Ore	NG	132	25	
+Ore City	US	9	12	
+Oreavu	RO	78	15	
+Orebić	HR	vb	15	=orebic
+Ořechov	CZ	46	15	=orechov
+Orechová Potôň	SK	8s	14	=orechova poton
+Oregon	US	r	25	
+Oregon	US	1q	22	
+Oregon	US	n	18	
+Oregon City	US	47	29	
+Öregrund	SE	jq	13	=oregrund
+Orehovica	HR	l9	15	
+Orël-Izumrud	RU	3q	18	=orel izumrud
+Oreland	US	5	19	
+Orellana la Vieja	ES	56	17	
+Orem	US	5i	33	
+Örencik	TR	jy	14	=orencik
+Örencik	TR	kv	11	=orencik
+Orenhofen	DE	q	12	
+Örenkaya	TR	go	12	=orenkaya
+Orentano	IT	29	13	
+Oreoí	GR	92	16	=oreoi
+Orerokpe	NG	va	20	
+Orešje	HR	fe	11	=oresje
+Oress-Krobou	CI	31	21	=oress krobou
+Orestiáda	GR	c4	24	=orestiada
+Orevița Mare	RO	ax	12	=orevita mare
+Orewa	NZ	co	23	
+Oreye	BE	g	17	
+Orford	US	5e	12	
+Orfordville	US	1q	13	
+Orgao	IN	ar	18	
+Orgaz	ES	36	16	
+Orgelet	FR	1j	14	
+Orgeo	BE	g	12	
+Orgères	FR	s	16	=orgeres
+Orgères-en-Beauce	FR	1d	11	=orgeres en beauce
+Orgerus	FR	p	15	
+Orgeval	FR	p	19	
+Orgiano	IT	o	14	
+Órgiva	ES	y	19	=orgiva
+Orgon	FR	1m	16	
+Orgosolo	IT	37	18	
+Orgovány	HU	9b	17	=orgovany
+Orgtrud	RU	dn	18	
+Orgueil	FR	h	11	
+Orguz	BA	5p	18	
+Orhaneli	TR	gv	22	
+Orhangazi	TR	gv	31	
+Orhanlı	TR	cu	12	=orhanli
+Orhei	MD	2ic	30	
+Orhon	MN	1st	18	
+Oria	ES	94	25	
+Oria	IT	2u	24	
+Oria	ES	y	15	
+Orica	HN	gh	15	
+Orichi	RU	by	21	
+Orikhiv	UA	7x	25	=orichiw
+Orient Heights	US	1g	24	
+Orient Hills	ZA	e0	14	
+Oriental	MX	m	22	
+Oriental de Zapata	MX	1s	11	
+Oriente	BR	u	20	
+Oriente 1ra. Sección	MX	3w	14	=oriente 1ra seccion
+Oriente 1ra. Sección (Santo Domingo)	MX	3w	12	=oriente 1ra seccion santo domingo
+Oriente 2da. Sección (Palma Huaca)	MX	3w	12	=oriente 2da seccion palma huaca
+Oriente 2da. Sección (San Cayetano)	MX	3w	12	=oriente 2da seccion san cayetano
+Oriente 6ta. Sección (Los Mulatos)	MX	3w	13	=oriente 6ta seccion los mulatos
+Oriente 1ra. Sección	MX	3w	14	=oriente segunda seccion
+Origgio	IT	2	21	
+Origny-en-Thiérache	FR	b	13	=origny en thierache
+Origny-Sainte-Benoite	FR	b	14	=origny sainte benoite
+Origny-Sainte-Benoite	FR	b	14	=origny ste benoite
+Orikhivka	UA	2p	15	=orijivka
+Orikhiv	UA	7x	25	
+Orikhivka	UA	2p	15	
+Orikhivka	UA	6k	13	
+Orikhivka	UA	5h	13	
+Orikhove	UA	30	16	
+Orīkkai	IN	4	23	=orikkai
+Orikum	AL	wf	16	
+Orilla del Monte	MX	l	15	
+Orillia	CA	2g	27	
+Orilske	UA	7z	16	
+Orimattila	FI	xk	24	
+Orinda	US	6	25	
+Orindiúva	BR	u	20	=orindiuva
+Orinoco A	ZA	4m	19	
+Orinoco B	ZA	4m	14	
+Orinoco C	ZA	4m	16	
+Orio	ES	94	18	
+Orio al Serio	IT	2	13	
+Orio Litta	IT	2	14	
+Oriole Beach	US	k	13	
+Oriolo	IT	2k	15	
+Oriolo Romano	IT	2h	16	
+Orion	PH	1n	31	
+Orion	US	n	14	
+Oriovac	HR	nr	14	
+Oripää	FI	f3	12	=oripaa
+Oriskany	US	c	13	
+Orissaare	EE	25h	11	
+Oristano	IT	37	29	
+Oristano	IT	37	29	=oristany
+Orita-Eruwa	NG	sl	31	=orita eruwa
+Orito	CO	za	30	
+Orival	FR	12	11	
+Orivesi	FI	ia	21	
+Oriximiná	BR	68	32	=oriximina
+Orizaba	MX	73	13	
+Orizabita	MX	1s	11	
+Orizânia	BR	f	21	=orizania
+Orizari	MK	q9	18	
+Orizona	BR	3j	24	
+Ørje	NO	sk	15	=orje
+Orzhiv	UA	e3	17	=orjiv
+Orjonikidze	AZ	1d6	13	
+Orzhytsya	UA	5h	18	=orjytsia
+Orkanger	NO	m1	22	
+Örkelljunga	SE	7j	20	=orkelljunga
+Örkény	HU	6r	19	=orkeny
+Orkoien	ES	c0	18	
+Orla	IN	3r	19	
+Orla	PL	cd	11	
+Orlamünde	DE	2l	12	=orlamunde
+Orland	US	6	21	
+Orland	US	3f	15	
+Orland Hills	US	n	20	
+Orland Park	US	n	30	
+Orlândia	BR	u	28	=orlandia
+Orlat	RO	bt	18	
+Orle	PL	6f	13	
+Orlea	RO	6a	19	
+Orlea Nouă	RO	6a	11	=orlea noua
+Orleans	BR	2n	26	
+Orleans	US	2e	15	
+Orleans	US	1g	13	
+Orléat	FR	3	14	=orleat
+Orleix	FR	h	14	
+Orleşti	RO	8y	18	=orlesti
+Aurillac	FR	3	29	=orlhac
+Orlianske	UA	7x	16	
+Orliénas	FR	3	15	=orlienas
+Orlik	RU	dg	14	
+Orlivka	UA	2p	16	
+Orlivka	UA	2p	16	=orliwka
+Orlov	RU	by	21	
+Orlová	CZ	5x	27	=orlova
+Orlovat	RS	4e	15	
+Orlove	UA	7x	11	
+Orlovista	US	k	20	
+Orlovka	RU	7i	17	
+Orlovo	RU	bh	18	
+Orlovskiy	RU	86	25	
+Orlovskiy	RU	bv	14	
+Orlovskoye	UA	30	11	
+Orlov	RU	by	21	=orlow
+Orlu	NG	1aa	23	
+Orly	FR	p	25	
+Orły	PL	3l	11	=orly
+Orlyk	UA	5h	14	
+Orlyne	UA	xq	15	
+Ormalingen	CH	gs	14	
+Ormankadı	TR	gv	11	=ormankadi
+Ormanlı	TR	9n	11	=ormanli
+Ormara	PK	gr	23	
+Ormara	PK	gr	23	=ormara tehsil
+Ormea	IT	15	12	
+Ormeignies	BE	g	12	
+Ormelle	IT	o	15	
+Ormeniş	RO	c3	18	=ormenis
+Ormes	FR	1d	17	
+Ormesby St Margaret	GB	0	16	=ormesby saint margaret
+Ormesby St Margaret	GB	0	16	
+Ormesson-sur-Marne	FR	p	22	=ormesson sur marne
+Ormidhia	CY	nx	18	
+Ormiston	GB	16	14	
+Ormond Beach	US	k	29	
+Ormond-by-the-Sea	US	k	21	=ormond by the sea
+Ormosbánya	HU	9c	13	=ormosbanya
+Ormoy	FR	p	12	
+Ormož	SI	2gp	19	=ormoz
+Ormskirk	GB	0	26	
+Ormstown	CA	1p	14	
+Ormýlia	GR	3o	18	=ormylia
+Ornago	IT	2	18	
+Ornaisons	FR	h	12	
+Ornans	FR	1j	18	
+Ornäs	SE	iq	11	=ornas
+Ornavasso	IT	15	16	
+Ornbau	DE	1	14	
+Ørnes	NO	lm	14	=ornes
+Orneta	PL	a8	22	
+Ornex	FR	3	16	
+Ornontowice	PL	2w	19	
+Ornós	GR	i3	11	=ornos
+Örnsköldsvik	SE	m2	29	=ornskoldsvik
+Oro Valley	US	4h	29	
+Oro Verde	AR	cp	15	
+Orobó	BR	52	26	=orobo
+Orocó	BR	52	23	=oroco
+Orocué	CO	ty	17	=orocue
+Orocuina	HN	r3	13	
+Orodara	BF	1nn	28	
+Orodel	RO	6x	13	
+Orodo	NG	1aa	21	
+Orofino	US	9j	17	
+Oroftiana	RO	7l	12	
+Ourol	ES	4b	12	=orol
+Oromocto	CA	5v	21	
+Oron-la-Ville	CH	b7	12	=oron la ville
+Orong	PH	1h	20	
+Orono	US	3f	22	
+Orono	US	2a	21	
+Oronoco	US	2a	13	
+Oronogo	US	27	15	
+Orońsko	PL	3t	12	=oronsko
+Oropéndolas	HN	e7	12	=oropendolas
+Oropesa	PE	gf	18	
+Oropesa	ES	36	16	
+Oropesa del Mar	ES	2t	21	
+Oropi	NZ	mr	15	
+Oropolí	HN	ma	20	=oropoli
+Oropós	GR	6j	12	=oropos
+Oroqen Zizhiqi	CN	hx	31	
+Oroquieta	PH	3u	32	
+Orós	BR	4y	26	=oros
+Orosei	IT	37	19	
+Orosháza	HU	h9	28	=oroshaza
+Orosi	US	6	21	
+Orosi	CR	wp	18	
+Oroslavje	HR	xa	17	
+Oroso	ES	4b	20	
+Oroszlány	HU	h0	26	=oroszlany
+Orota	RU	6c	13	
+Orotelli	IT	37	15	
+Orotina	CR	oa	20	
+Orotukan	RU	si	15	
+Oroville	US	6	25	
+Oroville	US	1y	13	
+Oroville East	US	6	21	
+Orozbekovo	KG	pk	17	
+Orp-le-Grand	BE	g	15	=orp le grand
+Oropesa del Mar	ES	2t	21	=orpesa
+Orpington	GB	0	24	
+Orpund	CH	5z	15	=orpond
+Orpund	CH	5z	15	
+Orranteño	MX	7m	13	=orranteno
+Orrington	US	3f	17	
+Orissaare	EE	25h	11	=orrisar
+Orroli	IT	37	15	
+Orrville	US	r	21	
+Orry-la-Ville	FR	b	17	=orry la ville
+Orsa	SE	iq	20	
+Orsago	IT	o	17	
+Orsan	FR	h	12	
+Orsant’ia	GE	uq	12	=orsantia
+Orsara di Puglia	IT	2u	15	
+Orsaria	IT	53	11	
+Orsay	FR	p	25	
+Orzhiv	UA	e3	17	=orschiw
+Orscholz	DE	dj	17	
+Orschwihr	FR	e	11	=orschweier
+Orschwihr	FR	e	11	
+Orsenigo	IT	2	15	
+Vrsar	HR	nc	14	=orsera
+Orsett	GB	0	12	
+Orsha	RU	d6	15	
+Orshanka	RU	my	20	
+Orshivtsi	UA	3s	15	
+Orsières	CH	cz	16	=orsieres
+Orsingen-Nenzingen	DE	8	16	=orsingen nenzingen
+Ørslev	DK	9v	14	=orslev
+Orsogna	IT	61	17	
+Orşova	RO	ax	24	=orsova
+Ørsta	NO	n0	21	=orsta
+Orstad	NO	jw	21	
+Örsundsbro	SE	jq	12	=orsundsbro
+Orta	TR	yc	21	
+Orta di Atella	IT	17	26	
+Orta Nova	IT	2u	24	
+Ortabağ	TR	h4	14	=ortabag
+Ortaca	TR	jm	26	
+Ortaca	TR	bq	16	
+Ortaffa	FR	h	12	=ortafa
+Ortaffa	FR	h	12	
+Ortaköy	TR	st	28	=ortakoy
+Ortaköy	TR	bq	21	=ortakoy
+Ortaköy	TR	9n	17	=ortakoy
+Ortaköy	TR	jm	15	=ortakoy
+Ortaköy	TR	h4	11	=ortakoy
+Orte	IT	2h	17	
+Orte Scalo	IT	2h	17	
+Ortega	CO	dk	21	
+Ortelle	IT	2u	11	
+Szczytno	PL	a8	27	=ortelsburg
+Ortenberg	DE	1z	22	
+Ortenberg	DE	8	17	
+Ortenburg	DE	1	21	
+Orthez	FR	a	23	=ortes
+Ortgraben	AT	5r	12	
+Orth an der Donau	AT	2o	15	=orth a d donau
+Orth an der Donau	AT	2o	15	
+Orthez	FR	a	23	
+Ortigueira	BR	1v	26	
+Orting	US	1y	21	
+Ortisei	IT	4v	18	
+Orţişoara	RO	7w	19	=ortisoara
+Ortiz	MX	6d	12	
+Ortona	IT	61	23	
+Ortonville	US	2a	15	
+Ortonville	US	1k	13	
+Ortrand	DE	3y	15	
+Ortucchio	IT	61	14	
+Ortuella	ES	94	21	
+Ortueri	IT	37	12	
+Örtülüce	TR	m7	12	=ortuluce
+Ortum	KE	1rb	17	
+Orud’yevo	RU	2v	12	=orudyevo
+Ørum	DK	8q	13	=orum
+Orumanayūr	IN	14	24	=orumanayur
+Orune	IT	37	15	
+Orunia-Św. Wojciech-Lipce	PL	6f	24	=orunia sw wojciech lipce
+Orvad	IN	21	19	
+Orval	FR	1d	14	
+Orvault	FR	t	26	
+Orvieto	IT	8p	19	
+Orvieto Scalo	IT	8p	15	
+Orvin	CH	5z	12	
+Orwell	US	r	13	
+Orwell	GB	0	11	
+Orwigsburg	US	5	16	
+Orcheta	ES	2t	12	=orxeta
+Oryahovo	BG	13z	20	
+Orzech	PL	2w	14	
+Orzechówka	PL	3l	13	=orzechowka
+Orzesze	PL	2w	25	
+Orzhiv	UA	e3	17	
+Orzhytsya	UA	5h	18	
+Orzignano	IT	29	11	
+Orzinuovi	IT	2	22	
+Orzivecchi	IT	2	15	
+Orzu	TJ	ko	20	
+Orzū’īyeh	IR	cs	21	=orzuiyeh
+Orzysz	PL	a8	20	
+Osa	RU	a3	26	
+Osa	RU	88	18	
+Osage	US	34	18	
+Osage Beach	US	27	18	
+Osage City	US	4o	16	
+Oshakan	AM	hm	19	=osakan
+Osakarovka	KZ	jk	20	
+Ōsaki	JP	ec	23	=osaki
+Osakis	US	2a	14	
+Osann-Monzel	DE	q	13	=osann monzel
+Osawatomie	US	4o	18	
+Osborne	US	4o	14	
+Osburg	DE	q	15	
+Osburn	US	9j	13	
+Osby	SE	7j	22	
+Huesca	ES	82	31	=osca
+Oščadnica	SK	ai	19	=oscadnica
+Oscano	IT	8p	12	
+Oscar Bressane	BR	u	15	
+Santa Ana	MX	7m	16	=oscar soto maynez
+Osceola	US	49	20	
+Osceola	US	34	20	
+Osceola	US	1q	15	
+Osceola	US	2e	15	
+Osceola Mills	US	5	11	
+Oshakan	AM	hm	19	=oschakan
+Oschatz	DE	1f	24	
+Oschersleben	DE	2b	25	
+Oschiri	IT	37	17	
+Osdorf	DE	1x	15	
+Osebiți	RO	65	14	=osebiti
+Osečina	RS	67	17	=osecina
+Osečná	CZ	dt	12	=osecna
+Osek	CZ	9h	18	
+Osek	CZ	9s	13	
+Osek nad Bečvou	CZ	7a	12	=osek nad becvou
+Osel’ki	RU	7o	14	=oselki
+Ozerne	UA	do	19	=oserne
+Ozerne	UA	2p	19	=oserne
+Oşeşti	RO	8j	17	=osesti
+Uzgen	KG	18o	30	=osgon
+Osgood	US	2e	13	
+Osgoode	CA	2g	16	
+Oshakan	AM	hm	19	
+Oshakati	NA	1vs	33	
+Oshamambe	JP	59	19	
+Oshidomari	JP	59	15	
+Oshie	CM	nf	22	
+Oshikango	NA	1pe	16	
+Oshikuku	NA	1fh	17	
+Oshima	JP	pq	25	
+Ōshima	JP	or	24	=oshima
+Ōshima	JP	8r	21	=oshima
+Oshino	JP	ku	22	
+Ōshio	JP	dh	15	=oshio
+Oshivelo	NA	1fi	15	
+Oshkosh	US	1q	32	
+Oshmyany	BY	js	25	
+Oshnavīyeh	IR	ae	31	=oshnaviyeh
+Oshtorīnān	IR	nz	19	=oshtorinan
+Oshykhliby	UA	3s	15	
+Ősi	HU	le	15	=osi
+Osiao	PH	22	16	
+Osias	PH	3v	17	
+Osica de Jos	RO	6a	14	
+Osica de Sus	RO	6a	20	
+Osie	PL	8o	15	
+Osięciny	PL	8o	16	=osieciny
+Osieczany	PL	28	13	
+Osieczna	PL	4a	15	
+Osiedle-Nowiny	PL	ay	15	=osiedle nowiny
+Osiedle Powstańców Śląskich	PL	4j	26	=osiedle powstancow slaskich
+Osiek	PL	28	21	
+Osiek	PL	ay	14	
+Osiek	PL	28	13	
+Osiek	PL	4j	12	
+Osiek	PL	8o	11	
+Osiek	PL	6f	11	
+Osiek nad Notecią	PL	4a	18	=osiek nad notecia
+Osielec	PL	28	16	
+Osielsko	PL	8o	18	
+Osigo	IT	2	15	
+Osii	UA	2s	17	
+Osík	CZ	bd	11	=osik
+Osilo	IT	37	16	
+Osimo	IT	4r	24	
+Osina	PL	99	16	
+Osinja	BA	9u	12	
+Osinki	RU	cx	16	
+Osinniki	RU	bz	30	
+Osinovo	RU	dm	21	
+Osio Sopra	IT	2	19	
+Osio Sotto	IT	2	23	
+Osipovichi	BY	iu	28	
+Osire	NA	15p	20	
+Osivtsi	UA	b8	12	
+Osjaków	PL	8b	12	=osjakow
+Osječenik	RS	67	13	=osjecenik
+Ozersk	RU	ag	32	=osjorsk
+Oskaloosa	US	34	24	
+Oskaloosa	US	4o	12	
+Oskarshamn	SE	jt	26	
+Oskarström	SE	j7	18	=oskarstrom
+Oskava	CZ	7a	12	
+Oskil	UA	79	17	
+Oskū	IR	5c	26	=osku
+Oslavany	CZ	46	19	
+Oslip	AT	9m	12	
+Oslob	PH	23	17	
+Osloß	DE	j	14	=osloss
+Osmancık	TR	14l	29	=osmancik
+Osmaneli	TR	11u	25	
+Osmania University	IN	57	20	
+Osmeña	PH	3z	19	=osmena
+Osmeña	PH	22	16	=osmena
+Ösmo	SE	bb	17	=osmo
+Osnago	IT	2	18	
+Ośno Lubuskie	PL	b5	17	=osno lubuskie
+Osny	FR	p	24	
+Osoblaha	CZ	5x	12	
+Osobnica	PL	3l	17	
+Osobowice-Rędzin	PL	4j	16	=osobowice redzin
+Osoi	RO	5q	13	
+Osoppo	IT	53	15	
+Ossora	RU	vi	15	=osora
+Oșorhei	RO	6q	18	=osorhei
+Osório	BR	18	29	=osorio
+Osowa	PL	6f	24	
+Osoyoos	CA	4d	19	
+Ospedaletti	IT	77	16	
+Ospedaletto	IT	o	15	
+Ospedaletto	IT	1e	11	
+Ospedaletto	IT	o	11	
+Ospedaletto d'Alpinolo	IT	17	12	=ospedaletto dalpinolo
+Ospedaletto Euganeo	IT	o	19	
+Ospedaletto Lodigiano	IT	2	14	
+Ospedalicchio	IT	8p	13	
+Ospel	NL	62	15	
+Ospina	CO	cv	17	
+Ospino	VE	15q	29	
+Ospitaletto	IT	2	23	
+Osprey	US	k	20	
+Oss	NL	40	32	
+Osa	RU	a3	26	=ossa
+Ossa de Montiel	ES	36	16	
+Ossago Lodigiano	IT	2	12	
+Ossé	FR	s	11	=osse
+Osséja	FR	h	13	=osseja
+Ossendrecht	NL	40	18	
+Osseo	US	2a	16	
+Osseo	US	1q	14	
+Ossett	GB	0	26	
+Ossi	IT	37	19	
+Ossian	US	2e	17	
+Ossining	US	c	26	
+Osinniki	RU	bz	30	=ossinniki
+Ossipee	US	5e	19	
+Osypenko	UA	7x	18	=ossipenko
+Oßling	DE	1f	16	=ossling
+Oßmannstedt	DE	2l	12	=ossmannstedt
+Ossona	IT	2	18	
+Ossora	RU	vi	15	
+Ossun	FR	h	15	
+Ossun	US	35	15	
+Osypenko	UA	7x	18	=ossypenko
+Osychky	UA	2p	15	=ossytchky
+Ostashkov	RU	d6	25	=ostachkov
+Ostanino	UA	30	12	
+Ostapie	UA	5h	11	
+Oštarije	HR	12m	12	=ostarije
+Ostashkov	RU	d6	25	=ostaschkow
+Ostashëvo	RU	2v	16	=ostashevo
+Ostashkov	RU	d6	25	
+Ostashkov	RU	d6	25	=ostasjkov
+Ostashkov	RU	d6	25	=ostaskov
+Ostaszewo	PL	6f	11	
+Ostbevern	DE	1a	22	
+Østbirk	DK	8q	16	=ostbirk
+Oostduinkerke	BE	d	21	=ostdunkerque
+Oostduinkerke	BE	d	21	=ostdunkirchen
+Osted	DK	9v	15	
+Osteel	DE	j	15	
+Ostellato	IT	1e	14	
+Ostelsheim	DE	8	15	
+Osten	DE	j	14	
+Ostend	BE	d	31	
+Ostend	NZ	co	14	
+Ostend	BE	d	31	=ostenda
+Ostend	BE	d	31	=ostende
+Ostenfeld	DE	1x	13	
+Oster	UA	d9	19	
+Oster	RU	iz	14	
+Osterburg	DE	2b	20	
+Osterburken	DE	8	20	
+Österbybruk	SE	jq	15	=osterbybruk
+Ostercappeln	DE	j	22	
+Osterfeld	DE	2b	12	
+Osterhausen	DE	2b	11	
+Osterhofen	DE	1	23	
+Osterholz-Scharmbeck	DE	j	27	=osterholz scharmbeck
+Osteria	IT	4r	12	
+Osteria del Gatto	IT	8p	13	
+Osteria Grande	IT	1e	18	
+Osteria Nuova	IT	1e	15	
+Osteria Nuova	IT	2h	12	
+Osterley	GB	0	23	
+Ostermiething	AT	4l	15	
+Osternienburg	DE	2b	15	
+Osternienburger Land	DE	2b	22	
+Ostróda	PL	a8	29	=osterode
+Osterrönfeld	DE	1x	19	=osterronfeld
+Osterspai	DE	q	12	
+Östersund	SE	x2	34	=ostersund
+Östervåla	SE	jq	14	=ostervala
+Osterville	US	1g	16	
+Osterwieck	DE	2b	17	
+Ostfildern	DE	8	28	
+Östhammar	SE	jq	19	=osthammar
+Ostheim	DE	1	17	
+Ostheim	FR	e	13	
+Ostheim	DE	1	17	=ostheim v d rhon
+Osthofen	DE	q	21	
+Ostiano	IT	2	16	
+Ostiglia	IT	2	19	
+Ostojićevo	RS	4e	17	=ostojicevo
+Ostopovice	CZ	46	14	
+Ostoros	HU	eg	15	
+Ostra	RO	5o	17	
+Ostra	IT	4r	16	
+Östra Ljungby	SE	7j	14	=ostra ljungby
+Oštra Luka	BA	9u	18	=ostra luka
+Ostra Vetere	IT	4r	14	
+Ostrach	DE	8	20	
+Ostrau	DE	1f	18	
+Ostravice	CZ	5x	15	
+Ostrężnica	PL	28	11	=ostreznica
+Ostrhauderfehn	DE	j	22	
+Ostricourt	FR	b	19	
+Östringen	DE	8	23	=ostringen
+Ostritz	DE	1f	16	
+Ostrivne	UA	2p	12	
+Ostróda	PL	a8	29	=ostroda
+Ostrogozhsk	RU	bh	28	=ostrogojsk
+Ostrogozhsk	RU	bh	28	=ostrogoschsk
+Ostrogozhsk	RU	bh	28	
+Ostrogozhsk	RU	bh	28	=ostrogozsk
+Ostroh	UA	e3	25	
+Ostrołęka	PL	3t	30	=ostroleka
+Ostroměř	CZ	b3	12	=ostromer
+Ostroróg	PL	4a	14	=ostrorog
+Ostroszowice	PL	4j	12	
+Ostrov	RU	la	26	
+Ostrov	CZ	gc	24	
+Ostrov	RO	a1	20	
+Ostrov	RO	d5	16	
+Ostrov	SK	8s	12	
+Ostrov u Macochy	CZ	46	11	
+Ostroveni	RO	6x	20	
+Ostrovnoy	RU	ij	18	=ostrovnoi
+Ostrovnoy	RU	ij	18	=ostrovnoj
+Ostrovnoy	RU	ij	18	
+Ostrovskoye	RU	lu	19	
+Ostrovskoye	UA	30	12	
+Ostrovtsy	RU	2v	17	
+Ostrovu	RO	5d	11	
+Ostrovu Mare	RO	ax	17	
+Ostrov	RU	la	26	=ostrow
+Ostrów	PL	3l	14	=ostrow
+Ostrów	PL	3l	13	=ostrow
+Ostrów Lubelski	PL	6u	15	=ostrow lubelski
+Ostrów Mazowiecka	PL	3t	26	=ostrow mazowiecka
+Ostrów Wielkopolski	PL	4a	32	=ostrow wielkopolski
+Ostrówek	PL	3t	14	=ostrowek
+Ostrówek	PL	3t	14	=ostrowek
+Ostrowiec Świętokrzyski	PL	ay	33	=ostrowiec swietokrzyski
+Ostrowite	PL	8o	12	
+Ostrowsko	PL	28	12	
+Ostrowy	PL	8b	12	
+Ostrowy nad Okszą	PL	2w	14	=ostrowy nad oksza
+Ostrožac	BA	5p	19	=ostrozac
+Ostrožská Lhota	CZ	8k	13	=ostrozska lhota
+Ostrožská Nová Ves	CZ	8k	17	=ostrozska nova ves
+Ostružnica	RS	67	18	=ostruznica
+Ostryna	BY	js	13	
+Ostrytsya	UA	3s	18	=ostrytsia
+Ostrytsya	UA	3s	15	=ostrytsia
+Ostrytsya	UA	3s	18	
+Ostrytsya	UA	3s	15	
+Ostrzeszów	PL	4a	25	=ostrzeszow
+Ostseebad Binz	DE	3n	19	
+Ostseebad Boltenhagen	DE	3n	16	
+Ostseebad Dierhagen	DE	3n	14	
+Ostseebad Göhren	DE	3n	12	=ostseebad gohren
+Ostseebad Kühlungsborn	DE	3n	21	=ostseebad kuhlungsborn
+Ostseebad Prerow	DE	3n	14	
+Ostseebad Zinnowitz	DE	3n	18	
+Oststeinbek	DE	1x	21	
+Ostuacán	MX	v	17	=ostuacan
+Ostūh	IR	di	15	=ostuh
+Ostuncalco	GT	ni	31	
+Ostuni	IT	2u	26	
+Ostwald	FR	e	23	
+Osumacinta	MX	v	14	
+Osuna	ES	y	25	
+Ozurgeti	GE	17o	28	=osurgeti
+Osvaldo Cruz	BR	u	27	
+Oswego	US	n	28	
+Oswego	US	c	26	
+Oswego	US	4o	15	
+Oswestry	GB	0	25	
+Oświęcim	PL	28	28	=oswiecim
+Osychky	UA	2p	15	
+Osypenko	UA	7x	18	
+Ōta	JP	ji	19	=ota
+Ota	PT	74	12	
+Otaci	MD	257	21	
+Otacílio Costa	BR	2n	25	=otacilio costa
+Otahuhu	NZ	co	25	
+Ōtake	JP	km	28	=otake
+Ōtaki	JP	bo	21	=otaki
+Otaki	NZ	hv	20	
+Otaki Beach	NZ	hv	15	
+Otamanivka	UA	6k	26	
+Otan Ayegbaju	NG	ql	29	
+Otanche	CO	ak	21	
+Oţāqvar	IR	8n	14	=otaqvar
+Otara	NZ	co	26	
+Otaslavice	CZ	7a	12	
+Otatara	NZ	13q	17	
+Los Otates	MX	19	12	=otates
+Otates	MX	l	12	
+Otatitlán	MX	l	19	=otatitlan
+Otatitlán	MX	l	14	=otatitlan
+Otatlán	MX	1t	12	=otatlan
+Otavalo	EC	1is	28	
+Otavi	NA	15p	20	
+Ōtawara	JP	kt	32	=otawara
+Ochakiv	UA	63	24	=otchakiv
+Otdam Souriya	KH	162	23	
+Oteapan	MX	l	25	
+Otegem	BE	d	15	
+Otegen Batyra	KZ	wk	25	
+Oteha Valley	NZ	co	19	
+Oţeleni	RO	5q	18	=oteleni
+Otelfingen	CH	6p	14	
+Oţelu Roşu	RO	9z	24	=otelu rosu
+Otéoa I	CI	32	16	=oteoa i
+Otepa	PF	26r	11	
+Otepää	EE	1xq	15	=otepaa
+Ōtera	JP	dh	17	=otera
+Oteşani	RO	8y	17	=otesani
+Otetelișu	RO	8y	12	=otetelisu
+Otford	GB	0	20	
+Othaya	KE	131	20	
+Othée	BE	g	13	=othee
+Othello	US	1y	21	
+Othis	FR	p	20	
+Othmarsingen	CH	89	15	
+Othukkungal	IN	14	29	
+Otice	CZ	5x	13	
+Ötigheim	DE	8	18	=otigheim
+Otilpan	MX	l	14	
+Otis	US	2e	22	
+Otis	US	1g	13	
+Otis Orchards-East Farms	US	1y	20	=otis orchards east farms
+Ötisheim	DE	8	19	=otisheim
+Otisville	US	c	11	
+Otívar	ES	y	11	=otivar
+Otjimbingwe	NA	126	21	
+Otjinene	NA	1pf	15	
+Otjiwarongo	NA	15p	32	
+Otkaznoye	RU	7i	18	
+Otley	GB	0	24	
+Otlja	MK	1ay	15	
+Otllak	AL	ie	22	
+Otlukbeli	TR	17g	18	
+Otluoğlu	TR	125	14	=otluoglu
+Otmuchów	PL	9r	19	=otmuchow
+Otnice	CZ	46	13	
+Otniel	PS	2d	11	
+Otobe	JP	59	18	
+Otočac	HR	1ax	18	=otocac
+Otofuke	JP	59	29	
+Otok	HR	kf	18	
+Otok	HR	ck	17	
+Otoka	BA	5p	20	
+Otomo	JP	hj	12	
+Oton	PH	1h	24	
+Otopeni	RO	ch	23	
+Otorohanga	NZ	i5	17	
+Otra Banda	DO	1j5	20	
+Otrada	RU	ht	17	
+Otradnaya	RU	3q	27	
+Otradnoe	GE	fy	11	
+Otradnoye	RU	7o	26	
+Otradnyy	RU	cx	30	
+Otrado-Kubanskoye	RU	3q	17	=otrado kubanskoye
+Otranto	IT	2u	19	=otrante
+Otranto	IT	2u	19	
+Otrębusy	PL	3t	14	=otrebusy
+Otrokovice	CZ	8k	25	
+Ochakiv	UA	63	24	=otschakiw
+Otse	BW	1c7	20	
+Otsego	US	2a	24	
+Otsego	US	1k	18	
+Ochakiv	UA	63	24	=otsjakiv
+Ōtsuchi	JP	ji	23	=otsuchi
+Ōtsuki	JP	ku	27	=otsuki
+Otta	NO	jh	16	
+Ottaikkālmantapam	IN	4	23	=ottaikkalmantapam
+Ottakkadai	IN	4	24	
+Ottana	IT	37	15	
+Ottange	FR	e	16	
+Ottapalam	IN	14	30	
+Ottapalam	IN	14	30	=ottappalam
+Ottappārai	IN	4	22	=ottapparai
+Ottappatti	IN	4	22	
+Ottava	IT	37	14	
+Ottaviano	IT	17	26	
+Ottawa	US	n	26	
+Ottawa	US	4o	24	
+Ottawa	CI	33	22	
+Ottawa	US	r	19	
+Ottawa Hills	US	r	18	
+Ottenbach	DE	8	15	
+Ottenbach	CH	6p	14	
+Ottenburg	BE	d	15	
+Ottendorf-Okrilla	DE	1f	22	=ottendorf okrilla
+Ottenhofen	DE	8	17	
+Ottenhofen	DE	1	14	
+Ottenhofen	DE	1	14	=ottenhofen erding
+Ottenhofen	DE	8	17	=ottenhofen im schwarzwald
+Ottensheim	AT	4l	17	
+Ottensoos	DE	1	14	
+Ottenstein	DE	j	12	
+Otter	DE	j	13	
+Otterbach	DE	q	18	
+Otterbein	US	2e	12	
+Otterberg	DE	q	19	
+Otterburn Park	CA	1p	21	
+Otterfing	DE	1	18	
+Otterlo	NL	50	15	
+Otterndorf	DE	j	20	
+Ottersberg	DE	j	23	
+Ottersberg	DE	j	23	=ottersberg flecken
+Ottershaw	GB	0	17	
+Ottersheim	DE	q	14	
+Otterstadt	DE	q	17	
+Ottersum	NL	62	13	
+Ottersweier	DE	8	20	
+Otterswiller	FR	e	12	
+Otterup	DK	85	19	
+Otterwisch	DE	1f	13	
+Ottery St Mary	GB	0	19	=ottery saint mary
+Ottery St Mary	GB	0	19	
+Öttevény	HU	g0	16	=otteveny
+Ottignies	BE	g	22	
+Ottmarsheim	FR	e	14	
+Ottnang am Hausruck	AT	4l	11	
+Ottobeuren	DE	1	21	
+Ottobiano	IT	2	11	
+Ottobrunn bei München	DE	1	25	=ottobrunn bei munchen
+Ottopé	CI	31	17	=ottope
+Ottosdal	ZA	e2	26	
+Ottrau	DE	1z	15	
+Ottrott	FR	e	13	
+Ottumwa	US	34	27	
+Ottweiler	DE	dj	24	
+Otukpa	NG	y6	27	
+Otumba de Gómez Farías	MX	7	23	=otumba de gomez farias
+Otumoetai	NZ	mr	21	
+Otura	ES	y	19	
+Otutara	PF	of	18	
+Otuzco	PE	lv	22	
+Otwock	PL	3t	29	
+Ochakiv	UA	63	24	=otxakiv
+Otyń	PL	b5	12	=otyn
+Otyniia	UA	9o	19	=otynia
+Otyniia	UA	9o	19	
+Otyniia	UA	9o	19	=otynija
+Otzing	DE	1	14	
+Ötzingen	DE	q	12	=otzingen
+Otzoloapan	MX	7	15	
+Santa Catarina Otzolotepec	MX	m	12	=otzolotepec
+Ötztal-Bahnhof	AT	5b	13	=otztal bahnhof
+Ou Andoung	KH	24l	18	
+Ou Bak Roteh	KH	1eb	16	
+Ou Bei Choan	KH	1hf	24	
+Ou Char	KH	16w	24	
+Ou Kanthor	KH	x6	16	
+Ou Krasar	KH	1tt	21	
+Ou Reang	KH	1op	11	
+Ou Ruessei	KH	rc	23	
+Ou Smach	KH	18p	22	
+Ou Svay	KH	18p	21	
+Ou Svay	KH	1x8	16	
+Oua	CI	10	12	
+Ouad Naga	MR	13w	19	
+Ouâd Nâga	MR	13w	18	=ouad naga
+Ouadane	MR	o8	13	
+Ouadda	CF	21f	19	
+Ouahieré	CI	3b	15	=ouahiere
+Ouaké	BJ	1my	25	=ouake
+Oualaldé	SN	nj	17	=oualalde
+Oualata	MR	12h	23	
+Oualidia	MA	gd	21	
+Ouallam	NE	ut	25	
+Ouamélhoro	CI	2c	22	=ouamelhoro
+Ouanadiékaha	CI	2x	19	=ouanadiekaha
+Ouanaminthe	HT	10v	22	
+Ouanani	KM	1b7	14	
+Ouanda Djallé	CF	26z	16	=ouanda djalle
+Ouandégué	CI	95	13	=ouandegue
+Ouandérama-Dioulasso	CI	2x	20	=ouanderama dioulasso
+Ouangani	YT	1vt	24	
+Ouango	CF	1up	18	
+Ouangolodougou	CI	2c	30	
+Ouangui	CI	3c	12	
+Ouani	KM	h7	22	
+Ouaninou	CI	3b	21	
+Ouaouakro	CI	2i	13	
+Ouaouassi	CI	2x	12	
+Ouaouizeght	MA	gu	22	
+Ouardenine	TN	iv	25	
+Ouarébota	CI	1u	15	=ouarebota
+Ouargaye	BF	14f	24	
+Ouarhama	CI	3b	13	
+Ouarzazate	MA	m9	33	
+Ouassadougou	CI	2i	17	
+Ouassangalasso	CI	95	14	
+Ouaté	CI	3c	17	=ouate
+Ouatigbeu	CI	1u	18	
+Ouattaradougou	CI	10	23	
+Ouayéré	CI	95	15	=ouayere
+Ouayéri-Djélisso	CI	2c	12	=ouayeri djelisso
+Ouazomon	CI	2c	15	
+Ubari	LY	275	32	=oubari
+Ouches	FR	3	12	
+Ōuchi	JP	i1	20	=ouchi
+Oucques	FR	1d	12	
+Oud-Beijerland	NL	6g	26	=oud beijerland
+Oud Gastel	NL	40	19	
+Goa Velha	IN	ar	19	=oud goa
+Oud-Heverlee	BE	d	22	=oud heverlee
+Oud-Loosdrecht	NL	5n	14	=oud loosdrecht
+Oud-Turnhout	BE	d	23	=oud turnhout
+Oud-Vossemeer	NL	dv	15	=oud vossemeer
+Ōuda-yamaguchi	JP	ik	27	=ouda yamaguchi
+Udachny	RU	ce	24	=oudatchny
+Ouddorp	NL	6g	20	
+Oude Pekela	NL	cr	21	
+Staré Město	CZ	ee	12	=oude stad
+Oude Wetering	NL	6g	16	
+Oudega	NL	8a	14	
+Oudegem	BE	d	18	
+Oudehaske	NL	8a	14	
+Oudemirdum	NL	8a	12	
+Oudenaarde	BE	d	28	
+Oudenbosch	NL	40	23	
+Oudenburg	BE	d	21	
+Auderghem	BE	r1	28	=oudergem
+Ouderkerk aan de Amstel	NL	5n	21	
+Ouderkerk aan den IJssel	NL	6g	18	
+Ouderkerk aan de Amstel	NL	5n	21	=ouderkerk sur lamstel
+Audruicq	FR	b	18	=ouderwijk
+Oudeschild	NL	5n	12	
+Oudeschoot	NL	8a	13	
+Oudewater	NL	c2	22	
+Oudkarspel	NL	5n	17	
+Udobne	UA	2p	14	=oudobne
+Oudomsouk	LA	1o2	16	
+Oudon	FR	t	16	
+Ŏdŏngk	KH	x6	21	=oudong
+Oudorp	NL	5n	24	
+Oudtshoorn	ZA	6e	32	
+Udy	UA	79	13	=oudy
+Ouê‘a	DJ	1i7	17	=oue a
+Oued Amlil	MA	da	23	
+Oued el Abtal	DZ	1ex	26	
+Oued el Alennda	DZ	1ds	20	
+Oued el Alleug	DZ	sy	26	
+Oued el Himer	MA	ga	13	
+Oued Fodda	DZ	14j	29	
+Oued Laou	MA	i4	22	
+Oued Lill	TN	188	31	
+Oued Rhiou	DZ	1bt	30	
+Oued Sly	DZ	14j	27	
+Oued Zenati	DZ	1ng	27	
+Ouédallah	CI	3b	17	=ouedallah
+Ouédjiré	CI	33	11	=ouedjire
+Ouégoa	NC	ul	15	=ouegoa
+Ouéguié	CI	31	14	=oueguie
+Ouélékéi	CI	3c	13	=ouelekei
+Ouéleu	CI	10	13	=oueleu
+Ouellah	KM	g6	19	
+Ouellé	CI	2i	21	=ouelle
+Ouellé	CI	95	20	=ouelle
+Ouénéfla	CI	1u	12	=ouenefla
+Ouenza	DZ	1gd	29	
+Oueproye	CI	1u	15	
+Ouerdanine	TN	iv	26	
+Ouessé	BJ	19x	24	=ouesse
+Ouesso	CG	1kk	33	
+Ouezzane	MA	i4	32	
+Ouffet	BE	g	15	
+Oufouédiékro	CI	fd	16	=oufouediekro
+Ouges	FR	1j	13	
+Oughterard	IE	gw	12	
+Oughterard	IE	51	12	
+Oughtibridge	GB	0	19	
+Uglegorsk	RU	ht	23	=ouglegorsk
+Uglich	RU	j1	28	=ouglitch
+Ougrée	BE	g	23	=ougree
+Ouhozi	KM	g6	14	
+Ouidah	BJ	zy	33	
+Ouinhi	BJ	1gt	26	
+Ouislane	MA	da	33	
+Ouistreham	FR	12	22	
+Oujeft	MR	o8	16	
+Uzhur	RU	9p	24	=oujour
+Oukaïmedene	MA	fj	18	=oukaimden
+Oukaïmedene	MA	fj	18	=oukaimedene
+Ukrayinka	UA	63	12	=oukrainka
+Oula	CN	20	19	
+Oula Xiuma	CN	20	17	
+Oulad Aïssa	DZ	zl	12	=oulad aissa
+Oulad Amrane	MA	gd	14	
+Oulad Ayad	MA	gu	27	
+Oulad Barhil	MA	lc	27	
+Ouled Djellal	DZ	24j	30	=oulad djellal
+Oulad El Rhadabne	MA	gd	20	
+Oulad Embarek	MA	gu	23	
+Oulad Frej	MA	gd	24	
+Oulad M'Rah	MA	gd	22	=oulad mrah
+Oulad Saïd	DZ	zl	17	=oulad said
+Oulad Saïd	MA	gd	15	=oulad said
+Oulad Tayeb	MA	da	24	
+Oulad Teïma	MA	lc	33	=oulad teima
+Oulad Yaïch	MA	gu	22	=oulad yaich
+Oulaï	CI	10	12	=oulai
+Oulaï-Taibli	CI	10	12	=oulai taibli
+Oulaikpabli	CI	10	12	
+Oulainen	FI	h3	20	
+Oulayably	CI	10	12	
+Ould Yenjé	MR	14s	19	=ould yenje
+Ouled Djellal	DZ	24j	30	
+Ouled Haddaj	DZ	y8	27	
+Ouled Mimoun	DZ	wb	26	
+Ouled Moussa	DZ	y8	29	
+Ouled Slama Fouaga	DZ	sy	27	
+Oulenzoué	CI	31	15	=oulenzoue
+Oulins	FR	1d	11	
+Oullins	FR	3	26	
+Oulmes	MA	hs	25	
+Oulunsalo	FI	h3	22	
+Oulx	IT	15	15	
+Oum Dreyga	EH		16	
+Oumache	DZ	1hh	22	
+Uman	UA	9i	33	=ouman
+Umanskiy	RU	3q	12	=oumanski
+Oumé	CI	32	30	=oume
+Ounagha	MA	fj	12	
+Oundjibipa	CI	32	12	
+Oundle	GB	0	19	
+Ounianga Kébir	TD	20v	22	=ounianga kebir
+Ouolo	CI	2c	19	
+Oupeye	BE	g	26	
+Oupohio	CI	32	12	
+Oupoyo	CI	33	26	
+Uptar	RU	si	15	=ouptar
+Ouragahio	CI	32	24	
+Ouray	US	4g	12	
+Ourégbabré	CI	33	18	=ouregbabre
+Ouréguékaha	CI	2x	18	=oureguekaha
+Ouréitafla	CI	1u	13	=oureitafla
+Ourém	BR	68	25	=ourem
+Ourém	PT	fu	24	=ourem
+Ouréyo	CI	33	19	=oureyo
+Ouriçangas	BR	1o	21	=ouricangas
+Ouricuri	BR	52	31	
+Ourilândia do Norte	BR	68	28	=ourilandia do norte
+Ourizona	BR	1v	17	
+Ouro	BR	2n	20	
+Ouro Branco	BR	f	28	
+Ouro Branco	BR	8l	23	
+Ouro Branco	BR	5a	19	
+Ouro Fino	BR	f	28	
+Ouro Preto	BR	f	32	
+Ouro Preto do Oeste	BR	ex	28	
+Ouro Sogui	SN	vu	27	
+Ouro Velho	BR	42	16	
+Ouro Verde	BR	u	21	
+Ouro Verde	BR	2n	15	
+Ouro Verde de Goiás	BR	3j	18	=ouro verde de goias
+Ouro Verde de Minas	BR	f	19	
+Ouro Verde do Oeste	BR	1v	20	
+Ouroeste	BR	u	22	
+Ourol	ES	4b	12	
+Ourolândia	BR	1o	25	=ourolandia
+Ouroné	CI	10	13	=ourone
+Ouro Sogui	SN	vu	27	=ourossogui
+Urus-Martan	RU	b1	30	=ourous martan
+Ourouta	CI	1u	19	
+Ourouta	CI	1u	13	
+Ouroutara	CI	3c	15	
+Ouroux-sur-Saône	FR	1j	15	=ouroux sur saone
+Ourovéni	KM	g6	13	=ouroveni
+Oursbelille	FR	h	12	
+Ourville-en-Caux	FR	12	11	=ourville en caux
+Urzuf	UA	4q	16	=ourzouf
+Ous	RU	6h	13	
+Oussivo	KM	g6	14	=ousivo
+Uspenivka	UA	2p	15	=ouspenivka
+Usatove	UA	2p	21	=oussatove
+Usatove	UA	2p	12	=oussatove
+Ousse	FR	a	12	
+Ousseltia	TN	yt	21	
+Usinsk	RU	fs	29	=oussinsk
+Oussivo	KM	g6	14	
+Oussou	CI	1u	15	
+Oussou	CI	31	11	
+Oussougoula	CI	3b	17	
+Oussouye	SN	1cp	19	
+Ust’-Barguzin	RU	dg	20	=oust bargouzine
+Ust-Nera	RU	ce	23	=oust nera
+Ust-Chorna	UA	2s	13	=oust tchorna
+Ustyuzhna	RU	h6	22	=oustioujna
+Ustynivka	UA	a0	18	=oustynivka
+Outabgarh	IN	87	21	
+Outapi	NA	1fh	25	
+Outarville	FR	1d	13	
+Outat Oulad Al Haj	MA	da	25	
+Outeiro	ES	4b	18	
+Outeiro de Rei	ES	4b	19	
+Outer	BE	d	17	
+Outes	ES	4b	21	
+Outjo	NA	1ef	22	
+Utkivka	UA	79	12	=outkivka
+Utkonosivka	UA	2p	18	=outkonossivka
+Outlook	CA	cy	15	
+Outokumpu	FI	qk	20	
+Outreau	FR	b	24	
+Outrijve	BE	d	12	
+Outrup	DK	85	11	
+Outwell	GB	0	17	
+Ouvéa	NC	1uc	17	=ouvea
+Ouveillan	FR	h	14	
+Ouvidor	BR	3j	20	
+Ouwegem	BE	d	13	
+Ouyabli	CI	10	21	
+Ouyang	CN	96	12	
+Ouyatouo	CI	10	15	
+Ouyen	AU	4w	12	
+Ouzera	DZ	15c	23	
+Ouzhou chengshi	CN	4i	20	
+Ouzini	KM	h7	14	
+Uzlovaya	RU	ef	30	=ouzlovaia
+Ouzouer-le-Marché	FR	1d	13	=ouzouer le marche
+Ouzouer-sur-Loire	FR	1d	16	=ouzouer sur loire
+Ouzouer-sur-Trézée	FR	1d	12	=ouzouer sur trezee
+Ovada	IT	15	22	
+Ovakavağı	TR	l5	15	=ovakavagi
+Ovalle	CL	v9	33	
+Ovan	GA	1pd	18	
+Ovar	PT	c9	25	
+Ovari Paravarnattam	IN	4	19	
+Ovayenice	TR	9n	12	
+Ovča	RS	67	16	=ovca
+Ovejas	CO	o6	24	
+Ovelgönne	DE	j	19	=ovelgonne
+Ovenstädt	DE	1a	12	=ovenstadt
+Over	GB	0	16	
+Over	GB	0	16	
+Over Holluf	DK	85	13	
+Overasselt	NL	50	14	
+Overath	DE	1a	27	
+Overberg	NL	c2	13	
+Overboelare	BE	d	18	
+Overbrook	CA	2g	22	
+Overbrook	US	4o	11	
+Overcombe	GB	0	19	
+Overijse	BE	d	26	
+Overyata	RU	a3	18	=overjata
+Överkalix	SE	ln	12	=overkalix
+Overland	US	27	24	
+Overlea	US	24	23	
+Overloon	NL	40	17	
+Overmere	BE	d	18	
+Overpelt	BE	d	23	
+Overstrand	GB	0	11	
+Overton	GB	0	17	
+Overton	US	9	15	
+Overton	GB	0	11	
+Övertorneå	SE	ln	15	=overtornea
+Overtown	GB	16	15	
+Överum	SE	jt	12	=overum
+Overveen	NL	5n	18	
+Overyata	RU	a3	18	
+Oveselu	RO	8y	15	
+Ovid	US	1k	13	
+Ovidiopol	UA	2p	23	
+Ovidiu	RO	a1	24	
+Oviedo	US	k	28	
+Oviedo	DO	1vz	16	
+Oviedo	MX	l	13	
+Ovilla	US	9	17	
+Ovlaok	KH	z7	19	
+Ovodda	IT	37	13	
+Ovoshchi	RU	7i	15	
+Ovriá	GR	9f	20	=ovria
+Ovrīn	IR	6s	25	=ovrin
+Ovruch	UA	do	25	=ovroetsj
+Ovruch	UA	do	25	=ovroutch
+Ovruch	UA	do	25	=ovruc
+Ovruch	UA	do	25	
+Ovsyanka	RU	9p	17	
+Ovsyanka	RU	gp	17	
+Ōwa	JP	hj	26	=owa
+Owak	PH	23	17	
+Owando	CG	121	32	
+Ōwani	JP	gq	22	=owani
+Owariasahi	JP	dw	32	
+Ōwarino	JP	h2	21	=owarino
+Owase	JP	ju	26	
+Owasso	US	3k	28	
+Owatonna	US	2a	28	
+Owczarnia	PL	3t	14	
+Owego	US	c	18	
+Owen	DE	8	17	
+Owen Sound	CA	2g	26	
+Owendo	GA	1a1	33	
+Owens Cross Roads	US	2r	14	
+Owensboro	US	3g	31	
+Owensville	US	27	16	
+Owensville	US	2e	12	
+Owenton	US	3g	14	
+Owghān	IR	5c	13	=owghan
+Owingen	DE	8	18	
+Owings	US	24	15	
+Owings Mills	US	24	27	
+Owingsville	US	3g	14	
+Owls Head	US	3f	13	
+Owltān	IR	h8	17	=owltan
+Owmāl	IR	64	12	=owmal
+Owode	NG	o2	22	
+Owosso	US	1k	24	
+Ovruch	UA	do	25	=owrutsch
+Owschlag	DE	1x	17	
+Owston Ferry	GB	0	12	
+Oxapampa	PE	134	24	
+Oxbow	CA	cy	11	
+Oxchuc	MX	v	21	
+Oxcum	MX	4t	12	
+Oxeloco	MX	1s	12	
+Oxelösund	SE	n5	24	=oxelosund
+Oxenhope	GB	0	14	
+Oxford	US	4k	27	
+Oxford	US	r	26	
+Oxford	US	2r	26	
+Oxford	US	4z	23	
+Oxford	US	1i	22	
+Oxford	US	1g	20	
+Oxford	US	5	19	
+Oxford	US	1k	17	
+Oxford	NZ	en	15	
+Oxford	US	25	15	
+Oxford	US	c	13	
+Oxford	US	3f	12	
+Oxford	CA	81	12	
+Oxford	US	2e	12	
+Oxford	US	x	11	
+Oxford	US	4o	11	
+Oxford House	CA	fi	14	
+Oxiacaque	MX	3w	14	
+Oxie	SE	7j	23	
+Oxílithos	GR	92	11	=oxilithos
+Oxinam	MX	v	11	
+Oxkutzkab	MX	4t	26	=oxkutzcab
+Oxkutzkab	MX	4t	26	
+Oxoboxo River	US	4z	17	
+Oxolotán	MX	3w	14	=oxolotan
+Oxon Hill	US	24	25	
+Oxon Hill-Glassmanor	US	24	28	=oxon hill glassmanor
+Oxshott	GB	0	19	
+Oxted	GB	0	23	
+Oxtotipac	MX	7	16	
+Oxtotitlán	MX	1l	15	=oxtotitlan
+Oxtotitlán	MX	1l	12	=oxtotitlan
+Oy	RU	ce	15	
+Oy-Mittelberg	DE	1	18	=oy mittelberg
+Oya	MY	cj	20	
+Oyabe	JP	op	28	
+Oyalı	TR	bq	15	=oyali
+Oyam	GA	1uz	27	
+Ōyama	JP	g5	26	=oyama
+Oyama	JP	g5	25	
+Ōyama-higashichō	JP	8r	19	=oyama higashicho
+Ōyama-kanaichō	JP	8r	19	=oyama kanaicho
+Ōyama-nishichō	JP	8r	19	=oyama nishicho
+Oyamazaki	JP	l7	24	
+Oyambarillo	EC	1fr	21	
+Oyameles de Hidalgo	MX	m	16	
+Oyan	NG	ql	32	
+Ōyanomachi-noboritate	JP	fa	26	=oyanomachi noboritate
+Ōyauchi	JP	dh	19	=oyauchi
+Kurort Oybin	DE	1f	13	=oybin
+Oye-Plage	FR	b	19	=oye plage
+Oyëk	RU	88	17	=oyek
+Oyim	UZ	s0	28	
+Oymaağaç	TR	jx	13	=oymaagac
+Oymak	CN	5j	24	
+Oymapınar	TR	7h	13	=oymapinar
+Oymataş	TR	mq	14	=oymatas
+Oyo	CG	121	25	
+Oyón	PE	jl	20	=oyon
+Oion / Oyón	ES	94	17	=oyon
+Oyonnax	FR	3	27	
+Oyotún	PE	nv	20	=oyotun
+Oýrat	TM	109	26	=oyrat
+Oyratlı	TR	j2	13	=oyratli
+Oyskhara	RU	b1	23	=oyschara
+Oyskhara	RU	b1	23	
+Oyster Bay	US	c	20	
+Oyster Bay Cove	US	c	15	
+Oyster Creek	US	9	12	
+Oyster Pond	MF		14	
+Oyster River	CA	4d	13	
+Øystese	NO	el	13	=oystese
+Oytal	KZ	tv	22	
+Oyten	DE	j	24	
+Oytier-Saint-Oblas	FR	3	13	=oytier saint oblas
+Oytier-Saint-Oblas	FR	3	13	=oytier st oblas
+Oytograk	CN	5j	25	
+Oyugis	KE	14v	25	
+Oyuklu	TR	ca	11	
+Oyumsöğüt	TR	gi	13	=oyumsogut
+Oyyl	KZ	wj	20	
+Ozalj	HR	12m	12	
+Özalp	TR	zn	22	=ozalp
+Ozamiz City	PH	3u	33	
+Ozar	IN	w	30	
+Ozark	US	27	26	
+Ozark	US	2r	25	
+Ozark	US	49	17	
+Ożarów	PL	ay	18	=ozarow
+Ożarów	PL	8b	11	=ozarow
+Ożarów Mazowiecki	PL	3t	22	=ozarow mazowiecki
+Ożarowice	PL	2w	13	=ozarowice
+Ozatlán	SV	11a	18	=ozatlan
+Ōzato	JP	fk	22	=ozato
+Özbek	TR	cu	13	=ozbek
+Özbek	TR	c5	11	=ozbek
+Özbek	TR	h4	11	=ozbek
+Ózd	HU	9c	28	=ozd
+Özdere	TR	cu	23	=ozdere
+Ozegna	IT	15	11	
+Özekli	TR	ca	15	=ozekli
+Ozelonacaxtla	MX	m	12	
+Ozera	UA	5h	12	
+Özerli	TR	ez	23	=ozerli
+Ozerna	UA	eb	17	
+Ozerne	UA	do	19	
+Ozerne	UA	2p	19	
+Ozerniy	RU	d6	22	
+Ozernovskiy	RU	vi	16	
+Ozërnyy	RU	iz	19	=ozernyy
+Ozernyy	KZ	jk	17	
+Ozersk	RU	ag	32	
+Ozërsk	RU	jj	20	=ozersk
+Ozëry	RU	2v	27	=ozery
+Ozeryanivka	UA	4q	12	
+Ozgoleh	IR	qf	13	
+Ozherel’ye	RU	2v	22	=ozherelye
+Ozheve	UA	3s	12	
+Ozhydiv	UA	71	15	
+Ozieri	IT	37	21	
+Ozimek	PL	9r	22	
+San Bartolo Ozocalpan	MX	1s	13	=ozocalpan
+Ozurgeti	GE	17o	28	=ozoergeti
+Ozoir-la-Ferrière	FR	p	26	=ozoir la ferriere
+Ozolnieki	LV	1nw	21	
+San Marcial Ozolotepec	MX	11	11	=ozolotepec
+Ozona	US	9	18	
+Ozora	JP	59	21	
+Ozora	HU	k0	14	
+Ozorków	PL	8b	25	=ozorkow
+Ozouer-le-Voulgis	FR	p	13	=ozouer le voulgis
+Ozurgeti	GE	17o	28	=ozourgueti
+Ōzu	JP	nt	30	=ozu
+Ōzu	JP	fa	28	=ozu
+Ozubulu	NG	y1	33	
+Ozuluama de Mascareñas	MX	l	19	=ozuluama de mascarenas
+Ozumba de Alzate	MX	7	24	
+Ozun	RO	es	19	
+Ozūndarreh	IR	d1	15	=ozundarreh
+Ozurgeti	GE	17o	28	
+Ozurgeti	GE	17o	28	=ozurgueti
+Ozvār	IR	5u	13	=ozvar
+Ozzano dell'Emilia	IT	1e	21	=ozzano dellemilia
+Ozzano Monferrato	IT	15	12	
+Ozzano Taro	IT	1e	12	
+Ozzero	IT	2	12	
+P. J. Cholapuram	IN	4	21	=p j cholapuram
+Pa	BF	11w	24	
+Pa Daet	TH	1dk	24	
+Pa Du Mone	MM	jo	21	
+Pa Kauk	MM	38	12	
+Pā Qalāt	IR	5l	11	=pa qalat
+Pa Sang	TH	1u6	25	
+Pa Thi	MM	38	17	
+Paagahan	PH	1w	17	
+Paal	BE	d	23	
+Paamiut	GL	1wu	12	
+Påarp	SE	7j	16	=paarp
+Paatan	PH	3v	18	
+Paatogo	CI	2c	15	
+Paattinen	FI	f3	15	
+Pabbi	PK	cc	30	
+Pabean	ID	mo	20	
+Pabellón de Arteaga	MX	9a	28	=pabellon de arteaga
+Pabellón de Hidalgo	MX	9a	18	=pabellon de hidalgo
+Pabianice	PL	8b	32	
+Pabillonis	IT	37	16	
+Pablo	US	8x	15	
+Pablo Escaleras	MX	9a	16	
+Pablo L. Sidar	MX	v	16	=pablo l sidar
+Pablo L. Sidar	MX	3w	12	=pablo l sidar
+Pabradė	LT	qy	20	=pabrade
+Pabu	FR	s	16	
+Pābur	BD	eu	18	=pabur
+Pabwān	IN	z	11	=pabwan
+Pác Miầu	VN	11x	19	=pac miau
+Pacaembu	BR	u	24	
+Pacajá	BR	68	30	=pacaja
+Pacajus	BR	4y	32	
+Pacanga	PE	lv	21	
+Pacanów	PL	ay	12	=pacanow
+Pacaraima	BR	up	25	
+Pacasmayo	PE	lv	27	
+Pacatuba	BR	4y	32	
+Pacatuba	BR	b6	23	
+Pacayas	CR	wp	13	
+Pace	US	k	25	
+Pacé	FR	s	21	=pace
+Pace del Mela	IT	1r	17	
+Paceco	IT	1r	22	
+Pacentro	IT	61	12	
+Pampa de Tate	PE	s8	19	=pachacute
+Pachalum	GT	pv	16	
+Pachalum	GT	pv	16	=pachalun
+Pāchchal	IN	4	24	=pachchal
+Pacheco	US	6	17	
+Pachelma	RU	fw	21	
+Pachgaon	IN	w	26	
+Pachino	IT	1r	25	
+Pachiquitla	MX	1s	12	=pachiquita
+Pachiquitla	MX	1s	12	
+Pashkivtsi	UA	3s	11	=pachkivtsi
+Pachmarhi	IN	1b	23	
+Pachmarhi	IN	1b	23	=pachmarhi cantonment
+Pachmarhi	IN	1b	23	=pachmarhi cantt
+Páchna	CY	vq	11	=pachna
+Páchni	GR	c4	11	=pachni
+Pacho	CO	8v	25	
+Pacho Nuevo	MX	l	16	
+Pacho Viejo	MX	l	19	
+Pachor	IN	1b	27	
+Pāchora	IN	w	31	=pachora
+Pachperwa	IN	13	24	
+Pachuquilla	MX	1s	20	
+Pacific	US	27	20	
+Pacific	US	1y	20	
+Pacific City	US	47	11	
+Pacific Grove	US	6	24	
+Pacific Palisades	US	4x	20	
+Pacifica	US	6	29	
+Pácin	HU	9c	13	=pacin
+Paciran	ID	b2	27	
+Paclolo	PH	3z	15	
+Paço de Arcos	PT	74	27	=paco de arcos
+Paco Roman	PH	1n	16	
+Pacobo	CI	31	15	
+Pacocha	PE	1jj	21	
+Pacode	IN	4	26	
+Pacol	PH	1h	25	
+Pacolet	US	3i	15	
+Pácora	CO	nb	24	=pacora
+Pacora	PA	pa	20	
+Paços	PT	5y	19	=pacos
+Paços de Brandão	PT	c9	18	=pacos de brandao
+Paços de Ferreira	PT	5y	21	=pacos de ferreira
+Pacoti	BR	4y	23	
+Pacov	CZ	cl	18	
+Pacsa	HU	pi	14	
+Pacú	MX	v	15	=pacu
+Pacujá	BR	4y	20	=pacuja
+Păcureţi	RO	5d	16	=pacureti
+Pacy-sur-Eure	FR	12	19	=pacy sur eure
+Paczków	PL	9r	21	=paczkow
+Pad Idan	PK	72	26	
+Pad’ Mel’nichnaya	RU	88	12	=pad melnichnaya
+Padada	PH	4p	23	
+Padaivedu	IN	4	22	
+Padam	IN	1eh	26	
+Padampur	IN	2m	25	
+Padampur	IN	41	24	
+Padang	PH	22	15	
+Padang Besar	MY	8w	24	
+Padang Endau	MY	8h	24	
+Padang Hang	MY	8w	18	
+Padang Mat Sirat	MY	8w	22	
+Padang Rengas	MY	bg	28	
+Padang Serai	MY	8w	30	
+Padang Sira	MY	8w	14	
+Padang Tengku	MY	fb	15	
+Padangpanjang	ID	19h	30	
+Padapada	PH	1n	16	
+Padasjoki	FI	xk	16	
+Padborg	DK	85	18	
+Paddaya	PH	43	18	
+Paddaya	PH	43	17	
+Paddhari	IN	21	22	
+Paddi Khālsa	IN	z	12	=paddi khalsa
+Paddock Lake	US	1q	16	
+Paddock Wood	GB	0	21	
+Padea	RO	6x	12	
+Pādegān-e Manjīl	IR	8n	25	=padegan e manjil
+Padej	RS	4e	17	
+Paden City	US	60	15	
+Padenghe sul Garda	IT	2	17	
+Padenstedt	DE	1x	12	
+Pader	UG	k9	24	
+Pader	UG	k9	24	
+Pader Palwo	UG	k9	23	
+Paderne	PT	e8	17	
+Padernello	IT	o	15	
+Paderno d'Adda	IT	2	17	=paderno dadda
+Paderno del Grappa	IT	o	14	
+Paderno Dugnano	IT	2	29	
+Paderno Franciacorta	IT	2	17	
+Padeş	RO	aj	20	=pades
+Padew Narodowa	PL	3l	15	
+Padghe	IN	w	20	
+Padiégnan	CI	3h	18	=padiegnan
+Padiglione	IT	4r	14	
+Padiglione	IT	4r	11	
+Padiham	GB	0	23	
+Padilla	CO	if	19	
+Padilla	BO	1hy	16	
+Padina	RS	4e	20	
+Padina	RO	78	19	
+Padina Matei	RO	9z	11	
+Padina Mică	RO	ax	14	=padina mica
+Padinska Skela	RS	67	21	
+Padiyam	IN	14	23	
+Pādiyanallūr	IN	4	26	=padiyanallur
+Padmabīl	IN	3x	20	=padmabil
+Padmanābhapuram	IN	4	26	=padmanabhapuram
+Padmapur	IN	41	25	
+Padoli	IN	w	19	
+Padong	PH	2y	17	
+Padra	IN	21	29	
+Padrauna	IN	13	29	
+Padre Bernardo	BR	3j	28	
+Padre Burgos	PH	1w	16	
+Padre Carvalho	BR	f	19	
+Padre Garcia	PH	1w	18	
+Padre Hurtado	CL	nl	31	
+Padre Las Casas	CL	jg	31	
+Padre Las Casas	DO	y3	21	
+Padre Marcos	BR	48	20	
+Padre Paraíso	BR	f	25	=padre paraiso
+Padre Zamora	PH	23	15	
+Padrenda	ES	4b	15	
+Padri	IN	3a	21	
+Padrón	ES	4b	22	=padron
+Padru	IT	37	11	
+Padstow	GB	0	15	
+Padua	CO	dk	25	
+Paducah	US	3g	27	
+Paducah	US	9	13	
+Padul	ES	y	20	
+Padula	IT	17	16	
+Padule-San Marco	IT	8p	15	=padule san marco
+Paduli	IT	17	14	
+Padulle	IT	1e	15	
+Pădurea Neagră	RO	6q	11	=padurea neagra
+Pădureni	RO	7w	14	=padureni
+Pădureni	RO	93	13	=padureni
+Pădureni	RO	9g	13	=padureni
+Pădureni	RO	8j	13	=padureni
+Pădureni	RO	7l	12	=padureni
+Paea	PF	of	23	
+Paekakariki	NZ	hv	14	
+Paeroa	NZ	i5	18	
+Paes Landim	BR	48	18	
+Paesana	IT	15	14	
+Paese	IT	o	22	
+Paete	PH	1w	27	
+Belalcázar	CO	if	29	=paez
+Páez	CO	ak	13	=paez
+Pag	HR	n8	16	
+Pag-asa	PH	4p	17	=pag asa
+Pagaluñgan	PH	5f	27	=pagalungan
+Pagalungan	PH	5f	20	
+Pagalungan	PH	3v	16	
+Pagangan	PH	3v	15	
+Pagani	IT	17	28	
+Paganica-Tempera	IT	61	18	=paganica tempera
+Pagar Alam	ID	194	31	
+Pagaruša	XK	z8	13	=pagarusa
+Pagatin	PH	5f	16	
+Pagazzano	IT	2	14	
+Pagbilao	PH	1w	32	
+Page	US	4h	21	
+Pagedale	US	27	17	
+Pagėgiai	LT	1l5	14	=pagegiai
+Pageland	US	3i	16	
+Paget Parish	BM	2if	19	
+Paghmān	AF	1ny	30	=paghman
+Pagliare	IT	4r	19	
+Pagliare	IT	61	13	
+Pagliarelle	IT	2k	12	
+Pagliarone	IT	17	14	
+Paglieta	IT	61	16	
+Pagnacco	IT	53	18	
+Pagnébly	CI	10	19	=pagnebly
+Pagny-sur-Moselle	FR	e	18	=pagny sur moselle
+Pago del Vallo di Lauro	IT	17	13	
+Pago Veiano	IT	17	12	
+Pagoh	MY	8h	33	
+Pagosa Springs	US	4g	15	
+Pagouda	TG	1aj	21	
+Pagsabangan	PH	4p	18	
+Pagsanahan Norte	PH	2y	15	
+Pagsañgahan	PH	1w	23	=pagsangahan
+Pagsanghan	PH	3m	21	
+Pagsanjan	PH	1w	18	
+Pagudpud	PH	2y	19	
+Pahactla	MX	1s	13	
+Pāhala	US	4x	12	=pahala
+Pahalgam	IN	6n	22	
+Paharpur	PK	cc	32	
+Pahārpur	IN	3a	14	=paharpur
+Pahāsu	IN	13	25	=pahasu
+Páhi	HU	9b	12	=pahi
+Pahiatua	NZ	qh	16	
+Pähl	DE	1	15	=pahl
+Pahlavān Koshī	IR	bj	12	=pahlavan koshi
+Pahleh	IR	mb	17	
+Pahlen	DE	1x	12	
+Pahmadān	IR	8n	13	=pahmadan
+Pahokee	US	k	20	
+Pahoubigrofla	CI	1u	15	
+Pahoubli	CI	10	18	
+Pahoufla	CI	1u	17	
+Pahrump	US	cw	28	
+Pahua Hueca	MX	l	12	
+Pahuatlán	MX	1s	14	=pahuatlan
+Pahuatlán de Valle	MX	m	18	=pahuatlan de valle
+Pai	TH	ye	15	
+Pai Pedro	BR	f	19	
+Paia	US	4x	16	
+Paial	BR	2n	14	
+Paialvo	PT	fu	16	
+Paianía	GR	6j	24	=paiania
+Paiçandu	BR	1v	29	=paicandu
+Paicol	CO	i8	14	
+Paide	EE	1iu	25	
+Paidha	UG	k9	29	
+Paignton	GB	0	31	
+Paiguano	CL	v9	18	
+Paihia	NZ	o1	13	
+Paiisa	PH	1w	18	
+Paiján	PE	lv	26	=paijan
+Paikeqi	CN	5j	25	
+Paikpara	IN	4f	14	
+Paikuse	EE	133	14	
+Pail	IN	z	21	
+Pailin	KH	24l	29	
+Pailitas	CO	mt	25	
+Paillaco	CL	12p	25	
+Pailles	MU	12w	22	
+Paillet	FR	a	11	
+Pailón	BO	hf	22	=pailon
+Paim Filho	BR	18	17	
+Paimboeuf	FR	t	16	
+Paimio	FI	f3	23	
+Paimpol	FR	s	21	
+Paimpont	FR	s	13	
+Pā’īn Deh	IR	7k	13	=pain deh
+Pā’īn Dezā	IR	64	14	=pain deza
+Pā’īn Maḩalleh-ye ‘Alīābād	IR	64	13	=pain mahalleh ye aliabad
+Paine	CL	nl	31	
+Paineiras	BR	f	18	
+Painel	BR	2n	15	
+Painesville	US	r	26	
+Painkulam	IN	4	26	
+Pains	BR	f	21	
+Painswick	GB	0	14	
+Painted Post	US	c	14	
+Painten	DE	1	15	
+Paintla	MX	1l	14	
+Paintsville	US	3g	19	
+Paipa	CO	ak	24	
+Paiporta	ES	2t	26	
+Paippad	IN	14	26	
+Paipu	CN	k3	25	
+Peyrat-le-Château	FR	a	12	=pairac daimostier
+Paisanos	MX	4u	13	
+Paisley	GB	16	33	
+Paisley	CA	2g	11	
+Paispamba	CO	if	14	
+Paita	PE	ka	30	
+Païta	NC	114	23	=paita
+Paitan	PH	5f	17	
+Paitan Este	PH	2y	16	
+Paitan Norte	PH	1n	16	
+Paithan	IN	w	29	
+Paitone	IT	2	14	
+Paiva	BR	f	13	
+Päiväkumpu	FI	6v	17	=paivakumpu
+Paiyūr	IN	4	21	=paiyur
+Pajacuarán	MX	1c	23	=pajacuaran
+Pajala	SE	ln	15	
+Paján	EC	vs	22	=pajan
+Pajapan	MX	l	22	
+Pajapita	GT	mj	22	
+Pájara	ES	8f	26	=pajara
+Pajarito	CO	ak	13	
+Pajaro	US	6	16	
+Pájaros	PR	1l8	22	=pajaros
+Pajas Blancas	UY	1uw	14	
+Pajé	KM	h7	14	=paje
+Pajęczno	PL	8b	20	=pajeczno
+Pajić Polje	BA	5p	18	=pajic polje
+Pajo	PH	23	16	
+Pajo	BT	24z	16	
+Pajok	SS	1t0	30	
+Pak Chong	TH	vx	31	
+Pak Phanang	TH	15h	27	
+Pak Shek Kok	HK	ol	23	
+Pak Tin Estate	HK	iw	24	
+Paka	MY	rs	26	
+Pākāla	IN	3d	26	=pakala
+Pakali Nding	GM	sh	15	
+Pakan	MY	cj	24	
+Pākhanjur	IN	4s	22	=pakhanjur
+Pākhar	IN	2m	23	=pakhar
+Pakharevka	UA	30	12	
+Pakhi Khanauri	IN	z	24	
+Pakhtakoron	TJ	ks	21	
+Pakiad	PH	1h	16	
+Pakil	PH	1w	22	
+Pakisaji	ID	b2	27	
+Pakkading	LA	1db	16	
+Pakogui	CI	1u	11	
+Pakość	PL	8o	19	=pakosc
+Pakosław	PL	4a	11	=pakoslaw
+Pakoštane	HR	n8	16	=pakostane
+Pakouabo	CI	1u	21	
+Pákozd	HU	ds	16	=pakozd
+Pakrac	HR	15r	19	
+Pakridayal	IN	3a	27	
+Pakruojis	LT	tm	19	
+Paks	HU	k0	26	
+Pakur	IN	3r	29	
+Pakuranga	NZ	co	22	
+Pakwach	UG	k9	27	
+Pakxan	LA	1db	30	
+Pakxong	LA	1hu	20	
+Pal	SN	nj	21	
+Pāl	IN	w	20	=pal
+Pāl	IN	w	18	=pal
+Pāl	IN	21	15	=pal
+Pāl Laharā	IN	41	19	=pal lahara
+Pallasovka	RU	em	25	=pal lassovka
+Pala	CI	3c	15	
+Palabana	ZM	uf	25	
+Palacagüina	NI	186	18	=palacaguina
+Pālāchaurai	IN	1b	20	=palachaurai
+Pavlovsk	RU	ld	24	=palacio de pavlovsk
+Palacios	US	9	18	
+Palacios del Sil	ES	3e	12	
+Palackattumala	IN	14	12	
+Palacpalac	PH	2y	16	
+Paladina	IT	2	18	
+Palafrugell	ES	2q	26	
+Palagao Norte	PH	43	16	
+Palagianello	IT	2u	20	
+Palagiano	IT	2u	24	
+Palagonia	IT	1r	24	
+Palahanan Uno	PH	1w	17	
+Palai	IN	14	26	
+Palaiá Epídavros	GR	8g	14	=palaia epidavros
+Palaiá Fókaia	GR	6j	12	=palaia fokaia
+Palaífyto	GR	3o	13	=palaifyto
+Palaió Fáliro	GR	6j	31	=palaio faliro
+Palaió Tsiflíki	GR	c4	15	=palaio tsifliki
+Palaióchora	GR	d0	15	=palaiochora
+Palaiochóri	GR	c4	13	=palaiochori
+Palaiochóri	GR	3o	12	=palaiochori
+Palaiókipos	GR	jb	12	=palaiokipos
+Palaiokómi	GR	3o	12	=palaiokomi
+Palaiomonástiro	GR	ah	12	=palaiomonastiro
+Palaiópyrgos	GR	ah	11	=palaiopyrgos
+Pálairos	GR	9f	17	=palairos
+Le Palais	FR	s	16	=palais
+Palaiseau	FR	p	28	
+Pālaiyam	IN	4	24	=palaiyam
+Pālaiyampatti	IN	4	25	=palaiyampatti
+Palaj	IN	21	16	
+Palaja	FR	h	14	
+Pālakkodu	IN	4	26	=palakkodu
+Palakollu	IN	3d	32	
+Palakurthy	IN	57	21	
+Palali	PH	22	18	
+Palamás	GR	ah	19	=palamas
+Pālamedu	IN	4	22	=palamedu
+Palamós	ES	2q	25	=palamos
+Palampas	PH	1h	22	
+Pālampur	IN	bw	18	=palampur
+Palamutlu	TR	o5	12	
+Palana	RU	vi	18	
+Palanas	PH	22	16	
+Palanca	RO	65	17	
+Palanca	RO	93	16	
+Palanca	MD	1x6	14	
+Palanca	RO	5d	12	
+Pālang	BD	eu	31	=palang
+Palanga	LT	vl	25	
+Palangābād	IR	j4	11	=palangabad
+Palangarai	IN	4	25	
+Palangue	PH	1w	22	
+Palani	IN	4	31	
+Palanisettipatti	IN	4	24	
+Palanit	PH	3m	17	
+Palapag	PH	3m	21	
+Palappallam	IN	4	25	
+Palapye	BW	d8	30	
+Palāri	IN	4s	21	=palari
+Palárikovo	SK	7s	18	=palarikovo
+Palaroo	PH	3m	15	
+Palāsa	IN	3d	31	=palasa
+Palāsbāri	IN	3x	19	=palasbari
+Pallasovka	RU	em	25	=palasovka
+Palata	IT	ft	13	
+Pălatca	RO	9g	13	=palatca
+Palatine	US	n	31	
+Palatka	US	k	23	
+Palatka	RU	si	18	
+Palaú	MX	80	25	=palau
+Palau	IT	37	16	
+Palau-del-Vidre	FR	h	15	=palau del vidre
+Palauig	PH	1n	16	
+Palauli	WS		22	
+Palavansathu	IN	4	26	
+Palavas-les-Flots	FR	h	20	=palavas
+Palavas-les-Flots	FR	h	20	=palavas les flots
+Palayad	IN	14	25	
+Palayan City	PH	1n	26	=palayan
+Palayan City	PH	1n	26	
+Palazuelos de Eresma	ES	3e	16	
+Palazzago	IT	2	14	
+Palazzo	IT	8p	14	
+Palazzo Adriano	IT	1r	15	
+Palazzo Pignano	IT	2	12	
+Palazzo San Gervasio	IT	8u	19	
+Palazzolo	IT	1r	13	
+Palazzolo Acreide	IT	1r	21	
+Palazzolo dello Stella	IT	53	15	
+Palazzolo sull'Oglio	IT	2	25	=palazzolo sulloglio
+Palazzolo Vercellese	IT	15	12	
+Palcza	PL	28	11	
+Pālda	IN	1b	25	=palda
+Paldiski	EE	kl	18	
+Paldit	PH	2y	17	
+Pale	BA	9u	21	
+Peterhof	RU	ld	32	=paleizencomplex in peterhof
+Palej	IN	21	23	
+Palekastro	GR	d0	12	
+Palekh	RU	gy	19	
+Palena	CL	p3	14	
+Palena	IT	61	12	
+Palencia	ES	3e	33	
+Palencia	GT	s7	26	
+Palenciana	ES	y	13	
+Palenque	MX	v	30	
+Palenque	EC	12o	22	
+Palenville	US	c	11	
+Palaiochóri	GR	3o	12	=paleochori
+Palera	IN	1b	25	
+Palermiti	IT	2k	12	
+Palermo	CO	i8	23	
+Palermo	US	6	19	
+Palermo	US	3f	12	
+Palese	IT	2u	24	
+Palestina	CO	nb	24	
+Palestina	BR	u	23	
+Palestina	CO	i8	23	
+Palestina	EC	nu	22	
+Palestina	PH	22	18	
+Palestina	BR	8l	18	
+Palestina de Goiás	BR	3j	16	=palestina de goias
+Palestina de los Altos	GT	ni	15	
+Palestina do Pará	BR	68	20	=palestina do para
+Palestine	US	9	26	
+Palestine	US	n	12	
+Palestrina	IT	2h	24	
+Palestro	IT	2	14	
+Palézieux	CH	b7	12	=palezieux
+Pālghar	IN	w	32	=palghar
+Palguyod	PH	2y	17	
+Palhaça	PT	c9	16	=palhaca
+Palhano	BR	4y	22	
+Paslières	FR	3	13	=palheiras de noalhac
+Paillet	FR	a	11	=palhet
+Palhi	PH	3m	15	
+Pāli	IN	1b	26	=pali
+Pāli	IN	w	22	=pali
+Pāli	IN	13	22	=pali
+Pāli	IN	4s	19	=pali
+Paliā Kalān	IN	13	28	=palia kalan
+Palian	PH	3v	16	
+Palianñuñas	PE	lj	18	=paliannunas
+Paliano	IT	2h	19	
+Palić	RS	4e	19	=palic
+Palidano	IT	2	11	
+Palidevad	IN	w	22	
+Palima	SL	c1	18	
+Palimanan	ID	cm	33	
+Palimbang	PH	3v	19	
+Palín	GT	yl	32	=palin
+Palinges	FR	1j	13	
+Palinuro	IT	17	11	
+Palisade	US	4g	16	
+Palisades Park	US	x	25	
+Santa Elena Paliseca	MX	1s	15	=paliseca
+Paliseul	BE	g	19	
+Palit	HR	g4	13	
+Pālitāna	IN	21	31	=palitana
+Pāliyād	IN	21	22	=paliyad
+Palizada	MX	bk	17	
+Palizada	MX	7	12	
+Palizzi Marina	IT	2k	13	
+Palkan	PH	3v	17	
+Pälkäne	FI	ia	20	=palkane
+Palkino	RU	la	16	
+Pālkonda	IN	3d	27	=palkonda
+Palkovice	CZ	5x	17	
+Palladam	IN	4	29	
+Pallagorio	IT	2k	12	
+Pallandri	PK	q3	26	
+Pallanza-Intra-Suna	IT	15	27	=pallanza intra suna
+Pallanzeno	IT	15	12	
+Pallappālaiyam	IN	4	23	=pallappalaiyam
+Pallappatti	IN	4	27	
+els Pallaresos	ES	2q	18	=pallaresos
+Pallasovka	RU	em	25	
+Pallasovka	RU	em	25	=pallassovka
+Pallattūr	IN	4	22	=pallattur
+Palle	IN	ar	20	
+Pallejà	ES	2q	23	=palleja
+Pallíni	GR	6j	24	=pallene
+Pallerone	IT	29	11	
+Pallevāda	IN	3d	16	=pallevada
+Pallichal	IN	14	30	
+Pallikal	IN	14	29	
+Pallikaranai	IN	4	29	
+Pallikere	IN	14	24	
+Pallikonda	IN	4	26	
+Pallikunnu	IN	14	27	
+Palling	DE	1	17	
+Pallíni	GR	6j	24	=pallini
+Pallipalayam	IN	4	29	
+Pallipattu	IN	4	21	
+Pallippadai	IN	4	20	
+Pallippatti	IN	4	27	
+Pallippattu	IN	4	19	
+Pallipuram	IN	14	27	
+Pallisa	UG	jr	30	
+Palm Aire	US	k	14	
+Palm Beach	US	k	21	
+Palm Beach Gardens	US	k	30	
+Palm Beach Shores	US	k	12	
+Palm City	US	k	26	
+Palm Coast	US	k	32	
+Palm Desert	US	6	30	
+Palm Harbor	US	k	30	
+Palm River-Clair Mel	US	k	26	=palm river clair mel
+Palm Springs	US	k	26	
+Palm Springs North	US	k	19	
+Palm Valley	US	k	25	
+Palm Valley	US	9	12	
+Palma	BR	f	19	
+Palma Campania	IT	17	23	
+Palma de Gandía	ES	2t	13	=palma de gandia
+Palma del Río	ES	y	26	=palma del rio
+Palma di Montechiaro	IT	1r	26	
+Palma Gil	PH	4p	19	
+Palma Grande	MX	7d	15	
+Palma Pegada	MX	4u	13	
+Palma Sola	BR	2n	21	
+Palma Sola	AR	qb	19	
+Palma Sola	MX	l	16	
+Palmácia	BR	4y	23	=palmacia
+Palmaner	IN	3d	30	
+Palmanova	ES	af	20	
+Palmanova	IT	53	15	
+Palmar Arriba	DO	zf	17	
+Palmar Chico	MX	7	16	
+Palmar de Bravo	MX	m	20	
+Palmar de Cuautla	MX	7d	12	
+Palmar de Ocoa	DO	y3	14	
+Palmar de Varela	CO	np	28	
+Palmar Grande	AR	fn	13	
+Palmar Grande	MX	l	12	
+Palmar Primero	MX	4u	11	
+Palmarejo	PR	1u5	12	
+Palmarejo	PR	1mu	11	
+Palmares	BR	52	30	
+Palmares do Sul	BR	18	23	
+Palmares Paulista	BR	u	22	
+Palmariggi	IT	2u	13	
+Palmarito Tochapan	MX	m	25	
+Palmas	BR	1v	30	
+Palmas	PR	1m3	16	
+Palmas Arborea	IT	37	11	
+Palmas Bellas	PA	od	12	
+Palmas de Abajo	MX	l	11	
+Palmas de Monte Alto	BR	1o	26	
+Palmci	CI	31	17	
+Palmdale	US	5	12	
+Palmeira	BR	1v	28	
+Palmeira	PT	b0	19	
+Palmeira	BR	2n	15	
+Palmeira	CV	1fy	15	
+Palmeira	ES	4b	14	
+Palmeira das Missões	BR	18	28	=palmeira das missoes
+Palmeira do Piauí	BR	48	19	=palmeira do piaui
+Palmeira d'Oeste	BR	u	21	=palmeira doeste
+Palmeirais	BR	48	24	
+Palmeirândia	BR	44	25	=palmeirandia
+Palmeirante	BR	6y	19	
+Palmeiras	BR	1o	22	
+Palmeiras de Goiás	BR	3j	28	=palmeiras de goias
+Palmeiras do Tocantins	BR	6y	19	
+Palmeirina	BR	52	20	
+Palmeirópolis	BR	6y	20	=palmeiropolis
+Palmela	PT	gk	26	
+Palmelo	BR	3j	15	
+Palmer	US	1g	25	
+Palmer	US	bi	21	
+Palmer	US	9	14	
+Palmer	PR	1kc	12	
+Palmer Heights	US	5	17	
+Palmer Lake	US	4g	16	
+Palmers Green	GB	0	24	
+Palmerston	AU	ri	28	
+Palmerston	NZ	lo	11	
+Palmerstown	IE	51	23	
+Palmerton	US	5	19	
+Palmetto	US	k	23	
+Palmetto	US	25	18	
+Palmetto Bay	US	k	26	
+Palmetto Estates	US	k	23	
+Palmhurst	US	9	16	
+Palmi	IT	2k	25	
+Palmichal	CR	lb	13	
+Palmilla	CL	mh	15	
+Palmillas	MX	l	14	
+Palmillas	MX	7	14	
+Palmillas	MX	1s	14	
+Palmillas	MX	7	14	
+Palmillas	MX	4n	13	
+Palmillas	MX	98	12	
+Palmillas	MX	1l	11	
+Palmillas de San Juan	MX	19	13	
+Palmindustrie Tamabo	CI	31	19	
+Palminópolis	BR	3j	17	=palminopolis
+Tadmur	SY	12i	31	=palmira
+Palmira	VE	tr	31	
+Palmira	CU	175	27	
+Palmira	MX	l	24	
+Palmira	PA	dy	12	
+Palmira	UA	9i	11	
+Palmital	BR	u	25	
+Palmital	BR	1v	23	
+Palmitas	UY	1c5	15	
+Palmitinho	BR	18	21	
+Palmito	CO	o6	20	
+Palmito del Verde	MX	45	13	
+Palmitos	BR	2n	24	
+Palmona Park	US	k	12	
+Pálmonostora	HU	9b	14	=palmonostora
+Palmópolis	BR	f	20	=palmopolis
+Palmview	US	9	19	
+Palmview South	US	9	19	
+Tadmur	SY	12i	31	=palmyra
+Palmyra	US	5	21	
+Palmyra	US	x	21	
+Palmyra	US	27	18	
+Palmyra	US	c	17	
+Palmyra	US	3f	14	
+Palmyra	US	1q	14	
+Tadmur	SY	12i	31	=palmyre
+Palo	PH	3m	25	
+Palo	US	34	11	
+Palo Alto	US	6	31	
+Palo Alto	MX	9a	20	
+Palo Alto	MX	4n	15	
+Palo Alto	MX	4n	13	
+Palo Alto	US	5	11	
+Palo Bendito	MX	l	12	
+Palo Blanco	MX	1l	16	
+Palo Blanco	AR	hn	11	
+Palo Cedro	US	6	12	
+Palo Colorado	MX	19	12	
+Palo del Colle	IT	2u	25	
+Palo Gacho	MX	l	13	
+Palo Mulato	MX	3w	13	
+Palo Santo	AR	q8	19	
+Palo Seco	PR	1um	12	
+Palo Seco (El Gato)	MX	4u	12	=palo seco el gato
+Palocabildo	CO	dk	23	
+Palod	IN	21	21	
+Paloh	MY	8h	23	
+Palolo	US	4x	23	
+Palomas	MX	3w	13	=paloma
+Paloma Creek	US	9	15	
+Paloma Creek South	US	9	16	
+Palomar	MX	1t	19	
+Palomares	MX	11	17	
+Palomares del Río	ES	y	18	=palomares del rio
+Palomas	MX	4u	16	
+Palomas	PR	27c	15	
+Palomas	PR	205	14	
+Palomas	MX	3w	13	
+Palombaio	IT	2u	15	
+Palombara Sabina	IT	2h	20	
+Palomoc	PH	6i	15	
+Palompon	PH	3m	23	
+Pāloncha	IN	57	32	=paloncha
+Paloor	IN	4	20	
+Palora	EC	1ot	20	
+Palos	TJ	ks	17	
+Palos Altos	MX	1t	11	
+Palos Amarillos (Palos Amarillos Yebuciví)	MX	7	14	=palos amarillos palos amarillos yebucivi
+Palos Blancos	MX	1l	13	
+Palos de la Frontera	ES	y	23	
+Palos Heights	US	n	23	
+Palos Hills	US	n	25	
+Palos Park	US	n	19	
+Palos Verdes	MX	45	13	
+Palos Verdes Estates	US	6	23	
+Palosco	IT	2	19	
+Palotás	HU	k8	13	=palotas
+Palotina	BR	1v	28	
+Palouse	US	1y	11	
+Palpa	PE	s8	19	
+Palpalá	AR	qb	31	=palpala
+Pals	ES	2q	15	
+Pålsboda	SE	ng	13	=palsboda
+Palsong	PH	22	18	
+Palsud	IN	1b	22	
+Paltamo	FI	10i	16	
+Paltin	RO	8z	18	
+Păltineni	RO	78	12	=paltineni
+Păltiniş	RO	7l	18	=paltinis
+Păltiniş	RO	9z	17	=paltinis
+Păltinoasa	RO	5o	20	=paltinoasa
+Palu	TR	wv	24	
+Paluan	PH	3z	18	
+Paludi	IT	2k	12	
+Palugal	IN	4	25	
+Pālūru	IN	41	19	=paluru
+Palusapis	PH	1n	15	
+Paluvai	IN	14	22	
+Paluzza	IT	53	12	
+Palwal Rural	IN	5t	26	
+Palwancha	IN	57	32	
+Palykavichy Pyershyya	BY	iu	13	
+Palzem	DE	q	12	
+Pama	BF	128	24	
+Pama	AT	9m	12	
+Pamafrique	CI	hi	16	
+Pamandzi	YT	2ii	27	
+Pamantingan	PH	3v	16	
+Pamatácuaro	MX	1c	16	=pamatacuaro
+Pamatawan	PH	1n	16	
+Pāmban	IN	4	27	=pamban
+Pambariba	CI	3c	11	
+Pambasso	CI	3c	14	
+Pambisan	PH	3z	16	
+Pambuhan	PH	22	15	
+Pambujan	PH	3m	22	
+Pameče	SI	1r3	12	=pamece
+Pamekasan	ID	b2	34	
+Pamel	BE	d	22	
+Pameungpeuk	ID	cm	30	
+Pámfila	GR	jb	12	=pamfila
+Pamhagen	AT	9m	13	
+Pamiątkowo	PL	4a	12	=pamiatkowo
+Pamiatne	UA	7n	12	
+Pamiers	FR	h	25	
+Pamiers	FR	h	25	=pamies
+Pampa	US	9	26	
+Pampa Almirón	AR	e6	14	=pampa almiron
+Pampa de los Guanacos	AR	px	18	
+Pampa de Tate	PE	s8	19	
+Pampa del Indio	AR	e6	23	
+Pampa del Infierno	AR	e6	22	
+Pampamarca	PE	gf	17	
+Pampán	VE	167	32	=pampan
+Pampanal de Bolívar	EC	1du	12	=pampanal de bolivar
+Pampanito	VE	167	29	
+Pampas	PE	1th	19	
+Pampatar	VE	15n	32	
+Pampierstad	ZA	hl	26	
+Pampilhosa	PT	c9	18	
+Pampilhosa da Serra	PT	ho	14	
+Pamplemousses	MU	qm	26	
+Pamplico	US	3i	12	
+Pamplona	CO	jv	31	
+Pamplona	PH	23	23	
+Pamplona	PH	22	19	
+Pamplona	PH	43	15	
+Pampow	DE	3n	16	
+Pamproux	FR	a	13	
+Pāmpur	IN	6n	26	=pampur
+Pamukkale	TR	hp	22	
+Pamukören	TR	a9	16	=pamukoren
+Pamukova	TR	w4	25	
+Pāmūru	IN	3d	25	=pamuru
+Pamyat’ Parizhskoy Kommuny	RU	84	18	=pamyat parizhskoy kommuny
+Pan-an	PH	3u	15	=pan an
+Pan de Azúcar	UY	1er	20	=pan de azucar
+Pan Set	MM	jo	16	
+Pan Taw	MM	38	18	
+Pana	US	n	19	
+Pana	CI	3c	18	
+Pana	GA	1vq	14	
+Panabá	MX	4t	20	=panaba
+Panabingan	PH	1n	16	
+Panabuan	PH	5f	15	
+Panacan	PH	3z	22	
+Panachikkad	IN	14	29	
+Panaci	RO	5o	16	
+Panadtaban	PH	5f	15	
+Panadura	LK	cf	28	
+Panāgar	IN	1b	27	=panagar
+Panagyurishte	BG	z5	26	
+Panaikulam	IN	4	20	
+Panaitólion	GR	9f	16	=panaitolion
+Panajachel	GT	rq	24	
+Pānakkudi	IN	4	27	=panakkudi
+Panales	MX	1s	16	
+Panales Jamaica (Cañones)	MX	19	15	=panales jamaica canones
+Panalingaan	PH	3z	16	
+Panalipan	PH	23	16	
+Panalo-on	PH	3u	15	=panalo on
+Panamá	BR	3j	15	=panama
+Panama	US	3k	13	
+Panama City	US	k	29	
+Panama City Beach	US	k	23	
+Panamaram	IN	14	23	
+Panamarattuppatti	IN	4	22	
+Panambi	BR	18	29	
+Panambí	AR	b9	20	=panambi
+Pan’an	CN	20	31	=panan
+Panan	PH	1n	15	
+Panangad	IN	14	24	
+Panapākkam	IN	4	23	=panapakkam
+Panara	IN	1b	18	
+Panarukan	ID	b2	27	
+Panazol	FR	a	22	=panasou
+Panauti	NP	sw	29	
+Panauti̇̄	NP	sw	27	=panauti
+Panay	PH	3v	18	
+Panay	PH	1h	16	
+Panayacan	PH	1h	15	
+Panayāttur Vadakkumbhāgam	IN	14	26	=panayattur vadakkumbhagam
+Panaytayon	PH	23	16	
+Panazol	FR	a	22	
+Panbang	BT	2o6	12	
+Pancalieri	IT	15	14	
+Pancas	BR	au	25	
+Pance	PH	1n	18	
+Pancé	FR	s	11	=pance
+Pânceşti	RO	65	19	=pancesti
+Păncești	RO	65	16	=pancesti
+Pančevo	RS	4e	33	=pancevo
+Panchagarh	BD	uo	30	
+Panchet	IN	3r	20	
+Pancheve	UA	a0	14	
+Pānchgani	IN	w	24	=panchgani
+Panchimalco	SV	tk	20	
+Pānchla	IN	4f	26	=panchla
+Panciu	RO	8z	22	
+Pancol	PH	3z	15	
+Pâncota	RO	8e	21	=pancota
+Pánd	HU	6r	14	=pand
+Pandaan	ID	b2	28	
+Pandacaqui	PH	1n	27	
+Pandah	CI	31	13	
+Pandak	ID	wg	30	
+Pandakan	PH	5f	16	
+Pāndamangalam	IN	4	20	=pandamangalam
+Pandamaran	MY	9l	30	
+Pandamatenga	BW	nf	13	
+Pandan	PH	1h	28	
+Pandan	PH	22	19	
+Pandan	PH	3u	15	
+Pandan	PH	22	15	
+Pandan Niog	PH	5f	17	
+Pandaria	IN	4s	24	
+Pandasan	PH	4p	19	
+Pāndātarai	IN	4s	22	=pandatarai
+Pandavarmangalam	IN	4	24	
+Pandeglang	ID	16s	34	
+Pandhāna	IN	1b	24	=pandhana
+Pāndharkawada	IN	w	27	=pandharkawada
+Pandharpur	IN	w	33	
+Pāndhurnā	IN	1b	29	=pandhurna
+Pandi	CO	8v	13	
+Pandino	IT	2	20	
+Pando	UY	k1	26	
+Pando	PH	1n	15	
+Pāndoh	IN	bw	18	=pandoh
+Pandora	US	r	12	
+Pandori Khās	IN	z	14	=pandori khas
+Pandrup	DK	ei	16	
+Panjakent	TJ	ks	29	=pandschakent
+Pandu	CN	7c	17	
+Pandua	IN	4f	27	
+Panelas	BR	52	26	
+Pănet	RO	7q	20	=panet
+Pang	PH	5f	15	
+Pangabuan	PH	3u	15	
+Pangai	TO	21a	18	
+Pangal Sur	PH	43	16	
+Pāngāla	IN	26	14	=pangala
+Pangani	TZ	ts	21	
+Panganiban	PH	22	17	
+Panganiban	PH	2y	16	
+Pangao	PH	1w	15	
+Pangapisan	PH	2y	16	
+Pângărăcior	RO	75	13	=pangaracior
+Pangascasan	PH	2y	16	
+Pangbabo	CI	2x	15	
+Pangbourne	GB	0	17	
+Pangdan	PH	23	18	
+Pangdan	PH	3m	16	
+Panggezhuang	CN	7f	17	
+Panghai	CN	96	26	
+Panghyŏn-dong	KP	z3	22	=panghyon dong
+Pangian	PH	4p	18	
+Pangil	PH	1w	26	
+Pangil	PH	1w	15	
+Pangjia	CN	20	21	
+Pangkalan Brandan	ID	i2	26	
+Pangkham	MM	ix	24	
+Pangkor	MY	bg	22	
+Panglao	PH	23	20	
+Panglong	MM	ix	27	
+Pangnirtung	CA	um	13	
+Pango	VU	26a	15	
+Pango Aluquém	AO	lr	24	=pango aluquem
+Pangoa	PE	gf	20	
+Pañgobilian	PH	3z	20	=pangobilian
+Pangody	RU	ph	22	
+Pangpang	PH	2y	16	
+Pangpang	PH	3m	14	
+Pangtara	MM	ix	25	
+Pangu	CN	ac	20	
+Panguipulli	CL	12p	28	
+Panguiranan	PH	22	16	
+Panguitch	US	5i	14	
+Pangulayan	PH	3z	16	
+Panguma	SL	9q	21	
+Panguna	PG	1se	16	
+Pangururan	ID	i2	29	
+Pangyan	PH	3v	19	
+Panhāla	IN	w	17	=panhala
+Panhandle	US	9	16	
+Pañhé	MX	1s	15	=panhe
+Panighina	IT	1e	12	
+Panigokro	CI	2i	14	
+Panik	AM	hu	16	
+Panik	TR	oy	15	
+Panikian	PH	4p	16	
+Panikian	PH	6m	15	
+Panikihan	PH	1w	15	
+Paniko	CI	3b	16	
+Panindícuaro	MX	1c	20	=panindicuaro
+Panino	RU	bh	20	
+Paniówki	PL	2w	15	=paniowki
+Panipat Taraf Ansar	IN	5t	29	
+Panipat Taraf Makhdum Zadgan	IN	5t	31	
+Panipat Taraf Rajputan	IN	5t	27	
+Panique	PH	3z	16	
+Paniqui	PH	22	18	
+Panisagar	IN	hg	24	
+Panissières	FR	3	16	=panissieres
+Panitan	PH	1h	19	
+Panitian	PH	3z	20	
+Panj	TJ	ko	22	
+Panj Peykar	IR	cq	15	
+Panjāb	AF	1z2	24	=panjab
+Panjakent	TJ	ks	29	
+Panji	ID	b2	29	
+Panji Poyon	TJ	ko	19	
+Panjim	CN	5j	26	
+Panka	UA	3s	15	
+Panker	DE	1x	13	
+Pankhedi	IN	1b	23	
+Panki	PL	2w	14	
+Pankovka	RU	jc	22	
+Pankovka	RU	jc	22	=pankowka
+Pankrushikha	RU	7g	19	
+Pankshin	NG	10x	28	
+Panlaitan	PH	3z	16	
+Panlinlang	PH	1n	15	
+Panlong	CN	i	30	
+Panlong	CN	i	25	
+Pánlóngchéng Jīngjì Kāifāqū	CN	e1	30	=panlongcheng jingji kaifaqu
+Panna	IN	1b	30	
+Pannaconi	IT	2k	12	
+Pannaikadu	IN	4	21	
+Pannaipuram	IN	4	22	
+Pannal	GB	0	15	
+Pannarano	IT	17	13	
+Pannecé	FR	t	11	=pannece
+Pannerden	NL	50	15	
+Pannes	FR	1d	16	
+Pannill Fork	US	2f	16	
+Panningen	NL	62	20	
+Panniyannūr	IN	14	26	=panniyannur
+Pannonhalma	HU	g0	19	
+Páno Defterá	CY	ll	14	=pano deftera
+Páno Polemídia	CY	vq	17	=pano polemidia
+Panognawan	PH	23	15	
+Panoor	IN	14	25	
+Panora	US	34	11	
+Panórama	GR	3o	25	=panorama
+Panorama	BR	u	24	
+Panorama Village	US	9	15	
+Pánormos	GR	i3	14	=panormos
+Pánormos	GR	d0	12	=panormos
+Pánormos	GR	i3	14	=panormos kalymnos
+Panotla	MX	5k	22	
+Panpuli	IN	4	22	
+Panquehue	CL	im	20	
+Panrra	IN	3r	22	
+Panruti	IN	4	31	
+Panschwitz-Kuckau	DE	1f	15	=panschwitz kuckau
+Pānsemāl	IN	1b	23	=pansemal
+Panshi	CN	eo	32	
+Pansol	PH	1w	20	
+Pansoy	PH	1w	19	
+Pant	GB	0	14	
+Pantabangan	PH	1n	20	
+Pantai Belimbing	MY	it	21	
+Pantai Cenang	MY	8w	24	
+Pantai Remis	MY	bg	24	
+Pantayivka	UA	a0	16	=pantaivka
+Pantalla	IT	8p	13	
+Pantalowice	PL	3l	12	
+Pantanal	BR	2n	18	
+Pantanal	MX	7d	17	
+Pantano do Sul	BR	2n	15	
+Pantano Grande	BR	18	22	
+Pantao	PH	22	20	
+Pantay Na Matanda	PH	1w	19	
+Pantayivka	UA	a0	16	
+Pantazi	RO	5d	12	
+Pante Makasar	TL	1vp	22	
+Pantego	US	9	15	
+Pantelleria	IT	1r	20	=pantel leria
+Pantelleria	IT	1r	20	=pantelaria
+Panteleymonivka	UA	4q	21	
+Pantelhó	MX	v	21	=pantelho
+Pantelimon	RO	ch	25	
+Pantelimon de Jos	RO	a1	14	
+Pantelleria	IT	1r	20	
+Pantepec	MX	v	15	
+Pantepec	MX	m	14	
+Panth Pīplia	IN	1b	24	=panth piplia
+Pantheeramkavu	IN	14	26	
+Panthersville	US	25	22	
+Panticeu	RO	9g	15	
+Pantigliate	IT	2	19	
+Pantijan No 2	PH	1w	19	
+Pantin	FR	p	30	
+Pantitlán	MX	1l	15	=pantitlan
+Pantla	MX	1l	18	
+Pantoja	ES	36	16	
+Pantón	ES	4b	17	=panton
+Pantops	US	2f	16	
+Pantrokin	CI	10	11	
+Pantu	MY	cj	22	
+Pantubig	PH	1n	29	
+Pantufo	ST	qo	18	
+Panuaya	MX	1s	18	
+Panubigan	PH	6i	15	
+Pánuco	MX	l	30	=panuco
+Pánuco	MX	55	12	=panuco
+Pánuco de Coronado	MX	73	12	=panuco de coronado
+Panukulan	PH	1w	16	
+Panyam	NG	10x	22	
+Panzano	IT	53	19	
+Panzano in Chianti	IT	29	12	
+Panzarai	CI	3c	14	
+Panzhuang	CN	7f	19	
+Panzos	GT	uz	32	
+Pão de Açúcar	BR	8l	26	=pao de acucar
+Paoay	PH	2y	17	
+Paola	MT	2il	25	
+Paola	IT	2k	23	
+Paola	US	4o	20	
+Paoli	US	5	19	
+Paoli	US	2e	18	
+Paolisi	IT	17	13	
+Paolo VI	IT	2u	25	
+Paombong	PH	1n	30	
+Paonia	US	4g	13	
+Pāonta Sāhib	IN	bw	26	=paonta sahib
+Paopao	PF	of	18	
+Paosha	CN	20	26	
+Paotana Hat	BD	uo	29	
+Paoua	CF	2ed	29	
+Paoy Paet	KH	1hf	33	
+Pop	UZ	z1	27	=pap
+Pap	HU	a4	14	
+Pápa	HU	le	29	=papa
+Pāpa‘ikou	US	4x	12	=papa ikou
+Papagaios	BR	f	24	
+Papágou	GR	6j	24	=papagos
+Papágou	GR	6j	24	=papagou
+Pāpa‘ikou	US	4x	12	=papaikou
+Papakura	NZ	co	28	
+Papaloapan	MX	11	15	
+Papaloctipan	MX	m	14	
+Papalotla	MX	5k	26	
+Papalotla	MX	7	19	
+Santa Cruz Papalutla	MX	11	15	=papaluta
+Pāpampeta	IN	3d	24	=papampeta
+Papanasam	IN	4	25	
+Papanduva	BR	2n	25	
+Papanice	IT	2k	16	
+Papanoa	MX	1l	17	
+Papantla de Olarte	MX	l	31	
+Papao	PF	of	22	
+Papaplaya	PE	pc	12	
+Papar	MY	jd	25	
+Papara	CI	2c	16	
+Pāparhāhāndi	IN	4s	22	=paparhahandi
+Papatlatla	MX	1s	16	
+Papatlazolco	MX	m	14	
+Papatoetoe	NZ	co	30	
+Papatowai	NZ	lo	20	
+Păpăuți	RO	es	12	=papauti
+Papaya	PH	1n	28	
+Papayal	PE	1gh	19	
+Papenburg	DE	j	28	=papenbourg
+Papenburg	DE	j	28	
+Papenburg	DE	j	28	=papenburgo
+Papendorf	DE	3n	15	
+Papendrecht	NL	6g	27	
+Papenveer	NL	6g	12	
+Papër	AL	u0	20	=paper
+Papetoai	PF	of	14	
+Papignies	BE	g	12	
+Papilė	LT	tm	11	=papile
+Papillion	US	7r	26	
+Papineauville	CA	1p	13	
+Pāpireddippatti	IN	4	22	=papireddippatti
+Papozze	IT	o	14	
+Papozze	IT	o	13	
+Pappadátes	GR	fo	12	=pappadates
+Pappádos	GR	jb	13	=pappados
+Pāppākurichchi	IN	4	26	=pappakurichchi
+Papparapatti	IN	4	23	
+Pappenheim	DE	1	18	
+Pāppinisshēri	IN	14	28	=pappinissheri
+Pappinivattom	IN	14	24	
+Papradno	SK	a7	15	
+Papraqan	XK	u4	12	
+Paprotnia	PL	3t	13	
+Paptalaya	HN	17l	12	
+Papudo	CL	im	18	
+Papun	MM	x8	16	
+Papworth Everard	GB	0	16	
+Paquera	CR	w1	13	
+Paquetá	BR	48	17	=paqueta
+Par	GB	0	22	
+Pār	IN	1b	13	=par
+Par Da Gyi	MM	38	17	
+Para	CI	33	26	
+Pará de Minas	BR	f	33	=para de minas
+Parabada	IN	21	20	
+Parabcan	PH	22	18	
+Parabel’	RU	m0	20	=parabel
+Parabiago	IT	2	27	
+Parabita	IT	2u	21	
+Paraburdoo	AU	8d	14	
+Paracale	PH	22	21	
+Paracambi	BR	7t	29	
+Paracas	PE	s8	12	
+Paracatu	BR	f	33	
+Paracelis	PH	bp	18	
+Paracho de Verduzco	MX	1c	28	
+Parachute	US	4g	11	
+Paraćin	RS	67	20	=paracin
+Parácuaro	MX	19	18	=paracuaro
+Parácuaro	MX	1c	18	=paracuaro
+Paracuellos de Jarama	ES	70	24	
+Paracuru	BR	4y	28	
+Parád	HU	eg	15	=parad
+Paradahan	PH	1w	21	
+Paradas	ES	y	20	
+Paradeísi	GR	i3	16	=paradeisi
+Paradela	ES	4b	15	
+Paradera	AW		24	
+Parādīp Garh	IN	41	32	=paradip garh
+Paradis	US	35	12	
+Paradise	US	6	27	
+Paradise	CA	c6	26	
+Paradise	TT	1xn	24	
+Paradise	US	5	12	
+Paradise Heights	US	k	12	
+Paradise Hills	US	69	18	
+Paradise Valley	US	4h	24	
+Paradiso degli Aranci	IT	1r	14	
+Paradou	FR	1m	12	
+Parafiivka	UA	d9	15	
+Parag	HR	l9	13	
+Paragould	US	49	28	
+Paragsha- San Andres - Jose Carlos Mariategui	PE	134	20	=paragsha san andres jose carlos mariategui
+Paraguaçu	BR	f	26	=paraguacu
+Paraguaçu Paulista	BR	u	29	=paraguacu paulista
+Paraguarí	PY	10w	26	=paraguari
+Parahat	TM	f4	18	
+Parahat	TM	p6	15	
+Paramuén	MX	1c	12	=parahuen
+Paraí	BR	18	20	=parai
+Paraíba do Sul	BR	7t	29	=paraiba do sul
+Paraibano	BR	44	25	
+Paraibuna	BR	u	25	
+Pâraie	RO	5o	14	=paraie
+Paraipaba	BR	4y	28	
+Paraiso	MX	3w	32	
+Paraíso	CR	wp	29	=paraiso
+Paraiso	PH	1h	27	
+Paraíso	BR	u	21	=paraiso
+Paraíso	DO	v3	20	=paraiso
+Paraíso	BR	2n	18	=paraiso
+Paraiso	PH	3v	18	
+Paraiso	BZ	s5	12	
+Paraíso das Águas	BR	aw	19	=paraiso das aguas
+Paraíso del Grijalva	MX	v	14	=paraiso del grijalva
+Paraíso do Norte	BR	1v	24	=paraiso do norte
+Paraíso do Sul	BR	18	20	=paraiso do sul
+Paraíso do Tocantins	BR	6y	30	=paraiso do tocantins
+Paraiso Novillero	MX	l	15	
+Paraisópolis	BR	f	25	=paraisopolis
+Paraje el Mirador	MX	7	16	
+Paraje la Pera	MX	7	13	
+Paraje Montero (Paraje Montero de Zaragoza)	MX	1l	12	=paraje montero paraje montero de zaragoza
+Paraje Nuevo	MX	l	18	
+Paraje Trejo (El Chaparral)	MX	7	11	=paraje trejo el chaparral
+Parak	IR	bj	17	
+Parakād	IN	14	22	=parakad
+Parakai	NZ	co	11	
+Parakar	AM	9y	20	
+Paralakhemundi	IN	41	32	
+Paralam	IN	14	22	
+Paralía	GR	9f	21	=paralia
+Paralía	GR	3o	20	=paralia
+Paralía Avlídhos	GR	92	16	=paralia avlidhos
+Paralía Ofryníou	GR	c4	12	=paralia ofryniou
+Paralía Vérgas	GR	8g	14	=paralia vergas
+Paralímni	CY	su	23	=paralimni
+Parálio Ástros	GR	8g	11	=paralio astros
+Paramagudi	IN	4	33	
+Paramathi Velur	IN	4	26	
+Paramati	IN	4	23	
+Parambu	BR	4y	27	
+Paramirim	BR	1o	26	
+Paramonga	PE	jl	27	
+Paramoti	BR	4y	23	
+Paramount	US	6	30	
+Paramount-Long Meadow	US	24	16	=paramount long meadow
+Paramuén	MX	1c	12	=paramuen
+Paramus	US	x	27	
+Paramythiá	GR	fo	16	=paramythia
+Paranã	BR	6y	22	=parana
+Paraná	BR	5a	18	=parana
+Paranacity	BR	1v	22	
+Paranaíba	BR	aw	29	=paranaiba
+Paranaiguara	BR	3j	21	
+Paranaíta	BR	6l	23	=paranaita
+Paranapanema	BR	u	25	
+Paranapoema	BR	1v	15	
+Paranapuã	BR	u	18	=paranapua
+Paranatama	BR	52	23	
+Paranatinga	BR	6l	26	
+Paranavaí	BR	1v	33	=paranavai
+Parand	IR	6s	33	
+Paranda	IN	w	25	
+Parandak	IR	di	20	
+Parandak	IR	6s	19	
+Parandak	IR	6s	19	
+Parang	PH	5f	29	
+Parang	PH	5f	22	
+Parang	PH	6m	17	
+Parang	PH	1n	16	
+Paran’ga	RU	my	20	=paranga
+Parangan	PH	5f	15	
+Parangarico	MX	19	15	
+Parangipettai	IN	4	26	
+Paranhos	PT	5y	29	
+Paranhos	BR	aw	23	
+Paranoá	BR	kz	31	=paranoa
+Paraopeba	BR	f	26	
+Paraparaumu	NZ	hv	27	
+Parapat	ID	i2	22	
+Parapótamos	GR	fo	12	=parapotamos
+Parappukkara	IN	14	23	
+Parappur	IN	14	28	
+Parapuã	BR	u	22	=parapua
+Parari	BR	42	14	
+Parasgaon	IN	4s	20	
+Parāsia	IN	1b	29	=parasia
+Pārassāla	IN	4	28	=parassala
+Parasznya	HU	9c	11	
+Paratdiha	IN	3r	21	
+Paratebueno	CO	8v	15	
+Paratico	IT	2	18	
+Paratinga	BR	1o	27	
+Paratunka	RU	vi	14	
+Paraú	BR	5a	23	=parau
+Paraul	RU	6c	18	
+Paraúna	BR	3j	22	=parauna
+Parava	RO	65	18	
+Paravai	IN	4	25	
+Paravakar	AM	kd	13	
+Paravati	IT	2k	15	
+Paravóla	GR	9f	16	=paravola
+Paravūr Tekkumbhāgam	IN	14	28	=paravur tekkumbhagam
+Paraw	TM	id	11	
+Parawalakaha	CI	2c	12	
+Paray-le-Monial	FR	1j	22	=paray le monial
+Paray-Vieille-Poste	FR	p	21	=paray vieille poste
+Parazinho	BR	5a	18	
+Parbatipur	BD	uo	29	
+Parbatipur	IN	4f	21	
+Parbold	GB	0	18	
+Parc-Boutin	CA	1p	12	=parc boutin
+Parc Oasis	HK	iw	19	
+Parçay-les-Pins	FR	t	11	=parcay les pins
+Parçay-Meslay	FR	1d	15	=parcay meslay
+Parcé-sur-Sarthe	FR	t	14	=parce sur sarthe
+Parcelas La Milagrosa	PR	1mt	12	
+Parcelas Nuevas	PR	1mt	13	
+Parcelas Peñuelas	PR	1g0	12	=parcelas penuelas
+Parchal	PT	e8	19	
+Parchim	DE	3n	25	
+Parchment	US	1k	14	
+Parchowo	PL	6f	11	
+Parcines	IT	4v	12	
+Parco Leonardo	IT	2h	18	
+Parco Scizzo-Parchitello	IT	2u	17	=parco scizzo parchitello
+Pârcovaci	RO	5q	17	=parcovaci
+Parczew	PL	6u	23	
+Međa	RS	4e	13	=pardan
+Pardanjān	IR	at	21	=pardanjan
+Pardeeville	US	1q	15	
+Pardeh Gūsheh	IR	8n	16	=pardeh gusheh
+Pardés H̱anna Karkur	IL	g1	29	=pardes hanna karkur
+Pardesiya	IL	7u	20	=pardesia
+Pardesiya	IL	7u	20	
+Pārdi	IN	21	27	=pardi
+Pardi Kanade	IN	21	22	
+Pardi Parnera	IN	21	19	
+Pardi Sondhpur	IN	21	21	
+Pardilhó	PT	c9	18	=pardilho
+Pardinho	BR	u	20	
+Pardo	MX	4u	15	
+Parè	IT	2	13	=pare
+Pareci Novo	BR	18	18	
+Parecis	BR	ex	18	
+Parede	PT	74	25	
+Paredes	PT	5y	26	
+Paredes	AO	lr	20	
+Paredes	MX	9a	11	
+Paredes de Nava	ES	3e	15	
+Paredón	MX	v	20	=paredon
+Paredón	MX	80	12	=paredon
+Paredón Colorado	MX	6d	16	=paredon colorado
+Paredoncito	MX	6d	15	
+Paredones	CL	mh	14	
+Pareh Sar	IR	8n	21	
+Parekklisha	CY	vq	13	
+Parelhas	BR	5a	26	
+Paremata	NZ	hv	15	
+Paremoremo	NZ	co	17	
+Parempuyre	FR	a	20	
+Parenti	IT	2k	13	
+Parentis-en-Born	FR	a	19	=parentias
+Parentis-en-Born	FR	a	19	=parentis en born
+Pareo	IN	3a	21	
+Pareo	MX	1c	14	
+Parepa-Rușani	RO	5d	12	=parepa rusani
+Parera	AR	hz	18	
+Parete	IT	17	22	
+Parets del Vallès	ES	2q	25	=parets del valles
+Parfen’yevo	RU	lu	17	=parfenyevo
+Parfino	RU	jc	21	
+Pârgăreşti	RO	65	19	=pargaresti
+Pargas	FI	f3	23	
+Parghelia	IT	2k	11	
+Pargny-sur-Saulx	FR	e	15	=pargny sur saulx
+Pargolovo	RU	ld	23	
+Parhadi	CI	3c	17	
+Părhăuți	RO	5o	12	=parhauti
+Paria	IN	3a	19	
+Pariaguán	VE	s1	30	=pariaguan
+Pariaman	ID	19h	33	
+Parian Dakula	PH	5f	18	
+Pārīchha	IN	13	21	=parichha
+Parīchhatgarh	IN	13	25	=parichhatgarh
+Pariconha	BR	8l	22	
+Parícuaro	MX	1c	15	=paricuaro
+Parigné	FR	s	12	=parigne
+Parigné-le-Pôlin	FR	t	11	=parigne le polin
+Parigny	FR	12	14	
+Parika	GY	1n2	18	
+Parikkala	FI	py	18	
+Parincea	RO	65	18	
+Paringao	PH	2y	20	
+Parioc Segundo	PH	2y	16	
+Parion	PH	1h	16	
+Paripiranga	BR	1o	27	
+Paripueira	BR	8l	24	
+Pariquera-Açu	BR	u	25	=pariquera acu
+Paris	US	9	27	
+Paris	CA	2g	23	
+Paris	US	2z	23	
+Paris	US	3g	23	
+Paris	US	n	22	
+Paris	US	3f	20	
+Paris	US	49	17	
+Parizh	RU	ag	15	=paris
+Paris	US	27	13	
+Paris 01 Louvre	FR	p	24	
+Paris 02 Bourse	FR	p	25	
+Paris 03 Temple	FR	p	28	
+Paris 04 Hôtel-de-Ville	FR	p	27	=paris 04 hotel de ville
+Paris 05 Panthéon	FR	p	30	=paris 05 pantheon
+Paris 06 Luxembourg	FR	p	29	=paris 06
+Paris 06 Luxembourg	FR	p	29	
+Paris 07 Palais-Bourbon	FR	p	29	=paris 07 palais bourbon
+Paris 08 Élysée	FR	p	28	=paris 08 elysee
+Paris 09 Opéra	FR	p	30	=paris 09 opera
+Paris 10 Entrepôt	FR	p	32	=paris 10 entrepot
+Paris Léona	CI	10	16	=paris leona
+Parisi	BR	u	16	
+Parista	PH	1n	17	
+Pariswani	IN	6n	11	
+Parit	MY	bg	31	
+Parit Buntar	MY	bg	27	
+Parit Jawa	MY	8h	22	
+Parit Raja	MY	8h	25	
+Parit Sulung	MY	8h	32	
+Parita	PA	10h	17	
+Pariyāpuram	IN	14	26	=pariyapuram
+Pariyāram	IN	14	25	=pariyaram
+Pārīz	IR	cs	21	=pariz
+Parizh	RU	ag	15	
+Pajok	SS	1t0	30	=parjok
+Pârjol	RO	65	21	=parjol
+Park Avenue	HK	sr	18	
+Park City	US	5i	21	
+Park City	US	4o	21	
+Park City	US	n	21	
+Park City	US	2z	15	
+Park Falls	US	1q	15	
+Park Forest	US	n	26	
+Park Forest Village	US	5	22	
+Park Hill	US	3k	18	
+Park Hills	US	27	21	
+Park Hills	US	3g	16	
+Park Layne	US	r	18	
+Park Rapids	US	2a	19	
+Park Ridge	US	n	28	
+Park Ridge	US	x	21	
+Park River	US	du	13	
+Park Street	GB	0	16	
+Park View	US	ev	25	
+Park View	US	34	15	
+Park Way	BR	kz	26	
+Parkano	FI	ia	20	
+Parkent	UZ	pe	31	
+Parker	US	4g	30	
+Parker	US	3i	23	
+Parker	US	k	18	
+Parker	US	9	18	
+Parker	US	4h	17	
+Parker City	US	2e	13	
+Landmark	US	49	17	=parkers iron springs
+Parkers Prairie	US	2a	11	
+Parkersburg	US	60	28	
+Parkersburg	US	34	14	
+Parkes	AU	2j	22	
+Parkesburg	US	5	17	
+Parkhill	CA	2g	14	
+Parkhomivka	UA	79	17	
+Parkhurst	AU	4c	16	
+Parkin	US	49	11	
+Parkland	US	1y	28	
+Parkland	US	k	27	
+Parkovyy	RU	3q	18	
+Parks	US	4h	12	
+Parksdale	US	6	16	
+Parkside	AU	7y	18	
+Parkside	US	5	15	
+Parkside	US	5	15	
+Parkstein	DE	1	15	
+Parkstetten	DE	1	16	
+Parkston	US	ba	13	
+Parkstone	GB	0	22	
+Parksville	CA	4d	23	
+Parkville	US	24	27	
+Parkville	US	5	20	
+Parkville	US	27	20	
+Parkville	US	2a	15	
+Parkway	US	6	24	
+Parkwood	US	1y	20	
+Parkwood	US	6	15	
+Parli Vaijnāth	IN	w	33	=parli
+Parli Vaijnāth	IN	w	33	=parli vaijnath
+Parlier	US	6	24	
+Parlli Part	IN	3x	19	
+Parma	US	r	32	
+Parma	US	9j	15	
+Parma	RU	fs	12	
+Parma Heights	US	r	25	
+Parmain	FR	p	19	
+Parmakkurdu	TR	c5	11	
+Parmezzana Calzana	IT	2	17	
+Parmonangan	ID	i2	23	
+Parnaguá	BR	48	22	=parnagua
+Pärnamäe	EE	kl	14	=parnamae
+Parnamirim	BR	52	25	
+Parnarama	BR	44	28	
+Parndorf	AT	9m	18	
+Parnell	NZ	co	21	
+Parnera	IN	21	23	
+Pärnu	EE	133	33	=parnu
+Pärnu-Jaagupi	EE	133	12	=parnu jaagupi
+Paro	BT	2in	27	
+Parobé	BR	18	30	=parobe
+St. Paul Parish	AG	1kg	21	=paroisse st paul
+Parol	IN	6n	21	
+Parola	IN	w	28	
+Parole	US	24	24	
+Paron	FR	1j	18	
+Parona	IT	o	16	
+Parona	IT	2	14	
+Paropo	ID	i2	24	
+St. Paul Parish	AG	1kg	21	=paroquia de sao paulo
+Parutyne	UA	63	14	=paroutyne
+Parowan	US	5i	17	
+Parpi	AM	hm	15	
+Parpori	IN	4s	17	
+Parque das Nações	PT	74	26	=parque das nacoes
+Parque de Poblamiento Solidaridad	MX	1s	14	
+Parque Industrial Ciudad Mitras	MX	97	25	
+Parque Urbano Napateco	MX	1s	20	
+Parral	CL	mz	27	
+Parramatta	AU	2j	28	
+Parramos	GT	t1	23	
+Parras de la Fuente	MX	80	29	
+Parre	IT	2	16	
+Parres	ES	d7	19	
+Parrilla	MX	3w	22	
+Parrilla II	MX	3w	22	
+Parrita	CR	w1	17	
+St. Paul Parish	AG	1kg	21	=parroquia de san pablo
+Parrsboro	CA	81	13	
+Parry Sound	CA	2g	20	
+Parsau	DE	j	14	
+Parsberg	DE	1	20	
+Parschlug	AT	5r	11	
+Pârscov	RO	78	21	=parscov
+Parshādepur	IN	13	22	=parshadepur
+Parshall	US	du	12	
+Pārsiān	IR	am	26	=parsian
+Parsippany	US	x	30	
+Parsons	US	4o	22	
+Parsons	US	2z	15	
+Parsons	US	60	14	
+Parsonsfield	US	3f	13	
+Parța	RO	7w	14	=parta
+Partābpur	IN	4s	19	=partabpur
+Partābpura	IN	z	16	=partabpura
+Partanna	IT	1r	22	
+Partāpur	IN	2m	22	=partapur
+Partenheim	DE	q	13	
+Partenit	UA	30	20	
+Partenstein	DE	1	16	
+Partesh	XK	1dy	15	
+Părteştii de Jos	RO	5o	17	=partestii de jos
+Parthenay	FR	a	23	
+Pārtibanūr	IN	4	21	=partibanur
+Partido	DO	1i3	15	
+Partille	SE	6w	28	
+Partington	GB	0	21	
+Partinico	IT	1r	27	
+Partizansk	RU	9k	29	=partisansk
+Partizan	RU	ef	15	
+Partizansk	RU	9k	29	
+Partizánske	SK	a7	26	=partizanske
+Partizanskoye	RU	9p	18	
+Partizanskoye	UA	30	14	
+Partridge Green	GB	0	15	
+Partsa	RU	ja	16	
+Bartošovice	CZ	5x	13	=partschendorf
+Parcines	IT	4v	12	=partschins
+Partūr	IN	w	28	=partur
+Partyzany	UA	30	13	
+Pārūd	IR	bu	16	=parud
+Pārūn	AF	2i3	15	=parun
+Parūr	IN	14	27	=parur
+Parutyne	UA	63	14	
+Paruzzaro	IT	15	14	
+Parva	RO	ap	17	
+Parva I	IN	lk	13	
+Pārvatipuram	IN	3d	30	=parvatipuram
+Parvatsar	IN	2m	24	
+Parvomay	BG	so	26	
+Parvomaytsi	BG	we	16	
+Parwanoo	IN	bw	21	
+Parxem	IN	ar	18	
+Parychy	BY	l1	15	
+Parys	ZA	aa	31	
+Parysów	PL	3t	11	=parysow
+Pas de la Casa	AD	1n0	16	
+Pasābandar	IR	bu	11	=pasabandar
+Pasacao	PH	22	22	
+Pasaco	GT	sc	15	
+Pasadena	US	24	26	
+Pasadena	CA	c6	17	
+Pasadena Hills	US	k	21	
+Pasaia	ES	94	24	
+Pasaje	EC	yj	29	
+Pasaje	MX	73	13	
+Pasaia	ES	94	24	=pasajes
+Pasak-e Soflá	IR	ae	15	=pasak e sofla
+Paşamandıra	TR	9n	12	=pasamandira
+Pasān	IN	4s	27	=pasan
+Pasan	IN	1b	27	
+Pasanauri	GE	12y	12	=pasanaoeri
+Pasanauri	GE	12y	12	
+Pasaquina	SV	17z	15	
+Păsăreni	RO	7q	15	=pasareni
+Pāsārgād	IR	5l	27	=pasargad
+Pasatiempo	US	6	11	
+Pāsaur	IN	5t	12	=pasaur
+Pasca	CO	8v	18	
+Pascagoula	US	4k	27	
+Pascala del Oro	MX	1l	12	
+Pascanas	AR	5g	16	
+Paşcani	RO	5q	30	=pascani
+Pascarola	IT	17	16	
+Pasching	AT	4l	15	
+Pasci Donji	BA	5p	11	
+Pasco	US	1y	32	
+Pasco	AR	5g	11	
+Pascoag	US	fc	18	
+General Pascual Fentes	MX	11	11	=pascual fuentes
+Pasegovo	RU	by	16	
+Paseka	CZ	7a	12	
+Paseo de las Cañadas	MX	1t	14	=paseo de las canadas
+Paseo de San Javier	MX	97	13	
+Paseo del Prado	MX	1t	18	
+Paseo Puente Viejo	MX	1t	16	
+Paseos de Itzincab	MX	4t	19	
+Paseos de la Pradera	MX	1s	12	
+Paseos de la Providencia [Fraccionamiento]	MX	9a	14	=paseos de la providencia fraccionamiento
+Paseos de las Haciendas [Fraccionamiento]	MX	9a	13	=paseos de las haciendas fraccionamiento
+Paseos de San Juan	MX	7	22	
+Paseos del Marqués	MX	4n	12	=paseos del marques
+Paseos del Pedregal	MX	4n	15	
+Paseos del Valle [Fraccionamiento]	MX	1t	11	=paseos del valle fraccionamiento
+Pasewalk	DE	3n	23	
+Pasha	RU	7o	17	
+Pashiya	RU	a3	18	
+Pashkivtsi	UA	3s	11	
+Pasian	PH	4p	18	
+Pasian di Prato	IT	53	19	
+Pasiano	IT	53	15	
+Pasibi West	PH	2y	17	
+Pasichna	UA	9o	18	
+Pāsighāt	IN	kx	26	=pasighat
+Pasika	UA	2s	12	
+Pasil	PH	bp	22	
+Pasil	PH	1h	15	
+Pasinler	TR	ox	27	
+Pásion	GR	8g	12	=pasion
+Pasir Panjang	MY	k6	21	
+Påskallavik	SE	jt	11	=paskallavik
+Pāskhan	IR	5l	13	=paskhan
+Paskov	CZ	5x	17	
+Paskūhān	IR	m4	12	=paskuhan
+Pāsla	IN	z	16	=pasla
+Pasłęk	PL	a8	23	=paslek
+Paslières	FR	3	13	=paslieres
+Pasly	FR	b	11	
+Pasni	PK	gr	29	
+Paso Blanco	MX	9a	14	
+Paso Blanco	MX	4u	11	
+Paso Bonito	MX	4u	12	
+Paso Canoa	MX	11	12	
+Paso Canoas Arriba	PA	dy	11	
+Paso Carretas	MX	m	11	
+Paso de Arena	MX	1l	15	
+Paso de Carrasco	UY	k1	24	
+Paso de Cuarenta	MX	1t	17	
+Paso de Hidalgo (Paso de Álamos)	MX	1c	17	=paso de hidalgo paso de alamos
+Paso de Indios	AR	pn	12	
+Paso de la Mina 2da. Sección (Barrial)	MX	3w	13	=paso de la mina 2da seccion barrial
+Paso de la Mina 3ra. Sección	MX	3w	11	=paso de la mina 3ra seccion
+Paso de la Mina 3ra. Sección	MX	3w	11	=paso de la mina segunda seccion
+Paso de la Patria	AR	fn	19	
+Paso de los Libres	AR	fn	30	
+Paso de los Toros	UY	1kx	23	
+Paso de Mata	MX	4n	18	
+Paso de Méndez	MX	55	11	=paso de mendez
+Paso de Núñez (Buenavista)	MX	1c	12	=paso de nunez buenavista
+Paso de Ovejas	MX	l	22	
+Paso de Pirules	MX	19	12	
+Paso de Valencia	MX	l	12	
+Paso del Correo	MX	l	12	
+Paso del Macho	MX	l	24	
+Paso del Toro	MX	l	19	
+Paso Hondo	MX	v	17	
+Paso Morelos	MX	1l	12	
+Paso Nacional	MX	l	14	
+Paso Nacional	MX	73	12	
+Paso Nacional	MX	m	12	
+Paso Real de Sarabia	MX	11	11	
+Paso Robles	US	6	27	
+Pasong Kawayan Primero	PH	1w	20	
+Pass Christian	US	4k	19	
+Passa e Fica	BR	5a	22	
+Passa Quatro	BR	f	24	
+Passa Sete	BR	18	18	
+Passa Tempo	BR	f	21	
+Passa Vinte	BR	f	15	
+Passabém	BR	f	13	=passabem
+Passage West	IE	a2	19	
+Passagem	BR	5a	16	
+Passagem	BR	42	15	
+Passagem Franca	BR	44	25	
+Passagem Franca do Piauí	BR	48	18	=passagem franca do piaui
+Passaggio	IT	8p	11	
+Passaic	US	x	31	
+Passail	AT	5r	13	
+Passamainty	YT	187	21	
+Pasanauri	GE	12y	12	=passanaouri
+Pasanauri	GE	12y	12	=passanauri
+Passapatanzy	US	2f	12	
+Passarella	IT	o	11	
+Passau	DE	1	30	
+Passau	DE	1	30	=passavia
+Passendale	BE	d	16	=passchendaele
+Passendale	BE	d	16	
+Passi	PH	1h	29	
+Passignano sul Trasimeno	IT	8p	18	
+Passira	BR	52	27	
+Passirana	IT	2	16	
+Passirano	IT	2	19	
+Pasichna	UA	9o	18	=passitschna
+Passo de Camaragibe	BR	8l	24	
+Passo de Torres	BR	2n	23	
+Passo di Mirabella-Pianopantano	IT	17	15	=passo di mirabella pianopantano
+Passo di Treia	IT	4r	15	
+Passo do Sobrado	BR	18	20	
+Passo Ripe	IT	4r	13	
+Passons	IT	53	16	
+Passos Maia	BR	2n	18	
+Passoscuro	IT	2h	18	
+Passy	SN	10e	23	
+Passy	FR	3	23	
+Pasytsely	UA	2p	13	=passytsely
+Pasta	IT	15	14	
+Pastavy	BY	jf	25	
+Pastavy	BY	jf	25	=pastawy
+Pasté	MX	v	17	=paste
+Pastelera	MX	55	12	
+Pasteria-Lapide	IT	1r	11	=pasteria lapide
+Pastetten	DE	1	15	
+Pasteur	FR	1m	23	
+Pasthal	IN	w	25	
+Posto da Mata	BR	1o	26	=pasto da mata
+Pastor Ortiz	MX	1c	21	
+Pastor Rovaix	MX	73	16	
+Pastora	MX	4u	11	
+Pastorano	IT	17	16	
+Pastores	GT	tj	24	
+Pastoría	MX	55	11	=pastoria
+Pastoriza	ES	4b	17	
+Pastos	PR	1ya	13	
+Pastos Bons	BR	44	25	
+Pastrana	PH	3m	16	
+Pastrana	ES	36	11	
+Păstrăveni	RO	75	18	=pastraveni
+Pastrengo	IT	o	14	
+Pasturo	IT	2	14	
+Pasuquin	PH	2y	19	
+Pāsūr	IN	4	17	=pasur
+Pasvalys	LT	18q	20	
+Pasym	PL	a8	15	
+Pasytsely	UA	2p	13	
+Paszab	HU	a4	12	
+Paszowice	PL	4j	13	
+Pásztó	HU	k8	23	=paszto
+Pat	IN	1b	14	
+Pat Heung	HK	xz	29	
+Pata	SK	8s	17	
+Pata	SN	10o	16	
+Pata	PH	43	15	
+Patabog	PH	1w	16	
+Patacamaya	BO	ep	23	
+Pataias	PT	eh	19	
+Pataili	IN	3a	23	
+Sárospatak	HU	9c	24	=patak am bodrog
+Pataliputra Housing Colony	IN	3a	17	
+Patambo	MX	1l	12	
+patamda	IN	3r	22	
+Patāmundai	IN	41	28	=patamundai
+Pātan	IN	1b	24	=patan
+Pātan	IN	w	24	=patan
+Pātan	IN	4s	22	=patan
+Patancheru	IN	57	29	
+Patani	NG	va	22	
+Patao	PH	23	20	
+Pátapo	PE	nv	24	=patapo
+Pătârlagele	RO	78	17	=patarlagele
+Patarrá	CR	lb	26	=patarra
+Pataskala	US	r	24	
+Pataudi	IN	5t	25	
+Pātāveh	IR	vm	15	=pataveh
+Patawag	PH	6i	15	
+Patay	FR	1d	15	
+Patayac	PH	2y	15	
+Patchchacan	BZ	s5	13	
+Patchogue	US	c	23	
+Patdi	IN	21	25	
+Patea	NZ	tt	12	
+Pateh Sam	GM	pm	12	
+Pateley Bridge	GB	0	13	
+Patensie	ZA	6t	20	
+Paterna	ES	2t	31	
+Paterna de Rivera	ES	y	19	
+Paterna del Campo	ES	y	17	
+Paternò	IT	1r	29	=paterno
+Paterno	IT	8u	16	
+Paternopoli	IT	17	14	
+Paternoster	ZA	6e	15	
+Pateros	PH	jn	31	
+Patersdorf	DE	1	14	
+Paterson	ZA	6t	20	
+Paterswolde	NL	dz	17	
+Patha Deōsar	IN	6n	22	=patha deosar
+Pathalgaon	IN	4s	24	
+Pathanāmthitta	IN	14	28	=pathanamthitta
+Pathar	IN	41	20	
+Pāthardi	IN	w	27	=pathardi
+Pāthardih	IN	3r	29	=pathardih
+Patharia	IN	1b	26	
+Patharia	IN	4s	20	
+Pathé	MX	7	12	=pathe
+Pathirappally	IN	14	27	
+Pāthri	IN	w	28	=pathri
+Pathsala	IN	3x	23	
+Pathum Thani	TH	1pk	30	
+Pathum Wan	TH	ct	31	
+Pathum Thani	TH	1pk	30	=pathumthani
+Patía	CO	if	28	=patia
+Patiāli	IN	13	23	=patiali
+Patigi	NG	xc	28	
+Patillas	PR	24n	22	
+Patin-ay	PH	6m	20	=patin ay
+Patindeguen	PH	3v	15	
+Patique	PH	1h	16	
+Patiriyat	IN	14	25	
+Patis	BR	f	19	
+Patitírion	GR	ah	13	=patitiri
+Patitírion	GR	ah	13	=patitirion
+Pativilca	PE	jl	23	
+Patiya	BD	ge	30	
+Patizia	CI	1u	14	
+Patkovača	BA	9u	16	=patkovaca
+Patla	MX	m	11	
+Patlicha	MX	1l	12	
+Patna	GB	16	15	
+Patnāgarh	IN	41	26	=patnagarh
+Patnanungan	PH	1w	20	
+Patnongon	PH	1h	19	
+Patnos	TR	j3	31	
+Pątnów	PL	8b	13	=patnow
+Pato Bragado	BR	1v	19	
+Pato Branco	BR	1v	32	
+Pato-o	PH	3z	16	=pato o
+Patola	FI	6v	22	
+Patonan	PH	1h	15	
+Patong	PH	3m	15	
+Patos	BR	42	33	
+Patos	AL	14o	24	
+Nuevo Ideal	MX	73	23	=patos
+Patos do Piauí	BR	48	19	=patos do piaui
+Patos Fshat	AL	14o	26	
+Patosil	MX	v	13	
+Patpāt	IN	3r	12	=patpat
+Patpata Segundo	PH	2y	16	
+Patra	IN	3r	22	
+Patran	IN	z	27	
+Pātrapur	IN	3d	20	=patrapur
+Pātrasāer	IN	4f	23	=patrasaer
+Patrātu	IN	3r	28	=patratu
+Pătrăuţi	RO	5o	19	=patrauti
+Patria	PH	1h	15	
+Patria Nueva	MX	1s	14	
+Patria Nueva	MX	4n	12	
+Patria Nueva (San José el Contento)	MX	v	12	=patria nueva san jose el contento
+Patrick Springs	US	2f	14	
+Patrída	GR	3o	12	=patrida
+Patrington	GB	0	13	
+Patrocínio	BR	f	33	=patrocinio
+Patrocinio	PH	3u	17	
+Patrocínio do Muriaé	BR	f	19	=patrocinio do muriae
+Patrocínio Paulista	BR	u	24	=patrocinio paulista
+Patrodih	IN	3r	19	
+Pátroha	HU	a4	16	=patroha
+Patru Frați	RO	b4	12	=patru frati
+Patsch	AT	5b	11	
+Patsi	KM	h7	13	
+Patskanovo	UA	2s	11	
+Patskanyovo	UA	2s	11	
+Patsoi	IN	i0	19	
+Patsi	KM	h7	13	=patsy
+Pattada	IT	37	16	
+Pattamadai	IN	4	24	
+Pattāmbi	IN	14	27	=pattambi
+Pattan	IN	6n	25	
+Pattanam	IN	4	22	
+Pattanam	IN	4	21	
+Pattani	TH	1pl	33	
+Pattao	PH	43	17	
+Patten	US	3f	12	
+Pattensen	DE	j	24	
+Patterson	US	6	26	
+Patterson	US	35	20	
+Patterson Tract	US	6	14	
+Patti	IN	z	29	
+Patti	IN	13	22	
+Patti	IT	1r	22	
+Pattingham	GB	0	14	
+Pattiyūrgrāmam	IN	14	26	=pattiyurgramam
+Patton	US	5	13	
+Patton Village	US	9	13	
+Pattukkottai	IN	4	32	
+Pāttyam	IN	14	25	=pattyam
+Patu	BR	5a	22	
+Patù	IT	2u	13	=patu
+Patuakhali	BD	q4	31	
+Patuán	MX	1c	13	=patuan
+Pătulele	RO	ax	19	=patulele
+Pătuleni	RO	66	11	=patuleni
+Pātuli	IN	4f	18	=patuli
+Patulul	GT	qt	30	
+Patumahoe	NZ	co	13	
+Pātūr	IN	w	26	=patur
+Pâturages	BE	g	21	=paturages
+Patuto	PH	1w	30	
+Patuvilāyi	IN	14	25	=patuvilayi
+Páty	HU	6r	19	=paty
+Paty do Alferes	BR	7t	27	
+Pátzcuaro	MX	1c	31	=patzcuaro
+Patzicía	GT	t1	27	=patzicia
+Patzité	GT	pv	12	=patzite
+Patzún	GT	t1	31	=patzun
+Pau	FR	a	33	
+Pau	PH	1n	15	
+Pau Brasil	BR	1o	22	
+Pau d'Arco	BR	68	20	=pau darco
+Pau d'Arco	BR	6y	18	=pau darco
+Pau d’Arco do Piauí	BR	48	17	=pau darco do piaui
+Pau dos Ferros	BR	5a	27	
+Pauanui	NZ	i5	11	
+Pauatahanui	NZ	hv	11	
+Păuca	RO	bt	16	=pauca
+Paucartambo	PE	134	18	
+Paudalho	BR	52	30	
+Paudex	CH	b7	12	
+Pauillac	FR	a	19	
+Pauini	BR	bc	25	
+Paujiles	HN	gb	12	
+Pauk Taw	MM	38	13	
+Paul	US	9j	12	
+Paul Roux	ZA	aa	21	
+Paola	IT	2k	23	=paula
+Paula Cândido	BR	f	21	=paula candido
+Paula Freitas	BR	1v	19	
+Paularo	IT	53	13	
+Paulba	PH	22	17	
+Paulba	PH	22	15	
+Paulden	US	4h	19	
+Paulding	US	r	18	
+Păuleni-Ciuc	RO	al	15	=pauleni ciuc
+Pauléoula	CI	10	15	=pauleoula
+Păuleşti	RO	5d	20	=paulesti
+Păuleşti	RO	9t	19	=paulesti
+Păulești	RO	8z	13	=paulesti
+Pauillac	FR	a	19	=paulhac
+Paulhac	FR	h	11	
+Paulhaguet	FR	3	11	
+Paulhan	FR	h	17	
+Pauli-Brousse	CI	33	21	=pauli brousse
+Paulicéia	BR	u	21	=pauliceia
+Paulilatino	IT	37	15	
+Paulina	US	35	12	
+Paulinenaue	DE	3y	12	
+Paulino Neves	BR	44	25	
+Păuliş	RO	8e	19	=paulis
+Paulista	BR	42	23	
+Paulistana	BR	48	25	
+Paulistânia	BR	u	15	=paulistania
+Paulistas	BR	f	18	
+Paullina	US	34	11	
+Paullo	IT	2	22	
+Paulo Bento	BR	18	15	
+Paulo de Faria	BR	u	21	
+Paulo Frontin	BR	1v	20	
+Paulo Jacinto	BR	8l	20	
+Paulo Lopes	BR	2n	22	
+Paulo Ramos	BR	44	25	
+Paulpietersburg	ZA	6z	23	
+Pauls Valley	US	3k	21	
+Paulsboro	US	x	20	
+Paulton	GB	0	19	
+Paulx	FR	t	13	
+Pomáz	HU	6r	24	=paumasch
+Pauna	CO	ak	21	
+Păuneşti	RO	8z	21	=paunesti
+Paung	MM	z0	27	
+Paungde	MM	tw	28	
+Paunzhausen	DE	1	13	
+Pauoa	US	4x	19	
+Pauri	IN	ek	27	
+Paurito	BO	hf	15	
+Pausa	DE	1f	18	
+Păușești	RO	5q	13	=pausesti
+Păuşeşti-Măglaşi	RO	8y	18	=pausesti maglasi
+Pavali	IN	4	21	
+Pavão	BR	f	21	=pavao
+Pāvaratti	IN	14	23	=pavaratti
+Pāveh	IR	qf	28	=paveh
+Pavel Banya	BG	us	17	
+Pavelets	RU	gj	15	
+Pavencul	MX	v	11	
+Paverama	BR	18	21	
+Pavia	IT	2	32	
+Pavia	PH	1h	20	
+Pavia di Udine	IT	53	11	
+Pavia	IT	2	32	=pavie
+Pavie	FR	h	15	
+Pavigliana	IT	2k	11	
+Pavilly	FR	12	20	
+Pavencul	MX	v	11	=pavincul
+Pavino	RU	lu	16	
+Pavlikeni	BG	we	23	
+Pavlíkov	CZ	3p	11	=pavlikov
+Pavliš	RS	4e	15	=pavlis
+Pavlivka	UA	az	17	
+Pavlivka	UA	2p	15	
+Pavlivka	UA	a0	14	
+Pavlivka	UA	6k	12	
+Pavlivka	UA	63	12	
+Pavlivka	UA	2p	11	
+Pavlodol’skaya	RU	n4	19	=pavlodolskaya
+Pavlogradka	RU	hr	20	
+Pavlovce nad Uhom	SK	fh	18	
+Pavlovka	RU	h5	20	
+Pavlovka	RU	h5	19	
+Pavlovka	RU	8m	18	
+Pavlovo	RU	84	31	
+Pavlovo	RU	7o	17	
+Pavlovsk	RU	bh	28	
+Pavlovsk	RU	ld	24	
+Pavlovsk	RU	7g	24	
+Pavlovskaya	RU	3q	28	=pavlovskaia
+Pavlovskaya	RU	3q	28	
+Pavlovskaya Sloboda	RU	2v	20	
+Pavlovskiy	RU	a3	17	
+Pavlovskiy Posad	RU	2v	31	
+Pavlysh	UA	a0	18	=pavlych
+Pavlysh	UA	a0	18	
+Pavoloch	UA	do	13	
+Pavón	AR	58	13	=pavon
+Pavona	IT	2h	18	
+Pavone Canavese	IT	15	17	
+Pavone del Mella	IT	2	16	
+Pāvugada	IN	26	28	=pavugada
+Pavullo nel Frignano	IT	1e	22	
+Pavuluru	IN	3d	22	
+Pavussu	BR	48	17	
+Paw Maing	MM	jo	17	
+Paw Paw	US	1k	18	
+Paw Paw Lake	US	1k	17	
+Pawa	PH	22	17	
+Pawa	PH	1h	15	
+Pawa	PH	22	15	
+Pawai	IN	1b	24	
+Pawak	PH	5f	15	
+Pawāyan	IN	13	27	=pawayan
+Pawcatuck	US	4z	19	
+Pawgan	MM	38	26	
+Pawhuska	US	3k	18	
+Pawican	PH	22	16	
+Pawili	PH	22	15	
+Pawing	PH	3m	17	
+Pawlet	US	as	13	
+Pawlikowice	PL	28	12	
+Pawling	US	c	15	
+Pavlivka	UA	az	17	=pawliwka
+Pavlivka	UA	2p	11	=pawliwka
+Pawłosiów	PL	3l	14	=pawlosiow
+Pawłów	PL	ay	11	=pawlow
+Pawłowice	PL	2w	22	=pawlowice
+Pawłowiczki	PL	9r	12	=pawlowiczki
+Pavlovo	RU	84	31	=pawlowo
+Pavlovo	RU	7o	17	=pawlowo
+Pavlovsk	RU	ld	24	=pawlowsk
+Pavlovskiy Posad	RU	2v	31	=pawlowski possad
+Pawnee	US	n	16	
+Pawnee	US	3k	16	
+Pawni	IN	w	26	
+Pawonków	PL	2w	13	=pawonkow
+Pawtucket	US	fc	31	
+Paxtakor Shahri	UZ	17s	27	
+Paxtang	US	5	13	
+Paxtaobod	UZ	s0	29	
+Paxtepec	MX	1s	12	
+Paxtle	MX	19	11	
+Paxton	US	n	19	
+Paxton	US	1g	18	
+Paxtonia	US	5	19	
+Pāy	IN	1b	17	=pay
+Paya	DO	1fl	20	
+Payabon	PH	23	17	
+Payakaraopeta	IN	3d	27	
+Payallar	TR	7h	19	
+Payām	IR	5c	12	=payam
+Payamlı	TR	cu	13	=payamli
+Payán	CO	cv	17	=payan
+Payandé	CO	dk	28	=payande
+Payao	PH	1h	22	
+Payao	PH	6i	18	
+Payapa	PH	1w	18	
+Payariq Shahri	UZ	xo	24	
+Payathonzu	MM	x8	27	
+Payerbach	AT	2o	11	
+Payerne	CH	b7	23	
+Payette	US	9j	22	
+Paymogo	ES	y	12	
+Payne	US	r	12	
+Paynesville	AU	4w	17	
+Paynesville	US	2a	15	
+Payns	FR	e	11	
+Payocpoc Sur	PH	2y	23	
+Payopa	CI	32	17	
+Paypay	PH	23	16	
+Payrin-Augmontel	FR	h	15	=payrin augmontel
+Payshamba Shahri	UZ	xo	27	
+Payson	US	5i	25	
+Payson	US	4h	24	
+Payson	US	n	11	
+Payuhan	PH	5f	18	
+Payyanur	IN	14	31	
+Payzac	FR	a	11	
+Paz de Ariporo	CO	ty	29	
+Pazar	TR	118	20	
+Pazarcık	TR	vg	26	=pazarcik
+Pazarić	BA	5p	18	=pazaric
+Pazarköy	TR	m7	12	=pazarkoy
+Pazarlar	TR	ud	21	
+Pazaryeri	TR	11u	21	
+Pazaryolu	TR	ox	20	
+Pazhanji	IN	14	24	
+Pazin	HR	nc	22	
+Pázmánd	HU	ds	14	=pazmand
+Pchery	CZ	3p	14	
+Pcim	PL	28	19	
+Pé de Serra	BR	1o	23	=pe de serra
+Pea	TO	sp	14	
+Pea Ridge	US	60	20	
+Pea Ridge	US	49	19	
+Pea Ridge	US	49	16	
+Peabiru	BR	1v	24	
+Peabody	US	1g	30	
+Peabody	US	4o	12	
+Peace River	CA	7b	20	
+Peaceful Valley	US	1y	17	
+Peacehaven	GB	0	25	
+Peach Lake	US	c	13	
+Peach Springs	US	4h	11	
+Peachland	CA	4d	19	
+Peachtree City	US	25	28	
+Peachtree Corners	US	25	29	
+Peal de Becerro	ES	y	19	
+Peapack	US	x	15	
+Pearce	AU	8d	15	
+Pearisburg	US	2f	17	
+Pearl	US	4k	27	
+Pearl Beach	US	1k	16	
+Pearl City	US	4x	29	
+Pearl City	NI	15z	21	
+Pearl River	US	c	24	
+Pearl River	US	4k	17	
+Pearl River	US	35	15	
+Pearlington	US	4k	12	
+Pearly Beach	ZA	6e	12	
+Pearsall	US	9	23	
+Pearson	US	25	16	
+Pearston	ZA	6t	19	
+Pease Bay	KY		21	
+Peasedown Saint John	GB	0	20	
+Peasedown Saint John	GB	0	20	=peasedown st john
+Peaslake	GB	0	16	
+Peaugres	FR	3	14	
+Péaule	FR	s	15	=peaule
+Pebane	MZ	11d	25	
+Pebble Creek	US	k	21	
+Pejë	XK	1fk	34	=pec
+Pessac	FR	a	30	=pecac de bordeu
+Pecan Acres	US	9	18	
+Pecan Grove	US	9	24	
+Pecan Plantation	US	9	19	
+Pecangaan	ID	a5	31	
+Peçanha	BR	f	25	=pecanha
+Pecatonica	US	n	15	
+Peccioli	IT	29	16	
+Peceiu	RO	bl	12	
+Pécel	HU	6r	23	=pecel
+Peceneaga	RO	d5	15	
+Pečeneg Ilova	BA	9u	12	=peceneg ilova
+Pecetto	IT	15	15	
+Pech	DE	1a	16	
+Péchabou	FR	h	13	=pechabou
+Pechbonnieu	FR	h	17	
+Pechbrunn	DE	1	13	
+Pechea	RO	9w	24	
+Pechenga	RU	ij	16	
+Pechenihy	UA	79	20	=pechenigi
+Pechenihy	UA	79	20	
+Pechenizhyn	UA	9o	19	
+Le Pêchereau	FR	1d	14	=pechereau
+Pechersk	RU	iz	18	
+Pechora	RU	fs	29	
+Pechory	RU	la	23	
+Pechucalco	MX	3w	12	
+Pechucalco 2da. Sección (Las Cruces)	MX	3w	12	=pechucalco 2da seccion las cruces
+Peći	BA	5p	17	=peci
+Pecica	RO	8e	24	
+Pećigrad	BA	5p	20	=pecigrad
+Pećinci	RS	4e	15	=pecinci
+Pecineaga	RO	a1	17	
+Peciu Nou	RO	7w	20	
+Pecka	CZ	b3	12	
+Pečky	CZ	3p	19	=pecky
+Pecna	PL	4a	14	
+Pechora	RU	fs	29	=pecora
+Pechory	RU	la	23	=pecory
+Pecos	US	9	23	
+Pecos	US	69	12	
+Pecq	BE	g	13	
+Pecquencourt	FR	b	20	
+Pécsvárad	HU	mp	18	=pecsvarad
+Peculiar	US	27	19	
+Pęczniew	PL	8b	17	=peczniew
+Pedace-Perito	IT	2k	14	=pedace
+Pedace-Perito	IT	2k	14	=pedace perito
+Pedagaggi	IT	1r	15	
+Pedalino	IT	1r	15	
+Pedana	IN	3d	27	
+Pedappai	IN	4	24	
+Pedara	IT	1r	23	
+Pedasí	PA	rd	14	=pedasi
+Pedaso	IT	4r	14	
+Pedavena	IT	o	17	
+Pedda bhogili	IN	3d	20	
+pedda nakkalapalem	IN	3d	15	
+Peddaboddepalle	IN	3d	23	
+Peddanāyakkanpālaiyam	IN	4	25	=peddanayakkanpalaiyam
+Peddapalli	IN	57	30	
+Peddāpuram	IN	3d	30	=peddapuram
+Peddie	ZA	6t	19	
+Peddikuppam	IN	4	21	
+Pedemonte	IT	77	19	
+Pedemonte	IT	o	16	
+Pedernales	DO	1vz	26	
+Pedernales	MX	1c	20	
+Pedernales	EC	vs	20	
+Pédernec	FR	s	14	=pedernec
+Pederneiras	BR	u	29	
+Pederobba	IT	o	14	
+Pedersöre	FI	oj	23	=pedersore
+Pediní	GR	fo	16	=pedini
+Pedley	US	6	23	
+Pedra	BR	52	26	
+Pedra Azul	BR	f	26	
+Pedra Badejo	CV	nk	26	
+Pedra Bela	BR	u	20	
+Pedra Bonita	BR	f	21	
+Pedra Branca	BR	4y	29	
+Pedra Branca	BR	42	17	
+Pedra Branca do Amapari	BR	rz	25	
+Pedra do Anta	BR	f	17	
+Pedra do Indaiá	BR	f	18	=pedra do indaia
+Pedra Dourada	BR	f	16	
+Pedra Grande	BR	5a	17	
+Pedra Lavrada	BR	42	20	
+Pedra Mole	BR	b6	16	
+Pedra Preta	BR	6l	25	
+Pedra Preta	BR	5a	15	
+Pedrajas de San Esteban	ES	3e	17	
+Pedralba	ES	2t	15	
+Pedralva	BR	f	22	
+Pedranópolis	BR	u	16	=pedranopolis
+Pedrão	BR	1o	20	=pedrao
+Pedras Altas	BR	18	14	
+Pedras de Fogo	BR	42	27	
+Pedras de Maria da Cruz	BR	f	22	
+Pedras Grandes	BR	2n	18	
+Pedras Rubras	PT	5y	20	
+Pedraza	CO	md	18	
+Pedregal	PA	dy	25	
+El Pedregal de San José	MX	1s	16	=pedregal san jose
+Pedregoso	MX	55	16	
+Pedreguer	ES	2t	20	
+Pedregulho	BR	u	24	
+Pedreira	BR	u	29	
+Pedreiras	BR	44	28	
+Pedrengo	IT	2	19	
+Pedrera	ES	y	19	
+Pedrezuela	ES	70	20	
+Pedriceña	MX	73	14	=pedricena
+Pedrinhas	BR	b6	21	
+Pedrinhas Paulista	BR	u	16	
+Pedrinópolis	BR	f	17	=pedrinopolis
+Pedro	KY		22	
+Pedro Abad	ES	y	16	
+Pedro Afonso	BR	6y	24	
+Pedro Alexandre	BR	1o	24	
+Pedro Amaro	MX	5m	19	
+Pedro Avelino	BR	5a	20	
+Pedro Bernardo	ES	3e	12	
+Pedro Betancourt	CU	rf	28	
+Pedro Canário	BR	au	26	=pedro canario
+Pedro Carbo	EC	nu	26	
+Pedro Corto	DO	18x	14	
+Pedro de Toledo	BR	u	23	
+Pedro do Rosário	BR	44	26	=pedro do rosario
+Pedro Escobedo	MX	4n	23	
+Pedro García	DO	zf	13	=pedro garcia
+Pedro Gomes	BR	aw	20	
+Pedro II	BR	48	28	
+Pedro Laurentino	BR	48	15	
+Pedro Leopoldo	BR	f	31	
+Pedro Luro	AR	58	23	
+Pedro Martínez	ES	y	12	=pedro martinez
+Pedro Meoqui	MX	7m	27	
+Pedro Muñoz	ES	36	21	=pedro munoz
+Pedro Osório	BR	18	21	=pedro osorio
+Pedro R. Fernández	AR	fn	14	=pedro r fernandez
+Pedro Régis	BR	42	19	=pedro regis
+Pedro Ruiz Gallo	PE	bc	19	
+Pedro Sánchez	DO	1t4	13	=pedro sanchez
+Pedro Santana	DO	1a0	12	
+Pedro Teixeira	BR	f	14	
+Pedro Velho	BR	5a	24	
+Pedroche	ES	y	14	
+Pedrógão Grande	PT	eh	19	=pedrogao grande
+Pedrola	ES	82	16	
+Pedroso	PT	5y	25	
+Pedrouços	PT	5y	23	=pedroucos
+Pedtad	PH	3v	15	
+Pedu’el	PS	2d	14	=peduel
+Peebles	GB	16	21	
+Peebles	US	r	14	
+Peekskill	US	c	26	
+Peel	IM	2ip	23	
+Peer	BE	d	24	
+Peetri	EE	kl	20	
+Pefiné	GW		24	=pefine
+Péfka	GR	3o	23	=pefka
+Péfki	GR	6j	26	=pefki
+Pefkochóri	GR	3o	15	=pefkochori
+Pegalajar	ES	y	16	
+Pegasus	NZ	en	18	
+Pegau	DE	1f	18	
+Peggau	AT	5r	14	
+Pegnitz	DE	1	24	
+Pego	ES	2t	23	
+Pego	PT	fu	15	
+Pegognaga	IT	2	18	
+Pegolotte	IT	o	12	
+Pégomas	FR	1m	20	=pegomac
+Pégomas	FR	1m	20	=pegomas
+Pegram	US	2z	15	
+Pegswood	GB	0	17	
+Peguera	ES	af	18	
+Pegueros	MX	1t	18	
+Pehčevo	MK	2iq	19	=pehcevo
+Péhé	CI	10	17	=pehe
+Péhé Kanhouébli	CI	10	11	=pehe kanhouebli
+Péhê-Zarabaon	CI	10	18	=pehe zarabaon
+Péhiri	CI	33	16	=pehiri
+Pehlādpur Bāngar	IN	87	26	=pehladpur bangar
+Pehlivanköy	TR	151	17	=pehlivankoy
+Péhonko	BJ	11n	28	=pehonko
+Pehowa	IN	5t	29	
+Pehuajó	AR	58	29	=pehuajo
+Peia	IT	2	14	
+Peik Swei	MM	38	15	
+Peillac	FR	s	14	
+Peille	FR	1m	15	
+Peillon	FR	1m	12	
+Peillonnex	FR	3	12	
+Pein Hne Kone	MM	38	15	
+Peine	DE	j	30	
+Peinnegon	MM	38	21	
+Peipin	FR	1m	12	
+Pierrefort	FR	3	11	=peirafort
+Pierrefeu-du-Var	FR	1m	19	=peirafuec
+Peyrehorade	FR	a	17	=peirahorada
+Pierrelatte	FR	3	23	=peiralata
+Pierrevert	FR	1m	17	=peireverd
+Peyrolles-en-Provence	FR	1m	18	=peirola
+Peyruis	FR	1m	15	=peirueis
+Peishi	CN	i	20	
+Peißen	DE	2b	12	=peissen
+Peißen	DE	2b	11	=peissen
+Peißenberg	DE	1	23	=peissenberg
+Peiting	DE	1	23	
+Peitz	DE	3y	19	
+Peixe	BR	6y	22	
+Peixe-Boi	BR	68	21	=peixe boi
+Peixing	CN	i	22	
+Peixoto de Azevedo	BR	6l	28	
+Peize	NL	dz	18	
+Pejë	XK	1fk	34	=peja
+Pejë	XK	1fk	34	=peje
+Pejelagartero 1ra. Sección (Plataforma)	MX	3w	14	=pejelagartero 1ra seccion plataforma
+Pejivalle	CR	wp	13	
+Pejuçara	BR	18	17	=pejucara
+Peka	LS	1j7	20	
+Pekan	MY	fb	28	
+Pekan Bahapal	ID	i2	29	
+Pekan Nenas	MY	8h	26	
+Pekan Serkat	MY	8h	21	
+Pekin	US	n	29	
+Peqin	AL	u0	25	=pekin
+Peklenica	HR	l9	11	
+Pekmezli	TR	jy	18	
+Pèkon	MM	ix	24	=pekon
+Pekre	SI	1gl	13	
+Peksimet	TR	jm	16	
+Pélla	GR	3o	15	=pela
+Pelabuhan Klang	MY	9l	25	
+Pelagiada	RU	7i	20	
+Pelago	IT	29	11	
+Pellegrue	FR	a	11	=pelagrua
+Pelahatchie	US	4k	12	
+Pelahiivka	UA	4q	25	
+Pelārat	IR	5u	12	=pelarat
+Pelarco	CL	mz	21	
+Pelasgía	GR	92	15	=pelasgia
+Pelāwāl	IN	3r	24	=pelawal
+Pelaya	CO	mt	24	
+Pelayos de la Presa	ES	70	15	
+Pełczyce	PL	99	16	=pelczyce
+Peleduy	RU	ce	18	
+Pélégodi	CI	3c	14	=pelegodi
+Peléndri	CY	vq	12	=pelendri
+Pèlèngana	ML	xp	30	=pelengana
+Pélézi	CI	1u	25	=pelezi
+Peille	FR	1m	15	=pelha
+Pelham	US	2r	26	
+Pelham	US	5e	23	
+Pelham	US	c	20	
+Pelham	US	25	17	
+Pelham	US	1g	13	
+Pelham Manor	US	c	19	
+Peillon	FR	1m	12	=pelhon
+Pelhřimov	CZ	cl	24	=pelhrimov
+Pelican Bay	US	k	20	
+Pelican Bay	US	9	13	
+Pelican Narrows	CA	cy	14	
+Pelican Rapids	US	2a	15	
+Pélissanne	FR	1m	22	=pelicana
+Peligros	ES	y	22	
+Pelileo	EC	1r1	24	
+Pelindaba	ZA	4m	14	
+Pélissanne	FR	1m	22	=pelissanne
+Peliyagoda	LK	cf	27	
+Pell City	US	2r	23	
+Pell Lake	US	1q	17	
+Pella	US	34	22	
+Pélla	GR	3o	15	=pella
+Pella WC	ZA	6e	14	
+Pellána	GR	8g	14	=pellana
+Pellaro	IT	2k	23	
+Pellegrini	AR	58	21	
+Pellegrue	FR	a	11	
+Pellenberg	BE	d	15	
+Pellérd	HU	mp	14	=pellerd
+Pellestrina	IT	o	16	
+Pellezzano	IT	17	12	
+Pellingen	DE	q	11	
+Pello	FI	nw	17	
+Pellouailles-les-Vignes	FR	t	15	=pellouailles les vignes
+Pellworm	DE	1x	12	
+Pelm	DE	q	11	
+Pelópi	GR	9f	11	=pelopi
+Pelouo	CI	2c	16	
+Pelousey	FR	1j	12	
+Pelplin	PL	6f	21	
+Pelsall	GB	0	23	
+Pelton	GB	0	19	
+Peltre	FR	e	13	
+Pélussin	FR	3	17	=pelussin
+Pély	HU	eg	12	=pely
+Pelym	RU	6h	17	
+Pemagatshel	BT	2ir	28	
+Pemangkat	ID	19g	30	
+Pemberton	CA	4d	16	
+Pemberton	US	x	13	
+Pemberton	AU	8d	11	
+Pemberton Heights	US	x	15	
+Pemberton Heights	CA	4d	15	
+Pemberville	US	r	13	
+Pemberwick	US	4z	17	
+Pembroke	CA	2g	24	
+Pembroke	GB	39	21	
+Pembroke	US	5e	21	
+Pembroke	MT	2is	21	
+Pembroke	US	1i	16	
+Pembroke	US	25	16	
+Pembroke	US	2f	11	
+Pembroke Dock	GB	39	22	
+Pembroke Park	US	k	20	
+Pembury	GB	0	20	
+Pemenang	ID	ux	11	
+Pemex	MX	3w	19	
+Pemfling	DE	1	15	
+Pemucho	MX	4u	12	
+Pemuco	CL	td	21	
+Pemzashen	AM	hu	16	
+Pen	IN	w	28	
+Pen Argyl	US	5	17	
+Pen-clawdd	GB	39	14	=pen clawdd
+Peña	PH	22	15	=pena
+Peña Blanca	HN	e7	17	=pena blanca
+Peña Blanca	MX	7m	11	=pena blanca
+Peña Colorada	MX	11	11	=pena colorada
+Peña del Panal	MX	1c	11	=pena del panal
+Peña Flores (Palo Verde)	MX	5m	17	=pena flores palo verde
+Peña Pobre	PR	1jp	11	=pena pobre
+Peñablanca	PH	43	16	=penablanca
+Penacova	PT	ho	18	
+Penafiel	PT	5y	22	
+Peñafiel	ES	3e	19	=penafiel
+Peñaflor	CL	nl	32	=penaflor
+Peñaflor	ES	y	17	=penaflor
+Penaga	MY	ew	22	
+Penagos	ES	f6	14	
+Peñal	TT	24p	27	=penal
+Peñalsordo	ES	56	13	=penalsordo
+Penalva	BR	44	28	
+Peñamiller	MX	4n	13	=penamiller
+Penanjong	BN	169	14	
+Penápolis	BR	u	31	=penapolis
+Peñaranda	PH	1n	27	=penaranda
+Peñaranda de Bracamonte	ES	3e	20	=penaranda de bracamonte
+Pinerolo	IT	15	27	=penarol
+Peñarroya-Pueblonuevo	ES	y	23	=penarroya pueblonuevo
+Penarth	GB	39	26	
+Peñas de San Pedro	ES	36	12	=penas de san pedro
+Penbrook	US	5	16	
+Pencader	GB	39	11	
+Pencahue	CL	mz	21	
+Pencaitland	GB	16	13	
+Pěnčín	CZ	dt	14	=pencin
+Penco	CL	j5	29	
+Pencoed	GB	39	22	
+Pencran	FR	s	12	
+Pencuyut	MX	4t	13	
+Pendang	MY	8w	33	
+Pendé	FR	b	11	=pende
+Pendembu	SL	9q	21	
+Pendências	BR	5a	23	=pendencias
+Pender	US	7r	12	
+Panjakent	TJ	ks	29	=pendjikent
+Pendleton	US	47	26	
+Pendleton	US	2e	18	
+Pendleton	US	3i	16	
+Pendra	IN	4s	24	
+Penedo	BR	8l	31	
+Penedo Gordo	PT	ms	12	
+Penedono	PT	m3	17	
+Pénestin	FR	s	13	=penestin
+Penetanguishene	CA	2g	22	
+Peng Chau	HK	x1	21	
+Pengakro	CI	3c	12	
+Pengcheng	CN	hc	31	
+Pengdong	CN	i	20	
+Penge	ZA	a6	17	
+Pengerang	MY	8h	24	
+Pengkalan Batu	BN		23	
+Pengkalan Chepa	MY	kn	24	
+Pengkalan Kundor	MY	8w	19	
+Penguanzhuang	CN	7f	12	
+Penguin	AU	fx	17	
+Penha	BR	2n	28	
+Penha de França	IN	ar	24	=penha de franca
+Penhalonga	ZW	12t	21	
+Penhold	CA	7b	17	
+Peniche	PT	eh	24	
+Penicuik	GB	16	24	
+Penig	DE	1f	22	
+Penistone	GB	0	22	
+Penitas	US	9	18	
+Penitro	IT	2h	15	
+Penja	CM	qg	26	
+Penjamillo de Degollado	MX	1c	18	
+Pénjamo	MX	19	30	=penjamo
+Pénjamo	MX	3w	13	=penjamo
+Penkridge	GB	0	21	
+Penkun	DE	3n	15	
+Penmaenmawr	GB	39	15	
+Penn Estates	US	5	18	
+Penn Valley	US	6	13	
+Penn Wynne	US	5	19	
+Penn Yan	US	c	20	
+Pennādam	IN	4	25	=pennadam
+Pennāgaram	IN	4	25	=pennagaram
+Pennāthur	IN	4	24	=pennathur
+Pennathur	IN	4	22	
+Pennautier	FR	h	15	
+Penndel	US	5	15	
+Penne	IT	61	20	
+Pennfield	CA	5v	15	
+Penngrove	US	6	15	
+Pennigsehl	DE	j	12	
+Pennington	ZA	6z	17	
+Pennington	US	x	16	
+Pennington Gap	US	2f	14	
+Pennisi	IT	1r	12	
+Penns Grove	US	x	19	
+Pennsauken	US	x	28	
+Pennsboro	US	60	11	
+Pennsburg	US	5	17	
+Pennside	US	5	18	
+Pennsville	US	x	23	
+Pennsylvania Avenue SE	US	ev	19	
+Pennville	US	5	14	
+Peno	RU	d6	19	
+Penobscot	US	3f	13	
+Penobsquis	CA	5v	13	
+Penola	AU	7y	13	
+Peñón Blanco	MX	73	20	=penon blanco
+Penonomé	PA	lh	28	=penonome
+Penparcau	GB	39	16	
+Penrhyndeudraeth	GB	39	13	
+Penrith	GB	0	24	
+Penrose	US	4g	17	
+Penryn	GB	0	21	
+Penryn	US	5	11	
+Pensacola	US	k	31	
+Pensilva	GB	0	13	
+Pensilvania	CO	nb	22	
+Penta-di-Casinca	FR	f7	16	=penta di casinca
+Pentálofos	GR	3o	14	=pentalofos
+Pentaplátano	GR	3o	11	=pentaplatano
+Pentecoste	BR	4y	28	

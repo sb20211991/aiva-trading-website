@@ -1,0 +1,3674 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Santibáñez de Vidriales	ES	3e	12	=santibanez de vidriales
+Sant'Ilario d'Enza	IT	1e	21	=santilario denza
+Santillán	MX	4n	12	=santillan
+Santillana	ES	f6	18	
+Santillana	ES	f6	18	=santillana del mar
+Sântimbru	RO	90	17	=santimbru
+Sântimbru	RO	al	16	=santimbru
+Sântion	RO	6q	13	=santion
+Santiponce	ES	y	21	
+Santirbazar	IN	hg	23	
+Santisimo Rosario	PH	1w	18	
+Santisteban del Puerto	ES	y	18	
+Santiurde de Toranzo	ES	f6	12	
+Santiváñez	BO	ov	11	=santivanez
+Santo Amaro	BR	1o	31	
+Santo Amaro	ST	qo	11	
+Santo Amaro da Imperatriz	BR	2n	27	
+Santo Amaro das Brotas	BR	b6	22	
+Santo Anastácio	BR	u	25	=santo anastacio
+Santo André	PT	rl	23	=santo andre
+Santo André	PT	gk	22	=santo andre
+Santo André	BR	42	16	=santo andre
+Santo André	PT	gk	22	=santo andre setubal
+Santo Ângelo	BR	18	32	=santo angelo
+Santo Antão do Tojal	PT	74	18	=santo antao do tojal
+Santo António	PT	j9	27	=santo antonio
+Santo Antônio	BR	5a	26	=santo antonio
+Santo António	ST	24x	16	=santo antonio
+Santo Antônio da Alegria	BR	u	20	=santo antonio da alegria
+Santo Antônio da Barra	BR	3j	18	=santo antonio da barra
+Santo António da Charneca	PT	gk	23	=santo antonio da charneca
+Santo Antônio da Patrulha	BR	18	29	=santo antonio da patrulha
+Santo Antônio da Platina	BR	1v	29	=santo antonio da platina
+Santo Antônio das Missões	BR	18	22	=santo antonio das missoes
+Santo Antônio de Goiás	BR	3j	21	=santo antonio de goias
+Santo Antônio de Lisboa	BR	48	19	=santo antonio de lisboa
+Santo Antônio de Pádua	BR	7t	29	=santo antonio de padua
+Santo Antônio de Posse	BR	u	26	=santo antonio de posse
+Santo Antônio do Amparo	BR	f	25	=santo antonio do amparo
+Santo Antônio do Aracanguá	BR	u	21	=santo antonio do aracangua
+Santo Antônio do Caiuá	BR	1v	15	=santo antonio do caiua
+Santo Antônio do Descoberto	BR	3j	32	=santo antonio do descoberto
+Santo Antônio do Grama	BR	f	18	=santo antonio do grama
+Santo Antônio do Içá	BR	bc	26	=santo antonio do ica
+Santo Antônio do Itambé	BR	f	18	=santo antonio do itambe
+Santo Antônio do Jacinto	BR	f	22	=santo antonio do jacinto
+Santo Antônio do Jardim	BR	u	20	=santo antonio do jardim
+Santo Antônio do Leste	BR	6l	18	=santo antonio do leste
+Santo Antônio do Leverger	BR	6l	24	=santo antonio do leverger
+Santo Antônio do Monte	BR	f	27	=santo antonio do monte
+Santo Antônio do Palma	BR	18	15	=santo antonio do palma
+Santo Antônio do Paraíso	BR	1v	15	=santo antonio do paraiso
+Santo Antônio do Pinhal	BR	u	20	=santo antonio do pinhal
+Santo Antônio do Planalto	BR	18	15	=santo antonio do planalto
+Santo Antônio do Retiro	BR	f	20	=santo antonio do retiro
+Santo Antônio do Rio Abaixo	BR	f	14	=santo antonio do rio abaixo
+Novo Santo Antônio	BR	6l	14	=santo antonio do rio das mortes
+Santo Antônio do Sudoeste	BR	1v	27	=santo antonio do sudoeste
+Santo Antônio do Tauá	BR	68	28	=santo antonio do taua
+Santo Antônio dos Lopes	BR	44	24	=santo antonio dos lopes
+Santo Antônio dos Milagres	BR	48	15	=santo antonio dos milagres
+Santo António dos Olivais	PT	ho	29	=santo antonio dos olivais
+Santo Augusto	BR	18	24	
+Santo Cristo	BR	18	24	
+Santo Cristo	BR	7t	22	
+Santo Cristo	PH	1n	21	
+Santo Cristo	PH	1n	18	
+Santo Domingo	CU	q1	30	
+Santo Domingo	CO	7p	23	
+Santo Domingo	CL	im	20	
+Santo Domingo	NI	14k	20	
+Santo Domingo	CR	1a9	19	
+Santo Domingo	PH	1n	19	
+Santo Domingo	PH	22	19	
+Santo Domingo	MX	v	17	
+Santo Domingo	PR	1pn	17	
+Santo Domingo	PH	22	17	
+Santo Domingo	PH	1n	16	
+Santo Domingo	PH	22	16	
+Santo Domingo	PH	43	16	
+Santo Domingo	PH	1n	15	
+Santo Domingo	PA	rd	14	
+Santo Domingo	MX	v	13	
+Santo Domingo	MX	4t	12	
+Santo Domingo	PA	dy	12	
+Santo Domingo	MX	4u	11	
+Santo Domingo Armenta	MX	11	16	
+Santo Domingo Atoyatempan	MX	m	13	
+Santo Domingo Aztacameca	MX	7	16	
+Santo Domingo Chihuitán	MX	11	12	=santo domingo chihuitan
+Santo Domingo de Guzmán	MX	7	21	=santo domingo de guzman
+Santo Domingo de la Calzada	ES	j8	20	
+Santo Domingo de las Palmas	MX	v	12	
+Santo Domingo de Morelos	MX	11	14	
+Santo Domingo Tehuantepec	MX	11	31	=santo domingo de tehuantepec
+Santo Domingo Huehuetlán	MX	m	16	=santo domingo huehuetlan
+Santo Domingo Jalieza	MX	11	12	
+Santo Domingo Kesté	MX	bk	17	=santo domingo keste
+Santo Domingo Ocotitlán	MX	5m	13	=santo domingo ocotitlan
+Santo Domingo Petapa	MX	11	19	
+Santo Domingo Pueblo	US	69	15	
+Santo Domingo Shomege (Shomege)	MX	7	12	=santo domingo shomege shomege
+Santo Domingo Suchitepéquez	GT	qt	21	=santo domingo suchitepequez
+Santo Domingo Tehuantepec	MX	11	31	
+Santo Domingo Teojomulco	MX	11	16	
+Santo Domingo Tepuxtepec	MX	11	15	
+Santo Domingo Tomaltepec	MX	11	16	
+Santo Domingo Tonalá	MX	11	17	=santo domingo tonala
+Santo Domingo Xagacía	MX	11	12	=santo domingo xagacia
+Santo Domingo Xenacoj	GT	tj	22	
+Santo Domingo Yanhuitlán	MX	11	11	=santo domingo yanhuitlan
+Santo Domingo Zanatepec	MX	11	20	
+Santo Estêvão	BR	1o	30	=santo estevao
+Santo Expedito	BR	u	16	
+Santo Expedito do Sul	BR	18	15	
+Santo Hipólito	BR	f	16	=santo hipolito
+Santo Inácio	BR	1v	20	=santo inacio
+Santo Inácio do Piauí	BR	48	17	=santo inacio do piaui
+Santo Isidoro	PT	74	17	
+Santo Izidoro	PT	5y	13	
+Santo Niño	PH	3v	22	=santo nino
+Santo Niño	PH	4p	22	=santo nino
+Santo Niño	PH	43	19	=santo nino
+Santo Niño	PH	4p	17	=santo nino
+Santo Niño	PH	1w	16	=santo nino
+Santo Niño	PH	1n	16	=santo nino
+Santo Niño	PH	3m	16	=santo nino
+Santo Niño	PH	1n	15	=santo nino
+Santo Niño	PH	1w	15	=santo nino
+Santo Niño	PH	22	14	=santo nino
+Santo Niño	PH	3m	14	=santo nino
+Santo Niño Aguanaval	MX	80	15	=santo nino aguanaval
+Santo Nombre	MX	m	16	
+Santo Ovídio	PT	5y	28	=santo ovidio
+Santo Pipó	AR	b9	19	=santo pipo
+Santo Rosario	PH	1n	20	
+Santo Rosario	PH	1n	20	
+Santo Stefano	IT	2k	14	
+Santo Stefano al Mare	IT	77	14	
+Santo Stefano Belbo	IT	15	16	
+Santo Stefano-Bonaldo	IT	o	17	=santo stefano bonaldo
+Santo Stefano-Carraie	IT	1e	15	=santo stefano carraie
+Santo Stefano di Cadore	IT	o	12	
+Santo Stefano di Camastra	IT	1r	18	
+Santo Stefano di Magra	IT	77	21	
+Santo Stefano di Rogliano	IT	2k	11	
+Saint-Étienne-de-Tinée	FR	1m	12	=santo stefano di tinea
+Santo Stefano Lodigiano	IT	2	13	
+Santo Stefano Quisquina	IT	1r	18	
+Santo Stefano Ticino	IT	2	18	
+Santo Tirso	PT	5y	25	
+Santo Tomas	PH	1w	30	
+Santo Tomás	CO	np	28	=santo tomas
+Santo Tomás	NI	14k	25	=santo tomas
+Santo Tomás	SV	tk	24	=santo tomas
+Santo Tomas	PH	1n	19	
+Santo Tomas	PE	gf	18	
+Santo Tomas	PH	6m	16	
+Santo Tomas	PH	43	16	
+Santo Tomas	PH	1w	15	
+Santo Tomás	MX	1s	15	=santo tomas
+Santo Tomás	MX	11	13	=santo tomas
+Santo Tomás	MX	1c	13	=santo tomas
+Santo Tomás Atzingo	MX	7	15	=santo tomas atzingo
+Santo Tomás Chiconautla	MX	7	21	=santo tomas chiconautla
+Santo Tomás Huatzindeo	MX	19	14	=santo tomas huatzindeo
+Santo Tomás Jalieza	MX	11	13	=santo tomas jalieza
+Santo Tomás la Concordia	MX	5k	16	=santo tomas la concordia
+Santo Tomás La Unión	GT	qt	21	=santo tomas la union
+Santo Tomás Tamazulapam	MX	11	13	=santo tomas tamazulapam
+Santo Tomás Tamazulapam	MX	11	13	=santo tomas tamazulapan
+Santo Tomé	AR	bs	30	=santo tome
+Santo Tomé	AR	fn	27	=santo tome
+Santo Tomé	ES	y	15	=santo tome
+Xicohtzinco	MX	5k	24	=santo toribio xicotzinco
+Santokhgarh	IN	bw	22	
+Santokhpur Unwan	IN	13	18	
+Santol	PH	1h	20	
+Santombe	ZA	6t	12	
+Santomera	ES	ad	24	
+Sant'Omero	IT	61	13	=santomero
+Sant'Omobono Terme	IT	2	17	=santomobono terme
+Santoña	ES	f6	23	=santona
+Sant'Onofrio	IT	2k	15	=santonofrio
+Santópolis do Aguapeí	BR	u	18	=santopolis do aguapei
+Santor	PH	1w	17	
+Sant'Oreste	IT	2h	16	=santoreste
+Santorso	IT	o	19	
+Santos Dumont	BR	f	29	
+Santos Lugares	AR	58	28	
+Santos Reyes Nopala	MX	11	19	
+Santos Reyes Pápalo	MX	11	15	=santos reyes papalo
+Santos Reyes Tepejillo	MX	11	13	
+Santovenia de Pisuerga	ES	3e	16	
+Santpoort-Noord	NL	5n	20	=santpoort noord
+Santpoort-Zuid	NL	5n	17	=santpoort zuid
+Sāntpur	IN	2m	22	=santpur
+Santrampur	IN	21	25	
+Santu Lussurgiu	IT	37	15	
+Santuario	CO	7p	26	
+Santuario	CO	ti	24	
+Santutxu	ES	94	31	=santuchu
+Santurtzi	ES	94	29	=santurce
+Santurtzi	ES	94	29	
+Santutxu	ES	94	31	
+Santyoku	KR	u3	29	
+Şānūr	PS	2d	18	=sanur
+Sānūru	IN	26	20	=sanuru
+Sanvignes-les-Mines	FR	1j	18	=sanvignes les mines
+Sanvordem	IN	ar	19	
+Sanweicun	CN	4i	12	
+Sānwer	IN	1b	24	=sanwer
+Sanxenxo	ES	4b	25	
+Sanxi	CN	i	25	
+Sanxi	CN	i	23	
+Sanxing	CN	i	21	
+Sanyang	GM	er	24	
+Sanyi	CN	i	19	
+Sanyi	CN	i	16	
+Sanyōonoda	JP	or	32	=sanyoonoda
+Sanyu	CN	20	19	
+Sanyuan	CN	i	23	
+Sanza	IT	17	15	
+Sanza Pombo	AO	16b	26	
+Sanzhi	TW	xw	26	
+Sanzhuang	CN	54	30	
+Sânzieni	RO	es	19	=sanzieni
+São Bartolomeu	PT	f5	14	=sao bartolomeu
+São Bartolomeu	PT	74	11	=sao bartolomeu
+São Bartolomeu de Messines	PT	e8	21	=sao bartolomeu de messines
+São Benedito	BR	4y	29	=sao benedito
+São Benedito do Rio Preto	BR	44	25	=sao benedito do rio preto
+São Benedito do Sul	BR	52	23	=sao benedito do sul
+São Bentinho	BR	42	18	=sao bentinho
+São Bento	BR	44	29	=sao bento
+São Bento	BR	42	28	=sao bento
+São Bento Abade	BR	f	18	=sao bento abade
+São Bento do Norte	BR	5a	17	=sao bento do norte
+São Bento do Sapucaí	BR	u	23	=sao bento do sapucai
+São Bento do Sul	BR	2n	32	=sao bento do sul
+São Bento do Tocantins	BR	6y	20	=sao bento do tocantins
+São Bento do Trairi	BR	5a	17	=sao bento do trairi
+São Bento do Una	BR	52	30	=sao bento do una
+São Bernardino	BR	2n	16	=sao bernardino
+São Bernardo	BR	44	27	=sao bernardo
+São Bonifácio	BR	2n	16	=sao bonifacio
+São Borja	BR	18	32	=sao borja
+São Brás	BR	8l	20	=sao bras
+São Brás de Alportel	PT	e8	24	=sao bras de alportel
+São Brás do Suaçuí	BR	f	18	=sao bras do suacui
+São Braz do Piauí	BR	48	18	=sao braz do piaui
+São Caetano de Odivelas	BR	68	25	=sao caetano de odivelas
+São Caitano	BR	52	28	=sao caitano
+São Carlos	BR	2n	22	=sao carlos
+São Carlos do Ivaí	BR	1v	20	=sao carlos do ivai
+São Conrado	BR	7t	22	=sao conrado
+São Cristovão do Sul	BR	2n	20	=sao cristovao do sul
+São Desidério	BR	1o	28	=sao desiderio
+São Domingos	BR	b6	22	=sao domingos
+São Domingos	BR	3j	22	=sao domingos
+São Domingos	BR	2n	22	=sao domingos
+São Domingos do Norte	BR	au	21	=sao domingos
+São Domingos	BR	1o	21	=sao domingos
+São Domingos	GW	19v	20	=sao domingos
+São Domingos	CV	265	20	=sao domingos
+São Domingos	BR	42	16	=sao domingos
+São Domingos das Dores	BR	f	19	=sao domingos das dores
+São Domingos de Rana	PT	74	29	=sao domingos de rana
+São Domingos do Araguaia	BR	68	26	=sao domingos do araguaia
+São Domingos do Azeitão	BR	44	21	=sao domingos do azeitao
+São Domingos do Capim	BR	68	28	=sao domingos do capim
+São Domingos do Cariri	BR	42	16	=sao domingos do cariri
+São Domingos do Maranhão	BR	44	28	=sao domingos do maranhao
+São Domingos do Norte	BR	au	21	=sao domingos do norte
+São Domingos do Prata	BR	f	25	=sao domingos do prata
+São Domingos do Sul	BR	18	16	=sao domingos do sul
+São Filipe	CV	1km	26	=sao felipe
+São Felipe	BR	1o	25	=sao felipe
+São Felipe	BR	1o	22	=sao felipe
+São Felipe d'Oeste	BR	ex	19	=sao felipe doeste
+São Félix	BR	1o	22	=sao felix
+São Félix de Minas	BR	f	17	=sao felix
+São Félix da Marinha	PT	5y	23	=sao felix da marinha
+São Félix de Balsas	BR	44	18	=sao felix de balsas
+São Félix de Minas	BR	f	17	=sao felix de minas
+São Félix do Araguaia	BR	6l	24	=sao felix do araguaia
+São Félix do Coribe	BR	1o	24	=sao felix do coribe
+São Félix do Piauí	BR	48	16	=sao felix do piaui
+São Félix do Tocantins	BR	6y	14	=sao felix do tocantins
+São Fernando	BR	5a	17	=sao fernando
+São Fidélis	BR	7t	29	=sao fidelis
+São Filipe	CV	1km	26	=sao filipe
+São Francisco	BR	f	30	=sao francisco
+São Francisco	BR	b6	17	=sao francisco
+São Francisco	BR	42	16	=sao francisco
+São Francisco	BR	u	16	=sao francisco
+São Francisco	CV	1pt	12	=sao francisco
+São Francisco de Assis	BR	18	25	=sao francisco de assis
+São Francisco de Assis do Piauí	BR	48	19	=sao francisco de assis do piaui
+São Francisco de Goiás	BR	3j	20	=sao francisco de goias
+São Francisco de Itabapoana	BR	7t	29	=sao francisco de itabapoana
+São Francisco de Paula	BR	18	26	=sao francisco de paula
+São Francisco de Paula	BR	f	20	=sao francisco de paula
+São Francisco de Sales	BR	f	19	=sao francisco de sales
+São Francisco do Brejão	BR	44	22	=sao francisco do brejao
+São Francisco do Conde	BR	1o	28	=sao francisco do conde
+São Francisco do Glória	BR	f	18	=sao francisco do gloria
+São Francisco do Guaporé	BR	ex	24	=sao francisco do guapore
+São Francisco do Maranhão	BR	44	23	=sao francisco do maranhao
+São Francisco do Oeste	BR	5a	18	=sao francisco do oeste
+São Francisco do Pará	BR	68	24	=sao francisco do para
+São Francisco do Piauí	BR	48	19	=sao francisco do piaui
+São Francisco do Sul	BR	2n	30	=sao francisco do sul
+São Gabriel	BR	18	30	=sao gabriel
+São Gabriel da Cachoeira	BR	bc	30	=sao gabriel
+San Gabriel	US	6	29	=sao gabriel
+São Gabriel	BR	1o	25	=sao gabriel
+São Gabriel da Cachoeira	BR	bc	30	=sao gabriel da cachoeira
+São Gabriel da Palha	BR	au	28	=sao gabriel da palha
+São Gabriel do Oeste	BR	aw	27	=sao gabriel do oeste
+São Geraldo	BR	f	22	=sao geraldo
+São Geraldo da Piedade	BR	f	17	=sao geraldo da piedade
+São Geraldo do Araguaia	BR	68	26	=sao geraldo do araguaia
+São Geraldo do Baixio	BR	f	16	=sao geraldo do baixio
+São Gonçalo	PT	j9	19	=sao goncalo
+São Gonçalo do Abaeté	BR	f	21	=sao goncalo do abaete
+São Gonçalo do Amarante	BR	4y	30	=sao goncalo do amarante
+São Gonçalo do Gurguéia	BR	48	16	=sao goncalo do gurgueia
+São Gonçalo do Pará	BR	f	23	=sao goncalo do para
+São Gonçalo do Piauí	BR	48	19	=sao goncalo do piaui
+São Gonçalo do Rio Abaixo	BR	f	23	=sao goncalo do rio abaixo
+São Gonçalo do Rio Preto	BR	f	16	=sao goncalo do rio preto
+São Gonçalo do Sapucaí	BR	f	26	=sao goncalo do sapucai
+São Gonçalo dos Campos	BR	1o	29	=sao goncalo dos campos
+São Gotardo	BR	f	29	=sao gotardo
+São Jerônimo	BR	18	26	=sao jeronimo
+São Jerônimo da Serra	BR	1v	22	=sao jeronimo da serra
+São João	BR	52	26	=sao joao
+São João	BR	1v	22	=sao joao
+São João	PT	c9	20	=sao joao
+São João Batista	BR	2n	28	=sao joao batista
+São João Batista	BR	44	25	=sao joao batista
+São João Batista do Glória	BR	f	21	=sao joao batista do gloria
+São João da Baliza	BR	up	21	=sao joao da baliza
+São João da Barra	BR	7t	28	=sao joao da barra
+São João da Boa Vista	BR	u	33	=sao joao da boa vista
+São João da Fronteira	BR	48	19	=sao joao da fronteira
+São João da Lagoa	BR	f	19	=sao joao da lagoa
+São João da Madeira	PT	c9	26	=sao joao da madeira
+São João da Mata	BR	f	16	=sao joao da mata
+São João da Paraúna	BR	3j	14	=sao joao da parauna
+São João da Pesqueira	PT	m3	22	=sao joao da pesqueira
+São João da Ponta	BR	68	18	=sao joao da ponta
+São João da Ponte	BR	f	26	=sao joao da ponte
+São João da Serra	BR	48	20	=sao joao da serra
+São João da Talha	PT	74	25	=sao joao da talha
+São João da Urtiga	BR	18	18	=sao joao da urtiga
+São João da Varjota	BR	48	18	=sao joao da varjota
+São João d'Aliança	BR	3j	24	=sao joao dalianca
+São João das Duas Pontes	BR	u	16	=sao joao das duas pontes
+São João das Lampas	PT	74	22	=sao joao das lampas
+São João de Areias	PT	m3	14	=sao joao de areias
+São João de Iracema	BR	u	14	=sao joao de iracema
+São João de Pirabas	BR	68	26	=sao joao de pirabas
+São João de Ver	PT	c9	22	=sao joao de ver
+São João del Rei	BR	f	33	=sao joao del rei
+São João do Araguaia	BR	68	24	=sao joao do araguaia
+São João do Arraial	BR	48	21	=sao joao do arraial
+São João do Caiuá	BR	1v	19	=sao joao do caiua
+São João do Cariri	BR	42	18	=sao joao do cariri
+São João do Carú	BR	44	23	=sao joao do caru
+São João do Itaperiú	BR	2n	18	=sao joao do itaperiu
+São João do Ivaí	BR	1v	22	=sao joao do ivai
+São João do Jaguaribe	BR	4y	19	=sao joao do jaguaribe
+São João do Manhuaçu	BR	f	23	=sao joao do manhuacu
+São João do Manteninha	BR	f	19	=sao joao do manteninha
+São João do Oeste	BR	2n	20	=sao joao do oeste
+São João do Oriente	BR	f	20	=sao joao do oriente
+São João do Pacuí	BR	f	18	=sao joao do pacui
+São João do Paraíso	BR	f	26	=sao joao do paraiso
+São João do Paraíso	BR	44	22	=sao joao do paraiso
+São João do Pau d'Alho	BR	u	15	=sao joao do pau dalho
+São João do Piauí	BR	48	26	=sao joao do piaui
+São João do Polêsine	BR	18	16	=sao joao do polesine
+São João do Rio do Peixe	BR	42	25	=sao joao do rio do peixe
+São João do Sabugi	BR	5a	20	=sao joao do sabugi
+São João do Soter	BR	44	25	=sao joao do soter
+São João do Sul	BR	2n	21	=sao joao do sul
+São João do Tigre	BR	42	18	=sao joao do tigre
+São João do Triunfo	BR	1v	24	=sao joao do triunfo
+São João dos Inhamuns	BR	4y	27	=sao joao dos inhamuns
+São João dos Montes	PT	74	18	=sao joao dos montes
+São João dos Patos	BR	44	27	=sao joao dos patos
+São João Evangelista	BR	f	24	=sao joao evangelista
+São João Nepomuceno	BR	f	26	=sao joao nepomuceno
+São Joaquim	BR	2n	27	=sao joaquim
+São Joaquim da Barra	BR	u	30	=sao joaquim da barra
+São Joaquim de Bicas	BR	f	28	=sao joaquim de bicas
+São Joaquim do Monte	BR	52	25	=sao joaquim do monte
+São Jorge	BR	18	16	=sao jorge
+São Jorge	PT	j9	13	=sao jorge
+São Jorge do Ivaí	BR	1v	19	=sao jorge do ivai
+São Jorge do Patrocínio	BR	1v	20	=sao jorge do patrocinio
+São Jorge d'Oeste	BR	1v	22	=sao jorge doeste
+Saint Joseph	DM	25p	19	=sao jose
+São José da Barra	BR	f	21	=sao jose da barra
+São José da Bela Vista	BR	u	21	=sao jose da bela vista
+São José da Boa Vista	BR	1v	20	=sao jose da boa vista
+São José da Coroa Grande	BR	52	25	=sao jose da coroa grande
+São José da Lagoa Tapada	BR	42	20	=sao jose da lagoa tapada
+São José da Laje	BR	8l	26	=sao jose da laje
+São José da Lapa	BR	f	27	=sao jose da lapa
+São José da Safira	BR	f	17	=sao jose da safira
+São José da Tapera	BR	8l	27	=sao jose da tapera
+São José da Varginha	BR	f	18	=sao jose da varginha
+São José da Vitória	BR	1o	19	=sao jose da vitoria
+Coxe	AO	lr	19	=sao jose das matas
+São José das Missões	BR	18	15	=sao jose das missoes
+São José das Palmeiras	BR	1v	18	=sao jose das palmeiras
+São José de Areal	IN	ar	22	=sao jose de areal
+São José de Caiana	BR	42	19	=sao jose de caiana
+São José de Espinharas	BR	42	18	=sao jose de espinharas
+São José de Mipibu	BR	5a	29	=sao jose de mipibu
+São José de Piranhas	BR	42	25	=sao jose de piranhas
+São José de Princesa	BR	42	17	=sao jose de princesa
+São José de Ubá	BR	7t	21	=sao jose de uba
+São José do Alegre	BR	f	18	=sao jose do alegre
+São José do Barreiro	BR	u	17	=sao jose do barreiro
+São José do Belmonte	BR	52	28	=sao jose do belmonte
+São José do Bonfim	BR	42	17	=sao jose do bonfim
+São José do Brejo do Cruz	BR	42	14	=sao jose do brejo do cruz
+São José do Calçado	BR	au	22	=sao jose do calcado
+São José do Campestre	BR	5a	23	=sao jose do campestre
+São José do Cedro	BR	2n	24	=sao jose do cedro
+São José do Cerrito	BR	2n	21	=sao jose do cerrito
+São José do Divino	BR	f	17	=sao jose do divino
+São José do Egito	BR	52	27	=sao jose do egito
+São José do Goiabal	BR	f	19	=sao jose do goiabal
+São José do Herval	BR	18	14	=sao jose do herval
+São José do Hortêncio	BR	18	18	=sao jose do hortencio
+São José do Inhacorá	BR	18	15	=sao jose do inhacora
+São José do Jacuípe	BR	1o	22	=sao jose do jacuipe
+São José do Jacuri	BR	f	20	=sao jose do jacuri
+São José do Mantimento	BR	f	16	=sao jose do mantimento
+São José do Norte	BR	18	27	=sao jose do norte
+São José do Ouro	BR	18	20	=sao jose do ouro
+São José do Peixe	BR	48	17	=sao jose do peixe
+São José do Piauí	BR	48	20	=sao jose do piaui
+São José do Povo	BR	6l	16	=sao jose do povo
+São José do Rio Claro	BR	6l	24	=sao jose do rio claro
+São José do Rio Pardo	BR	u	30	=sao jose do rio pardo
+São José do Vale do Rio Preto	BR	7t	26	=sao jose do rio preto
+São José do Sabugi	BR	42	18	=sao jose do sabugi
+São José do Seridó	BR	5a	18	=sao jose do serido
+São José do Sul	BR	18	15	=sao jose do sul
+São José do Vale do Rio Preto	BR	7t	26	=sao jose do vale do rio preto
+São José do Xingu	BR	6l	20	=sao jose do xingu
+São José dos Ausentes	BR	18	18	=sao jose dos ausentes
+São José dos Basílios	BR	44	20	=sao jose dos basilios
+São José dos Cordeiros	BR	42	17	=sao jose dos cordeiros
+São José dos Quatro Marcos	BR	6l	25	=sao jose dos quatro marcos
+São José dos Ramos	BR	42	19	=sao jose dos ramos
+São Julião	BR	48	20	=sao juliao
+São Julião do Tojal	PT	74	17	=sao juliao do tojal
+São Lázaro	CN	4i	28	=sao lazaro
+São Lourenço	CN	4i	30	=sao lourenco
+São Lourenço	BR	f	29	=sao lourenco
+São Lourenço da Serra	BR	u	24	=sao lourenco da serra
+São Lourenço do Oeste	BR	2n	26	=sao lourenco do oeste
+São Lourenço do Piauí	BR	48	18	=sao lourenco do piaui
+São Lourenço do Sul	BR	18	29	=sao lourenco do sul
+São Ludgero	BR	2n	23	=sao ludgero
+São Luis	PT	ms	11	=sao luis
+São Luís de Montes Belos	BR	3j	28	=sao luis de montes belos
+São Luís do Curu	BR	4y	23	=sao luis do curu
+São Luís do Paraitinga	BR	u	22	=sao luis do paraitinga
+São Luís do Quitunde	BR	8l	28	=sao luis do quitunde
+São Luís Gonzaga do Maranhão	BR	44	25	=sao luis gonzaga do maranhao
+São Luiz	BR	up	21	=sao luiz
+São Luiz	BR	up	21	=sao luiz do anaua
+São Luiz do Norte	BR	3j	19	=sao luiz do norte
+Balsa Nova	BR	1v	23	=sao luiz do puruna balsa nova
+São Luiz Gonzaga	BR	18	28	=sao luiz gonzaga
+São Mamede	BR	42	21	=sao mamede
+São Mamede de Infesta	PT	5y	27	=sao mamede de infesta
+São Manoel do Paraná	BR	1v	15	=sao manoel
+São Manoel do Paraná	BR	1v	15	=sao manoel do parana
+São Manuel	BR	u	28	=sao manuel
+São Marcos	BR	18	26	=sao marcos
+São Marcos da Serra	PT	e8	12	=sao marcos da serra
+São Martinho	PT	j9	27	=sao martinho
+São Martinho	BR	18	19	=sao martinho
+São Martinho	BR	2n	17	=sao martinho
+São Martinho do Porto	PT	eh	16	=sao martinho
+São Martinho da Serra	BR	18	16	=sao martinho da serra
+São Martinho do Bispo	PT	ho	24	=sao martinho do bispo
+São Martinho do Porto	PT	eh	16	=sao martinho do porto
+São Martinho Pequeno	CV	1pt	15	=sao martinho pequeno
+São Mateus	PT	f5	17	=sao mateus
+São Mateus do Maranhão	BR	44	28	=sao mateus do maranhao
+São Mateus do Sul	BR	1v	29	=sao mateus do sul
+São Miguel	BR	5a	26	=sao miguel
+São Miguel	BR	5a	23	=sao miguel
+São Miguel Arcanjo	BR	u	28	=sao miguel arcanjo
+São Miguel da Baixa Grande	BR	48	15	=sao miguel da baixa grande
+São Miguel da Boa Vista	BR	2n	14	=sao miguel da boa vista
+São Miguel das Matas	BR	1o	23	=sao miguel das matas
+São Miguel das Missões	BR	18	20	=sao miguel das missoes
+São Miguel de Rio Torto	PT	fu	19	=sao miguel de rio torto
+São Miguel de Taipu	BR	42	20	=sao miguel de taipu
+São Miguel do Aleixo	BR	b6	17	=sao miguel do aleixo
+São Miguel do Anta	BR	f	20	=sao miguel do anta
+São Miguel do Araguaia	BR	3j	26	=sao miguel do araguaia
+São Miguel do Couto	PT	5y	19	=sao miguel do couto
+São Miguel do Fidalgo	BR	48	16	=sao miguel do fidalgo
+São Miguel do Gostoso	BR	5a	22	=sao miguel do gostoso
+São Miguel do Guamá	BR	68	31	=sao miguel do guama
+São Miguel do Guaporé	BR	ex	26	=sao miguel do guapore
+São Miguel do Iguaçu	BR	1v	27	=sao miguel do iguacu
+São Miguel do Tapuio	BR	48	25	=sao miguel do tapuio
+São Miguel do Tocantins	BR	6y	23	=sao miguel do tocantins
+São Miguel d'Oeste	BR	2n	29	=sao miguel doeste
+São Miguel dos Campos	BR	8l	31	=sao miguel dos campos
+São Miguel dos Milagres	BR	8l	21	=sao miguel dos milagres
+São Nicolau	BR	18	19	=sao nicolau
+São Patrício	BR	3j	15	=sao patricio
+São Paulo	CV	1fy	17	=sao paulo
+São Paulo das Missões	BR	18	19	=sao paulo das missoes
+São Paulo de Frades	PT	ho	25	=sao paulo de frades
+São Paulo de Olivença	BR	bc	29	=sao paulo de olivenca
+São Paulo do Potengi	BR	5a	24	=sao paulo do potengi
+São Pedro	BR	u	28	=sao pedro
+São Pedro	BR	7t	25	=sao pedro
+São Pedro	BR	5a	19	=sao pedro
+São Pedro	CV	1qc	11	=sao pedro
+Afurada de Baixo	PT	5y	28	=sao pedro da afurada
+São Pedro da Água Branca	BR	44	24	=sao pedro da agua branca
+São Pedro da Cadeira	PT	74	18	=sao pedro da cadeira
+São Pedro da Cipa	BR	6l	18	=sao pedro da cipa
+São Pedro da Cova	PT	5y	25	=sao pedro da cova
+São Pedro da Serra	BR	18	17	=sao pedro da serra
+São Pedro da União	BR	f	19	=sao pedro da uniao
+São Pedro das Missões	BR	18	14	=sao pedro das missoes
+São Pedro de Alcântara	BR	2n	19	=sao pedro de alcantara
+São Pedro de Alva	PT	ho	14	=sao pedro de alva
+São Pedro do Butiá	BR	18	16	=sao pedro do butia
+São Pedro do Iguaçu	BR	1v	19	=sao pedro do iguacu
+São Pedro do Ivaí	BR	1v	21	=sao pedro do ivai
+São Pedro do Paraná	BR	1v	16	=sao pedro do parana
+São Pedro do Piauí	BR	48	24	=sao pedro do piaui
+São Pedro do Suaçuí	BR	f	19	=sao pedro do suacui
+São Pedro do Sul	BR	18	24	=sao pedro do sul
+São Pedro do Sul	PT	m3	20	=sao pedro do sul
+São Pedro do Turvo	BR	u	20	=sao pedro do turvo
+São Pedro dos Crentes	BR	44	19	=sao pedro dos crentes
+São Pedro dos Ferros	BR	f	20	=sao pedro dos ferros
+San Rafael	US	6	31	=sao rafael
+São Rafael	BR	5a	21	=sao rafael
+São Raimundo das Mangabeiras	BR	44	25	=sao raimundo das mangabeiras
+São Raimundo do Doca Bezerra	BR	44	19	=sao raimundo do doca bezerra
+São Raimundo Nonato	BR	48	28	=sao raimundo nonato
+São Roberto	BR	44	18	=sao roberto
+São Romão	BR	f	22	=sao romao
+São Romão	PT	12b	20	=sao romao
+São Roque	BR	u	33	=sao roque
+São Roque	PT	j9	22	=sao roque
+São Roque	PT	c9	19	=sao roque
+São Roque	PT	f5	19	=sao roque
+São Roque de Minas	BR	f	20	=sao roque de minas
+São Roque do Pico	PT	f5	17	=sao roque do pico
+São Salvador do Tocantins	BR	6y	15	=sao salvador do tocantins
+São Sebastião	BR	kz	33	=sao sebastiao
+São Sebastião	BR	u	33	=sao sebastiao
+São Sebastião	BR	8l	28	=sao sebastiao
+São Sebastião	PT	f5	15	=sao sebastiao
+São Sebastião da Amoreira	BR	1v	21	=sao sebastiao da amoreira
+São Sebastião da Bela Vista	BR	f	20	=sao sebastiao da bela vista
+São Sebastião da Boa Vista	BR	68	27	=sao sebastiao da boa vista
+São Sebastião da Grama	BR	u	22	=sao sebastiao da grama
+São Sebastião de Lagoa de Roça	BR	42	22	=sao sebastiao de lagoa de roca
+São Sebastião do Alto	BR	7t	21	=sao sebastiao do alto
+São Sebastião do Caí	BR	18	26	=sao sebastiao do cai
+São Sebastião do Maranhão	BR	f	22	=sao sebastiao do maranhao
+São Sebastião do Oeste	BR	f	21	=sao sebastiao do oeste
+São Sebastião do Paraíso	BR	f	31	=sao sebastiao do paraiso
+São Sebastião do Passé	BR	1o	29	=sao sebastiao do passe
+São Sebastião do Rio Preto	BR	f	12	=sao sebastiao do rio preto
+São Sebastião do Rio Verde	BR	f	15	=sao sebastiao do rio verde
+São Sebastião do Tocantins	BR	6y	18	=sao sebastiao do tocantins
+São Sebastião do Uatumã	BR	bc	23	=sao sebastiao do uatuma
+São Sebastião do Umbuzeiro	BR	42	17	=sao sebastiao do umbuzeiro
+São Sepé	BR	18	25	=sao sepe
+São Simão	BR	3j	26	=sao simao
+São Simão	BR	u	23	=sao simao
+São Teotónio	PT	ms	19	=sao teotonio
+São Thomé das Letras	BR	f	20	=sao thome das letras
+São Tiago	BR	f	23	=sao tiago
+São Tiago de Custoias	PT	5y	25	=sao tiago de custoias
+São Tomás de Aquino	BR	f	20	=sao tomas de aquino
+São Tomé	BR	5a	22	=sao tome
+São Tomé	BR	1v	19	=sao tome
+São Valentim	BR	18	17	=sao valentim
+São Valentim do Sul	BR	18	15	=sao valentim do sul
+São Valério do Sul	BR	18	15	=sao valerio do sul
+São Vendelino	BR	18	15	=sao vendelino
+San Vicente	SV	1wn	33	=sao vicente
+São Vicente	BR	5a	20	=sao vicente
+São Vicente	PT	j9	20	=sao vicente
+São Vicente	PT	f5	15	=sao vicente
+São Vicente de Minas	BR	f	20	=sao vicente de minas
+São Vicente do Paul	PT	fu	16	=sao vicente do paul
+São Vicente do Seridó	BR	42	22	=sao vicente do serido
+São Vicente do Sul	BR	18	21	=sao vicente do sul
+São Vicente Ferrer	BR	44	26	=sao vicente ferrer
+São Vicente Férrer	BR	52	24	=sao vicente ferrer
+Savona	IT	77	32	=saona
+Saonara	IT	o	14	
+Saône	FR	1j	16	=saone
+Saoner	IN	w	28	
+Saonré	BF	ig	29	=saonre
+Sāori	IN	w	21	=saori
+Saoula	DZ	ry	24	
+Saoundi	CI	2x	14	
+Sap	IN	w	16	
+Sáp	HU	g2	11	=sap
+Sapa	PH	5f	16	
+Sapad	PH	3v	18	
+Sapadun	PH	5f	18	
+Sapanca	TR	w4	27	
+Sapang	PH	1n	23	
+Sapang Buho	PH	1n	17	
+Sapang Dalaga	PH	3u	16	
+Săpânţa	RO	8i	17	=sapanta
+Sapareva Banya	BG	1at	18	
+Saparmurat Turkmenbashy	TM	109	20	
+Sapatgrām	IN	3x	23	=sapatgram
+Sapcote	GB	0	15	
+Sapé	BR	42	30	=sape
+Sape	ID	ux	19	
+Sapeaçu	BR	1o	25	=sapeacu
+Saperna Slobidka	UA	152	25	
+Sapernoye	RU	7o	17	
+Sapërnyy	RU	ld	13	=sapernyy
+Sápes	GR	c4	18	=sapes
+Sapezal	BR	6l	27	
+Saph	CI	33	22	
+Sāphāisri	BD	eu	17	=saphaisri
+Saphan Sung	TH	ct	33	
+Şaphane	TR	ud	20	=saphane
+Sapia	CI	3c	15	
+Sapia	CI	1u	13	
+Sapian	PH	1h	19	
+Sapioris	MX	73	14	
+Sapiranga	BR	18	32	
+Sapli	CI	3c	21	
+Săpoca	RO	78	17	=sapoca
+Sapol	PH	1n	16	
+Saponara	IT	1r	13	
+Saponara Marittima	IT	1r	13	
+Sapopema	BR	1v	20	
+Saposoa	PE	pc	24	
+Sapotra	IN	2m	20	
+Sapouy	BF	v7	28	
+Sapozhok	RU	gj	18	
+Sappada	IT	53	12	
+Sappemeer	NL	cr	21	
+Sappington	US	27	21	
+Sapri	IT	17	20	
+Sapu Padidu	PH	3v	22	
+Sapucaí	PY	10w	15	=sapucai
+Sapucaí-Mirim	BR	f	20	=sapucai mirim
+Sapucaia	BR	7t	25	
+Sapucaia	BR	68	19	
+Sapulpa	US	3k	26	
+Sapulu	WS		12	
+Săpunari	RO	aq	11	=sapunari
+Saputara	IN	21	16	
+Sapuyes	CO	cv	17	
+Sāq	IR	7k	19	=saq
+Saquarema	BR	7t	33	
+Saquena	PE	vr	18	
+Saquisilí	EC	1i1	17	=saquisili
+Saq’ulia	GE	s9	14	=saqulia
+Sāqultah	EG	zh	28	=saqultah
+Sār	BH	15m	20	=sar
+Sar Āsīab-e Shesh	IR	cs	14	=sar asiab e shesh
+Sar Bu Taung	MM	38	23	
+Sar Chāh	IR	at	13	=sar chah
+Sar Chāhān-e Janūbī	IR	am	15	=sar chahan e janubi
+Sar Gol	IR	6s	13	
+Sar Ḩowẕak	IR	7k	13	=sar howzak
+Sar Hpyu Su	MM	38	18	
+Sar Kahūrān	IR	bu	13	=sar kahuran
+Sar Korreh	IR	bj	14	
+Sar Mashhad	IR	5l	16	
+Sar Ta Lin	MM	38	18	
+Sar Taing Hmut	MM	38	12	
+Sara	PH	1h	18	
+Sare	FR	a	15	=sara
+Sara Kunda	GM	uk	12	
+Sarāb	IR	5c	30	=sarab
+Sarāb	IR	mb	13	=sarab
+Sarāb Bāgh	IR	mb	16	=sarab bagh
+Sarāb-e Dūreh	IR	nz	15	=sarab e dureh
+Sarāb Ḩammām	IR	nz	18	=sarab hammam
+Sarabash	UA	4q	11	=sarabasch
+Sarabash	UA	4q	11	
+Sarabetsu	JP	59	17	
+Sarabia	MX	19	19	
+Paso Real de Sarabia	MX	11	11	=sarabia
+Sarābleh	IR	mb	24	=sarableh
+Saracalarçiftliği	TR	kv	12	=saracalarciftligi
+Saracena	IT	2k	17	
+Sarachy	BY	9x	12	
+Sara'eyn	IR	5c	19	=saraeyn
+Sarafand	LB	193	22	
+Sarafinești	RO	7l	13	=sarafinesti
+Sarafovo	BG	ob	17	
+Sarafovo	BG	ob	17	=sarafowo
+Sāragaon	IN	4s	20	=saragaon
+Sarāhan	IN	bw	13	=sarahan
+Sarahart	AM	h1	13	
+Sarahs	TM	f4	27	
+Sarāi Ākil	IN	13	25	=sarai akil
+Sarai Alamgir	PK	z	32	
+Sarai Ekdil	IN	13	22	
+Sarai Khas	IN	z	20	
+Sarāi Mīr	IN	13	25	=sarai mir
+Sarai Naurang	PK	cc	25	
+Sarai Sidhu	PK	z	24	
+Saraikela	IN	3r	24	
+Saraipali	IN	4s	25	
+Saraiu	RO	a1	14	
+Saraiya	IN	3a	21	
+Sarājīq	IQ	17b	22	=sarajiq
+Sarazhinka	UA	2p	12	=sarajynka
+Sarakagui	CI	33	23	
+Sarakakro	CI	2x	12	
+Sarakhs	IR	7k	30	
+Saraktash	RU	f2	25	
+Sarala	CI	2x	12	
+Saraland	US	2r	24	
+Saralanj	AM	hu	12	
+Sāram	IN	3r	24	=saram
+Saramej	AM	h1	11	
+Saran	KZ	jk	29	
+Saran	FR	1d	24	
+Sarana	RU	6h	16	
+Saranac	US	1k	12	
+Saranac Lake	US	c	19	
+Saranap	US	6	19	
+Sáránd	HU	g2	15	=sarand
+Sarandara	CI	2c	14	
+Sarandí	AR	58	31	=sarandi
+Sarandi	BR	18	26	
+Sarandí del Yi	UY	19z	20	=sarandi del yi
+Sarandí Grande	UY	k	20	=sarandi grande
+Zaranj	AF	1fc	34	=sarandsch
+Saranga	IN	41	20	
+Sarangani	PH	4p	21	
+Sārangarh	IN	4s	24	=sarangarh
+Sarangpore	IN	21	24	
+Sārangpur	IN	1b	28	=sarangpur
+Sarankhola	BD	fr	28	
+Saranpaul’	RU	fg	16	=saranpaul
+Sarantáporo	GR	ah	14	=sarantaporo
+Sarany	RU	a3	12	
+Sarapāka	IN	57	26	=sarapaka
+Sarapul	RU	ke	33	=sarapoel
+Sarapul	RU	ke	33	=sarapoul
+Sarapuí	BR	u	22	=sarapui
+Sarapul	RU	ke	33	
+Saraqib	SY	yr	28	
+Sarasău	RO	8i	16	=sarasau
+Sarasota	US	k	31	
+Sarasota Springs	US	k	24	
+Sarāt ‘Abīdah	SA	11g	25	=sarat abidah
+Sarata	UA	2p	18	
+Sărata	RO	6x	15	=sarata
+Sărata	RO	65	15	=sarata
+Saratak	AM	hu	12	
+Sărățeni	RO	7q	14	=sarateni
+Sărățeni	RO	b4	14	=sarateni
+Saratoga	US	6	27	
+Saratoga	US	e5	13	
+Saratoga Springs	US	c	27	
+Saratoga Springs	US	5i	26	
+Saratok	MY	cj	25	
+Saratovskaya	RU	3q	20	=saratovskaia
+Saratovskaya	RU	3q	20	
+Sărăuad	RO	9t	11	=sarauad
+Sarauli	IN	13	26	
+Sarauni	IN	3r	19	
+Saraura Kalān	IN	13	19	=saraura kalan
+Saravale	RO	7w	16	
+Saraváli	GR	9f	18	=saravali
+Sarāvān	IR	bu	31	=saravan
+Sarāvān	IR	8n	19	=saravan
+Saravli	IN	w	22	
+Saray	AZ	wh	28	
+Sarāy	IR	5c	13	=saray
+Saraya	SN	1tr	16	
+Sarāyān	IR	rr	25	=sarayan
+Sarayi	RU	gj	20	
+Saraykent	TR	zp	24	
+Sarayköy	TR	hp	26	=saraykoy
+Sarayönü	TR	l5	23	=sarayonu
+Saraza	PH	3z	15	
+Sarazhinka	UA	2p	12	
+Sarbandān	IR	6s	17	=sarbandan
+Sarbāz	IR	bu	14	=sarbaz
+Sarbazan	FR	a	11	
+Sârbeni	RO	6o	15	=sarbeni
+Sarbhog	IN	3x	21	
+Sârbi	RO	6q	13	=sarbi
+Sârbi	RO	7l	12	=sarbi
+Sârbi	RO	8i	11	=sarbi
+Sarbīsheh	IR	rr	22	=sarbisheh
+Sárbogárd	HU	ds	23	=sarbogard
+Sarcedo	IT	o	17	
+Sarcelles	FR	p	30	
+Sarchapet	AM	h1	12	
+Sarconi	IT	8u	11	
+Sarcoxie	US	27	12	
+Șard	RO	90	14	=sard
+Sardang-e Komīz	IR	am	13	=sardang e komiz
+Sardão	PT	5y	22	=sardao
+Sardara	IT	37	18	
+Sardārān	IR	9d	19	=sardaran
+Sardarapat	AM	9y	20	
+Sardārpur	IN	1b	20	=sardarpur
+Sardārshahr	IN	2m	33	=sardarshahr
+Sardasht	IR	ae	30	
+Sardasht	IR	9d	20	
+Sardasht	IR	am	15	
+Sartmahmut	TR	lw	18	=sardes
+Sardhana	IN	13	30	
+Sartmahmut	TR	lw	18	=sardi
+Šardice	CZ	46	15	=sardice
+Sardinal	CR	u6	17	
+Sardinata	CO	jv	22	
+Sardínia	GR	9f	11	=sardinia
+Sardis	US	4k	13	
+Sardis	US	25	12	
+Sardis City	US	2r	14	
+Sardoá	BR	f	19	=sardoa
+Sardoal	PT	fu	18	
+Sardrūd	IR	5c	27	=sardrud
+Sardulgarh	IN	z	25	
+Sare	FR	a	15	
+Saré Yoba Diéga	SN	10o	17	=sare yoba diega
+Sarego	IT	o	13	
+s'Arenal	ES	af	22	=sarenal
+Sarentino	IT	4v	15	
+Särevere	EE	1iu	11	=sarevere
+Sarezzo	IT	2	23	
+Şarfā	JO	10l	19	=sarfa
+Sargans	CH	br	21	
+Sargaon	IN	4s	21	
+Sargatskoye	RU	hr	21	=sargatskoe
+Sargatskoye	RU	hr	21	=sargatskoje
+Sargatskoye	RU	hr	21	
+Sargazy	RU	ag	14	
+Sargé-lès-le-Mans	FR	t	17	=sarge les le mans
+Sargé-sur-Braye	FR	1d	11	=sarge sur braye
+Sargento López 2da. Sección (El Chuzo)	MX	3w	11	=sargento lopez 2da seccion el chuzo
+Sargezeh	IR	5c	12	
+Sargūr	IN	26	23	=sargur
+Sarhala	CI	3b	19	
+Sari-Solenzara	FR	f7	12	=sari solenzara
+Saria	IN	4s	20	
+Sarıabalı	TR	7h	11	=sariabali
+Sariaya	PH	1w	29	
+Sarıbelen	TR	7h	11	=saribelen
+Sarıca	TR	ca	14	=sarica
+Sarıçam	TR	c8	22	=saricam
+Sarichioi	RO	d5	22	
+Sarıçubuk	TR	wv	12	=saricubuk
+Sarıdibek	TR	jx	15	=saridibek
+Sariego	ES	d7	12	
+Sariegos	ES	3e	17	
+Sarigam INA	IN	21	25	
+Sarigerme	TR	jm	24	
+Sarıgöl	TR	lw	24	=sarigol
+Sarigyugh	AM	kd	12	
+Sarih	IN	z	17	
+Sarıhamzalı	TR	c8	23	=sarihamzali
+Sarıkamış	TR	qc	25	=sarikamis
+Sarıkaraman	TR	st	11	=sarikaraman
+Sarikei	MY	cj	29	
+Sarıkemer	TR	a9	16	=sarikemer
+Sarikhosor	TJ	ko	19	
+Sarıköy	TR	bq	11	=sarikoy
+Sarīla	IN	13	21	=sarila
+Sarilhos Pequenos	PT	gk	14	
+Sarimpur	IN	3a	21	
+Sarina	AU	4c	19	
+Sariñena	ES	82	18	=sarinena
+Zarinsk	RU	7g	30	=sarinsk
+Sarıoğlan	TR	vk	20	=sarioglan
+Sárisáp	HU	h0	16	=sarisap
+Sarıseki	TR	ez	17	=sariseki
+Sarishābāri	BD	tb	32	=sarishabari
+Zarichne	UA	7z	20	=saritschne
+Zarichne	UA	4q	16	=saritschne
+Zarichchia	UA	9o	17	=saritschtschja
+Sarıveliler	TR	1ak	22	=sariveliler
+Sarıyahşi	TR	st	22	=sariyahsi
+Sarız	TR	vk	19	=sariz
+Sarjamda	IN	3r	26	
+Sarjāpur	IN	26	23	=sarjapur
+Sarjū’īyeh	IR	am	18	=sarjuiyeh
+Sarka Ghāt	IN	bw	18	=sarka ghat
+Sarkad	HU	h9	23	
+Sarkār Periyapālaiyam	IN	4	20	=sarkar periyapalaiyam
+Sárkeresztúr	HU	ds	15	=sarkeresztur
+Sarkhej	IN	21	27	
+Sarkhonkalāteh	IR	cq	21	=sarkhonkalateh
+Şarkîkaraağaç	TR	vf	29	=sarkikaraagac
+Şarkışla	TR	rp	27	=sarkisla
+Sarlat-la-Canéda	FR	a	23	=sarlat e la canedat
+Sarlat-la-Canéda	FR	a	23	=sarlat la caneda
+Sarleinsbach	AT	4l	12	
+Sārlī Makhtūm	IR	cq	14	=sarli makhtum
+Sarmakovo	RU	ea	22	
+Sarmanovo	RU	dm	20	
+Sărmaş	RO	al	19	=sarmas
+Şărmăşag	RO	bl	21	=sarmasag
+Sarmast	IR	am	13	
+Sărmaşu	RO	7q	22	=sarmasu
+Sarmato	IT	1e	16	
+Sarmede	IT	o	11	
+Sármellék	HU	pi	14	=sarmellek
+Sarmenstorf	CH	89	15	
+Sarmeola	IT	o	21	
+Sarmi	ID	18r	24	
+Sarmiento	AR	pn	22	
+Sarmizegetusa	RO	bx	14	
+Sarna	IN	z	19	
+Sarnaghbyur	AM	hu	17	
+Sarnaki	PL	3t	12	
+Sarnano	IT	4r	14	
+Sarnen	CH	1bi	26	
+Sārni	IN	1b	32	=sarni
+Sarni	PK	cc	13	
+Sarnia	CA	2g	31	
+Sarnico	IT	2	20	
+Sarnitsa	BG	z5	18	
+Sarno	IT	17	27	
+Sarnów	PL	2w	14	=sarnow
+Sarentino	IT	4v	15	=sarntal
+Sarentino	IT	4v	15	=sarnthein
+Sarny	UA	e3	28	
+Särö	SE	j7	16	=saro
+Saroleh	IR	9d	11	
+Saron	ZA	6e	22	
+Saronída	GR	6j	17	=saronida
+Saronno	IT	2	28	
+Șaroș pe Târnave	RO	bt	13	=saros pe tarnave
+Sárosd	HU	ds	17	=sarosd
+Sárospatak	HU	9c	24	=sarospatak
+Sarov	RU	84	32	
+Sarov	RU	84	32	=sarow
+Sarpang	BT	266	26	
+Sarpara	IN	3x	20	
+Sarpol-e Z̄ahāb	IR	qf	30	=sarpol e zahab
+Sarqant	KZ	zr	32	
+Şarrah	PS	2d	16	=sarrah
+Sarralbe	FR	e	18	
+Sarrās	IR	cs	15	=sarras
+Sarras	FR	3	14	
+Sarrat	PH	2y	19	
+Sarratt	GB	0	14	
+Sarre-Union	FR	e	17	=sarre union
+Sarreaus	ES	4b	14	
+Sarrebourg	FR	e	24	
+Saarburg	DE	q	20	=sarrebourg
+Sarreguemines	FR	e	26	
+Sarreinsming	FR	e	12	
+Saarlouis	DE	dj	28	=sarrelouis
+Sárrétudvari	HU	g2	16	=sarretudvari
+Saarwellingen	DE	dj	23	=sarrevailingue
+Sarrewerden	FR	e	11	
+Sarria	ES	4b	23	
+Sarrià de Ter	ES	2q	18	=sarria de ter
+Sarrians	FR	1m	19	=sarrian
+Sarrians	FR	1m	19	
+Sarriguren	ES	c0	24	
+Sarrión	ES	82	11	=sarrion
+Sarroch	IT	37	18	
+Sarrola	FR	f7	14	
+Sarry	FR	e	15	
+Sars	RU	a3	19	
+Sars-Poteries	FR	b	13	=sars poteries
+Sarsina	IT	1e	14	
+Saršoni	HR	g4	13	=sarsoni
+Sarstedt	DE	j	25	
+Sárszentmihály	HU	ds	16	=sarszentmihaly
+Sart-Bernard	BE	g	12	=sart bernard
+Sart-Dames-Avelines	BE	g	16	=sart dames avelines
+Sart-Saint-Laurent	BE	g	11	=sart saint laurent
+Sart-Saint-Laurent	BE	g	11	=sart st laurent
+Sarţāf	IR	mb	13	=sartaf
+Sartaguda	ES	c0	12	
+Şarţah	PS	2d	15	=sartah
+Sartana	UA	4q	22	
+Sartano	IT	2k	13	
+Sarteano	IT	29	18	
+Sartell	US	2a	24	
+Sartène	FR	f7	17	=sartena
+Sartène	FR	f7	17	=sartene
+Sarteneja	BZ	s5	17	
+Sarteshnīz	IR	at	16	=sarteshniz
+Sarthebari	IN	3x	20	
+Sárti	GR	3o	11	=sarti
+Sartich’ala	GE	sf	20	=sartichala
+Sartilly	FR	12	12	
+Sartirana Lomellina	IT	2	13	
+Sartmahmut	TR	lw	18	
+Sartrouville	FR	p	30	
+Şaru Dornei	RO	5o	19	=saru dornei
+Sārū Kolā	IR	64	15	=saru kola
+Sāruberā	IN	3r	17	=sarubera
+Sarubetsu	JP	59	27	
+Sarugamori	JP	gq	20	
+Saruhanlı	TR	lw	24	=saruhanli
+Saruhashi	JP	ku	20	
+Saruja	GM	pm	14	
+Sarukhan	AM	fv	21	
+Sarule	IT	37	14	
+Săruleşti	RO	aq	17	=sarulesti
+Săruleşti	RO	78	14	=sarulesti
+Sărulești-Gară	RO	aq	14	=sarulesti gara
+Sarupathar	IN	3x	22	
+Sarupathar	IN	3x	22	
+Sarupathar Bengali	IN	3x	21	
+Sārūq	IR	di	12	=saruq
+Sarushi	JP	pw	22	
+Sarutaiá	BR	u	17	=sarutaia
+Sarvābād	IR	mx	20	=sarvabad
+Sárvár	HU	rv	24	=sarvar
+Sarvaš	HR	ii	13	=sarvas
+Sarvestān	IR	5l	26	=sarvestan
+Sarwar	IN	2m	25	
+Sary	UA	5h	14	
+Sary-Tyuz	RU	k4	17	=sary tyuz
+Saryaghash	KZ	mm	26	
+Saryshaghan	KZ	jk	18	=sarychagan
+Saryg-Sep	RU	o3	18	=saryg sep
+Saryk	TM	f4	11	
+Sarykamys	KZ		18	
+Sarykemer	KZ	tv	24	
+Saryozek	KZ	zr	24	
+Sharypovo	RU	9p	29	=sarypovo
+Saryshaghan	KZ	jk	18	=sarysagan
+Saryshaghan	KZ	jk	18	=saryschaghan
+Saryshaghan	KZ	jk	18	
+Sarzana	IT	77	25	
+Sarzeau	FR	s	20	
+Sarzedo	BR	f	28	
+Sarzeh	IR	bu	15	
+Sarzeh	IR	am	13	
+Sarzeh	IR	am	12	
+Sas van Gent	NL	dv	17	=sas de gand
+Sas van Gent	NL	dv	17	
+Sásabe	MX	6d	12	=sasabe
+Sasadaira	JP	8r	14	
+Sasaguri	JP	cb	27	
+Sasaima	CO	8v	22	
+Sasaltitla	MX	l	11	
+Sasamón	ES	3e	12	=sasamon
+Sasaoukro	CI	2i	11	
+Săsar	RO	8i	13	=sasar
+Sasayama	JP	ff	30	
+Sasbach	DE	8	19	
+Sasbach	DE	8	17	
+Sasbachwalden	DE	8	15	
+Saschiz	RO	7q	15	
+Zashkiv	UA	71	13	=saschkiw
+Săsciori	RO	90	20	=sasciori
+Sascut	RO	65	23	
+Sascut-Sat	RO	65	15	=sascut sat
+Sásd	HU	mp	18	=sasd
+Saselamani	ZA	a6	18	
+Sashiki	JP	fa	24	
+Sashiōgi	JP	av	25	=sashiogi
+Sasi	IT	1r	14	
+Šašinci	RS	4e	14	=sasinci
+Sasivka	UA	2s	13	
+Saskylakh	RU	ce	14	
+Zaslawye	BY	9x	25	=saslauje
+Sasmuan	PH	1n	26	
+Sāsni	IN	13	23	=sasni
+Sasnovy Bor	BY	l1	15	
+Sason	TR	mq	24	
+Sasovo	RU	gj	27	
+Sasovo	UA	2s	15	
+Sąspów	PL	28	12	=saspow
+Sassa	IT	61	13	
+Sassacci	IT	2h	11	
+Sassako-Bégniny	CI	31	14	=sassako begniny
+Sassandra	CI	33	28	
+Sassano	IT	17	14	
+Sassari	IT	37	34	
+Sassello	IT	77	12	
+Sassenage	FR	3	22	
+Sassenay	FR	1j	13	
+Sassenberg	DE	1a	24	
+Sassenburg	DE	j	22	
+Sassenheim	NL	6g	24	
+Sassari	IT	37	34	=sasser
+Sassier	HT	12a	22	
+Valdemārpils	LV	1ca	12	=sassmacken
+Sassnitz	DE	3n	22	
+Sasso Marconi	IT	1e	20	
+Sassoferrato	IT	4r	17	
+Sasovo	RU	gj	27	=sassovo
+Sasovo	RU	gj	27	=sassowo
+Sassuolo	IT	1e	28	
+Sástago	ES	82	12	=sastago
+Sastamala	FI	ia	26	
+Sāsti	IN	w	18	=sasti
+Šaštín-Stráže	SK	8s	19	=sastin straze
+Sastobe	KZ	mm	20	
+Sastre	AR	bs	20	
+Sasunik	AM	hm	16	
+Sāsvad	IN	w	28	=sasvad
+Sasykoli	RU	i6	19	
+Sat-Șugatag	RO	8i	12	=sat sugatag
+Sáta	HU	9c	11	=sata
+Satai	IN	1b	22	
+Satakha	IN	oh	19	
+Sātalkheri	IN	2m	24	=satalkheri
+Satama-Sokoro	CI	2x	18	=satama sokoro
+Satama-Sokoura	CI	2x	18	=satama sokoura
+Satan	KP	ne	20	
+Satan	PH	5f	18	
+Satānā	IN	w	28	=satana
+Sataniv	UA	f9	15	
+Satanta	US	4o	12	
+Sátão	PT	m3	19	=satao
+Satapuala	WS	1ls	14	
+Satchinez	RO	7w	19	
+Satellite Beach	US	k	22	
+Săteni	RO	5s	13	=sateni
+Sāter	IN	1b	20	=sater
+Säter	SE	iq	19	=sater
+Satgawan	IN	3r	23	
+Satghara	IN	3a	21	
+Sathamba	IN	21	20	
+Sathankulam	IN	4	24	
+Sathon	TH	ct	33	
+Sathonay-Camp	FR	3	18	=sathonay camp
+Sathonay-Village	FR	3	14	=sathonay village
+Sathupalli	IN	57	29	
+Sathyamangalam	IN	4	28	
+Satiari	CI	fd	18	
+Satiāwāla	IN	z	21	=satiawala
+Saticoy	US	6	11	
+Satigny	CH	kk	16	
+Satikran	CI	3h	20	
+Sätila	SE	6w	12	=satila
+Satillieu	FR	3	13	=satilhau
+Satillieu	FR	3	13	
+Satinka	RU	jz	17	
+Satipo	PE	lj	24	
+Şatırhüyük	TR	gi	16	=satirhuyuk
+Şatırlı	TR	7h	12	=satirli
+Sátiro Dias	BR	1o	24	=satiro dias
+Satis	RU	84	16	
+Satis	RU	84	13	
+Satka	RU	ag	30	
+Sātkania	BD	ge	30	=satkania
+Satkhe	GE	zd	13	
+Satlapur	IN	1b	24	
+Sātlū	IR	5c	13	=satlu
+Şatlyk	TM	p6	21	=satlyk
+Sătmărel	RO	9t	13	=satmarel
+Satnica Ðakovačka	HR	ii	13	=satnica dakovacka
+Sato	JP	kg	19	
+Sätofta	SE	7j	12	=satofta
+Satohata	JP	i1	21	
+Zatoka	UA	2p	14	=satoka
+Satolas-et-Bonce	FR	3	14	=satolas et bonce
+Sátoraljaújhely	HU	9c	26	=satoraljaujhely
+Satoshō	JP	lx	22	=satosho
+Šatov	CZ	46	12	=satov
+Satovcha	BG	r0	15	
+Satpayev	KZ	1ck	31	
+Sātraud Kalān	IN	5t	23	=satraud kalan
+Sātraud Khurd	IN	5t	19	=satraud khurd
+Satriano	IT	2k	12	
+Satriano di Lucania	IT	8u	14	
+Satrikh	IN	13	22	
+Satrod Khas	IN	5t	22	
+Satroko	CI	32	13	
+Satrup	DE	1x	17	
+Zachepylivka	UA	79	18	=satschepyliwka
+Satsuma	US	2r	20	
+Sattahip	TH	yf	32	
+Satte	JP	av	31	
+Satteins	AT	c7	16	
+Sattel	CH	lz	13	
+Sattel	CH	lz	13	=sattel sz
+Satteldorf	DE	8	19	
+Sattenapalle	IN	3d	30	
+Sattiyavijayanagaram	IN	4	19	
+Sattledt	AT	4l	12	
+Sattur	IN	4	28	
+Satu Mare	RO	5o	19	
+Satu Mare	RO	al	15	
+Satu Mare	RO	8e	11	
+Satu Nou	RO	a1	15	
+Satu Nou	RO	8j	14	
+Satu Nou	RO	65	14	
+Satu Nou	RO	5q	13	
+Satu Nou	RO	8j	12	
+Satuba	BR	8l	26	
+Satubinha	BR	44	21	
+Satuek	TH	1hn	24	
+Satul-Nou	MD	1so	14	=satul nou
+Satulung	RO	8i	20	
+Satun	TH	2kt	32	
+Shatura	RU	2v	27	=satura
+Saturnino María Laspiur	AR	5g	15	=saturnino maria laspiur
+Satwās	IN	1b	24	=satwas
+Satyāmangala	IN	26	25	=satyamangala
+Sau Mau Ping	HK	1as	30	
+Saubara	BR	1o	23	
+Saubens	FR	h	13	
+Saubion	FR	a	12	
+Saubrigues	FR	a	12	
+Saulce-sur-Rhône	FR	3	14	=sauca
+Săuca	RO	9t	14	=sauca
+Sauca	RO	8j	11	
+Saucats	FR	a	14	
+Sauce	UY	k1	19	
+Sauce de Luna	AR	cp	16	
+Sauceda de La Borda	MX	55	17	
+Săucești	RO	65	14	=saucesti
+Sausset-les-Pins	FR	1m	21	=saucet
+Sauchie	GB	16	20	
+Saucier	US	4k	12	
+Saucillo	MX	7m	23	
+Sauda	NO	jw	19	
+Saudade do Iguaçu	BR	1v	20	=saudade do iguacu
+Saudades	BR	2n	22	
+Sauðárkrókur	IS	2i0	20	=saudarkrokur
+Saúde	BR	1o	22	=saude
+Saúde	BR	7t	16	=saude
+Saue	EE	kl	20	
+Sauensiek	DE	j	15	
+Sauerlach	DE	1	20	
+Saugues	FR	3	15	=saug
+Sauga	EE	133	11	
+Saugerties	US	c	18	
+Saugerties South	US	c	15	
+Saughall	GB	0	16	
+Saugnac-et-Cambran	FR	a	13	=saugnac et cambran
+Saugues	FR	3	15	
+Saugus	US	1g	27	
+Saujil	AR	hn	17	
+Saujon	FR	a	19	
+Sauk Centre	US	2a	18	
+Sauk City	US	1q	17	
+Sauk Rapids	US	2a	23	
+Sauk Village	US	n	22	
+Saukville	US	1q	18	
+Saulce-sur-Rhône	FR	3	14	=saulce sur rhone
+Saulcy-sur-Meurthe	FR	e	15	=saulcy sur meurthe
+Sauldorf	DE	8	15	
+Săuleşti	RO	aj	16	=saulesti
+Saulgé	FR	a	11	=saulge
+Saulgrub	DE	1	13	
+Şăulia	RO	7q	16	=saulia
+Saulieu	FR	1j	16	
+Saulkrasti	LV	2ku	20	
+Saulnes	FR	e	15	
+Saulny	FR	e	13	
+Sault	FR	1m	12	
+Sault-Brénaz	FR	3	11	=sault brenaz
+Sault-lès-Rethel	FR	e	14	=sault les rethel
+Sault Ste. Marie	CA	2g	32	=sault sainte marie
+Sault Ste. Marie	US	1k	25	=sault sainte marie
+Sault Ste. Marie	CA	2g	32	=sault ste marie
+Sault Ste. Marie	US	1k	25	=sault ste marie
+Saultain	FR	b	15	
+Saulx-les-Chartreux	FR	p	19	=saulx les chartreux
+Saulxures-lès-Nancy	FR	e	18	=saulxures les nancy
+Saulxures-sur-Moselotte	FR	e	17	=saulxures sur moselotte
+Saulzoir	FR	b	14	
+Saumalkol’	KZ	xh	14	=saumalkol
+Saumlaki	ID	159	23	
+Saumur	FR	t	28	
+Saunalahti	FI	6v	23	
+Saunda	IN	3r	32	
+Saundatti	IN	26	29	
+Saundersfoot	GB	39	17	
+Sauri	NG	zq	23	
+Saurikh	IN	13	23	
+Sausalito	US	6	20	
+Sausar	IN	1b	27	
+Sausheim	FR	e	19	
+Saussan	FR	h	13	
+Saussay	FR	1d	11	
+Sausset-les-Pins	FR	1m	21	=sausset les pins
+Sauxillanges	FR	3	12	=saussilanjas
+Sauta	MX	7d	15	
+Sautens	AT	5b	13	
+Sauteurs	GD	1kf	16	
+Sautron	FR	t	21	
+Sauvagnon	FR	a	15	
+Sauvagnon	FR	a	15	=sauvanhon
+Sauveterre-de-Béarn	FR	a	13	=sauvaterra de biarn
+Sauveterre-de-Guyenne	FR	a	14	=sauvaterra de guiana
+Sauve	FR	h	14	
+Sauvenière	BE	g	19	=sauveniere
+Sauverny	FR	3	11	
+Sauveterre	FR	h	14	
+Sauveterre-de-Béarn	FR	a	13	=sauveterre de bearn
+Sauveterre-de-Guyenne	FR	a	14	=sauveterre de guyenne
+Sauvian	FR	h	18	
+Sauviat-sur-Vige	FR	a	11	=sauviat sur vige
+Sauvigny-les-Bois	FR	1j	13	=sauvigny les bois
+Sauvo	FI	f3	16	
+Sauxillanges	FR	3	12	
+Sauz de Calera	MX	4u	12	
+Sauzal	ES	8f	21	
+Sauze d'Oulx	IT	15	11	=sauze doulx
+Sauzé-Vaussais	FR	a	13	=sauze vaussais
+Sauzet	FR	3	14	
+Sava	IT	2u	24	
+Savād Jān	IR	at	12	=savad jan
+Săvădisla	RO	9g	19	=savadisla
+Savage	US	2a	27	
+Savage	US	24	20	
+Savália	GR	9f	11	=savalia
+Savalou	BJ	19x	32	
+Savana	MG	1a3	18	
+Savaneta	AW		23	
+Savanna	US	n	16	
+Savanna-la-Mar	JM	140	28	=savanna la mar
+Savannah	KY		21	
+Savannah	US	2z	21	
+Savannah	US	27	20	
+Savannah	US	9	17	
+Savannah Acres	KY		22	
+Savannah Bight	HN	1d5	11	
+Savannah	US	2z	21	=savannah tennessee
+Sāvantvādi	IN	w	26	=savantvadi
+Savanūr	IN	26	29	=savanur
+Sävar	SE	ic	16	=savar
+Saverdun	FR	h	18	=savardun
+Savarkundla	IN	21	32	
+Savarna-Conventello	IT	1e	14	=savarna conventello
+Săvârşin	RO	8e	18	=savarsin
+Savasleyka	RU	84	17	
+Savasse	FR	3	12	
+Sävast	SE	ln	16	=savast
+Savaştepe	TR	kj	23	=savastepe
+Sāvda	IN	w	25	=savda
+Savé	BJ	19x	27	=save
+Savelli	IT	2k	12	
+Savelugu	GH	15m	29	
+Savenay	FR	t	20	
+Săveni	RO	7l	22	=saveni
+Săveni	RO	b4	20	=saveni
+Savennières	FR	t	12	=savennieres
+Saverdun	FR	h	18	
+Saverne	FR	e	23	
+Savgadh	IN	21	24	
+Saviano	IT	17	23	
+Savièse	CH	cz	19	=saviese
+Savigliano	IT	15	24	
+Savignano sul Panaro	IT	1e	16	
+Savignano sul Rubicone	IT	1e	24	
+Savigné	FR	a	13	=savigne
+Savigné-sur-Lathan	FR	1d	11	=savigne sur lathan
+Savigneux	FR	3	16	
+Savigno	IT	1e	12	
+Savignone	IT	77	12	
+Savigny	CH	b7	17	
+Savigny	FR	3	14	
+Savigny-en-Sancerre	FR	1d	11	=savigny en sancerre
+Savigny-en-Véron	FR	1d	12	=savigny en veron
+Savigny-le-Temple	FR	p	27	=savigny le temple
+Savigny-lès-Beaune	FR	1j	13	=savigny les beaune
+Savigny-Lévescault	FR	a	11	=savigny levescault
+Savigny-sur-Braye	FR	1d	15	=savigny sur braye
+Savigny-sur-Orge	FR	p	29	=savigny sur orge
+Savin Hill	US	1g	19	
+Săvineşti	RO	75	21	=savinesti
+Savinka	RU	em	17	
+Savino	RU	gy	20	
+Savinskaya	RU	2v	13	
+Savinskiy	RU	de	19	
+Savyntsi	UA	79	19	=savintsi
+Savio	IT	1e	13	
+Savitaipale	FI	py	16	
+Sävja	SE	jq	22	=savja
+Sāvli	IN	21	25	=savli
+Saoner	IN	w	28	=savner
+Savona	IT	77	32	
+Savona	IT	77	32	=savone
+Savonera	IT	15	14	
+Savonlinna	FI	qs	27	
+Savonnières	FR	1d	16	=savonnieres
+Savonranta	FI	qs	12	
+Savoy	US	n	21	
+Savran	UA	2p	21	
+Şavşat	TR	11m	22	=savsat
+Sävsjö	SE	hk	20	=savsjo
+Savska Ves	HR	l9	12	
+Savulca	TR	a9	21	
+Savur	TR	bq	22	
+Savusavu	FJ	15m	20	
+Savvinskaya Sloboda	RU	2v	12	
+Savy-Berlette	FR	b	11	=savy berlette
+Savyntsi	UA	79	19	
+Savyntsi	UA	5h	12	
+Savyon	IL	7u	18	
+Saw Creek	US	5	18	
+Sāwa	IN	2m	23	=sawa
+Sawa Sawa	KE	xb	23	
+Suakin	SD	rn	29	=sawakin
+Sawang Daen Din	TH	1q9	25	
+Sawang Wirawong	TH	1lb	22	
+Sawankhalok	TH	1g8	26	
+Sawar	IN	2m	25	
+Sawara	JP	bo	29	
+Sawbridgeworth	GB	0	21	
+Závišice	CZ	5x	12	=sawersdorf
+Sawgrass	US	k	19	
+Sawin	PL	6u	15	
+Zavitinsk	RU	gp	23	=sawitinsk
+Sawkta	SL	f1	17	
+Sawla	GH	1qe	22	
+Sawmills	US	1i	19	
+Zavodoukovsk	RU	ib	27	=sawodoukowsk
+Zavolzhsk	RU	gy	23	=sawolschsk
+Sawombung	IN	i0	18	
+Sawston	GB	0	20	
+Sawtell	AU	2j	17	
+Sawtry	GB	0	19	
+Sawyerpuram	IN	4	23	
+Sawyerwood	US	r	13	
+Savyntsi	UA	79	19	=sawynzi
+Sax	ES	2t	22	
+Saxapahaw	US	1i	13	
+Saxilby	GB	0	18	
+Saxmundham	GB	0	18	
+Saxon	CH	cz	17	
+Saxon	US	3i	17	
+Saxon	CH	cz	17	=saxon vs
+Saxonburg	US	5	13	
+Saxtorpsskogen	SE	7j	12	
+Say	NE	ut	26	
+Say-Otes	KZ	xf	13	=say otes
+Sayabec	CA	1p	14	
+Sainyabuli	LA	1lm	27	=sayaboury
+Seïada	TN	iv	24	=sayada
+Sayadpur	IN	41	21	
+Sayalgudi	IN	4	24	
+Sayalonga	ES	y	12	
+Sayama	JP	fk	30	
+Sayama	JP	l7	24	
+Sayan	IN	21	24	
+Sayán	PE	jl	20	=sayan
+Sayani	BD	eu	13	
+Sayanogorsk	RU	ps	30	
+Sayansk	RU	88	29	
+Sayansk	RU	9p	18	
+Sawyerpuram	IN	4	23	=sayapuram
+Sayaq	KZ	jk	18	
+Saýat	TM	ny	25	=sayat
+Sayat	FR	3	15	
+Sayat-Nova	AM	ao	15	=sayat nova
+Sayaxché	GT	z6	23	=sayaxche
+Saybag	CN	5j	28	
+Saybrook Manor	US	4z	11	
+Şaydā	PS	2d	16	=sayda
+Sayda	DE	1f	15	
+Sayéta	CI	1u	14	=sayeta
+Saygeçit	TR	c8	12	=saygecit
+Sayhāt	SA	9q	31	=sayhat
+Saykhin	KZ	uw	19	
+Saykro	CI	3h	20	
+Sāyla	IN	21	24	=sayla
+Saylac	SO	1h8	25	
+Saylorsburg	US	5	12	
+Saylorville	US	34	17	
+Säynätsalo	FI	ls	17	=saynatsalo
+Saynshand	MN	1mz	29	
+Sayō	JP	ff	24	=sayo
+Sayören	TR	j2	13	=sayoren
+Sayre	US	5	19	
+Sayre	US	3k	19	
+Sayreville	US	x	29	
+Sayreville Junction	US	x	29	
+Saysain	PH	1n	16	
+Sayula	MX	1t	28	
+Sayula de Alemán	MX	l	25	=sayula de aleman
+Sayulilla	MX	7d	15	
+Sayulita	MX	7d	15	
+Sayville	US	c	24	
+Sayyān	YE	25x	32	=sayyan
+Sázava	CZ	3p	17	=sazava
+Saze	FR	h	13	
+Sazonivka	UA	5h	11	
+Sazonovo	RU	h6	17	
+Sbeitla	TN	10n	26	
+Sbiba	TN	10n	20	
+Sbikha	TN	yt	21	
+Scaër	FR	s	19	=scaer
+Scăeşti	RO	6x	16	=scaesti
+Scafa	IT	61	15	
+Scafati	IT	17	30	
+Scaggsville	US	24	26	
+Scala	IT	17	12	
+Santarém	PT	fu	31	=scalabis
+Scalby	GB	0	22	
+Scalea	IT	2k	22	
+Scalenghe	IT	15	13	
+Scaletta Zanclea	IT	1r	16	
+Scalloway	GB	16	11	
+Scalo di Baragiano	IT	8u	12	
+Scaltenigo	IT	o	12	
+Scandale	IT	2k	16	
+Scandia	US	2a	18	
+Scandiano	IT	1e	27	
+Scandicci	IT	29	29	
+Scandolara Ravara	IT	2	11	
+Scandriglia	IT	2h	13	
+Scannabue-Cascine Capri	IT	2	15	=scannabue cascine capri
+Scanno	IT	61	14	
+Scano al Brembo	IT	2	17	
+Scano di Montiferro	IT	37	13	
+Scansano	IT	29	13	
+Scânteia	RO	5q	19	=scanteia
+Scânteia	RO	b4	17	=scanteia
+Scanzano Jonico	IT	8u	18	
+Scanzorosciate	IT	2	20	
+Scappoose	US	47	20	
+Scarborough	GB	0	31	
+Scarborough	US	3f	18	
+Scarcelli	IT	2k	14	
+Scarcroft	GB	0	12	
+Scardovari	IT	o	13	
+Scario	IT	17	12	
+Scărişoara	RO	6a	18	=scarisoara
+Scărişoara	RO	90	15	=scarisoara
+Scarlino Scalo	IT	29	13	
+Scarnafigi	IT	15	15	
+Scarness	AU	4c	17	
+Scarperia	IT	29	19	
+Scarsdale	US	c	25	
+Scawby	GB	0	13	
+Sceaux	FR	p	26	
+Shchebetovka	UA	30	17	=scebetovka
+Scena	IT	4v	12	
+Scena - Schenna	IT	4v	16	=scena schenna
+Scenic	US	4h	13	
+Scenic Oaks	US	9	19	
+Scerne	IT	61	14	
+Scerni	IT	61	16	
+Scey-sur-Saône-et-Saint-Albin	FR	1j	13	=scey sur saone et saint albin
+Scey-sur-Saône-et-Saint-Albin	FR	1j	13	=scey sur saone et st albin
+Schaafheim	DE	1z	21	
+Schaalby	DE	1x	14	
+Schaan	LI	2kv	24	
+Schachen	CH	6p	12	
+Schachen bei Vorau	AT	5r	12	
+Schacht-Audorf	DE	1x	18	=schacht audorf
+Shakhtarske	UA	7z	27	=schachtarske
+Shadrinsk	RU	l6	32	=schadrinsk
+Schärding	AT	4l	20	=schaerding
+Schaffen	BE	d	19	
+Schaffhausen	CH	zg	32	
+Schaffhausen	CH	zg	32	=schaffhouse
+Schafflund	DE	1x	15	
+Schafisheim	CH	89	16	
+Schafstädt	DE	2b	15	=schafstadt
+Schäftlarn	DE	1	19	=schaftlarn
+Schafwiesen	AT	4l	15	
+Schagen	NL	5n	25	
+Schagerbrug	NL	5n	15	
+Shahbā	SY	1c9	25	=schahba
+Schaijk	NL	40	20	
+Schalchen	AT	4l	13	
+Schalchham	AT	4l	13	
+Salgótarján	HU	k8	32	=schalgau
+Schalkau	DE	2l	17	
+Schalkhaar	NL	d2	18	
+Schalksmühle	DE	1a	23	=schalksmuhle
+Schall Circle	US	k	12	
+Schallstadt	DE	8	19	
+Schaltin	BE	g	12	
+Shalyhyne	UA	e4	16	=schalyhyne
+Zsámbék	HU	6r	19	=schambeck
+Shendi	SD	1fv	31	=schandi
+Schänis	CH	br	17	=schanis
+Schapen	DE	j	15	
+Schapen	DE	j	13	
+Scharbeutz	DE	1x	23	
+Shirbīn	EG	po	32	=scharbin
+Schärding	AT	4l	20	=scharding
+Scharendijke	NL	dv	11	
+Scharfenstein	DE	1f	11	
+Zharkent	KZ	zr	28	=scharkent
+Scharnebeck	DE	j	17	
+Scharnegoutum	NL	8a	13	
+Scharnitz	AT	5b	13	
+Scharnstein	AT	4l	12	
+Sharypovo	RU	9p	29	=scharypowo
+Schashagen	DE	1x	15	
+Sighișoara	RO	7q	29	=schassburg
+Shatin	AM	uu	14	=schatin
+Schattdorf	CH	16c	19	
+Schattendorf	AT	9m	15	
+Schauenstein	DE	1	15	
+Schaufling	DE	1	13	
+Solymár	HU	6r	22	=schaumar
+Schaumburg	US	n	32	
+Shatsk	RU	gj	19	=schazk
+Shebekino	RU	gt	29	=schebekino
+Žebětín	CZ	46	19	=schebetein
+Schechen	DE	1	18	
+Schechingen	DE	8	15	
+Scheden	DE	j	15	
+Scheemda	NL	cr	15	
+Scheer	DE	8	16	
+Scheeßel	DE	j	23	=scheessel
+Shefayim	IL	7u	12	=schefajim
+Scheffau am Wilden Kaiser	AT	5b	13	=scheffau
+Scheffau am Tennengebirge	AT	8c	12	
+Scheffau am Wilden Kaiser	AT	5b	13	
+Scheia	RO	5o	22	
+Şcheia	RO	5q	19	=scheia
+Scheia	RO	5q	12	
+Scheibbs	AT	2o	18	
+Scheibenberg	DE	1f	15	
+Sé	HU	rv	12	=scheibing
+Scheidegg	DE	1	18	
+Scheinfeld	DE	1	18	
+Scheiu de Jos	RO	5s	12	
+Scheiu de Sus	RO	5s	11	
+Schela	RO	9w	18	
+Schelderode	BE	d	13	
+Scheldewindeke	BE	d	17	
+Shelekhov	RU	88	29	=schelechow
+Shelek	KZ	wk	27	=schelek
+Zheleznogorsk	RU	i9	33	=schelesnogorsk
+Zheleznogorsk	RU	9p	33	=schelesnogorsk
+Schelklingen	DE	8	20	
+Shelkovskaya	RU	b1	22	=schelkowskaja
+Schelle	BE	d	21	
+Schellebelle	BE	d	17	
+Schellenberg	LI	2kw	15	
+Schellerten	DE	j	21	
+Schellhorn	DE	1x	14	
+Schelluinen	NL	6g	12	
+Shlomi	IL	6b	20	=schelomi
+Schendelbeke	BE	d	14	
+Schenectady	US	c	32	
+Schenefeld	DE	1x	15	
+Schengen	LU	1k9	19	
+Schenkendöbern	DE	3y	18	=schenkendobern
+Schenkenfelden	AT	4l	12	
+Schenkenzell	DE	8	14	
+Schenklengsfeld	DE	1z	18	
+Schenkon	CH	db	16	
+Shenkursk	RU	de	19	=schenkursk
+Scena	IT	4v	12	=schenna
+Schepdaal	BE	d	20	
+Schepdaal	BE	d	20	=schepdael
+Shepetivka	UA	f9	30	=schepetiwka
+Sheregesh	RU	bz	22	=scheregesch
+Schererville	US	2e	27	
+Schermbeck	DE	1a	23	
+Schermen	DE	2b	13	
+Schermerhorn	NL	5n	12	
+Schernberg	DE	2l	17	
+Scherpenheuvel	BE	d	20	
+Scherpenisse	NL	dv	13	
+Scherpenzeel	NL	50	21	
+Skaerbaek	DK	85	16	=scherrebek
+Scherstetten	DE	1	11	
+Schertz	US	9	29	
+Scherwiller	FR	e	16	
+Scheßlitz	DE	1	20	=schesslitz
+Scheubengrobsdorf	DE	2l	13	
+Scheuerfeld	DE	q	15	
+Scheuring	DE	1	14	
+Scheveningen	NL	6g	26	
+Shevchenkove	UA	79	21	=schewtschenkowe
+Shevchenkove	UA	2p	19	=schewtschenkowe
+Shevchenkove	UA	63	16	=schewtschenkowe
+Scheyern	DE	1	18	
+Schiavon	IT	o	11	
+Shibām	YE	1jn	20	=schibam
+Skhidnytsia	UA	71	15	=schidnyzja
+Schiedam	NL	6g	32	
+Schieder-Schwalenberg	DE	1a	22	=schieder schwalenberg
+Schieren	LU	17a	13	
+Schierling	DE	1	21	
+Schiers	CH	ha	15	
+Schiffdorf	DE	j	24	
+Schifferstadt	DE	q	25	
+Schifflange	LU	oe	21	
+Schiffweiler	DE	dj	24	
+Schijndel	NL	40	26	
+Schildau	DE	1f	17	
+Schilde	BE	d	25	
+Schildwolde	NL	cr	13	
+Schilksee	DE	1x	19	
+Schiller Park	US	n	23	
+Schillig	DE	j	14	
+Schillingen	DE	q	12	
+Schillingsfürst	DE	1	16	=schillingsfurst
+Schiltach	DE	8	18	
+Schiltberg	DE	1	14	
+Schiltigheim	FR	e	28	
+Shimanovsk	RU	gp	26	=schimanowsk
+Schimatári	GR	92	18	=schimatari
+Sümeg	HU	le	20	=schimeck
+Židenice	CZ	46	25	=schimitz
+Schimmert	NL	62	15	
+Schindellegi	CH	lz	17	
+Schinnen	NL	62	13	
+Schinveld	NL	62	18	
+Schinznach Bad	CH	89	12	
+Schinznach Dorf	CH	89	14	
+Schio	IT	o	28	
+Shipitsyno	RU	de	17	=schipizyno
+Schipkau	DE	3y	21	
+Schipluiden	NL	6g	17	
+Sępopol	PL	a8	14	=schippenbeil
+Schirgiswalde	DE	1f	16	
+Schirmeck	FR	e	15	
+Schirmitz	DE	1	15	
+Schirnding	DE	1	13	
+Schirrhein	FR	e	15	
+Schísma Eloúndas	GR	d0	14	=schisma eloundas
+Schitu	RO	6a	17	
+Schitu	RO	93	16	
+Schitu	RO	a1	12	
+Schitu-Duca	RO	5q	19	=schitu duca
+Schitu Frumoasa	RO	65	14	
+Schitu-Goleşti	RO	66	20	=schitu golesti
+Schiulești	RO	5d	12	=schiulesti
+Schivenoglia	IT	2	11	
+Schkeuditz	DE	1f	25	
+Schkölen	DE	2l	16	=schkolen
+Schkopau	DE	2b	16	
+Shkurinskaya	RU	3q	19	=schkurinskaja
+Ostrov	CZ	gc	24	=schlackenwerth
+Schladen	DE	j	19	
+Schladming	AT	5r	17	
+Schlagsdorf	DE	3n	12	
+Schlaitdorf	DE	8	13	
+Schlaitz	DE	2b	11	
+Silandro	IT	4v	18	=schlanders
+Schlangen	DE	1a	22	
+Schlangenbad	DE	1z	20	
+Schlat	DE	8	14	
+Sławno	PL	99	24	=schlawe
+Schleching	DE	1	14	
+Schleedorf	AT	8c	11	
+Schlegel	DE	1f	12	
+Schlehdorf	DE	1	12	
+Schleid	DE	2l	12	
+Schleiden	DE	1a	24	
+Schleife	DE	1f	16	
+Schleinbach	AT	2o	11	
+Schleitheim	CH	zg	15	
+Schleiz	DE	2l	21	
+Schleswig	DE	1x	26	
+Schlettau	DE	1f	16	
+Sélestat	FR	e	25	=schlettstadt
+Schleusingen	DE	2l	19	
+Schlieben	DE	3y	16	
+Schliemannstadt Neubukow	DE	3n	18	
+Schliengen	DE	8	19	
+Schlier	DE	8	17	
+Schlierbach	DE	8	17	
+Schlierbach	AT	4l	14	
+Schlieren	CH	6p	23	
+Schliersee	DE	1	20	
+Schlins	AT	c7	15	
+Schlip	NA	12d	12	
+Schlitters	AT	5b	13	
+Schlitz	DE	1z	22	
+Człopa	PL	99	15	=schloppe
+Schloßvippach	DE	2l	13	=schlossvippach
+Schlotheim	DE	2l	18	
+Schluchsee	DE	8	16	
+Schlüchtern	DE	1z	25	=schluchtern
+Šluknov	CZ	9h	19	=schluckenau
+Sluderno	IT	4v	13	=schluderns
+Schlüsselfeld	DE	1	19	=schlusselfeld
+Schlusser	US	5	19	
+Schmalfeld	DE	1x	14	
+Schmalkalden	DE	2l	25	
+Schmallenberg	DE	1a	27	
+Schmelz	DE	dj	25	
+Schmerikon	CH	br	17	
+Zhmerynka	UA	az	29	=schmerynka
+Schmidgaden	DE	1	16	
+Schmidmühlen	DE	1	15	=schmidmuhlen
+Schmiechen	DE	1	12	
+Schmiedeberg	DE	1f	18	
+Schmiedefeld	DE	2l	12	
+Schmiedefeld am Rennsteig	DE	2l	14	
+Schmitten	DE	1z	22	
+Schmitten	CH	fp	18	
+Schmitten	CH	fp	18	=schmitten fr
+Schmölln	DE	2l	23	=schmolln
+Schnaitsee	DE	1	17	
+Schnaittach	DE	1	21	
+Schnaittenbach	DE	1	18	
+Senales	IT	4v	13	=schnals
+Schnapper Rock	NZ	co	18	
+Schneckenlohe	DE	1	12	
+Schnecksville	US	5	16	
+Schneeberg	DE	1f	24	
+Schnega	DE	j	13	
+Schneidlingen	DE	2b	12	
+Schneizlreuth	DE	1	13	
+Schnelldorf	DE	1	17	
+Schneppenhausen	DE	1z	14	
+Schnersheim	FR	e	11	
+Schneverdingen	DE	j	25	
+Lapoutroie	FR	e	15	=schnierlach
+Schnürpflingen	DE	8	12	=schnurpflingen
+Schobüll	DE	1x	13	=schobull
+Schochwitz	DE	2b	12	
+Skhodnya	RU	2v	25	=schodnja
+Horad Zhodzina	BY	9x	32	=schodsina
+Schoemansdal	ZA	4m	26	
+Schœneck	FR	e	16	=schoeneck
+Schoeneck	US	5	11	
+Goleta	US	6	27	=schoener
+Schöffengrund	DE	1z	20	=schoffengrund
+Schofield	US	1q	15	
+Schofield Barracks	US	4x	24	
+Schofield-Wheeler	US	4x	25	=schofield wheeler
+Schöftland	CH	89	17	=schoftland
+Schöfweg	DE	1	12	=schofweg
+Shoham	IL	7u	25	=schoham
+Scholes	GB	0	15	
+Schöllkrippen	DE	1	17	=schollkrippen
+Schöllnach	DE	1	19	=schollnach
+Şoimuş	RO	bx	18	=scholmosch
+Schömberg	DE	8	21	=schomberg
+Schömberg	DE	8	18	=schomberg
+Schomyslitsa	BY	9x	14	
+Schonach im Schwarzwald	DE	8	18	
+Schönaich	DE	8	22	=schonaich
+Schönau	DE	8	19	=schonau
+Šenov u Nového Jičína	CZ	5x	15	=schonau
+Schönau	DE	1	14	=schonau
+Schönau	DE	1	12	=schonau
+Schönau am Königssee	DE	1	19	=schonau a konigssee
+Świerzawa	PL	4j	15	=schonau am katzbach
+Schönau am Königssee	DE	1	19	=schonau am konigssee
+Schönau an der Triesting	AT	2o	13	=schonau an der triesting
+Schönau-Berzdorf	DE	1f	14	=schonau berzdorf
+Schönau-Berzdorf	DE	1f	14	=schonau berzdorf auf dem eigen
+Schönau im Schwarzwald	DE	8	15	=schonau en la selva negra
+Schönau im Schwarzwald	DE	8	15	=schonau im schwarzwald
+Luby	CZ	gc	15	=schonbach
+Schönbach	DE	1f	12	=schonbach
+Schönberg	DE	1x	12	=schonberg
+Schönberg	DE	1f	11	=schonberg
+Schönberg im Stubaital	AT	5b	11	=schonberg im stubaital
+Schönborn	DE	3y	14	=schonborn
+Schönburg	DE	2b	12	=schonburg
+Schondorf am Ammersee	DE	1	17	
+Schondra	DE	1	14	
+Schönebeck	DE	2b	27	=schonebeck
+Schönebeck	DE	2b	27	=schonebeck elbe
+Schöneck	DE	1f	17	=schoneck
+Schönecken	DE	q	13	=schonecken
+Schönefeld	DE	3y	23	=schonefeld
+Schöneiche	DE	3y	23	=schoneiche
+Schönenberg-Kübelberg	DE	q	20	=schonenberg kubelberg
+Schönenbuch	CH	gs	12	=schonenbuch
+Schönenwerd	CH	gl	18	=schonenwerd
+Goleta	US	6	27	=schoner
+Schönering	AT	4l	11	=schonering
+Schönewalde	DE	3y	17	=schonewalde
+Schönfeld	DE	1f	14	=schonfeld
+Schongau	DE	1	23	
+Schöngeising	DE	1	14	=schongeising
+Schönhausen	DE	2b	15	=schonhausen
+Schönhausen	DE	2b	15	=schonhausen elbe
+Schönheide	DE	1f	19	=schonheide
+Schöningen	DE	j	23	=schoningen
+Schönkirchen	DE	1x	20	=schonkirchen
+Schönkirchen-Reyersdorf	AT	2o	14	=schonkirchen reyersdorf
+Šempas	SI	1ld	12	=schonpass
+Schönsee	DE	1	16	=schonsee
+Schönstedt	DE	2l	13	=schonstedt
+Schonstett	DE	1	12	
+Schönthal	DE	1	14	=schonthal
+Schonungen	DE	1	21	
+Schönwald	DE	1	17	=schonwald
+Schönwald	DE	8	15	=schonwald
+Šumvald	CZ	7a	13	=schonwald
+Schönwald	DE	8	15	=schonwald im schwarzwald
+Schönwald	DE	1	17	=schonwald in bayern
+Schönwalde am Bungsberg	DE	1x	15	=schonwalde am bungsberg
+Schönwies	AT	5b	14	=schonwies
+Schoolcraft	US	1k	13	
+Schoonaarde	BE	d	15	
+Schoondijke	NL	dv	12	
+Schoonebeek	NL	dz	17	
+Goleta	US	6	27	=schooner
+Schoonhoven	NL	6g	23	
+Schoonoord	NL	dz	14	
+Schoonrewoerd	NL	c2	13	
+Schoorl	NL	5n	20	
+Schopfheim	DE	8	25	
+Schopfloch	DE	1	16	
+Schopfloch	DE	8	16	
+Schopp	DE	q	13	
+Schöppenstedt	DE	j	20	=schoppenstedt
+Schöppingen	DE	1a	21	=schoppingen
+Schörfling	AT	4l	13	=schorfling
+Schorisse	BE	d	13	
+Schorndorf	DE	8	29	
+Schorndorf	DE	1	15	
+Schornsheim	DE	q	13	
+Schortens	DE	j	26	
+Shostka	UA	e4	33	=schostka
+Schoten	BE	d	28	
+Schotten	DE	1z	23	
+Schötz	CH	db	17	=schotz
+Schouweiler	LU	sz	13	
+Zhovkva	UA	71	25	=schowkwa
+Zhovti Vody	UA	7z	29	=schowti wody
+Shpykiv	UA	az	16	=schpykiw
+Schramberg	DE	8	25	
+Shramkivka	UA	9i	16	=schramkiwka
+Schraplau	DE	2b	12	
+Schrecksbach	DE	1z	17	
+Schreiber	CA	2g	11	
+Schrems	AT	2o	17	
+Schriek	BE	d	19	
+Schriesheim	DE	8	24	
+Schriever	US	35	20	
+Schrobenhausen	DE	1	24	
+Schroeder	BR	2n	25	
+Schrozberg	DE	8	20	
+Skrunda	LV	22c	18	=schrunden
+Schruns	AT	c7	17	
+Schübelbach	CH	lz	21	=schubelbach
+Schuby	DE	1x	15	
+Schuiferskapelle	BE	d	12	
+Shuya	RU	gy	31	=schuja
+Zhukovka	RU	dp	25	=schukowka
+Zhukovsky	RU	2v	33	=schukowski
+Schulen	BE	d	16	
+Schulenburg	US	9	16	
+Schülp bei Rendsburg	DE	1x	12	=schulp bei rendsburg
+Schulzendorf	DE	3y	21	
+Shumerlya	RU	lg	28	=schumerlja
+Schüpfen	CH	5z	17	=schupfen
+Schüpfheim	CH	db	18	=schupfheim
+Zhuravno	UA	71	17	=schurawno
+Zhuravychi	UA	b8	12	=schurawytschi
+Shushenskoye	RU	9p	25	=schuschenskoje
+Schutsboom	NL	40	17	
+Schuttertal	DE	8	17	
+Schutterwald	DE	8	20	
+Schüttorf	DE	j	23	=schuttorf
+Schützen am Gebirge	AT	9m	13	=schutzen am gebirge
+Schuyler	US	7r	21	
+Schuylerville	US	c	13	
+Schuylkill Haven	US	5	19	
+Schwaan	DE	3n	19	
+Schwabach	DE	1	28	
+Schwabenheim	DE	q	15	
+Schwäbisch Gmünd	DE	8	31	=schwabisch gmund
+Schwäbisch Hall	DE	8	28	=schwabisch hall
+Schwabmünchen	DE	1	23	=schwabmunchen
+Schwabsoien	DE	1	12	
+Schwabstedt	DE	1x	12	
+Schwadorf	AT	2o	15	
+Schwaförden	DE	j	13	=schwaforden
+Schwaig	DE	1	21	
+Schwaig	DE	1	21	=schwaig bei nurnberg
+Schwaigern	DE	8	22	
+Schwaikheim	DE	8	22	
+Schwalbach	DE	dj	25	
+Schwalbach am Taunus	DE	1z	24	
+Schwallungen	DE	2l	16	
+Schwalmstadt	DE	1z	25	
+Schwalmtal	DE	1a	25	
+Schwalmtal	DE	1z	16	
+Schwanau	DE	8	20	
+Schwanberg	AT	5r	12	
+Schwanden	CH	10f	15	
+Schwanden	CH	10f	15	=schwanden gl
+Schwandorf in Bayern	DE	1	27	
+Schwanebeck	DE	2b	15	
+Schwanenstadt	AT	4l	18	
+Schwanewede	DE	j	25	
+Zhvanets	UA	f9	13	=schwanez
+Schwanfeld	DE	1	14	
+Schwangau	DE	1	17	
+Schwarme	DE	j	15	
+Schwarmstedt	DE	j	19	
+Schwarza	DE	2l	13	
+Schwarzach	AT	c7	18	
+Schwarzach	DE	1	16	
+Schwarzach	DE	8	14	
+Schwarzach	DE	8	14	
+Schwarzach im Pongau	AT	8c	17	
+Schwarzau am Steinfeld	AT	2o	12	
+Schwarzenbach	DE	1	12	
+Schwarzenbach an der Saale	DE	1	23	
+Schwarzenbek	DE	1x	24	
+Schwarzenberg	DE	1f	24	
+Schwarzenberg	AT	c7	14	
+Schwarzenberg	CH	db	13	
+Schwarzenberg	DE	1f	24	=schwarzenberg erzgeb
+Schwarzenberg	CH	db	13	=schwarzenberg lu
+Schwarzenborn	DE	1z	12	
+Schwarzenbruck	DE	1	21	
+Schwarzenfeld	DE	1	20	
+Schwarzheide	DE	3y	20	
+Schwarzhofen	DE	1	13	
+Kostelec nad Černými lesy	CZ	3p	18	=schwarzkosteletz
+Schwaz	AT	5b	25	
+Schwebheim	DE	1	18	
+Schwechat	AT	2o	23	
+Schwedelbach	DE	q	12	
+Schwedt (Oder)	DE	3y	28	=schwedt oder
+Schwegenheim	DE	q	16	
+Schweich	DE	q	21	
+Świdnica	PL	4j	32	=schweidnitz
+Schweigen-Rechtenbach	DE	q	13	=schweigen rechtenbach
+Schweighouse-sur-Moder	FR	e	19	=schweighouse sur moder
+Schweina	DE	2l	16	
+Schweinbach	AT	4l	13	
+Schweinfurt	DE	1	30	
+Viničné	SK	bn	16	=schweinsbach
+Schweitenkirchen	DE	1	19	
+Schweizer-Reneke	ZA	e2	31	=schweizer reneke
+Schwellbrunn	CH	y2	13	
+Schwelm	DE	1a	27	
+Schwendau	AT	5b	14	
+Schwendi	DE	8	20	
+Schwenksville	US	5	13	
+Schwenningen	DE	8	13	
+Schwenningen	DE	1	13	
+Świętajno	PL	a8	14	=schwentainen
+Schwepnitz	DE	1f	16	
+Schwertberg	AT	4l	17	
+Schwerte	DE	1a	30	
+Schwerzenbach	CH	6p	18	
+Schwetzingen	DE	8	26	
+Schwieberdingen	DE	8	22	
+Švihov	CZ	9s	13	=schwihau
+Schwindegg	DE	1	17	
+Schwindratzheim	FR	e	14	
+Schwoich	AT	5b	15	
+Schwörstadt	DE	8	15	=schworstadt
+Schwyz	CH	lz	28	=schwytz
+Schwyz	CH	lz	28	
+Zhydachiv	UA	71	23	=schydatschiw
+Shypyntsi	UA	3s	16	=schypynzi
+Shyroke	UA	7z	23	=schyroke
+Shyroke	UA	4q	11	=schyroke
+Shyrokolanivka	UA	63	14	=schyrokolaniwka
+Sciacca	IT	1r	29	
+Schaffhausen	CH	zg	32	=sciaffusa
+Sciara	IT	1r	16	
+Sciarborasca	IT	77	14	
+Scicli	IT	1r	24	
+Scierie	CI	32	24	
+Sciez	FR	3	19	
+Shchigry	RU	i9	25	=scigry
+Scilla	IT	2k	17	
+Ścinawa	PL	4j	19	=scinawa
+Sciolze	IT	15	13	
+Scionzier	FR	3	20	
+Sciotodale	US	r	11	
+Scisciano	IT	17	18	
+Scissett	GB	0	12	
+Scissors	US	9	17	
+Scituate	US	1g	19	
+Sclayn	BE	g	13	
+Scoarţa	RO	aj	20	=scoarta
+Scobey	US	8x	12	
+Scobinţi	RO	5q	22	=scobinti
+Scoglitti	IT	1r	18	
+Scole	GB	0	11	
+Scomigo	IT	o	12	
+Scone	AU	2j	19	
+Scone	GB	16	19	
+Scorbé-Clairvaux	FR	a	15	=scorbe clairvaux
+Scordia	IT	1r	24	
+Scorniceşti	RO	6a	24	=scornicesti
+Scorrano	IT	2u	20	
+Scorţaru Nou	RO	df	14	=scortaru nou
+Scorțaru Vechi	RO	df	12	=scortaru vechi
+Scorţeni	RO	5d	21	=scorteni
+Scorţeni	RO	65	17	=scorteni
+Scortichino	IT	1e	13	
+Scorţoasa	RO	78	18	=scortoasa
+Scorton	GB	0	11	
+Scorzè	IT	o	21	=scorze
+Scotby	GB	0	15	
+Scotch Plains	US	x	26	
+Scotchtown	US	c	22	
+Scotchtown	CA	81	11	
+Scotia	US	c	21	
+Scotland	US	5	13	
+Scotland Neck	US	1i	14	
+Scott	US	35	22	
+Scott Air Force Base	US	n	17	=scott afb
+Scott Air Force Base	US	n	17	
+Scott City	US	27	18	
+Scott City	US	4o	18	
+Scott Lake	US	k	24	
+Scottburgh	ZA	6z	26	
+Scottdale	US	25	22	
+Scottdale	US	5	18	
+Scotter	GB	0	16	
+Scotts Valley	US	6	23	
+Scottsbluff	US	7r	24	
+Scottsboro	US	2r	25	
+Scottsburg	US	2e	21	
+Scottsdale	AU	fx	15	
+Scottsville	US	3g	19	
+Scottsville	US	c	14	
+Scottville	US	1k	12	
+Scranton	US	5	33	
+Scrioaştea	RO	6o	19	=scrioastea
+Sculia	RO	7w	11	
+Scundu	RO	8y	16	
+Scunthorpe	GB	0	33	
+Scuol	CH	ha	15	
+Scurcola Marsicana	IT	61	13	
+Scurelle	IT	4v	12	
+Scurta	RO	65	14	
+Scurtești	RO	78	15	=scurtesti
+Scurtești	RO	5d	13	=scurtesti
+Scurtu Mare	RO	6o	15	
+Iskushuban	SO	16t	19	=scusciuban
+Scutelnici	RO	78	17	
+Scy-Chazelles	FR	e	16	=scy chazelles
+Sdach Kong Khang Cheung	KH	p1	19	
+Sdach Kong Khang Lech	KH	p1	18	
+Sde H̱emed	IL	7u	11	=sde hemed
+Sde Neẖemya	IL	6b	12	=sde nehemya
+Sde ‘Uziyyahu	IL	9e	13	=sde uziyyahu
+Sde Warburg	IL	7u	13	
+Sde Ya‘aqov	IL	6b	11	=sde ya aqov
+Sderot	IL	9e	27	
+Zdolbuniv	UA	e3	27	=sdolbuniw
+Sdot Yam	IL	g1	11	=sdot jam
+Sdot Yam	IL	g1	11	
+Sé	MO		30	=se
+Sé	BJ	1ji	27	=se
+Sé	HU	rv	12	=se
+Sea Breeze	US	1i	14	
+Sea Bright	US	x	12	
+Sea Cliff	US	c	19	
+Sea Girt	US	x	14	
+Sea Isle City	US	x	15	
+Sea Ranch	US	6	12	
+Seabeck	US	1y	11	
+Séably	CI	10	16	=seably
+Seabra	BR	1o	29	
+Seabrook	US	24	25	
+Seabrook	US	9	24	
+Seabrook	US	5e	21	
+Seabrook Farms	US	x	13	
+Seabrook Island	US	3i	14	
+Seaca	RO	6o	17	
+Seaca	RO	6a	16	
+Seaca de Câmp	RO	6x	16	=seaca de camp
+Seacliff	US	6	17	
+Seacliff	AU	7y	14	
+Seadrift	US	9	13	
+Seafield	GB	16	12	
+Seaford	GB	0	26	
+Seaford	US	c	24	
+Seaford	US	et	21	
+Seaforth	JM	18w	18	
+Seaforth	CA	2g	16	
+Seagate	US	1i	18	
+Seagoville	US	9	24	
+Seagraves	US	9	16	
+Seaham	GB	0	26	
+Seahouses	GB	0	14	
+Seal Beach	US	6	26	
+Sealy	US	9	20	
+Séambli	CI	10	13	=seambli
+Seano	IT	29	20	
+Seara	BR	2n	25	
+Searcy	US	49	27	
+Searingtown	US	c	19	
+Searles Valley	US	6	14	
+Searsmont	US	3f	12	
+Seascale	GB	0	14	
+Seaside	US	6	28	
+Seaside	US	47	20	
+Seaside	US	k	14	
+Seaside Heights	US	x	16	
+Seaside Park	US	x	13	
+Seat Pleasant	US	24	18	
+SeaTac	US	1y	27	
+Seaton	GB	0	20	
+Seaton Delaval	GB	0	22	
+Seaview	GB	0	15	
+Séba	CI	10	15	=seba
+Sébazac-Concourès	FR	h	16	=sebasac
+Sebaste	PH	1h	17	
+Sebaste	PH	1h	15	
+Sebastian	US	k	26	
+Sebastian	US	9	14	
+Sebastián Elcano	AR	5g	14	=sebastian elcano
+Sebastián Lerdo de Tejada	MX	73	14	=sebastian lerdo de tejada
+Sebastián Lerdo de Tejada	MX	7	13	=sebastian lerdo de tejada
+Sebastianópolis do Sul	BR	u	16	=sebastianopolis do sul
+Sebastião Barros	BR	48	17	=sebastiao barros
+Sebastião Laranjeiras	BR	1o	22	=sebastiao laranjeiras
+Sebastopol	US	6	21	
+Sebastopol	MU	q6	19	
+Sebauh	MY	cj	27	
+Sebayeng	ZA	a6	22	
+Sébazac-Concourès	FR	h	16	=sebazac concoures
+Sébazon	CI	10	12	=sebazon
+Sebba	BF	1kd	24	
+Sebdou	DZ	wb	28	
+Sebedražie	SK	a7	13	=sebedrazie
+Sebezh	RU	la	21	=sebej
+Seben	TR	102	19	
+Seberi	BR	18	22	
+Seberuberung	ZA	e0	14	
+Sebeş	RO	90	28	=sebes
+Sebezh	RU	la	21	=sebesch
+Sebeșel	RO	90	11	=sebesel
+Sebewaing	US	1k	14	
+Sebezh	RU	la	21	=sebez
+Sebezh	RU	la	21	
+Sebezh	RU	la	21	=sebezj
+Sébikhotane	SN	ws	29	=sebikhotane
+Sébikhotane	SN	ws	29	=sebikotane
+Sébikhotane	SN	ws	29	=sebikotane arrondissement
+Sebil	TR	c5	14	
+Şebin Karahisar	TR	ym	30	=sebin karahisar
+Sebina	BW	1bf	16	
+Sebiş	RO	8e	21	=sebis
+Sebnitz	DE	1f	22	
+Seboncourt	FR	b	12	
+Sebourg	FR	b	14	
+Sebree	US	3g	13	
+Sebring	US	k	23	
+Sebring	US	r	18	
+Sebrovo	RU	em	18	
+Sebt Bni Garfett	MA	i4	23	
+Sebt El Maarif	MA	gd	14	
+Sebt Gzoula	MA	fj	25	
+Sebt Jahjouh	MA	da	18	
+Sebuyau	MY	cj	23	
+Sebyne	UA	63	13	
+Seč	CZ	bd	13	=sec
+Seča	SI	1oy	12	=seca
+Sečanj	RS	4e	16	=secanj
+Secăria	RO	5d	13	=secaria
+Secaucus	US	x	25	
+Secchiano	IT	1e	12	
+Sección 23	MX	m	12	=seccion 23
+Sección del Cerrito	MX	7	12	=seccion del cerrito
+Secemin	PL	ay	13	
+Sechelt	CA	4d	21	
+Sechenovo	RU	84	19	
+Séchi	CI	31	23	=sechi
+Sechshelden	DE	1z	13	
+Sechtem	DE	1a	19	
+Sechura	PE	ka	26	
+Seciu	RO	5d	12	
+Seck	DE	q	12	
+Seckach	DE	8	18	
+Seclì	IT	2u	14	=secli
+Seclin	FR	b	23	
+Secondigliano	IT	17	30	
+Secondigny	FR	a	14	
+Sečovce	SK	fh	21	=secovce
+Sector	IN	13	14	
+Sector H Tres	MX	11	16	
+Secu	RO	6x	13	
+Secugnago	IT	2	14	
+Secui	RO	6x	13	
+Secuieni	RO	65	19	
+Secunda	ZA	4m	26	
+Security-Widefield	US	4g	28	=security widefield
+Secusigiu	RO	8e	20	
+Seda	LT	1ce	12	
+Seda	LV	1r4	11	
+Sedaikavundanūr	IN	4	21	=sedaikavundanur
+Sedalia	US	27	27	
+Sedam	IN	26	29	
+Sedan	FR	e	25	
+Sedan	US	4o	12	
+Sedarak	AZ	ui	14	
+Sedaví	ES	2t	21	=sedavi
+Sedbergh	GB	0	15	
+Sedco Hills	US	6	16	
+Seddouk	DZ	11r	25	
+Sede Nova	BR	18	16	
+Sedegliano	IT	53	12	
+Sedeh	IR	7k	18	
+Sedeh Lanjān	IR	5u	25	=sedeh lanjan
+Seden	DK	85	17	
+Sderot	IL	9e	27	=sederot
+sedeyen-e Yek	IR	9d	11	=sedeyen e yek
+Sedgefield	ZA	6e	22	
+Sedgefield	GB	0	18	
+Sedgwick	US	4o	14	
+Sedgwick	US	3f	12	
+Sédhiou	SN	15w	31	=sedhiou
+Sédia	CI	3c	12	=sedia
+Sédibia	CI	1u	16	=sedibia
+Sedico	IT	o	19	
+Sedilo	IT	37	15	
+Sedini	IT	37	12	
+Sédiogo	CI	2c	15	=sediogo
+Sedkyrkeshch	RU	fs	14	
+Sedlarevo	MK	1lr	12	
+Sedlčany	CZ	3p	21	=sedlcany
+Sedlec	CZ	3p	11	
+Sedlec-Prčice	CZ	3p	16	=sedlec prcice
+Sedlec	CZ	3p	11	=sedletz
+Sedlice	CZ	8t	12	
+Sedlice	CZ	8t	12	
+Sedliště	CZ	5x	14	=sedliste
+Sedlnice	CZ	5x	12	
+Sedlnice	CZ	5x	12	=sedlnitz
+Sedlyshche	UA	b8	12	
+Sedniv	UA	d9	11	
+Sedniv	UA	d9	11	=sedniw
+Sedona	US	4h	22	
+Siedove	UA	4q	16	=sedowo
+Sedrata	DZ	1x2	29	
+Sedriano	IT	2	22	
+Sedrina	IT	2	12	
+Sedro-Woolley	US	1y	22	=sedro woolley
+Šeduva	LT	tm	17	=seduva
+Sędziszów	PL	ay	20	=sedziszow
+Sędziszów Małopolski	PL	3l	20	=sedziszow malopolski
+See	AT	5b	12	
+See	AT	5b	12	=see im paznauntal
+Seebach	AT	cg	18	
+Seebach	DE	2l	15	
+Seebach	DE	8	13	
+Seeberg	CH	5z	12	
+Seebergen	DE	2l	12	
+Seeboden	AT	cg	16	
+Seeboden	AT	cg	16	=seeboden am millstatter see
+Zeebrugge	BE	d	17	=seebrugge
+Jeziorany	PL	a8	17	=seeburg
+Seeburg	DE	j	13	
+Seedorf	CH	5z	16	
+Seedorf	DE	1x	15	
+Seedorf	CH	16c	13	
+Seedorf	CH	5z	16	=seedorf be
+Seedorf	CH	16c	13	=seedorf ur
+Seefeld	DE	1	20	
+Seefeld in Tirol	AT	5b	17	
+Seeg	DE	1	16	
+Seeham	AT	8c	12	
+Seehausen	DE	2b	18	
+Seehausen	DE	2b	14	
+Seehausen am Staffelsee	DE	1	15	=seehausen a staffelsee
+Seehausen am Staffelsee	DE	1	15	
+Seehausen	DE	2b	14	=seehausen borde
+Seeheilbad Graal-Müritz	DE	3n	18	=seeheilbad graal muritz
+Seeheim-Jugenheim	DE	1z	24	=seeheim jugenheim
+Seehof	DE	3n	11	
+Seekirchen am Wallersee	AT	8c	17	
+Seekonk	US	1g	24	
+Seelbach	DE	8	19	
+Seeley	US	6	14	
+Seeley Lake	US	8x	13	
+Seelingstädt	DE	2l	13	=seelingstadt
+Seelitz	DE	1f	15	
+Seelow	DE	3y	20	
+Seelyville	US	2e	11	
+Seelze	DE	j	28	
+Seen (Kreis 3)	CH	6p	24	=seen kreis 3
+Seengen	CH	89	17	
+Seeon-Seebruck	DE	1	18	=seeon seebruck
+Seer Green	GB	0	15	
+Seer Hamdan	IN	6n	21	
+Sées	FR	12	19	=sees
+Seesen	DE	j	26	
+Seeshaupt	DE	1	16	
+Seethanagaram	IN	3d	21	
+Dunaszekcső	HU	mp	15	=seetschke
+Seevetal	DE	j	29	
+Seewalchen	AT	4l	16	
+Seewalchen	AT	8c	11	
+Séez	FR	3	15	=seez
+Şefaatlı	TR	zp	25	=sefaatli
+Seferihisar	TR	cu	26	
+Séféso	CI	3b	12	=sefeso
+Seffner	US	k	21	
+Sefhare	BW	d8	19	
+Sefīd Dasht	IR	at	19	=sefid dasht
+Sefīdār	IR	6s	20	=sefidar
+Sefīdeh Khān	IR	5c	14	=sefideh khan
+Sefidshahr	IR	5u	19	
+Séfigé	CI	3b	13	=sefige
+Sefikeng	LS	1md	19	
+Sefkerin	RS	4e	16	
+Séflédio	CI	3b	13	=sefledio
+Séfonnyénékaha	CI	2c	12	=sefonnyenekaha
+Sefophe	BW	d8	20	
+Sefrou	MA	da	32	
+Seftejān	IR	5u	13	=seftejan
+Seftigen	CH	5z	14	
+Sefwi	GH	v1	24	
+Sega	KE	190	18	
+Segamat	MY	8h	31	
+Segarcea	RO	6x	22	
+Segarcea-Deal	RO	6o	14	=segarcea deal
+Segarcea Vale	RO	6o	18	
+Segariu	IT	37	12	
+Ségbana	BJ	1cx	27	=segbana
+Ségbéré	CI	2x	11	=segbere
+Segbwema	SL	9q	24	
+Segesd	HU	je	16	
+Donji Seget	HR	ck	16	=seget donji
+Seget Vranjica	HR	ck	11	
+Segev Shalom	IL	9e	22	
+Sigulda	LV	26b	28	=segewold
+Segezha	RU	g8	28	
+Segezikule	CN	5j	22	
+Seggebruch	DE	j	13	
+Seghill	GB	0	16	
+Seglingen	CH	6p	12	
+Senj	HR	1ax	19	=segna
+Segni	IT	2h	20	
+Ségny	FR	3	13	=segny
+Segonzac	FR	a	15	
+Segorbe	ES	2t	21	
+Segovia	ES	3e	31	
+Segovia	CO	7p	30	
+Segovia	ES	3e	31	=segovie
+Segrate	IT	2	27	
+Segré	FR	t	21	=segre
+Segredo	BR	18	20	
+Séguélon	CI	95	18	=seguelon
+Segev Shalom	IL	9e	22	=seguev xalom
+Seguí	AR	cp	17	=segui
+Séguié	CI	31	19	=seguie
+Seguin	US	9	28	
+Segunda Jerusalén - Azunguillo	PE	pc	20	=segunda jerusalen azunguillo
+Las Lajas	MX	m	11	=segunda seccion
+Segura	ES	94	12	
+Segura de la Sierra	ES	y	14	
+Segura de León	ES	56	15	=segura de leon
+Segurilla	ES	36	12	
+Segusino	IT	o	14	
+Seh Gel	IR	am	15	
+Seh Talvan	IR	9d	12	
+Sehibli	CI	10	12	
+Sehithwa	BW	nf	13	
+Sehlabathebe	LS		14	
+Sehlde	DE	j	11	
+Sehlem	DE	j	11	
+Sehlen	DE	3n	11	
+Sehnde	DE	j	26	
+Sehnsa	PK	q3	22	
+Sehonghong	LS	1ge	15	
+Séhoun-Guiglo	CI	10	15	=sehoun guiglo
+Sehwan	PK	72	29	
+Sehwan	PK	72	29	=sehwan sharif
+Seia	PT	12b	21	
+Seïada	TN	iv	24	=seiada
+Seibersbach	DE	q	13	
+Séibli	CI	10	11	=seibli
+Şeíca Mare	RO	bt	19	=seica mare
+Şeica Mică	RO	bt	15	=seica mica
+Seichamps	FR	e	19	
+Seiches-sur-le-Loir	FR	t	15	=seiches sur le loir
+Seidu	SL	f1	15	
+Seiersberg	AT	5r	21	
+Seiffen	DE	1f	16	
+Seifhennersdorf	DE	1f	19	
+Seignelay	FR	1j	13	
+Seignosse	FR	a	16	
+Seigy	FR	1d	12	
+Seik Gyi	MM	38	12	
+Seikgyi	MM	38	24	
+Seileu	CI	10	17	
+Seilh	FR	h	15	
+Seilhac	FR	a	14	
+Seillans	FR	1m	15	
+Seilles	BE	g	19	
+Seymchan	RU	si	17	=seimchan
+Seimeni	RO	a1	16	
+Seymchan	RU	si	17	=seimtschan
+Seymchan	RU	si	17	=seimtxan
+Seyne-les-Alpes	FR	1m	13	=seina
+Seine Bight Village	BZ	w8	14	
+Seine-Port	FR	p	14	=seine port
+Seingbouse	FR	e	14	
+Seini	RO	8i	23	
+Seinnan	MM	jo	13	
+Seinsheim	DE	1	11	
+Séipleu	CI	10	14	=seipleu
+Seirō	JP	h2	24	=seiro
+Siusi	IT	4v	13	=seis am schlern
+Seis de Enero	MX	55	15	
+Seis de Enero	MX	73	13	
+Seis de Octubre	MX	73	13	
+Seis de Octubre (Santo Niño)	MX	80	14	=seis de octubre santo nino
+Žužemberk	SI	2hn	15	=seisenberg
+Seissan	FR	h	11	
+Seisui	JP	ec	21	
+Seitenstetten Markt	AT	2o	17	
+Séitifla	CI	1u	22	=seitifla
+Şeitin	RO	8e	17	=seitin
+Seitingen-Oberflacht	DE	8	15	=seitingen oberflacht
+Seixal	PT	gk	17	
+Seixezelo	PT	5y	14	
+Séizra	CI	1u	13	=seizra
+Sejenane	TN	tx	19	
+Seymchan	RU	si	17	=sejmcan
+Seymchan	RU	si	17	=sejmtsjan
+Sejny	PL	cd	19	
+Seka	TH	1zn	25	
+Sekake	LS		15	
+Seh Gel	IR	am	15	=sekal
+Seki	JP	i1	12	
+Sekichō-furumaya	JP	ju	20	=sekicho furumaya
+Sekigahara	JP	gx	20	
+Sekili	TR	gi	16	
+Sekimachi	JP	gx	33	
+Sekimachi	JP	fa	21	
+Sekimachi-higashi	JP	8r	19	=sekimachi higashi
+Sekimachi-minami	JP	8r	24	=sekimachi minami
+Sekinchan	MY	9l	23	
+Sekirnik	MK	1mg	12	
+Sekong	LA	1rd	29	
+Sékonkaha	CI	2c	12	=sekonkaha
+Sek’ot’a	ET	dl	30	=sekota
+Šekovići	BA	9u	21	=sekovici
+Sękowa	PL	28	13	=sekowa
+Sekrepeng	ZA	4m	14	
+Sekretarivka	UA	2p	11	
+Sekretarka	UA	63	13	
+Seksenören	TR	jy	11	=seksenoren
+Sekule	SK	8s	14	
+Selah	US	1y	21	
+Selama	MY	bg	28	
+Selama Kedah	MY	8w	16	
+Selamba	IN	21	20	
+Selangau	MY	cj	25	
+Selargius	IT	37	26	
+Şelaru	RO	5s	19	=selaru
+Selattānpatti	IN	4	20	=selattanpatti
+Selaya	ES	f6	14	
+Selb	DE	1	25	
+Selbach	BR	18	19	
+Selbitz	DE	1	18	
+Selby	GB	0	26	
+Selby-on-the-Bay	US	24	18	=selby on the bay
+Selbyville	US	et	15	
+Selce	SK	fz	15	
+Selce	MK	198	14	
+Selce	HR	g4	12	
+Selcetta	IT	2h	20	
+Selci Ðakovački	HR	ii	13	=selci dakovacki
+Selci-Lama	IT	8p	19	=selci lama
+Selçikler	TR	119	14	=selcikler
+Selçuk	TR	cu	27	=selcuk
+Selden	US	c	25	
+Séléa	KM	g6	13	=selea
+Selebi-Phikwe	BW	2ky	29	=selebi phikwe
+Selebi-Phikwe	BW	2ky	29	=selebi pikwe
+Sélébissou	CI	3h	17	=selebissou
+Selec	SK	a7	11	
+Shelekhov	RU	88	29	=selechov
+Selegas	IT	37	12	
+Sélého	CI	2c	12	=seleho
+Sélékaha	CI	2x	16	=selekaha
+Selemet	MD	1so	17	
+Selendi	TR	lw	22	
+Selenduma	RU	dg	15	
+Selenginsk	RU	dg	23	
+Selenginsk	RU	dg	23	=selenguinsk
+Selenicë	AL	wf	20	=selenice
+Zelenodolsk	RU	dm	33	=selenodolsk
+Zelenogorsk	RU	9p	31	=selenogorsk
+Zelenogorsk	RU	ld	24	=selenogorsk
+Zelenokumsk	RU	7i	29	=selenokumsk
+Selent	DE	1x	12	
+Sélero	GR	c4	14	=selero
+Seleshchyna	UA	5h	17	
+Sélestat	FR	e	25	=selestat
+Seleuş	RO	8e	17	=seleus
+Seleuš	RS	4e	14	=seleus
+Seleuș	RO	7q	13	=seleus
+Selezni	RU	jz	18	
+Seleznivka	UA	6k	15	
+Selezyan	RU	ag	13	
+Selfoss	IS	xt	25	
+Selho	PT	b0	22	
+Seliatyn	UA	3s	15	
+Sélibaby	MR	14s	32	=selibaby
+Selice	SK	7s	16	
+Séliéguhé	CI	1u	20	=selieguhe
+Seligenstadt	DE	1z	26	
+Sélikénié	SN	10o	17	=selikenie
+Selikhino	RU	gz	18	
+Selim	TR	qc	20	
+Şelimbăr	RO	bt	20	=selimbar
+Selimiye	TR	jm	12	
+Selimpaşa	TR	9n	22	=selimpasa
+Selínia	GR	6j	15	=selinia
+Selino Basso	IT	2	15	
+Selinsgrove	US	5	19	
+Selishche	RU	d6	12	
+Selizharovo	RU	d6	20	
+Seljord	NO	zk	13	
+Selkirk	CA	fi	22	
+Selkirk	GB	16	19	
+Sellersburg	US	2e	21	
+Sellersville	US	5	18	
+Selles-Saint-Denis	FR	1d	12	=selles saint denis
+Selles-Saint-Denis	FR	1d	12	=selles st denis
+Selles-sur-Cher	FR	1d	19	=selles sur cher
+Sellia Marina	IT	2k	17	
+Sellin	DE	3n	15	
+Sellingen	NL	cr	15	
+Sellrain	AT	5b	12	
+Sells	US	4h	15	
+Sellye	HU	mp	18	
+Selm	DE	1a	27	
+Selma	US	6	26	
+Selma	US	2r	26	
+Selma	US	9	22	
+Selma	US	1i	20	
+Selmer	US	2z	19	
+Selmont-West Selmont	US	2r	16	=selmont west selmont
+Selmsdorf	DE	3n	15	
+Selnica ob Dravi	SI	2h2	16	
+Selnica ob Muri	SI	23r	11	
+Selogiri	ID	a5	27	
+Seloignes	BE	g	11	
+Salon-de-Provence	FR	1m	29	=selon
+Seloncourt	FR	1j	20	
+Selong	ID	ux	34	
+Selongey	FR	1j	15	
+Selouane	MA	ga	26	
+Selouma	GN	10d	23	
+Selsey	GB	0	22	
+Selsingen	DE	j	17	
+Selters	DE	1z	21	
+Selters	DE	q	16	
+Seltisberg	CH	gs	13	
+Seltjarnarnes	IS	ab	18	
+Sel’tso	RU	dp	25	=seltso
+Selty	RU	ke	19	
+Seltz	FR	e	17	
+Selu	IN	w	29	
+Selva	ES	af	17	
+Selva	IT	4v	13	
+Selva	IT	61	13	
+Selva Alegre	PE	kw	31	
+Selva del Montello	IT	o	14	
+Selva	IT	4v	13	=selva di val gardena
+Selvatelle	IT	29	12	
+Selvazzano Dentro	IT	o	21	
+Selvigny	FR	b	15	
+Selvik	NO	sq	14	
+Selvino	IT	2	14	
+Selvíria	BR	aw	21	=selviria
+Selyatino	RU	2v	23	
+Selydove	UA	4q	26	
+Selydove	UA	4q	26	=selydowe
+Selyshche	UA	9i	13	
+Selyshche	UA	3s	13	
+Selzach	CH	gl	16	
+Selzen	DE	q	13	
+Selzthal	AT	5r	11	
+Sem	NO	sq	14	
+Sem-Peixe	BR	f	15	=sem peixe
+Séma	CI	10	14	=sema
+Sémalens	FR	h	14	=semalens
+Séman	CI	fd	19	=seman
+Semāri	IN	2m	18	=semari
+Simaria	IN	1b	24	=semaria
+Semarwāra	IN	2m	20	=semarwara
+Sematan	MY	cj	20	
+Sembabule	UG	dq	19	
+Sembach	DE	q	12	
+Sémbé	CG	1kk	20	=sembe
+Sembedu	IN	4	23	
+Sembianallur	IN	4	21	
+Semblançay	FR	1d	14	=semblancay
+Semboku	JP	kh	28	
+Şemdinli	TR	10g	26	=semdinli
+Sémé	SN	vu	20	=seme
+Sémé	CI	95	14	=seme
+Séméac	FR	h	19	=semeac
+Semelhe	PT	b0	23	
+Semeljci	HR	ii	12	
+Semender	RU	6c	24	
+Smederevo	RS	67	32	=semendria
+Semenivka	UA	5h	21	
+Semenivka	UA	d9	20	
+Semenivka	UA	7x	16	
+Semenivka	UA	63	14	
+Semenivka	UA	7n	12	
+Semenivka	UA	d9	20	=semeniwka
+Semënov	RU	84	26	=semenov
+Semenovka	RU	my	20	
+Sementina	CH	ej	16	
+Semenyih	MY	9l	33	
+Semerah	MY	8h	16	
+Semi	BJ	1bk	27	
+Séméac	FR	h	19	=semiac
+Sémiambli	CI	10	19	=semiambli
+Semibratovo	RU	j1	21	
+Semič	SI	2h3	18	=semic
+Sémien	CI	10	24	=semien
+Semigorskiy	RU	3q	13	
+Semikarakorsk	RU	86	27	
+Semiletka	RU	8m	18	
+Semiluki	RU	bh	27	=semilouki
+Semiluki	RU	bh	27	
+Semily	CZ	dt	21	
+Seminara	IT	2k	13	
+Seminole	US	k	25	
+Seminole	US	9	22	
+Seminole	US	3k	21	
+Seminole Manor	US	k	16	
+Seminyih	MY	9l	25	
+Semiozerje	RU	7o	13	
+Semirara	PH	1h	19	
+Semīrom	IR	5u	27	=semirom
+Semisotka	UA	30	13	
+Semič	SI	2h3	18	=semitsch
+Semkhoz	RU	2v	16	
+Semlac	RO	8e	18	
+Semmerzake	BE	d	13	
+Semmes	US	2r	17	
+Semmipālaiyam	IN	4	21	=semmipalaiyam
+Semonkong	LS	12v	21	
+Semonte-Casamorcia	IT	8p	15	=semonte casamorcia
+Semoy	FR	1d	16	
+Sempach	CH	db	17	
+Šempas	SI	1ld	12	=sempas
+Šempeter pri Gorici	SI	1v4	21	=sempeter pri gorici
+Šempeter v Savinjski Dolini	SI	1oz	14	=sempeter v savinjski dolini
+Semporna	MY	jd	31	
+Semriach	AT	5r	13	
+Semur-en-Auxois	FR	1j	19	=semur en auxois
+Semussac	FR	a	13	
+Semut	PH	5f	17	
+Semykozivka	UA	6k	13	
+Semypolky	UA	83	16	
+Sen Monorom	KH	1op	25	
+Sen Sen	IR	5u	13	
+Sena Madureira	BR	os	29	
+Sénas	FR	1m	20	=senac
+Cénac	FR	a	12	=senac e sent julian
+Senador Alexandre Costa	BR	44	22	
+Senador Amaral	BR	f	20	
+Senador Cortes	BR	f	15	
+Senador Elói de Souza	BR	5a	20	=senador eloi de souza
+Senador Firmino	BR	f	21	
+Senador Georgino Avelino	BR	5a	18	
+Senador Guiomard	BR	os	27	
+Senador José Bento	BR	f	14	=senador jose bento
+Senador José Porfírio	BR	68	23	=senador jose porfirio
+Senador La Rocque	BR	44	24	
+Senador Modestino Gonçalves	BR	f	18	=senador modestino goncalves
+Senador Pompeu	BR	4y	26	
+Senador Sá	BR	4y	20	=senador sa
+Senador Salgado Filho	BR	18	16	
+Senago	IT	2	25	
+Senahú	GT	uz	24	=senahu
+Senaki	GE	uq	25	
+Senales	IT	4v	13	
+Senanga	ZM	cf	26	
+Senapparetti	IN	4	26	
+Sénas	FR	1m	20	=senas
+Senath	US	27	14	
+Senatobia	US	4k	22	
+Sencelles	ES	af	16	
+Sencha	UA	5h	16	
+Šenčur	SI	23q	20	=sencur
+Send	GB	0	20	
+Sendafa	ET	an	26	
+Sendai	JP	ec	34	
+Sendamangalam	IN	4	25	
+Sendārappatti	IN	4	24	=sendarappatti
+Senden	DE	1	26	
+Senden	DE	1a	25	
+Sendenhorst	DE	1a	23	
+Sendhwa	IN	1b	30	
+Sendim	PT	y9	13	
+Séndou	SN	ws	16	=sendou
+Şendreni	RO	9w	17	=sendreni
+Şendriceni	RO	7l	19	=sendriceni
+Séné	FR	s	21	=sene
+Senec	SK	bn	26	
+Seneca	US	3i	21	
+Seneca	US	27	15	
+Seneca	US	n	15	
+Seneca	US	4o	15	
+Seneca	US	5	11	
+Seneca Falls	US	c	20	
+Seneca Knolls	US	c	14	
+Seneffe	BE	g	22	
+Seneghe	IT	37	14	
+Senekal	ZA	aa	29	
+Senemoğlu	TR	1cz	14	=senemoglu
+Senyera	ES	2t	11	=senera
+Senftenberg	DE	3y	27	
+Senftenberg	AT	2o	11	
+Sengān	IR	ae	12	=sengan
+Sengenthal	DE	1	16	
+Sengés	BR	1v	25	=senges
+Senggarang	MY	8h	14	
+Senggigi	ID	ux	19	
+Sengiley	RU	h5	21	
+Sengkang	ID	13p	31	
+Sengkarai	BN	169	14	
+Sengkurong	BN	m6	29	
+Senglea	MT	2kz	20	
+Sengmai	IN	i0	19	
+Senguio	MX	1c	17	
+Senhor do Bonfim	BR	1o	32	
+Senhora da Hora	PT	5y	27	
+Senhora da Luz	PT	e8	17	
+Senhora de Oliveira	BR	f	19	
+Senhora do Porto	PT	5y	22	
+Senhora do Porto	BR	f	16	
+Senhora dos Remédios	BR	f	22	=senhora dos remedios
+Seignosse	FR	a	16	=senhossa
+Senica	SK	8s	26	
+Senice na Hané	CZ	7a	14	=senice na hane
+Senieji Trakai	LT	qy	13	
+Seniga	IT	2	12	
+Senigallia	IT	4r	27	
+Senillosa	AR	n3	22	
+Senirkent	TR	vf	25	
+Senise	IT	8u	20	
+Senj	HR	1ax	19	
+Senjān	IR	di	23	=senjan
+Şenkaya	TR	ox	19	=senkaya
+Senkivka	UA	83	11	
+Šenkovec	HR	l9	16	=senkovec
+Şenköy	TR	bq	21	=senkoy
+Shenkursk	RU	de	19	=senkursk
+Šenkvice	SK	bn	19	=senkvice
+Senlis	FR	b	25	
+Senna Comasco	IT	2	14	
+Senna Lodigiana	IT	2	12	
+Sennan	JP	fk	32	
+Sennecey-le-Grand	FR	1j	16	=sennecey le grand
+Sennecey-lès-Dijon	FR	1j	15	=sennecey les dijon
+Senneterre	CA	1p	15	
+Sennewitz	DE	2b	13	
+Sennfeld	DE	1	18	
+Senningerberg	LU	p4	14	
+Senno	BY	jf	20	
+Sennori	IT	37	20	
+Sennoy	RU	d3	20	
+Sennwald	CH	br	18	
+Şenoba	TR	h4	21	=senoba
+Şenocak	TR	bq	13	=senocak
+Senoia	US	25	18	
+Senoji Varėna	LT	zv	11	=senoji varena
+Senokosnoye	UA	30	11	
+Cenon	FR	a	26	=senon
+Senonches	FR	1d	17	
+Senones	FR	e	16	
+Señor	MX	dc	16	=senor
+Señor del Pozo	MX	v	12	=senor del pozo
+Senorbì	IT	37	18	=senorbi
+Šenov	CZ	5x	20	=senov
+Šenov u Nového Jičína	CZ	5x	15	=senov u noveho jicina
+Senovo	SI	1xp	15	
+Senovo	BG	18t	13	
+Şenowbar	IR	7k	16	=senowbar
+Saint-Pée-sur-Nivelle	FR	a	18	=senpere
+Sens	FR	1j	27	
+Sens-de-Bretagne	FR	s	14	=sens de bretagne
+Sensenti	HN	te	23	
+Sensuntepeque	SV	1zq	29	
+Tocane-Saint-Apre	FR	a	13	=sent abre
+Port-Sainte-Foy-et-Ponchapt	FR	a	16	=sent avit de tisac
+Saint-Bauzille-de-Putois	FR	h	12	=sent bauseli de pedoci
+Saint-Caprais-de-Bordeaux	FR	a	16	=sent caprasi de bordeu
+Saint-Claud	FR	a	11	=sent claud
+Saint-Christol-les-Alès	FR	h	20	=sent cristou dalest
+Saint-Geniès-de-Comolas	FR	h	14	=sent genieis de comolac
+Saint-Hippolyte-du-Fort	FR	h	17	=sent ipolit
+Saint-Yrieix-la-Perche	FR	a	21	=sent irieg de glandon
+Ambès	FR	a	16	=sent jacme dambes
+Saint-Jean-du-Gard	FR	h	16	=sent jan de gardonenca
+Saint-Jean-de-Maurienne	FR	3	22	=sent jian de moriena
+Serres-Castet	FR	a	17	=sent julhan de serras
+Saint-Julien-en-Born	FR	a	13	=sent julian de born
+Capdenac-Gare	FR	h	11	=sent julian dempara e livinhac lo baish
+Saint-Junien	FR	a	23	=sent junian de chalhac
+Sainte-Geneviève-sur-Argence	FR	h	11	=sent jurveva
+Saint-Lary-Soulan	FR	h	11	=sent lari e sola
+Saint-Laurent-des-Arbres	FR	h	14	=sent laurenc deis aubres
+Saint-Lys	FR	h	20	=sent lis
+Saint-Lizier	FR	h	14	=sent liser
+Saint-Léonard-de-Noblat	FR	a	18	=sent liunard
+Saint-Loubès	FR	a	21	=sent lobes
+Saint-Louis-de-Montferrand	FR	a	14	=sent lois de montferrand
+Saint-Martin-de-Hinx	FR	a	12	=sent martin de hins
+Saint-Martin-de-Seignanx	FR	a	18	=sent martin de senhans
+Saint-Médard-en-Jalles	FR	a	27	=sent medard de jalas
+Saint-Nicolas-de-la-Grave	FR	h	15	=sent micolau
+Saint-Émilion	FR	a	16	=sent milion
+Saint-Orens-de-Gameville	FR	h	23	=sent orenc
+Saint-Pardoux-la-Rivière	FR	a	12	=sent pardol de la ribiera
+Saint-Paul-lès-Dax	FR	a	23	=sent pau de dacs
+Saint-Paulet-de-Caisson	FR	h	14	=sent paulet de caisson
+Saint-Projet	FR	a	11	=sent proget e sent constanc
+Saint-Selve	FR	a	14	=sent seuve
+Saint-Sever	FR	a	19	=sent sever
+Saint-Sulpice-de-Faleyrens	FR	a	14	=sent sulpici de faleirens
+Saint-Sulpice	FR	a	18	=sent sulpici e camairac
+Saint-Vincent-de-Tyrosse	FR	a	19	=sent vincenc de tirossa
+Senta	RS	4e	25	
+Sainte-Bazeille	FR	a	16	=senta baselha
+Sainte-Colombe-en-Bruilhois	FR	a	13	=senta colomba de la pluma
+Saint-Aulaye	FR	a	13	=senta eulalia de pueimangor
+Sainte-Foy-la-Grande	FR	a	17	=senta fe la granda
+Sainte-Fortunade	FR	a	14	=senta fortunada
+Cintegabelle	FR	h	15	=senta gabela
+Sainte-Livrade-sur-Lot	FR	a	20	=senta liurada
+Gironde-sur-Dropt	FR	a	12	=senta peironelha de la reula
+Sentani	ID	18r	30	
+Sentheim	FR	e	13	
+Šentilj v Slov. Goricah	SI	23r	25	=sentilj
+Šentilj v Slov. Goricah	SI	23r	25	=sentilj v slov goricah
+Sentinela do Sul	BR	18	19	
+Sentispac	MX	7d	16	
+Sentyanivka	UA	6k	16	=sentjaniwka
+Šentjernej	SI	2h4	17	=sentjernej
+Šentjur	SI	2l0	23	=sentjur
+Šentjur	SI	2l0	23	=sentjur pri celju
+Sentmenat	ES	2q	21	
+Sento Sé	BR	1o	28	=sento se
+Šentvid pri Stični	SI	23h	11	=sentvid pri sticni
+Sentyanivka	UA	6k	16	
+Senur	IN	4	22	
+Senwamokgope	ZA	a6	19	
+Senj	HR	1ax	19	=senya
+Senyera	ES	2t	11	
+Şenyurt	TR	bq	14	=senyurt
+Senzékro	CI	2x	12	=senzekro
+Seodong	KR	14z	29	
+Seohāra	IN	13	29	=seohara
+Seon	CH	89	18	
+Seondha	IN	1b	26	
+Seonghwan	KR	v8	27	
+Seoni	IN	bw	16	
+Seoni Chhapāra	IN	1b	24	=seoni chhapara
+Seoni Mālwa	IN	1b	27	=seoni malwa
+Seorīnārāyan	IN	4s	22	=seorinarayan
+Seosan	KR	v8	32	
+Seota	IN	3r	20	
+Sepekov	CZ	8t	12	
+Sépénédyokaha	CI	2c	20	=sepenedyokaha
+Sepīdār	IR	vm	13	=sepidar
+Sépidouo	CI	3c	14	=sepidouo
+Sépikaha	CI	2x	17	=sepikaha
+Sępólno Krajeńskie	PL	8o	22	=sepolno krajenskie
+Sepon	IN	3x	18	
+Sępopol	PL	a8	14	=sepopol
+Seppa	IN	kx	25	
+Șepreuș	RO	8e	17	=sepreus
+Sept-Îles	CA	1p	27	=sept iles
+Septānkulam	IN	4	14	=septankulam
+Septème	FR	3	14	=septeme
+Septèmes-les-Vallons	FR	1m	22	=septemes les vallons
+Septemvri	BG	z5	22	
+Septeuil	FR	p	15	
+Septfonds	FR	h	14	
+Sepuka	TZ	tn	27	
+Sepúlveda	ES	3e	12	=sepulveda
+Seputeh	MY	is	25	
+Seqānlīq	IR	di	11	=seqanliq
+Sequedin	FR	b	17	
+Sequeira	PT	12b	27	
+Sequim	US	1y	20	
+Stepanovićevo	RS	4e	14	=ser
+Serabu	SL	c1	18	
+Serafimovich	RU	em	22	=serafimovic
+Serafimovich	RU	em	22	
+Serafimovich	RU	em	22	=serafimovitch
+Serafimovich	RU	em	22	=serafimovitx
+Serafimovskiy	RU	8m	22	
+Serafimovich	RU	em	22	=serafimowitsch
+Serafina Corrêa	BR	18	25	=serafina correa
+Seraincourt	FR	p	13	
+Seraing	BE	g	31	
+Serāj Kolā	IR	64	14	=seraj kola
+Séraoudi	CI	3c	17	=seraoudi
+Serasa	BN	m6	25	
+Seravezza	IT	29	12	
+Şerbăneşti	RO	6a	17	=serbanesti
+Șerbănești	RO	66	12	=serbanesti
+Șerbănești	RO	5o	11	=serbanesti
+Șerbăuți	RO	5o	15	=serbauti
+Serbka	UA	2p	14	
+Șerboeni	RO	66	13	=serboeni
+Serby	UA	2p	14	
+Serby	PL	4j	14	
+Serbychany	UA	3s	13	
+Serbychany	UA	3s	13	=serbytchany
+Şercaia	RO	c3	17	=sercaia
+Serchhīp	IN	lk	26	=serchhip
+Serdang	MY	bg	20	
+Serdanu	RO	5s	13	
+Serdiana	IT	37	15	
+Serdobsk	RU	fw	28	
+Serdyte	UA	4q	14	
+Serebrianka	UA	4q	12	
+Serebriia	UA	az	16	
+Serebryanyy Bor	RU	ce	18	
+Serebryanyye Prudy	RU	2v	21	
+Sereď	SK	8s	24	=sered
+Seredeyskiy	RU	fq	14	
+Serëdka	RU	la	17	=seredka
+Serednye	UA	2s	18	=serednie
+Serednie Vodiane	UA	2s	19	
+Serednye	UA	2s	18	=serednje
+Serednye	UA	2s	18	
+Seredyna-Buda	UA	e4	21	=seredyna buda
+Şerefler	TR	jm	13	=serefler
+Şereflikoçhisar	TR	kv	29	=sereflikochisar
+Seregélyes	HU	ds	18	=seregelyes
+Sheregesh	RU	bz	22	=sereges
+Seregno	IT	2	29	
+Séreilhac	FR	a	13	=sereilhac
+Serej	IR	5c	12	
+Sérékorola	CI	2c	13	=serekorola
+Serem	KE	1lh	18	
+Serémange-Erzange	FR	e	18	=seremange erzange
+Seremban 2	MY	k6	31	
+Seremban 3	MY	k6	21	
+Seren del Grappa	IT	o	13	
+Serenada	US	9	13	
+Serendah	MY	9l	31	
+Serenje	ZM	r2	27	
+Sérent	FR	s	16	=serent
+Seres	PH	6i	15	
+Sérézin-du-Rhône	FR	3	16	=serezin du rhone
+Serfaus	AT	5b	12	
+Sergach	RU	84	26	
+Sergeant Bluff	US	34	18	
+Sergen	TR	ca	12	
+Sergeyevka	KZ	xh	21	
+Sergeyevka	RU	9k	19	
+Sergeyevka	RU	9k	17	
+Sergines	FR	1j	12	
+Sergio Butrón Casas	MX	dc	16	=sergio butron casas
+Sergio Osmeña Sr	PH	6i	19	=sergio osmena sr
+Sergio Villaseñor	MX	4n	12	=sergio villasenor
+Sergnano	IT	2	17	
+Sergokala	RU	6c	21	
+Sergy	FR	3	12	
+Serhatta	TR	o5	11	
+Serhetabat	TM	p6	19	
+Serhetçi	TM	p6	17	=serhetci
+Serhiyi	UA	3s	11	=serhii
+Serhiyivka	UA	2p	19	=serhiivka
+Serhiivka	UA	5h	15	
+Serhiivka	UA	2p	13	
+Serhiivka	UA	e3	12	
+Serhiyivka	UA	2p	19	=serhijiwka
+Serhiyi	UA	3s	11	
+Serhiyivka	UA	2p	19	
+Serhiyivka	UA	4q	13	
+Seri Iskandar	MY	bg	24	
+Seria	BN	1hg	16	
+Séria	CI	1u	15	=seria
+Serian	MY	cj	30	
+Seriate	IT	2	26	
+Séribouo	CI	33	11	=seribouo
+Šerići	BA	5p	17	=serici
+Sericita	BR	f	21	
+Sérifontaine	FR	b	16	=serifontaine
+Sérigbangan	CI	33	19	=serigbangan
+Sérignan	FR	h	20	=serignan
+Sérignan-du-Comtat	FR	1m	15	=serignan du comtat
+Sérigné	FR	t	11	=serigne
+Sérihio	CI	32	21	=serihio
+Serik	TR	7h	29	
+Serina	IT	2	13	
+Serinchamps	BE	g	13	
+Seringueiras	BR	ex	23	
+Sérignan	FR	h	20	=serinhan
+Sérignan-du-Comtat	FR	1m	15	=serinhan
+Serinhisar	TR	hp	26	
+Serino	IT	17	20	
+Serinyol	TR	ez	24	
+Sério	BR	18	14	=serio
+Seririt	ID	mo	26	
+Seritinga	BR	f	14	
+Serle	IT	2	15	
+Sermaises	FR	1d	13	
+Sermaize-les-Bains	FR	e	15	=sermaize les bains
+Sermérieu	FR	3	12	=sermerieu
+Sermide	IT	2	17	
+Sermoise-sur-Loire	FR	1j	13	=sermoise sur loire
+Sermonde	PT	5y	12	
+Sermoneta	IT	2h	11	
+Sernaglia della Battaglia	IT	o	17	
+Sernancelhe	PT	m3	20	
+Serne	UA	2s	14	
+Sernhac	FR	h	12	
+Zernograd	RU	86	28	=sernograd
+Sernovodsk	RU	b1	22	
+Sernovodsk	RU	cx	17	
+Sernur	RU	my	21	
+Seroa	PT	5y	18	
+Serock	PL	3t	18	
+Serokomla	PL	6u	11	
+Serón	ES	y	15	=seron
+Serooskerke	NL	dv	13	
+Seropédica	BR	7t	32	=seropedica
+Seròs	ES	2q	14	=seros
+Serov	RU	6h	33	
+Serov	RU	6h	33	=serow
+Serpa	PT	ms	21	
+Serpaize	FR	3	12	
+Serpneve	UA	2p	14	
+Serpong	ID	cm	32	
+Serques	FR	b	11	
+Serqueux	FR	12	11	
+Serquigny	FR	12	15	
+Serra	ES	2t	15	
+Serra Alta	BR	2n	17	
+Serra Azul	BR	u	23	
+Serra Azul de Minas	BR	f	17	
+Serra Branca	BR	42	24	
+Serra Branca	BR	42	21	
+Serra Caiada	BR	5a	22	
+Serra da Raiz	BR	42	16	
+Serra de' Conti	IT	4r	14	=serra de conti
+Serra de El-Rei	PT	eh	13	=serra de el rei
+Serra de São Bento	BR	5a	19	=serra de sao bento
+Serra de' Conti	IT	4r	14	=serra deconti
+Serra do Mel	BR	5a	23	
+Serra do Navio	BR	rz	19	
+Serra do Ramalho	BR	1o	28	
+Serra do Salitre	BR	f	23	
+Serra dos Aimorés	BR	f	20	=serra dos aimores
+Serra Dourada	BR	1o	25	
+Serra Grande	BR	42	16	
+Serra Negra	BR	u	28	
+Serra Negra do Norte	BR	5a	21	
+Serra Nova Dourada	BR	6l	14	=serra nova
+Serra Nova Dourada	BR	6l	14	
+Serra Preta	BR	1o	25	
+Serra Redonda	BR	42	20	
+Serra Riccò	IT	77	21	=serra ricco
+Serra San Bruno	IT	2k	20	
+Serra San Quirico	IT	4r	14	
+Serra Talhada	BR	52	34	
+Serracapriola	IT	2u	17	
+Serrada	ES	3e	12	
+Serradifalco	IT	1r	19	
+Serradilla	ES	56	14	
+Serramanna	IT	37	21	
+Serramazzoni	IT	1e	17	
+Serrana	BR	u	29	
+Serrania	BR	f	21	
+Serranillos del Valle	ES	70	16	
+Serrano	AR	5g	16	
+Serrano	IT	2u	12	
+Serrano	MX	19	12	
+Serrano do Maranhão	BR	44	22	=serrano do maranhao
+Serranópolis	BR	3j	21	=serranopolis
+Serranópolis de Minas	BR	f	18	=serranopolis de minas
+Serranópolis do Iguaçu	BR	1v	19	=serranopolis do iguacu
+Serranos	BR	f	14	
+Serrara Fontana	IT	17	14	
+Serraria	BR	42	19	
+Serravalle	SM	269	26	
+Serravalle	IT	1e	14	
+Serravalle Scrivia	IT	15	19	
+Serravalle Sesia	IT	15	18	
+Serre	IT	17	14	
+Serre di Rapolano	IT	29	13	
+Serre-les-Sapins	FR	1j	13	=serre les sapins
+Särevere	EE	1iu	11	=serrefer
+Serrenti	IT	37	19	
+Sérres	GR	3o	31	=serres
+Serres	FR	1m	12	
+Serres-Castet	FR	a	17	=serres castet
+Serrezuela	AR	5g	15	
+Serrières	FR	3	12	=serrieres
+Serrières-de-Briord	FR	3	12	=serrieres de briord
+Serrig	DE	q	13	
+Serrinha	BR	1o	32	
+Serrinha	BR	5a	20	
+Serrinha dos Pintos	BR	5a	18	
+Serris	FR	p	15	
+Serrita	BR	52	25	
+Serro	BR	f	26	
+Serrolândia	BR	1o	23	=serrolandia
+Sersale	IT	2k	18	
+Cherchell	DZ	1l7	28	=sersell
+Sersheim	DE	8	19	
+Serskamp	BE	d	17	
+Sertã	PT	106	20	=serta
+Sertaneja	BR	1v	19	
+Sertânia	BR	52	28	=sertania
+Sertanópolis	BR	1v	24	=sertanopolis
+Sertão	BR	18	19	=sertao
+Sertão Santana	BR	18	19	=sertao santana
+Sertãozinho	BR	42	19	=sertaozinho
+Sertolovo	RU	7o	29	
+Sertolovo	RU	7o	29	=sertolowo
+Serui	ID	18r	24	
+Serula	IN	ar	23	
+Servas	FR	3	11	
+Sérvia	GR	lf	17	=servia
+Servian	FR	h	17	
+Servigliano	IT	4r	13	
+Servon	FR	p	16	
+Servon-sur-Vilaine	FR	s	17	=servon sur vilaine
+Seryshevo	RU	gp	23	
+Serzedelo	PT	b0	18	
+Serzedo	PT	b0	21	
+Serzedo	PT	5y	21	
+Serzhen’-Yurt	RU	b1	18	=serzhen yurt
+Ses Salines	ES	af	18	
+Sežana	SI	2h6	24	=sesana
+Sese	BW	10u	20	
+Sesecapa	MX	v	15	
+Seseña	ES	36	24	=sesena
+Sesfontein	NA	1ef	11	
+Seshcha	RU	dp	19	
+Sesheke	ZM	cf	27	
+Seshote	LS	1j7	14	
+Sesimbra	PT	gk	29	
+Sesma	ES	c0	12	
+Sesori	SV	10z	13	
+Sesquilé	CO	8v	15	=sesquile
+Sessa Aurunca	IT	17	19	
+Sessékro	CI	2x	13	=sessekro
+Sessenheim	FR	e	15	
+Sessénoua	CI	2x	12	=sessenoua
+Sesser	US	n	14	
+Seßlach	DE	1	18	=sesslach
+Šestajovice	CZ	3p	18	=sestajovice
+Sestao	ES	94	27	
+Sesto al Reghena	IT	53	11	
+Sesto Calende	IT	2	21	
+Sesto Cremonese	IT	2	14	
+Sesto ed Uniti	IT	2	16	
+Sesto Fiorentino	IT	29	29	
+Sesto Imolese	IT	1e	13	
+Sesto San Giovanni	IT	2	32	
+Sestola	IT	1e	12	
+Sestri Levante	IT	77	25	
+Sestroretsk	RU	ld	28	
+Sestroretsk	RU	ld	28	=sestrorezk
+Sestu	IT	37	25	
+Sesvete	HR	rw	30	
+Sète	FR	h	29	=seta
+Siete Aguas	ES	2t	12	=setaigues
+Setakamachi-takayanagi	JP	cb	26	=setakamachi takayanagi
+Setamai	JP	ji	19	
+Zetan	IL	7u	11	=setan
+Setana	JP	59	21	
+Setaq	IR	d1	11	
+Setauket-East Setauket	US	c	24	=setauket east setauket
+Sète	FR	h	29	=sete
+Sete Barras	BR	u	23	
+Sete de Setembro	BR	18	14	
+Sete Quedas	BR	aw	22	
+Sete Rios	PT	74	26	
+Setenil de las Bodegas	ES	y	16	
+Setermoen	NO	13x	16	
+Seth	DE	1x	14	
+Seth Ward	US	9	14	
+Setharja Old	PK	72	28	
+Sethiyathope	IN	4	21	
+Setia Tropika	MY	8h	31	
+Setiya	IN	1b	16	
+Setor Complementar de Indústria e Abastecimento	BR	kz	28	=setor complementar de industria e abastecimento
+Setor de Indústria e Abastecimiento	BR	kz	19	=setor de industria e abastecimiento
+Setouchi	JP	lx	29	
+Setsan	MM	38	24	
+Settala	IT	2	15	
+Setteville	IT	o	19	
+Setteville	IT	2h	19	
+Setti Fatma	MA	fj	26	
+Settimo	IT	2k	16	
+Settimo	IT	o	13	
+Settimo Milanese	IT	2	24	
+Settimo San Pietro	IT	37	20	
+Settimo Torinese	IT	15	29	
+Settingiano	IT	2k	11	
+Settithāngal	IN	4	21	=settithangal
+Settiyārpatti	IN	4	25	=settiyarpatti
+Settle	GB	0	17	
+Settsu	JP	fk	33	
+Settūr	IN	4	25	=settur
+Setubinha	BR	f	22	
+Vápenná	CZ	7a	12	=setzdorf
+Seubersdorf	DE	1	19	
+Seugy	FR	p	11	
+Seui	IT	37	12	
+Seukendorf	DE	1	17	
+Seulingen	DE	j	13	
+Seupleu	CI	10	11	
+Seurre	FR	1j	16	
+Seuzach Dorf	CH	6p	18	
+Seva	ES	2q	17	
+Sevan	AM	fv	25	
+Ševarice	RS	67	13	=sevarice
+Sevastianá	GR	3o	13	=sevastiana
+Shevchenkove	UA	79	21	=sevcenkove
+Shevchenkove	UA	2p	19	=sevcenkove
+Shevchenkove	UA	63	16	=sevcenkove
+Sevegliano	IT	53	12	
+Sevelen	CH	br	18	
+Sevelen	CH	br	18	=sevelen sg
+Seven Corners	US	2f	22	
+Seven Fields	US	5	16	
+Seven Hills	US	r	23	
+Seven Lakes	US	1i	19	
+Seven Mile Beach	AU	fx	12	
+Seven Miles	KY		16	
+Seven Oaks	US	3i	24	
+Seven Points	US	9	13	
+Seven Sisters	GB	39	15	
+Sevenoaks	GB	0	27	
+Sevenum	NL	62	19	
+Sévérac-le-Château	FR	h	15	=severac
+Sévérac	FR	t	12	=severac
+Sévérac-le-Château	FR	h	15	=severac le chateau
+Severance	US	4g	17	
+Severiano de Almeida	BR	18	17	
+Severiano Melo	BR	5a	19	
+Severínia	BR	u	24	=severinia
+Severka	RU	6h	17	
+Severka	RU	7g	14	
+Severn	US	24	29	
+Severn Beach	GB	0	15	
+Severna Park	US	24	28	
+Severnoye	RU	ed	19	
+Severnoye	RU	f2	18	
+Severnoye	RU	7i	17	
+Severnyy	RU	gt	21	
+Severnyy	RU	2v	17	
+Severnyy-Kospashskiy	RU	a3	15	=severnyy kospashskiy
+Severo-Vostotchnyi Bank	AZ	1p3	20	=severo vostotchnyi bank
+Severo-Yeniseyskiy	RU	9p	20	=severo yeniseyskiy
+Severo-Zadonsk	RU	ef	24	=severo zadonsk
+Severobaykal’sk	RU	dg	27	=severobaykalsk
+Severomorsk	RU	ij	30	
+Severomorsk-3	RU	ij	16	=severomorsk 3
+Severomuysk	RU	dg	18	
+Severoural’sk	RU	6h	28	=severouralsk
+Severskaya	RU	3q	27	=severskaia
+Severskaya	RU	3q	27	
+Seveso	IT	2	26	
+Ševětín	CZ	8t	12	=sevetin
+Ševica	RS	67	12	=sevica
+Sevierville	US	2z	25	
+Sévignac	FR	s	11	=sevignac
+Sevilimedu	IN	4	26	
+Sevilla	CO	gn	30	
+Sevilla La Nueva	ES	70	20	
+Seville	US	r	15	
+Seville B	ZA	4m	12	
+Sevina	MX	1c	17	
+Sevinç	TR	127	12	=sevinc
+Sevinçli	TR	st	13	=sevincli
+Sevindik	TR	ca	12	
+Sevkar	AM	kd	15	
+Sevlievo	BG	1n6	26	
+Sevnica	SI	2h5	22	
+Sevran	FR	p	29	
+Sèvres	FR	p	26	=sevres
+Sèvres-Anxaumont	FR	a	14	=sevres anxaumont
+Sevrey	FR	1j	12	
+Sevrier	FR	3	18	
+Sevsk	RU	dp	21	
+Sevugampatti	IN	4	23	
+Sēvūr	IN	4	23	=sevur
+Sewāi	IN	3r	21	=sewai
+Sewall's Point	US	k	15	=sewalls point
+Sevan	AM	fv	25	=sewan
+Sewanee	US	2z	15	
+Seward	US	7r	21	
+Seward	US	bi	16	
+Sewaren	US	x	16	
+Sewell	US	x	28	
+Severomorsk	RU	ij	30	=seweromorsk
+Sewickley	US	5	17	
+Sewon	ID	wg	32	
+Sevsk	RU	dp	21	=sewsk
+Sexau	DE	8	17	
+Sexbierum	NL	8a	13	
+Sexsmith	CA	7b	15	
+Seyah Cheshmeh	IR	ae	26	
+Seybaplaya	MX	bk	21	
+Seybothenreuth	DE	1	13	
+Seyda	DE	2b	11	
+Seydi	TM	p6	25	
+Seydiler	TR	qd	18	
+Seydişehir	TR	l5	31	=seydisehir
+Seydougou	CI	95	14	
+Seyé	MX	4t	22	=seye
+Seyélihouo	CI	2c	16	=seyelihouo
+Seyitgazi	TR	127	18	
+Seyitler	TR	11m	13	
+Seymchan	RU	si	17	
+Seymen	TR	9n	11	
+Seymour	US	2e	25	
+Seymour	US	4z	24	
+Seymour	US	2z	22	
+Seymour	AU	4w	20	
+Seymour	US	1q	17	
+Seymour	US	9	17	
+Seymour	ZA	6t	16	
+Seymour	US	27	14	
+Seymour	US	1q	13	
+Seyne-les-Alpes	FR	1m	13	=seyne
+Seyne-les-Alpes	FR	1m	13	=seyne les alpes
+Seynod	FR	3	25	
+Seyring	AT	2o	14	
+Seysses	FR	h	20	
+Seyssinet-Pariset	FR	3	23	=seyssinet pariset
+Seyssins	FR	3	21	
+Seyssuel	FR	3	14	
+Seyyed Nūr	IR	9d	12	=seyyed nur
+Seyyed Raḩmān	IR	9d	12	=seyyed rahman
+Seyyed Shāvūr	IR	9d	12	=seyyed shavur
+Seyyed Tāj od Dīn	IR	ae	16	=seyyed taj od din
+Seyyedābād	IR	7k	19	=seyyedabad
+Seyyedān	IR	5l	21	=seyyedan
+Sežana	SI	2h6	24	=sezana
+Sézanne	FR	e	19	=sezanne
+Sezela	ZA	6z	13	
+Sezemice	CZ	bd	18	
+Sezimovo Ústí	CZ	8t	21	=sezimovo usti
+Seča	SI	1oy	12	=sezza
+Sezzadio	IT	15	11	
+Sezze	IT	2h	24	
+Sezze Scalo	IT	2h	16	
+Sfântu Gheorghe	RO	b4	16	=sfantu gheorghe
+Sfaranda	IT	1r	12	
+Sfârcea	RO	6x	12	=sfarcea
+Sferracavallo	IT	1r	21	
+Sferracavallo	IT	8p	14	
+Sfinţeşti	RO	6o	14	=sfintesti
+Sfizef	DZ	1wy	27	
+Sforzacosta	IT	4r	15	
+Sgurgola	IT	2h	13	
+Sha‘ab	IL	6b	20	=sha ab
+Sha‘abjereh	IR	cs	14	=sha abjereh
+Sha‘alvim	IL	7u	14	=sha alvim
+Sha‘ar Efrayim	IL	7u	14	=sha ar efrayim
+Sha Bwa	MM	38	17	
+Sha Tau Kok	HK	1vl	19	
+Sha Tin Pass Estate	HK	in	16	
+Sha Tin Wai	HK	ol	32	
+Shaami-Yurt	RU	b1	17	=shaami yurt
+Shaba	CN	i	23	
+Shaba	CN	20	22	
+Shabāb	IR	mb	18	=shabab
+Shabānkāreh	IR	bj	21	=shabankareh
+Shabelkivka	UA	4q	18	
+Shabel’skoye	RU	3q	15	=shabelskoye
+Shabestar	IR	5c	27	
+Shabian	CN	4i	17	
+Shabīlū-ye ‘Olyā	IR	ae	13	=shabilu ye olya
+Shabīlū-ye Soflá	IR	ae	13	=shabilu ye sofla
+Sha'biyyat Milе̄hah	AE	13h	18	=shabiyyat milеhah
+Shabla	BG	19y	19	
+Shablykino	RU	mi	17	
+Shabo	UA	2p	20	
+Shabrovskiy	RU	6h	17	
+Shaburnovo	RU	2v	12	
+Shackle Island	US	2z	16	
+Shad Bay	CA	81	14	
+Shādbād-e Mashāyekh	IR	5c	19	=shadbad e mashayekh
+Shādbād-e ‘Olyā	IR	5c	15	=shadbad e olya
+Shādegān	IR	9d	30	=shadegan
+Shadeland	US	2e	14	
+Shādīpur Julāna	IN	5t	25	=shadipur julana
+Shadoxhurst	GB	0	12	
+Shadrinsk	RU	l6	32	
+Shadwell	GB	0	24	
+Shadwell	GB	0	12	
+Shady Cove	US	47	16	
+Shady Hills	US	k	23	
+Shady Hollow	US	9	19	
+Shady Shores	US	9	16	
+Shady Side	US	24	19	
+Shady Spring	US	60	16	
+Shadyside	US	r	17	
+Shafer	US	2a	11	
+Shaffa	NG	na	20	
+Shafi Pur Ranhola	IN	87	28	
+Shafranovo	RU	8m	16	
+Shaft	IR	8n	22	
+Shafter	US	6	25	
+Shaftesbury	GB	0	21	
+Shagang	CN	f8	27	
+Shagonar	RU	o3	23	
+Shāhābād	IN	13	32	=shahabad
+Shāhābād	IN	26	30	=shahabad
+Shāhābād	IN	5t	29	=shahabad
+Shāhābād	IN	13	28	=shahabad
+Shāhāda	IN	w	31	=shahada
+Shāhānpur	BD	fr	11	=shahanpur
+Shāhāpur	IN	w	23	=shahapur
+Shahhat	LY	11i	27	=shahat
+Shahbā	SY	1c9	25	=shahba
+Shahbāz	IR	di	21	=shahbaz
+Shahbazpur	IN	3a	28	
+Shāhbāzpur Town	BD	ge	27	=shahbazpur town
+Shahbuz	AZ	ui	19	
+Shahdād	IR	cs	19	=shahdad
+Shahdol	IN	1b	32	
+Shahe	CN	4i	28	
+Shahe	CN	i	26	
+Shahe	CN	i	20	
+Shahe Jiangong	CN	4i	19	
+Shahe Residential	CN	4i	22	
+Shāhedshahr	IR	6s	26	=shahedshahr
+Shāhganj	IN	13	27	=shahganj
+Shāhgarh	IN	1b	24	=shahgarh
+Shahhat	LY	11i	27	
+Shāhi	IN	13	24	=shahi
+Shahīd Kāmjū	IR	7k	12	=shahid kamju
+Shāhīn Dezh	IR	ae	30	=shahin dezh
+Shāhīnī	IR	mx	13	=shahini
+Shāhjahānpur	IN	2m	22	=shahjahanpur
+Shahjangi	IN	3a	17	
+Shāhkot	IN	z	24	=shahkot
+Shāhpur	IN	26	30	=shahpur
+Shāhpur	IN	1b	25	=shahpur
+Shāhpur	IN	13	25	=shahpur
+Shāhpur	IN	3a	25	=shahpur
+Shahpur	PK	z	24	
+Shāhpur	IN	3r	23	=shahpur
+Shāhpur	IN	1b	23	=shahpur
+Shāhpur	IN	21	23	=shahpur
+Shāhpur	IN	1b	22	=shahpur
+Shāhpur	IN	1b	18	=shahpur
+Shahpur Chakar	PK	72	26	
+Shāhpura	IN	2m	28	=shahpura
+Shāhpura	IN	2m	27	=shahpura
+Shāhpura	IN	1b	23	=shahpura
+Shāhpūrābād	IR	5u	19	=shahpurabad
+Shahr Derāz	IR	bu	18	=shahr deraz
+Shahr-e Bābak	IR	cs	31	=shahr e babak
+Shahr-e Emām	IR	9d	23	=shahr e emam
+Shahr-e Pīr	IR	5l	21	=shahr e pir
+Shahr Kolā	IR	64	12	=shahr kola
+Shahr Sultan	PK	z	24	
+Shahrabad	IR	bj	17	
+Shahrak	AF	216	25	
+Shahrak-e ‘Alā’īn	IR	6s	26	=shahrak e alain
+Shahrak-e Bābā Salmān	IR	6s	19	=shahrak e baba salman
+Shahrak-e Beheshtī	IR	cq	14	=shahrak e beheshti
+Shahrak-e Emam	IR	5l	17	=shahrak e emam
+Shahrak-e Emām Ḩasan	IR	6s	19	=shahrak e emam hasan
+Shahrak-e Goldasteh	IR	6s	21	=shahrak e goldasteh
+Shahrak-e Ja‘farīyeh	IR	6s	22	=shahrak e ja fariyeh
+Shahrak-e Kheybar	IR	9d	15	=shahrak e kheybar
+Shahrak-e Kūlūrī	IR	9d	14	=shahrak e kuluri
+Shahrak-e Madanī	IR	9d	20	=shahrak e madani
+Shahrak-e Mohājerīn	IR	9d	17	=shahrak e mohajerin
+Shahrak-e Mohandesī-ye Zerā‘ī	IR	j4	24	=shahrak e mohandesi ye zera i
+Shahrak-e Nahāl Va Baz̄r	IR	j4	14	=shahrak e nahal va bazr
+Shahrak-e Nāmjū	IR	am	13	=shahrak e namju
+Shahrak-e Pābedānā	IR	cs	20	=shahrak e pabedana
+Shahrak-e Qamşar	IR	6s	19	=shahrak e qamsar
+Shahrak-e Salmān Fārsī	IR	9d	20	=shahrak e salman farsi
+Shahrak-e Shahīd Moḩammad Nūrī	IR	9d	18	=shahrak e shahid mohammad nuri
+Shahrak-e Shāţarreh	IR	6s	20	=shahrak e shatarreh
+Shahrak-e Ţāleqānī	IR	9d	27	=shahrak e taleqani
+Shahrak-e Towḩīd	IR	9d	15	=shahrak e towhid
+Shahrestān	IR	8n	15	=shahrestan
+Shahrinav	TJ	th	20	
+Shahriston	TJ	ks	27	
+Shahritus	TJ	ko	24	
+Shahrixon	UZ	s0	32	
+Shahriyar	AZ	1wj	17	
+Shahumyan	AM	ao	18	
+Shahumyan	AM	h1	15	
+Shahumyan	AM	9y	12	
+Shaijing	CN	20	18	
+Shājāpur	IN	1b	31	=shajapur
+Shaji	CN	5w	29	
+Shajiang	CN	7c	20	
+Shajin	CN	20	21	
+Shajing Town	CN	4i	31	
+Shakar	IN	z	18	
+Shakar Pur Baramad	IN	87	12	
+Shakaskraal	ZA	6z	27	
+Shakawe	BW	nf	22	
+Shaker Heights	US	r	27	
+Shakhan	KZ	jk	23	
+Shakhi	RU	7g	13	
+Shakhovskaya	RU	2v	22	
+Shakhta	RU	a3	16	
+Shakhtarsk	UA	4q	32	
+Shakhtarske	UA	7z	27	
+Shakhtërsk	RU	ht	22	=shakhtersk
+Shakhtinsk	KZ	jk	29	
+Shakhun’ya	RU	84	26	=shakhunya
+Shaki	AM	tq	12	
+Shakiso	ET	an	29	
+Shakopee	US	2a	30	
+Shaktinagar	IN	26	25	
+Shaktinagar	IN	21	23	
+Shāl	IR	fl	24	=shal
+Shalakusha	RU	de	16	
+Shalamzār	IR	at	21	=shalamzar
+Shalanky	UA	2s	16	=shalanki
+Shalanky	UA	2s	16	
+Shalateen	EG	rn	23	
+Shalateen	EG	rn	23	=shalatin
+Shalātīn	EG	rn	23	=shalatin
+Shalazhi	RU	b1	19	
+Shali	RU	b1	27	
+Shalīvand	IR	5c	12	=shalilvand
+Shalinskoye	RU	9p	18	
+Shaliuhe	CN	ly	23	
+Shalīvand	IR	5c	12	=shalivand
+Shalkar	KZ	v2	27	
+Shallotte	US	1i	18	
+Shallowater	US	9	15	
+Shalmān	IR	8n	19	=shalman
+Shalqar	KZ	wj	27	
+Shalqīya	KZ	xd	17	=shalqiya
+Shal’skiy	RU	g8	12	=shalskiy
+Shalushka	RU	ea	23	
+Shalya	RU	6h	20	
+Shalyhyne	UA	e4	16	
+Shām Churāsi	IN	z	18	=sham churasi
+Sham Tseng	HK	19b	27	
+Shama Junction	GH	er	26	
+Shamakhi	AZ	1wj	33	
+Shamanka	RU	88	14	
+Shamary	RU	6h	17	
+Shambu	ET	an	27	
+Shāmgarh	IN	1b	26	=shamgarh
+Shamīl-e Bālā	IR	am	16	=shamil e bala
+Shamil’kala	RU	6c	20	=shamilkala

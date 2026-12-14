@@ -1,0 +1,4315 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Khurai	IN	1b	30	
+Khurampur	IN	z	16	
+Khurarianwala	PK	z	33	
+Khurba	RU	gz	19	
+Khordha	IN	41	29	=khurda
+Khūrīn	IR	6s	20	=khurin
+Khūrmūj	IR	bj	30	=khurmuj
+Khursā	PS	2d	17	=khursa
+Khūsf	IR	rr	19	=khusf
+Khūsh Rūdpey	IR	64	19	=khush rudpey
+Khūsheh Mehr-e Khūjeh Mīr	IR	5c	17	=khusheh mehr e khujeh mir
+Khusropur	IN	3a	24	
+Khust	UA	2s	28	
+Khūtār	IN	13	24	=khutar
+Khutir-Mykhaylivskyi	UA	e4	19	=khutir mykhaylivskyi
+Khuzā‘ah	PS	mu	22	=khuza ah
+Khuzhir	RU	88	12	
+Khūzī	IR	5l	17	=khuzi
+Khvāchekīn	IR	8n	12	=khvachekin
+Khvāf	IR	7k	29	=khvaf
+Khvalynsk	RU	d3	23	=khvalinsk
+Khvalovo	RU	7o	13	
+Khvalynsk	RU	d3	23	
+Khvastovichi	RU	fq	18	
+Khvatovka	RU	d3	15	
+Khvorostyanka	RU	cx	19	
+Khvoynaya	RU	jc	20	
+Khwaeng Bang Khae	TH	ct	28	
+Sainyabuli	LA	1lm	27	=khwaeng sainyabuli
+Khymchyn	UA	9o	16	
+Khyriv	UA	71	18	
+Khyzha	UA	2s	14	
+Kīā Kolā	IR	64	21	=kia kola
+Kīā Kolā	IR	64	21	=kia kola
+Kiādgira	IN	57	20	=kiadgira
+Kiama	AU	2j	20	
+Kiamba	PH	3v	22	
+Kiambur	KE	1ei	19	
+Kīān	IR	at	23	=kian
+Kīānābād	IR	5l	19	=kianabad
+Kiantone	US	c	12	
+Kianyaga	KE	17y	16	
+Kīāsar	IR	64	17	=kiasar
+Kīāshahr	IR	8n	24	=kiashahr
+Kiáto	GR	8g	22	=kiato
+Kiawah Island	US	3i	14	
+Kibæk	DK	8q	16	=kibaek
+Kibaigwa	TZ	17c	30	
+Kibakwe	TZ	17c	25	
+Kibale	UG	cn	20	
+Kibangay	PH	3u	20	
+Kibangou	CG	1tz	16	
+Kibara	TZ	ta	25	
+Kibawe	PH	3u	19	
+Kibaya	TZ	vt	19	
+Kibi	GH	s6	23	
+Kibiito	UG	cn	24	
+Kibiti	TZ	rm	27	
+Kibiya	NG	10k	22	
+Kiblawan	PH	4p	18	
+Kiboga	UG	dq	27	
+Kiboko	KE	12r	16	
+Kibondo	TZ	17w	27	
+Kibonsod	PH	3u	16	
+Kibouo	CI	1u	14	
+Qibray	UZ	pe	27	=kibray
+Kibre Mengist	ET	an	29	
+Kıbrıscık	TR	102	17	=kibriscik
+Kibungan	PH	bp	21	
+Kibungo	RW	9q	29	
+Kibureau	PH	3u	18	
+Kibuye	RW	cf	33	
+Kibwezi	KE	12r	21	
+Kibworth Harcourt	GB	0	19	
+Kičevo	MK	1an	31	=kicevo
+Kichera	RU	dg	13	
+Kichha	IN	ek	28	
+Kichijōji-honchō	JP	8r	23	=kichijoji honcho
+Kichmengskiy Gorodok	RU	h6	20	
+Kidal	ML	223	33	
+Kidapawan	PH	3v	32	
+Kidarakulam	IN	14	27	
+Kidatu	TZ	p8	28	
+Kidbrooke	GB	0	24	
+Kidderminster	GB	0	30	
+Kideksha	RU	dn	21	
+Kidira	SN	1cb	23	
+Kidlington	GB	0	23	
+Kidodi	TZ	p8	28	
+Kidričevo	SI	2g5	16	=kidricevo
+Kidsgrove	GB	0	27	
+Kidwelly	GB	39	16	
+Kiebitzreihe	DE	1x	15	
+Kiedrich	DE	1z	17	
+Kiefer	US	3k	14	
+Kiefersfelden	DE	1	20	
+Kiel	US	1q	17	
+Kielanówka	PL	3l	11	=kielanowka
+Kiełczów	PL	4j	17	=kielczow
+Kieldrecht	BE	d	18	
+Kiélé	CI	10	17	=kiele
+Kiełpin	PL	3t	13	=kielpin
+Kiémou	CI	2c	19	=kiemou
+Kiến An	VN	no	27	=kien an
+Kien Chrey	KH	vj	16	
+Kiên Hải	VN	no	26	=kien hai
+Kiến Hưng	VN	bm	31	=kien hung
+Kienberg	DE	1	12	
+Kièndi	CI	3c	13	=kiendi
+Kiendi-Ba	CI	3c	14	=kiendi ba
+Németkér	HU	k0	14	=kier
+Kiéré	CI	2c	17	=kiere
+Kierling	AT	2o	17	
+Kierspe	DE	1a	25	
+Kieselbronn	DE	8	16	
+Kieta	PG	1se	17	
+Kiéti	CI	3c	12	=kieti
+Kietrz	PL	9r	20	
+Kievskiy	RU	2v	22	
+Kifil Ḩāris	PS	2d	16	=kifil haris
+Kifisiá	GR	6j	29	=kifisia
+Kifrī	IQ	17b	28	=kifri
+Kiganjo	KE	131	18	
+Kigonsera	TZ	13c	26	
+Kigorobya	UG	cn	19	
+Kigumba	UG	cn	26	
+Kihancha	KE	1b6	26	
+Kihangara	TZ	10t	25	
+Kihara	JP	e9	24	
+Kīhei	US	4x	26	=kihei
+Kihihi	UG	cn	25	
+Kihikihi	NZ	i5	17	
+Kihniö	FI	ia	14	=kihnio
+Kihoku	JP	ju	24	
+Kihoku-chō	JP	nt	22	=kihoku cho
+Kihurio	TZ	x9	21	
+Kiihtelysvaara	FI	qk	16	
+Kiikala	FI	f3	14	
+Kiikoinen	FI	ia	12	
+Kiili	EE	kl	14	
+Kiiminki	FI	h3	23	
+Kiirua	KE	1b5	15	
+Kijabe	KE	qj	18	
+Kijini	TZ	1rg	17	
+Kizhaba	AZ	1yp	18	=kijoba
+Kīkāna	IN	14	22	=kikana
+Kikerino	RU	7o	14	
+Kikima	KE	12r	17	
+Kikinda	RS	4e	30	
+Kiklah	LY	ys	23	
+Kiknur	RU	by	19	
+Kikół	PL	8o	13	=kikol
+Kikonai	JP	59	18	
+Kikube	UG	cn	25	
+Kikuchi	JP	fa	31	
+Kikugawa	JP	g5	31	
+Kikuna	JP	f0	24	
+Kikusuichō	JP	59	20	=kikusuicho
+Kil	SE	mn	22	
+Kīl Bhuvanagiri	IN	4	26	=kil bhuvanagiri
+Kila Ambur	IN	4	20	
+Kilafors	SE	li	12	
+Kilakarai	IN	4	28	
+Kilampadi	IN	4	20	
+Kīlān	IR	6s	16	=kilan
+Kilapavoor	IN	4	26	
+Kīlattingal	IN	14	24	=kilattingal
+Kīlauea	US	4x	16	=kilauea
+Kılavuz	TR	bq	15	=kilavuz
+Kilb	AT	2o	12	
+Kilbarchan	GB	16	17	
+Kılbasan	TR	1ak	13	=kilbasan
+Kilbeggan	IE	51	12	
+Kilbirnie	GB	16	21	
+Kilbirnie	NZ	hv	19	
+Kilburn	GB	0	19	
+Kılçak	TR	11f	13	=kilcak
+Kilchberg	CH	6p	20	
+Kilchberg	CH	6p	20	=kilchberg zh
+Kilcock	IE	51	19	
+Kilcoole	IE	51	18	
+Kilcoy	AU	4c	14	
+Kilcreggan	GB	16	12	
+Kilcullen	IE	51	17	
+Kildare	IE	51	21	
+Kildeer	US	n	18	
+Kilemary	RU	my	18	
+Kilembe	UG	cn	21	
+Kilgetty	GB	39	14	
+Kilgore	US	9	24	
+Kilgoris	KE	1f7	22	
+Kılıçkaya	TR	ca	14	=kilickaya
+Kılıçlı	TR	c8	15	=kilicli
+Kilifarevo	BG	we	15	
+Kiliya	UA	2p	26	=kiliia
+Kiliya	UA	2p	26	=kilija
+Kilim	PH	3m	17	
+Kilimatinde	TZ	tn	20	
+Kilimoukro	CI	3h	18	
+Kilindoni	TZ	rm	26	
+Kilingi-Nõmme	EE	133	14	=kilingi nomme
+Kilinochchi	LK	f1	23	
+Kiliya	UA	2p	26	
+Kilju	KP	ne	31	
+Kilkee	IE	a2	12	
+Kilkeel	GB	7v	20	
+Kilkenny	IE	51	27	
+Kilkís	GR	3o	27	=kilkis
+Kilkunda	IN	4	21	
+Kill	IE	51	17	
+Kill Devil Hills	US	1i	20	
+Killai	IN	4	23	
+Killaloe	IE	a2	13	
+Killam	CA	7b	11	
+Killamarsh	GB	0	22	
+Killannur	IN	14	25	
+Killarney	BS	241	25	
+Killarney	CA	fi	15	
+Killdeer	US	du	12	
+Killearn	GB	16	13	
+Killem	FR	b	11	
+Killester	IE	51	19	
+Killian	US	35	12	
+Killingly Center	US	4z	25	
+Killingworth	US	4z	20	
+Killorglin	IE	a2	15	
+Killucan	IE	51	13	
+Killumney	IE	a2	12	
+Killwangen	CH	89	14	
+Killybegs	IE	jp	12	
+Killyleagh	GB	7v	16	
+Kilmacanoge	IE	51	11	
+Kilmacolm	GB	16	18	
+Kilmallock	IE	a2	14	
+Kilmanagh	US	1k	16	
+Kilmarnock	GB	16	30	
+Kilmarnock	US	2f	13	
+Kilmarnock	GB	16	30	=kilmarnock scotland
+Kilmarnock	US	2f	13	=kilmarnock virginia
+Kilmaurs	GB	16	16	
+Kil’mez’	RU	by	20	=kilmez
+Kilmia	YE	1jn	14	
+Kilmore	AU	4w	21	
+Kiln	US	4k	15	
+Kiloloran	PH	1w	15	
+Kilómetro 30	MX	1l	20	=kilometro 30
+Kilómetro 40	MX	1l	11	=kilometro 40
+Nuevo Progreso	MX	l	15	=kilometro doce
+Kilómetro Noventa y Nueve	MX	7m	11	=kilometro noventa y nueve
+Kilosa	TZ	p8	33	
+Kilpedder	IE	51	12	
+Kīlpuduppākkam	IN	4	20	=kilpuduppakkam
+Kilquade	IE	51	24	
+Kilrea	GB	7v	13	
+Kilrush	IE	a2	16	
+Kilsby	GB	0	12	
+Kilstett	FR	e	14	
+Kilsyth	GB	16	22	
+Kiltamagh	IE	gw	11	
+Kiltan	IN	154	18	
+Kiltamagh	IE	gw	11	=kiltimagh
+Kīlvayattanānkuppam	IN	4	19	=kilvayattanankuppam
+Kilvelur	IN	4	21	
+Kilwa Masoko	TZ	157	26	
+Kilwinning	GB	16	24	
+Kilworth	IE	a2	11	
+Kim	IN	21	25	
+Kim	TJ	ks	13	
+Kim Liên	VN	uj	26	=kim lien
+Kim Lộc	VN	hb	17	=kim loc
+Kim Song Trường	VN	hb	21	=kim song truong
+Kimamba	TZ	p8	23	
+Kimana	KE	u9	22	
+Kimanuit	PH	3u	17	
+Kimaya	PH	3u	18	
+Kimball	US	7r	16	
+Kimball	US	2z	13	
+Kimbe	PG	278	29	
+Kimberley	GB	0	23	
+Kimberley	CA	4d	21	
+Kimberling City	US	27	15	
+Kimberly	US	1q	20	
+Kimberly	US	9j	17	
+Kimberly	US	2r	16	
+Kimbila	MX	4t	17	
+Kimbimbi	KE	17y	20	
+Kimbiri	PE	11o	18	
+Kimbirila	CI	95	14	
+Kimbo	GN	v5	22	
+Kimbolton	GB	0	11	
+Kimende	KE	ub	18	
+Kimilili	KE	16z	30	
+Kimil’tey	RU	88	14	=kimiltey
+Kiminini	KE	1xm	24	
+Kimito	FI	f3	17	
+Kimitsu	JP	bo	33	
+Kimje	KR	x3	29	
+Kimle	HU	g0	15	
+Kimle	HU	g0	15	=kimling
+Kimméria	GR	c4	17	=kimmeria
+Kimobetsu	JP	59	15	
+Kimokawa	JP	ff	27	
+Kimongo	CG	1fa	18	
+Kimoukro	CI	2i	17	
+Kimovsk	RU	ef	28	
+Kimovsk	RU	ef	28	=kimowsk
+Kimpese	CD	148	32	
+Kimpinen	FI	py	12	
+Kimpton	GB	0	13	
+Kimry	RU	d6	30	=kimri
+Kimry	RU	d6	30	
+Kimstad	SE	il	13	
+Kin	JP	hd	23	
+Kin Taw	MM	jo	13	
+Kinabatangan	MY	jd	22	
+Kinabhangan	PH	6m	16	
+Kinablangan	PH	4p	19	
+Kīnak	IR	at	12	=kinak
+Kinalaglagan	PH	1w	15	
+Kinalansan	PH	22	15	
+Kınalı	TR	9n	14	=kinali
+Kinamayan	PH	4p	18	
+Kināna	SD	15x	27	=kinana
+Kinangan	PH	4p	18	
+Kinango	KE	xb	21	
+Kinarut	MY	jd	24	
+Kinatakutan	PH	1w	16	
+Kinattukkadavu	IN	4	21	
+Kincaid	US	n	13	
+Kincardine	CA	2g	20	
+Kincardine	GB	16	16	
+Kinchil	MX	4t	20	
+Kincsesbánya	HU	ds	13	=kincsesbanya
+Kindamba	CG	1k5	21	
+Kindberg	AT	5r	19	
+Kindelbrück	DE	2l	14	=kindelbruck
+Kindenheim	DE	q	11	
+Kinder	US	35	15	
+Kinderbeuern	DE	q	12	
+Kinderhook	US	c	12	
+Kindersley	CA	cy	18	
+Kindi	BF	v7	24	
+Kindirip	TR	bq	21	
+Kindsbach	DE	q	15	
+Kineshma	RU	gy	33	=kinechma
+Kineshma	RU	gy	33	=kineixma
+Kinel’	RU	cx	28	=kinel
+Kinel’-Cherkassy	RU	cx	25	=kinel cherkassy
+Kineshma	RU	gy	33	=kineschma
+Kineshma	RU	gy	33	
+Kineshma	RU	gy	33	=kinesjma
+Kineshma	RU	gy	33	=kinesma
+Kinéta	GR	6j	13	=kineta
+Kineton	GB	0	14	
+Kinetspil	UA	63	17	
+Kinéyèkaha	CI	2c	12	=kineyekaha
+King	US	1i	20	
+King	CA	2g	20	
+King	US	1q	14	
+King Abdullah City	SA	vv	22	
+King City	US	6	24	
+King City	CA	2g	21	
+King City	US	47	17	
+King City	US	27	11	
+King Cove	US	bi	11	
+King Faisal Military City	SA	9q	31	
+King George	US	2f	19	
+King Khalid Military City	SA	9q	26	
+King of Prussia	US	5	25	
+King Shan Court	HK	in	18	
+Kingaroy	AU	4c	22	
+Kingersheim	FR	e	23	
+Kingfield	US	3f	12	
+Kingfisher	US	3k	20	
+Kinghorn	GB	16	16	
+Kingisepp	RU	7o	31	
+Kinglake	AU	4w	13	
+Kinglassie	GB	16	14	
+Kingman	US	4h	28	
+Kingman	US	4o	17	
+Kingori	TZ	v0	26	
+Kings Bay Base	US	25	14	
+Kings Beach	US	6	17	
+King's Clipstone	GB	0	17	=kings clipstone
+King's Cross	GB	0	24	=kings cross
+Kings Grant	US	1i	21	
+Kings Hill	GB	0	16	
+Kings Langley	GB	0	20	
+King's Lynn	GB	0	29	=kings lynn
+Kings Mills	US	r	12	
+Kings Mountain	US	1i	22	
+Kings Park	US	c	25	
+Kings Park	US	2f	18	
+Kings Park West	US	2f	23	
+Kings Point	US	k	23	
+Kings Point	US	c	19	
+Kings Sutton	GB	0	15	
+Kings Worthy	GB	0	18	
+Kingsbridge	GB	0	20	
+Kingsburg	US	6	23	
+Kingsbury	GB	0	17	
+Kingsbury	US	cw	15	
+Kingsclear	CA	5v	16	
+Kingsclere	GB	0	17	
+Kingscote	AU	7y	14	
+Kingscourt	CA	2g	19	
+Kingscourt	IE	jp	15	
+Kingsey Falls	CA	1p	13	
+Kingsford	US	1k	19	
+Kingsford Heights	US	2e	13	
+Kingsford Terrace	HK	in	19	
+Kingskerswell	GB	0	18	
+Kingskettle	GB	16	11	
+Kingsland	US	25	24	
+Kingsland	US	9	20	
+Kingsley	US	1k	13	
+Kingsley	GB	0	13	
+Kingsley	US	34	13	
+Kingsport	US	2z	30	
+Kingsteignton	GB	0	23	
+Kingsthorpe	AU	4c	14	
+Kingston	US	c	27	
+Kingston	US	5	23	
+Kingston	US	1g	23	
+Kingston	US	fc	20	
+Kingston	US	5e	20	
+Kingston	US	2z	20	
+Kingston	CA	81	17	
+Kingston	US	1y	15	
+Kingston	US	3k	13	
+Kingston	US	x	13	
+Kingston	AU	7y	13	
+Kingston	US	n	12	
+Kingston	US	r	11	
+Kingston Bagpuize	GB	0	15	
+Kingston Estates	US	x	19	
+Kingston South East	AU	7y	12	
+Kingston Springs	US	2z	16	
+Kingston upon Thames	GB	0	22	
+Kingstown	US	24	14	
+Kingstree	US	3i	18	
+Kingsville	US	9	28	
+Kingsville	CA	2g	26	
+Kingsville	US	24	18	
+Kingswells	GB	16	18	
+Kingswinford	GB	0	25	
+Kingswood	GB	0	29	
+Kingswood	GB	0	20	
+Kingswood	GB	0	12	
+Kington	GB	0	16	
+Kington	GB	0	16	
+Kingisepp	RU	7o	31	=kinguissepp
+Kingussie	GB	16	13	
+Kingwood	US	60	17	
+Kini	MX	4t	13	
+Kinigi	RW	f1	24	
+Kınık	TR	cu	23	=kinik
+Kinil	MX	4t	12	
+Kinkala	CG	1k5	27	
+Kinkinkaha	CI	2c	15	
+Kinkoua	CI	3c	12	
+Kinloss	GB	16	12	
+Kinlough	IE	gw	11	
+Kinmparana	ML	xp	20	
+Kinna	SE	6w	25	
+Kinna	KE	1ns	23	
+Kinnegad	IE	51	16	
+Kinnelon	US	x	22	
+Kinngait	CA	um	13	
+Kinnula	FI	ls	13	
+Kinoenishi	JP	fa	22	
+Kinoi	KE	t9	29	
+Kinokawa	JP	kg	32	
+Kinoni	UG	cn	25	
+Kinoshita	JP	bf	26	
+Kinrooi	BE	d	23	
+Kinross	ZA	4m	25	
+Kinross	GB	16	19	
+Kinsale	IE	a2	19	
+Kinsealy-Drinan	IE	51	19	=kinsealy drinan
+Kinsey	US	2r	15	
+Kinski Rozdory	UA	7x	16	
+Kinsley	US	4o	14	
+Kinston	US	1i	27	
+Kintampo	GH	1hk	30	
+Kintbury	GB	0	15	
+Kintinian	GN	yv	27	
+Kintinku	TZ	tn	21	
+Kintore	GB	16	18	
+Kintzheim	FR	e	13	
+Kinungi	KE	qj	16	
+Kinvere	GB	0	18	
+Kinwat	IN	w	27	
+Kinzan	KR	v8	26	
+Kiomboi	TZ	tn	26	
+Kiougou-Kandaga	BF	128	14	=kiougou kandaga
+Kiowa	US	4o	11	
+Kipalbig	PH	3v	19	
+Kipamba	CD	1e3	29	
+Kipekyüzi	CN	5j	20	=kipekyuzi
+Kipen’	RU	7o	16	=kipen
+Kiphire	IN	oh	24	
+Kipini	KE	1l1	18	
+Kipit	PH	6i	15	
+Kipkelion	KE	17v	16	
+Kippax	GB	0	24	
+Kippen	GB	16	11	
+Kippenheim	DE	8	19	
+Kippens	CA	c6	14	
+Kirākat	IN	13	24	=kirakat
+Kirakira	SB	2es	19	
+Kirambo	RW	cf	29	
+Kiramissé	CI	3c	19	=kiramisse
+Kirando	TZ	1bw	28	
+Kirandul	IN	4s	25	
+Kīranūr	IN	4	23	=kiranur
+Kīranūr	IN	4	20	=kiranur
+Kiraoli	IN	13	26	
+Kīratpur	IN	13	31	=kiratpur
+Kiratu	TZ	v0	25	
+Kiraz	TR	cu	24	
+Kirazlı	TR	gv	16	=kirazli
+Kirazlıyayla	TR	hp	12	=kirazliyayla
+Kirby Muxloe	GB	0	22	
+Kirbyville	US	9	15	
+Kırca	TR	go	12	=kirca
+Kirchanschöring	DE	1	16	=kirchanschoring
+Kirchardt	DE	8	19	
+Kirchberg	DE	1f	22	
+Kirchberg	CH	br	21	
+Kirchberg	CH	5z	19	
+Kirchberg in Tirol	AT	5b	19	=kirchberg
+Kirchberg	DE	1	18	
+Kirchberg	DE	q	17	
+Kirchberg	DE	1f	14	
+Kirchberg am Wagram	AT	2o	12	
+Kirchberg am Wechsel	AT	2o	14	
+Kirchberg an der Iller	DE	8	14	
+Kirchberg an der Jagst	DE	8	18	
+Kirchberg an der Murr	DE	8	17	
+Kirchberg an der Pielach	AT	2o	12	
+Kirchberg	CH	5z	19	=kirchberg be
+Kirchberg	DE	q	17	=kirchberg hunsruck
+Kirchberg in Tirol	AT	5b	19	
+Kirchberg	CH	br	21	=kirchberg sg
+Kirchbichl	AT	5b	19	
+Kirchbrak	DE	j	12	
+Kirchderne	DE	1a	18	
+Kirchdorf	DE	8	17	
+Kirchdorf in Tirol	AT	5b	16	=kirchdorf
+Kirchdorf	DE	1	16	
+Kirchdorf	DE	j	14	
+Kirchdorf	DE	1	12	
+Kirchdorf am Inn	DE	1	19	
+Kirchdorf	DE	1	16	=kirchdorf an der amper
+Kirchdorf an der Krems	AT	4l	18	
+Kirchdorf in Tirol	AT	5b	16	=kirchdorf en tyrol
+Kirchdorf im Wald	DE	1	15	
+Kirchdorf in Tirol	AT	5b	16	
+Kirchehrenbach	DE	1	15	
+Kirchen	DE	q	22	
+Kirchenlamitz	DE	1	18	
+Kirchenpingarten	DE	1	13	
+Kirchensittenbach	DE	1	15	
+Kirchentellinsfurt	DE	8	19	
+Kirchenthumbach	DE	1	17	
+Kirchgellersen	DE	j	15	
+Kirchhain	DE	1z	24	
+Kirchham	DE	1	15	
+Kirchhaslach	DE	1	12	
+Kirchheim	DE	1z	18	
+Kirchheim	DE	1	15	
+Kirchheim	DE	1	15	
+Kirchheim am Neckar	DE	8	19	
+Kirchheim am Ries	DE	8	15	
+Kirchheim an der Weinstraße	DE	q	14	=kirchheim an der weinstrasse
+Kirchheim	DE	1z	18	=kirchheim hessen
+Kirchheim unter Teck	DE	8	29	
+Kirchheimbolanden	DE	q	21	
+Kirchhundem	DE	1a	23	
+Kirchlauter	DE	1	13	
+Kirchlengern	DE	1a	24	
+Kirchlindach	CH	5z	15	
+Kirchlinde	DE	1a	23	
+Kirchlinteln	DE	j	22	
+Salaspils	LV	2kh	29	=kircholm
+Kirchroth	DE	1	17	
+Kirchschlag in der Buckligen Welt	AT	2o	13	
+Kirchseelte	DE	j	12	
+Kirchseeon	DE	1	22	
+Kirchtimke	DE	j	11	
+Kirchwald	DE	q	11	
+Kirchwalsede	DE	j	12	
+Kirchweidach	DE	1	15	
+Kirchworbis	DE	2l	13	
+Kirchzarten	DE	8	22	
+Kirchzell	DE	1	15	
+Kircubbin	GB	7v	12	
+Kirdimi	TD	1zh	22	
+Kireçocağı	TR	c8	29	=kirecocagi
+Kireyevsk	RU	ef	26	=kireevsk
+Kireyevsk	RU	ef	26	=kireievsk
+Kireyevsk	RU	ef	26	=kirejewsk
+Kireka	UG	dq	25	
+Kirensk	RU	88	23	
+Kireshi	UA	2s	13	
+Kireyevsk	RU	ef	26	
+Kirgiz-Miyaki	RU	8m	21	=kirgiz miyaki
+Kirguli	UZ	r5	25	
+Kiri Buru	IN	41	22	
+Kiriaini	KE	18i	17	
+Kirishi	RU	7o	30	=kirichi
+Kirifi	CI	3h	16	
+Kırıkdağ	TR	10g	12	=kirikdag
+Kırıkhan	TR	ez	32	=kirikhan
+Kirillov	RU	h6	22	
+Kirimbi	RW	cf	26	
+Kīrippatti	IN	4	22	=kirippatti
+Kiriş	TR	7h	11	=kiris
+Kirishi	RU	7o	30	=kirischi
+Kirişçiler	TR	7h	12	=kirisciler
+Kirishi	RU	7o	30	
+Kirishi	RU	7o	30	=kirisi
+Kirishi	RU	7o	30	=kirisji
+Kiritsy	RU	gj	12	
+Kiryat Gat	IL	9e	31	=kirjat gat
+Qiryat Yam	IL	g1	29	=kirjat jam
+Qiryat Mal’akhi	IL	9e	26	=kirjat malachi
+Qiryat Shmona	IL	6b	26	=kirjat schmona
+Qiryat Shmona	IL	6b	26	=kirjat sjmona
+Kirzhach	RU	dn	27	=kirjatch
+Kirzhach	RU	dn	27	=kirjatx
+Kirk Sandall	GB	0	23	
+Kırka	TR	127	18	=kirka
+Kırkağaç	TR	lw	27	=kirkagac
+Kirkburton	GB	0	17	
+Kirkby	GB	0	29	
+Kirkby in Ashfield	GB	0	27	
+Kirkby Lonsdale	GB	0	14	
+Kirkby Stephen	GB	0	13	
+Kirkbymoorside	GB	0	16	
+Kirkcaldy	GB	16	30	
+Kirkconnel	GB	16	14	
+Kirkcudbright	GB	16	17	
+Kirke-Esbønderup	DK	ab	12	=kirke esbonderup
+Kirke Hvalsø	DK	9v	19	=kirke hvalso
+Kirkel	DE	dj	22	
+Kirkenær	NO	jh	13	=kirkenaer
+Kirkenes	NO	wx	18	
+Kirkham	GB	0	21	
+Kirkintilloch	GB	16	26	
+Kirkkonummi	FI	6v	29	
+Kırkkoyun	TR	ca	15	=kirkkoyun
+Kirkland	US	1y	32	
+Kirkland	CA	1p	25	
+Kirkland	US	n	14	
+Kirkland Lake	CA	2g	21	
+Kirkleatham	GB	0	20	
+Kirkliston	GB	16	18	
+Kirknewton	GB	16	14	
+Kirkop	MT	2dn	19	
+Kırköy	TR	1f3	14	=kirkoy
+Kirksville	US	27	26	
+Kirkville	US	c	18	
+Kirkwall	GB	16	21	
+Kirkwood	US	27	27	
+Kirkwood	ZA	6t	22	
+Kirn	DE	q	21	
+Kirnāpur	IN	1b	20	=kirnapur
+Kirodimalnagar	IN	4s	23	
+Kirov	RU	fq	29	
+Kirov	TJ	ko	21	
+Kirove	UA	83	13	
+Kirovgrad	RU	6h	26	
+Kirovo-Chepetsk	RU	by	33	=kirovo cepeck
+Kirovo-Chepetsk	RU	by	33	=kirovo chepetsk
+Kirovo-Chepetsk	RU	by	33	=kirovo tchepetsk
+Kirovo-Chepetsk	RU	by	33	=kirovo tsjepetsk
+Kirovsk	RU	ij	27	
+Kirovsk	RU	7o	26	
+Kirovsk	BY	iu	22	
+Kirovskaya	RU	86	19	
+Khrestivka	UA	4q	27	=kirovske
+Kirovskiy	RU	i6	15	=kirovski
+Kirovskiy	RU	i6	15	=kirovskij
+Kirovskiy	RU	9k	22	
+Kirovskiy	RU	i9	16	
+Kirovskiy	RU	i6	15	
+Kirov	RU	fq	29	=kirow
+Kirovgrad	RU	6h	26	=kirowgrad
+Kirovo-Chepetsk	RU	by	33	=kirowo tschepezk
+Holubivka	UA	6k	27	=kirowsk
+Kirovsk	RU	7o	26	=kirowsk
+Khrestivka	UA	4q	27	=kirowske
+Kirovskiy	RU	i6	15	=kirowski
+Kírra	GR	92	13	=kirra
+Kirriemuir	GB	16	20	
+Kirrweiler	DE	q	14	
+Kirs	RU	by	23	
+Kirsanov	RU	jz	25	
+Kirzhach	RU	dn	27	=kirschatsch
+Kirschau	DE	1f	16	
+Kirschweiler	DE	q	12	
+Ki̇̄rtipur	NP	sw	29	=kirtipur
+Kirtland	US	69	21	
+Kirtland	US	r	20	
+Kirton	GB	0	17	
+Kirton in Lindsey	GB	0	16	
+Kirtorf	DE	1z	17	
+Kiruhura	UG	cn	25	
+Kirumba	CD	xi	30	
+Kirundo	BI	228	28	
+Kirwee	NZ	en	12	
+Kirya	TZ	vt	18	
+Kirya	RU	lg	15	
+Kiryandongo Refugee Camp	UG	cn	24	
+Kiryao	CI	10	17	
+Kiryas Joel	US	c	28	
+Qiryat ‘Eqron	IL	7u	22	=kiryat ekron
+Kiryat Gat	IL	9e	31	
+Kiryat Ono	IL	w9	29	
+Qiryat Shmona	IL	6b	26	=kiryat shemona
+Qiryat Shmona	IL	6b	26	=kiryat shmona
+Qiryat Yam	IL	g1	29	=kiryat yam
+Kirzhach	RU	dn	27	=kirzac
+Kirzhach	RU	dn	27	
+Kisa	SE	il	18	
+Kisač	RS	4e	13	=kisac
+Kisai	JP	av	26	
+Kisanga	TZ	p8	22	
+Kisante	PH	3v	19	
+Kisarawe	TZ	rm	23	
+Kısas	TR	jy	17	=kisas
+Kisasa	TZ	17c	22	
+Kisbér	HU	h0	20	=kisber
+Kisdorf	DE	1x	17	
+Kizel	RU	a3	26	=kisel
+Kisela Voda	MK	q9	31	
+Kiseljak	BA	5p	21	
+Kiseljak	BA	5p	17	
+Kiserian	KE	u9	32	
+Kisesa	TZ	10t	27	
+Kisesa	TZ	111	27	
+Kisgyőr	HU	9c	13	=kisgyor
+Kīsh	IR	am	29	=kish
+Kishaba	JP	hd	25	
+Kishangarh	IN	2m	22	
+Kishanpur	IN	13	20	
+Kishapu	TZ	15y	24	
+Kishcha	RU	6c	17	
+Kishimoto	JP	qx	22	
+Kishkenekol’	KZ	xh	20	=kishkenekol
+Kishni	IN	13	22	
+Kishorganj	BD	eu	33	
+Kishpek	RU	ea	18	
+Kishtwār	IN	6n	25	=kishtwar
+Kisielice	PL	a8	15	
+Kisilevsk	RU	bz	32	
+Kisinga	UG	cn	25	
+Kisiwani	TZ	x9	20	
+Kisko	FI	f3	14	
+Kisköre	HU	eg	16	=kiskore
+Kiskőrös	HU	9b	25	=kiskoros
+Kiskunfélegyháza	HU	9b	29	=kiskunfelegyhaza
+Kiskunhalas	HU	9b	28	
+Kiskunlacháza	HU	6r	21	=kiskunlachaza
+Kiskunmajsa	HU	9b	24	
+Kışlak	TR	ez	14	=kislak
+Kisláng	HU	ds	16	=kislang
+Kisléta	HU	a4	14	=kisleta
+Kislingbury	GB	0	12	
+Kizlyar	RU	6c	31	=kisljar
+Kislyakovskaya	RU	3q	19	
+Kismaros	HU	6r	14	
+Kismat Rājāpur	BD	fr	14	=kismat rajapur
+Kismatpur	IN	57	20	
+Kiso	JP	bf	22	
+Kisolon	PH	3u	21	
+Kisoro	UG	cn	26	
+Kisovec	SI	1v7	14	
+Kisra - Sume'a	IL	6b	21	=kisra sumea
+Kíssamos	GR	d0	18	=kissamos
+Kissee Mills	US	27	11	
+Kissenbrück	DE	j	14	=kissenbruck
+Kissié Malékro	CI	2i	11	=kissie malekro
+Kissing	DE	1	23	
+Kißlegg	DE	8	21	=kisslegg
+Kissonerga	CY	z4	14	
+Kisszállás	HU	9b	16	=kisszallas
+Kist	DE	1	15	
+Kista	SE	bb	22	
+Kistanje	HR	xr	14	
+Kistarcsa	HU	6r	23	
+Kistelek	HU	i7	22	
+Kistokaj	HU	9c	15	
+Kisújszállás	HU	g3	23	=kisujszallas
+Kisvárda	HU	a4	26	=kisvarda
+Kiszkowo	PL	4a	14	
+Kiszombor	HU	i7	18	
+Kita	ML	17u	33	
+Kita	JP	kh	16	
+Kita-Akita	JP	kh	28	=kita akita
+Kita-aoyama	JP	8r	16	=kita aoyama
+Kitagata	JP	gx	25	
+Kitagawa	JP	k5	12	
+Kitahama	JP	pd	26	
+Kitahiroshima	JP	59	31	
+Kitaibaraki	JP	e9	30	
+Kitakami	JP	ji	34	
+Kitakata	JP	dh	30	
+Kitakata	JP	dh	19	
+Kitama	TZ	pu	24	
+Kitamoto	JP	av	32	
+Kitanagoya	JP	dw	33	
+Kitangari	TZ	pu	22	
+Kitango	PH	5f	16	
+Kitaōgawara	JP	l7	15	=kitaogawara
+Kitaotao	PH	3u	17	
+Kitapak	PH	5f	16	
+Kitasugama	JP	dh	20	
+Kitcharao	PH	6m	20	
+Kičevo	MK	1an	31	=kitchevo
+Kitee	FI	qk	22	
+Kiten	BG	wd	12	
+Kiten	BG	ob	12	
+Kitgum	UG	k9	31	
+Kithii	KE	t9	18	
+Kithimani	KE	t9	16	
+Kithor	IN	13	26	
+Kíti	CY	nx	19	=kiti
+Kitim	JO	mc	19	
+Kitimat	CA	4d	21	
+Kitob	UZ	139	29	
+Kitobo	PH	3u	15	
+Kitovo	RU	l6	16	
+Kitoy	RU	88	18	
+Kítros	GR	3o	11	=kitros
+Kítsi	GR	6j	18	=kitsi
+Kitsman	UA	3s	21	
+Kitsuki	JP	rj	28	
+Kittanning	US	5	18	
+Kittery	US	3f	18	
+Kittery Point	US	3f	11	
+Kittilä	FI	nw	20	=kittila
+Kittitas	US	1y	13	
+Kittredge	US	4g	12	
+Kittsee	AT	9m	16	
+Kitty Hawk	US	1i	17	
+Kitui	KE	1tw	31	
+Kituku	CD	163	31	
+Kitzen	DE	1f	14	
+Kitzingen	DE	1	26	
+Kitzscher	DE	1f	20	
+Kiudang	BN	169	19	
+Kiukainen	FI	mk	17	
+Kiunga	PG	cf	23	
+Kiupo	PH	3v	16	
+Kiuruvesi	FI	mg	21	
+Kivsharivka	UA	79	25	=kivcharivka
+Kivenlahti	FI	6v	21	
+Kivertsi	UA	b8	25	
+Kiveton Park	GB	0	21	
+Kivijärvi	FI	ls	11	=kivijarvi
+Kiviõli	EE	14y	19	=kivioli
+Kivistö	FI	6v	23	=kivisto
+Givrag	AZ	ui	21	=kivraq
+Kivsharivka	UA	79	25	
+Kivsharivka	UA	79	25	=kivxarivka
+Kiwengwa	TZ	1rg	15	
+Kiwira	TZ	qi	26	
+Kivsharivka	UA	79	25	=kiwschariwka
+Kiyamgei	IN	i0	19	
+Kiyasovo	RU	ke	17	
+Kiyawa	NG	u8	26	
+Kiyevskoye	RU	3q	18	
+Kiyose	JP	8r	33	
+Kiyosu	JP	dw	32	
+Kizel	RU	a3	26	
+Kizema	RU	de	17	
+Kizhaba	AZ	1yp	18	
+Kizhake Chālakudi	IN	14	30	=kizhake chalakudi
+Kizhakkumbāgam	IN	14	22	=kizhakkumbagam
+Kizhariyūr	IN	14	24	=kizhariyur
+Kizhinga	RU	dg	20	
+Kizhuparamba	IN	14	26	
+Kizhuppillikkara	IN	14	19	
+Kizhuvalam-Koonthalloor	IN	14	27	=kizhuvalam koonthalloor
+Kiziba	UG	dq	26	
+Kızıkhamurkesen	TR	gi	11	=kizikhamurkesen
+Kızıklı	TR	kj	13	=kizikli
+Kızılağaç	TR	7h	13	=kizilagac
+Kızılca	TR	hp	13	=kizilca
+Kızılca	TR	1ju	11	=kizilca
+Kızılcabölük	TR	hp	17	=kizilcaboluk
+Kızılcahamam	TR	kv	26	=kizilcahamam
+Kızılcaköy	TR	a9	11	=kizilcakoy
+Kızılcaşar	TR	kv	21	=kizilcasar
+Kızılcaşehir	TR	7h	11	=kizilcasehir
+Kızılcasöğüt	TR	119	14	=kizilcasogut
+Kızılırmak	TR	yc	18	=kizilirmak
+Kızılkaş	TR	c8	13	=kizilkas
+Kızılkaya	TR	pl	14	=kizilkaya
+Kızıllı	TR	7h	12	=kizilli
+Kızılören	TR	go	16	=kiziloren
+Kızılsu	TR	h4	13	=kizilsu
+Kizilyurt	RU	6c	29	
+Kızkalesi	TR	c5	14	=kizkalesi
+Kizlyar	RU	6c	31	=kizljar
+Kizlyar	RU	6c	31	
+Kizlyar	RU	n4	21	
+Kizner	RU	ke	22	
+Kizomys	UA	7n	14	
+Kizugawa	JP	l7	33	
+Kyakhulay	RU	6c	19	=kjachulai
+Kjellerup	DK	8q	18	
+Kyustendil	BG	1at	33	=kjustendil
+Klaaswaal	NL	6g	17	
+Kľačno	SK	a7	11	=klacno
+Kladanj	BA	5p	20	
+Kladno	CZ	3p	31	
+Kladruby	CZ	9s	13	
+Klaeng	TH	1q1	31	
+Klågerup	SE	7j	14	=klagerup
+Klahanie	US	1y	22	
+Kłaj	PL	28	17	=klaj
+Klakah	ID	b2	21	
+Klaksvík	FO	2hx	23	=klaksvik
+Klamath Falls	US	47	27	
+Klana	HR	g4	13	
+Klangbolabli	CI	10	14	
+Klangenan	ID	cm	32	
+Klaon	CI	10	12	
+Klapleu	CI	10	16	
+Klapmuts	ZA	6e	22	
+Klarenthal	DE	1z	22	
+Klarup	DK	ei	19	
+Klasov	SK	7s	13	
+Klášter	CZ	gc	16	=klaster
+Klášterec nad Ohří	CZ	9h	24	=klasterec nad ohri
+Klatovy	CZ	9s	26	
+Klatovy	CZ	9s	26	=klattau
+Klaukkala	FI	6v	26	
+Klaus	AT	c7	16	
+Klausdorf	DE	1x	20	
+Chiusa	IT	4v	15	=klausen
+Klausen	DE	q	12	
+Klausen-Leopoldsdorf	AT	2o	13	=klausen leopoldsdorf
+Klavdiievo-Tarasove	UA	83	18	=klavdiievo tarasove
+Klavdiievo-Tarasove	UA	83	18	=klavdiievo tarassove
+Klavdiievo-Tarasove	UA	83	18	=klawdijewo tarassowe
+Klawer	ZA	6e	21	
+Klazienaveen	NL	dz	23	
+Klebang Besar	MY	it	28	
+Klecany	CZ	3p	18	
+Kłecko	PL	4a	16	=klecko
+Klecza Dolna	PL	28	15	
+Kleczew	PL	4a	18	
+Kleczków	PL	4j	21	=kleczkow
+Kleve	DE	1a	30	=kleef
+Kleidí	GR	3o	13	=kleidi
+Klein Berßen	DE	j	12	=klein berssen
+Klein-Gerau	DE	1z	17	=klein gerau
+Klein Gusborn	DE	j	12	
+Kníničky	CZ	46	11	=klein kinitz
+Klein Nordende	DE	1x	16	
+Klein Offenseth-Sparrieshoop	DE	1x	16	=klein offenseth sparrieshoop
+Klein Reken	DE	1a	16	
+Klein Rogahn	DE	3n	12	
+Klein Rönnau	DE	1x	13	=klein ronnau
+Klein Sankt Paul	AT	cg	11	
+Klein Schwülper	DE	j	20	=klein schwulper
+Strzeleczki	PL	9r	14	=klein strehlitz
+Dobšice	CZ	46	15	=klein tesswitz
+Klein Wanzleben	DE	2b	15	
+Klein-Winternheim	DE	q	17	=klein winternheim
+Klein-Zundert	NL	40	12	=klein zundert
+Kleinaitingen	DE	1	13	
+Kleinandelfingen	CH	6p	11	
+Kleinbettingen	LU	sz	12	
+Kleinblittersdorf	DE	dj	23	
+Kleine-Brogel	BE	d	14	=kleine brogel
+Kleine-Spouwen	BE	d	11	=kleine spouwen
+Kleinedling	AT	cg	14	
+Deleni	RO	7q	12	=kleinfarken
+Kleinfurra	DE	2l	12	
+Kleinheubach	DE	1	17	
+Kleinkahl	DE	1	14	
+Kleinlangheim	DE	1	14	
+Kleinlützel	CH	gl	12	=kleinlutzel
+Kleinmachnow	DE	3y	25	
+Kleinmaischeid	DE	q	12	
+Kleinmond	ZA	6e	21	
+Kleinostheim	DE	1	21	
+Kleinrinderfeld	DE	1	15	
+Kleinschmalkalden	DE	2l	13	
+Kleinschwabhausen	DE	1	19	
+Kleinsendelbach	DE	1	13	
+Kleinsöding	AT	5r	11	=kleinsoding
+Kleinton	AU	4c	13	
+Kleinwallstadt	DE	1	19	
+Kisvárda	HU	a4	26	=kleinwardein
+Kleinwenden	DE	2l	11	
+Kleitoría	GR	9f	14	=kleitoria
+Klek	RS	4e	15	
+Klembivka	UA	az	17	
+Klémékro	CI	2x	14	=klemekro
+Klemskerke	BE	d	20	
+Klemzig	AU	7y	20	
+Klenak	RS	4e	17	
+Klenčí pod Čerchovem	CZ	9s	12	=klenci pod cerchovem
+Klenica	PL	b5	13	
+Klenje	RS	67	17	
+Klenovec	SK	fz	16	
+Klenovets’	UA	2s	12	=klenovets
+Klenovyi	UA	6k	15	
+Klepinino	UA	30	14	
+Kleppe	NO	jw	23	
+Klerken	BE	d	14	
+Klesiv	UA	e3	18	
+Klesiv	UA	e3	18	=klessiv
+Klesiv	UA	e3	18	=klessiw
+Kleszczele	PL	cd	13	
+Kleszczów	PL	8b	14	=kleszczow
+Kletnya	RU	dp	23	
+Kletsk	BY	9x	23	
+Kletskaya	RU	em	19	=kletskaia
+Kletskaya	RU	em	19	=kletskaja
+Kletskaya	RU	em	19	
+Klettbach	DE	2l	12	
+Klevan	UA	e3	13	
+Kleve	DE	1a	30	
+Kley	DE	1a	17	
+Kliachanovo	UA	2s	14	
+Kličaŭ	BY	iu	21	=klicau
+Klichka	RU	bv	15	
+Klishkivtsi	UA	3s	20	=klichkivtsi
+Klieken	DE	2b	12	
+Klietz	DE	2b	13	
+Klikuszowa	PL	28	13	
+Klimankro Ndénou	CI	2i	11	=klimankro ndenou
+Klimovichi	BY	iu	25	=klimavitchy
+Klimovichi	BY	iu	25	=klimawitschy
+Klimkovice	CZ	5x	18	
+Klimmen	NL	62	14	
+Klimontów	PL	ay	14	=klimontow
+Klimontów	PL	28	13	=klimontow
+Klimovichi	BY	iu	25	
+Klimovo	RU	dp	24	
+Klimovsk	RU	2v	30	
+Klimovsk	RU	2v	30	=klimowsk
+Klin	RU	2v	32	
+Klina	XK	1fk	22	
+Klinan	PH	3v	16	
+Klinča Sela	HR	fe	15	=klinca sela
+Klintsy	RU	dp	31	=klincy
+Klin	RU	2v	32	=kline
+Klingenbach	AT	9m	12	
+Klingenberg am Main	DE	1	20	
+Klingenmünster	DE	q	15	=klingenmunster
+Klingenstein	DE	8	24	
+Klingenthal	DE	1f	22	
+Klingnau	CH	89	16	
+Klink	DE	3n	12	
+Klinteby Frihed	DK	9v	30	
+Klintehamn	SE	1nc	13	
+Klintsy	RU	dp	31	
+Klintsy	RU	dp	31	=klinzy
+Klyuchi	RU	vi	22	=klioutchi
+Klipheuwel	ZA	6e	16	
+Klippan	SE	7j	22	
+Klipphausen	DE	1f	20	
+Klipplaat	ZA	6t	17	
+Klírou	CY	ll	13	=klirou
+Klis	HR	ck	18	
+Klishkivtsi	UA	3s	20	
+Klisura	BG	so	13	
+Klitmøller	DK	ei	12	=klitmoller
+Klitten	DE	1f	13	
+Kliucharky	UA	2s	16	
+Klyuchi	RU	vi	22	=kliuchi
+Klyuchi	RU	vi	22	=kliutxi
+Klivodyn	UA	3s	14	
+Klyuchi	RU	vi	22	=kljoetsji
+Ključ	BA	5p	20	=kljuc
+Klyuchi	RU	vi	22	=kljuci
+Klyuchi	RU	vi	22	=kljutschi
+Collalbo	IT	4v	14	=klobenstein
+Klobouky u Brna	CZ	46	15	
+Kłobuck	PL	2w	23	=klobuck
+Klobuky	CZ	3p	11	
+Kłodawa	PL	4a	20	=klodawa
+Kłodawa	PL	b5	14	=klodawa
+Kłodzko	PL	4j	27	=klodzko
+Kloetinge	NL	dv	13	
+Kløfta	NO	hw	20	=klofta
+Klokočov	SK	fh	15	=klokocov
+Klokot	XK	1dy	16	
+Kłomnice	PL	2w	16	=klomnice
+Klonhtoug	MM	x8	14	
+Kloplou	CI	10	14	
+Kloppenheim	DE	1z	15	
+Klos	AL	122	21	
+Klos	AL	u0	17	
+Kloštar Ivanić	HR	fe	18	=klostar ivanic
+Kloštar Podravski	HR	ra	13	=klostar podravski
+Klosterlechfeld	DE	1	15	
+Klostermansfeld	DE	2b	16	
+Klosterneuburg	AT	2o	24	
+Klosters Serneus	CH	ha	18	
+Kloten	CH	6p	24	
+Klotten	DE	q	13	
+Klötze	DE	2b	19	=klotze
+Klotzsche	DE	1f	26	
+Klouékanmè	BJ	1ec	26	=klouekanme
+Kluczbork	PL	9r	28	
+Klucze	PL	28	20	
+Klundert	NL	40	19	
+Kluse	DE	j	13	
+Kľušov	SK	ci	12	=klusov
+Klüsserath	DE	q	11	=klusserath
+Kluszkowce	PL	28	14	
+Klütz	DE	3n	17	=klutz
+Klyachanovo	UA	2s	14	
+Klyavlino	RU	cx	20	
+Klyuchevsk	RU	6h	14	
+Klyuchevskiy	RU	bv	13	
+Klyuchi	RU	vi	22	
+Klyuchi	RU	7g	22	
+Knabstrup	DK	9v	11	
+Knaphill	GB	0	21	
+Knappskog	NO	el	13	
+Knappstad	NO	sk	12	
+Knäred	SE	j7	12	=knared
+Knaresborough	GB	0	24	
+Knarvik	NO	el	19	
+Knebworth	GB	0	18	
+Knegsel	NL	40	13	
+Knesselare	BE	d	21	
+Knetzgau	DE	1	20	
+Knevichi	RU	9k	18	
+Kněždub	CZ	46	11	=knezdub
+Kneževi Vinogradi	HR	ii	13	=knezevi vinogradi
+Kneževo	BA	9u	21	=knezevo
+Knezha	BG	xm	20	
+Knežica	BA	9u	18	=knezica
+Kněžice	CZ	cl	12	=knezice
+Kněžmost	CZ	3p	15	=knezmost
+Kněžpole	CZ	8k	11	=knezpole
+Kniazhychi	UA	83	12	
+Knićanin	RS	4e	15	=knicanin
+Knightdale	US	1i	24	
+Knighton	GB	39	17	
+Knightsen	US	6	13	
+Knightstown	US	2e	15	
+Knik-Fairview	US	bi	24	=knik fairview
+Knin	HR	xr	22	
+Kníničky	CZ	46	11	=kninicky
+Knyszyn	PL	cd	16	=knisin
+Knislinge	SE	7j	16	
+Knittelfeld	AT	5r	23	
+Knittelsheim	DE	q	11	
+Knittlingen	DE	8	21	
+Knivsta	SE	jq	22	
+Knjazevac	RS	67	26	
+Knob Noster	US	27	16	
+Knocklyon	IE	51	24	
+Knokke	BE	d	24	
+Knokke-Heist	BE	d	28	=knokke heist
+Knollwood	US	n	14	
+Knonau	CH	6p	11	
+Knottingley	GB	0	24	
+Knottsville	US	3g	20	
+Knotty Ash	GB	0	24	
+Knowle	GB	0	22	
+Knox	US	2e	18	
+Knox	US	5	11	
+Knox City	US	9	12	
+Knoxville	US	34	21	
+Knoxville	US	n	16	
+Knurów	PL	2w	29	=knurow
+Knutange	FR	e	17	
+Knutsford	GB	0	23	
+Knutwil	CH	db	14	
+Knyaginino	RU	84	20	
+Knyaze-Volkonskoye	RU	gz	21	=knyaze volkonskoye
+Knyazhdvir	UA	9o	14	
+Knyazhichi	UA	83	19	
+Knyszyn	PL	cd	16	
+Ko-bae	JP	mf	19	=ko bae
+Ko Chang	TH	166	23	
+Ko Chang Tai	TH	166	15	
+Ko Kood	TH	166	16	
+Ko Lanta	TH	1ed	20	
+Ko Olina	US	4x	14	
+Ko Pha Ngan	TH	13t	23	
+Ko Samui	TH	13t	31	
+Ko ʻOlina-Honokai Hale	US	4x	16	=ko ʻolina honokai hale
+Koadguézon	CI	10	15	=koadguezon
+Koani	TZ	1lp	19	
+Koani Ndogo	TZ	1lp	15	
+Koāth	IN	3a	25	=koath
+Kootstertille	NL	8a	15	=koatstertille
+Koba	CI	95	13	
+Kobadala	CI	3b	16	
+Kobadukrom	CI		17	
+Kobakma	ID	1e5	24	
+Kobang	MY	jd	23	
+Kobarid	SI	2g6	16	
+Kobatake	JP	km	21	
+Kobayashi	JP	mf	30	
+Kobelyaky	UA	5h	23	=kobeliaky
+Kobelyaky	UA	5h	23	
+Kobenni	MR	1np	21	
+Kobeřice	CZ	5x	17	=koberice
+Kobern-Gondorf	DE	q	17	=kobern gondorf
+Kobersdorf	AT	9m	11	
+Kobiernice	PL	2w	17	
+Kobierzyce	PL	4j	15	
+Kobilja Glava	BA	5p	17	
+Kobiór	PL	2w	18	=kobior
+Koblach	AT	c7	18	
+Koblenz	CH	89	13	
+Koblenz	CH	89	13	=koblenz ag
+Kobleve	UA	63	15	
+Kobo	ET	dl	30	
+Kobuleti	GE	141	26	=koboeleti
+Koboko	UG	k9	32	
+Koboko	CI	3c	13	
+Kobolchyn	UA	3s	15	
+Kobolchyn	UA	3s	15	=koboltchyn
+Koboro	CI	3c	16	
+Kobrényoa	CI	32	12	=kobrenyoa
+Kobrinskoye	RU	7o	12	
+Kobryn	BY	j6	31	=kobriny
+Kobryn	BY	j6	31	
+Kobuleti	GE	141	26	
+Kobyla Góra	PL	4a	14	=kobyla gora
+Kobylanka	PL	28	15	
+Kobyletska Polyana	UA	2s	17	=kobyletska poliana
+Kobyletska Polyana	UA	2s	17	
+Kobyletska Polyana	UA	2s	17	=kobylezka poljana
+Kobylí	CZ	46	14	=kobyli
+Kobylin	PL	4a	16	
+Kobylisy	CZ	ee	27	
+Kobyłka	PL	3t	25	=kobylka
+Kobylnica	PL	6f	18	
+Kobylnica	PL	4a	13	
+Kobyzhcha	UA	d9	18	
+Kobzartsi	UA	63	11	
+Kocaali	TR	w4	25	
+Kocaaliler	TR	pl	15	
+Kocadere	TR	16h	12	
+Kocahasanlı	TR	c5	19	=kocahasanli
+Kocakaymaz	TR	mw	20	
+Kocaköy	TR	ca	21	=kocakoy
+Kocaköy	TR	qc	13	=kocakoy
+Kochani	MK	2do	32	=kocani
+Koçarlı	TR	a9	22	=kocarli
+Kocatepe	TR	gi	12	
+Kocê	CN	20	17	=koce
+Kočerin	BA	5p	17	=kocerin
+Kočevje	SI	2g7	25	=kocevje
+Koch Bihār	IN	4f	32	=koch bihar
+Koch'ang	KR	x3	31	=kochang
+Kochani	MK	2do	32	
+Kochanowice	PL	2w	14	
+Kokhav HaShaẖar	IL	l3	15	=kochav hashahar
+Kochel	DE	1	18	
+Kochendorf	DE	8	21	
+Kochenëvo	RU	ed	24	=kochenevo
+Kocherinovo	BG	1at	16	
+Kochetok	UA	79	17	
+Kochëvo	RU	a3	17	=kochevo
+Kōchi	JP	g5	20	=kochi
+Kochki	RU	ed	18	
+Kochkor-Ata	KG	sb	25	=kochkor ata
+Kochkurovo	RU	ja	17	
+Kokhma	RU	gy	27	=kochma
+Kochol	MX	4t	13	
+Koshulyany	UA	3s	12	=kochouliany
+Kochpara	IN	3x	21	
+Kochubeyevskoye	RU	7i	27	
+Kock	PL	6u	17	
+Kochkor-Ata	KG	sb	25	=kockor ata
+Koçören	TR	ez	14	=kocoren
+Kocs	HU	h0	16	
+Kocsér	HU	6r	15	=kocser
+Kocsord	HU	a4	16	
+Koczała	PL	6f	15	=koczala
+Koda-Centre	CI	33	15	=koda centre
+Kodaikānāl	IN	4	28	=kodaikanal
+Kodaky	UA	83	12	
+Kodala	IN	41	24	
+Kodamachō-kodamaminami	JP	av	26	=kodamacho kodamaminami
+Kodamthuruth	IN	14	26	
+Kodannur	IN	14	21	
+Kodār	IN	57	31	=kodar
+Kodāri̇̄	NP	sw	13	=kodari
+Kodarma	IN	3r	26	
+Kodavasal	IN	4	24	
+Kodaya	CI	33	21	
+Kode	SE	6w	13	
+Kodeń	PL	6u	14	=koden
+Kodër-Vorë	AL	zm	13	=koder vore
+Kodarma	IN	3r	26	=koderma
+Kodersdorf	DE	1f	16	
+Kodi	CI	2i	15	
+Kodiak	US	bi	21	
+Kodiak Station	US	bi	12	
+Kodiakro	CI	2i	12	
+Kodiang	MY	8w	19	
+Kodiébouman	CI	31	20	=kodiebouman
+Kodigenahalli	IN	26	19	
+Kodikkulam	IN	4	23	
+Kodimasso	CI	31	14	
+Kodīnar	IN	21	29	=kodinar
+Kodino	RU	de	14	
+Kodinsk	RU	9p	24	
+Kodiodougou	CI	3b	12	
+Kodioussou	CI	31	21	
+Köditz	DE	1	16	=koditz
+Kodivalasa	IN	4	22	
+Kodiyal	IN	26	20	
+Kodjan	CI	31	12	
+Kodjina	CI	3h	20	
+Kodlipet	IN	26	16	
+Ködnitz	DE	1	14	=kodnitz
+Kodok	SS	26v	25	
+Kodoli	IN	w	27	
+Kodoli	IN	w	25	
+Kodoum	CI	3b	15	
+Kodra	UA	83	13	
+Kodumudi	IN	4	23	
+Kodungallūr	IN	14	31	=kodungallur
+Kodur	IN	14	29	
+Koduvayur	IN	14	25	
+Kodyma	UA	2p	22	
+Kojori	GE	sf	12	=kodzjori
+Koe Taung	MM	38	14	
+Kudymkar	RU	a3	28	=koedymkar
+Koekange	NL	dz	11	
+Koekelare	BE	d	21	
+Koekelberg	BE	r1	26	
+Koekenaap	ZA	6e	14	
+Kulebaki	RU	84	28	=koelebaki
+Kulotino	RU	jc	17	=koelotino
+Kuloy	RU	de	20	=koeloy
+Koelwār	IN	3a	26	=koelwar
+Kungur	RU	a3	32	=koengoer
+Kœnigsmacker	FR	e	14	=koenigsmacker
+Kuragino	RU	9p	24	=koeragino
+Kurganinsk	RU	3q	30	=koerganinsk
+Koerich	LU	sz	11	
+Koersel	BE	d	25	
+Kurtamysh	RU	l6	25	=koertamysj
+Koeru	EE	1iu	12	
+Koës	NA	x7	14	=koes
+Koesan	KR	1bd	29	
+Kushva	RU	6h	28	=koesjva
+Koewacht	NL	dv	16	
+Kuzhorskaya	RU	o9	17	=koezjorskaja
+Kofçaz	TR	151	14	=kofcaz
+Kofelē	ET	an	27	=kofele
+Köfering	DE	1	15	=kofering
+Kofesso	CI	2i	13	
+Koffi Akakro	CI	2i	14	
+Koffi Amoukro	CI	2i	17	
+Koffi-Kouadiokro	CI	2i	11	=koffi kouadiokro
+Koffi-Kouassikro	CI	2i	14	=koffi kouassikro
+Koffi Ngonankro	CI	2i	15	
+Koffiagui	CI	33	14	
+Koffidjèkro	CI	2i	12	=koffidjekro
+Koffié-Kpri	CI	2i	12	=koffie kpri
+Koffiefontein	ZA	aa	23	
+Koffina	CI	3b	13	
+Koffissiokaha	CI	2x	15	
+Kofi Adoukro	CI	2i	16	
+Kofidougou	CI	2i	11	
+Kofikokourokouro	CI	3c	12	
+Kofikro	CI	2x	12	
+Kofínou	CY	nx	13	=kofinou
+Kofiplé	CI	2c	17	=kofiple
+Köflach	AT	5r	18	=koflach
+Kofré	CI	2c	12	=kofre
+Koga	JP	cb	31	
+Koga	JP	cb	25	
+Kogalym	RU	fg	30	
+Kogbéra	CI	2x	17	=kogbera
+Køge	DK	9v	29	=koge
+Kōge	JP	qx	24	=koge
+Koggala	LK	c1	16	
+Koghb	AM	kd	18	
+Kogolo	CI	3b	12	
+Kogon Shahri	UZ	ya	32	
+Kogota	JP	i1	25	
+Kogota-ekimae	JP	i1	26	=kogota ekimae
+Kogotyèri	CI	2c	17	=kogotyeri
+Koh Kong	KH	1eb	32	
+Kohak	IR	bu	17	
+Kohanābād	IR	qp	12	=kohanabad
+Kohila	EE	1k7	18	
+Kohimon	CI	3b	13	
+Kohlberg	DE	8	15	
+Kohlberg	DE	1	12	
+Kohler	US	1q	15	
+Kohler	US	1q	14	
+Kohlu	PK	gr	23	
+Kohodio	CI	3c	16	
+Kohourou	CI	3h	22	
+Kohoutovice	CZ	46	23	
+Kohtla-Järve	EE	14y	29	=kohtla jarve
+Kohtla-Nõmme	EE	14y	11	=kohtla nomme
+Kohyān	IR	at	14	=kohyan
+Koidioblekro	CI	2i	16	
+Koíla	GR	lf	12	=koila
+Koiláda	GR	ah	17	=koilada
+Koilás	GR	8g	12	=koilas
+Koimbani	KM	g6	14	
+Koímisi	GR	3o	13	=koimisi
+Koina	GM	oq	21	
+Koipādi	IN	14	25	=koipadi
+Koīra	IN	41	20	=koira
+Koishiwara	JP	cb	14	
+Koïtan	CI	3c	11	=koitan
+Koivukylä	FI	6v	19	=koivukyla
+Kozhanka	UA	83	14	=kojanka
+Kojetice	CZ	3p	11	
+Kojetín	CZ	7a	20	=kojetin
+Kojomkul	KG	11z	25	
+Kojonup	AU	8d	12	
+Kojori	GE	sf	12	
+Kōka	JP	pd	33	=koka
+Kóka	HU	6r	18	=koka
+Kokaha	CI	2c	17	
+Kokdala	CN	5j	21	
+Cetatea de Baltă	RO	90	15	=kokelburg
+Kokemäki	FI	mk	20	=kokemaki
+Kokernag	IN	6n	20	
+Kökez	TR	c8	11	=kokez
+Kokhanovo	BY	jf	18	
+Kokhav HaShaẖar	IL	l3	15	=kokhav hashahar
+Kokhav Michael Sobell	IL	9e	11	
+Kokhav Ya‘aqov	PS	2d	21	=kokhav ya aqov
+Kokhma	RU	gy	27	
+Koki	KM	h7	19	
+Kokialo	CI	10	15	
+Kokino	RU	dp	18	
+Kokkíni Cháni	GR	d0	14	=kokkini chani
+Kokkinóchoma	GR	c4	13	=kokkinochoma
+Kokkinotrimithiá	CY	ll	19	=kokkinotrimithia
+Kokkola	FI	14e	34	
+Kokkónion	GR	8g	11	=kokkonion
+Koklo Kouassikro	CI	2i	11	
+Köklüce	TR	gi	11	=kokluce
+Köklüce	TR	c8	11	=kokluce
+Koknese	LV	1cr	20	
+Koko	NG	o2	13	
+Kokoda	PG	24f	21	
+Kokofata	ML	17u	23	
+Kokoflé	CI	2x	13	=kokofle
+Kokolilié	CI	32	18	=kokolilie
+Kokologo	BF	v7	27	
+Kokolopozo	CI	33	20	
+Kokomo	US	2e	31	
+Kokonou	CI	3h	16	
+Kokopo	PG	20p	31	
+Kokor	KH	vj	18	
+Kokorevka	RU	dp	15	
+Kokory	CZ	7a	11	
+Kokoshkino	RU	rh	22	
+Kokoszki	PL	6f	22	
+Kokōtamangalam South	IN	14	25	=kokotamangalam south
+Kokotów	PL	28	12	=kokotow
+Kokou	CI	31	15	
+Kokouezo	CI	32	12	
+Kokoumba	CI	2x	15	
+Kokoumbo	CI	2i	22	
+Kokoun	CI	95	17	
+Kokouna	CI	3b	12	
+Kokpa	CI	32	17	
+Kokpekty	KZ		19	
+Kokpekty	KZ	ss	17	
+Kokrajhar	IN	3x	28	
+Kokrek	RU	6c	18	
+Kokrica	SI	1gk	13	
+Kokrica	SI	1gk	13	=kokritz
+Köksalan	TR	gi	12	=koksalan
+Koksan-ŭp	KP	1be	23	=koksan up
+Koksijde	BE	d	26	
+Koksilah	CA	4d	18	
+Koksovyy	RU	86	21	
+Kokstad	ZA	6z	31	
+Koktal	KZ	jk	13	
+Koktebel	UA	30	16	
+Kokterek	KZ	mm	15	
+Koktobe	KZ	xl	17	
+Koktokay	CN	5j	19	
+Kokubu-matsuki	JP	ec	30	=kokubu matsuki
+Kokuy	RU	bv	21	
+Kokwo	CI	2c	13	
+Kokyar	CN	5j	25	
+Kola	RU	ij	22	
+K’ola Diba	ET	dl	27	=kola diba
+Kolā Kūb	IR	7k	12	=kola kub
+Kolaboui	GN	v5	30	
+Kolaccheri	IN	14	25	
+Kołaczyce	PL	3l	12	=kolaczyce
+Kolāhī	IR	am	19	=kolahi
+Kolāksar	IR	64	21	=kolaksar
+Kolambe	IN	26	19	
+Kolambugan	PH	3u	15	
+Kolanukonda	IN	3d	14	
+Kolape	PH	5f	16	
+Kolappalūr	IN	4	22	=kolappalur
+Kolar	IN	1b	32	
+Kolāras	IN	1b	25	=kolaras
+Kolari	FI	nw	18	
+Kolárovice	SK	ai	14	=kolarovice
+Kolárovo	SK	7s	22	=kolarovo
+Kolarovo	BG	r0	14	
+Kolasib	IN	lk	26	
+Kolašin	ME	2i6	20	=kolasin
+Kolavallúr	IN	14	25	=kolavallur
+Kolāyat	IN	2m	22	=kolayat
+Kōlazhi	IN	14	23	=kolazhi
+Kolbäck	SE	q0	14	=kolback
+Kołobrzeg	PL	99	29	=kolberg
+Kolbermoor	DE	1	25	
+Kołbiel	PL	3t	16	=kolbiel
+Kolbingen	DE	8	12	
+Kölbingen	DE	q	12	=kolbingen
+Kolbudy	PL	6f	16	
+Kolbuszowa	PL	3l	23	
+Kolchanovo	RU	7o	16	
+Kolchikón	GR	3o	14	=kolchikon
+Kol’chugino	RU	dn	29	=kolchugino
+Kol’chugino	UA	30	18	=kolchugino
+Kolchyno	UA	2s	18	
+Kołczygłowy	PL	6f	12	=kolczyglowy
+Kolding	DK	85	32	
+Kolea	DZ	1l7	31	
+Koleczkowo	PL	6f	14	
+Kolenté	GN	17x	27	=kolente
+Kolhorn	NL	5n	11	
+Kolia	CI	2c	24	
+Kolia	CI	3c	16	
+Koliakro	CI	2i	12	
+Koliko	CI	95	12	
+Kolikro Aouniénou	CI	2x	12	=kolikro aounienou
+Kolympári	GR	d0	18	=kolimbari
+Kolín	CZ	3p	28	=kolin
+Kolíňany	SK	7s	13	=kolinany
+Kolindrós	GR	3o	16	=kolindros
+Kolinec	CZ	9s	13	
+Kolinkivtsy	UA	3s	19	=kolinkivtsi
+Kolinkivtsy	UA	3s	19	
+K’olīto	ET	wq	31	=kolito
+Kolitzheim	DE	1	19	
+Kolkā Sarā	IR	8n	12	=kolka sara
+K’olkhida	GE	fy	16	=kolkhida
+Kolkhozobod	TJ	ko	26	
+Kolki	IN	w	21	
+Kolkwitz	DE	3y	22	
+Kollancode	IN	4	28	
+Kollankoil	IN	4	22	
+Kollbrunn	CH	6p	14	
+Kölleda	DE	2l	19	=kolleda
+Kollegāl	IN	26	30	=kollegal
+Kölliken	CH	89	18	=kolliken
+Kollivāyal	IN	4	26	=kollivayal
+Kollmar	DE	1x	14	
+Kölln-Reisiek	DE	1x	15	=kolln reisiek
+Kollnburg	DE	1	16	
+Kollo	NE	ut	26	
+Kollum	NL	8a	20	
+Kollumersweach	NL	8a	16	
+Kolno	PL	cd	22	
+Koło	PL	4a	27	=kolo
+Kolo	LS	12v	19	
+Koloa	US	4x	15	
+Koloa-Poipu	US	4x	16	=koloa poipu
+Kolobovo	RU	gy	16	
+Kołobrzeg	PL	99	29	=kolobrzeg
+Kolochava	UA	2s	19	=kolocava
+Kolochava	UA	2s	19	
+Koloděje	CZ	ee	13	=kolodeje
+Kolodenka	UA	e3	16	
+Kolodeznyy	RU	bh	19	
+Kolodne	UA	2s	15	
+Kologo	CI	3b	17	
+Kologriv	RU	lu	17	
+Kologriv	RU	lu	17	=kologriw
+Kolokaha	CI	2x	15	
+Kolokaha	CI	2c	12	
+Kolokani	ML	uc	31	
+Kololi	GM	er	21	
+Kolomak	UA	79	17	
+Kolomyia	UA	9o	32	
+Kolomyia	UA	9o	32	=kolomyja
+Kolon	CI	2c	17	
+Kolondiéba	ML	xs	23	=kolondieba
+Kolonga	TO	sp	12	
+Kolongonoua	CI	2x	12	
+Kolonia	FM	1w1	24	
+Kolonia Opacz	PL	3t	12	
+Kolonia Town	FM	1w1	19	
+Colonia Elisa	AR	e6	19	=kolonie elisa
+Koloniya Zastav’ye	UA	e3	17	=koloniya zastavye
+Kolonnawa	LK	cf	31	
+Kolonowskie	PL	9r	17	
+Kolontayiv	UA	79	12	
+Kolonyama	LS		18	
+Kolonza	CI	2c	12	
+Koloriāng	IN	kx	15	=koloriang
+Kolosky	UA	30	12	
+Kolosovka	RU	hr	19	
+Kolossi	CY	nx	20	
+Kolochava	UA	2s	19	=kolotschawa
+Kolpashevo	RU	m0	27	
+Kolpna	RU	mi	20	
+Kolsass	AT	5b	13	
+Kolsko	PL	b5	11	
+Kolsva	SE	q0	15	
+Kolt	DK	8q	19	
+Kolta	SK	7s	12	
+Kolchyno	UA	2s	18	=koltchyno
+Kolchyno	UA	2s	18	=koltschyno
+Kol’tsovo	RU	ed	22	=koltsovo
+Koltubanovskiy	RU	f2	17	
+Koltushi	RU	7o	22	
+Kolumbug	PH	3v	15	
+Kolūr	IR	h8	15	=kolur
+Koluszki	PL	8b	23	
+Kolut	RS	4e	14	
+Kolvānaq	IR	5c	21	=kolvanaq
+Kolvereid	NO	m1	14	
+Kolvi	IN	2m	21	
+Kolychivka	UA	d9	13	
+Kolympári	GR	d0	18	=kolympari
+Kolympári	GR	d0	18	=kolymvari
+Kolyshley	RU	fw	21	
+Kolyubakino	RU	2v	16	
+Kolyvan’	RU	ed	22	=kolyvan
+Koma	CI	95	13	
+Komaba	JP	bf	20	
+Komabo	CI	3c	12	
+Komádi	HU	g2	20	=komadi
+Komae	JP	8r	33	
+Komagane	JP	bf	29	
+Komalapuram	IN	14	29	
+Comăneşti	RO	65	27	=komanesti
+Komar	UA	4q	14	
+Komarichi	RU	dp	20	
+Komarikhinskiy	RU	a3	13	
+Komariv	UA	3s	14	
+Komarivtsi	UA	3s	13	
+Komárno	SK	7s	29	=komarno
+Komárno	SK	7s	28	=komarno
+Komarno	UA	71	17	
+Komárom	HU	h0	26	=komarom
+Komárov	CZ	3p	15	=komarov
+Komarovo	RU	ld	12	
+Komarów-Osada	PL	6u	11	=komarow osada
+Komarówka Podlaska	PL	6u	12	=komarowka podlaska
+Komarovo	RU	ld	12	=komarowo
+Komati	ZA	4m	15	
+Komatipoort	ZA	4m	25	
+Komatou	CI	3b	12	
+Komatsu	JP	j0	24	
+Komatsushimachō	JP	ml	29	=komatsushimacho
+Komb-e Morādābād	IR	bu	23	=komb e moradabad
+Kombai	IN	4	24	
+Kombara Bambarassou	CI	2x	14	
+Kombara Mangorasso	CI	2x	15	
+Kombissiri	BF	1mp	28	
+Komborodougou	CI	2c	19	
+Komchén	MX	4t	18	=komchen
+Koméayo	CI	33	13	=komeayo
+Komeshcheh	IR	5u	19	
+Komga	ZA	6t	22	
+Komiékro	CI	2i	15	=komiekro
+Komījān	IR	di	22	=komijan
+Komín	CZ	46	20	=komin
+Kominapla	CI	3b	14	
+Komyshany	UA	7n	20	=komishani
+Komiža	HR	ck	13	=komiza
+Komjatice	SK	7s	18	
+Komjatná	SK	ai	14	=komjatna
+Komletinci	HR	kf	12	
+Komló	HU	mp	27	=komlo
+Comandante Fontana	AR	q8	20	=kommandant fontana
+Kommeh	IR	5u	15	
+Kommunar	RU	7o	25	=kommoenar
+Kommunar	RU	7o	25	=kommounar
+Kommunar	RU	7o	25	
+Kommunar	RU	dn	16	
+Kommunar	RU	ps	16	
+Kommunarka	RU	rh	18	
+Kommunisticheskiy	RU	fg	16	
+Kommunizm	TM	p6	13	
+Komodo	ID	tz	14	
+Komoé-Noua	CI	2i	13	=komoe noua
+Komono	JP	ju	29	
+Komono	CG	1u8	22	
+Komori	JP	ik	16	
+Komárno	SK	7s	28	=komorn
+Komárom	HU	h0	26	=komorn
+Komorní Lhotka	CZ	5x	12	=komorni lhotka
+Komorniki	PL	4a	19	
+Komoro	JP	bf	30	
+Komorossou	CI	2i	13	
+Komorów	PL	3t	19	=komorow
+Komorowice Śląskie	PL	2w	15	=komorowice slaskie
+Chomutov	CZ	9h	29	=komotau
+Komotiní	GR	c4	33	=komotini
+Komou	CI	2c	12	
+Kompalli	IN	57	24	
+Kompaniyivka	UA	a0	19	=kompaniivka
+Kompaniyivka	UA	a0	19	
+Kompienga	BF	128	24	
+Kompolt	HU	eg	15	
+Kompóti	GR	fo	15	=kompoti
+Komprachcice	PL	9r	16	
+Komsomolets	RU	jz	17	
+Komsomolets	RU	7i	16	
+Komsomol’sk	RU	gy	21	=komsomolsk
+Komsomol’skiy	RU	ja	22	=komsomolskiy
+Komsomol’skiy	RU	ua	19	=komsomolskiy
+Komsomol’skiy	RU	6c	16	=komsomolskiy
+Komsomol'skoye	RU	lg	19	=komsomolskoye
+Komsomol’skoye	UA	30	18	=komsomolskoye
+Komtikas	ET	1c6	27	
+Komuniga	BG	1iy	12	
+Kömür	TR	j2	16	=komur
+Komusan Il-tong	KP	ne	23	=komusan il tong
+Komysh-Zorya	UA	7x	15	=komych zoria
+Komyshany	UA	7n	20	=komychany
+Komyshivka	UA	2p	17	=komychivka
+Komyshnya	UA	5h	15	=komychnia
+Komyshuvakha	UA	7x	19	=komychouvakha
+Komyshany	UA	7n	20	=komyschany
+Komyshivka	UA	2p	17	=komyschiwka
+Komysh-Zorya	UA	7x	15	=komysh zorya
+Komyshany	UA	7n	20	
+Komyshivka	UA	2p	17	
+Komyshnya	UA	5h	15	
+Komyshuvakha	UA	7x	19	
+Komyshivka	UA	2p	17	=komysivka
+Kon Wet Chaung	MM	38	17	
+Konaje	IN	26	23	
+Konak	RS	4e	12	
+Konaklı	TR	7h	25	=konakli
+Konaklı	TR	cu	14	=konakli
+Konakovo	RU	d6	29	
+Konakovo	RU	d6	29	=konakowo
+Konakridee	SL	f1	16	
+Konalga	TR	zn	15	
+Kōnan	JP	dw	34	=konan
+Konan	JP	pd	31	
+Konan	CI	3b	12	
+Konan-Kékrékro	CI	2i	11	=konan kekrekro
+Konan Kuikro	CI	2i	12	
+Konan n’drikro	CI	2i	14	=konan ndrikro
+Konandikro	CI	2i	15	
+Konankofikro	CI	fd	15	
+Konankro-Mizron	CI	2x	13	=konankro mizron
+Konanmoukro	CI	2x	11	
+Konanūr	IN	26	22	=konanur
+Konārak	IR	bu	30	=konarak
+Konārka	IN	41	24	=konarak
+Konarak-e ‘Olyā	IR	at	11	=konarak e olya
+Konārka	IN	41	24	=konark
+Konārka	IN	41	24	=konarka
+Konary	PL	4a	11	
+Konawa	US	3k	12	
+Konayev	KZ	wk	29	
+Konayo	CI	32	16	
+Konbalasso	CI	2x	12	
+Konbolokoura	CI	2c	17	
+Konče	MK	2dq	21	=konce
+Konch	IN	13	30	
+Kończyce Małe	PL	2w	17	=konczyce male
+Kończyce Wielkie	PL	2w	14	=konczyce wielkie
+Kondagaon	IN	4s	28	
+Kondalampatti	IN	4	25	
+Kondalwādi	IN	w	24	=kondalwadi
+Kondamallapally	IN	57	22	
+Kondamanāyakkanpatti	IN	4	20	=kondamanayakkanpatti
+Kondapalle	IN	3d	28	
+Kondasamudram	IN	4	26	
+Konde	TZ	1w0	22	
+Kondé Yaokro	CI	2i	14	=konde yaokro
+Kondhar	TN	to	17	
+Kondhi	IN	w	22	
+Kondichettippatti	IN	4	22	
+Kondinskoye	RU	fg	18	
+Kondli	IN	87	28	
+Kondoa	TZ	17c	32	
+Kondol’	RU	fw	17	=kondol
+Kondopoga	RU	g8	28	
+Kondor	IR	7k	20	
+Kondor	IR	fl	13	
+Kondorobango	CI	3c	14	
+Kondorobo	CI	2x	15	
+Kondoros	HU	h9	19	
+Kondotty	IN	14	27	
+Kondoubo	CI	2x	11	
+Kondovo	MK	q9	23	
+Kondratovo	RU	a3	19	
+Kondratovo	RU	a3	19	=kondratowo
+Kondrokro	CI	2i	13	
+Kondrovo	RU	fq	24	
+Kondrovo	RU	fq	24	=kondrowo
+Konduga	NG	na	24	
+Kondūr	IN	4	23	=kondur
+Koné	NC	ul	22	=kone
+Kone Ta La Paung	MM	38	26	
+Konédougou	CI	33	23	=konedougou
+Konéfla	CI	1u	27	=konefla
+Konéfla	CI	1u	14	=konefla
+Könekesir	TM	id	16	=konekesir
+Konékouamékro	CI	2i	12	=konekouamekro
+Köneürgenç	TM	109	28	=koneurgenc
+Konëvo	RU	de	16	=konevo
+Kong	CI	2c	24	
+Kong	CI	31	21	
+Kong Noy	KH	z7	15	
+Konganāpuram	IN	4	22	=konganapuram
+Kongaso	CI	3b	20	
+Köngen	DE	8	22	=kongen
+Kongens Lyngby	DK	ab	23	
+Köngernheim	DE	q	13	=kongernheim
+Kongo	CI	2x	16	
+Kongo	CI	1u	12	
+Kongobanadougou	CI	2x	13	
+Kongodian	CI	2x	14	
+Kongodjan	CI	3h	12	
+Kongola	CI	2x	15	
+Kongolila	CI	95	12	
+Kongolo	CD	163	32	
+Kongolo	CI	2c	15	
+Kongonekro	CI	2x	15	
+Kongonoua	CI	2i	13	
+Kongonoussou	CI	2x	16	
+Kongossou	CI	2x	13	
+Kongossou	CI	2x	12	
+Kongossou-Koidiokro	CI	2x	12	=kongossou koidiokro
+Kongoti	CI	2i	15	
+Kongotty	CI	2i	14	
+Kongoussi	BF	172	31	
+Kongsberg	NO	v6	26	
+Kongsvinger	NO	jh	24	
+Kongtan	CN	be	29	
+Konguidougou	CI	2i	12	
+Kongwa	TZ	17c	23	
+Koni	IN	4s	20	
+Koni	CI	2c	17	
+Koni-Djodjo	KM	h7	21	=koni djodjo
+Koni-Ngani	KM	h7	17	=koni ngani
+Konia	CY	z4	15	
+Koniaków	PL	2w	17	=koniakow
+Konice	CZ	7a	16	
+Koniecpol	PL	2w	20	
+Konieczkowa	PL	3l	13	
+Königheim	DE	8	17	=konigheim
+Královské Vinohrady	CZ	ee	30	=konigliche weinberge
+Königs Wusterhausen	DE	3y	28	=konigs wusterhausen
+Königsbach-Stein	DE	8	22	=konigsbach stein
+Königsbronn	DE	8	21	=konigsbronn
+Königsbrück	DE	1f	19	=konigsbruck
+Königsbrunn	DE	1	27	=konigsbrunn
+Königsdorf	DE	1	16	=konigsdorf
+Königsee	DE	2l	20	=konigsee
+Královo Pole	CZ	46	26	=konigsfeld
+Königsfeld	DE	1f	14	=konigsfeld
+Königsfeld	DE	1	13	=konigsfeld
+Königsfeld im Schwarzwald	DE	8	20	=konigsfeld im schwarzwald
+Königshain	DE	1f	12	=konigshain
+Königslutter am Elm	DE	j	24	=konigslutter am elm
+Königstädten	DE	1z	22	=konigstadten
+Königstein	DE	1f	16	=konigstein
+Königstein	DE	1	14	=konigstein
+Königstein im Taunus	DE	1z	24	=konigstein im taunus
+Königstein	DE	1	14	=konigstein oberpfalz
+Königstetten	AT	2o	15	=konigstetten
+Königswalde	DE	1f	15	=konigswalde
+Königswartha	DE	1f	17	=konigswartha
+Königswiesen	AT	4l	12	=konigswiesen
+Königswinter	DE	1a	29	=konigswinter
+Konima	CI	3b	12	
+Konin	PL	4a	32	
+Koningsbosch	NL	62	13	
+Koningshooikt	BE	d	18	
+Koningslust	NL	62	12	
+Koninksem	BE	d	12	
+Konispol	AL	wf	12	
+Kónitsa	GR	fo	16	=konitsa
+Chojnice	PL	6f	28	=konitz
+Konice	CZ	7a	16	=konitz
+Könitz	DE	2l	14	=konitz
+Köniz	CH	5z	29	=koniz
+Konjic	BA	5p	24	
+Konkwesso	NG	o0	21	
+Konnagar	IN	4f	32	
+Könnern	DE	2b	19	=konnern
+Konnevesi	FI	ls	15	
+Konnūr	IN	26	25	=konnur
+Konobeyevo	RU	2v	22	
+Konoha	JP	fa	19	
+Konokovo	RU	3q	21	
+Konolfingen	CH	5z	18	
+Konongo	GH	v1	29	
+Konopiska	PL	2w	16	
+Konoplyane	UA	2p	14	=konopliane
+Konoplyane	UA	2p	14	
+Konosha	RU	de	23	
+Konossou	CI	2i	14	
+Konotop	UA	e4	33	
+Konotop	PL	b5	13	
+Konrā	IN	3r	21	=konra
+Konradsreuth	DE	1	17	
+Konradsreuth	DE	1	14	
+Końskie	PL	ay	26	=konskie
+Końskowola	PL	6u	15	=konskowola
+Konso	ET	nm	18	
+Konsou	CI	2x	16	
+Konsoy	TJ	ks	20	
+Konstancin-Jeziorna	PL	3t	24	=konstancin jeziorna
+Konstantinovka	RU	gp	19	
+Konstantinovka	UA	30	12	
+Konstantinovo	BY	jf	17	
+Konstantinovo	RU	2v	17	
+Konstantinovsk	RU	86	26	
+Konstantinovskaya	RU	7i	20	
+Konstantinovskaya	RU	3q	18	
+Konstantinovskiy	RU	j1	19	
+Konstantinovskoye	RU	7i	19	
+Konstantinovsk	RU	86	26	=konstantinowsk
+Konstantynów	PL	6u	13	=konstantynow
+Konstantynów Łódzki	PL	8b	25	=konstantynow lodzki
+Konstanz	DE	8	32	
+Litzelstetten	DE	8	17	=konstanz litzelstetten
+Konta	IN	57	20	
+Kontagora	NG	o0	34	
+Kontariótissa	GR	3o	13	=kontariotissa
+Kontcha	CM	zs	21	
+Konče	MK	2dq	21	=kontche
+Kontenko	RU	3q	14	
+Kontich	BE	d	25	
+Kontiolahti	FI	qk	24	
+Kontokáli	GR	l2	13	=kontokali
+Kontsovo	UA	2s	12	
+Konuklu	TR	jy	21	
+Kóny	HU	g0	16	=kony
+Konyár	HU	g2	15	=konyar
+Konyiba	CI	10	12	
+Konyshëvka	RU	i9	18	=konyshevka
+Konz	DE	q	25	
+Konza	KE	t9	14	
+Konzell	DE	1	14	
+Konzo	CI	2x	13	
+Koog aan de Zaan	NL	5n	23	
+Koolauloa	US	4x	24	
+Koolbaai	SX		20	
+Koolimuttam	IN	14	21	
+Koolkerke	BE	d	17	
+Koolskamp	BE	d	15	
+Koonimedu	IN	4	21	
+Koontz Lake	US	2e	13	
+Koora	IN	4s	21	
+Kooralbyn	AU	4c	14	
+Koori	JP	dh	23	
+Koothanallur	IN	4	26	
+Koothappar	IN	4	24	
+Kootingal	AU	2j	15	
+Kootstertille	NL	8a	15	
+Kootwijkerbroek	NL	50	14	
+Koovappady	IN	14	27	
+Kop van Zuid	NL	6g	15	
+Kopāganj	IN	13	28	=kopaganj
+Kopaihorod	UA	az	12	
+Kopaihorod	UA	az	12	=kopajhorod
+Kopali	IN	3r	29	
+Kopani	UA	4q	11	
+Kopanós	GR	3o	15	=kopanos
+Kopanskaya	RU	3q	18	
+Kopargaon	IN	w	31	
+Kopargo	BJ	1my	27	
+Kopashnovo	UA	2s	16	
+Kópavogur	IS	ab	29	=kopavogsbaer
+Kópavogur	IS	ab	29	=kopavogur
+Kopawor	IN	6n	26	
+Kopčany	SK	8s	15	=kopcany
+Kopčevec	HR	fe	11	=kopcevec
+Kopeysk	RU	ag	31	=kopeisk
+Koper	SI	1cl	31	
+Kopéragui	CI	33	16	=koperagui
+Kopervik	NO	jw	24	
+Kopeysk	RU	ag	31	
+Kopidlno	CZ	b3	15	
+Kopiémévogo	CI	2c	12	=kopiemevogo
+Köping	SE	q0	26	=koping
+Köpingebro	SE	7j	12	=kopingebro
+Koplik	AL	13i	19	
+Kopliku i Siperm	AL	13i	12	=koplik i siperm
+Kopliku i Siperm	AL	13i	12	
+Köpmanholmen	SE	m2	12	=kopmanholmen
+Kopoky	MG	16o	24	
+Kopomá	MX	4t	14	=kopoma
+Kopong	BW	1c7	24	
+Kopor’ye	RU	7o	13	=koporye
+Koppa	IN	26	19	
+Koppal	IN	26	31	
+koppana Agrahara	IN	26	25	
+Koppang	NO	jh	12	
+Kopparberg	SE	ng	17	
+Kopparmora	SE	bb	15	
+Koppies	ZA	aa	24	
+Koppigen	CH	5z	14	
+Koprinka	BG	us	15	
+Koprivshtitsa	BG	kc	16	=koprivchtitsa
+Koprivnica	HR	ra	30	
+Kopřivnice	CZ	5x	26	=koprivnice
+Koprivnički Bregi	HR	ra	13	=koprivnicki bregi
+Koprivshtitsa	BG	kc	16	
+Köprübaşı	TR	rt	20	=koprubasi
+Köprübaşı	TR	lw	19	=koprubasi
+Köprübaşı	TR	c5	12	=koprubasi
+Koprzywnica	PL	ay	15	
+Kopuaranga	NZ	hv	12	
+Kop’ung	KP	14g	27	=kopung
+Kopychyntsi	UA	eb	20	
+Kopyl’	BY	9x	23	=kopyl
+Kopychyntsi	UA	eb	20	=kopytchytsi
+Kora	RW	cf	24	
+Kōra	JP	pd	20	=kora
+Korablino	RU	gj	24	
+Koraće	BA	9u	12	=korace
+Koradacheri	IN	4	20	
+Korādi	IN	w	20	=koradi
+Koramanlar	TR	11f	12	
+Korampallam	IN	4	17	
+Koran	BA	9u	17	
+Korand	IR	cq	19	
+Korang	IR	qp	11	
+Korangarapādi	IN	26	19	=korangarapadi
+Koraput	IN	41	29	
+Koratagere	IN	26	24	
+Koratla	IN	57	31	
+Koratti	IN	14	25	
+Korb	DE	8	22	
+Korba	TN	n1	31	
+Korbach	DE	1z	26	
+Korbeek-Lo	BE	d	17	=korbeek lo
+Korbielów	PL	2w	12	=korbielow
+Korbous	TN	n1	17	
+Korchivtsi	UA	3s	14	
+Korczyna	PL	3l	20	
+Kord	IR	cq	15	
+Kord Kandī	IR	5c	18	=kord kandi
+Kord Kūy	IR	cq	30	=kord kuy
+Kordān	IR	j4	17	=kordan
+Korday	KZ	tv	22	
+Kordeh Deh	IR	5c	14	
+Kordeh Deh	IR	h8	11	
+Kordel	DE	q	15	
+Kordīchāl	IR	64	13	=kordichal
+Kordlar	IR	5c	16	
+Kordrou	CI	10	16	
+Koréa	CI	1u	16	=korea
+Koréagui	CI	33	19	=koreagui
+Korébouo	CI	1u	15	=korebouo
+Koregaon	IN	w	27	
+Koregaon	IN	w	26	
+Koréguhé	CI	33	20	=koreguhe
+Koreyiz	UA	30	19	=koreiz
+Korékipréa	CI	1u	12	=korekiprea
+Korelichi	BY	js	19	
+Korem	ET	qw	28	
+Korenevo	RU	i9	20	
+Korenëvo	RU	2v	19	=korenevo
+Korenevo	RU	i9	20	=korenewo
+Korenica	HR	1ax	14	
+Korenica	HR	nr	13	
+Kořenov	CZ	dt	11	=korenov
+Korenovsk	RU	3q	30	
+Korenovsk	RU	3q	30	=korenowsk
+Korets	UA	e3	21	
+Koreyiz	UA	30	19	
+Koréyo	CI	33	13	=koreyo
+Koreyt-e Borūmī	IR	9d	13	=koreyt e borumi
+Korfantów	PL	9r	14	=korfantow
+Körfez	TR	mw	34	=korfez
+Korfovskiy	RU	gz	19	
+Korgan	TR	tf	25	
+Korgon	KG	pk	15	
+Korgöz	AZ	ky	14	=korgoz
+Korgun	TR	yc	22	
+Koria	FI	10p	18	
+Koriakro	CI	fd	14	
+Koribundu	SL	c1	18	
+Koringberg	ZA	6e	13	
+Korinós	GR	3o	18	=korinos
+Kórinthos	GR	8g	28	=korinth
+Kórinthos	GR	8g	28	=korinthe
+Kórinthos	GR	8g	28	=korinthos
+Kork	DE	8	15	
+Korkino	RU	ag	29	
+Korkmaskala	RU	6c	20	
+Korkut	TR	1f3	22	
+Korkuteli	TR	7h	26	
+Körle	DE	1z	16	=korle
+Körmend	HU	rv	23	=kormend
+Kormëzhka	RU	d3	13	=kormezhka
+Kormilovka	RU	hr	22	
+Kormísta	GR	3o	13	=kormista
+Kormovoye	UA	30	12	
+Körner	DE	2l	14	=korner
+Korneuburg	AT	2o	23	=korneubourg
+Korneuburg	AT	2o	23	
+Kornhill	HK	dr	23	
+Kornhill Garden	HK	dr	19	
+Kornidzor	AM	tq	11	
+Kórnik	PL	4a	20	=kornik
+Korniyivka	UA	83	12	
+Kórnos	CY	nx	14	=kornos
+Korntal	DE	8	25	
+Korntal	DE	8	25	=korntal munchingen
+Kornwestheim	DE	8	28	
+Környe	HU	h0	18	=kornye
+Kornyn	UA	do	14	
+Koro	ML	1b9	27	
+Koro	CI	3b	20	
+Koro	CI	2c	14	
+Korobchyne	UA	a0	11	
+Korobitsyno	RU	7o	12	
+Korobivka	UA	9i	12	
+Korobitsyno	RU	7o	12	=korobizyno
+Korobo	CI	3c	15	
+Korocha	RU	gt	19	
+Korochi	IN	w	25	
+Korogwe	TZ	ts	31	
+Koroit	AU	4w	14	
+Korokaha	CI	2c	22	
+Korokopla	CI	3b	18	
+Korolëv Stan	BY	9x	11	=korolev stan
+Korolevo	UA	2s	22	
+Korolevo	UA	2s	22	=korolewo
+Koromabla	CI	3b	13	
+Koronadal	PH	3v	18	
+Koróni	GR	8g	17	=koroni
+Koronowo	PL	8o	22	
+Korop	UA	d9	20	
+Koropets	UA	eb	17	
+Koropí	GR	6j	25	=koropi
+Koror	PW	1j1	28	
+Koror Town	PW	1j1	23	
+Korora	AU	2j	16	
+Koroška Bela	SI	1ow	15	=koroska bela
+Körösladány	HU	h9	19	=korosladany
+Korosodougou	CI	3b	13	
+Köröstarcsa	HU	h9	16	=korostarcsa
+Korosten	UA	do	32	
+Korostyshiv	UA	do	27	=korostychiv
+Korostyshiv	UA	do	27	=korostyschiw
+Korostyshiv	UA	do	27	
+Korotchaevo	RU	ph	20	
+Korotou	CI	3b	13	
+Korotoyak	RU	bh	14	
+Korocha	RU	gt	19	=korotscha
+Korotych	UA	79	19	
+Korotych	UA	79	19	=korotytsch
+Koroumba	CI	95	16	
+Korouna	MA	ga	16	
+Koroviia	UA	3s	16	
+Körperich	DE	q	11	=korperich
+Korpilahti	FI	ls	19	
+Korsakov	RU	ht	28	
+Korsakovo	RU	mi	13	
+Korsakov	RU	ht	28	=korsakow
+Korsze	PL	a8	18	=korschen
+Korschenbroich	DE	1a	28	
+Korsholm	FI	oj	25	
+Korsimoro	BF	172	25	
+Korsnäs	FI	oj	14	=korsnas
+Korso	FI	6v	21	
+Korsør	DK	9v	24	=korsor
+Korsun	UA	4q	16	
+Korsun-Shevchenkivskyi	UA	9i	26	=korsun chevtchenkivskyi
+Korsun-Shevchenkivskyi	UA	9i	26	=korsun schewtschenkiwskyj
+Korsun-Shevchenkivskyi	UA	9i	26	=korsun shevchenkivskyi
+Korsuntsi	UA	2p	15	
+Korsze	PL	a8	18	
+Korchivtsi	UA	3s	14	=kortchivtsi
+Kortemark	BE	d	23	
+Kortenaken	BE	d	21	
+Kortenberg	BE	d	25	
+Kortenhoef	NL	5n	20	
+Kortesjärvi	FI	n6	15	=kortesjarvi
+Kortessem	BE	d	21	
+Kortkeros	RU	fs	18	
+Kortowo	PL	a8	11	
+Kortrijk	BE	d	32	
+Kortrijk-Dutsel	BE	d	14	=kortrijk dutsel
+Korukollu	IN	3d	21	
+Koruköy	TR	16h	16	=korukoy
+Korumburra	AU	4w	18	
+Korvenkylä	FI	py	13	=korvenkyla
+Korwai	IN	1b	24	
+Koryazhma	RU	de	29	
+Koryčany	CZ	8k	16	=korycany
+Korydallós	GR	6j	31	=korydallos
+Koryfí	GR	3o	13	=koryfi
+Koryst	UA	e3	12	
+Korytne	UA	3s	15	
+Korytniany	UA	2s	13	
+Koryukivka	UA	d9	25	
+Korzenna	PL	28	14	
+Korzhevskiy	RU	3q	18	
+Korzhovka-Golubovka	RU	dp	15	=korzhovka golubovka
+Koš	SK	a7	11	=kos
+Kosa	RU	a3	15	
+Kosai	JP	g5	32	
+Kosaka	JP	kh	18	
+Kosamba	IN	21	28	
+Kosan	KP	1iw	26	
+Kozachi Laheri	UA	7n	17	=kosatschi laheri
+Kosava	BY	j6	14	
+Kosawada	JP	kh	14	
+Kösbucağı	TR	c5	14	=kosbucagi
+Kozhanka	UA	83	14	=koschanka
+Kozienice	PL	3t	25	=koschnitz
+Kościan	PL	4a	26	=koscian
+Kościelec	PL	2w	14	=koscielec
+Kościelisko	PL	28	18	=koscielisko
+Kościerzyna	PL	6f	26	=koscierzyna
+Kosciusko	US	4k	21	
+Kosd	HU	6r	15	
+Köse	TR	17n	22	=kose
+Košeca	SK	a7	16	=koseca
+Košecké Podhradie	SK	a7	11	=kosecke podhradie
+Köseçobanlı	TR	c5	15	=kosecobanli
+Koseda	JP	ec	23	
+Köseköy	TR	mw	22	=kosekoy
+Kosel	DE	1x	12	
+Kosel	MK	24b	12	
+Kozelets	UA	d9	22	=koselez
+Köseli	TR	ca	12	=koseli
+Kozelshchyna	UA	5h	18	=koselschtschyna
+Koserow	DE	3n	14	
+Koserow	DE	3n	14	=koserow insel usedom
+Kosh	AM	hm	16	
+Kosh-Agach	RU	ot	19	=kosh agach
+Koshekhabl’	RU	o9	22	=koshekhabl
+Koshelovo	UA	2s	16	
+Kōshi	JP	fa	32	=koshi
+Koshi	JP	op	22	
+Koshima	JP	ec	12	
+Koshimizu	JP	59	19	
+Koshkesarā	IR	64	18	=koshkesara
+Koshki	RU	cx	21	
+Koshksarāy	IR	5c	23	=koshksaray
+Koshmanivka	UA	5h	14	
+Kōshū	JP	ku	28	=koshu
+Koshulyany	UA	3s	12	
+Koshurnikovo	RU	9p	17	
+Kosi	IN	13	30	
+Kosigi	IN	3d	24	
+Kosikha	RU	7g	19	
+Kosina	PL	3l	17	
+Kosino	RU	by	15	
+Košíře	CZ	ee	24	=kosire
+Kosiv	UA	9o	22	
+Kosivka	UA	a0	13	
+Kosivska Poliana	UA	2s	18	
+Kozyatyn	UA	az	27	=kosjatyn
+Köşk	TR	a9	23	=kosk
+Koška	HR	ii	13	=koska
+Köşkerler	TR	7h	15	=koskerler
+Koski Tl	FI	f3	15	
+Koskinoù	GR	i3	19	=koskinou
+Koslan	RU	fs	15	
+Kozloduy	BG	13z	24	=kosloduj
+Kosmach	UA	9o	20	
+Kosmach	UA	9o	13	
+Kosmach	UA	9o	20	=kosmatch
+Kosmach	UA	9o	20	=kosmatsch
+Kosmī	IN	1b	21	=kosmi
+Kosmonosy	CZ	3p	17	
+Kosmynino	RU	lu	13	
+Koson	UZ	139	31	
+Koson	UA	2s	15	
+Kosong	KR	u3	31	
+Kosonsoy	UZ	z1	31	
+Kosova Hora	CZ	3p	12	
+Kosovo Polje	XK	15s	25	
+Kosów Lacki	PL	3t	15	=kosow lacki
+Kossa	DE	1f	15	
+Kossandji	CI	31	19	
+Kosava	BY	j6	14	=kossava
+Kosséhoa	CI	32	18	=kossehoa
+Kössen	AT	5b	18	=kossen
+Kossihouen	CI	hi	17	
+Kosiv	UA	9o	22	=kossiv
+Kosiv	UA	9o	22	=kossiw
+Kößlarn	DE	1	14	=kosslarn
+Kosso	CI	33	20	
+Koson	UA	2s	15	=kosson
+Kossonoukro	CI	3h	20	
+Kossou	CI	fd	19	
+Kossou	CI	2i	11	
+Kossoyo	CI	33	13	
+Kosy	UA	2p	11	=kossy
+Kostajnica	BA	9u	19	
+Kostakioí	GR	fo	14	=kostakioi
+Košťálov	CZ	dt	13	=kostalov
+Košťany	CZ	9h	16	=kostany
+Kostek	RU	6c	18	
+Kostelec na Hané	CZ	7a	16	=kostelec na hane
+Kostelec nad Černými lesy	CZ	3p	18	=kostelec nad cernymi lesy
+Kostelec nad Labem	CZ	3p	18	
+Kostelec nad Orlicí	CZ	b3	20	=kostelec nad orlici
+Köstendorf	AT	8c	11	=kostendorf
+Koster	ZA	e2	26	
+Kosterevo	RU	dn	22	
+Kostyantynivka	UA	63	15	=kostiantynivka
+Kostice	CZ	46	14	
+Kostik	CN	5j	18	
+Kostinbrod	BG	kc	23	
+Kostino	RU	by	17	
+Kostino	RU	2v	16	
+Kostyantynivka	UA	4q	32	=kostjantyniwka
+Kostohryzove	UA	7n	14	
+Kostolište	SK	bn	15	=kostoliste
+Kostolné Kračany	SK	8s	13	=kostolne kracany
+Kostomlaty nad Labem	CZ	3p	14	
+Kostomłoty Drugie	PL	ay	13	=kostomloty drugie
+Kostomuksha	RU	g8	27	=kostomukscha
+Kostomuksha	RU	g8	27	
+Kostopil	UA	e3	28	
+Kostrena	HR	g4	19	
+Kostryzhivka	UA	3s	16	=kostrizhivka
+Kostrovo	RU	2v	16	
+Kostryzhivka	UA	3s	16	=kostryjivka
+Kostryzhivka	UA	3s	16	=kostryschiwka
+Kostryzhivka	UA	3s	16	
+Kostryzhivka	UA	3s	16	=kostryzivka
+Kostrzyn	PL	4a	21	
+Kostrzyn nad Odrą	PL	b5	25	=kostrzyn nad odra
+Kostyantynivka	UA	4q	32	
+Kostyantynivka	UA	7x	23	
+Kostyantynivka	UA	63	15	
+Kostyantynivka	UA	7n	13	
+Kostychany	UA	3s	17	
+Kostylivka	UA	2s	18	
+Kostyntsi	UA	3s	12	
+Kostychany	UA	3s	17	=kostytchany
+Kostyukovichi	BY	iu	25	
+Kosuge	JP	8r	23	
+Kosum Phisai	TH	1oh	23	
+Kosuriq	XK	1fk	12	
+Košute	HR	ck	13	=kosute
+Kosy	UA	2p	11	
+Kosyno	UA	2s	11	
+Koszarawa	PL	2w	15	
+Koszęcin	PL	2w	18	=koszecin
+Kőszeg	HU	rv	24	=koszeg
+Koszyce	PL	28	14	
+Koszyce Wielkie	PL	28	16	
+Kot	IN	z	19	
+Kot Diji	PK	72	26	
+Kot Fatah	IN	z	21	
+Kot Garewāl	IN	z	11	=kot garewal
+Kot Ghulam Muhammad	PK	z	26	
+Kot Īsa Khān	IN	z	23	=kot isa khan
+Kot Kapūra	IN	z	33	=kot kapura
+Kot Khaira	PK	z	24	
+Kot Mumin	PK	z	30	
+Kot Rajkour	PK	z	13	
+Kot Samaba	PK	z	26	
+Kot Sultan	PK	z	22	
+Kōta	JP	dw	29	=kota
+Kotā	IN	4s	25	=kota
+Kota	IN	13	24	
+Kota Batu	BN		23	
+Kota Belud	MY	jd	23	
+Kota Samarahan	MY	cj	23	
+Kota Sambas	ID	19g	30	
+Kota Sarang Samut	MY	8w	18	
+Taman Kota Sarang Semut	MY	8w	18	=kota sarang semut
+Kota Tinggi	MY	8h	30	
+Kota Warisan	MY	9l	18	
+Kotabliéoua	CI	33	15	=kotablieoua
+Kotabumi	ID	1o6	30	
+Kotagiri	IN	4	27	
+Kótaj	HU	a4	18	=kotaj
+Kotake	JP	cb	20	
+Kotamangalam	IN	14	28	
+Kotapārh	IN	4s	24	=kotaparh
+Kotār	IN	1b	21	=kotar
+Kōtari	JP	l7	32	=kotari
+Kotayk	AM	g9	14	
+Kotba	IN	4s	20	
+Kochetok	UA	79	17	=kotchetok
+Kochkor-Ata	KG	sb	25	=kotchkor ata
+Kotdefè	HT	196	15	=kotdefe
+Kotdwāra	IN	ek	27	=kotdwara
+Kōtekāra	IN	26	24	=kotekara
+Kotel	BG	1kr	20	
+Koteleve	UA	3s	16	
+Kotel’nich	RU	by	27	=kotelnich
+Kotel’niki	RU	2v	25	=kotelniki
+Kotel’nikovo	RU	em	25	=kotelnikovo
+Kotel’nikovo	UA	30	13	=kotelnikovo
+Kotelva	UA	5h	24	
+Kōteshwar	IN	26	22	=koteshwar
+Kotešová	SK	ai	15	=kotesova
+Kothakota	IN	57	25	
+Kothanallur	IN	4	25	
+Kothāpet	IN	57	18	=kothapet
+Kotharia	IN	21	30	
+Köthen	DE	2b	27	=kothen
+Kothi	IN	1b	21	
+Kothri Kalān	IN	1b	22	=kothri kalan
+Koti	AM	kd	14	
+Kotiari	SN	1cb	18	
+Kotido	UG	k9	33	
+Kotiéssou	CI	31	16	=kotiessou
+Kotīj	IR	bu	16	=kotij
+Kotik	RU	88	13	
+Kotikawatta	LK	cf	31	
+Kotimpo	CI	31	17	
+Kotka	FI	10p	30	
+Kotkapura	IN	z	32	
+Kotkhai	IN	bw	12	
+Kotkot	PH	23	18	
+Kotla	IN	bw	19	
+Kotla	PL	4j	13	
+Kotla Mahigiran	IN	87	21	
+Kotla Nihang	IN	z	18	
+Kotlas	RU	de	30	
+Kotli	PK	q3	30	
+Kotli Loharan	PK	z	26	
+Kotlyareve	UA	63	13	=kotliareve
+Kotlin	PL	4a	17	
+Kotlje	SI	23o	11	
+Kotlovyna	UA	2p	16	
+Kotlovyna	UA	2p	16	=kotlowyna
+Kotlyareve	UA	63	13	
+Kotlyarevskaya	RU	ea	17	
+Kotma	IN	1b	28	
+Koto	HT	xu	14	
+Koto-Ganda	CI	3c	15	=koto ganda
+Kotobi	CI	3h	21	
+Kotobo	CI	2i	14	
+Kotohira	JP	sd	21	
+Kotoka	CI	3h	18	
+Kotokosso	CI	3h	15	
+Kotokou-Ayéra	CI	3c	14	=kotokou ayera
+Kotolo	CI	2x	11	
+Kotolte	MX	v	15	
+Koton-Karfe	NG	t8	23	=koton karfe
+Kotor Varoš	BA	9u	20	=kotor varos
+Kotoriba	HR	l9	17	
+Kotouagnoa	CI	3h	19	
+Kotouba	CI	3c	13	
+Kotoula	CI	95	14	
+Kotovo	RU	em	27	
+Kotovsk	RU	jz	28	
+Kotovo	RU	em	27	=kotowo
+Kotovsk	RU	jz	28	=kotowsk
+Kotputli	IN	2m	30	
+Kotra	IN	13	21	
+Kotrabad	BD	ge	15	
+Kötschach	AT	cg	13	=kotschach
+Kochetok	UA	79	17	=kotschetok
+Kochkor-Ata	KG	sb	25	=kotschkor ata
+Kochubeyevskoye	RU	7i	27	=kotschubejewskoje
+Kotsyubynske	UA	83	25	=kotsioubynske
+Kotsubaki	JP	ku	13	
+Kotsyubynske	UA	83	25	
+Kottagūdem	IN	57	33	=kottagudem
+Kottaikādu	IN	4	27	=kottaikadu
+Kottaikavundanpatti	IN	4	21	
+Kottaikuppam	IN	4	28	
+Kottaiyūr	IN	4	24	=kottaiyur
+Kōttakkal	IN	14	29	=kottakkal
+Kottangara	IN	14	29	
+Kottapalli	IN	57	22	
+Kottapeta	IN	57	23	
+Kottappally	IN	14	26	
+Kottapuram	IN	14	20	
+Kottārakara	IN	14	27	=kottarakara
+Kottāram	IN	4	22	=kottaram
+Kottavalasa	IN	3d	24	
+Kottayam	IN	14	30	
+Kōttayam	IN	14	25	=kottayam
+Kottenheim	DE	q	16	
+Kottgeisering	DE	1	13	
+Kottingbrunn	AT	2o	21	
+Kottur	IN	4	27	
+Kottūru	IN	26	27	=kotturu
+Kottuvalli	IN	14	29	
+Kottweiler-Schwanden	DE	q	13	=kottweiler schwanden
+Kotu	GM	11p	25	
+Kotuń	PL	3t	15	=kotun
+Kotūr	IN	57	22	=kotur
+Kotwa	IN	1b	24	
+Kochetok	UA	79	17	=kotxetok
+Kotzebue	US	bi	18	
+Chotěbuz	CZ	5x	13	=kotzobenz
+Kötzschau	DE	2b	14	=kotzschau
+Kötzting	DE	1	21	=kotzting
+Kou Loab	KH	rc	18	
+Koua	CI	10	15	
+Koua	KM	g6	13	
+Kouablazra	CI	1u	12	
+Kouadio-Etienkro	CI	2i	11	=kouadio etienkro
+Kouadio-Kissikro	CI	3c	11	=kouadio kissikro
+Kouadio-Sakassou	CI	2x	12	=kouadio sakassou
+Kouadioagui	CI	33	11	
+Kouadiokoto	CI	3c	12	
+Kouadiokro	CI	2i	13	
+Kouadiokrou	CI	3c	12	
+Kouadiotékro	CI	3h	14	=kouadiotekro
+Kouadioukro	CI	2i	18	
+Kouadjannikro	CI	2x	13	
+Kouadjokro	CI	31	12	
+Kouafla	CI	1u	16	
+Kouafo-Akidom	CI	3c	13	=kouafo akidom
+Kouaïsséizra	CI	1u	13	=kouaisseizra
+Kouakou	CI	1u	15	
+Kouakou-Kankrou	CI	3c	14	=kouakou kankrou
+Kouakouagui	CI	33	16	
+Kouakouamékrou	CI	3c	16	=kouakouamekrou
+Kouakoudougou	CI	2i	15	
+Kouakoukrakro	CI	3c	14	
+Kouakoussekro	CI	2i	15	
+Kouakro	CI	3h	18	
+Kouakro	CI	3h	14	
+Kouakro	CI	2x	11	
+Kouakro-Mizron	CI	2x	12	=kouakro mizron
+Kouamé-Akaffoukro	CI	2i	12	=kouame akaffoukro
+Kouamé-Lékro	CI	2i	13	=kouame lekro
+Kouaméagui	CI	33	14	=kouameagui
+Kouaméfra	CI	32	23	=kouamefra
+Kouamékro	CI	31	13	=kouamekro
+Kouan Houlé	CI	10	20	=kouan houle
+Kouandé	BJ	zy	27	=kouande
+Kouandi-Ndakro	CI	2i	13	=kouandi ndakro
+Kouango	CF	1pi	28	
+Kouarabo	CI	2x	13	
+Kouasililié	CI	32	16	=kouasililie
+Kouassi-Badoukro	CI	3c	11	=kouassi badoukro
+Kouassi-Datékro	CI	3c	21	=kouassi datekro
+Kouassi Kouamékro	CI	2x	13	=kouassi kouamekro
+Kouassi-Kouassikro	CI	2i	22	=kouassi kouassikro
+Kouassi-Nawa	CI	3c	15	=kouassi nawa
+Kouassi-Ngatakro	CI	2i	12	=kouassi ngatakro
+Kouassi-Périta	CI	1u	11	=kouassi perita
+Kouassianiaguéné	CI	3c	15	=kouassianiaguene
+Kouassiblékro	CI	2x	14	=kouassiblekro
+Kouassidiotékro	CI	2i	14	=kouassidiotekro
+Kouassidougou	CI	3c	13	
+Kouassikro	CI	2i	13	
+Kouassissérénou	CI	3c	13	=kouassisserenou
+Kouata	CI	3b	15	
+Kouatchienkro	CI	3h	16	
+Kouatoutou	CI	3c	11	
+Kouayaguiépleu	CI	10	13	=kouayaguiepleu
+Kouban	CI	95	13	
+Koubéba	CI	3h	13	=koubeba
+Koubi	CI	2i	14	
+Koubia	GN	1eg	23	
+Kubinka	RU	2v	27	=koubinka
+Kushuhum	UA	7x	21	=kouchouhoum
+Kushva	RU	6h	28	=kouchva
+Koudébo Dan	CI	2x	13	=koudebo dan
+Koudekerke	NL	dv	16	
+Coudekerque-Village	FR	b	12	=koudekerke dorp
+Koudougou	CI	1u	20	
+Koudouyou	CI	33	18	
+Koudum	NL	8a	16	
+Kudymkar	RU	a3	28	=koudymkar
+Kouego	CI	3b	18	
+Kouénoufla	CI	1u	12	=kouenoufla
+Kouénoufla Don	CI	1u	19	=kouenoufla don
+Kouépleu	CI	10	13	=kouepleu
+Kouétinfla	CI	1u	22	=kouetinfla
+Koufália	GR	3o	21	=koufalia
+Kougbèré	CI	3b	13	=kougbere
+Kuyalnyk	UA	2p	13	=kouialnyk
+Kouibly	CI	10	24	
+Kuybyshev	RU	ed	30	=kouibychev
+Kouinfla	CI	1u	12	
+Kouisra	CI	10	12	
+Kouitongouiné II	CI	10	13	=kouitongouine ii
+Koujiang	CN	96	21	
+Kouk Thlok	KH	162	14	
+Kouk Trab	KH	17t	19	
+Kouka	BF	172	25	
+Koukoguhé	CI	1u	19	=koukoguhe
+Koulaéoué	CI	10	21	=koulaeoue
+Koulaéré	CI	10	14	=koulaere
+Koulalé	CI	10	18	=koulale
+Koulamoutou	GA	1vq	31	
+Kouléa	CI	10	11	=koulea
+Kulebaki	RU	84	28	=koulebaki
+Kulevcha	UA	2p	18	=koulevtcha
+Kouléyo	CI	1u	17	=kouleyo
+Kulishivka	UA	3s	11	=koulichivka
+Koulikoro	CI	10	18	
+Koulinlé	CI	10	12	=koulinle
+Koulokaha	CI	2x	13	
+Koulokakaha	CI	2c	12	
+Koulopankaha	CI	2c	13	
+Koulotyokaha	CI	2c	14	
+Koulouan	CI	10	21	
+Kouloukorosso	CI	2c	11	
+Kouloúra	GR	3o	12	=kouloura
+Koulousson	CI	2c	13	
+Kulykiv	UA	71	18	=koulykiv
+Kulykivka	UA	d9	20	=koulykivka
+Kulynychi	UA	79	16	=koulynytchi
+Koumac	NC	ul	17	
+Kumari	UA	63	12	=koumari
+Koumbala	CI	2c	15	
+Koumbia	GN	v5	29	
+Kumertau	RU	8m	31	=koumertaou
+Koumibara	JP	bf	18	
+Koumokro	CI	2i	13	
+Koumoudji	CI	1u	19	
+Koumouékro	CI	3c	13	=koumouekro
+Koumpentoum	SN	1cb	24	
+Koun-Fao	CI	3c	20	=koun fao
+Koun Sat	KH	p1	22	
+Kounahiri	CI	3b	20	
+Koundara	GN	v5	27	
+Koundé	CI	2c	13	=kounde
+Koundoudougou	CI	2x	15	
+Koungheul	SN	1e7	27	
+Koungneul Sossé	SN	1e7	26	=koungneul sosse
+Koungou	YT	1j2	29	
+Kungur	RU	a3	32	=koungour
+Köneürgenç	TM	109	28	=kounia ourguentch
+Kouniohou	TG	sn	20	
+Kounkané	SN	10o	22	=kounkane
+Kountiguisso	CI	3b	11	
+Kountze	US	9	16	
+Kouohara	CI	2x	13	
+Koupéla	BF	14f	31	=koupela
+Koupéla	CI	1u	15	=koupela
+Koupéro	CI	33	18	=koupero
+Kupyansk	UA	79	28	=koupiansk
+Kupyansk-Vuzlovyi	UA	79	21	=koupiansk vouzlovyi
+Kurakhove	UA	4q	25	=kourakhove
+Kouréfla	CI	1u	11	=kourefla
+Kurganinsk	RU	3q	30	=kourganinsk
+Kouri	ML	xs	26	
+Kouřim	CZ	3p	14	=kourim
+Kourou	GF	t5	26	
+Kourou	CI	2c	15	
+Kouroudoufla	CI	1u	12	
+Kouroukono-Dioulasso	CI	2x	14	=kouroukono dioulasso
+Kouroukouna	CI	2x	13	
+Kouroulingué	CI	95	13	=kouroulingue
+Kouroundiala	CI	2c	15	
+Kouroussa	GN	yv	29	
+Kurovskoye	RU	2v	25	=kourovskoie
+Kurtamysh	RU	l6	25	=kourtamych
+Koussorokaha	CI	2c	14	
+Kout na Šumavě	CZ	9s	12	=kout na sumave
+Kouta	CI	32	22	
+Koûta Boûyya	DJ	1i6	12	=kouta bouyya
+Koothanallur	IN	4	26	=kouthanallur
+Koutiourou	CI	10	14	
+Kouto	CI	2c	24	
+Koutouba	CN	20	20	
+Koutoukounou	CI	2i	13	
+Koutoukro	CI	31	18	
+Kouts	US	2e	14	
+Koutselió	GR	fo	12	=koutselio
+Koutsopódi	GR	8g	17	=koutsopodi
+Kuty	UA	9o	18	=kouty
+Kuvandyk	RU	f2	27	=kouvandyk
+Kouvarás	GR	6j	14	=kouvaras
+Kouwovogo	CI	2c	12	
+Kouyatouo	CI	10	12	
+Kuznetsk	RU	fw	33	=kouznetsk
+Kovači	BA	5p	20	=kovaci
+Kovačica	RS	4e	21	=kovacica
+Kováčová	SK	fz	13	=kovacova
+Kovalam	IN	14	20	
+Kovalevskoye	RU	3q	16	
+Kovalı	TR	bq	12	=kovali
+Kovalivka	UA	5h	15	
+Kovalivka	UA	63	14	
+Kovalivka	UA	83	13	
+Kovancılar	TR	wv	27	=kovancilar
+Kovanlı	TR	bq	13	=kovanli
+Kovanlık	TR	7h	12	=kovanlik
+Kovářov	CZ	8t	13	=kovarov
+Kovářská	CZ	9h	12	=kovarska
+Kovdor	RU	ij	25	
+Kovel	UA	b8	32	
+Kovernino	RU	84	20	
+Kovilj	RS	4e	19	
+Kovilpālaiyam	IN	4	19	=kovilpalaiyam
+Kovilpālaiyampūdur	IN	4	23	=kovilpalaiyampudur
+Kovilpatti	IN	4	33	
+Kovin	RS	4e	24	
+Kovūr	IN	3d	28	=kovur
+Kovvūr	IN	3d	29	=kovvur
+Kovylkino	RU	ja	26	
+Kowal	PL	8o	17	
+Kowala	PL	3t	11	
+Kowale	PL	4j	16	
+Kowale	PL	6f	14	
+Kowale Oleckie	PL	a8	15	
+Kowalewo Pomorskie	PL	8o	18	
+Kovalivka	UA	83	13	=kowaliwka
+Kowary	PL	4j	22	
+Kovdor	RU	ij	25	=kowdor
+Kovel	UA	b8	32	=kowel
+Kovernino	RU	84	20	=kowernino
+Kowloon Bay	HK	1as	23	
+Kowloon Tong	HK	hy	25	
+Kowŏn-ŭp	KP	113	26	=kowon up
+Kovylkino	RU	ja	26	=kowylkino
+Kōya	JP	kg	17	=koya
+Koyali	IN	w	12	
+Koyékro	CI	31	20	=koyekro
+Koyelga	RU	ag	18	
+Koygorodok	RU	fs	16	
+Koyilandy	IN	14	31	
+Koyima	SL	9q	16	
+Köyliö	FI	mk	16	=koylio
+Koynanagar	IN	w	27	
+Koynare	BG	xm	16	
+Kojori	GE	sf	12	=koyori
+Koysinceq	IQ	yk	30	
+Köýtendag	TM	ny	21	=koytendag
+Koyulhisar	TR	rp	20	
+Koyunluca	TR	jy	11	
+Koza	CM	ww	17	
+Kozacha Lopan	UA	79	12	
+Kozachi Laheri	UA	7n	17	=kozachi lageri
+Kozachi Laheri	UA	7n	17	
+Kozatske	UA	2p	13	=kozacke
+Kozağacı	TR	7h	11	=kozagaci
+Kōzaki	JP	bo	19	=kozaki
+Kozan	TR	c8	33	
+Kōzan	JP	km	24	=kozan
+Kozáni	GR	lf	32	=kozani
+Kozarë	AL	ie	19	=kozare
+Kozármisleny	HU	mp	18	=kozarmisleny
+Kozarska Dubica	BA	9u	23	
+Kozatska Sloboda	UA	7n	13	
+Kozatske	UA	7n	17	
+Kozatske	UA	9i	13	
+Kozatske	UA	2p	13	
+Kozatske	UA	a0	11	
+Kozawa	JP	59	19	
+Kozelshchyna	UA	5h	18	=kozelchtchyna
+Kozelets	UA	d9	22	
+Kozelshchyna	UA	5h	18	
+Kozel’sk	RU	fq	25	=kozelsk
+Kozen	BE	d	13	
+Kozhancheri	IN	14	23	
+Kozhanka	UA	83	14	
+Kozhevnikovo	RU	m0	21	
+Kozhukkallur	IN	14	24	
+Kozhukkully	IN	14	22	
+Kozhva	RU	fs	17	
+Kozyatyn	UA	az	27	=koziatyn
+Koziayo II	CI	33	21	
+Koziegłowy	PL	2w	15	=kozieglowy
+Kozienice	PL	3t	25	
+Kozinka	RU	gt	11	
+Kozinščak	HR	fe	12	=kozinscak
+Koziyivka	UA	79	15	
+Kozjak	RS	67	12	
+Kozjak	RS	4e	12	
+Kotsyubynske	UA	83	25	=kozjubynske
+Kožlany	CZ	9s	13	=kozlany
+Kozliv	UA	eb	14	
+Kozloduy	BG	13z	24	=kozlodouy
+Kozloduy	BG	13z	24	
+Kozlovice	CZ	5x	16	
+Kozlovka	RU	lg	23	
+Kozlovka	RU	bh	17	
+Kozlovo	RU	d6	18	
+Kozłów	PL	28	11	=kozlow
+Kozłowo	PL	a8	16	=kozlowo
+Kozluca	TR	pl	11	
+Kozluk	TR	mq	28	
+Kozmice	CZ	5x	14	
+Koźmin Wielkopolski	PL	4a	20	=kozmin wielkopolski
+Koźminek	PL	4a	14	=kozminek
+Koz’modem’yansk	RU	my	26	=kozmodemyansk
+Kozova	UA	eb	22	
+Kōzu	JP	f0	21	=kozu
+Kożuchów	PL	b5	22	=kozuchow
+Kozul’ka	RU	9p	20	=kozulka
+Kōzushima	JP	8r	14	=kozushima
+Kozy	PL	2w	23	
+Kozyatyn	UA	az	27	
+Kozyn	UA	83	17	
+Kozyrevsk	RU	vi	12	
+Kozyryany	UA	3s	11	=kozyriany
+Kozyrka	UA	63	11	
+Kozyryany	UA	3s	11	
+Kpada	CI	33	21	
+Kpadagnoa	CI	32	18	
+Kpafonon	CI	2c	15	
+Kpakpanou	CI	2i	12	
+Kpalimé	TG	sn	32	=kpalime
+Kpan Houyé	CI	10	11	=kpan houye
+Kpana-Ouélasso	CI	2x	13	=kpana ouelasso
+Kpandae	GH	15m	22	
+Kpandu	GH	19f	27	=kpando
+Kpandu	GH	19f	27	
+Kpangban	CI	33	19	
+Kpangouen	CI	10	16	
+Kpangouiné	CI	10	12	=kpangouine
+Kpanpleu-Sin-Houyé	CI	10	15	=kpanpleu sin houye
+Kpantouopleu	CI	10	13	
+Kpanzaopleu	CI	10	15	
+Kpapekou	CI	32	18	
+Kparognoua	CI	32	17	
+Kpata	CI	10	14	
+Kpatasso	CI	32	14	
+Kpéfélé	CI	2x	12	=kpefele
+Kpékekro	CI	2x	12	=kpekekro
+Kpéso	CI	3b	17	=kpeso
+Kpeungarikaha	CI	2c	14	
+Kplessou	CI	2i	13	
+Kpobli	CI	10	12	
+Kpogouin	CI	10	14	
+Kpogrobouo	CI	32	16	
+Kpolessou	CI	2i	13	
+Kpoleu	CI	10	14	
+Kpotè	CI	33	22	=kpote
+Kpouébo	CI	2i	20	=kpouebo
+Kpoussoussou	CI	fd	15	
+Kpozoun	BJ	1gt	27	
+Kprako	CI	2i	11	
+Kprogouélé	CI	10	11	=kprogouele
+Kraaifontein	ZA	6e	30	
+Kraainem	BE	d	23	
+Krabalilié	CI	32	14	=krabalilie
+Kraczkowa	PL	3l	17	
+Kraftsdorf	DE	2l	18	
+Kragbron	ZA	aa	12	
+Kragerø	NO	zk	20	=kragero
+Kraggenburg	NL	q7	13	
+Kraiburg am Inn	DE	1	18	
+Kraichtal	DE	8	24	
+Krailling	DE	1	21	
+Krainykovo	UA	2s	13	
+Krajenka	PL	4a	17	
+Krajišnik	RS	4e	15	=krajisnik
+Krakeelrivier	ZA	6t	15	
+Krakovany	SK	8s	13	
+Krakovets	UA	71	12	
+Krakow am See	DE	3n	17	
+Krakowiec-Górki Zachodnie	PL	6f	13	=krakowiec gorki zachodnie
+Krakovets	UA	71	12	=krakowitz
+Krakro	CI	3c	12	
+Kraksaan	ID	b2	27	
+Krālapur	IN	6n	24	=kralapur
+Kralice na Hané	CZ	7a	14	=kralice na hane
+Kralice nad Oslavou	CZ	cl	11	
+Králíky	CZ	bd	18	=kraliky
+Kraljevec Kupinečki	HR	rw	14	=kraljevec kupinecki
+Kraljevica	HR	g4	15	
+Kraljevo	RS	67	33	
+Kráľová nad Váhom	SK	7s	14	=kralova nad vahom
+Kráľová pri Senci	SK	bn	15	=kralova pri senci
+Kralovice	CZ	9s	17	
+Kráľovičove Kračany	SK	8s	11	=kralovicove kracany
+Královo Pole	CZ	46	26	=kralovo pole
+Královské Vinohrady	CZ	ee	30	=kralovske vinohrady
+Kráľovský Chlmec	SK	fh	21	=kralovsky chlmec
+Kralupy nad Vltavou	CZ	3p	25	
+Králův Dvůr	CZ	3p	22	=kraluv dvur
+Kramarzówka	PL	3l	13	=kramarzowka
+Kramerhof	DE	3n	14	
+Kramfors	SE	m2	21	
+Kramsk	PL	4a	14	
+Kran	BG	us	16	
+Kranenburg	DE	1a	19	
+Krang Pongro	KH	z7	18	
+Krani	MK	1q3	11	
+Kraniá Elassónas	GR	ah	12	=krania elassonas
+Kranichfeld	DE	2l	17	
+Kranídi	GR	8g	18	=kranidi
+Kranj	SI	1gk	32	
+Kranjska Gora	SI	23k	17	
+Kranshoek	ZA	6e	20	
+Kranskop	ZA	6z	14	
+Kranuan	TH	1e9	24	
+Kranzadougou	CI	10	24	
+Krapina	HR	xa	22	
+Krapinske Toplice	HR	xa	13	
+Krapivinskiy	RU	bz	21	
+Krapivna	RU	ef	12	
+Krapkowice	PL	9r	26	
+Krasavino	RU	h6	21	
+Krasenivka	UA	9i	11	
+Krasica	HR	g4	12	
+Kraskino	RU	9k	15	
+Kraskovo	RU	2v	23	
+Krāslava	LV	229	24	=kraslava
+Kraslice	CZ	gc	20	
+Krasna	UA	9o	16	
+Krasna	UA	2s	16	
+Krasne	UA	2p	13	=krasna
+Krásná Hora nad Vltavou	CZ	3p	11	=krasna hora nad vltavou
+Krasna Kosa	UA	2p	11	
+Krasna Kosa	UA	2p	11	=krasna kossa
+Krásná Lípa	CZ	9h	17	=krasna lipa
+Krasna Luka	UA	5h	12	
+Krasna Talivka	UA	6k	11	
+Krasna Zor'ka	UA	30	16	=krasna zorka
+Krasnaya Polyana	RU	3q	18	=krasnaia poliana
+Krasnaya Yaruga	RU	gt	21	=krasnaja jaroega
+Krasnaya Yaruga	RU	gt	21	=krasnaja jaruga
+Krasnaya Polyana	RU	3q	18	=krasnaja poljana
+Krasnaya Polyana	RU	3q	16	=krasnaja poljana
+Krasňany	SK	ai	12	=krasnany
+Krasnapollye	BY	iu	21	
+Krasnaya Glinka	RU	f2	32	
+Krasnaya Gora	RU	dp	20	
+Krasnaya Gorbatka	RU	dn	22	
+Krasnaya Gorka	RU	8m	18	
+Krasnaya Gorka	RU	84	15	
+Krasnaya Pahra	RU	rh	15	
+Krasnaya Polyana	RU	3q	18	=krasnaya poliana
+Krasnaya Polyana	RU	by	21	
+Krasnaya Polyana	RU	3q	18	
+Krasnaya Polyana	RU	86	17	
+Krasnaya Polyana	RU	3q	16	
+Krasnaya Polyana	UA	30	11	
+Krasnaya Poyma	RU	2v	16	
+Krasnaya Yaruga	RU	gt	21	
+Krasnaya Zarya	RU	mi	14	
+Krasnaye	BY	9x	16	
+Krasne	UA	71	20	
+Krasne	PL	3l	17	
+Krasne	UA	7n	16	
+Krasne	UA	2p	13	
+Krasne	UA	63	12	
+Krasne	UA	30	11	
+Krasne	PL	3t	11	
+Krasnen’koye	UA	63	11	=krasnenke
+Krasnen’koye	UA	63	11	=krasnenkoye
+Krasnyy Bor	RU	7o	19	=krasni bor
+Krasnyye Barrikady	RU	i6	20	=krasnie barrikadi
+Kraśnik	PL	6u	29	=krasnik
+Krásno nad Kysucou	SK	ai	20	=krasno nad kysucou
+Krasnoufimsk	RU	6h	29	=krasno oefimsk
+Krasnoarmeysk	RU	d3	27	=krasnoarmeisk
+Krasnoarmeysk	RU	2v	27	=krasnoarmeisk
+Krasnoarmeysk	RU	d3	27	=krasnoarmejsk
+Krasnoarmeysk	RU	2v	27	=krasnoarmejsk
+Krasnoarmeysk	RU	d3	27	
+Krasnoarmeysk	RU	2v	27	
+Krasnoarmeyskaya	RU	3q	28	
+Krasnoarmeyskiy	RU	86	17	
+Krasnoarmeyskoye	RU	cx	19	
+Krasnoarmeyskoye	RU	lg	18	
+Krasnoborsk	RU	de	19	
+Krasnobród	PL	6u	16	=krasnobrod
+Krasnobrodskiy	RU	bz	23	
+Krasnofarfornyy	RU	jc	13	
+Krasnoflotskoye	UA	30	12	
+Krasnogorodsk	RU	la	19	
+Krasnogorsk	RU	2v	33	
+Krasnogorsk	RU	ht	17	
+Krasnogorskiy	RU	ag	23	
+Krasnogorskiy	RU	my	20	
+Krasnogorskiy	KZ	n9	17	
+Krasnogorskiy	RU	bz	16	
+Krasnogorskoye	RU	7g	20	
+Krasnogorskoye	RU	ke	18	
+Krasnogvardeyets	RU	f2	17	
+Krasnogvardeyskiy	RU	6h	18	
+Krasnogvardeyskoye	RU	7i	24	
+Krasnogvardeyskoye	RU	o9	23	
+Krasnogvardeyskoye	UA	30	13	
+Krasnohorivka	UA	4q	24	
+Krásnohorské Podhradie	SK	fh	16	=krasnohorske podhradie
+Krasnoyilsk	UA	3s	22	=krasnoilsk
+Krasnokamensk	RU	bv	30	
+Krasnokamensk	RU	9p	18	
+Krasnokamsk	RU	a3	30	
+Krasnokamyanka	UA	30	12	
+Krasnokamyanka	UA	30	11	
+Krasnokholm	RU	f2	20	
+Krasnokholmskiy	RU	8m	21	
+Krasnokumskoye	RU	7i	23	
+Krasnokutsk	UA	79	22	
+Krasnolesnyy	RU	bh	19	
+Krasnolissya	UA	30	11	
+Krasnomayskiy	RU	d6	19	
+Krasnoobsk	RU	ed	25	
+Krasnoufimsk	RU	6h	29	=krasnooufimsk
+Krasnopavlivka	UA	79	21	
+Yany Kapu	UA	30	28	=krasnoperekopsk
+Krasnopillya	UA	63	11	=krasnopillia
+Krasnopillya	UA	e4	22	
+Krasnopillya	UA	63	11	
+Krasnopol	PL	cd	12	
+Krasnorechenskiy	RU	9k	17	
+Krasnorichenske	UA	6k	19	
+Krasnozavodsk	RU	2v	23	=krasnosawodsk
+Krasnosel’skiy	RU	3q	21	=krasnoselskiy
+Krasnosel’skiy	BY	js	20	=krasnoselskiy
+Krasnoshchekovo	RU	7g	19	
+Krasnosielc	PL	3t	12	
+Krasnosilka	UA	2p	19	
+Krasnozërskoye	RU	ed	22	=krasnosjorskoje
+Krasnoslobodsk	RU	em	24	
+Krasnoslobodsk	RU	ja	22	
+Krasnoznamensk	RU	2v	28	=krasnosnamensk
+Krasnotorka	UA	4q	16	
+Krasnoturansk	RU	9p	19	
+Krasnoturinsk	RU	6h	31	
+Krasnoufimsk	RU	6h	29	
+Krasnoural’sk	RU	6h	27	=krasnouralsk
+Krasnovishersk	RU	a3	25	
+Krasnovka	RU	86	18	
+Türkmenbaşy	TM	id	33	=krasnovodsk
+Krasnoyarka	RU	hr	18	
+Krasnoyarskaya	RU	86	19	
+Krasnoyarskaya	RU	86	17	
+Krasnoyarskiy	RU	f2	17	
+Krasnoye	RU	l8	18	
+Krasnoye	RU	3q	17	
+Krasnoye	RU	bz	17	
+Krasnoye	RU	gt	15	
+Krasnoye-na-Volge	RU	lu	21	=krasnoye na volge
+Krasnoyilsk	UA	3s	22	
+Krasnozatonskiy	RU	fs	20	
+Krasnozavodsk	RU	2v	23	
+Krasnozërskoye	RU	ed	22	=krasnozerskoe
+Krasnozërskoye	RU	ed	22	=krasnozerskoye
+Krasnozërskoye	RU	ed	22	=krasnoziorskoie
+Krasnozërskoye	RU	ed	22	=krasnozjorskoe
+Krasnoznamenka	UA	30	12	
+Krasnoznamensk	RU	2v	28	
+Krasnoznamensk	RU	jj	18	
+Krasnyy Bor	RU	7o	19	=krasny bor
+Krasnyy Yar	RU	hr	19	=krasny jar
+Krasnye Baki	RU	84	21	
+Krasnyye Barrikady	RU	i6	20	=krasnye barrikady
+Krasnyi Kut	UA	6k	16	
+Krasnyi Mak	UA	30	13	
+Krasnyy Bor	RU	7o	19	=krasnyj bor
+Krasnye Baki	RU	84	21	=krasnyje baki
+Krasnyye Barrikady	RU	i6	20	=krasnyje barrikady
+Krasnystaw	PL	6u	26	
+Krasnyy Bereg	BY	iu	15	
+Krasnyy Bogatyr’	RU	dn	11	=krasnyy bogatyr
+Krasnyy Bor	RU	7o	19	
+Krasnyy Chikoy	RU	bv	20	
+Krasnyy Gulyay	RU	h5	16	
+Krasnyy Kholm	RU	d6	20	
+Krasnyy Klyuch	RU	8m	15	
+Krasnyy Kommunar	RU	f2	18	
+Krasnyy Kurgan	RU	k4	17	
+Krasnyy Kut	RU	d3	24	
+Krasnyy Luch	RU	la	13	
+Krasnyy Oktyabr’	RU	dn	22	=krasnyy oktyabr
+Krasnyy Oktyabr’	RU	l6	18	=krasnyy oktyabr
+Krasnyy Oktyabr’	RU	d3	17	=krasnyy oktyabr
+Krasnyy Oktyabr’	RU	dn	12	=krasnyy oktyabr
+Krasnyy Profintern	RU	j1	13	
+Krasnyy Sulin	RU	86	30	
+Krasnyy Tkach	RU	2v	17	
+Krasnyy Yar	RU	i6	22	
+Krasnyy Yar	RU	em	21	
+Krasnyy Yar	RU	cx	21	
+Krasnyy Yar	RU	hr	19	
+Krasnyy Yar	RU	m0	16	
+Krasnyy Yar	RU	d3	16	
+Krasnyy Yar	RU	7g	12	
+Krasnyye Barrikady	RU	i6	20	=krasnyye barikady
+Krasnyye Barrikady	RU	i6	20	
+Krasnyye Chetai	RU	lg	16	
+Krasnyye Tkachi	RU	j1	18	
+Krasocin	PL	ay	12	
+Krasavino	RU	h6	21	=krassavino
+Krasavino	RU	h6	21	=krassawino
+Krasyliv	UA	f9	26	=krassyliv
+Krastë	AL	122	13	=kraste
+Krasyliv	UA	f9	26	
+Kraszewice	PL	4a	13	
+Krathum Baen	TH	1wk	32	
+Kratié	KH	rc	29	=kratie
+Kratovo	MK	2dr	26	
+Kratovo	RU	2v	20	
+Krauchenwies	DE	8	19	
+Krauchthal	CH	5z	15	
+Krauschwitz	DE	1f	18	
+Krautergersheim	FR	e	13	
+Krauthausen	DE	2l	13	
+Krautheim	DE	8	19	
+Crauthem	LU	oe	13	=krauthem
+Kravaře	CZ	5x	20	=kravare
+Kravassou	CI	2i	15	
+Krč	CZ	ee	27	=krc
+Krčedin	RS	4e	16	=krcedin
+Krebeck	DE	j	12	
+Krébio-Adoumkrom	CI	3c	11	=krebio adoumkrom
+Krebs	US	3k	14	
+Krechevitsy	RU	jc	17	
+Kregbé	CI	3h	21	=kregbe
+Kreiensen	DE	j	21	
+Kreischa	DE	1f	18	
+Křelov-Břuchotín	CZ	7a	14	=krelov bruchotin
+Kremastí	GR	i3	18	=kremasti
+Kremenchug-Konstantinovskoye	RU	ea	13	=kremenchug konstantinovskoye
+Kremenchuky	UA	f9	12	
+Kremenets	UA	eb	27	
+Kremenets	UA	eb	27	=kremenez
+Kremenivka	UA	4q	11	
+Kremenki	RU	fq	23	
+Kremidivka	UA	2p	15	
+Kreminna	UA	6k	26	
+Kremmen	DE	3y	21	
+Kremmling	US	4g	13	
+Kremnica	SK	fz	18	
+Krémouyé	CI	33	14	=kremouye
+Krempe	DE	1x	15	
+Kremperheide	DE	1x	16	
+Krems an der Donau	AT	2o	24	
+Kroměříž	CZ	8k	27	=kremsier
+Kremsmünster	AT	4l	20	=kremsmunster
+Kremidivka	UA	2p	15	=kremydivka
+Křemže	CZ	8t	16	=kremze
+Křenice	CZ	3p	11	=krenice
+Křenovice	CZ	46	14	=krenovice
+Křepice	CZ	46	12	=krepice
+Křešice	CZ	9h	13	=kresice
+Kresna	BG	r0	18	
+Kressbronn am Bodensee	DE	8	21	
+Kresttsy	RU	jc	22	=krestcy
+Kréstena	GR	9f	14	=krestena
+Krestovo-Gorodishche	RU	h5	15	=krestovo gorodishche
+Kresttsy	RU	jc	22	
+Krest’yanovka	UA	30	13	=krestyanovka
+Kresttsy	RU	jc	22	=krestzy
+Kretinga	LT	vl	26	
+Kretzschau	DE	2b	12	
+Kreuth	DE	1	17	
+Krustpils	LV	1nv	20	=kreutzburg
+Kreuzau	DE	1a	19	
+Kreuzlingen	CH	gm	27	
+Kreuzokoué	CI	32	19	=kreuzokoue
+Kreuztal	DE	1a	28	
+Creutzwald	FR	e	24	=kreuzwald
+Kreuzwertheim	DE	1	17	
+Kreva	BY	js	16	
+Krhová	CZ	8k	15	=krhova
+Krian	ID	b2	28	
+Kribi	CM	xt	34	
+Kribléguhé	CI	1u	17	=kribleguhe
+Krichim	BG	so	21	
+Krickenbach	DE	q	12	
+Kridakozahio	CI	1u	13	
+Kriebitzsch	DE	2l	12	
+Kriebstein	DE	1f	16	
+Kryry	CZ	9h	15	=kriegern
+Krieglach	AT	5r	16	
+Kriegsfeld	DE	q	12	
+Kriegstetten	CH	gl	12	
+Kriel	ZA	4m	25	
+Kriel Power Station	ZA	4m	14	
+Kriens	CH	db	26	
+Kriftel	DE	1z	22	
+Krigambo	CI	1u	13	
+Kríkellos	GR	9f	12	=krikellos
+Krikoréa I	CI	1u	16	=krikorea i
+Krikouma	CI	10	13	
+Krim Krim	TD	1j8	23	
+Krimpen aan den IJssel	NL	6g	27	
+Krymsk	RU	3q	31	=krimsk
+Křinec	CZ	3p	12	=krinec
+Krinídes	GR	c4	16	=krinides
+Krinjabo	CI	3h	21	
+Krinjabo	CI	2i	12	
+Kripayo	CI	32	14	
+Kripenskyi	UA	6k	21	
+Krishnagiri	IN	4	31	
+Krishnapur	IN	4f	21	
+Krishnapur	BD	tb	16	
+Krishnāpuram	IN	14	27	=krishnapuram
+Krishnarājāsāgara	IN	26	28	=krishnarajasagara
+Krishnarājpet	IN	26	27	=krishnarajpet
+Krishnarayapuram	IN	4	22	
+Krishnasamudram	IN	4	23	
+Krissérahio	CI	32	12	=krisserahio
+Kristdala	SE	jt	11	
+Kristianstad	SE	7j	30	
+Kristiansund	NO	n0	27	
+Kristinehamn	SE	mn	26	
+Kristinestad	FI	oj	20	
+Krithiá	GR	3o	12	=krithia
+Kritsá	GR	d0	16	=kritsa
+Kritzendorf	AT	2o	15	
+Kritzmow	DE	3n	16	
+Kriva Palanka	MK	2ds	30	
+Krivaja	RS	67	12	
+Krivaya Ruda	UA	5h	12	
+Krivodanovka	RU	ed	21	
+Krivodol	BG	13z	17	
+Krivogashtani	MK	22a	23	
+Krivosheino	RU	m0	20	
+Krivtsovo	RU	2v	14	
+Križ	HR	fe	14	=kriz
+Krizabayo	CI	1u	14	
+Křižanov	CZ	cl	14	=krizanov
+Križevci	HR	ra	23	=krizevci
+Krížová Ves	SK	ci	15	=krizova ves
+Krížovany nad Dudváhom	SK	8s	14	=krizovany nad dudvahom
+Krmelín	CZ	5x	15	=krmelin
+Krnov	CZ	5x	26	
+Jarovce	SK	bn	16	=kroatisch jahrndorf
+Krobia	PL	4a	18	
+Krobopa	CI	32	14	
+Kroczyce	PL	2w	14	
+Krofensou	CI	2x	16	
+Krog	SI	1lc	12	
+Krohon	CI	33	17	
+Fertőrákos	HU	g0	15	=kroisbach
+Krokeés	GR	8g	15	=krokees
+Krokek	SE	il	19	
+Krokom	SE	x2	15	
+Krókos	GR	lf	16	=krokos
+Krokroum	CI	31	19	
+Krolevets	UA	e4	27	
+Krölpa	DE	2l	17	=krolpa
+Krombach	DE	1	15	
+Kromberk	SI	1ld	15	
+Kroměříž	CZ	8k	27	=kromeriz
+Krommenie	NL	5n	25	
+Krompachy	SK	fh	21	
+Kromsdorf	DE	2l	13	
+Kromy	RU	mi	20	
+Kronach	DE	1	25	
+Kronau	DE	8	19	
+Kronberg	DE	1z	25	
+Kronberg	DE	1z	25	=kronberg im taunus
+Kronberg Tal	DE	1z	25	
+Kronburg	DE	1	14	
+Kronenwetter	US	1q	21	
+Krông Klang	VN	un	19	=krong klang
+Pailin	KH	24l	29	=krong pailin
+Kronoby	FI	oj	20	
+Kronshagen	DE	1x	23	
+Kronstadt	RU	ld	29	
+Kronstorf	AT	4l	13	
+Krooswijk	NL	40	18	
+Kropachëvo	RU	ag	19	=kropachevo
+Kröpelin	DE	3n	18	=kropelin
+Kropotkin	RU	3q	32	
+Kropotkin	RU	88	14	
+Kropotkin	RU	3q	32	=kropotkine
+Kropp	DE	1x	20	
+Kröppelshagen-Fahrendorf	DE	1x	12	=kroppelshagen fahrendorf
+Kroppenstedt	DE	2b	13	
+Kropstädt	DE	2b	12	=kropstadt
+Kropyvna	UA	9i	12	
+Krościenko nad Dunajcem	PL	28	17	=kroscienko nad dunajcem
+Krościenko Wyżne	PL	3l	17	=kroscienko wyzne
+Kröslin	DE	3n	14	=kroslin
+Krośnica	PL	28	13	=krosnica
+Krośnice	PL	4j	14	=krosnice
+Krośniewice	PL	8b	18	=krosniewice
+Krosno	PL	3l	29	
+Krosno	PL	4a	14	
+Krosno Odrzańskie	PL	b5	24	=krosno odrzanskie
+Krostitz	DE	1f	18	
+Krotoshyn	UA	71	12	
+Krotoszyn	PL	4a	27	
+Krotovka	RU	cx	19	
+Krottendorf bei Ligist	AT	5r	12	
+Krotz Springs	US	35	12	
+Krou Okoukro	CI	2i	11	
+Kroufian	CI	31	13	
+Kruhlyk	UA	3s	14	=krouhlyk
+Kroukroubo	CI	2i	17	
+Krouna	CZ	bd	13	
+Krupki	BY	9x	22	=kroupki
+Krousón	GR	d0	15	=krouson
+Kröv	DE	q	15	=krov
+Kroya	ID	a5	26	
+Krozalié	CI	10	16	=krozalie
+Krrabë	AL	zm	12	=krrabe
+Krško	SI	1xp	24	=krsko
+Krucemburk	CZ	cl	13	
+Kruft	DE	q	17	
+Krugerville	US	9	13	
+Kruglolesskoye	RU	7i	17	
+Krugloozërnoye	KZ	uw	16	=krugloozernoye
+Krugloye	BY	iu	21	
+Kruhliakivka	UA	79	12	
+Kruhloozerka	UA	7n	12	
+Kruhlyk	UA	3s	14	
+Kruibeke	BE	d	24	
+Kruisfontein	ZA	6t	25	
+Kruishoutem	BE	d	21	
+Kruisland	NL	40	14	
+Krujë	AL	yi	31	=kruja
+Krujë	AL	yi	31	=kruje
+Kruklanki	PL	a8	11	
+Krum	US	9	19	
+Krumbach	DE	1	23	
+Krumbach	AT	c7	11	
+Krumbach Markt	AT	2o	15	
+Krumë	AL	1j3	20	=krume
+Krumegg	AT	5r	12	
+Krummenau	CH	br	13	
+Krummennaab	DE	1	13	
+Krummesse	DE	1x	13	
+Krumnussbaum	AT	2o	12	=krummnussbaum
+Krumnussbaum	AT	2o	12	
+Krumovgrad	BG	1iy	20	
+Krumpa	DE	2b	12	
+Krumpendorf	AT	cg	17	
+Krumpendorf	AT	cg	17	=krumpendorf am worther see
+Krumvíř	CZ	46	12	=krumvir
+Krün	DE	1	14	=krun
+Krupa na Vrbasu	BA	9u	12	
+Krupanj	RS	67	17	
+Krupina	SK	fz	22	
+Krupka	CZ	9h	23	
+Krupki	BY	9x	22	
+Krupoderyntsi	UA	5h	11	
+Krupske	UA	71	13	
+Krupski Młyn	PL	2w	16	=krupski mlyn
+Kruså	DK	85	13	=krusa
+Kruševac	RS	67	33	=krusevac
+Krusevo	MK	22b	23	
+Krushari	BG	19y	15	
+Krusevo	MK	22b	23	=krushevo
+Krushnanandapur	IN	41	21	
+Krušopek	MK	q9	12	=krusopek
+Krustpils	LV	1nv	20	
+Kruszwica	PL	8o	22	
+Krutaya Gorka	RU	hr	20	
+Krutenky	UA	3s	11	
+Kruth	FR	e	11	
+Krutikha	RU	7g	18	
+Krutinka	RU	hr	21	
+Krutky	UA	9i	12	
+Krutoiarivka	UA	2p	14	
+Kruty	UA	d9	12	
+Krutyi Bereh	UA	5h	13	
+Krujë	AL	yi	31	=kruya
+Kružlov	SK	ci	11	=kruzlov
+Krýa Vrýsi	GR	3o	20	=krya vrysi
+Krychaw	BY	iu	27	
+Krychovo	UA	2s	16	
+Kryzhopil	UA	az	22	=kryjopil
+Krylbo	SE	iq	18	
+Krylovskaya	RU	3q	25	
+Krylovskaya	RU	3q	20	
+Krym	RU	86	18	
+Krymka	UA	30	13	
+Krymka	UA	63	12	
+Krymne	UA	b8	14	
+Krymsk	RU	3q	31	
+Krymskaya Roza	UA	30	14	
+Krymske	UA	6k	13	
+Krymskoye	UA	30	14	
+Krynica Morska	PL	6f	12	
+Krynica-Zdrój	PL	28	23	=krynica zdroj
+Krynki	PL	cd	16	
+Krynychanske	UA	6k	12	
+Krynychky	UA	7z	19	
+Krynychky	UA	63	11	
+Krynychna	UA	4q	18	
+Krynychne	UA	2p	18	
+Krynychne	UA	6k	18	
+Krynychky	UA	7z	19	=krynytchky
+Krynychne	UA	2p	18	=krynytchne
+Krynychky	UA	7z	19	=krynytschky
+Krynychne	UA	2p	18	=krynytschne
+Kryonéri	GR	6j	19	=kryoneri
+Kryry	CZ	9h	15	
+Kryry	PL	2w	12	
+Kryzhanivka	UA	2p	17	=kryschaniwka
+Kryzhopil	UA	az	22	=kryschopil
+Kryspinów	PL	28	12	=kryspinow
+Krychaw	BY	iu	27	=krytschau
+Kryukivschina	UA	83	17	
+Kryva	UA	2s	17	
+Kryva	UA	2s	16	
+Kryva Balka	UA	2p	13	
+Kryva Balka	UA	63	13	
+Kryva Ruda	UA	5h	12	
+Kryve Ozero	UA	63	22	
+Kryve Ozero Druhe	UA	63	16	=kryve ozero drouhe
+Kryve Ozero Druhe	UA	63	16	
+Kryvichy	BY	9x	12	
+Kryvorizhzhya	UA	4q	11	
+Kryvushi	UA	5h	11	
+Kryzhanivka	UA	2p	17	
+Kryzhopil	UA	az	22	
+Kryzhopil	UA	az	22	=kryzopil
+Krzanowice	PL	2w	15	
+Krzczonów	PL	28	14	=krzczonow
+Krzczonów	PL	6u	13	=krzczonow
+Krzęcin	PL	28	13	=krzecin
+Krzeczów	PL	28	13	=krzeczow
+Krzeczowice	PL	3l	11	
+Krzemienica	PL	3l	16	
+Krzemieniewo	PL	4a	19	
+Krzepice	PL	2w	18	
+Krzeszów	PL	28	13	=krzeszow
+Krzeszów	PL	4j	13	=krzeszow
+Krzeszowice	PL	28	22	
+Krzeszyce	PL	b5	13	
+Krzyki-Partynice	PL	4j	26	=krzyki partynice
+Krzyszkowice	PL	28	14	
+Krzywaczka	PL	28	13	
+Krzywda	PL	6u	13	
+Krzywiń	PL	4a	13	=krzywin
+Krzyż Wielkopolski	PL	4a	20	=krzyz wielkopolski
+Krzyżanowice	PL	2w	14	=krzyzanowice
+Krzyżowa	PL	2w	13	=krzyzowa
+Krzyżowice	PL	2w	11	=krzyzowice
+Ksar	MR	247	30	
+Ksar Chellala	DZ	1cf	30	
+Ksar el Boukhari	DZ	15c	31	
+Ksar Hellal	TN	iv	30	
+Ksar Kaddour	DZ	zl	11	
+Ksawerów	PL	8b	20	=ksawerow
+Kshenskiy	RU	i9	20	
+Książ Wielkopolski	PL	4a	16	=ksiaz wielkopolski
+Książenice	PL	2w	15	=ksiazenice
+Ksiba	TN	to	23	
+Ksibet el Mediouni	TN	iv	24	
+Księże	PL	4j	20	=ksieze
+Księżomierz	PL	6u	12	=ksiezomierz
+Księżpol	PL	6u	12	=ksiezpol
+Ksour Essaf	TN	ug	28	
+Kstovo	RU	84	31	
+Kstovo	RU	84	31	=kstowo
+Kuah	MY	8w	28	
+Kuai’an	CN	7c	16	=kuaian
+Kuala Baram	MY	cj	16	
+Kuala Belait	BN	1hg	31	
+Kuala Besut	MY	rs	15	
+Kuala Cenaku	ID	1ka	20	
+Kuala Geris	MY	kn	14	
+Kuala Kangsar	MY	bg	29	
+Kuala Kedah	MY	8w	25	
+Kuala Ketil	MY	8w	25	
+Kuala Klawang	MY	k6	17	
+Kuala Kurau	MY	bg	27	
+Kuala Lipis	MY	fb	24	
+Kuala Nerang	MY	8w	21	
+Kuala Nerus	MY	rs	33	
+Kuala Pahang	MY	fb	23	
+Kuala Pegang	MY	8w	15	
+Kuala Penyu	MY	jd	26	
+Kuala Perlis	MY	1bm	24	
+Kuala Pilah	MY	k6	25	
+Kuala Rompin	MY	fb	22	
+Kuala Sanglang	MY	8w	14	
+Kuala Selangor	MY	9l	30	
+Kuala Sungai Baru	MY	it	23	
+Kuala Teriang	MY	8w	16	
+Kuala Tungkal	ID	1ad	29	
+Kualakapuas	ID	1hr	28	
+Kualapu‘u	US	4x	14	=kualapu u
+Kuanchuan	CN	20	27	
+Kuanda	RU	bv	22	
+Kuandian	CN	eq	31	
+Kuang	MY	9l	26	
+Kuangshi	CN	hc	27	
+Kuanos	PH	23	15	
+Kuba-Taba	RU	ea	17	=kuba taba
+Kubachi	RU	6c	16	
+Kuban’	RU	3q	16	=kuban
+Kubang Semang	MY	ew	27	
+Kubanskiy	RU	3q	17	
+Kūbar	PS	2d	17	=kubar
+Kubey	UA	2p	20	=kubei
+Kubey	UA	2p	20	=kubej
+Kubey	UA	2p	20	
+Kubinka	RU	2v	27	
+Kubrat	BG	1bs	22	
+Kubschütz	DE	1f	16	=kubschutz
+Kubuta	SZ	1kq	14	
+Kućan Gornji	HR	pf	11	=kucan gornji
+Kućan Marof	HR	pf	12	=kucan marof
+Kuče	HR	fe	13	=kuce
+Kuchai Lama	MY	is	30	
+Kuchak	AM	hm	14	
+Kuchāman	IN	2m	31	=kuchaman
+Kuchen	DE	8	19	
+Kuchera	IN	2m	26	
+Kūcheşfahān	IR	8n	22	=kuchesfahan
+Kuchinarai	TH	1ah	26	
+Kuchinda	IN	41	24	
+Kuchka	IQ	yk	16	
+Kuchl	AT	8c	14	
+Kuçovë	AL	ie	28	=kuchova
+Kuchugury	RU	3q	15	
+Kuchurhan	UA	2p	17	
+Kuchurhan	UA	2p	17	=kuchurjan
+Kuchyňa	SK	bn	14	=kuchyna
+Kučine	HR	ck	11	=kucine
+Kuçovë	AL	ie	28	=kucove
+Küçükkendirci	TR	jy	13	=kucukkendirci
+Küçükkumla	TR	gv	18	=kucukkumla
+Kūd	IN	6n	13	=kud
+Kuda	IN	oh	24	
+Kudachi	IN	26	26	
+Kudahuvadhoo	MV	2am	17	
+Kudāl	IN	w	24	=kudal
+Kudali	IN	14	24	
+Kudamatsu	JP	or	31	
+Kudanding	PH	3v	17	
+Kudappanakkunnu	IN	14	29	
+Kudara-Somon	RU	dg	13	=kudara somon
+Kudashivka	UA	7z	12	=kudaschiwka
+Kudashivka	UA	7z	12	
+Kudat	MY	jd	28	
+Kudachi	IN	26	26	=kudchi
+Kuddewörde	DE	1x	12	=kuddeworde
+Kudelstaart	NL	5n	22	
+Kudepsta	RU	3q	25	
+Kudeyevskiy	RU	8m	16	
+Kūdīān	IR	5l	11	=kudian
+Kudymkar	RU	a3	28	=kudimkar
+Kudinovo	RU	fq	17	
+Kudirkos Naumiestis	LT	189	14	
+Kūdligi	IN	26	27	=kudligi
+Kūdlu	IN	14	27	=kudlu
+Kudowa-Zdrój	PL	4j	22	=kudowa zdroj
+Kudoyama	JP	kg	17	
+Kudremukh	IN	26	15	
+Kudrovo	RU	7o	27	
+Kudryashovskiy	RU	ed	18	
+Kudus	ID	a5	34	
+Kudus	IN	w	20	
+Kudwā	IN	w	23	=kudwa
+Kudymkar	RU	a3	28	
+Kufayrit	PS	2d	15	
+Kufstein	AT	5b	22	
+Kugesi	RU	lg	23	
+Kugluktuk	CA	um	13	
+Kūh Sefīd	IR	cs	16	=kuh sefid
+Kuhalur	IN	4	23	
+Kūhanjān	IR	5l	17	=kuhanjan
+Kuhardt	DE	q	14	
+Kühbach	DE	1	18	=kuhbach
+Kūhbanān	IR	cs	23	=kuhbanan
+Kūhdasht	IR	nz	33	=kuhdasht
+Kūhestak	IR	am	16	=kuhestak
+Kūhī Kheyl	IR	64	15	=kuhi kheyl
+Kūhīn	IR	fl	13	=kuhin
+Kuhmalahden Kirkonkylä	FI	ia	12	=kuhmalahden kirkonkyla
+Kuhmo	FI	10i	21	
+Kuhmoinen	FI	ia	14	
+Kūhnānī	IR	nz	21	=kuhnani
+Kühndorf	DE	2l	12	=kuhndorf
+Kühnsdorf	AT	cg	13	=kuhnsdorf
+Kūhpāyeh	IR	5u	19	=kuhpayeh
+Kührstedt	DE	j	12	=kuhrstedt
+Kuhsān	AF	12g	24	=kuhsan
+Kuhsar	IR	6s	22	
+Kui Buri	TH	1ft	26	
+Kuybyshev	RU	ed	30	=kuibyschew
+Kuybyshev	RU	ed	30	=kuibyshev
+Kuils River	ZA	6e	29	
+Kuindjanda	CI	2x	12	
+Kuivaniemi	FI	h3	14	
+Kuiya	CN	5j	29	
+Kujama	NG	t7	24	
+Kūjanaq	IR	h8	14	=kujanaq
+Kujang-ŭp	KP	z3	25	=kujang up
+Kuybyshev	RU	ed	30	=kujbysev
+Kuje	NG	1n5	34	
+Kuyeda	RU	a3	22	=kujeda
+Kuji	JP	ji	29	
+Kujjanūr	IN	4	20	=kujjanur
+Kuzhorskaya	RU	o9	17	=kujorskaia
+Kuju	IN	3r	26	
+Kujuvar	IR	5c	20	
+Kukawa	NG	na	25	
+Kukdeshwar	IN	1b	23	
+Kukës	AL	1j3	32	=kukes
+Kukkudākhandi	IN	41	21	=kukkudakhandi
+Kuklis	MK	1kv	18	
+Kukmor	RU	dm	24	
+Kukoboy	RU	j1	11	
+Kuków	PL	28	12	=kukow
+Kukshi	IN	1b	27	
+Kukuna	SL	f1	21	
+Kukup	MY	8h	13	
+Kukurečani	MK	1d8	15	=kukurecani
+Kukushkino	UA	30	11	
+Kukushtan	RU	a3	19	
+Kula	TR	lw	28	
+Kula	US	4x	20	
+Kula	BG	16e	18	
+Kulachi	PK	cc	26	
+Kulad	IN	41	18	
+Kulai	MY	8h	31	
+Kulaman	PH	3v	17	
+Kulan	KZ	tv	23	
+Kulapis	BN	m6	14	
+Kulappuram	IN	4	21	
+Kulari	GM	oq	20	
+Kulary	RU	b1	18	
+Kulase	PH	5f	20	
+Kulasegaram	IN	4	25	
+Kulasēkarapuram	IN	14	27	=kulasekarapuram
+Kulathummal	IN	14	29	
+Kulattuppālaiyam	IN	4	25	=kulattuppalaiyam
+Kulattūr	IN	4	23	=kulattur
+Kulattūr	IN	4	22	=kulattur
+Kulattūr	IN	4	22	=kulattur
+Kulautuva	LT	pr	13	
+Kulay-Kulay	PH	5f	16	=kulay kulay
+Kuldīga	LV	22c	26	=kuldiga
+Kul’dur	RU	u7	14	=kuldur
+Kulebaki	RU	84	28	
+Kulempang	PH	5f	15	
+Kuleshovka	RU	86	24	
+Kulevcha	UA	2p	18	
+Kulevcha	UA	2p	18	=kulewtscha
+Kulgam	IN	6n	26	
+Kulgam	IN	6n	26	=kulgam tehsil
+Kulhudhuffushi	MV	2c1	26	
+Kuli	RU	6c	17	
+Kuli‘ou‘ou	US	4x	19	=kuli ou ou
+Kulykivka	UA	d9	20	=kulikivka
+Kulynychi	UA	79	16	=kulinitxi
+Kuliouou - Kalani Iki	US	4x	24	=kuliouou kalani iki
+Kulishivka	UA	3s	11	
+Kulittalai	IN	4	27	
+Kuliyapitiya	LK	1pb	20	
+Kullaa	FI	mk	13	
+Kullāda	IN	41	19	=kullada
+Kullar	TR	mw	21	
+Kullattūr	IN	4	27	=kullattur
+Küllstedt	DE	2l	13	=kullstedt
+Kulu	IN	bw	25	=kullu
+Küllük	TR	oy	16	=kulluk
+Kullursandai	IN	4	19	
+Chlumec	CZ	9h	18	=kulm
+Kulmain	DE	1	15	
+Kulmbach	DE	1	27	
+Kuloğlu	TR	qc	11	=kuloglu
+Kuloy	RU	de	20	=kuloi
+Kuloy	RU	de	20	=kuloj
+Kulotino	RU	jc	17	
+Kuloy	RU	de	20	
+Kulp	TR	ca	28	
+Kulpahār	IN	13	25	=kulpahar
+Kulpin	RS	4e	17	
+Kulpmont	US	5	16	
+Kulpsville	US	5	21	
+Külsheim	DE	8	19	=kulsheim
+Kultayevo	RU	a3	18	
+Kultuk	RU	88	18	
+Kulu	TR	l5	30	
+Kulu	IN	bw	25	
+Kulumadau	PG	1ut	15	
+Kuluncak	TR	uh	22	
+Kulunda	RU	7g	24	
+Kulundu	KG	pk	21	
+Kulykiv	UA	71	18	
+Kulykiv	UA	71	17	
+Kulykivka	UA	d9	20	
+Kulykivske	UA	4q	11	
+Kulykiv	UA	71	18	=kulykiw
+Kulykivka	UA	d9	20	=kulykiwka
+Kulynychi	UA	79	16	
+Kulynychi	UA	79	16	=kulynytschi
+Kuma	JP	nt	21	
+Kumagawa	JP	pp	24	
+Kumagunnam	NG	uy	24	
+Kumakura	JP	dh	26	
+Kumakwane	BW	sg	20	
+Kumalarang	PH	6i	20	
+Kumalisquis	PH	1h	16	
+Kumana	ZA	4m	19	
+Kumane	RS	4e	18	
+Kumano	JP	km	26	
+Kumano	JP	ju	25	
+Kumar Kaibarta Gaon	IN	3x	21	
+Kumaragiri	IN	4	23	
+Kumaralingam	IN	4	23	
+Kumaranellūr	IN	14	21	=kumaranellur
+Kumārapālaiyam	IN	4	24	=kumarapalaiyam
+Kumārapuram	IN	14	27	=kumarapuram
+Kumārapuram	IN	4	24	=kumarapuram
+Kumardubhi	IN	4f	19	
+Kumarghat	IN	hg	23	
+Kumari	UA	63	12	
+Kumārmunda	IN	41	22	=kumarmunda
+Kumārpur	IN	3r	20	=kumarpur
+Kumbağ	TR	13v	14	=kumbag
+Kunbaja	HU	9b	14	=kumbaj
+Kumbalam	IN	14	27	
+Kumbalgod	IN	26	22	
+Kumberg	AT	5r	14	
+Kümbetli	TR	qc	12	=kumbetli
+Kumbhkot	IN	2m	20	
+Kumbhrāj	IN	1b	25	=kumbhraj
+Kumbi	IN	i0	22	
+Kumbija	GM	oq	14	
+Kumburgaz	TR	9n	23	
+Kumçatı	TR	h4	19	=kumcati
+Kumejima	JP	hd	20	
+Kūmeleh	IR	8n	20	=kumeleh
+Kumëny	RU	by	19	=kumeny
+Kumertau	RU	8m	31	
+Kumeu	NZ	co	21	
+Kumhāri	IN	4s	28	=kumhari
+Kumhausen	DE	1	19	
+Kūmher	IN	2m	26	=kumher
+Kumi	UG	jr	30	
+Kuminskiy	RU	fg	16	
+Kumkale	TR	m7	11	
+Kumköy	TR	9n	17	=kumkoy
+Kumköy	TR	7h	11	=kumkoy
+Kumla	SE	ng	25	
+Komló	HU	mp	27	=kumlau
+Kumlu	TR	bq	12	
+Kumluca	TR	16u	15	
+Kumluca	TR	j3	13	
+Kummelnäs	SE	bb	17	=kummelnas
+Kummerfeld	DE	1x	14	
+Kümmersbruck	DE	1	22	=kummersbruck
+Kumo	NG	vd	29	
+Kumru	TR	tf	29	
+Kumsi	IN	26	20	
+Kumta	IN	26	28	
+Kumtich	BE	d	16	
+Kumukh	RU	6c	16	
+Kumy	UA	5h	11	
+Kumylzhenskaya	RU	em	21	
+Kumysh	RU	k4	18	
+Kuna	US	9j	25	
+Kunadacs	HU	9b	13	
+Kunágota	HU	h9	16	=kunagota
+Kampung Kunak	MY	jd	24	=kunak
+Kunashak	RU	ag	20	
+Kunbaja	HU	9b	14	
+Kunčice pod Ondřejníkem	CZ	5x	14	=kuncice pod ondrejnikem
+Kunčina	CZ	bd	12	=kuncina
+Kunda	IN	13	26	
+Kunda	EE	yy	18	
+Kunda	EE	yy	17	
+Kunda dya Baze	AO	10q	24	
+Kundam	IN	1b	19	
+Kundapura	IN	26	27	
+Kundarkhi	IN	13	27	
+Kundarkhi	IN	13	27	=kundarki
+Kundgol	IN	26	25	
+Kundian	PK	z	29	
+Kundiawa	PG	29v	26	
+Kundl	AT	5b	17	
+Kundla	IN	21	32	
+Kundli	IN	5t	26	
+Al Qunayţirah	SY	1px	32	=kuneitra
+Kunín	CZ	5x	14	=kunewald
+Kunfehértó	HU	9b	15	=kunfeherto
+Kungälv	SE	6w	27	=kungalv
+Kungsängen	SE	bb	23	=kungsangen
+Kungsbacka	SE	j7	26	
+Kungshamn	SE	6w	18	
+Kungsör	SE	q0	20	=kungsor
+Kungtad	PH	5f	15	
+Kungur	RU	a3	32	
+Kungurtug	RU	o3	14	
+Kungyangon	MM	38	27	
+Kunhegyes	HU	g3	22	
+Kunheim	FR	e	14	
+Kunice	PL	4j	11	
+Kunigal	IN	26	28	
+Kunigami	JP	hd	19	
+Kunín	CZ	5x	14	=kunin
+Kuninkaala	FI	6v	16	
+Kunisaki	JP	rj	28	
+Kunitachi	JP	8r	33	
+Kuniyamuttūr	IN	4	33	=kuniyamuttur
+Kunjah	PK	z	33	
+Kunjānpālaiyam	IN	4	24	=kunjanpalaiyam
+Kunjatturu	IN	14	23	
+Kunkujang	GM	er	25	
+Kunkuri	IN	4s	24	
+Kunmadaras	HU	g3	19	
+Kunnamangalam	IN	14	29	
+Kunnamkulam	IN	14	31	
+Kunnatnād	IN	14	26	=kunnatnad
+Kunnattūr	IN	4	21	=kunnattur
+Kunnattūr	IN	4	21	=kunnattur
+Kunnimangalam	IN	137	25	
+Kunnumma	IN	14	24	
+Kunnummal	IN	14	25	
+Kunovice	CZ	8k	19	
+Kunów	PL	ay	16	=kunow
+Kunrade	NL	62	17	
+Kunratice	CZ	ee	22	
+Kunreuth	DE	1	13	
+Kunštát	CZ	46	16	=kunstat
+Kunszállás	HU	9b	14	=kunszallas
+Kunszentmárton	HU	g3	23	=kunszentmarton
+Kunszentmiklós	HU	9b	22	=kunszentmiklos
+Kuntaur	GM	pm	15	
+Künten	CH	89	14	=kunten
+Kunting	GM	pm	12	
+Kuntzig	FR	e	11	
+Kununurra	AU	8d	18	
+Kunvald	CZ	bd	11	
+Kunvald	CZ	bd	11	=kunwald
+Kunwi	KR	qa	28	
+Köneürgenç	TM	109	28	=kunya urgench
+Kunyang	CN	hh	31	
+Kunžak	CZ	8t	13	=kunzak
+Kunzar	IN	6n	14	
+Künzell	DE	1z	24	=kunzell
+Künzelsau	DE	8	24	=kunzelsau
+Künzing	DE	1	17	=kunzing
+Kuortane	FI	n6	17	
+Kuoshi'airike	CN	5j	24	=kuoshiairike
+Kuoyiqi	CN	5j	27	
+Kup	PL	9r	12	
+Kupang	BN	169	14	
+Kupavna	RU	2v	22	
+Kupferberg	DE	1	12	
+Kupferzell	DE	8	19	
+Kupino	RU	ed	24	
+Kupinovo	RS	4e	14	
+Kupiskis	LT	18q	22	
+Kupyansk	UA	79	28	=kupjansk
+Kupyansk-Vuzlovyi	UA	79	21	=kupjansk wuslowyj
+Kupka	UA	3s	16	
+Küplü	TR	10c	16	=kuplu
+Kuppam	IN	3d	26	
+Kuppenheim	DE	8	21	
+Küps	DE	1	21	=kups
+Kupusina	RS	4e	16	
+Kupwāra	IN	6n	24	=kupwara
+Kupyansk	UA	79	28	
+Kupyansk-Vuzlovyi	UA	79	21	=kupyansk vuzlovyi
+Kur	AZ	13g	22	
+Kura	NG	10k	23	
+Kurakhivka	UA	4q	16	=kurachiwka
+Kurakhove	UA	4q	25	=kurachowe
+Kuragino	RU	9p	24	
+Kuragino	RU	9p	24	=kuraguino
+Kurakh	RU	6c	17	
+Kurakhivka	UA	4q	16	
+Kurakhove	UA	4q	25	
+Kūrāli	IN	z	27	=kurali
+Kurametsi	BW		13	
+Kuranda	AU	4c	16	
+Kurandvād	IN	w	26	=kurandvad
+Kūrāneh	IR	fl	14	=kuraneh
+Kurāra	IN	13	23	=kurara
+Kurattissery	IN	14	23	
+Kuraymah	SD	1bg	25	
+Kurayoshi	JP	qx	31	
+Kurayyimah	JO	mc	25	
+Kurba	RU	j1	13	
+Kurbnesh	AL	155	13	
+Kurchaloy	RU	b1	26	
+Kurchanskaya	RU	3q	20	
+Kurchatov	RU	i9	29	
+Kurchatov	KZ	ss	22	
+Kurchum	KZ	ow	21	
+Kūrdeh	IR	5l	17	=kurdeh
+K’urdghelauri	GE	vh	18	=kurdghelauri
+Kurduvādi	IN	w	26	=kurduvadi
+Kurdzhinovo	RU	k4	18	
+Kyurdakhany	AZ	ky	20	=kurdəxani
+Küre	TR	qd	18	=kure
+Kure Beach	US	1i	15	
+Kureekkad	IN	14	23	
+Kuressaare	EE	25h	27	
+Kurgahalli	IN	26	20	
+Kurganinsk	RU	3q	30	
+Kurgunta	IN	26	21	
+Kurhātitra	IN	13	13	=kurhatitra
+Kuri Dulal	PK	z	26	
+Kuriachi Lozy	UA	63	14	
+Kurichikara	IN	14	18	
+Kurihama	JP	f0	30	
+Kurihara	JP	i1	32	
+Kurihashi	JP	av	27	
+Kurikka	FI	n6	25	
+Kurikuppi	IN	26	26	
+Kurilovo	RU	2v	14	
+Kuril’sk	RU	ht	13	=kurilsk
+Kuřim	CZ	46	23	=kurim
+Kurima	SK	ci	12	
+Kuringen	BE	d	23	
+Kurinjippādi	IN	4	29	=kurinjippadi
+Kurino	JP	ec	22	
+Kurio	JP	ec	14	
+Kurisove	UA	2p	17	
+Kurityán	HU	9c	13	=kurityan
+Kuriyama	JP	59	23	
+Kuriyazawa	JP	j0	20	
+Kurkali Sindh Pakistan	PK	72	31	
+Kürkçüler	TR	102	15	=kurkculer
+Kurkent	RU	6c	17	
+Kurkhera	IN	w	21	
+Kurkimäki	FI	6v	16	=kurkimaki
+Kurkino	RU	ef	20	
+Kurl-Husen	DE	1a	20	=kurl husen
+Kurland	ZA	6e	19	
+Kurlovo	RU	dn	20	
+Kurman	UA	30	24	
+Kurmanayevka	RU	f2	18	
+Kurmuk	SD	1mf	22	
+Kurmūr	IN	41	21	=kurmur
+Kurna	TR	9n	12	
+Kürnach	DE	1	18	=kurnach
+Kürnbach	DE	8	15	=kurnbach
+Kurobe-shi	JP	op	30	=kurobe shi
+Kuroda	JP	dw	28	
+Kuroishi	JP	gq	28	
+Kuroiso	JP	kt	31	
+Kuromatsunai	JP	59	16	
+Kurono	JP	gx	26	
+Kurort-Darasun	RU	bv	17	=kurort darasun
+Kurort Gohrisch	DE	1f	15	
+Kurort Jonsdorf	DE	1f	14	
+Kurort Oberwiesenthal	DE	1f	16	
+Kurort Oybin	DE	1f	13	
+Seiffen	DE	1f	16	=kurort seiffen erzgeb
+Kurovskoye	RU	2v	25	=kurovskoe
+Kurovskoye	RU	2v	25	
+Kurovskoye	RU	fq	17	
+Kurów	PL	6u	16	=kurow
+Kurovskoye	RU	2v	25	=kurowskoje
+Kurpania	IN	3r	21	
+Kurrajong	AU	2j	16	
+Kurrajong Heights	AU	2j	12	
+Kuršanec	HR	l9	14	=kursanec
+Kursavka	RU	7i	22	
+Kuršėnai	LT	tm	22	=kursenai
+Kurseong	IN	4f	29	
+Kurskaya	RU	7i	23	
+Kurskoye	UA	30	12	
+Kurşunlu	TR	yc	24	=kursunlu
+Kurşunlu	TR	gv	17	=kursunlu
+Kurşunlu	TR	7h	15	=kursunlu
+Kurtalan	TR	o5	29	
+Kurtamysh	RU	l6	25	=kurtamys
+Kurtamysh	RU	l6	25	=kurtamysch
+Kurtamysh	RU	l6	25	
+Kurtan	AM	h1	13	
+Kürten	DE	1a	25	=kurten
+Kurthaur	IN	3a	22	
+Kürti	CN	5j	22	=kurti
+Kurtistown	US	4x	12	
+Kurttepe	TR	c8	20	
+Kurttila	FI	6v	18	
+Kurtuluş	TR	a9	12	=kurtulus
+Kurtuluş	TR	c5	12	=kurtulus
+Kurtuluş	TR	c5	12	=kurtulus
+Kürtün	TR	17n	18	=kurtun
+Kuru	FI	ia	16	
+Kurucaşile	TR	16u	15	=kurucasile
+Kurud	IN	4s	24	
+Kurukkuppatti	IN	4	19	
+Kurul	IN	w	19	
+Kuruman	ZA	hl	23	
+Kurumathur	IN	14	25	
+Kurumbalūr	IN	4	23	=kurumbalur
+Kurumbapet	IN	137	28	
+Kurumkan	RU	dg	19	
+Kurumoch	RU	cx	20	
+Kurumpilavu	IN	14	24	
+Kurunegala	LK	1pb	31	
+Kūrūnī	IR	5l	19	=kuruni
+Kuruppanāyakkanpālaiyam	IN	4	21	=kuruppanayakkanpalaiyam
+Kuruvattūr	IN	14	28	=kuruvattur
+Kuruždeý	TM	id	11	=kuruzdey
+Kurwa	IN	3a	15	
+Kurwai	IN	1b	24	
+Kurye	KR	r6	27	
+Kuryk	KZ	xf	23	
+Kurylivka	UA	79	17	
+Kurylivka	UA	7z	15	
+Kuryłówka	PL	3l	13	=kurylowka
+Kurzętnik	PL	a8	16	=kurzetnik
+Kusa	RU	ag	25	
+Kusak	RU	7g	14	
+Kusano	JP	dh	12	
+Kusapín	PA	1f9	14	=kusapin
+Kusatsu	JP	hj	20	
+Kusavampatti	IN	4	22	
+Kuzhorskaya	RU	o9	17	=kuschorskaja
+Kushuhum	UA	7x	21	=kuschuhum
+Kushva	RU	6h	28	=kuschwa
+Kuşçular	TR	cu	17	=kuscular
+Kuseifa	IL	9e	26	
+Kusel	DE	q	19	
+Kusey	DE	2b	12	
+Kushālgarh	IN	2m	22	=kushalgarh
+Kushālnagar	IN	26	24	=kushalnagar
+Kushchyovskaya	RU	3q	28	
+Kusheriki	NG	o0	20	
+Kushikino	JP	ec	27	
+Kushima	JP	mf	27	
+Kushimoto	JP	kg	24	
+Kushk	AF	12g	25	
+Kūshk	IR	5u	23	=kushk
+Kūshk-e Mehdī	IR	7k	19	=kushk e mehdi
+Kūshk-e Nār	IR	am	17	=kushk e nar
+Kushnarënkovo	RU	8m	22	=kushnarenkovo
+Kushnytsia	UA	2s	18	
+Kushoky	KZ	jk	18	
+Kushtagi	IN	26	26	
+Kushuhum	UA	7x	21	=kushugum
+Kushuhum	UA	7x	21	
+Kushva	RU	6h	28	
+Kuskan Yaylası	TR	c5	14	=kuskan yaylasi
+Kuşlukçayırı	TR	ca	11	=kuslukcayiri
+Kusma	NP	17j	20	
+Kusmi	IN	4s	21	
+Küsnacht	CH	6p	23	=kusnacht
+Küsnacht	CH	6p	23	=kusnacht zh
+Kuznechnoye	RU	7o	18	=kusnetschnoje
+Kuznetsk	RU	fw	33	=kusnezk
+Kusocha	RU	bv	11	
+Kusŏng-si	KP	z3	27	=kusong si
+Küssnacht	CH	lz	24	=kussnacht
+Küssnacht	CH	lz	24	=kussnacht am rigi
+Küssnacht	CH	lz	24	=kussnacht sz
+Küsten	DE	j	13	=kusten
+Kusterdingen	DE	8	21	
+Kuštilj	RS	4e	12	=kustilj
+Kustolovo-Sukhodilka	UA	5h	13	=kustolovo sukhodilka
+Kostrzyn nad Odrą	PL	b5	25	=kustrin an der oder
+Kusum Pur	IN	87	25	
+Kushva	RU	6h	28	=kusva
+Kut Chap	TH	1cj	27	
+Kūt-e ‘Abdollāh	IR	9d	30	=kut e abdollah
+Kuta	NG	o0	22	
+Kutalli	AL	ie	22	
+Kutao	CN	54	16	
+Kutchan	JP	59	24	
+Kutenholz	DE	j	19	
+Kuthalam	IN	4	24	
+Koothanallur	IN	4	26	=kuthanallur
+Kutiatodu	IN	14	26	
+Kutina	HR	w6	24	
+Kutiyāna	IN	21	25	=kutiyana
+Kutjevo	HR	15r	15	
+Kutkai	MM	ix	26	
+Kutkivtsi	UA	f9	13	
+Kutloanong	ZA	aa	33	
+Kutlubey	TR	bq	13	
+Kutluca	TR	j2	11	
+Kutná Hora	CZ	3p	26	=kutna hora
+Kútniky	SK	8s	13	=kutniky
+Kutno	PL	8b	31	
+Kutoarjo	ID	a5	27	
+Kuchurhan	UA	2p	17	=kutschurhan
+Kutsevolivka	UA	a0	12	
+Kutsurub	UA	63	15	
+Kuttālam	IN	4	15	=kuttalam
+Kūttāli	IN	14	23	=kuttali
+Kuttampuzha	IN	14	26	
+Kūttankuli	IN	4	19	=kuttankuli
+Kuttasat	KH	1hf	20	
+Kutná Hora	CZ	3p	26	=kuttenberg
+Küttigen	CH	89	19	=kuttigen
+Kuttikkāttūr	IN	14	27	=kuttikkattur
+Kuttippuram	IN	14	27	
+Kuttuparamba	IN	14	27	
+Kuttūr	IN	14	23	=kuttur
+Kuttyattur	IN	14	23	
+Kutu	CD	1eq	30	
+Kutubpur	BD	tb	15	
+Kutulik	RU	88	19	
+Kutum	SD	1jz	28	
+Kutus	KE	17y	22	
+Kuchugury	RU	3q	15	=kutxuguri
+Kuty	UA	9o	18	
+Kúty	SK	8s	18	=kuty
+Kutzenhausen	DE	1	15	
+Kutztown	US	5	19	
+Kuujjuaq	CA	1p	16	
+Kuurinniitty	FI	6v	14	
+Kuurne	BE	d	23	
+Kuusalu	EE	kl	21	
+Kuusamo	FI	h3	24	
+Kuusjoki	FI	f3	14	
+Kuvandyk	RU	f2	27	=kuvandik
+Kuvandyk	RU	f2	27	
+Kuvettu	IN	26	20	
+Kuvshinovo	RU	d6	22	
+Kuvandyk	RU	f2	27	=kuwandyk
+Kuwarbav	IN	w	20	
+Kuyalnyk	UA	2p	13	
+Kuybyshev	RU	ed	30	
+Kuybyshevo	RU	86	20	
+Kuybyshevskiy Zaton	RU	dm	16	
+Kuyeda	RU	a3	22	
+Kuyera	ET	an	26	
+Kuytun	RU	88	22	
+Kuyucak	TR	a9	21	
+Kuyular	TR	ca	16	
+Kuyulu	TR	j2	13	
+Kuyulu	TR	a9	13	
+Kuyulusebil	TR	l5	14	
+Kuyvozi	RU	7o	12	
+Kuzedeyevo	RU	bz	17	
+Kūzeh Kanān	IR	5c	18	=kuzeh kanan
+Kuzemyn	UA	e4	14	
+Kuzeytepe	TR	ez	19	
+Kuzhener	RU	my	19	
+Kuzhenkino	RU	d6	17	
+Kuzhithurai	IN	4	26	
+Kuzhorskaya	RU	o9	17	
+Kuzino	RU	6h	17	
+Kuzino	RU	h6	13	
+Kuz’minskiye Otverzhki	RU	l8	13	=kuzminskiye otverzhki
+Kuz’molovskiy	RU	7o	23	=kuzmolovskiy
+Kuznechikha	RU	gy	17	
+Kuznechnoye	RU	7o	18	
+Kuznetsk	RU	fw	33	=kuzneck
+Kuznechnoye	RU	7o	18	=kuznecnoe
+Kuznetsk	RU	fw	33	
+Kuźnia Raciborska	PL	2w	19	=kuznia raciborska
+Kuźnica	PL	cd	14	=kuznica
+Kuźniki	PL	4j	19	=kuzniki
+Kuzhorskaya	RU	o9	17	=kuzorskaja
+Kuzovatovo	RU	h5	21	
+Kuzumaki	JP	ji	19	
+Kuzupınarlı	TR	c8	13	=kuzupinarli
+Kværndrup	DK	85	13	=kvaerndrup
+Kvänum	SE	6w	12	=kvanum
+Kvareli	GE	vh	22	
+Kvarkeno	RU	f2	18	
+Kvartsitnyy	RU	g8	11	
+Kvartsytne	UA	do	15	
+Kvasice	CZ	8k	15	
+Kvasiny	CZ	b3	12	
+Kvasyliv	UA	e3	21	=kvassyliv
+Kvasy	UA	2s	12	
+Kvasyliv	UA	e3	21	
+Kveda Chkhorots’q’u	GE	uq	18	=kveda chkhorotsqu
+Květnice	CZ	3p	15	=kvetnice
+Kvetoslavov	SK	8s	15	
+Kvicksund	SE	n5	15	
+Kvidinge	SE	7j	14	
+Kvinesdal	NO	nn	20	
+Kvissleby	SE	m2	21	
+Kvistgård	DK	ab	12	=kvistgard
+Kvitok	RU	88	16	
+Kwa Hnee	MM	38	15	
+Kwaadmechelen	BE	d	19	
+Kwaczała	PL	28	14	=kwaczala
+KwaDela	ZA	4m	18	
+Kwaggafontein	ZA	4m	30	
+KwaGingindlovu	ZA	6z	12	
+Kwail-ŭp	KP	qr	32	=kwail up
+Kwakoa	TZ	x9	21	
+Kwaksan	KP	z3	22	
+Kwakta	IN	i0	21	
+Kwale	NG	va	26	
+Kwale	KE	xb	26	
+Kwalé	CI	3b	12	=kwale
+Kwali	NG	1n5	21	
+Kwaluseni	SZ	1eu	17	
+KwaMbonambi	ZA	6z	17	
+Kwamhlanga	ZA	e0	21	
+KwaNgema	ZA	4m	11	
+Kwangyang	KR	r6	32	
+Kvasiny	CZ	b3	12	=kwasin
+Kvasyliv	UA	e3	21	=kwassyliw
+Kwatarkwashi	NG	zq	22	
+KwaThandeka	ZA	4m	20	
+Kwidzyn	PL	6f	28	
+Kwilcz	PL	4a	16	
+Kwinana	AU	8d	27	
+Kwintsheul	NL	6g	17	
+Kwolla	NG	10x	21	
+Kwong Yuen	HK	ol	23	
+Kwun Lung Lau	HK	yd	20	
+Kwun Tong	HK	1as	24	
+Kya Khat Kone Gyi	MM	38	15	
+Kyabé	TD	238	26	=kyabe
+Kyabram	AU	4w	20	
+Gadabay	AZ	1if	28	=kyadabek
+Kyaik Tha Le	MM	38	19	
+Kyaikkami	MM	z0	30	
+Kyaikkami	MM	z0	30	=kyaikkhami
+Kyaiklat	MM	sv	30	
+Kyaikto	MM	z0	30	
+Kyain Seikgyi	MM	x8	18	
+Kyaka	TZ	r8	24	
+Kyaka II Refugee Camp	UG	cn	27	
+Kyakhta	RU	dg	25	
+Kyakhulay	RU	6c	19	
+Kyamahungu	UG	cn	24	
+Kyan Pin	MM	38	14	
+Kyangwali Refugee Camp	UG	cn	26	
+Kyar Kan	MM	38	14	
+Kyarusozi	UG	cn	24	
+Kyathampalle	IN	57	29	
+Kyauk Ku Din	MM	38	16	
+Kyaukme	MM	ix	29	
+Kyaukpadaung	MM	re	29	
+Kyaukse	MM	re	30	
+Kyauktaga	MM	z0	28	
+Kyauktan	MM	jo	29	
+Kyauktaw	MM	w2	25	
+Kyaung Kone	MM	38	20	
+Kyaung Su	MM	38	12	
+Kyaw	MM	12q	12	
+Kyazanga	UG	dq	24	
+Kybartai	LT	189	19	
+Kybyntsi	UA	5h	12	
+Kye	MM	116	18	
+Kyegegwa	UG	cn	28	
+Kyeintali	MM	w2	26	
+Kyela	TZ	qi	29	
+Kyelang	IN	bw	24	
+Kyenjojo	UG	cn	28	
+Kyi	MM	re	12	
+Kyi Tan	MM	38	14	
+Kyinka	UA	d9	15	
+Kyjov	CZ	46	22	
+Kyle	US	9	28	
+Kylemore	ZA	6e	19	
+Kyllburg	DE	q	11	
+Kyllíni	GR	9f	11	=kyllini
+Kylmäkoski	FI	ia	16	=kylmakoski
+Kými	GR	92	20	=kymi
+Kýmina	GR	3o	17	=kymina
+Kaimori	IN	1b	25	=kymore
+Kyneton	AU	4w	20	
+Kynopiástes	GR	l2	11	=kynopiastes
+Kynšperk nad Ohří	CZ	gc	18	=kynsperk nad ohri
+Kyo	KM	h7	15	
+Kyo Kone West	MM	38	23	
+Kyogle	AU	2j	15	
+Kyōgoku	JP	59	16	=kyogoku
+Kyōmendao	JP	qq	22	=kyomendao
+Kyon Da Yei	MM	38	13	
+Kyon Kan	MM	38	14	
+Kyon La Ta	MM	38	11	
+Kyŏngsŏng	KP	ne	28	=kyongsong
+Kyonpyaw	MM	sv	26	
+Kyosai	KR	ve	31	
+Kyōtamba	JP	l7	23	=kyotamba
+Kyōtanabe	JP	l7	33	=kyotanabe
+Kyōtango	JP	l7	31	=kyotango
+Kyotera	UG	dq	21	
+Kyparissía	GR	8g	19	=kyparissia
+Kyperoúnta	CY	vq	13	=kyperounta
+Kyprínos	GR	c4	11	=kyprinos
+Kypséli	GR	6j	15	=kypseli
+Kypuche	UA	6k	20	
+Kyra	RU	bv	18	
+Kyrás Vrýsi	GR	8g	12	=kyras vrysi
+Kyren	RU	dg	19	
+Kýria	GR	c4	13	=kyria
+Kyriáki	GR	92	14	=kyriaki
+Kyryakivka	UA	63	12	=kyriakivka
+Kyritz	DE	3y	22	
+Kyrksæterøra	NO	m1	16	=kyrksaeterora
+Kyrnasivka	UA	az	19	
+Kyrnasivka	UA	az	19	=kyrnassivka
+Kyrnychky	UA	2p	15	
+Kyrnychky	UA	2p	15	=kyrnytchky
+Kyryakivka	UA	63	12	
+Kyrykivka	UA	e4	17	
+Kyrylivka	UA	7x	17	
+Kyseliv	UA	3s	16	
+Kyselivka	UA	d9	12	
+Kyselivka	UA	63	12	
+Kyshtovka	RU	ed	19	
+Kyshtym	RU	ag	29	
+Kyšice	CZ	9s	12	=kysice
+Kyslychuvata	UA	7z	13	
+Kyslytsya	UA	2p	16	=kyslytsia
+Kyslytsya	UA	2p	16	
+Kyslytsya	UA	2p	16	=kyslyzja
+Kysucké Nové Mesto	SK	ai	25	=kysucke nove mesto
+Kysucký Lieskovec	SK	ai	15	=kysucky lieskovec
+Kysyl-Syr	RU	ce	17	=kysyl syr
+Kytayhorod	UA	7z	15	
+Kytmanovo	RU	7g	18	
+Kyu Taw Chaung	MM	38	12	
+Kyun Bet	MM	38	18	
+Kyun Ka Lay	MM	38	22	
+Kyun Ka Lay	MM	38	13	
+Kyun Kone	MM	38	14	
+Kyurdakhany	AZ	ky	20	
+Kyurdarmir	AZ	2dt	29	
+Kyustendil	BG	1at	33	
+Kywe Da Yut	MM	38	15	
+Kywe Lu Aing	MM	38	14	

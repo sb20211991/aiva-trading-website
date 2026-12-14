@@ -1,0 +1,4348 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Dosso	IT	1e	13	
+Dossobuono	IT	o	20	
+Dossobuono	IT	o	20	=dossobuono di villafranca
+Dosson	IT	o	19	
+Dossor	KZ	v2	22	
+Doştat	RO	90	12	=dostat
+Do’stlik Shahri	UZ	17s	26	=dostlik shahri
+Dostluk	TM	ny	23	
+Dostoyevka	RU	9k	14	
+Dostpur	IN	13	23	
+Dotegiare	MX	7	12	
+Dothan	US	2r	32	
+Dötlingen	DE	j	20	=dotlingen
+Dotou	CI	33	18	
+Dottignies	BE	g	21	=dottenijs
+Dotternhausen	DE	8	14	
+Dottignies	BE	g	21	
+Dottikon	CH	89	16	
+Douagéré	CI	10	11	=douagere
+Douagué	CI	10	23	=douague
+Douai	FR	b	29	
+Douako	GN	yv	26	
+Douandrou	CI	10	16	
+Douane	TN	n1	31	
+Douanzra	CI	1u	15	
+Douapleu	CI	10	15	
+Douar el Caïd el Gueddari	MA	hs	20	=douar el caid el gueddari
+Douar Hicher	TN	188	32	
+Douar Sidi Bouafif	MA	i4	17	
+Douar Tindja	TN	tx	25	
+Douar Toulal	MA	da	26	
+Douarnenez	FR	s	24	
+Douasso	CI	2c	18	
+Douatouo	CI	10	15	
+Douaville	CI	32	17	
+Douba	CN	20	19	
+Dubivtsi	UA	3s	12	=doubivtsi
+Double Oak	US	9	16	
+Double Springs	US	2r	12	
+Dubna	RU	2v	31	=doubna
+Dubno	UA	e3	29	=doubno
+Doubo	CI	32	13	
+Dubove	UA	2s	22	=doubove
+Dubovka	RU	em	24	=doubovka
+Doubrava	CZ	5x	12	
+Doubravice nad Svitavou	CZ	46	12	
+Doubs	FR	1j	15	
+Dubynove	UA	2p	12	=doubynove
+Douchy	FR	1d	11	
+Douchy-les-Mines	FR	b	22	=douchy les mines
+Doudeville	FR	12	16	
+Dudinka	RU	9p	26	=doudinka
+Doudleby nad Orlicí	CZ	b3	14	=doudleby nad orlici
+Dudchany	UA	7n	15	=doudtchany
+Doué	CI	10	15	=doue
+Doue	FR	p	11	
+Doué-la-Fontaine	FR	t	21	=doue la fontaine
+Douédy	CI	10	15	=douedy
+Douékpé	CI	10	19	=douekpe
+Douélé	CI	10	14	=douele
+Douéleu	CI	10	12	=doueleu
+Douéné	CI	10	12	=douene
+Douentza	ML	1b9	29	
+Douéra	DZ	ry	29	=douera
+Doufla	CI	1u	18	
+Dougabougou	ML	xp	27	
+Dougba	CI	2c	15	
+Dougbafra	CI	32	18	
+Douglas	IE	a2	27	
+Douglas	US	4h	24	
+Douglas	US	25	24	
+Douglas	US	e5	21	
+Douglas	US	1g	20	
+Douglas	CA	5v	20	
+Douglas	GB	16	13	
+Douglas	US	1k	12	
+Douglas Park	AU	2j	12	
+Douglass	US	4o	14	
+Douglass Hills	US	3g	19	
+Douglasville	US	25	29	
+Dougnane	SN	qu	31	
+Dougodou	CI	32	21	
+Dougounoukouadiokro	CI	fd	15	
+Dougoutiguidougou	CI	3c	15	
+Ad Dujayl	IQ	13d	27	=doujail
+Dukhovshchina	RU	iz	18	=doukhovchtchina
+Doukouya	CI	32	25	
+Doukouyo	CI	32	18	
+Doulaincourt-Saucourt	FR	e	11	=doulaincourt saucourt
+Doulayéko	CI	33	15	=doulayeko
+Douleu	CI	10	16	
+Doullens	FR	b	20	
+Doulourovogo	CI	2c	12	
+Doumbaro	CI	32	15	
+Doumbiadougou	CI	10	21	
+Doumé	CM	t4	19	=doume
+Dumeny	UA	3s	12	=doumeny
+Doumorossi	CI	3c	13	
+Doun Yay	KH	p1	19	
+Dunayivtsi	UA	f9	24	=dounaivtsi
+Dunayivtsi	UA	f9	16	=dounaivtsi
+Doune	GB	16	14	
+Douniani	KM	g6	14	
+Douongopleu	CI	10	16	
+Douping	CN	20	23	
+Dupnitsa	BG	1at	28	=doupnitsa
+Dour	BE	g	24	
+Douradina	BR	1v	22	
+Douradina	BR	aw	19	
+Dourado	BR	u	21	
+Douradoquara	BR	f	14	
+Dourbali	TD	1di	25	
+Dourdan	FR	p	22	
+Dourges	FR	b	19	
+Dourgne	FR	h	12	
+Dourougbé	CI	3b	11	=dourougbe
+Dousman	US	1q	15	
+Dousoulékana	CI	2x	11	=dousoulekana
+Doussard	FR	3	16	
+Dousséba	CI	32	14	=dousseba
+Doutor Camargo	BR	1v	20	
+Doutor Maurício Cardoso	BR	18	18	=doutor mauricio cardoso
+Doutor Pedrinho	BR	2n	17	
+Doutor Ricardo	BR	18	14	
+Doutor Severiano	BR	5a	20	
+Doutor Ulysses	BR	1v	19	
+Douvaine	FR	3	18	
+Dover	GB	0	29	=douvres
+Douvres-la-Délivrande	FR	12	19	=douvres la delivrande
+Douvrin	FR	b	19	
+Douz	TN	1e8	28	
+Douzy	FR	e	13	
+Dovadola	IT	1e	12	
+Dovbysh	UA	do	18	=dovbych
+Dovbysh	UA	do	18	
+Dove Holes	GB	0	12	
+Dove Valley	US	4g	19	
+Dover	US	et	33	
+Dover	GB	0	29	
+Dover	US	5e	28	
+Dover	US	x	25	
+Dover	US	r	23	
+Dover	US	k	17	
+Dover	US	1g	15	
+Dover	US	5	14	
+Dover	US	2z	14	
+Dover	US	as	13	
+Dover	US	49	13	
+Dover Base Housing	US	et	17	
+Dover Beaches North	US	x	12	
+Dover Beaches South	US	x	12	
+Dover-Foxcroft	US	3f	15	=dover foxcroft
+Dover Plains	US	c	12	
+Dovera	IT	2	17	
+Dovercourt	GB	0	11	
+Doveridge	GB	0	13	
+Doverlândia	BR	3j	20	=doverlandia
+Doveyreh	IR	bj	18	
+Dovhe	UA	2s	20	
+Dovhopillya	UA	3s	12	=dovhopillia
+Dovhopillya	UA	3s	12	
+Dovol’noye	RU	ed	20	=dovolnoye
+Dovzhansk	UA	6k	32	
+Dovzhok	UA	3s	11	
+Dowa	MW	dq	22	
+Douai	FR	b	29	=dowaai
+Dowagiac	US	1k	19	
+Dovbysh	UA	do	18	=dowbysch
+Dowdej	IR	5l	12	
+Dowlatābād	IR	5u	29	=dowlatabad
+Dowlatābād	IR	cs	18	=dowlatabad
+Dowlatābād	IR	5c	17	=dowlatabad
+Dowlatābād	IR	cs	16	=dowlatabad
+Dowlatābād	IR	5u	14	=dowlatabad
+Dowlatābād-e Anşārī	IR	cs	16	=dowlatabad e ansari
+Dowlatābād-e Esfandaqeh	IR	cs	19	=dowlatabad e esfandaqeh
+Dowleswaram	IN	3d	29	
+Döwletli	TM	ny	19	=dowletli
+Dowling	CA	2g	13	
+Downers Grove	US	n	30	
+Downham Market	GB	0	22	
+Downingtown	US	5	21	
+Downpatrick	GB	7v	23	
+Downside	GB	0	20	
+Downton	GB	0	16	
+Downtown DC	US	ev	30	
+Dowrāhak	IR	bj	19	=dowrahak
+Dowsett Highlands	US	4x	19	
+Dowsk	BY	l1	14	
+Dowzeyn	IR	cq	19	
+Doxey	MX	1s	20	
+Doxhicho	MX	7	14	
+Doxteje Barrio Primero	MX	7	11	
+Doxteje Centro	MX	7	12	
+Doxtejé Centro	MX	7	12	=doxteje centro
+Doyet	FR	3	12	
+Doylestown	US	5	22	
+Doylestown	US	r	16	
+Doyong	PH	2y	17	
+Dozón	ES	4b	14	=dozon
+Dozulé	FR	12	14	=dozule
+Dozza	IT	1e	12	
+Draa Ben Khedda	DZ	pz	27	
+Draa el Mizan	DZ	pz	29	
+Draâ Esmar	DZ	15c	21	=draa esmar
+Draa Klalouche	DZ	y5	19	
+Draai	NL	5n	19	
+Drabeši	LV	1mq	19	=drabesi
+Drabiv	UA	9i	21	
+Drabiv	UA	9i	21	=drabiw
+Drabove-Bariatynske	UA	9i	15	=drabove bariatynske
+Drabynivka	UA	5h	12	
+Dracea	RO	6o	14	
+Dracena	BR	u	29	
+Dračevo	MK	q9	22	=dracevo
+Drachselsried	DE	1	15	
+Drachten	NL	8a	30	
+Drachtstercompagnie	NL	8a	13	
+Drachyntsi	UA	3s	15	
+Drăcşani	RO	6o	17	=dracsani
+Dracșani	RO	7l	13	=dracsani
+Dracut	US	1g	27	
+Dracy-le-Fort	FR	1j	12	=dracy le fort
+Dracy-le-Fort	FR	1j	12	=dracy le ft
+Drăgăești Ungureni	RO	5s	12	=dragaesti ungureni
+Dragalina	RO	aq	22	
+Drăgăneasa	RO	5d	12	=draganeasa
+Drăgăneşti	RO	9w	20	=draganesti
+Drăgăneşti	RO	5d	20	=draganesti
+Drăgăneşti	RO	6q	17	=draganesti
+Drăgăneşti de Vede	RO	6o	16	=draganesti de vede
+Drăgăneşti-Olt	RO	6a	24	=draganesti olt
+Drăgăneşti-Vlaşca	RO	6o	19	=draganesti vlasca
+Draganići	HR	12m	16	=draganici
+Drăganu-Olteni	RO	66	14	=draganu olteni
+Drăgăşani	RO	8y	26	=dragasani
+Dragash	XK	z8	29	
+Drage	DE	j	17	
+Drăgeşti	RO	6q	16	=dragesti
+Drăghiceni	RO	6a	15	=draghiceni
+Drăghici	RO	66	12	=draghici
+Drăghinești	RO	6o	12	=draghinesti
+Draginje	RS	67	14	
+Dragodana	RO	5s	21	
+Dragodănești	RO	5s	13	=dragodanesti
+Drăgoeşti	RO	8y	16	=dragoesti
+Drăgoeşti-Snagov	RO	b4	12	=dragoesti snagov
+Drăgoiești	RO	5o	13	=dragoiesti
+Dragoman	BG	kc	18	=dragoma
+Dragoman	BG	kc	18	
+Dragomer	SI	22o	13	
+Dragomir	RO	65	14	
+Dragomireşti	RO	5s	22	=dragomiresti
+Dragomireşti	RO	8j	20	=dragomiresti
+Dragomireşti	RO	8i	17	=dragomiresti
+Dragomireşti	RO	75	16	=dragomiresti
+Dragomirești-Deal	RO	ch	15	=dragomiresti deal
+Dragomireşti-Vale	RO	ch	19	=dragomiresti vale
+Dragonea	IT	17	14	
+Dragones	AR	dd	15	
+Dragoni	IT	17	15	
+Dragør	DK	ab	24	=dragor
+Dragoș Vodă	RO	aq	16	=dragos voda
+Dragoslavele	RO	66	15	
+Dragosloveni	RO	8z	16	
+Drăgoteşti	RO	aj	17	=dragotesti
+Drăgoteşti	RO	6x	16	=dragotesti
+Dragsfjärd	FI	f3	17	=dragsfjard
+Dragu	RO	bl	14	
+Drăgugești	RO	65	15	=dragugesti
+Draguignan	FR	1m	28	
+Draguignan	FR	1m	28	=draguinhan
+Drăguș	RO	c3	13	=dragus
+Drăguşeni	RO	9w	20	=draguseni
+Drăguşeni	RO	7l	17	=draguseni
+Drăguşeni	RO	5o	17	=draguseni
+Drăgușeni	RO	9t	12	=draguseni
+Drăguţeşti	RO	aj	20	=dragutesti
+Drahanovice	CZ	7a	14	
+Drahovo	UA	2s	18	
+Drain	FR	t	14	
+Drain	US	47	12	
+Drajna de Jos	RO	5d	19	
+Drajna de Sus	RO	5d	13	
+Drajna Nouă	RO	aq	13	=drajna noua
+Drakenburg	DE	j	14	
+Drakino	RU	bh	16	
+Dráma	GR	c4	30	=drama
+Dramalj	HR	g4	12	
+Dramanekro	CI	3h	13	
+Drancy	FR	p	31	
+Dranda	GE	fy	17	
+Dranesville	US	2f	23	
+Drangouiné	CI	10	15	=drangouine
+Drangstedt	DE	j	13	
+Drănic	RO	6x	13	=dranic
+Dranoc	XK	u4	14	
+Dranovățu	RO	6a	12	=dranovatu
+Dransfeld	DE	j	18	
+Dranske	DE	3n	13	
+Dranytsya	UA	3s	14	=dranytsia
+Dranytsya	UA	3s	14	
+Drap	FR	1m	18	
+Draper	US	5i	29	
+Draperstown	GB	7v	14	
+Drapetsóna	GR	6j	24	=drapetsona
+Drásov	CZ	46	15	=drasov
+Drassburg	AT	9m	12	
+Drauț	RO	8e	11	=draut
+Draveil	FR	p	27	
+Dravískos	GR	3o	13	=draviskos
+Dravograd	SI	2fy	21	
+Dravosburg	US	5	14	
+Drawno	PL	99	15	
+Drawsko	PL	4a	13	
+Drawsko Pomorskie	PL	99	23	
+Draxini	RO	7l	14	
+Draycott	GB	0	11	
+Drayo	CI	32	20	
+Drayton Valley	CA	7b	20	
+Dražice	HR	g4	14	=drazice
+Drean	DZ	1dt	30	
+Drebach	DE	1f	16	
+Drebkau	DE	3y	20	
+Dreetz	DE	3y	12	
+Drefféac	FR	t	13	=dreffeac
+Dreghorn	GB	16	17	
+Dregun	PK	cc	11	
+Dreieich	DE	1z	29	
+Dreierwalde	DE	1a	16	
+Tři Sekery	CZ	gc	11	=dreihacken
+Dreikirchen	DE	q	11	
+Dreis	DE	q	12	
+Dreisen	DE	q	11	
+Drékuha	CI	1u	17	=drekuha
+Drelsdorf	DE	1x	12	
+Drembo	CI	2x	11	
+Drémil-Lafage	FR	h	16	=dremil lafage
+Le Drennec	FR	s	13	=drennec
+Drenovac	RS	67	16	
+Drenovci	HR	kf	14	
+Drenovicë	AL	ie	14	=drenovice
+Drensteinfurt	DE	1a	24	
+Drentwede	DE	j	11	
+Drépanon	GR	8g	12	=drepanon
+Dresano	IT	2	16	
+Dresden	US	2z	17	
+Dresden	US	r	14	
+Dresden	US	r	14	=dresden usa
+Dresher	US	5	19	
+Dreslincourt	FR	b	18	
+Drezna	RU	2v	23	=dresna
+Dreuil-lès-Amiens	FR	b	13	=dreuil les amiens
+Dreumel	NL	50	17	
+Dreux	FR	1d	27	
+Dřevohostice	CZ	7a	13	=drevohostice
+Drew	US	4k	14	
+Drexel	US	r	14	
+Drexel	US	1i	14	
+Drexel Heights	US	4h	27	
+Drexel Hill	US	5	27	
+Drezdenko	PL	b5	22	
+Drezna	RU	2v	23	
+Drežnica	BA	5p	18	=dreznica
+Dridu	RO	b4	20	
+Driebergen-Rijsenburg	NL	c2	25	=driebergen rijsenburg
+Driebruggen	NL	6g	13	
+Driedorf	DE	1z	19	
+Driefontein	ZA	4m	27	
+Driehuis	NL	5n	12	
+Driekoppies	ZA	4m	25	
+Driel	NL	50	16	
+Driemond	NL	5n	13	
+Drieslinter	BE	d	13	
+Drietoma	SK	a7	15	
+Driffield	GB	0	23	
+Driftwood Village	KY		22	
+Driggs	US	9j	15	
+Drijat	IL	9e	12	
+Drikouaïfla	CI	1u	12	=drikouaifla
+Drinovci	BA	5p	17	
+Driouch	MA	ga	24	
+Dripping Springs	US	9	15	
+Drissasso	CI	3b	14	
+Dřísy	CZ	3p	12	=drisy
+Dřiteň	CZ	8t	13	=driten
+Driyorejo	ID	b2	27	
+Drnholec	CZ	46	13	
+Drniš	HR	xr	17	=drnis
+Drnovice	CZ	46	15	
+Drnovice	CZ	46	13	
+Dro	IT	4v	15	
+Drøbak	NO	hw	24	=drobak
+Drobin	PL	3t	16	
+Drobysheve	UA	4q	17	
+Drochia	MD	1sy	28	
+Drochtersen	DE	j	23	
+Drocourt	FR	b	16	
+Drogeham	NL	8a	13	=droegeham
+Drogeham	NL	8a	13	
+Drogenbos	BE	d	19	
+Drogheda	IE	51	29	
+Drogichin	BY	j6	24	
+Drogomyśl	PL	2w	15	=drogomysl
+Drohiczyn	PL	cd	14	
+Drohobych	UA	71	33	
+Drohobych	UA	71	33	=drohobytsj
+Droichead Nua	IE	51	26	
+Droitwich	GB	0	26	
+Drolshagen	DE	1a	23	
+Dromiskin	IE	51	12	
+Dromore	GB	7v	20	
+Dromore	GB	7v	19	
+Dronero	IT	15	19	
+Dronfield	GB	0	26	
+Drongan	GB	16	17	
+Drongen	BE	d	23	
+Drongouiné	CI	10	15	=drongouine
+Dronninglund	DK	ei	17	
+Dronningmølle	DK	ab	13	=dronningmolle
+Dronryp	NL	8a	17	=dronrijp
+Dronryp	NL	8a	17	
+Dronten	NL	q7	27	
+Dropleu	CI	10	15	
+Drosiá	GR	6j	21	=drosia
+Ośno Lubuskie	PL	b5	17	=drossen
+Dorog	HU	h0	23	=drostdorf
+Drotyntsi	UA	2s	14	
+Droué	FR	1d	12	=droue
+Droue-sur-Drouette	FR	1d	12	=droue sur drouette
+Drouin	AU	4w	23	
+Druzhba	UA	eb	14	=droujba
+Drovyanaya	RU	bv	16	
+Droylsden	GB	0	26	
+Droyßig	DE	2b	14	=droyssig
+Drozhzhino	RU	2v	28	
+Drübeck	DE	2b	13	=drubeck
+Drubiaglio-Grangia	IT	15	14	=drubiaglio grangia
+Druelle	FR	h	14	
+Druento	IT	15	21	
+Drug Mulla	IN	6n	23	
+Drugovo	MK	1an	16	
+Druid Hills	US	25	24	
+Druja	BY	jf	13	
+Drulingen	FR	e	13	
+Drum Point	US	24	16	
+Drumcondra	IE	51	18	
+Drumettaz	FR	3	15	
+Drumheller	CA	7b	21	
+Drummond	ZA	6z	14	
+Drummondville	CA	1p	31	
+Drumnadrochit	GB	16	12	
+Drumright	US	3k	16	
+Drunen	NL	40	25	
+Drury	NZ	co	14	
+Druzhinino	RU	6h	16	=druschinino
+Druzhkivka	UA	4q	30	=druschkiwka
+Drusenheim	FR	e	19	
+Druskininkai	LT	zv	24	
+Druten	NL	50	20	
+Druzhba	UZ	1co	24	
+Druzhba	RU	2v	18	
+Druzhba	RU	6c	17	
+Druzhba	RU	k4	16	
+Druzhba	KZ	zr	16	
+Druzhba	UA	eb	14	
+Druzhinino	RU	6h	16	
+Druzhkivka	UA	4q	30	
+Druzhnaya Gorka	RU	7o	17	
+Druzhny	BY	9x	21	
+Družstevná pri Hornáde	SK	fh	16	=druzstevna pri hornade
+Drvar	BA	5p	17	
+Dry	FR	1d	12	
+Dry Ridge	US	r	16	
+Dry Ridge	US	3g	15	
+Dry Run	US	r	20	
+Dryanovo	BG	1n6	21	
+Drybin	BY	iu	17	
+Drybrook	GB	0	13	
+Dryden	CA	2g	21	
+Dryden	US	c	15	
+Dryden	US	2f	12	
+Drymós	GR	3o	17	=drymos
+Drysdale	AU	4w	18	
+Drzewica	PL	8b	18	
+Držovice	CZ	7a	13	=drzovice
+Drzycim	PL	8o	12	
+Jablah	SY	1u7	32	=dschabla
+Dschang	CM	pg	33	
+Dzhankoy	UA	30	30	=dschankoj
+Jaramānā	SY	ok	33	=dscharamana
+Dzhebariki-Khaya	RU	ce	14	=dschebariki chaja
+Janīn	PS	2d	28	=dschenin
+Jermuk	AM	uu	18	=dschermuk
+Jvari	GE	uq	12	=dschwari
+Dsegh	AM	h1	15	
+Dzyarzhynsk	BY	9x	27	=dsjarschynsk
+Du Quoin	US	n	20	
+Duaca	VE	181	30	
+Duacı	TR	7h	16	=duaci
+Duagbo	CI	32	11	
+Dualing	PH	3v	15	
+Dualla	CI	3b	15	
+Duarte	US	6	26	
+Duarte	MX	19	20	
+Duartina	BR	u	23	
+Duas Barras	BR	7t	23	
+Duas Estradas	BR	42	17	
+Duayaw-Nkwanta	GH	1lu	25	=duayaw nkwanta
+Dub nad Moravou	CZ	7a	13	
+Duba	SA	1kw	26	
+Dubá	CZ	dt	14	=duba
+Duba	UA	9o	12	
+Duba-Yurt	RU	b1	19	=duba yurt
+Dubai	IN	13	15	
+Dubai	IN	13	14	
+Dubai	IN	13	11	
+Dubai Motor City	AE	10b	21	
+Dubăsari	MD	ru	26	=dubasari
+Dubaso	CI	1u	12	
+Dubbo	AU	2j	29	
+Debdou	MA	ga	19	=dubdu
+Dübendorf	CH	6p	25	=dubendorf
+Dubí	CZ	9h	21	=dubi
+Dubicko	CZ	7a	11	
+Dubiecko	PL	3l	12	
+Dubienka	PL	6u	11	
+Dubinino	RU	9p	23	
+Dubino	IT	2	17	
+Dubivtsi	UA	3s	12	
+Dubki	RU	6c	19	
+Dubki	RU	j1	17	
+Dubky	UA	30	15	
+Dubliany	UA	71	22	
+Dubliany	UA	71	15	
+Dublin	US	6	30	
+Dublin	US	r	29	
+Dublin	US	25	25	
+Dublin	US	9	17	
+Dublin	US	2f	16	
+Dublin	US	5	15	
+Dublin	US	5e	13	
+Dublje	RS	67	17	
+Dubna	RU	2v	31	
+Dubna	RU	ef	20	
+Dubňany	CZ	46	20	=dubnany
+Dubné	CZ	8t	12	=dubne
+Dubnica nad Váhom	SK	a7	26	=dubnica nad vahom
+Dubno	UA	e3	29	
+DuBois	US	5	21	
+Duboistown	US	5	12	
+Duboka	RS	67	14	
+Dubová	SK	bn	12	=dubova
+Dubova	RO	ax	12	
+Dubova (Driloni)	XK	1fk	11	=dubova driloni
+Dubovany	SK	8s	11	
+Dubove	UA	2s	22	
+Dubovka	RU	em	24	
+Dubovka	RU	ef	21	
+Dubovskoye	RU	86	22	
+Dubovyy Umyot	RU	cx	16	
+Dubove	UA	2s	22	=dubowe
+Dubovka	RU	em	24	=dubowka
+Dubrājpur	IN	4f	28	=dubrajpur
+Dubrava	HR	fe	13	
+Dubrava	HR	xr	12	
+Dubrave Donje	BA	5p	17	
+Dubrave Gornje	BA	5p	19	
+Dubravica	BA	5p	17	
+Dúbravka	SK	bn	28	=dubravka
+Dubreuil	MU	12w	16	
+Dubrivka	UA	2s	12	
+Dubrovino	RU	ed	13	
+Dubrovitsy	RU	2v	19	
+Dubrovka	RU	dp	21	
+Dubrovka	RU	7o	21	
+Dubrovka	RU	by	14	
+Dubrovytsya	UA	e3	23	
+Dubrovka	RU	7o	21	=dubrowka
+Dubrowna	BY	jf	21	
+Dubrynychi	UA	2s	15	
+Dubti	ET	11h	28	
+Dubuque	US	34	31	
+Dubynove	UA	2p	12	
+Đức Thọ	VN	hb	24	=duc tho
+Ducats	ZA	6t	18	
+Duće	HR	ck	13	=duce
+Ducey	FR	12	15	
+Duchcov	CZ	9h	21	
+Ducheng	CN	4i	33	
+Ducherow	DE	3n	15	
+Duchesne	US	5i	15	
+Dukhovshchina	RU	iz	18	=duchovscina
+Dukhovnitskoye	RU	d3	20	=duchownizkoje
+Dukhovshchina	RU	iz	18	=duchowschtschina
+Duck Hill	US	4k	12	
+Ducklington	GB	0	13	
+Duclair	FR	12	18	
+Ducos	MQ	p5	25	
+Duczki	PL	3t	15	
+Duda	RO	8j	19	
+Dudarkiv	UA	83	16	
+Dudașu	RO	ax	11	=dudasu
+Dudchany	UA	7n	15	
+Dūdej	IR	5l	16	=dudej
+Dudelange	LU	oe	25	
+Dudeldorf	DE	q	11	
+Dudelange	LU	oe	25	=dudelingen
+Dudenhofen	DE	q	19	
+Duderstadt	DE	j	26	
+Dudeşti	RO	df	18	=dudesti
+Dudeștii Noi	RO	7w	16	=dudestii noi
+Dudeştii Vechi	RO	7w	20	=dudestii vechi
+Dudhani	IN	w	23	
+Dūdhi	IN	13	23	=dudhi
+Dudince	SK	fz	13	
+Düdingen	CH	fp	20	=dudingen
+Dudinka	RU	9p	26	
+Dudley	US	1g	23	
+Dudpatil I	IN	3x	19	
+Ad Dujayl	IQ	13d	27	=dudschail
+Dudchany	UA	7n	15	=dudtschany
+Dudu	CN	i	17	
+Dudu	RO	6o	11	
+Dudzele	BE	d	15	
+Due Carrare	IT	o	16	
+Due West	US	3i	12	
+Dueñas	PH	1h	17	=duenas
+Dueñas	ES	3e	16	=duenas
+Duenweg	US	27	12	
+Dueré	BR	6y	18	=duere
+Dueville	IT	o	23	
+Duférébo	CI	3h	21	=duferebo
+Duffel	BE	d	24	
+Duffield	GB	0	18	
+Dufftown	GB	16	13	
+Dug	IN	z	12	
+Duga Resa	HR	12m	20	
+Dugadda	IN	ek	16	
+Dugcal	PH	22	18	
+Dugda	IN	3r	26	
+Dugenta	IT	17	12	
+Duggendorf	DE	1	13	
+Dugi Rat	HR	ck	18	
+Dugny	FR	p	22	
+Dugny-sur-Meuse	FR	e	12	=dugny sur meuse
+Dugo Selo	HR	fe	23	
+Dugongan	PH	22	15	
+Dugopolje	HR	ck	18	
+Düğrek	TR	jm	20	=dugrek
+Dugulubgey	RU	ea	26	
+Duhanas	AL	ie	12	
+Duin en Bosch	NL	5n	12	
+Duingen	DE	j	16	
+Dunkirk	FR	b	32	=duinkerke
+Duino	IT	53	13	
+Aurisina	IT	53	15	=duino aurisina
+Duisans	FR	b	13	
+Duisburg	BE	d	17	
+Duitama	CO	ak	34	
+Duiven	NL	50	26	
+Duivendrecht	NL	5n	19	
+Duiwelskloof	ZA	a6	26	
+Duizel	NL	40	13	
+Ad Dujayl	IQ	13d	27	=dujail
+Dukhovshchina	RU	iz	18	=dujovshina
+Dujuuma	SO	1on	15	
+Dukat	RU	si	12	
+Dukay	PH	3v	15	
+Dukhān	QA	1lx	20	=dukhan
+Dukhnah	SA	qz	20	
+Dukhovnitskoye	RU	d3	20	
+Dukhovshchina	RU	iz	18	
+Dukhovshchina	RU	iz	18	=dukhovsxina
+Duki	PK	gr	20	
+Dukinfield	GB	0	26	
+Dukku	NG	vd	26	
+Dukla	PL	3l	15	
+Dukli	IN	hg	25	
+Dukora	BY	9x	12	
+Duku	NG	o0	21	
+Dukuhturi	ID	a5	33	
+Dukuria	BD	eu	28	
+Dukwe	BW	1bf	14	
+Dūlāb	IR	am	13	=dulab
+Dulac	US	35	13	
+Dulag	PH	3m	22	
+Dulangan	PH	1h	19	
+Dulangan	PH	3z	18	
+Dulangan	PH	3z	16	
+Dulao	PH	1h	21	
+Dulayti	CN	5j	21	
+Dulce	US	69	16	
+Dulce Grande	MX	4u	20	
+Dulce Nombre	HN	k2	17	
+Dulce Nombre de Culmí	HN	kq	27	=dulce nombre de culmi
+Dulceşti	RO	75	20	=dulcesti
+Dulcești	RO	a1	12	=dulcesti
+Dul’durga	RU	bv	20	=duldurga
+Duleek	IE	51	18	
+Duliajan	IN	3x	27	
+Duliajan	IN	3x	27	=duliajan no 1
+Duliajan Oil Town	IN	3x	27	
+Dulian	PH	6i	16	
+Duliby	UA	71	17	
+Dulig	PH	2y	16	
+Dhulikhel	NP	sw	24	=dulikhel
+Dulles Town Center	US	2f	18	
+Dullewala	PK	z	30	
+Dullstroom	ZA	4m	20	
+Dülmen	DE	1a	29	=dulmen
+Dulovce	SK	7s	13	
+Dulovo	BG	1c2	20	
+Dulovo	UA	2s	15	
+Duluth	US	2a	33	
+Duluth	US	25	27	
+Dulverton	GB	0	11	
+Dulyapino	RU	gy	13	
+Dum Duma	IN	3x	26	
+Dūmā	PS	2d	15	=duma
+Dumabato	PH	43	16	
+Dumaguil	PH	3v	15	
+Dumalag	PH	1h	16	
+Dumalaguing	PH	3u	15	
+Dumalinao	PH	6i	18	
+Dumangas	PH	1h	21	
+Dumanjog	PH	23	17	
+Dumar Kachhar	IN	1b	22	
+Dumarais	PH	1n	17	
+Dumarao	PH	1h	17	
+Dumari urf Damodarpur Shahjahan	IN	3a	20	
+Dumarkunda	IN	3r	23	
+Dumas	US	9	25	
+Dumas	US	49	18	
+Dumbarton	GB	16	26	
+Dumbarton	US	2f	21	
+Dumbéa	NC	114	25	=dumbea
+Dumbrava	RO	5d	19	
+Dumbrava	RO	7w	17	
+Dumbrava	RO	65	12	
+Dumbrava	RO	5q	12	
+Dumbrava	RO	75	12	
+Dumbrava	RO	9t	11	
+Dumbrava de Sus	RO	ax	14	
+Dumbrava Roşie	RO	75	21	=dumbrava rosie
+Dumbrăveni	RO	bt	22	=dumbraveni
+Dumbrăveni	RO	5o	22	=dumbraveni
+Dumbrăveni	RO	8z	19	=dumbraveni
+Dumbrăveşti	RO	5d	18	=dumbravesti
+Dumbrăviţa	RO	c3	19	=dumbravita
+Dumbrăviţa	RO	8i	19	=dumbravita
+Dumbrăviţa	RO	7w	17	=dumbravita
+Dumbrăvița	RO	5q	15	=dumbravita
+Dumbrăvița	RO	7l	13	=dumbravita
+Dumbrăvița	RO	5o	11	=dumbravita
+Dumbría	ES	4b	18	=dumbria
+Dumeni	RO	7l	14	
+Dumeny	UA	3s	12	
+Dumeşti	RO	5q	19	=dumesti
+Dumeşti	RO	8j	18	=dumesti
+Dumfries	GB	16	30	
+Dumfries	US	2f	19	
+Dumfries A	ZA	4m	14	
+Dumfries B	ZA	4m	14	
+Dumila	TZ	p8	29	
+Dumingag	PH	6i	20	
+Duminichi	RU	fq	21	
+Dumitra	RO	ap	19	
+Dumitrești	RO	6a	11	=dumitresti
+Dumjor	IN	4f	25	
+Dumka	IN	3r	29	
+Dumlan	PH	4p	16	
+Dumlupınar	TR	kv	18	=dumlupinar
+Dumlupınar	TR	ud	18	=dumlupinar
+Dümmer	DE	3n	13	=dummer
+Dummerstorf	DE	3n	16	
+Dumont	US	x	25	
+Dumont	BR	u	22	
+Dumpay	PH	2y	19	
+Dumra	IN	3a	24	
+Dumra	IN	3r	20	
+Dumraon	IN	3a	30	
+Dumyāţ al Jadīdah	EG	14m	30	=dumyat al jadidah
+Dún Laoghaire	IE	51	27	=dun laoghaire
+Dun-le-Palestel	FR	a	12	=dun le palestel
+Dun-sur-Auron	FR	1d	17	=dun sur auron
+Dunaalmás	HU	h0	13	=dunaalmas
+Dunabogdány	HU	6r	16	=dunabogdany
+Dunaegyháza	HU	9b	13	=dunaegyhaza
+Dunaföldvár	HU	k0	22	=dunafoldvar
+Dunaharaszti	HU	6r	25	
+Dunāi	IN	13	14	=dunai
+Dunayivtsi	UA	f9	24	=dunajiwzi
+Dunajská Lužná	SK	bn	21	=dunajska luzna
+Dunajská Streda	SK	8s	26	=dunajska streda
+Dunakeszi	HU	6r	28	
+Dunakiliti	HU	g0	14	
+Dunapataj	HU	9b	17	
+Dunăreni	RO	a1	13	=dunareni
+Dunaszekcső	HU	mp	15	=dunaszekcso
+Dunaszentgyörgy	HU	k0	16	=dunaszentgyorgy
+Dunasziget	HU	g0	13	
+Dunaújváros	HU	ds	30	=dunaujvaros
+Dunavarsány	HU	6r	21	=dunavarsany
+Dunavecse	HU	9b	18	
+Dunavtsi	BG	16e	17	
+Dunay	RU	9k	20	
+Dunayivtsi	UA	f9	24	
+Dunayivtsi	UA	f9	16	
+Dunbage	CN	5j	25	
+Dunbar	GB	16	22	
+Dunbar	US	60	21	
+Dunbar	US	5	11	
+Dunblane	GB	16	22	
+Dunboyne	IE	51	20	
+Duncan	US	3k	27	
+Duncan	CA	4d	26	
+Duncan	US	3i	17	
+Duncannon	US	5	13	
+Duncans	JM	1ch	19	
+Duncansville	US	5	12	
+Duncanville	US	9	29	
+Dūnchāl	IR	64	13	=dunchal
+Dunchurch	GB	0	15	
+Dunda	TZ	qi	24	
+Dundaga	LV	1ca	17	
+Dundalk	US	24	31	
+Dundalk	IE	51	30	
+Dundalk	CA	2g	16	
+Dundas	US	2a	13	
+Dundee	ZA	6z	33	
+Dundee	US	k	18	
+Dundee	US	1k	18	
+Dundee	US	47	17	
+Dundee	US	c	13	
+Dundigal	IN	57	23	
+Dundonald	GB	7v	24	
+Dundonald	ZA	4m	18	
+Dundonald	GB	16	16	
+Dundong	CN	96	14	
+Dundori	KE	qj	19	
+Dundowran Beach	AU	4c	14	
+Dundrum	IE	51	23	
+Dundrum	GB	7v	11	
+Dunean	US	3i	17	
+Dunedin	US	k	28	
+Dunedoo	AU	2j	12	
+Dunellen	US	x	21	
+Dunes City	US	47	12	
+Dunetha	IN	t2	23	
+Dunfermline	GB	16	30	
+Dunga Bunga	PK	z	27	
+Dungamal	IN	41	20	
+Dungannon	GB	7v	24	
+Dūngarpur	IN	2m	29	=dungarpur
+Dungarpur	IN	21	20	
+Dungarpur	IN	21	19	
+Dungarvan	IE	a2	21	
+Dungas	NE	11e	23	
+Düngenheim	DE	q	12	=dungenheim
+Dungiven	GB	7v	17	
+Dungloe	IE	jp	12	
+Dungog	AU	2j	14	
+Dungon	PH	1h	17	
+Dungu	CD	1eq	29	
+Dunguan	PH	3v	18	
+Dungun	MY	rs	28	
+Dunham	CA	1p	17	
+Dunhao	CN	i	28	
+Dunholme	GB	0	19	
+Dunhou	CN	l4	33	
+Dunières	FR	3	16	=dunieres
+Dunipace	GB	16	16	
+Dunkeld	GB	16	12	
+Dunkirk	FR	b	32	=dunkerque
+Dunkeswell	GB	0	12	
+Dunkirk	FR	b	32	=dunkirchen
+Dunkirk	FR	b	32	
+Dunkirk	US	c	23	
+Dunkirk	US	2e	16	
+Dunkirk	US	24	15	
+Dunkirk	US	2e	15	
+Dunkirk Town Center	US	24	15	
+Dunkwa	GH	d8	29	
+Dunkwa	GH	d8	29	=dunkwa on offin
+Dunlap	US	2e	20	
+Dunlap	US	2z	20	
+Dunlap	US	r	14	
+Dunlap	US	n	13	
+Dunleer	IE	51	14	
+Dunlewy	IE	jp	17	
+Dunlop	GB	16	12	
+Dunloy	GB	7v	11	
+Dunmanway	IE	a2	13	
+Dunmore	US	5	23	
+Dunmore	CA	7b	11	
+Dunmore East	IE	a2	14	
+Dunmore Town	BS	2c8	14	
+Dunn	US	1i	22	
+Dunn Loring	US	2f	21	
+Dunnellon	US	k	14	
+Dunnigan	US	6	13	
+Dunningen	DE	8	20	
+Dunnington	GB	0	16	
+Dunnstown	US	5	12	
+Dunnville	CA	2g	19	
+Dunoon	GB	16	21	
+Dunkirk	FR	b	32	=dunquerque
+Duns	GB	16	16	
+Dunsborough	AU	8d	19	
+Dünsen	DE	j	12	=dunsen
+Dunshaughlin	IE	51	18	
+Dunsmuir	US	6	13	
+Dunstable	GB	0	30	
+Dunstable	US	1g	16	
+Dunswell	GB	0	13	
+Duntocher	GB	16	20	
+Dunum	DE	j	12	
+Dunvant	GB	39	18	
+Dunwoody	US	25	30	
+Dünyamalılar	AZ	1d6	20	=dunyamalilar
+Dunyapur	PK	z	29	
+Duoba	CN	ly	31	
+Duobao	CN	e1	33	
+Duo'er	CN	20	17	=duoer
+Duokro	CI	fd	18	
+Duomo	IT	2	11	
+Duonfla	CI	fd	19	
+Dương Đông	VN	no	24	=duong dong
+Đường Lâm	VN	bm	21	=duong lam
+Dương Minh Châu	VN	164	29	=duong minh chau
+Dương Nội	VN	bm	30	=duong noi
+Dupax Del Norte	PH	43	28	
+Dupax del Sur	PH	43	26	
+Duping	CN	i	24	
+Dupnitsa	BG	1at	28	
+Dupo	US	n	18	
+DuPont	US	1y	22	
+Dupont	US	5	16	
+Duppigheim	FR	e	13	
+Duque	PR	1jp	13	
+Duque Bacelar	BR	44	22	
+Duquesne	US	5	19	
+Duquesne	US	27	14	
+Duquesnes-Crémone	CI	31	14	=duquesnes cremone
+Dūrā	PS	2d	26	=dura
+Dūrā al Qar‘	PS	2d	16	=dura al qar
+Durach	DE	1	20	
+Durağan	TR	1c3	24	=duragan
+Duramē	ET	wq	31	=durame
+Duran	PH	1h	16	
+Durand	US	1k	17	
+Durand	US	1q	15	
+Durand	US	n	13	
+Durandé	BR	f	21	=durande
+Durango	ES	94	27	
+Durango	US	4g	26	
+Durania	CO	jv	18	
+Durant	US	3k	26	
+Durant	US	4k	15	
+Durant	US	34	14	
+Duras	FR	a	12	
+Durazno	UY	19z	33	
+Durazzano	IT	17	14	
+Durbach	DE	8	17	
+Durbanville	ZA	6e	30	
+Dürbheim	DE	8	14	=durbheim
+Durbuy	BE	g	22	
+Dúrcal	ES	y	20	=durcal
+Ðurđenovac	HR	ii	16	=durdenovac
+Đurđevac	HR	ra	19	=durdevac
+Ðurđevo	RS	4e	18	=durdevo
+Dure	CN	5j	24	
+Düren	DE	1a	33	=duren
+Durena	IN	4s	19	
+Durga Nagar Part-V	IN	3x	22	=durga nagar part v
+Durgāpur	IN	w	25	=durgapur
+Durham	GB	0	30	
+Durham	US	5e	22	
+Durham	US	6	19	
+Durham	US	4z	16	
+Durham	US	c	16	
+Durham	US	47	14	
+Durian Tunggal	MY	it	29	
+Ðurići	RS	67	11	=durici
+Durlangen	DE	8	16	
+Durleşti	MD	14i	27	=durlesti
+Dürmentingen	DE	8	16	=durmentingen
+Durmersheim	DE	8	23	
+Durnal	BE	g	11	
+Dürnau	AT	4l	16	=durnau
+Dürnau	DE	8	15	=durnau
+Durneşti	RO	7l	19	=durnesti
+Dürnkrut	AT	2o	14	=durnkrut
+Dürnten	CH	6p	11	=durnten
+Dürrenäsch	CH	89	12	=durrenasch
+Durrenbach	FR	e	11	
+Dürrenroth	CH	5z	11	=durrenroth
+Dürrhennersdorf	DE	1f	12	=durrhennersdorf
+Dürrlauingen	DE	1	14	=durrlauingen
+Dürrröhrsdorf	DE	1f	19	=durrrohrsdorf
+Dürrwangen	DE	1	16	=durrwangen
+Dursh Khela	PK	cc	28	
+Dursley	GB	0	24	
+Dursunbey	TR	kj	26	
+Dursunlu	TR	ez	19	
+Durtal	FR	t	17	
+Durtol	FR	3	15	
+Durtol	FR	3	15	=durtou
+Duruca	TR	bq	17	
+Duruelo de la Sierra	ES	3e	13	
+Durusu	TR	9n	16	
+Dury	FR	b	12	
+Duryea	US	5	19	
+Duşak	TM	f4	21	=dusak
+Dūsh	IR	5c	11	=dush
+Dushan	CN	96	32	
+Dusheti	GE	12y	22	
+Dushi	CN	i	27	
+Dushnik	AL	ie	12	
+Dūsi	IN	4	19	=dusi
+Dusnok	HU	9b	17	
+Duson	US	35	14	
+Dussen	NL	40	15	
+Dusslingen	DE	8	19	
+Dūst-e Īrān	IR	5l	15	=dust e iran
+Dūst Moḩammad Khān	IR	bu	21	=dust mohammad khan
+Dŭstí	TJ	ko	22	=dusti
+Dusty Place	KY		18	
+Dusyno	UA	2s	13	
+Duszniki	PL	4a	15	
+Duszniki-Zdrój	PL	4j	19	=duszniki zdroj
+Dutch Harbor	US	bi	18	
+Dutlwe	BW	sg	12	
+Dutse	NG	u8	29	
+Dutsen Wai	NG	t7	26	
+Dutsin-Ma	NG	qe	24	=dutsin ma
+Duttenberg	DE	8	11	
+Duttlenheim	FR	e	15	
+Dutywa	ZA	6t	23	
+Duuban	ET	on	24	
+Duvall	US	1y	21	
+Duvan	RU	8m	17	
+Duvenstedt	DE	1nk	20	
+Duvergé	DO	1ab	23	=duverge
+Duvernay-Est	CA	1p	24	=duvernay est
+Duchcov	CZ	9h	21	=dux
+Duxbury	US	1g	24	
+Duxford	GB	0	15	
+Duyên Hải	VN	19e	32	=duyen hai
+Duyure	HN	r3	17	
+Düzce	TR	cu	12	=duzce
+Dūzdūzān	IR	5c	17	=duzduzan
+Dūzeh	IR	5l	12	=duzeh
+Duzhou	CN	i	30	
+Düzköy	TR	rt	22	=duzkoy
+Düzova	TR	h4	13	=duzova
+Dve Mogili	BG	18t	19	
+Dvin	AM	ao	16	
+Dvinskoy	RU	de	16	=dvinskoj
+Dvinskoy	RU	de	16	
+Dvira	IL	9e	11	
+Dvorce	CZ	5x	12	
+Dvorichna	UA	79	18	
+Dvorichna	UA	79	18	=dvoritchna
+Dvorichna	UA	79	18	=dvoritxna
+Dvorovi	BA	9u	14	
+Dvortsy	RU	fq	13	
+Dvory nad Žitavou	SK	7s	19	=dvory nad zitavou
+Dvubratskiy	RU	3q	22	
+Dvůr Králové nad Labem	CZ	b3	24	=dvur kralove nad labem
+Dvurechensk	RU	6h	19	
+Dwārāhāt	IN	ek	15	=dwarahat
+Dwāraka Tirumala	IN	3d	19	=dwaraka tirumala
+Dwārka	IN	21	28	=dwarka
+Dwarsloop	ZA	a6	28	
+Dwight	US	n	18	
+Dwikozy	PL	ay	14	
+Dwingeloo	NL	dz	15	
+Dvinskoy	RU	de	16	=dwinskoi
+Dvorichna	UA	79	18	=dworitschna
+Dworp	BE	d	19	
+Dyadkovychi	UA	e3	12	
+Dyakivtsi	UA	3s	12	
+Dyakobou	CI	3b	13	
+Dyamonso	CI	3b	12	
+Dyāne	IN	w	30	=dyane
+Dyantégéla	CI	95	12	=dyantegela
+Dyaondi	CI	10	13	
+Dyapléan	CI	10	15	=dyaplean
+Dyarala	CI	3b	12	
+Dyat’kovo	RU	dp	26	=dyatkovo
+Dyatlovo	BY	js	21	
+Dybbøl	DK	85	15	=dybbol
+Dydnia	PL	3l	13	
+Dyégon	CI	2c	13	=dyegon
+Dyéifla	CI	1u	15	=dyeifla
+Dyéliso	CI	3b	16	=dyeliso
+Dyémédougou	CI	3b	12	=dyemedougou
+Dyénéné	CI	3b	13	=dyenene
+Dyenfé	CI	3b	11	=dyenfe
+Dyéou	CI	10	12	=dyeou
+Dyer	US	2e	24	
+Dyer	US	2z	15	
+Dyersburg	US	2z	25	
+Dyersville	US	34	18	
+Dyffryn Ardudwy	GB	39	13	
+Dygowo	PL	99	13	
+Dyida	UA	2s	14	
+Dyingélé	CI	95	12	=dyingele
+Dykanka	UA	5h	22	
+Dykhtynets	UA	3s	11	
+Dykivka	UA	a0	13	
+Dylym	RU	6c	21	
+Dymchurch	GB	0	17	
+Dymer	UA	83	19	
+Dymka	UA	3s	14	
+Dynivtsy	UA	3s	17	=dynivtsi
+Dynivtsy	UA	3s	17	
+Dynów	PL	3l	20	=dynow
+Dyobala	CI	3b	11	
+Dyoronakaha	CI	2c	12	
+Dyotrou	CI	10	14	
+Dyougoublé	CI	2c	20	=dyougouble
+Dys	PL	6u	12	
+Dysart	AU	4c	18	
+Dysart	US	34	12	
+Dyserth	GB	39	16	
+Dyshne-Vedeno	RU	b1	17	=dyshne vedeno
+Dýšina	CZ	9s	15	=dysina
+Dysselsdorp	ZA	6e	24	
+Dyurtyuli	RU	8m	27	
+Dyviziya	UA	2p	14	=dyviziia
+Dyviziya	UA	2p	14	
+Dyviziya	UA	2p	14	=dywisija
+Dywity	PL	a8	15	
+Dzahadjou	KM	g6	14	
+Dzan	MX	4t	19	
+Dzaoudzi	YT	20n	28	
+Dzegvi	GE	12y	16	
+Dzemul	MX	4t	17	
+Dzendzelivka	UA	9i	12	
+Džepčište	MK	198	21	=dzepciste
+Dzerzhinsk	RU	88	11	
+Dzerzhinskiy	RU	2v	29	
+Dzerzhinskoye	RU	9p	21	
+Dzerzhinskoye	KZ	zr	16	
+Dzerzhinsky	RU	2v	29	
+Dzhalil’	RU	dm	24	=dzhalil
+Dzhalka	RU	b1	20	
+Dzhambul	KZ	jk	12	
+Dzhankoy	UA	30	30	
+Dzhayrakh	RU	oz	12	
+Dzhebariki-Khaya	RU	ce	14	=dzhebariki khaya
+Dzhebel	BG	1iy	18	
+Dzhida	RU	dg	19	
+Dzhiginka	RU	3q	18	
+Dzhubga	RU	3q	19	
+Dziadowa Kłoda	PL	4j	12	=dziadowa kloda
+Działdowo	PL	a8	26	=dzialdowo
+Działoszyce	PL	ay	11	=dzialoszyce
+Działoszyn	PL	8b	20	=dzialoszyn
+Dziani	KM	h7	14	
+Dzyarzhynsk	BY	9x	27	=dziarjynsk
+Dzibalchén	MX	bk	15	=dzibalchen
+Dzibikak	MX	4t	13	
+Dzidzantun	MX	4t	21	
+Dziećmorowice	PL	4j	12	=dziecmorowice
+Dzięgielów	PL	2w	12	=dziegielow
+Dziekanów Leśny	PL	3t	13	=dziekanow lesny
+Dziemiany	PL	6f	14	
+Dziergowice	PL	9r	15	
+Dzierzgoń	PL	6f	19	=dzierzgon
+Dzierżoniów	PL	4j	28	=dzierzoniow
+Dziewin	PL	28	11	
+Dzików Stary	PL	3l	12	=dzikow stary
+Dzikowiec	PL	3l	13	
+Dzilam de Bravo	MX	4t	16	
+Dzilam González	MX	4t	20	=dzilam gonzalez
+Dzisna	BY	jf	13	
+Dzitás	MX	4t	17	=dzitas
+Dzitbalché	MX	bk	23	=dzitbalche
+Dzithankov	AM	hu	12	
+Dzitnup	MX	4t	12	
+Dzityá	MX	4t	13	=dzitya
+Dziuche	MX	dc	16	
+Dziwnów	PL	99	16	=dziwnow
+Jermuk	AM	uu	18	=dzjermoek
+Jvari	GE	uq	12	=dzjvari
+Dzodze	GH	19f	27	
+Dzoncauich	MX	4t	15	
+Punākha	BT	24z	30	=dzongkhag punakha
+Dzonot Carretero	MX	4t	15	
+Dzoraghbyur	AM	g9	16	
+Dzoragyugh	AM	fv	18	
+Dzorakap	AM	hu	12	
+Dzula	MX	dc	12	
+Dzumogne	YT	1hc	20	
+Dzununcán	MX	4t	14	=dzununcan
+Dzüünharaa	MN	1wt	25	=dzuunharaa
+Dzuunmod	MN	1mm	29	
+Dźwierzuty	PL	a8	13	=dzwierzuty
+Dzyarzhynsk	BY	9x	27	
+Deste	AZ	ui	18	=dəstə
+Ea	ES	94	14	
+Ea Drăng	VN	t3	26	=ea drang
+Ea Hiao	VN	t3	23	
+Ea H'Leo	VN	t3	22	=ea hleo
+Ea Kar	VN	t3	24	
+Ea Na	VN	t3	23	
+Ea Pô	VN	xe	23	=ea po
+Ea Pốc	VN	t3	24	=ea poc
+Ea Súp	VN	t3	22	=ea sup
+Ea T’ling	VN	xe	25	=ea tling
+Eadestown	IE	51	19	
+Eagan	US	2a	31	
+Eagar	US	4h	19	
+Eagle	US	9j	26	
+Eagle	US	4g	21	
+Eagle	US	1q	14	
+Eagle	US	7r	11	
+Eagle Butte	US	ba	12	
+Eagle Foothills	US	9j	27	
+Eagle Grove	US	34	17	
+Eagle Lake	US	9	17	
+Eagle Lake	US	2a	16	
+Eagle Lake	US	k	15	
+Eagle Lake	US	1q	12	
+Eagle Mountain	US	5i	27	
+Eagle Mountain	US	9	20	
+Eagle Pass	US	9	28	
+Eagle Point	US	47	21	
+Eagle Point	AU	4w	11	
+Eagle River	US	bi	26	
+Eagle River	US	1q	13	
+Eaglescliffe	GB	0	21	
+Eaglesham	GB	16	16	
+Eagleton Village	US	2z	19	
+Eagleview	US	5	13	
+Eagleville	US	5	18	
+Ealing	NZ	en	14	
+Eār	IN	3a	17	=ear
+Earby	GB	0	18	
+Earith	GB	0	13	
+Earl Shilton	GB	0	25	
+Earle	US	49	15	
+Earlham	US	34	13	
+Earlimart	US	6	21	
+Earlington	US	3g	13	
+Earls Barton	GB	0	19	
+Earls Colne	GB	0	17	
+Earlsfield	GB	0	24	
+Earlston	GB	16	14	
+Earlston	US	5	12	
+Earlville	US	n	13	
+Early	US	9	16	
+Earth	US	9	11	
+Easington	GB	0	20	
+Easington	JM	18w	16	
+Easingwold	GB	0	18	
+Easley	US	3i	25	
+East Alton	US	n	20	
+East Amherst	US	c	26	
+East Angus	CA	1p	17	
+East Atlantic Beach	US	c	14	
+East Aurora	US	c	20	
+East Ayton	GB	0	15	
+East Ballina	AU	2j	19	
+East Bangor	US	5	13	
+East Bergholt	GB	0	15	
+East Berlin	US	5	13	
+East Bernard	US	9	15	
+East Berwick	US	5	14	
+East Bethel	US	2a	23	
+East Boldon	GB	0	19	
+East Boston	US	1g	29	
+East Brainerd	US	2z	24	
+East Brewton	US	2r	15	
+East Bridgewater	US	1g	24	
+East Bridgford	GB	0	14	
+East Bronson	US	k	14	
+East Brookfield	US	1g	12	
+East Brooklyn	US	4z	13	
+East Broughton	CA	1p	14	
+East Brunswick	US	x	30	
+East Brunswick	US	x	30	=east brunswick township
+East Calder	GB	16	18	
+East Cambridge	US	1g	23	
+East Canton	US	r	13	
+East Carbon City	US	5i	12	
+East Carnarvon	AU	8d	12	
+East Chevington	GB	0	14	
+East Chicago	US	2e	27	
+East Cleveland	US	r	25	
+East Cleveland	US	2z	13	
+East Rancho Dominguez	US	6	24	=east compton
+East Concord	US	5e	29	
+East Conemaugh	US	5	12	
+East Cowes	GB	0	21	
+East Dean	GB	0	13	
+East Dennis	US	1g	16	
+East Dereham	GB	0	25	
+East Devonport	AU	fx	18	
+East Douglas	US	1g	15	
+East Dublin	US	25	15	
+East Dubuque	US	n	13	
+East Dundee	US	n	17	
+East Earl	US	5	12	
+East End	US	49	20	
+East End	KY	2au	18	
+East Falmouth	US	1g	20	
+East Farmingdale	US	c	20	
+East Flat Rock	US	1i	19	
+East Florence	US	2r	28	
+East Foothills	US	6	21	
+East Franklin	US	x	21	
+East Freehold	US	x	19	
+East Fremantle	AU	8d	20	
+East Gaffney	US	3i	16	
+East Garden City	US	c	20	
+East Glenville	US	c	20	
+East Grand Forks	US	2a	21	
+East Grand Rapids	US	1k	23	
+East Greenbush	US	c	18	
+East Greenville	US	5	16	
+East Greenwich	US	fc	23	
+East Griffin	US	25	13	
+East Grinstead	GB	0	27	
+East Gull Lake	US	2a	11	
+East Gwillimbury	CA	2g	26	
+East Haddam	US	4z	22	
+East Hampton	US	4z	16	
+East Hampton	US	c	12	
+East Hampton North	US	c	18	
+East Hanney	GB	0	12	
+East Hanover	US	x	23	
+East Harling	GB	0	15	
+East Hartford	US	4z	30	
+East Harwich	US	1g	19	
+East Haven	US	4z	27	
+East Hazel Crest	US	n	13	
+East Helena	US	8x	14	
+East Hemet	US	6	25	
+East Highland Park	US	2f	24	
+East Hill-Meridian	US	1y	27	=east hill meridian
+East Hills	US	c	20	
+East Honolulu	US	4x	30	
+East Horsley	GB	0	19	
+East Innisfail	AU	4c	14	
+East Islip	US	c	24	
+East Ithaca	US	c	15	
+East Jordan	US	1k	15	
+East Kapolei	US	4x	19	
+East Keswick	GB	0	12	
+East Kilbride	GB	16	32	
+East Kingston	US	5e	14	
+East La Mirada	US	6	22	
+East Lake	US	k	27	
+East Lake-Orient Park	US	k	26	=east lake orient park
+East Lansdowne	US	5	16	
+East Lansing	US	1k	30	
+East Leake	GB	0	20	
+East Lexington	US	2f	13	
+East Linton	GB	16	14	
+East Lismore	AU	2j	19	
+East Liverpool	US	r	22	
+East Longmeadow	US	1g	24	
+East Machias	US	3f	12	
+East Markham	GB	0	12	
+East Massapequa	US	c	25	
+East McKeesport	US	5	15	
+East Meadow	US	c	28	
+Merrimack	US	5e	27	=east merrimack
+East Merrimack	US	5e	18	
+East Migpulao	PH	6i	16	
+East Millcreek	US	5i	26	
+East Millinocket	US	3f	13	
+East Milton	US	k	22	
+East Missoula	US	8x	15	
+East Molesey	GB	0	25	
+East Moline	US	n	26	
+East Moriches	US	c	19	
+East Naples	US	k	26	
+East Newark	US	x	15	
+East Newnan	US	25	12	
+East Norriton	US	5	23	
+East Northport	US	c	25	
+East Norwalk	US	4z	32	
+East Norwich	US	c	16	
+East Oakdale	US	6	16	
+East Orange	US	x	31	
+East Palatka	US	k	13	
+East Palestine	US	r	18	
+East Palo Alto	US	6	27	
+East Pasadena	US	6	20	
+East Patchogue	US	c	26	
+East Peckham	GB	0	15	
+East Pensacola Heights	US	k	30	
+East Peoria	US	n	26	
+East Pepperell	US	1g	14	
+East Perrine	US	k	20	
+East Petersburg	US	5	18	
+East Pittsburgh	US	5	14	
+East Point	US	25	28	
+East Port Orchard	US	1y	19	
+East Porterville	US	6	20	
+East Prairie	US	27	16	
+East Providence	US	fc	29	
+East Quincy	US	6	15	
+East Quogue	US	c	18	
+East Rainton	GB	0	12	
+East Rancho Dominguez	US	6	24	
+East Renton Highlands	US	1y	23	
+East Richmond Heights	US	6	17	
+East Ridge	US	2z	26	
+East Riverdale	US	24	24	
+East Rochester	US	c	20	
+East Rockaway	US	c	22	
+East Rockingham	US	1i	17	
+East Rutherford	US	x	22	
+East Sahuarita	US	4h	13	
+East Saint Louis	US	n	27	
+East Sandwich	US	1g	18	
+East Setauket	US	c	25	
+East Sheen	GB	0	22	
+East Shoreham	US	c	20	
+East Somerville	US	1g	21	
+East Sonora	US	6	15	
+East Sooke	CA	4d	13	
+East Spencer	US	1i	13	
+East Saint Louis	US	n	27	=east st louis
+East Stroudsburg	US	5	22	
+East Sumter	US	3i	12	
+East Syracuse	US	c	16	
+East Taieri	NZ	lo	16	
+East Tawas	US	1k	16	
+East Tilbury	GB	0	19	
+East Troy	US	1q	18	
+East Uniontown	US	5	15	
+East Valencia	PH	1h	15	
+East Valley	US	cw	13	
+East Washington	US	5	14	
+East Wellington	CA	4d	13	
+East Wemyss	GB	16	14	
+East Wenatchee	US	1y	23	
+East Wenatchee Bench	US	1y	21	
+East Whitburn	GB	16	12	
+East Williston	US	c	16	
+East Windsor	US	4z	18	
+East Wittering	GB	0	19	
+East York	US	5	21	
+Eastbourne	NZ	hv	16	
+Eastchurch	GB	0	12	
+Eastermar	NL	8a	12	
+Eastern Charlotte	CA	5v	21	
+Eastern Passage	CA	81	23	
+Eastgate	US	1y	19	
+Eastham	US	1g	19	
+Easthampton	US	1g	24	
+Eastington	GB	0	11	
+Eastlake	US	r	25	
+Eastland	US	9	18	
+Eastlawn Gardens	US	5	17	
+Eastleigh	GB	0	30	
+Eastman	US	25	20	
+Eastmont	US	1y	25	
+Easton	US	5	28	
+Easton	US	1g	26	
+Easton	US	24	25	
+Easton	GB	0	21	
+Easton	US	4z	21	
+Easton	US	6	15	
+Easton	US	3f	12	
+Easton	US	1q	11	
+Easton-in-Gordano	GB	0	19	=easton in gordano
+Easton on the Hill	GB	0	11	
+Eastover	US	1i	17	
+Eastpoint	US	k	15	
+Eastpointe	US	1k	28	
+Eastport	US	c	14	
+Eastport	US	3f	12	
+Eastriggs	GB	16	14	
+Eastrington	GB	0	12	
+Eastry	GB	0	15	
+Eastvale	US	6	30	
+Eastwood	GB	0	25	
+Eastwood	US	1k	20	
+Eastwood	US	35	18	
+Eaton	US	r	22	
+Eaton	US	4g	19	
+Eaton	US	2e	14	
+Eaton Bray	GB	0	18	
+Eaton Estates	US	r	12	
+Eaton Rapids	US	1k	19	
+Eaton Socon	GB	0	19	
+Eatons Neck	US	c	13	
+Eatonton	US	25	21	
+Eatontown	US	x	23	
+Eatonville	US	1y	16	
+Eatonville	US	k	15	
+Eau Claire	US	1q	32	
+Eaubonne	FR	p	26	
+Eaunes	FR	h	17	
+Eauze	FR	h	18	
+Ébano	MX	4u	27	=ebano
+Ebara	JP	8r	26	
+Ebaye	MH	2du	28	
+Ebbs	AT	5b	16	
+Ebbw Vale	GB	39	29	
+Ebcor Town	PH	5f	15	
+Ebebiyin	GQ	1o3	30	
+Ebéjico	CO	7p	23	=ebejico
+Ebeleben	DE	2l	16	
+Ebelsbach	DE	1	18	
+Ebeltoft	DK	8q	21	
+Eben-Emael	BE	g	13	=eben emael
+Eben im Pongau	AT	8c	14	
+Ebendorf	DE	2b	15	
+Ebene	MU	1fs	11	
+Ebenfurth	AT	2o	15	
+Ebenhaeser	ZA	6e	13	
+Ebensburg	US	5	18	
+Ebensee	AT	4l	18	
+Ebensfeld	DE	1	19	
+Ebenthal	AT	cg	21	
+Ebenweiler	DE	8	12	
+Eberbach	DE	8	24	
+Eberdingen	DE	8	20	
+Ebergassing	AT	2o	16	
+Ebergötzen	DE	j	14	=ebergotzen
+Eberhardzell	DE	8	18	
+Ebermannsdorf	DE	1	15	
+Ebermannstadt	DE	1	20	
+Eberndorf	AT	cg	12	
+Ebernhahn	DE	q	12	
+Ebersbach	DE	1f	21	
+Ebersbach	DE	1f	19	
+Ebersbach	DE	1f	12	
+Ebersbach an der Fils	DE	8	24	
+Ebersbach-Musbach	DE	8	14	=ebersbach musbach
+Ebersberg	DE	1	22	
+Ebersdorf	DE	1	20	
+Ebersdorf	DE	j	12	
+Ebersheim	FR	e	14	
+Eberstadt	DE	8	17	
+Eberstalzell	AT	4l	11	
+Eberswalde	DE	3y	29	
+Ebertsheim	DE	q	13	
+Ebes	HU	g2	18	
+Ebhausen	DE	8	18	
+Ebi	JP	qx	16	
+Ebikon	CH	db	23	
+Ebikro-Ndakro	CI	3h	20	=ebikro ndakro
+Ebilassokro	CI	3h	25	
+Ebimlossou	CI	2i	16	
+Ebimpe	CI	hi	19	
+Ebino	JP	mf	26	
+Ebmatingen	CH	6p	15	
+Ebnat-Kappel	CH	br	19	=ebnat kappel
+Ebnath	DE	1	13	
+Ebo	AO	ue	22	
+Eboissué	CI	3h	14	=eboissue
+Eboko	CI	3h	16	
+Eboli	IT	17	27	
+Eboué	CI	3h	19	=eboue
+Ebounou	CI	31	17	
+Ebra	CI	31	11	
+Ebrāhīm Samī‘	IR	5c	16	=ebrahim sami
+Ebrāhīmābād	IR	mx	16	=ebrahimabad
+Ebrāhīmābād	IR	di	13	=ebrahimabad
+Ebrāhīmābād	IR	n7	13	=ebrahimabad
+Ebreichsdorf	AT	2o	19	
+Ébreuil	FR	3	12	=ebreuil
+Ebringen	DE	8	16	
+Ébreuil	FR	3	12	=ebruelh
+Ebstorf	DE	j	19	
+Eburu	MY	jd	12	
+Écaillon	FR	b	14	=ecaillon
+San Pedro Ecatepec	MX	5k	12	=ecatepec
+Ecatzingo de Hidalgo	MX	7	20	
+Écaussinnes-d'Enghien	BE	g	22	=ecaussinnes denghien
+Écaussinnes-Lalaing	BE	g	12	=ecaussinnes lalaing
+Eccles	GB	0	28	
+Eccleshall	GB	0	16	
+Eccleston	GB	0	18	
+Eceabat	TR	m7	20	
+Ech Chettia	DZ	14j	31	
+Echague	PH	43	21	
+Échalas	FR	3	12	=echalas
+Echallens	CH	b7	20	
+Echaporã	BR	u	20	=echapora
+Echarri-Aranaz	ES	c0	15	=echarri aranaz
+Echelon	US	x	22	
+Echem	DE	j	11	
+Echemmaia Est	MA	fj	27	
+Échenevex	FR	3	12	=echenevex
+Échenoz-la-Méline	FR	1j	16	=echenoz la meline
+Echi	CN	i	21	
+Echigawa	JP	pd	26	
+Échillais	FR	a	16	=echillais
+Eching	DE	1	23	
+Eching	DE	1	17	
+Eching	DE	1	13	
+Eching	AT	8c	12	
+Echínos	GR	c4	16	=echinos
+Échiré	FR	a	16	=echire
+Échirolles	FR	3	28	=echirolles
+Echizen	JP	pp	33	
+Vagharshapat	AM	9y	29	=echmiadzin
+Echt	NL	62	21	
+Echtenerbrug	NL	8a	12	
+Echternach	LU	1t1	19	
+Echuca	AU	4w	24	
+Echunga	AU	7y	11	
+Echzell	DE	1z	20	
+Écija	ES	y	29	=ecija
+Ecilda Paullier	UY	1bz	16	
+Ečka	RS	4e	19	=ecka
+Eckartsberga	DE	2b	14	
+Iecava	LV	1s2	22	=eckau
+Eckbolsheim	FR	e	20	
+Eckernförde	DE	1x	26	=eckernforde
+Eckersdorf	DE	1	19	
+Bozkow	PL	4j	13	=eckersdorf
+Eckington	GB	0	12	
+Eckville	CA	7b	11	
+Eckwersheim	FR	e	12	
+Eclectic	US	2r	11	
+Eco Sanctuary	MY	9l	19	
+École-Valentin	FR	1j	15	=ecole valentin
+Écommoy	FR	t	18	=ecommoy
+Economy	US	5	22	
+Ecopark	VN	1ir	26	
+Ecoporanga	BR	au	26	
+Ecorse	US	1k	22	
+Écouché	FR	12	13	=ecouche
+Écouen	FR	p	21	=ecouen
+Écouflant	FR	t	17	=ecouflant
+Écourt-Saint-Quentin	FR	b	14	=ecourt saint quentin
+Écourt-Saint-Quentin	FR	b	14	=ecourt st quentin
+Écoyeux	FR	a	11	=ecoyeux
+Ecques	FR	b	14	
+Ecquevilly	FR	p	18	
+Écrainville	FR	12	11	=ecrainville
+Ecroignard	MU	q6	20	
+Écrouves	FR	e	18	=ecrouves
+Ecséd	HU	eg	17	=ecsed
+Ecseg	HU	k8	12	
+Ecser	HU	6r	17	
+Ecuandureo	MX	1c	18	
+Ecublens	CH	b7	22	
+Ecublens	CH	b7	22	=ecublens vd
+Écueillé	FR	1d	12	=ecueille
+Écuelles	FR	p	16	=ecuelles
+Écuisses	FR	1j	13	=ecuisses
+Écully	FR	3	25	=ecully
+Ecunna	AO	12j	32	=ecunha
+Ecunna	AO	12j	32	
+Ed	SE	6w	17	
+Edacchēri	IN	14	27	=edaccheri
+Edaicode	IN	4	26	
+Edakkalathur	IN	14	21	
+Edakkazhiyūr	IN	14	25	=edakkazhiyur
+Edakkode	IN	14	23	
+Edakkulam	IN	14	14	
+Edam	NL	5n	21	
+Edappāl	IN	14	28	=edappal
+Edattala	IN	14	32	
+Edattirutti	IN	14	23	
+Edavai	IN	14	27	
+Edavilangu	IN	14	25	
+Edcouch	US	9	17	
+Edd	ER	26i	23	
+Eddelak	DE	1x	13	
+Edderitz	DE	2b	12	
+Eddington	US	3f	15	
+Eddington	US	5	14	
+Eddystone	US	5	15	
+Eddyville	US	3g	17	
+Eddyville	US	34	11	
+Ede	NL	50	31	
+Edealina	BR	3j	18	
+Etyek	HU	ds	17	=edeck
+Edegem	BE	d	26	
+Edéia	BR	3j	23	=edeia
+Edelény	HU	9c	23	=edeleny
+Edelira	PY	p0	14	
+Edelschrott	AT	5r	11	
+Edelsfeld	DE	1	14	
+Edemissen	DE	j	17	
+Eden	US	1i	24	
+Eden	US	c	17	
+Eden	US	c	17	
+Eden	AU	2j	16	
+Eden	US	9	16	
+Eden	PH	43	15	
+Eden Isle	US	35	20	
+Eden Prairie	US	2a	31	
+Eden Roc	US	4x	13	
+Eden Valley	US	2a	11	
+Edenbridge	GB	0	21	
+Edenburg	ZA	aa	21	
+Edenderry	IE	51	21	
+Edenfield	GB	0	15	
+Edenkoben	DE	q	20	
+Edenton	US	1i	20	
+Edenvale	ZA	e0	30	
+Edenville	ZA	aa	21	
+Aidipsós	GR	92	12	=edepso
+Ederheim	DE	1	12	
+Edern	FR	s	14	
+Edersleben	DE	2b	12	
+Edertal	DE	1z	20	
+Ederveen	NL	50	16	
+Edesheim	DE	q	15	
+Édessa	GR	3o	26	=edessa
+Edewecht	DE	j	25	
+Edfu	EG	19o	32	=edfou
+Edfu	EG	19o	32	
+Edgar	US	1q	13	
+Edgard	US	35	16	
+Edgartown	US	1g	19	
+Edge Hill	AU	4c	17	
+Edgecliff Village	US	9	16	
+Edgecomb	US	3f	12	
+Edgecumbe	NZ	mr	14	
+Edgefield	US	3i	19	
+Edgemere	US	24	21	
+Edgemont Park	US	1k	15	
+Edgemoor	US	et	19	
+Edgerton	US	1q	19	
+Edgerton	US	r	14	
+Edgerton	US	4o	14	
+Edgerton	US	2a	12	
+Edgewater	US	k	26	
+Edgewater	US	x	23	
+Edgewater	US	24	22	
+Edgewater	US	4g	19	
+Edgewater Park	US	x	21	
+Edgewood	US	24	26	
+Edgewood	US	1y	22	
+Edgewood	US	3g	21	
+Edgewood	US	r	18	
+Edgewood	US	69	17	
+Edgewood	US	5	16	
+Edgewood	US	k	16	
+Edgewood	US	5	15	
+Edgewood	US	2e	14	
+Edgewood	US	9	13	
+Edgeworth	US	5	13	
+Edgeworthstown	IE	51	14	
+Edgmond	GB	0	11	
+Edgware	GB	0	22	
+Edgworth	GB	0	15	
+Ediger-Eller	DE	q	11	=ediger eller
+Edinburgh of the Seven Seas	SH	2ms	20	=edimbourg des sept mers
+Edinburgh of the Seven Seas	SH	2ms	20	=edimburgo de los siete mares
+Edinburgh of the Seven Seas	SH	2ms	20	=edimburgo dos sete mares
+Edina	US	2a	30	
+Edina	US	27	12	
+Edinboro	US	5	20	
+Edinburg	US	9	33	
+Edinburg	US	c	12	
+Edinburg	US	2f	11	
+Edinburg	US	n	11	
+Edinburgh	US	2e	18	
+Edinburgh A	ZA	4m	20	
+Edinburgh B	ZA	4m	16	
+Edinburgh of the Seven Seas	SH	2ms	20	=edinburgh der sieben meere
+Edinburgh of the Seven Seas	SH	2ms	20	
+Edineţ	MD	2jc	30	=edinet
+Edingen-Neckarhausen	DE	8	24	=edingen neckarhausen
+Aidipsós	GR	92	12	=edipsos
+Edison	US	25	13	
+Edissiya	RU	7i	19	
+Edisto	US	3i	15	
+Edjambo	CI	3h	18	
+Vagharshapat	AM	9y	29	=edjmiatsin
+Edmolā	IR	64	12	=edmola
+Edmond	US	3k	33	
+Edmonds	US	1y	29	
+Edmondson Village	US	24	17	
+Edmonston	US	24	13	
+Edmonton	GB	0	32	
+Edmonton	US	3g	14	
+Andriivka	UA	2p	12	=edmonton
+Edmore	US	1k	12	
+Edmundston	CA	5v	24	
+Edna	US	9	20	
+Edneyville	US	1i	15	
+Edolo	IT	2	18	
+Edosaki	JP	e9	25	
+Edremit	TR	kj	30	
+Edremit	TR	zn	22	
+Edsbyn	SE	li	19	
+Edson	CA	7b	21	
+Eduardo Castex	AR	hz	23	
+Edwards	US	4g	22	
+Edwards	US	4k	11	
+Edwards Air Force Base	US	6	14	
+Edwardsburg	US	1k	12	
+Edwardsville	US	n	27	
+Edwardsville	US	5	18	
+Edwardsville	US	4o	18	
+Edwinstowe	GB	0	19	
+Vagharshapat	AM	9y	29	=edzjmiatsin
+Eefde	NL	50	17	
+Eeklo	BE	d	25	
+Eel Ground	CA	5v	11	
+Eel River Crossing	CA	5v	14	
+Eelde	NL	dz	20	
+Eendekuil	ZA	6e	14	
+Eenhana	NA	1pe	24	
+Eenrum	NL	cr	12	
+Eerbeek	NL	50	22	
+Eerde	NL	40	11	
+E’erguna	CN	hx	29	=eerguna
+Eernegem	BE	d	20	
+Eerschot	NL	40	15	
+Eersel	NL	40	25	
+Eext	NL	dz	12	
+Efeköy	TR	go	12	=efekoy
+Eferding	AT	4l	18	
+Effelder	DE	2l	12	
+Effeltrich	DE	1	16	
+Effiduase	GH	v1	27	
+Effingham	US	n	24	
+Effingham	US	5e	12	
+Effium	NG	1ib	32	
+Effort	US	5	15	
+Efkarpía	GR	3o	24	=efkarpia
+Eflani	TR	1ix	19	
+Eforie Nord	RO	a1	18	
+Eforie Sud	RO	a1	22	
+Efpálio	GR	92	19	=efpalio
+Efraín A. Gutiérrez	MX	v	12	=efrain a gutierrez
+Efrata	PS	2d	22	
+Yefremov	RU	ef	29	=efremov
+Efringen-Kirchen	DE	8	21	=efringen kirchen
+Eftimie Murgu	RO	9z	15	
+Efzar	IR	5l	16	
+Egahlou	DJ	1fe	13	
+Egaña	PH	1h	16	=egana
+Eganville	CA	2g	12	
+Egarkunr	IN	3r	23	
+Egbe	NG	t8	25	
+Egchel	NL	62	12	
+Ejea de los Caballeros	ES	82	25	=egea de los caballeros
+Egeln	DE	2b	18	
+Egelsbach	DE	1z	22	
+Egem	BE	d	13	
+Egenhausen	DE	8	14	
+Egenhofen	DE	1	17	
+Eğercili	TR	jx	12	=egercili
+Egerkingen	CH	gl	16	
+Egersund	NO	jw	24	
+Egerszalók	HU	eg	14	=egerszalok
+Egestorf	DE	j	21	
+Egestorf	DE	j	15	
+Egestorf	DE	j	21	=egestorf deister
+Egg	CH	6p	21	
+Egg	AT	c7	15	
+Egg	DE	1	12	
+Egg Harbor City	US	x	18	
+Eggebek	DE	1x	16	
+Eggenburg	AT	2o	16	
+Eggendorf	AT	2o	18	
+Eggendorf	AT	2o	12	
+Eggenfelden	DE	1	23	
+Eggenstein-Leopoldshafen	DE	8	24	=eggenstein leopoldshafen
+Eggenthal	DE	1	12	
+Eggermühlen	DE	j	14	=eggermuhlen
+Eggersdorf	DE	2b	12	
+Eggersdorf bei Graz	AT	5r	14	
+Eggersriet	CH	br	15	
+Eggertsville	US	c	24	
+Eggesin	DE	3n	19	
+Eggingen	DE	8	14	
+Eggiwil	CH	5z	15	
+Egglham	DE	1	15	
+Egglkofen	DE	1	12	
+Eggolsheim	DE	1	20	
+Eggstätt	DE	1	16	=eggstatt
+Egham	GB	0	27	
+Yeghegnadzor	AM	uu	24	=eghegnazor
+Éghezée	BE	g	24	=eghezee
+Yeghvard	AM	g9	23	=eghvard
+Eğil	TR	ca	20	=egil
+Egilsstaðir	IS	t4	20	=egilsstadir
+Aegina	GR	6j	20	=egina
+Egindiköl	KZ	n9	17	=egindikol
+Eging	DE	1	17	
+Egipto	MX	v	13	
+Eğirdir	TR	vf	25	=egirdir
+Egiztobe	CN	5j	19	
+Égkomi	CY	su	25	=egkomi
+Égletons	FR	a	19	=egletons
+Eglin Air Force Base	US	k	15	
+Eglin Village	US	k	20	
+Egling	DE	1	19	
+Egling	DE	1	15	
+Eglington A	ZA	4m	13	
+Eglington B	ZA	4m	11	
+Eglinton	GB	7v	17	
+Eglinton	AU	2j	15	
+Eglise Catholique, Centrale GIKO	RW	c1	16	=eglise catholique centrale giko
+Egliswil	CH	89	13	
+Egloffstein	DE	1	15	
+Eglofs	DE	8	14	
+Égly	FR	p	19	=egly
+Egmating	DE	1	14	
+Egmond aan den Hoef	NL	5n	17	
+Egmond aan Zee	NL	5n	15	
+Egmond-Binnen	NL	5n	16	=egmond binnen
+Egna	IT	4v	17	
+Egnach	CH	gm	18	
+Egra	IN	4f	28	
+Egremont	GB	0	20	
+Égreville	FR	p	14	=egreville
+Eğrice	TR	vg	12	=egrice
+Égriselles-le-Bocage	FR	1j	11	=egriselles le bocage
+Egtved	DK	85	15	
+Eguia	PH	2y	16	
+Éguilles	FR	1m	21	=eguilles
+Eguisheim	FR	e	13	
+Éguzon-Chantôme	FR	1d	12	=eguzon chantoma
+Éguzon-Chantôme	FR	1d	12	=eguzon chantome
+Egvekinot	RU	173	15	
+Egvekinot	RU	173	15	=egwekinot
+Egyek	HU	g2	19	
+Egypt	US	5	15	
+Egypt Lake-Leto	US	k	28	=egypt lake leto
+Eha Amufu	NG	u1	31	
+Ehanian-Tanoé	CI	3h	12	=ehanian tanoe
+Ehekirchen	DE	1	17	
+Ehen Hudag	CN	hx	24	
+Ehian	CI	3h	13	
+Ehingen	DE	8	27	
+Ehingen	DE	1	11	
+Ehingen	DE	8	27	=ehingen an der donau
+Ehlscheid	DE	q	12	
+Ehningen	DE	8	21	
+Eholié	CI	3h	15	=eholie
+Ehouassabo	CI	3h	12	
+Ehouman	CI	31	11	
+Ehrang	DE	q	22	
+Ehrenberg	US	4h	13	
+Ehrenberg	DE	2l	11	
+Ehrenburg	DE	j	13	
+Ehrendingen	CH	89	18	
+Ehrenfriedersdorf	DE	1f	19	
+Ehrenhausen	AT	5r	12	
+Ehringshausen	DE	1z	22	
+Ehrwald	AT	5b	16	
+Ehuasso	CI	3h	19	
+Ehuikro	CI	3h	14	
+Eibar	ES	94	27	
+Eibau	DE	1f	19	
+Eibelstadt	DE	1	16	
+Eibenstock	DE	1f	20	
+Eibergen	NL	50	24	
+Eibiswald	AT	5r	13	
+Eich	CH	db	13	
+Eich	CH	db	13	=eich lu
+Eichberg	CH	br	12	
+Eichenau	DE	1	23	
+Eichenbarleben	DE	2b	12	
+Eichenbühl	DE	1	16	=eichenbuhl
+Eichendorf	DE	1	20	
+Eichenried	DE	1	14	
+Eichenried	DE	1	14	=eichenried bei erding
+Eichenzell	DE	1z	22	
+Eichigt	DE	1f	12	
+Eichlinghofen	DE	1a	21	
+Eichstätt	DE	1	23	=eichstatt
+Eichstetten	DE	8	17	
+Eichwalde	DE	3y	19	
+Ajka	HU	le	28	=eickau
+Eickendorf	DE	2b	12	
+Eicklingen	DE	j	17	
+Ydes	FR	3	14	=eidas
+Eide	NO	n0	13	
+Eidson Road	US	9	21	
+Eidsvåg	NO	el	16	=eidsvag
+Eielson Air Force Base	US	bi	16	
+Eigeltingen	DE	8	17	
+Eigenbilzen	BE	d	15	
+Braine-l'Alleud	BE	g	28	=eigenbrakel
+Eight Ash Green	GB	0	11	
+Eight Mile Rock	BS	277	22	
+Eijsden	NL	62	23	
+Eike	NO	jw	13	
+Eiken	CH	89	14	
+Eil	DE	1a	21	
+‘Eilabun	IL	6b	19	=eilabun
+Eilenburg	DE	1f	24	
+Elon	IL	6b	11	=eilon
+Eilsleben	DE	2b	15	
+Eime	DE	j	16	
+Eimeldingen	DE	8	15	
+Eimen	DE	j	12	
+Eimke	DE	j	11	
+‘Ein Māhil	IL	6b	23	=ein mahil
+‘Ein Naqūbā	IL	l3	17	=ein naqquba
+‘Ein Naqūbā	IL	l3	17	=ein naquba
+‘Ein Qunīya	IL	6b	15	=ein quniya
+‘Ein Rāfa	IL	l3	12	=ein rafa
+Ein Sarid	IL	7u	13	
+Ein Vered	IL	7u	13	
+Einbeck	DE	j	27	
+Eindhout	BE	d	17	
+Eine	BE	d	13	
+Einfeld	DE	1x	20	
+Einhausen	DE	1z	20	
+Einighausen	NL	62	12	
+Einsiedeln	CH	lz	25	
+Einville-au-Jard	FR	e	12	=einville au jard
+Eiras	PT	ho	25	
+Eirinoúpoli	GR	3o	17	=eirinoupoli
+Eirol	PT	c9	20	
+Eirunepé	BR	bc	28	=eirunepe
+Eischen	LU	sz	15	
+Eisden	BE	d	22	
+Eisdorf am Harz	DE	j	14	
+Eiselfing	DE	1	16	
+Eisen	KR	qa	30	
+Eisenach	DE	2l	29	
+Eisenbach	DE	8	15	
+Eisenberg	DE	2l	23	
+Eisenberg	DE	q	22	
+Železný Brod	CZ	dt	20	=eisenbrod
+Vasvár	HU	rv	18	=eisenburg
+Eisenburg	DE	1	13	
+Eisenerz	AT	5r	18	
+Eisenharz	DE	8	14	
+Eisenhüttenstadt	DE	3y	28	=eisenhuttenstadt
+Eisenstadt	AT	9m	26	
+Eisenzicken	AT	9m	30	
+Eisfeld	DE	2l	19	
+Eisingen	DE	8	18	
+Eisingen	DE	1	17	
+Eišiškės	LT	qy	17	=eisiskes
+Eisleben Lutherstadt	DE	2b	26	
+Eislingen	DE	8	26	
+Eislingen	DE	8	26	=eislingen fils
+Chalabre	FR	h	12	=eissalabra
+Excideuil	FR	a	13	=eissiduelh
+Exideuil-sur-Vienne	FR	a	11	=eissiduelh
+Eita Village	KI	vc	15	
+Aitape	PG	25y	19	=eitape
+Eitelborn	DE	q	15	
+Eiterfeld	DE	1z	21	
+Eitorf	DE	1a	25	
+Eitting	DE	1	15	
+Ejea de los Caballeros	ES	82	25	=eixea
+Eixo	PT	c9	20	
+Ejbār Kolā	IR	64	18	=ejbar kola
+Ejby	DK	9v	16	
+Ejby	DK	85	14	
+Ejby	DK	9v	14	
+Ejea de los Caballeros	ES	82	25	
+Ejidal	MX	l	12	
+Ejido Doctor Alberto Oviedo Mota (El Indiviso)	MX	91	11	=ejido alberto oviedo mota
+Ejido Benito Juárez	MX	7m	19	=ejido benito juarez
+Ejido Benito Juárez	MX	45	13	=ejido benito juarez
+Ejido Cajón Ojo de Agua Número Dos	MX	45	14	=ejido cajon ojo de agua numero dos
+Cinco de Mayo	MX	45	15	=ejido cinco de mayo
+Ejido de Coscomate del Progreso	MX	7	13	
+Ejido de Dolores	MX	7	15	
+Ejido de Guadalupe	MX	7	12	
+Ejido de la Finca	MX	7	13	
+Ejido de Mozoquilpan	MX	7	15	
+Ejido de San Mateo Coapexco	MX	7	13	
+Ejido de Tequisistlán Primero	MX	7	22	=ejido de tequisistlan primero
+Ejido del Tejocote	MX	7	13	
+Ejido del Tunal Nenaxi	MX	7	14	
+Ejido Doctor Alberto Oviedo Mota (El Indiviso)	MX	91	11	=ejido doctor alberto oviedo mota el indiviso
+Ejido Durango	MX	91	13	
+Ejido el Castillo	MX	7	11	
+Ejido el Rosario	MX	1c	11	
+Ejido el Saucillo	MX	4u	14	
+Ejido el Vergel	MX	7m	14	
+Francisco Javier Mina	MX	6d	20	=ejido francisco javier mina
+Ejido General Leandro Valle	MX	91	12	
+Ejido Gogorrón (Ex-Hacienda de Gogorrón)	MX	4u	13	=ejido gogorron ex hacienda de gogorron
+Ejido Hermosillo	MX	91	19	
+Ejido Hidalgo	MX	55	12	
+Ejido Javier Rojo Gómez	MX	91	15	=ejido javier rojo gomez
+Ejido Jesús María	MX	19	12	=ejido jesus maria
+Ejido Jiquilpan	MX	91	13	
+Ejido la Guayana (Rancho Seco)	MX	9a	11	=ejido la guayana rancho seco
+Ejido la Joya	MX	19	13	
+Ejido la Piña (Maromilla)	MX	l	12	=ejido la pina maromilla
+Ejido la Pitahaya (Santo Domingo)	MX	4u	12	=ejido la pitahaya santo domingo
+La Quemada	MX	7m	12	=ejido la quemada
+Ejido la Soledad	MX	7	15	
+Ejido la Ventana	MX	45	19	
+Lagunitas	MX	6d	11	=ejido lagunitas
+Ejido Lázaro Cárdenas	MX	91	15	=ejido lazaro cardenas
+Lequeitio	MX	80	14	=ejido lequeitio
+Ejido Loma de Malacota	MX	7	16	
+Ejido los Huastecos	MX	4u	13	
+Ejido Mayocoba	MX	45	13	
+Michoacán de Ocampo	MX	91	16	=ejido michoacan de ocampo
+Ejido Miraflores	MX	7	11	
+Ejido Netzahualcóyotl	MX	91	11	=ejido netzahualcoyotl
+Ejido Nuevo	MX	1l	15	
+Ejido Ohuira	MX	45	14	
+Ejido Ojo de Agua	MX	91	12	
+Ejido Palma (Ejido San Francisco)	MX	7	12	=ejido palma ejido san francisco
+Ejido Pátzcuaro	MX	91	13	=ejido patzcuaro
+Ejido Plan de Ayala	MX	91	13	
+Primero de Mayo	MX	6d	15	=ejido primero de mayo
+Ejido Quintana Roo	MX	91	15	
+Ejido Saltillo	MX	91	13	
+Ejido San Cristóbal	MX	7	11	=ejido san cristobal
+Ejido San Diego	MX	7	11	
+Ejido San José Xilatzén	MX	4u	12	=ejido san jose xilatzen
+Ejido San Lorenzo Cuauhtenco	MX	7	21	
+Ejido Sinaloa	MX	91	15	
+Ejido Sonora	MX	91	13	
+Ejido Tabasco	MX	91	11	
+Ejido Toluca	MX	91	11	
+Ejido Tosalibampo	MX	45	12	
+Venustiano Carranza	MX	80	18	=ejido venustiano carranza
+Ejido Vicente Guerrero	MX	91	13	
+Ejido Viejo	MX	1l	12	
+Ejido Yucatán	MX	91	13	=ejido yucatan
+Ejido Zaragoza	MX	55	12	
+Ejirin	NG	p2	22	
+Yeysk	RU	3q	33	=ejsk
+Ejura	GH	v1	31	
+Ejutla	MX	1t	14	
+Ekáli	GR	6j	19	=ekali
+Ekangala	ZA	e0	30	
+Ekangar Sarai	IN	3a	20	
+Ekängen	SE	il	15	=ekangen
+Ekazhevo	RU	oz	26	
+Eke	BE	d	19	
+Ekeby	SE	7j	17	
+Ekeby-Almby	SE	ng	13	=ekeby almby
+Esquelbecq	FR	b	15	=ekelsbeke
+Ekenäs	FI	6v	24	=ekenas
+Ekenässjön	SE	hk	13	=ekenassjon
+Ekenrooi	NL	40	18	
+Ekerem	TM	id	18	
+Ekeren	BE	d	26	
+Ekerö	SE	bb	24	=ekero
+Eket	NG	19k	27	
+Ekhtīārābād	IR	cs	22	=ekhtiarabad
+Ekimchan	RU	gp	12	
+Ekinözü	TR	vg	21	=ekinozu
+Ekinyolu	TR	v4	13	
+Ekkassa	LK	c1	14	
+Eklahare	IN	w	22	
+Eklahra	IN	1b	21	
+Ekma	IN	3a	22	
+Ekmul	MX	4t	15	
+Ekondo Titi	CM	w7	26	
+Ekongo	NA	1pe	16	
+Ekpé	BJ	1bk	32	=ekpe
+Ekpedz	MX	4t	13	
+Ekpoma	NG	14n	32	
+Eksaarde	BE	d	20	
+Eksel	BE	d	19	
+Ekshärad	SE	mn	11	=eksharad
+Eksjö	SE	hk	23	=eksjo
+Eksochí	GR	fo	16	=eksochi
+Ekulindeni	ZA	4m	19	
+Ekuvukeni	ZA	6z	24	
+El Aargub	EH		19	
+El Abadia	DZ	16l	27	
+El Abadlia	TN	13k	15	
+El Abiodh Sidi Cheikh	DZ	1t2	29	
+El Abra	MX	98	15	
+El Acebuche	MX	19	13	
+El Achiotal	HN	nd	12	
+El‘ad	IL	7u	30	=el ad
+El Adelanto	GT	sc	16	
+El Affroun	DZ	sy	28	
+El Agua Dulcita	HN	ih	11	
+El Aguacatal	MX	bk	12	
+El Aguacate	MX	l	14	
+El Aguajito	MX	45	15	
+El Águila	CO	gn	22	=el aguila
+El Águila	MX	v	12	=el aguila
+El Águila	MX	l	12	=el aguila
+El Águila (La Mesa)	MX	7	13	=el aguila la mesa
+El Aguilar	AR	qb	17	
+El Ahuacate	MX	7d	12	
+El Ain	TN	tl	29	
+El Aïoun	MA	ga	29	=el aioun
+El Akarta	MA	fj	18	
+El Ala	TN	yt	17	
+Al ‘Alamayn	EG	15b	21	=el alamein
+El Álamo	ES	70	22	=el alamo
+El Alcázar	AR	b9	17	=el alcazar
+El Alia	TN	tx	25	
+El Almendro	NI	1q7	17	
+El Altet	ES	2t	19	
+El Alto	PE	ka	22	
+El Alvareño	MX	1c	14	=el alvareno
+El Ámbar	MX	v	12	=el ambar
+El Ámbar (El Ámbar de Echeverría)	MX	v	16	=el ambar el ambar de echeverria
+El Amra	TN	13k	17	
+El Amria	DZ	19j	27	
+El Ángel	EC	1sk	18	=el angel
+El Anono	MX	l	12	
+El Aouinet	DZ	1gd	28	
+El Arador	MX	11	13	
+El Arahal	ES	y	25	
+El Arañado	AR	5g	13	=el aranado
+El Arco	MX	7	14	
+El Arenal	MX	1t	24	
+s'Arenal	ES	af	22	=el arenal
+El Arenal	MX	1s	16	
+El Arenal	MX	l	13	
+El Arenal	MX	v	12	
+El Arenal	MX	l	11	
+El Arenal	MX	73	11	
+El Aroussa	TN	13n	16	
+El Arrouch	DZ	1g3	28	
+El Asintal	GT	15t	26	
+El Astillero	ES	f6	25	
+El Attaf	DZ	16l	28	
+El ’Ayoûn	MR	19n	26	=el ayoun
+El‘azar	IL	l3	15	=el azar
+El Bagre	CO	7p	30	
+El Bahay	ET	on	26	
+El Bahira	TN	ug	21	
+El Bajío	MX	11	14	=el bajio
+El Bajío	MX	9a	12	=el bajio
+El Bajío	MX	3w	12	=el bajio
+El Bajío (La Laguna)	MX	1t	11	=el bajio la laguna
+El Bajío	MX	11	14	=el bajo
+El Bálsamo	HN	gb	14	=el balsamo
+El Banco	CO	md	31	
+Le Barcarès	FR	h	17	=el barcares
+El Barco de Ávila	ES	3e	15	=el barco de avila
+El Barrancón del Tío Blas (El Barrancón)	MX	98	11	=el barrancon
+El Barrancón del Tío Blas (El Barrancón)	MX	98	11	=el barrancon del tio blas el barrancon
+El Barrido	MX	1s	12	
+El Barril	MX	4u	18	
+San Jeronimito	MX	1l	20	=el barrio
+El Barrio de la Soledad	MX	11	15	=el barrio
+El Barrio de la Soledad	MX	11	15	
+El Battan	TN	188	20	
+El Bauga	SD	1fv	25	
+El Baúl	VE	1dl	23	=el baul
+El’-Bazhi	RU	o3	14	=el bazhi
+El Bejuco	MX	1l	15	
+El Bellote (Miguel de la Madrid)	MX	3w	12	=el bellote miguel de la madrid
+El Benque	HN	ma	11	
+El Bingú	MX	1s	11	=el bingu
+El Blanco	MX	4n	16	
+El Blanco	MX	l	12	
+El Bolsón	AR	he	26	=el bolson
+El Bonillo	ES	36	16	
+El Bordo	CO	if	24	
+El Bordo	AR	dd	20	
+El Borma	TN	1gc	17	
+El Bosque	MX	v	20	
+El Bosque	ES	y	14	
+El Botadero	MX	7d	13	
+El Boxtha	MX	1s	16	
+El Burgo de Ebro	ES	82	15	
+El Burgo de Osma	ES	3e	19	
+El Burrión	MX	45	18	=el burrion
+El Cabezón	MX	1t	16	=el cabezon
+El Cabi	MX	7	11	
+El Cacao	DO	15v	14	
+Cachón	DO	v3	14	=el cachon
+El Cahulote de Santa Ana	MX	1c	14	
+El Cairo	CO	gn	17	
+El Calvario	MX	v	12	
+El Camalote	MX	11	11	
+El Camarón	MX	11	15	=el camaron
+El Cambio	MX	80	17	
+El Campanario y Oradel	MX	98	20	
+El Campello	ES	2t	27	
+El Campo	US	9	23	
+El Canario	MX	19	12	
+El Caney	CU	104	18	
+El Caño	PA	lh	12	=el cano
+El Cantón de San Pablo	CO	oc	17	=el canton de san pablo
+El Capomal	MX	7d	13	
+El Capulín	MX	19	17	=el capulin
+El Capulín	MX	1c	15	=el capulin
+El Capulín	MX	4u	14	=el capulin
+El Carmen	MX	1t	13	=el capulin
+El Capulín	MX	1s	13	=el capulin
+El Capulín	MX	19	12	=el capulin
+El Capulín (La Nueva Pochota)	MX	11	11	=el capulin la nueva pochota
+El Capulo (La Quebradora)	MX	m	11	=el capulo la quebradora
+El Caracol	MX	19	11	
+El Carmen	CO	jv	24	
+El Carmen	CL	td	23	
+El Carmen	CL	j5	23	
+El Carmen	CO	oc	15	
+El Carmen	MX	19	14	
+El Carmen	MX	1t	13	
+El Carmen	MX	v	13	
+El Carmen	MX	1l	12	
+El Carmen	MX	7	12	
+El Carmen	MX	4n	12	
+El Carmen	MX	m	12	
+El Carmen	MX	1t	11	
+El Carmen Aztama	MX	5k	16	
+El Carmen de Bolívar	CO	dx	30	=el carmen de bolivar
+El Carmen de Chucurí	CO	ey	26	=el carmen de chucuri
+Carmen de Viboral	CO	7p	31	=el carmen de viboral
+El Carmen (El Desierto del Carmen)	MX	7	11	=el carmen el desierto del carmen
+El Carmen (El Limón)	MX	v	15	=el carmen el limon
+El Carmen Ocotepec	MX	7	12	
+Villa de El Carmen Tequexquitla	MX	5k	25	=el carmen tequesquitla
+El Carmen Xalpatlahuaya	MX	5k	14	
+El Carpio	ES	y	18	
+El Carpio de Tajo	ES	36	15	
+El Carretón	MX	19	15	=el carreton
+El Carricito	MX	45	11	
+El Carril	AR	dd	23	
+El Carril	DO	15v	16	
+El Carrizal	MX	4u	11	
+El Carrizal Grande	MX	19	16	
+El Carrizalito	MX	19	15	
+Ejido la Ventana	MX	45	19	=el carrizo
+El Carrizo	MX	11	14	
+El Casar	ES	56	22	
+El Casar de Escalona	ES	36	12	
+El Castillo	MX	l	19	
+El Castillo	CO	me	17	
+El Castillo	MX	45	16	
+El Castillo	MX	19	16	
+El Castillo	MX	45	15	
+El Castillo de las Guardas	ES	y	13	
+El Cayaco	MX	1l	12	
+El Cazadero	MX	4n	17	
+El Cazadero	MX	55	12	
+El Cedro	MX	3w	17	
+El Ceñidor	MX	1c	15	=el cenidor
+El Cenizo	US	9	17	
+El Censo	MX	v	13	
+El Centenario	MX	ki	18	
+El Centro	US	6	30	
+El CERESO	MX	19	13	
+El Cerrillo Vista Hermosa	MX	7	21	
+El Cerrito	CO	gn	29	
+El Cerrito	US	6	26	
+El Cerrito	MX	7	14	
+El Cerrito Corona	US	6	19	
+El Cerro	US	69	16	
+El Cerro de Andévalo	ES	y	16	=el cerro de andevalo
+El Cerro de la Sauceda	MX	1c	16	
+El Cerro Mission	US	69	18	
+El Césped	MX	1c	12	=el cesped
+El Chacal	MX	m	12	
+Nuevo Centro de Población Agrícola el Chacón	MX	1s	13	=el chacon
+El Chaltén	AR	nk	14	=el chalten
+El Chante	MX	1t	14	
+El Charco	CO	cv	28	
+El Cháuz	MX	1c	15	=el chauz
+El Chayote	MX	9a	14	
+El Chichicaste	HN	ma	13	
+El Chico	MX	l	15	
+El Chimbo	HN	gh	12	
+El Chinaco (El Pujido)	MX	19	13	=el chinaco el pujido
+El Chocolate	MX	11	11	
+El Chol	GT	19r	16	
+El Chote	MX	l	18	
+El Cid	MX	1s	16	
+El Ciervo	MX	4n	12	
+El Ciruelo	HN	fm	16	
+El Ciruelo	MX	11	15	
+El Coacoyul	MX	1l	20	
+El Cobre	CU	1kl	18	
+El Coco	PA	nh	23	
+El Coco	PA	lh	11	
+El Cocuite	MX	l	13	
+El Cocuy	CO	ak	17	
+Coecillo	MX	19	18	=el coecillo
+El Colegio	MX	1c	12	
+El Colomo	MX	ip	22	
+El Colomo	MX	1t	13	
+El Colorado	AR	q8	23	
+El Colorado	MX	45	16	
+El Colorado	MX	1s	11	
+El Colorado	MX	1t	11	
+El Colorado	MX	7	11	
+El Coloso	MX	7	12	
+El Conchero	MX	1l	13	
+El Conejo	MX	l	11	
+El Congo	SV	1c0	21	
+El Congo	MX	3w	13	
+El Consuelo	MX	80	12	
+El Contadero de Matamoros	MX	7	15	
+El Control	MX	98	16	
+El Copal	MX	v	12	
+El Copalar	MX	v	14	
+El Copalillo	MX	19	14	
+El Copé	PA	lh	12	=el cope
+El Copetillo	MX	55	13	
+El Copey	CO	mt	28	
+El Cóporo	MX	7	20	=el coporo
+El Corcovado	MX	1t	12	
+El Coronil	ES	y	19	
+El Corozal	HN	fm	11	
+El Corpús	HN	k2	12	=el corpus
+El Corte	MX	l	15	
+El Corte	MX	7d	14	
+El Cortés	MX	1l	12	=el cortes
+El Cortezo	PA	lh	12	
+El Cortijo	MX	1l	14	
+El Cortijo	MX	1t	11	
+El Cotillo	ES	8f	12	
+El Coto	MX	4n	13	
+Coxcatlán	MX	4u	17	=el coxcatlan
+El Coyote	MX	6d	12	
+El Coyul	MX	11	15	
+El Crucero	NI	12s	25	
+El Crucero de Santa María	MX	1t	17	=el crucero de santa maria
+El Cubolero	HN	wc	12	
+El Cuenqueño	MX	1c	12	=el cuenqueno
+El Cuervero (Cuerveros)	MX	9a	15	=el cuervero cuerveros
+El Cuervo	ES	y	21	
+El Cuije	MX	80	11	
+El Cuitzillo Grande	MX	1c	12	
+El Curtidor	MX	7	15	
+El Cuyo	MX	4t	13	
+El Dabaa	EG	15b	27	
+El Daxtha	MX	1s	15	
+El Diamante de Echeverría	MX	v	15	=el diamante de echeverria
+El Diamante (La Retranca)	MX	6d	13	=el diamante la retranca
+El Diez	MX	45	20	
+El Dividive	VE	167	26	
+El Divisador	MX	19	15	
+El Doncello	CO	wo	26	
+El Dorado	US	49	26	
+El Dorado	VE	dx	24	
+El Dorado	US	4o	24	
+El Dorado	MX	3w	11	
+El Dorado	CO	me	11	
+El Dorado Hills	US	6	29	
+El Dorado Springs	US	27	17	
+El Dovio	CO	gn	22	
+El Durazno	MX	1c	13	
+El Durazno	MX	1l	12	
+El Durazno	MX	73	11	
+El Edén	MX	v	12	=el eden
+El Ejido	ES	y	32	
+El Ejido	PA	rd	12	
+El Embarcadero	MX	1l	13	
+El Empalme	EC	nu	30	
+El Empalme	PA	wn	22	
+El Encanto	MX	v	14	
+El Encanto del Cerril	MX	m	15	
+L'Entregu/El Entrego	ES	d7	21	=el entrego
+El Escanito	HN	gh	12	
+El Escaño de Tepale	HN	gh	11	=el escano de tepale
+El Esclavo	MX	7	14	
+El Escobillo	MX	l	11	
+El Escondido	MX	1l	12	
+El Escoplo	MX	19	11	
+San Lorenzo de El Escorial	ES	70	25	=el escorial
+El Escorial	ES	70	24	
+El Escribano	MX	3w	12	
+Espavé	PA	nh	12	=el espave
+El Espejo	MX	19	12	
+El Espinal	MX	11	22	
+El Espinal	MX	11	21	
+El Espinal	MX	l	14	
+El Espinal	MX	7	14	
+El Espinalillo	MX	1l	11	
+El Espino	PA	nh	15	
+El Espino	CO	ak	13	
+El Espino de Santa Rosa	PA	uv	12	
+El Estor	GT	1it	26	
+El Estudiante	MX	5m	13	
+El Factor	DO	1ev	20	
+El Fahs	TN	1gs	26	
+Figaró	ES	2q	11	=el figaro
+El Fortín	MX	1c	11	=el fortin
+El Franco	ES	d7	17	
+El Fresno	MX	19	12	
+El Fresno	MX	1l	11	
+El Fuerte	MX	45	24	
+El Fuerte	MX	4u	14	
+El Fuerte	MX	55	13	
+El Fuerte de la Unión	MX	m	15	=el fuerte de la union
+El Fuerte	MX	45	24	=el fuerte de montes claros
+El Galaneño	MX	98	11	=el galaneno
+El Gallinero	MX	19	11	
+Corerepe	MX	45	17	=el gallo
+El Gallo	MX	4n	14	
+El Galpón	AR	dd	21	=el galpon
+El Gara	MA	gd	26	
+El Gastor	ES	y	14	
+El Ghayra	MR	1g9	20	
+El Ghediya	MR	1g9	14	
+Al Jawf	LY	1ro	29	=el giof
+El Giral	PA	od	13	
+El Golaa	TN	1e8	21	
+El Goloso	ES	70	25	
+El Granada	US	6	19	
+El Grao	ES	2t	24	
+O Grove	ES	4b	22	=el grove
+El Grullo	MX	1t	27	
+Guabo	EC	yj	27	=el guabo
+El Huaco	MX	1c	12	=el guaco
+El Guamo	CO	dx	19	
+El Guante	HN	gh	11	
+El Guantillo	HN	gh	12	
+El Guapinol	HN	gh	14	
+El Guayabal	DO	y3	16	
+El Guayabito	HN	kq	13	
+El Guayabo	MX	45	14	
+El Guerdane	MA	lc	23	
+El Guetar	TN	1a5	24	
+El Habal	MX	45	12	
+El Habillal	MX	1c	14	
+El Hadjar	DZ	1h5	27	
+El Hadjira	DZ	1pj	29	
+El Hajeb	MA	da	28	
+El Hamma	TN	wy	29	
+El-Hamma-Djerid	TN	1gf	20	=el hamma djerid
+El Haouaria	TN	n1	22	
+El Harhoura	MA	hs	24	
+El Hatillo	VE	p7	31	
+El Hatito	MX	l	12	
+el hed	DZ	11r	28	
+El Hermel	LB	147	27	
+El Hielo	MX	7	16	
+El Higo	MX	l	22	
+El Higueral	MX	45	14	
+El Hoyo	AR	pn	15	
+El Hoyo	AR	px	15	
+El Hoyo de Pinares	ES	3e	15	
+El Huaco	MX	1c	12	
+El Huajote	MX	45	12	
+El Huarache (El Guarache)	MX	73	16	=el huarache el guarache
+El Huaxtho	MX	1s	16	
+El Huecú	AR	n3	14	=el huecu
+El Huérfano	MX	l	13	=el huerfano
+El Huexco	MX	4u	11	
+El Huidero	MX	l	11	
+El Huitusi	MX	45	15	
+El Huixmí	MX	1s	16	=el huixmi
+El Huizache	MX	19	14	
+El Humo	MX	l	14	
+El Idrissia	DZ	124	27	
+El Jabalí	MX	4u	14	=el jabali
+El Jacal	MX	7	14	
+El Jaguey	MX	19	13	
+El Jagüey	MX	1s	12	=el jaguey
+El Jaral	MX	4n	14	
+El Jaralito	MX	4u	11	
+El Jardín	MX	v	13	=el jardin
+El Jazmín	MX	4n	13	=el jazmin
+El Jazmín	MX	1t	11	=el jazmin
+El Jebel	US	4g	17	
+El Jem	TN	ug	26	
+El Jiadi	MX	1s	15	
+El Jicaral	NI	vp	14	
+El Jicaral	MX	11	11	
+El Jícaro	GT	17f	19	=el jicaro
+El Jicote	MX	7d	14	
+El Jobo	MX	v	18	
+El Jobo	MX	l	14	
+El Juile	MX	l	12	
+El Juncal	HN	gb	12	
+El Kala	DZ	1dt	28	
+El Khroub	DZ	177	33	
+El Kseur	DZ	11r	27	
+El Ksiba	MA	gu	26	
+El Ksour	TN	yw	19	
+El Lago	US	9	16	
+El Lampotal	MX	55	12	
+El Largo	MX	7m	19	
+El Largo	MX	7m	19	=el largo maderal
+El Laurel	MX	l	13	
+El Lencero	MX	l	14	
+El Letrero	MX	1c	14	
+El Limar	MX	v	16	
+El Limón	MX	1t	17	=el limon
+El Limón	MX	98	16	=el limon
+El Limón	MX	1l	14	=el limon
+Héroes de Chapultepec	MX	v	12	=el limon
+El Limón de los Ramos	MX	45	17	=el limon de los ramos
+El Limonar	MX	v	12	
+El Lindero	MX	l	12	
+El Llanito	MX	19	12	
+El Llano	MX	1s	24	
+El Llano	MX	9a	16	
+El Llano	DO	1a0	15	
+El Llano	HN	e7	14	
+El Llano	MX	7d	12	
+El Llano del Compromiso	MX	7	12	
+El Llano Santa María	MX	7	13	=el llano santa maria
+El Lobo	MX	4n	14	
+El Lolo	HN	gh	13	
+El Loreto Occidental	MX	1t	12	
+El Lucero	MX	73	16	
+El Maamoura	TN	n1	21	
+El Maguey	MX	19	15	
+El Maguey	MX	l	13	
+El Magueyal	MX	7	11	
+El Maitén	AR	pn	17	=el maiten
+El Maknassi	TN	13k	24	
+El Malah	DZ	19j	25	
+El Maluco	MX	1c	14	
+El Mangó	PR	21q	14	=el mango
+El Mango	MX	v	12	
+El Mansouria	MA	gd	26	
+El Marañón	HN	e7	14	=el maranon
+El Marcol	MX	45	12	
+El Marsa	EH		27	
+El Masdour	TN	iv	18	
+El Masnou	ES	2q	26	
+El Matama	SD	1fv	23	
+El Mazra‘a	IL	6b	18	=el mazra a
+Mukhaylá	LY	1i4	14	=el mechili
+El Medda	MR	o8	18	
+El Meghaïer	DZ	1t3	29	=el meghaier
+El Menia	DZ	2aw	30	
+El Mentidero	MX	1t	13	
+El Menzel	MA	da	24	
+El Mesón	MX	1l	11	=el meson
+El Metlapil	MX	1l	11	
+El Mezquitillo	MX	19	13	
+El Mgarsa	TN	15d	31	
+El Mida	TN	n1	18	
+El Milagro	HN	e7	14	
+El Milagro	MX	4n	13	
+El Milia	DZ	1nx	29	
+El Mirador	MX	m	16	
+El Mirador	MX	1s	14	
+El Mirador	MX	5m	13	
+El Mirador	MX	l	12	
+El Mirador	MX	m	12	
+El Mirage	US	4h	28	
+El Mirasol	MX	7	14	
+El Mochito	HN	fm	14	
+El Mogote	MX	7	12	
+El Molar	ES	70	21	
+El Molino	CO	vn	20	
+El Molino	MX	7m	15	
+El Molino	MX	7m	15	
+El Molino	MX	11	14	
+El Molino	MX	1t	14	
+El Molino	MX	m	13	
+El Molino	MX	45	12	
+El Molino	MX	l	12	
+El Molino	MX	45	12	=el molino de sataya
+El Mollejon	MX	l	12	
+El Monte	CL	nl	27	
+El Moral	MX	19	12	
+El Moreno (San Miguel Moreno)	MX	1s	11	=el moreno san miguel moreno
+Morro de Mazatán	MX	11	16	=el morro
+El Muey	MX	1t	13	
+El Nabo	MX	4n	15	
+El Nacimiento	MX	1t	14	
+El Nacimiento	MX	19	13	
+El Naranjillo	MX	19	13	
+El Naranjito	MX	l	21	
+El Naranjito	MX	1l	12	
+El Naranjo	MX	4u	23	
+El Naranjo	MX	ip	13	
+El Naranjo	MX	bk	11	
+El Nayar	MX	73	17	
+El Negrito	HN	gb	30	
+El Negro	PR	1gr	13	
+El Nido	PH	3z	30	
+El Nigromante	MX	l	16	
+El Nigromante	MX	55	15	
+El Nihuil	AR	hq	12	
+El Nilo	MX	80	11	
+El Niño	MX	91	21	=el nino
+Nío	MX	45	16	=el nio
+El Níspero	HN	fm	15	=el nispero
+El Nith	MX	1s	13	
+El Nopal	MX	v	14	
+El Obraje	MX	55	14	
+El Obraje	HN	ma	14	
+El Obraje	MX	7	12	
+El Obraje	HN	r3	12	
+El Ocotal	MX	7	12	
+El Ocote	HN	gb	14	
+El Ocotón	HN	k2	11	=el ocoton
+El Ojo	PR	1g0	14	
+El Ojuelo	MX	1t	12	
+El Olivar	HN	e7	12	
+El Olvera	MX	1s	11	
+El Organal	MX	4n	15	
+San Francisco del Oro	MX	7m	19	=el oro
+El Oro de Hidalgo	MX	7	20	
+El Ouatia	MA	12c	22	
+El Pacayal	MX	v	16	
+El Paisnal	SV	tk	13	
+El Palacio	MX	7	12	
+El Palmar	ES	ad	26	
+El Palmar	GT	ni	25	
+El Palmar	PA	dy	18	
+El Palmar	MX	4n	16	
+El Palmar	DO	19s	15	
+El Palmar	MX	m	13	
+El Palmar	MX	l	11	
+El Palmar	MX	l	11	
+El Palmar Grande	MX	v	12	
+El Palmar (San Gabriel)	MX	v	13	=el palmar san gabriel
+El Palmarcito	MX	v	12	
+El Palmito	MX	7	12	
+El Palomar	AR	58	30	
+El Panorama	MX	l	12	
+El Pao	VE	1dl	26	
+El Papayo	MX	1l	15	
+El Paracho	MX	1c	11	
+El Paraíso	HN	ma	25	=el paraiso
+El Paraíso	MX	1l	17	=el paraiso
+El Paraíso	MX	4n	12	=el paraiso
+El Paraíso	MX	v	11	=el paraiso
+El Paraíso	MX	l	11	=el paraiso
+El Paraíso (La Charca)	MX	l	11	=el paraiso la charca
+El Pardo	ES	70	17	
+El Pardo	PH	23	16	
+El Paredón	MX	m	15	=el paredon
+Paredoncito	MX	6d	15	=el paredoncito
+El Parral	MX	v	22	
+El Paso	ES	8f	21	
+El Paso	CO	mt	21	
+El Paso	US	n	16	
+Paso Robles	US	6	27	=el paso de robles
+El Paujíl	CO	wo	22	=el paujil
+El Pedernal	HN	gh	13	
+El Pedernoso	ES	36	12	
+El Pedregal	PE	kw	25	
+El Pedregal	MX	1c	12	
+El Pedregal de Guadalupe Hidalgo	MX	7	18	
+El Pedregal de San José	MX	1s	16	=el pedregal de san jose
+El Peñasco	MX	4u	11	=el penasco
+El Peñol	CO	cv	16	=el penol
+El Peñón	CO	dx	21	=el penon
+El Peñón	DO	v3	18	=el penon
+Acopinalco del Peñón	MX	5k	15	=el penon
+El Perelló	ES	2t	16	=el perello
+El Perelló	ES	2q	16	=el perello
+El Perico	HN	e7	12	
+El Pericón	MX	1l	14	=el pericon
+El Perú	MX	80	14	=el peru
+El Pescadero	MX	ki	15	
+El Pilar	MX	1c	11	
+El Pino	MX	7	21	
+El Pino	HN	pj	16	
+El Pino	DO	1i3	13	
+El Piñón	CO	md	22	=el pinon
+Pinoso	ES	2t	21	=el pinos
+El Pintor	MX	1s	13	
+El Pitahayal	MX	45	12	
+El Pitahayo	MX	1l	13	
+El Pital	MX	l	15	
+El Pla de Santa Maria	ES	2q	15	
+El Plan	ES	ad	21	
+El Plan	MX	1t	16	
+El Plan	HN	e7	15	
+El Plan	MX	7	11	
+El Platanal	MX	1c	15	
+El Playón	CO	ey	24	=el playon
+Benitachell	ES	2t	17	=el poble nou de benitatxell
+El Pochotal	MX	45	12	
+El Polvorín	MX	1l	13	=el polvorin
+el Pont de Suert	ES	2q	15	
+El Portal	US	k	15	
+El Portal	MX	v	11	
+El Porvenir	MX	7d	20	
+El Porvenir	HN	gh	16	
+El Porvenir	HN	e7	16	
+El Porvenir	HN	pj	15	
+El Porvenir	MX	11	13	
+El Porvenir	MX	91	13	
+El Porvenir	HN	ih	12	
+El Porvenir	MX	7m	12	
+El Porvenir	MX	l	12	
+El Porvenir Agrarista	MX	v	15	
+El Porvenir de Velasco Suárez	MX	v	14	=el porvenir de velasco suarez
+El Porvenir (El Porvenir de Arriba)	MX	80	13	=el porvenir el porvenir de arriba
+El Porvenir I	MX	7	13	
+El Potrerillo (Potrerillo del Rincón)	MX	1l	13	=el potrerillo potrerillo del rincon
+El Potrero	MX	l	12	
+El Potrero	MX	7	11	
+Potrero de San Diego	MX	7	11	=el potrero de san diego
+El Potrero de Sataya	MX	45	12	
+El Pozo	MX	v	14	
+El Pozo	MX	4n	12	
+El Pozole	MX	45	14	
+El Prat de Llobregat	ES	2q	31	
+El Progreso	GT	sc	22	
+El Progreso	PA	pa	18	
+El Progreso	MX	v	16	
+El Progreso	MX	v	13	
+El Progreso	MX	m	12	
+El Progreso	MX	45	12	
+El Progreso	MX	l	11	
+El Progreso	MX	m	11	
+El Progreso	MX	v	11	
+El Progreso Hidalgo	MX	7	11	
+El Provencio	ES	36	16	
+El Pueblito	MX	4n	32	
+El Pueblito	MX	l	12	
+El Pueblito (Garbanzal)	MX	l	11	=el pueblito garbanzal
+El Puente	HN	r3	12	
+El Puente del Arzobispo	ES	36	13	
+El Puerto	DO	1fz	17	
+El Puerto	MX	v	11	
+El Puerto de Santa María	ES	y	32	=el puerto de santa maria
+El Puesto	MX	1t	14	
+El Puesto	MX	19	12	
+El Quebachal	AR	dd	21	
+El Quebrachal	AR	dd	22	
+El Quelite	MX	45	14	
+El Quetzal	GT	mj	24	
+El Quisco	CL	im	25	
+El Quiteño	PA	dy	12	=el quiteno
+Al Quşayr	EG	rn	26	=el quseir
+El Ramal (Porvenir)	MX	v	11	=el ramal porvenir
+El Ranchito	MX	1t	12	
+Guadalupe de Paso Blanco	MX	19	11	=el ranchito
+El Rancho	US	69	12	
+El Rancho	HN	e7	11	
+El Rayo	MX	73	11	
+El Real de San Vicente	ES	36	11	
+El Realejo	NI	14h	21	
+El Realito	MX	98	17	
+El Recodo	MX	6d	11	
+El Recodo de San José Axalco	MX	7	11	=el recodo de san jose axalco
+El Recreo	MX	3w	12	
+El Recuerdo de Ancón (Xoconoxtle de Arriba)	MX	19	15	=el recuerdo de ancon xoconoxtle de arriba
+El Refugio	MX	1t	20	
+El Refugio	MX	1t	15	
+El Refugio	MX	1s	14	
+El Refugio	MX	55	14	
+El Refugio	MX	1l	12	
+El Refugio	MX	45	11	
+El Refugio de los Sauces	MX	19	12	
+El Refugio de Peñuelas	MX	9a	13	=el refugio de penuelas
+El Refugio de Providencia (Providencia)	MX	9a	13	=el refugio de providencia providencia
+El Remolino	MX	l	12	
+El Reno	US	3k	26	
+Retamar	ES	y	18	=el retamar
+El Retén	CO	md	26	=el reten
+El Retiro	MX	80	14	
+El Retorno	CO	1ne	24	
+El Rincón	MX	1t	16	=el rincon
+El Rincón	HN	ih	13	=el rincon
+El Rincón	PA	10h	12	=el rincon
+El Rincón	MX	4n	12	=el rincon
+El Rincón	MX	1s	11	=el rincon
+El Rincón Citlaltépetl	MX	m	19	=el rincon citlaltepetl
+El Rincón de la Candelaria	MX	7	13	=el rincon de la candelaria
+El Rincón de los Perales	MX	7	12	=el rincon de los perales
+El Rincón de San Felipe (Tercera Manzana San Felipe)	MX	1c	14	=el rincon de san felipe tercera manzana san felipe
+El Rincón (Santa Cruz del Rincón)	MX	1l	15	=el rincon santa cruz del rincon
+El Rio	US	6	20	
+El Roble	CO	o6	18	
+El Roble	MX	45	16	
+El Roble	PA	lh	13	
+El Roble	MX	1s	11	
+El Robledo	ES	36	11	
+El Rodeo	GT	mj	15	
+El Rodeo	MX	6d	13	
+El Rodeo	MX	1t	12	
+El Rodeo	MX	5m	12	
+El Rodeo	AR	hn	11	
+El Romereño (INFONAVIT)	MX	1t	15	=el romereno infonavit
+El Rompido	ES	y	14	
+El Ronquillo	ES	y	13	
+El Rosal	CO	8v	20	
+El Rosal	MX	7	12	
+El Rosario	HN	ih	27	
+El Rosario	MX	45	25	
+El Rosario	MX	45	24	
+El Rosario	MX	11	23	
+El Rosario	CO	cv	21	
+El Rosario	SV	ep	19	
+El Rosario	MX	1s	18	
+El Rosario	MX	4u	16	
+El Rosario	NI	1de	16	
+El Rosario	HN	ih	16	
+El Rosario	MX	5k	15	
+El Rosario	MX	4n	15	
+El Rosario	MX	4n	13	
+El Rosario	MX	7d	12	
+El Rosario de Arriba	MX	91	14	
+El Rubio	ES	y	17	
+El Rucio	MX	55	13	
+El Rusio	HN	kq	11	
+El Sabino	MX	19	18	
+El Sabino	MX	45	12	
+El Sacrificio	MX	v	13	
+Sahuaral	MX	6d	16	=el sahuaral
+El Saladito	MX	45	12	
+El Salado	MX	45	15	
+El Salero	MX	9a	12	
+El Salitre	MX	7	18	
+El Salitre	MX	4n	18	
+El Salitre	MX	1t	16	
+El Salitre	MX	1t	12	
+El Salitre	MX	5m	11	
+El Salitrillo	MX	19	12	
+El Salto	MX	73	27	
+El Salto	MX	1t	27	
+El Salto	MX	1t	26	
+El Salto	MX	55	15	
+El Salto	MX	1l	13	
+El Salto de Espejo	MX	19	11	
+El Salto de Eyipantla	MX	l	18	
+El Salvador	PH	3u	20	
+El Salvador	MX	1t	15	
+El Salvador	MX	55	12	
+El Salvador (Ranchito San José del Carmen)	MX	19	12	=el salvador ranchito san jose del carmen
+El Saneal	MX	6d	12	
+Otatitlán	MX	l	19	=el santuario
+El Sauce	NI	vp	24	
+El Sauce	HN	ih	13	
+El Saucejo	ES	y	18	
+El Saucillo	MX	1s	16	
+El Saucillo (Fraccionamiento)	MX	1s	17	=el saucillo fraccionamiento
+El Saucito (El Horno)	MX	55	17	=el saucito el horno
+El Sauz	MX	4n	20	
+El Sauz	MX	7m	13	
+El Sauz de Abajo	MX	1c	13	
+El Sauz (El Sauz de Villaseñor)	MX	19	14	=el sauz el sauz de villasenor
+Sauzal	ES	8f	21	=el sauzal
+El Sauzal de Rodríguez	MX	91	21	=el sauzal de rodriguez
+El Segundo	US	6	25	
+El Shorouk	EG	1hp	33	
+El Sibal	MX	v	13	
+El Silencio	PA	wn	14	
+El Silencio	MX	ki	12	
+El Sitio	MX	55	13	
+El Siviral	MX	6d	11	
+El Siviral (Jigica)	MX	6d	11	=el siviral jigica
+El Soberbio	AR	b9	26	
+El Sobrante	US	6	23	
+El Socorro	HN	ih	11	
+Le Soler	FR	h	20	=el soler
+El Sombrero	VE	14r	29	
+El Súchil	MX	1l	20	=el suchil
+El Susto	MX	1s	12	
+El Suyatal	HN	gh	14	
+El Tablón	CO	cv	16	=el tablon
+El Tablón	HN	gh	12	=el tablon
+El Tabo	CL	im	22	
+Congregación el Tajín	MX	l	12	=el tajin
+El Tamarindo	MX	7d	13	
+El Tambo	CO	cv	24	
+El Tambo	CO	if	21	
+El Tarf	DZ	1dt	27	
+El Tarra	CO	jv	18	
+El Tarter	AD	1zu	11	
+El Tecolote	MX	19	13	
+El Tecuán	MX	1t	15	=el tecuan
+El Tejar	GT	t1	25	
+El Tejar	MX	l	23	
+El Tejocote	MX	4n	16	
+El Tejocote	MX	1l	11	
+El Tejocote (El Domingo)	MX	19	12	=el tejocote el domingo
+El Tepetatal	MX	7	13	
+El Tepetate	MX	4u	12	
+El Tepeyac	MX	1s	13	
+El Tephé	MX	1s	16	=el tephe
+El Tequesquite	MX	1c	12	
+El Terrero	MX	7m	16	
+El Terrero	MX	1l	13	
+El Terrero	MX	7	12	
+El Terrero	MX	l	12	
+El Terrero	HN	gh	11	
+El Terrero	MX	1l	11	
+El Ticui	MX	1l	17	
+El Tiemblo	ES	3e	17	
+El Tigre	MX	3w	15	
+El Tigre	HN	e7	13	
+El Tigre (Segunda Manzana de Crescencio Morales)	MX	1c	11	=el tigre segunda manzana de crescencio morales
+El Tintal	MX	dc	11	
+El Tío	AR	5g	13	=el tio
+El Tizate	MX	7d	13	
+El Toboso	ES	36	15	
+El Tocuyo	VE	181	33	
+El-Tor	EG	1kt	32	=el tor
+El Torno	BO	hf	24	
+El Toro	ES	af	15	
+el Torricó / Altorricon	ES	82	13	=el torrico
+el Torricó / Altorricon	ES	82	13	=el torrico altorricon
+El Tortuguero	NI	15z	13	
+El Tránsito	SV	10z	22	=el transito
+El Tránsito	HN	te	11	=el transito
+El Trapiche	MX	ip	16	
+El Trébol	AR	bs	22	=el trebol
+El Triunfo	EC	nu	28	
+El Triunfo	HN	r3	20	
+El Triunfo	MX	3w	19	
+El Triunfo	MX	v	19	
+El Triunfo	MX	v	16	
+El Triunfo	MX	l	14	
+El Triunfo 1ra. Sección (Cardona)	MX	v	12	=el triunfo 1ra seccion cardona
+El Triunfo de la Cruz	HN	pj	15	
+El Triunfo de las Tres Maravillas	MX	v	12	
+El Triunfo ( El Cruce)	PE	kw	20	=el triunfo el cruce
+El Tuito	MX	1t	18	
+El Tular	MX	3w	15	
+El Tular	HN	wc	14	
+El Tule	MX	1t	13	
+El Tule	MX	55	13	
+El Tule	MX	9a	12	
+El Tulín	MX	l	12	=el tulin
+El Tumbador	GT	mj	22	
+El Tumbo	MX	v	11	
+El Tunal	MX	19	13	
+El Tzay	MX	v	13	
+El Valle	DO	1nl	19	
+El Valle de Arroyo Seco	US	69	13	
+El Valle de La Unión	PA	od	11	=el valle de la union
+El Varadero	ES	y	14	
+El Varal	MX	19	12	
+El Varal (San Sebastián Número Uno)	MX	45	16	=el varal san sebastian numero uno
+El Vegil	MX	4n	15	
+El Veladero	MX	m	12	
+El Vellón	ES	70	14	=el vellon
+El Venado	MX	1s	13	
+El Venado	MX	7d	12	
+El Vendrell	ES	2q	28	
+El Verano	US	6	18	
+El Verde	MX	45	12	
+El Vergel	MX	73	15	
+El Vergel	MX	v	12	
+Vergel	ES	2t	18	=el verger
+El Vicario	MX	19	12	
+El Vicario	MX	19	12	=el vicarlo
+El Viejo	NI	14h	31	
+Villar del Arzobispo	ES	2t	17	=el villar
+El Viso	ES	y	16	
+El Viso de San Juan	ES	36	14	
+El Viso del Alcor	ES	y	25	
+El Volador	MX	l	15	
+Le Boulou	FR	h	19	=el volo
+El Wak	KE	1es	31	
+El Walamo	MX	45	16	
+El Xhitey	MX	7	12	
+Zacatal	MX	11	12	=el zacatal
+El Zamorano	MX	4n	14	
+El Zapotal	MX	v	13	
+El Zapotal del Norte	HN	e7	15	
+El Zapote	MX	1t	18	
+El Zapote	MX	19	11	
+El Zapote Bravo	MX	l	13	
+El Zapotillo	MX	v	11	
+El Zarzal	MX	11	11	
+El Zulia	CO	jv	28	
+Elaçmaz	TR	zn	11	=elacmaz
+Elamanchili	IN	3d	27	
+Elamkunnapuzha	IN	14	27	
+Elampalloor	IN	14	28	
+Élancourt	FR	p	27	=elancourt
+Elandacheri	IN	4	23	
+Elandakuttai	IN	4	24	
+Elandsbaai	ZA	6e	14	
+Elandshoek	ZA	4m	13	
+Elandskraal	ZA	a6	21	
+Elassóna	GR	ah	20	=elassona
+Eláteia	GR	92	16	=elateia
+Elattūr	IN	4	21	=elattur
+Elavagnon	TG	sn	20	
+Elavalli	IN	14	23	
+Elayavur	IN	14	28	
+Elāyirampannai	IN	4	20	=elayirampannai
+’Elb el Jmel	MR	103	13	=elb el jmel
+Elba	US	2r	19	
+El’ban	RU	gz	22	=elban
+Elbe	DE	j	14	
+Elberta	US	2r	13	
+Elberton	US	25	19	
+Elbeuf	FR	12	25	
+Elbeyli	TR	gv	16	
+Elbeyli	TR	1ao	16	
+Elbingerode	DE	2b	18	
+Elbistan	TR	vg	33	
+Elbow Lake	US	2a	13	
+Elbridge	US	c	11	
+El’brus	RU	ea	17	=elbrus
+Elburg	NL	50	26	
+Elburgon	KE	qj	27	
+Elburn	US	n	19	
+Elche de la Sierra	ES	36	17	
+Elda	ES	2t	30	
+Eldama Ravine	KE	1d4	26	
+Eldas	KE	1gp	23	
+Elden	NL	50	15	
+Eldena	DE	3n	13	
+Eldersburg	US	24	27	
+Elderslie	GB	16	19	
+Eldingen	DE	j	15	
+Eldivan	TR	yc	21	
+Eldon	US	27	18	
+Eldora	US	34	17	
+Eldorado	AR	b9	31	
+Eldorado	MX	45	23	
+Eldorado	BR	u	23	
+Eldorado	BR	aw	23	
+Eldorado	US	n	18	
+Eldorado	US	9	15	
+Eldorado	US	1q	13	
+Eldorado at Santa Fe	US	69	20	
+Eldorado do Sul	BR	18	29	
+Eldorado dos Carajás	BR	68	28	=eldorado dos carajas
+Eldridge	US	34	20	
+Eldridge	US	6	12	
+‘Ele‘ele	US	4x	15	=ele ele
+Eleanor	US	60	13	
+Eleanor Roosevelt	PR	kr	19	
+Electra	US	9	16	
+Electric City	US	1y	11	
+Electronic City Phase I	IN	26	32	
+Elefsína	GR	6j	26	=elefsina
+Eleftherés	GR	c4	21	=eleftheres
+Eleftheroúpolis	GR	c4	18	=eleftheroupolis
+Elek	HU	h9	19	
+Elekmonar	RU	ot	13	
+Elektrėnai	LT	qy	23	=elektrenai
+Elektrogorsk	RU	2v	25	
+Elektrougli	RU	2v	25	=elektroiugli
+Elektrougli	RU	2v	25	=elektroougli
+Elektrougli	RU	2v	25	
+Elele	NG	13b	25	
+Elelim	ID	1e5	21	
+Elemir	RS	4e	19	
+Elen	BE	d	16	
+Elena	BG	we	20	
+Elena	AR	5g	16	
+Elene	BE	d	14	
+Elenzué	CI	3h	19	=elenzue
+Eleoúsa	GR	fo	17	=eleousa
+Eleoúsa	GR	fo	11	=eleousa
+Elephant Butte	US	69	13	
+Elesbão Veloso	BR	48	23	=elesbao veloso
+Eleşkirt	TR	j3	23	=eleskirt
+Éleu-dit-Leauwette	FR	b	16	=eleu dit leauwette
+Elewijt	BE	d	19	
+Elexalde	ES	94	19	
+Elfers	US	k	24	
+Elfershausen	DE	1	16	
+Elgersburg	DE	2l	12	
+Elgg	CH	6p	17	
+Elghabra	MR	19n	24	
+Elgin	GB	16	27	
+Elgin	US	9	22	
+Elgin	US	3k	16	
+Elgin	US	3i	16	
+Elgin	US	47	14	
+Elgin	US	3i	13	
+Elgin	US	2a	11	
+Elgoibar	ES	94	23	
+Elhāyī	IR	9d	21	=elhayi
+Elhovo	BG	1rf	22	
+Elías	CO	i8	13	=elias
+Elias Fausto	BR	u	25	
+Elida	US	r	14	
+Elifköy	TR	gi	18	=elifkoy
+Elikesik	TR	7h	15	
+Elikístra	GR	9f	14	=elikistra
+Elim	US	5	17	
+Elim	ZA	6e	14	
+Elimäki	FI	10p	21	=elimaki
+Elimbah	AU	4c	18	
+Elin Pelin	BG	kc	21	
+Elin-Yurt	RU	b1	20	=elin yurt
+Elinso	CI	3h	17	
+Eliot	US	3f	20	
+Dumbrăveni	RO	bt	22	=elisabethstadt
+Eliseni	RO	al	11	
+Eliseu Martins	BR	48	18	
+Elishama‘	IL	7u	12	=elishama
+Elisiário	BR	u	16	=elisiario
+Elísio Medrado	BR	1o	21	=elisio medrado
+Elitne	UA	79	11	
+Elitnyy	RU	ed	13	
+Elivāla	IN	26	22	=elivala
+Elixhausen	AT	8c	16	
+Elíxir	HN	ns	16	=elixir
+Elixku	CN	5j	28	
+Elizabeth	US	5	13	
+Elizabeth	US	4g	13	
+Elizabeth City	US	1i	26	
+Elizabeth Hills	AU	2j	15	
+Elizabethton	US	2z	25	
+Elizabethtown	US	3g	28	
+Elizabethtown	US	5	23	
+Elizabethtown	US	1i	18	
+Elizabethville	US	5	13	
+Elizondo	ES	c0	17	
+Elizówka	PL	6u	12	=elizowka
+Elyakhin	IL	7u	17	=eljachin
+Eljas	ES	56	12	
+Ełk	PL	a8	31	=elk
+Elk City	US	3k	23	
+Elk Creek	US	3g	13	
+Elk Grove Village	US	n	28	
+Elk Plain	US	1y	24	
+Elk Point	US	ba	15	
+Elk Point	CA	7b	13	
+Elk Rapids	US	1k	13	
+Elk Ridge	US	5i	17	
+Elk River	US	2a	27	
+Elk Run Heights	US	34	12	
+Elkader	US	34	13	
+Elkenroth	DE	q	14	
+Elkford	CA	4d	16	
+Elkfork	US	3g	13	
+Elkhart	US	2e	30	
+Elkhart	US	4o	15	
+Elkhart	US	9	12	
+Elkhorn	US	1q	23	
+Elkhorn	US	7r	21	
+Elkhorn	US	6	13	
+Elkin	US	1i	18	
+Elkins	US	60	21	
+Elkins	US	49	16	
+Elkins Park	US	5	20	
+Elkland	US	5	14	
+Elko	US	cw	26	
+Elko New Market	US	2a	18	
+Elkridge	US	24	24	
+Elkton	US	24	25	
+Elkton	US	2f	16	
+Elkton	US	3g	16	
+Elkview	US	60	12	
+Ella Town	LK	19d	19	
+Ellakkudi	IN	4	24	
+Elland	GB	0	24	
+Ellaville	US	25	15	
+Ellbögen	AT	5b	11	=ellbogen
+Ellecom	NL	50	11	
+Ellefeld	DE	1f	16	
+Ellenabad	IN	5t	28	
+Ellenberg	DE	8	14	
+Ellendale	US	2z	27	
+Ellendale	US	du	13	
+Ellensburg	US	1y	26	
+Ellenton	US	k	18	
+Ellenville	US	c	18	
+Éller	ES	2q	13	=eller
+Ellerau	DE	1x	19	
+Ellerbe	US	1i	11	
+Ellerbek	DE	1x	18	
+Ellerhoop	DE	1x	12	
+Ellerstadt	DE	q	15	
+Ellesmere	GB	0	17	
+Ellesmere Port Town	GB	0	31	=ellesmere port
+Ellesmere Port Town	GB	0	31	
+Ellettsville	US	2e	20	
+Ellezelles	BE	g	19	
+Ellgau	DE	1	11	
+Ellhofen	DE	8	17	
+Elliant	FR	s	16	
+Ellibou	CI	31	21	
+Ellicott	US	4g	12	
+Ellicott City	US	24	32	
+Ellignies-Sainte-Anne	BE	g	12	=ellignies sainte anne
+Ellignies-Sainte-Anne	BE	g	12	=ellignies ste anne
+Ellijay	US	25	14	
+Ellikom	BE	d	12	
+Elliminyt	AU	4w	16	
+Elling	DK	ei	11	
+Ellingen	DE	1	17	
+Ellington	US	4z	24	
+Ellinikó	GR	6j	24	=elliniko
+Ellinwood	US	4o	14	
+Elliot Lake	CA	2g	23	
+Elliotdale	ZA	6t	16	
+Elliott Heads	AU	4c	12	
+Ellis	US	4o	14	
+Ellisburg	US	x	18	
+Ellison	CA	4d	16	
+Ellisville	US	27	22	
+Ellisville	US	4k	18	
+Ellmau	AT	5b	16	
+Ello	IT	2	12	
+Ellon	GB	16	22	
+Ellös	SE	6w	11	=ellos
+Ellport	US	5	12	
+Ellrich	DE	2l	20	
+Ellrich	DE	2l	20	=ellrich thuringen
+Ellsworth	US	3f	22	
+Ellsworth	US	1q	18	
+Ellsworth	US	4o	17	
+Ellsworth Air Force Base	US	ba	21	
+Ellwangen	DE	8	26	
+Ellwood City	US	5	21	
+Ellzee	DE	1	12	
+Elm City	US	1i	12	
+Elm Creek	US	9	15	
+Elm Grove	US	1q	20	
+Elm Springs	US	49	15	
+Elma	US	1y	16	
+Elma Center	US	c	16	
+Elmadağ	TR	kv	27	=elmadag
+Elmalı	TR	7h	25	=elmali
+Elmalı	TR	9n	16	=elmali
+Elmalı	TR	hp	12	=elmali
+Elmas	IT	37	21	
+Elmendorf	US	9	14	
+Elmendorf Air Force Base	US	bi	20	
+Elmenhorst	DE	1x	15	
+Elmenhorst/Lichtenhagen	DE	3n	18	=elmenhorst lichtenhagen
+Elmer	US	x	12	
+Elmhurst	US	n	29	
+Elmina	MY	9l	29	
+Elmina	GH	d8	28	
+Elmira	US	c	28	
+Elmira	CA	2g	22	
+Elmira Heights	US	c	18	
+Elmont	US	c	28	
+Elmore	US	r	13	
+Elmore	US	2r	12	
+Elmpt	DE	1a	19	
+Elmschenhagen	DE	1x	25	
+Elmsford	US	c	19	
+Elmshorn	DE	1x	30	
+Elmstead Market	GB	0	13	
+Elmstein	DE	q	16	
+Elmswell	GB	0	18	
+Elmvale	CA	2g	15	
+Elmvale Acres	CA	2g	16	
+Elmwood	US	35	18	
+Elmwood	US	n	15	
+Elmwood Park	US	n	26	
+Elmwood Park	US	x	25	
+Elmwood Place	US	r	15	
+Elne	FR	h	20	=elna
+Elne	FR	h	20	
+Elnesvågen	NO	n0	16	=elnesvagen
+Eloff	ZA	4m	18	
+Elognékro	CI	2i	12	=elognekro
+Elói Mendes	BR	f	27	=eloi mendes
+Eloise	US	k	26	
+Eloka To	CI	31	16	
+Elokaté	CI	hi	17	=elokate
+Elon	US	1i	22	
+Elon	IL	6b	11	
+Elora	CA	2g	21	
+Elorrio	ES	94	20	
+Elorz	ES	c0	18	
+Elorza	VE	1h6	28	
+Előszállás	HU	ds	15	=eloszallas
+Elotepec	MX	l	14	
+Élouges	BE	g	17	=elouges
+Elovi	CI	31	13	
+Eloxochitlán	MX	m	14	=eloxochitlan
+Eloy	US	4h	25	
+Éloyes	FR	e	17	=eloyes
+Yelpin	AM	uu	12	=elpin
+Elqana	PS	2d	17	
+Elroy	US	1i	17	
+Elroy	US	1q	13	
+els Banys d'Arles	FR	h	17	=els banys darles
+Los Montesinos	ES	2t	19	=els montesins
+els Pallaresos	ES	2q	18	
+els Poblets	ES	2t	17	
+Elsa	US	9	20	
+Elsau-Räterschen	CH	6p	13	=elsau raterschen
+Elsberry	US	27	14	
+Elsbethen	AT	8c	16	
+Elsburg Gold Mine	ZA	e0	15	
+Elsdorf	DE	1a	26	
+Elsdorf	DE	j	15	
+Elsdorf-Westermühlen	DE	1x	14	=elsdorf westermuhlen
+Elsegem	BE	d	12	
+Elsenborn	BE	g	14	
+Elsendorf	DE	1	14	
+Ixelles	BE	r1	32	=elsene
+Helsingør	DK	ab	29	=elseneur
+Elsenfeld	DE	1	21	
+Elsenham	GB	0	15	
+Elsfleth	DE	j	22	
+Elshout	NL	40	13	
+Helsingør	DK	ab	29	=elsinor
+Helsingør	DK	ab	29	=elsinore
+Elsipogtog First Nation	CA	5v	16	
+Elsloo	NL	62	20	
+Elsmere	US	3g	21	
+Elsmere	US	et	20	
+Elsnig	DE	1f	13	
+Elspeet	NL	50	16	
+Elst	NL	50	25	
+Elst	BE	d	12	
+Elstead	GB	0	15	
+Elster	DE	2b	16	
+Elsterberg	DE	1f	19	
+Elsternwick	AU	4w	22	
+Elstertrebnitz	DE	1f	13	
+Elsterwerda	DE	3y	22	
+Elstra	DE	1f	17	
+Elstree	GB	0	14	
+Elswick	GB	0	11	
+Elterlein	DE	1f	17	
+Eltham	GB	0	30	
+Eltham	NZ	tt	15	
+Eltmann	DE	1	19	
+El’ton	RU	em	17	=elton
+Elton	US	35	12	
+Eltville	DE	1z	24	
+Eltville	DE	1z	24	=eltville am rhein
+Elubo	GH	er	26	
+Elumalai	IN	4	24	
+Elūr	IN	14	27	=elur
+Elva	EE	1ga	20	
+Elvanlı	TR	c5	15	=elvanli
+Elvas	PT	rl	23	
+Elven	FR	s	17	
+Elverdinge	BE	d	14	
+Elversele	BE	d	15	
+Elverson	US	5	12	
+Elverta	US	6	19	
+Elverum	NO	jh	24	
+Elvins	US	27	13	
+Elva	EE	1ga	20	=elwa
+Elwood	US	c	23	
+Elwood	US	2e	21	
+Elwood	US	n	15	
+Elwood	US	x	13	
+Elwood	US	4o	12	
+Elwood	US	5i	11	
+Elxleben	DE	2l	15	
+Ely	GB	0	25	
+Ely	US	cw	19	
+Ely	US	2a	17	
+Ely	US	34	14	
+Ely	US	cw	19	=ely nevada
+Elyakhin	IL	7u	17	
+Elyria	US	r	31	
+Elysburg	US	5	15	
+Elz	DE	1z	21	
+Elzach	DE	8	20	
+Elze	DE	j	22	
+Elze	DE	j	16	
+Emajagua	PR	1um	16	
+eMakhazeni B	ZA	4m	20	
+Emali	KE	12r	25	
+Emām Ḩasan	IR	bj	16	=emam hasan
+Emām Qeys	IR	at	16	=emam qeys
+Emām Shahr	IR	5l	19	=emam shahr
+Emāmzādeh ‘Abdollāh	IR	64	19	=emamzadeh abdollah
+Eman	CN	k3	25	
+Emancipación Quetzalapa	MX	m	11	=emancipacion quetzalapa
+Emangbo	CI	31	12	
+eManzana	ZA	4m	21	
+Yemanzhelinsk	RU	ag	27	=emanzelinsk
+eManzimtoti	ZA	6z	24	
+Emanzoukro	CI	3h	13	
+Emaqeleni	ZA	6z	16	
+Emar	RU	9k	16	
+Emas	BR	42	16	
+Embi	KZ	wj	25	=emba
+Emba	CY	z4	19	
+Embajador Martini	AR	hz	12	
+Embalse	AR	5g	24	
+eMbangweni	ZA	4m	17	
+Embarcación	AR	dd	26	=embarcacion
+Ambazac	FR	a	19	=embasac
+Embaúba	BR	u	15	=embauba
+Ambert	FR	3	21	=embert
+Embhojeni	ZA	4m	23	
+Embi	KZ	wj	25	
+Emblem	BE	d	17	
+Emboscada	PY	wr	19	
+Embourg	BE	g	20	
+Embrach	CH	6p	20	
+Embrun	CA	2g	21	
+Embrun	FR	1m	20	
+Embsay	GB	0	13	
+Embsen	DE	j	15	
+Embu-Guaçu	BR	u	31	=embu guacu
+Yemtsa	RU	de	13	=emca
+Emden	DE	j	30	
+eMdloti	ZA	6z	15	
+Emei	TW	d4	19	
+Émerainville	FR	p	20	=emerainville
+Emerald	AU	4c	24	
+Emerald Beach	AU	2j	15	
+Emerald Isle	US	1i	17	
+Emerald Lake Hills	US	6	18	
+Emerald Lakes	US	5	16	
+Emerald Mountain	US	2r	15	
+Émerchicourt	FR	b	11	=emerchicourt
+Emersacker	DE	1	13	
+Emerson	US	x	21	
+Emerson	US	25	13	
+Emeryville	US	6	23	
+Emet	TR	ud	27	
+Emgwenya	ZA	4m	21	
+Emigsville	US	5	16	
+Emil Racoviță	RO	8j	11	=emil racovita
+Emiliano Zapata	MX	5m	31	
+Emiliano Zapata	MX	7	26	
+Emiliano Zapata	MX	3w	26	
+Emiliano Zapata	MX	1s	22	
+Emiliano Zapata	MX	97	20	
+Emiliano Zapata	MX	91	19	
+Emiliano Zapata	MX	1c	17	
+Emiliano Zapata	MX	v	17	
+Emiliano Zapata	MX	9a	16	
+Emiliano Zapata	MX	5k	16	
+Emiliano Zapata	MX	3w	16	
+Emiliano Zapata	MX	55	14	
+Emiliano Zapata	MX	73	14	
+Emiliano Zapata	MX	l	14	
+Emiliano Zapata	MX	55	14	
+Emiliano Zapata	MX	7d	14	
+Emiliano Zapata	MX	v	13	
+Emiliano Zapata	MX	l	13	
+Emiliano Zapata	MX	v	13	
+Emiliano Zapata	MX	4u	13	
+Emiliano Zapata	MX	l	13	
+Emiliano Zapata	MX	1c	12	
+Emiliano Zapata	MX	4t	12	
+Emiliano Zapata	MX	1t	12	
+Emiliano Zapata	MX	v	12	
+Emiliano Zapata	MX	v	12	
+Emiliano Zapata	MX	v	11	
+Emiliano Zapata (Casahuates)	MX	5m	12	=emiliano zapata casahuates
+Emiliano Zapata (El Ranchito)	MX	1t	14	=emiliano zapata el ranchito
+Emiliano Zapata (San José Bata)	MX	7	15	=emiliano zapata san jose bata
+Emiliano Zapata (Santo Domingo)	MX	7	21	=emiliano zapata santo domingo
+Emilianópolis	BR	u	16	=emilianopolis
+Emilio Carranza	MX	55	14	
+Emilio Carranza (Santa Cruz)	MX	m	13	=emilio carranza santa cruz
+Emilio Portes Gil	MX	7	17	
+Emilio Portes Gil	MX	m	16	
+Emin	CN	5j	30	
+Eminence	US	3g	15	
+Émines	BE	g	13	=emines
+Emirdağ	TR	go	26	=emirdag
+Emirdoğan	TR	a9	12	=emirdogan
+Emirgazi	TR	l5	22	
+Emişbeleni	TR	7h	13	=emisbeleni
+Emkendorf	DE	1x	13	
+eMkhomazi	ZA	6z	25	
+eMkhuze	ZA	6z	19	
+Emley	GB	0	13	
+Emlichheim	DE	j	20	
+Emmaboda	SE	jt	20	
+Emmaus	US	5	23	
+Emmaus	RU	d6	17	
+Emlichheim	DE	j	20	=emmelkamp
+Emmeloord	NL	q7	29	
+Emmelsbüll-Horsbüll	DE	1x	11	=emmelsbull horsbull
+Emmelshausen	DE	q	19	
+Emmen	NL	dz	30	
+Emmen	CH	db	27	
+Emmendingen	DE	8	27	
+Emmer-Compascuum	NL	dz	21	=emmer compascuum
+Emmer-Erfscheidenveen	NL	dz	14	=emmer erfscheidenveen
+Emmerich	DE	1a	28	
+Emmerich	DE	1a	28	=emmerich am rhein
+Emmerich	DE	1a	28	=emmerik
+Emmerin	FR	b	16	
+Emmering	DE	1	20	
+Emmering	DE	1	13	
+Emmerschans	NL	dz	11	
+Emmetsburg	US	34	18	
+Emmett	US	9j	21	
+Emmetten	CH	15k	12	
+Emmiganūr	IN	3d	33	=emmiganur
+Emmingen-Liptingen	DE	8	18	=emmingen liptingen
+Emmitsburg	US	24	16	
+Emneth	GB	0	15	
+Emo	CA	2g	12	
+Emőd	HU	9c	19	=emod
+Emona	ZA	6z	16	
+Emory	US	9	13	
+Emory	US	2f	12	
+Empada	GW		16	
+Empalme	MX	6d	30	
+Empalme Escobedo	MX	19	23	
+Empalme Olmos	UY	k1	18	
+Empangeni	ZA	6z	28	
+Empaong	MY	cj	11	
+Empaque Tarriba	MX	45	12	
+Empedrado	CL	mz	18	
+Empfingen	DE	8	18	
+Empire	US	6	18	
+Empoli	IT	29	28	
+Émponas	GR	i3	12	=emponas
+Emporeío	GR	i3	17	=emporeio
+Emporeiós	GR	jb	17	=emporeios
+Emporia	US	4o	27	
+Emporia	US	2f	20	
+Emporium	US	5	15	
+Empuluzu	ZA	4m	24	
+Empuriabrava	ES	2q	21	
+Emsbüren	DE	j	22	=emsburen
+Emsdetten	DE	1a	28	
+Emskirchen	DE	1	20	
+Emst	NL	50	12	
+Emstek	DE	j	23	
+Emsworth	GB	0	25	
+Emsworth	US	5	15	
+Emtfuntini	ZA	4m	23	
+Emtinghausen	DE	j	13	
+Emtmannsberg	DE	1	12	
+Yemtsa	RU	de	13	=emtsa
+Emu Park	AU	4c	15	
+Emure-Ekiti	NG	wu	34	=emure ekiti
+eMuziwezinto	ZA	6z	25	
+eMvelo	ZA	4m	21	
+‘En Ayyala	IL	g1	12	=en ayyala
+‘En Boqeq	IL	9e	13	=en boqeq
+‘En Dor	IL	6b	11	=en dor
+‘En HaMifrats	IL	6b	12	=en hamifrats
+En Nâqoûra	LB	193	26	=en naqoura
+En Nedjma	DZ	z2	30	
+‘En Ya‘aqov	IL	6b	12	=en ya aqov
+Ena	JP	gx	31	
+Enbacka	SE	iq	14	
+Encamp	AD	1n0	27	
+Encantada-Ranchito-El Calaboz	US	9	15	=encantada ranchito el calaboz
+Encantado	BR	18	26	
+Encanto	BR	5a	20	
+Encarnación de Díaz	MX	1t	27	=encarnacion de diaz
+Enchanted Hills	US	69	32	
+Enchenberg	FR	e	12	
+Encinal Colorado	MX	11	12	
+Encinas Reales	ES	y	15	
+Encinitas	US	6	31	
+Encontrados	VE	o7	28	
+Encounter Bay	AU	7y	18	
+Encrucijada	CU	q1	28	
+Encrucijada 3ra. Sección (Las Calzadas)	MX	3w	13	=encrucijada 3ra seccion las calzadas
+Encruzilhada	BR	1o	25	
+Encruzilhada do Sul	BR	18	27	
+Encs	HU	9c	21	
+Encsencs	HU	a4	15	
+Endach	AT	5b	15	
+Endarasha	KE	131	16	
+Andernos-les-Bains	FR	a	22	=endarnos
+Endasak	TZ	vt	24	
+Ende	ID	tz	33	
+Enderby	GB	0	21	
+Enderby	CA	4d	16	
+Endicott	US	c	23	
+Endine	IT	2	13	
+Endine	IT	2	13	=endine gaiano
+Endingen	DE	8	22	
+Endingen	CH	89	14	
+Endingen	CH	89	14	=endingen ag
+Endirey	RU	6c	20	
+Endon	GB	0	17	
+Endrefalva	HU	k8	12	
+eNduli	ZA	6e	23	
+Endwell	US	c	23	
+Enéas Marques	BR	1v	20	=eneas marques
+Enebyberg	SE	bb	19	
+Enego	IT	o	12	
+Enem	RU	o9	25	
+Enemonzo-Quinis	IT	53	11	=enemonzo
+Enemonzo-Quinis	IT	53	11	=enemonzo quinis
+Energetik	RU	f2	22	
+Energy	US	n	12	
+Enerhodar	UA	7x	30	
+Enerhodar	UA	7x	30	=enerjodar
+Ennezat	FR	3	15	=enesac
+Enetai	US	1y	15	
+Enez	TR	10c	19	
+Enfidha	TN	to	23	=enfida
+Enfidha	TN	to	23	
+Enfield	US	4z	29	
+Enfield	CA	81	20	
+Enfield	IE	51	17	
+Enfield	US	1i	15	
+Enfield	US	3f	13	
+Enfield	US	5e	13	
+Enfield Lock	GB	0	24	
+Engaru	JP	59	25	
+Engel’-Yurt	RU	b1	19	=engel yurt
+Engelberg	CH	1bi	18	
+Engeln	DE	j	12	
+Engelsberg	DE	1	16	
+Engelsbrand	DE	8	18	
+Engelskirchen	DE	1a	25	
+Engelthal	DE	1	11	
+Engen	DE	8	20	
+Engenheiro Beltrão	BR	1v	24	=engenheiro beltrao
+Engenheiro Caldas	BR	f	23	
+Engenheiro Coelho	BR	u	25	
+Engenheiro Navarro	BR	f	20	
+Engenheiro Paulo de Frontin	BR	7t	23	
+Engenho Velho	BR	18	12	
+Enger	DE	1a	25	
+Enghien	BE	g	23	
+Enghien-les-Bains	FR	p	22	=enghien les bains
+Enginalan	TR	oy	16	
+Engineer	KE	15o	19	
+Engis	BE	g	19	
+Engkilili	MY	cj	24	
+England	US	49	16	
+Englefontaine	FR	b	12	
+Englehart	CA	2g	13	
+Englewood	US	4g	28	
+Englewood	US	x	27	
+Englewood	US	k	24	
+Englewood	US	r	23	
+Englewood	US	2z	13	
+Englewood	US	2z	13	
+Englewood Cliffs	US	x	19	
+English Corner	CA	81	11	
+English River	SC	22g	18	
+Englishtown	US	x	14	
+Enguera	ES	2t	19	
+Engure	LV	1r0	13	
+Enhagen-Ekbacken	SE	q0	11	=enhagen ekbacken
+Enhaut	US	5	11	
+Enid	US	3k	31	
+Enigma	US	25	12	
+Enina	BG	us	15	
+Eningen unter Achalm	DE	8	22	=eningen
+Eningen unter Achalm	DE	8	22	
+Enisala	RO	d5	12	
+Yeniseysk	RU	9p	25	=enisejsk
+Eniwa	JP	59	32	
+Enkakād	IN	14	22	=enkakad
+Enkenbach-Alsenborn	DE	q	20	=enkenbach alsenborn
+Enkhuizen	NL	5n	25	
+Enkirch	DE	q	13	
+Enköping	SE	jq	27	=enkoping
+Enlow	US	5	11	
+Enna	IT	1r	27	
+Ennenda	CH	10f	16	
+Ennepetal	DE	1a	28	
+Ennery	FR	p	15	
+Ennery	FR	e	14	
+Ennery	HT	zw	13	
+Ennetach	DE	8	13	
+Ennetbürgen	CH	15k	18	=ennetburgen
+Ennetières-en-Weppes	FR	b	12	=ennetieres en weppes
+Ennevelin	FR	b	14	
+Ennezat	FR	3	15	
+Ennigerloh	DE	1a	25	
+Ennis	IE	a2	28	
+Ennis	US	9	25	
+Enniscorthy	IE	51	22	
+Enniskerry	IE	51	14	
+Enniskillen	GB	7v	25	
+Ennistimon	IE	a2	11	
+Ennistimon	IE	a2	11	=ennistymon
+Enns	AT	4l	22	
+Ennsdorf	AT	2o	16	
+Eno	FI	qk	20	
+Enoch	US	5i	20	
+Enochville	US	1i	16	
+Enokichō	JP	f0	13	=enokicho
+Enola	US	5	20	
+Enon	US	2f	17	
+Enon	ZA	6t	16	
+Enon	US	r	15	
+Enonkoski	FI	qs	12	
+Enontekiö	FI	nw	14	=enontekio
+Enosburg Falls	US	as	12	
+Enramadas	MX	4u	12	
+Enrile	PH	43	22	
+Enrique B. Magalona	PH	1h	31	=enrique b magalona
+Enrique Estrada	MX	4u	14	
+Enrique Villanueva	PH	23	20	
+Enriquillo	DO	v3	19	
+Ens	NL	q7	17	
+Enschot	NL	40	17	
+Ensdorf	DE	dj	20	
+Ensdorf	DE	1	15	
+Ensenada	AR	58	32	
+Ensisheim	FR	e	20	
+Ensival	BE	g	18	
+Ensley	US	k	25	
+Ensuès-la-Redonne	FR	1m	18	=ensue
+Ensuès-la-Redonne	FR	1m	18	=ensues la redonne
+Entabladero	MX	l	17	
+Entablado	PH	1n	19	
+Enter	NL	d2	21	
+Enterprise	US	2r	27	
+Enterprise	US	47	15	
+Enterprise	US	5i	14	
+Enthavi	MX	7	18	
+Entiat	US	1y	12	
+Entlebuch	CH	db	17	
+Entradero	PA	lh	11	
+Entraigues-sur-la-Sorgue	FR	1m	20	=entraigas
+Entraygues-sur-Truyère	FR	h	13	=entraigas
+Entraigues-sur-la-Sorgue	FR	1m	20	=entraigues sur la sorgue
+Entrammes	FR	t	14	
+Entrange	FR	e	12	
+Entratico	IT	2	14	
+Entraygues-sur-Truyère	FR	h	13	=entraygues sur truyere
+Entre-Deux	RE	lq	20	=entre deux
+Entre-Deux-Guiers	FR	3	13	=entre deux guiers
+Entre Folhas	BR	f	19	
+Entre-Ijuís	BR	18	22	=entre ijuis
+Entre Rios	BR	1o	28	
+Entre Rios	BR	2n	17	
+Entre Ríos	BO	1l3	16	=entre rios
+Entre Rios de Minas	BR	f	24	
+Entre Rios do Oeste	BR	1v	18	
+Entre Rios do Sul	BR	18	16	
+Entrena	ES	j8	13	
+Entrerríos	CO	7p	22	=entrerrios
+Entrimo	ES	4b	12	
+Entroncamento	PT	fu	26	
+Entronque de Matehuala (El Huizache)	MX	4u	13	=entronque de matehuala el huizache
+Entronque Laredo-Salinas Victoria	MX	97	16	=entronque laredo salinas victoria
+Entzheim	FR	e	14	
+Enugu-Ezike	NG	u1	26	=enugu ezike
+Enugu-Ukwu	NG	y1	31	=enugu ukwu
+Enumclaw	US	1y	23	
+Enval	FR	3	13	
+Enval	FR	3	13	=envalh
+Envermeu	FR	12	15	
+Envira	BR	bc	22	
+Enyellé	CG	1ek	21	=enyelle
+Enyerhyetykaw	BY	9x	15	
+Enying	HU	ds	21	
+Enzan	JP	ku	26	
+Enzersdorf an der Fischa	AT	2o	14	
+Enzersfeld	AT	2o	11	
+Enzklösterle	DE	8	12	=enzklosterle
+Épagny	FR	3	17	=epagny
+Épaignes	FR	12	12	=epaignes
+Epalinges	CH	b7	21	
+Epanomí	GR	3o	22	=epanomi
+Epazoyucan	MX	1s	18	
+Epe	NG	p2	32	
+Epe	NL	50	28	
+Épehy	FR	b	12	=epehy
+Epéna	CG	1ek	17	=epena
+Ependes	CH	fp	11	
+Ependes	CH	fp	11	=ependes fr
+Éperlecques	FR	b	16	=eperlecques
+Épernay	FR	e	27	=epernay
+Épernon	FR	1d	19	=epernon
+Épervans	FR	1j	13	=epervans
+Epfenbach	DE	8	15	
+Epfendorf	DE	8	17	
+Epfig	FR	e	14	
+Ephraim	US	5i	20	
+Ephrata	US	5	24	
+Ephrata	US	1y	22	
+Épieds-en-Beauce	FR	1d	11	=epieds en beauce
+Epiénou	CI	3h	11	=epienou
+Epigmenio González	MX	4n	16	=epigmenio gonzalez
+Épila	ES	82	18	=epila
+Épinac	FR	1j	15	=epinac
+Épinal	FR	e	30	=epinal
+Épinay-sous-Sénart	FR	p	23	=epinay sous senart
+Épinay-sur-Orge	FR	p	22	=epinay sur orge
+Épinay-sur-Seine	FR	p	29	=epinay sur seine
+Epiniac	FR	s	12	
+Épinois	BE	g	14	=epinois
+Épinouze	FR	3	12	=epinouze
+Episcopia	IT	8u	11	
+Episkopí	GR	3o	14	=episkopi
+Epitacio Huerta	MX	1c	12	
+Epitaciolândia	BR	os	25	=epitaciolandia
+Epitálio	GR	9f	12	=epitalio
+Eplemlan	CI	3h	12	
+Épône	FR	p	20	=epone
+Épouville	FR	12	16	=epouville
+Eppegem	BE	d	18	
+Eppelborn	DE	dj	25	
+Eppelheim	DE	8	24	
+Eppelsheim	DE	q	12	
+Eppenbrunn	DE	q	13	
+Eppendorf	DE	1f	19	
+Eppertshausen	DE	1z	19	
+Eppeville	FR	b	15	
+Epping	GB	0	22	
+Epping	US	5e	13	
+Eppingen	DE	8	26	
+Eppishausen	DE	1	14	
+Eppstein	DE	1z	23	
+Épron	FR	12	14	=epron
+Epse	NL	50	13	
+Epsom	GB	0	27	
+Epsom	US	5e	18	
+Epureni	RO	8j	14	
+Epureni	RO	8j	12	
+Epuru Bit - I - B	IN	3d	15	=epuru bit i b
+Epworth	GB	0	18	
+Epworth	US	34	14	
+Eqbālīyeh	IR	fl	30	=eqbaliyeh
+Eqbālīyeh	IR	6s	28	=eqbaliyeh
+Eqlīd	IR	5l	30	=eqlid
+Equador	BR	5a	19	
+Équemauville	FR	12	12	=equemauville
+Équeurdreville-Hainneville	FR	12	25	=equeurdreville hainneville
+Équihen-Plage	FR	b	16	=equihen plage
+Ar Rahad	SD	1p9	28	=er rahad
+Er Regueb	TN	13k	23	
+Er Roseires	SD	1mf	30	
+Era	IN	2m	12	
+Labarthe-Rivière	FR	h	12	=era barta darribera
+Eraan	PH	3z	19	
+Eraclea	IT	o	18	
+Éragny	FR	p	24	=eragny
+Eral	IN	4	22	
+Erāmala	IN	14	28	=eramala
+Eranāpuram	IN	4	21	=eranapuram
+Erandio	ES	94	26	
+Erandique	HN	nd	24	
+Erandol	IN	w	27	
+Eraniel	IN	4	22	
+Erannoli	IN	14	27	
+Erath	US	35	15	
+Erāttupetta	IN	14	28	=erattupetta
+Eravattūr	IN	14	25	=eravattur
+Eravu	IN	14	18	
+Eravur Town	LK	9q	26	
+Erawan	TH	1oc	25	
+Erba	IT	2	24	
+Erbaa	TR	118	31	
+Erbach	DE	1z	24	
+Erbach	DE	8	23	
+Erbè	IT	o	13	=erbe
+Erbendorf	DE	1	19	
+Erbes-Büdesheim	DE	q	13	=erbes budesheim
+Erbeyli	TR	a9	11	
+Erbiceni	RO	5q	20	
+Erbisoeul	BE	g	14	
+Erbray	FR	t	16	
+Erbrée	FR	s	13	=erbree
+Erbusco	IT	2	16	
+Ercé-en-Lamée	FR	s	12	=erce en lamee
+Ercé-près-Liffré	FR	s	13	=erce pres liffre
+Yertsevo	RU	de	17	=ercevo
+Erchie	IT	2u	21	
+Ercilla	CL	jg	21	
+Erciş	TR	zn	34	=ercis
+Ercolano	IT	17	30	
+Ercsi	HU	ds	21	
+Ercuis	FR	b	13	
+Érd	HU	6r	32	=erd
+Erda	US	5i	18	
+Erdaojiang	CN	eo	31	
+Erdeborn	DE	2b	12	
+Ardud	RO	9t	21	=erdeed
+Erdek	TR	kj	27	
+Erdemli	TR	c5	30	
+Erdeven	FR	s	16	
+Erdevik	RS	4e	16	
+Erding	DE	1	28	
+Erdmannhausen	DE	8	19	
+Erdoğmuş	TR	ud	12	=erdogmus
+Erdőkertes	HU	6r	20	=erdokertes
+Erdőtelek	HU	eg	17	=erdotelek
+Erdweg	DE	1	19	
+Erebango	BR	18	16	
+Erechim	BR	18	33	
+Ereğli	TR	11f	33	=eregli
+Erei	IN	41	21	
+Erémankono	CI	32	25	=eremankono
+Erémankono	CI	3b	13	=eremankono
+Erembodegem	BE	d	23	
+São Bento Abade	BR	f	18	=eremita
+Eremitu	RO	7q	18	
+Eremo	IT	2	19	
+Erenas	PH	3m	15	
+Erenhot	CN	hx	24	
+Ereré	BR	4y	20	=erere
+Eresing	DE	1	14	
+Eresós	GR	jb	12	=eresos
+Erétria	GR	92	18	=eretria
+Erétria	GR	92	18	=eretrie
+Érezée	BE	g	16	=erezee
+Erfde	DE	1x	15	
+Erfelden	DE	1z	18	
+Erfelek	TR	1c3	18	
+Arfoud	MA	m9	28	=erfoud
+Erftstadt	DE	1a	30	
+Erfweiler	DE	q	12	
+Ergani	TR	ca	31	
+Ergátes	CY	ll	13	=ergates
+Ergeçli	TR	j3	11	=ergecli
+Ergel	MN	1mz	17	
+Ergersheim	DE	1	12	
+Ērgļi	LV	1je	19	=ergli
+Ergolding	DE	1	23	
+Ergoldsbach	DE	1	21	
+Ergué-Gabéric	FR	s	21	=ergue gaberic
+Ericeira	PT	74	21	
+Erick	US	3k	11	
+Érico Cardoso	BR	1o	22	=erico cardoso
+Erie	US	5	34	
+Erie	US	4g	26	
+Erie	US	n	13	
+Erie	US	4o	12	
+Erikli	TR	j2	14	
+Erikli	TR	gi	12	
+Eriksberg	SE	bb	17	
+Eriksbo	SE	6w	15	
+Erími	CY	vq	13	=erimi
+Erimo	JP	59	18	
+Erin	CA	2g	23	
+Erin	US	2z	13	
+Ering	DE	1	14	
+Eriskirch	DE	8	18	
+Eriswil	CH	5z	13	
+Erith	GB	0	22	
+Eriyodu	IN	4	21	
+Erkelenz	DE	1a	29	
+Erkenbrechtsweiler	DE	8	15	
+Erkerode	DE	j	11	
+Erkheim	DE	1	16	
+Erkner	DE	3y	23	
+Erköklü	TR	mq	11	=erkoklu
+Erkrath	DE	1a	29	
+Erlabrunn	DE	1	13	
+Erlach	CH	5z	11	
+Erlach	CH	5z	11	=erlach be
+Erlands Point-Kitsap Lake	US	1y	16	=erlands point kitsap lake
+Erlang	CN	i	25	
+Erlang	CN	20	19	
+Erlanger	US	3g	25	
+Erlau	DE	1f	17	
+Erlbach	DE	1f	14	
+Erlbach	DE	1	12	
+Kirchberg	DE	1f	14	=erlbach kirchberg
+Erlen	CH	gm	16	
+Erlen	CH	gm	16	=erlen tg
+Erlenbach	DE	8	19	
+Erlenbach	CH	6p	18	
+Erlenbach	DE	1	15	
+Erlenbach am Main	DE	1	22	
+Erlenbach im Simmental	CH	5z	14	
+Erlenbach	CH	6p	18	=erlenbach zh
+Erlenmoos	DE	8	13	
+Erlensee	DE	1z	23	
+Erligheim	DE	8	16	
+Erlin	TW	d4	29	
+Erlinsbach	CH	gl	15	
+Erlun	TW	d4	26	
+Erma	US	x	15	
+Ermatingen	CH	gm	15	
+Ermelo	NL	50	22	
+Ermenek	TR	1ak	26	
+Ermesinde	PT	5y	29	
+Ermidas	PT	gk	14	
+Ermióni	GR	8g	18	=ermioni
+Ermita	PH	1h	15	
+Ermita de Guadalupe	MX	55	15	
+Ermlitz	DE	2b	13	
+Ermo	BR	2n	15	
+Ermont	FR	p	27	
+Ermoúpolis	GR	i3	27	=ermoupoli
+Ermoúpolis	GR	i3	27	=ermoupolis
+Ermua	ES	94	24	
+Ernage	BE	g	12	
+Erndtebrück	DE	1a	21	=erndtebruck
+Ernée	FR	t	20	=ernee
+Ernei	RO	7q	20	
+Ernestina	BR	18	16	
+Ernolsheim-Bruche	FR	e	14	=ernolsheim bruche
+Ernsgaden	DE	1	13	
+Ernstbrunn	AT	2o	13	
+Ernsthofen	AT	2o	15	
+Ernstroda	DE	2l	11	
+Yerofey Pavlovich	RU	gp	19	=erofej pavlovic
+Erolzheim	DE	8	16	
+Erondegem	BE	d	14	
+Erong	CN	i	25	
+Erongarícuaro	MX	1c	17	=erongaricuaro
+Erp	NL	40	17	
+Erpe	BE	d	19	
+Erpel	DE	q	16	
+Erpeli	RU	6c	17	
+Erpent	BE	g	16	
+Erpersdorf	AT	2o	13	
+Erpfendorf	AT	5b	12	
+Erping	CN	i	21	
+Erpolzheim	DE	q	12	
+Erps-Kwerps	BE	d	20	=erps kwerps
+Erquelinnes	BE	g	22	
+Erquinghem-Lys	FR	b	18	=erquinghem lys
+Erquy	FR	s	17	
+Erraguntla	IN	3d	28	
+Erre	FR	b	12	
+Errenteria	ES	94	28	
+Erriadh	TN	15d	24	
+Olite-Erriberri	ES	c0	17	=erriberri
+Errol	GB	16	13	
+Érsekcsanád	HU	9b	16	=ersekcsanad
+Ersekë	AL	1aq	22	=erseke
+Érsekvadkert	HU	k8	17	=ersekvadkert
+Ersheng	CN	i	24	
+Ershui	TW	d4	24	
+Ersigen	CH	5z	13	
+Ersingen	DE	8	12	
+Erskine	GB	16	24	
+Ersmark	SE	ic	13	
+Yershov	RU	d3	26	=ersov
+Erstein	FR	e	22	
+Erstfeld	CH	16c	17	
+Ertil’	RU	bh	23	=ertil
+Ertingen	DE	8	19	
+Ertl	AT	2o	12	
+Yertsevo	RU	de	17	=ertsevo
+Ertvelde	BE	d	22	
+Eruh	TR	o5	22	
+Erumaippatti	IN	4	23	
+Erumāpālaiyam	IN	4	22	=erumapalaiyam
+Eruvādi	IN	4	25	=eruvadi
+Eruvatti	IN	14	25	
+Eruwa	NG	sl	29	
+Erval Grande	BR	18	19	
+Erval Seco	BR	18	20	
+Erval Velho	BR	2n	19	
+Ervália	BR	f	25	=ervalia
+Ervedosa do Douro	PT	m3	12	
+Erving	US	1g	13	
+Ervy-le-Châtel	FR	e	12	=ervy le chatel
+Erwangzhuang	CN	7f	12	
+Erwetegem	BE	d	16	
+Erwin	US	2z	21	
+Erwin	US	1i	18	
+Erwinville	US	35	15	
+Erwitte	DE	1a	24	
+Erxleben	DE	2b	12	
+Ery-Makouguié II	CI	31	18	=ery makouguie ii
+Erythrés	GR	6j	16	=erythres
+Erzhausen	DE	1z	20	
+Erzin	TR	ez	28	
+Erzin	RU	o3	16	
+Camp de Mar	ES	af	13	=es camp de mar
+Es Castell	ES	af	21	
+Es Senia	DZ	z2	29	
+Es Somaa	TN	n1	20	
+Èze	FR	1m	16	=esa
+Esanatoglia	IT	4r	14	
+Esashi	JP	59	21	
+Esashi	JP	59	21	
+Esbjerg	DK	85	32	
+Esbly	FR	p	19	
+Escacena del Campo	ES	y	15	
+Escada	BR	52	31	
+Escalante	PH	1h	33	
+Escalante	PH	1h	33	=escalante city
+Escalaplano	IT	37	15	
+les Escaldes	AD	2az	28	=escaldes engordany
+Escalerilla Lagunas	MX	1l	12	
+Escalerillas	MX	4u	18	
+Escalon	US	6	21	
+Escalona	ES	36	16	
+Escalonilla	ES	36	13	
+Escalquens	FR	h	20	
+Escamillas	MX	45	11	
+Escanaba	US	1k	24	
+Escanaffles	BE	g	12	
+Escárcega	MX	bk	27	=escarcega
+Escatawpa	US	4k	17	
+Escatrón	ES	82	12	=escatron
+Escaudain	FR	b	22	
+Escaudœuvres	FR	b	17	=escaudoeuvres
+Escautpont	FR	b	18	
+Escazú	CR	lb	23	=escazu
+Esch	NL	40	14	
+Esch	AT	8c	14	
+Esch-sur-Alzette	LU	oe	29	=esch an der alzette
+Esch-sur-Alzette	LU	oe	29	=esch sur alzette
+Eschach	DE	8	14	
+Eskhar	UA	79	19	=eschar
+Eschau	FR	e	18	
+Eschau	DE	1	18	
+Eschbach	FR	e	11	
+Eschborn	DE	1z	26	
+Escheburg	DE	1x	16	
+Eschede	DE	j	17	
+Eschelbronn	DE	8	16	
+Eschen	LI	20x	22	
+Eschenau	DE	8	15	
+Eschenbach	CH	br	22	
+Eschenbach	DE	8	15	
+Eschenbach	CH	br	22	=eschenbach sg
+Eschenlohe	DE	1	13	
+Eschentzwiller	FR	e	12	
+Eschenz	CH	gm	13	
+Eschershausen	DE	j	17	
+Esches	FR	b	12	
+Eschlikon	CH	gm	17	
+Eschlikon	CH	gm	17	=eschlikon tg
+Eschlkam	DE	1	17	
+Eschollbrücken	DE	1z	16	=eschollbrucken
+Escholzmatt	CH	db	17	
+Eschwege	DE	1z	26	
+Eschweiler	DE	1a	30	
+Escobal	PA	od	14	
+Escobares	US	9	15	
+Escolásticas	MX	4n	15	=escolasticas
+Escolín de Olarte	MX	l	11	=escolin de olarte
+Eskoriatza	ES	94	18	=escoriaza
+Escoutoux	FR	3	12	
+Escuadrón Doscientos Uno	MX	80	11	=escuadron doscientos uno
+Escucha	ES	82	11	
+Escuinapa de Hidalgo	MX	45	28	
+Escuintla	MX	v	22	
+Escuque	VE	167	26	
+Eséka	CM	ig	27	=eseka
+Eşelniţa	RO	ax	17	=eselnita
+Eselsberg	DE	8	25	
+Esen	BE	d	16	
+Esen	UA	2s	13	
+Esenboğa	TR	kv	14	=esenboga
+Esenguly	TM	id	23	=esenguli
+Esenguly	TM	id	23	
+Esenpınar	TR	c5	12	=esenpinar
+Esens	DE	j	20	
+Esentepe	TR	jx	17	
+Esentepe	TR	c8	17	
+Eşfahānak	IR	5u	18	=esfahanak
+Esfahlān	IR	5c	19	=esfahlan
+Esfahrān	IR	5u	11	=esfahran
+Esfandābād	IR	6s	17	=esfandabad
+Esfanjān	IR	5c	17	=esfanjan
+Esfarāyen	IR	sj	32	=esfarayen
+Esfarjān	IR	5u	14	=esfarjan
+Esfeshād	IR	rr	16	=esfeshad
+Esfuerzos Unidos	MX	73	11	
+Iglesias	IT	37	26	=esglesies
+Esgos	ES	4b	12	
+Esgueira	PT	c9	23	
+Esh Sheikh Dannūn	IL	6b	16	=esh sheikh dannun
+Esher	GB	0	30	
+Eshera	GE	fy	15	
+Eshkanān	IR	5l	22	=eshkanan
+Eshkārdasht	IR	64	13	=eshkardasht
+Eshkāvand	IR	5u	15	=eshkavand
+Eshowe	ZA	6z	25	
+Eshta’ol	IL	l3	12	=eshtaol
+Eshtehārd	IR	j4	28	=eshtehard
+Esigodini	ZW	1ey	15	
+Esik	KZ	wk	28	
+eSikhaleni	ZA	6z	30	
+Esil	KZ	n9	23	
+Esim	GH	er	28	
+Esine	IT	2	17	
+Eskhar	UA	79	19	=esjar
+Esk	AU	4c	14	
+Eskamān	IR	6s	15	=eskaman
+Eskasoni 3	CA	81	17	
+Eskhar	UA	79	19	
+Eski Gediz	TR	ud	16	
+Eskiarab	UZ	r5	21	
+Eskifjörður	IS	t4	11	=eskifjordur
+Eskihisar	TR	a9	12	
+Eskilstrup	DK	9v	11	
+Eskilstuna	SE	n5	32	
+Esko	US	2a	14	
+Eskoriatza	ES	94	18	
+Eslam Qaleh	AF	12g	25	
+Eslāmābād	IR	6s	22	=eslamabad
+Eslāmābād	IR	am	19	=eslamabad
+Eslāmābād	IR	9d	19	=eslamabad
+Eslāmābād	IR	6s	19	=eslamabad
+Eslāmābād	IR	d1	18	=eslamabad
+Eslāmābād	IR	h8	16	=eslamabad
+Eslāmābād-e Gharb	IR	qf	34	=eslamabad e gharb
+Eslāmīyeh	IR	rr	20	=eslamiyeh
+Eslarn	DE	1	16	
+Eslettes	FR	12	13	
+Eslohe	DE	1a	22	
+Eslöv	SE	7j	26	=eslov
+Schmalkalden	DE	2l	25	=esmalcalda
+Esman	UA	e4	14	
+Smara	MA	1o5	29	=esmara
+‘Eşmatābād	IR	fl	16	=esmatabad
+Eşme	TR	119	23	=esme
+Eşme	TR	bq	12	=esme
+Esmeralda	CU	104	26	
+Esmeralda	BR	18	17	
+Esmeralda	PH	2y	16	
+Esmeralda	MX	73	15	
+Esmeraldas	BR	f	32	
+Esmoriz	PT	c9	23	
+Esnandes	FR	a	14	
+Esnemez	TR	j3	12	
+Esneux	BE	g	23	
+Espakeh	IR	bu	18	
+Espalion	FR	h	18	
+Espalion	FR	h	18	=espaliu
+Espaly-Saint-Marcel	FR	3	18	=espaly saint marcel
+Espaly-Saint-Marcel	FR	3	18	=espaly st marcel
+España	PH	3z	16	=espana
+Españita	MX	5k	16	=espanita
+Española	US	69	22	=espanola
+Espanola	CA	2g	18	
+Espargo	PT	c9	12	
+Esparragal	ES	ad	20	
+Esparragalejo	ES	56	13	
+Esparragosa de la Serena	ES	56	12	
+Esparragosa de Lares	ES	56	11	
+Esparreguera	ES	2q	26	
+Sparta	GR	8g	25	=esparta
+Espartinas	ES	y	23	
+Esparto	US	6	16	
+Esparza	CR	w1	24	
+Espavé	PA	nh	12	=espave
+Espejo	ES	y	17	
+Espel	NL	q7	13	
+Espeland	NO	el	14	
+Espelette	FR	a	14	
+Espelkamp	DE	1a	27	
+Espenau	DE	1z	19	
+Espenhain	DE	1f	16	
+Osowa	PL	6f	24	=espenkrug
+Espera	ES	y	17	
+Espera Feliz	BR	f	26	
+Esperalvillo	DO	15g	19	
+Esperanza	AR	bs	29	=esperanca
+Esperança	BR	42	27	=esperanca
+Esperança do Sul	BR	18	17	=esperanca do sul
+Esperança Nova	BR	1v	14	=esperanca nova
+Esperance	AU	8d	24	
+Esperance	US	1y	17	
+Espérance Trébuchet	MU	qn	15	=esperance trebuchet
+Esperantina	BR	48	29	
+Esperantina	BR	6y	21	
+Esperantinópolis	BR	44	25	=esperantinopolis
+Esperanza	DO	16d	29	
+Esperanza	AR	bs	29	
+Esperanza	MX	6d	28	
+Esperanza	PH	22	25	
+Esperanza	CU	q1	22	
+Esperanza	MX	m	22	
+Esperanza	PH	6m	20	
+Esperanza	PH	3v	20	
+Esperanza	PH	23	19	
+Esperanza	PH	23	17	
+Esperanza	PH	4p	16	
+Esperanza	MX	4n	15	
+Esperanza	PH	3v	15	
+Esperanza	PH	3u	15	
+Esperanza	BZ	ou	12	
+Esperanza	PR	272	11	
+Esperanza East	PH	43	15	
+Espéraza	FR	h	15	=esperasan
+Espéraza	FR	h	15	=esperaza
+Espergærde	DK	ab	23	=espergaerde

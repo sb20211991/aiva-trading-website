@@ -1,0 +1,4609 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Vladslo	BE	d	12	
+Vlăduleni	RO	aj	11	=vladuleni
+Vladychen	UA	2p	13	
+Vladychna	UA	3s	14	
+Vladychen	UA	2p	13	=vladytchen
+Vladychna	UA	3s	14	=vladytchna
+Vlagtwedde	NL	cr	14	
+Vlăhiţa	RO	al	21	=vlahita
+Vlajkovac	RS	4e	12	
+Vlamertinge	BE	d	17	
+Vlăsceni	RO	5s	11	=vlasceni
+Vlasenica	BA	9u	19	
+Vlasikha	RU	7g	18	
+Vlašim	CZ	3p	23	=vlasim
+Vlăsineşti	RO	7l	18	=vlasinesti
+Vlasivka	UA	a0	21	
+Vlasivka	UA	a0	21	=vlassivka
+Vlčany	SK	7s	17	=vlcany
+Vlčnov	CZ	8k	16	=vlcnov
+Vledder	NL	dz	14	
+Vleuten	NL	c2	20	
+Vlezenbeek	BE	d	17	
+Vliedberg	NL	40	18	
+Vlierden	NL	40	12	
+Vliermaal	BE	d	14	
+Vliermaalroot	BE	d	12	
+Vlierzele	BE	d	15	
+Vlijtingen	BE	d	16	
+Vlimmeren	BE	d	16	
+Vlissegem	BE	d	15	
+Vlissingen	NL	dv	29	
+Vlkanová	SK	fz	12	=vlkanova
+Vlkoš	CZ	46	11	=vlkos
+Vlodrop	NL	62	14	
+Flobecq	BE	g	16	=vloesberg
+Vlokhoven	NL	40	17	
+Vlotho	DE	1a	25	
+Vlycháda	GR	6j	13	=vlychada
+Vnanje Gorice	SI	1v2	15	
+Vniissok	RU	2v	21	
+Vnorovy	CZ	46	16	
+Vnukovo	RU	rh	25	
+Vò	IT	o	12	=vo
+Voat Angk Khang Cheung	KH	p1	19	
+Voat Angk Khang Tboung	KH	p1	19	
+Vobarno	IT	2	19	
+Vobkent Shahri	UZ	ya	26	
+Vockerode	DE	2b	14	
+Vöcklabruck	AT	4l	17	=vocklabruck
+Vöcklamarkt	AT	4l	15	=vocklamarkt
+Vodélobly	CI	10	16	=vodelobly
+Voderady	SK	8s	13	
+Vodiane	UA	7x	19	
+Vodice	HR	xr	21	
+Vodice	SI	2hh	17	
+Vođinci	HR	kf	14	=vodinci
+Vodňany	CZ	8t	21	=vodnany
+Vodnjan	HR	nc	17	
+Vodnyy	RU	fs	20	
+Vodskov	DK	ei	19	
+Vodstroy	RU	em	18	
+Vodyanske	UA	4q	14	
+Vodytsia	UA	2s	14	
+Vuktyl	RU	fs	24	=voektyl
+Voerde	DE	1a	28	
+Voerendaal	NL	62	16	
+Voetin	RO	8z	12	
+Vœuil-et-Giget	FR	a	13	=voeuil et giget
+Vogan	TG	1b2	25	
+Vogar	IS	1g6	11	
+Vogau	AT	5r	12	
+Vogelenzang	NL	5n	15	
+Vögelsen	DE	j	15	=vogelsen
+Voghera	IT	2	28	
+Voghiera	IT	1e	12	
+Voglans	FR	3	13	
+Vogogna	IT	15	13	
+Vogošća	BA	5p	21	=vogosca
+Vogt	DE	8	18	
+Vogtareuth	DE	1	16	
+Vogtsburg	DE	8	19	
+Vogtsburg	DE	8	19	=vogtsburg im kaiserstuhl
+Voh	NC	ul	15	
+Vohburg an der Donau	DE	1	20	
+Vohenstrauß	DE	1	21	=vohenstrauss
+Vohibinany	MG	16r	26	
+Ampasimanolotra	MG	16r	26	=vohibinany
+Vohimanitra	MG	1a3	20	
+Vohipaho	MG	1d1	27	
+Vohipeno	MG	1a3	24	
+Vöhl	DE	1z	20	=vohl
+Võhma	EE	1gn	12	=vohma
+Vöhrenbach	DE	8	18	=vohrenbach
+Vöhringen	DE	1	23	=vohringen
+Vöhringen	DE	8	18	=vohringen
+Voi	KE	1ky	30	
+Voiceşti	RO	8y	15	=voicesti
+Void-Vacon	FR	e	13	=void vacon
+Voiehoshcha	UA	b8	14	
+Voievodeasa	RO	5o	12	
+Voyevodske	UA	63	13	=voievodske
+Voila	RO	c3	19	
+Voineasa	RO	6a	16	
+Voineasa	RO	8y	15	
+Voineşti	RO	5q	21	=voinesti
+Voineşti	RO	5s	21	=voinesti
+Voineşti	RO	8j	18	=voinesti
+Voinești	RO	66	14	=voinesti
+Voinivka	UA	a0	14	
+Voinjama	LR	1u9	30	
+Voinka	UA	30	18	
+Voinykha	UA	5h	11	
+Voinyliv	UA	9o	16	
+Voiron	FR	3	26	
+Voisenon	FR	p	12	
+Voisins-le-Bretonneux	FR	p	23	=voisins le bretonneux
+Voiteg	RO	7w	16	
+Voitinel	RO	5o	17	
+Voitsberg	AT	5r	22	
+Voivodeni	RO	7q	15	
+Voivozi	RO	6q	14	
+Vojens	DK	85	21	
+Vojka	RS	4e	18	
+Vojkovice	CZ	46	12	
+Vojnić	HR	12m	12	=vojnic
+Vojnik	SI	2hi	19	
+Vojvoda Stepa	RS	4e	14	
+Vokhaïkó	GR	8g	11	=vokhaiko
+Vokhma	RU	lu	18	
+Vokhtoga	RU	h6	20	
+Vokovice	CZ	ee	22	
+Vólakas	GR	c4	15	=volakas
+Volano	IT	4v	16	
+Volargne	IT	o	12	
+Volary	CZ	8t	17	
+Volcán	PA	dy	22	=volcan
+Volcano	US	4x	16	
+Volchanets	RU	9k	18	
+Volchansk	RU	6h	22	
+Volchikha	RU	7g	23	
+Volkhov	RU	7o	29	=volchov
+Volda	NO	n0	23	
+Volders	AT	5b	17	
+Voldijn	NL	40	16	
+Voldöpp	AT	5b	17	=voldopp
+Volduchy	CZ	9s	12	
+Volendam	NL	5n	26	
+Wolfenbüttel	DE	j	30	=volfembutel
+Volga	RU	j1	17	
+Volga	US	ba	14	
+Volgelsheim	FR	e	15	
+Vol’ginskiy	RU	dn	19	=volginskiy
+Volgo-Kaspiyskiy	RU	i6	16	=volgo kaspijskij
+Volgo-Kaspiyskiy	RU	i6	16	=volgo kaspiski
+Volgo-Kaspiyskiy	RU	i6	16	=volgo kaspiyskiy
+Volgorechensk	RU	lu	25	
+Voljevac	BA	5p	17	
+Volkhov	RU	7o	29	=voljov
+Volkach	DE	1	22	
+Volkel	NL	40	17	
+Völkenrode	DE	j	14	=volkenrode
+Volkenschwand	DE	1	13	
+Völkermarkt	AT	cg	18	=volkermarkt
+Völkershausen	DE	2l	12	=volkershausen
+Volkertshausen	DE	8	16	
+Volketswil / Volketswil (Dorf)	CH	6p	16	=volketswil
+Volketswil / Volketswil (Dorf)	CH	6p	16	=volketswil volketswil dorf
+Volkhov	RU	7o	29	
+Volkhovskiy	RU	jc	16	
+Völklingen	DE	dj	29	=volklingen
+Volkmarode	DE	j	18	
+Volkmarsen	DE	1z	20	
+Vaukavysk	BY	js	30	=volkovisk
+Volkovo	RU	gp	14	
+Volksrust	ZA	4m	29	
+Volkstedt	DE	2b	12	
+Volla	IT	17	26	
+Vollenhove	NL	d2	18	
+Vollersode	DE	j	17	
+Vollezele	BE	d	14	
+Volmerange-les-Mines	FR	e	14	=volmerange les mines
+Volney	US	c	19	
+Vol’no-Nadezhdinskoye	RU	9k	20	=volno nadezhdinskoye
+Volnovakha	UA	4q	27	=volnovaja
+Volnovakha	UA	4q	27	
+Vol’noye	UA	30	14	=volnoye
+Vol’nyy Aul	RU	ea	19	=volnyy aul
+Volo	US	n	18	
+Volochayevka Vtoraya	RU	u7	14	
+Volochayevskoye	RU	jj	13	
+Volochysk	UA	f9	26	
+Volochysk	UA	f9	26	=volocysk
+Volodarka	UA	83	22	
+Volodarsk	RU	84	22	
+Khoroshiv	UA	do	21	=volodarsk volynskyi
+Volodarskiy	RU	i6	22	
+Volodarskogo	RU	2v	17	
+Voloder	HR	w6	13	
+Volodymyr-Volynskyi	UA	b8	29	=volodymyr volynskyi
+Volodymyrets	UA	e3	23	=volodymyrec
+Volodymyrets	UA	e3	23	
+Volodymyrivka	UA	4q	20	
+Volodymyrivka	UA	63	16	
+Volodymyrivka	UA	a0	11	
+Volodymyrivka	UA	7x	11	
+Voloka	UA	3s	16	
+Volokolamsk	RU	2v	26	
+Volokonovka	RU	gt	23	
+Volonne	FR	1m	13	=volona
+Volonne	FR	1m	13	
+Volos	GR	ah	33	
+Voloshka	RU	de	13	
+Voloske	UA	7z	12	
+Volosovo	RU	7o	23	
+Volosovo	RU	7o	23	=volossovo
+Volot	RU	jc	15	
+Volochysk	UA	f9	26	=volotchysk
+Volovăţ	RO	5o	21	=volovat
+Volovets	UA	2s	19	
+Volovo	RU	ef	18	
+Volovo	RU	l8	18	
+Volozhin	BY	9x	23	
+Volpago del Montello	IT	o	17	
+Volpedo	IT	15	11	
+Volpiano	IT	15	24	
+Völpke	DE	2b	13	=volpke
+Völs	AT	5b	20	=vols
+Fiè Allo Sciliar	IT	4v	12	=vols am schlern
+Vol’sk	RU	d3	31	=volsk
+Volstroff	FR	e	13	
+Volta Grande	BR	f	18	
+Volta Mantovana	IT	2	18	
+Voltana	IT	1e	15	
+Volterra	IT	29	20	
+Voltlage	DE	j	14	
+Volturara Irpina	IT	17	16	
+Volturino	IT	2u	13	
+Voluntari	RO	ch	28	
+Volvera	IT	15	19	
+Volvic	FR	3	18	
+Volx	FR	1m	16	
+Volxheim	DE	q	11	
+Volya	RU	bh	21	
+Volyně	CZ	8t	16	=volyne
+Volzhsk	RU	my	30	
+Volzhskiy	RU	cx	20	
+Vom	NG	10x	23	
+Vomp	AT	5b	19	
+Von Ormy	US	9	12	
+Vondrozo	MG	1d1	25	
+Vonihove	UA	2s	16	
+Vónitsa	GR	9f	18	=vonitsa
+Vonkoro	CI	3c	17	
+Vonnas	FR	3	16	
+Vonore	US	2z	13	
+Vonyarcvashegy	HU	pi	14	
+Voorburg	NL	6g	28	
+Voorde	BE	d	12	
+Voorhees	US	x	13	
+Voorheesville	US	c	16	
+Voorhout	NL	6g	18	
+Voorschoten	NL	6g	26	
+Voorst	NL	50	13	
+Voorthuizen	NL	50	22	
+Vörå	FI	oj	20	=vora
+Vorau	AT	5r	12	
+Vorbach	DE	1	11	
+Vorbasse	DK	85	12	
+Vorchdorf	AT	4l	21	
+Vordemwald	CH	89	13	
+Vorden	NL	50	19	
+Vordernberg	AT	5r	11	
+Vorderthal	CH	lz	11	
+Vorderthiersee	AT	5b	12	
+Vordingborg	DK	9v	26	
+Vordorf	DE	j	17	
+Vorë	AL	zm	19	=vore
+Voreppe	FR	3	22	
+Vorey	FR	3	13	
+Vorgashor	RU	fs	25	
+Vorkuta	RU	fs	32	=vorkoeta
+Vorkuta	RU	fs	32	=vorkouta
+Vorkuta	RU	fs	32	
+Vormedal	NO	jw	16	
+Vorniceni	RO	7l	19	
+Vorobyovo	UA	30	11	
+Vorokhta	UA	9o	18	
+Voróklini	CY	nx	17	=voroklini
+Vorokomle	UA	b8	14	
+Vorona	RO	7l	16	
+Vorona Teodoru	RO	7l	21	
+Voronivka	UA	63	13	
+Voronizh	UA	e4	20	
+Voronkiv	UA	83	18	
+Voronky	UA	5h	14	
+Voronovo	BY	js	20	
+Voronovytsya	UA	az	20	=voronovytsia
+Voronovytsya	UA	az	20	
+Vorontsovka	RU	bh	19	
+Vorontsovka	RU	3q	11	
+Voroshnëvo	RU	i9	17	=voroshnevo
+Vorotynets	RU	84	20	
+Vorotynsk	RU	fq	22	
+Voroux-lez-Liers	BE	g	11	=voroux lez liers
+Vorozhba	UA	e4	20	
+Vorra	DE	1	14	
+Vorselaar	BE	d	17	
+Vorsha	RU	dn	13	
+Vorsma	RU	84	23	
+Forest	BE	r1	30	=vorst
+Vorst	BE	d	20	
+Vorst	DE	1a	19	
+Vorstenbosch	NL	40	13	
+Vörstetten	DE	8	16	=vorstetten
+Vorţa	RO	bx	12	=vorta
+Võru	EE	274	27	=voru
+Võru	EE	274	27	=voru vald
+Vorukh	TJ	ks	17	
+Vorwerk	DE	j	11	
+Vorzel	UA	83	20	
+Vösendorf	AT	2o	20	=vosendorf
+Voskehask	AM	hu	14	
+Voskehat	AM	9y	17	
+Voskehat	AM	hm	12	
+Vosketap	AM	ao	19	
+Voskevan	AM	kd	12	
+Voskevaz	AM	hm	18	
+Voskhod	UA	30	19	
+Voskresenka	UA	7x	17	
+Voskresensk	RU	2v	32	
+Voskresenske	UA	63	18	
+Voskresenskoye	RU	84	20	
+Voskresenskoye	RU	d3	17	
+Voskresenskoye	RU	8m	14	
+Voskresensk	RU	2v	32	=voskressensk
+Voskresenske	UA	63	18	=voskressenske
+Voșlăbeni	RO	al	13	=voslabeni
+Voss	NO	el	20	
+Vosselaar	BE	d	22	
+Vosselare	BE	d	13	
+Vossem	BE	d	17	
+Vostan	AM	ao	17	
+Vostochnoe Degunino	RU	rh	33	
+Vostochny	RU	7i	15	
+Vostochnyy	RU	by	21	
+Vostochnyy	RU	6h	19	
+Vostok	RU	9k	17	
+Vostok	RU	ht	16	
+Vostryakovo	RU	2v	24	
+Votice	CZ	3p	18	
+Votkinsk	RU	ke	33	
+Vottem	BE	g	21	
+Vouani	KM	h7	15	
+Vouéboufla	CI	1u	18	=voueboufla
+Vougoué	CI	10	15	=vougoue
+Vougy	FR	3	13	
+Vougy	FR	3	11	
+Vouillé	FR	a	16	=vouille
+Vouillé	FR	a	16	=vouille
+Voujeaucourt	FR	1j	17	
+Vuktyl	RU	fs	24	=vouktyl
+Voúla	GR	6j	27	=voula
+Voulangis	FR	p	13	
+Vouliagméni	GR	6j	18	=vouliagmeni
+Voulx	FR	p	14	
+Vouneuil-sous-Biard	FR	a	18	=vouneuil sous biard
+Vouneuil-sur-Vienne	FR	a	14	=vouneuil sur vienne
+Vounoplagiá	GR	fo	13	=vounoplagia
+Vourey	FR	3	13	
+Vourles	FR	3	16	
+Volx	FR	1m	16	=vous
+Voutezac	FR	a	13	
+Vouvray	FR	1d	17	
+Vouvry	CH	cz	17	
+Vouziers	FR	e	19	
+Vouzon	FR	1d	12	
+Vovale	IN	w	18	
+Vovchansk	UA	79	26	
+Vovchanski Khutori	UA	79	12	
+Vovchyk	UA	5h	12	
+Vovchynets	UA	3s	12	
+Voves	FR	1d	16	
+Vovkovyntsi	UA	f9	15	
+Kojomkul	KG	11z	25	=voyenno antonovskoye
+Voyevodske	UA	63	13	
+Voykovo	UA	30	18	
+Voykovo	UA	30	14	
+Voyskovitsy	RU	7o	17	
+Voyutychi	UA	71	15	
+Voyvozh	RU	fs	17	
+Vozdvizhenka	RU	9k	20	
+Vozdvyzhivka	UA	7x	12	
+Vozhega	RU	h6	20	
+Voznesenivka	UA	6k	24	
+Voznesenka	UA	7x	19	
+Voznesenka Persha	UA	2p	11	=voznesenka
+Voznesenka Persha	UA	2p	11	
+Voznesensk	UA	63	28	
+Voznesenskaya	RU	3q	20	
+Voznesenskaya	RU	oz	20	
+Voznesenske	UA	9i	15	
+Voznesenske	UA	63	11	
+Voznesenskiy	RU	88	16	
+Voznesenskoye	RU	84	20	
+Voznesen’ye	RU	7o	16	=voznesenye
+Voznesenka Persha	UA	2p	11	=voznessenka percha
+Voznesensk	UA	63	28	=voznessensk
+Voznesenske	UA	63	11	=voznessenske
+Vozokany	SK	7s	12	
+Vozsiyatske	UA	63	15	=vozsiiatske
+Vozsiyatske	UA	63	15	
+Vozuća	BA		17	=vozuca
+Vrå	DK	ei	16	=vra
+Vráble	SK	7s	21	=vrable
+Vrachnaíika	GR	9f	19	=vrachnaiika
+Vrachnaíika	GR	9f	16	=vrachnaiika
+Vracov	CZ	46	18	
+Vradiyivka	UA	63	22	=vradiivka
+Vradiyivka	UA	63	22	=vradivka
+Vradiyivka	UA	63	22	
+Vrahovice	CZ	7a	17	
+La Vraie-Croix	FR	s	12	=vraie croix
+Vrakháti	GR	8g	17	=vrakhati
+Vrakúň	SK	8s	16	=vrakun
+Vrakuňa	SK	bn	25	=vrakuna
+Vraná	GR	6j	11	=vrana
+Vrâncioaia	RO	8z	17	=vrancioaia
+Vrané nad Vltavou	CZ	3p	16	=vrane nad vltavou
+Vrănești	RO	66	12	=vranesti
+Vraneštica	MK	1an	12	=vranestica
+Vrangel’	RU	9k	25	=vrangel
+Vrani	RO	9z	13	
+Vranić	RS	67	16	=vranic
+Vranje	RS	67	31	
+Vranjic	HR	ck	11	
+Vranov nad Topľou	SK	ci	26	=vranov nad toplou
+Vranovice	CZ	46	15	
+Vrap	AL	zm	16	
+Vrapčište	MK	1r9	25	=vrapciste
+Vrasene	BE	d	18	
+Vrata	RO	ax	15	
+Vratimov	CZ	5x	21	
+Vratišinec	HR	l9	13	=vratisinec
+Vratnica	MK	21o	17	
+Vratsa	BG	13z	34	
+Vratsa	BG	13z	34	=vratza
+Vrbanja	HR	kf	14	
+Vrbas	RS	4e	27	
+Vrbátky	CZ	7a	14	=vrbatky
+Vrbice	CZ	5x	13	
+Vrbice	CZ	46	11	
+Vrbno pod Pradědem	CZ	5x	18	=vrbno pod pradedem
+Vrbov	SK	ci	13	
+Vrbovce	SK	a7	13	
+Vrbové	SK	8s	19	=vrbove
+Vrbovec	HR	fe	19	
+Vrbovec	CZ	46	11	
+Vrbovsko	HR	g4	13	
+Vrchlabí	CZ	b3	23	=vrchlabi
+Vrčin	RS	67	22	=vrcin
+Vrdnik	RS	4e	17	
+Vrdy	CZ	3p	16	
+Vred	FR	b	13	
+Vrede	ZA	aa	26	
+Vredefort	ZA	aa	25	
+Vreden	DE	1a	26	
+Vredenburg	ZA	6e	29	
+Vredenburg	NL	50	18	
+Vredendal	ZA	6e	26	
+Vreed-en-Hoop	GY	1n2	20	=vreed en hoop
+Vrees	DE	j	13	
+Vremde	BE	d	16	
+Vreren	BE	d	15	
+Vřesina	CZ	5x	15	=vresina
+Vřesina	CZ	5x	12	=vresina
+Vrgorac	HR	ck	15	
+Vrhnika	SI	23u	25	
+Vriddhāchalam	IN	4	31	=vriddhachalam
+Vries	NL	dz	18	
+Vriezenveen	NL	d2	23	
+Vrigne-aux-Bois	FR	e	17	=vrigne aux bois
+Vrigstad	SE	hk	13	
+Vrilissia	GR	6j	27	
+Vrindāvan	IN	13	31	=vrindavan
+Vrnjačka Banja	RS	67	22	=vrnjacka banja
+Vrnograč	BA	5p	20	=vrnograc
+Vroenhoven	BE	d	13	
+Vrontádos	GR	jb	19	=vrontados
+Vrontoú	GR	3o	14	=vrontou
+Vroomshoop	NL	d2	21	
+Vrouo	CI	1u	25	
+Vroutek	CZ	9h	14	
+Vrpolje	HR	nr	14	
+Vršac	RS	4e	28	=vrsac
+Vrsar	HR	nc	14	
+Vrsi	HR	n8	14	
+Vršovice	CZ	ee	28	=vrsovice
+Vrtojba	SI	1v4	16	
+Vrubivskyi	UA	6k	12	
+Vrútky	SK	ai	21	=vrutky
+Vrutok	MK	1e0	20	
+Vryburg	ZA	e2	31	
+Všemina	CZ	8k	11	=vsemina
+Všenory	CZ	3p	13	=vsenory
+Všeruby	CZ	9s	11	=vseruby
+Všestary	CZ	b3	13	=vsestary
+Všetaty	CZ	3p	15	=vsetaty
+Vsetín	CZ	8k	26	=vsetin
+Vsevolozhsk	RU	7o	30	=vsevolojsk
+Vsevolozhsk	RU	7o	30	
+Vsevolozhsk	RU	7o	30	=vsevolozjsk
+Vsevolozhsk	RU	7o	30	=vsevolozsk
+Vụ Bản	VN	sm	23	=vu ban
+Vũ Quang	VN	hb	16	=vu quang
+Vuadens	CH	fp	14	
+Vubatalai	IN	4	22	
+Vucht	BE	d	17	
+Vue	FR	t	12	
+Vught	NL	40	26	
+Vuhledar	UA	4q	24	
+Vuhlehirsk	UA	4q	20	
+Vuhliar	UA	4q	12	
+Vukatanë	AL	13i	12	=vukatane
+Vukatanë	AL	13i	12	=vukatene
+Vukovar	HR	kf	30	
+Vukovije Donje	BA	5p	17	
+Vuktyl	RU	fs	24	=vuktil
+Vuktyl	RU	fs	24	
+Vulaines-sur-Seine	FR	p	15	=vulaines sur seine
+Vulcan	RO	bx	25	
+Vulcan	RO	c3	20	
+Vulcan	CA	7b	14	
+Vulcana Băi	RO	5s	17	=vulcana bai
+Vulcana de Sus	RO	5s	13	
+Vulcana-Pandele	RO	5s	16	=vulcana pandele
+Vulcăneasa	RO	8z	11	=vulcaneasa
+Vulcăneşti	MD	1ig	24	=vulcanesti
+Vulpeni	RO	6a	17	
+Vultureni	RO	65	16	
+Vultureni	RO	9g	14	
+Vultureşti	RO	5o	18	=vulturesti
+Vultureşti	RO	6a	17	=vulturesti
+Vultureşti	RO	8j	16	=vulturesti
+Vulturești	RO	66	15	=vulturesti
+Vulturu	RO	8z	18	
+Vuokatti	FI	10i	20	
+Vuolijoki	FI	10i	15	
+Vượng Lộc	VN	hb	21	=vuong loc
+Vuren	NL	50	14	
+Vurghun	AZ	1gu	17	
+Vurghun	AZ	1gu	17	=vurgun
+Vurnary	RU	lg	22	
+Vurpăr	RO	90	19	=vurpar
+Vurpăr	RO	bt	16	=vurpar
+Vurste	BE	d	11	
+Vushtrri	XK	15f	28	
+Vutcani	RO	8j	16	
+Vuvulane	SZ	1az	18	
+Vuwani	ZA	a6	17	
+Vuyyūru	IN	3d	28	=vuyyuru
+Vuzenica	SI	2hj	17	
+Vvedenka	UA	79	16	
+Vvedenka	UA	2p	11	
+Vvedenskoye	RU	l6	17	
+Vyalikaya Byerastavitsa	BY	js	20	
+Vyaliki Trastsyanets	BY	9x	15	
+Vyanda	BI	1sf	27	
+Vyāra	IN	21	29	=vyara
+Vyartsilya	RU	g8	16	
+Vyatskiye Polyany	RU	by	29	
+Vyazemskiy	RU	gz	24	
+Vyaz’ma	RU	iz	30	=vyazma
+Vyazniki	RU	dn	29	
+Vyazovaya	RU	ag	15	
+Vybor	RU	la	13	
+Vyborg	RU	7o	32	
+Výborná	SK	ci	13	=vyborna
+Výčapy-Opatovce	SK	7s	15	=vycapy opatovce
+Vychegodskiy	RU	de	23	
+Vyshhorod	UA	83	29	=vychhorod
+Vyshkovo	UA	2s	21	=vychkovo
+Vyshneve	UA	83	29	=vychneve
+Vyshneve	UA	7z	15	=vychneve
+Vyshneve	UA	2p	13	=vychneve
+Vyshnivets	UA	eb	17	=vychnivets
+Vyderta	UA	b8	15	
+Vydrany	SK	8s	14	
+Vydrino	RU	dg	19	
+Vydropuzhsk	RU	d6	11	
+Vydrychka	UA	2s	15	
+Vyetka	BY	l1	22	
+Vygonichi	RU	dp	19	
+Vyhoda	UA	2p	18	
+Vyhoda	UA	9o	15	
+Vyzhnytsya	UA	3s	19	=vyjnytsia
+Vyksa	RU	84	31	
+Vylkove	UA	2p	21	
+Vylok	UA	2s	16	
+Vynnyky	UA	71	25	
+Vynohrad	UA	9i	12	
+Vynohradar	UA	2p	14	
+Vynohradiv	UA	2s	26	
+Vynohradivka	UA	2p	18	
+Vynohradivka	UA	2p	17	
+Vynohradivka	UA	2p	13	
+Vynohradivka	UA	63	13	
+Vynohradne	UA	2p	15	
+Vynohradne	UA	4q	14	
+Vynohradne	UA	30	13	
+Vynohradne	UA	2p	12	
+Vynohradne	UA	30	11	
+Vynohradove	UA	7n	18	
+Vypasne	UA	2p	21	
+Vypīn	IN	14	26	=vypin
+Vilne	UA	2p	13	=vypne
+Vypolzovo	RU	d6	14	
+Vyritsa	RU	7o	23	=vyrica
+Vyrishalne	UA	5h	14	
+Vyritsa	RU	7o	23	
+Výronas	GR	6j	31	=vyronas
+Vyšehrad	CZ	ee	6	=vysehrad
+Vyselki	RU	3q	26	
+Vysha	RU	ja	11	
+Vyshchetarasivka	UA	7z	17	
+Vyshchyi Bulatets	UA	5h	12	
+Vyshenky	UA	83	16	
+Vyshestebliyevskaya	RU	3q	18	
+Vyshevychi	UA	do	13	
+Vyshhorod	UA	83	29	
+Vyshkov	RU	dp	16	
+Vyshkovo	UA	2s	21	
+Vyshneve	UA	83	29	
+Vyshneve	UA	7z	15	
+Vyshneve	UA	2p	14	
+Vyshneve	UA	2p	13	
+Vyshneve	UA	5h	12	
+Vyshneye Dolgoye	RU	mi	19	
+Vyshniaky	UA	5h	15	
+Vyshnivchyk	UA	eb	12	
+Vyshnivets	UA	eb	17	
+Vyshniy Volochëk	RU	d6	30	=vyshniy volochek
+Vyshovatyi	UA	2s	14	
+Vyškov	CZ	46	25	=vyskov
+Vyšné Ružbachy	SK	ci	13	=vysne ruzbachy
+Vysočany	CZ	ee	17	=vysocany
+Vysotsk	RU	7o	14	=vysock
+Vysoká nad Kysucou	SK	ai	16	=vysoka nad kysucou
+Vysoká pri Morave	SK	bn	15	=vysoka pri morave
+Vysokaya Gora	RU	dm	21	
+Vysokaye	BY	j6	19	
+Vysoke	UA	7n	11	
+Vysoké Mýto	CZ	bd	23	=vysoke myto
+Vysoké nad Jizerou	CZ	dt	12	=vysoke nad jizerou
+Vysoké Tatry	SK	ci	17	=vysoke tatry
+Vysokinichi	RU	fq	14	
+Vysokiy	RU	ij	20	
+Vysokiy Mys	RU	fg	20	
+Vysokogornyy	RU	gz	18	
+Vysokopillya	UA	7n	19	
+Vysokovsk	RU	2v	22	
+Vysokoye	RU	3q	16	
+Vysoký Újezd	CZ	3p	14	=vysoky ujezd
+Vysokyi	UA	79	22	
+Vysotsk	RU	7o	14	
+Vysotsk	UA	e3	14	
+Vysotskoye	RU	7i	16	
+Vyšší Brod	CZ	8t	16	=vyssi brod
+Vysokopillya	UA	7n	19	=vyssokopillia
+Vysokovsk	RU	2v	22	=vyssokovsk
+Vysotsk	RU	7o	14	=vyssotsk
+Vysunsk	UA	63	15	=vyssounsk
+Vysunsk	UA	63	15	
+Vytegra	RU	h6	22	
+Vytylivka	UA	3s	11	
+Vyyezdnoye	RU	84	21	
+Vyzhenka	UA	3s	11	
+Vyzhnytsya	UA	3s	19	
+Vyzyrka	UA	2p	12	
+Vzmorye	RU	jj	14	
+Wa Gauk Taw	MM	38	14	
+Wa Thin Kha	MM	38	15	
+Waabs	DE	1x	13	
+Waajid	SO	1m8	20	
+Waake	DE	j	13	
+Waakirchen	DE	1	19	
+Waal	ET	on	26	
+Waal	DE	1	15	
+Waalre	NL	40	20	
+Waalwijk	NL	40	29	
+Waanrode	BE	d	14	
+Waardamme	BE	d	15	
+Waarde	NL	dv	11	
+Waardenburg	NL	50	14	
+Waarder	NL	6g	12	
+Waarland	NL	5n	16	
+Waarloos	BE	d	14	
+Waarschoot	BE	d	21	
+Waasmunster	BE	d	22	
+Waay Hoek	ZA	6z	14	
+Wabag	PG	20u	22	
+Wabana	CA	c6	15	
+Wabasca-Desmarais	CA	7b	13	=wabasca desmarais
+Wabash	US	2e	23	
+Wabasha	US	2a	16	
+Wabasso Beach	US	k	14	
+Wabern	DE	1z	21	
+Abony	HU	6r	24	=wabing
+Wąbrzeźno	PL	8o	25	=wabrzezno
+Wabu	KR	l0	33	
+Wabush	CA	c6	14	
+Wacha	ET	1c6	27	
+Wachau	DE	1f	18	
+Wacheng Neighborhood	CN	g7	31	
+Wachenheim	DE	q	18	
+Wachenheim	DE	q	18	=wachenheim an der weinstrasse
+Wachenroth	DE	1	15	
+Wąchock	PL	ay	16	=wachock
+Wachtberg	DE	1a	25	
+Wachtebeke	BE	d	20	
+Wachtendonk	DE	1a	21	
+Wächtersbach	DE	1z	23	=wachtersbach
+Wacken	DE	1x	14	
+Wackernheim	DE	q	16	
+Wackerow	DE	3n	13	
+Wackersberg	DE	1	17	
+Wackersdorf	DE	1	19	
+Waconia	US	2a	23	
+Wacousta	US	1k	13	
+Vad	RU	84	20	=wad
+Wad az Zāki	SD	zo	22	=wad az zaki
+Wad Rāwah	SD	11j	22	=wad rawah
+Wada	JP	bo	21	
+Wada	JP	bf	15	
+Wadayama	JP	ff	27	
+Waddān	LY	1lw	22	=waddan
+Waddesdon	GB	0	14	
+Waddi	DJ	1fe	17	
+Waddington	GB	0	18	
+Waddington	GB	0	11	
+Waddinxveen	NL	6g	26	
+Wade	US	4k	11	
+Wade Hampton	US	3i	25	
+Wadebridge	GB	0	20	
+Wadena	US	2a	19	
+Wadena	CA	cy	12	
+Wädenswil	CH	6p	23	=wadenswil
+Wadern	DE	dj	24	
+Wadersloh	DE	1a	19	
+Wadesboro	US	1i	20	
+Wadestown	NZ	hv	17	
+Wadeye	AU	ri	14	
+Wadgaon	IN	w	27	
+Wadgaon	IN	w	24	
+Wadgaon Kolhati	IN	w	31	
+Wadgaon Sarhad	IN	w	12	
+Wadgaon Tejan	IN	w	15	
+Wadgassen	DE	dj	25	
+Wadhraf	TN	wy	22	
+Wadhurst	GB	0	18	
+Wādi	IN	26	28	=wadi
+Wadi al-Joz	PS	2d	23	=wadi al joz
+Ouâd Nâga	MR	13w	18	=wadi an naqa
+Wādī as Salqā	PS	mu	18	=wadi as salqa
+Wādī Fūkīn	PS	2d	12	=wadi fukin
+Wadi Halfa	SD	1bg	24	
+Wadi Maliz	TN	17q	15	
+Wādī Raḩḩāl	PS	2d	13	=wadi rahhal
+Wadi Ratnagiri	IN	w	18	
+Wādī 'Utbah	LY	1f2	24	=wadi utbah
+Wading River	US	c	21	
+Wadley	US	25	14	
+Wadomari	JP	ec	20	
+Wadowice	PL	28	26	
+Wadowice Górne	PL	3l	11	=wadowice gorne
+Wādrupnagar	IN	4s	20	=wadrupnagar
+Wadsworth	US	r	26	
+Wadsworth	US	n	17	
+Wadworth	GB	0	12	
+Waegwan	KR	qa	27	
+Waeng	TH	1bv	24	
+Waffenbrunn	DE	1	14	
+Wagana	CI	32	22	
+Waganiec	PL	8o	12	
+Wagar	SD	1o0	23	
+Wagenberg	NL	40	14	
+Wagenborgen	NL	cr	14	
+Wagenfeld	DE	j	20	
+Wagenhausen	CH	gm	13	
+Wagenhausen	CH	gm	13	=wagenhausen tg
+Wagenhoff	DE	j	12	
+Wageningen	NL	50	28	
+Wageningen	SR	242	16	
+Waggaman	US	35	22	
+Waggum	DE	j	17	
+Waghāi	IN	21	20	=waghai
+Waghäusel	DE	8	25	=waghausel
+Wāghoda	IN	w	21	=waghoda
+Wagin	AU	8d	13	
+Waging am See	DE	1	20	
+Wagini	NG	qe	22	
+Wagna	AT	5r	15	
+Wagner	BR	1o	22	
+Wagner	US	ba	13	
+Wagnitz	AT	5r	15	
+Wagoner	US	3k	22	
+Wagrain	AT	4l	13	
+Wagram	AT	4l	11	
+Wągrowiec	PL	4a	26	=wagrowiec
+Bílovec	CZ	5x	21	=wagstadt
+Wah	CI	hi	12	
+Wah Fu	HK	9e	27	
+Wah Kwai	HK	9e	23	
+Wah Kwai Estate	HK	9e	22	
+Waha	BE	g	19	
+Wahagnies	FR	b	16	
+Waharoa	NZ	i5	13	
+Wahgunyah	AU	4w	11	
+Wahiawā	US	4x	25	=wahiawa
+Wahiawā-Whitmore	US	4x	26	=wahiawa whitmore
+Wahin	CI	31	17	
+Wahlbach	DE	1a	14	
+Wahlen	CH	gs	13	
+Wahlitz	DE	2b	11	
+Wahlstedt	DE	1x	22	
+Wahn-Heide	DE	1a	21	=wahn heide
+Wahneta	US	k	19	
+Wahoo	US	7r	19	
+Wahpeton	US	du	22	
+Wahrenholz	DE	j	17	
+Wai	IN	w	28	
+Waialua	US	4x	17	
+Waialua	US	4x	17	
+Waianae	US	4x	23	
+Waiatarua	NZ	co	15	
+Waiblingen	DE	8	30	
+Waibstadt	DE	8	19	
+Waidhaus	DE	1	15	
+Waidhofen	DE	1	15	
+Waidhofen an der Thaya	AT	2o	18	
+Waidhofen an der Ybbs	AT	2o	17	
+Waidring	AT	5b	14	
+Waiern	AT	cg	11	
+Waigolshausen	DE	1	16	
+Waihee-Waiehu	US	4x	21	=waihee waiehu
+Waihi	NZ	i5	18	
+Waihi Beach	NZ	mr	16	
+Waikanae	NZ	hv	23	
+Waikapū	US	4x	16	=waikapu
+Waikawa	NZ	1ew	14	
+Waikerie	AU	7y	16	
+Waikīkī	US	4x	25	=waikiki
+Waikiwi	NZ	13q	15	
+Waikoloa	US	4x	18	
+Waikouaiti	NZ	lo	12	
+Waikowhai	NZ	1lj	19	
+Waikuku Beach	NZ	en	12	
+Wail	IN	6n	21	
+Wailea	US	4x	20	
+Wailea-Makena	US	4x	19	=wailea makena
+Wailly	FR	b	11	
+Wailua	US	4x	15	
+Wailua	US	4x	15	
+Wailua Homesteads	US	4x	19	
+Wailuku	US	4x	25	
+Wailupe	US	4x	16	
+Waimalu	US	4x	24	
+Waimanalo	US	4x	19	
+Waimānalo Beach	US	4x	18	=waimanalo beach
+Waimate	NZ	en	17	
+Waimate North	NZ	o1	16	
+Waimauku	NZ	co	12	
+Waimea	US	4x	22	
+Waimea	US	4x	14	
+Waimes	BE	g	20	
+Wain	DE	8	13	
+Waina	CN	20	25	
+Wainaku	US	4x	12	
+Wainfleet All Saints	GB	0	14	
+Waingapu	ID	tz	29	
+Wainui	NZ	1na	14	
+Wainui	NZ	1na	14	=wainui beach
+Wainuiomata	NZ	hv	25	
+Wainwright	CA	7b	20	
+Waipahu	US	4x	28	
+Waipawa	NZ	hv	14	
+Waipi‘o Acres	US	4x	19	=waipi o acres
+Waipio	US	4x	23	
+Waipu	NZ	o1	13	
+Wairau Valley	NZ	1ew	15	
+Wairoa	NZ	12f	19	
+Wairoa	NZ	12f	18	
+Wairoa	NZ	12f	19	=wairoa distrikt
+Waisai	ID	1x5	27	
+Waischenfeld	DE	1	17	
+Waitakere	NZ	co	14	
+Waitara	NZ	tt	21	
+Waite Park	US	2a	21	
+Waitoa	NZ	i5	12	
+Waitsburg	US	1y	12	
+Vác	HU	6r	28	=waitzen
+Waiuku	NZ	co	22	
+Waizenkirchen	AT	4l	12	
+Waiʻalae Nui-Country Club	US	4x	17	=waiʻalae nui country club
+Wājegaon	IN	w	22	=wajegaon
+Wajiki	JP	k5	17	
+Wajima	JP	pq	27	
+Vayk	AM	uu	19	=wajk
+Waka	ET	1c6	27	
+Wakaf Baharu	MY	kn	25	
+Wakaf Baharu	MY	kn	25	=wakaf bharu
+Wakala	CI	3c	12	
+Wakarusa	US	2e	14	
+Wakasa	JP	qx	17	
+Wakasu	JP	fa	22	
+Wakasugi	JP	cb	30	
+Wake	JP	lx	24	
+Wake Forest	US	1i	28	
+Wake Village	US	9	19	
+WaKeeney	US	4o	15	
+Wakefield	US	1g	26	
+Wakefield	US	5e	18	
+Wakefield	JM	1ch	16	
+Wakefield	NZ	1gb	16	
+Wakefield	CA	1p	14	
+Wakefield	US	1k	14	
+Wakefield	US	24	14	
+Wakefield	US	7r	13	
+Wakefield-Peacedale	US	fc	21	=wakefield peacedale
+Wakema	MM	sv	29	
+Wakeman	US	r	11	
+Waki	JP	or	20	
+Wakimachi	JP	ml	25	
+Wakiso	UG	dq	33	
+Wakkanai	JP	59	29	
+Wakken	BE	d	17	
+Wakkerstroom	ZA	4m	21	
+Wako	JP	av	33	
+Waksmund	PL	28	15	
+Waku Kungo	AO	ue	22	
+Vakulenchuk	UA	do	15	=wakulentschuk
+Wakuya	JP	i1	24	
+Walagan	CN	ac	18	
+Wālājābād	IN	4	24	=walajabad
+Walajapet	IN	4	29	
+Walbersdorf	AT	9m	21	
+Walberton	GB	0	14	
+Walbourg	FR	e	12	
+Walbridge	US	r	16	
+Walbrook	US	24	15	
+Walce	PL	9r	15	
+Walcha	AU	2j	15	
+Walchen	AT	8c	11	
+Walchum	DE	j	12	
+Walchwil	CH	16j	17	
+Walcott	US	34	13	
+Walcourt	BE	g	25	
+Wałcz	PL	99	27	=walcz
+Wald	CH	6p	16	
+Wald	DE	1	16	
+Wald	DE	8	16	
+Wald	DE	1	11	
+Wald-Michelbach	DE	1z	23	=wald michelbach
+Wald	CH	6p	16	=wald zh
+Valday	RU	jc	25	=waldai
+Waldalgesheim	DE	q	17	
+Waldaschaff	DE	1	18	
+Waldböckelheim	DE	q	15	=waldbockelheim
+Waldbreitbach	DE	q	14	
+Waldbröl	DE	1a	25	=waldbrol
+Waldbrunn	DE	1z	19	
+Waldbrunn	DE	1	16	
+Waldburg	DE	8	16	
+Waldbüttelbrunn	DE	1	19	=waldbuttelbrunn
+Waldeck	DE	1z	21	
+Waldems	DE	1z	19	
+Walden	US	c	20	
+Walden	US	2z	14	
+Waldenbuch	DE	8	21	
+Waldenburg	DE	1f	18	
+Waldenburg	DE	8	16	
+Waldenburg	CH	gs	12	
+Waldenburg	CH	gs	12	=waldenburg bl
+Walderbach	DE	1	15	
+Waldershof	DE	1	18	
+Waldfeucht	DE	1a	22	
+Waldfischbach-Burgalben	DE	q	19	=waldfischbach burgalben
+Waldheim	DE	1f	21	
+Waldheim	CA	cy	12	
+Waldighofen	FR	e	12	
+Walding	AT	4l	18	
+Waldkappel	DE	1z	19	
+Waldkirch	DE	8	25	
+Waldkirch	CH	br	16	
+Waldkirchen	DE	1	22	
+Waldkirchen	DE	1f	12	
+Waldkirchen	DE	1f	12	
+Waldkirchen	DE	1f	12	=waldkirchen erzgeb
+Waldkraiburg	DE	1	26	
+Waldmohr	DE	q	19	
+Waldmünchen	DE	1	21	=waldmunchen
+Waldneukirchen	AT	4l	12	
+Waldo	US	49	12	
+Waldo	US	k	11	
+Waldoboro	US	3f	12	
+Waldon	US	6	19	
+Waldorf	US	24	31	
+Waldport	US	47	15	
+Waldprechting	AT	8c	13	
+Waldrach	DE	q	14	
+Waldron	US	49	18	
+Waldsassen	DE	1	21	
+Waldsee	DE	q	19	
+Waldshut-Tiengen	DE	8	26	=waldshut tiengen
+Waldsieversdorf	DE	3y	12	
+Waldstatt	CH	y2	14	
+Waldstetten	DE	8	21	
+Waldstetten	DE	1	12	
+Waldthurn	DE	1	15	
+Waldwick	US	x	22	
+Walébo	CI	33	24	=walebo
+Walem	BE	d	14	
+Walenstadt	CH	br	19	
+Wales	ZA	4m	16	
+Wales	US	1q	16	
+Wales	US	1g	14	
+Walferdange	LU	p4	21	
+Walferdange	LU	p4	21	=walferdingen
+Walford	US	34	13	
+Walgett	AU	2j	15	
+Walhain-Saint-Paul	BE	g	20	=walhain saint paul
+Walhain-Saint-Paul	BE	g	20	=walhain st paul
+Walhalla	US	3i	19	
+Walheim	DE	8	16	
+Walheim - Hahn	DE	1a	19	=walheim hahn
+Walhorn	BE	g	14	
+Walhur	IN	w	14	
+Wali Djantang	MR	14q	21	
+Walichnowy	PL	8b	11	
+Walim	PL	4j	16	
+Wāliṅ	NP	17j	26	=walin
+Walincourt-Selvigny	FR	b	14	=walincourt selvigny
+Waliso	ET	an	32	
+Valga	EE	1xq	27	=walk
+Valka	LV	2nc	22	=walk
+Walkden	GB	0	28	
+Walkenried	DE	j	15	
+Walker	US	1k	26	
+Walker	US	35	20	
+Walker Mill	US	24	23	
+Walkern	GB	0	13	
+Walkerston	AU	4c	17	
+Walkersville	US	24	20	
+Walkerton	CA	2g	18	
+Walkerton	US	2e	15	
+Walkertown	US	1i	19	
+Walkertown	US	1i	18	
+Walkertshofen	DE	1	12	
+Walkerville	ZA	e0	21	
+Walkington	GB	0	14	
+Walkinstown	IE	51	20	
+Walkringen	CH	5z	14	
+Wall Ferraz	BR	48	18	
+Walla Walla	US	1y	29	
+Walla Walla East	US	1y	13	
+Wallace	US	1i	18	
+Wallace	US	k	14	
+Wallace Bay	MY	jd	16	
+Wallaceburg	CA	2g	22	
+Wallaceville	NZ	hv	16	
+Valašské Meziříčí	CZ	8k	26	=wallachisch meseritsch
+Wallan	AU	4w	24	
+Wallaroo	AU	7y	17	
+Wallasey	GB	0	31	
+Wallburg	US	1i	16	
+Walldorf	DE	8	24	
+Walldorf	DE	2l	15	
+Walldorf	DE	2l	15	=walldorf meiningen
+Walldürn	DE	8	23	=walldurn
+Walled Lake	US	1k	20	
+Wallendorf	DE	2b	11	
+Wallenfels	DE	1	16	
+Wallenhorst	DE	j	26	
+Wallenpaupack Lake Estates	US	5	12	
+Waller	US	1y	21	
+Waller	US	9	15	
+Wallerawang	AU	2j	14	
+Wallerfangen	DE	dj	22	
+Wallerfing	DE	1	13	
+Volary	CZ	8t	17	=wallern
+Wallern an der Trattnach	AT	4l	14	
+Wallern im Burgenland	AT	9m	14	
+Wallers	FR	b	19	
+Wallersdorf	DE	1	20	
+Wallerstädten	DE	1z	16	=wallerstadten
+Wallerstein	DE	1	17	
+Wallertheim	DE	q	14	
+Wallgau	DE	1	13	
+Wallhausen	DE	8	17	
+Wallhausen	DE	2b	15	
+Wallhausen	DE	q	13	
+Wallhausen	DE	8	12	
+Wallhausen	DE	2b	15	=wallhausen helme
+Wallingford	US	4z	25	
+Wallingford	GB	0	23	
+Wallingford Center	US	4z	25	
+Wallingford	US	4z	25	=wallingford center
+Wallington	GB	0	26	
+Wallington	US	x	23	
+Wallington	AU	4w	12	
+Wallis	US	9	12	
+Wallisellen	CH	6p	23	
+Wallkill	US	c	15	
+Wallmenroth	DE	q	12	
+Wallmerod	DE	q	12	
+Walls	US	4k	12	
+Wallsee	AT	2o	14	
+Wallsend	GB	0	30	
+Walluf	DE	1z	19	
+Wallwitz	DE	2b	12	
+Walni	IN	w	22	
+Walnut	US	6	27	
+Walnut	US	n	12	
+Walnut Cove	US	1i	13	
+Walnut Creek	US	6	31	
+Walnut Grove	US	1y	22	
+Walnut Grove	US	4k	13	
+Walnut Grove	US	6	13	
+Walnut Grove	US	25	13	
+Walnut Hill	US	2z	15	
+Walnut Hills	US	r	20	
+Walnut Park	US	6	24	
+Walnut Ridge	US	49	19	
+Walnutport	US	5	14	
+Walpertskirchen	DE	1	14	
+Walpole	US	1g	19	
+Walpole Island	CA	2g	14	
+Wals	AT	8c	17	
+Walsbets	BE	d	17	
+Walscheid	FR	e	13	
+Walschleben	DE	2l	14	
+Walsden	GB	0	14	
+Walsdorf	DE	1	15	
+Walsenburg	US	4g	17	
+Walserfeld	AT	8c	11	
+Walsrode	DE	j	26	
+Waltenhofen	DE	1	22	
+Waltenschwil	CH	89	15	
+Walterboro	US	3i	20	
+Walters	US	3k	16	
+Waltershausen	DE	2l	23	
+Waltham	US	1g	31	
+Waltham	GB	0	20	
+Waltham Abbey	GB	0	26	
+Waltham Cross	GB	0	22	
+Waltherson	US	24	20	
+Walthourville	US	25	18	
+Walton	US	3g	18	
+Walton	US	c	16	
+Walton	US	2e	11	
+Walton Hills	US	r	15	
+Walton-on-Thames	GB	0	26	=walton on thames
+Walton-on-the-Naze	GB	0	25	=walton on the naze
+Walton Park	US	c	16	
+Waltrop	DE	1a	27	
+Waltwilder	BE	d	12	
+Valuyki	RU	gt	28	=waluiki
+Waluj Buzurg	IN	w	25	
+Walvis Bay	NA	126	32	
+Walvis Bay	NA	126	32	=walvisbaai
+Walwadi	IN	w	27	
+Walworth	US	1q	16	
+Walzenhausen	CH	y2	15	
+Vama	RO	5o	21	=wama
+Wamac	US	n	12	
+Wamba	NG	1ba	28	
+Wamba	CD	1nm	25	
+Wamba	KE	1ki	18	
+Wambeek	BE	d	16	
+Wambrechies	FR	b	21	
+Wamego	US	4o	18	
+Wamena	ID	1e5	32	
+Wamésyokaha	CI	2c	13	=wamesyokaha
+Wamunyu	KE	t9	15	
+Wamuran	AU	4c	16	
+Wan Tsui Estate	HK	dr	22	
+Wana	PK	cc	15	
+Wānādongri	IN	w	28	=wanadongri
+Wanaka	NZ	lo	23	
+Wanakah	US	c	17	
+Wanamassa	US	x	18	
+Wanamingo	US	2a	11	
+Ouanani	KM	1b7	14	=wanani
+Wanaque	US	x	23	
+Wanaraja	ID	cm	27	
+Wanatah	US	2e	11	
+Wanborough	GB	0	15	
+Wanchao	CN	96	23	
+Wanchao	CN	i	23	
+Wanchaq	PE	gf	30	
+Wanchese	US	1i	13	
+Wandaguhé	CI	1u	12	=wandaguhe
+Wanderlândia	BR	6y	23	=wanderlandia
+Wanderley	BR	1o	23	
+Wandersleben	DE	2l	13	
+Wanderup	DE	1x	15	
+Wandignies-Hamage	FR	b	12	=wandignies hamage
+Wandlitz	DE	3y	25	
+Wandoan	AU	4c	11	
+Wandong	AU	4w	12	
+Wandre	BE	g	20	
+Wanduruppa	LK	c1	14	
+Wanéwa	CI	32	20	=wanewa
+Wanfeng	CN	4i	23	
+Wanfercée-Baulet	BE	g	20	=wanfercee baulet
+Wanfried	DE	1z	18	
+Wang	DE	1	15	
+Wang Nam Yen	TH	1w9	25	
+Wang Noi	TH	1bn	25	
+Wang Sai Phun	TH	1fp	22	
+Wang Saphung	TH	1oc	25	
+Wang Tau Hom	HK	hy	25	
+Wang Tau Hom Estate	HK	in	24	
+Wañgan	PH	4p	21	=wangan
+Whanganui	NZ	qh	30	=wanganui
+Wangaratta	AU	4w	27	
+Wangba	CN	20	22	
+Wangba	CN	20	21	
+Wangbuzhuang	CN	7f	16	
+Wangchang	CN	i	22	
+Wangdue Phodrang	BT	276	25	
+Wangels	DE	1x	15	
+Wangen	DE	8	27	
+Wangen	CH	gl	18	
+Wangen	DE	8	17	
+Wangen	CH	6p	14	
+Wangen an der Aare	CH	5z	14	
+Wangen	CH	6p	14	=wangen b dubendorf
+Wangen	CH	gl	18	=wangen b olten
+Wangen	DE	8	17	=wangen bei goppingen
+Wangen	DE	8	27	=wangen im allgau
+Wangenbourg-Engenthal	FR	e	12	=wangenbourg engenthal
+Wangenies	BE	g	12	
+Wangfen	CN	54	29	
+Wangge’ertang	CN	20	17	=wanggeertang
+Wanggou	CN	5w	31	
+Wangguan	CN	20	20	
+Wanghe	CN	20	23	
+Wanghong	CN	k7	27	
+Wängi	CH	gm	18	=wangi
+Wangji	CN	5w	30	
+Wangjia	CN	i	24	
+Wangjia	CN	i	19	
+Wāngjing	IN	i0	21	=wangjing
+Wangkui	CN	ac	33	
+Wangmo	CN	20	21	
+Wangoi	IN	i0	24	
+Wangon	ID	a5	28	
+Wangpu	CN	20	26	
+Wangqi	CN	20	23	
+Wangqing	CN	eo	32	
+Wangqinzhuang	CN	7f	18	
+Wangu	CN	i	27	
+Wanguru	KE	17y	30	
+Wangwu	CN	k3	26	
+Wangyao	CN	20	25	
+Wangyao	CN	4i	19	
+Wangyin	CN	20	26	
+Wangyuan	CN	k7	29	
+Wangzang	CN	20	20	
+Wani	IN	w	30	
+Waniasso	CI	2c	13	
+Vanino	RU	gz	25	=wanino
+Wanju	KR	x3	32	
+Wānkāner	IN	21	29	=wankaner
+Wankendorf	DE	1x	16	
+Wankyi	GH	19t	29	
+Wanlaweyn	SO	1oe	26	
+Wanling	CN	i	22	
+Wanmao	CN	20	17	
+Wanmu	CN	i	24	
+Wanna	DE	j	15	
+Wannweil	DE	8	19	
+Wanouchi	JP	gx	22	
+Wanparti	IN	57	32	
+Wanqiao Zhen	CN	76	25	
+Wanroij	NL	40	15	
+Wanseko	UG	cn	23	
+Wanshui	CN	96	25	
+Wanshun	CN	i	26	
+Wansleben	DE	2b	14	
+Wansleben	DE	2b	14	=wansleben am see
+Wanssum	NL	62	14	
+Wanstead	GB	0	23	
+Wantage	GB	0	23	
+Wantagh	US	c	25	
+Wantouqiao	CN	7e	13	
+Wainui	NZ	1na	14	=wanui beach
+Wanze	BE	g	23	
+Wanzele	BE	d	12	
+Wanzleben	DE	2b	19	
+Wanzu	CN	i	19	
+Wao	PH	5f	25	
+Waoundé	SN	vu	21	=waounde
+Wapakoneta	US	r	23	
+Wapato	US	1y	19	
+Wapello	US	34	15	
+Wapenveld	NL	50	18	
+Wapi Pathum	TH	1oh	23	
+Wapno	PL	4a	14	
+Wappingers Falls	US	c	19	
+Waqqāş	JO	mc	19	=waqqas
+War Ba Lauk Thauk	MM	38	18	
+War Net Kone	MM	38	22	
+War Yon Sun	MM	38	15	
+Warabi	JP	av	33	
+Warah	PK	72	25	
+Warang	SN	qu	17	
+Waranyéné	CI	2c	20	=waranyene
+Varash	UA	e3	29	=warasch
+Wārāseonī	IN	1b	27	=waraseoni
+Warboys	GB	0	17	
+Warburg	DE	1a	26	
+Warburton	ZA	4m	17	
+Warchin	BE	g	13	
+Warcoing	BE	g	12	
+Warcq	FR	e	13	
+Ward	US	49	18	
+Wardāmah	LY	11i	22	=wardamah
+Warden	ZA	aa	23	
+Warden	US	1y	16	
+Wardenburg	DE	j	24	
+Vardenis	AM	fv	23	=wardenis
+Wardhāmna	IN	w	20	=wardhamna
+Wardin	BE	g	15	
+Wardle	GB	0	20	
+Wardow	DE	3n	12	
+Wardrecques	FR	b	11	
+Wardsville	US	27	13	
+Ware	GB	0	25	
+Ware	US	1g	20	
+Ware Shoals	US	3i	15	
+Waregem	BE	d	28	
+Wareham	GB	0	21	
+Wareham Center	US	1g	16	
+Waremme	BE	g	24	
+Waren	DE	3n	26	
+Waren	DE	3n	26	=waren muritz
+Warendorf	DE	1a	28	
+Waret-la-Chaussée	BE	g	12	=waret la chaussee
+Waret-l'Évêque	BE	g	11	=waret leveque
+Waretown	US	x	13	
+Warffum	NL	cr	14	
+Warfield	CA	4d	14	
+Warga	CI	2c	16	
+Warga	NL	8a	13	
+Wargnies-le-Grand	FR	b	11	=wargnies le grand
+Wargrave	GB	0	18	
+Warhem	FR	b	14	
+Wāri	IN	w	30	=wari
+Warialda	AU	2j	13	
+Warichaphum	TH	1q9	25	
+Warin	DE	3n	17	
+Warin Chamrap	TH	1lb	30	
+Waringstown	GB	7v	16	
+Wāris Alīganj	IN	3a	28	=waris aliganj
+Warka	PL	3t	22	
+Warken	LU	17a	13	
+Varakļāni	LV	2ne	17	=warkland
+Warkworth	NZ	co	20	
+Warkworth	GB	0	12	
+Warlingham	GB	0	21	
+Warlubie	PL	8o	14	
+Warluis	FR	b	12	
+Warm Beach	US	1y	15	
+Warm Mineral Springs	US	k	19	
+Warm Springs	US	8x	16	
+Warm Springs	US	47	16	
+Warman	CA	cy	22	
+Warmbad	NA	x7	20	
+Warmenhuizen	NL	5n	20	
+Warmensteinach	DE	1	15	
+Warmeriville	FR	e	15	
+Warminster	GB	0	25	
+Warminster Heights	US	5	18	
+Warmond	NL	6g	18	
+Warmsen	DE	j	17	
+Cuciulata	RO	c3	12	=warmwasser
+Warner	US	3k	13	
+Warner Robins	US	25	32	
+Warnes	BO	hf	26	
+Warneton	BE	g	16	
+Warngau	DE	1	17	
+Warnham	GB	0	12	
+Warnow	DE	3n	11	
+Varnsdorf	CZ	9h	24	=warnsdorf
+Warnsveld	NL	50	22	
+Waroona	AU	8d	16	
+Warora	IN	w	29	
+Warr Acres	US	3k	22	
+Warracknabeal	AU	4w	15	
+Warragamba	AU	2j	12	
+Warragul	AU	4w	25	
+Warren	US	r	30	
+Warren	US	fc	23	
+Warren	US	5	23	
+Warren	US	49	20	
+Warren	US	3f	18	
+Warren	US	47	14	
+Warren	US	2a	14	
+Warren	US	1g	13	
+Warren	US	n	13	
+Warren	AU	2j	12	
+Warren	US	2e	12	
+Warren Park	US	2e	13	
+Warren Township	US	x	24	
+Warrenpoint	GB	7v	21	
+Warrensburg	US	27	26	
+Warrensburg	US	c	16	
+Warrensburg	US	n	12	
+Warrensville Heights	US	r	23	
+Warrenton	ZA	hl	25	
+Warrenton	US	2f	23	
+Warrenton	US	27	22	
+Warrenton	US	47	19	
+Warrenton	US	25	15	
+Warrenville	US	n	23	
+Warrenville	US	3i	12	
+Warrington	US	k	24	
+Warrior	US	2r	17	
+Warrnambool	AU	4w	28	
+Warroad	US	2a	14	
+Warsage	BE	g	14	
+Warsaw	US	2e	25	
+Warsaw	US	c	18	
+Warsaw	US	1i	17	
+Warsaw	US	27	16	
+Warsaw	US	3g	15	
+Warsaw	US	2f	14	
+Warsaw	US	n	13	
+Warson Woods	US	27	14	
+Warsop	GB	0	22	
+Warstein	DE	1a	27	
+Warta	PL	8b	17	
+Wartberg	AT	5r	14	
+Wartberg an der Krems	AT	4l	13	
+Wartberg ob der Aist	AT	4l	12	
+Wartenberg	DE	1	18	
+Stráž pod Ralskem	CZ	dt	17	=wartenberg am rollberg
+Barczewo	PL	a8	21	=wartenburg
+Warthausen	DE	8	18	
+Wartmannsroth	DE	1	15	
+Warton	GB	0	15	
+Warton	GB	0	14	
+Warud	IN	w	29	
+Warwick	US	fc	32	
+Warwick	GB	0	29	
+Warwick	AU	4c	24	
+Warwick	US	c	20	
+Warwick	CA	1p	18	
+Warwick Parish	BM	2np	21	
+Vary	UA	2s	16	=wary
+Wasa	JP	kg	22	
+Wasaga Beach	CA	2g	25	
+Wasagu	NG	r9	21	
+Wasbank	ZA	6z	13	
+Wasbek	DE	1x	15	
+Wasbüttel	DE	j	14	=wasbuttel
+Wäschenbeuren	DE	8	18	=waschenbeuren
+Vazhiny	RU	7o	16	=waschiny
+Vaskút	HU	9b	17	=waschkut
+Wasco	US	6	27	
+Wasco	US	n	26	
+Waseca	US	2a	23	
+Waseda-tsurumakichō	JP	8r	19	=waseda tsurumakicho
+Washburn	US	1q	15	
+Washburn	US	du	13	
+Washburn	US	n	12	
+Washdyke	NZ	en	12	
+Wāshīm	IN	w	32	=washim
+Washingborough	GB	0	20	
+Washington	GB	0	31	
+Washington	US	5i	26	
+Washington Court House	US	r	25	=washington
+Washington	US	n	24	
+Washington	US	27	24	
+Washington	US	5	24	
+Washington	US	2e	24	
+Washington	US	1i	23	
+Washington	US	34	22	
+Washington	US	x	20	
+Washington	US	25	19	
+Washington	US	4z	17	
+Washington	GB	0	14	
+Washington	US	3f	13	
+Washington	US	60	12	
+Washington	US	4o	12	
+Washington	US	as	11	
+Washington Court House	US	r	25	
+Washington Heights	US	c	14	
+Washington Mills	US	c	12	
+Washington Park	US	n	18	
+Washington Park	US	k	13	
+Washington Terrace	US	5i	22	
+Washingtonville	US	c	19	
+Washinomiya	JP	av	28	
+Washougal	US	1y	24	
+Washuk	PK	gr	29	
+Wasilków	PL	cd	22	=wasilkow
+Wasilla	US	bi	22	
+Waskaganish	CA	1p	14	
+Waskom	US	9	15	
+Waslala	NI	1jx	20	
+Wasmes	BE	g	23	
+Wasmuel	BE	g	17	
+Wąsosz	PL	4j	16	=wasosz
+Wąsosz	PL	cd	13	=wasosz
+Waspán	NI	1jx	21	=waspan
+Waspik	NL	40	19	
+Wasquehal	FR	b	25	
+Wassamu	JP	59	17	
+Wasségbono	CI	2x	13	=wassegbono
+Wasseiges	BE	g	15	
+Wasselonne	FR	e	19	=wasselnheim
+Wasselonne	FR	e	19	
+Wassenaar	NL	6g	26	
+Wassenach	DE	q	12	
+Wassenberg	DE	1a	24	
+Wasserbillig	LU	1e1	17	
+Wasserburg	DE	1	18	
+Wasserburg	DE	1	17	
+Wasserburg am Inn	DE	1	23	
+Wasserburg	DE	1	18	=wasserburg bodensee
+Wasserleben	DE	2b	13	
+Wasserliesch	DE	q	15	
+Wasserlosen	DE	1	17	
+Wassertrüdingen	DE	1	20	=wassertrudingen
+Wassigny	FR	b	11	
+Vasyliv	UA	3s	12	=wassileu
+Vasil’sursk	RU	84	11	=wassilsursk
+Wassu	GM	pm	13	
+Wassy	FR	e	17	
+Vasylivka	UA	7x	24	=wassyliwka
+Vasylivka	UA	2p	18	=wassyliwka
+Vasylivka	UA	2p	12	=wassyliwka
+Vasylkiv	UA	83	28	=wassylkiw
+Wasungen	DE	2l	17	
+Waswanipi	CA	1p	13	
+Vatan	FR	1d	14	=watan
+Wataradougou	CI	2c	20	
+Watargām	IN	6n	20	=watargam
+Watari	JP	i1	28	
+Watauga	US	9	26	
+Watchet	GB	0	17	
+Watchtower	US	c	15	
+Watchung	US	x	19	
+Watenbüttel	DE	j	15	=watenbuttel
+Water Eaton	GB	0	21	
+Water Ground	KY		18	
+Water Mill	US	c	13	
+Water Orton	GB	0	17	
+Water Valley	US	4k	17	
+Waterbeach	GB	0	19	
+Waterboro	US	3f	21	
+Waterbury	US	as	14	
+Waterdown	CA	2g	26	
+Waterflow	US	69	13	
+Waterfoot	GB	16	12	
+Waterford	US	1k	32	
+Waterford	IE	a2	32	
+Waterford	US	4z	25	
+Waterford	US	6	21	
+Waterford	US	1q	19	
+Waterford	CA	2g	16	
+Waterford	US	c	14	
+Waterford	US	5	13	
+Waterford	US	5	13	
+Watergrasshill	IE	a2	12	
+Watering Place	KY		12	
+Wateringbury	GB	0	15	
+Waterloo	US	34	32	
+Waterloo	SL	1rc	30	
+Waterloo	BE	g	27	
+Waterloo	US	n	23	
+Waterloo	US	c	20	
+Waterloo	CA	1p	18	
+Waterloo	US	1q	17	
+Waterloo	US	2e	15	
+Waterloo	US	2e	15	
+Waterloo	US	7r	11	
+Waterlooville	GB	0	31	
+Watermael-Boitsfort	BE	r1	26	=watermaal bosvoorde
+Watermael-Boitsfort	BE	r1	26	=watermael boitsfort
+Watermael-Boitsfort	BE	r1	26	=watermael boitsfort watermaal bosvoorde
+Waterman	US	n	13	
+Watertown	US	1g	28	
+Watertown	US	c	28	
+Watertown	US	ba	27	
+Watertown	US	1q	26	
+Watertown	US	2a	18	
+Watertown	US	4z	17	
+Watertown	US	k	16	
+Watertown	US	2z	13	
+Watertown Square	US	1g	19	
+Waterval	ZA	6z	13	
+Waterview Heights	AU	2j	12	
+Waterville	US	3f	24	
+Waterville	US	r	19	
+Waterville	US	2a	14	
+Waterville	US	c	13	
+Waterville	US	1y	13	
+Watervliet	US	c	22	
+Watervliet	BE	d	14	
+Watervliet	US	1k	14	
+Watford	CA	2g	13	
+Watford City	US	du	21	
+Wath upon Dearne	GB	0	25	
+Wathena	US	4o	12	
+Wathlingen	DE	j	20	
+Watkins Glen	US	c	15	
+Watkinsville	US	25	17	
+Watlington	GB	0	15	
+Watonga	US	3k	17	
+Watou	BE	d	14	
+Watrous	CA	cy	14	
+Watsa	CD	1nm	29	
+Watseka	US	n	20	
+Watson	US	35	11	
+Watson Lake	CA	1y3	13	
+Watsontown	US	5	15	
+Watsonville	US	6	30	
+Wattala	LK	cf	27	
+Watté	CI	33	25	=watte
+Wattegama	LK	19d	21	
+Watten	FR	b	16	
+Wattenbek	DE	1x	16	
+Wattenheim	DE	q	13	
+Wattens	AT	5b	21	
+Wattenscheid	DE	1a	32	
+Wattenwil	CH	5z	16	
+Watterson Park	US	3g	11	
+Wattignies	FR	b	24	
+Wattisham	GB	0	13	
+Wattle Ponds	AU	2j	11	
+Wattmannshagen	DE	3n	11	
+Watton	GB	0	22	
+Watton	GB	0	21	
+Watton at Stone	GB	0	15	
+Wattrelos	FR	b	29	
+Watts Mills	US	3i	13	
+Wattsville	US	2f	12	
+Wattwil	CH	br	21	
+Wattwiller	FR	e	13	
+Wau	PG	1os	24	
+Waubach	NL	62	16	
+Wauchope	AU	2j	20	
+Wauchula	US	k	20	
+Wauconda	US	n	24	
+Waudrez	BE	g	16	
+Vaukavysk	BY	js	30	=waukawysk
+Waukee	US	34	25	
+Waukegan	US	n	33	
+Waukesha	US	1q	32	
+Waukomis	US	3k	12	
+Waukon	US	34	18	
+Wauna	US	1y	18	
+Waunakee	US	1q	23	
+Waupaca	US	1q	21	
+Waupun	US	1q	23	
+Wauregan	US	4z	12	
+Waurika	US	3k	15	
+Wausau	US	1q	30	
+Wauseon	US	r	22	
+Wauthier-Braine	BE	g	17	=wauthier braine
+Wautoma	US	1q	16	
+Wauwatosa	US	1q	29	
+Wauwil	CH	db	13	
+Waveland	US	4k	20	
+Wavre	BE	g	28	=waver
+Waverley	CA	81	15	
+Waverly	US	1k	26	
+Waverly	US	34	23	
+Waverly	US	r	19	
+Waverly	US	2z	19	
+Waverly	US	c	18	
+Waverly	US	7r	17	
+Waverly	US	24	15	
+Waverly	US	2f	14	
+Waverly	US	2a	13	
+Waverly	US	n	12	
+Waverly	US	r	19	=waverly city
+Wavignies	FR	b	11	
+Wavre	BE	g	28	
+Onze-Lieve-Vrouw-Waver	BE	d	19	=wavre notre dame
+Wavrechain-sous-Denain	FR	b	14	=wavrechain sous denain
+Wavreille	BE	g	11	
+Wavrin	FR	b	21	
+Waw	MM	tw	26	
+Wawa	NG	o0	22	
+Wawa	PH	3z	19	
+Wawa	PH	1w	18	
+Wawa	CA	2g	16	
+Wawa	PH	1w	16	
+Wawarsing	US	c	23	
+Wawaylan Calocan	PH	5f	16	
+Wawer	PL	3t	32	
+Wawina	HN	17l	13	
+Wąwolnica	PL	6u	11	=wawolnica
+Wawrów	PL	b5	12	=wawrow
+Wawrzeńczyce	PL	28	16	=wawrzenczyce
+Waxahachie	US	9	29	
+Waxhaw	US	1i	23	
+Waxweiler	DE	q	12	
+Waxxari	CN	5j	19	
+Wayao	CN	5w	28	
+Waycross	US	25	25	
+Wayèri	CI	2c	13	=wayeri
+Wayland	US	1g	23	
+Wayland	US	1k	18	
+Wayland	US	c	14	
+Waymart	US	5	12	
+Wayne	US	x	30	
+Wayne	US	5	27	
+Wayne	US	1k	25	
+Wayne	US	7r	20	
+Wayne	US	n	15	
+Wayne	US	60	14	
+Wayne	US	3f	12	
+Wayne City	US	n	11	
+Wayne Heights	US	5	15	
+Waynesboro	US	2f	27	
+Waynesboro	US	5	22	
+Waynesboro	US	25	20	
+Waynesboro	US	4k	20	
+Waynesboro	US	2z	16	
+Waynesburg	US	5	19	
+Waynesville	US	1i	23	
+Waynesville	US	27	20	
+Waynesville	US	r	16	
+Ways	BE	g	12	
+Wayzata	US	2a	18	
+Waziers	FR	b	21	
+Wāzin	LY	15i	18	=wazin
+Wazīrganj	IN	13	25	=wazirganj
+Wazu	MM	38	16	
+Wé	NC	1uc	26	=we
+Wea Gyi	MM	38	15	
+Weare	US	5e	21	
+Weatherby Lake	US	27	14	
+Weatherford	US	9	28	
+Weatherford	US	3k	23	
+Weatherly	US	5	15	
+Weatogue	US	4z	16	
+Weaver	US	2r	16	
+Weaverham	GB	0	20	
+Weaverville	US	1i	18	
+Weaverville	US	6	18	
+Wébaso	CI	3b	16	=webaso
+Webb	US	2r	13	
+Webb City	US	27	23	
+Webbekom	BE	d	15	
+Webberville	US	1k	12	
+Weber City	US	2f	12	
+Weber City	US	2f	12	
+Webster	US	1g	23	
+Webster	US	9	23	
+Webster	US	c	19	
+Webster	US	ba	15	
+Webster	US	5e	13	
+Webster City	US	34	22	
+Webster Groves	US	27	26	
+Webster Springs	US	60	12	
+Webula	MM	1hw	11	
+Webuye	KE	16z	29	
+Wechelderzande	BE	d	17	
+Wechingen	DE	1	13	
+Wechselburg	DE	1f	15	
+Teplice nad Metují	CZ	b3	14	=weckelsdorf an der mettau
+Wed Alnkil	SA	qz	13	
+Weddelbrook	DE	1x	11	
+Weddersleben	DE	2b	11	
+Weddingstedt	DE	1x	15	
+Weddington	US	1i	22	
+Wedel	DE	1x	28	
+Wedgefield	US	k	20	
+Wedgefield	US	3i	13	
+Wedgewood	US	3i	13	
+Wedi	ID	a5	30	
+Vedi	AM	ao	23	=wedi
+Wedmore	GB	0	13	
+Wednesbury	GB	0	25	
+Wednesfield	GB	0	28	
+Wee Waa	AU	2j	14	
+Weed	US	6	15	
+Weedon Bec	GB	0	16	
+Weedon Centre	CA	1p	11	
+Weedpatch	US	6	16	
+Weedsport	US	c	14	
+Weehawken	US	x	24	
+Weeki Wachee Gardens	US	k	12	
+Weelde	BE	d	19	
+Weenen	ZA	6z	21	
+Weener	DE	j	24	
+Weeping Water	US	7r	11	
+Weer	AT	5b	13	
+Weerberg	AT	5b	15	
+Weerde	BE	d	16	
+Weerestein	NL	6g	11	
+Weert	NL	62	30	
+Wees	DE	1x	15	
+Weesen	CH	br	13	
+Weesp	NL	5n	25	
+Weeting	GB	0	14	
+Weeze	DE	1a	22	
+Wefensleben	DE	2b	15	
+Weferlingen	DE	2b	15	
+Wegberg	DE	1a	27	
+Wegdraai	ZA	hl	16	
+Wegeda	ET	dl	26	
+Wegeleben	DE	2b	16	
+Wegenstetten	CH	89	11	
+Weggis	CH	db	17	
+Węgierska Górka	PL	2w	18	=wegierska gorka
+Węgliniec	PL	4j	16	=wegliniec
+Węglówka	PL	28	11	=weglowka
+Wegnez	BE	g	17	
+Węgorzewo	PL	a8	23	=wegorzewo
+Węgorzyno	PL	99	16	=wegorzyno
+Węgrów	PL	3t	24	=wegrow
+Węgry	PL	9r	11	=wegry
+Węgrzce Wielkie	PL	28	13	=wegrzce wielkie
+Wegscheid	DE	1	19	
+Wehingen	DE	8	17	
+Wehl	NL	50	20	
+Znamensk	RU	jj	18	=wehlau
+Wehou	CI	3h	18	
+Wehr	DE	8	23	
+Wehr	DE	q	12	
+Wehrda	DE	1z	19	
+Wehrheim	DE	1z	22	
+Wehringen	DE	1	16	
+Weibern	DE	q	13	
+Weibersbrunn	DE	1	15	
+Weichering	DE	1	15	
+Weichs	DE	1	16	
+Weida	DE	2l	21	
+Veydelevka	RU	gt	20	=weidelewka
+Weiden	DE	1	29	
+Weiden am See	AT	9m	15	
+Weidenbach	DE	1	15	
+Weidenstetten	DE	8	12	
+Weidenthal	DE	q	14	
+Weidhausen bei Coburg	DE	1	17	=weidhausen
+Weidhausen bei Coburg	DE	1	17	
+Weidian	CN	20	27	
+Weiding	DE	1	15	
+Weidling	AT	2o	17	
+Weigelsdorf	AT	2o	16	
+Weigelstown	US	5	23	
+Weigendorf	DE	1	12	
+Weihenzell	DE	1	16	
+Weiherhammer	DE	1	18	
+Weihmichl	DE	1	15	
+Weiji	CN	5w	30	
+Weijpoort	NL	6g	13	
+Weikendorf	AT	2o	12	
+Weikersdorf am Steinfelde	AT	2o	11	
+Weikersheim	DE	8	21	
+Weil	DE	1	17	
+Weil am Rhein	DE	8	28	
+Weil der Stadt	DE	8	25	
+Weil im Schönbuch	DE	8	22	=weil im schonbuch
+Weilbach	DE	1	15	
+Weilburg	DE	1z	24	=weilbourg
+Weilburg	DE	1z	24	
+Weiler	DE	q	16	
+Weiler	AT	c7	14	
+Weiler-Simmerberg	DE	1	20	=weiler simmerberg
+Weilerbach	DE	q	18	
+Weilersbach	DE	1	14	
+Weilerswist	DE	1a	24	
+Weilheim	DE	1	26	
+Weilheim	DE	8	17	
+Weilheim an der Teck	DE	8	22	
+Weilheim	DE	1	26	=weilheim in alta baviera
+Weilmünster	DE	1z	21	=weilmunster
+Weilong	CN	i	24	
+Weiltingen	DE	1	13	
+Weimar	DE	2l	31	
+Weimar	US	9	15	
+Weimiao	CN	5w	30	
+Wein Nawng	MM	ix	16	
+Weinbach	DE	1z	18	
+Weinböhla	DE	1f	22	=weinbohla
+Pilisborosjenő	HU	6r	17	=weindorf
+Weinfelden	CH	gm	23	
+Weingarten	DE	8	26	
+Weingarten	DE	8	22	
+Weingarten	DE	q	13	
+Weinheim	DE	8	29	
+Weining	CN	96	30	
+Weiningen	CH	6p	14	
+Weiningen	CH	6p	14	=weiningen zh
+Weinsberg	DE	8	23	
+Weinsheim	DE	q	14	
+Weinsheim	DE	q	11	
+Weinstadt-Endersbach	DE	8	27	=weinstadt endersbach
+Weipa	AU	4c	16	
+Vejprty	CZ	9h	16	=weipert
+Weir	IN	2m	25	
+Weir Views	AU	4w	18	
+Weirton	US	60	25	
+Weirton Heights	US	60	25	
+Weischlitz	DE	1f	17	
+Weisel	DE	q	12	
+Weisen	DE	3y	11	
+Weisenbach	DE	8	16	
+Weisendorf	DE	1	20	
+Weiser	US	9j	20	
+Weisi Science & Technology Garden	CN	4i	19	=weisi science technology garden
+Weiskirchen	DE	dj	20	
+Weismain	DE	1	19	
+Weissach	DE	8	21	
+Weissach	AT	5b	14	
+Weißandt-Gölzau	DE	2b	13	=weissandt golzau
+Weißbach	DE	8	15	=weissbach
+Weißdorf	DE	1	13	=weissdorf
+Weissenbach am Lech	AT	5b	12	
+Weißenbach bei Liezen	AT	5r	12	=weissenbach bei liezen
+Weißenberg	DE	1f	16	=weissenberg
+Weißenborn	DE	2l	12	=weissenborn
+Weißenborn-Lüderode	DE	2l	13	=weissenborn luderode
+Weißenbrunn	DE	1	16	=weissenbrunn
+Weißenburg in Bayern	DE	1	25	=weissenburg
+Wissembourg	FR	e	21	=weissenburg
+Weißenburg in Bayern	DE	1	25	=weissenburg in bayern
+Weißenfels	DE	2b	28	=weissenfels
+Weißenhorn	DE	1	23	=weissenhorn
+Weißenohe	DE	1	11	=weissenohe
+Weißensberg	DE	1	16	=weissensberg
+Weißensee	DE	2l	17	=weissensee
+Bad Weißenstadt	DE	1	17	=weissenstadt
+Paide	EE	1iu	25	=weissenstein
+Bělá nad Radbuzou	CZ	9s	14	=weissensulz
+Weißenthurm	DE	q	21	=weissenthurm
+Weißig	DE	1f	11	=weissig
+Weißkeißel	DE	1f	13	=weisskeissel
+Bela Crkva	RS	4e	22	=weisskirchen
+Weisskirchen an der Traun	AT	4l	11	
+Weißkirchen in Steiermark	AT	5r	12	=weisskirchen in steiermark
+Novosedlice	CZ	9h	15	=weisskirchlitz
+Weisslingen	CH	6p	14	
+Weissport East	US	5	13	
+Weißwasser	DE	1f	24	=weisswasser
+Weißwasser	DE	1f	24	=weisswasser o l
+Weißwasser	DE	1f	24	=weisswasser oberlausitz
+Weistrach	AT	2o	15	
+Weisweil	DE	8	15	
+Weitbruch	FR	e	16	
+Weitefeld	DE	q	15	
+Weiten	DE	dj	12	
+Weitenhagen	DE	3n	13	
+Weitersburg	DE	q	15	
+Weiterstadt	DE	1z	27	
+Weiteveen	NL	dz	13	
+Weitnau	DE	1	19	
+Weitra	AT	2o	13	
+Weitramsdorf	DE	1	19	
+Weituo	CN	i	28	
+Weiwangzhuang	CN	7f	15	
+Weiwu'eryuqiwen	CN	5j	25	=weiwueryuqiwen
+Weixin	CN	i	22	
+Weixinghu	CN	i	28	
+Weiz	AT	5r	22	
+Wejherowo	PL	6f	30	
+Wekerom	NL	50	15	
+Wekiwa Springs	US	k	26	
+Welahan	ID	a5	27	
+Welberg	NL	40	13	
+Welby	US	4g	24	
+Welch	US	60	15	
+Welcome	US	3i	20	
+Welcome	US	1i	18	
+Welcome Beach	CA	4d	12	
+Welden	DE	1	17	
+Welden	BE	d	12	
+Weldon	US	6	16	
+Weldon	US	1i	13	
+Weldon Spring	US	27	19	
+Wélélokaha	CI	2c	12	=welelokaha
+Welench’ītī	ET	an	27	=welenchiti
+Weleri	ID	a5	30	
+Welford	GB	0	11	
+Welham Green	GB	0	16	
+Weligama	LK	c1	26	
+Veliki Preslav	BG	13j	22	=weliki preslaw
+Velikopetrovka	RU	ag	12	=welikopetrowka
+Welingara	GM	er	27	
+Velingrad	BG	z5	26	=welingrad
+Welisara	LK	cf	29	
+Velizh	RU	iz	21	=welisch
+Welkenraedt	BE	g	21	
+Welk’īt’ē	ET	wq	32	=welkite
+Well	NL	62	15	
+Welland	CA	2g	30	
+Wellawaya	LK	19d	22	
+Wellborn	US	k	16	
+Welle	BE	d	18	
+Welle	DE	j	12	
+Wellen	BE	d	20	
+Wellen	DE	2b	12	
+Wellendingen	DE	8	16	
+Wellerlooi	NL	62	12	
+Wellesbourne	GB	0	19	
+Wellesbourne Mountford	GB	0	20	
+Wellesley	US	1g	27	
+Wellesley	CA	2g	17	
+Wellfleet	US	1g	16	
+Wellford	US	3i	15	
+Wellin	BE	g	16	
+Welling	GB	0	29	
+Wellingara Ba	GM	sh	13	
+Wellingborough	GB	0	30	
+Wellinghofen	DE	1a	20	
+Wellington	US	k	31	
+Wellington	ZA	6e	30	
+Wellington	GB	0	26	
+Wellington	IN	4	25	
+Wellington	US	4o	22	
+Wellington	US	4g	21	
+Wellington	US	r	19	
+Wellington	AU	2j	18	
+Wellington	US	9	16	
+Wellington	US	5i	13	
+Wellman	US	34	13	
+Wells	GB	0	23	
+Wells	US	2a	15	
+Wells	US	cw	12	
+Wells Beach Station	US	3f	22	
+Wells Branch	US	9	23	
+Wells-next-the-Sea	GB	0	15	=wells next the sea
+Wellsboro	US	5	18	
+Wellsburg	US	60	17	
+Wellsford	NZ	co	15	
+Wellston	US	r	19	
+Wellston	US	27	15	
+Wellsville	US	c	18	
+Wellsville	US	c	18	
+Wellsville	US	5i	17	
+Wellsville	US	r	17	
+Wellsville	US	4o	14	
+Wellsville	US	27	12	
+Wellton	US	4h	16	
+Wels	AT	4l	25	
+Monguelfo	IT	4v	13	=welsberg
+Monguelfo	IT	4v	13	=welsberg taisten
+Welschbillig	DE	q	16	
+Welschenrohr	CH	gl	12	
+Welschingen	DE	8	13	
+Nova Levante	IT	4v	13	=welschnofen
+Welsh	US	35	17	
+Welshpool	GB	39	20	
+Welsleben	DE	2b	14	
+Welver	DE	1a	19	
+Welverdiend	ZA	a6	21	
+Welverdiend	ZA	e0	17	
+Welwyn	GB	0	17	
+Welwyn Garden City	GB	0	30	
+Velyka Bilozerka	UA	7x	21	=welyka biloserka
+Velyka Dobron	UA	2s	19	=welyka dobron
+Velyka Dymerka	UA	83	22	=welyka dymerka
+Velyka Novosilka	UA	4q	20	=welyka nowosilka
+Velyka Oleksandrivka	UA	7n	21	=welyka olexandriwka
+Velyka Pysarivka	UA	e4	20	=welyka pyssariwka
+Velyki Birky	UA	eb	17	=welyki birky
+Velyki Kopani	UA	7n	19	=welyki kopani
+Velyki Luchky	UA	2s	22	=welyki luczki
+Velyki Luchky	UA	2s	22	=welyki lutschky
+Velyki Mezhyrichi	UA	e3	15	=welyki meschyritschi
+Velyki Sorochyntsi	UA	5h	18	=welyki sorotschynzi
+Velykyy Bereznyy	UA	2s	21	=welykyj beresnyj
+Velykyi Burluk	UA	79	20	=welykyj burluk
+Velykyi Rakovets	UA	2s	18	=welykyj rakowez
+Welzheim	DE	8	23	
+Welzow	DE	3y	18	
+Wem	GB	0	19	
+Wembesi	ZA	6z	28	
+Wembley	GB	0	32	
+Wembley	CA	7b	13	
+Wembury	GB	0	14	
+Wemding	DE	1	19	
+Wemeldinge	NL	dv	16	
+Wemmel	BE	d	24	
+Wemmershoek	ZA	6e	12	
+Wemyss Bay	GB	16	16	
+Wenago	ET	nm	26	
+Wenatchee	US	1y	29	
+Wenceslao Escalante	AR	5g	13	
+Wenceslau Braz	BR	1v	25	
+Wenceslau Braz	BR	f	15	
+Wenceslau Guimarães	BR	1o	26	=wenceslau guimaraes
+Wankyi	GH	19t	29	=wenchi
+Wendake	CA	1p	15	
+Wendeburg	DE	j	22	
+Wendell	US	1i	20	
+Wendell	US	9j	16	
+Wendell	US	1g	11	
+Wendelsheim	DE	q	13	
+Wendelstein	DE	1	24	
+Cēsis	LV	1mq	28	=wenden
+Wenden	DE	1a	19	
+Wenden	DE	j	18	
+Wendéné	CI	2x	13	=wendene
+Wendisch Evern	DE	j	13	
+Wendisch Rietz	DE	3y	13	
+Wendlingen am Neckar	DE	8	24	
+Wendo	ET	1g2	31	
+Wendong	CN	76	24	
+Wendorf	DE	3n	11	
+Wendou Borou	GN	v5	26	
+Wendover	GB	0	21	
+Wendover	US	5i	13	
+Wendover	CA	2g	12	
+Wendtorf	DE	1x	12	
+Wenduine	BE	d	18	
+Vendychany	UA	az	17	=wendytschany
+Wenfeng	CN	i	27	
+Wenfu	CN	i	20	
+Weng	DE	1	13	
+Wenham	US	1g	18	
+Wenheng	CN	7c	25	
+Wenhua	CN	i	23	
+Wenjī	ET	an	25	=wenji
+Wenjiang	CN	be	31	
+Venëv	RU	ef	24	=wenjow
+Wenling	CN	hh	31	
+Wennigsen	DE	j	24	
+Wennigsen	DE	j	24	=wennigsen am deister
+Wenns	AT	5b	14	
+Weno	FM	2a1	28	
+Wenonah	US	x	15	
+Wenquan	CN	i	29	
+Wenquan	CN	hx	28	
+Wenquan	CN	20	25	
+Wenshang	CN	54	31	
+Wenshui	CN	96	19	
+Wensu	CN	5j	32	
+Wentorf bei Hamburg	DE	1x	23	=wentorf
+Wentorf bei Hamburg	DE	1x	23	
+Wentorf bei Hamburg	DE	1x	23	=wentorf pres de hambourg
+Wentworth	US	1i	17	
+Wentworth	AU	2j	13	
+Wentzville	US	27	28	
+Wenvoe	GB	39	12	
+Wenxian Chengguanzhen	CN	20	27	
+Wenxing	CN	7e	30	
+Wenzenbach	DE	1	21	
+Wenzendorf	DE	j	12	
+Weobley	GB	0	11	
+Wèoulo	CI	33	15	=weoulo
+Wepener	ZA	aa	23	
+Wépion	BE	g	20	=wepion
+Werbach	DE	8	17	
+Werben	DE	3y	14	
+Werbkowice	PL	6u	16	
+Verbove	UA	7x	12	=werbowe
+Verkhivtseve	UA	7z	22	=werchiwzewe
+Verkhnedneprovskiy	RU	iz	24	=werchnedneprowski
+Verkhniy Baskunchak	RU	i6	21	=werchni baskuntschak
+Verkhniye Sergi	RU	6h	20	=werchnije sergi
+Verkhnyaya Inta	RU	fs	14	=werchnjaja inta
+Verkhnyaya Pyshma	RU	6h	30	=werchnjaja pyschma
+Verkhnyaya Salda	RU	6h	30	=werchnjaja salda
+Verkhnyaya Tura	RU	6h	22	=werchnjaja tura
+Verkhoyansk	RU	ce	13	=werchojansk
+Werchter	BE	d	17	
+Verd	SI	23u	14	=werd
+Werda	BW	1j0	15	
+Werda	DE	1f	14	
+Werdau	DE	1f	25	
+Werder	DE	3y	26	
+Werdohl	DE	1a	25	
+Were Īlu	ET	dl	25	=were ilu
+Verenchanka	UA	3s	17	=werentschanka
+Werota	ET	dl	29	=wereta
+Werfen	AT	8c	13	
+Werftpfuhl	DE	3y	13	
+Warga	NL	8a	13	=wergea
+Pilisvörösvár	HU	6r	24	=werischwar
+Werkendam	NL	40	23	
+Werkhoven	NL	c2	14	
+Werl	DE	1a	28	
+Werl	DE	1a	28	=werle
+Werlte	DE	j	22	
+Wermelskirchen	DE	1a	28	
+Wermsdorf	DE	1f	20	
+Vernashen	AM	uu	12	=wernaschen
+Wernau	DE	8	23	
+Wernberg-Köblitz	DE	1	19	=wernberg koblitz
+Werndorf	AT	5r	15	
+Werne	DE	1a	27	
+Werneck	DE	1	22	
+Wernersberg	DE	q	12	
+Wernersville	US	5	15	
+Werneuchen	DE	3y	21	
+Wernhout	NL	40	11	
+Wernigerode	DE	2b	28	
+Wernshausen	DE	2l	16	
+Werota	ET	dl	29	
+Werpeloh	DE	j	11	
+Werris Creek	AU	2j	13	
+Võru	EE	274	27	=werro
+Wertach	DE	1	16	
+Wertheim	DE	8	26	
+Wertheim	DE	8	26	=wertheim am main
+Werthenstein	CH	db	14	
+Werther	DE	1a	23	
+Wertingen	DE	1	21	
+Wervershoof	NL	5n	20	
+Wervicq-Sud	FR	b	18	=wervicq sud
+Wervik	BE	d	25	
+Wescosville	US	5	19	
+Wesel	DE	1a	31	
+Weselberg	DE	q	13	
+Rakvere	EE	yy	28	=wesenberg
+Wesenberg	DE	3n	17	
+Wesendorf	DE	j	19	
+Weslaco	US	9	29	
+Wesley	DM	w3	18	
+Wesley	ZA	6t	14	
+Wesley Chapel	US	k	29	
+Wesley Chapel	US	1i	21	
+Wesley Hills	US	c	20	
+Wesleyville	US	5	17	
+Wesoła	PL	3t	25	=wesola
+Wesoła	PL	3l	14	=wesola
+Wespelaar	BE	d	17	
+Vesela Dolyna	UA	2p	12	=wessela dolyna
+Wesselburen	DE	1x	16	
+Wesseling	DE	1a	28	
+Wesseln	DE	1x	13	
+Wesselsbron	ZA	aa	29	
+Veselí nad Moravou	CZ	46	22	=wessely an der march
+Veselyy Kut	UA	2p	14	=wesselyj kut
+Veselynove	UA	63	20	=wesselynowe
+Wessem	NL	62	14	
+Weßling	DE	1	19	=wessling
+Wessobrunn	DE	1	14	
+Wesson	US	4k	14	
+West	US	9	16	
+West Albany	US	c	33	
+West Alexandria	US	r	12	
+West Allis	US	1q	31	
+West and East Lealman	US	k	26	
+West Arlington	US	24	14	
+West Athens	US	6	21	
+West Babylon	US	c	29	
+West Baraboo	US	1q	13	
+West Barnstable	US	1g	13	
+West Bay	KY	2nq	28	
+West Bay	GB	0	18	
+West Bay Shore	US	c	18	
+West Belmar	US	x	15	
+West Bend	US	1q	29	
+West Bergholt	GB	0	17	
+West Bishop	US	6	16	
+West Blocton	US	2r	12	
+West Bloomfield Township	US	1k	31	=west bloomfield
+West Bloomfield Township	US	1k	31	
+West Bountiful	US	5i	19	
+West Boylston	US	1g	21	
+West Bradenton	US	k	18	
+West Branch	US	34	15	
+West Branch	US	1k	15	
+West Brattleboro	US	as	16	
+West Bridgewater	US	1g	20	
+West Bridgford	GB	0	28	
+West Brookfield	US	1g	13	
+West Buechel	US	3g	12	
+West Bunghmun	IN	lk	11	
+West Burlington	US	34	16	
+West Busselton	AU	8d	21	
+West Byfleet	GB	0	19	
+West Calder	GB	16	16	
+West Cambridge/Harvard Square	US	1g	21	=west cambridge harvard square
+West Canton	US	1i	12	
+West Cape May	US	x	11	
+West Carrollton City	US	r	23	
+West Carson	US	6	26	
+West Carthage	US	c	14	
+West Chatham	US	1g	13	
+West Chester	US	5	26	
+West Chicago	US	n	27	
+West Clandon	GB	0	19	
+West Clarkston-Highland	US	1y	19	=west clarkston highland
+West Coast Village	SG		20	
+West Coker	GB	0	12	
+West Columbia	US	3i	24	
+West Columbia	US	9	18	
+West Rancho Dominguez	US	6	19	=west compton
+West Concord	US	1g	20	
+West Conshohocken	US	5	13	
+West Coon Rapids	US	2a	31	
+West Crossett	US	49	12	
+West DeLand	US	k	17	=west de land
+West DeLand	US	k	17	
+West Dennis	US	1g	15	
+West Derby	GB	0	24	
+West Des Moines	US	34	31	
+West Drayton	GB	0	24	
+West Dundee	US	n	21	
+West Ealing	GB	0	24	
+West Easton	US	5	12	
+West Elkridge	US	24	27	
+West Elmira	US	c	19	
+West End	BS	277	27	
+West End	GB	0	18	
+West End	CA	4d	17	
+West End	US	c	14	
+West End-Cobb Town	US	2r	17	=west end cobb town
+West Eyreton	NZ	en	13	
+West Fairview	US	5	12	
+West Falls Church	US	2f	27	
+West Falmouth	US	1g	14	
+West Fargo	US	du	28	
+West Fens	US	1g	20	
+West Ferriday	US	35	13	
+West Forest Park	US	24	15	
+West Fork	US	49	15	
+West Frankfort	US	n	21	
+West Freehold	US	x	23	
+West Gate	US	2f	21	
+West Gate	US	k	21	
+West Glendive	US	8x	14	
+West Glens Falls	US	c	20	
+West Greenwich	US	fc	20	
+West Grove	US	5	16	
+West Gulfport	US	4k	31	
+West Haddon	GB	0	14	
+West Hallam	GB	0	20	
+West Ham	GB	0	24	
+West Hamburg	US	5	14	
+West Hammond	US	69	16	
+West Hartford	US	4z	31	
+Northwest Harwich	US	1g	18	=west harwich
+West Hattiesburg	US	4k	19	
+West Haven	US	4z	30	
+West Haven	US	5i	23	
+West Haven-Sylvan	US	47	21	=west haven sylvan
+West Haverstraw	US	c	22	
+West Hazleton	US	5	18	
+West Helena	US	49	21	
+West Hempstead	US	c	25	
+West Henrietta	US	c	23	
+West Hill	US	r	15	
+West Hills	US	c	19	
+West Hills	US	5	12	
+West Homestead	US	5	14	
+West Horndon	GB	0	13	
+West Horsley	GB	0	12	
+West Hurley	US	c	14	
+West Ishpeming	US	1k	16	
+West Islip	US	c	27	
+West Jefferson	US	r	18	
+West Jefferson	US	1i	12	
+West Kelowna	CA	4d	27	
+West Kempsey	AU	2j	19	
+West Kennebunk	US	3f	12	
+West Kilbride	GB	16	18	
+West Kingsdown	GB	0	19	
+West Kirby	GB	0	21	
+West Kittanning	US	5	12	
+West Lafayette	US	2e	29	
+West Lafayette	US	r	15	
+West Lake Hills	US	9	17	
+West Lake Sammamish	US	1y	28	
+West Lake Stevens	US	1y	26	
+West Lamington	AU	8d	13	
+West Laurel	US	24	18	
+West Lawn	US	5	14	
+West Leechburg	US	5	12	
+West Liberty	US	3g	18	
+West Liberty	US	34	17	
+West Liberty	US	r	14	
+West Liberty	US	60	13	
+West Linn	US	47	27	
+West Linton	GB	16	13	
+West Little River	US	k	28	
+West Livingston	US	9	21	
+West Loch Estates	US	4x	19	
+West Long Branch	US	x	21	
+West Longview	US	1y	16	
+West Lorne	CA	2g	12	
+West Lynchburg	US	2f	31	
+West Malling	GB	0	15	
+West Marion	US	1i	12	
+West Mayfield	US	5	12	
+West Melbourne	US	k	25	
+West Melton	NZ	en	16	
+West Memphis	US	49	26	
+West Menlo Park	US	6	17	
+West Mersea	GB	0	20	
+West Miami	US	k	20	
+West Mifflin	US	5	25	
+West Milford	US	x	27	
+West Milton	US	r	18	
+West Milwaukee	US	1q	18	
+West Modesto	US	6	19	
+West Molesey	GB	0	25	
+West Monroe	US	35	23	
+West Monroe	US	1k	17	
+West Mountain	US	5i	12	
+West New York	US	x	30	
+West Newbury	US	1g	18	
+West Newton	US	1g	22	
+West Newton	US	5	15	
+West Nipissing	CA	2g	24	
+West Norriton	US	5	24	
+West Nyack	US	c	17	
+West Ocean City	US	24	18	
+West Odessa	US	9	26	
+West Orange	US	x	30	
+West Orange	US	9	17	
+West Paris	US	3f	14	
+West Park	US	k	24	
+West Park	US	6	12	
+West Pasco	US	1y	17	
+West Pensacola	US	k	26	
+West Peoria	US	n	18	
+West Perrine	US	k	22	
+West Pittston	US	5	18	
+West Plains	US	27	24	
+West Pleasant View	US	4g	17	
+West Point	US	4k	23	
+West Point	US	5i	22	
+West Point	US	c	20	
+West Point	US	7r	18	
+West Point	US	25	17	
+West Point	US	2f	17	
+West Point	US	25	17	
+West Portsmouth	US	r	16	
+West Puente Valley	US	6	26	
+West Rainton	GB	0	15	
+West Rancho Dominguez	US	6	19	
+West Reading	US	5	18	
+West Richland	US	1y	24	
+West Roxbury	US	1g	27	
+West Rutland	US	as	14	
+West Sacramento	US	6	30	
+West Saint Paul	US	2a	25	
+West St. Paul	CA	fi	20	=west saint paul
+West Salem	US	1q	19	
+West Salem	US	r	13	
+West Samoset	US	k	19	
+West Sand Lake	US	c	16	
+West Sayville	US	c	19	
+West Scarborough	US	3f	27	
+West Sedona	US	4h	23	
+West Seneca	US	c	29	
+West Sharyland	US	9	15	
+West Side Highway	US	1y	19	
+West Simsbury	US	4z	15	
+West Somerville/Davis Square	US	1g	20	=west somerville davis square
+West-Souburg	NL	dv	14	=west souburg
+West Springfield	US	1g	27	
+West Springfield	US	2f	26	
+West Saint Paul	US	2a	25	=west st paul
+West St. Paul	CA	fi	20	=west st paul
+West Stockbridge	US	1g	13	
+West Swanzey	US	5e	12	
+West Tawakoni	US	9	13	
+West Terre Haute	US	2e	15	
+West-Terschelling	NL	8a	15	=west terschelling
+West Thurrock	GB	0	21	
+West Tisbury	US	1g	15	
+West Torrington	US	4z	28	
+West Union	US	r	18	
+West Union	US	34	16	
+West Unity	US	r	13	
+West Valley	US	1y	23	
+West Vancouver	CA	4d	29	
+West Vero Corridor	US	k	20	
+West View	US	5	20	
+West Walton	GB	0	14	
+West Wareham	US	1g	14	
+West Warrenton	US	25	15	
+West Warwick	US	fc	27	
+West Wellow	GB	0	16	
+West Wenatchee	US	1y	13	
+West Wendover	US	cw	18	
+West Whittier-Los Nietos	US	6	26	=west whittier los nietos
+West Wickham	GB	0	24	
+West Wodonga	AU	4w	24	
+West Wyalong	AU	2j	17	
+West Wyoming	US	5	16	
+West Wyomissing	US	5	17	
+West Yarmouth	US	1g	20	
+West Yellowstone	US	8x	12	
+West York	US	5	18	
+Westborough	US	1g	18	
+Westbroek	NL	c2	12	
+Westbrook	US	3f	25	
+Westbrook	AU	4c	17	
+Westbrook	ZA	6z	14	
+Westbrook Center	US	4z	15	
+Westbury	GB	0	25	
+Westbury	US	c	24	
+Westbury	AU	fx	14	
+Westby	US	1q	15	
+Westchase	US	k	26	
+Westchester	US	k	27	
+Westchester	US	n	24	
+Westcott	GB	0	15	
+Westcourt	AU	4c	17	
+Westdorpe	NL	dv	15	
+Weste	DE	j	11	
+Westende	BE	d	19	
+Westendorf	AT	5b	17	
+Westendorf	DE	1	14	
+Westendorf	DE	1	13	
+Westeneng	NL	50	12	
+Westensee	DE	1x	13	
+Wester-Ohrstedt	DE	1x	12	=wester ohrstedt
+Westerbork	NL	dz	18	
+Westerburg	DE	q	19	
+Westeregeln	DE	2b	15	
+Westerfilde	DE	1a	20	
+Westergate	GB	0	22	
+Westergellersen	DE	j	14	
+Westerhaar-Vriezenveensewijk	NL	d2	18	=westerhaar vriezenveensewijk
+Westerham	GB	0	17	
+Westerhausen	DE	2b	15	
+Westerheim	DE	8	16	
+Westerheim	DE	1	14	
+Westerholt	DE	j	15	
+Westerhorn	DE	1x	12	
+Westerhoven	NL	40	13	
+Westerkappeln	DE	1a	23	
+Westerland	DE	1x	23	
+Westerlee	NL	cr	12	
+Westerlo	BE	d	26	
+Westerly	US	fc	25	
+Western Areas	ZA	e0	15	
+Western Lake	US	9	13	
+Western Paradise	BZ	11s	13	
+Western Springs	US	n	23	
+Westernport	US	24	14	
+Westerrönfeld	DE	1x	19	=westerronfeld
+Westerstede	DE	j	26	
+Westerstetten	DE	8	15	
+Westerville	US	r	28	
+Westervoort	NL	50	19	
+Westfália	BR	18	16	=westfalia
+Westfield	US	1g	29	
+Westfield	US	2e	28	
+Westfield	US	x	27	
+Westfield	US	c	16	
+Westfield	US	1q	12	
+Westfield	US	5	11	
+Westfield Center	US	r	12	
+Westford	US	1g	26	
+Westgate on Sea	GB	0	20	
+Westhampton	US	c	16	
+Westhampton	US	1g	13	
+Westhampton Beach	US	c	14	
+Westhausen	DE	8	19	
+Westhaven-Moonstone	US	6	12	=westhaven moonstone
+Westheim	DE	1	17	
+Westheim	DE	q	14	
+Westheim	DE	1	12	
+Westhill	GB	16	23	
+Westhill	GB	16	19	
+Westhofen	DE	1a	19	
+Westhofen	DE	q	17	
+Westhoffen	FR	e	13	
+Westhoughton	GB	0	27	
+Westkapelle	BE	d	19	
+Westkapelle	NL	dv	15	
+Westkerke	BE	d	14	
+Westlake	US	r	28	
+Westlake	US	35	18	
+Westlake	CA	7b	12	
+Westlake	US	9	12	
+Westlake Village	US	6	21	
+Westland	US	1k	32	
+Westlaren	NL	dz	13	
+Westlock	CA	7b	18	
+Westmaas	NL	6g	14	
+Westmalle	BE	d	21	
+Westmeerbeek	BE	d	15	
+Westmere	US	c	20	
+Westminster	US	6	33	
+Westminster	US	24	26	
+Westminster	US	1g	20	
+Westminster	US	3i	15	
+Westmont	US	6	28	
+Westmont	US	n	26	
+Westmont	US	5	19	
+Westmoreland	US	2z	15	
+Westmoreland	US	5e	14	
+Westmorland	US	6	15	
+Westmorland Heights	CA	5v	16	
+Westmount	CA	1p	25	
+Westmount	CA	81	16	
+Weston	US	k	31	
+Weston	US	1q	24	
+Weston	US	1g	23	
+Weston	US	60	19	
+Weston	US	27	14	
+Weston	US	r	13	
+Weston	US	x	12	
+Weston	NZ	lo	12	
+Weston Lakes	US	9	16	
+Weston Mills	US	c	13	
+Weston-super-Mare	GB	0	33	=weston super mare
+Weston Turville	GB	0	15	
+Westoning	GB	0	15	
+Westons Mills	US	c	14	
+Westonzoyland	GB	0	13	
+Westouter	BE	d	12	
+Westover	US	60	18	
+Westover	US	2r	13	
+Westphalia	US	24	20	
+Westport	US	4z	27	
+Westport	IE	gw	20	
+Westport	NZ	1lj	18	
+Westport	US	1i	18	
+Westport	US	1y	14	
+Westport	US	2e	13	
+Westport	US	24	12	
+North Westport	US	1g	18	=westport massachusetts
+Westquarter	GB	16	12	
+Westrich	DE	1a	16	
+Westridge	CA	4d	15	
+Westrozebeke	BE	d	15	
+Westvale	US	c	19	
+Westview	US	k	22	
+Westville	US	2e	19	
+Westville	US	x	18	
+Westville	US	x	18	
+Westville	CA	81	17	
+Westville	US	n	16	
+Westville	US	3k	13	
+Westvleteren	BE	d	12	
+Westway	US	9	18	
+Westwego	US	35	21	
+Westwood	US	1g	24	
+Westwood	US	x	23	
+Westwood	US	1k	21	
+Westwood	US	3g	18	
+Westwood	US	4o	14	
+Westwood	US	6	13	
+Westwood	GB	0	12	
+Westwood Lake	US	k	23	
+Westwood Lake	US	k	23	=westwood lakes
+Westworth	US	9	15	
+Westwoud	NL	5n	12	
+Westzaan	NL	5n	19	
+Wet Kaik	MM	38	18	
+Wetaskiwin	CA	7b	23	
+Wete	TZ	1w0	32	
+Wetheral	GB	0	13	
+Wetherby	GB	0	23	
+Wetherington	US	r	12	
+Wethersfield	US	4z	27	
+Vetluga	RU	84	21	=wetluga
+Wetschen	DE	j	14	
+Vecsés	HU	6r	26	=wetschesch
+Wettbergen	DE	j	23	
+Wetter	DE	1a	27	
+Wetter	DE	1z	21	
+Wetteren	BE	d	26	
+Větřní	CZ	8t	17	=wettern
+Wetterzeube	DE	2b	12	
+Wettin	DE	2b	14	
+Wettingen	CH	89	25	
+Wettolsheim	FR	e	13	
+Wettringen	DE	1a	21	
+Wetumka	US	3k	12	
+Wetumpka	US	2r	22	
+Wetzikon	CH	6p	26	
+Wetzikon	CH	6p	26	=wetzikon zh
+Wetzlar	DE	1z	30	
+Wevelgem	BE	d	27	
+Wewahitchka	US	k	14	
+Wewak	PG	20q	29	
+Weweantic	US	1g	15	
+Wewelsfleth	DE	1x	13	
+Wewoka	US	3k	18	
+Wexford	IE	51	27	
+Weyarn	DE	1	17	
+Weyauwega	US	1q	14	
+Weybridge	GB	0	25	
+Weyburn	CA	cy	22	
+Weyer	AT	4l	17	
+Weyerbusch	DE	q	13	
+Weyers Cave	US	2f	15	
+Weyersheim	FR	e	16	
+Weyhausen	DE	j	16	
+Weymontachie	CA	1p	11	
+Weymouth	US	1g	30	
+Weymouth	GB	0	30	
+Wezemaal	BE	d	18	
+Wezembeek-Oppem	BE	d	23	=wezembeek oppem
+Wezep	NL	50	24	
+Whakarongo	NZ	qh	14	
+Whakatane	NZ	mr	29	
+Whaley Bridge	GB	0	19	
+Whalley	GB	0	18	
+Whampoa	HK	hy	29	
+Whampoa Estate	HK	hy	20	
+Whampoa Garden	HK	hy	27	
+Whangamata	NZ	i5	18	
+Whanganui	NZ	qh	30	
+Whangaparaoa	NZ	co	17	
+Whaplode	GB	0	13	
+Wharton	US	9	22	
+Wharton	US	x	20	
+Whately	US	1g	13	
+Wheat Ridge	US	4g	27	
+Wheathampstead	GB	0	18	
+Wheatland	US	e5	18	
+Wheatland	US	6	17	
+Wheatley	GB	0	19	
+Wheatley Heights	US	c	19	
+Wheaton	US	n	31	
+Wheaton	US	24	30	
+Wheaton	US	2a	13	
+Wheaton Aston	GB	0	14	
+Wheeland	TC		17	
+Wheeler	US	9	14	
+Wheeler Army Airfield	US	4x	15	
+Wheelersburg	US	r	20	
+Wheeling	US	n	28	
+Wheeling	US	60	28	
+Wheldrake	GB	0	14	
+Whetstone	GB	0	20	
+Whetstone	US	4h	16	
+Whickham	GB	0	24	
+Whimple	GB	0	12	
+Whippany	US	x	21	
+Whiskey Creek	US	k	18	
+Whispering Pines	US	1i	16	
+Whiston	GB	0	23	
+Whitaker	US	5	12	
+Whitbourne	CA	c6	11	
+Whitburn	GB	16	23	
+Whitburn	GB	0	19	
+Whitby	GB	0	23	
+Whitchurch	GB	39	24	
+Whitchurch	GB	0	22	
+Whitchurch-Stouffville	CA	2g	30	=whitchurch stouffville
+White Bear Lake	US	2a	26	
+White Bluff	US	2z	17	
+White Castle	US	35	14	
+White Center	US	1y	23	
+White City	US	47	21	
+White City	US	5i	19	
+White City	US	k	17	
+White City	CA	cy	16	
+White Cloud	US	1k	14	
+White Hall	US	49	19	
+White Hall	US	n	15	
+White Haven	US	5	11	
+White Hill	BB	2jv	19	
+White Horse	US	x	22	
+White House	US	2z	23	
+Whitehouse Station	US	x	15	=white house station
+White Island Shores	US	1g	15	
+White Marsh	US	24	22	
+White Meadow Lake	US	x	21	
+White Mountain Lake	US	4h	15	
+White Oak	US	r	25	
+White Oak	US	24	25	
+White Oak	US	5	21	
+White Oak	US	9	20	
+White Pigeon	US	1k	13	
+White Pine	US	2z	15	
+White Plains	US	c	31	
+White Plains	US	1i	11	
+White Plains	US	1i	11	
+White River	ZA	4m	26	
+White River Junction	US	as	15	
+White River Junction VA Medical Center	US	as	15	
+White Rock	CA	4d	26	
+White Rock	US	69	19	
+White Rock	AU	4c	18	
+White Salmon	US	1y	15	
+White Sands	US	69	13	
+White Settlement	US	9	25	
+White Sulphur Springs	US	60	15	
+Whitebridge	AU	2j	15	
+Whitecourt	CA	7b	21	
+Whitecraig	GB	16	12	
+Whitefield	GB	0	26	
+Whitefield	US	3f	15	
+Whitefield	US	5e	12	
+Whitefish	US	8x	20	
+Whitefish Bay	US	1q	24	
+Whitegate	IE	a2	12	
+Whitehall	US	r	25	
+Whitehall	US	5	24	
+Whitehall	US	1k	16	
+Whitehall	US	c	16	
+Whitehall	US	1q	14	
+Whitehall	US	8x	11	
+Whitehall Estates	KY		22	
+Whitehall Township	US	5	26	=whitehall pennsylvania
+Whitehall Township	US	5	26	
+Whitehaven	GB	0	26	
+Whitehead	GB	7v	17	
+Whitehills	GB	16	12	
+Whitehorse	CA	1y3	31	
+Whitehouse	US	9	21	
+Whitehouse	US	r	18	
+Whitehouse	JM	140	17	
+Whitehouse Station	US	x	15	
+Whiteland	US	2e	18	
+Whiteman Air Force Base	US	27	15	=whiteman afb
+Whiteman Air Force Base	US	27	15	
+Whitemarsh Island	US	25	20	
+Whiteparish	GB	0	12	
+Whiteriver	US	4h	18	
+Whitesboro	US	9	18	
+Whitesboro	US	c	17	
+Whitesboro	US	x	15	
+Whitesboro-Burleigh	US	x	15	=whitesboro
+Whitesboro	US	2r	15	
+Whitesboro-Burleigh	US	x	15	=whitesboro burleigh
+Whitesburg	US	3g	15	
+Whitestown	US	2e	20	
+Whiteville	US	1i	20	
+Whiteville	US	2z	18	
+Whitewater	US	1q	24	
+Whitewright	US	9	13	
+Whitfield	US	5	18	
+Whitfield	US	k	16	
+Whitford	NZ	co	16	
+Whithorn	JM	140	18	
+Whitianga	NZ	i5	20	
+Whiting	US	2e	19	
+Whiting	US	1q	14	
+Whitinsville	US	1g	20	
+Whitland	GB	39	13	
+Whitley	GB	0	15	
+Whitley Bay	GB	0	28	
+Whitley City	US	3g	13	
+Whitman	US	1g	24	
+Whitmire	US	3i	13	
+Whitmore Lake	US	1k	20	
+Whitmore Village	US	4x	18	
+Whitney	US	cw	28	
+Whitney	US	9	15	
+Whitney Pier	CA	81	18	
+Whitstable	GB	0	28	
+Whittier	US	6	32	
+Whittingham	US	x	15	
+Whittington	GB	0	15	
+Whittington	GB	0	13	
+Whittlesea	ZA	6t	28	
+Whittlesey	GB	0	23	
+Whittlesford	GB	0	13	
+Whitwell	GB	0	17	
+Whitwell	US	2z	14	
+Whitworth	GB	0	19	
+Whyalla	AU	7y	27	
+Whyteleafe	GB	0	17	
+Wiang Nuea	TH	1ug	12	
+Wiang Sa	TH	13t	24	
+Wiarton	CA	2g	14	
+Wiązów	PL	4j	15	=wiazow
+Wiązownica	PL	3l	14	=wiazownica
+Wichelen	BE	d	22	
+Wichian Buri	TH	1fo	30	
+Wichit	TH	vz	28	
+Wichlinghofen	DE	1a	15	
+Bük	HU	rv	17	=wichs
+Wichtrach	CH	5z	17	
+Wick	GB	16	20	
+Wick	GB	0	14	
+Wickede	DE	1a	24	
+Wickede	DE	1a	23	
+Wickenburg	US	4h	20	
+Wickerham Manor-Fisher	US	5	14	=wickerham manor fisher
+Wickford	GB	0	27	
+Wickham	AU	8d	16	
+Wickham	GB	0	14	
+Wickham	GB	0	14	
+Wickham Bishops	GB	0	17	
+Wickham Market	GB	0	15	
+Wickliffe	US	r	23	
+Wicklow	IE	51	24	
+Wickwar	GB	0	14	
+Widawa	PL	8b	12	
+Widdern	DE	8	14	
+Widensolen	FR	e	11	
+Wideopen	GB	0	21	
+Vidin	BG	16e	32	=widin
+Vidyayevo	RU	ij	20	=widjajewo
+Widnes	GB	0	32	
+Vidnoye	RU	2v	30	=widnoje
+Widuchowa	PL	99	12	
+Więcbork	PL	8o	20	=wiecbork
+Wieda	DE	j	13	
+Wiedemar	DE	1f	15	
+Wiedensahl	DE	j	11	
+Wiedergeltingen	DE	1	13	
+Wiederstedt	DE	2b	12	
+Wiedlisbach	CH	5z	15	
+Wiednitz	DE	1f	12	
+Wiefelstede	DE	j	24	
+Większyce	PL	9r	11	=wiegschutz
+Biatorbágy	HU	6r	21	=wiehall kleinturwall
+Wiehe	DE	2l	15	
+Wiehl	DE	1a	27	
+Wiek	DE	3n	12	
+Wiekevorst	BE	d	17	
+Większyce	PL	9r	11	=wiekszyce
+Villány	HU	mp	16	=wieland
+Wielbark	PL	a8	16	
+Wieleń	PL	4a	20	=wielen
+Wielgie	PL	8o	11	
+Wielichowo	PL	4a	14	
+Wieliczka	PL	28	26	
+Wieliszew	PL	3t	17	
+Wielka Wieś	PL	ay	13	=wielka wies
+Wielka Wieś	PL	28	12	=wielka wies
+Wielka Wieś	PL	28	12	=wielka wies
+Wielki Kack	PL	6f	22	
+Wielopole Skrzyńskie	PL	3l	18	=wielopole skrzynskie
+Wielowieś	PL	2w	14	=wielowies
+Wielsbeke	BE	d	21	
+Wieluń	PL	8b	26	=wielun
+Wiemersdorf	DE	1x	13	
+Wiener Neudorf	AT	2o	22	
+Wiener Neustadt	AT	2o	29	
+Wienersdorf	AT	2o	16	
+Wienhausen	DE	j	18	
+Wieprz	PL	28	19	
+Wieprz	PL	2w	17	
+Wierde	BE	g	14	
+Wierden	NL	d2	26	
+Wieren	DE	j	16	
+Wieringerwaard	NL	5n	15	
+Wieringerwerf	NL	5n	20	
+Wiernsheim	DE	8	20	
+Wiers	BE	g	16	
+Wieruszów	PL	8b	22	=wieruszow
+Wierzawice	PL	3l	17	
+Wierzbica	PL	3t	18	
+Wierzbna	PL	3l	12	
+Wierzbno	PL	4j	11	
+Wierzchlas	PL	8b	14	
+Wierzchosławice	PL	28	16	=wierzchoslawice
+Wierzchosławice	PL	8o	13	=wierzchoslawice
+Wierzchowo	PL	99	13	
+Wierzchucino	PL	6f	13	
+Wiesa	DE	1f	17	
+Wiesau	DE	1	18	
+Wieselburg	AT	2o	18	
+Mosonmagyaróvár	HU	g0	28	=wieselburg ungarisch altenburg
+Wiesen	AT	9m	16	
+Wiesen	DE	1	12	
+Wiesenau	DE	3y	13	
+Wiesenbach	DE	8	16	
+Wiesenburg	DE	3y	19	
+Wiesenfelden	DE	1	17	
+Wiesensteig	DE	8	15	
+Wiesent	DE	1	15	
+Wiesenthau	DE	1	14	
+Wiesentheid	DE	1	18	
+Wiesiesdraai	ZA	6e	14	
+Wiesloch	DE	8	27	
+Wiesmath	AT	2o	13	
+Wiesmoor	DE	j	23	
+Wiesthal	DE	1	13	
+Wiesviller	FR	e	11	
+Wieszowa	PL	2w	14	
+Wietmarschen	DE	j	22	
+Wietze	DE	j	21	
+Wietzen	DE	j	15	
+Wietzendorf	DE	j	18	
+Wieze	BE	d	16	
+Wiggensbach	DE	1	19	
+Wiggins	US	4k	19	
+Wignehies	FR	b	17	
+Wigoltingen	CH	gm	14	
+Wigram	NZ	en	23	
+Wigston Magna	GB	0	28	
+Wigton	GB	0	19	
+Wihéries	BE	g	15	=wiheries
+Wihogne	BE	g	12	
+Wihr-au-Val	FR	e	12	=wihr au val
+Wijbosch	NL	40	12	
+Wijchen	NL	50	28	
+Wijchmaal	BE	d	16	
+Wijdenes	NL	5n	13	
+Wijdewormer	NL	5n	14	
+Wijer	BE	d	12	
+Wijewo	PL	4a	12	
+Wijhe	NL	d2	19	
+Wijk aan Zee	NL	5n	15	
+Wijk bij Duurstede	NL	c2	25	
+Aalburg	NL	40	20	=wijk en aalburg
+Wijlre	NL	62	14	
+Wijnandsrade	NL	62	12	
+Wijnegem	BE	d	21	
+Wijnjewoude	NL	8a	12	
+Wijshagen	BE	d	13	
+Wijtschate	BE	d	14	
+Bácsbokod	HU	9b	16	=wikitsch
+Wikon	CH	db	12	
+Wik’ro	ET	qw	31	=wikro
+Wil	CH	br	26	
+Wil	CH	br	26	=wil sg
+Wila	CH	6p	13	
+Wilamowice	PL	2w	16	
+Wilanów	PL	3t	24	=wilanow
+Wilber	US	7r	15	
+Wilberforce	AU	2j	16	
+Wilberforce	US	r	15	
+Wilberfoss	GB	0	14	
+Wilbraham	US	1g	18	
+Wilburgstetten	DE	1	15	
+Wilburton	US	3k	17	
+Wilburton	GB	0	11	
+Wilchingen	CH	zg	15	
+Wilcza	PL	2w	14	
+Wilczogóra	PL	4a	12	=wilczogora
+Wilczyce	PL	4j	14	
+Wilczyn	PL	4a	12	
+Wild Peach Village	US	9	15	
+Wildberg	DE	8	22	
+Wildemann	DE	j	12	
+Wildenberg	DE	1	12	
+Wildenfels	DE	1f	18	
+Wildenhain	DE	1f	14	
+Ústí nad Orlicí	CZ	bd	24	=wildenschwert
+Wilder	US	3g	16	
+Wilder	US	as	14	
+Wilder	US	9j	13	
+Wilderen	BE	d	13	
+Wilderness	ZA	6e	21	
+Wilderness Rim	US	1y	13	
+Wilderswil	CH	5z	15	
+Wildervank	NL	cr	16	
+Wildeshausen	DE	j	25	
+Wildflecken	DE	1	17	
+Wildhaus	CH	br	12	
+Wildhaus	CH	br	12	=wildhaus sg
+Wildomar	US	6	28	
+Wildon	AT	5r	16	
+Wildpoldsried	DE	1	15	
+Niederau	AT	5b	11	=wildschonau niederau
+Oberau	AT	5b	14	=wildschonau oberau
+Wildsteig	DE	1	12	
+Wildwood	US	27	28	
+Wildwood	US	k	20	
+Wildwood	US	x	19	
+Wildwood	US	9	12	
+Wildwood	US	2z	11	
+Wildwood Crest	US	x	17	
+Wildwood Lake	US	2z	16	
+Wiley Ford	US	60	11	
+Wilfersdorf	AT	2o	12	
+Wilfleinsdorf	AT	2o	11	
+Wilga	PL	3t	11	
+Wilgartswiesen	DE	q	12	
+Wilhelmsburg	AT	2o	20	
+Wilhelmsdorf	DE	8	19	
+Wilhelmsdorf	DE	1	12	
+Wilhelmsfeld	DE	8	17	
+Wilhelmshaven	DE	j	32	
+Wilhelmsthal	DE	1	18	
+Wilhermsdorf	DE	1	19	
+Vilyuysk	RU	ce	22	=wiljuisk
+Vilyuchinsk	RU	vi	26	=wiljutschinsk
+Wilkau-Haßlau	DE	1f	23	=wilkau hasslau
+Wilkes-Barre	US	5	29	=wilkes barre
+Wilkesboro	US	1i	17	
+Wilkie	CA	cy	12	
+Wilkinsburg	US	5	24	
+Wilkinson Heights	US	3i	15	
+Wilkołaz	PL	6u	15	=wilkolaz
+Ukmerge	LT	qy	25	=wilkomir
+Wilków	PL	4j	14	=wilkow
+Wilkowice	PL	2w	20	
+Wilkowice	PL	4a	13	
+Willacoochee	US	25	13	
+Willamina	US	47	15	
+Willand	GB	0	17	
+Willanzheim	DE	1	13	
+Willard	US	r	20	
+Willard	US	27	19	
+Willard	US	5i	14	
+Willaston	AU	7y	17	
+Willaston	GB	0	16	
+Willaston	GB	0	15	
+Willcox	US	4h	17	
+Willebadessen	DE	1a	21	
+Willebroek	BE	d	26	
+Willemeau	BE	g	13	
+Willems	FR	b	16	
+Willenhall	GB	0	30	
+Willerwald	FR	e	12	
+Willesden	GB	0	29	
+Williamnagar	IN	rg	27	
+Williams Lake	CA	4d	24	=williams
+Williams	US	6	19	
+Williams	US	4h	16	
+Williams	US	47	11	
+Williams Bay	US	1q	16	
+Williams Lake	CA	4d	24	
+Williamsburg	US	2f	25	
+Williamsburg	US	k	21	
+Williamsburg	US	3g	20	
+Williamsburg	US	34	17	
+Williamsburg	US	r	15	
+Williamsburg	US	1g	15	
+Williamsburg	US	5	12	
+Williamsfield	JM	1jf	17	
+Williamson	US	4h	19	
+Williamson	US	60	17	
+Williamson	US	c	15	
+Williamsport	US	5	28	
+Williamsport	US	24	15	
+Williamsport	US	2e	15	
+Williamsport	US	r	11	
+Williamston	US	1i	20	
+Williamston	US	3i	18	
+Williamston	US	1k	17	
+Williamstown	US	x	24	
+Williamstown	US	3g	19	
+Williamstown	US	1g	18	
+Williamstown	US	60	16	
+Williamstown	AU	7y	16	
+Williamstown	US	5	13	
+Williamstown	US	as	12	
+Williamstown	US	3g	19	=williamstown kentucky
+Williamstown	US	1g	18	=williamstown massachusetts
+Williamstown	US	x	24	=williamstown new jersey
+Williamstown	US	60	16	=williamstown west virginia
+Williamsville	US	c	19	
+Williamsville	CA	2g	16	
+Williamsville	US	n	13	
+Willich	DE	1a	30	
+Willikies	AG	1we	12	
+Willimantic	US	4z	25	
+Willingboro	US	x	28	
+Willingen	DE	1z	19	
+Willingen	DE	1z	19	=willingen upland
+Willingham	GB	0	18	
+Willingham	GB	0	17	
+Willingshausen	DE	1z	19	
+Willington	GB	0	20	
+Willis	US	9	20	
+Willisau	CH	db	22	
+Williston	US	du	28	
+Williston	US	as	21	
+Williston	ZA	hl	17	
+Williston	US	3i	16	
+Williston	US	k	16	
+Williston Highlands	US	k	15	
+Williston Park	US	c	21	
+Williton	GB	0	16	
+Willits	US	6	19	
+Willmar	US	2a	26	
+Willmering	DE	1	15	
+Willoughby	US	r	26	
+Willoughby Hills	US	r	22	
+Willow	US	bi	15	
+Willow Creek	US	6	14	
+Willow Grove	US	5	24	
+Willow Oak	US	k	20	
+Willow Park	US	9	19	
+Willow Springs	US	n	19	
+Willow Springs	US	27	15	
+Willow Street	US	5	21	
+Willow Valley	US	4h	11	
+Willowbrook	US	6	28	
+Willowbrook	US	n	21	
+Willowbrook	US	n	14	
+Willowdale	CA	2g	32	
+Willowick	US	r	24	
+Willowmore	ZA	6t	22	
+Willows	US	6	21	
+Willowvale	ZA	6t	16	
+Wills Point	US	9	17	
+Willsbach	DE	8	18	
+Willstätt	DE	8	22	=willstatt
+Willunga	AU	7y	15	
+Wilmcote	GB	0	11	
+Wilmer	US	9	18	
+Wilmerding	US	5	15	
+Wilamowice	PL	2w	16	=wilmesau
+Wilmette	US	n	27	
+Wilmington	US	et	32	
+Wilmington	US	1g	26	
+Wilmington	US	r	24	
+Wilmington	US	n	19	
+Wilmington	US	n	19	=wilmington illinois
+Wilmington Island	US	25	24	
+Wilmington Manor	US	et	21	
+Wilmington	US	r	24	=wilmington ohio
+Wilmore	US	3g	20	
+Wilmot	US	5e	12	
+Wilmslow	GB	0	27	
+Wilnis	NL	c2	19	
+Vilnyansk	UA	7x	25	=wilnjansk
+Wilnsdorf	DE	1a	26	
+Wilrijk	BE	d	29	
+Vilshana	UA	9i	16	=wilschana
+Wilsden	GB	0	19	
+Wilsdruff	DE	1f	24	
+Wilsele	BE	d	22	
+Wilson	US	1i	31	
+Wilson	US	5	21	
+Wilson	US	5	21	
+Wilson	US	3k	14	
+Wilson	US	3k	13	
+Wilson	US	e5	13	
+Wilson	US	c	12	
+Wilson-Conococheague	US	24	15	=wilson conococheague
+Wilsons Mills	US	1i	15	
+Wilsonville	US	47	26	
+Wilsonville	US	2r	14	
+Wilstead	GB	0	15	
+Wilstedt	DE	j	14	
+Wilster	DE	1x	18	
+Wilsum	DE	j	13	
+Wilthen	DE	1f	20	
+Wiltingen	DE	q	12	
+Wilton	US	4z	25	
+Wilton	US	c	25	
+Wilton	US	6	19	
+Wilton	GB	0	17	
+Wilton	AU	2j	16	
+Wilton	US	34	16	
+Wilton	US	3f	15	
+Wilton	US	5e	12	
+Wilton Manors	US	k	23	
+Wiltz	LU	2nu	23	
+Wima	SL	9q	17	
+Wimauma	US	k	20	
+Wimberley	US	9	16	
+Wimbledon Park	GB	0	23	
+Wimblington	GB	0	18	
+Wimborne Minster	GB	0	24	
+Wimereux	FR	b	21	
+Wimille	FR	b	19	
+Wimmelburg	DE	2b	13	
+Wimmenau	FR	e	12	
+Wimmis	CH	5z	15	
+Wimpassing an der Leitha	AT	9m	13	
+Wimpassing im Schwarzatale	AT	2o	13	
+Wimsbach	AT	4l	12	
+Wimsheim	DE	8	16	
+Winamac	US	2e	16	
+Winburg	ZA	aa	24	
+Wincanton	GB	0	19	
+Winchburgh	GB	16	15	
+Winchcombe	GB	0	18	
+Winchelsea	AU	4w	14	
+Winchelsea Beach	GB	0	12	
+Winchendon	US	1g	18	
+Wincheringen	DE	q	13	
+Winchester	GB	0	30	
+Winchester	US	2f	28	
+Winchester	US	cw	27	
+Winchester	US	1g	26	
+Winchester	US	3g	26	
+Winchester	US	2z	22	
+Winchester	US	2e	19	
+Winchester	US	6	15	
+Winchester	CA	2g	15	
+Winchester	US	5e	14	
+Winchester	US	n	14	
+Winchester	US	27	13	
+Winchester	US	r	11	
+Winchester Center	US	4z	22	
+Wind Gap	US	5	16	
+Wind Lake	US	1q	19	
+Wind Point	US	1q	14	
+Windach	DE	1	17	
+Windang	AU	2j	16	
+Windber	US	5	18	
+Windberg	DE	1	11	
+Windcrest	US	9	19	
+Windeby	DE	1x	11	
+Windelsbach	DE	1	11	
+Windemere	US	9	11	
+Winden	DE	q	11	
+Winden am See	AT	9m	12	
+Winder	US	25	25	
+Windermere	US	k	17	
+Windesheim	DE	q	14	
+Windhag	AT	2o	14	
+Windhagen	DE	q	18	
+Windham	US	4z	26	
+Windham	US	5e	23	
+Windham	US	r	15	
+Windhausen	DE	j	12	
+Windisch	CH	89	20	
+Windischeschenbach	DE	1	19	
+Windischgarsten	AT	4l	15	
+Windischleuba	DE	2l	15	
+Windlesham	GB	0	18	
+Windom	US	2a	19	
+Window Rock	US	4h	16	
+Windsbach	DE	1	20	
+Windsor	US	4g	28	
+Windsor	GB	0	27	
+Windsor	US	4z	27	
+Windsor	US	6	27	
+Windsor	CA	1p	19	
+Windsor	US	1i	18	
+Windsor	CA	81	17	
+Windsor	US	1q	17	
+Windsor	US	27	16	
+Windsor	US	2f	16	
+Windsor	US	3f	15	
+Windsor	US	1i	15	
+Windsor	US	as	14	
+Windsor	US	5	13	
+Windsor	US	n	12	
+Windsor Forest	GY	1n2	13	
+Windsor Heights	US	34	19	
+Windsor Junction	CA	81	12	
+Windsor Locks	US	4z	23	
+Windsor Park	NZ	co	18	
+Windy Hills	US	3g	15	
+Windygates	GB	16	14	
+Winenne	BE	g	12	
+Wines	PH	4p	16	
+Winfield	US	4o	24	
+Winfield	US	n	22	
+Winfield	US	2e	19	
+Winfield	US	2r	18	
+Winfield	US	60	16	
+Winfield	US	x	13	
+Winfield	US	27	13	
+Winfield	US	34	12	
+Winford	GB	0	12	
+Wing	GB	0	16	
+Wing Cheong Estate	HK	iw	17	
+Wingate	GB	0	19	
+Wingate	US	1i	17	
+Wingatui	NZ	lo	11	
+Wingen-sur-Moder	FR	e	13	=wingen sur moder
+Wingene	BE	d	23	
+Wingerode	DE	2l	12	
+Wingersheim	FR	e	12	
+Wingerworth	GB	0	20	
+Wingham	AU	2j	19	
+Wingham	CA	2g	16	
+Wingham	GB	0	12	
+Wingles	FR	b	21	
+Wingrave	GB	0	13	
+Wingst	DE	j	17	
+Winhöring	DE	1	19	=winhoring
+Winifreda	AR	hz	16	
+Wink	US	9	11	
+Winkel	NL	5n	17	
+Winkelhaid	DE	1	18	
+Winklarn	DE	1	13	
+Winklarn	AT	2o	12	
+Winkleigh	GB	0	12	
+Winkler	CA	fi	23	
+Winksele	BE	d	18	
+Winlock	US	1y	12	
+Winneba	GH	d8	31	
+Winnebago	US	n	16	
+Winnebago	US	2a	13	
+Winneconne	US	1q	15	
+Winnemucca	US	cw	22	
+Winnenden	DE	8	27	
+Winner	US	ba	17	
+Winnetka	US	n	23	
+Winnezeele	FR	b	12	
+Winnfield	US	35	19	
+Winnie	US	9	17	
+Winnie Mandela	ZA	aa	24	
+Winningen	DE	q	15	
+Winnsboro	US	35	19	
+Winnsboro	US	3i	18	
+Winnsboro	US	9	17	
+Winnsboro Mills	US	3i	14	
+Winnweiler	DE	q	19	
+Winona	US	2a	28	
+Winona	US	4k	19	
+Winona	US	27	12	
+Winona Lake	US	2e	19	
+Winooski	US	as	20	
+Winów	PL	9r	11	=winow
+Winschoten	NL	cr	25	
+Winscombe	GB	0	18	
+Winsen	DE	j	28	
+Winsen	DE	j	23	
+Winsen	DE	j	28	=winsen luhe
+Winsford	GB	0	27	
+Wińsko	PL	4j	14	=winsko
+Winslow	US	4h	22	
+Winslow	US	3f	21	
+Winslow	GB	0	18	
+Winsted	US	4z	21	
+Winsted	US	2a	15	
+Winston	US	k	22	
+Winston	US	47	19	
+Winsum	NL	cr	12	
+Wintelre	NL	40	15	
+Winter Beach	US	k	14	
+Winter Garden	US	k	29	
+Winter Gardens	US	6	25	
+Winter Haven	US	k	28	
+Winter Hill	US	1g	23	
+Winter Park	US	k	27	
+Winter Springs	US	k	28	
+Winterbach	DE	8	21	
+Winterberg	DE	1a	24	
+Winterbourne	GB	0	15	
+Winterhausen	DE	1	13	
+Winterlingen	DE	8	20	
+Winterport	US	3f	12	
+Winters	US	6	20	
+Winters	US	9	15	
+Wintersdorf	DE	2l	16	
+Winterset	US	34	20	
+Wintersville	US	r	17	
+Winterswijk	NL	50	27	
+Winterton	ZA	6z	20	
+Winterton	GB	0	19	
+Winterville	US	1i	22	
+Winterville	US	25	12	
+Winthrop	US	1g	25	
+Winthrop	US	3f	16	
+Winthrop	US	2a	12	
+Winthrop Harbor	US	n	20	
+Winton	US	6	22	
+Winton	NZ	13q	15	
+Winton	AU	4c	12	
+Wintzenheim	FR	e	21	
+Winwick	GB	0	15	
+Vințu de Jos	RO	90	17	=winz
+Winzendorf	AT	2o	12	
+Wintzenheim	FR	e	21	=winzenheim
+Winzer	DE	1	18	
+Winzerla	DE	2l	22	
+Wipfeld	DE	1	12	
+Wipperfürth	DE	1a	26	=wipperfurth
+Wippra	DE	2b	13	
+Wiradesa	ID	a5	29	
+Wirdum	DE	j	11	
+Wirdum	NL	8a	11	
+Wirges	DE	q	19	
+Wirksworth	GB	0	19	
+Wirsberg	DE	1	14	
+Wisbech	GB	0	28	
+Wiscasset	US	3f	12	
+Wisch	NL	50	25	
+Wisches	FR	e	15	
+Wischhafen	DE	j	16	
+Vyzhnytsya	UA	3s	19	=wischnitza
+Wisconsin Dells	US	1q	16	
+Wisconsin Rapids	US	1q	26	
+Wise	US	2f	17	
+Wiset Chaichan	TH	1h4	26	
+Wishaw	GB	16	27	
+Wiskitki	PL	3t	13	
+Wisła	PL	2w	23	=wisla
+Wismar	DE	3n	29	
+Wisner	US	7r	12	
+Wiśniowa	PL	28	14	=wisniowa
+Wiśniowa	PL	3l	14	=wisniowa
+Vyshnivchyk	UA	eb	12	=wisniowczyk
+Wissant	FR	b	11	
+Wissembourg	FR	e	21	
+Wissen	DE	q	21	
+Wissenkerke	NL	dv	11	
+Wissous	FR	p	18	
+Wistedt	DE	j	14	
+Wister	US	3k	11	
+Vistino	RU	7o	15	=wistino
+Wisznice	PL	6u	13	
+Witanowice	PL	28	12	
+Witaszyce	PL	4a	18	
+Witchford	GB	0	15	
+Witham	GB	0	26	
+Withamsville	US	r	20	
+Withcott	AU	4c	14	
+Witheridge	GB	0	12	
+Withernsea	GB	0	20	
+Witkowice	PL	28	15	
+Witkowo	PL	4a	21	
+Witless Bay	CA	c6	13	
+Witley	GB	0	20	
+Witmarsum	BR	2n	18	
+Witmarsum	NL	8a	13	
+Witney	GB	0	27	
+Witnica	PL	b5	20	
+Witonia	PL	8b	12	
+Witów	PL	28	14	=witow
+Witpoort	ZA	e2	15	
+Witry-lès-Reims	FR	e	18	=witry les reims
+Wittedrif	ZA	6e	15	
+Wittelsheim	FR	e	22	
+Wittelshofen	DE	1	12	
+Witten	DE	1a	33	
+Wittenbach	CH	br	21	
+Wittenbach	CH	br	21	=wittenbach sg
+Wittenberg	DE	2b	27	
+Wittenberg	US	1q	11	
+Wittenberge	DE	3y	25	
+Wittenburg	DE	3n	19	
+Wittenförden	DE	3n	16	=wittenforden
+Wittenhagen	DE	3n	12	
+Wittenheim	FR	e	24	
+Witterda	DE	2l	12	
+Wittering	GB	0	15	
+Wittgensdorf	DE	1f	18	
+Wittichenau	DE	1f	20	
+Třeboň	CZ	8t	21	=wittingau
+Wittingen	DE	j	23	
+Wittisheim	FR	e	14	
+Wittislingen	DE	1	15	
+Wittlich	DE	q	25	
+Wittmar	DE	j	13	
+Wittmund	DE	j	26	
+Wittnau	DE	8	13	
+Wittnau	CH	89	11	
+Witton Gilbert	GB	0	15	
+Wittorf	DE	1x	19	
+Wittorf	DE	j	13	
+Wittorf	DE	j	13	
+Wittstock	DE	3y	25	
+Witu	KE	1j6	19	
+Witvlei	NA	1pf	15	
+Witzenhausen	DE	1z	24	
+Witzhave	DE	1x	13	
+Witzmannsberg	DE	1	14	
+Wiveliscombe	GB	0	15	
+Wivelsfield Green	GB	0	11	
+Wivenhoe	GB	0	22	
+Wiwilí	NI	18m	21	=wiwili
+Wiwilí	NI	18m	21	=wiwili de nueva segovia
+Wixhausen	DE	1z	20	
+Wixom	US	1k	24	
+Wiyumiririe	KE	1ei	15	
+Wizernes	FR	b	17	
+Wizna	PL	cd	12	
+Vyaz’ma	RU	iz	30	=wjasma
+Władysławów	PL	4a	13	=wladyslawow
+Władysławowo	PL	6f	24	=wladyslawowo
+Vlasivka	UA	a0	21	=wlassiwka
+Wleń	PL	4j	14	=wlen
+Włochy	PL	3t	28	=wlochy
+Włodawa	PL	6u	23	=wlodawa
+Włodowice	PL	2w	12	=wlodowice
+Włosienica	PL	28	13	=wlosienica
+Włoszakowice	PL	4a	16	=wloszakowice
+Włoszczowa	PL	ay	22	=wloszczowa
+Wo Che	HK	ol	25	
+Wobulenzi	UG	dq	27	
+Woburn	US	1g	29	
+Woburn Sands	GB	0	19	
+Wodecq	BE	g	13	
+Wodonga	AU	4w	28	
+Wodoro	CI	2c	13	
+Wodzisław	PL	ay	11	=wodzislaw
+Wodzisław Śląski	PL	2w	31	=wodzislaw slaski
+Woensdrecht	NL	40	12	
+Woerden	NL	c2	30	
+Woerth	FR	e	14	
+Woesten	BE	d	12	
+Wofford Heights	US	6	15	
+Wofo	CN	i	26	
+Wogninkro	CI	3h	12	
+Wognum	NL	5n	20	
+Wohlen	CH	89	24	
+Wohlen	CH	5z	22	
+Wohlen	CH	89	24	=wohlen ag
+Wohltorf	DE	1x	15	
+Wohnbach	DE	1z	11	
+Wöhrden	DE	1x	12	=wohrden
+Wohyń	PL	6u	14	=wohyn
+Woincourt	FR	b	13	
+Woippy	FR	e	24	
+Baj	HU	h0	16	=woj
+Wojcieszków	PL	6u	11	=wojcieszkow
+Wojcieszów	PL	4j	18	=wojcieszow
+Wojkowice	PL	2w	21	
+Wojnicz	PL	28	17	
+Wojsławice	PL	6u	13	=wojslawice
+Wokha	IN	oh	30	
+Wokingham	GB	0	30	
+Wola	PL	2w	21	
+Wola Batorska	PL	28	15	
+Wola Dębińska	PL	28	13	=wola debinska
+Wola Filipowska	PL	28	16	
+Wola Jachowa	PL	ay	12	
+Wola Krzysztoporska	PL	8b	15	
+Wola Radziszowska	PL	28	15	
+Wola Rębkowska	PL	3t	13	=wola rebkowska
+Wola Sernicka	PL	6u	12	
+Wola Uhruska	PL	6u	13	
+Wola Zabierzowska	PL	28	12	
+Wola Żarczycka	PL	3l	17	=wola zarczycka
+Wolbórz	PL	8b	16	=wolborz
+Wolbrom	PL	28	22	
+Volkhov	RU	7o	29	=wolchow
+Wolcott	US	4z	24	
+Wolcott	US	c	13	
+Wolcottville	US	2e	11	
+Wołczyn	PL	9r	20	=wolczyn
+Staryy Vovchynets	UA	3s	14	=wolczynetz
+Woldegk	DE	3n	18	
+Woldingham	GB	0	13	
+Wolf Creek	US	5i	12	
+Wolf Lake	US	1k	18	
+Wolf Point	US	8x	17	
+Wolf Trap	US	2f	24	
+Wolfach	DE	8	20	
+Wolfau	AT	9m	13	
+Wolfdale	US	5	16	
+Wolfe City	US	9	13	
+Wolfeboro	US	5e	16	
+Wolfegg	DE	8	17	
+Wolfen	DE	2b	26	
+Wolfenbüttel	DE	j	30	=wolfenbuttel
+Wolfenkop	ZA	4m	17	
+Wolfenschiessen	CH	15k	14	
+Wolfern	AT	4l	15	
+Wolferode	DE	2b	12	
+Wolfersdorf	DE	1	15	
+Wölfersheim	DE	1z	22	=wolfersheim
+Wolferstadt	DE	1	12	
+Wolfertschwenden	DE	1	14	
+Wolfforth	US	9	18	
+Wolfgantzen	FR	e	11	
+Wolfhagen	DE	1z	23	
+Wolfhausen	CH	6p	15	
+Wolfheze	NL	50	13	
+Wolfhurst	US	r	12	
+Wölfis	DE	2l	13	=wolfis
+Wolfisheim	FR	e	18	
+Wölfnitz	AT	cg	19	=wolfnitz
+Wolframs-Eschenbach	DE	1	16	=wolframs eschenbach
+Wolfratshausen	DE	1	25	
+Wolfsbach	AT	2o	14	
+Wolfsberg	AT	cg	26	
+Wolfschlugen	DE	8	20	
+Wolfsegg	DE	1	13	
+Wolfsgraben	AT	2o	14	
+Wolfskehlen	DE	1z	17	
+Wolfstein	DE	q	14	
+Wolfsthal	AT	2o	11	
+Wolfurt	AT	c7	21	
+Wolfville	CA	81	18	
+Wolfwil	CH	gl	14	
+Wolgast	DE	3n	23	
+Volgo-Kaspiyskiy	RU	i6	16	=wolgo kaspijski
+Wolhusen	CH	db	18	
+Wolin	PL	99	23	
+Wólka Niedźwiedzka	PL	3l	14	=wolka niedzwiedzka
+Wólka Pełkińska	PL	3l	13	=wolka pelkinska
+Wólka Podleśna	PL	3l	13	=wolka podlesna
+Wólka Tanewska	PL	3l	13	=wolka tanewska
+Wolken	DE	q	11	
+Wolkenstein	DE	1f	18	
+Selva	IT	4v	13	=wolkenstein
+Wolkersdorf im Weinviertel	AT	2o	18	
+Wolkrange	BE	g	11	
+Wollaston	GB	0	17	
+Wollbach	DE	1	12	
+Měřín	CZ	cl	14	=wollein
+Wollerau	CH	lz	20	
+Wöllersdorf	AT	2o	16	=wollersdorf
+Wollmatingen	DE	8	20	
+Wollochet	US	1y	20	
+Wollongbar	AU	2j	16	
+Wöllstein	DE	q	18	=wollstein
+Wolmaransstad	ZA	e2	30	
+Wolmirsleben	DE	2b	13	
+Wolmirstedt	DE	2b	22	
+Wolnzach	DE	1	22	
+Volodarsk	RU	84	22	=wolodarsk
+Volodymyr-Volynskyi	UA	b8	29	=wolodymyr
+Volodymyrets	UA	e3	23	=wolodymyrets
+Wołomin	PL	3t	29	=wolomin
+Volochysk	UA	f9	26	=wolotschysk
+Wołów	PL	4j	23	=wolow
+Wołowice	PL	28	12	=wolowice
+Wolpertshausen	DE	8	14	
+Wolpertswende	DE	8	18	
+Wolphaartsdijk	NL	dv	13	
+Wölpinghausen	DE	j	14	=wolpinghausen
+Wolsdorf	DE	j	11	
+Wolseley	ZA	6e	24	
+Wolsingham	GB	0	15	
+Wolston	GB	0	15	
+Wolsztyn	PL	4a	25	
+Woltersdorf	DE	3y	21	
+Woltersdorf	DE	j	11	
+Sint-Stevens-Woluwe	BE	d	22	=woluwe saint etienne
+Woluwe-Saint-Lambert	BE	r1	30	=woluwe saint lambert
+Woluwe-Saint-Lambert	BE	r1	30	=woluwe saint lambert sint lambrechts woluwe
+Woluwe-Saint-Lambert	BE	r1	30	=woluwe st lambert
+Wolvega	NL	8a	24	
+Wolverine Lake	US	1k	18	
+Wolvertem	BE	d	21	
+Wombolo	CI	2c	11	
+Wombourne	GB	0	23	
+Wombwell	GB	0	24	
+Womelsdorf	US	5	16	
+Wommelgem	BE	d	23	
+Wommels	NL	8a	14	
+Wommersom	BE	d	14	
+Womon	CI	2c	16	
+Wonck	BE	g	13	
+Wondai	AU	4c	14	
+Wondelgem	BE	d	26	
+Wonder Lake	US	n	18	
+Wonfurt	DE	1	14	
+Wong Chuk Hang	HK	9e	24	
+Wongaling Beach	AU	4c	14	
+Wongé	CI	3b	20	=wonge
+Wongsorejo	ID	b2	27	
+Wonji	ET	an	27	
+Wonopringgo	ID	a5	28	
+Wonosari	ID	wg	33	
+Wonosobo	ID	a5	34	
+Wonséaly	CI	33	21	=wonsealy
+Wonsees	DE	1	12	
+Wonthaggi	AU	4w	18	
+Wooburn	GB	0	18	
+Wooburn Green	GB	0	18	
+Wood Dale	US	n	24	
+Wood Green	GB	0	27	
+Wood-Lynne	US	x	16	=wood lynne
+Wood-Ridge	US	x	21	=wood ridge
+Wood River	US	n	22	
+Wood River	US	7r	12	
+Wood Street Village	GB	0	13	
+Wood Village	US	47	18	
+Woodacre	US	6	12	
+Woodbine	US	x	15	
+Woodbine	US	34	13	
+Woodbine	US	25	13	
+Woodbourne	US	5	17	
+Woodbranch	US	9	13	
+Woodbridge	US	x	25	
+Woodbridge	GB	0	23	
+Woodbridge	US	4z	22	
+Woodbridge	US	2f	18	
+Woodbridge	US	6	18	
+Woodburn	US	47	26	
+Woodburn	US	2f	21	
+Woodburn	US	2e	13	
+Woodbury	US	2a	31	
+Woodbury	US	x	23	
+Woodbury	US	c	22	
+Woodbury	US	4z	22	
+Woodbury	US	c	21	
+Woodbury	US	2z	17	
+Woodbury	GB	0	13	
+Woodbury Center	US	4z	12	
+Woodbury Heights	US	x	16	
+Woodchurch	GB	0	11	
+Woodcliff Lake	US	x	19	
+Woodcote	GB	0	16	
+Woodcreek	US	9	13	
+Woodcrest	US	6	24	
+Woodend	AU	4w	19	
+Woodend	NZ	en	19	
+Woodfield	US	3i	22	
+Woodfin	US	1i	20	
+Woodford	GB	0	13	
+Woodford Green	GB	0	26	
+Woodford Hill	DM	w3	11	
+Woodgate	AU	4c	13	
+Woodhall Spa	GB	0	18	
+Woodhaven	US	1k	23	
+Woodhaven Court	CA	5v	16	
+Woodinville	US	1y	23	
+Woodlake	US	6	21	
+Woodlake	US	2f	21	
+Woodland	US	6	31	
+Woodland	US	1y	19	
+Woodland Beach	US	1k	14	
+Woodland Heights	US	5	12	
+Woodland Hills	US	5i	13	
+Woodland Park	US	x	23	
+Woodland Park	US	4g	20	
+Woodlands	ZA	6t	15	
+Woodlawn	US	24	28	
+Woodlawn	US	2f	25	
+Woodlawn	US	24	20	
+Woodlawn	US	r	17	
+Woodlawn	US	2f	15	
+Woodlawn Beach	US	k	14	
+Woodley Park	US	ev	22	
+Woodlyn	US	5	22	
+Woodmere	US	c	25	
+Woodmere	US	35	23	
+Woodmont	US	4z	13	
+Woodmoor	US	4g	21	
+Woodmore	US	24	18	
+Woodridge	US	n	28	
+Woodridge	AU	4c	23	
+Woodridge	US	ev	20	
+Woodruff	US	3i	18	
+Woods Creek	US	1y	19	
+Woods Cross	US	5i	23	
+Woodsboro	US	9	13	
+Woodsboro	US	24	12	
+Woodsetts	GB	0	14	
+Woodsfield	US	r	16	
+Woodside	GB	0	21	
+Woodside	US	6	19	
+Woodside	AU	7y	15	
+Woodside	US	5	15	
+Woodside East	US	et	15	
+Woodson Terrace	US	27	18	
+Woodstock	CA	2g	30	
+Woodstock	US	25	27	
+Woodstock	US	n	27	
+Woodstock	US	2f	20	
+Woodstock	CA	5v	19	
+Woodstock	GB	0	17	
+Woodstock	US	c	15	
+Woodstock	US	2r	13	
+Woodstock	US	3f	12	
+Woodstock	US	5e	12	
+Woodstown	US	x	17	
+Woodsville	US	5e	12	
+Woodville	US	k	16	
+Woodville	US	9	16	
+Woodville	US	r	15	
+Woodville	US	6	14	
+Woodville	NZ	qh	13	
+Woodville	US	1q	12	
+Woodward	US	3k	24	
+Woodward	US	34	13	
+Woodway	US	9	21	
+Woodway	US	1y	12	
+Woodworth	US	35	11	
+Wool	GB	0	16	
+Woolavington	GB	0	15	
+Woolde	NL	d2	13	
+Wooler	GB	0	14	
+Woolgoolga	AU	2j	19	
+Woolpit	GB	0	14	
+Woolton	GB	0	23	
+Woolwich	US	3f	16	
+Woonsocket	US	fc	29	
+Wooster	US	r	28	
+Wootton	GB	0	18	
+Wootton	GB	0	18	
+Wootton	GB	0	18	
+Wora	CI	2c	20	
+Worabe	ET	wq	26	
+Worb	CH	5z	22	
+Worben	CH	5z	14	
+Worbis	DE	2l	19	
+Worcester	US	c	12	
+Worcester Park	GB	0	24	
+Worden	US	n	11	
+Wördern	AT	2o	17	=wordern
+Wörgl	AT	5b	24	=worgl
+Woringen	DE	1	14	
+Workington	GB	0	26	
+Worksop	GB	0	29	
+Workum	NL	8a	18	
+Vorkuta	RU	fs	32	=workuta
+Worland	US	e5	20	
+Wörlitz	DE	2b	13	=worlitz
+Wormer	NL	5n	23	
+Wormhout	FR	b	19	
+Wormley	GB	0	14	
+Wormleysburg	US	5	16	
+Worms	DE	q	32	
+Worofla	CI	3b	15	
+Voronkiv	UA	83	18	=woronkiw
+Worosantyakaha	CI	2c	12	
+Vorotynets	RU	84	20	=worotynez
+Worpswede	DE	j	22	
+Worrigee	AU	2j	19	
+Wörrstadt	DE	q	21	=worrstadt
+Vorzel	UA	83	20	=worsel
+Vorsma	RU	84	23	=worsma
+Wört	DE	8	13	=wort
+Wortegem	BE	d	14	
+Wortel	BE	d	14	
+Worth	US	n	22	
+Wörth	DE	1	18	=worth
+Wörth an der Isar	DE	1	15	=worth
+Wörth am Main	DE	1	19	=worth am main
+Wörth am Rhein	DE	q	25	=worth am rhein
+Wörth an der Donau	DE	1	18	=worth an der donau
+Wörth an der Isar	DE	1	15	=worth an der isar
+Wortham	US	9	11	
+Worthi	IN	w	23	
+Worthington	US	r	24	
+Worthington	US	2a	24	
+Worthington	US	3g	13	
+Worthington	US	3g	13	
+Worthington	US	2e	13	
+Worthington Hills	US	3g	13	
+Wörthsee	DE	1	18	=worthsee
+WÖS	AT	4l	19	=wos
+Ozalj	HR	12m	12	=wosail
+Voskresenka	UA	7x	17	=woskresenka
+Voskresensk	RU	2v	32	=woskressensk
+Voznesensk	UA	63	28	=wosnessensk
+Wössingen	DE	8	17	=wossingen
+Wote	KE	12r	29	
+Votkinsk	RU	ke	33	=wotkinsk
+Wotton-under-Edge	GB	0	19	=wotton under edge
+Woubrugge	NL	6g	11	
+Woudenberg	NL	c2	23	
+Woudrichem	NL	40	18	
+Woudsend	NL	8a	13	
+Wouldham	GB	0	12	
+Woumen	BE	d	12	
+Woumpou	MR	14s	17	
+Woustviller	FR	e	17	
+Wouw	NL	40	18	
+Woxall	US	5	12	
+Wożniki	PL	2w	18	=wozniki
+Woźniki	PL	28	12	=wozniki
+Vradiyivka	UA	63	22	=wradijiwka
+Wragby	GB	0	14	
+Wrangell	US	bi	15	
+Wrawby	GB	0	13	
+Wray	US	4g	16	
+Wrea Green	GB	0	13	
+Wręczyca Wielka	PL	2w	16	=wreczyca wielka
+Wremen	DE	j	14	
+Wrens	US	25	14	
+Wrentham	US	1g	23	
+Wrestedt	DE	j	16	
+Wrexham	GB	39	32	
+Wriedel	DE	j	16	
+Wriezen	DE	3y	21	
+Wright	US	k	26	
+Wright	PH	3m	18	
+Wright	US	e5	14	
+Wright City	US	27	17	
+Wright-Patterson AFB	US	r	14	=wright patterson afb
+Wrightsboro	US	1i	19	
+Wrightstown	US	1q	17	
+Wrightsville	US	25	18	
+Wrightsville	US	5	15	
+Wrightsville	US	49	15	
+Wrightsville Beach	US	1i	15	
+Wrightwood	US	6	18	
+Wrington	GB	0	14	
+Wrist	DE	1x	15	
+Writtle	GB	0	19	
+Wronki	PL	4a	23	
+Wrotham	GB	0	14	
+Wroughton	GB	0	20	
+Wroxall	GB	0	14	
+Wroxall	GB	0	14	
+Wrząsowice	PL	28	14	=wrzasowice
+Września	PL	4a	28	=wrzesnia
+Všemina	CZ	8k	11	=wschemin
+Wschowa	PL	b5	25	
+Vsevolozhsk	RU	7o	30	=wsewoloschsk
+Wu Kai Sha	HK	ol	26	
+Wu King	HK	168	23	
+Wubao	CN	7c	17	
+Wuchang	CN	ac	33	
+Wucheng	CN	io	31	
+Wudalike	CN	5j	27	
+Budaörs	HU	6r	26	=wudersch
+Budakeszi	HU	6r	25	=wudigess
+Wudil	NG	10k	27	
+Wudong	CN	i	25	
+Wuduan	CN	5w	29	
+Wu'erqi	CN	5j	24	=wuerqi
+Wufeng	TW	d4	31	
+Wufu	CN	i	21	
+Wugui	CN	i	21	
+Wuhe	CN	76	28	
+Wujia	CN	i	28	
+Wujia	CN	f8	24	
+Wujiahe	CN	20	24	
+Wujian	CN	i	25	
+Wujing	CN	54	31	
+Wukari	NG	13u	34	
+Vuktyl	RU	fs	24	=wuktyl
+Wuku	CN	20	23	
+Wulai	TW	xw	20	
+Wulfen	DE	2b	12	
+Wülfershausen	DE	1	13	=wulfershausen
+Wülflingen (Kreis 6)	CH	6p	23	=wulflingen kreis 6
+Wülfrath	DE	1a	25	=wulfrath
+Wulfsen	DE	j	13	
+Wulften	DE	j	15	
+Wuli	CN	i	21	
+Wuling	CN	i	26	
+Wulingshan	CN	i	20	
+Wulingyuan	CN	7e	30	
+Wulkaprodersdorf	AT	9m	14	
+Wulkenzin	DE	3n	13	
+Wülknitz	DE	1f	14	=wulknitz
+Wulong	CN	i	33	
+Wulong	CN	i	20	
+Wum	CM	nf	29	
+Wuma	CN	i	27	
+Wuma	CN	20	20	
+Wundanyi	KE	1ky	23	
+Wundowie	AU	8d	12	
+Wundwin	MM	re	28	
+Radków	PL	4j	15	=wunschelburg
+Wünschendorf	DE	2l	17	=wunschendorf
+Wunsiedel	DE	1	22	
+Wunstorf	DE	j	29	
+Wuping	CN	i	22	
+Wuping	CN	20	19	
+Wuqiao	CN	i	25	
+Würenlingen	CH	89	17	=wurenlingen
+Würenlos	CH	89	19	=wurenlos
+Würflach	AT	2o	11	=wurflach
+Würgendorf	DE	1a	13	=wurgendorf
+Wurmannsquick	DE	1	17	
+Wurmberg	DE	8	16	
+Wurmlingen	DE	8	17	
+Wurmsham	DE	1	12	
+Wurno	NG	13o	24	
+Wurruk	AU	4w	11	
+Würselen	DE	1a	28	=wurselen
+Wurtland	US	3g	11	
+Wurtsboro	US	c	12	
+Wurzbach	DE	2l	17	
+Wurzen	DE	1f	24	
+Wushan	CN	20	31	
+Wushan	CN	54	28	
+Wushan	CN	i	25	
+Wushipai	CN	4i	25	
+Pustá Polom	CZ	5x	13	=wust pohlom
+Wüstenrot	DE	8	20	=wustenrot
+Wusterhausen	DE	3y	20	
+Wusterhusen	DE	3n	13	
+Wustermark	DE	3y	21	
+Wusterwitz	DE	3y	17	
+Wustrow	DE	j	16	
+Wustrow	DE	3n	12	
+Wusu	CN	5j	31	
+Wutamu	CN	5j	18	
+Wutan	CN	i	27	
+Wutong	CN	i	19	
+Wutongshu	CN	k7	25	
+Wutöschingen	DE	8	20	=wutoschingen
+Wuustwezel	BE	d	24	
+Wuwu	CN	4i	19	
+Wuxi	CN	7e	31	
+Wuyang	CN	io	32	
+Wuyang	CN	7e	16	
+Wuying	CN	20	28	
+Wuyo	NG	na	22	
+Wuyucun	CN	7c	16	
+Wuzhen	CN	hh	31	
+Vvedenka	UA	79	16	=wwendenka
+Wy Yung	AU	4w	13	
+Wyandanch	US	c	23	
+Wyandotte	US	1k	26	
+Vyborg	RU	7o	32	=wyborg
+Wychbold	GB	0	12	
+Wyckoff	US	x	25	
+Wydminy	PL	a8	15	
+Wye	GB	0	14	
+Wyhl	DE	8	17	
+Vyhoda	UA	9o	15	=wyhoda
+Wyk auf Föhr	DE	1x	18	=wyk auf fohr
+Wykagyl	US	c	24	
+Vyksa	RU	84	31	=wyksa
+Wylam	GB	0	13	
+Wyldwood	US	9	15	
+Wylie	US	9	29	
+Vylkove	UA	2p	21	=wylkowe
+Wymeswold	GB	0	12	
+Wymiarki	PL	b5	12	
+Wymore	US	7r	13	
+Wynantskill	US	c	17	
+Wynau	CH	5z	13	
+Wyncote	US	5	16	
+Wyndham	US	2f	22	
+Wyndmoor	US	5	19	
+Wynigen	CH	5z	15	
+Wijnjewoude	NL	8a	12	=wynjewald
+Wynne	US	49	22	
+Wynnewood	US	3k	15	
+Vynohrad	UA	9i	12	=wynohrad
+Vynohradiv	UA	2s	26	=wynohradiw
+Vynohradivka	UA	2p	18	=wynohradiwka
+Vynohradivka	UA	2p	17	=wynohradiwka
+Vynohradne	UA	2p	15	=wynohradne
+Vynohradove	UA	7n	18	=wynohradowe
+Wynyard	AU	fx	19	
+Wynyard	CA	cy	14	
+Wyoming	US	1k	32	
+Wyoming	US	r	21	
+Wyoming	US	2a	21	
+Wyoming	US	5	16	
+Wyoming	CA	2g	15	
+Wyoming	US	et	13	
+Wyoming	US	n	13	
+Wyomissing	US	5	22	
+Wyomissing Hills	US	5	16	
+Vypasne	UA	2p	21	=wypasne
+Wyreema	AU	4c	14	
+Vyritsa	RU	7o	23	=wyriza
+Wyry	PL	2w	17	
+Wyrzysk	PL	4a	19	
+Vyshhorod	UA	83	29	=wyschhorod
+Vyshneve	UA	83	29	=wyschnewe
+Vyshneve	UA	7z	15	=wyschnewe
+Vyshniy Volochëk	RU	d6	30	=wyschni wolotschok
+Wysoka	PL	4a	16	
+Wysoka	PL	3l	15	
+Wysoka	PL	28	13	
+Wysoka	PL	2w	12	
+Wysoka Głogowska	PL	3l	15	=wysoka glogowska
+Wysoka Strzyżowska	PL	3l	15	=wysoka strzyzowska
+Wysokie Mazowieckie	PL	cd	22	
+Wyspa Sobieszewska	PL	6f	17	
+Wyssachen	CH	5z	12	
+Vysokovsk	RU	2v	22	=wyssokowsk
+Vysotsk	RU	7o	14	=wyssozk
+Wyszków	PL	3t	27	=wyszkow
+Wyszogród	PL	3t	16	=wyszogrod
+Wytheville	US	2f	22	
+Witmarsum	NL	8a	13	=wytmarsum
+X Cabil	MX	dc	11	
+X-Cán	MX	4t	19	=x can
+X-Hazil Sur	MX	dc	13	=x hazil sur
+X-pichil	MX	dc	12	=x pichil
+Xã An Ngãi	VN	ir	19	=xa an ngai
+Xã Bình Giả	VN	ir	22	=xa binh gia
+Xã Long Hải	VN	ir	28	=xa long hai
+Xaagá	MX	11	13	=xaaga
+Sciacca	IT	1r	29	=xaca
+Jacarilla	ES	2t	14	=xacarella
+Xacaxomulco	MX	m	11	
+Santa María Xadani	MX	11	22	=xadani
+Santo Domingo Xagacía	MX	11	12	=xagacia
+Xagħra	MT	2d3	21	
+Xaibe	BZ	s5	14	
+Xalacapan de Lucke	MX	m	18	
+Xalatlaco	MX	7	25	
+Xalatlaco	MX	l	12	
+Xalatzala	MX	1l	14	
+Shali	RU	b1	27	=xali
+Xalisco	MX	7d	29	
+Xalitla	MX	1l	12	
+Xalitzintla	MX	m	15	
+Jalón	ES	2t	16	=xalo
+Xaloztoc	MX	5k	23	
+Xalpatláhuac	MX	1l	19	=xalpatlahuac
+Xalpatláhuac	MX	1l	17	=xalpatlahuac
+Xaltepec	MX	m	21	
+Xaltepec	MX	m	16	
+Xaltepuxtla	MX	m	17	
+Xaltianguis	MX	1l	20	
+Xalticpac	MX	m	12	
+Xambabazar	CN	5j	25	
+Xambioá	BR	6y	23	=xambioa
+Xambrê	BR	1v	19	=xambre
+Xamït Erğalïyev awılı	KZ	v2	17	=xamit ergaliyev awili
+Xanabá	MX	4t	13	=xanaba
+Xangongo	AO	1mv	28	
+Xangri-lá	BR	18	24	=xangri la
+Khankendi	AZ	279	15	=xankəndi
+Xanten	DE	1a	26	
+Xánthi	GR	c4	31	=xanthi
+Xanthia	ZA	a6	17	
+Xanxerê	BR	2n	30	=xanxere
+Xapuri	BR	os	25	
+Xarardheere	SO	1jm	14	
+Sharypovo	RU	9p	29	=xaripovo
+Xarrë	AL	wf	18	=xarre
+Xàtiva	ES	2t	27	=xativa
+Shatoy	RU	b1	14	=xatoi
+Xavantina	BR	2n	17	
+Xaxim	BR	2n	28	
+Xaya	MX	4t	14	
+Xayacatlán de Bravo	MX	m	13	=xayacatlan de bravo
+Xbacab	MX	bk	13	
+Xcanatún	MX	4t	13	=xcanatun
+Xeldem	IN	ar	21	
+Chella	ES	2t	16	=xella
+Chelva	ES	2t	14	=xelva
+Shendi	SD	1fv	31	=xendi
+Xenia	US	r	28	
+Xeraco	ES	2t	19	
+Xeresa	ES	2t	14	
+Jérica	ES	2t	13	=xerica
+Xertigny	FR	e	16	
+Cheste	ES	2t	20	=xest
+Shevchenkove	UA	79	21	=xevtxenkove
+Shevchenkove	UA	2p	19	=xevtxenkove
+Xewkija	MT	2d4	21	
+Xexéu	BR	52	23	=xexeu
+Xgħajra	MT	2d5	18	
+Xhafzotaj	AL	yi	23	
+Xhendelesse	BE	g	14	
+Xhendremael	BE	g	13	
+Xhimójay	MX	7	15	=xhimojay
+El Xhitey	MX	7	12	=xhitey
+Xhixhata	MX	7	15	
+Xhoris	BE	g	13	
+Xiaba	CN	i	25	
+Xiabaishi	CN	7c	21	
+Xiabao	CN	i	24	
+Xiacang	CN	7f	17	
+Xiagezhuang	CN	54	27	
+Xiahu	CN	7c	19	
+Xiajiang	CN	96	12	
+Xialiang	CN	be	13	
+Xialu	CN	i	27	
+Gutao	CN	ro	29	=xian de pingyao
+Xiancun	CN	7c	15	
+Xianfeng	CN	i	30	
+Xiangcheng	CN	g7	31	
+Xianglong	CN	i	26	
+Xiangshui	CN	i	25	
+Xiangyun	CN	7c	14	
+Xiangzhou	CN	54	31	
+Xianju	CN	hh	31	
+Xianlong	CN	i	28	
+Xianlong	CN	20	17	
+Xiannü	CN	5w	32	=xiannu
+Xiannüshan	CN	i	24	=xiannushan
+Xianrenwan	CN	7e	11	
+Xianshuigu	CN	7f	32	
+Xiantan	CN	be	11	
+Xianxi	CN	7e	16	
+Xianyi	CN	i	20	
+Xiaochang	CN	i	20	
+Xiaochangshan	CN	eq	24	
+Xiaochuan	CN	20	25	
+Xiaodian	CN	7f	19	
+Xiaodongzhuang	CN	7f	17	
+Xiaodu	CN	i	27	
+Xiaohe	CN	i	22	
+Xiaohenglong	CN	7e	13	
+Xiaojia	CN	i	24	
+Xiaoliang	CN	20	20	
+Xiaolin	CN	i	20	
+Xiaolingwei	CN	5w	31	
+Xiaolongmen	CN	7e	11	
+Xiaomian	CN	i	27	
+Xiaonanhai	CN	i	20	
+Xiaoshajiang	CN	7e	15	
+Xiaoshan	CN	hh	33	
+Xiaoshi	CN	eq	31	
+Xiaoweizhai	CN	96	30	
+Xiaoxi	CN	i	22	
+Xiaozhou	CN	i	22	
+Xiasha	CN	4i	19	
+Xiasha	CN	4i	15	
+Xiasi	CN	be	28	
+Xiasi	CN	96	26	
+Xiawuqi	CN	7f	14	
+Xiaying	CN	54	26	
+Xiazhuang	CN	54	32	
+Xiazhuang	CN	54	31	
+Xiazhuang	CN	76	30	
+Xibing	CN	7c	19	
+Xicang	CN	20	16	
+Xichang	CN	f8	32	
+Xichú	MX	19	14	=xichu
+Xichuan	CN	20	27	
+Xico	MX	l	26	
+Xicohtzinco	MX	5k	24	
+Xicoténcatl	MX	98	23	=xicotencatl
+Xicoténcatl	MX	3w	13	=xicotencatl
+Xicotepec de Juárez	MX	m	29	=xicotepec de juarez
+Xiditou	CN	7f	19	
+Xiejiawan	CN	20	26	
+Xiema	CN	i	31	
+Xifeng	CN	eq	31	
+Xigaoshan	CN	20	24	
+Xigazê	CN	oo	33	=xigaze
+Xihai	CN	ly	23	
+Xihai Town	CN	ly	20	
+Xihe	CN	e1	33	
+Xihe	CN	i	23	
+Xihu	TW	d4	30	
+Xihu	CN	i	28	
+Xihu	CN	54	27	
+Xikhusese	ZA	4m	23	
+Xikou	CN	i	23	
+Xikou	CN	i	19	
+Xikou Village	TW	7c	16	
+Xilembene	MZ	14p	26	
+Xili	CN	4i	29	
+Xiliguantun	CN	54	13	
+Xiling	CN	7c	16	
+Xilinji	CN	ac	29	
+Xilitla	MX	4u	21	
+Xıllı	AZ	1p3	17	=xilli
+Xilocuautla	MX	m	13	
+Xiloxochico de Rafael Ávila Camacho	MX	m	12	=xiloxochico de rafael avila camacho
+Xiluo	TW	d4	28	
+Chilches	ES	2t	16	=xilxes
+Shimanovsk	RU	gp	26	=ximanovsk
+Ximeicun	CN	7c	33	
+Xinan	CN	7c	17	
+Xin’an	CN	4i	17	=xinan
+Xinavane	MZ	10r	23	
+Xincheng	CN	20	25	
+Xincheng	CN	20	22	
+Xinchengzi	CN	20	20	
+Xindian	CN	54	32	
+Xindian	CN	5w	29	
+Xindian	CN	76	27	
+Xindian	CN	7c	21	
+Xindian	CN	7c	16	
+Xingang	TW	d4	27	
+Xingcheng	CN	eq	33	
+Xingdaohu	CN	f8	26	
+Xingfeng	CN	20	26	
+Xingguo	CN	20	33	
+Xinghua	CN	20	22	
+Xinghua	CN	20	15	
+Xinglong	CN	i	29	
+Xinglong	CN	i	25	
+Xinglong	CN	i	25	
+Xinglong	CN	20	25	
+Xinglong	CN	i	23	
+Xinglongshan	CN	eo	30	
+Xinglou	CN	5w	30	
+Xingqiao	CN	hh	30	
+Xingren	CN	96	33	
+Xinguara	BR	68	29	
+Xingyi	CN	i	27	
+Xinhe	CN	54	31	
+Xinhe	CN	5w	30	
+Xinhua	CN	76	24	
+Xinhua	CN	i	20	
+Xiniás	GR	92	15	=xinias
+Xininglu	CN	5j	31	
+Xinkaikou	CN	7f	15	
+Xinle	CN	hc	33	
+Xinle	CN	i	17	
+Xinli	CN	7f	15	
+Xinlin	CN	ac	26	
+Xinmiao	CN	i	28	
+Xinmin	CN	i	27	
+Xinmin	CN	i	26	
+Xinqing	CN	ac	30	
+Xinsheng	CN	i	27	
+Xinsheng	CN	i	24	
+Xinsheng	CN	i	24	
+Xinshi	CN	e1	33	
+Xinshi	CN	i	26	
+Xintian	CN	i	28	
+Xintian	CN	i	25	
+Xintian	CN	4i	18	
+Xinwucun	CN	4i	20	
+Xinxiang	CN	i	20	
+Xinxing	CN	20	33	
+Xinxing	CN	54	28	
+Xinye	CN	g7	31	
+Xinying	TW	d4	33	
+Xinyingpan	CN	76	26	
+Xinzhai	CN	20	23	
+Xinzhan	CN	96	15	
+Xinzhi	CN	ro	31	
+Xinzhou	CN	e1	32	
+Xinzhou	CN	k3	31	
+Xinzhuang	CN	7f	19	
+Xinzo de Limia	ES	4b	22	
+Xiongjia	CN	i	28	
+Xiongzhou	CN	4i	32	
+Xiping	CN	20	24	
+Xipo	CN	20	19	
+Xique-Xique	BR	1o	29	=xique xique
+Xiquila	MX	1s	14	
+Xirivella	ES	2t	27	
+Shyroke	UA	7z	23	=xiroke
+Xiropótamos	GR	c4	16	=xiropotamos
+Xishan	CN	7e	33	
+Xishan	CN	96	13	
+Xitangtuo	CN	7f	19	
+Xiteje de Zapata	MX	1s	11	
+Xiteje de Zapata	MX	1s	11	=xiteje de zapote
+Xitlama	MX	m	17	
+Xitole	GW	1m5	25	
+Xituo	CN	i	26	
+Xiugu	CN	l4	32	
+Xiulin	TW	d4	25	
+Xiuqi	CN	i	24	
+Xiuyan	CN	eq	31	
+Chiva	ES	2t	24	=xiva de bunyol
+Xiwule	CN	5j	18	
+Xixi	CN	7e	15	
+Xixiang	CN	kb	33	
+Xixiang	CN	4i	32	
+Xixiang	CN	g7	31	
+Xixin	CN	i	17	
+Xixona	ES	2t	20	
+Xiyan	CN	7e	16	
+Xiyu	CN	20	26	
+Xizhou	TW	d4	27	
+Khizi	AZ	1re	17	=xizi
+Shkurinskaya	RU	3q	19	=xkurinskaia
+Xmabén	MX	bk	12	=xmaben
+Xo‘jaobod	UZ	s0	26	=xo jaobod
+Xo‘jayli Shahri	UZ	10m	32	=xo jayli shahri
+Xoampolco	MX	l	11	
+Xocchel	MX	4t	17	
+Xocen	MX	4t	15	
+Xochapa	MX	1l	13	
+Xochiapulco	MX	m	11	
+Xochiatipan	MX	1s	13	
+Xochiatipan	MX	1s	13	=xochiatipan de castillo
+Xochicalco (Cirenio Longares)	MX	5m	12	=xochicalco cirenio longares
+Xochicoatlán	MX	1s	12	=xochicoatlan
+Xochicuautla	MX	m	13	
+Xochihuehuetlán	MX	1l	20	=xochihuehuetlan
+Xochiltepec	MX	v	15	
+Xochiltepec	MX	m	14	
+San Dieguito Xochimanca	MX	7	19	=xochimanca
+Xochimilco	MX	m	16	
+Xochimilco	MX	l	12	
+Xochinanacatlán	MX	m	15	=xochinanacatlan
+Xochipala	MX	1l	17	
+Xochistlahuaca	MX	1l	19	
+Xochitepec	MX	5m	26	
+Xochitepec	MX	1l	12	
+Xochitepec	MX	m	12	
+Xochitlán	MX	5m	16	=xochitlan
+Xochitlán	MX	1s	14	=xochitlan
+Xochitlan Todos Santos	MX	m	19	
+Xochitlaxco (San Baltazar)	MX	m	13	=xochitlaxco san baltazar
+Xochitonalco	MX	11	12	
+Xococapa	MX	l	11	
+Xoconoxtle el Grande	MX	19	11	
+Xocotepéc	MX	m	13	=xocotepec
+Xocotla	MX	l	20	
+Xocotlán	MX	7	19	=xocotlan
+Xocoyolzintla	MX	1l	13	
+Xocoyucan	MX	5k	17	
+Khojasan	AZ	ky	19	=xocəsən
+Xohuayan	MX	4t	13	
+Xoloateno	MX	m	16	
+Xolostitla de Morelos (Xolostitla)	MX	1s	12	=xolostitla de morelos xolostitla
+Xolotla	MX	m	16	
+Xóm Bến Củi	VN	164	19	=xom ben cui
+Xóm Cái Nước	VN	no	30	=xom cai nuoc
+Xóm Mười Lăm	VN	uj	16	=xom muoi lam
+Xóm Mỹ Xuân	VN	ir	28	=xom my xuan
+La Concepción	MX	7	18	=xometla
+Xonacatlán	MX	7	26	=xonacatlan
+Xonalpu	MX	m	15	
+Xonobod	UZ	s0	29	
+Xonocuautla	MX	m	16	
+Xonrupt-Longemer	FR	e	13	=xonrupt longemer
+Xopilapa	MX	l	14	
+Shorapani	GE	s9	12	=xoropan
+Xoteapan	MX	l	14	
+Xoxocotla	MX	5m	26	
+Xoxocotla	MX	l	16	
+Santa Cruz Xoxocotlán	MX	11	31	=xoxocotlan
+Xoxolpa	MX	1s	12	
+Xoxonacatla	MX	m	14	
+San Miguel Xoxtla	MX	m	23	=xoxtla
+Xpujil	MX	bk	19	
+Xuân Lạc	VN	uj	17	=xuan lac
+Xuân Lộc	VN	hb	21	=xuan loc
+Xuân Mai	VN	bm	26	=xuan mai
+Xuân Sơn	VN	un	19	=xuan son
+Xuân Trùng	VN	sm	23	=xuan trung
+Xuantan	CN	be	31	
+Xuchapa	MX	m	12	
+Xucheng	CN	4i	32	
+Xudat	AZ	1y1	23	
+Xuddur	SO	1m8	27	
+Xuelin	CN	76	24	
+Shuya	RU	gy	31	=xuia
+Xujia	CN	i	23	
+Xujiaba	CN	96	18	
+Xujiang	CN	l4	32	
+Xul	MX	4t	11	
+Xul-Ha	MX	dc	14	=xul ha
+Shumerlya	RU	lg	28	=xumerlia
+Xumingsi	CN	i	23	
+Xumo	BW	d8	13	
+Xunsi	CN	be	29	
+Xunyang	CN	kb	31	
+Xuyên Mộc	VN	ir	22	=xuyen moc
+Xuzhuang	CN	5w	30	
+Xylaganí	GR	c4	13	=xylagani
+Xylofágou	CY	nx	20	=xylofagou
+Xylókastro	GR	8g	19	=xylokastro
+Xylotymbou	CY	nx	17	
+Barry	GB	39	31	=y barri
+Y Felinheli	GB	39	15	
+Welshpool	GB	39	20	=y trallwng
+Chirk	GB	39	18	=y waun
+Ya	CI	2i	13	
+Ya‘bad	PS	2d	23	=ya bad
+Ya‘qūb Lengeh	IR	64	12	=ya qub lengeh
+Yabārak	IR	6s	15	=yabarak
+Yabase	JP	qx	24	
+Yabassi	CM	qg	21	
+Yabayo	CI	33	27	
+Yabēlo	ET	an	28	=yabelo
+Yabian	CN	4i	14	
+Yablanitsa	BG	183	17	
+Yabli-Guinglo	CI	10	11	=yabli guinglo
+Yabligué	CI	10	12	=yabligue
+Yablochnyy	RU	ht	14	
+Yablonovskiy	RU	o9	28	=yablonovski
+Yablonovskiy	RU	o9	28	
+Yabluniv	UA	9o	14	=yablouniv
+Yabluniv	UA	9o	14	
+Yablunivka	UA	2s	13	
+Yablunytsia	UA	9o	14	
+Yabrasso	CI	3c	14	
+Yabrūd	SY	ok	30	=yabrud
+Yabu	JP	ff	27	
+Yabucoa	PR	1gr	24	
+Yabuki	JP	dh	25	
+Yacheng	CN	20	22	
+Yachi	JP	j0	25	
+Yachigoya	JP	dh	21	
+Yachimata	JP	bo	32	
+Yachiyo	JP	e9	26	
+Yacimientos Río Turbio	AR	nk	20	=yacimientos rio turbio
+Yackandandah	AU	4w	14	
+Yacoéoua	CI	33	22	=yacoeoua
+Yacolt	US	1y	13	
+Yacopí	CO	8v	23	=yacopi
+Yacuanquer	CO	cv	23	
+Yacuiba	BO	1l3	33	
+Santa María Yucunicoco	MX	11	13	=yacunicoco
+Yad Binyamin	IL	7u	18	
+Yad Rambam	IL	7u	12	
+Yadagirigutta	IN	57	24	
+Yadamah	SA	1f5	19	
+Yadgir	IN	26	32	
+Yadibikro	CI	2i	15	
+Yadio	CI	31	18	
+Yadkinville	US	1i	17	
+Yadrin	RU	lg	22	
+Yae	JP	km	25	
+Yae Hpyu Twin	MM	38	13	
+Yae Kyaw	MM	38	17	
+Yae Kyaw	MM	38	16	
+Yae Kyaw Su	MM	38	16	
+Yae Twin Kone	MM	38	16	
+Yae Twin Kone	MM	38	13	
+Yaégo	CI	3c	11	=yaego
+Yaese	JP	hd	27	
+Yāfā	IL	6b	25	=yafa
+Yaffo-Abongoua	CI	2i	17	=yaffo abongoua
+Yaffo-Agni	CI	2i	14	=yaffo agni
+Yaffo-Attié	CI	31	14	=yaffo attie
+Yafi-Kouamékro	CI	2i	14	=yafi kouamekro
+Yafran	LY	ys	26	
+Yağca	TR	7h	13	=yagca
+Yağcılar	TR	lw	11	=yagcilar
+Yağınözü	TR	jx	12	=yaginozu
+Yağlıdere	TR	17n	18	=yaglidere
+Yago	MX	7d	18	
+Yagodnoye	RU	si	18	
+Yagoori	SO	26f	23	
+Yagoori	SO	26f	23	=yagori
+Yagoshima	JP	dh	19	
+Yagoua	CM	ww	30	
+Yagry	RU	de	29	
+Ýagtyýol	TM		22	=yagtyyol
+Yaguachi Nuevo	EC	nu	27	
+Yaguacire	HN	gh	13	
+Yaguajay	CU	110	30	
+Yaguará	CO	i8	20	=yaguara
+Yaguaraparo	VE	115	24	
+Yaguarón	PY	10w	20	=yaguaron
+Yaguate	DO	15v	19	
+Yagunovo	RU	bz	15	
+Yagunovskiy	RU	bz	21	
+Yagur	IL	g1	13	
+Yahaba	JP	ji	27	
+Yahiko	JP	h2	21	
+Yahilnytsia	UA	eb	12	
+Yahotyn	UA	83	26	
+Yahşeli	TR	cu	18	=yahseli
+Yahşiler	TR	hp	11	=yahsiler
+Yahualica	MX	1s	13	
+Yahualica de González Gallo	MX	1t	24	=yahualica de gonzalez gallo
+Yahyalı	TR	vk	27	=yahyali
+Yainville	FR	12	12	
+Yairipok	IN	i0	22	
+Yaita	JP	kt	29	
+Santiago Yaitepec	MX	11	18	=yaitepec
+Yaiza	ES	8f	24	
+Yajalón	MX	v	25	=yajalon
+Yajiang	CN	i	25	
+Yajiang	CN	i	23	
+Yajiwa	NG	na	20	
+Yakacık	TR	11l	11	=yakacik
+Yakage	JP	lx	24	
+Yak'airike	CN	5j	22	=yakairike
+Yakakent	TR	jx	20	

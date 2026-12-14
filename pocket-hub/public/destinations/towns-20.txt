@@ -1,0 +1,4114 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Niamana	CI	95	13	
+Niamandougou	CI	3b	12	
+Niamanzra	CI	31	18	
+Niamayo	CI	1u	17	
+Niambli	CI	10	18	
+Niambrun	CI	2x	16	
+Niamienlessa	CI	3h	18	
+Niamkey	CI	2i	13	
+Niamotou	CI	3b	12	
+Niamoué	CI	31	17	=niamoue
+Niamoué	CI	3c	13	=niamoue
+Niamtougou	TG	1aj	26	
+Nianba	CN	20	22	
+Nianda	CI	31	17	
+Niandian	CI	3h	14	
+Niangoloko	BF	1mk	28	
+Niangomani	CI	3c	12	
+Niangourala-Tiéné	CI	3b	13	=niangourala tiene
+Niangourougbono	CI	2x	13	
+Niani	CI	33	11	
+Nianoufla	CI	1u	11	
+Niantic	US	4z	16	
+Nianzhuang	CN	5w	32	
+Nianzishan	CN	ac	31	
+Ni’ao	CN	20	15	=niao
+Niapidou	CI	33	25	
+Niapoyo	CI	33	14	
+Niaprahio	CI	32	14	
+Nīāraq	IR	h8	14	=niaraq
+Niardo	IT	2	12	
+Niatiahio	CI	1u	15	
+Niazaroko	CI	32	15	
+Niba	CN	20	19	
+Nibaliw Central	PH	2y	23	
+Nibbar	TN	yw	17	
+Nibbixwoud	NL	5n	16	
+Nibe	DK	ei	19	
+Nibionno	IT	2	12	
+Nibley	US	5i	20	
+Nibong Tebal	MY	ew	29	=nibong tebai
+Nibong Tebal	MY	ew	29	
+Nīca	LV	1qg	20	=nica
+Nissan-lez-Enserune	FR	h	17	=nica
+İznik	TR	gv	27	=nicaea
+Nice	US	6	16	
+İznik	TR	gv	27	=nicea
+İznik	TR	gv	27	=nicee
+Niceville	US	k	24	
+Nichelino	IT	15	29	
+Nichinan	JP	mf	31	
+Nichlaul	IN	13	25	
+Nicola Town	KN	29z	18	=nichola town
+Nicholasville	US	3g	28	
+Nicholls	US	25	17	
+Nichols Hills	US	3k	17	
+Nicholson	US	4k	16	
+Nicholson	US	25	14	
+Nicholson	AU	4w	11	
+Nickelsdorf	AT	9m	14	
+Nickenich	DE	q	17	
+Nickerson	US	4o	11	
+Nickol	AU	8d	18	
+Nicola Town	KN	29z	18	
+Nicolae Bălcescu	RO	65	23	=nicolae balcescu
+Nicolae Bălcescu	RO	a1	20	=nicolae balcescu
+Nicolae Bălcescu	RO	7l	18	=nicolae balcescu
+Nicolae Bălcescu	RO	aq	15	=nicolae balcescu
+Nicolae Bălcescu	RO	aq	13	=nicolae balcescu
+Nicolae Bălcescu	RO	d5	12	=nicolae balcescu
+Nicolae Bălcescu	RO	ax	11	=nicolae balcescu
+Nicolae Titulescu	RO	6a	17	
+Nicolás Blanco (San Pancho)	MX	l	11	=nicolas blanco san pancho
+Nicolás Bravo	MX	dc	18	=nicolas bravo
+Nicolás Bravo	MX	m	16	=nicolas bravo
+Nicolás Bravo	MX	3w	15	=nicolas bravo
+Nicolás Bravo	MX	3w	15	=nicolas bravo
+Nicolás Bravo	MX	7m	14	=nicolas bravo
+Nicolás Bravo	MX	5k	13	=nicolas bravo
+Nicolás Bravo	MX	73	12	=nicolas bravo
+Nicolás Bravo	MX	v	12	=nicolas bravo
+Nicolás Bravo	MX	98	12	=nicolas bravo
+Nicolás Bravo	MX	m	11	=nicolas bravo
+Nicolás Bravo	MX	3w	11	=nicolas bravo
+Nicolás Bravo 5ta. Sección (Punta Brava)	MX	3w	12	=nicolas bravo 5ta seccion punta brava
+Nicolás Bravo	MX	3w	15	=nicolas bravo primera seccion
+Nicolás Ruiz	MX	v	19	=nicolas ruiz
+Nicolau Vergueiro	BR	18	14	
+Nicolești	RO	al	12	=nicolesti
+Nicolet	CA	1p	19	
+Nicollet	US	2a	12	
+Nicolosi	IT	1r	20	
+Nicoma Park	US	3k	15	
+Nikopol	BG	xm	18	=nicopol
+Nikopol	BG	xm	18	=nicopoli
+Nicoreşti	RO	9w	21	=nicoresti
+Nicosia	IT	1r	22	
+Nicotera	IT	2k	19	
+Nicoya	CR	u6	24	
+Nicşeni	RO	7l	17	=nicseni
+Niculești	RO	5s	15	=niculesti
+Niculiţel	RO	d5	19	=niculitel
+Nida	LT	vl	18	
+Nidadavole	IN	3d	29	
+Nidanpur Pt-II	IN	3x	21	=nidanpur pt ii
+Nidau	CH	5z	20	
+Nidda	DE	1z	25	
+Nidderau	DE	1z	25	
+Nideggen	DE	1a	22	
+Nidek	PL	28	12	
+Niderviller	FR	e	12	
+Nidhríon	GR	l2	13	=nidhrion
+Nidhríon	GR	l2	13	=nidri
+Nidrou	CI	10	20	
+Nidzica	PL	a8	24	
+Niebieszczany	PL	3l	15	
+Niebla	ES	y	18	
+Niebocko	PL	3l	13	
+Niebüll	DE	1x	21	=niebull
+Niechanowo	PL	4a	15	
+Niechobrz	PL	3l	16	
+Niedenstein	DE	1z	19	
+Nieder-Florstadt	DE	1z	17	=nieder florstadt
+Nieder-Gründau	DE	1z	14	=nieder grundau
+Nieder-Olm	DE	q	21	=nieder olm
+Niederaichbach	DE	1	17	
+Niederalm	AT	8c	13	
+Niederalteich	DE	1	14	
+Niederanven	LU	p4	13	
+Niederau	DE	1f	18	
+Niederau	AT	5b	11	
+Niederaula	DE	1z	19	
+Niederbachem	DE	1a	18	
+Niederbergkirchen	DE	1	12	
+Niederbipp	CH	5z	17	
+Niederbreitbach	DE	q	13	
+Niederbreitenbach	AT	5b	12	
+Niederbronn-les-Bains	FR	e	18	=niederbronn
+Niederbronn-les-Bains	FR	e	18	=niederbronn les bains
+Niederbüren	CH	br	13	=niederburen
+Niedercunnersdorf	DE	1f	14	
+Villabassa	IT	4v	13	=niederdorf
+Niederdorf	DE	1f	13	
+Niederdorf	AT	cg	11	
+Niederdorfelden	DE	1z	16	
+Niederdorla	DE	2l	13	
+Niederdreisbach	DE	q	11	
+Niederdresselndorf	DE	1a	13	
+Niederdürenbach	DE	q	11	=niederdurenbach
+Niederelbert	DE	q	13	
+Niedererbach	DE	q	11	
+Niedereschach	DE	8	20	
+Niederfell	DE	q	11	
+Niederfeulen	LU	17a	12	
+Niederfischbach	DE	q	19	
+Niederfrohna	DE	1f	15	
+Niederfüllbach	DE	1	13	=niederfullbach
+Niederglatt	CH	6p	17	
+Niederglatt	CH	6p	17	=niederglatt zh
+Niedergörsdorf	DE	3y	20	=niedergorsdorf
+Niedergösgen	CH	gl	17	=niedergosgen
+Nieder-Gründau	DE	1z	14	=niedergrundau
+Niederhaslach	FR	e	12	
+Niederhasli	CH	6p	16	
+Niederhausbergen	FR	e	13	
+Niederhelfenschwil	CH	br	16	
+Niederkassel	DE	1a	28	
+Niederkirchen	DE	q	14	
+Niederkirchen bei Deidesheim	DE	q	15	
+Niederklein	DE	1z	13	
+Niederkrüchten	DE	1a	24	=niederkruchten
+Niederlangen	DE	j	12	
+Niederlauer	DE	1	14	
+Niederlenz	CH	89	18	
+Niedermerz	DE	1a	11	
+Niedermohr	DE	q	13	
+Niedermurach	DE	1	12	
+Niedernai	FR	e	12	
+Niedernberg	DE	1	18	
+Niederndodeleben	DE	2b	18	
+Niederndorf	AT	5b	16	
+Niederneisen	DE	q	13	
+Niederneukirchen	AT	4l	11	
+Niedernhall	DE	8	18	
+Niedernhausen	DE	1z	24	
+Niedernwöhren	DE	j	14	=niedernwohren
+Niederorschel	DE	2l	17	
+Niederrieden	DE	1	12	
+Niederrohrdorf	CH	89	16	
+Niederroßla	DE	2l	12	=niederrossla
+Niederroth	DE	1	14	
+Niedersachswerfen	DE	2l	17	
+Niederschaeffolsheim	FR	e	12	
+Niederschöckl	AT	5r	12	=niederschockl
+Niederschöna	DE	1f	15	=niederschona
+Niederschönenfeld	DE	1	13	=niederschonenfeld
+Niederstetten	DE	8	19	
+Niederstotzingen	DE	8	19	
+Niederstriegis	DE	1f	12	
+Niedertaufkirchen	DE	1	12	
+Niederurnen	CH	10f	17	
+Niederviehbach	DE	1	15	
+Niederwangen	DE	8	13	
+Niederwenigern	DE	1a	19	
+Niederwerrn	DE	1	21	
+Niederwerth	DE	q	13	
+Niederwiesa	DE	1f	19	
+Niederwinkling	DE	1	15	
+Niederzier	DE	1a	24	
+Niederzimmern	DE	2l	11	
+Niederzissen	DE	q	16	
+Niédiékaha	CI	2x	16	=niediekaha
+Niedomice	PL	28	14	
+Niedrzwica Duża	PL	6u	18	=niedrzwica duza
+Niedzica	PL	28	13	
+Niedźwiada	PL	3l	15	=niedzwiada
+Niedźwiedź	PL	28	13	=niedzwiedz
+Niefern-Öschelbronn	DE	8	23	=niefern oschelbronn
+Niegowonice	PL	2w	15	
+Niégrouboué	CI	33	14	=niegrouboue
+Nieheim	DE	1a	20	
+Niekerk	NL	cr	13	
+Niel	BE	d	21	
+Niel-bij-As	BE	d	15	=niel bij as
+Niella Tanaro	IT	15	11	
+Niellé	CI	2c	26	=nielle
+Niemberg	DE	2b	13	
+Niemce	PL	6u	16	
+Niemcza	PL	4j	16	
+Niemegk	DE	3y	15	
+Niéméné	CI	2x	17	=niemene
+Mimoň	CZ	dt	20	=niemes
+Niemodlin	PL	9r	20	
+Niempurgué	CI	2c	14	=niempurgue
+Nienadowa	PL	3l	15	
+Nienberge	DE	1a	19	
+Nienburg	DE	j	28	
+Nienburg/Saale	DE	2b	18	=nienburg saale
+Nienburg	DE	j	28	=nienburg weser
+Niendélé-Ségbéré	CI	2x	12	=niendele segbere
+Nienstädt	DE	j	19	=nienstadt
+Niepars	DE	3n	14	
+Nieppe	FR	b	21	=niepkerke
+Niepołomice	PL	28	22	=niepolomice
+Nieporęt	PL	3t	17	=nieporet
+Nieppe	FR	b	21	
+Nierstein	DE	q	21	
+Niesky	DE	1f	23	
+Nieszawa	PL	8o	14	
+Nieu-Bethesda	ZA	6t	14	=nieu bethesda
+Nieul	FR	a	13	
+Nieul-le-Dolent	FR	t	14	=nieul le dolent
+Nieul-lès-Saintes	FR	a	11	=nieul les saintes
+Nieul-sur-Mer	FR	a	20	=nieul sur mer
+Nieuwpoort	BE	d	22	=nieuport
+Nieuw Amsterdam	SR	1hz	23	
+Nieuw-Amsterdam	NL	dz	18	=nieuw amsterdam
+Nieuw-Beijerland	NL	6g	17	=nieuw beijerland
+Nieuw-Bergen	NL	62	19	=nieuw bergen
+Nieuw-Buinen	NL	dz	18	=nieuw buinen
+Nieuw-Dordrecht	NL	dz	13	=nieuw dordrecht
+Nieuw- en Sint Joosland	NL	dv	12	=nieuw en sint joosland
+Coudekerque-Branche	FR	b	26	=nieuw koudekerke
+Nieuw-Lekkerland	NL	6g	22	=nieuw lekkerland
+Nieuw-Loosdrecht	NL	5n	20	=nieuw loosdrecht
+Nieuw-Namen	NL	dv	11	=nieuw namen
+Nieuw Nickerie	SR	242	27	
+Nieuw-Roden	NL	dz	12	=nieuw roden
+Nieuw-Vennep	NL	5n	28	=nieuw vennep
+Nieuw-Vossemeer	NL	40	14	=nieuw vossemeer
+Nieuw-Wehl	NL	50	12	=nieuw wehl
+Nieuwe Niedorp	NL	5n	17	
+Nieuwe Pekela	NL	cr	17	
+Nové Město	CZ	ee	27	=nieuwe stad
+Nieuwegein	NL	c2	31	
+Nieuwehorne	NL	8a	13	
+Nieuwendijk	NL	40	17	
+Nieuwenhoorn	NL	6g	12	
+Nieuwenrode	BE	d	14	
+Nieuwerbrug aan den Rijn	NL	6g	14	
+Nieuwerkerk	NL	dv	15	
+Nieuwerkerk aan den IJssel	NL	6g	22	=nieuwerkerk aan de ijssel
+Nieuwerkerk aan den IJssel	NL	6g	22	
+Nieuwerkerken	BE	d	20	
+Nieuwerkerken	BE	d	20	
+Nieuwkerke	BE	d	13	
+Nieuwkerken-Waas	BE	d	20	=nieuwkerken waas
+Nieuwkoop	NL	6g	13	
+Nieuwkuijk	NL	40	15	
+Nieuwland	NL	c2	13	
+Nieuwolda	NL	cr	11	
+Nieuwoord	NL	d2	12	
+Nieuwpoort	BE	d	22	
+Nieuwpoort	NL	6g	13	
+Nieuwrode	BE	d	16	
+Nieuwveen	NL	6g	12	
+Nieves	PH	1n	21	
+Nieves	MX	55	20	
+Niévroz	FR	3	13	=nievroz
+Nigbaoa	CI	32	15	
+Nigoline-Bonomelli	IT	2	13	=nigoline bonomelli
+Nigrán	ES	4b	25	=nigran
+Nigré	CI	33	16	=nigre
+Nigríta	GR	3o	19	=nigrita
+Nigromante	MX	19	12	
+Nigui Assoko	CI	31	15	
+Nigui Nanon	CI	31	15	
+Nigui Saff	CI	31	16	
+Nihālpur Simba	IN	6n	17	=nihalpur simba
+Nihammatsu	JP	f0	30	
+Niherne	FR	1d	13	
+Nihommatsu	JP	dh	31	
+Nihonbashi-bakurochō	JP	8r	14	=nihonbashi bakurocho
+Nihonbashi-Kayabachō	JP	8r	12	=nihonbashi kayabacho
+Nihtaur	IN	13	30	
+Niikappu	JP	59	19	
+Niimi	JP	lx	28	
+Niipperi	FI	6v	17	
+Niitsu-honchō	JP	h2	31	=niitsu
+Niitsu-honchō	JP	h2	31	=niitsu honcho
+Níjar	ES	y	27	=nijar
+Nijemci	HR	kf	13	
+Nijkerk	NL	50	28	
+Nijkerkerveen	NL	50	16	
+Nijlen	BE	d	25	
+Nizhneangarsk	RU	dg	19	=nijneangarsk
+Nizhneudinsk	RU	88	28	=nijneoudinsk
+Nyzhni Sirohozy	UA	7n	19	=nijni sirohozi
+Nizhnyaya Tura	RU	6h	26	=nijniaia toura
+Nizhniye Sergi	RU	6h	23	=nijnie sergui
+Nijnsel	NL	40	13	
+Nijoní	TJ	ks	22	=nijoni
+Nivelles	BE	g	26	=nijvel
+Nijverdal	NL	d2	26	
+Nizhyn	UA	d9	32	=nijyn
+Nikaho	JP	kh	27	
+Níkaia	GR	6j	32	=nikaia
+Níkaia	GR	ah	17	=nikaia
+Nikel	RU	ij	24	
+Nikël	AL	yi	22	=nikel
+Nikfer	TR	hp	19	
+Niki	JP	59	17	
+Nikinci	RS	4e	15	
+Nikinmäki	FI	6v	18	=nikinmaki
+Nikísiani	GR	c4	15	=nikisiani
+Nikiski	US	bi	18	
+Nikita	UA	30	15	
+Níkiti	GR	3o	16	=nikiti
+Nikitinskiy	RU	bz	15	
+Nikki	BJ	14c	31	
+Nikkō	JP	kt	33	=nikko
+Niklasdorf	AT	5r	15	
+Nīknāmdeh	IR	6s	17	=niknamdeh
+Nikola-Lenivets	RU	fq	12	=nikola lenivets
+Mykolayivka	UA	2p	13	=nikolaevka
+Mykolayivka	UA	2p	13	=nikolaevka
+Mykolayivka-Novorosiyska	UA	2p	12	=nikolaevka novorossiysk
+Nikolaevo	BG	us	16	
+Nikolayevsk-on-Amure	RU	gz	27	=nikolaevsk na amur
+Mikołów	PL	2w	28	=nikolai
+Nikolayevka	RU	h5	20	=nikolaievka
+Nikolayevsk-on-Amure	RU	gz	27	=nikolaievsk sur lamour
+Nikolayevsk-on-Amure	RU	gz	27	=nikolajevsk aan de amoer
+Nikolayevka	RU	h5	20	=nikolajewka
+Nikolayevka	RU	h5	20	
+Nikolayevka	RU	u7	20	
+Nikolayevka	RU	ja	19	
+Nikolayevka	UA	30	16	
+Nikolayevka	RU	7g	11	
+Nikolayevsk	RU	em	24	
+Nikolayevsk-on-Amure	RU	gz	27	=nikolayevsk on amure
+Nikolayevskaya	RU	86	17	
+Nikolayevskiy	RU	dg	13	
+Nikolina Gora	RU	2v	20	
+Nikolinci	RS	4e	14	
+Nikolo	CI	2x	14	
+Nikolo-Berëzovka	RU	8m	20	=nikolo berezovka
+Nikolo-Pavlovskoye	RU	6h	18	=nikolo pavlovskoye
+Nikologory	RU	dn	20	
+Mikulov	CZ	46	21	=nikolsburg
+Nikol’sk	RU	fw	26	=nikolsk
+Nikol’sk	RU	h6	21	=nikolsk
+Nikol’sk	RU	dg	13	=nikolsk
+Nikol's’ke	UA	4q	22	=nikolske
+Nikol’skoye	RU	7o	25	=nikolskoye
+Nikol’skoye-na-Cheremshane	RU	h5	13	=nikolskoye na cheremshane
+Nikopol	BG	xm	18	
+Niksar	TR	118	31	
+Nīkshahr	IR	bu	26	=nikshahr
+Nil-Saint-Vincent-Saint-Martin	BE	g	15	=nil saint vincent saint martin
+Nil-Saint-Vincent-Saint-Martin	BE	g	15	=nil saint vincent st martin
+Nil-Saint-Vincent-Saint-Martin	BE	g	15	=nil st vincent saint martin
+Nilagiri	IN	41	25	
+Nilaiyūr	IN	4	24	=nilaiyur
+Nilakottai	IN	4	26	
+Nilambūr	IN	14	29	=nilambur
+Nīlambūr	IN	4	21	=nilambur
+Niland	US	6	11	
+Nilanga	IN	w	28	
+Nildoh	IN	w	28	
+Niles	US	n	27	
+Niles	US	r	25	
+Niles	US	1k	23	
+Nīlēshwar	IN	14	26	=nileshwar
+Nīlī	AF	2ad	31	=nili
+Nili	IL		14	
+Nilithi	IN	87	29	
+Nilo	CO	8v	23	
+Nilo Peçanha	BR	1o	24	=nilo pecanha
+Nīlokheri	IN	5t	25	=nilokheri
+Nilombot	PH	2y	21	
+Nīlpur	IN	z	21	=nilpur
+Nilsiä	FI	mg	20	=nilsia
+Niltepec	MX	11	17	
+Nilvange	FR	e	19	
+Nima	CN	20	25	
+Nimabalia	IN	4f	16	
+Nīmāj	IN	2m	25	=nimaj
+Nimāparha	IN	41	25	=nimaparha
+Nīmbāhera	IN	2m	31	=nimbahera
+Nīmbelūk	IR	rr	18	=nimbeluk
+Nimbhora Budrukh	IN	w	21	
+Nimbiasso	CI	2c	15	
+Nimbin	AU	2j	13	
+Nimé	CI	1u	12	=nime
+Nimigea de Jos	RO	ap	13	
+Nimigea de Sus	RO	ap	19	
+Nimis	IT	53	15	
+Nimpleu I	CI	10	15	
+Nīmvar	IR	di	21	=nimvar
+Nimy	BE	g	18	
+Nin	HR	n8	12	
+Nina Rodrigues	BR	44	24	
+Ninakiri	CI	3b	13	
+Nindirí	NI	15a	21	=nindiri
+Nindorf	DE	1x	12	
+Nine	PT	b0	19	
+Ninety Six	US	3i	14	
+Ninfield	GB	0	12	
+Ningchang	CN	i	19	
+Ningchegu	CN	7f	20	
+Ningdong	CN	k7	30	
+Ninghai	CN	hh	31	
+Ninghai	CN	54	30	
+Ninghe	CN	7f	17	
+Ningthoukhong	IN	i0	23	
+Ninguié	CI	3h	15	=ninguie
+Ninguno [Centro de Readaptación Social de Atlacholoaya]	MX	5m	15	=ninguno centro de readaptacion social de atlacholoaya
+Ninguno [CERESO]	MX	7m	14	=ninguno cereso
+Ninguno [CERESO]	MX	4n	13	=ninguno cereso
+Ningyang	CN	54	32	
+Ninheira	BR	f	22	
+Ninhue	CL	td	19	
+Niniféroua	CI	33	15	=niniferoua
+Ninioro	CI	2c	12	
+Ninnekah	US	3k	11	
+Ninohe	JP	ji	27	
+Ninomiya	JP	f0	27	
+Niños Héroes	MX	l	11	=ninos heroes
+Ninotsminda	GE	zd	18	
+Ninove	BE	d	28	
+Ninoy	PH	2y	17	
+Niny	RU	7i	19	
+Nío	MX	45	16	=nio
+Nioaque	BR	aw	23	
+Nioboguhé	CI	1u	15	=nioboguhe
+Niofoin	CI	2c	12	
+Nioki	CD	1eq	31	
+Nioko I	BF	ig	31	
+Niokosso	CI	3b	16	
+Nyons	FR	3	21	=niom
+Niongonon	CI	3b	16	
+Nionlé Gouépleu	CI	10	16	=nionle gouepleu
+Nionlé Kpampleu	CI	10	15	=nionle kpampleu
+Niono	ML	xp	31	
+Nioro	ML	17u	31	
+Nioro	GM	sh	14	
+Nioro du Rip	SN	12l	25	
+Nioro	ML	17u	31	=nioro du sahel
+Niorouhio	CI	33	20	
+Niort	FR	a	31	
+Nyu-York	UA	4q	22	=niou iork
+Niouboua	CI	1u	16	
+Niougoni	CI	2c	12	
+Niouldé	CI	10	18	=nioulde
+Nioumachoua	KM	1b7	16	
+Nioumamilima	KM	g6	11	
+Nioupinbéniékro	CI	3h	15	=nioupinbeniekro
+Nipāni	IN	w	31	=nipani
+Nipawin	CA	cy	18	
+Nipigon	CA	2g	13	
+Niplé	CI	2c	12	=niple
+Niplou	CI	33	12	
+Nipoã	BR	u	18	=nipoa
+Nipomo	US	6	24	
+Niquelândia	BR	3j	28	=niquelandia
+Niquero	CU	yo	26	
+Niquinohomo	NI	15a	22	
+Nīr	IR	h8	20	=nir
+Nir Gallim	IL	9e	13	=nir galim
+Nir Gallim	IL	9e	13	
+Nir Tsvi	IL	7u	12	
+Nīramārgar	IN	26	19	=niramargar
+Nirasaki	JP	ku	28	
+Nireș	RO	9g	12	=nires
+Nirgua	VE	11c	31	
+Nirmal	IN	57	33	
+Nirmāli	IN	3a	25	=nirmali
+Nyrob	RU	a3	21	=nirob
+Nirsā	IN	3r	24	=nirsa
+Nisa	PT	rl	22	
+Nīsang	IN	5t	25	=nisang
+Niscemi	IT	1r	27	
+Nizhneangarsk	RU	dg	19	=nischneangarsk
+Nizhneudinsk	RU	88	28	=nischneudinsk
+Nizhniye Sergi	RU	6h	23	=nischnije sergi
+Nizhnyaya Maktama	RU	dm	22	=nischnjaja maktama
+Nizhnyaya Poyma	RU	9p	22	=nischnjaja poima
+Nizhnyaya Tura	RU	6h	26	=nischnjaja tura
+Nizhyn	UA	d9	32	=nischyn
+Niseko Town	JP	59	18	
+Nishiawakura	JP	lx	13	
+Nishida	JP	qq	23	
+Nishifukuma	JP	cb	29	
+Nishihara	JP	hd	28	
+Nishimonai	JP	kh	24	
+Nishina	JP	g5	20	
+Nishino	JP	kg	21	
+Nishinoomote	JP	ec	26	
+Nishiokoppe	JP	59	12	
+Nishishinminato	JP	op	28	
+Nishitawara	JP	ff	25	
+Nishiwaki	JP	ff	29	
+Nishiya	JP	lx	23	
+Nishon Tumani	UZ	139	22	
+Nishor	XK	z8	12	
+Nisí	GR	3o	13	=nisi
+Nísia Floresta	BR	5a	28	=nisia floresta
+Nusaybin	TR	bq	33	=nisibis
+Nisipari	RO	a1	13	
+Nisiporești	RO	75	15	=nisiporesti
+Niskayuna	US	c	19	
+Nisko	PL	3l	25	
+Nismes	BE	g	14	
+Nispen	NL	40	12	
+Nisporeni	MD	2hv	27	
+Nissan-lez-Enserune	FR	h	17	=nissan lez enserune
+Nissequogue	US	c	14	
+Nisshin	JP	dw	34	
+Nissoria	IT	1r	16	
+Nisswa	US	2a	14	
+Nistelrode	NL	40	20	
+Nister	DE	q	11	
+Nistoreşti	RO	8z	16	=nistoresti
+Nistru	RO	8i	12	
+Niţchidorf	RO	7w	14	=nitchidorf
+Nithari	IN	87	30	
+Niton	GB	0	12	
+Nitrianske Hrnčiarovce	SK	7s	15	=nitrianske hrnciarovce
+Nitrianske Pravno	SK	a7	16	
+Nitro	US	60	20	
+Nitsane ‘Oz	IL	7u	12	=nitsane oz
+Nittel	DE	q	14	
+Nittenau	DE	1	21	
+Nittendorf	DE	1	22	
+Niu Valley	US	4x	25	
+Nyu-York	UA	4q	22	=niu york
+Niudaokou	CN	7f	15	
+Niugan	PH	1n	18	
+Niugan	PH	jn	18	
+Niujiapai	CN	7f	13	
+Niulanwo	CN	4i	11	
+Niuwan	CN	4i	20	
+Nivå	DK	ab	21	=niva
+Nivala	FI	h3	22	
+Nīvān Nār	IR	5u	11	=nivan nar
+Nivāri	IN	1b	26	=nivari
+Nivavaara	FI	nw	12	
+Nivelles	BE	g	26	
+Niverville	CA	fi	18	
+Niverville	US	c	13	
+Niviano	IT	1e	13	
+Nivillac	FR	s	17	
+Nivnice	CZ	8k	17	
+Nivolas-Vermelle	FR	3	14	=nivolas vermelle
+Niwai	IN	2m	28	
+Niwāri	IN	13	22	=niwari
+Niwas	IN	1b	21	
+Niwiska	PL	3l	13	
+Niwot	US	4g	18	
+Nixa	US	27	26	
+Mikulášovice	CZ	9h	15	=nixdorf
+Nixon	US	9	15	
+Nixon	US	5	13	
+Niyang	CN	20	23	
+Niyor	MY	8h	20	
+Niz-Bahjani	IN	3x	19	=niz bahjani
+Niz-Hajo	IN	3x	24	=niz hajo
+Niz Katigorah Pt III	IN	3x	19	
+Niz - Mankata	IN	3x	19	=niz mankata
+Nizahon II	CI	10	24	
+Nizāmābād	IN	13	24	=nizamabad
+Nizami	AM	ao	12	
+Nizāmpur	IN	w	21	=nizampur
+Nizao	DO	1fl	20	
+Nižbor	CZ	3p	15	=nizbor
+Nizhneangarsk	RU	dg	19	
+Nizhnedevitsk	RU	bh	20	
+Nizhnegorskiy	UA	30	22	
+Nizhneivkino	RU	by	15	
+Nizhnepavlovka	RU	f2	17	
+Nizhnesortymskiy	RU	fg	24	
+Nizhnetroitskiy	RU	8m	17	
+Nizhneudinsk	RU	88	28	
+Nizhneye Kazanishche	RU	6c	23	
+Nyzhni Sirohozy	UA	7n	19	=nizhni sirogozi
+Nyzhnia Duvanka	UA	6k	15	=nizhnia duvanka
+Nizhnyaya Tura	RU	6h	26	=nizhniaya tura
+Nizhniy Arkhyz	RU	k4	14	
+Nizhniy Baskunchak	RU	i6	16	
+Nizhniy Bestyakh	RU	ce	17	
+Nizhniy Cherek	RU	ea	16	
+Nizhniy Chir	RU	em	18	
+Nizhniy Dzhengutay	RU	6c	21	
+Nizhniy Ingash	RU	9p	21	
+Nizhniy Kislyay	RU	bh	18	
+Nizhniy Kuranakh	RU	ce	20	
+Nizhniy Kurkuzhin	RU	ea	17	
+Nizhniy Lomov	RU	fw	26	
+Nizhniy Mamon	RU	bh	18	
+Nizhniy Odes	RU	fs	23	
+Nizhniy Sayantuy	RU	dg	13	
+Nizhniy Tsasuchey	RU	bv	17	
+Nizhniy Ufaley	RU	ag	16	
+Nizhniye Achaluki	RU	oz	19	
+Nizhniye Sergi	RU	6h	23	
+Nizhniye Vyazovyye	RU	dm	21	
+Nizhnyaya Irga	RU	6h	12	
+Nizhnyaya Maktama	RU	dm	22	
+Nizhnyaya Omka	RU	hr	19	
+Nizhnyaya Poyma	RU	9p	22	
+Nizhnyaya Salda	RU	6h	25	
+Nizhnyaya Tavda	RU	ib	20	
+Nizhnyaya Tura	RU	6h	26	
+Nizhyn	UA	d9	32	
+Nizip	TR	gi	33	
+Nizhneangarsk	RU	dg	19	=nizjneangarsk
+Nizhniye Sergi	RU	6h	23	=nizjnieje sergi
+Nyzhnya Krynka	UA	4q	24	=nizjnja krinka
+Nizhnyaya Tura	RU	6h	26	=nizjnjaja toera
+Nizhyn	UA	d9	32	=nizjyn
+Nižná	SK	ai	18	=nizna
+Nizhneangarsk	RU	dg	19	=nizneangarsk
+Nizhneivkino	RU	by	15	=nizneivkino
+Nizhneudinsk	RU	88	28	=nizneudinsk
+Nizhniye Sergi	RU	6h	23	=niznie sergi
+Nizhnyaya Tura	RU	6h	26	=niznjaja tura
+Niznyaya Poltavka	RU	gp	12	
+Nizza di Sicilia	IT	1r	17	
+Nizza Monferrato	IT	15	21	
+Niẕẕan	IL	9e	15	=nizzan
+Njala	SL	c1	29	
+Nesvizh	BY	9x	25	=njasviz
+Nesvizh	BY	9x	25	=njaswisch
+Njinikom	CM	nf	21	
+Njivice	HR	g4	12	
+Njivice	HR	g4	12	=njivice krk
+Nyu-York	UA	4q	22	=njoe jork
+Njombé	CM	qg	27	=njombe
+Njoro	KE	qj	29	
+Nyu-York	UA	4q	22	=nju jork
+Njurundabommen	SE	m2	14	
+Nkambe	CM	nf	27	
+Ntoum	GA	1a1	31	=nkan
+Nkandla	ZA	6z	18	
+Nkawkaw	GH	s6	29	
+Nkhata Bay	MW	k9	25	
+Nkhotakota	MW	dq	29	
+Nkoaranga	TZ	v0	24	
+Nkoma	UG	cn	24	
+Nkongolwane	ZA	6z	17	
+Nkoranza	GH	1hk	28	
+Nkoteng	CM	ig	27	
+Nkoupé	CI	31	18	=nkoupe
+Nkourani	KM	g6	22	
+Nkourani	KM	g6	22	=nkourani sima
+Nkove	TZ	1bw	19	
+Nkowakowa	ZA	a6	30	
+Nkoyaphiri	BW	sg	13	
+Nkubu	KE	1b5	21	
+Nkwerre	NG	1aa	32	
+No (1) Ward	MM	w2	14	=no 1 ward
+No.2 Goreswar	IN	3x	19	=no 2 goreswar
+No Kunda	GM	uk	14	
+Noa	CI	3c	12	
+Noaillan	FR	a	11	
+Noailles	FR	b	16	
+Noale	IT	o	22	
+Noalejo	ES	y	15	
+Noaillan	FR	a	11	=noalhan
+Noāmundi	IN	3r	25	=noamundi
+Nohanent	FR	3	14	=noanent
+Noank	US	4z	14	
+Noardburgum	NL	8a	15	
+Nöbdenitz	DE	2l	11	=nobdenitz
+Nobeji	JP	gq	23	
+Nobile-Monguzzo	IT	2	15	=nobile monguzzo
+Nobitz	DE	2l	17	
+Noble	US	3k	20	
+Nobleboro	US	3f	14	
+Noblejas	ES	36	17	
+Noblesville	US	2e	31	
+Noboribetsu	JP	59	30	
+Noborito	JP	f0	27	
+Nobres	BR	6l	24	
+Nobressart	BE	g	12	
+Nobsa	CO	ak	18	
+Nocaima	CO	8v	16	
+Nocatee	US	k	18	
+Nocatee	US	k	18	
+Nocchād	IN	14	27	=nocchad
+Nocelleto	IT	17	15	
+Nocera Inferiore	IT	17	29	
+Nocera Scalo	IT	2k	14	
+Nocera Superiore	IT	17	26	
+Nocera Terinese	IT	2k	13	
+Nocera Umbra	IT	8p	14	
+Noceto	IT	1e	21	
+Nochistlán de Mejía	MX	55	25	=nochistlan de mejia
+Noci	IT	2u	24	
+Nociglia	IT	2u	15	
+Nocona	US	9	16	
+Nocrich	RO	bt	17	
+Nocupétaro de Morelos	MX	1c	16	=nocupetaro
+Nocupétaro de Morelos	MX	1c	16	=nocupetaro de morelos
+Noda	JP	ji	18	
+Nødebo	DK	ab	14	=nodebo
+Nodeland	NO	nn	16	
+Nodioni	CI	3b	15	
+Nauders	AT	5b	13	=nodrio
+Noduwez	BE	g	11	
+Noé	CI	3h	23	=noe
+Noé	FR	h	15	=noe
+Noeda	PT	5y	20	
+Noel	US	27	14	
+Nurlat	RU	dm	28	=noerlat
+Noertzange	LU	oe	11	
+Noetinger	AR	5g	18	
+Nœux-les-Mines	FR	b	23	=noeux les mines
+Nof Ayalon	IL	7u	15	
+Nofit	IL	g1	15	
+Nofoali‘i	WS	1ls	14	=nofoali i
+Nogales	MX	l	27	
+Nogales	US	4h	26	
+Nogales	CL	im	21	
+Nogales	MX	73	12	
+Nogamerzin-Yurt	RU	b1	19	=nogamerzin yurt
+Nogara	IT	o	20	
+Nogaro	FR	h	15	
+Nogaro	FR	h	15	=nogarou
+Nōgata	JP	cb	31	=nogata
+Nogent-l'Artaud	FR	b	15	=nogent lartaud
+Nogent-le-Bas	FR	e	18	=nogent le bas
+Nogent-le-Phaye	FR	1d	12	=nogent le phaye
+Nogent-le-Roi	FR	1d	18	=nogent le roi
+Nogent-le-Rotrou	FR	1d	23	=nogent le rotrou
+Nogent-sur-Marne	FR	p	27	=nogent sur marne
+Nogent-sur-Oise	FR	b	25	=nogent sur oise
+Nogent-sur-Seine	FR	e	20	=nogent sur seine
+Nogent-sur-Vernisson	FR	1d	15	=nogent sur vernisson
+Nogentel	FR	b	11	
+Noginsk-9	RU	2v	22	=noginsk 9
+Nogir	RU	n4	23	
+Nogliki	RU	ht	22	
+Nogoyá	AR	cp	30	=nogoya
+Nógrád	HU	k8	13	=nograd
+Nógrádmegyer	HU	k8	13	=nogradmegyer
+Nogueira	PT	5y	19	
+Nogueira da Regedoura	PT	c9	19	
+Nogueira de Ramuín	ES	4b	14	=nogueira de ramuin
+Noha	IT	2u	17	
+Nohan	IN	z	22	
+Nohanent	FR	3	14	
+Nohar	IN	2m	30	
+Nohfelden	DE	dj	22	
+Nohic	FR	h	11	
+Nohra	DE	2l	13	
+Nohsa	IN	3a	24	
+Nohur	TM	f4	20	
+Noicattaro	IT	2u	26	
+Noidans-lès-Vesoul	FR	1j	15	=noidans les vesoul
+Nointot	FR	12	12	
+Noirétable	FR	3	14	=noiretable
+Noirmoutier-en-l'Île	FR	t	18	=noirmoutier
+Noirmoutier-en-l'Île	FR	t	18	=noirmoutier en lile
+Noiseau	FR	p	18	
+Noiseux	BE	g	12	
+Noisiel	FR	p	24	
+Noisy-le-Grand	FR	p	31	=noisy le grand
+Noisy-le-Roi	FR	p	21	=noisy le roi
+Noisy-le-Sec	FR	p	28	=noisy le sec
+Noisy-sur-École	FR	p	14	=noisy sur ecole
+Noizay	FR	1d	11	
+Noja	ES	f6	15	
+Nojiri	JP	bf	17	
+Nojorid	RO	6q	19	
+Nok Kundi	PK	gr	27	
+Nōkan	JP	ec	21	=nokan
+Nokaneng	BW	nf	14	
+Nokesville	US	2f	12	
+Nokha	IN	2m	31	
+Nokha	IN	3a	27	
+Nokia	FI	ia	28	
+Nokomis	US	k	17	
+Nokomis	US	n	15	
+Nokor Pheas	KH	13l	12	
+Nokou	TD	1tq	21	
+Nokoudougou	CI	3b	12	
+Nola	CF	25z	32	
+Nola	IT	17	26	
+Nolanville	US	9	18	
+Nolay	FR	1j	13	
+Nolby	SE	m2	12	
+Nole	IT	15	19	
+Nolensville	US	2z	20	
+Noli	IT	77	13	
+Noling	PH	3v	16	
+Nolinsk	RU	by	22	
+Nollen	NL	5n	13	
+Nolo	MX	4t	13	
+Nolvik	SE	6w	13	
+NoMa	US	ev	25	
+Nomain	FR	b	15	
+Nomathamasanqa	ZA	6t	23	
+Nombre de Dios	MX	73	20	
+Nombre de Jesús	HN	gb	12	=nombre de jesus
+Nome	US	bi	17	
+Nomeny	FR	e	12	
+Nomexy	FR	e	15	
+Nomi	IT	4v	13	
+Nomimachi	JP	pq	30	
+Nommay	FR	1j	13	
+Nomonkataha	CI	2c	13	
+Non Sang	TH	1p7	24	
+Non Sung	TH	vx	26	
+Non Thai	TH	vx	24	
+Nin	HR	n8	12	=nona
+Nonancourt	FR	12	15	
+Nonantola	IT	1e	22	
+Nonantum	US	1g	22	
+Nonaspe	ES	82	11	
+Nondara	CI	2c	15	
+Nondweni	ZA	6z	20	
+None	IT	15	21	
+Nong Bua	TH	1f6	25	
+Nong Bua Lamphu	TH	1p7	32	
+Nong Chik	TH	1pl	24	
+Nong Hạ	VN	wa	18	=nong ha
+Nong Khae	TH	1ko	30	
+Ban Hatxao	LA	1of	14	=nong khiaw
+Nong Ki	TH	1hn	24	
+Nong Kung Si	TH	1ah	25	
+Nong Phai	TH	1fo	28	
+Nong Prue	TH	yu	33	
+Nông Trường Trần Phú	VN	vo	19	=nong truong tran phu
+Nong Wua So	TH	1cj	22	
+Nongoa	GN	yv	24	
+Nongoma	ZA	6z	22	
+Nongon	CI	2c	12	
+Nongpoh	IN	rg	25	
+Nongstoin	IN	rg	27	
+Nongthymmai	IN	rg	28	
+Nongumlong	IN	rg	21	
+Nongzhang	CN	76	29	
+Nonkparakaha	CI	2c	14	
+Nonnenhorn	DE	1	13	
+Nonnweiler	DE	dj	22	
+Nono	AR	5g	15	
+Nonoai	BR	18	24	
+Nonoava	MX	7m	13	
+Nonoichi	JP	pq	31	
+Nonouan	CI	33	20	
+Nonsan	KR	v8	29	
+Nontou	CI	3b	17	
+Nontron	FR	a	17	
+Nontron	FR	a	17	=nontronh
+Nõo	EE	1ga	14	=noo
+Nookat	KG	18o	26	
+Nooksack	US	1y	13	
+Noonan	CA	5v	11	
+Noorabad	PK	cc	11	
+Noorabad	PK	72	11	
+Noord	AW		26	
+Noord-Scharwoude	NL	5n	20	=noord scharwoude
+Noardburgum	NL	8a	15	=noordbergum
+Noordbroek	NL	cr	13	
+Noordeinde	NL	6g	13	
+Noordeloos	NL	6g	13	
+Noorderwijk	BE	d	19	
+Noordgeest	NL	40	17	
+Noordhoek	NL	40	11	
+Noordhorn	NL	cr	13	
+Noordoewer	NA	x7	15	
+Noordwijk-Binnen	NL	6g	26	=noordwijk binnen
+Noordwijkerhout	NL	6g	23	
+Noordwolde	NL	8a	17	
+Noormarkku	FI	mk	20	
+Noosa Heads	AU	4c	20	
+Nootdorp	NL	6g	25	
+Nopala de Villagrán	MX	1s	11	=nopala de villagran
+Nopalapan	MX	l	14	
+Nopalera	MX	11	11	
+Nopaltepec	MX	7	18	
+Nopaltepec	MX	l	16	
+Nopalucán	MX	m	21	=nopalucan
+Noqreh Deh	IR	8n	12	
+Nor Armavir	AM	9y	14	
+Nor Artagers	AM	9y	13	
+Nor Artamet	AM	g9	12	
+Nor Geghi	AM	g9	20	
+Nor Gyugh	AM	g9	14	
+Nor Hachn	AM	g9	22	
+Nor Hachn	AM	g9	22	=nor hatschn
+Nor Kesaria	AM	9y	13	
+Nor Kharberd	AM	ao	21	
+Nor Kyank	AM	ao	16	
+Nor Kyank	AM	hu	13	
+Nor Kyurin	AM	ao	12	
+Nor Yedesia	AM	hm	13	
+Nor Yerznka	AM	hm	14	
+Nora	SE	ng	21	
+Nora Springs	US	34	13	
+Norabats	AM	ao	16	
+Nørager	DK	ei	12	=norager
+Norak	TJ	ko	26	
+Norakert	AM	9y	17	
+Norala	PH	3v	30	
+Noramarg	AM	ao	15	
+Norapat	AM	9y	15	
+Norashen	AM	ao	17	
+Norashen	AM	kd	12	
+Norashen	AM	hm	12	
+Norassouba	GN	yv	13	
+Noratus	AM	fv	20	
+Noravan	AM	9y	13	
+Norbello	IT	37	12	
+Norberg	SE	q0	19	
+Norberto de la Riestra	AR	58	19	
+Norbiton	GB	0	22	
+Norcasia	CO	nb	21	
+Norcia	IT	8p	16	
+Norco	US	6	27	
+Norco	US	35	16	
+Norcross	US	25	24	
+Nordborg	DK	85	19	
+Nordby	DK	85	17	
+Norddeich	DE	j	14	
+Norden	DE	j	26	
+Nordendorf	DE	1	15	
+Nordenham	DE	j	27	
+Nordenstadt	DE	1z	21	
+Norderney	DE	j	20	
+Norderstedt	DE	1x	32	
+Nordeste	PT	f5	19	
+Nordestina	BR	1o	23	
+Nordfjordeid	NO	el	17	
+Nordhalben	DE	1	14	
+Nordhastedt	DE	1x	16	
+Nordhausen	DE	2l	29	
+Nordheim	DE	8	21	
+Nordheim	DE	1	11	
+Nordholz	DE	j	21	
+Nordhorn	DE	j	30	
+Nordhouse	FR	e	13	
+Nordiya	IL	7u	14	
+Nordkirchen	DE	1a	22	
+Nordleda	DE	j	12	
+Nördlingen	DE	1	25	=nordlingen
+Nordmaling	SE	ic	17	
+Nordrach	DE	8	14	
+Nordseeheilbad Wangerooge	DE	j	11	
+Nordstadt	DE	j	25	
+Nordstemmen	DE	j	23	
+Nordstranda	NO	n0	17	
+Norðurþing	IS	1jy	17	=nordurthing
+Nordwalde	DE	1a	22	
+Noreña	ES	d7	18	=norena
+Norfolk	US	7r	26	
+Norfolk	US	1g	22	
+Norfolk	US	c	12	
+Norfolk County	CA	2g	31	
+Norg	NL	dz	17	
+Norheim	DE	q	13	
+Norheimsund	NO	el	19	
+Norīa	IN	6n	22	=noria
+Noria de Ángeles	MX	55	14	=noria de angeles
+Noria del Borrego (Norias)	MX	9a	12	=noria del borrego norias
+Noria Nueva	MX	4n	13	
+Norias del Paso Hondo	MX	9a	15	
+Norias del Refugio	MX	4u	11	
+Norland	US	k	26	
+Norlina	US	1i	11	
+Norma	IT	2h	17	
+Normal	US	n	30	
+Norman Wells	CA	1bh	11	
+Normanby	NZ	tt	11	
+Normandia	BR	up	24	
+Normandin	CA	1p	16	
+Normandy	US	27	19	
+Normandy	GB	0	13	
+Normandy Park	US	1y	20	
+Normanton	AU	4c	13	
+Normanville	AU	7y	13	
+Normanville	FR	12	12	
+Noro	SB	cf	20	
+Norra Åsum	SE	7j	12	=norra asum
+Nørre Åby	DK	85	16	=norre aby
+Nørre Alslev	DK	9v	15	=norre alslev
+Nørre Broby	DK	85	13	=norre broby
+Nørre Nebel	DK	85	12	=norre nebel
+Norrent-Fontes	FR	b	13	=norrent fontes
+Nørresundby	DK	ei	26	=norresundby
+Norrfjärden	SE	ln	13	=norrfjarden
+Norridge	US	n	24	
+Norridgewock	US	3f	13	
+Norris	US	2z	13	
+Norris City	US	n	12	
+Norristown	US	5	29	
+Norrköping	SE	il	34	=norrkoping
+Norroy-lès-Pont-à-Mousson	FR	e	11	=norroy les pont a mousson
+Norrtälje	SE	bb	26	=norrtalje
+Norsjö	SE	ic	15	=norsjo
+Norsup	VU	2eu	16	
+Nort-sur-Erdre	FR	t	20	=nort sur erdre
+Norte 1ra. Sección (San Julián)	MX	3w	13	=norte 1ra seccion san julian
+Nortelândia	BR	6l	20	=nortelandia
+Nörten-Hardenberg	DE	j	21	=norten hardenberg
+Nörtershausen	DE	q	12	=nortershausen
+North Adams	US	1g	23	
+North Alamo	US	9	17	
+North Amherst	US	1g	20	
+North Amityville	US	c	25	
+North Andover	US	1g	27	
+North Andrews Gardens	US	k	22	
+North Anston	GB	0	20	
+North Apollo	US	5	12	
+North Arlington	US	x	24	
+North Attleborough Center	US	1g	24	
+North Auburn	US	6	23	
+North Augusta	US	3i	26	
+North Aurora	US	n	25	
+North Babylon	US	c	25	
+North Baddesley	GB	0	20	
+North Ballston Spa	US	c	12	
+North Baltimore	US	r	17	
+North Barrington	US	n	16	
+North Bath	US	3f	22	
+North Battleford	CA	cy	25	
+North Bay	CA	2g	30	
+North Bay Shore	US	c	25	
+North Bay Village	US	k	21	
+North Beach	US	24	14	
+North Beach Haven	US	x	15	
+North Belle Vernon	US	5	14	
+North Bellmore	US	c	25	
+North Bellport	US	c	23	
+North Bend	US	47	22	
+North Bend	US	1y	20	
+North Bend	US	7r	12	
+North Bennington	US	as	13	
+North Bergen	US	x	31	
+North Berwick	GB	16	21	
+North Berwick	US	3f	13	
+North Bethesda	US	24	29	
+North Bibb	US	2r	11	
+North Boston	US	c	15	
+North Braddock	US	5	18	
+North Branch	US	2a	22	
+North Branch	US	1k	11	
+North Branford	US	4z	24	
+North Brighton	US	1g	20	
+North Brookfield	US	1g	15	
+North Brooksville	US	k	17	
+North Browning	US	8x	15	
+North Brunswick	US	x	29	
+North Caldwell	US	x	20	
+North Canton	US	r	25	
+North Cape May	US	x	17	
+North Castle	US	c	23	
+North Catasauqua	US	5	16	
+North Cave	GB	0	12	
+North Charleroi	US	5	12	
+North Chicago	US	n	27	
+North Chicopee	US	1g	30	
+North College Hill	US	r	22	
+North Collingham	GB	0	16	
+North Collins	US	c	12	
+North Conway	US	5e	15	
+North Coogee	AU	8d	15	
+North Corbin	US	3g	14	
+North Cowichan	CA	4d	27	
+North Creek	US	1y	27	
+North Crossett	US	49	16	
+North DeLand	US	k	13	=north de land
+North Decatur	US	25	24	
+North DeLand	US	k	13	
+North Devon	CA	5v	13	
+North Druid Hills	US	25	25	
+North Duffield	GB	0	12	
+North Eagle Butte	US	ba	14	
+North East	US	5	18	
+North East	US	24	17	
+North East Valley	NZ	lo	22	
+North Eastham	US	1g	14	
+North Edwards	US	6	11	
+North El Monte	US	6	17	
+North Elba	US	c	21	
+North Elmham	GB	0	12	
+North English	US	34	11	
+North Falmouth	US	1g	16	
+North Ferriby	GB	0	21	
+North Fond du Lac	US	1q	19	
+North Fork	US	4h	13	
+North Fork Village	US	r	14	
+North Fort Lewis	US	1y	16	
+North Fort Myers	US	k	29	
+North Fort Lewis	US	1y	16	=north ft lewis
+North Fort Myers	US	k	29	=north ft myers
+North Gates	US	c	22	
+North Gosford	AU	2j	17	
+North Granby	US	4z	14	
+North Great River	US	c	18	
+North Grosvenor Dale	US	4z	13	
+North Guwāhāti	IN	3x	25	=north guwahati
+North Haledon	US	x	21	
+North Hampton	US	5e	18	
+North Hartsville	US	3i	17	
+North Haven	US	4z	26	
+North Haven	AU	2j	14	
+North Highlands	US	6	29	
+North Hills	US	c	19	
+North Horr	KE	1jh	19	
+North Hudson	US	1q	17	
+North Judson	US	2e	14	
+North Kansas City	US	27	18	
+North Kensington	US	24	22	
+North Key Largo	US	k	12	
+North Kingstown	US	fc	27	
+North Kingsville	US	r	16	
+North La Crosse	US	1q	30	
+North Lakeport	US	6	17	
+North Lakeville	US	1g	16	
+North Lakhimpur	IN	3x	31	
+North Lauderdale	US	k	29	
+North Laurel	US	24	18	
+North Leigh	GB	0	13	
+North Lewisburg	US	r	13	
+North Liberty	US	34	24	
+North Liberty	US	2e	14	
+North Lindenhurst	US	c	23	
+North Little Rock	US	49	31	
+North Logan	US	5i	22	
+North Madison	US	2e	23	
+North Madison	US	r	21	
+North Manchester	US	2e	20	
+North Mankato	US	2a	23	
+North Massapequa	US	c	25	
+North Merrick	US	c	23	
+North Miami	US	k	31	
+North Miami Beach	US	k	29	
+North Middletown	US	x	17	
+North Muskegon	US	1k	17	
+North Myrtle Beach	US	3i	24	
+North New Hyde Park	US	c	24	
+North Newbald	GB	0	12	
+North Newton	US	4o	14	
+North Oaks	US	2a	19	
+North Ogden	US	5i	25	
+North Olmsted	US	r	28	
+North Oyster/Yellow Point	CA	4d	12	=north oyster yellow point
+North Palm Beach	US	k	23	
+North Patchogue	US	c	20	
+North Pekin	US	n	13	
+North Pembroke	US	1g	17	
+North Perth	CA	2g	23	
+North Petherton	GB	0	16	
+North Plainfield	US	x	26	
+North Plains	US	47	15	
+North Platte	US	7r	27	
+North Plymouth	US	1g	17	
+North Pole	US	bi	15	
+North Port	US	k	31	
+North Portland	US	47	20	
+North Potomac	US	24	26	
+North Prairie	US	1q	15	
+North Providence	US	fc	28	
+North Puyallup	US	1y	14	
+North Queensferry	GB	16	11	
+North Randall	US	r	11	
+North Reading	US	1g	24	
+North Redington Beach	US	k	13	
+North Richland Hills	US	9	31	
+North Richmond	US	6	17	
+North Ridgeville	US	r	28	
+North River Shores	US	k	16	
+North Riverside	US	n	20	
+North Rock Springs	US	e5	15	
+North Royalton	US	r	27	
+North Saanich	CA	4d	22	
+North Saint Paul	US	2a	23	
+North Salt Lake	US	5i	25	
+North Sarasota	US	k	20	
+North Scituate	US	fc	23	
+North Scituate	US	1g	19	
+North Sea	US	c	18	
+North Seekonk	US	1g	16	
+North Shields	GB	0	29	
+North Shore	US	2f	16	
+North Side	KY	2hz	18	
+North Sioux City	US	ba	16	
+North Smithfield	US	fc	23	
+North Somercotes	GB	0	14	
+North Sound Estates	KY		23	
+North Spearfish	US	ba	15	
+North Springfield	US	2f	20	
+North Saint Paul	US	2a	23	=north st paul
+North Star	US	et	21	
+North Sunderland	GB	0	14	
+North Sydney	CA	81	19	
+North Syracuse	US	c	20	
+North Tawton	GB	0	13	
+North Terre Haute	US	2e	18	
+North Thoresby	GB	0	11	
+North Tonawanda	US	c	27	
+North Tunica	US	4k	11	
+North Tustin	US	6	26	
+North Vacherie	US	35	15	
+North Valley	US	69	23	
+North Valley Stream	US	c	24	
+North Vancouver	CA	4d	32	
+North Vanlaiphai	IN	lk	17	
+North Vernon	US	2e	20	
+North Versailles	US	5	22	
+North Wales	US	5	17	
+North Walsham	GB	0	23	
+North Wantagh	US	c	23	
+North Ward	KY		22	
+North Warren	US	5	14	
+North Watford	GB	0	28	
+North Webster	US	2e	12	
+North Weeki Wachee	US	k	21	
+North Westport	US	1g	18	
+North Wildwood	US	x	18	
+North Wilkesboro	US	1i	18	
+North Windham	US	3f	19	
+North Wonthaggi	AU	4w	16	
+North Wootton	GB	0	15	
+North Yelm	US	1y	16	
+North York	US	5	14	
+North Zanesville	US	r	16	
+Northallerton	GB	0	25	
+Northam	ZA	a6	24	
+Northam	GB	0	21	
+Northam	AU	8d	20	
+Northampton	US	1g	27	
+Northampton	US	5	22	
+Northborough	US	1g	20	
+Northborough	GB	0	12	
+Northbridge	US	1g	24	
+Northbrook	US	n	28	
+Northbrook	US	r	22	
+Northchase	US	1i	17	
+Northchurch	GB	0	16	
+Northcrest	US	9	14	
+Northdale	US	k	26	
+Northeast Ithaca	US	c	16	
+Northeim	DE	j	27	
+Northern Cambria	US	5	17	
+Northfield	US	2a	25	
+Northfield	US	x	21	
+Northfield	US	x	21	
+Northfield	US	n	19	
+Northfield	US	5e	19	
+Northfield	US	r	17	
+Northfield	US	as	15	
+Northfield	US	1g	11	
+Northfield	US	3g	11	
+Northgate	US	r	21	
+Northglenn	US	4g	29	
+Northiam	GB	0	14	
+Northlake	US	n	23	
+Northlake	US	3i	17	
+Northlake	US	9	15	
+Northlakes	US	1i	13	
+Northleach	GB	0	14	
+Northolt	GB	0	27	
+Northop	GB	39	11	
+Northorpe	GB	0	15	
+Northport	US	2r	26	
+Northport	US	c	21	
+Northport	US	3f	13	
+Northridge	US	r	21	
+Northridge	US	r	21	
+Northumberland	US	c	19	
+Northumberland	US	5	17	
+Northumberland	US	5e	16	
+Northvale	US	x	19	
+Northview	US	1k	24	
+Northville	US	1k	20	
+Northville	US	c	12	
+Northville	US	c	11	
+Northwest Harbor	US	c	17	
+Northwest Harborcreek	US	5	21	
+Northwest Harwich	US	1g	18	
+Northwest Harwinton	US	4z	17	
+Northwest Ithaca	US	c	13	
+Northwest One	US	ev	26	
+Northwich	GB	0	29	
+Northwood	GB	0	23	
+Northwood	US	r	19	
+Northwood	US	r	19	
+Northwood	US	5e	17	
+Northwood	US	34	15	
+Northwoods	US	27	18	
+Nortkerque	FR	b	13	
+Nortmoor	DE	j	13	
+Norton	ZW	xg	32	
+Norton	US	1g	25	
+Norton	US	r	23	
+Norton	GB	0	20	
+Norton	US	2f	19	
+Norton	GB	0	18	
+Norton	US	4o	17	
+Norton	CA	5v	13	
+Norton Canes	GB	0	21	
+Norton Center	US	1g	16	
+Norton Shores	US	1k	26	
+Nortonville	US	3g	12	
+Nortorf	DE	1x	20	
+Nortrup	DE	j	16	
+Noertzange	LU	oe	11	=nortzingen
+Nörvenich	DE	1a	23	=norvenich
+Norwalk	US	4z	32	
+Norwalk	US	r	25	
+Norwalk	US	34	22	
+Norway	US	1k	16	
+Norway	US	3f	16	
+Norway House	CA	fi	19	
+Norwell	US	1g	22	
+Norwich	US	4z	29	
+Norwich	US	c	21	
+Norwood	US	1g	27	
+Norwood	US	r	25	
+Norwood	US	5	19	
+Norwood	US	x	19	
+Norwood	US	1i	15	
+Norwood	US	c	13	
+Norwood	CA	2g	13	
+Norwood Young America	US	2a	17	
+Nosadello	IT	2	11	
+Noshio	JP	8r	21	
+Noshiro	JP	kh	31	
+Nosislav	CZ	46	13	
+Nosivka	UA	d9	24	
+Noşlac	RO	90	15	=noslac
+Nospelt	LU	sz	12	
+Noşratābād	IR	fl	23	=nosratabad
+Noşratābād	IR	bu	19	=nosratabad
+Noşratābād	IR	bu	18	=nosratabad
+Nossa Senhora Aparecida	BR	b6	22	
+Nossa Senhora da Glória	BR	b6	28	=nossa senhora da gloria
+Nossa Senhora das Dores	BR	b6	26	
+Nossa Senhora das Graças	BR	1v	17	=nossa senhora das gracas
+Nossa Senhora de Lourdes	BR	b6	20	
+Nossa Senhora de Nazaré	BR	48	19	=nossa senhora de nazare
+Nossa Senhora do Livramento	BR	6l	23	
+Nossa Senhora do Monte	PT	j9	21	
+Nuestra Señora del Rosario de Caá Catí	AR	fn	22	=nossa senhora do rosario de caa cati
+Nossa Senhora dos Remédios	BR	48	21	=nossa senhora dos remedios
+Nossebro	SE	6w	15	
+Nossegem	BE	d	17	
+Nossen	DE	1f	21	
+Nostang	FR	s	12	
+Nousty	FR	a	11	=nostin
+Nöstlbach	AT	4l	13	=nostlbach
+Nostorf	DE	3n	11	
+Nosy Varika	MG	1r6	28	
+Notaresco	IT	61	16	
+Noto	IT	1r	25	
+Notodden	NO	zk	24	
+Notranje Gorice	SI	1v2	14	
+Notre Dame	US	2e	20	
+Notre Dame	MU	qm	18	
+Notre-Dame-de-Bondeville	FR	12	21	=notre dame de bondeville
+Notre-Dame-de-Gravenchon	FR	12	21	=notre dame de gravenchon
+Notre-Dame-de-l'Île-Perrot	CA	1p	22	=notre dame de lile perrot
+Notre-Dame-de-Mésage	FR	3	12	=notre dame de mesage
+Notre-Dame-de-Monts	FR	t	13	=notre dame de monts
+Notre-Dame-de-Riez	FR	t	14	=notre dame de riez
+Notre-Dame-de-Sanilhac	FR	a	16	=notre dame de sanilhac
+Notre-Dame-des-Landes	FR	t	14	=notre dame des landes
+Notre-Dame-des-Prairies	CA	1p	21	=notre dame des prairies
+Notre-Dame-du-Lac	CA	1p	12	=notre dame du lac
+Notre-Dame-du-Mont-Carmel	CA	1p	11	=notre dame du mont carmel
+Notsé	TG	sn	28	=notse
+Nottensdorf	DE	j	13	
+Nottingham	US	5e	18	
+Nottingham Road	ZA	6z	13	
+Nottuln	DE	1a	25	
+Nottwil	CH	db	16	
+Notzingen	DE	8	17	
+Nou	RO	bt	13	
+Nouaillé-Maupertuis	FR	a	16	=nouaille maupertuis
+Nouâmghâr	MR	1ss	18	=nouamghar
+Nouamou	CI	3h	16	
+Nouan-le-Fuzelier	FR	1d	15	=nouan le fuzelier
+Noufou	CI	2i	13	
+Nougoua	CI	3h	20	
+Nougoussi	CI	31	13	
+Noumousséria I	CI	1u	19	=noumousseria i
+Nouna	BF	11w	29	
+Noupoort	ZA	hl	18	
+Nurlat	RU	dm	28	=nourlat
+Nousiainen	FI	f3	18	
+Nousty	FR	a	11	
+Nouvel-Ousrou	CI	31	20	=nouvel ousrou
+Nouvelle-Arcadie	CA	5v	16	=nouvelle arcadie
+Nouvelle France	MU	yn	20	
+Nouvelle Matmata	TN	wy	21	
+New Rochelle	US	c	32	=nouvelle rochelle
+Nouvion	FR	b	12	
+Nouvion-sur-Meuse	FR	e	15	=nouvion sur meuse
+Nouvoitou	FR	s	16	
+Nouzilly	FR	1d	12	
+Nouzonville	FR	e	20	
+Nov	TJ	ks	25	
+Nova Aliança	BR	u	20	=nova alianca
+Nova Aliança do Ivaí	BR	1v	12	=nova alianca do ivai
+Nova Alvorada do Sul	BR	aw	26	
+Nova América	BR	3j	15	=nova america
+Nova América da Colina	BR	1v	17	=nova america da colina
+Nieuw Amsterdam	SR	1hz	23	=nova amsterda
+Nova Andradina	BR	aw	30	
+Nova Araçá	BR	18	19	=nova araca
+Nova Aurora	BR	1v	24	
+Nova Aurora	BR	3j	15	
+Nová Baňa	SK	fz	20	=nova bana
+Nova Bandeirantes	BR	6l	24	
+Nova Basan	UA	d9	16	
+Nova Basan	UA	d9	16	=nova bassan
+Nova Bassano	BR	18	22	
+Nova Belém	BR	f	16	=nova belem
+Nova Berezivka	UA	79	12	
+Nova Boa Vista	BR	18	14	
+Nova Borova	UA	do	19	
+Nova Brasilândia	BR	6l	17	=nova brasilandia
+Nova Bréscia	BR	18	16	=nova brescia
+Nová Bystrica	SK	ai	16	=nova bystrica
+Nová Bystřice	CZ	8t	17	=nova bystrice
+Nova Campina	BR	u	21	
+Nova Canaã	BR	1o	24	=nova canaa
+Nova Canaã do Norte	BR	6l	23	=nova canaa do norte
+Nova Canaã Paulista	BR	u	14	=nova canaa paulista
+Nova Candelária	BR	18	16	=nova candelaria
+Nova Cantu	BR	1v	20	
+Nova Castilho	BR	u	11	
+Nová Cerekev	CZ	cl	12	=nova cerekev
+Nova Colinas	BR	44	19	
+Nova Crixás	BR	3j	23	=nova crixas
+Nova Crnja	RS	4e	16	
+Nova Cruz	BR	5a	28	
+Nova Dacha	UA	7z	12	
+Nová Dedinka	SK	bn	17	=nova dedinka
+Nova Dmytrivka	UA	9i	15	
+Nova Dofinivka	UA	2p	12	
+Nova Dolyna	UA	2p	12	
+Nová Dubnica	SK	a7	22	=nova dubnica
+Nova Era	BR	f	25	
+Nova Erechim	BR	2n	19	
+Nova Esperança	BR	1v	27	=nova esperanca
+Nova Esperança do Piriá	BR	68	25	=nova esperanca do piria
+Nova Esperança do Sudoeste	BR	1v	19	=nova esperanca do sudoeste
+Nova Esperança do Sul	BR	18	19	=nova esperanca do sul
+Nova Europa	BR	u	22	
+Nova Fátima	BR	1o	21	=nova fatima
+Nova Fátima	BR	1v	20	=nova fatima
+Nova Floresta	BR	42	22	
+New Glasgow	CA	81	25	=nova glasgow
+Nova Glória	BR	3j	21	=nova gloria
+Nova Gorica	SI	1ld	27	
+Nova Gradiška	HR	nr	23	=nova gradiska
+Nova Granada	BR	u	25	
+Nova Guarita	BR	6l	18	
+Nova Guataporanga	BR	u	15	
+Nova Haleshchyna	UA	5h	15	=nova halechtchyna
+Nova Haleshchyna	UA	5h	15	
+Nova Hartz	BR	18	25	
+Nova Ibiá	BR	1o	20	=nova ibia
+Nova Iguaçu de Goiás	BR	3j	16	=nova iguacu de goias
+Nova Independência	BR	u	18	=nova independencia
+Nova Iorque	BR	44	18	
+Nova Ipixuna	BR	68	24	
+Nova Itaberaba	BR	2n	18	
+Nova Itarana	BR	1o	21	
+Nova Ivanivka	UA	2p	14	
+Nova Kakhovka	UA	7n	29	=nova kachovka
+Nova Kakhovka	UA	7n	29	=nova kajovka
+Nova Kakhovka	UA	7n	29	
+Nova Karakuba	UA	4q	17	
+Nova Lacerda	BR	6l	20	
+Nova Laranjeiras	BR	1v	23	
+Nová Lesná	SK	ci	13	=nova lesna
+Nova Levante	IT	4v	13	
+New London	US	4z	27	=nova londres
+New London	US	r	15	=nova londres
+Nova Londrina	BR	1v	23	
+Nová ľubovňa	SK	ci	16	=nova lubovna
+Nova Luzitânia	BR	u	16	=nova luzitania
+New Madrid	US	27	17	=nova madrid
+Nova Mayachka	UA	7n	20	=nova maiatchka
+Nova Mambone	MZ	12k	15	
+Nova Mamoré	BR	ex	27	=nova mamore
+Nova Marilândia	BR	6l	17	=nova marilandia
+Nova Maringá	BR	6l	19	=nova maringa
+Nova Mayachka	UA	7n	20	
+Nova Milanese	IT	2	26	
+Nova Módica	BR	f	17	=nova modica
+Nova Mokošica	HR	vb	19	=nova mokosica
+Nova Monte Verde	BR	6l	21	
+Nova Mutum	BR	6l	29	
+Nova Nazaré	BR	6l	18	=nova nazare
+Nova Nekrasivka	UA	2p	14	
+Nieuw Nickerie	SR	242	27	=nova nickerie
+Nova Odesa	UA	63	24	
+Nova Odessa	BR	u	31	
+Nova Odesa	UA	63	24	=nova odessa
+Nova Olímpia	BR	6l	24	=nova olimpia
+Nova Olímpia	BR	1v	19	=nova olimpia
+Nova Olinda	BR	4y	24	
+Nova Olinda	BR	6y	23	
+Nova Olinda	BR	42	19	
+Nova Olinda do Maranhão	BR	44	24	=nova olinda do maranhao
+Nova Olinda do Norte	BR	bc	28	
+Nova Ushytsya	UA	f9	19	=nova ouchytsia
+Nova Pádua	BR	18	15	=nova padua
+Nová Paka	CZ	b3	22	=nova paka
+Nova Palma	BR	18	19	
+Nova Palmeira	BR	42	18	
+Nova Pazova	RS	4e	24	
+Nova Petrópolis	BR	18	26	=nova petropolis
+Nova Ponente	IT	4v	13	
+Nova Ponte	BR	f	24	
+Nova Porteirinha	BR	f	20	
+Nova Praha	UA	a0	20	
+Nova Prata	BR	18	27	
+Nova Prata do Iguaçu	BR	1v	23	=nova prata do iguacu
+Nova Pryluka	UA	az	14	
+Nova Ramada	BR	18	15	
+Nova Redenção	BR	1o	21	=nova redencao
+Nova Resende	BR	f	24	
+Nová Role	CZ	gc	18	=nova role
+Nova Roma	BR	3j	16	
+Nova Roma do Sul	BR	18	17	
+Nova Rosalândia	BR	6y	17	=nova rosalandia
+Nova Russas	BR	4y	28	
+Nova Santa Bárbara	BR	1v	18	=nova santa barbara
+Nova Santa Helena	BR	6l	18	
+Nova Santa Rita	BR	18	27	
+Nova Santa Rita	BR	48	18	
+Nova Santa Rosa	BR	1v	21	
+Nova Sintra	CV	299	19	
+Nova Siri Scalo	IT	8u	19	
+Nova Sloboda	UA	e4	13	
+Nova Soure	BR	1o	27	
+Nova Tebas	BR	1v	20	
+Nova Timboteua	BR	68	24	
+Nova Trento	BR	2n	24	
+Nova Ubiratã	BR	6l	23	=nova ubirata
+Nova União	BR	ex	20	=nova uniao
+Nova União	BR	f	19	=nova uniao
+Nova Ushytsya	UA	f9	19	
+Nová Včelnice	CZ	8t	15	=nova vcelnice
+Nova Venécia	BR	au	30	=nova venecia
+Nova Veneza	BR	2n	23	
+Nova Veneza	BR	3j	22	
+Nová Ves	CZ	3p	13	=nova ves
+Nová Ves	CZ	3p	11	=nova ves
+Nová Ves I	CZ	3p	13	=nova ves i
+Nová Ves nad Žitavou	SK	7s	12	=nova ves nad zitavou
+Nova Viçosa	BR	1o	29	=nova vicosa
+Nova Vodolaha	UA	79	23	
+Nova Xavantina	BR	6l	26	
+Nova Zagora	BG	1kr	26	
+Nova Zburivka	UA	7n	21	
+Nova Znamianka	UA	5h	15	
+Novaci	RO	93	19	
+Novaci	MK	2i2	19	
+Novaci	RO	aj	17	
+Novafeltria	IT	1e	18	
+Novagli	IT	2	12	
+Novaya Lyada	RU	jz	19	=novaia liada
+Novais	BR	u	18	
+Novaya Lyada	RU	jz	19	=novaja ljada
+Novaki	HR	fe	14	
+Nováky	SK	a7	18	=novaky
+Novaky	UA	5h	11	
+Novalaise	FR	3	13	
+Novaliches Proper	PH	jn	24	
+Novalja	HR	1ax	16	
+Novallas	PH	23	19	
+Novara	MX	l	15	
+Noves	FR	1m	18	=novas
+Novate Mezzola	IT	2	13	
+Novate Milanese	IT	2	25	
+Novato	US	6	30	
+Novaci	MK	2i2	19	=novatsi
+Novaya Balakhna	RU	84	31	
+Novaya Bryan’	RU	dg	19	=novaya bryan
+Novaya Bukhtarma	KZ	ow	20	
+Novaya Chara	RU	bv	18	
+Novaya Chigla	RU	bh	16	
+Novaya Huta	BY	l1	15	
+Novaya Igirma	RU	88	22	
+Novaya Ladoga	RU	7o	22	
+Novaya Lyada	RU	jz	19	
+Novaya Lyalya	RU	6h	24	
+Novaya Maka	RU	6c	18	
+Novaya Malykla	RU	h5	17	
+Novaya Mayna	RU	h5	20	
+Novaya Tavolzhanka	RU	gt	19	
+Novaya Usman’	RU	bh	26	=novaya usman
+Novaya Zaimka	RU	ib	18	
+Novazzano	CH	ej	15	
+Nove	UA	a0	21	
+Nove	IT	o	18	
+Nove Davydkovo	UA	2s	17	
+Nové Hrady	CZ	8t	16	=nove hrady
+Nové Město	CZ	ee	27	=nove mesto
+Nové Město na Moravě	CZ	cl	22	=nove mesto na morave
+Nové Město nad Metují	CZ	b3	22	=nove mesto nad metuji
+Nové Mesto nad Váhom	SK	a7	25	=nove mesto nad vahom
+Nové Město pod Smrkem	CZ	dt	17	=nove mesto pod smrkem
+Nove Misto	UA	9i	16	
+Nové Sady	SK	7s	12	=nove sady
+Nové Sedlo	CZ	gc	15	=nove sedlo
+Nove Selo	UA	2s	14	
+Nové Strašecí	CZ	3p	19	=nove straseci
+Nové Veselí	CZ	cl	12	=nove veseli
+Nové Zámky	SK	7s	28	=nove zamky
+Novéant-sur-Moselle	FR	e	14	=noveant sur moselle
+Novedrate	IT	2	16	
+Novelda	ES	2t	27	
+Noveleta	PH	1w	29	
+Novellara	IT	1e	22	
+Novena	SG		30	
+Noventa	IT	o	22	
+Noventa di Piave	IT	o	19	
+Noventa Vicentina	IT	o	21	
+Noves	FR	1m	18	
+Novhorod-Siverskyi	UA	d9	25	=novgorod siverski
+Novhorod-Siverskyi	UA	d9	25	=novhorod siverskyi
+Novhorod-Siverskyi	UA	d9	25	=novhorod siverskyj
+Novi	US	1k	30	
+Novy	RU	o9	12	=novi
+Novi Banovci	RS	4e	18	
+Novi Bilokorovychi	UA	do	17	
+Novi Borovychi	UA	d9	11	
+Novi Broskivtsi	UA	3s	13	
+Novi Chervyshcha	UA	b8	12	
+Novi Chobruchi	UA	2p	11	
+Novi di Modena	IT	1e	19	
+Novi Grad	BA	9u	22	
+Novi Itebej	RS	4e	13	
+Novi Karlovci	RS	4e	16	
+Novi Kneževac	RS	4e	21	=novi knezevac
+Novi Kodaky	UA	7z	24	
+Novi Kozarci	RS	4e	16	
+Novi Ligure	IT	15	27	
+Novi Marof	HR	pf	15	
+Novi Martynovychi	UA	5h	11	
+Novi Pazar	RS	67	32	
+Novi Pazar	BG	13j	23	
+Novi Petrivtsi	UA	83	21	
+Novi Sanzhary	UA	5h	22	=novi sanjary
+Novi Sanzhary	UA	5h	22	
+Novi Šeher	BA	5p	18	=novi seher
+Novi Slankamen	RS	4e	17	
+Novi Travnik	BA	5p	22	
+Novi Troyany	UA	2p	18	=novi troiany
+Novi Troyany	UA	2p	18	
+Novi Velia	IT	17	14	
+Novi Vinodolski	HR	g4	18	
+Novi Žednik	RS	4e	15	=novi zednik
+Novichikha	RU	7g	18	
+Noviglio	IT	2	14	
+Novigrad	HR	nc	15	
+Novigrad Podravski	HR	ra	14	
+Novikovo	RU	7g	12	
+Novillars	FR	1j	13	
+Noville	BE	g	15	
+Noville	BE	g	13	
+Noville-les-Bois	BE	g	13	=noville les bois
+Nóvita	CO	oc	15	=novita
+Novki	RU	dn	13	
+Novo Acordo	BR	6y	18	
+Novo Airão	BR	bc	25	=novo airao
+Novo Alegre	BR	6y	14	
+Novo Aripuanã	BR	bc	27	=novo aripuana
+Novo Barreiro	BR	18	18	
+Nuevo Berlín	UY	1q6	15	=novo berlim
+Novo Brasil	BR	3j	17	
+Novo Brdo	XK	15s	21	
+Novo Cabrais	BR	18	17	
+Novo Čiče	HR	fe	12	=novo cice
+Novo Cruzeiro	BR	f	27	
+Novo Horizonte	BR	u	28	
+Novo Horizonte	BR	1o	23	
+Novo Horizonte do Oeste	BR	ex	21	=novo horizonte
+Novo Horizonte	BR	2n	16	
+Novo Horizonte do Norte	BR	6l	17	
+Novo Horizonte do Oeste	BR	ex	21	
+Novo Horizonte do Sul	BR	aw	18	
+Novo Itacolomi	BR	1v	16	
+Novo Jardim	BR	6y	15	
+Novo Lino	BR	8l	22	
+Novo Machado	BR	18	17	
+Novo Mesto	SI	2n4	30	
+Novo Miloševo	RS	4e	21	=novo milosevo
+Novo Mundo	BR	6l	20	
+Novo-Nikol’skoye	RU	2v	11	=novo nikolskoye
+Novo Oriente	BR	4y	27	
+Novo Oriente de Minas	BR	f	22	
+Novo Oriente do Piauí	BR	48	20	=novo oriente do piaui
+Novo Planalto	BR	3j	17	
+Novo Progresso	BR	68	27	
+Novo Repartimento	BR	68	31	
+Novo Santo Antônio	BR	48	16	=novo santo antonio
+Novo Santo Antônio	BR	6l	14	=novo santo antonio
+Novo São Joaquim	BR	6l	20	=novo sao joaquim
+Novo Selo	MK	248	27	
+Novo Selo	BG	16e	14	
+Novo Selo	RS	67	13	
+Novo Selo Rok	HR	l9	12	
+Novo-Talitsy	RU	gy	21	=novo talitsy
+Novo Tiradentes	BR	18	15	
+Novo Triunfo	BR	1o	22	
+Novo Virje	HR	ra	12	
+Novo Xingu	BR	18	13	
+Novoagansk	RU	fg	22	
+Novoaidar	UA	6k	22	
+Novoaleksandrovsk	RU	7i	27	
+Novoalekseyevskaya	RU	3q	17	
+Novoaltaysk	RU	7g	31	
+Novoamvrosiivske	UA	4q	16	
+Novoandreyevka	UA	30	16	
+Novoanninskiy	RU	em	25	
+Novoarkhanhelsk	UA	a0	21	
+Novoasbest	RU	6h	15	
+Novoavramivka	UA	5h	11	
+Novoazovs'k	UA	4q	22	=novoazovsk
+Novobarovo	UA	2s	14	
+Novobataysk	RU	86	19	
+Novobelokatay	RU	8m	19	
+Novobessergenovka	RU	86	17	
+Novobeysugskaya	RU	3q	17	
+Novobirilyussy	RU	9p	18	
+Novobiryusinskiy	RU	88	19	
+Novoblagodarnoye	RU	7i	16	
+Novobod	TJ	th	19	
+Novobohdanivka	UA	7x	17	
+Novoborysivka	UA	2p	15	
+Novobureyskiy	RU	gp	21	
+Novocheremshansk	RU	h5	17	
+Novochernorechenskiy	RU	9p	17	
+Novodanylivka	UA	7x	14	
+Novodanylivka	UA	7x	11	
+Novoderevyankovskaya	RU	3q	20	
+Novodmitriyevskaya	RU	3q	19	
+Novodmytrivka	UA	7n	12	
+Novodmytrivka	UA	7n	11	
+Novodniprovka	UA	7x	13	
+Novodnistrovsk	UA	3s	22	
+Novodolinskiy	KZ	jk	19	
+Novodonetske	UA	4q	19	
+Novodruzhesk	UA	6k	20	
+Novodugino	RU	iz	17	
+Novodvinsk	RU	de	29	
+Novodzhereliyevskaya	RU	3q	19	
+Novoestoniya	UA	30	11	
+Novofastiv	UA	az	12	
+Novofedorivka	UA	7n	19	
+Novofedorivka	UA	63	11	
+Novofedorovka	UA	30	19	
+Novogagatli	RU	6c	18	
+Novogornyy	RU	ag	21	
+Novogrigoryevka	UA	30	11	
+Novogrudok	BY	js	27	
+Novogurovskiy	RU	ef	17	
+Novohannivka	UA	6k	13	
+Novoheorhiivka	UA	2p	11	
+Novohorivka	UA	7x	12	
+Novohradkivka	UA	2p	14	
+Novohrodivka	UA	4q	24	
+Novohryhorivka	UA	7n	15	
+Novohryhorivka	UA	63	11	
+Novohuivynske	UA	do	19	
+Novoyehorivka	UA	63	13	=novoiehorivka
+Novoyelizavetivka	UA	2p	13	=novoielizavetivka
+Novoishimskiy	KZ	xh	20	
+Novoivanovskoye	RU	2v	19	=novoivanovskoe
+Novoivanovskoye	RU	2v	19	
+Novokairy	UA	7n	12	
+Novokayakent	RU	6c	20	
+Novokazalinsk	KZ	xd	28	
+Novokhopërsk	RU	bh	20	=novokhopersk
+Novokizhinginsk	RU	dg	15	
+Novokorsunskaya	RU	3q	19	
+Novokubansk	RU	3q	29	=novokoubansk
+Novokrasne	UA	63	14	
+Novokruchininskiy	RU	bv	22	
+Novokrymskoye	UA	30	11	
+Novokubansk	RU	3q	29	
+Novokyivka	UA	7n	14	
+Novolabinskaya	RU	3q	17	
+Novolakskoye	RU	6c	18	
+Novoledo	IT	o	12	
+Novoleushkovskaya	RU	3q	20	
+Novoli	IT	2u	21	
+Novolugovoye	RU	ed	17	
+Novoluhanske	UA	4q	17	
+Novolukoml’	BY	jf	23	=novolukoml
+Novomalorossiyskaya	RU	3q	19	
+Novomichurinsk	RU	gj	26	
+Novomikhaylovskiy	RU	3q	22	
+Novominskaya	RU	3q	23	
+Novomykolayivka	UA	7x	20	=novomykolaivka
+Novomykolayivka	UA	7z	18	=novomykolaivka
+Novomykolaivka	UA	7n	17	
+Novomykolaivka	UA	7x	15	
+Novomykolaivka	UA	7x	15	
+Novomykolaivka	UA	63	12	
+Novomykolayivka	UA	7x	20	
+Novomykolayivka	UA	7z	18	
+Novomyrhorod	UA	a0	23	
+Novomyshastovskaya	RU	3q	22	
+Novonikolayevka	UA	30	12	
+Novonikolayevskiy	RU	em	22	
+Novonikol’sk	RU	9k	18	=novonikolsk
+Novonukutskiy	RU	88	16	
+Novooleksandrivka	UA	6k	13	
+Novooleksandrivka	UA	7n	12	
+Novooleksiyivka	UA	7n	22	=novooleksiivka
+Novooleksiyivka	UA	7n	22	
+Novoomskiy	RU	hr	18	
+Novoorikhivka	UA	5h	13	
+Novoorzhytske	UA	5h	14	=novoorjytske
+Novoorlovsk	RU	bv	16	
+Novoorsk	RU	f2	23	
+Novoorzhytske	UA	5h	14	
+Novoukrayinka	UA	a0	25	=novooukrainka
+Novouzensk	RU	d3	25	=novoouzensk
+Novoozerne	UA	30	21	
+Novopavlivka	UA	7z	17	
+Novopavlovka	RU	bv	18	
+Novopavlovsk	RU	7i	26	
+Novopesterevo	RU	bz	11	
+Novopetrivka	UA	2p	15	
+Novopetrivka	UA	63	14	
+Novopetrivske	UA	63	15	
+Novopetrovskoye	RU	2v	19	
+Novopidhorodnye	UA	7z	11	
+Novopistsovo	RU	gy	16	
+Novoplatnirovskaya	RU	3q	18	
+Novopodrezkovo	RU	2v	22	
+Novopokrovka	UA	79	19	
+Novopokrovka	RU	9k	18	
+Novopokrovka	RU	jz	15	
+Novopokrovka	UA	7z	14	
+Novopokrovka	UA	30	12	
+Novopokrovka	UA	30	12	
+Novopokrovka	UA	7n	11	
+Novopokrovskaya	RU	3q	26	=novopokrovskaia
+Novopokrovskaya	RU	3q	26	
+Novopolotsk	BY	jf	33	
+Novopoltavka	UA	63	12	
+Novoraychikhinsk	RU	gp	16	=novoraitxikhinsk
+Novoraychikhinsk	RU	gp	16	=novorajcichinsk
+Novoraychikhinsk	RU	gp	16	
+Novorizonte	BR	f	18	
+Novorzhev	RU	la	18	=novorjev
+Novorozhdestvenskaya	RU	3q	20	
+Novorudnyy	RU	f2	14	
+Novorzhev	RU	la	18	=novorzev
+Novorzhev	RU	la	18	
+Novorzhev	RU	la	18	=novorzjev
+Novosamarka	UA	2p	11	
+Novosaratovka	AZ	1if	15	
+Novosedlice	CZ	9h	15	
+Novosedly	CZ	46	12	
+Novoselë	AL	wf	21	=novosele
+Novoselec	HR	fe	12	
+Novoseleznëvo	RU	ib	17	=novoseleznevo
+Novoselitskoye	RU	7i	21	
+Novoselivka	UA	2p	16	
+Novoselivka	UA	2p	13	
+Novoselivka	UA	2p	13	
+Novoselivka	UA	4q	13	
+Novoselivka	UA	2p	12	
+Novoselovskoye	UA	30	17	
+Novosel’skoye	UA	30	15	=novoselskoye
+Novosel’ye	RU	7o	22	=novoselye
+Novosel’ye	BY	9x	12	=novoselye
+Novoselytsia	UA	f9	17	
+Novoselytsia	UA	2s	16	
+Novoselytsia	UA	2s	13	
+Novoselytsia	UA	2s	12	
+Novoselytsya	UA	3s	22	
+Novoselytsya	UA	3s	15	
+Novoselytsya	UA	a0	12	
+Novosemeykino	RU	cx	22	
+Novosergiyevka	RU	f2	23	
+Novoshakhtinsk	RU	86	33	
+Novoshakhtinskiy	RU	9k	21	
+Novoshcherbinovskaya	RU	3q	20	
+Novosheshminsk	RU	dm	18	
+Novosil’	RU	mi	18	=novosil
+Novosilikatnyy	RU	7g	24	
+Novosilky	UA	83	19	
+Novosilske	UA	2p	17	
+Novosineglazovskiy	RU	ag	24	
+Novosin’kovo	RU	2v	21	=novosinkovo
+Novosmolinskiy	RU	84	19	
+Novosofiivka	UA	7n	12	
+Novosokol’niki	RU	la	22	=novosokolniki
+Novospaske	UA	4q	11	
+Novospasskoye	RU	h5	22	
+Novoselivka	UA	2p	16	=novosselivka
+Novoselivka	UA	2p	13	=novosselivka
+Novoselivka	UA	2p	12	=novosselivka
+Novoselytsya	UA	3s	22	=novosselytsia
+Novoselytsya	UA	3s	15	=novosselytsia
+Novosilske	UA	2p	17	=novossilske
+Novostepnoye	UA	30	13	
+Novosvitlivka	UA	6k	17	
+Novosvitlivka	UA	63	13	
+Novosyolovka	UA	30	13	
+Novosysoyevka	RU	9k	19	
+Novoť	SK	ai	17	=novot
+Novotavriyske	UA	7x	11	
+Novoterskiy	RU	7i	14	
+Novotitarovskaya	RU	3q	26	
+Novotoshkivske	UA	6k	15	
+Novotroitskaya	RU	7i	21	
+Novotroyitske	UA	7n	23	=novotroitske
+Novotroyitske	UA	7n	23	
+Novotyryshkino	RU	7g	14	
+Novoukrainskiy	RU	3q	17	
+Novoukrainskoye	RU	3q	20	
+Novoukrayinka	UA	a0	25	
+Novoul’yanovsk	RU	h5	25	=novoulyanovsk
+Novoural’sk	RU	6h	33	=novouralsk
+Novouspenivka	UA	7x	11	
+Novoutkinsk	RU	6h	19	
+Novouzensk	RU	d3	25	
+Novovarshavka	RU	hr	20	
+Novovasylivka	UA	7x	15	=novovasilivka
+Novovasylivka	UA	7x	15	=novovassylivka
+Novovasylivka	UA	7x	15	
+Novovelichkovskaya	RU	3q	21	
+Novovodyane	UA	7x	14	
+Novovolodymyrivka	UA	7n	11	
+Novovolynsk	UA	b8	30	
+Novovoronezh	RU	bh	28	
+Novovorontsovka	UA	7n	21	
+Novovyazniki	RU	dn	19	
+Novoyavorivs'k	UA	71	27	=novoyavorivsk
+Novoye	RU	2v	15	
+Novoye Devyatkino	RU	7o	22	
+Novoye Leushino	RU	gy	13	
+Novoyehorivka	UA	63	13	
+Novoyelizavetivka	UA	2p	13	
+Novozavedennoye	RU	7i	19	
+Novozavidovskiy	RU	d6	21	
+Novozhilovka	UA	30	13	
+Novozhivotinnoye	RU	bh	14	
+Novozlatopil	UA	7x	11	
+Novozybkov	RU	dp	29	
+Novska	HR	w6	20	
+Novxanı	AZ	wh	18	=novxani
+Novy	RU	o9	12	
+Nový Bor	CZ	dt	23	=novy bor
+Nový Bydžov	CZ	b3	20	=novy bydzov
+Nový Hrozenkov	CZ	8k	16	=novy hrozenkov
+Nový Jičín	CZ	5x	26	=novy jicin
+Nový Knín	CZ	3p	14	=novy knin
+Nový Lískovec	CZ	46	22	=novy liskovec
+Nový Malín	CZ	7a	17	=novy malin
+Novy Oskol	RU	gt	26	
+Nový Šaldorf-Sedlešovice	CZ	46	14	=novy saldorf sedlesovice
+Novy Svyerzhan’	BY	9x	15	=novy svyerzhan
+Nový Život	SK	8s	15	=novy zivot
+Novyi Bilous	UA	d9	13	
+Novyi Buh	UA	63	25	=novyi bouh
+Novyi Buh	UA	63	25	
+Novyi Bykiv	UA	d9	14	
+Novyi Yarychiv	UA	71	16	=novyi iarytchiv
+Novyi Kalyniv	UA	71	18	
+Novyi Korets	UA	e3	15	
+Novyi Rozdil	UA	71	27	
+Novyi Starodub	UA	a0	18	
+Novyi Svit	UA	4q	22	
+Novyi Svit	UA	30	12	
+Novyi Yarychiv	UA	71	16	
+Novy	RU	o9	12	=novyj
+Novyy Rogachik	RU	em	21	=novyj rogacik
+Novytsia	UA	9o	17	
+Novyy	RU	9k	20	
+Novyy Buyan	RU	cx	17	
+Novyy Byt	RU	2v	16	
+Novyy Chirkey	RU	6c	21	
+Novyy Gorodok	RU	bz	24	
+Novyy Izborsk	RU	la	13	
+Novyy Karachay	RU	k4	15	
+Khojavend	AZ	2dl	21	=novyy karanlug
+Novyy Khushet	RU	6c	21	
+Novyy Kostek	RU	6c	18	
+Novyy Nekouz	RU	j1	17	
+Novyy Rogachik	RU	em	21	
+Novyy Ropsk	RU	dp	12	
+Novyy Toryal	RU	my	19	
+Novyy Turtkul’	UZ	10m	30	=novyy turtkul
+Novyy Uoyan	RU	dg	18	
+Novyy Urengoy	RU	ph	33	
+Novyy Urgal	RU	gz	20	
+Novyy Vasyugan	RU	m0	15	
+Novyy Yegorlyk	RU	86	17	
+Novyy Zagan	RU	dg	14	
+Novyye Atagi	RU	b1	21	
+Novyye Burasy	RU	d3	20	
+Novyye Gorki	RU	gy	16	
+Novyye Lapsary	RU	lg	21	
+Novyye Lyady	RU	a3	22	
+Novyye Vikri	RU	6c	17	
+Novyye Zori	RU	7g	17	
+Now Bahār	IR	7k	15	=now bahar
+Now Band	IR	am	13	
+Now Kandeh	IR	cq	20	
+Now Shahr	IR	h8	14	
+Nova Basan	UA	d9	16	=nowa bassan
+Nova Borova	UA	do	19	=nowa borowa
+Nowa Dęba	PL	3l	23	=nowa deba
+Nowa Góra	PL	28	13	=nowa gora
+Nova Kakhovka	UA	7n	29	=nowa kachowka
+Nova Odesa	UA	63	24	=nowa odessa
+Nowa Ruda	PL	4j	26	
+Nowa Sarzyna	PL	3l	20	
+Nova Sloboda	UA	e4	13	=nowa sloboda
+Nowa Słupia	PL	ay	13	=nowa slupia
+Nowa Sól	PL	b5	30	=nowa sol
+Nowa Wieś	PL	28	17	=nowa wies
+Nowa Wieś Lęborska	PL	6f	15	=nowa wies leborska
+Nowa Wieś Wielka	PL	8o	15	=nowa wies wielka
+Nova Vodolaha	UA	79	23	=nowa wodolaha
+Nowa Wola	PL	3t	17	
+Novaya Lyada	RU	jz	19	=nowaja ljada
+Nowangabra	IN	6n	19	
+Nowata	US	3k	18	
+Nowbarān	IR	di	17	=nowbaran
+Nowdezh	IR	cs	19	
+Nowe	PL	8o	20	
+Nowe Brzesko	PL	28	14	
+Nove Davydkovo	UA	2s	17	=nowe dawydkowo
+Nowe Grocholice	PL	3t	11	
+Nowe Lipiny	PL	3t	12	
+Nowe Miasteczko	PL	b5	16	
+Nowe Miasto	PL	3t	14	
+Nowe Miasto Lubawskie	PL	a8	22	
+Nowe Miasto nad Pilicą	PL	3t	17	=nowe miasto nad pilica
+Nowe Miasto nad Wartą	PL	4a	13	=nowe miasto nad warta
+Nowe Sioło	PL	3l	12	=nowe siolo
+Nowe Skalmierzyce	PL	4a	19	
+Nowe Warpno	PL	99	12	
+Nowgong	IN	1b	29	
+Novhorod-Siverskyi	UA	d9	25	=nowhorod siwerskyj
+Novi Petrivtsi	UA	83	21	=nowi petriwzi
+Novi Troyany	UA	2p	18	=nowi trojany
+Nowjeh Deh-e Sādāt	IR	5c	13	=nowjeh deh e sadat
+Nowjeyn	IR	5l	17	
+Nowlamary	BD	fr	17	
+Novoagansk	RU	fg	22	=nowoagansk
+Novoaleksandrovsk	RU	7i	27	=nowoalexandrowsk
+Novoaltaysk	RU	7g	31	=nowoaltaisk
+Novodvinsk	RU	de	29	=nowodwinsk
+Nowogard	PL	99	24	
+Nowogród	PL	cd	15	=nowogrod
+Nowogród Bobrzański	PL	b5	19	=nowogrod bobrzanski
+Nowogrodziec	PL	4j	18	
+Novoyavorivs'k	UA	71	27	=nowojaworiwsk
+Novoye Devyatkino	RU	7o	22	=nowoje dewjatkino
+Novokubansk	RU	3q	29	=nowokubansk
+Novomyrhorod	UA	a0	23	=nowomyrhorod
+Novoorsk	RU	f2	23	=nowoorsk
+Novoozerne	UA	30	21	=nowooserne
+Novopavlovsk	RU	7i	26	=nowopawlowsk
+Novopokrovka	UA	79	19	=nowopokrowka
+Novopokrovka	UA	7z	14	=nowopokrowka
+Novopokrovskaya	RU	3q	26	=nowopokrowskaja
+Novopoltavka	UA	63	12	=nowopoltawka
+Novoraychikhinsk	RU	gp	16	=noworaitschichinsk
+Novorzhev	RU	la	18	=noworschew
+Novoshakhtinsk	RU	86	33	=nowoschachtinsk
+Novosemeykino	RU	cx	22	=nowosemeikino
+Nowosielce	PL	3l	13	
+Nowosielce-Gniewosz	PL	3l	12	=nowosielce gniewosz
+Novoselytsya	UA	3s	22	=nowosielitza
+Novospaske	UA	4q	11	=nowospaske
+Novospasskoye	RU	h5	22	=nowospasskoje
+Novosyolovka	UA	30	13	=nowosseliwka
+Novosvitlivka	UA	6k	17	=nowoswitliwka
+Novozybkov	RU	dp	29	=nowosybkow
+Novoural’sk	RU	6h	33	=nowouralsk
+Novouzensk	RU	d3	25	=nowousensk
+Novovarshavka	RU	hr	20	=nowowarschawka
+Novovasylivka	UA	7x	15	=nowowassyliwka
+Novovolynsk	UA	b8	30	=nowowolynsk
+Novovorontsovka	UA	7n	21	=nowoworonzowka
+Nowra	AU	2j	22	
+Nowra	AU	2j	22	=nowra bomaderry
+Nowra Hill	AU	2j	15	
+Nowrozabad	IN	1b	26	
+Nowrūzān	IR	5l	16	=nowruzan
+Nowshahr	IR	64	30	
+Nowshera Cantonment	PK	cc	27	
+Nowshera Kalan	PK	cc	32	
+Nowsolia Gaon	IN	3x	18	
+Nowsūd	IR	qf	14	=nowsud
+Nowthen	US	2a	18	
+Novy	RU	o9	12	=nowy
+Nowy Dwór	PL	4j	24	=nowy dwor
+Nowy Dwór Gdański	PL	6f	22	=nowy dwor gdanski
+Nowy Dwór Mazowiecki	PL	3t	27	=nowy dwor mazowiecki
+Nowy Korczyn	PL	ay	11	
+Novy Oskol	RU	gt	26	=nowy oskol
+Nowy Port	PL	6f	21	
+Novyy Rogachik	RU	em	21	=nowy rogatschik
+Nowy Sącz	PL	28	32	=nowy sacz
+Nowy Staw	PL	6f	18	
+Nowy Targ	PL	28	29	
+Nowy Tomyśl	PL	4a	24	=nowy tomysl
+Novyy Urengoy	RU	ph	33	=nowy urengoi
+Nowy Wiśnicz	PL	28	16	=nowy wisnicz
+Nowy Żmigród	PL	3l	13	=nowy zmigrod
+Novyi Yarychiv	UA	71	16	=nowyj jarytschiw
+Novyi Rozdil	UA	71	27	=nowyj rosdil
+Novyye Lapsary	RU	lg	21	=nowyje lapsary
+Novytsia	UA	9o	17	=nowyzja
+Nowz̄arābād	IR	64	14	=nowzarabad
+Noyack	US	c	17	
+Noyakert	AM	ao	15	
+Noyal-Muzillac	FR	s	14	=noyal muzillac
+Noyal-Pontivy	FR	s	17	=noyal pontivy
+Noyal-sur-Vilaine	FR	s	19	=noyal sur vilaine
+Noyan	CA	1p	13	
+Noyant	FR	t	14	
+Noyant-la-Gravoyère	FR	t	14	=noyant la gravoyere
+Noyarey	FR	3	15	
+Noyelles-Godault	FR	b	19	=noyelles godault
+Noyelles-lès-Vermelles	FR	b	14	=noyelles les vermelles
+Noyelles-sous-Lens	FR	b	21	=noyelles sous lens
+Noyemberyan	AM	kd	18	=noyemberian
+Noyemberyan	AM	kd	18	
+Noyen-sur-Sarthe	FR	t	15	=noyen sur sarthe
+Noyers-sur-Cher	FR	1d	16	=noyers sur cher
+Nöykkiö	FI	6v	22	=noykkio
+Noyon	FR	b	24	
+Nozawa	JP	dh	19	
+Nozay	FR	p	19	
+Nozay	FR	t	17	
+Nozdrzec	PL	3l	12	
+Nozhay-Yurt	RU	b1	19	=nozhay yurt
+Nqutu	ZA	6z	20	
+Nsang	GQ	1o3	15	
+Nsanje	MW	tp	28	
+N'Sankoi	CI	31	13	=nsankoi
+Nsawam	GH	s6	30	
+Nshamba	TZ	r8	25	
+Nshavan	AM	ao	13	
+Nsoatre	GH	19t	27	
+Nsok	GQ	1gq	17	
+Nsoko	SZ	1az	12	
+Nsoatre	GH	19t	27	=nsuatre
+Nsunga	TZ	r8	25	
+Ntabankulu	ZA	6t	18	
+Ntabozuko	ZA	6t	17	
+Ntandabale	ZM	uf	25	
+Ntcheu	MW	dq	27	
+Ntchisi	MW	dq	22	
+Nthabalala	ZA	a6	20	
+Nthabiseng	ZA	a6	17	
+Nthrowane	ZA	4m	21	
+Ntokou-Raymondville	CG	121	19	=ntokou raymondville
+Ntopadrikro	CI	2i	13	
+Ntossoni	ML	xs	21	
+Ntoum	GA	1a1	31	
+Ntsaouéni	KM	g6	16	=ntsaoueni
+Ntsoudjini	KM	g6	17	
+Ntui	CM	ig	20	
+Ntulelei	KE	1f7	17	
+Ntungamo	UG	cn	27	
+Ntungamo	UG	cn	25	
+Nu‘ayjah	QA	1yw	25	=nu ayjah
+Nu‘uuli	AS	dr	19	=nu uuli
+Nūa	IN	2m	20	=nua
+Nūāhatā	IN	41	19	=nuahata
+Nuaillé	FR	t	13	=nuaille
+Nuanangonfla	CI	1u	16	
+Nuanquan	CN	k7	18	
+Nuapatna	IN	41	21	
+Nūbā	PS	2d	18	=nuba
+Nübbel	DE	1x	13	=nubbel
+Nubl	SY	rx	26	
+Nucet	RO	5s	19	
+Nucet	RO	6q	14	
+Nuci	RO	ch	18	
+Nučice	CZ	3p	15	=nucice
+Núcleo Bandeirante	BR	kz	26	=nucleo bandeirante
+Nucleo Industriale di Bazzano	IT	61	16	
+Nucşoara	RO	66	14	=nucsoara
+Nudersdorf	DE	2b	11	
+Nüdlingen	DE	1	18	=nudlingen
+Nudol’	RU	2v	12	=nudol
+Nuea Khlong	TH	1ed	24	
+Nueil-les-Aubiers	FR	a	19	=nueil les aubiers
+Nueil-sur-Layon	FR	t	13	=nueil sur layon
+Nieul	FR	a	13	=nuelh
+Nuenen	NL	40	26	
+Nuestra Señora de Talavera	AR	dd	13	=nuestra senora de talavera
+Nuestra Señora del Rosario de Caá Catí	AR	fn	22	=nuestra senora del rosario de caa cati
+Nueva América	MX	v	11	=nueva america
+Nueva Ameyalco	MX	7	11	
+New Amsterdam	GY	1i9	32	=nueva amsterdam
+Nieuw Amsterdam	SR	1hz	23	=nueva amsterdam
+Nueva Apolonia	MX	98	15	
+Nueva Armenia	HN	pj	13	
+Nuevo Arraiján	PA	nh	24	=nueva arraijan
+Nueva Bolivia	VE	vw	26	
+Nueva-Carteya	ES	y	19	=nueva carteya
+Nueva Ciudad Guerrero	MX	98	19	
+Nueva Colombia	MX	v	13	
+Nueva Concepción	GT	yl	24	=nueva concepcion
+Nueva Concepción	SV	201	22	=nueva concepcion
+Nueva División del Bayo (Guatemala)	MX	3w	13	=nueva division del bayo guatemala
+Nueva Esparta	SV	17z	15	
+Nueva Esperanza	PY	19w	23	
+Nueva Esperanza	MX	v	18	
+Nueva Esperanza	HN	gb	15	
+Nueva Frontera	MX	1l	11	
+Nueva Fuerza	PH	23	15	
+Nueva Gerona	CU	2d2	29	
+Nueva Gorgona	PA	nh	17	
+Nueva Granada	CO	md	26	
+Nueva Guadalupe	SV	10z	19	
+Nueva Guinea	NI	15z	31	
+Nueva Helvecia	UY	108	22	
+New Iberia	US	35	28	=nueva iberia
+Nueva Imperial	CL	jg	27	
+Nueva Independencia	MX	v	14	
+Nueva Independencia	MX	v	12	
+Nueva Italia	PY	t0	16	
+Nueva Italia de Ruiz	MX	1c	28	
+Nueva Jalapa	HN	fm	11	
+Nueva Jarilla	ES	y	13	
+Nueva Libertad	MX	v	12	
+Nueva Libertad	MX	v	11	
+Nueva Libertad (El Colorado)	MX	v	12	=nueva libertad el colorado
+Nueva Loja	EC	2lw	30	
+New Madrid	US	27	17	=nueva madrid
+Nueva Morelia	MX	v	11	
+Nieuw Nickerie	SR	242	27	=nueva nicaria
+Nueva Ocotepeque	HN	te	25	
+Nova Odesa	UA	63	24	=nueva odesa
+Nueva Palestina	MX	v	22	
+Nueva Palestina	MX	v	17	
+Nueva Palestina	MX	v	12	
+Nueva Palmira	UY	108	22	
+Nueva Primavera	MX	4u	12	
+New Rochelle	US	c	32	=nueva rochelle
+Nueva Rosita	MX	80	28	
+Nueva Santa Rosa	GT	w5	23	
+Nueva Santa Rosa	MX	7	19	
+Sesecapa	MX	v	15	=nueva sesecapa
+Nueva Tenochtitlán (Rizo de Oro)	MX	v	13	=nueva tenochtitlan rizo de oro
+Nueva Valencia	PH	1h	16	
+Nueva Vida Sur	PH	23	16	
+Nueva Villa de Padilla	MX	98	20	
+Nueve de Julio	AR	58	30	
+Nueve de Julio	AR	kr	20	
+Nueve de Julio	AR	fn	16	
+Nueve de Julio Kilómetro 20	AR	b9	15	=nueve de julio kilometro 20
+Nuevitas	CU	104	30	
+Nuevo	US	6	20	
+Nuevo Amatenango	MX	v	13	
+Nuevo Arraiján	PA	nh	24	=nuevo arraijan
+Nuevo Balsas	MX	1l	14	
+Nuevo Baztán	ES	70	20	=nuevo baztan
+Nuevo Berlín	UY	1q6	15	=nuevo berlin
+Neubrandenburg	DE	3n	31	=nuevo brandeburgo
+New Brunswick	US	x	31	=nuevo brunswick
+Nuevo Carmen Tonapac	MX	v	11	
+Nuevo Casas Grandes	MX	7m	30	
+Nuevo Celilac	HN	fm	21	
+Nuevo Centro de Población Agrícola el Chacón	MX	1s	13	=nuevo centro de poblacion agricola el chacon
+Nuevo Cereso Regional de Altamira	MX	98	12	
+Nuevo Chamelecón	HN	e7	15	=nuevo chamelecon
+Nuevo Crucitas	MX	4u	11	
+Nuevo Cuscatlán	SV	153	20	=nuevo cuscatlan
+Nuevo Emperador	PA	nh	14	
+Nuevo Francisco León	MX	v	13	=nuevo francisco leon
+Nuevo Guerrero	MX	1l	13	
+Nuevo Ideal	MX	73	23	
+Nuevo Imperial	PE	jl	28	
+Nuevo Ixcatlán	MX	11	17	=nuevo ixcatlan
+Nuevo Juan del Grijalva	MX	v	13	
+Nuevo León	GT	lt	22	=nuevo leon
+Nuevo León	MX	91	17	=nuevo leon
+Nuevo León	MX	v	16	=nuevo leon
+Nuevo León	MX	80	13	=nuevo leon
+Nuevo Limar	MX	v	14	
+Nuevo México	MX	1t	27	=nuevo mexico
+Nuevo México	MX	v	16	=nuevo mexico
+Nuevo México	MX	m	14	=nuevo mexico
+Nuevo Michoacán (Estación Riíto)	MX	6d	13	=nuevo michoacan estacion riito
+Nuevo Milenio Valdivia	MX	v	14	
+Nuevo Morelos	MX	98	16	
+Nuevo Naranjo	MX	v	12	
+Nuevo Necaxa	MX	m	22	
+Nuevo Nicapa	MX	v	12	
+Nuevo Pacayal	MX	v	11	
+Nuevo Paso Nazareno (Chichicazapa)	MX	11	15	=nuevo paso nazareno chichicazapa
+Nuevo Progreso	MX	98	22	
+Nuevo Progreso	GT	mj	22	
+Nuevo Progreso	MX	bk	19	
+Nuevo Progreso	MX	l	15	
+Nuevo Pumpuapa (Cereso)	MX	v	13	=nuevo pumpuapa cereso
+Nuevo Refugio de Afuera (Nuevo Refugio)	MX	1t	11	=nuevo refugio de afuera nuevo refugio
+Nuevo Renacer	NI	vp	11	
+Nuevo San Carlitos	PA	dy	14	
+Nuevo San Carlos	GT	15t	30	
+Nuevo San José Independencia	MX	l	12	=nuevo san jose independencia
+Nuevo San Juan	PA	od	13	
+Nuevo San Juan Chamula	MX	v	13	
+Nuevo San Juan Parangaricutiro	MX	1c	25	
+Nuevo San Martín	MX	11	12	=nuevo san martin
+Nuevo San Miguel	MX	45	16	
+Nuevo Sitalá	MX	v	15	=nuevo sitala
+Nuevo Sullana	PE	ka	19	
+Nuevo Tampaón	MX	4u	17	=nuevo tampaon
+Nuevo Tantoán	MX	98	14	=nuevo tantoan
+Nuevo Torno Largo	MX	3w	13	
+Neu-Ulm	DE	1	30	=nuevo ulm
+Nuevo Urecho	MX	1c	13	
+Nuevo Vallarta	MX	7d	12	
+Nuevo Vicente Guerrero	MX	v	16	
+Nuevo Vicente Guerrero (El Chichonal)	MX	v	15	=nuevo vicente guerrero el chichonal
+Nuevo Vigía	PA	od	15	=nuevo vigia
+Nuevo Volcán Chichonal	MX	v	12	=nuevo volcan chichonal
+Nuevo Xcán	MX	dc	12	=nuevo xcan
+Nuevo Xochimilco	MX	v	13	
+Nuevo Zirosto	MX	1c	15	
+Nufăru	RO	d5	16	=nufaru
+Nufringen	DE	8	19	
+Nugas	PH	23	16	
+Nõo	EE	1ga	14	=nuggen
+Nūh	IN	5t	24	=nuh
+Núi Sập	VN	no	27	=nui sap
+Núi Thành	VN	gg	32	=nui thanh
+Nuijamaa	FI	py	12	
+Nuillé-sur-Vicoin	FR	t	11	=nuille sur vicoin
+Nuing	PH	4p	16	
+Nuino	UA	b8	13	
+Nuits-Saint-Georges	FR	1j	19	=nuits saint georges
+Nuits-Saint-Georges	FR	1j	19	=nuits st georges
+Nūkābād	IR	bu	19	=nukabad
+Nukerke	BE	d	14	
+Nukunuku	TO	sp	15	
+Nuland	NL	40	18	
+Nule	IT	37	13	
+Nules	ES	2t	23	
+Nullagine	AU	8d	16	
+Nulti	EC	1ha	18	
+Nulvi	IT	37	16	
+Numabukuro	JP	8r	24	
+Numakunai	JP	ji	23	
+Numāligarh	IN	3x	21	=numaligarh
+Numaligarh Refinery Township	IN	3x	15	
+Numan	NG	zt	33	
+Numana	IT	4r	12	
+Numancia de la Sagra	ES	36	17	
+Numansdorp	NL	6g	18	
+Numarán	MX	1c	20	=numaran
+Numata	JP	hj	30	
+Numata	JP	59	17	
+Nümbrecht	DE	1a	25	=numbrecht
+Numurkah	AU	4w	18	
+Nunchía	CO	ty	12	=nunchia
+Nünchritz	DE	1f	20	=nunchritz
+Nunda	US	c	12	
+Nuneaton	GB	0	32	
+Nunguan	PH	3v	16	
+Nunguni	KE	12r	15	
+Nunkiní	MX	bk	19	=nunkini
+Nunningen	CH	gl	14	
+Nuñoa	PE	lp	18	=nunoa
+Nuñomoral	ES	56	13	=nunomoral
+Nunspeet	NL	50	25	
+Nuntași	RO	a1	12	=nuntasi
+Nunukan	ID	1p8	31	
+Nunungan	PH	3u	25	
+Nunziata	IT	1r	13	
+Nuofu	CN	76	25	
+Nuoro	IT	37	29	
+Nuova Gibellina	IT	1r	18	
+Nova Gorica	SI	1ld	27	=nuova gorizia
+Neu-Ulm	DE	1	30	=nuova ulma
+Nuovo Centro Urbano Poggioreale	IT	1r	13	
+Nuozhadu	CN	76	27	
+Nupaky	CZ	3p	15	
+Nuporanga	BR	u	21	
+Nuquí	CO	oc	17	=nuqui
+Nūr	IR	64	28	=nur
+Nūr ‘Alī Beyg	IR	di	14	=nur ali beyg
+Nura	KZ	jk	20	
+Nūrābād	IR	nz	32	=nurabad
+Nūrābād	IR	5l	31	=nurabad
+Nūrābād	IR	5l	12	=nurabad
+Nurachi	IT	37	14	
+Nuradilovo	RU	6c	17	
+Tŭytepa	UZ	pe	30	=nurafshon
+Nurallao	IT	37	12	
+Nuraminis	IT	37	15	
+Nuraxinieddu	IT	37	12	
+Nurdağı	TR	gi	24	=nurdagi
+Nürensdorf	CH	6p	15	=nurensdorf
+Nurhak	TR	vg	22	
+Nurillo	US	9	19	
+Nurio	MX	1c	17	
+Nuriootpa	AU	7y	20	
+Nurlat	RU	dm	28	
+Nurluca	TR	1bu	17	
+Nurma	RU	7o	17	
+Nūrmahal	IN	z	24	=nurmahal
+Nurmes	FI	qk	21	
+Nurmijärven kirkonkylä	FI	6v	21	=nurmijarven kirkonkyla
+Nurmijärvi	FI	6v	29	=nurmijarvi
+Nurota	UZ	1f8	28	
+Nūrpur	IN	13	29	=nurpur
+Nūrpur	IN	bw	22	=nurpur
+Nurpur	IN	3a	20	
+Nūrpur Kalān	IN	z	22	=nurpur kalan
+Nurri	IT	37	15	
+Nýřany	CZ	9s	20	=nurschan
+Nürtingen	DE	8	29	=nurtingen
+Nurzec-Stacja	PL	cd	14	=nurzec stacja
+Nus	IT	m5	14	
+Nusaybin	TR	bq	33	
+Nusco	IT	17	14	
+Nuşeni	RO	ap	18	=nuseni
+Nuşfalău	RO	bl	20	=nusfalau
+Nūshābād	IR	5u	23	=nushabad
+Nūshīn	IR	ae	21	=nushin
+Nushki	PK	gr	30	
+Nusle	CZ	ee	28	
+Nußdorf am Inn	DE	1	16	=nussdorf
+Nußdorf	DE	1	15	=nussdorf
+Nußdorf am Inn	DE	1	16	=nussdorf a inn
+Nußdorf am Inn	DE	1	16	=nussdorf am inn
+Nußdorf	DE	1	15	=nussdorf chiemgau
+Nusse	DE	1x	11	
+Nußloch	DE	8	22	=nussloch
+Nuštar	HR	kf	17	=nustar
+Nutfield	GB	0	16	
+Nuth	NL	62	18	
+Nutley	US	x	27	
+Nutter Fort	US	60	13	
+Nutter Fort	US	60	13	=nutter ft
+Nützen	DE	1x	12	=nutzen
+Nuvem	IN	ar	22	
+Nuvolento	IT	2	17	
+Nuvolera	IT	2	17	
+Nuwaybi‘a	EG	1kt	19	=nuwaiba
+Nuwara Eliya	LK	r2	27	
+Nuwaybi‘a	EG	1kt	19	=nuwaybi a
+Newlands	ZA	6e	19	=nuweland
+Nuwerus NC	ZA	hl	21	
+Nuxco	MX	1l	14	
+Nuxis	IT	37	12	
+Nuyo	PH	5f	15	
+Nüziders	AT	c7	19	=nuziders
+Nūzvīd	IN	3d	30	=nuzvid
+Nwe Khway	MM	38	24	
+Nyabitekeli	RW	cf	27	
+Nyachera	UG	cn	27	
+Nyack	US	c	20	
+Nyagan	RU	fg	30	
+Nyahuka	UG	cn	25	
+Nyahururu	KE	1ei	28	
+Nyakabindi	TZ	111	25	
+Nyakahanga	TZ	r8	24	
+Nyakhachava	BY	j6	12	
+Nyakouoboué	CI	32	14	=nyakouoboue
+Nyalas	MY	it	14	
+Nyalikungu	TZ	111	26	
+Nyamanari	GM	oq	15	
+Nyamata	RW	9q	26	
+Nyambadao	YT	1m9	14	
+Nyambunwa	KE	150	23	
+Nyamira	KE	1k0	30	
+Nyampleu	CI	10	16	
+Nyāmti	IN	26	22	=nyamti
+Nyamunuka	UG	cn	24	
+Nyamuswa	TZ	ta	24	
+Nyan	CI	31	17	
+Nyandiwa	KE	14v	18	
+Nyandoma	RU	de	26	
+Nyanga	ZW	12t	19	
+Nyangao	TZ	157	24	
+Nyangbo	CI	2x	13	
+Nyangusu	KE	150	17	=nyangoso
+Nyangourala	CI	3b	14	
+Nyanguge	TZ	10t	22	
+Nyangusu	KE	150	17	
+Nyansiongo	KE	1k0	20	
+Nyanza	RW	c1	32	
+Nyáregyháza	HU	6r	17	=nyaregyhaza
+Nyárlőrinc	HU	9b	15	=nyarlorinc
+Nyatibo	CI	3b	14	
+Nyaung	MM	38	29	
+Nyaung Chaung	MM	38	13	
+Nyaung Gon	MM	38	15	
+Nyaung Ngoke To	MM	38	12	
+Nyaung Ngu	MM	38	11	
+Nyaung Pin	MM	38	14	
+Nyaung Pin	MM	38	12	
+Nyaung Pin Thar	MM	38	16	
+Nyaung-U	MM	re	30	=nyaung u
+Nyaung Waing	MM	38	21	
+Nyaungdon	MM	sv	29	
+Nyaunglebin	MM	tw	32	
+Nyaungshwe	MM	re	12	
+Nyazepetrovsk	RU	ag	23	
+Nyazura	ZW	12t	15	
+Nyborg	DK	85	26	
+Nyborg	NO	el	15	
+Nybro	SE	jt	24	
+Nyda	RU	ph	14	
+Nýdek	CZ	5x	14	=nydek
+Nidhríon	GR	l2	13	=nydri
+Nyékládháza	HU	9c	19	=nyekladhaza
+Nyêmo	CN	oo	27	=nyemo
+Nyergesújfalu	HU	h0	21	=nyergesujfalu
+Nyhammar	SE	iq	11	
+Nyimba	ZM	9q	25	
+Nyírábrány	HU	g2	18	=nyirabrany
+Nyíracsád	HU	g2	18	=nyiracsad
+Nyíradony	HU	g2	22	=nyiradony
+Nyírbátor	HU	a4	24	=nyirbator
+Nyírbéltek	HU	a4	16	=nyirbeltek
+Nyírbogát	HU	a4	17	=nyirbogat
+Nyírbogdány	HU	a4	16	=nyirbogdany
+Nyírcsaholy	HU	a4	15	=nyircsaholy
+Nyírgyulaj	HU	a4	15	=nyirgyulaj
+Nyírkarász	HU	a4	15	=nyirkarasz
+Nyírlugos	HU	a4	16	=nyirlugos
+Nyírmada	HU	a4	18	=nyirmada
+Nyírmártonfalva	HU	g2	15	=nyirmartonfalva
+Nyírmeggyes	HU	a4	16	=nyirmeggyes
+Nyírmihálydi	HU	a4	14	=nyirmihalydi
+Nyírpazony	HU	a4	16	=nyirpazony
+Nyírtass	HU	a4	15	=nyirtass
+Nyírtelek	HU	a4	20	=nyirtelek
+Nyírvasvári	HU	a4	14	=nyirvasvari
+Nyzhni Sirohozy	UA	7n	19	=nyjni sirohozy
+Nyzhni Stanivtsi	UA	3s	14	=nyjni stanivtsi
+Nyzhnia Duvanka	UA	6k	15	=nyjnia douvanka
+Nykarleby	FI	oj	21	
+Nykøbing Falster	DK	9v	26	=nykobing falster
+Nykøbing Mors	DK	ei	23	=nykobing mors
+Nykøbing Sjælland	DK	9v	19	=nykobing sjaelland
+Nyköping	SE	n5	32	=nykoping
+Nykvarn	SE	bb	22	
+Nykvarn	SE	bb	20	
+Nymburk	CZ	3p	24	
+Nýmfes	GR	l2	11	=nymfes
+Nynäshamn	SE	bb	25	=nynashamn
+Nyngan	AU	2j	15	
+Nyoiseau	FR	t	13	
+Nyon	CH	b7	25	
+Nyons	FR	3	21	
+Nyoroningé	CI	2c	17	=nyoroninge
+Nyråd	DK	9v	15	=nyrad
+Nýřany	CZ	9s	20	=nyrany
+Nyrkiv	UA	eb	11	
+Nyrob	RU	a3	21	
+Nýrsko	CZ	9s	19	=nyrsko
+Nysa	PL	9r	30	
+Nyzhni Petrivtsi	UA	3s	16	=nyschni petriwzi
+Nyzhni Sirohozy	UA	7n	19	=nyschni sirohosy
+Nyzhnia Duvanka	UA	6k	15	=nyschnja duwanka
+Nyzhnya Krynka	UA	4q	24	=nyschnja krynka
+Nyssa	US	47	17	
+Nysted	DK	9v	12	
+Nyzy	UA	e4	16	=nysy
+Nytva	RU	a3	26	
+Nytva	RU	a3	26	=nytwa
+Nyu-York	UA	4q	22	=nyu york
+Nyuksenitsa	RU	h6	18	
+Nyúl	HU	g0	17	=nyul
+Nyunzu	CD	163	31	
+Nyurba	RU	ce	22	
+Nyūzen	JP	op	26	=nyuzen
+Nyva Trudova	UA	7z	18	
+Nyyazow	TM		20	
+Nyzhankovychi	UA	71	14	
+Nyzhni Petrivtsi	UA	3s	16	
+Nyzhni Sirohozy	UA	7n	19	
+Nyzhni Stanivtsi	UA	3s	14	
+Nyzhni Vorota	UA	2s	15	
+Nyzhnia Apsha	UA	2s	20	
+Nyzhnia Duvanka	UA	6k	15	
+Nyzhnia Viznytsia	UA	2s	13	
+Nyzhnie Bolotne	UA	2s	13	
+Nyzhnii Bystryi	UA	2s	12	
+Nyzhnii Dubovets	UA	2s	12	
+Nyzhnii Studenyi	UA	2s	12	
+Nyzhnii Verbizh	UA	9o	16	
+Nyzhnya Krynka	UA	4q	24	
+Nyzhnya Syrovatka	UA	e4	17	
+Nyzhnye	UA	6k	15	
+Nyzhnye Selyshche	UA	2s	16	
+Nyzy	UA	e4	16	
+Nzabénou	CI	3h	13	=nzabenou
+Nzagi	AO	178	31	
+N'zalat	MA	da	12	=nzalat
+Nzassi	CG	1w2	21	
+Nzega	RW	c1	28	
+Nzéré	CI	fd	17	=nzere
+N'Zérékou	CI	31	17	=nzerekou
+N'zeto	AO	1lo	27	=nzeto
+Nzi-Nzi-Blékro	CI	2i	11	=nzi nzi blekro
+N'Ziagui	CI	33	17	=nziagui
+Nzianouan	CI	31	24	
+Nzodji	CI	31	20	
+N'Zuassé	CI	3c	17	=nzuasse
+O Barco de Valdeorras	ES	4b	23	
+O.C.L. Industrial Township	IN	41	15	=o c l industrial township
+O Carballiño	ES	4b	24	=o carballino
+Ô Chợ Dừa	VN	bm	28	=o cho dua
+O Grove	ES	4b	22	
+O Incio	ES	4b	15	
+O Páramo	ES	4b	14	=o paramo
+O Rosal	ES	4b	20	
+Ō-zanuki	JP	hj	22	=o zanuki
+Oacalco	MX	5m	16	
+Oadar Temsia	MA	lc	27	
+Oadby	GB	0	26	
+Oak Bay	CA	4d	25	
+Oak Bluffs	US	1g	17	
+Oak Brook	US	n	21	
+Oak Cliff Place	US	9	14	
+Oak Creek	US	1q	28	
+Oak Forest	US	n	27	
+Oak Grove	US	47	24	
+Oak Grove	US	3i	22	
+Oak Grove	US	2a	21	
+Oak Grove	US	3i	21	
+Oak Grove	US	3g	21	
+Oak Grove	US	27	21	
+Oak Grove	US	3g	21	
+Oak Grove	US	2z	18	
+Oak Grove	US	2f	14	
+Oak Grove	US	35	14	
+Oak Harbor	US	1y	26	
+Oak Harbor	US	r	16	
+Oak Hill	US	2f	28	
+Oak Hill	US	60	21	
+Oak Hill	US	2z	18	
+Oak Hill	US	k	14	
+Oak Hill	US	r	13	
+Oak Hill	US	r	13	
+Oak Hill Park	US	1g	20	
+Oak Hills	US	47	23	
+Oak Hills	US	6	21	
+Oak Hills	US	5	15	
+Oak Hills Place	US	35	21	
+Oak Island	US	1i	21	
+Oak Lawn	US	n	30	
+Oak Leaf	US	9	13	
+Oak Park	US	n	30	
+Oak Park	US	1k	27	
+Oak Park	US	6	24	
+Oak Park	US	2e	19	
+Oak Park Heights	US	2a	19	
+Oak Point	US	9	17	
+Oak Ridge	US	2z	27	
+Oak Ridge	US	k	26	
+Oak Ridge	US	1i	20	
+Oak Ridge North	US	9	16	
+Oak Trail Shores	US	9	16	
+Oak Valley	US	x	17	
+Oak View	US	6	18	
+Oakboro	US	1i	14	
+Oakbrook	US	3g	22	
+Oakbrook Terrace	US	n	15	
+Oakdale	US	2a	27	
+Oakdale	US	6	26	
+Oakdale	US	c	21	
+Oakdale	US	c	21	
+Oakdale	US	35	21	
+Oakdale	AU	2j	14	
+Oakdale	US	5	13	
+Oakdale	US	5	13	
+Oakengates	GB	0	21	
+Oakes	US	du	14	
+Oakey	AU	4c	18	
+Oakfield	US	c	14	
+Oakfield	US	1q	11	
+Oakglen	ZA	hl	19	
+Oakham	GB	0	23	
+Oakham	US	1g	14	
+Oakhurst	US	x	18	
+Oakhurst	US	6	16	
+Oakhurst	US	3k	15	
+Oakhurst	AU	4c	13	
+Oakington	GB	0	13	
+Oakland	US	x	23	
+Oakland	US	2z	21	
+Oakland	US	k	16	
+Oakland	US	3f	16	
+Oakland	US	24	15	
+Oakland	US	5	13	
+Oakland	US	5	13	
+Oakland	US	34	13	
+Oakland	US	34	13	
+Oakland	US	27	13	
+Oakland	US	3i	12	
+Oakland	US	7r	12	
+Oakland	US	3k	11	
+Oakland City	US	2e	15	
+Oakland Park	US	k	29	
+Oakleaf Plantation	US	k	25	
+Oakley	US	6	29	
+Oakley	ZA	4m	23	
+Oakley	GB	0	15	
+Oakley	GB	0	15	
+Oakley	GB	16	15	
+Oakley	US	4o	15	
+Oakley	US	5i	13	
+Oakley	GB	0	11	
+Oaklyn	US	x	18	
+Oakmont	US	5	20	
+Oakport	US	2a	13	
+Oakridge	US	47	17	
+Oakton	US	2f	28	
+Oakura	NZ	tt	14	
+Oakville	US	27	28	
+Oakville	US	4z	22	
+Oakwood	GB	0	23	
+Oakwood	US	r	22	
+Oakwood	US	25	18	
+Oakwood	US	r	17	
+Oakwood	US	25	17	
+Oakwood	US	5	15	
+Oakwood	US	n	13	
+Oakwood Hills	US	n	14	
+Oamaru	NZ	lo	23	
+Ōami	JP	bo	30	=oami
+Ōamishirasato	JP	bo	31	=oamishirasato
+Oancea	RO	9w	14	
+Oanțu	RO	75	11	=oantu
+Oaqui	PH	2y	15	
+Oar	RO	9t	13	
+Ōarai	JP	e9	24	=oarai
+Oarda	RO	90	15	
+Oarja	RO	66	16	
+Oarja Sat	RO	66	16	
+Oarţa de Jos	RO	8i	13	=oarta de jos
+Oas	PH	22	31	
+Sīwah	EG	15b	26	=oase siwa
+Oasis	US	6	20	
+Oasis	MX	l	17	
+Oatfield	US	47	23	
+Oaxtepec	MX	5m	20	
+Ob’	RU	ed	26	=ob
+Oba	TR	7h	27	
+Obaix	BE	g	13	
+Obala	CM	ig	29	
+Obama	JP	pp	28	
+Oban	GB	16	21	
+Obanazawa	JP	j0	27	
+Obando	PH	1n	31	
+Obando	CO	gn	23	
+Obara	JP	qq	18	
+Obata	JP	hj	23	
+Obbicht	NL	62	14	
+Obbola	SE	ic	15	
+Obdach	AT	5r	13	
+Obdam	NL	5n	20	
+Obecnice	CZ	3p	12	
+Obejo	ES	y	13	
+Obeliai	LT	18q	12	
+Obenheim	FR	e	12	
+Ober-Flörsheim	DE	q	12	=ober florsheim
+Ober-Grafendorf	AT	2o	17	=ober grafendorf
+Ober-Mörlen	DE	1z	20	=ober morlen
+Ober-Olm	DE	q	18	=ober olm
+Ober-Ramstadt	DE	1z	24	=ober ramstadt
+Ober-Saulheim	DE	q	21	=ober saulheim
+Oberá	AR	b9	31	=obera
+Oberalm	AT	8c	18	
+Oberammergau	DE	1	19	
+Oberasbach	DE	1	25	
+Oberau	AT	5b	14	
+Oberaudorf	DE	1	18	
+Oberaula	DE	1z	17	
+Oberbergkirchen	DE	1	13	
+Oberbipp	CH	5z	13	
+Oberboihingen	DE	8	19	
+Soprabolzano	IT	4v	11	=oberbozen
+Oberbronn	FR	e	13	
+Oberbuchsiten	CH	gl	14	
+Oberburg	CH	5z	16	
+Gornji Grad	SI	2g1	15	=oberburg in steiermark
+Obercunnersdorf	DE	1f	15	
+Oberdachstetten	DE	1	14	
+Oberderdingen	DE	8	22	
+Oberdiessbach	CH	5z	16	
+Oberding	DE	1	19	
+Oberdischingen	DE	8	14	
+Oberdorf	CH	gs	15	
+Oberdorf	CH	gs	15	=oberdorf bl
+Oberdorla	DE	2l	15	
+Oberegg	CH	1ru	14	
+Oberegg	CH	1ru	14	=oberegg ai
+Oberelbert	DE	q	11	
+Oberelsbach	DE	1	16	
+Oberengstringen	CH	6p	19	
+Oberentfelden	CH	89	21	
+Oberfell	DE	q	12	
+Obergäu	AT	8c	12	=obergau
+Oberglatt	CH	6p	17	
+Oberglatt	CH	6p	17	=oberglatt zh
+Obergösgen	CH	gl	14	=obergosgen
+Obergriesbach	DE	1	14	
+Obergum	NL	cr	13	
+Obergünzburg	DE	1	20	=obergunzburg
+Obergurig	DE	1f	15	
+Oberhaching	DE	1	23	
+Oberhaching	DE	1	23	=oberhaching bei munchen
+Oberhaid	DE	1	18	
+Oberharmersbach	DE	8	15	
+Oberhart	AT	4l	11	
+Oberhaslach	FR	e	13	
+Oberhausbergen	FR	e	18	
+Oberhausen	DE	1	15	
+Oberhausen	DE	1	15	
+Oberhausen	AT	2o	14	
+Oberhausen-Rheinhausen	DE	8	22	=oberhausen rheinhausen
+Oberhelfenschwil	CH	br	12	
+Oberhergheim	FR	e	12	
+Oberhof	DE	2l	13	
+Oberhofen im Inntal	AT	5b	14	
+Oberhoffen-sur-Moder	FR	e	16	=oberhoffen sur moder
+Oberjettingen	DE	8	17	
+Oberkassel	DE	1a	20	
+Hautcharage	LU	sz	14	=oberkerschen
+Oberkirch	DE	8	25	
+Oberkirch	CH	db	17	
+Oberkochen	DE	8	21	
+Oberkotzau	DE	1	19	
+Łaziska Górne	PL	2w	26	=oberlazisk
+Oberleichtersbach	DE	1	14	
+Litvínov	CZ	9h	26	=oberleutensdorf
+Oberlichtenau	DE	1f	13	
+Oberlin	US	r	21	
+Oberlin	US	4o	15	
+Oberlin	US	35	15	
+Oberlungwitz	DE	1f	20	
+Oberlunkhofen	CH	89	14	
+Obermarchtal	DE	8	12	
+Obermaßfeld-Grimmenthal	DE	2l	12	=obermassfeld grimmenthal
+Obermehler	DE	2l	11	
+Obermeilen	CH	6p	16	
+Obermeitingen	DE	1	13	
+Obermichelbach	DE	1	16	
+Obermieming	AT	5b	13	
+Obermodern-Zutzendorf	FR	e	13	=obermodern zutzendorf
+Obermoschel	DE	q	12	
+Obernai	FR	e	23	
+Obernberg am Inn	AT	4l	13	
+Obernbreit	DE	1	14	
+Obernburg am Main	DE	1	21	
+Oberndorf	DE	8	24	
+Oberndorf	DE	1	15	
+Oberndorf in Tirol	AT	5b	15	=oberndorf
+Oberndorf	DE	j	13	
+Oberndorf bei Salzburg	AT	8c	19	
+Oberndorf in der Ebene	AT	2o	15	
+Oberndorf in Tirol	AT	5b	15	
+Oberneukirchen	AT	4l	12	
+Obernfeld	DE	j	11	
+Obernheim	DE	8	13	
+Obernheim-Kirchenarnbach	DE	q	14	=obernheim kirchenarnbach
+Obernkirchen	DE	j	22	
+Obernzell	DE	1	17	
+Obernzenn	DE	1	16	
+Oberon	AU	2j	17	
+Oberostendorf	DE	1	12	
+Oberotterbach	DE	q	12	
+Oberottmarshausen	DE	1	13	
+Põltsamaa	EE	1tn	19	=oberpahlen
+Oberperfuss	AT	5b	16	
+Oberpframmern	DE	1	15	
+Zgornje Pirniče	SI	23l	12	=oberpirnitsch
+Horní Planá	CZ	8t	14	=oberplan
+Oberpleichfeld	DE	1	11	
+Oberpleis	DE	1a	18	
+Oberpöring	DE	1	12	=oberporing
+Oberpremstätten	AT	5r	12	=oberpremstatten
+Oberpullendorf	AT	9m	15	
+Oberreichenbach	DE	8	16	
+Oberreichenbach	DE	1	12	
+Oberreute	DE	1	13	
+Oberried	DE	8	16	
+Oberrieden	CH	6p	18	
+Oberrieden	DE	1	12	
+Oberriet	CH	br	21	
+Oberriexingen	DE	8	16	
+Oberröblingen	DE	2b	14	=oberroblingen
+Oberrohrdorf	CH	89	18	
+Oberrot	DE	8	17	
+Oberrotweil	DE	8	13	
+Oberrüti	CH	89	12	=oberruti
+Oberschaeffolsheim	FR	e	14	
+Oberschefflenz	DE	8	13	
+Oberscheinfeld	DE	1	12	
+Oberschleißheim	DE	1	23	=oberschleissheim
+Oberschneiding	DE	1	16	
+Oberschöna	DE	1f	17	=oberschona
+Oberschrot	CH	fp	11	
+Oberschützen	AT	9m	11	=oberschutzen
+Oberschwarzach	DE	1	13	
+Oberschweinbach	DE	1	13	
+Oberseifersdorf	DE	1f	11	
+Obersiebenbrunn	AT	2o	14	
+Obersiggenthal	CH	89	21	
+Obersinn	DE	1	11	
+Obersöchering	DE	1	13	=obersochering
+Obersontheim	DE	8	19	
+Coronel Brandsen	AR	58	27	=oberst brandsen
+Coronel Vidal	AR	58	22	=oberst vidal
+Oberstadion	DE	8	13	
+Verkhni Stanivtsi	UA	3s	14	=oberstanestie am czeremosch
+Oberstaufen	DE	1	20	
+Oberstdorf	DE	1	22	
+Oberstenfeld	DE	8	21	
+Oberstreu	DE	1	14	
+Obersüßbach	DE	1	13	=obersussbach
+Obertaufkirchen	DE	1	15	
+Oberteuringen	DE	8	18	
+Oberthal	DE	dj	20	
+Oberthulba	DE	1	19	
+Obertraubling	DE	1	20	
+Obertrubach	DE	1	15	
+Obertrum am See	AT	8c	18	=obertrum
+Obertrum am See	AT	8c	18	
+Obertshausen	DE	1z	26	
+Obertyn	UA	9o	16	
+Oberurnen	CH	10f	14	
+Oberursel	DE	1z	29	
+Oberuzwil	CH	br	19	
+Oberviechtach	DE	1	19	
+Oberwaltersdorf	AT	2o	18	
+Oberwart	AT	9m	21	
+Oberweißbach	DE	2l	13	=oberweissbach
+Oberwesel	DE	q	16	
+Oberwiera	DE	1f	12	
+Kurort Oberwiesenthal	DE	1f	16	=oberwiesenthal
+Vicovu de Sus	RO	5o	25	=oberwikow
+Oberwil	CH	gs	22	
+Oberwil	CH	gs	22	=oberwil bl
+Oberwölbling	AT	2o	12	=oberwolbling
+Oberwolfach	DE	8	16	
+Oberzent	DE	1z	22	
+Oberzissen	DE	q	11	
+Obetz	US	r	18	
+Obfelden	CH	6p	18	
+Obhausen	DE	2b	14	
+Obiaruku	NG	va	24	
+Obid	SK	7s	12	
+Óbidos	BR	68	31	=obidos
+Óbidos	PT	eh	24	=obidos
+Obié	CI	32	19	=obie
+Obigarm	TJ	th	21	
+Obiliq	XK	15s	24	
+Obing	DE	1	18	
+Obion	US	2z	11	
+Obirachō	JP	59	16	=obiracho
+Obispo Trejo	AR	5g	14	
+Obispos	VE	11q	26	
+Obita	JP	oi	29	
+Objat	FR	a	17	
+Öblarn	AT	5r	11	=oblarn
+Oblesevo	MK	1zz	19	
+Obligado	PY	p0	20	
+Oblivskaya	RU	86	23	
+Oblong	US	n	13	
+Obluch’ye	RU	u7	21	=obluchye
+Obo	CF	21e	28	
+Obock	DJ	1fe	28	
+Obodivka	UA	az	17	
+Obodnica Donja	BA	5p	11	
+Obodroupa	CI	32	16	
+Oboga	RO	6a	18	
+Obolensk	RU	2v	19	
+Obolo-Eke (1)	NG	u1	19	=obolo eke 1
+Obolon	UA	5h	19	
+Obong	PH	23	19	
+Obonoma	NG	13b	31	
+Obora	PL	4j	14	
+Oborniki	PL	4a	25	
+Oborniki Śląskie	PL	4j	21	=oborniki slaskie
+Obukhiv	UA	83	28	=oboukhiv
+Obukhivka	UA	7z	22	=oboukhivka
+Obourg	BE	g	18	
+Oboyan’	RU	i9	24	=oboyan
+Obra	IN	13	30	
+Obra	IN	3a	24	
+Obrajuelo	MX	19	16	
+Obrajuelo	MX	19	11	
+Obreja	RO	9z	17	
+Obrejița	RO	8z	13	=obrejita
+Obrenovac	RS	67	24	
+Obrigheim	DE	8	19	
+Obrigheim	DE	q	16	
+Obrnice	CZ	9h	14	
+Obroshyne	UA	71	18	=obroschyne
+Obroshyne	UA	71	18	
+Obrovac	RS	4e	17	
+Obrowo	PL	8o	13	
+Obršani	MK	22a	12	=obrsani
+Obruchevo	RU	rh	32	
+Obrzycko	PL	4a	15	
+Obsharovka	RU	cx	19	
+Obzor	BG	ob	14	=obsor
+Obsteig	AT	5b	12	
+Ōbu	JP	dw	34	=obu
+Obubra	NG	120	24	
+Obuchi	JP	gq	22	
+Obukhiv	UA	83	28	=obuchiv
+Obukhiv	UA	83	28	=obuchiw
+Obudovac	BA	9u	15	
+Obudu	NG	120	26	
+Obukhiv	UA	83	28	
+Obukhivka	UA	7z	22	
+Obukhovo	RU	2v	22	
+Obukhovskoye	RU	6h	15	
+Obuse	JP	bf	22	
+Obyce	SK	7s	13	
+Obzor	BG	ob	14	
+Óc Eo	VN	no	29	=oc eo
+Ochakiv	UA	63	24	=ocakiv
+Ocaklı	TR	a9	12	=ocakli
+Ocala	US	k	31	
+Ocampo	MX	19	21	
+Ocampo	MX	98	20	
+Ocampo	MX	1c	18	
+Ocampo	MX	80	18	
+Ocampo	PH	22	16	
+Ocampo	MX	1s	12	
+Ocaña	PH	23	24	=ocana
+Ocaña	ES	36	20	=ocana
+Ocara	BR	4y	26	
+Ocauçu	BR	u	18	=ocaucu
+Occhieppo Inferiore	IT	15	17	
+Occhieppo Superiore	IT	15	15	
+Occhiobello	IT	o	14	
+Occidental	US	6	12	
+Occidente 4ta. Sección	MX	3w	12	=occidente
+Occidente 4ta. Sección	MX	3w	12	=occidente 4ta seccion
+Occidente (San Francisco)	MX	3w	12	=occidente san francisco
+Occimiano	IT	15	12	
+Occoquan	US	2f	11	
+Ocean Acres	US	x	24	
+Ocean Bluff-Brant Rock	US	1g	19	=ocean bluff brant rock
+Ocean City	US	x	23	
+Ocean City	US	24	20	
+Ocean City	US	k	19	
+Ocean Drive-In	ZA	6z	12	=ocean drive in
+Ocean Gate	US	x	14	
+Ocean Grove	AU	4w	24	
+Ocean Grove	US	x	17	
+Ocean Grove	US	1g	16	
+Ocean Park	US	1y	13	
+Ocean Pines	US	24	23	
+Ocean Pointe	US	4x	21	
+Ocean Ridge	US	k	14	
+Ocean Shores	US	1y	19	
+Ocean Shores	AU	2j	19	
+Ocean Springs	US	4k	25	
+Ocean View	US	et	14	
+Oceana	US	60	12	
+Oceano	US	6	20	
+Oceanport	US	x	19	
+Oceanside	US	c	28	
+Osséja	FR	h	13	=oceja
+Ocelota	MX	l	12	
+Ochaby	PL	2w	14	
+Oshakan	AM	hm	19	=ochakan
+Ochakiv	UA	63	24	
+Ochamchire	GE	fy	20	
+Ochamps	BE	g	12	
+Ochanado	PH	1h	16	
+Okhansk	RU	a3	22	=ochansk
+Ochër	RU	a3	24	=ocher
+Ocheretyne	UA	4q	18	
+Ochi	JP	k5	19	
+Ochiltree	GB	16	11	
+Ochira	IN	14	27	
+Ochkhamuri	GE	141	16	
+Ochla	PL	b5	13	
+Ocho de Enero	MX	80	14	
+Ochobo	NG	y6	21	
+Ochodnica	SK	ai	14	
+Ochojno	PL	28	13	
+Ochota	PL	3t	32	
+Ochotnica Dolna	PL	28	15	
+Ochotnica Górna	PL	28	15	=ochotnica gorna
+Okhotsk	RU	gz	19	=ochotsk
+Ochoz u Brna	CZ	46	13	
+Ochsenfurt	DE	1	23	
+Ochsenhausen	DE	8	21	
+Ochten	NL	50	18	
+Ochtendung	DE	q	19	
+Ochtrup	DE	1a	25	
+Okhtyrka	UA	e4	30	=ochtyrka
+Ochusjob	MX	v	12	
+Oshykhliby	UA	3s	15	=ochykhliby
+Ocilla	US	25	18	
+Ocina de Sus	RO	5d	12	
+Ockelbo	SE	li	17	
+Ockenfels	DE	q	11	
+Ockenheim	DE	q	15	
+Öckerö	SE	6w	18	=ockero
+Ocland	RO	al	14	
+Ocna de Jos	RO	al	13	
+Ocna de Sus	RO	al	13	
+Ocna Mureş	RO	90	25	=ocna mures
+Ocna Sibiului	RO	bt	19	
+Ocna Şugatag	RO	8i	19	=ocna sugatag
+Ocniţa	MD	257	26	=ocnita
+Ocniţa	RO	5s	19	=ocnita
+Ocnița	RO	ap	12	=ocnita
+Ococh	MX	v	12	
+Ocoee	US	k	29	
+Ocolna	RO	6x	12	
+Oconahua	MX	1t	15	
+Oconomowoc	US	1q	24	
+Oconto	US	1q	19	
+Oconto Falls	US	1q	16	
+Ocopulco	MX	7	17	
+Ocós	GT	mj	19	=ocos
+Ocosingo	MX	v	30	
+Ocotal	NI	18m	32	
+Ocotal Chico	MX	l	11	
+Venustiano Carranza	MX	73	12	=ocotan
+Ocote Paulino	HN	gb	14	
+Ocotepec	MX	v	19	
+Ocotepec	MX	m	15	
+Ocotepec	MX	m	12	
+Ocotequila	MX	1l	11	
+Ocotillo	MX	1l	11	
+Ocotitlán	MX	l	15	=ocotitlan
+Ocotitlán	MX	1l	12	=ocotitlan
+Ocotito	MX	1l	20	
+Ocotlamanic	MX	m	12	
+Ocotlán	MX	1t	33	=ocotlan
+Ocotitlán	MX	1l	12	=ocotlan
+San Antonio Ocotlán	MX	11	11	=ocotlan
+San Dionisio Ocotlán	MX	11	11	=ocotlan
+Ocotlán de Betancourt	MX	m	16	=ocotlan de betancourt
+Ocotlán de Morelos	MX	11	25	=ocotlan de morelos
+Ocotlán de Venustiano Carranza	MX	m	13	=ocotlan de venustiano carranza
+Ocoxaltepec	MX	5m	12	
+Ocoy	PH	23	16	
+Ocoyoacac	MX	7	28	
+Ocozocoautla de Espinosa	MX	v	30	
+Ocozotepec	MX	l	17	
+Ócsa	HU	6r	22	=ocsa
+Őcsény	HU	k0	15	=ocseny
+Öcsöd	HU	g3	17	=ocsod
+Octaviano López	MX	7m	15	=octaviano lopez
+Octavio Paz	MX	v	12	
+Octeville	FR	12	25	
+Octeville-sur-Mer	FR	12	19	=octeville sur mer
+Octeyuco Dos Mil	MX	7	12	
+Ocú	PA	10h	19	=ocu
+Ocuapan	MX	3w	16	
+Ocuilan de Arteaga	MX	7	15	
+Ocuiltzapoyo	MX	4u	11	
+Ocuituco	MX	5m	20	
+Ocumicho	MX	1c	17	
+Ocurio	MX	1c	12	
+Od	IN	21	26	
+Odabaşı	TR	7h	11	=odabasi
+Ōdachō-ōda	JP	qq	28	=odacho oda
+Odagaon	IN	41	19	
+Ōdai	JP	ju	21	=odai
+Odaia Manolache	RO	9w	13	
+Odaia Turcului	RO	5s	12	
+Odăile	RO	78	12	=odaile
+Odaipatti	IN	4	24	
+Odaiyakulam	IN	4	23	
+Ödåkra	SE	7j	19	=odakra
+Odala	PH	3z	16	
+Ōdate	JP	kh	32	=odate
+Odda	NO	el	20	
+Oddanchathiram	IN	4	27	
+Odder	DK	8q	24	
+Ode	NG	132	32	
+Odell	US	47	15	
+Odelzhausen	DE	1	18	
+Odem	US	9	15	
+Odemira	PT	ms	19	
+Ödemiş	TR	cu	32	=odemis
+Òdena	ES	2q	16	=odena
+Sopron	HU	g0	31	=odenburg
+Odendaalsrus	ZA	aa	32	
+Otepää	EE	1xq	15	=odenpah
+Odensbacken	SE	ng	13	
+Odensjö	SE	hk	16	=odensjo
+Odenthal	DE	1a	24	
+Odenton	US	24	28	
+Odenville	US	2r	17	
+Oderberg	DE	3y	15	
+Oderen	FR	e	13	
+Odernheim	DE	q	14	
+Odernheim	DE	q	14	=odernheim am glan
+Oderzo	IT	o	24	
+Ödeshög	SE	il	16	=odeshog
+Odessa	US	k	20	
+Odessa	US	27	19	
+Odesskoye	RU	hr	20	
+Odeur	BE	g	11	
+Odia	CI	2c	19	
+Odicon	PH	22	15	
+Odiham	GB	0	17	
+Odijk	NL	c2	19	
+Odiliapeel	NL	40	13	
+Odin	US	n	11	
+Odiong	PH	1h	18	
+Odiong	PH	3z	17	
+Odiong	PH	1h	16	
+Odiongan	PH	3z	20	
+Odiongan	PH	3u	18	
+Odivelas	PT	74	30	
+Odlābāri	IN	4f	23	=odlabari
+Odobéré	SN	vu	20	=odobere
+Odobeşti	RO	8z	22	=odobesti
+Odobeşti	RO	5s	20	=odobesti
+Odogué	CI	31	13	=odogue
+Odogui	CI	31	15	
+Odolanów	PL	4a	19	=odolanow
+Odolena Voda	CZ	3p	20	
+Odolo	IT	2	14	
+Odon	US	2e	13	
+Ŏdŏngk	KH	x6	21	=odongk
+Odoorn	NL	dz	14	
+Odoreu	RO	9t	19	
+Odorheiu Secuiesc	RO	al	29	
+Odos	FR	h	17	
+Odoyev	RU	ef	20	
+Odra	HR	rw	16	
+Odradivka	UA	7n	12	
+Odradokamyanka	UA	7n	15	
+Odranci	SI	2gn	17	
+Odranski Obrež	HR	rw	13	=odranski obrez
+Odry	CZ	5x	21	=odrau
+Odry	CZ	5x	21	
+Odrzechowa	PL	3l	13	
+Odrzykoń	PL	3l	16	=odrzykon
+Odrzywół	PL	3t	14	=odrzywol
+Ödsmål	SE	6w	13	=odsmal
+Odugattūr	IN	4	21	=odugattur
+Kasoa	GH	d8	32	=oduponkpehe
+Oodweyne	SO	1qv	19	=odweyne
+Odžak	BA	5p	23	=odzak
+Odzi	ZW	12t	17	
+Odzun	AM	h1	18	
+Oebisfelde	DE	2b	21	
+Udachny	RU	ce	24	=oedatsjny
+Oedelem	BE	d	20	
+Oederan	DE	1f	20	
+Oederquart	DE	j	12	
+Oedheim	DE	8	19	
+Uglich	RU	j1	28	=oeglitsj
+Oegstgeest	NL	6g	26	
+Oehling	AT	2o	12	
+Oeiras	PT	74	29	
+Oeiras	BR	48	28	
+Oeiras do Pará	BR	68	28	=oeiras do para
+Oekene	BE	d	14	
+Oelde	DE	1a	27	
+Oelegem	BE	d	19	
+Oelixdorf	DE	1x	14	
+Oelsnitz	DE	1f	23	
+Oelsnitz	DE	1f	23	
+Oelsnitz	DE	1f	23	=oelsnitz im vogtland
+Oelwein	US	34	20	
+Uman	UA	9i	33	=oeman
+Oentsjerk	NL	8a	14	=oenkerk
+Oensingen	CH	gl	18	
+Oentsjerk	NL	8a	14	
+Uptar	RU	si	15	=oeptar
+Oer-Erkenschwick	DE	1a	27	=oer erkenschwick
+Ureki	GE	17o	12	=oereki
+Oerel	DE	j	14	
+Oerle	NL	40	14	
+Oerlenbach	DE	1	19	
+Oerlinghausen	DE	1a	25	
+Oermingen	FR	e	12	
+Urus-Martan	RU	b1	30	=oeroes martan
+Oeselgem	BE	d	14	
+Usinsk	RU	fs	29	=oesinsk
+Oespel	DE	1a	18	
+Ust’-Barguzin	RU	dg	20	=oest bargoezin
+Ust-Kuyga	RU	ce	13	=oest koeyga
+Ust-Nera	RU	ce	23	=oest nera
+Oeștii Pământeni	RO	66	13	=oestii pamanteni
+Oestrich	DE	1a	20	
+Œting	FR	e	14	=oeting
+Oetingen	BE	d	15	
+Oettingen in Bayern	DE	1	19	
+Oetwil	CH	6p	19	
+Oetwil	CH	6p	19	=oetwil am see
+Oetz	AT	5b	15	
+Oevel	BE	d	17	
+Oeversee	DE	1x	14	
+Oeynhausen	AT	2o	12	
+Oeyreluy	FR	a	13	
+Of	TR	rt	29	
+O'Fallon	US	27	32	=ofallon
+O'Fallon	US	n	27	=ofallon
+Ofaqim	IL	9e	28	
+Ófehértó	HU	a4	16	=ofeherto
+Offa	CI	31	19	
+Offagna	IT	4r	13	
+Offanengo	IT	2	19	
+Offemont	FR	1j	18	
+Offenau	DE	8	16	
+Offenbach an der Queich	DE	q	20	
+Offenbach-Hundheim	DE	q	12	=offenbach hundheim
+Offenbeek	NL	62	18	
+Offenberg	DE	1	17	
+Offenburg	DE	8	30	=offenbourg
+Offenburg	DE	8	30	
+Offenhausen	DE	1	13	
+Offenhausen	AT	4l	11	
+Offenheim	FR	e	13	
+Offida	IT	4r	16	
+Offingen	DE	1	18	
+Offlaga	IT	2	17	
+Offoriguié	CI	31	15	=offoriguie
+Offranville	FR	12	17	
+Offstein	DE	q	14	
+Offumpo	CI	31	22	
+Offutt Air Force Base	US	7r	18	
+Ofra	PS	2d	16	
+Ofrínion	GR	c4	14	=ofrinion
+Ofterdingen	DE	8	18	
+Ofterschwang	DE	1	14	
+Oftersheim	DE	8	22	
+Oftringen	CH	89	22	
+Ōfunato	JP	ji	29	=ofunato
+Oga	JP	kh	27	
+Ogallala	US	7r	19	
+Ogaminana	NG	t8	33	
+Ogano	JP	av	23	
+Ogari	CI	2c	13	
+Ogasawara	JP	8r	17	
+Ogawa	JP	dw	30	
+Ogawa	JP	kt	24	
+Ogawa	JP	ik	13	
+Ogawamachi	JP	av	27	
+Ogden	US	5i	33	
+Ogden	US	1i	20	
+Ogden	US	4o	15	
+Ogden	US	34	14	
+Ogden Dunes	US	2e	12	
+Ogdensburg	US	c	22	
+Ogdensburg	US	x	15	
+Ogembo	KE	150	25	
+Ogeu-les-Bains	FR	a	12	=ogeu les bains
+Oggau	AT	9m	14	
+Oggiona con Santo Stefano	IT	2	18	
+Oggiono	IT	2	21	
+Oghi	PK	cc	26	
+Oghlū	IR	5c	16	=oghlu
+Oghlwapo	CI	31	17	
+Ogi	JP	pw	30	
+Ōgi	JP	8r	24	=ogi
+Ogies	ZA	4m	18	
+Ogíjares	ES	y	23	=ogijares
+Ōgimi	JP	hd	16	=ogimi
+Oğlaklı	TR	ca	14	=oglakli
+Oglala	US	ba	12	
+Oglanly	TM	id	14	
+Oglesby	US	n	17	
+Oglethorpe	US	25	13	
+Ogliastro Cilento	IT	17	14	
+Oglinzi	RO	75	17	
+Ogmore Vale	GB	39	15	
+Ognes	FR	b	11	
+Ognjaci	MK		12	
+Ognyovka	KZ	ow	14	
+Ogod	PH	22	16	
+Ogoja	NG	120	29	
+Ogōri	JP	cb	32	=ogori
+Ogōri-shimogō	JP	or	26	=ogori shimogo
+Ogose	JP	av	23	
+Ogoudou	CI	32	25	
+Ogra	RO	7q	16	
+Ograda	RO	b4	17	
+Ogre	LV	1k1	30	
+Ogretin	RO	5d	11	
+Ogrezeni	RO	93	20	
+Ogrodzieniec	PL	2w	18	
+Ogtongon	PH	1h	15	
+Ōguchi	JP	dw	26	=oguchi
+Oguédoumé	CI	31	11	=oguedoume
+Oğulbey	TR	kv	11	=ogulbey
+Ogulin	HR	12m	22	
+Ogunimachi	JP	j0	21	
+Ogunja	KE	190	20	
+Ogunquit	US	3f	12	
+Ogura	JP	hj	26	
+Ogurlu	TR	jx	14	
+Ogurugu	NG	t8	22	
+Ōgushi	JP	av	25	=ogushi
+Oguta	NG	1aa	27	
+Oğuz	AZ	24a	24	=oguz
+Oğuz	TR	bq	11	=oguz
+Oğuzeli	TR	gi	24	=oguzeli
+Oguzhan	TM	p6	20	
+Ogwashi-Uku	NG	va	28	=ogwashi uku
+Ohafia-Ifigh	NG	1cq	32	=ohafia ifigh
+Ohain	BE	g	20	
+Ohakune	NZ	qh	13	
+Agalatovo	RU	7o	19	=ohalatva
+Ohanavan	AM	hm	16	
+Ohangaron	UZ	pe	28	
+Ōhara	JP	bo	25	=ohara
+Ōharu	JP	dw	28	=oharu
+Ohatchee	US	2r	12	
+Ohey	BE	g	18	
+Ohinemutu	NZ	mr	12	
+Ohioville	US	5	17	
+Ōhira	JP	i1	19	=ohira
+Ohkay Owingeh	US	69	12	
+Ohlsbach	DE	8	17	
+Ohlsdorf	AT	4l	11	
+Ohlstadt	DE	1	17	
+Ohlungen	FR	e	12	
+Ohmden	DE	8	14	
+Ohn Hne Kone	MM	38	18	
+Öhningen	DE	8	17	=ohningen
+'Ohonua	TO	2cg	17	=ohonua
+Ohope Beach	NZ	mr	17	=ohope
+Ohope Beach	NZ	mr	17	
+Ohorn	DE	1f	15	
+Ohrady	SK	8s	12	
+Ohrazenice	CZ	dt	11	
+Öhringen	DE	8	26	=ohringen
+Ohrobec	CZ	3p	13	
+Ohsweken	CA	2g	13	
+Ohuapan	MX	l	13	
+Ohuatipa	MX	1s	15	
+Ohuilapam	MX	l	13	
+Ōi	JP	av	30	=oi
+Oi Man Estate	HK	hy	25	
+Oi Tung Estate	HK	dr	22	
+Oiã	PT	c9	20	=oia
+Oiapoque	BR	rz	27	
+Oiba	CO	ey	19	
+Oichalía	GR	ah	17	=oichalia
+Oignies	FR	b	22	
+Oikawa	JP	dh	16	
+Oil City	US	5	22	
+Oildale	US	6	28	
+Oilton	US	3k	11	
+Oimbra	ES	4b	14	
+Oinacu	RO	93	18	
+Oinām	IN	i0	20	=oinam
+Oinófyta	GR	92	18	=oinofyta
+Oinville-sur-Montcient	FR	p	12	=oinville sur montcient
+Oion / Oyón	ES	94	17	=oion oyon
+Oirlo	NL	62	12	
+Oirsbeek	NL	62	17	
+Oirschot	NL	40	22	
+Oyskhara	RU	b1	23	=oischara
+Oisemont	FR	b	12	
+Ōishida	JP	j0	20	=oishida
+Oyskhara	RU	b1	23	=oiskhara
+Ōiso	JP	f0	28	=oiso
+Oisquercq	BE	g	14	
+Oisseau	FR	t	11	
+Oissel-sur-Seine	FR	12	23	=oissel sur seine
+Oissery	FR	p	15	
+Oisterwijk	NL	40	27	
+Oistins	BB	1sn	19	
+Oisy-le-Verger	FR	b	12	=oisy le verger
+Oítilon	GR	8g	17	=oitilon
+Oitti	FI	se	14	
+Oituz	RO	65	23	
+Ōizumi-gakuenchō	JP	8r	28	=oizumi gakuencho
+Ōizumimachi	JP	8r	26	=oizumimachi
+Ojai	US	6	21	
+Ojakkala	FI	6v	13	
+Ojāksar	IR	64	17	=ojaksar
+Ojdula	RO	es	18	
+Ojén	ES	y	15	=ojen
+Öjersjö	SE	6w	18	=ojersjo
+Ojika	JP	oi	16	
+Ojinaga	MX	7m	27	
+Ojite Rancho Nuevo	MX	l	12	
+San Lucas Ojitlán	MX	11	20	=ojitlan
+Ojitos	MX	55	13	
+Ojitos	MX	55	13	=ojitos de santa lucia
+Ojiya	JP	h2	29	
+Ojo Caliente	MX	4u	12	
+Ojo de Agua	HN	ma	15	
+Ojo de Agua	MX	7	15	
+Ojo de Agua	MX	1s	13	
+Ojo de Agua	MX	7	12	
+Ojo de Agua	MX	4u	12	
+Ojo de Agua	MX	4n	12	
+Ojo de Agua	MX	v	12	
+Ojo de Agua	MX	4u	11	
+Ojo de Agua de Ballesteros	MX	19	14	
+Ojo de Agua de Bucio	MX	1c	12	
+Ojo de Agua de Crucitas	MX	9a	11	
+Ojo de Agua de la Trinidad	MX	19	13	
+Ojo de Agua de Mendoza	MX	19	11	
+Ojo de Agua de Morán	MX	1t	12	=ojo de agua de moran
+Ojo de Agua de Palmillas	MX	45	16	
+Ojo de Agua de Solano	MX	4u	13	
+Ojo de Agua del Refugio	MX	19	14	
+Ojo de Rana	MX	1c	11	
+Samalayuca	MX	7m	13	=ojo de samalayuca
+Ojo Seco	MX	19	13	
+Ojocaliente	MX	9a	20	
+Ojojona	HN	gh	16	
+Ojos de Agua	HN	k2	12	
+Ojos de Agua	HN	ih	12	
+Okhotsk	RU	gz	19	=ojotsk
+Ojuelos de Jalisco	MX	1t	24	
+Ojus	US	k	25	
+Ojwāh	IN	87	19	=ojwah
+Ōka	JP	ju	24	=oka
+Oka	CA	1p	12	
+Okaba	ID	1qh	12	
+Okahandja	NA	15p	27	
+Okahao	NA	1fh	21	
+Okakarara	NA	15p	19	
+Okalongo	NA	1fh	12	
+Okanagan Falls	CA	4d	15	
+Okanogan	US	1y	17	
+Okány	HU	h9	16	=okany
+Okarche	US	3k	12	
+Okauchee Lake	US	1q	18	
+Ōkawa	JP	cb	30	=okawa
+Ōkawara	JP	i1	26	=okawara
+Okawville	US	n	13	
+Okaya	JP	bf	31	
+Okcheon	KR	1bd	30	
+Okçular	TR	o5	11	=okcular
+Oke Ila	NG	wu	28	
+Oke Kan	MM	38	29	
+Oke Mesi	NG	ql	32	
+Okeechobee	US	k	20	
+Okeene	US	3k	12	
+Okegawa	JP	av	33	
+Okegem	BE	d	15	
+Okehampton	GB	0	21	
+Okeho	NG	sl	24	
+Okemah	US	3k	18	
+Okemos	US	1k	26	
+Oketo	JP	59	16	
+Okha	IN	21	31	
+Okha	RU	ht	27	
+Okhansk	RU	a3	22	
+Okhotnikovo	UA	30	13	
+Okhotsk	RU	gz	19	
+Okhotskoye	UA	30	12	
+Okhrimivka	UA	7x	15	
+Okhtyrka	UA	e4	30	
+Okinawa Número Uno	BO	hf	19	=okinawa numero uno
+Okinawa Uno	BO	hf	23	
+Okino	JP	fa	29	
+Okino-Klyuchi	RU	dg	11	=okino klyuchi
+Okiot	PH	23	17	
+Oklalı	TR	9n	13	=oklali
+Okmulgee	US	3k	24	
+Okny	UA	2p	20	
+Oko	CI	2x	12	
+Okoa	CM	ig	26	
+Okoč	SK	8s	17	=okoc
+Okocim	PL	28	14	
+Okulovka	RU	jc	24	=okoelovka
+Okola	CM	ig	19	
+Okoličná na Ostrove	SK	7s	13	=okolicna na ostrove
+Okolona	US	3g	25	
+Okolona	US	4k	16	
+Okombahe	NA	126	12	
+Okondja	GA	yp	23	
+Okondjatu	NA	15p	13	
+Okonek	PL	4a	17	
+Okoneshnikovo	RU	hr	19	=okoneschnikowo
+Okoneshnikovo	RU	hr	19	
+Ekongo	NA	1pe	16	=okongo
+Okonsk	UA	b8	12	
+Okoppe	JP	59	18	
+Ököritófülpös	HU	a4	14	=okoritofulpos
+Okotoks	CA	7b	27	
+Okoudougou	CI	3b	16	
+Okulovka	RU	jc	24	=okoulovka
+Okpo	MM	38	25	
+Okříšky	CZ	cl	14	=okrisky
+Okromodou	CI	33	25	
+Okroq’ana	GE	117	15	=okroqana
+Okrouhlice	CZ	cl	13	
+Okrouyo	CI	33	24	
+Okrug Gornji	HR	ck	16	
+Oksbøl	DK	85	16	=oksbol
+Oksovskiy	RU	de	15	
+Oktisi	MK	195	16	
+Oktyabr’sk	RU	cx	27	=oktyabrsk
+Oktyabr’skiy	RU	2v	22	=oktyabrskiy
+Oktyabr’skiy	RU	de	22	=oktyabrskiy
+Oktyabr’skiy	RU	a3	21	=oktyabrskiy
+Oktyabr’skiy	RU	gt	21	=oktyabrskiy
+Oktyabr’skiy	RU	gj	20	=oktyabrskiy
+Oktyabr’skiy	RU	gz	20	=oktyabrskiy
+Oktyabr’skiy	RU	em	17	=oktyabrskiy
+Oktyabr’skiy	RU	dn	14	=oktyabrskiy
+Oktyabr'skoye	UA	30	13	=oktyabrskoye
+Oktyabr’skoye	UA	30	12	=oktyabrskoye
+Oku	CM	nf	29	
+Ōkubo-naka	JP	fk	29	=okubo naka
+Okučani	HR	nr	13	=okucani
+Ōkuchi-shinohara	JP	ec	26	=okuchi shinohara
+Okugano	JP	qq	20	
+Okulovka	RU	jc	24	
+Okuno	JP	ml	23	
+Okunoya	JP	e9	28	
+Okurcalar	TR	7h	18	
+Okushiri	JP	59	15	
+Okuta	NG	xc	27	
+Ol Donyo	KE	t9	17	
+Ol Joro Orok	KE	15o	15	
+Ol Kalau South Settlement	KE	15o	23	
+Ol Kalou	KE	15o	33	
+Ola	RU	si	20	
+Ola	US	49	12	
+Ólafsvík	IS	pg	11	=olafsvik
+Olagadam	IN	4	22	
+Olaine	LV	2i4	26	
+Olamzé	CM	xt	21	=olamze
+Valdaora di Mezzo	IT	4v	13	=olang
+Olari	RO	8e	15	
+Olari	RO	6a	11	
+Olaria	BR	f	14	
+Olaszliszka	HU	9c	14	
+Olathe	US	4g	14	
+Olavanna	IN	14	29	
+Olavarría	AR	58	33	=olavarria
+Oława	PL	4j	28	=olawa
+Olaya Herrera	CO	cv	22	
+Olazagutía	ES	c0	14	=olazagutia
+Olbendorf	AT	9m	13	
+Olbernhau	DE	1f	23	
+Olbersdorf	DE	1f	20	
+Ołbin	PL	4j	27	=olbin
+Olbramovice	CZ	46	11	
+Ölbronn-Dürrn	DE	8	17	=olbronn durrn
+Olcea	RO	6q	17	
+Olshanske	UA	63	17	=olchanske
+Olching	DE	1	26	
+Olcott	US	c	12	
+Olcuatitán	MX	3w	14	=olcuatitan
+Olçulu	TR	qc	12	=olculu
+Old Bar	AU	2j	18	
+Old Basing	GB	0	17	
+Old Bethpage	US	c	19	
+Old Bridge	US	x	26	
+Old Brookville	US	c	15	
+Old Erowal Bay	AU	2j	11	
+Old Fig Garden	US	6	19	
+Old Forge	US	5	21	
+Old Greenwich	US	4z	20	
+Old Harbour	JM	10y	27	
+Old Harbour Bay	JM	10y	21	
+Old Harlow	GB	0	20	
+Old Jamestown	US	27	25	
+Old Jefferson	US	35	20	
+Old Jeswang	GM	11p	22	
+Old Kilcullen	IE	51	15	
+Old Kilpatrick	GB	16	19	
+Old Leake	GB	0	12	
+Old Man Bay	KY		22	
+Old Mystic	US	4z	17	
+Old Orchard	US	5	15	
+Old Orchard Beach	US	3f	21	
+Old River-Winfree	US	9	12	=old river winfree
+Old Road Town	KN	234	13	
+Old Saybrook	US	4z	22	
+Old Saybrook Center	US	4z	14	
+Old Shinyanga	TZ	15y	26	
+Old Stores	KY		16	
+Old Swan	GB	0	24	
+Old Tappan	US	x	20	
+Old Town	US	3f	21	
+Old Westbury	US	c	18	
+Old Windsor	GB	0	20	
+Old Yundum	GM	er	23	
+Oldbawn	IE	51	22	
+Oldbury	GB	0	23	
+Oldcastle	IE	51	13	
+Oldeberkoop	NL	8a	12	
+Aldeboarn	NL	8a	13	=oldeboorn
+Oldebroek	NL	50	17	
+Oldehove	NL	cr	12	
+Oldemarkt	NL	d2	15	
+Oldenburg in Holstein	DE	1x	22	=oldemburgo
+Oldenburg in Holstein	DE	1x	22	=oldenbourg en holstein
+Oldenburg in Holstein	DE	1x	22	
+Oldendorf	DE	j	16	
+Oldendorf	DE	1x	12	
+Oldendorf	DE	j	11	
+Oldendorf	DE	j	11	=oldendorf luhe
+Oldenswort	DE	1x	12	
+Oldenzaal	NL	d2	27	
+Oldersum	DE	j	13	
+Oldisleben	DE	2l	15	
+Oldmeldrum	GB	16	17	
+Oldřišov	CZ	5x	13	=oldrisov
+Olds	CA	7b	22	
+Oldsmar	US	k	24	
+Olea	PH	2y	15	
+Olean	US	c	24	
+Oleshky	UA	7n	27	=olechky
+Olecko	PL	a8	24	
+Oleggio	IT	15	23	
+Oleggio Castello	IT	15	14	
+Oleiros	ES	4b	28	
+Oleiros	PT	106	20	
+Oleksandriya	UA	a0	33	=oleksandriia
+Oleksandriyske	UA	a0	18	=oleksandriiske
+Oleksandriya	UA	a0	33	=oleksandrija
+Oleksandrivka	UA	a0	22	
+Oleksandrivka	UA	2p	21	
+Oleksandrivka	UA	4q	20	
+Oleksandrivka	UA	4q	19	
+Oleksandrivka	UA	63	19	
+Oleksandrivka	UA	2p	17	
+Oleksandrivka	UA	2p	15	
+Oleksandrivka	UA	2s	15	
+Oleksandrivka	UA	2p	14	
+Oleksandrivka	UA	63	12	
+Oleksandrivka	UA	7n	11	
+Oleksandrivka	UA	7x	11	
+Oleksandrivsk	UA	6k	20	
+Oleksandrivka	UA	2p	14	=oleksandriwka
+Oleksandriya	UA	a0	33	
+Oleksandriya	UA	e3	15	
+Oleksandriyske	UA	a0	18	
+Oleksiivka	UA	79	14	
+Oleksiivka	UA	2p	14	
+Oleksiyvka	UA	3s	12	=oleksiivka
+Oleksiivka	UA	7n	11	
+Oleksiyevo-Druzhkivka	UA	4q	21	=oleksiyevo druzhkivka
+Oleksiyvka	UA	3s	12	
+Olemps	FR	h	17	
+Olen	BE	d	17	
+Olenegorsk	RU	ij	26	
+Olenevka	UA	30	13	
+Olenguruone	KE	qj	16	
+Olenino	RU	d6	19	
+Olenivka	UA	4q	18	
+Olenyne	UA	b8	11	
+Olenyok	RU	ce	16	
+Óleo	BR	u	15	=oleo
+Olesa de Bonesvalls	ES	2q	13	
+Olesa de Montserrat	ES	2q	26	
+Oleshky	UA	7n	27	=oleschky
+Oleșești	RO	8z	11	=olesesti
+‘Olesh	IL	7u	12	=olesh
+Oleshky	UA	7n	27	
+Oleshnyk	UA	2s	18	
+Oleshyn	UA	f9	15	
+Olesko	UA	71	13	
+Olešná	SK	ai	14	=olesna
+Oleśnica	PL	4j	28	=olesnica
+Oleśnica	PL	ay	14	=olesnica
+Olešnice	CZ	46	14	=olesnice
+Olešnice	CZ	46	14	=olesnice na morave
+Olesno	PL	9r	22	
+Olesno	PL	28	14	
+Oleszyce	PL	3l	19	
+Oletta	FR	f7	12	
+Olevano Romano	IT	2h	19	
+Olevano sul Tusciano	IT	17	20	
+Olevsk	UA	do	23	
+Oleksandrivka	UA	2p	21	=olexandriwka
+Oleksandrivka	UA	63	12	=olexandriwka
+Oley	US	5	12	
+Oleye	BE	g	13	
+Olfen	DE	1a	23	
+Ol’ga	RU	9k	18	=olga
+Olga	US	k	14	
+Olgiate Comasco	IT	2	22	
+Olgiate Molgora	IT	2	20	
+Olgiate Olona	IT	2	23	
+Ölgii	MN	1z6	31	=olgii
+Olginate	IT	2	20	
+Ol’ginka	RU	3q	14	=olginka
+Ol’gino	RU	7o	21	=olgino
+Ol’ginskaya	RU	86	19	=olginskaya
+Ol’ginskaya	RU	3q	18	=olginskaya
+Ölgii	MN	1z6	31	=olgiy
+Ølgod	DK	85	17	=olgod
+Olgun	TR	ca	11	
+Olhalvo	PT	74	14	
+Olhão	PT	e8	28	=olhao
+Olhivka	UA	7n	12	
+Olho d'Água	BR	42	20	=olho dagua
+Olho d’Água das Cunhãs	BR	44	25	=olho dagua das cunhas
+Olho d'Água das Flores	BR	8l	26	=olho dagua das flores
+Olho d'Água do Borges	BR	5a	18	=olho dagua do borges
+Olho d'Água do Casado	BR	8l	21	=olho dagua do casado
+Olho d'Água do Piauí	BR	48	16	=olho dagua do piaui
+Olho d'Água Grande	BR	8l	18	=olho dagua grande
+Olho Marinho	PT	eh	12	
+Olhopil	UA	az	17	
+Olhos de Água	PT	e8	23	=olhos dagua
+Olhos d'Água	BR	f	19	=olhos dagua
+Olhos de Água	PT	e8	23	=olhos de agua
+Olhynka	UA	4q	16	
+Oliana	ES	2q	14	
+Olías del Rey	ES	36	19	=olias del rey
+Olibribouo	CI	32	14	
+Oliena	IT	37	20	
+Oligbé	CI	32	16	=oligbe
+Olímpia	BR	u	30	=olimpia
+Olímpio Noronha	BR	f	15	=olimpio noronha
+Olimpo	PR	1nf	15	
+Olinalá	MX	1l	20	=olinala
+Olinda, CDP	US	4x	12	=olinda cdp
+Olinda Nova do Maranhão	BR	44	23	=olinda nova do maranhao
+Olindina	BR	1o	27	
+Olingan	PH	6i	21	
+Ólynthos	GR	3o	12	=olint
+Olintepec	MX	5m	14	
+Olintla	MX	m	14	
+Ólynthos	GR	3o	12	=olinto
+Ollioules	FR	1m	24	=oliolas
+Olite-Erriberri	ES	c0	17	=olite erriberri
+Oliva	ES	2t	27	
+Oliwa	PL	6f	24	=oliva
+Oliva	AR	5g	24	
+Oliva de la Frontera	ES	56	19	
+Oliva de Mérida	ES	56	14	=oliva de merida
+Olivais	PT	74	28	
+Olival	PT	74	29	
+Olival	PT	5y	19	
+Olival Basto	PT	74	20	
+Olivar	CL	mh	16	
+Olivares	ES	y	21	
+Olivarez	US	9	17	
+Olive Branch	US	4k	28	
+Olive Hill	US	3g	13	
+Olivedos	BR	42	17	
+Olivehurst	US	6	23	
+Oliveira	BR	f	29	
+Oliveira	PT	b0	20	
+Oliveira de Azemeis	PT	c9	24	
+Oliveira de Fátima	BR	6y	12	=oliveira de fatima
+Oliveira do Bairro	PT	c9	21	
+Oliveira do Douro	PT	5y	26	
+Oliveira do Hospital	PT	ho	19	
+Oliveira do Mondego	PT	ho	11	
+Oliveira dos Brejinhos	BR	1o	26	
+Oliveira Fortes	BR	f	14	
+Oliveirinha	PT	c9	19	
+Olivella	ES	2q	15	
+Olivenza	ES	56	23	=olivenca
+Olivença	BR	8l	23	=olivenca
+Olivenza	ES	56	23	
+Oliver	CA	4d	19	
+Oliver	US	5	15	
+Oliver Springs	US	2z	17	
+Oliveri	IT	1r	15	
+Olivet	FR	1d	26	
+Olivet	US	1k	13	
+Olivet	US	x	13	
+Olivet	US	2z	12	
+Oliveto Citra	IT	17	14	
+Olivette	US	27	21	
+Olivia	MU	q6	18	
+Olivia	US	2a	16	
+Oliwa	PL	6f	24	
+Ol’khovatka	RU	bh	18	=olkhovatka
+Olkusz	PL	28	29	
+Olla	US	35	13	
+Ollainville	FR	p	19	
+Ollantaytambo	PE	gf	14	
+Ollastra	IT	37	12	
+Olléo	CI	2c	18	=olleo
+L'Olleria	ES	2t	21	=olleria
+Ollignies	BE	g	13	
+Ollioules	FR	1m	24	
+Ollolai	IT	37	12	
+Ollon	CH	b7	20	
+Olloniego	ES	d7	11	
+Olm	LU	p4	14	
+Olmedo	IT	37	17	
+Olmedo	ES	3e	17	
+Olmen	BE	d	17	
+Olmeto	FR	f7	12	
+Olmito	US	9	12	
+Olmos	PE	nv	22	
+Olmsted Falls	US	r	21	
+Olmué	CL	im	23	=olmue
+Olne	BE	g	17	
+Olney	US	24	28	
+Olney	US	n	22	
+Olney	GB	0	20	
+Olney	US	9	17	
+Olocau	ES	2t	12	
+Olocuilta	SV	ep	20	
+Olodio	CI	33	19	
+Olofstorp	SE	6w	17	
+Olofstorp	SE	6w	16	
+Olofström	SE	s2	22	=olofstrom
+Ologeni	RO	5d	14	
+Oloitokitok	KE	u9	22	
+Olombo	CG	sn	21	
+Olonets	RU	g8	22	=olonec
+Olonets	RU	g8	22	
+Olonets	RU	g8	22	=olonez
+Olonne-sur-Mer	FR	t	23	=olonne sur mer
+Olonzac	FR	h	13	
+Olopa	GT	107	15	
+Oloron-Sainte-Marie	FR	a	23	=oloron sainte marie
+Oloron-Sainte-Marie	FR	a	23	=oloron ste marie
+Olost	ES	2q	12	
+Olot	ES	2q	28	
+Olot Shahri	UZ	ya	24	
+Oloví	CZ	gc	13	=olovi
+Olovo	BA	5p	17	
+Olovyannaya	RU	bv	21	
+Olovyannaya	RU	bv	21	=olowjannaja
+Olpād	IN	21	24	=olpad
+Olpe	DE	1a	27	
+Ołpiny	PL	28	15	=olpiny
+Olšany	CZ	7a	11	=olsany
+Olšany u Prostějova	CZ	7a	14	=olsany u prostejova
+Olsberg	DE	1a	24	
+Olsbrücken	DE	q	12	=olsbrucken
+Olsene	BE	d	18	
+Olshanske	UA	63	17	
+Murska Sobota	SI	1lc	27	=olsnitz
+Olst	NL	d2	18	
+Ølsted	DK	ab	14	=olsted
+Olstorp	SE	n5	11	
+Olstorp	SE	6w	11	
+Ølstykke	DK	ab	19	=olstykke
+Olszana	PL	28	11	
+Olszanica	PL	4j	12	
+Olszanica	PL	3l	11	
+Olszówka	PL	28	13	=olszowka
+Olsztyn	PL	2w	15	
+Olsztynek	PL	a8	21	
+Olszyna	PL	4j	18	
+Ołtaszyn	PL	4j	20	=oltaszyn
+Olteanca	RO	6o	12	
+Oltedal	NO	jw	11	
+Olten	CH	gl	26	
+Olteneşti	RO	8j	17	=oltenesti
+Olteni	RO	6o	18	
+Olteni	RO	ch	11	
+Olteniţa	RO	aq	26	=oltenita
+Oltiariq	UZ	r5	27	
+Oltina	RO	a1	17	
+Oltinko‘l	UZ	10m	30	=oltinko l
+Oltintopkan	TJ	ks	19	
+Olton	US	9	15	
+Oltre Brenta	IT	o	13	
+Oltrona di San Mamette	IT	2	15	
+Oltu	TR	ox	27	
+Oltza	ES	c0	12	
+Olula del Río	ES	y	20	=olula del rio
+Olulung’a	KE	1f7	19	=olulunga
+Olupona	NG	ql	33	
+Olur	TR	ox	18	
+Olūsjerd	IR	di	13	=olusjerd
+Oluta	MX	l	24	
+Olutanga	PH	6i	20	
+Olvega	ES	3e	17	
+Olvera	ES	y	21	
+Olveston	GB	0	11	
+Ol'yavidovo	RU	2v	11	=olyavidovo
+Olyshivka	UA	d9	14	=olychivka
+Olyka	UA	b8	16	
+Olym	RU	i9	16	
+Olympia Fields	US	n	19	
+Olympia Heights	US	k	23	
+Olympic	HK	sr	25	
+Archaía Olympía	GR	9f	23	=olympie
+Ólynthos	GR	3o	12	=olynth
+Ólynthos	GR	3o	12	=olynthe
+Ólynthos	GR	3o	12	=olynthos
+Olyokminsk	RU	ce	21	
+Olyphant	US	5	19	
+Olyshivka	UA	d9	14	=olyschiwka
+Olyshivka	UA	d9	14	
+Olza	PL	2w	14	
+Oltza	ES	c0	12	=olza
+Om Koi	TH	ye	15	
+Ōma	JP	gq	19	=oma
+‘Ōma‘o	US	4x	12	=oma o
+Ōmachi	JP	bf	28	=omachi
+Ōmachi	JP	pw	20	=omachi
+Omaezaki	JP	g5	28	
+Ōmagari	JP	kh	28	=omagari
+Omagh	GB	7v	27	
+Omak	US	1y	19	
+Omalur	IN	4	24	
+Ōmamachō-ōmama	JP	hj	26	=omamacho omama
+‘Ōma‘o	US	4x	12	=omao
+Omao-Kukuiula	US	4x	17	=omao kukuiula
+Omarska	BA	9u	20	
+Omaruru	NA	126	23	
+Ombésa	CM	ig	14	=ombesa
+Omboué	GA	1vr	15	=omboue
+Ombúes de Lavalle	UY	108	17	=ombues de lavalle
+Ome	IT	2	16	
+Omealca	MX	l	18	
+Omega	US	25	12	
+Omega Gardens	KY		21	
+Omegna	IT	15	24	
+Omelnyk	UA	5h	14	
+Omemee	CA	2g	12	
+‘Omer	IL	9e	21	=omer
+Ömerli	TR	bq	21	=omerli
+Ömerli	TR	kj	19	=omerli
+Ometepec	MX	1l	27	
+Ometepec	MX	m	17	
+Omi	JP	bf	16	
+Omīdcheh	IR	h8	14	=omidcheh
+Omīdīyeh	IR	9d	32	=omidiyeh
+Omigawa	JP	bo	27	
+Ōmihachiman	JP	pd	33	=omihachiman
+Omišalj	HR	g4	14	=omisalj
+Omissy	FR	b	11	
+Omitama	JP	e9	31	
+Omitlán de Juárez	MX	1s	12	=omitlan de juarez
+Ōmiya	JP	e9	27	=omiya
+Ōmiya	JP	kt	22	=omiya
+Omkareshwar	IN	1b	22	
+‘Ommān	IR	d1	15	=omman
+Ommatlar	IR	d1	15	
+Ommelanderwijk	NL	cr	11	
+Ommen	NL	d2	23	
+Omoa	HN	e7	30	
+Omoha	MX	v	12	=omoa
+Omoha	MX	v	12	
+Omokoroa	NZ	mr	20	
+Omoku	NG	13b	24	
+Omutninsk	RU	by	26	=omoutninsk
+Omro	US	1q	17	
+Omšenie	SK	a7	14	=omsenie
+Omsukchan	RU	si	18	
+Ōmu	JP	59	18	=omu
+Omu-Aran	NG	xc	25	=omu aran
+Omuo-Ekiti	NG	wu	20	=omuo ekiti
+Ōmura	JP	oi	34	=omura
+Omurtag	BG	1l2	22	
+Omuthiya	NA	1fi	23	
+Omutinskoye	RU	ib	22	
+Omutninsk	RU	by	26	
+Omvriakí	GR	92	12	=omvriaki
+On	BE	g	14	
+On Top of the World	US	k	23	
+On Wo Yuen	HK	hy	16	
+Oña	ES	3e	13	=ona
+Onagawa Chō	JP	i1	21	=onagawa cho
+Onalaska	US	1q	25	
+Onalaska	US	9	14	
+Öňaldy	TM	f4	15	=onaldy
+Onancock	US	2f	12	
+Onarga	US	n	12	
+Oñati	ES	94	22	=onate
+Oñati	ES	94	22	=onati

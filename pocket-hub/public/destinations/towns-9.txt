@@ -1,0 +1,4161 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Espiel	ES	y	15	
+Espigão Alto do Iguaçu	BR	1v	18	=espigao alto do iguacu
+Espigão dOeste	BR	ex	27	=espigao doeste
+Espinal	CO	dk	31	
+El Espinal	MX	11	22	=espinal
+Espinal	MX	l	17	
+Espinho	PT	c9	29	
+Espinho	PT	b0	11	
+Espino	PR	1lz	13	
+Espinosa	BR	f	27	
+Espinosa de los Monteros	ES	3e	14	
+Speyer	DE	q	30	=espira
+Espírito Santo	BR	5a	22	=espirito santo
+Espírito Santo do Dourado	BR	f	20	=espirito santo do dourado
+Espírito Santo do Pinhal	BR	u	29	=espirito santo do pinhal
+Espírito Santo do Turvo	BR	u	18	=espirito santo do turvo
+Espiritu	PH	2y	17	
+Espita	MX	4t	24	
+Espiye	TR	ym	25	
+Esplanada	BR	1o	28	
+Esplugues de Llobregat	ES	2q	29	
+Esporles	ES	af	18	
+Esporões	PT	b0	14	=esporoes
+Esposende	PT	b0	29	
+Espumoso	BR	18	24	
+Espy	US	5	13	
+Esqueda	MX	6d	20	
+Esquéhéries	FR	b	12	=esqueheries
+Esquel	AR	pn	27	
+Esquelbecq	FR	b	15	
+Esquerdes	FR	b	13	
+Esquías	HN	ih	26	=esquias
+Esquibien	FR	s	14	
+Esquimalt	CA	4d	25	
+Esquina	AR	fn	28	
+Esquipulas	GT	107	26	
+Esquipulas	CR	oa	13	
+Esquipulas del Norte	HN	kq	22	
+Esquipulas Palo Gordo	GT	mj	14	
+Esquivias	ES	36	18	
+Essan Kouakoukro	CI	2i	13	
+Essars	FR	b	13	
+Essau	GM	uk	23	
+Essé	CM	ig	17	=esse
+Essegnon	CI	31	14	
+Essekhinat	MA	da	17	
+Essel	DE	j	11	
+Esselbach	DE	1	14	
+Essen	BE	d	22	
+Essen	DE	j	21	
+Essen	DE	j	21	=essen oldenburg
+Essenbach	DE	1	22	
+Essene	BE	d	17	
+Essenheim	DE	q	16	
+Essert	FR	1j	16	
+Essex	US	24	29	
+Essex	CA	2g	21	
+Essex	US	1g	13	
+Essex Fells	US	x	15	
+Essex Junction	US	as	22	
+Essex Village	US	4z	15	
+Essexville	US	1k	17	
+Essey-lès-Nancy	FR	e	21	=essey les nancy
+Essigny-le-Grand	FR	b	12	=essigny le grand
+Essing	DE	1	11	
+Essingen	DE	8	20	
+Essingen	DE	q	14	
+Essington	GB	0	19	
+Esslingen	DE	8	33	
+Esslingen	CH	6p	12	
+Esslingen	DE	8	33	=esslingen am neckar
+Esso	RU	vi	14	
+Essômes-sur-Marne	FR	b	15	=essomes sur marne
+Essondale	CA	4d	12	
+Essoyla	RU	g8	17	
+Essuikro	CI	3h	12	
+Castellammare di Stabia	IT	17	31	=estabia
+Establiments	ES	af	13	
+Estaca	PH	23	16	
+Estacada	US	47	16	
+Estação	BR	18	19	=estacao
+Estácio	BR	7t	26	=estacio
+Estacion	PH	1n	18	
+Estación Apóstoles	AR	b9	16	=estacion apostoles
+Estación Bamoa	MX	45	20	=estacion bamoa
+Estación Camacho	MX	55	12	=estacion camacho
+Estación Camet	AR	58	19	=estacion camet
+Estación Capomas	MX	45	12	=estacion capomas
+Caimanero	MX	45	14	=estacion chimaneco
+Chontalpa	MX	3w	21	=estacion chontalpa
+Estación Conchos	MX	7m	13	=estacion conchos
+Estación Consuelo	MX	7m	14	=estacion consuelo
+Estación Corral	MX	6d	14	=estacion corral
+Estación Corralejo	MX	19	11	=estacion corralejo
+Estación de Apulco	MX	1s	13	=estacion de apulco
+Estación de Cártama	ES	y	19	=estacion de cartama
+Estación de San Francisco	MX	19	12	=estacion de san francisco
+Delta	MX	91	19	=estacion delta
+Estación Dobladero	MX	l	12	=estacion dobladero
+Huehuetán Estación FFCC	MX	v	20	=estacion huehuetan
+Estación Joaquín	MX	19	14	=estacion joaquin
+Estación Juanita	MX	l	17	=estacion juanita
+Juárez	MX	v	21	=estacion juarez
+Estación la Piedad	MX	19	12	=estacion la piedad
+Estación Llano	MX	6d	12	=estacion llano
+Estación Manuel	MX	98	23	=estacion manuel
+Estación Mogoñé	MX	11	13	=estacion mogone
+Estación Naranjo	MX	45	20	=estacion naranjo
+Estación Obispo	MX	45	13	=estacion obispo
+Estación Pénjamo	MX	19	16	=estacion penjamo
+Estación Pescaderos	MX	91	11	=estacion pescaderos
+Estación Porvenir	UY	1bl	11	=estacion porvenir
+Estación Rosales	MX	45	11	=estacion rosales
+Estación San José	MX	55	17	=estacion san jose
+San Manuel	MX	3w	12	=estacion san manuel
+Estación Santa Engracia	MX	98	20	=estacion santa engracia
+Estación Tamuín	MX	4u	12	=estacion tamuin
+Estación Tuzantán	MX	v	12	=estacion tuzantan
+Estagel	FR	h	15	
+Estagel	FR	h	15	=estagell
+Estahbān	IR	5l	29	=estahban
+Estaimbourg	BE	g	13	
+Estaimpuis	BE	g	22	
+Estaires	FR	b	20	
+Estância	BR	b6	31	=estancia
+Estancia	PH	1h	30	
+Estancia	PH	22	17	
+Estancia	US	69	14	
+Estancia de Ánimas	MX	55	16	=estancia de animas
+Estancia de Guadalupe	MX	55	14	
+Estancia del Llano	MX	19	14	
+Estância Velha	BR	18	30	=estancia velha
+Estancias de Florida	PR	k	20	
+Étagnac	FR	a	11	=estanhac
+Estanislao del Campo	AR	q8	18	
+Estanzuela	GT	16i	22	
+Estanzuela	MX	l	18	
+Estanzuela	MX	4u	13	
+Estanzuela de Romero	MX	19	13	
+Estapilla	MX	3w	11	
+Estark	IR	5u	14	
+l'Estartit	ES	2q	16	=estartit
+Estates of Fort Lauderdale (historical)	US	k	14	=estates of fort lauderdale historical
+Estates of Fort Lauderdale (historical)	US	k	14	=estates of ft lauderdale historical
+Estavayer-le-Lac	CH	fp	19	=estavayer le lac
+Estcourt	ZA	6z	27	
+Este	IT	o	25	
+Estebanía	DO	y3	19	=estebania
+Estefania	PH	43	15	
+Esteio	BR	18	32	
+Étoile-sur-Rhône	FR	3	18	=estela
+Estela	PT	5y	15	
+Estell Manor	US	x	14	
+Estella-Lizarra	ES	c0	24	=estella
+Estella-Lizarra	ES	c0	24	=estella lizarra
+Estelle	US	35	24	
+Estenfeld	DE	1	19	
+Estepa	ES	y	23	
+Ester	US	bi	15	
+Esterhazy	CA	cy	15	
+Esternay	FR	e	13	
+Estero	US	k	27	
+Estero de Milpas	MX	l	13	
+Estero del Ídolo	MX	l	17	=estero del idolo
+Estero Hondo	DO	z9	13	
+Esteros	MX	98	15	
+Esterwegen	DE	j	19	
+Estes Park	US	4g	20	
+Estevan	CA	cy	23	
+Estevelles	FR	b	14	
+Estey's Bridge	CA	5v	14	=esteys bridge
+Esthal	DE	q	13	
+Esther	US	27	12	
+Estherville	US	34	21	
+Estillac	FR	a	13	=estilhac
+Estill	US	3i	14	
+Estill Springs	US	2z	14	
+Estillac	FR	a	13	
+Estinnes-au-Mont	BE	g	14	=estinnes au mont
+Estinnes-au-Val	BE	g	21	=estinnes au val
+Estipac	MX	1t	16	
+Estipona	PH	1n	18	
+Estissac	FR	e	14	
+Estiva	BR	f	23	
+Estiva Gerbi	BR	u	23	
+Estivareilles	FR	3	11	
+Estivella	ES	2t	12	
+Estói	PT	e8	21	=estoi
+Estômbar	PT	e8	21	=estombar
+Eston	GB	0	20	
+Estorf	DE	j	14	
+Estorf	DE	j	13	
+Estoril	PT	74	26	
+Estrablin	FR	3	17	
+Estrada	MX	19	14	
+Estrées	FR	b	11	=estrees
+Estrées-Saint-Denis	FR	b	17	=estrees saint denis
+Estrées-Saint-Denis	FR	b	17	=estrees st denis
+Estreito	BR	44	28	
+Estreito	BR	44	25	
+Estreito da Calheta	PT	j9	13	
+Estreito de Câmara de Lobos	PT	j9	22	=estreito de camara de lobos
+Estrela	BR	18	28	
+Estrela	BR	18	26	
+Estrela Dalva	BR	f	15	
+Estrela de Alagoas	BR	8l	24	
+Estrela do Indaiá	BR	f	16	=estrela do indaia
+Estrela do Norte	BR	3j	17	
+Estrela do Norte	BR	u	16	
+Estrela do Sul	BR	f	20	
+Estrela d'Oeste	BR	u	22	=estrela doeste
+Estrela Velha	BR	18	16	
+Estrella	PH	1n	18	
+Estrella	PH	3z	16	
+Estrella de Belén	MX	v	12	=estrella de belen
+Estremera	ES	70	12	
+Estremoz	PT	17i	23	
+Esvres	FR	1d	18	
+Esztergom	HU	h0	28	
+Eṭ Ṭaiyiba	IL	7u	29	=et taiyiba
+Eṭ Ṭīra	IL	7u	27	=et tira
+Étables-sur-Mer	FR	s	16	=etables sur mer
+Étagnac	FR	a	11	=etagnac
+Étain	FR	e	17	=etain
+Étainhus	FR	12	11	=etainhus
+Etajima	JP	km	27	
+Étalans	FR	1j	11	=etalans
+Étalle	BE	g	19	=etalle
+Étampes	FR	p	26	=etampes
+Étampes-sur-Marne	FR	b	12	=etampes sur marne
+Étang-sur-Arroux	FR	1j	14	=etang sur arroux
+Étaples	FR	b	23	=etaples
+Étaules	FR	a	14	=etaules
+Étauliers	FR	a	13	=etauliers
+Etaux	FR	3	12	
+Etāwa	IN	1b	30	=etawa
+Vagharshapat	AM	9y	29	=etchmiadzin
+Etchojoa	MX	6d	23	
+Etchoropo	MX	6d	12	
+Etchūjima	JP	8r	20	=etchujima
+Ete	NG	u1	22	
+Étel	FR	s	14	=etel
+Eten	PE	nv	24	
+Éterville	FR	12	11	=eterville
+Éthe	BE	g	14	=ethe
+Ethete	US	e5	13	
+Etikhove	BE	d	14	
+Etikoppāka	IN	3d	23	=etikoppaka
+Etinan	NG	19k	23	
+Étiolles	FR	p	16	=etiolles
+Étival-Clairefontaine	FR	e	15	=etival clairefontaine
+Étival-lès-le-Mans	FR	t	14	=etival les le mans
+San Sebastián Etla	MX	11	14	=etla
+Etmadpur	IN	13	26	
+Etna	US	5	17	
+Etna	US	r	12	
+Etna	US	3f	11	
+Etne	NO	el	13	
+Étoile-sur-Rhône	FR	3	18	=etoile sur rhone
+Etoka	RU	7i	16	
+Eton	GB	0	16	
+Eton Wick	GB	0	14	
+Etoumbi	CG	121	23	
+Etowah	US	1i	20	
+Etowah	US	2z	17	
+Étréchy	FR	p	20	=etrechy
+Étreillers	FR	b	11	=etreillers
+Etrek	TM	id	23	
+Étrelles	FR	s	15	=etrelles
+Étrembières	FR	3	13	=etrembieres
+Étrépagny	FR	12	17	=etrepagny
+Étretat	FR	12	13	=etretat
+Étreux	FR	b	13	=etreux
+Étriché	FR	t	12	=etriche
+Etropole	BG	kc	22	
+Etroukro	CI	2i	18	
+Etruria	AR	5g	17	
+Vagharshapat	AM	9y	29	=etschmiadsin
+Ettadhamen	TN	19m	32	
+Ettaiyapuram	IN	4	23	
+Ettalong	AU	2j	18	
+Ettāpur	IN	4	22	=ettapur
+Ettelbruck	LU	17a	20	
+Ettelgem	BE	d	12	
+Etten	NL	50	13	
+Ettenheim	DE	8	23	
+Etterbeek	BE	r1	30	
+Ettienkro	CI	2i	12	
+Ettimadai	IN	4	22	
+Ettingen	CH	gs	19	
+Ettington	GB	0	11	
+Ettiswil	CH	db	14	
+Ettlingen	DE	8	28	
+Ettrick	US	2f	20	
+Ettringen	DE	1	17	
+Ettringen	DE	q	16	
+Ettumanoor	IN	14	27	
+Ettumānūr	IN	14	29	=ettumanur
+Etúcuaro	MX	1c	12	=etucuaro
+Etúcuaro	MX	1c	12	=etucuaro
+Etuéboué	CI	3h	15	=etueboue
+Étupes	FR	1j	17	=etupes
+Etwall	GB	0	16	
+Etyek	HU	ds	17	
+Etzatlán	MX	1t	24	=etzatlan
+Etzbach	DE	q	12	
+Etzelwang	DE	1	13	
+Etzenricht	DE	1	13	
+Etzling	FR	e	12	
+Eu	FR	12	21	
+Euán	MX	4t	12	=euan
+Eucaliptus	BO	ep	15	
+Eucalyptus Hills	US	6	19	
+Euclid	US	r	29	
+Euclides da Cunha	BR	1o	31	
+Euclides da Cunha Paulista	BR	u	21	
+Eudora	US	4o	20	
+Eudora	US	49	15	
+Euerbach	DE	1	16	
+Euerdorf	DE	1	13	
+Eufaula	US	2r	23	
+Eufaula	US	3k	17	
+Eugendorf	AT	8c	15	
+Eugênio de Castro	BR	18	16	=eugenio de castro
+Eugenópolis	BR	f	22	=eugenopolis
+Eugies	BE	g	16	
+Euharlee	US	25	18	
+Euless	US	9	30	
+Eulmont	FR	e	11	
+Eulomogo	AU	2j	13	
+Eaunes	FR	h	17	=eunas
+Eunice	US	35	22	
+Eunice	US	69	16	
+Eunos	SG		28	
+Eupen	BE	g	25	
+Eupora	US	4k	15	
+Eura	FI	mk	22	
+Eurajoki	FI	mk	21	
+Eurasburg	DE	1	18	
+Eurasburg	DE	1	13	
+Euratsfeld	AT	2o	16	
+Eureka	US	6	28	
+Eureka	US	27	22	
+Eureka	US	n	20	
+Eureka	US	4o	16	
+Eureka	US	8x	11	
+Eureka de Media Luna (Eureka)	MX	73	12	=eureka de media luna eureka
+Eureka Mill	US	3i	13	
+Eureka Springs	US	49	15	
+Eureka y Belén	MX	3w	13	=eureka y belen
+Euroa	AU	4w	17	
+Evropós	GR	3o	17	=europos
+Eurre	FR	3	11	=eurra
+Eurre	FR	3	11	
+Eurville-Bienville	FR	e	14	=eurville bienville
+Eusébio	BR	4y	32	=eusebio
+Eusebio Ayala	PY	wr	21	
+Euskirchen	DE	1a	30	
+Eußenheim	DE	1	17	=eussenheim
+Eustaquio Lopez	PH	1h	24	
+Eustis	US	k	25	
+Eutaw	US	2r	17	
+Eutin	DE	1x	25	
+Eutingen an der Enz	DE	8	19	
+Euville	FR	e	13	
+Euxton	GB	0	21	
+Evadale	US	9	13	
+Evandale	AU	fx	12	
+Evander	ZA	4m	23	
+Evangelista	PH	3z	16	
+Evans	US	25	27	
+Evans	US	4g	26	
+Evans City	US	5	14	
+Evans Head	AU	2j	17	
+Evansburg	US	5	15	
+Evansdale	US	34	19	
+Evanston	US	n	32	
+Evanston	US	e5	24	
+Evansville	US	1q	19	
+Evansville	US	e5	16	
+Evanton	GB	16	13	
+Evart	US	1k	14	
+Évaux-les-Bains	FR	a	13	=evaun
+Évaux-les-Bains	FR	a	13	=evaux les bains
+Evaz	IR	5l	25	
+Evci	TR	oy	12	
+Evciler	TR	go	20	
+Evciler	TR	a9	15	
+Evciler	TR	m7	12	
+Eveleth	US	2a	17	
+Even Shemu’el	IL	9e	14	=even shemuel
+Even Yehuda	IL	7u	24	=even yehouda
+Even Yehuda	IL	7u	24	
+Evendale	US	r	16	
+Évenos	FR	1m	14	=evenos
+Evensk	RU	si	14	
+Evenwood	GB	0	13	
+Everbeek	BE	d	15	
+Everberg	BE	d	18	
+Evercreech	GB	0	14	
+Everdingen	NL	c2	12	
+Evere	BE	r1	29	
+Everett	US	1g	29	
+Everett	US	5	14	
+Evergem	BE	d	27	
+Evergreen	US	4g	22	
+Evergreen	US	8x	21	
+Evergreen	US	2r	18	
+Evergreen	US	1q	17	
+Evergreen Park	US	n	25	
+Everman	US	9	20	
+Eversley	GB	0	16	
+Everson	US	1y	16	
+Everswinkel	DE	1a	22	
+Evesham	GB	0	27	
+Evessen	DE	j	13	
+Évian-les-Bains	FR	3	21	=evian les bains
+Evijärvi	FI	n6	15	=evijarvi
+Evilard	CH	5z	15	
+Évin-Malmaison	FR	b	18	=evin malmaison
+Evinayong	GQ	1sl	25	
+Evington	GB	0	25	
+Evionnaz	CH	cz	11	
+Évires	FR	3	12	=evires
+Evjen	NO	lm	15	
+Évodoula	CM	ig	13	=evodoula
+Evolène	CH	cz	13	=evolene
+Évosmos	GR	3o	32	=evosmos
+Évran	FR	s	13	=evran
+Évrecy	FR	12	12	=evrecy
+Evregnies	BE	g	12	
+Evrehailles	BE	g	14	
+Evren	TR	17n	18	
+Evrenseki	TR	7h	16	
+Évreux	FR	12	31	=evreux
+Evri	IN	2m	18	
+Évron	FR	t	21	=evron
+Evropós	GR	3o	17	=evropos
+Evrostína	GR	8g	17	=evrostina
+Évry	FR	p	31	=evry
+Evxinoúpolis	GR	ah	14	=evxinoupolis
+‘Ewa Beach	US	4x	24	=ewa beach
+‘Ewa Gentry	US	4x	26	=ewa gentry
+‘Ewa Villages	US	4x	20	=ewa villages
+Ewarton	JM	10y	23	
+Ewbank da Câmara	BR	f	17	=ewbank da camara
+Even Yehuda	IL	7u	24	=ewen jehuda
+Evensk	RU	si	14	=ewensk
+Ewhurst	GB	0	13	
+Ewing	US	x	28	
+Ewo	CG	207	27	
+Ewuaso	KE	u9	15	
+Ewyas Harold	GB	0	11	
+El Espejo	MX	19	12	=ex hacienda de espejo
+Ex-Hacienda de Guadalupe	MX	7	13	=ex hacienda de guadalupe
+Ex-Hacienda de Guadalupe	MX	1c	12	=ex hacienda de guadalupe
+Ex-Hacienda de Xalpa	MX	7	22	=ex hacienda de xalpa
+Ex-Hacienda del Copal	MX	19	13	=ex hacienda del copal
+Ex-Hacienda el Hospital	MX	5m	14	=ex hacienda el hospital
+Ex-hacienda la Concepción	MX	l	12	=ex hacienda la concepcion
+Mextepec	MX	7	17	=ex hacienda mextepec
+Ex-Hacienda Santa Inés	MX	7	19	=ex hacienda santa ines
+Doctor Juan Manuel Frutos	PY	yb	18	=ex pastoreo
+Ex-Rancho San Dimas	MX	7	21	=ex rancho san dimas
+Ex-Viñedos Guadalupe	MX	9a	17	=ex vinedos guadalupe
+Examília	GR	8g	16	=examilia
+Exaplátanos	GR	3o	20	=exaplatanos
+Excelsior	ZA	aa	21	
+Excelsior	US	2a	15	
+Excelsior Springs	US	27	23	
+Excideuil	FR	a	13	
+Excola	MX	l	11	
+Exeter	US	6	22	
+Exeter	US	5e	22	
+Exeter	US	fc	20	
+Exeter	US	5	19	
+Exeter	CA	2g	19	
+Exhall	GB	0	15	
+Exideuil-sur-Vienne	FR	a	11	=exideuil sur vienne
+Exincourt	FR	1j	17	
+Exireuil	FR	a	12	
+Exloo	NL	dz	13	
+Exminster	GB	0	17	
+Exmore	US	2f	13	
+Exmouth	GB	0	28	
+Exmouth	AU	8d	17	
+Exning	GB	0	14	
+Exochi	GR	3o	12	
+Experiment	US	25	16	
+Exton	US	5	19	
+Extrema	BR	f	30	
+Extrema	BR	ex	20	
+Extremoz	BR	5a	31	
+Exu	BR	52	28	
+Eybens	FR	3	22	
+Eydelstedt	DE	j	14	
+Eydhafushi	MV	1yt	20	
+Eye	GB	0	16	
+Eye	GB	0	15	
+Eyemouth	GB	16	17	
+Eyendorf	DE	j	12	
+Eygalières	FR	1m	14	=eygalieres
+Eyguières	FR	1m	20	=eyguieres
+Eyl	SO	249	25	
+Eymet	FR	a	16	
+Eymirli	TR	bq	11	
+Eymoutiers	FR	a	15	
+‘Eyn-e Do	IR	9d	25	=eyn e do
+‘Eyn od Dīn	IR	5c	15	=eyn od din
+Eynatten	BE	g	17	
+Eynesil	TR	ym	24	
+Eynsford	GB	0	16	
+Eynsham	GB	0	18	
+Eyota	US	2a	14	
+Eyragues	FR	1m	18	
+Eysines	FR	a	26	
+Eystrup	DE	j	17	
+Eythorne	GB	0	13	
+Eyvān	IR	mb	28	=eyvan
+Eyvaq	IR	5c	12	
+Eyvigues-et-Eybènes	FR	a	12	=eyvigues et eybenes
+Eyyāl	IN	14	20	=eyyal
+Eyzin-Pinet	FR	3	15	=eyzin pinet
+‘Ez Efrayim	PS	2d	15	=ez efrayim
+Ez Zahra	TN	14a	28	
+Ézanville	FR	p	21	=ezanville
+Ezbārān	IR	64	16	=ezbaran
+Ezcaray	ES	j8	15	
+Èze	FR	1m	16	=eze
+Ezequiel Montes	MX	4n	25	
+Ežerėlis	LT	pr	14	=ezerelis
+Ezeriş	RO	9z	13	=ezeris
+Ezhome	IN	14	25	
+Ezhudesam	IN	4	26	
+Ezhupunna	IN	14	27	
+Ezhva	RU	fs	30	
+Ezibomvu	ZA	6z	16	
+Ezine	TR	m7	25	
+Espelette	FR	a	14	=ezpeleta
+Ezulwini	SZ	1az	16	
+Ézy-sur-Eure	FR	12	17	=ezy sur eure
+Ezza-Ohu	NG	1ib	31	=ezza ohu
+‘Ezzatābād	IR	cs	15	=ezzatabad
+‘Ezzatābād	IR	ae	14	=ezzatabad
+Ezzhiliga	MA	hs	18	
+Ezzouhour	TN	to	25	
+Faaa	PF	of	27	
+Faaborg	DK	85	20	
+Faak am See	AT	cg	11	
+Faanui	PF	1aw	14	
+Fabara	ES	82	12	
+Fabbrico	IT	1e	20	
+Fabens	US	9	21	
+Fabero	ES	3e	19	
+Fábiánsebestyén	HU	i7	14	=fabiansebestyen
+Faaborg	DK	85	20	=faborg
+Fabrègues	FR	h	20	=fabregas
+Fabrègues	FR	h	20	=fabregues
+Fabrezan	FR	h	12	=fabresan
+Fabrezan	FR	h	12	
+Fabriano	IT	4r	26	
+Fabrica	PH	22	17	
+Fábrica Concepción	MX	7	14	=fabrica concepcion
+Fábrica de Melchor	MX	19	14	=fabrica de melchor
+Fabrica di Roma	IT	2h	19	
+Fabrizia	IT	2k	15	
+Fabrizio	IT	2k	15	
+Fabro	IT	8p	11	
+Fabro Scalo	IT	8p	13	
+Fabrychne	UA	6k	13	
+Făcăeni	RO	b4	20	=facaeni
+Făcăi	RO	6x	11	=facai
+Fachbach	DE	q	12	
+Faches-Thumesnil	FR	b	24	=faches thumesnil
+Fachi	NE	142	15	
+Făclia	RO	a1	12	=faclia
+Facobly	CI	10	19	
+Factoryville	US	5	12	
+Factoryville	US	5	12	
+Fada	TD	20v	29	
+Fadd	HU	k0	18	
+Fadhigaradle	ET	on	28	
+Fadiadougou	CI	3b	19	
+Faedis	IT	53	12	
+Faella	IT	29	14	
+Faenza	IT	1e	29	
+Faetano	SM	2b2	16	
+Fafala	CI	95	13	
+Fafe	PT	b0	25	
+Fagagna	IT	53	19	
+Făgăraș	RO	c3	28	=fagaras
+Fagatogo	AS	dr	14	
+Fagernes	NO	jh	15	
+Fagersta	SE	q0	24	
+Fagerstrand	NO	hw	14	
+Făget	RO	7w	21	=faget
+Făget	RO	65	13	=faget
+Făgeţelu	RO	6a	14	=fagetelu
+Făgetu	RO	5d	12	=fagetu
+Făgetu	RO	66	12	=fagetu
+Faggeto Lario	IT	2	12	
+Faggiano	IT	2u	17	
+Fagnano Castello	IT	2k	17	
+Fagnano Olona-Bergoro	IT	2	23	=fagnano olona
+Fagnano Olona-Bergoro	IT	2	23	=fagnano olona bergoro
+Fagnières	FR	e	18	=fagnieres
+Fagundes	BR	42	22	
+Fagundes Varela	BR	18	16	
+Fahandougou	CI	2c	13	
+Fahé	CI	33	18	=fahe
+Faḩmah	PS	2d	15	=fahmah
+Fahraj	IR	n7	16	
+Fahrdorf	DE	1x	15	
+Fahrenbach	DE	8	16	
+Fahrenkrug	DE	1x	14	
+Fahrenzhausen	DE	1	18	
+Faial	PT	j9	13	
+Faiano	IT	17	18	
+Faid	DE	q	12	
+Faido	CH	ej	14	
+Fayence	FR	1m	18	=faienca
+Faifley	GB	16	19	
+Failsworth	GB	0	25	
+Faimes	BE	g	17	
+Faina	BR	3j	20	
+Fains-Véel	FR	e	15	=fains veel
+Fair Grove	US	27	13	
+Fair Haven	US	x	20	
+Fair Haven	US	as	15	
+Fair Lawn	US	x	28	
+Fair Oak	GB	0	22	
+Fair Oaks	US	6	27	
+Fair Oaks	US	25	21	
+Fair Oaks Ranch	US	9	21	
+Fair Plain	US	1k	21	
+Fairbank	US	34	12	
+Fairbanks	US	bi	29	
+Fairbanks Ranch	US	6	16	
+Fairborn	US	r	28	
+Fairburn	US	25	24	
+Fairbury	US	7r	18	
+Fairbury	US	n	17	
+Fairchance	US	5	14	
+Fairchild Air Force Base	US	1y	16	
+Fairchilds	US	9	11	
+Fairdale	US	3g	21	
+Fairdale	US	5	14	
+Fairfax	US	2f	27	
+Fairfax	US	6	21	
+Fairfax	US	34	15	
+Fairfax	US	3i	14	
+Fairfax	US	r	14	
+Fairfax	US	3k	12	
+Fairfax	US	2a	12	
+Fairfax Station	US	2f	23	
+Fairfield	US	4z	30	
+Fairfield	US	r	29	
+Fairfield	US	34	23	
+Fairfield	US	2r	22	
+Fairfield	US	x	20	
+Fairfield	US	n	20	
+Fairfield	US	n	19	
+Fairfield	US	9	17	
+Fairfield	NZ	lo	16	
+Fairfield	US	3f	16	
+Fairfield Bay	US	49	15	
+Fairfield Beach	US	r	12	
+Fairfield Glade	US	2z	20	
+Fairfield Harbour	US	1i	16	
+Fairfield Heights	US	2e	26	
+Fairfield	US	x	20	=fairfield new jersey
+Fairford	GB	0	17	
+Fairforest	US	3i	14	
+Fairhaven	US	1g	24	
+Fairhope	US	2r	25	
+Fairhope	US	5	12	
+Fairland	US	24	26	
+Fairland	US	3k	11	
+Fairlands	GB	0	13	
+Fairlawn	US	r	21	
+Fairlawn	US	2f	15	
+Fairlawn	US	2f	15	
+Fairlea	US	60	14	
+Fairless Hills	US	5	21	
+Fairlie	GB	16	13	
+Hailsham	GB	0	26	=fairlight
+Fairlight	GB	0	13	
+Fairmead	US	6	13	
+Fairmont	US	60	26	
+Fairmont	US	2a	23	
+Fairmont	US	1i	16	
+Fairmont	US	n	15	
+Fairmont City	US	n	15	
+Fairmount	US	c	22	
+Fairmount	US	1g	20	
+Fairmount	US	2e	16	
+Fairmount	US	2z	16	
+Fairmount	US	2z	16	
+Fairmount Heights	US	24	13	
+Fairplains	US	1i	15	
+Fairport	US	c	19	
+Fairport Harbor	US	r	16	
+Fairton	US	x	12	
+Fairvale	CA	5v	19	
+Fairview	US	x	24	
+Fairview	US	9	22	
+Fairview	US	6	22	
+Fairview	US	47	22	
+Fairview	US	2z	21	
+Fairview	US	25	20	
+Fairview	US	c	19	
+Fairview	IE	51	17	
+Fairview	US	x	17	
+Fairview	US	1i	17	
+Fairview	US	3k	17	
+Fairview	US	c	16	
+Fairview	CA	7b	16	
+Fairview	US	1i	16	
+Fairview	US	5	15	
+Fairview	US	5i	12	
+Fairview	US	9	12	
+Fairview-Ferndale	US	5	15	=fairview ferndale
+Fairview Heights	US	n	24	
+Fairview Park	HK	xz	25	
+Fairview Park	US	r	24	
+Fairview Park	US	2e	13	
+Fairview Shores	US	k	22	
+Fairway	US	4o	18	
+Fairwinds	CA	4d	12	
+Fairwood	US	1y	25	
+Fairwood	US	1y	21	
+Fairwood	US	24	19	
+Faizpur	IN	w	27	
+Fajã da Ovelha	PT	j9	11	=faja da ovelha
+Fajã de Baixo	PT	f5	19	=faja de baixo
+Faja de Oro	MX	v	15	
+Fajardo	PR	20y	32	
+Faji Kunda	GM	er	29	
+Fajsławice	PL	6u	13	=fajslawice
+Fajsz	HU	9b	13	
+Fakel	RU	ke	14	
+Fakenham	GB	0	21	
+Fakfak	ID	18r	26	
+Fakhrābād	IR	5u	14	=fakhrabad
+Fakhrābād	IR	8n	11	=fakhrabad
+Faxe	DK	9v	18	=fakse
+Fāl	IR	5l	17	=fal
+Faladié	ML	uc	17	=faladie
+Faladié	ML	uc	17	=faladye
+Falagueira	PT	74	25	
+Falaise	FR	12	22	
+Falaisía	GR	8g	13	=falaisia
+Fālākāta	IN	4f	25	=falakata
+Falam	MM	1hw	19	
+Falan	CO	dk	23	
+Fálanna	GR	ah	18	=falanna
+Falaștoaca	RO	93	12	=falastoaca
+Felletin	FR	a	15	=falatin
+Falāvarjān	IR	5u	31	=falavarjan
+Falcão	PT	5y	15	=falcao
+Falcău	RO	5o	12	=falcau
+Falces	ES	c0	16	
+Falciano del Massico	IT	17	17	
+Fălciu	RO	8j	21	=falciu
+Falck	FR	e	16	
+Fălcoiu	RO	6a	19	=falcoiu
+Falcon Heights	US	2a	19	
+Falcon Lake Estates	US	9	11	
+Falconara Marittima	IT	4r	27	
+Falcone	IT	1r	15	
+Falconer	US	c	15	
+Faldarlı	AZ	1lq	14	=faldarli
+Faldera	DE	1x	21	
+Falefa	WS	1m4	14	
+Faleniu	AS	16g	17	
+Falyonki	RU	by	19	=falenki
+Faleria	IT	2h	13	
+Falerna Scalo	IT	2k	13	
+Fălești	MD	2b3	28	=falesti
+Faleula	WS		16	
+Falfurrias	US	9	20	
+Falher	CA	7b	11	
+Falicon	FR	1m	14	
+Falisolle	BE	g	17	
+Falyonki	RU	by	19	=faljonki
+Falkenau	DE	1f	15	
+Sokolov	CZ	gc	26	=falkenau an der eger
+Falkenberg	SE	j7	27	
+Falkenberg	DE	3y	21	
+Falkenberg	DE	1	18	
+Falkenberg	DE	3y	15	
+Falkenburg	AT	5r	11	
+Falkenfels	DE	1	11	
+Falkenhain	DE	1f	18	
+Falkensee	DE	3y	28	
+Falkenstein	DE	1f	22	
+Falkenstein	DE	1	17	
+Falkenstein	DE	1f	22	=falkenstein vogtland
+Falkirk	GB	16	29	
+Falkland	GB	16	11	
+Falköping	SE	6w	26	=falkoping
+Fałków	PL	ay	11	=falkow
+Falkville	US	2r	12	
+Fall Branch	US	2z	12	
+Fall City	US	1y	14	
+Fall Creek	US	1q	12	
+Fall River	US	1g	33	
+Fall River	CA	81	23	
+Fall River	US	1q	13	
+Fällanden	CH	6p	15	=fallanden
+Fallbrook	US	6	27	
+Falleron	FR	t	12	
+Fallin	GB	16	16	
+Falling Water	US	2z	12	
+Fallingbrook	CA	2g	26	
+Fallon	US	cw	22	
+Falls Church	US	2f	25	
+Falls City	US	7r	19	
+Falls Creek	AU	4w	17	
+Falls Creek	US	5	11	
+Fallsburg	US	c	23	
+Fallstaff	US	24	18	
+Fallston	US	24	21	
+Falmey	NE	17d	21	
+Falmouth	GB	0	28	
+Falmouth	JM	1ch	25	
+Falmouth	US	2f	18	
+Falmouth	US	1g	17	
+Falmouth	US	3g	16	
+Falmouth	US	3f	14	
+Falmouth Foreside	US	3f	13	
+Fālna	IN	2m	26	=falna
+Faloppio	IT	2	17	
+Falset	ES	2q	16	
+Fălticeni	RO	5o	28	=falticeni
+Falun	SE	iq	32	
+Falyonki	RU	by	19	
+Falzè di Piave	IT	o	15	=falze di piave
+Falzè-Signoressa	IT	o	17	=falze signoressa
+Falzes	IT	4v	14	
+Fam El Hisn	MA	lc	20	
+Fama	BR	f	16	
+Famaillá	AR	xx	28	=famailla
+Famalicão	PT	eh	14	=famalicao
+Famars	FR	b	15	
+Famast	IR	d1	11	
+Fambach	DE	2l	14	
+Fameck	FR	e	23	
+Fāmenīn	IR	d1	25	=famenin
+Famī	IR	5u	12	=fami
+Famienkro	CI	2i	17	
+Famões	PT	74	22	=famoes
+Fampoux	FR	b	11	
+Famy	PH	1w	17	
+Fana	ML	uc	30	
+Fananganan village	MP	1kh	12	
+Fanano	IT	1e	13	
+Fanano	IT	4r	12	
+Fanba	CN	20	22	
+Fanchykovo	UA	2s	15	
+Fandasso	CI	95	11	
+Fandérékaha	CI	2c	11	=fanderekaha
+Fandrandava	MG	1gj	21	
+Fandriana	MG	1rt	27	
+Fane	IT	o	12	
+Faneuil	US	1g	16	
+Fang	TH	ye	22	
+Fangale’ounga	TO	21a	14	=fangaleounga
+Fangcheng	CN	g7	33	
+Fangcun	CN	5w	30	
+Fangda Town	CN	4i	23	
+Fangjiazhuang	CN	7f	16	
+Fangshan	CN	149	33	
+Fanhões	PT	74	16	=fanhoes
+Fanipol	BY	9x	25	
+Fanlou	CN	5w	31	
+Fanna	IT	53	13	
+Fannett	US	9	15	
+Fannūj	IR	bu	23	=fannuj
+Fano	IT	4r	31	
+Fântânele	RO	8e	20	=fantanele
+Fântânele	RO	7q	20	=fantanele
+Fântânele	RO	5o	19	=fantanele
+Fântânele	RO	5s	16	=fantanele
+Fântânele	RO	5d	16	=fantanele
+Fântânele	RO	6o	16	=fantanele
+Fântânele	RO	5q	15	=fantanele
+Fântânele	RO	9w	14	=fantanele
+Fântânele	RO	a1	14	=fantanele
+Fântânele	RO	5o	12	=fantanele
+Fantasina	IT	2	12	
+Fantino	DO	1wp	22	
+Fanwood	US	x	21	
+Fânzeres	PT	5y	26	=fanzeres
+Fanzhuang	CN	7f	20	
+Fanzolo	IT	o	13	
+Faone	PF	of	14	
+Le Faou	FR	s	14	=faou
+Fapleu	CI	10	13	
+Faqīhābād	IR	64	11	=faqihabad
+Faqir Gujri	IN	6n	14	
+Faqirwali	PK	z	31	
+Faqqū‘ah	PS	2d	17	=faqqu ah
+Far‘ūn	PS	2d	16	=far un
+Fara Department	BF	11w	25	
+Fara Filiorum Petri	IT	61	12	
+Fara Gera d'Adda	IT	2	20	=fara gera dadda
+Fara Novarese	IT	15	15	
+Fara San Martino	IT	61	13	
+Fara Vicentino	IT	o	13	
+Faraba	CI	3b	21	
+Farád	HU	g0	14	=farad
+Farādonbeh	IR	at	23	=faradonbeh
+Farafangana	MG	1d1	32	
+Farafenni	GM	uk	28	
+Fărăgău	RO	7q	14	=faragau
+Farāgheh	IR	n7	11	=faragheh
+Farah	AF	20z	33	
+Farah	IN	13	22	
+Faraḩābād	IR	7k	15	=farahabad
+Faraḩābād	IR	64	15	=farahabad
+Farakhpur	IN	5t	22	
+Farakka	IN	4f	26	
+Farakláta	GR	l2	12	=faraklata
+Farako	CI	3c	17	
+Farakoro	CI	2c	18	
+Farakoro	CI	3b	18	
+Farakoro	CI	95	16	
+Farakro	CI	2i	13	
+Faraldo-Nocelleto	IT	17	11	=faraldo nocelleto
+Farallón	PA	lh	14	=farallon
+Farandougou	CI	2c	12	
+Faranikan	CI	2c	13	
+Faraoaní	RO	65	20	=faraoani
+Faraonivka	UA	2p	14	
+Farap	TM	ny	24	
+Farārat	IR	6s	19	=fararat
+Farasān	SA	t6	22	=farasan
+Fāraskūr	EG	14m	29	=faraskur
+Farato	GM	oq	24	
+Faratsiho	MG	1cm	28	
+Fărău	RO	90	15	=farau
+Fărcaşa	RO	8i	18	=farcasa
+Fărcaşa	RO	75	18	=farcasa
+Fărcaşele	RO	6a	20	=farcasele
+Fărcășeni	RO	5q	14	=farcaseni
+Fărcăşeşti	RO	aj	18	=farcasesti
+Fărcașu de Jos	RO	6a	14	=farcasu de jos
+Farchant	DE	1	17	
+Farciennes	BE	g	23	
+Fârdea	RO	7w	15	=fardea
+Fare	PF	1aw	13	
+Farébersviller	FR	e	20	=farebersviller
+Fāreghān	IR	am	14	=fareghan
+Fareham	GB	0	29	
+Fareins	FR	3	14	
+Faremoutiers	FR	p	15	
+Fairfield Bay	US	49	15	=farfield bay
+Fargues-Saint-Hilaire	FR	a	12	=fargas
+Färgelanda	SE	6w	15	=fargelanda
+Fargues-Saint-Hilaire	FR	a	12	=fargues saint hilaire
+Fargues-Saint-Hilaire	FR	a	12	=fargues st hilaire
+Fari Oko	CI	2x	13	
+Faria	PT	b0	14	
+Faria Lemos	BR	f	17	
+Farias Brito	BR	4y	25	
+Faribault	US	2a	27	
+Farīdkot	IN	z	32	=faridkot
+Farīdnagar	IN	13	23	=faridnagar
+Farīdpur	IN	13	31	=faridpur
+Farigliano	IT	15	11	
+Färila	SE	li	13	=farila
+Farim	GW	1ff	26	
+Faringdon	GB	0	20	
+Färjestaden	SE	jt	19	=farjestaden
+Farkaslyuk	HU	9c	14	
+Farkaždin	RS	4e	13	=farkazdin
+Farkhad	IR	7k	18	
+Farkhah	PS	2d	12	
+Farkhār	AF	1l0	23	=farkhar
+Farkhor	TJ	ko	27	
+Farley	US	3g	18	
+Farley	US	34	14	
+Fârliug	RO	9z	16	=farliug
+Färlöv	SE	7j	11	=farlov
+Farm Loop	US	bi	11	
+Farmahīn	IR	di	20	=farmahin
+Farmer City	US	n	14	
+Farmers Branch	US	9	28	
+Farmers Loop	US	bi	19	
+Farmersburg	US	2e	11	
+Farmersville	US	6	22	
+Farmersville	US	9	17	
+Farmersville	US	r	11	
+Farmerville	US	35	18	
+Farmingdale	US	c	21	
+Farmingdale	US	3f	14	
+Farmingdale	US	x	12	
+Farmington	US	69	29	
+Farmington	US	5i	27	
+Farmington	US	4z	26	
+Farmington	US	2a	26	
+Farmington	US	27	26	
+Farmington	US	1k	22	
+Farmington	US	49	20	
+Farmington	US	3f	19	
+Farmington	US	5e	17	
+Farmington	US	n	15	
+Farmington	US	n	15	
+Farmington	US	4k	15	
+Farmington Hills	US	1k	32	
+Farmingville	US	c	24	
+Farmland	US	2e	12	
+Farmos	HU	6r	17	
+Farmsum	NL	cr	15	
+Farmville	US	2f	22	
+Farmville	US	1i	18	
+Farmville	US	1i	18	
+Farná	SK	7s	12	=farna
+Farnay	FR	3	12	
+Farnborough	GB	0	31	
+Farnborough	GB	0	22	
+Farnborough	GB	0	15	
+Farndon	GB	0	15	
+Farnes	NO	el	17	
+Farnese	IT	2h	13	
+Farnham	GB	0	28	
+Farnham	CA	1p	23	
+Farnham Royal	GB	0	20	
+Farnsfield	GB	0	16	
+Farnstädt	DE	2b	12	=farnstadt
+Farnworth	GB	0	27	
+Faro	BR	68	21	
+Faro Superiore	IT	1r	16	
+Farol	BR	1v	16	
+Fáros	GR	92	12	=faros
+Farr West	US	5i	20	
+Farra d'Alpago	IT	o	14	=farra dalpago
+Farra di Soligo	IT	o	21	
+Farra d'Isonzo	IT	53	12	=farra disonzo
+Farrach	AT	5r	12	
+Farragut	US	2z	26	
+Farrāshband	IR	5l	26	=farrashband
+Farrell	US	5	18	
+Farrokh Shahr	IR	at	28	
+Farrokhābād	IR	6s	19	=farrokhabad
+Farroupilha	BR	18	31	
+Farrukhnagar	IN	57	29	
+Farrukhnagar	IN	5t	23	
+Farsafaj	IR	d1	13	
+Fársala	GR	ah	22	=farsala
+Fársala	GR	ah	22	=farsalia
+Fārsān	IR	at	28	=farsan
+Farschviller	FR	e	13	
+Farshūţ	EG	zb	31	=farshut
+Fārsījīn	IR	fl	14	=farsijin
+Fārsīyān	IR	fl	17	=farsiyan
+Farsø	DK	ei	17	=farso
+Farsund	NO	nn	18	
+Fărtăţeşti	RO	8y	19	=fartatesti
+Fartura	BR	u	24	
+Fartura do Piauí	BR	48	19	=fartura do piaui
+Fārūj	IR	sj	24	=faruj
+Faruka	PK	z	31	
+Farum	DK	ab	26	
+Fārūq	IR	5l	19	=faruq
+Fārward Kahūta	IN	6n	19	=farward kahuta
+Farwell	US	9	13	
+Fāryāb	IR	cs	20	=faryab
+Fāryāb	IR	bj	15	=faryab
+Fas	SN	12l	18	
+Fasā	IR	5l	34	=fasa
+Fažana	HR	nc	15	=fasana
+Fasano	IT	2u	26	
+Fasham	IR	6s	20	
+Fashand	IR	j4	15	
+Fashchivka	UA	6k	18	
+Fashtakeh	IR	8n	14	
+Fasito‘outa	WS	1ls	15	=fasito outa
+Fasnia	ES	8f	16	
+Faßberg	DE	j	20	=fassberg
+Fassélémon	CI	2c	15	=fasselemon
+Fassūta	IL	6b	17	=fassuta
+Fâstâci	RO	8j	12	=fastaci
+Fastiv	UA	83	30	
+Fastivets	UA	83	11	
+Fastiv	UA	83	30	=fastiw
+Fastovetskaya	RU	3q	21	
+Fate	CN	eo	28	
+Fate	US	9	22	
+Fateh Nangal	IN	z	21	
+Fateh Pur Beri	IN	87	21	
+Fatehābād	IN	5t	31	=fatehabad
+Fatehābād	IN	13	26	=fatehabad
+Fatehābād	IN	z	21	=fatehabad
+Fatehganj West	IN	13	26	
+Fatehgarh	IN	13	24	
+Fatehgarh Chūriān	IN	z	25	=fatehgarh churian
+Fatehjang	PK	z	32	
+Fatehnagar	IN	2m	26	
+Fatehpur	IN	2m	33	
+Fatehpur	PK	z	29	
+Fatehpur	IN	13	28	
+Fatehpur	PK	q3	20	
+Fatehpur Chaurāsi	IN	13	20	=fatehpur chaurasi
+Fatehpur Sīkri	IN	13	27	=fatehpur sikri
+Fatezh	RU	i9	19	
+Fatḩābād	IR	5l	17	=fathabad
+Fatick	SN	10e	33	
+Fatikrāi	IN	hg	19	=fatikrai
+Fátima	BR	1o	25	=fatima
+Fátima	PT	fu	23	=fatima
+Fátima	BR	6y	17	=fatima
+Fátima do Sul	BR	aw	25	=fatima do sul
+Fatis	DZ	zl	17	
+Fatmayı	AZ	wh	14	=fatmayi
+Fatsa	TR	tf	33	
+Fatwa	IN	3a	30	
+Fauglia	IT	29	12	
+Faulbach	DE	1	16	
+Faulconbridge	AU	2j	18	
+Fauldhouse	GB	16	19	
+Faulquemont	FR	e	19	
+Faulx	FR	e	12	
+Faulx-Les Tombes	BE	g	14	=faulx les tombes
+Faumont	FR	b	14	
+Faura	ES	2t	16	
+Făurei	RO	df	19	=faurei
+Făurei	RO	75	16	=faurei
+Fauresmith	ZA	aa	18	
+Făureşti	RO	8y	18	=fauresti
+Fauske	NO	lm	21	
+Fauville-en-Caux	FR	12	14	=fauville en caux
+Fauvillers	BE	g	14	
+Favaios	PT	tu	11	
+Abanilla	ES	ad	20	=favanella
+Favara	IT	1r	28	
+Favara	ES	2t	14	
+Fabara	ES	82	12	=favara de matarranya
+Favari-Avatanei	IT	15	11	=favari avatanei
+Favaro Veneto	IT	o	22	
+Faverges	FR	3	20	
+Faverges-de-la-Tour	FR	3	12	=faverges de la tour
+Faverney	FR	1j	11	
+Faverolles-sur-Cher	FR	1d	12	=faverolles sur cher
+Faversham	GB	0	26	
+Favières	FR	p	11	=favieres
+Favignana	IT	1r	15	
+Favona	NZ	co	22	
+Favria	IT	15	18	
+Fawkner	AU	4w	24	
+Faxe	DK	9v	18	
+Faxe Ladeplads	DK	9v	15	
+Faxinal	BR	1v	24	
+Faxinal do Soturno	BR	18	20	
+Faxinal dos Guedes	BR	2n	23	
+Faxinalzinho	BR	18	15	
+Faxon	US	5	13	
+Fay-aux-Loges	FR	1d	16	=fay aux loges
+Fay-de-Bretagne	FR	t	16	=fay de bretagne
+Faya-Largeau	TD	1zh	33	=faya largeau
+Ouvéa	NC	1uc	17	=fayaoue
+Faydalı	TR	c8	12	=faydali
+Fayence	FR	1m	18	
+Fayette	US	2r	19	
+Fayette	US	27	17	
+Fayette	US	4k	14	
+Fayette	US	34	13	
+Fayette	US	r	12	
+Fayette	US	3f	11	
+Fayetteville	US	49	33	
+Fayetteville	US	25	26	
+Fayetteville	US	2z	21	
+Fayetteville	US	c	18	
+Fayetteville	US	60	17	
+Fayetteville	US	5	16	
+Fayetteville	US	2r	12	
+Fayfā’	SA	t6	27	=fayfa
+Fāyīd	EG	1tm	28	=fayid
+Fayini	ZA	4m	14	
+Fayl-Billot	FR	e	13	=fayl billot
+Fayrōz Kōh	AF	216	28	=fayroz koh
+Fayt-lez-Manage	BE	g	20	=fayt lez manage
+Fayzabad	AF	1hb	33	
+Faza	KE	1j6	16	
+Fazakerley	GB	0	24	
+Fažana	HR	nc	15	=fazana
+Fāẕelābād	IR	cq	25	=fazelabad
+Fazeley	GB	0	21	
+Fazenda Nova	BR	3j	19	
+Fazenda Vilanova	BR	18	18	
+Fazendas de Almeirim	PT	fu	20	
+Fazhanhe	CN	76	24	
+Fazilka	IN	z	33	
+Fazilpur	PK	z	27	
+Fāzilpur	IN	5t	17	=fazilpur
+Fderîck	MR	1qu	18	=fderick
+Fderîck	MR	1qu	18	=fderik
+Feanwâlden	NL	8a	17	=feanwalden
+Féapleu	CI	10	15	=feapleu
+Fearrington Village	US	1i	15	
+Feasterville	US	5	16	
+Feather Sound	US	k	17	
+Featherston	NZ	hv	16	
+Featherstone	GB	0	24	
+Featherstone	GB	0	22	
+Fébiasso	CI	2c	12	=febiasso
+Fécamp	FR	12	26	=fecamp
+Féchain	FR	b	14	=fechain
+Fedderwarden	DE	j	14	
+Federación	AR	cp	25	=federacao
+Federación	AR	cp	25	=federacion
+Federal	AR	cp	25	
+Federal Heights	US	4g	23	
+Federal Way	US	1y	33	
+Federalsburg	US	24	16	
+Federación	AR	cp	25	=federation
+Federd	IR	7k	13	
+Fedj M’Zala	DZ	18d	27	=fedj mzala
+Fedorivka	UA	7x	15	
+Fedorivka	UA	5h	13	
+Fedorovskiy	RU	fg	26	
+Fëdorovskoye	RU	7o	16	=fedorovskoye
+Fedurnovo	RU	2v	14	
+Fegersheim	FR	e	19	
+Fégréac	FR	t	15	=fegreac
+Fegyvernek	HU	g3	20	
+Fehérgyarmat	HU	a4	23	=fehergyarmat
+Fehérvárcsurgó	HU	ds	14	=fehervarcsurgo
+Fehmarn	DE	1x	23	
+Fehraltorf	CH	6p	17	
+Fehrbellin	DE	3y	22	
+Fehring	AT	5r	13	
+Feicheng	CN	54	32	
+Feidh el Botma	DZ	124	27	
+Feigères	FR	3	12	=feigeres
+Feignies	FR	b	21	
+Feijó	BR	os	28	=feijo
+Feilbingert	DE	q	14	
+Feilitzsch	DE	1	16	
+Feillens	FR	3	16	
+Feiluan	CN	7c	16	
+Feira	PT	c9	25	
+Feira da Mata	BR	1o	19	
+Feira Grande	BR	8l	26	
+Teotônio Vilela	BR	8l	29	=feira nova
+Feira Nova	BR	52	26	
+Feira Nova	BR	b6	20	
+Feira Nova do Maranhão	BR	44	21	=feira nova do maranhao
+Feisa	RO	90	11	
+Feistritz an der Drau	AT	cg	14	
+Feistritz im Rosental	AT	cg	11	
+Feke	TR	c8	19	
+Feketić	RS	4e	18	=feketic
+Felahiye	TR	vk	20	
+Felana	ET	an	27	
+Felanitx	ES	af	25	
+FELCRA Lubek Sireh	MY	1bm	13	
+FELDA Bukit Damar	MY	fb	14	
+FELDA Chini	MY	fb	25	
+Felda Gugusan Adela	MY	8h	20	
+FELDA Kemansul	MY	fb	13	
+FELDA Maokil	MY	8h	19	
+FELDA Semenchu	MY	8h	15	
+FELDA Soeharto	MY	9l	20	
+FELDA Taib Andak	MY	8h	16	
+Feldafing	DE	1	18	
+Feldbach	AT	5r	19	
+Felde	DE	1x	15	
+Feldioara	RO	c3	20	
+Feldkirch	AT	c7	29	
+Feldkirchen	DE	1	19	
+Feldkirchen bei Graz	AT	5r	13	
+Feldkirchen in Kärnten	AT	cg	16	=feldkirchen in karnten
+Feldkirchen	DE	1	19	=feldkirchen munch uml
+Feldkirchen-Westerham	DE	1	22	=feldkirchen westerham
+Feldmeilen	CH	6p	17	
+Feldru	RO	ap	21	
+Velturno	IT	4v	12	=feldthurns
+Feleacu	RO	9g	18	
+Felegara	IT	1e	16	
+Felege Neway	ET	nm	31	
+Feletto	IT	15	15	
+Fougères	FR	s	26	=felger
+Felgueiras	PT	5y	31	
+Féliapla	CI	3b	12	=feliapla
+Feliceni	RO	al	17	
+Feliciano	PH	1h	15	
+Felício dos Santos	BR	f	19	=felicio dos santos
+Felida	US	1y	21	
+Felina	IT	1e	13	
+Félines	FR	3	12	=felines
+Felino	IT	1e	18	
+Felipe Ángeles	MX	45	13	=felipe angeles
+Felipe Carrillo Puerto	MX	dc	28	
+Felipe Carrillo Puerto	MX	1c	22	
+Felipe Carrillo Puerto	MX	l	17	
+Felipe Carrillo Puerto	MX	73	14	
+Felipe Carrillo Puerto	MX	7d	12	
+Felipe Carrillo Puerto	MX	5k	11	
+Felipe Carrillo Puerto	MX	1c	11	
+Felipe Guerra	BR	5a	20	
+Felipe Neri (Cuatepec)	MX	5m	12	=felipe neri cuatepec
+Felipe Yofré	AR	fn	14	=felipe yofre
+Felisburgo	BR	f	20	
+Felixdorf	AT	2o	18	
+Felixlândia	BR	f	24	=felixlandia
+Felixstowe	GB	0	26	
+Felixton	ZA	6z	12	
+Feliz	BR	18	24	
+Feliz Deserto	BR	8l	18	
+Feliz Natal	BR	6l	22	
+Felizzano	IT	15	15	
+Fell	DE	q	15	
+Fellbach	DE	8	29	
+Fellegara	IT	1e	11	
+Fellerdilln	DE	1z	12	
+Felleries	FR	b	13	
+Fellering	FR	e	13	
+Felletin	FR	a	15	
+Fellheim	DE	1	12	
+Viljandi	EE	1gn	29	=fellin
+Felline	IT	2u	13	
+Felling	GB	0	28	
+Fellingsbro	SE	ng	13	
+Fells Point	US	24	19	
+Fellsburg	US	5	12	
+Fellsmere	US	k	19	
+Felm	DE	1x	12	
+Felnac	RO	8e	20	
+Felonica	IT	2	11	
+Fels am Wagram	AT	2o	13	
+Felsberg	DE	1z	23	
+Felsberg	CH	ha	15	
+Felsberg	CH	ha	15	=felsberg gr
+Felsőnyárád	HU	9c	11	=felsonyarad
+Felsőpakony	HU	6r	17	=felsopakony
+Felsőszentiván	HU	9b	14	=felsoszentivan
+Felsőtárkány	HU	eg	17	=felsotarkany
+Felsőzsolca	HU	9c	20	=felsozsolca
+Feltham	GB	0	31	
+Felton	US	6	18	
+Felton	US	et	13	
+Felton	GB	0	12	
+Feltre	IT	o	23	
+Feltwell	GB	0	16	
+Feluy	BE	g	15	
+Fenain	FR	b	19	
+Fenais da Ajuda	PT	f5	12	
+Fenais da Luz	PT	f5	14	
+Fénay	FR	1j	12	=fenay
+Fendalton	NZ	en	19	
+Fene	ES	4b	24	
+Fenegrò	IT	2	16	=fenegro
+Fenelon Falls	CA	2g	14	
+Fenerköy	TR	9n	13	=fenerkoy
+Feneș	RO	90	12	=fenes
+Feneu	FR	t	14	
+Fenevychi	UA	83	12	
+Fengdie	CN	20	22	
+Fenggang	CN	l4	31	
+Fenggao	CN	i	28	
+Fenghua	CN	hh	32	
+Fenghuang	CN	i	24	
+Fengjia	CN	i	26	
+Fengkou	CN	e1	31	
+Fenglai	CN	i	22	
+Fengle	CN	i	25	
+Fengling	CN	i	24	
+Fengmu	CN	i	22	
+Fengolo	CI	10	28	
+Fengolo	CI	95	17	
+Fengping	CN	76	31	
+Fengping	CN	i	24	
+Fengpu	CN	7c	17	
+Fengrun	CN	hc	31	
+Fengsheng	CN	i	23	
+Fengtai	CN	7f	20	
+Fengwang	CN	20	21	
+Fengxiang	CN	20	22	
+Fengyan	CN	i	20	
+Fengyi	CN	76	31	
+Fengzhou	CN	7c	20	
+Fenhe	CN	i	28	
+Feni	BD	ge	32	
+Féni	CI	2c	16	=feni
+Fenile	IT	4r	12	
+Fénis	IT	m5	13	=fenis
+Fênix	BR	1v	18	=fenix
+Fennimore	US	1q	15	
+Fennville	US	1k	13	
+Fenoarivo Atsinanana	MG	144	33	
+Fenoarivo Be	MG	1zg	25	
+Fenouillet	FR	h	18	
+Fenshui	CN	i	31	
+Fensmark	DK	9v	18	
+Fenstanton	GB	0	16	
+Fentange	LU	p4	16	
+Fentange	LU	p4	16	=fentingen
+Fenton	US	1k	23	
+Fenton	US	27	18	
+Fenwick	GB	16	11	
+Fényampleu	CI	10	15	=fenyampleu
+Fényeslitke	HU	a4	15	=fenyeslitke
+Fenyi	CN	l4	30	
+Feodosiya	UA	30	32	=feodosia
+Feodosiya	UA	30	32	
+Feodosiya	UA	30	32	=feodossia
+Feodosiya	UA	30	32	=feodossija
+Férantéra	CI	3b	12	=ferantera
+Feraoun	DZ	11r	26	
+Ferapontovo	RU	h6	18	
+Ferbane	IE	51	12	
+Fercal	BR	kz	22	
+Ferdinand	US	2e	15	
+Ferdinandovac	HR	ra	13	
+Ferdinandshof	DE	3n	17	
+Ferdows	IR	rr	28	
+Ferdowsīyeh	IR	6s	28	=ferdowsiyeh
+Fère-Champenoise	FR	e	15	=fere champenoise
+Fère-en-Tardenois	FR	b	17	=fere en tardenois
+Férédougou	CI	95	13	=feredougou
+Féréfougoula	CI	95	13	=ferefougoula
+Férel	FR	s	15	=ferel
+Férémandougou	CI	95	13	=feremandougou
+Ferenbalm	CH	5z	12	
+Ferentillo	IT	8p	12	
+Ferentino	IT	2h	23	
+Féres	GR	c4	20	=feres
+Ferești	RO	8j	16	=feresti
+Ferestrău-Oituz	RO	65	11	=ferestrau oituz
+Fereydūn Kenār	IR	64	29	=fereydun kenar
+Fereydūnshahr	IR	5u	24	=fereydunshahr
+Fergus	CA	2g	25	
+Fergus Falls	US	2a	24	
+Ferguson	US	27	26	
+Ferhatlı	TR	c8	11	=ferhatli
+Feria	ES	56	13	
+Feriana	TN	10n	32	
+Feričanci	HR	ii	13	=fericanci
+Férin	FR	b	13	=ferin
+Ferizli	TR	w4	27	
+Ferkessédougou	CI	2c	32	=ferkessedougou
+Ferla	IT	1r	15	
+Ferlach	AT	cg	18	
+Ferma	RU	a3	17	
+Fermanville	FR	12	13	
+Ferme-Neuve	CA	1p	15	=ferme neuve
+Fermignano	IT	4r	21	
+Fermín Rabadán Cervantes	MX	1l	13	=fermin rabadan cervantes
+Fermo	IT	4r	26	
+Fermont	CA	1p	16	
+Fermoselle	ES	3e	13	
+Fermoy	IE	a2	20	
+Fern Acres	US	4x	13	
+Fern Creek	US	3g	25	
+Fern Forest	US	4x	12	
+Fern Park	US	k	21	
+Fern Prairie	US	1y	14	
+Fernán-Núñez	ES	y	22	=fernan nunez
+Fernana	TN	17q	18	
+Fernandes Pinheiro	BR	1v	20	
+Fernandes Tourinho	BR	f	16	
+Fernandina Beach	US	k	24	
+Ciudad Insurgentes	MX	ki	21	=fernando de la toba
+Fernando de Noronha (Distrito Estadual)	BR	52	16	=fernando de noronha distrito estadual
+Fernando Falcão	BR	44	22	=fernando falcao
+Fernando Pedroza	BR	5a	16	
+Fernando Prestes	BR	u	20	
+Fernandópolis	BR	u	31	=fernandopolis
+Fernão	BR	u	13	=fernao
+Ferndale	US	1k	25	
+Ferndale	US	24	24	
+Ferndale	US	1y	23	
+Ferndale	GB	39	21	
+Ferndale	US	5	13	
+Ferndale	US	6	13	
+Ferndown	GB	0	25	
+Ferney-Voltaire	FR	3	21	=ferney voltaire
+Fernhill Heath	GB	0	17	
+Fernhurst	GB	0	15	
+Fernie	ZA	4m	24	
+Fernie	CA	4d	19	
+Fernitz	AT	5r	16	
+Fernley	US	cw	25	
+Ferno	IT	2	20	
+Ferns	IE	51	13	
+Fernvale	AU	4c	17	
+Fernway	US	5	23	
+Ferokh	IN	14	28	
+Feroleto della Chiesa	IT	2k	14	
+Férolles	FR	1d	12	=ferolles
+Férolles-Attilly	FR	p	12	=ferolles attilly
+Ferques	FR	b	14	
+Ferragudo	PT	e8	14	
+Ferrals-les-Corbières	FR	h	11	=ferrals les corbieres
+Ferrandina	IT	8u	21	
+Ferreira	PT	5y	18	
+Ferreira do Alentejo	PT	ms	19	
+Ferreira Gomes	BR	rz	20	
+Ferreiras	PT	e8	20	
+Ferreiros	BR	52	24	
+Ferreiros	PT	b0	21	
+Ferreiros	PT	b0	17	
+Ferrel	PT	eh	16	
+Ferreñafe	PE	nv	28	=ferrenafe
+Ferrera Erbognone	IT	2	11	
+Ferreries	ES	af	18	=ferrerias
+Ferreries	ES	af	18	
+Ferrette	FR	e	11	
+Ferri	AR	he	14	
+Ferriday	US	35	17	
+Ferrier	HT	10v	17	
+Ferriera	IT	15	16	
+Ferrière-la-Grande	FR	b	19	=ferriere la grande
+Ferrières	BE	g	18	=ferrieres
+Ferrières-en-Brie	FR	p	14	=ferrieres en brie
+Ferris	US	9	15	
+Ferrisburgh	US	as	16	
+Ferrol	ES	4b	31	
+Ferron	US	5i	13	
+Ferros	BR	f	22	
+Ferrum	US	2f	14	
+Ferry Pass	US	k	27	
+Ferrybridge	GB	0	13	
+Ferryhill	GB	0	22	
+Ferrysburg	US	1k	16	
+Fershampenuaz	RU	ag	18	=ferschampenuas
+Ferschnitz	AT	2o	14	
+Fershampenuaz	RU	ag	18	
+Fertesholmash	UA	2s	11	
+Fertilizer Corporation of India Township	IN	41	12	
+Fertőd	HU	g0	17	=fertod
+Fertőrákos	HU	g0	15	=fertorakos
+Fertőszentmiklós	HU	g0	17	=fertoszentmiklos
+Ferūnābād	IR	6s	26	=ferunabad
+Fervedouro	BR	f	22	
+Ferwert	NL	8a	14	
+Ferzikovo	RU	fq	18	
+Fesches-le-Châtel	FR	1j	15	=fesches le chatel
+Fesendūz	IR	ae	15	=fesenduz
+Fessenheim	FR	e	15	
+Feytiat	FR	a	19	=festiac
+Festubert	FR	b	12	
+Festus	US	27	23	
+Fetcham	GB	0	21	
+Feteira	PT	f5	12	
+Féternes	FR	3	12	=feternes
+Feteşti	RO	b4	29	=fetesti
+Fetești	RO	5q	12	=fetesti
+Fethard	IE	a2	13	
+Fetsund	NO	hw	21	
+Fettahlı	TR	7h	12	=fettahli
+Fetters Hot Springs-Agua Caliente	US	6	18	=fetters hot springs agua caliente
+Feucherolles	FR	p	16	
+Feucht	DE	1	23	
+Feuchtwangen	DE	1	23	
+Feuchy	FR	b	12	
+Feuerthalen	CH	6p	15	
+Kiskunfélegyháza	HU	9b	29	=feulegass
+Feuquières	FR	b	13	=feuquieres
+Feuquières-en-Vimeu	FR	b	15	=feuquieres en vimeu
+Feurs	FR	3	21	
+Feusisberg	CH	lz	18	
+Fevik	NO	nn	19	
+Fevzipaşa	TR	gi	12	=fevzipasa
+Fexhe-le-Haut-Clocher	BE	g	16	=fexhe le haut clocher
+Fexhe-Slins	BE	g	15	=fexhe slins
+Feytiat	FR	a	19	
+Feyzin	FR	3	22	
+Fiães	PT	c9	21	=fiaes
+Fiambalá	AR	hn	19	=fiambala
+Fiampleu	CI	10	16	
+Portes-lès-Valence	FR	3	21	=fiancac
+Fianga	TD	1ol	28	
+Fiano	IT	15	14	
+Fiano Romano	IT	2h	23	
+Fiassé	CI	31	21	=fiasse
+Fibiș	RO	7w	14	=fibis
+Ficarazzi	IT	1r	23	
+Ficarolo	IT	o	14	
+Fichē	ET	an	30	=fiche
+Fichtelberg	DE	1	15	
+Fichtenberg	DE	8	16	
+Fichtenwalde	DE	3y	16	
+Ficksburg	ZA	aa	30	
+Fidenza	IT	1e	26	
+Fiditi	NG	sl	31	
+Fiè Allo Sciliar	IT	4v	12	=fie allo sciliar
+Fieberbrunn	AT	5b	18	
+Fiecht	AT	5b	11	
+Fiékon	CI	1u	19	=fiekon
+Foieni	RO	9t	14	=fienen
+Fieni	RO	5s	22	
+Fierbinți	RO	5s	14	=fierbinti
+Fierbinții de Jos	RO	b4	13	=fierbintii de jos
+Fierbinții de Sus	RO	b4	15	=fierbintii de sus
+Fiesch	CH	cz	11	
+Fiesco	IT	2	11	
+Fiesole	IT	29	16	
+Fiesse	IT	2	13	
+Fiesso	IT	o	21	
+Fiesso d'Artico	IT	o	19	=fiesso dartico
+Fiesso Umbertiano	IT	o	17	
+Fife	US	1y	22	
+Fife Heights	US	1y	15	
+Fifth Street	US	9	15	
+Fig Tree	KN	2k5	20	
+Figanières	FR	1m	15	=figanieres
+Figari	FR	f7	13	
+Figaró	ES	2q	11	=figaro
+Figeac	FR	h	23	
+Figino Serenza	IT	2	18	
+Figliaro	IT	2	13	
+Figline Valdarno	IT	29	23	=figline e incisa valdarno
+Figline Valdarno	IT	29	23	
+Figtree	AU	2j	23	
+Fig Tree	KN	2k5	20	=figtree
+Figueira	BR	1v	21	
+Figueira da Foz	PT	ho	30	
+Figueira das Naus	CV	2n	12	
+Figueirão	BR	aw	17	=figueirao
+Figueiró	PT	5y	18	=figueiro
+Figueiró dos Vinhos	PT	eh	14	=figueiro dos vinhos
+Figueirópolis	BR	6y	19	=figueiropolis
+Figueirópolis dOeste	BR	6l	16	=figueiropolis doeste
+Figueres	ES	2q	29	
+Figueruelas	ES	82	12	
+Figuig	MA	ga	23	
+Figuil	CM	130	27	
+Figeac	FR	h	23	=fijac
+Fijnaart	NL	40	19	
+Fíki	GR	ah	11	=fiki
+Fila Faraba	CI	3b	11	
+Fīlābād	IR	at	18	=filabad
+Filabusi	ZW	1ey	14	
+Filadelfia	PY	1dc	29	
+Filadélfia	BR	1o	25	=filadelfia
+Filadelfia	CO	nb	23	
+Filadélfia	BR	6y	21	=filadelfia
+Filadelfia	IT	2k	16	
+Filago	IT	2	16	
+Filakit	ET	dl	27	
+Fiľakovo	SK	fz	22	=filakovo
+Filandia	CO	zc	21	
+Filasso	CI	3b	12	
+Filderstadt	DE	8	29	
+Fildu de Jos	RO	bl	13	
+Filer	US	9j	16	
+Fīlestān	IR	6s	18	=filestan
+Filettole	IT	29	13	
+Filey	GB	0	20	
+Fylí	GR	6j	30	=fili
+Filia	RO	es	12	
+Filiaș	RO	al	12	=filias
+Filiaşi	RO	6x	26	=filiasi
+Filiátes	GR	fo	15	=filiates
+Filiatrá	GR	8g	19	=filiatra
+Filimonki	RU	rh	12	
+Filimonovo	RU	9p	16	
+Filingué	NE	ut	25	=filingue
+Filioara	RO	75	11	
+Filipeni	RO	65	16	
+Filipeşti	RO	65	19	=filipesti
+Filipeştii de Pădure	RO	5d	23	=filipestii de padure
+Filipeştii de Târg	RO	5d	22	=filipestii de targ
+Filipów	PL	cd	15	=filipow
+Filipowice	PL	28	15	
+Filippiáda	GR	fo	18	=filippiada
+Filippovka	RU	a3	14	
+Filipstad	SE	mn	21	
+Fíliro	GR	3o	19	=filiro
+Philippsburg	DE	8	23	=filisburgo
+Fílla	GR	92	13	=filla
+Fillé	FR	t	12	=fille
+Fillinges	FR	3	16	
+Fillmore	US	6	24	
+Fillmore	US	5i	16	
+Fillýra	GR	c4	11	=fillyra
+Filmski Grad	RS	67	20	
+Filogaso	IT	2k	12	
+Filomeno Mata	MX	l	24	
+Filótas	GR	lf	14	=filotas
+Filothéi	GR	6j	21	=filothei
+Filótion	GR	i3	13	=filotion
+Filottrano	IT	4r	19	
+Filsum	DE	j	15	
+Fíliro	GR	3o	19	=filyro
+Finale	IT	1r	14	
+Finale Emilia	IT	1e	22	
+Finale Ligure	IT	77	22	
+Fiñana	ES	y	15	=finana
+Finca Blanco	PA	dy	11	
+Fincastle	US	2z	13	
+Finchampstead	GB	0	11	
+Finchley	GB	0	31	
+Findern	GB	0	13	
+Finderne	US	x	19	
+Findimanou	CI	3h	19	
+Findlay	US	r	30	
+Findochty	GB	16	12	
+Findon	GB	0	14	
+Finedon	GB	0	18	
+Fines	ES	y	14	
+Finestrat	ES	2t	18	
+Fingal Bay	AU	2j	13	
+Fingeshwar	IN	4s	22	
+Finglas	IE	51	25	
+Fingolo	CI	3b	14	
+Finhan	FR	h	11	
+Finike	TR	7h	23	
+Finiq	AL	wf	12	
+Finiş	RO	6q	18	=finis
+Fisterra	ES	4b	19	=finisterre
+Finkenberg	AT	5b	13	
+Finkenstein	AT	cg	13	
+Finkenstein am Faaker See	AT	cg	21	
+Finley	US	1y	20	
+Finley	AU	2j	15	
+Finnentrop	DE	1a	17	
+Finneu	CI	10	16	
+Finneytown	US	r	23	
+Finningen	DE	1	13	
+Finningley	GB	0	17	
+Finnkolo	ML	xs	26	
+Finnsnes	NO	13x	19	
+Fino del Monte	IT	2	12	
+Fino Mornasco	IT	2	21	
+Finote Selam	ET	dl	30	
+Finschhafen	PG	1os	11	
+Finsing	DE	1	18	
+Finspång	SE	il	24	=finspang
+Finsterbergen	DE	2l	13	
+Finsterwalde	DE	3y	25	
+Finström	AX	zu	16	=finstroem
+Finström	AX	zu	16	=finstrom
+Finta Mare	RO	5s	18	
+Fintel	DE	j	16	
+Fintona	GB	7v	13	
+Fintona	GB	7v	13	=fintona tramway
+Fioletovo	AM	h1	12	
+Fiorano	IT	1e	24	
+Fiorano al Serio	IT	2	16	
+Fiorano	IT	1e	24	=fiorano modenese
+Fiorentino	SM	2b4	19	
+Fiorenzuola d'Arda	IT	1e	23	=fiorenzuola darda
+Firavitoba	CO	ak	16	
+Fircrest	US	1y	20	
+Fırdan	TR	ud	12	=firdan
+Firebaugh	US	6	21	
+Firenzuola	IT	29	14	
+Firestone	US	4g	23	
+Firgas	ES	8f	20	
+Firhouse	IE	51	20	
+Firing Range	US	25	15	
+Firlej	PL	6u	11	
+Firmat	AR	bs	25	
+Firmi	FR	h	16	
+Firmino Alves	BR	1o	19	
+Firminópolis	BR	3j	23	=firminopolis
+Firminy	FR	3	25	
+Firmo	IT	2k	14	
+Firovo	RU	d6	16	
+Fīrozpur Jhirka	IN	5t	26	=firozpur jhirka
+Firsanovka	RU	2v	16	
+First Mesa	US	4h	13	
+Firthcliffe	US	c	19	
+Fīrūraq	IR	ae	22	=firuraq
+Fīrūz Sālār	IR	5c	16	=firuz salar
+Fīrūzābād	IR	5l	32	=firuzabad
+Fīrūzābād	IR	6s	21	=firuzabad
+Fīrūzān	IR	d1	19	=firuzan
+Fīrūzbahrām	IR	6s	11	=firuzbahram
+Fīrūzeh	IR	7k	19	=firuzeh
+Fīrūzī	IR	5l	16	=firuzi
+Fīrūzkūh	IR	6s	26	=firuzkuh
+Fisa	CI	3c	12	
+Fisantekraal	ZA	6e	24	
+Fischach	DE	1	18	
+Fischamend	AT	2o	19	
+Fischbach	DE	q	13	
+Fischbachau	DE	1	19	
+Fischerbach	DE	8	13	
+Primorsk	RU	jj	15	=fischhausen
+Fischingen	CH	gm	15	
+Fischingen	CH	gm	15	=fischingen tg
+Fish Hawk	US	k	24	
+Fish Lake	US	2e	11	
+Fish Town	LR	25d	23	
+Fishbourne	GB	0	15	
+Fishburn	GB	0	16	
+Fisher	US	n	14	
+Fishers	US	2e	32	
+Fishersville	US	2f	21	
+Fishguard	GB	39	17	
+Fishhook	US	bi	18	
+Fishkill	US	c	15	
+Fishtoft	GB	0	11	
+Fīshvar	IR	5l	19	=fishvar
+Fiskdale	US	1g	16	
+Fisksätra	SE	bb	21	=fisksatra
+Fismes	FR	e	19	
+Fiss	AT	5b	11	
+Fisterra	ES	4b	19	
+Fitabro	CI	2x	14	
+Fitchburg	US	1g	29	
+Fitchburg	US	1q	27	
+Fitero	ES	c0	15	
+Fitii	PF	1aw	12	
+Fitilieu	FR	3	13	
+Fitioneşti	RO	8z	17	=fitionesti
+Fitjar	NO	el	15	
+Fittja	SE	bb	21	
+Fitz-James	FR	b	15	=fitz james
+Fitzgerald	US	25	23	
+Fitzroy	NZ	tt	17	
+Fitzroy Crossing	AU	8d	14	
+Fitzwilliam	GB	0	18	
+Fitzwilliam	US	5e	15	
+Fiuggi	IT	2h	22	
+Fiumana	IT	1e	13	
+Fiumara	IT	2k	12	
+Fiume Veneto	IT	53	22	
+Fiumedinisi	IT	1r	12	
+Fiumefreddo Sicilia	IT	1r	22	=fiumefreddo di sicilia
+Fiumefreddo Sicilia	IT	1r	22	
+Fiumicello	IT	53	18	
+Fiumicino	IT	2h	32	
+Five Cays Settlement	TC		17	
+Five Corners	US	1y	25	
+Five Forks	US	3i	24	
+Five Oak Green	GB	0	13	
+Five Points	US	r	14	
+Five Points	US	k	12	
+Five Rivers	CA	5v	17	
+Fivemiletown	GB	7v	11	
+Fivepointville	US	5	12	
+Fivizzano	IT	29	12	
+Fizankoro	CI	3b	18	
+Fizanlouma	CI	3b	15	
+Fizeș	RO	9z	11	=fizes
+Fizeşu Gherlii	RO	9g	17	=fizesu gherlii
+Fuzuli	AZ	1a4	30	=fizuli
+Fizzonasco	IT	2	16	
+Fjälkinge	SE	7j	14	=fjalkinge
+Fjärås kyrkby	SE	j7	15	=fjaras kyrkby
+Fjellfoten	NO	hw	11	
+Fjerritslev	DK	ei	17	
+Fjugesta	SE	ng	16	
+Flabougou	CI	2c	11	
+Flassans-sur-Issole	FR	1m	16	=flacan
+Flachslanden	DE	1	15	
+Flacht	DE	q	12	
+Flackwell Heath	GB	0	19	
+Fladungen	DE	1	15	
+Flagami	US	k	30	
+Flagler Beach	US	k	19	
+Flagler Estates	US	k	17	
+Flagstaff	US	4h	32	
+Flagstaff	ZA	6t	23	
+Flayosc	FR	1m	18	=flaiosc
+Flakièdougou	CI	3c	24	=flakiedougou
+Flaktveit	NO	el	19	
+Flamanville	FR	12	14	
+Flamatt	CH	fp	19	
+Flamborough	GB	0	14	
+Flamierge	BE	g	12	
+Flammersfeld	DE	q	11	
+Flanagan	US	n	11	
+Flandapleu	CI	10	14	
+Flanders	US	c	18	
+Flandes	CO	dk	27	
+Flandreau	US	ba	16	
+Flassans-sur-Issole	FR	1m	16	=flassans sur issole
+Flat River	US	27	19	
+Flat Rock	US	1k	22	
+Flat Rock	US	1i	17	
+Flat Rock	US	1i	13	
+Flateby	NO	hw	17	
+Flatonia	US	9	13	
+Złotów	PL	4a	25	=flatow
+Flatrock	CA	c6	14	
+Flatwoods	US	3g	21	
+Flaurling	AT	5b	12	
+Flaviac	FR	3	12	
+Flavigny-sur-Moselle	FR	e	14	=flavigny sur moselle
+Flavin	FR	h	14	
+Flavy-le-Martel	FR	b	13	=flavy le martel
+Flawil	CH	br	22	
+Flawinne	BE	g	18	
+Flaxlanden	FR	e	12	
+Flayosc	FR	1m	18	
+Fléac	FR	a	16	=fleac
+Flechtingen	DE	2b	14	
+Fleckeby	DE	1x	14	
+Fleckney	GB	0	19	
+Fleet	GB	0	28	
+Fleet	GB	0	15	
+Fleetwood	CA	4d	31	
+Fleetwood	GB	0	27	
+Fleetwood	US	5	18	
+Flein	DE	8	20	
+Plesná	CZ	gc	14	=fleissen
+Le Fleix	FR	a	13	=fleix
+Flekkefjord	NO	nn	23	
+Flémalle-Grande	BE	g	24	=flemalle grande
+Flémalle-Haute	BE	g	26	=flemalle haute
+Fleming Island	US	k	27	
+Flemingsburg	US	3g	17	
+Flemington	US	x	19	
+Flemington	US	5	12	
+Flen	SE	n5	21	
+Flensburg	DE	1x	32	=flensbourg
+Flensburg	DE	1x	32	
+Flensburg	DE	1x	32	=flensburgo
+Flénu	BE	g	19	=flenu
+Flero	IT	2	21	
+Fléron	BE	g	24	=fleron
+Flers	FR	12	25	
+Flers-en-Escrebieux	FR	b	19	=flers en escrebieux
+Vlissingen	NL	dv	29	=flesinga
+Flessau	DE	2b	11	
+Flesselles	FR	b	15	
+Vlissingen	NL	dv	29	=flessinga
+Vlissingen	NL	dv	29	=flessingue
+Fletcher	US	1i	21	
+Fletcher	US	3k	12	
+Fleurance	FR	h	20	
+Fleurbaix	FR	b	15	
+Fleurey-sur-Ouche	FR	1j	12	=fleurey sur ouche
+Fleurie	FR	3	12	
+Fleurier	CH	n2	17	
+Fleurieu-sur-Saône	FR	3	12	=fleurieu sur saone
+Fleurines	FR	b	14	
+Fleurus	BE	g	26	
+Fleury	FR	h	16	
+Fleury	FR	e	12	
+Fleury-la-Vallée	FR	1j	11	=fleury la vallee
+Fleury-les-Aubrais	FR	1d	26	=fleury les aubrais
+Fleury-Mérogis	FR	p	22	=fleury merogis
+Fleury-sur-Andelle	FR	12	14	=fleury sur andelle
+Fleury-sur-Orne	FR	12	18	=fleury sur orne
+Fléville-devant-Nancy	FR	e	16	=fleville devant nancy
+Flexbury	GB	0	15	
+Flexeiras	BR	8l	22	
+Flexeiras	BR	8l	21	
+Flieden	DE	1z	21	
+Fliess	AT	5b	16	
+Fliess	AT	5b	16	=fliess im oberinntal
+Flimby	GB	0	14	
+Flims	CH	ha	15	
+Flimwell	GB	0	11	
+Flin Flon	CA	fi	19	
+Flines-lès-Mortagne	FR	b	13	=flines les mortagne
+Flines-lez-Raches	FR	b	19	=flines lez raches
+Flins-sur-Seine	FR	p	15	=flins sur seine
+Flint	US	1k	34	
+Flint	GB	39	27	
+Flint City	US	2r	11	
+Flintbek	DE	1x	20	
+Flintsbach	DE	1	16	
+Flippin	US	49	12	
+Flitwick	GB	0	23	
+Flix	ES	2q	18	
+Flixecourt	FR	b	16	
+Flize	FR	e	12	
+Flobecq	BE	g	16	
+Floby	SE	6w	13	
+Flockton	GB	0	12	
+Flogny-la-Chapelle	FR	1j	12	=flogny la chapelle
+Flöha	DE	1f	23	=floha
+Floing	FR	e	15	
+Floirac	FR	a	24	
+Floleu	CI	10	22	
+Flomaton	US	2r	13	
+Flomborn	DE	q	11	
+Fløng	DK	ab	23	=flong
+Flonheim	DE	q	16	
+Flookburgh	GB	0	12	
+Flor Azul	MX	45	13	
+Flor Batavia	MX	11	12	
+Flor da Serra do Sul	BR	1v	18	
+Flor de Cacao	MX	v	13	
+Flor do Sertão	BR	2n	14	=flor do sertao
+Flora	US	n	19	
+Flora	PH	bp	18	
+Flora	US	2e	14	
+Flora	US	4k	14	
+Flora Rica	BR	u	13	
+Flora Vista	US	69	15	
+Florac	FR	h	14	
+Floraí	BR	1v	18	=florai
+Floral City	US	k	19	
+Floral Park	US	c	24	
+Florala	US	2r	14	
+Florange	FR	e	22	
+Florânia	BR	5a	22	=florania
+Flore	GB	0	12	
+Floreal	BR	u	16	
+Florensac	FR	h	18	=florecac
+Floreffe	BE	g	21	
+Fleurance	FR	h	20	=florenca
+Florence	US	2r	30	
+Florence	US	3i	29	
+Florence	US	3g	28	
+Florence	US	4h	28	
+Florence	US	47	21	
+Florence	US	x	18	
+Florence	US	x	18	
+Florence	US	4k	18	
+Florence	US	4g	17	
+Florence	CA	81	13	
+Florence	US	9	12	
+Florence-Graham	US	6	31	=florence graham
+Florenceville-Bristol	CA	5v	13	=florenceville bristol
+Florencia	CU	174	26	
+Florencia	MX	55	17	
+Florencia	CO	if	14	
+Florencio Sánchez	UY	108	17	=florencio sanchez
+Cruz Grande	MX	1l	24	=florencio villarreal
+Florennes	BE	g	22	
+Florensac	FR	h	18	
+Florentino Ameghino	AR	58	23	
+Florentino Ameghino	AR	b9	14	
+Florenville	BE	g	19	
+Flores	GT	z6	29	
+Flores	BR	52	26	
+Flores	HN	ih	16	
+Flores Costa Cuca	GT	ni	23	
+Flores da Cunha	BR	18	27	
+Flores de Goiás	BR	3j	24	=flores de goias
+Flores do Piauí	BR	48	18	=flores do piaui
+Floresta	BR	52	28	
+Floresta	BR	1v	20	
+Floresta	CO	ak	13	
+Floresta Azul	BR	1o	22	
+Floresta do Araguaia	BR	68	25	
+Floresta do Piauí	BR	48	15	=floresta do piaui
+Florestal	BR	f	21	
+Floreşti	MD	1t6	28	=floresti
+Floreşti	RO	5d	22	=floresti
+Floreşti	RO	9g	22	=floresti
+Florești	RO	93	18	=floresti
+Floreşti	RO	ax	17	=floresti
+Florești	RO	aj	16	=floresti
+Florestópolis	BR	1v	22	=florestopolis
+Floresville	US	9	22	
+Florham Park	US	x	23	
+Florián	CO	ey	13	=florian
+Floriana	MT	2b6	18	
+Floriano	BR	48	31	
+Floriano Peixoto	BR	18	13	
+Florica	RO	78	15	
+Florida	CU	104	32	
+Florida	UY	k	32	
+Florida	CO	gn	30	
+Florida	PR	k	23	
+Florida	CL	j5	21	
+Florida	HN	k2	19	
+Flórida	BR	1v	16	=florida
+Florida City	US	k	23	
+Flórida Paulista	BR	u	23	=florida paulista
+Florida ( Pomacochas)	PE	bc	17	=florida pomacochas
+Florida Ridge	US	k	25	
+Florida	UY	k	32	=floride
+Florida	PR	k	23	=floride
+Floridia	IT	1r	26	
+Floriffoux	BE	g	12	
+Florin	US	6	29	
+Flórina	GR	lf	26	=florina
+Florinas	IT	37	13	
+Florínea	BR	u	17	=florinea
+Floris	US	2f	21	
+Florissant	US	27	30	
+Florø	NO	el	23	=floro
+Floroaia	RO	es	12	
+Flörsheim	DE	1z	25	=florsheim
+Flörsheim	DE	1z	25	=florsheim am main
+Florstadt	DE	1z	21	
+Floß	DE	1	17	=floss
+Flossenbürg	DE	1	14	=flossenburg
+Flossmoor	US	n	22	
+Flöthe	DE	j	12	=flothe
+Flourens	FR	h	14	
+Flourtown	US	5	18	
+Flower Hill	US	c	19	
+Flower Mound	US	9	31	
+Flowery Branch	US	25	20	
+Flowing Wells	US	4h	24	
+Flowood	US	4k	21	
+Floydada	US	9	17	
+Flüelen	CH	16c	14	=fluelen
+Flühli	CH	db	14	=fluhli
+Flühli	CH	db	14	=fluhli lu
+Flumeri	IT	17	12	
+Fluminimaggiore	IT	37	16	
+Flums	CH	br	19	
+Flurlingen	CH	6p	12	
+Flushing	US	1k	21	
+Flying Hills	US	5	16	
+Fnidek	MA	i4	32	
+Fo Tan	HK	ol	26	
+Foam Lake	CA	cy	12	
+Fobes Hill	US	1y	15	
+Foça	TR	cu	28	=foca
+Foča	BA	9u	25	=foca
+Focene	IT	2h	16	
+Fochabers	GB	16	14	
+Fochriw	GB	39	12	
+Fochville	ZA	e2	31	
+Fockbek	DE	1x	20	
+Focuri	RO	5q	21	
+Federación	AR	cp	25	=foderationen
+Föderlach I	AT	cg	11	=foderlach i
+Fodio	CI	2c	13	
+Fodonition	CI	2c	13	
+Foëcy	FR	1d	14	=foecy
+Foeni	RO	7w	15	
+Foggy Bottom	US	ev	26	
+Foglaş	RO	6q	18	=foglas
+Foglianise	IT	17	16	
+Fogliano	IT	1e	16	
+Fogliano	IT	53	14	
+Fogliano	IT	53	14	=fogliano redipuglia
+Foglizzo	IT	15	15	
+Fognano	IT	1e	13	
+Fogo Island	CA	c6	15	
+Fohnsdorf	AT	5r	16	
+Fohorem	TL	1sq	18	
+Föhren	DE	q	16	=fohren
+Foiano della Chiana	IT	29	20	
+Foiano di Val Fortore	IT	17	11	
+Foieni	RO	9t	14	
+Foindu	SL	c1	19	
+Foios	ES	2t	20	
+Foissiat	FR	3	14	
+Foix	FR	h	23	
+Fojnica	BA	5p	21	
+Foki	RU	a3	17	
+Fokino	RU	9k	27	
+Foktő	HU	9b	13	=fokto
+Foulayronnes	FR	a	19	=folaironas
+Folcroft	US	5	20	
+Földeák	HU	i7	17	=foldeak
+Földes	HU	g2	18	=foldes
+Folembray	FR	b	13	
+Foley	US	2r	25	
+Foley	US	2a	17	
+Folgaria	IT	4v	13	
+Le Folgoët	FR	s	17	=folgoet
+Folgoso de la Ribera	ES	3e	12	
+Folha Fede	ST	qo	20	
+Folignano	IT	4r	15	
+Foligno	IT	8p	30	
+Folkestone	GB	0	31	
+Folkling	FR	e	13	
+Folkston	US	25	20	
+Follainville-Dennemont	FR	p	14	=follainville dennemont
+Follansbee	US	60	16	
+Follina	IT	o	14	
+Piano di Follo	IT	77	16	=follo
+Follonica	IT	29	26	
+Folly Beach	US	3i	16	
+Folói	GR	9f	15	=foloi
+Folonfokaha	CI	2x	15	
+Folschviller	FR	e	18	
+Folsom	US	6	32	
+Folsom	US	5	21	
+Folsom	US	x	14	
+Folteşti	RO	9w	18	=foltesti
+Folzano	IT	2	13	
+Fombio	IT	2	12	
+Fomboni	KM	1b7	29	
+Fomento	CU	110	26	
+Fómeque	CO	8v	20	=fomeque
+Fonadhoo	MV	2e0	18	
+Fonavi	PE	s8	20	
+Fonbeauzard	FR	h	16	
+Fond Bassin Bleu	HT	12z	12	
+Fond des Blancs	HT	xu	16	
+Fond du Lac	US	1q	30	
+Fond du Sac	MU	qm	19	
+Fond Parisien	HT	rk	25	
+Fondachelli-Fantina	IT	1r	12	=fondachelli fantina
+Fondé Elimane	MR	103	21	=fonde elimane
+Fondettes	FR	1d	22	
+Fondi	IT	2h	29	
+Fondo	IT	4v	12	
+Hondón de las Nieves	ES	2t	15	=fondo de les neus
+Hondón de los Frailes	ES	2t	11	=fondo dels frares
+Fonds Verrettes	HT	rk	16	
+Fonelas	ES	y	12	
+Fonfría	ES	3e	11	=fonfria
+Fonni	IT	37	18	
+Fonollosa	ES	2q	12	
+Fonondara	CI	2c	16	
+Fonsagrada	ES	4b	19	
+Fonseca	CO	vn	29	
+Fonsorbes	FR	h	21	
+Font-Romeu-Odeillo-Via	FR	h	14	=font romeu
+Font-Romeu-Odeillo-Via	FR	h	14	=font romeu odeillo via
+Fontaine	FR	3	26	
+Fontaine-au-Pire	FR	b	12	=fontaine au pire
+Fontaine-Étoupefour	FR	12	14	=fontaine etoupefour
+Fontaine-la-Guyon	FR	1d	11	=fontaine la guyon
+Fontaine-la-Mallet	FR	12	16	=fontaine la mallet
+Fontaine-le-Bourg	FR	12	13	=fontaine le bourg
+Fontaine-le-Comte	FR	a	17	=fontaine le comte
+Fontaine-le-Dun	FR	12	11	=fontaine le dun
+Fontaine-lès-Dijon	FR	1j	22	=fontaine les dijon
+Fontaine-lès-Luxeuil	FR	1j	13	=fontaine les luxeuil
+Fontaine-l'Évêque	BE	g	21	=fontaine leveque
+Fontaine-Notre-Dame	FR	b	14	=fontaine notre dame
+Fontaine-Valmont	BE	g	11	=fontaine valmont
+Fontainebleau	FR	p	25	
+Fontainemelon	CH	n2	13	
+Fontaines	FR	1j	15	
+Fontaines-Saint-Martin	FR	3	16	=fontaines saint martin
+Fontaines-Saint-Martin	FR	3	16	=fontaines st martin
+Fontaines-sur-Saône	FR	3	20	=fontaines sur saone
+Fontana	AR	e6	27	
+Fontana	US	1q	14	
+Fontanafredda	IT	53	23	
+Fontanar	ES	36	13	
+Fontanarosa	IT	17	14	
+Fontane-Zurane-Gresine	IT	2	18	=fontane zurane gresine
+Fontanelas	PT	74	20	
+Fontanelice	IT	1e	12	
+Fontanella	IT	2	18	
+Fontanellato	IT	1e	17	
+Fontanelle	IT	o	14	
+Fontaneto D'Agogna	IT	15	12	=fontaneto dagogna
+Fontanetto Po	IT	15	12	
+Fontanil-Cornillon	FR	3	16	=fontanil cornillon
+Fontaniva	IT	o	20	
+Fontanka	UA	2p	20	
+Fontannes	FR	3	12	
+Fontany	UA	30	16	
+Hondarribia	ES	94	24	=fontarabie
+Fontcouverte	FR	a	15	
+Fonte Bastardo	PT	f5	12	
+Fonte Boa	BR	bc	25	
+Fonte Umano-San Martino Alta	IT	61	14	=fonte umano san martino alta
+Fonteana	CV	2n	11	
+Fonteblanda	IT	29	11	
+Fontem	CM	w7	29	
+Fontenais	CH	r7	12	
+Fontenay	FR	12	11	
+Fontenay-aux-Roses	FR	p	26	=fontenay aux roses
+Fontenay-en-Parisis	FR	p	14	=fontenay en parisis
+Fontenay-le-Comte	FR	t	24	=fontenay le comte
+Fontenay-le-Fleury	FR	p	23	=fontenay le fleury
+Fontenay-le-Marmion	FR	12	13	=fontenay le marmion
+Fontenay-lès-Briis	FR	p	14	=fontenay les briis
+Fontenay-sous-Bois	FR	p	30	=fontenay sous bois
+Fontenay-sur-Loing	FR	1d	13	=fontenay sur loing
+Fontenay-Trésigny	FR	p	19	=fontenay tresigny
+Fontenilles	FR	h	17	
+Fontevivo	IT	1e	12	
+Fontevraud-l'Abbaye	FR	t	13	=fontevraud
+Fontevraud-l'Abbaye	FR	t	13	=fontevraud labbaye
+Fontezuelas	MX	1s	12	
+Fontignano	IT	8p	11	
+Fontoura Xavier	BR	18	22	
+Fontoy	FR	e	17	
+Fonz	ES	82	11	=fonts
+Fontvieille	FR	1m	17	
+Fontwell	GB	0	14	
+Fonyód	HU	je	20	=fonyod
+Fonz	ES	82	11	
+Fonzaso	IT	o	14	
+Foothill Farms	US	6	28	
+Forano	IT	2h	13	
+Forăşti	RO	5o	20	=forasti
+Forău	RO	6q	12	=forau
+Forbach	FR	e	26	
+Forbach	DE	8	19	
+Forbes	AU	2j	21	
+Forbesganj	IN	3a	30	
+Forcalqueiret	FR	1m	14	
+Forcalquier	FR	1m	18	
+Forche	IT	1e	12	
+Forchheim	DE	1	27	
+Forchheim	DE	8	12	
+Forchies-la-Marche	BE	g	19	=forchies la marche
+Forchtenberg	DE	8	19	
+Forchtenstein	AT	9m	16	
+Forcoli	IT	29	14	
+Ford City	US	6	18	
+Ford City	US	5	16	
+Ford Heights	US	n	16	
+Førde	NO	el	23	=forde
+Förderstedt	DE	2b	14	=forderstedt
+Fordham	GB	0	16	
+Fordingbridge	GB	0	20	
+Fordon	PL	8o	31	
+Fords	US	x	24	
+Fords Prairie	US	1y	14	
+Fordyce	US	49	19	
+Forécariah	GN	17x	27	=forecariah
+Lavello	IT	8u	23	=forentum
+Forenza	IT	8u	14	
+Forest	BE	r1	30	
+Forest	US	2f	22	
+Forest	US	4k	20	
+Forest	CA	2g	15	
+Forest	US	r	13	
+Forest Acres	US	3i	22	
+Forest City	US	k	24	
+Forest City	US	1i	20	
+Forest City	US	34	19	
+Forest City	MY	8h	18	
+Forest City	US	5	14	
+Forest Glen	US	24	20	
+Forest Grove	US	47	26	
+Forest Heights	US	24	16	
+Forest Hill	US	9	23	
+Forest Hills	US	1k	27	
+Forest Hills	US	5	20	
+Forest Hills	US	2z	19	
+Forest Hills	CA	5v	16	
+Forest Lake	US	2a	25	
+Forest Lake	US	n	13	
+Forest Meadows	US	6	12	
+Forest Oaks	US	1i	17	
+Forest Parish	GG	2b7	13	
+Forest Park	US	25	25	
+Forest Park	US	r	25	
+Forest Park	US	n	24	
+Forest Park	US	24	12	
+Forest Park	US	3k	11	
+Forest Ranch	US	6	12	
+Forest Row	GB	0	17	
+Forest-sur-Marque	FR	b	13	=forest sur marque
+Forest Village Lakhipathar	IN	3x	20	
+Forest	BE	r1	30	=forest vorst
+Foresta	IT	2k	12	
+Forestbrook	US	3i	18	
+Forestdale	US	2r	22	
+Forestdale	US	1g	18	
+Foresthill	US	6	13	
+Forestière	LC	11y	11	=forestiere
+Foresto Sparso	IT	2	16	
+Forestville	US	24	23	
+Forestville	US	r	22	
+Forestville	US	6	17	
+Forestville	CA	1p	15	
+Forêt	BE	g	19	=foret
+La Forêt-Fouesnant	FR	s	16	=foret fouesnant
+Forette	IT	o	11	
+Forfar	GB	16	25	
+Forges	BE	g	12	
+Forges-les-Bains	FR	p	17	=forges les bains
+Forges-les-Eaux	FR	12	17	=forges les eaux
+Forino	MK	1e0	17	
+Forino	IT	17	17	
+Forio	IT	17	24	
+Föritz	DE	2l	17	=foritz
+Forjadores de Pachuca	MX	1s	17	
+Forked River	US	x	19	
+Forks	US	1y	17	
+Forlev	DK	9v	14	
+Forlimpopoli	IT	1e	22	
+Formby	GB	0	26	
+Formello	IT	2h	19	
+Formentera de Segura	ES	2t	16	
+Formentera de Segura	ES	2t	16	=formentera del segura
+Formerie	FR	b	15	
+Formia	IT	2h	27	
+Formica	IT	1e	15	
+Formicola	IT	17	12	
+Formiga	BR	f	31	
+Formigine	IT	1e	28	
+Formignana	IT	1e	14	
+Formigueiro	BR	18	20	
+Formosa da Serra Negra	BR	44	25	
+Formosa do Oeste	BR	1v	21	
+Formosa do Rio Preto	BR	1o	27	
+Formosa do Sul	BR	2n	16	
+Formoso	BR	f	21	
+Formoso	BR	3j	18	
+Formoso do Araguaia	BR	6y	25	
+Fornace	IT	4v	11	
+Fornace Zarattini	IT	1e	12	
+Fornacelle	IT	29	25	
+Fornacette	IT	29	19	
+Fornaci	IT	o	16	
+Fornaci	IT	15	15	
+Fornaci di Barga	IT	29	15	
+Fornase	IT	o	14	
+Forcalquier	FR	1m	18	=forncauquier
+Fornells de la Selva	ES	2q	14	
+Fornelos de Montes	ES	4b	14	
+Forney	US	9	25	
+Forno Canavese	IT	15	17	
+Forno di Zoldo	IT	o	13	
+Fornole	IT	8p	12	
+Fornosh	UA	2s	13	
+Fornosovo	RU	7o	19	
+Fornosovo	RU	7o	19	=fornossowo
+Fornovo di Taro	IT	1e	16	=fornoue
+Fornovo di Taro	IT	1e	16	
+Fornovo San Giovanni	IT	2	16	
+Foro	CI	2c	12	
+Foro Foro	CI	2x	13	
+Foros	UA	30	14	
+Forotic	RO	9z	15	
+Forquetinha	BR	18	15	
+Forquilha	BR	4y	26	
+Forquilhinha	BR	2n	27	
+Forráskút	HU	i7	15	=forraskut
+Forres	GB	16	22	
+Forrest	US	n	12	
+Forrest City	US	49	25	
+Forreston	US	n	13	
+Forrières	BE	g	12	=forrieres
+Fors	FR	a	13	
+Forsbacka	SE	li	14	
+Forsbacka	SE	ic	14	
+Forserum	SE	hk	14	
+Forshaga	SE	mn	21	
+Forsheda	SE	hk	13	
+Förslöv	SE	7j	15	=forslov
+Forssa	FI	se	24	
+Forst	DE	3y	26	
+Forst	DE	8	21	
+Forst	DE	8	21	=forst baden wurttemberg
+Forst	DE	3y	26	=forst lausitz
+Forster	AU	2j	23	
+Forstinning	DE	1	17	
+Forsyth	US	25	19	
+Forsyth	US	n	17	
+Forsyth	US	27	16	
+Forsyth	US	8x	15	
+Fort Abbas	PK	z	32	
+Fort Ashby	US	60	13	
+Fort Atkinson	US	1q	23	
+Fort Beaufort	ZA	6t	30	
+Fort Belknap Agency	US	8x	12	
+Fort Belvoir	US	2f	20	
+Fort Benton	US	8x	14	
+Fort Bliss	US	9	21	
+Fort Bragg	US	1i	27	
+Fort Bragg	US	6	20	
+Fort Branch	US	2e	16	
+Fort Campbell North	US	3g	23	
+Fort Carson	US	4g	24	
+Fort Cavazos	US	9	27	
+Fort Clark Springs	US	9	12	
+Fort-Coulonge	CA	1p	16	=fort coulonge
+Fort Covington Hamlet	US	c	12	
+Fort Davis	US	9	13	
+Fort Defiance	US	4h	17	
+Fort Deposit	US	2r	12	
+Fort Dick	US	6	13	
+Fort Dix	US	x	21	
+Fort Dodge	US	34	27	
+Fort Drum	US	c	23	
+Fort Edward	US	c	18	
+Fort Erie	CA	2g	27	
+Fort Fairfield	US	3f	14	
+Fort Frances	CA	2g	21	
+Fort Gaines	US	25	13	
+Fort George G Mead Junction	US	24	22	
+Fort Gibson	US	3k	18	
+Fort Gloster	IN	4f	25	
+Fort Hall	US	9j	17	
+Fort Hancock	US	9	14	
+Fort Hunt	US	2f	24	
+Fort Irwin	US	6	21	
+Fort Kent	US	3f	15	
+Fort Knox	US	3g	22	
+Fort Lee	US	x	28	
+Fort Lee	US	2f	22	
+Fort Lee	US	2f	21	
+Fort Leonard Wood	US	27	24	
+Fort Liberté	HT	10v	27	=fort liberte
+Fort Lincoln	US	ev	20	
+Fort Loramie	US	r	13	
+Fort Lupton	US	4g	21	
+Fort Macleod	CA	7b	16	
+Fort Madison	US	34	22	
+Fort-Mahon-Plage	FR	b	12	=fort mahon plage
+Fort-Mardyck	FR	b	17	=fort mardijk
+Fort-Mardyck	FR	b	17	=fort mardyck
+Fort McKinley	US	r	18	
+Fort McMurray	CA	7b	31	
+Fort Meade	US	24	22	
+Fort Meade	US	k	20	
+Fort Mill	US	3i	23	
+Fort Mitchell	US	3g	21	
+Fort Montgomery	US	c	13	
+Fort Morgan	US	4g	24	
+Fort Myers Beach	US	k	20	
+Fort Myers Shores	US	k	19	
+Fort Nelson	CA	4d	16	
+Fort Novosel	US	2r	18	
+Fort Oglethorpe	US	25	22	
+Fort Payne	US	2r	25	
+Fort Pierce	US	k	30	
+Fort Pierce North	US	k	20	
+Fort Pierce South	US	k	19	
+Fort Pierre	US	ba	16	
+Fort Plain	US	c	15	
+Fort Polk North	US	35	16	
+Fort Polk South	US	35	22	
+Fort Portal	UG	cn	32	
+Fort Qu'Appelle	CA	cy	14	=fort quappelle
+Fort Recovery	US	r	13	
+Fort Riley North	US	4o	21	
+Fort St. James	CA	4d	13	=fort saint james
+Fort St. John	CA	4d	26	=fort saint john
+Fort Salonga	US	c	22	
+Fort Saskatchewan	CA	7b	24	
+Fort Scott	US	4o	22	
+Fort Shawnee	US	r	17	
+Fort-Shevchenko	KZ	xf	19	=fort shevchenko
+Fort Simpson	CA	1bh	11	
+Fort Smith	US	49	32	
+Fort Smith	CA	1bh	15	
+Fort St. James	CA	4d	13	=fort st james
+Fort St. John	CA	4d	26	=fort st john
+Fort Stewart	US	25	19	
+Fort Stockton	US	9	22	
+Fort Thomas	US	3g	24	
+Fort Thompson	US	ba	12	
+Fort Totten	US	du	12	
+Fort Valley	US	25	22	
+Fort Walton Beach	US	k	26	
+Fort Washakie	US	e5	14	
+Fort Washington	US	24	26	
+Fort Washington	US	5	19	
+Fort Washington	US	24	26	=fort washington maryland
+Fort William	GB	16	24	
+Fort Wright	US	3g	19	
+Fortaleny	ES	2t	11	
+Fortaleza de Minas	BR	f	17	
+Ouidah	BJ	zy	33	=fortaleza de sao joao baptista de ajuda
+Fortaleza do Tabocão	BR	6y	17	=fortaleza do tabocao
+Fortaleza dos Nogueiras	BR	44	23	
+Fortaleza dos Valos	BR	18	18	
+Forte dei Marmi	IT	29	21	
+Forth	GB	16	15	
+Fortim	BR	4y	24	
+Fortín de las Flores	MX	l	26	=fortin de las flores
+Fortín Olavarría	AR	58	13	=fortin olavarria
+Fortress Garden	HK	dr	17	
+Fortress Hill	HK	dr	24	
+Fortrose	GB	16	13	
+Fortschwihr	FR	e	11	
+Fortul	CO	1cy	19	
+Fortuna	BR	44	24	
+Fortuna	US	6	23	
+Fortuna	ES	ad	21	
+Fortuna de Minas	BR	f	16	=fortuna
+Fortuna de Minas	BR	f	16	
+Fortuna Foothills	US	4h	27	
+Fortune	CA	c6	12	
+Fortune Estate	HK	iw	18	
+Fortuneswell	GB	0	17	
+Fortville	US	2e	18	
+Forty Fort	US	5	18	
+Forty Fort	US	5	18	=forty ft
+Forua	ES	94	11	
+Forūd	IR	5l	14	=forud
+Forūtaqeh	IR	7k	13	=forutaqeh
+Forville	BE	g	13	
+Fos-sur-Mer	FR	1m	25	=fos
+Fos-sur-Mer	FR	1m	25	=fos sur mer
+Fosca	CO	8v	14	
+Foscoe	US	1i	13	
+Fosforitnyy	RU	2v	18	
+Foso	GH	d8	25	
+Fossa	IT	1e	12	
+Fossacesia	IT	61	17	
+Fossalta di Piave	IT	o	17	
+Fossalta di Portogruaro	IT	o	16	
+Fossalunga	IT	o	13	
+Fossambault-sur-le-Lac	CA	1p	14	=fossambault sur le lac
+Fossano	IT	15	25	
+Fossato Ionico-Fossatello-San Luca Marcelluzzo	IT	2k	11	=fossato ionico fossatello san luca marcelluzzo
+Fossbergom	NO	jh	16	
+Fosse	BE	g	12	
+Fosses	FR	p	22	
+Fosses-la-Ville	BE	g	22	=fosses la ville
+Fossignano	IT	2h	17	
+Fossò	IT	o	19	=fosso
+Fosso Ghiaia	IT	1e	12	
+Fossoli	IT	1e	17	
+Fossombrone	IT	4r	20	
+Fosston	US	2a	13	
+Foster	US	fc	18	
+Foster	AU	4w	14	
+Foster Brook	US	5	12	
+Foster City	US	6	28	
+Fostoria	US	r	23	
+Fót	HU	6r	24	=fot
+Foto-Kouamékro	CI	2x	12	=foto kouamekro
+Fotolívos	GR	c4	14	=fotolivos
+Fuwwah	EG	x5	33	=fouah
+Fouanga	CI	3b	17	
+Foucarmont	FR	12	11	
+Fouchana	TN	14a	29	
+Foucherans	FR	1j	14	
+Fouesnant	FR	s	21	
+Foug	FR	e	16	
+Fougamou	GA	15j	21	
+Fougères	FR	s	26	=fougeres
+Fougerolles	FR	1j	18	
+Fougerolles-du-Plessis	FR	t	13	=fougerolles du plessis
+Fouillard	FR	s	20	
+Foula	CI	95	13	
+Foulayronnes	FR	a	19	
+Foulridge	GB	0	12	
+Foulsham	GB	0	11	
+Foum el Oued	EH		14	
+Foum Jam’a	MA	gu	20	=foum jama
+Foum Zguid	MA	lc	22	
+Foumbolo	CI	2x	18	
+Foumbot	CM	pg	32	
+Foumbouni	KM	g6	17	
+Foundiougne	SN	10e	20	
+Founex	CH	b7	15	
+Foungouésso	CI	3b	15	=foungouesso
+Fountain	US	4g	27	
+Fountain Green	US	5i	11	
+Fountain Hill	US	5	18	
+Fountain Hills	US	4h	26	
+Fountain Inn	US	3i	21	
+Fountain Valley	US	6	30	
+Fountainebleau	US	k	31	=fountainbleau
+Fountainebleau	US	k	31	
+Fountainhead-Orchard Hills	US	24	19	=fountainhead orchard hills
+Fouquereuil	FR	b	11	
+Fouquières-lès-Béthune	FR	b	12	=fouquieres les bethune
+Fouquières-lès-Lens	FR	b	20	=fouquieres les lens
+Fouquières-lès-Lens	FR	b	20	=fouquieres lez lens
+Four Corners	US	k	27	
+Four Corners	US	47	24	
+Four Corners	US	9	23	
+Four Corners	US	24	21	
+Four Corners	US	8x	16	
+Four Crosses	GB	39	13	
+Four Lanes	GB	0	13	
+Four Marks	GB	0	19	
+Four Oaks	US	1i	14	
+Four Seasons	US	27	15	
+Fouras	FR	a	18	
+Fourchambault	FR	1j	19	
+Fouriesburg	ZA	aa	24	
+Furmanivka	UA	2p	13	=fourmanivka
+Furmanov	RU	gy	28	=fourmanov
+Fourmies	FR	b	24	
+Fournes-en-Weppes	FR	b	14	=fournes en weppes
+'s-Gravenvoeren	BE	d	13	=fouron le comte
+Sint-Pieters-Voeren	BE	d	18	=fouron saint pierre
+Fourouna	CI	3b	13	
+Fourques	FR	h	16	
+Fourques-sur-Garonne	FR	a	12	=fourques sur garonne
+Fourqueux	FR	p	18	
+Foussais-Payré	FR	t	12	=foussais payre
+Fowey	GB	0	15	
+Fowler	US	6	20	
+Fowler	US	2e	16	
+Fowler	US	1k	12	
+Fowler	US	4g	12	
+Fowlerville	US	1k	16	
+Fowlmere	GB	0	12	
+Fox Chapel	US	5	19	
+Fox Chase	US	5	13	
+Fox Creek	CA	7b	15	
+Fox Farm-College	US	e5	17	=fox farm college
+Fox Island	US	1y	17	
+Fox Lake	US	n	22	
+Fox Lake	US	1q	13	
+Fox Lake Hills	US	n	16	
+Fox Point	US	1q	20	
+Fox River Grove	US	n	18	
+Fox Run	US	5	17	
+Foxborough	US	1g	19	
+Foxford	IE	gw	12	
+Foxrock	IE	51	23	
+Foxton	NZ	qh	18	
+Foxton Beach	NZ	qh	15	
+Foya	CN	20	23	
+Foya Kamara	LR	1u9	27	
+Foios	ES	2t	20	=foyos
+Foz	ES	4b	22	
+Foz do Arelho	PT	eh	12	
+Foz do Jordão	BR	1v	19	=foz do jordao
+Foz do Sousa	PT	5y	20	
+Fozi'ao	CN	4i	11	=foziao
+Fracción Milpillas	MX	4u	13	=fraccion milpillas
+Fracción San Roque (El Prieto)	MX	7	12	=fraccion san roque el prieto
+Fraccionamiento Arboledas San Ramón	MX	l	20	=fraccionamiento arboledas san ramon
+Fraccionamiento Carlos Salinas de Gortari	MX	1s	11	
+Fraccionamiento Ciudad Olmeca	MX	l	24	
+Fraccionamiento Ciudad Yagul	MX	11	15	
+Fraccionamiento Colinas del Sol	MX	7	20	
+Fraccionamiento Colinas Universidad	MX	1c	12	
+Fraccionamiento Cosmópolis Octavo Sector	MX	97	16	=fraccionamiento cosmopolis octavo sector
+Fraccionamiento Costa Dorada	MX	l	17	
+Fraccionamiento del Magisterio Tulancinguense	MX	1s	12	
+Fraccionamiento del Valle	MX	91	11	
+Fraccionamiento Ex-Hacienda Catano	MX	11	15	=fraccionamiento ex hacienda catano
+Fraccionamiento Ex-Hacienda el Refugio	MX	1c	16	=fraccionamiento ex hacienda el refugio
+Fraccionamiento Galaxia Tarímbaro	MX	1c	20	=fraccionamiento galaxia tarimbaro
+Fraccionamiento Geovillas los Pinos	MX	l	23	
+Fraccionamiento Hacienda del Bosque	MX	7	14	
+Fraccionamiento la Florida	MX	l	14	
+Fraccionamiento la Mezquitera	MX	19	11	
+Fraccionamiento la Noria	MX	80	12	
+Fraccionamiento la Trinidad	MX	7	22	
+Fraccionamiento la Virgen	MX	5k	13	
+Fraccionamiento las Fuentes	MX	l	16	
+Fraccionamiento las Liebres	MX	19	13	
+Fraccionamiento Laureles Eréndira	MX	1c	12	=fraccionamiento laureles erendira
+Fraccionamiento Lomas de Ahuatlán	MX	5m	21	=fraccionamiento lomas de ahuatlan
+Fraccionamiento los Álamos	MX	l	12	=fraccionamiento los alamos
+Fraccionamiento los Ángeles	MX	45	20	=fraccionamiento los angeles
+Fraccionamiento los Prados	MX	l	16	
+Fraccionamiento Metrópolis II	MX	1c	20	=fraccionamiento metropolis ii
+Fraccionamiento Misión de San Javier	MX	97	16	=fraccionamiento mision de san javier
+Fraccionamiento Misión del Valle	MX	1c	21	=fraccionamiento mision del valle
+Fraccionamiento Monte Olivo	MX	1c	14	
+Fraccionamiento Ocuiltzapotlán Dos	MX	3w	18	=fraccionamiento ocuiltzapotlan dos
+Fraccionamiento Paraíso Real	MX	19	12	=fraccionamiento paraiso real
+Fraccionamiento Paseo de las Torres	MX	19	14	
+Fraccionamiento Praderas de la Venta	MX	19	13	
+Fraccionamiento Privadas del Sol	MX	1c	11	
+Fraccionamiento Real de San Pablo	MX	7	16	
+Fraccionamiento Real del Valle	MX	11	14	
+Fraccionamiento Real Palmas	MX	97	28	
+Fraccionamiento Riberas de San Jerónimo	MX	11	12	=fraccionamiento riberas de san jeronimo
+Fraccionamiento Rinconada del Valle	MX	7	16	
+Fraccionamiento San Miguel	MX	1c	16	
+Fraccionamiento San Miguel	MX	11	14	
+Fraccionamiento Santa Cruz	MX	l	13	
+Fraccionamiento Universo	MX	5m	14	
+Fraccionamiento Valle Dorado	MX	l	17	
+Fraccionamiento Villa Jardín	MX	19	12	=fraccionamiento villa jardin
+Fraccionamiento Villas de Guanajuato	MX	19	12	
+Fraccionamiento Villas de la Llave	MX	l	12	
+Fraccionamiento y Club de Golf los Encinos	MX	7	14	
+Frackville	US	5	17	
+Fradelos	PT	b0	13	
+Fraga	ES	82	24	
+Fragagnano	IT	2u	19	
+Fragneto Monforte	IT	17	11	
+Frahier-et-Chatebier	FR	1j	11	=frahier et chatebier
+Fraiburgo	BR	2n	28	
+Fraijanes	GT	s7	31	
+Fraile Muerto	UY	1df	17	
+Fraile Pintado	AR	qb	23	
+Frailes	ES	y	14	
+Fraipont	BE	g	14	
+Fraire	BE	g	13	
+Fraisans	FR	1j	12	
+Fraisses	FR	3	18	
+Fraize	FR	e	16	
+Fram	PY	p0	18	
+Fram	SI	1v3	11	
+Frambo	CI	3h	17	
+Frameries	BE	g	25	
+Framersheim	DE	q	13	
+Framingham	US	1g	31	
+Framingham Center	US	1g	31	
+Framlev	DK	8q	16	
+Framlingham	GB	0	16	
+Frammersbach	DE	1	18	
+Frampol	PL	6u	13	
+Frampton on Severn	GB	0	13	
+Francavilla al Mare	IT	61	26	
+Francavilla di Sicilia	IT	1r	17	
+Francavilla Fontana	IT	2u	28	
+Francavilla in Sinni	IT	8u	16	
+Francavilla Marittima	IT	2k	15	
+Francenigo	IT	o	13	
+Francestown	US	5e	13	
+Frankfurt (Oder)	DE	3y	30	=francfort del oder
+Frankfurt (Oder)	DE	3y	30	=francfort sur loder
+Franche	IT	17	12	
+Francheleins	FR	3	11	
+Francheville	FR	3	23	
+Francheville	FR	12	12	
+Francia	HN	ns	12	
+Francica	IT	2k	13	
+Francinópolis	BR	48	18	=francinopolis
+Francis	US	5i	12	
+Francisco Alves	BR	1v	21	
+Francisco Ayres	BR	48	18	
+Francisco Badaró	BR	f	21	=francisco badaro
+Francisco Dantas	BR	5a	16	
+Francisco Dumont	BR	f	18	
+Francisco García Salinas	MX	55	14	=francisco garcia salinas
+Francisco I. Madero	MX	80	28	=francisco i madero
+Francisco I. Madero	MX	7d	20	=francisco i madero
+Francisco I. Madero	MX	73	19	=francisco i madero
+Francisco I. Madero	MX	m	16	=francisco i madero
+Francisco I. Madero	MX	3w	16	=francisco i madero
+Francisco I. Madero	MX	l	15	=francisco i madero
+Francisco I. Madero	MX	v	14	=francisco i madero
+Francisco I. Madero	MX	l	14	=francisco i madero
+Francisco I. Madero	MX	v	14	=francisco i madero
+Francisco I. Madero	MX	v	14	=francisco i madero
+Francisco I. Madero	MX	v	13	=francisco i madero
+Francisco I. Madero	MX	v	13	=francisco i madero
+Francisco I. Madero	MX	v	13	=francisco i madero
+Francisco I. Madero	MX	5k	12	=francisco i madero
+Francisco I. Madero	MX	1s	11	=francisco i madero
+Francisco Ibarra Ramos	MX	11	12	
+Francisco Ignacio Madero	MX	m	14	
+Francisco Javier Mina	MX	6d	20	
+Francisco Macedo	BR	48	16	
+Francisco Primo de Verdad (Ciénega de Mata)	MX	1t	12	=francisco primo de verdad cienega de mata
+Francisco Rueda	MX	3w	13	
+Francisco Sá	BR	f	26	=francisco sa
+Francisco Santos	BR	48	21	
+Francisco Sarabia	MX	v	17	
+Francisco Sarabia	MX	v	13	
+Francisco Sarabia	MX	v	13	
+Francisco Sarabia	MX	m	12	
+Francisco Sarabia (Cerrito Pelón)	MX	1c	14	=francisco sarabia cerrito pelon
+Francisco Serrato (San Bartolo)	MX	1c	15	=francisco serrato san bartolo
+Francisco Villa	MX	5k	16	
+Francisco Villa	MX	v	12	
+Francisco Villa	MX	1c	11	
+Francisco Villa	MX	m	11	
+Francisco Zarco	MX	91	16	
+Franciscópolis	BR	f	19	=franciscopolis
+Francisville	US	3g	21	
+Franck	AR	bs	20	
+Franco	MX	19	18	
+Franco Tavera	MX	19	13	
+Francofonte	IT	1r	23	
+Frankfurt (Oder)	DE	3y	30	=francoforte sulloder
+Francolino	IT	1e	14	
+Franconia	US	2f	25	
+Franconville	FR	p	28	
+Francorchamps	BE	g	14	
+Francos	PT	5y	22	
+Francova Lhota	CZ	8k	13	
+Franeker	NL	8a	23	
+Frangy	FR	3	14	
+Franière	BE	g	14	=franiere
+Frank Sound	KY		22	
+Frankenau	DE	1z	17	
+Frankenberg	DE	1z	25	
+Frankenberg	DE	1f	23	
+Frankenberg	DE	1f	23	=frankenberg sa
+Frankenburg	AT	4l	15	
+Frankenheim	DE	2l	12	
+Frankenmarkt	AT	4l	15	
+Frankenmuth	US	1k	19	
+Ząbkowice Śląskie	PL	4j	24	=frankenstein
+Frankenstein	DE	1f	12	
+Frankenstein	DE	q	11	
+Frankenthal	DE	q	29	
+Frankenthal	DE	1f	11	
+Frankfort	US	3g	31	
+Frankfort	ZA	aa	27	
+Frankfort	US	n	25	
+Frankfort	US	2e	25	
+Frankfort	US	c	15	
+Frankfort	ZA	6t	15	
+Frankfort	US	1k	12	
+Frankfort	US	3f	11	
+Frankfort	US	r	11	
+Frankfort Square	US	n	22	
+Frankfurt (Oder)	DE	3y	30	=frankfurt an der oder
+Frankfurt (Oder)	DE	3y	30	=frankfurt de loder
+Frankfurt (Oder)	DE	3y	30	=frankfurt oder
+Fränkisch-Crumbach	DE	1z	17	=frankisch crumbach
+Frankleben	DE	2b	13	
+Franklin	US	2z	32	
+Franklin	US	1q	28	
+Franklin	US	1g	27	
+Franklin	US	2e	27	
+Franklin	US	r	23	
+Franklin	US	3g	22	
+Franklin	US	2f	22	
+Franklin	US	5e	21	
+Franklin	US	35	21	
+Franklin	US	5	21	
+Franklin	US	x	19	
+Franklin	US	1i	19	
+Franklin	US	1i	17	
+Franklin	US	1k	17	
+Franklin	ZA	6z	15	
+Franklin	CA	1p	14	
+Franklin	US	9	14	
+Franklin	US	3f	13	
+Franklin	AU	fx	11	
+Franklin Center	US	x	18	
+Franklin Furnace	US	r	13	
+Franklin Lakes	US	x	22	
+Franklin Park	US	n	25	
+Franklin Park	US	5	24	
+Franklin Park	US	x	23	
+Franklin Springs	US	25	12	
+Franklin Square	US	c	27	
+Franklinton	US	35	18	
+Franklinton	US	1i	15	
+Franklinville	US	c	13	
+Franklinville	US	1i	12	
+Frenštát pod Radhoštěm	CZ	5x	22	=frankstadt
+Frankston	US	9	12	
+Frankston East	AU	4w	28	
+Franksville	US	1q	14	
+Frankton	NZ	lo	17	
+Frankton	US	2e	14	
+Franois	FR	1j	14	
+Franquez	PR	1ux	14	
+Frans	FR	3	14	
+Franschhoek	ZA	6e	25	
+Fransobli	CI	10	18	
+Fränsta	SE	m2	14	=fransta
+Františkovy Lázně	CZ	gc	19	=frantiskovy lazne
+Franzburg	DE	3n	14	
+Františkovy Lázně	CZ	gc	19	=franzensbad
+Frascarolo	IT	2	12	
+Frascati	IT	2h	25	
+Frascineto	IT	2k	15	
+Frasdorf	DE	1	16	
+Fraser	US	1k	24	
+Fraser	US	4g	12	
+Fraserburg	ZA	hl	16	
+Fraserburgh	GB	16	23	
+Frasin	RO	5o	21	
+Frăsinet	RO	6o	16	=frasinet
+Frăsinet	RO	aq	15	=frasinet
+Frasne	FR	1j	14	
+Frasnes	BE	g	12	
+Frasnes-lez-Buissenal	BE	g	22	=frasnes lez buissenal
+Frasnes-lez-Gosselies	BE	g	17	=frasnes lez gosselies
+Frassineto Po	IT	15	12	
+Frasso Telesino	IT	17	15	
+Frastanz	AT	c7	20	
+Frata	RO	9g	19	
+Frătăuţii Noi	RO	5o	20	=fratautii noi
+Frătăuţii Vechi	RO	5o	19	=fratautii vechi
+Frăteşti	RO	93	20	=fratesti
+Fratoștița	RO	6x	15	=fratostita
+Fratta Polesine	IT	o	14	
+Fratta Terme	IT	1e	13	
+Frattamaggiore	IT	17	27	
+Frattaminore	IT	17	24	
+Fratte	IT	o	17	
+Fraubrunnen	CH	5z	13	
+Frauenau	DE	1	16	
+Dunakiliti	HU	g0	14	=frauendorf
+Frauenfeld	CH	gm	30	
+Frauenkappelen	CH	5z	12	
+Frauenkirchen	AT	9m	16	
+Frauenneuharting	DE	1	13	
+Frauenprießnitz	DE	2l	12	=frauenpriessnitz
+Frauenstein	DE	1f	17	
+Frauenstein	DE	1z	15	
+Fraunberg	DE	1	17	
+Fraureuth	DE	1f	19	
+Fraviano	IT	4v	13	
+Fray Bentos	UY	1q6	31	
+Fray Bernardino de Sahagún	MX	1s	27	=fray bernardino de sahagun
+Fray Luis A. Beltrán	AR	bs	24	=fray luis a beltran
+Fray Luis Beltrán	AR	hq	21	=fray luis beltran
+Fray Luis Beltrán	AR	he	20	=fray luis beltran
+Frazão	PT	5y	18	=frazao
+Frazee	US	2a	13	
+Frazeysburg	US	r	12	
+Frazier Park	US	6	16	
+Freamunde	PT	5y	21	
+Frecăţei	RO	d5	18	=frecatei
+Frecăţei	RO	df	14	=frecatei
+Frecheirinha	BR	4y	24	
+Frechen	DE	1a	30	
+Freckenfeld	DE	q	13	
+Freckleton	GB	0	21	
+Bad Fredeburg	DE	1a	18	=fredeburg
+Freden	DE	j	17	
+Fredensborg	DK	ab	21	
+Fredepo	MX	l	15	
+Frederic	US	1q	11	
+Fredericia	DK	85	30	
+Frederick	US	24	32	
+Frederick	US	4g	23	
+Frederick	US	3k	18	
+Fredericksburg	US	2f	28	
+Fredericksburg	US	9	23	
+Fredericksburg	US	5	12	
+Frederickson	US	1y	25	
+Frederickton	AU	2j	13	
+Fredericktown	US	27	19	
+Fredericktown	US	r	15	
+Frederico Westphalen	BR	18	27	
+Frederiksberg	DK	ab	34	
+Frederiksberg	DK	9v	16	
+Frederikshavn	DK	ei	27	
+Frederikssund	DK	ab	25	
+Frederiksværk	DK	ab	24	=frederiksvaerk
+Fredonia	CO	7p	26	
+Fredonia	US	c	22	
+Fredonia	US	4o	16	
+Fredonia	US	1q	15	
+Fredonia	US	4h	12	
+Fredrikstad	NO	sk	33	
+Freeburg	US	n	18	
+Freedom	US	5	13	
+Freedom	US	5e	13	
+Freehold	US	x	24	
+Freeland	US	1k	20	
+Freeland	US	5	17	
+Freeland	US	1y	14	
+Freelandgunj	IN	21	23	
+Freeling	AU	7y	15	
+Freeman	US	ba	12	
+Freemansburg	US	5	16	
+Freeport	US	c	29	
+Freeport	US	n	27	
+Freeport	US	9	23	
+Freeport	US	k	14	
+Freeport	US	5	14	
+Freeport	US	3f	13	
+Freer	US	9	16	
+Freetown	US	1g	21	
+Freetown	BS	2lj	16	
+Fregenal de la Sierra	ES	56	19	
+Fregene	IT	2h	20	
+Fregona	IT	o	14	
+Freguesia	BR	7t	25	
+Freguesia do Ribeirao da Ilha	BR	2n	26	
+Freha	DZ	pz	27	
+Fréhel	FR	s	13	=frehel
+Frei Gaspar	BR	f	19	
+Frei Inocêncio	BR	f	21	=frei inocencio
+Frei Lagonegro	BR	f	17	
+Frei-Laubersheim	DE	q	11	=frei laubersheim
+Frei Martinho	BR	42	16	
+Frei Miguelinho	BR	52	24	
+Frei Paulo	BR	b6	24	
+Frei Rogério	BR	2n	15	=frei rogerio
+Freiberg	DE	1f	29	
+Příbor	CZ	5x	21	=freiberg
+Freiberg am Neckar	DE	8	24	
+Freiberg	DE	1f	29	=freiberga
+Fribourg	CH	fp	32	=freiburg
+Freiburg (Elbe) Flecken	DE	j	14	=freiburg elbe
+Freiburg (Elbe) Flecken	DE	j	14	=freiburg elbe flecken
+Freidorf an der Laßnitz	AT	5r	11	=freidorf an der lassnitz
+Freienbach	CH	lz	24	
+Freienbessingen	DE	2l	11	
+Freienstein	CH	6p	13	
+Freiensteinau	DE	1z	17	
+Freienwill	DE	1x	13	
+Freigné	FR	t	11	=freigne
+Freihung	DE	1	16	
+Freila	ES	y	11	
+Freilassing	DE	1	24	
+Freinsheim	DE	q	19	
+Freire	CL	jg	26	
+Freirina	CL	16q	20	
+Freisbach	DE	q	11	
+Freisen	DE	dj	21	
+Freising	DE	1	29	
+Slobozia	RO	b4	33	=freistadt
+Freistadt	AT	4l	21	
+Freital	DE	1f	29	
+Britof	SI	1gk	14	=freithof
+Jeseník	CZ	7a	22	=freiwaldau
+Freixo de Espada à Cinta	PT	y9	18	=freixo de espada a cinta
+Fréjairolles	FR	h	12	=frejairolles
+Frejlev	DK	ei	16	
+Fréjus	FR	1m	30	=frejus
+Frekhaug	NO	el	14	
+Fréland	FR	e	13	=freland
+Frelinghien	FR	b	15	
+Fremdingen	DE	1	15	
+Fremington	GB	0	18	
+Fremont	US	7r	28	
+Fremont	US	r	25	
+Fremont	US	1k	18	
+Fremont	US	5e	17	
+Fremont	US	2e	15	
+Fremont	US	1i	12	
+Frénaros	CY	su	17	=frenaros
+French Camp	US	6	17	
+French Creek	CA	4d	11	
+French Harbor	HN	1d5	16	
+French Island	US	1q	18	
+French Lick	US	2e	14	
+French Rocks	IN	26	25	
+French Settlement	US	35	12	
+Frenchtown	US	8x	14	
+Frenchtown	US	x	13	
+Frenchville	US	3f	11	
+Frenda	DZ	1cf	30	
+Freneuse	FR	p	17	
+Frenkendorf	CH	gs	20	
+Frénouville	FR	12	14	=frenouville
+Frensdorf	DE	1	19	
+Frenštát pod Radhoštěm	CZ	5x	22	=frenstat pod radhostem
+Frépillon	FR	p	15	=frepillon
+Freren	DE	j	19	
+Frescada	IT	o	19	
+Freshwater	GB	0	21	
+Fresia	CL	p3	23	
+Fresnay-sur-Sarthe	FR	t	15	=fresnay sur sarthe
+Fresnedillas	ES	70	12	
+Fresnes	FR	p	26	
+Fresnes-sur-Escaut	FR	b	21	=fresnes sur escaut
+Fresno	CO	dk	26	
+Fresno	US	9	25	
+Fresno de Torote	ES	70	14	
+Fresno El Viejo	ES	3e	12	
+Fresno Nichi	MX	7	15	
+Fresnoy-le-Grand	FR	b	16	=fresnoy le grand
+Fresse-sur-Moselle	FR	e	15	=fresse sur moselle
+Fressenneville	FR	b	15	
+Fréthun	FR	b	12	=frethun
+Fretin	FR	b	16	
+Fretter	DE	1a	12	
+Freuchie	GB	16	12	
+Freudenberg	DE	1a	25	
+Freudenberg	DE	1	18	
+Freudenberg	DE	8	18	
+Freudenburg	DE	q	13	
+Freudenstadt	DE	8	26	
+Freudental	DE	8	15	
+Frévent	FR	b	18	=frevent
+Frewsburg	US	c	14	
+Freyburg	DE	2b	18	
+Freyburg	DE	2b	18	=freyburg unstrut
+Freyming-Merlebach	FR	e	24	=freyming merlebach
+Freyre	AR	5g	21	
+Freystadt	DE	1	21	
+Freyung	DE	1	20	
+Fria	GN	v5	32	
+Friars Point	US	4k	12	
+Frías	CO	dk	12	=frias
+Frías	MX	19	12	=frias
+Fribourg	CH	fp	32	
+Fribourg	CH	fp	32	=friburg
+Fribourg	CH	fp	32	=friburgo
+Frick	CH	89	18	
+Frick	CH	89	18	=frick ag
+Frickenhausen	DE	8	21	
+Frickenhausen	DE	1	12	
+Frickingen	DE	8	16	
+Fričovce	SK	ci	12	=fricovce
+Friday Harbor	US	1y	16	
+Fridingen an der Donau	DE	8	17	
+Fridley	US	2a	27	
+Fridolfing	DE	1	18	
+Friedberg	DE	1	27	
+Friedberg	DE	1z	27	
+Frymburk	CZ	8t	12	=friedberg in bohmen
+Žulová	CZ	7a	12	=friedeberg
+Friedeburg	DE	j	22	
+Friedelsheim	DE	q	13	
+Friedenfels	DE	1	12	
+Friedens	US	5	13	
+Friedenweiler	DE	8	15	
+Friedersdorf	DE	2b	14	
+Friedersdorf	DE	1f	13	
+Friedewald	DE	1z	15	
+Friedewald	DE	q	12	
+Friedland	DE	j	23	
+Friedland	DE	3n	20	
+Friedland	DE	3y	17	
+Friedrichroda	DE	2l	21	
+Friedrichsbrunn	DE	2b	11	
+Friedrichsdorf	DE	1z	26	
+Friedrichsdorf	DE	1a	19	
+Friedrichshafen	DE	8	30	
+Friedrichskoog	DE	1x	15	
+Friedrichsort	DE	1x	15	
+Friedrichstadt	DE	1x	15	
+Friedrichsthal	DE	dj	23	
+Frielendorf	DE	1z	21	
+Friemar	DE	2l	12	
+Friemersheim	ZA	6e	13	
+Friend	US	7r	11	
+Friendly	US	24	22	
+Friendly Village	VC	1dj	11	
+Friendship	US	3f	12	
+Friendship	US	c	12	
+Friendship Village	US	24	18	
+Friendswood	US	9	28	
+Friern Barnet	GB	0	25	
+Friesach	AT	cg	14	
+Friesack	DE	3y	16	
+Friesenhagen	DE	q	14	
+Friesenried	DE	1	13	
+Friesoythe	DE	j	25	
+Frigiliana	ES	y	15	
+Frignano	IT	17	21	
+Frignicourt	FR	e	14	
+Frillesås	SE	j7	16	=frillesas
+Frimley	GB	0	23	
+Frimley Green	GB	0	19	
+Frinton-on-Sea	GB	0	25	=frinton on sea
+Friockheim	GB	16	11	
+Friol	ES	4b	18	
+Friolzheim	DE	8	17	
+Friona	US	9	17	
+Frisa	IT	61	13	
+Frisange	LU	oe	12	
+Frischgewaagd	ZA	6z	24	
+Frisco	US	4g	16	
+Frisco City	US	2r	12	
+Freising	DE	1	29	=frisinga
+Fristad	SE	6w	19	
+Friston	GB	0	13	
+Fritch	US	9	14	
+Fritsla	SE	6w	15	
+Frittlingen	DE	8	15	
+Fritz Creek	US	bi	14	
+Fryčovice	CZ	5x	15	=fritzendorf
+Fritzens	AT	5b	15	
+Fritzlar	DE	1z	24	
+Friville-Escarbotin	FR	b	19	=friville escarbotin
+Frizington	GB	0	14	
+Fryanovo	RU	2v	22	=frjanovo
+Fryanovo	RU	2v	22	=frjanowo
+Frodsham	GB	0	22	
+Froges	FR	3	17	
+Frogmore	GB	0	12	
+Frogner	NO	hw	12	
+Frohburg	DE	1f	21	
+Frohnen	DE	q	18	
+Frohnleiten	AT	5r	16	
+Frohsdorf	AT	2o	12	
+Froidchapelle	BE	g	17	
+Froideconche	FR	1j	14	
+Froideville	CH	b7	13	
+Froideville	CH	b7	13	=froideville vd
+Froidfond	FR	t	11	
+Frolishchi	RU	84	13	
+Frolovo	RU	em	29	
+Frolovo	RU	em	29	=frolowo
+Froly	RU	a3	16	
+Frombork	PL	a8	15	
+Frome	GB	0	27	
+Fromelennes	FR	e	12	
+Fronan	CI	2x	26	
+Froncles	FR	e	13	
+Fröndenberg	DE	1a	25	=frondenberg
+Fröndenberg	DE	1a	25	=frondenberg ruhr
+Fronhausen	DE	1z	18	
+Fronobo	CI	3h	17	
+Fronreute	DE	8	18	
+Fronsac	FR	a	11	
+Front Royal	US	2f	25	
+Fronteira	BR	f	24	
+Fronteira	PT	rl	18	
+Fronteira dos Vales	BR	f	18	
+Fronteiras	BR	48	23	
+Frontenac	US	27	17	
+Frontenac	US	4o	17	
+Frontenay-Rohan-Rohan	FR	a	16	=frontenay rohan rohan
+Frontenex	FR	3	14	
+Frontenhausen	DE	1	18	
+Frontera	MX	80	32	
+Frontera	MX	3w	26	
+Frontera	ES	8f	18	
+Frontera Comalapa	MX	v	26	
+Frontera Corozal	MX	v	19	
+Frontera Hidalgo	MX	v	18	
+Frontignan	FR	h	26	
+Frontignan	FR	h	26	=frontinhan
+Frontino	CO	7p	25	
+Fronton	FR	h	18	
+Frontonas	FR	3	14	
+Frontovoye	UA	xq	11	
+Frösakull	SE	j7	15	=frosakull
+Frose	DE	2b	13	
+Frosinone	IT	2h	30	
+Frouzins	FR	h	20	=frosins
+Frosolone	IT	ft	13	
+Frossasco	IT	15	15	
+Frossay	FR	t	15	
+Frossos	PT	b0	17	
+Frosta	NO	m1	16	
+Frostburg	US	24	21	
+Frostproof	US	k	16	
+Frotey-lès-Vesoul	FR	1j	12	=frotey les vesoul
+Frototou	CI	3b	15	
+Frouard	FR	e	20	
+Frouzins	FR	h	20	
+Frövi	SE	ng	15	=frovi
+Froyennes	BE	g	14	
+Frugarolo	IT	15	13	
+Fruges	FR	b	16	
+Fruit Cove	US	k	27	
+Fruit Heights	US	5i	20	
+Fruit Hill	US	r	17	
+Fruita	US	4g	23	
+Fruitdale	US	47	12	
+Fruitland	US	24	19	
+Fruitland	US	9j	19	
+Fruitland	US	1i	14	
+Fruitland Park	US	k	18	
+Fruitport	US	1k	12	
+Fruitridge Pocket	US	6	19	
+Fruitvale	US	4g	21	
+Fruitvale	CA	4d	17	
+Fruitville	US	k	23	
+Fruktove	UA	7x	11	
+Frumoasa	RO	al	18	
+Frumoasa	RO	65	17	
+Frumoasa	RO	6o	17	
+Frumosu	RO	5o	18	
+Frumuşani	RO	aq	20	=frumusani
+Frumușelu	RO	65	13	=frumuselu
+Frumușeni	RO	8e	14	=frumuseni
+Frumuşica	RO	7l	21	=frumusica
+Frumuşiţa	RO	9w	20	=frumusita
+Frunze	UA	30	16	
+Frunzi	RO	ap	13	
+Fruta de Leite	BR	f	18	
+Frutal	BR	f	30	
+Frutigen	CH	5z	20	
+Frutillar	CL	p3	24	
+Frutuoso Gomes	BR	5a	18	
+Fryanovo	RU	2v	22	
+Fryazevo	RU	2v	30	
+Fryazino	RU	2v	30	
+Fryčovice	CZ	5x	15	=frycovice
+Frydek	PL	2w	11	
+Frýdek-Místek	CZ	5x	30	=frydek mistek
+Frýdlant	CZ	dt	21	=frydlant
+Frýdlant nad Ostravicí	CZ	5x	22	=frydlant nad ostravici
+Frýdlant	CZ	dt	21	=frydlant v cechach
+Frydman	PL	28	13	
+Frydrychowice	PL	28	16	
+Fryeburg	US	3f	13	
+Avrig	RO	bt	25	=fryk
+Frymburk	CZ	8t	12	
+Fryšták	CZ	8k	17	=frystak
+Karviná	CZ	5x	30	=frystat
+Fort Abbas	PK	z	32	=ft abbas
+Fort Ashby	US	60	13	=ft ashby
+Fort Atkinson	US	1q	23	=ft atkinson
+Fort Beaufort	ZA	6t	30	=ft beaufort
+Fort Belknap Agency	US	8x	12	=ft belknap agency
+Fort Belvoir	US	2f	20	=ft belvoir
+Fort Benton	US	8x	14	=ft benton
+Fort Bliss	US	9	21	=ft bliss
+Fort Bragg	US	1i	27	=ft bragg
+Fort Bragg	US	6	20	=ft bragg
+Fort Branch	US	2e	16	=ft branch
+Fort Campbell North	US	3g	23	=ft campbell north
+Fort Carson	US	4g	24	=ft carson
+Fort Cavazos	US	9	27	=ft cavazos
+Fort Clark Springs	US	9	12	=ft clark springs
+Fort-Coulonge	CA	1p	16	=ft coulonge
+Fort Covington Hamlet	US	c	12	=ft covington hamlet
+Fort Davis	US	9	13	=ft davis
+Fort Defiance	US	4h	17	=ft defiance
+Fort Deposit	US	2r	12	=ft deposit
+Fort Dick	US	6	13	=ft dick
+Fort Dix	US	x	21	=ft dix
+Fort Dodge	US	34	27	=ft dodge
+Fort Drum	US	c	23	=ft drum
+Fort Edward	US	c	18	=ft edward
+Fort Erie	CA	2g	27	=ft erie
+Fort Fairfield	US	3f	14	=ft fairfield
+Fort Frances	CA	2g	21	=ft frances
+Fort Gaines	US	25	13	=ft gaines
+Fort George G Mead Junction	US	24	22	=ft george g mead junction
+Fort Gibson	US	3k	18	=ft gibson
+Fort Gloster	IN	4f	25	=ft gloster
+Fort Hall	US	9j	17	=ft hall
+Fort Hancock	US	9	14	=ft hancock
+Fort Hunt	US	2f	24	=ft hunt
+Fort Irwin	US	6	21	=ft irwin
+Fort Kent	US	3f	15	=ft kent
+Fort Knox	US	3g	22	=ft knox
+Fort Lee	US	x	28	=ft lee
+Fort Lee	US	2f	22	=ft lee
+Fort Lee	US	2f	21	=ft lee
+Fort Leonard Wood	US	27	24	=ft leonard wood
+Fort Liberté	HT	10v	27	=ft liberte
+Fort Lincoln	US	ev	20	=ft lincoln
+Fort Loramie	US	r	13	=ft loramie
+Fort Lupton	US	4g	21	=ft lupton
+Fort Macleod	CA	7b	16	=ft macleod
+Fort Madison	US	34	22	=ft madison
+Fort-Mahon-Plage	FR	b	12	=ft mahon plage
+Fort-Mardyck	FR	b	17	=ft mardyck
+Fort McKinley	US	r	18	=ft mckinley
+Fort McMurray	CA	7b	31	=ft mcmurray
+Fort Meade	US	24	22	=ft meade
+Fort Meade	US	k	20	=ft meade
+Fort Mill	US	3i	23	=ft mill
+Fort Mitchell	US	3g	21	=ft mitchell
+Fort Montgomery	US	c	13	=ft montgomery
+Fort Morgan	US	4g	24	=ft morgan
+Fort Myers Beach	US	k	20	=ft myers beach
+Fort Myers Shores	US	k	19	=ft myers shores
+Fort Nelson	CA	4d	16	=ft nelson
+Fort Novosel	US	2r	18	=ft novosel
+Fort Oglethorpe	US	25	22	=ft oglethorpe
+Fort Payne	US	2r	25	=ft payne
+Fort Pierce	US	k	30	=ft pierce
+Fort Pierce North	US	k	20	=ft pierce north
+Fort Pierce South	US	k	19	=ft pierce south
+Fort Pierre	US	ba	16	=ft pierre
+Fort Plain	US	c	15	=ft plain
+Fort Polk North	US	35	16	=ft polk north
+Fort Polk South	US	35	22	=ft polk south
+Fort Portal	UG	cn	32	=ft portal
+Fort Qu'Appelle	CA	cy	14	=ft quappelle
+Fort Recovery	US	r	13	=ft recovery
+Fort Riley North	US	4o	21	=ft riley north
+Fort Salonga	US	c	22	=ft salonga
+Fort Saskatchewan	CA	7b	24	=ft saskatchewan
+Fort Scott	US	4o	22	=ft scott
+Fort Shawnee	US	r	17	=ft shawnee
+Fort-Shevchenko	KZ	xf	19	=ft shevchenko
+Fort Simpson	CA	1bh	11	=ft simpson
+Fort Smith	US	49	32	=ft smith
+Fort Smith	CA	1bh	15	=ft smith
+Fort St. James	CA	4d	13	=ft st james
+Fort St. John	CA	4d	26	=ft st john
+Fort Stewart	US	25	19	=ft stewart
+Fort Stockton	US	9	22	=ft stockton
+Fort Thomas	US	3g	24	=ft thomas
+Fort Thompson	US	ba	12	=ft thompson
+Fort Totten	US	du	12	=ft totten
+Fort Valley	US	25	22	=ft valley
+Fort Walton Beach	US	k	26	=ft walton beach
+Fort Washakie	US	e5	14	=ft washakie
+Fort Washington	US	24	26	=ft washington
+Fort Washington	US	5	19	=ft washington
+Fort William	GB	16	24	=ft william
+Fort Wright	US	3g	19	=ft wright
+Fu Cheong Estate	HK	iw	24	
+Fu Keung Court	HK	in	17	
+Fu Shan Estate	HK	in	19	
+Fua'amotu	TO	sp	13	=fuaamotu
+Fubang	CN	76	26	
+Fubao	CN	be	17	
+Fubine	IT	15	12	
+Fublaines	FR	p	12	
+Fucecchio	IT	29	24	
+Fuchsmühl	DE	1	14	=fuchsmuhl
+Fuchsstadt	DE	1	14	
+Fuchū	JP	km	30	=fuchu
+Fuchūchō	JP	km	31	=fuchucho
+Fudaba	JP	k5	19	
+Fudai	JP	ji	15	
+Fudong	CN	76	24	
+Fuefuki	JP	ku	32	
+Fuencaliente	ES	36	12	
+Fuencaliente de la Palma	ES	8f	14	
+Fuenlabrada de los Montes	ES	56	14	
+Fuenmayor	ES	j8	16	
+Fuensaldaña	ES	3e	12	=fuensaldana
+Fuensalida	ES	36	22	
+Fuensanta de Martos	ES	y	17	
+Fuente-Álamo de Murcia	ES	ad	22	=fuente alamo
+Fuente-Álamo	ES	36	16	=fuente alamo
+Fuente-Álamo de Murcia	ES	ad	22	=fuente alamo de murcia
+Fuente de Cantos	ES	56	19	
+Fuente de Oro	CO	me	18	
+Fuente de Pedro Naharro	ES	36	12	
+Fuente de Piedra	ES	y	15	
+Fuente del Maestre	ES	56	20	
+Fuente el Fresno	ES	36	17	
+Fuente el Saz	ES	70	19	
+La Font de la Figuera	ES	2t	14	=fuente la higuera
+Fuente Obejuna	ES	y	19	
+Fuente Palmera	ES	y	22	
+Fuente Vaqueros	ES	y	18	
+Fuentealbilla	ES	36	14	
+Hondarribia	ES	94	24	=fuenterrabia
+Fuentes de Andalucía	ES	y	21	=fuentes de andalucia
+Fuentes de Ebro	ES	82	18	
+Fuentes de León	ES	56	16	=fuentes de leon
+Fuentes de Oñoro	ES	3e	13	=fuentes de onoro
+Fuentes del Valle	MX	7	32	
+Fuentesaúco	ES	3e	14	=fuentesauco
+Fuentezuelas	MX	4n	16	
+Fuentidueña de Tajo	ES	70	13	=fuentiduena de tajo
+Fuerte	PH	2y	15	
+Fuerte del Rey	ES	y	12	
+Fuerte Olimpo	PY	1rq	19	
+Fügen	AT	5b	16	=fugen
+Fuglafjørður	FO	1n4	17	=fuglafjordur
+Fuglebjerg	DK	9v	15	
+Fuguo	CN	i	23	
+Fuhua	CN	4i	20	
+Fuhuan	CN	i	26	
+Fuig	PR	1tb	12	
+Fujia	CN	20	26	
+Fujiidera	JP	fk	32	
+Fujikawaguchiko	JP	ku	27	
+Fujikoto	JP	kh	16	
+Fujimi	JP	bf	24	
+Fujin	CN	ac	32	
+Fujioka	JP	hj	32	
+Fujioka	JP	kt	25	
+Fujisaki	JP	gq	24	
+Fujisato	JP	ju	20	
+Fujishiro	JP	e9	28	
+Fujita	JP	dh	21	
+Fujiyoshida	JP	ku	30	
+Fuk Loi	HK	19b	23	
+Fukagawa	JP	59	28	
+Fukaura	JP	gq	21	
+Fukawa	JP	e9	24	
+Fuke	JP	fk	24	
+Fuki	JP	ik	25	
+Fukiage-fujimi	JP	av	27	=fukiage fujimi
+Fukuchiyama	JP	l7	33	
+Fukuechō	JP	oi	27	=fukuecho
+Fukumitsu	JP	op	25	
+Fukura	JP	ff	25	
+Fukuroi	JP	g5	33	
+Fukushima	JP	59	18	
+Fukutsu	JP	cb	32	
+Fulacunda	GW	254	15	
+Fūlād Shahr	IR	5u	32	=fulad shahr
+Fulbourn	GB	0	17	
+Fulchur	IN	w	19	
+Fulda	DE	1z	31	
+Fulda	US	2a	12	
+Fuldatal	DE	1z	23	
+Fulenbach	CH	gl	13	
+Fulga de Jos	RO	5d	14	
+Fulga de Sus	RO	5d	17	
+Fulgatore-Torretta	IT	1r	11	=fulgatore torretta
+Fulgencio Yegros	PY	19u	12	
+Fulham	GB	0	32	
+La Fuliola	ES	2q	12	=fuliola
+Fulkumari	IN	hg	23	
+Full Sutton	GB	0	11	
+Fuller Heights	US	k	21	
+Fullerton	US	5	24	
+Fullerton	US	7r	13	
+Füllinsdorf	CH	gs	18	=fullinsdorf
+Fullview Garden	HK	dr	22	
+Fully	CH	cz	19	
+Fulnek	CZ	5x	19	
+Fülöpjakab	HU	9b	12	=fulopjakab
+Fülöpszállás	HU	9b	15	=fulopszallas
+Fulpmes	AT	5b	16	
+Fulshear	US	9	19	
+Fulton	US	27	24	
+Fulton	US	c	23	
+Fulton	US	4k	19	
+Fulton	US	n	17	
+Fulton	US	3g	15	
+Fulton	US	24	14	
+Fulton	US	9	13	
+Fulton	US	n	17	=fulton illinois
+Fulton	US	4k	19	=fulton mississippi
+Fulton	US	c	23	=fulton new york
+Fulton	US	9	13	=fulton texas
+Fultondale	US	2r	22	
+Fulu	CN	i	25	
+Fulu	CN	i	23	
+Fulwood	GB	0	25	
+Fūman	IR	8n	29	=fuman
+Fumane	IT	o	15	
+Fumay	FR	e	18	
+Fumel	FR	a	19	
+Fumone	IT	2h	12	
+Funabashi	JP	op	16	
+Funadhoo	MV	2l3	20	
+Funagata	JP	j0	19	
+Funagatōge	JP	k5	13	=funagatoge
+Funagoshi	JP	qq	16	
+Funaishikawa	JP	e9	28	
+Funama	JP	59	14	
+Fundación	CO	md	31	=fundacion
+Fundación	DO	v3	16	=fundacion
+Fundão	BR	au	25	=fundao
+Fundão	PT	106	23	=fundao
+Fundeni	RO	aq	20	
+Fundeni	RO	9w	19	
+Fundeni	RO	ch	16	
+Fundeni	RO	78	15	
+Fundong	CM	nf	29	
+Fundu Moldovei	RO	5o	19	
+Fundu Răcăciuni	RO	65	14	=fundu racaciuni
+Fundulea	RO	aq	21	
+Fundura	CV	2n	11	
+Fundy Albert	CA	5v	20	
+Fundy Bay	CA	5v	12	
+Fundy Heights	CA	5v	15	
+Fundy-St. Martins	CA	5v	19	=fundy saint martins
+Fundy Shores	CA	5v	14	
+Fundy-St. Martins	CA	5v	19	=fundy st martins
+Funehikimachi-funehiki	JP	dh	26	=funehikimachi funehiki
+Funes	AR	bs	24	
+Funes	CO	cv	16	
+Funes	ES	c0	15	
+Funes - Villnoess	IT	4v	15	=funes villnoess
+Fünfstetten	DE	1	13	=funfstetten
+Fung Tak Estate	HK	in	23	
+Fung Wah Estate	HK	dr	17	
+Fungurume	CD	1jc	30	
+Funilândia	BR	f	18	=funilandia
+Funny River	US	bi	11	
+Funyan Bīra	ET	an	26	=funyan bira
+Funyula	KE	170	17	
+Funzi	KE	xb	11	
+Fuorigrotta	IT	17	32	
+Fuorni	IT	17	12	
+Fuping	CN	i	19	
+Fuqing	CN	7c	31	
+Fuquay-Varina	US	1i	26	=fuquay varina
+Furano	JP	59	27	
+Furao	PH	43	15	
+Furato	IT	2	12	
+Furaydis	IL	g1	23	
+Furcenii Noi	RO	9w	13	
+Furci Siculo	IT	1r	16	
+Furculești	RO	6o	14	=furculesti
+Furdenheim	FR	e	11	
+Fürfeld	DE	q	13	=furfeld
+Furiani	FR	f7	18	
+Furmanivka	UA	2p	13	
+Furmanivka	UA	2p	13	=furmaniwka
+Furmanov	RU	gy	28	
+Furmanov	RU	gy	28	=furmanow
+Furnace Green	GB	0	20	
+Furnari	IT	1r	14	
+Furnas	PT	f5	13	
+Fürnitz	AT	cg	13	=furnitz
+Fürstenau	DE	j	22	=furstenau
+Fürstenberg	DE	3y	20	=furstenberg
+Fürstenberg	DE	j	12	=furstenberg
+Fürstenberg	DE	8	7	=furstenberg
+Fürstenberg	DE	3y	20	=furstenberg havel
+Fürsteneck	DE	1	11	=fursteneck
+Fürstenfeld	AT	5r	20	=furstenfeld
+Fürstenfeldbruck	DE	1	28	=furstenfeldbruck
+Fürstenhausen	DE	dj	15	=furstenhausen
+Fürstenstein	DE	1	17	=furstenstein
+Fürstenwalde	DE	3y	28	=furstenwalde
+Fürstenwalde	DE	3y	28	=furstenwalde spree
+Fürstenzell	DE	1	21	=furstenzell
+Fursy	UA	83	18	
+Furtei	IT	37	13	
+Fürth	DE	1z	23	=furth
+Furth	DE	1	17	
+Furth bei Göttweig	AT	2o	13	=furth bei gottweig
+Furth im Wald	DE	1	22	
+Fürthen	DE	q	12	=furthen
+Further Ground	KY		23	
+Furtunești	RO	78	11	=furtunesti
+Furtwangen	DE	8	22	
+Furtwangen	DE	8	22	=furtwangen im schwarzwald
+Furubira	JP	59	17	
+Furukamaya	JP	gq	13	
+Furukawa	JP	i1	32	
+Furukawa	JP	gx	26	
+Furukawamen	JP	oi	24	
+Furukuchi	JP	j0	18	
+Furulund	SE	7j	18	
+Furulund	SE	6w	17	
+Furuya-hongō	JP	av	15	=furuya hongo
+Furze Platt	GB	0	21	
+Fusagasugá	CO	8v	33	=fusagasuga
+Fuscaldo	IT	2k	11	
+Fuschl am See	AT	8c	13	
+Fushë-Arrëz	AL	13i	15	=fushe arrez
+Fushë-Krujë	AL	yi	25	=fushe kruje
+Fushimi	JP	g5	28	
+Fushou	CN	i	21	
+Fusignano	IT	1e	20	
+Fusō	JP	dw	28	=fuso
+Fussa	JP	8r	31	
+Fußach	AT	c7	17	=fussach
+Fussels Corner	US	k	19	
+Füssen	DE	1	24	=fussen
+Fußgönheim	DE	q	15	=fussgonheim
+Fussy	FR	1d	14	
+Fustiñana	ES	c0	15	=fustinana
+Futaleufú	CL	p3	15	=futaleufu
+Futatsuimachi	JP	kh	17	
+Futian	CN	i	28	
+Futog	RS	4e	25	
+Futrono	CL	12p	24	
+Futtsu	JP	bo	31	
+Fuvahmulah	MV	2bk	27	
+Fuveau	FR	1m	21	
+Fuveau	FR	1m	21	=fuveu
+Fuwayriţ	QA	1uf	12	=fuwayrit
+Fuwwah	EG	x5	33	
+Fuxing	CN	i	28	
+Fuyang	CN	hh	31	
+Fuyong	CN	4i	25	
+Fuyu	CN	ac	32	
+Fuyuan	CN	ac	27	
+Fuyugi	JP	e9	21	
+Fuyun	CN	5j	25	
+Füzesabony	HU	eg	22	=fuzesabony
+Füzesgyarmat	HU	h9	20	=fuzesgyarmat
+Fuzeta	PT	e8	22	
+Fuzhuang	CN	7f	13	
+Fuzuli	AZ	1a4	30	
+Fyffe	US	2r	11	
+Fylde	GB	0	32	
+Fylí	GR	6j	30	=fyli
+Fyllinge	SE	j7	16	
+Fýllo	GR	ah	15	=fyllo
+Fyodorov	KZ	rb	21	
+Fyresdal	NO	zk	13	
+Fyteíes	GR	9f	14	=fyteies
+G‘azalkent	UZ	pe	26	=g azalkent
+G. L. Garcia	PR	1zw	14	=g l garcia
+G‘ozg‘on	UZ	1f8	21	=g ozg on
+G‘uzor	UZ	139	26	=g uzor
+Ga-Boelang	ZA	4m	17	=ga boelang
+Ga-Josepha	ZA	4m	18	=ga josepha
+Ga-Kgapane	ZA	a6	23	=ga kgapane
+Ga-Malakhe	ZA	6z	25	=ga malakhe
+Ga-Maotole	ZA	a6	17	=ga maotole
+Ga-Rankuwa	ZA	e2	33	=ga rankuwa
+Ga Ri	VN	gg	12	
+Ga Yet La Mi	MM	38	17	
+Gaaden	AT	2o	13	
+Gaanderen	NL	50	19	
+Gaba	CI	10	14	
+Gabaldon	PH	1n	20	
+Gabane	BW	sg	25	
+Gabao	PH	22	17	
+Gabao	PH	22	15	
+Gavarda	ES	2t	12	=gabarda
+Gabarin	NG	nq	22	
+Gabarret	FR	a	13	
+Gabas	PH	3m	15	
+Gabawan	PH	3z	15	
+Gabbio-Cereda-Ramate	IT	15	14	=gabbio cereda ramate
+Gabčíkovo	SK	8s	19	=gabcikovo
+Gabella	IT	29	12	
+Gabi	PH	4p	18	
+Gabi	PH	23	16	
+Gabi	PH	1h	15	
+Gabia	CI	1u	18	
+Gabiadji	CI	33	26	
+Gabicce Mare	IT	4r	18	
+Gąbin	PL	3t	18	=gabin
+Gabino Barreda	MX	l	18	
+Gablenz	DE	1f	14	
+Gablingen	DE	1	18	
+Gablitz	AT	2o	19	
+Jablonec nad Nisou	CZ	dt	29	=gablonz
+Gabon	PH	2y	16	
+Gaboua	CI	1u	19	
+Gabriel Esquinca	MX	v	14	
+Gabriel Hernández (Mancinas)	MX	73	12	=gabriel hernandez mancinas
+Gabriel Leyva Solano	MX	45	27	
+Gabriel Leyva Solano (Zapotillo Dos)	MX	45	13	=gabriel leyva solano zapotillo dos
+Gabriel Leyva Velázquez	MX	45	15	=gabriel leyva velazquez
+Gabriel Monteiro	BR	u	16	
+Gabriola	CA	4d	18	
+Gabrovo	BG	1n6	34	
+Gabrovo	BG	1n6	34	=gabrowo
+Gabú	GW	1ie	34	=gabu
+Gabuyan	PH	4p	18	
+Gać	PL	3l	13	=gac
+Gacé	FR	12	15	=gace
+Gachalá	CO	8v	14	=gachala
+Gachancipá	CO	8v	24	=gachancipa
+Gachenbach	DE	1	15	
+Gachetá	CO	8v	19	=gacheta
+Gachī	IR	5l	15	=gachi
+Gachnang	CH	gm	17	
+Gachupines	MX	19	11	
+La Gacilly	FR	s	15	=gacilly
+Gacko	BA	9u	18	
+Gadabay	AZ	1if	28	
+Gadago	CI	33	17	
+Gadaley	RU	88	13	
+Gadamābād	IR	cq	21	=gadamabad
+Ghadames	LY	15i	23	=gadames
+Châteauneuf-de-Gadagne	FR	1m	16	=gadanha
+Gadani	PK	gr	25	
+Gādarwāra	IN	1b	29	=gadarwara
+Gaddi Annaram	IN	57	30	
+Gadebusch	DE	3n	20	
+Gadeland	DE	1x	19	
+Gadesco-Pieve Delmona	IT	2	13	=gadesco pieve delmona
+Gadhada	IN	21	27	
+Gadheim	DE	1	12	
+Gadhinglaj	IN	w	27	
+Gadhra	IN	3r	25	
+Gadzhiyevo	RU	ij	24	=gadjievo
+Gadzhiyevo	RU	ij	24	=gadjiyevo
+Gadkhol	IN	21	26	
+Gado Bravo	BR	42	21	
+Gádor	ES	y	16	=gador
+Gádoros	HU	h9	18	=gadoros
+Gadouan	CI	1u	24	
+Gadoutolo	CI	3b	12	
+Gądów-Popowice Południowe	PL	4j	26	=gadow popowice poludniowe
+Gadzhiyevo	RU	ij	24	=gadschijewo
+Gadsden	US	2r	29	
+Gadsden	US	3i	13	
+Gadstrup	DK	9v	14	
+Gadu	PH	43	16	
+Gadung	PH	5f	15	
+Gadwāl	IN	57	32	=gadwal
+Gadzhiyevo	RU	ij	24	
+Gadzhiyevo	RU	ij	24	=gadzievo
+Gaé	SN	nj	20	=gae
+Gaeiras	PT	eh	15	
+Gaël	FR	s	13	=gael
+Gaerwen	GB	39	13	
+Găeşti	RO	5s	25	=gaesti
+Gaeta	IT	2h	25	
+Gaeta	IT	2h	25	=gaete
+Gafanha	PT	c9	24	
+Gafanha da Encarnação	PT	c9	19	=gafanha da encarnacao
+Gafanha	PT	c9	24	=gafanha da nazare
+Gafargaon	BD	tb	28	
+Gaffney	US	3i	24	
+Gafour	TN	13n	22	
+Gagarawa	NG	u8	24	
+Gagarin	RU	iz	27	
+Gagarin	AM	fv	14	
+Gagarin Shahri	UZ	17s	27	
+Gagarin	RU	iz	27	=gagarine
+Gagarzoo	IN	6n	12	
+Gagatli	RU	6c	17	
+Gageldonk	NL	40	19	
+Gägelow	DE	3n	16	=gagelow
+Găgeni	RO	5d	15	=gageni
+Gages Lake	US	n	22	
+Găgeşti	RO	8j	16	=gagesti
+Găgești	RO	8z	13	=gagesti
+Gaggenau	DE	8	27	
+Gaggi	IT	1r	16	
+Gaggiano	IT	2	20	
+Gaggino	IT	2	15	
+Gaggio	IT	1e	12	
+Gaggio Montano	IT	1e	13	
+Gagino	RU	84	18	
+Gaglianico	IT	15	17	
+Gagliano Castelferrato	IT	1r	17	
+Gagliano del Capo	IT	2u	19	
+Gagnac-sur-Garonne	FR	h	14	=gagnac sur garonne
+Gagnef	SE	iq	13	
+Gagny	FR	p	28	
+Gagny	CI	33	24	
+Gagoré	CI	32	16	=gagore
+Gagra	GE	fy	24	
+Gagret	IN	bw	17	
+Gahabli	CI	10	15	
+Gahai	CN	20	19	
+Gahanna	US	r	28	
+Gahini	RW	9q	21	
+Gahkuch	PK	1a6	23	
+Gahrū	IR	at	20	=gahru
+Gaiano	IT	1e	11	
+Gaiarine	IT	o	14	
+Gaibanella-Sant'Edigio	IT	1e	11	=gaibanella santedigio
+Gaiberg	DE	8	15	
+Găiceana	RO	65	17	=gaiceana
+Gaienhofen	DE	8	16	
+Gaigeturi	KR	14z	26	
+Gaildorf	DE	8	23	
+Gailingen	DE	8	16	
+Gailitz	AT	cg	11	
+Gaillac	FR	h	23	
+Gaillac-Toulza	FR	h	12	=gaillac toulza
+Gaillan-en-Médoc	FR	a	15	=gaillan en medoc
+Gaillard	FR	3	23	
+Gaillefontaine	FR	12	13	
+Gaillon	FR	12	20	
+Gaiman	AR	pn	20	
+Gaimersheim	DE	1	22	
+Găinești	RO	5o	14	=gainesti
+Gainesville	US	25	29	
+Gainesville	US	9	25	
+Gainesville	US	2f	23	
+Gainford	GB	0	12	
+Gayny	RU	a3	18	=gaini
+Gainneville	FR	12	15	
+Gainsborough	GB	0	25	
+Gainza	PH	22	15	
+Gaiole in Chianti	IT	29	12	
+Gairo Sant'Elena	IT	37	12	=gairo
+Gairo Sant'Elena	IT	37	12	=gairo santelena
+Gairtganj	IN	1b	25	
+Gais	CH	y2	16	
+Gais	IT	4v	14	
+Gais	CH	y2	16	=gais ar
+Găiseni	RO	93	20	=gaiseni
+Gaißach	DE	1	16	=gaissach
+Gaißau	AT	c7	14	=gaissau
+Gaitania	CO	dk	22	
+Gaïtánion	GR	l2	14	=gaitanion
+Gaithersburg	US	24	31	
+Gaj	PL	4j	25	
+Gajapatinagaram	IN	3d	19	
+Gajary	SK	bn	17	
+Gajendragarh	IN	26	28	
+Gayny	RU	a3	18	=gajny
+Gajowice	PL	4j	26	
+Gajraula	IN	13	30	
+Gajsinghpur	IN	2m	22	
+Gajvān	IR	7k	12	=gajvan
+Gajwel	IN	57	26	
+Gakem	NG	120	19	
+Gakovo	RS	4e	15	
+Gakulnagar	IN	hg	23	
+Gelibolu	TR	m7	27	=gal lipoli
+Galaat el Andeless	TN	19m	25	
+Gâlâfi	DJ	1i6	14	=galafi
+Galán	CO	ey	13	=galan
+Gălăneşti	RO	5o	21	=galanesti
+Galanta	SK	8s	24	
+Galaosiyo Shahri	UZ	ya	24	
+Galapa	CO	np	26	
+Galapagar	ES	70	28	
+Galappo	TZ	vt	25	
+Galar	ES	c0	12	
+Gallargues-le-Montueux	FR	h	15	=galargues
+Gălășești	RO	66	11	=galasesti
+Galashiels	GB	16	22	
+Galashki	RU	oz	20	
+Galatádes	GR	3o	15	=galatades
+Galatás	GR	d0	17	=galatas
+Galatás	GR	6j	15	=galatas
+Galatás	GR	9f	11	=galatas
+Gălăţeni	RO	6o	18	=galateni
+Galateo	PR	1l8	16	
+Galati Mamertino	IT	1r	14	
+Galaţii Bistriţei	RO	ap	16	=galatii bistritei
+Galatina	IT	2u	25	
+Galatiní	GR	lf	15	=galatini
+Galátista	GR	3o	15	=galatista
+Galatone	IT	2u	24	
+Galatro	IT	2k	14	
+Galátsi	GR	6j	31	=galatsi
+Gălăuţaş	RO	al	17	=galautas
+Galax	US	2f	21	
+Galaxia	HK	in	20	
+Galaxia Bonito Jalisco	MX	1t	22	
+Galaxia la Calera	MX	m	16	
+Galaxia la Noria	MX	1t	19	
+Galaxias Toluca	MX	7	13	
+Galaxídhion	GR	92	16	=galaxidhion
+Galaxídhion	GR	92	16	=galaxidi
+Galbeni	RO	65	12	
+Galbenu	RO	df	18	
+Galbiate	IT	2	18	
+Gălbinaşi	RO	78	19	=galbinasi
+Gălbinași	RO	aq	18	=galbinasi
+Gal’bshtadt	RU	7g	14	=galbshtadt
+Galda de Jos	RO	90	19	
+Galdakao	ES	94	27	=galdacano
+Galdakao	ES	94	27	
+Gáldar	ES	8f	26	=galdar
+Gâldău	RO	aq	13	=galdau
+San Nicolás Galeana	MX	5m	22	=galeana
+Galeana	MX	97	21	
+Galeana	MX	1c	16	
+Galeata	IT	1e	15	
+Galébo	CI	2i	12	=galebo
+Galébré	CI	32	26	=galebre
+Galecio Narcia	MX	v	13	
+Galegos	PT	b0	19	
+Galehdār	IR	5l	23	=galehdar
+Galékro	CI	31	16	=galekro
+Galela	ID	15l	21	
+Galena	US	n	18	
+Galena	US	4o	16	
+Galena	US	2e	14	
+Galende	ES	3e	12	
+Galera	ES	y	12	
+Galera de Panales	MX	19	12	
+Galera de Panales	MX	19	12	=galerade panales
+Galeras	CO	o6	26	
+Galeras	MX	4n	15	
+Gales Ferry	US	4z	12	
+Galesburg	US	n	28	
+Galesburg	US	1k	14	
+Gālesh Pol	IR	64	12	=galesh pol
+Galesong	ID	13p	32	
+Găleşti	RO	7q	17	=galesti
+Galesville	US	1q	13	
+Galeton	US	5	12	
+Galeville	US	c	18	
+Galewice	PL	8b	12	
+Galgagnano	IT	2	11	
+Galgahévíz	HU	6r	16	=galgaheviz
+Galgamácsa	HU	6r	14	=galgamacsa
+Galgate	GB	0	15	
+Gâlgău Almaşului	RO	bl	16	=galgau almasului
+Galgologo	CI	2c	12	
+Galgon	FR	a	16	
+Gaillac	FR	h	23	=galhac
+Gali	GE	fy	22	
+Gália	BR	u	20	=galia
+Galiākot	IN	2m	20	=galiakot
+Galicea	RO	8y	19	
+Galicea Mare	RO	6x	20	
+Gālīkesh	IR	cq	27	=galikesh
+Galiléia	BR	f	20	=galileia
+Galindo	MX	4n	16	
+Galinhos	BR	5a	15	
+Galion	US	r	22	
+Gelibolu	TR	m7	27	=galipoli
+Galisteo	ES	56	14	
+Galitsy	RU	dn	11	
+Galiwinku	AU	ri	15	
+Galižana	HR	nc	13	=galizana
+Gałków Mały	PL	8b	13	=galkow maly
+Galkynyş	TM	ny	21	=galkynys
+G’allaorol Shahri	UZ	17s	27	=gallaorol shahri
+Gallarate	IT	2	30	
+Gallardon	FR	1d	17	
+Gallargues-le-Montueux	FR	h	15	=gallargues le montueux
+Gallatin	US	2z	29	
+Gallatin	US	27	15	
+Galleh Manda	GM	pm	14	
+Golnik	SI	1gk	11	=gallenfels
+Galižana	HR	nc	13	=gallesano
+Gallese	IT	2h	13	
+Galliano	US	35	21	
+Galliano	IT	29	11	
+Galliate	IT	15	24	
+Gallicano	IT	29	15	
+Gallicano nel Lazio	IT	2h	17	
+Galliera Veneta	IT	o	20	
+Gallio	IT	o	13	
+Gelibolu	TR	m7	27	=gallipoli
+Gallipoli	IT	2u	25	
+Gallipolis	US	r	18	
+Gallitzin	US	5	13	
+Gällivare	SE	ln	23	=gallivare
+Gallneukirchen	AT	4l	20	
+Gallo	IT	4r	14	
+Gallo	IT	1e	13	
+Gallo-Tre Re-Mezzana Corti	IT	2	15	=gallo tre re mezzana corti
+Gallspach	AT	4l	14	
+Galluis	FR	p	11	
+Gallup	US	69	27	
+Gallur	ES	82	16	
+Galmaarden	BE	d	21	
+Galmūrtī	IR	bu	23	=galmurti
+Galoșpetreu	RO	6q	11	=galospetreu
+Galovac	HR	n8	13	
+Galoya Toucouleur	SN	nj	19	
+Galpadar	IN	21	23	
+Galșa	RO	8e	14	=galsa
+Galston	GB	16	18	
+Galston	AU	2j	16	
+Galt	US	6	26	
+Galta	IT	o	15	
+Galtellì	IT	37	15	=galtelli
+Galten	DK	8q	19	
+Galūgāh	IR	64	27	=galugah
+Galūgāh	IR	64	20	=galugah
+Galugnano	IT	2u	11	
+Galva	US	n	15	
+Galván	DO	19s	20	=galvan
+Galvão	BR	2n	17	=galvao
+Galvarino	CL	jg	23	
+Galveston	US	9	31	
+Galveston	US	2e	12	
+Gálvez	AR	bs	25	=galvez
+Gálvez	ES	36	17	=galvez
+Galyugayevskaya	RU	7i	17	
+Galzignano	IT	o	16	
+Gama	AO	lr	31	
+Gama	CI	10	16	
+Gama	CI	2c	16	
+Gamaches	FR	b	16	
+Gamagōri	JP	dw	33	=gamagori
+Gamarra	CO	mt	24	
+Gamasb	IR	d1	11	
+Gamawa	NG	nq	24	
+Gamay	PH	3m	22	
+Gamba	GA	1vr	23	
+Gamba	TZ	1rg	17	
+Gambais	FR	p	15	
+Gambalidio	PH	22	15	
+Gambang	PH	bp	17	
+Gambang	MY	fb	11	
+Gambara	IT	2	18	
+Gámbara	MX	1c	16	=gambara
+Gambassi Terme	IT	29	14	
+Gambat	PK	72	33	
+Gambatesa	IT	ft	12	
+Gambellara	IT	o	16	
+Gambettola	IT	1e	22	
+Gambier	US	r	15	
+Gambino	MX	45	12	
+Gambiran Satu	ID	b2	26	
+Gambissar	GM	oq	23	
+Gambo	CF	1up	19	
+Gambo	CA	c6	14	
+Gamboa	BR	7t	23	
+Gambolò	IT	2	21	=gambolo
+Gamboma	CG	sn	27	
+Gamboru	NG	na	33	
+Gamboula	CF	22w	23	
+Gambrills	US	24	16	
+Gambsheim	FR	e	18	
+Gamdi	IN	21	24	
+Gameleira	BR	52	25	
+Gameleira de Goiás	BR	3j	17	=gameleira de goias
+Gameleiras	BR	f	18	
+Gameren	NL	50	15	
+Gamewell	US	1i	18	
+Gámeza	CO	ak	15	=gameza
+Gamharia	IN	1b	21	
+Gamhāria	IN	3r	21	=gamharia
+Gämi	TM	f4	25	=gami
+Gamina	CI	1u	19	
+Gaming	AT	2o	15	
+Gāmīshlī Yelqī	IR	cq	13	=gamishli yelqi
+Gamleby	SE	jt	16	
+Gamlingay	GB	0	17	
+Gamlitz	AT	5r	13	
+Gammad	PH	43	16	
+Gammel Virum	DK	ab	24	
+Gammelsdorf	DE	1	13	
+Gammelshausen	DE	8	13	
+Gammelstad	SE	ln	19	
+Gammertingen	DE	8	20	
+Gamō	JP	av	22	=gamo
+Gamovo	RU	a3	18	
+Gampaha	LK	cf	22	
+Gampel	CH	cz	13	
+Gampengrejo	ID	b2	30	
+Gamping Lor	ID	wg	31	
+Gampola	LK	r2	26	
+Gamprin	LI	214	17	
+Gams	CH	br	16	
+Gams	CH	br	16	=gams sg
+Gamu	PH	43	19	
+Gamut	PH	6m	17	
+Gamut	PH	6m	15	
+Gamyşlyja	TM	id	15	=gamyslyja
+Gamzali	AZ	1pv	12	
+Gan	CI	10	20	
+Gan	FR	a	19	
+Gan-Houyé	CI	10	13	=gan houye
+Gan Ner	IL	6b	16	
+Gan Yavne	IL	7u	26	
+Ganado	US	9	15	
+Ganado	US	4h	12	
+Gananoque	CA	2g	19	
+Ganaoni	CI	2c	17	
+Ganapi	PH	43	16	
+Ganassi	PH	5f	15	
+Ganaur	IN	5t	28	
+Gančani	SI	1v1	11	=gancani
+Gancedo	AR	e6	17	
+Ganda	AO	sx	31	
+Gandāb	IR	mb	12	=gandab

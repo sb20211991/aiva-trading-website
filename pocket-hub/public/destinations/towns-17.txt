@@ -1,0 +1,4376 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Macultepec	MX	3w	20	
+Macungie	US	5	16	
+Macururé	BR	1o	20	=macurure
+Macusani	PE	lp	23	
+Macuspana	MX	3w	29	
+Macutzio	MX	1c	12	
+Mačvanska Mitrovica	RS	4e	17	=macvanska mitrovica
+Macvilhó	MX	v	12	=macvilho
+Macy	US	7r	11	
+Mád	HU	9c	16	=mad
+Mād	IN	2m	12	=mad
+Madagali	NG	zt	23	
+Madagh	MA	ga	16	
+Madala	NG	1n5	23	
+Madalag	PH	1h	15	
+Madalena	BR	4y	25	
+Magdalena	AR	58	25	=madalena
+Madalena	PT	5y	22	
+Madalena	PT	5y	22	
+Madalena	PT	f5	20	
+Madalena	PT	fu	17	
+Madam	CI	3c	14	
+Mādamā	PS	2d	14	=madama
+Madambakkam	IN	4	25	
+Madan	BG	112	20	
+Madanayakahalli	IN	26	23	
+Madang	PG	2ep	31	
+Madang	CN	20	19	
+Madanpur	IN	4f	23	
+Madaoua	NE	xv	29	
+Mādar Soleymān	IR	5l	13	=madar soleyman
+Madara	NG	nq	22	
+Madaras	HU	9b	17	
+Mădăraş	RO	6q	17	=madaras
+Mădăraș	RO	al	16	=madaras
+Mădăraș	RO	7q	13	=madaras
+Mădăras	RO	9t	11	=madaras
+Madaripur	BD	eu	32	
+Madarounfa	NE	12u	25	
+Mādarpākkam	IN	4	18	=madarpakkam
+Madattukkulam	IN	4	25	
+Madattumpadi	IN	14	18	
+Madawaska	US	3f	16	
+Madawaska	US	3f	16	
+Madaya	MM	re	26	
+Mādāyi	IN	137	28	=madayi
+Madayikonam	IN	14	24	
+Madbury	US	5e	13	
+Maddaloni	IT	17	28	
+Maddarulug Norte	PH	43	15	
+Maddela	PH	43	22	
+Maddingley	AU	4w	17	
+Maddiston	GB	16	17	
+Maddūr	IN	26	27	=maddur
+Made	NL	40	23	
+Madeira	US	r	21	
+Madeira Beach	US	k	18	
+Madeira Park	CA	4d	16	
+Madeiro	BR	48	21	
+Madeji	PK	72	24	
+Madeley	GB	0	17	
+Madelia	US	2a	15	
+Mäder	AT	c7	18	=mader
+Madera	US	6	32	
+Madera	MX	7m	25	
+Madera Acres	US	6	22	
+Măderat	RO	8e	13	=maderat
+Madgaon	IN	ar	32	
+Madḩā’	OM	1f4	17	=madha
+Madḩā’ al Jadīdah	OM	1f4	15	=madha al jadidah
+Madhapar	IN	21	28	
+Madhavkampa	IN	21	15	
+Madhepura	IN	3a	30	
+Madhira	IN	57	26	
+Mādhoganj	IN	13	22	=madhoganj
+Mādhogarh	IN	13	22	=madhogarh
+Madhogarh	IN	1b	19	
+Madhuban	IN	3a	25	
+Madhuban	IN	hg	24	
+Madhuban	IN	3r	18	
+Madhubani	IN	3a	32	
+Madhugiri	IN	26	27	
+Madhupur	IN	3r	30	
+Madhūru	IN	14	23	=madhuru
+Madia	CI	1u	16	
+Madian	CI	3b	15	
+Madiana	GM	pm	20	
+Madido	ZM	uf	32	
+Madié	CI	33	11	=madie
+Madiéta	CI	1u	11	=madieta
+Madifushi	MV	1qt	11	
+Madignano	IT	2	16	
+Madikeri	IN	26	28	
+Madikwe	ZA	e2	18	
+Madill	US	3k	19	
+Madimba	TZ	pu	23	
+Madina	AM	fv	12	
+Madina do Boé	GW	1ie	23	=madina do boe
+Madina Wandifa	SN	15w	23	
+Madinani	CI	95	21	
+Madīnat as Sādāt	EG	q5	31	=madinat as sadat
+Madīnat ash Shamāl	QA	1uf	23	=madinat ash shamal
+Madīnat ‘Īsá	BH	1qj	28	=madinat isa
+Madīnat Wādī an Naţrūn	EG	q5	29	=madinat wadi an natrun
+Zayed City	AE	wi	31	=madinat zayid
+Madinatchè	CI	33	15	=madinatche
+Madingou	CG	16y	16	
+Madipakkam	IN	4	28	
+Madipakkam	IN	4	28	=madippakkam
+Madīseh	IR	5u	13	=madiseh
+Madison	US	2r	29	
+Madison	US	4k	27	
+Madison	US	4z	25	
+Madison	US	x	24	
+Madison	US	2e	24	
+Madison	US	ba	21	
+Madison	US	25	19	
+Madison	US	n	17	
+Madison	US	r	17	
+Madison	US	60	17	
+Madison	US	k	17	
+Madison	US	3f	16	
+Madison	US	7r	16	
+Madison	US	1i	15	
+Madison	US	5e	15	
+Madison	US	2a	14	
+Madison	US	4z	25	=madison center
+Madison Center	US	4z	15	
+Madison Heights	US	1k	27	
+Madison Heights	US	2f	23	
+Madison Lake	US	2a	11	
+Madison Park	US	x	20	
+Madisonville	US	3g	26	
+Madisonville	US	2z	19	
+Madisonville	US	9	19	
+Madiswil	CH	5z	14	
+Madizini	TZ	p8	25	
+Madjeouéni	KM	g6	12	=madjeoueni
+Madji	CI	3b	14	
+Madkai	IN	ar	20	
+Mado Gashi	KE	1ih	23	
+Madoc	CA	2g	13	
+Madocsa	HU	k0	14	
+Madogé	CI	1u	22	=madoge
+Madona	LV	1je	24	
+Madone	IT	2	18	
+Madonna dell'Acqua	IT	29	13	=madonna dellacqua
+Madonna Dell'Albero	IT	1e	13	=madonna dellalbero
+Madouville	CI	32	12	
+Madrano-Canzolino	IT	4v	12	=madrano canzolino
+Madras	US	47	21	
+Madras A	ZA	4m	20	
+Madrasa	AZ	1y8	15	
+Madre de Deus	BR	1o	26	
+Madre de Deus de Minas	BR	f	19	
+Madrid	MX	ip	17	
+Madrid	PH	6m	16	
+Madrid	US	34	16	
+Madridejos	ES	36	23	
+Madridejos	PH	23	21	
+Madridejos	PH	23	18	
+Madrigal de la Vera	ES	56	14	
+Madrigal de las Altas Torres	ES	3e	14	
+Madrigalejo	ES	56	15	
+Madrigueras	ES	36	18	
+Madroñera	ES	56	16	=madronera
+Madruga	CU	yz	29	
+Maduao	PH	4p	15	
+Mādugula	IN	3d	24	=madugula
+Madukkarai	IN	4	27	
+Madukkūr	IN	4	24	=madukkur
+Madulao	PH	1w	17	
+Mădulari	RO	8y	14	=madulari
+Maduraivayal	IN	4	25	
+Madurāntakam	IN	4	27	=madurantakam
+Maduravoyal	IN	4	32	
+Madyembeni	ZA	4m	20	
+Madzharovo	BG	12e	12	=madzarovo
+Madzhalis	RU	6c	20	
+Madzharovo	BG	12e	12	
+Mae Chai	TH	1fn	20	
+Mae Chan	TH	1dk	29	
+Mãe d'Água	BR	42	17	=mae dagua
+Mãe do Rio	BR	68	28	=mae do rio
+Mae Hong Son	TH	1ug	26	
+Mae Ramat	TH	1kz	26	
+Mae Sai	TH	1dk	28	
+Mae Sot	TH	1kz	30	
+Mae Tha	TH	1u6	23	
+Maebaru-chūō	JP	cb	31	=maebaru chuo
+Maeda	JP	ec	24	
+Maël-Carhaix	FR	s	13	=mael carhaix
+Maella	ES	82	14	
+Maenza	IT	2h	13	
+Măerişte	RO	bl	18	=maeriste
+Maerne	IT	o	20	
+Maeser	US	5i	17	
+Maesteg	GB	39	26	
+Maetinga	BR	1o	20	
+Maevatanana	MG	1zb	31	
+Mafa Mafou	CI	31	14	
+Mafafas	MX	l	13	
+Mafé	CI	2i	11	=mafe
+Mafemani	ZA	4m	25	
+Maféré	CI	3h	25	=mafere
+Mafeteng	LS	22r	33	
+Maffle	BE	g	14	
+Maffliers	FR	p	13	
+Maffra	AU	4w	19	
+Mafia	CI	31	18	
+Mafinga	TZ	1ac	33	
+Mafinga	TZ	1ac	28	
+Mafra	BR	2n	30	
+Mafra	PT	74	24	
+Maga	CM	ww	26	
+Magabeni	ZA	6z	19	
+Māgadi	IN	26	27	=magadi
+Magadi	KE	u9	24	
+Magadino	CH	ej	13	
+Maggal	IL	g1	12	=magal
+Magalalag	PH	43	16	
+Magalang	PH	1n	31	
+Magalas	FR	h	14	
+Magalhães Barata	BR	68	21	=magalhaes barata
+Magalhães de Almeida	BR	44	24	=magalhaes de almeida
+Magalia	US	6	23	
+Magaliesburg	ZA	e0	21	
+Magallanes	PH	6m	20	
+Magallanes	PH	1w	17	
+Magallanes	PH	22	16	
+Magallanes	PH	2y	15	
+Magallón	ES	82	12	=magallon
+Magallon Cadre	PH	1h	17	
+Māgām	IN	6n	19	=magam
+Magamaga	UG	jr	25	
+Magan	RU	ce	13	
+Magán	ES	36	13	=magan
+Maganja	MZ	11d	25	
+Maganoy	PH	5f	25	
+Magapit	PH	43	23	
+Mağaralı	TR	jy	12	=magarali
+Magaramkent	RU	6c	20	
+Magarao	PH	22	24	
+Magaria	NE	11e	29	
+Magarlor	IN	4s	20	
+Magas	RU	oz	25	
+Magas Arriba	PR	1tc	11	
+Magatos	PH	4p	19	
+Magay	PH	23	15	
+Magazinka	UA	30	12	
+Magba	CM	pg	27	
+Magbay	PH	3z	17	
+Magbéhigouépa	CI	32	16	=magbehigouepa
+Magboébli	CI	10	11	=magboebli
+Magburaka	SL	f1	24	
+Magda	BR	u	17	
+Magdagachi	RU	gp	23	
+Magdagachi	RU	gp	23	=magdagaci
+Magdagachi	RU	gp	23	=magdagatschi
+Magdagachi	RU	gp	23	=magdagatsji
+Magdagachi	RU	gp	23	=magdagatxi
+Magdala	DE	2l	14	
+Magdalena	MX	1t	25	
+Magdalena	AR	58	25	
+Magdalena	PH	1w	17	
+Magdalena	PH	1h	15	
+Magdalena	PH	43	15	
+Magdalena Apasco	MX	11	16	
+Magdalena Chichicaspa	MX	7	23	
+Magdalena Cuayucatepec	MX	m	22	
+Magdalena de Araceo	MX	19	14	
+Magdalena de Kino	MX	6d	28	
+Magdalena Milpas Altas	GT	tj	24	
+Magdalena Ocotlán	MX	11	11	=magdalena ocotlan
+Magdalena Teitipac	MX	11	19	
+Magdalena Tequisistlán	MX	11	18	=magdalena tequisistlan
+Magdalena Tlacotepec	MX	11	12	
+Magdaleno Cedillo	MX	98	12	
+Magdanly	TM	ny	29	
+Magden	CH	89	17	
+Magdiwang	PH	3z	16	
+Magdug	PH	4p	15	
+Magee	US	4k	18	
+Magele	NL	d2	11	
+Magena Marabu	KE	150	17	
+Magenta	IT	2	26	
+Magenta	FR	e	14	
+Magescq	FR	a	13	
+Măgeşti	RO	6q	17	=magesti
+Maggal	IL	g1	12	
+Maggie Valley	US	1i	12	
+Maggiora	IT	15	13	
+Maggotty	JM	13r	13	
+Maghama	MR	14q	24	
+Maghan	CI	3b	13	
+Maghār	IL	6b	26	=maghar
+Maghar	IN	13	25	
+Maghera	GB	7v	18	
+Magherafelt	GB	7v	23	
+Magheralin	GB	7v	12	
+Măgherani	RO	7q	17	=magherani
+Magherno	IT	2	13	
+Maghnia	DZ	wb	32	
+Maghull	GB	0	27	
+Magina	CI	3b	15	
+Maginsk	RU	8m	13	
+Manlio Fabio Altamirano	MX	l	12	=magio fario altamirano
+Magione	IT	8p	20	
+Măgireşti	RO	65	19	=magiresti
+Magisterio Digno	MX	1s	15	
+Magistral’nyy	RU	88	21	=magistralnyy
+Magjatë	AL	ie	13	=magjate
+Maglaj	BA	5p	21	
+Maglajani	BA	9u	18	
+Maglamin	PH	3u	16	
+Magland	FR	3	16	
+Maglavit	RO	6x	20	
+Magliano	IT	2u	15	
+Magliano Alpi	IT	15	14	
+Magliano De'Marsi	IT	61	16	=magliano de marsi
+Magliano De'Marsi	IT	61	16	=magliano demarsi
+Magliano Romano	IT	2h	13	
+Magliano Sabina	IT	2h	14	
+Maglić	RS	4e	16	=maglic
+Maglie	IT	2u	24	
+Magliman	PH	1n	15	
+Maglizh	BG	us	17	
+Maglód	HU	6r	22	=maglod
+Magna	US	5i	27	
+Magnac-Laval	FR	a	15	=magnac laval
+Magnac-sur-Touvre	FR	a	16	=magnac sur touvre
+Magnacavallo	IT	2	11	
+Magnaga	PH	4p	21	
+Magnago	IT	2	21	
+Magnano in Riviera	IT	53	14	
+Magnanville	FR	p	19	
+Magnassini-Nindri	KM	h7	15	=magnassini nindri
+Magné	FR	a	16	=magne
+Magné	CI	33	13	=magne
+Magnée	BE	g	13	=magnee
+Magnéry	CI	33	21	=magnery
+Magnetic Hill	CA	5v	17	
+Magnitka	RU	ag	19	
+Magno	IT	2	13	
+Magnolia	US	49	24	
+Magnolia	US	x	18	
+Magnolia	US	x	18	
+Magnolia	US	4k	16	
+Magnolia	US	9	14	
+Magny-Cours	FR	1j	13	=magny cours
+Magny-en-Vexin	FR	p	19	=magny en vexin
+Magny-le-Désert	FR	12	12	=magny le desert
+Magny-le-Hongre	FR	p	18	=magny le hongre
+Magny-les-Hameaux	FR	p	22	=magny les hameaux
+Magny-Vernois	FR	1j	11	=magny vernois
+Mago	RU	gz	15	
+Mágocs	HU	mp	16	=magocs
+Magog	CA	1p	24	
+Magogeni	ZA	4m	21	
+Magole	TZ	p8	25	
+Magomeni	TZ	ts	21	
+Magong	TW	d4	32	
+Magor	GB	39	20	
+Magothla	BW		12	
+Magoudouboua	CI	1u	13	
+Magoúla	GR	6j	18	=magoula
+Magoúla	GR	8g	13	=magoula
+Magoúla	GR	92	11	=magoula
+Magoúla	GR	ah	11	=magoula
+Magpet	PH	3v	19	
+Magrath	CA	7b	15	
+Magrè sulla Strada del Vino	IT	4v	11	=magre sulla strada del vino
+Magreta	IT	1e	17	
+Magsalangi	PH	22	15	
+Magsaysay	PH	4p	30	
+Magsaysay	PH	3z	23	
+Magsaysay	PH	3z	22	
+Magsaysay	PH	4p	18	
+Magsaysay	PH	1w	16	
+Magsingal	PH	2y	18	
+Magstadt	DE	8	22	
+Magṭa‘ Laḥjar	MR	103	24	=magta lahjar
+Magtaking	PH	2y	20	
+Magtangol	PH	1n	15	
+Magtymguly	TM	id	25	
+Magtymguly	TM	f4	22	
+Magu	TZ	10t	28	
+Maguan	CN	20	26	
+Magude	MZ	10r	23	
+Maguey Blanco	MX	1s	14	
+Magugnano	IT	o	15	
+Magugu	TZ	vt	27	
+Maguiayo	CI	32	17	
+Maguilla	ES	56	12	
+Maguilling	PH	43	16	
+Maguinao	PH	1n	16	
+Magula	RO	5d	15	
+Maguling	PH	3v	15	
+Magumeri	NG	na	26	
+Măgura	RO	78	19	=magura
+Măgura	RO	65	18	=magura
+Măgura	RO	6o	17	=magura
+Măgura Ilvei	RO	ap	18	=magura ilvei
+Măgurele	RO	ch	23	=magurele
+Măgurele	RO	5d	20	=magurele
+Măgureni	RO	5d	21	=magureni
+Măguri	RO	9g	11	=maguri
+Maguyam	PH	1w	19	
+Magyarbánhegyes	HU	h9	16	=magyarbanhegyes
+Mahaba	PH	22	16	
+Mahābaleshwar	IN	w	23	=mahabaleshwar
+Mahabaleshwar	IN	w	23	
+Mahabalipuram	IN	4	24	
+Mahabalipuram	IN	4	24	=mahaballipuram
+Mahāban	IN	13	22	=mahaban
+Mahabang Parang	PH	1w	16	
+Mahabe	MG	1om	22	
+Mahād	IN	w	27	=mahad
+Mahaddayweyne	SO	1us	21	
+Mahadougou	CI	3b	14	
+Mahādula	IN	w	26	=mahadula
+Mahāgama	IN	3r	22	=mahagama
+Mahaica Village	GY	1su	19	=mahaica
+Mahaica Village	GY	1su	19	
+Mahaicony Village	GY	22s	15	
+Mahājerān	IR	di	25	=mahajeran
+Mahal	IN	z	17	
+Mahala	UA	3s	21	
+Mahala	BA	5p	19	
+Mahala	PH	5f	15	
+Mahalapye	BW	d8	30	
+Mahalé	CI	2c	19	=mahale
+Mahalina	MG	179	15	
+Mahālingpur	IN	26	28	=mahalingpur
+Maḩallāt	IR	di	30	=mahallat
+Maḩallat Damanah	EG	po	28	=mahallat damanah
+Maḩalleh-ye Kāfī ol Malek	IR	5c	12	=mahalleh ye kafi ol malek
+Mahalpur	IN	z	23	
+Maham	IN	5t	25	
+Māhān	IR	cs	25	=mahan
+Mahandiana-Soukourani	CI	95	18	=mahandiana soukourani
+Mahandougou	CI	2c	12	
+Mahang	MY	8w	16	
+Mahanje	TZ	13c	24	
+Mahanob	PH	4p	17	
+Mahanoro	MG	16r	29	
+Mahanoy City	US	5	18	
+Mahapleu	CI	10	25	
+Mahapoli	IN	w	19	
+Mahārāganj	IN	13	27	=maharaganj
+Mahārājgani	IN	3a	26	=maharajgani
+Mahārājganj	IN	13	20	=maharajganj
+Mahārājpur	IN	1b	26	=maharajpur
+Maharda	SY	x0	26	
+Maharishi Vedic City	US	34	12	
+Mahāsamund	IN	4s	30	=mahasamund
+Mahasthangarh	BD	tg	15	
+Mahatao	PH	43	14	
+Mahates	CO	dx	28	
+Mahaut	DM	1kg	15	
+Mahavelona	MG	16r	21	
+Mahayag	PH	6i	25	
+Mahayag	PH	4p	16	
+Mahayag	PH	23	15	
+Mahbūbābād	IN	57	30	=mahbubabad
+Mahd adh Dhahab	SA	1ez	25	
+Mahdalynivka	UA	7z	21	
+Māhdāsht	IR	6s	31	=mahdasht
+Mahdasht	IR	64	18	
+Mahdia	GY	2j3	22	
+Mahdishahr	IR	qp	27	
+Mahē	IN	14	29	=mahe
+Mahe	CN	20	22	
+Mahébli	CI	10	12	=mahebli
+Mahébourg	MU	yn	25	=mahebourg
+Mahembe	RW	cf	25	
+Mahemdāvād	IN	21	28	=mahemdavad
+Mahendragarh	IN	5t	27	
+Mahendranagar	IN	21	23	
+Mahenge	TZ	p8	21	
+Maheshari	IN	5t	22	
+Maheshlundi	IN	3r	21	
+Maheshwar	IN	1b	26	
+Mahgawān	IN	1b	26	=mahgawan
+Mahiari	IN	4f	25	
+Mahibadhoo	MV	2ll	19	
+Mahibouo	CI	32	13	
+Mahigbeu II	CI	1u	14	
+Mahimagawadi	IN	4s	15	
+Mahina	ML	17u	27	
+Mahina	PF	of	24	
+Mahinadopa	CI	32	14	
+Mahindāle	IN	w	21	=mahindale
+Mahino	CI	33	19	
+Mahinog	PH	3u	16	
+Mahio	CI	33	15	
+Mahires	TN	tl	24	
+Māḩiş	JO	1d3	25	=mahis
+Mahīshādal	IN	4f	25	=mahishadal
+Mahishkhālipāra	BD	ge	20	=mahishkhalipara
+Mahlabatini	ZA	6z	14	
+Mahlberg	DE	8	18	
+Mahlidih	IN	3r	20	
+Mahlobyanini	ZA	4m	18	
+Mahlow	DE	3y	24	
+Mahmudābād	IN	13	29	=mahmudabad
+Maḩmūdābād	IR	64	29	=mahmudabad
+Maḩmūdābād	IR	ae	20	=mahmudabad
+Maḩmūdābād	IR	6s	14	=mahmudabad
+Maḩmūdābād-e Do Dāng	IR	5l	12	=mahmudabad e do dang
+Maḩmūdābād Nemūneh	IR	fl	26	=mahmudabad nemuneh
+Mahmudia	RO	d5	20	
+Mahmudlu	AZ	13g	17	
+Mahmut Şevket Paşa	TR	9n	14	=mahmut sevket pasa
+Mahmutköy	TR	go	13	=mahmutkoy
+Mahmutlar	TR	7h	26	
+Mahna	IN	z	27	
+Mahnar Bazar	IN	3a	30	
+Māhneshān	IR	m4	20	=mahneshan
+Mahnomen	US	2a	13	
+Mahobā	IN	13	32	=mahoba
+Maholi	IN	13	25	
+Maholi	IN	13	21	
+Mahomet	US	n	21	
+Mahonda	TZ	1lp	19	
+Mahone Bay	CA	81	11	
+Mahopac	US	c	21	
+Mahora	ES	36	12	
+Mahounou-Akoué	CI	fd	16	=mahounou akoue
+Mahounou-Nanafoué	CI	fd	15	=mahounou nanafoue
+Mahra	CI	2c	20	
+Mahrāgaon	IN	1b	19	=mahragaon
+Mähring	DE	1	14	=mahring
+Uničov	CZ	7a	22	=mahrisch neustadt
+Šumperk	CZ	7a	26	=mahrisch schonberg
+Mahrīz	IR	n7	20	=mahriz
+Mahroni	IN	13	21	
+Mahtomedi	US	2a	21	
+Mahu Khurd	IN	2m	22	
+Mahuda	IN	3r	19	
+Mahudha	IN	21	25	
+Mahuixtlan	MX	l	17	
+Mahukule B	ZA	4m	15	
+Mahur	IN	3x	20	
+Mahura	IN	1b	18	
+Mahuta	TZ	pu	23	
+Mahuta	NG	r9	23	
+Mahuva	IN	21	33	
+Mahuver	IN	21	22	
+Mahwa	IN	2m	26	
+Mahwah	US	x	26	
+Mai	KE	qj	26	
+Mai Dịch	VN	bm	29	=mai dich
+Mai Khet	TH	pb	23	
+Maia	PT	5y	29	
+Maia	RO	b4	15	
+Maia	PT	f5	14	
+Maiac	MD	ru	13	
+Maiak	UA	4q	12	
+Mayaky	UA	2p	20	=maiaky
+Maiaky	UA	4q	12	
+Maibara	JP	pd	29	
+Maibong	IN	3x	21	
+Maibu	PH	3v	15	
+Măicăneşti	RO	8z	20	=maicanesti
+Maîche	FR	1j	17	=maiche
+Maida	IT	2k	16	
+Maidan	UA	2s	14	
+Maidan Garhi	IN	87	23	
+Maiden	US	1i	17	
+Maiden Newton	GB	0	12	
+Maidenbower	GB	0	21	
+Maidenhead	GB	0	32	
+Maidières	FR	e	13	=maidieres
+Maienfeld	CH	ha	15	
+Maienfeld	CH	ha	15	=maienfeld gr
+Maierato	IT	2k	14	
+Maierhöfen	DE	1	13	=maierhofen
+Măieru	RO	ap	21	=maieru
+Măieruş	RO	c3	15	=maierus
+Maignelay-Montigny	FR	b	16	=maignelay montigny
+Maigo	PH	3u	20	
+Maihama	JP	bo	17	
+Maihar	IN	1b	29	
+Maihingen	DE	1	12	
+Maikammer	DE	q	18	
+Mailag	PH	3u	19	
+Mailāni	IN	13	24	=mailani
+Mailāram	IN	57	23	=mailaram
+Mailat	RO	8e	12	
+Maile	ZA	e2	22	
+Maillane	FR	1m	14	
+Maillen	BE	g	11	
+Maillezais	FR	t	11	
+Maillot	FR	1j	12	
+Mailly-le-Camp	FR	e	15	=mailly le camp
+Maima	CN	20	20	
+Meymac	FR	a	16	=maimac
+Maimará	AR	qb	15	=maimara
+Maimbung	PH	5f	17	
+Mayna	RU	h5	21	=maina
+Maināguri	IN	4f	27	=mainaguri
+Mainaschaff	DE	1	21	
+Mainbernheim	DE	1	15	
+Mainburg	DE	1	24	
+Maincy	FR	p	14	
+Maindang	PH	3v	17	
+Maindargi	IN	w	23	
+Maine	US	1q	15	
+Maïné Soroa	NE	1dq	26	=maine soroa
+Maing	FR	b	18	
+Mainhardt	DE	8	19	
+Mainit	PH	6m	19	
+Mainit	PH	23	15	
+Mainit	PH	3z	15	
+Mainit Norte	PH	1w	15	
+Mainleus	DE	1	20	
+Mainpuri	IN	13	33	
+Mainqué	AR	he	16	=mainque
+Mainstockheim	DE	1	14	
+Maintal	DE	1z	29	
+Maintenon	FR	1d	18	
+Maintirano	MG	1om	30	
+Mainvault	BE	g	13	
+Mainvilliers	FR	1d	22	
+Mainzweiler	DE	dj	11	
+Maiori	IT	17	19	
+Maiory	UA	2p	13	
+Maiquetía	VE	1r5	30	=maiquetia
+Maiquinique	BR	1o	21	
+Mairabari Town	IN	3x	20	
+Mairana	BO	hf	18	
+Mairang	IN	rg	24	
+Mairano	IT	2	14	
+Mairano	IT	2	14	
+Meyrargues	FR	1m	17	=mairarga
+Mairena del Alcor	ES	y	25	
+Mairena del Aljarafe	ES	y	29	
+Mairi	BR	1o	25	
+Mairinque	BR	u	29	
+Mairipotaba	BR	3j	15	
+Mairo Inya	KE	15o	27	
+Meyreuil	FR	1m	18	=mairuelh
+Mairwa	IN	3a	26	
+Maisach	DE	1	23	
+Maisdon-sur-Sèvre	FR	t	15	=maisdon sur sevre
+Maishofen	AT	8c	14	
+Maisí	CU	1il	27	=maisi
+Maisières	BE	g	18	=maisieres
+Maisnil-lès-Ruitz	FR	b	12	=maisnil les ruitz
+Maison Blanche	FR	p	31	
+Maisons-Alfort	FR	p	30	=maisons alfort
+Maisons-Laffitte	FR	p	26	=maisons laffitte
+Maisse	FR	p	16	
+Maitenbeth	DE	1	14	
+Maitengwe	BW	1bf	20	
+Maithon	IN	3r	25	
+Maitinez	MX	4u	11	
+Maitland	AU	2j	33	
+Maitland	US	k	25	
+Maitland	AU	7y	12	
+Maitum	PH	3v	21	
+Maiurno	SD	15x	27	
+Maiyama	NG	r9	23	
+Maizal	DO	16d	17	
+Maize	US	4o	18	
+Maizhokunggar	CN	oo	30	
+Maizières-la-Grande-Paroisse	FR	e	13	=maizieres la grande paroisse
+Maizières-lès-Metz	FR	e	22	=maizieres les metz
+Maizuru	JP	l7	34	
+Majadahonda	ES	70	31	
+Majadas	ES	56	13	
+Majagual	CO	o6	24	
+Majagual	DO	15g	13	
+Majalengka	ID	cm	32	
+Majalgaon	IN	w	30	
+Majano	IT	53	19	
+Majarāgollappatti	IN	4	18	=majaragollappatti
+Majarkuri	IN	3x	18	
+Majastic	MX	v	12	
+Majayjay	PH	1w	27	
+Majcichov	SK	8s	15	
+Majd el Kurūm	IL	6b	24	=majd el kurum
+Majdal Banī Fāḑil	PS	2d	15	=majdal bani fadil
+Majdal Shams	SY	1px	23	
+Majdan Królewski	PL	3l	16	=majdan krolewski
+Maydanetske	UA	9i	14	=majdanec
+Maydanetske	UA	9i	14	=majdanezke
+Majdanpek	RS	67	22	
+Majenang	ID	a5	28	
+Majene	ID	1xx	33	
+Majengo	KE	1lh	23	
+Majengo	TZ	ts	22	
+Majetín	CZ	7a	11	=majetin
+Majgaon	IN	3x	21	
+Majhauli	IN	1b	23	
+Majhauli Khetal	IN	3a	20	
+Majhgawān	IN	1b	21	=majhgawan
+Majhiāon Kalān	IN	3r	25	=majhiaon kalan
+Majhiāri	IN	6n	19	=majhiari
+Majhihara	IN	41	19	
+Majholi	IN	1b	23	
+Maji Mazuri	KE	1d4	19	
+Majiadian	CN	7f	14	
+Majie	CN	20	27	
+Majikavo Koropa	YT	1j2	23	
+Majikavo Lamir	YT	187	15	
+Makhinjauri	GE	141	16	=majinyauri
+Majirgaon	IN	3x	18	
+Majītha	IN	z	24	=majitha
+Majlesī	IR	5u	22	=majlesi
+Mayna	RU	h5	21	=majna
+Majomut	MX	v	13	
+Major Gercino	BR	2n	17	
+Major Isidoro	BR	8l	25	
+Major Sales	BR	5a	18	
+Major Vieira	BR	2n	21	
+Mājra	IN	5t	19	=majra
+Majur	RS	67	19	
+Makabana	CG	1fa	23	
+Makabe	JP	e9	25	
+Mākaha	US	4x	21	=makaha
+Mākaha-Kaʻena	US	4x	22	=makaha kaʻena
+Mākaha Valley	US	4x	12	=makaha valley
+Makahébli	CI	10	17	=makahebli
+Makak	CM	ig	27	
+Makakilo	US	4x	25	
+Makakilo	US	4x	25	=makakilo city
+Makakilo City	US	4x	24	
+Makakilo / Kapolei / Honokai Hale	US	4x	29	=makakilo kapolei honokai hale
+Makakilo-Makaīwa Hills-Kunia	US	4x	26	=makakilo makaiwa hills kunia
+Makaleng	BW	1bf	12	
+Makali	SL	f1	17	
+Makallé	AR	e6	20	=makalle
+Mākalvān	IR	8n	13	=makalvan
+Makamba	BI	1ui	28	
+Makanda	GA	15j	17	
+Makanya	TZ	x9	22	
+Makariv	UA	83	23	
+Makariv Yar	UA	6k	13	
+Makarov	RU	ht	20	
+Makarovo	UA	2s	14	
+Makary	CM	ww	21	
+Makar’yev	RU	lu	21	=makaryev
+Makato	PH	1h	16	
+Makawao	US	4x	20	
+Makedonska Kamenica	MK	2er	25	
+Makedonski Brod	MK	22v	23	
+Maketu	NZ	mr	13	
+Makey	CI	31	16	
+Makhakhe	LS	22r	15	
+Makhalino	RU	fw	19	
+Makhambet	KZ	v2	21	
+Grahamstown	ZA	6t	33	=makhanda
+Makhdumpur	IN	3a	28	
+Makhinjauri	GE	141	16	
+Mākhjan	IN	w	22	=makhjan
+Makhu	IN	z	24	
+Maki	JP	h2	27	
+Makiki / Lower Punchbowl / Tantalus	US	4x	27	=makiki lower punchbowl tantalus
+Makilala	PH	3v	24	
+Makin Village	KI	vc	14	
+Makindu	KE	12r	24	
+Makinsk	KZ	n9	25	
+Makir	PH	5f	15	
+Makiv	UA	f9	19	
+Makiwalo	PH	3m	18	
+Makkari	JP	59	14	
+Makkaveyevo	RU	bv	18	
+Mākkināyakkinpatti	IN	4	21	=makkinayakkinpatti
+Makkum	NL	8a	17	
+Maklár	HU	eg	15	=maklar
+Makó	HU	i7	27	=mako
+Makoba	BW		11	
+Makobeng	BW	d8	14	
+Makobéri	CI	32	13	=makoberi
+Makokou	GA	1pd	30	
+Makongolosi	TZ	qi	26	
+Makoua	CG	121	25	
+Makouda	DZ	pz	28	
+Makov	SK	ai	14	
+Maków	PL	8b	13	=makow
+Maków Mazowiecki	PL	3t	23	=makow mazowiecki
+Maków Podhalański	PL	28	19	=makow podhalanski
+Makrakómi	GR	92	23	=makrakomi
+Mākrān	IR	64	13	=makran
+Makrāna	IN	2m	33	=makrana
+Makry-Gialos	GR	d0	16	=makrigialos
+Makrísia	GR	9f	13	=makrisia
+Makrochóri	GR	3o	19	=makrochori
+Makron	IN	1b	23	
+Makronia	IN	1b	26	
+Makry-Gialos	GR	d0	16	=makry gialos
+Makrychóri	GR	ah	14	=makrychori
+Makrychóri	GR	ah	12	=makrychori
+Makrýgialos	GR	3o	13	=makrygialos
+Maksatikha	RU	d6	22	
+Maksenyit	ET	dl	27	
+Maksi	IN	1b	25	
+Maksymilyanivka	UA	4q	15	
+Maksymivka	UA	5h	14	
+Maktampur	IN	21	22	
+Maktar	TN	13n	23	
+Maku	IR	ae	30	
+Makū	IR	bj	29	=maku
+Makubetsu	JP	59	27	
+Makueni Boma	KE	12r	25	
+Makuhari	JP	bo	27	
+Mākum	IN	3x	25	=makum
+Makundapur	IN	41	19	
+Makungu	TZ	1ac	22	
+Makurazaki	JP	ec	27	
+Makushino	RU	l6	22	
+Makutano	KE	1rb	27	
+Makutano	KE	t9	23	
+Makuyuni	TZ	v0	25	
+Makuyuni	TZ	ts	24	
+Makwassie	ZA	e2	24	
+Makwata	BW	d8	13	
+Mal	BE	d	12	
+Mal	RO	bl	12	
+Māl-e Khalīfeh	IR	bj	15	=mal e khalifeh
+Māl Khalīfeh	IR	at	18	=mal khalifeh
+Mala	PE	jl	25	
+Mala	CN	i	23	
+Malå	SE	ic	15	=mala
+Mala Bilozerka	UA	7x	19	
+Mala Burimka	UA	9i	15	
+Mala Byihan	UA	2s	12	
+Mala Danylivka	UA	79	20	
+Mala Danylivka	UA	79	20	=mala danyliwka
+Mala Dobron	UA	2s	14	
+Mala Hlusha	UA	b8	13	
+Mala Ivanča	RS	67	12	=mala ivanca
+Mala Kardashynka	UA	7n	11	
+Mala Kladuša	BA	5p	20	=mala kladusa
+Mala Kokhnivka	UA	5h	12	
+Mala Kopania	UA	2s	12	
+Malá Maňa	SK	7s	14	=mala mana
+Mala Moštanica	RS	67	12	=mala mostanica
+Mala Pereshchepyna	UA	5h	15	
+Mala Rohan	UA	79	16	
+Malá Skála	CZ	dt	11	=mala skala
+Malá Strana	CZ	ee	12	=mala strana
+Mala Subotica	HR	l9	14	
+Mala Tokmachka	UA	7x	16	
+Mala Tokmachka	UA	7x	16	=mala tokmatchka
+Mala Tokmachka	UA	7x	16	=mala tokmatschka
+Mala Uholka	UA	2s	13	
+Mala Vyska	UA	a0	23	
+Mała Wieś	PL	3t	12	=mala wies
+Malaba	UG	jr	25	
+Malaba	KE	170	24	
+Malabag	PH	1w	20	
+Malabago	PH	2y	17	
+Malabanan	PH	1w	17	
+Malabanban Norte	PH	1w	25	
+Malabang	PH	5f	18	
+Malabar	US	k	16	
+Malabog	PH	22	18	
+Malabon	PH	1n	16	
+Malabor	PH	1h	16	
+Malabrigo	AR	bs	20	
+Malabugas	PH	23	18	
+Malabuyoc	PH	23	16	
+Malacacheta	BR	f	25	
+Malacampa	PH	1n	18	
+Malacatán	GT	mj	34	=malacatan
+Malacatancito	GT	lt	16	
+Malachov	SK	fz	12	
+Malacky	SK	bn	26	
+Malad City	US	9j	15	
+Maladziečna	BY	9x	33	=maladsetschna
+Maladziečna	BY	9x	33	=maladziecna
+Malaeimi	AS	16g	12	
+Málaga	CO	ey	26	=malaga
+Malaga	PH	3m	15	
+Malagana (San Antonio del Monte)	MX	19	11	=malagana san antonio del monte
+Malagón	ES	36	21	=malagon
+Malagos	PH	4p	19	
+Malagueño	AR	5g	22	=malagueno
+Malahide	IE	51	24	
+Malaia	RO	8y	15	
+Malaiba	PH	23	20	
+Malaimāchchampatti	IN	4	23	=malaimachchampatti
+Malainen Luma	PH	1w	16	
+Malajkhand	IN	1b	28	
+Malajog	PH	3m	15	
+Malakanagiri	IN	41	27	
+Malakása	GR	6j	14	=malakasa
+Malakhovka	RU	2v	25	
+Malaklar	TR	c5	15	
+Malakoff	FR	p	27	
+Malakoff	US	9	15	
+Malakónta	GR	92	11	=malakonta
+Malakpur	IN	z	18	
+Malakpur Kohi Rangpur	IN	87	26	
+Malakwal	PK	z	28	
+Malakwal City	PK	z	28	
+Malalag	PH	4p	20	
+Malalbergo	IT	1e	14	
+Malamalakro	CI	3h	18	
+Mallemoisson	FR	1m	11	=malameisson
+Malamig	PH	3z	16	
+Mallemort	FR	1m	19	=malamort
+Malemort-du-Comtat	FR	1m	12	=malamort dau comtat
+Malamote	PH	3v	16	
+Malampaka	TZ	111	25	
+Malamulele	ZA	a6	24	
+Malanay	PH	2y	18	
+Mălâncrav	RO	bt	11	=malancrav
+Malanda	AU	4c	14	
+Malandag	PH	3v	23	
+Malanday	PH	1w	26	
+Malanday	PH	1n	25	
+Malangabang	PH	1h	15	
+Malangali	TZ	1ac	20	
+Malangas	PH	6i	21	
+Malaṅgawā	NP	185	25	=malangawa
+Malango	SB	1ta	24	
+Malango	SB	1ta	23	
+Malanka	IN	21	18	
+Malanów	PL	4a	13	=malanow
+Mālanpur	IN	1b	21	=malanpur
+Malans	CH	ha	14	
+Malans	CH	ha	14	=malans gr
+Malansac	FR	s	14	
+Malanville	BJ	1cx	31	
+Malapag	PH	3v	17	
+Malapatan	PH	3v	32	
+Qiryat Mal’akhi	IL	9e	26	=malaquies
+Malārd	IR	6s	31	=malard
+Malargüe	AR	hq	28	=malargue
+Malartic	CA	1p	17	
+Malaruhatan	PH	1w	17	
+Malasila	PH	3v	19	
+Malasin	PH	43	17	
+Malasin	PH	43	15	
+Malasugui	PH	22	16	
+Malatap	PH	22	15	
+Malataverne	FR	3	13	=malataverna
+Malataverne	FR	3	13	
+Malaucène	FR	1m	16	=malaucena
+Malaucène	FR	1m	16	=malaucene
+Malaudh	IN	z	21	
+Malaunay	FR	12	20	
+Malava	KE	1ag	19	
+Malavalli	IN	26	28	
+Malavicina	IT	2	14	
+Malawa	PH	2y	15	
+Malawag	PH	22	16	
+Malax	FI	oj	19	
+Malay-le-Grand	FR	1j	13	=malay le grand
+Malaya	PH	1w	23	
+Malaya Dubna	RU	2v	14	
+Malaya Purga	RU	ke	20	
+Malaya Serdoba	RU	fw	19	
+Malaya Vishera	RU	jc	24	
+Malayadi	IN	4	21	
+Malayal	PH	6i	16	
+Malaybalay	PH	3u	32	
+Malaybalay	PH	3u	32	=malaybalay city
+Malayinkeezhu	IN	14	28	
+Malayo-an	PH	1h	16	=malayo an
+Malazgirt	TR	1f3	28	
+Malbang	PH	3v	15	
+Malbaza	NE	xv	23	
+Malbork	PL	6f	28	
+Malborn	DE	q	13	
+Malbug	PH	23	16	
+Malbug	PH	22	15	
+Malche-Santa Croce-Serroni	IT	17	12	=malche santa croce serroni
+Malchin	DE	3n	21	
+Malching	DE	1	12	
+Malchow	DE	3n	21	
+Malcoci	RO	d5	11	
+Malcov	SK	ci	13	
+Malczyce	PL	4j	16	
+Măldăeni	RO	6o	19	=maldaeni
+Măldăreşti	RO	8y	15	=maldaresti
+Maldegem	BE	d	26	
+Malden	US	1g	31	
+Malden	US	27	18	
+Malderen	BE	d	17	
+Māldhe	IN	w	23	=maldhe
+Maldon	GB	0	26	
+Maldon	AU	4w	13	
+Małdyty	PL	a8	13	=maldyty
+Malè	IT	4v	14	=male
+Malé Leváre	SK	bn	14	=male levare
+Malé Svatoňovice	CZ	b3	13	=male svatonovice
+Malec	PL	28	12	
+Malegno	IT	2	14	
+Malissard	FR	3	16	=maleissart
+Mālekābād	IR	di	15	=malekabad
+Malekābād	IR	7k	13	=malekabad
+Malekān	IR	5c	28	=malekan
+Malekhiv	UA	71	15	
+Malekzādeh	IR	5c	12	=malekzadeh
+Malelane	ZA	4m	18	
+Malem	FM	1ty	12	
+Malèm Hodar	SN	1e7	21	=malem hodar
+Malèm Niani	SN	1cb	14	=malem niani
+Malema	MZ	tc	26	
+Malemba	CD	1jc	29	
+Malemba-Nkulu	CD	1e3	26	=malemba nkulu
+Malemort-du-Comtat	FR	1m	12	=malemort du comtat
+Malemort-sur-Corrèze	FR	a	20	=malemort sur correze
+Malen’koye	UA	30	13	=malenkoye
+Malente	DE	1x	22	
+Maleny	AU	4c	17	
+Maleo	IT	2	16	
+Malesco	IT	15	12	
+Malesherbes	FR	1d	20	
+Malešice	CZ	ee	23	=malesice
+Malešići	BA	5p	17	=malesici
+Malesína	GR	92	18	=malesina
+Malestroit	FR	s	16	
+Maletto	IT	1r	17	
+Maleyevsk	KZ	ow	16	
+Malgersdorf	DE	1	12	
+Malgobek	RU	oz	29	
+Malgrat de Mar	ES	2q	25	
+Malgrate	IT	2	18	
+Malguénac	FR	s	14	=malguenac
+Malhada	BR	1o	24	
+Malhada de Pedras	BR	1o	21	
+Malhada dos Bois	BR	b6	17	
+Malhador	BR	b6	23	
+Maillane	FR	1m	14	=malhana
+Malhār	IN	4s	21	=malhar
+Malhārgarh	IN	1b	21	=malhargarh
+Malhiao	PH	23	16	
+Mālhīpur	IN	3a	23	=malhipur
+Malhostovice	CZ	46	11	
+Mali	CN	20	29	
+Mali	GN	1eg	21	
+Mali Kopani	UA	7n	15	
+Mali Lošinj	HR	g4	20	=mali losinj
+Mali Požarevac	RS	67	13	=mali pozarevac
+Maliana	TL	1zc	30	
+Malianzhuang	CN	54	29	
+Malyatyntsi	UA	3s	12	=maliatyntsi
+Malibago	PH	3z	16	
+Malibong East	PH	2y	15	
+Malibu	US	6	23	
+Malicboy	PH	1w	20	
+Malicherla	IN	3d	19	
+Malishka	AM	uu	18	=malichka
+Malicorne-sur-Sarthe	FR	t	14	=malicorne sur sarthe
+Malidong	PH	22	15	
+Malie	WS	19c	15	
+Maligaya	PH	1n	18	
+Malīhābād	IN	13	24	=malihabad
+Maliig	PH	3z	16	
+Maliyivka	UA	63	11	=maliivka
+Malijai	FR	1m	14	
+Malikisi	KE	16z	18	
+Malilinao	PH	3m	15	
+Malilipot	PH	22	29	
+Målilla	SE	jt	12	=malilla
+Malim	PH	6i	15	
+Malim Nawar	MY	bg	13	
+Malin	CN	7e	15	
+Malinalco	MX	7	22	
+Malinaltepec	MX	1l	13	
+Malinao	PH	3v	18	
+Malinao	PH	4p	15	
+Malinao Ilaya	PH	1w	21	
+Mechelen	BE	d	32	=malinas
+Malinau	ID	1p8	27	
+Malinaw	PH	3u	17	
+Mechelen	BE	d	32	=malines
+Malinga	GA	15j	13	
+Malingin	PH	23	16	
+Malingshan	CN	5w	30	
+Mălini	RO	5o	21	=malini
+Malynivka	UA	79	21	=malinivka
+Malino	PH	1n	19	
+Malino	RU	2v	18	
+Malinovka	RU	bz	21	
+Malinovo	SK	bn	18	
+Malinovoye Ozero	RU	7g	18	=malinovoe ozero
+Malinovoye Ozero	RU	7g	18	=malinovoie ozero
+Malinovoye Ozero	RU	7g	18	
+Malinovskiy	RU	fg	16	
+Malinovoye Ozero	RU	7g	18	=malinowoje osero
+Malinovskiy	RU	fg	16	=malinowski
+Malinta	PH	22	17	
+Malintrat	FR	3	11	=malintrac
+Malintrat	FR	3	11	
+Malinyi	TZ	p8	27	
+Maliotenam	CA	1p	12	
+Maliq	AL	1aq	17	
+Malisbeng	PH	3v	18	
+Mališevo	XK	z8	16	=malisevo
+Mališevo	XK	z8	16	=malisheva
+Malishka	AM	uu	18	
+Malissard	FR	3	16	
+Malitbog	PH	3u	16	
+Malitbog	PH	3z	16	
+Malitbog	PH	3m	16	
+Malitubog	PH	3v	15	
+Maliu	CN	i	25	
+Maliuzui	CN	i	25	
+Māliya	IN	21	24	=maliya
+Maliyivka	UA	63	11	
+Malka	RU	ea	20	
+Malkā	JO	mc	20	=malka
+Malkāpur	IN	w	31	=malkapur
+Malkapur	IN	w	28	
+Malkāpur	IN	w	23	=malkapur
+Malkara	TR	13v	28	
+Malkera	IN	3r	23	
+Malkerns	SZ	1eu	22	
+Małkinia Górna	PL	3t	19	=malkinia gorna
+Malko Tarnovo	BG	ob	17	
+Mallacoota	AU	4w	11	
+Mallammaduri	NG	u8	23	
+Mallānkinar	IN	4	23	=mallankinar
+Mallāpuram	IN	4	23	=mallapuram
+Mallār	IN	26	21	=mallar
+Mallasamudram	IN	4	25	
+Mallemoisson	FR	1m	11	
+Mallemort	FR	1m	19	
+Mallén	ES	82	17	=mallen
+Malleray	CH	5z	14	
+Malleray	CH	5z	14	=malleray bevilard
+Mallersdorf-Pfaffenberg	DE	1	20	=mallersdorf pfaffenberg
+Malles Venosta	IT	4v	14	
+Mallet	BR	1v	23	
+Malling	DK	8q	20	
+Malliß	DE	3n	13	=malliss
+Mallory	US	60	13	
+Mallow	IE	a2	23	
+Māllūr	IN	4	22	=mallur
+Malm	NO	m1	13	
+Malmantile	IT	29	12	
+Malmbäck	SE	hk	11	=malmback
+Malmberget	SE	ln	20	
+Malmédy	BE	g	23	=malmedy
+Malmesbury	ZA	6e	29	
+Malmesbury	GB	0	20	
+Malminkartano	FI	6v	21	
+Malmköping	SE	n5	15	=malmkoping
+Malmok	AW		19	
+Malmslätt	SE	il	19	=malmslatt
+Malmstrom Air Force Base	US	8x	17	
+Malmyzh	RU	by	21	
+Malnaş	RO	es	19	=malnas
+Malnate	IT	2	24	
+Malo	IT	o	23	
+Maloarkhangel’sk	RU	mi	18	=maloarkhangelsk
+Malocloc	PH	1h	17	
+Maloco	PH	1h	15	
+Malodolynske	UA	2p	17	
+Małogoszcz	PL	ay	17	=malogoszcz
+Maloh	PH	23	19	
+Maloianysol	UA	4q	14	
+Maloyaroslavets	RU	fq	28	=maloiaroslavets
+Maloyaroslavets	RU	fq	28	=malojaroslavec
+Malokakhovka	UA	7n	16	
+Malokaterynivka	UA	7x	17	
+Maloma	PH	1n	18	
+Maloměřice	CZ	46	19	=malomerice
+Małomice	PL	b5	17	=malomice
+Malomykhaylivka	UA	7z	16	
+Malomykolayivka	UA	6k	13	
+Malone	US	c	20	
+Malone	US	k	15	
+Malonne	BE	g	19	
+Malonno	IT	2	16	
+Malonty	CZ	8t	12	
+Malorichenske	UA	30	12	
+Malorita	BY	j6	24	
+Malotaranivka	UA	4q	17	
+Malaudh	IN	z	21	=maloud
+Malougrenevo	RU	7g	13	
+Malout	IN	z	32	
+Måløv	DK	ab	21	=malov
+Malovăţ	RO	ax	16	=malovat
+Måløy	NO	el	18	=maloy
+Maloyaroslavets	RU	fq	28	
+Maloye Isakovo	RU	jj	15	
+Maloye Verevo	RU	7o	18	
+Malpartida de Cáceres	ES	56	18	=malpartida de caceres
+Malpartida de Plasencia	ES	56	18	
+Malpas	GB	0	12	
+Malpaso	MX	55	17	
+Malpaso	MX	9a	14	
+Malpe	IN	26	26	
+Malpica	ES	4b	20	
+Malpica	ES	36	14	
+Mālpur	IN	21	20	=malpur
+Mālpura	IN	2m	28	=malpura
+Mālri	IN	z	15	=malri
+Malles Venosta	IT	4v	14	=mals
+Mäls	LI	1yz	12	=mals
+Malsch	DE	8	24	
+Malsch	DE	8	17	
+Malschwitz	DE	1f	17	
+Malsfeld	DE	1z	18	
+Malsiān	IN	z	23	=malsian
+Malšice	CZ	8t	14	=malsice
+Malsīsar	IN	2m	24	=malsisar
+Malta	BR	42	20	
+Malta	US	8x	15	
+Malta	US	n	12	
+Maltahöhe	NA	12d	16	=maltahohe
+Maltana	PH	3v	17	
+Maltby	GB	0	25	
+Maltby	US	1y	22	
+Malterdingen	DE	8	16	
+Malters	CH	db	20	
+Malton	GB	0	19	
+Maltrata	MX	l	24	
+Malu	CN	f8	23	
+Malu	CN	20	23	
+Malu	RO	93	17	
+Malu cu Flori	RO	5s	17	
+Malu Mare	RO	6x	20	
+Malu Roșu	RO	b4	14	=malu rosu
+Malu Spart	RO	93	16	
+Malua Bay	AU	2j	14	
+Maluanluan	PH	3z	16	
+Maludam	MY	cj	19	
+Maluenda	ES	82	11	
+Maluid	PH	1n	16	
+Maluko	PH	3u	17	
+Malumfashi	NG	qe	32	
+Malung	SE	iq	20	
+Maluñgun	PH	3v	30	=malungun
+Maluno Sur	PH	43	15	
+Mālūr	IN	26	29	=malur
+Malūrān	IR	bu	12	=maluran
+Mălureni	RO	66	19	=malureni
+Malusac	PH	1n	15	
+Malusay	PH	23	15	
+Maluso	PH	5f	27	
+Măluşteni	RO	8j	17	=malusteni
+Maluti	ZA	6t	21	
+Malvaglia	CH	ej	12	
+Mālvan	IN	w	25	=malvan
+Malvar	PH	1w	27	
+Malveira	PT	74	22	
+Malvern	US	49	23	
+Malvern	US	5	17	
+Malvern	JM	13r	17	
+Malvern	US	2r	13	
+Malvern	US	r	12	
+Malvern	US	34	12	
+Malverne	US	c	21	
+Malvik	NO	m1	20	
+Malville	FR	t	17	
+Malvinas Argentinas	AR	5g	21	
+Malway	PH	23	16	
+Malý Lapáš	SK	7s	12	=maly lapas
+Mały Płock	PL	cd	11	=maly plock
+Malya	TZ	10t	23	
+Malyatyntsi	UA	3s	12	
+Mályi	HU	9c	18	=malyi
+Malyi Kobeliachok	UA	5h	11	
+Malyy Kuchuriv	UA	3s	12	=malyi koutchouriv
+Malyi Mayak	UA	30	15	
+Malyi Rakovets	UA	2s	16	
+Malyn	UA	do	27	
+Malynivka	UA	79	21	
+Malynivka	UA	3s	13	
+Malynivka	UA	4q	12	
+Malynivka	UA	79	21	=malyniwka
+Malyntsi	UA	3s	15	
+Malysheva	RU	6h	22	
+Malyshevo	RU	2v	11	
+Malyy Bereznyy	UA	2s	13	
+Malyy Kuchuriv	UA	3s	12	
+Malyye Derbety	RU	ua	19	
+Malzéville	FR	e	21	=malzeville
+Mama	RU	88	18	
+Mama	MX	4t	16	
+Mama	CI	32	16	
+Mamadysh	RU	dm	24	=mamadix
+Mamadysh	RU	dm	24	=mamadych
+Mamadysh	RU	dm	24	=mamadys
+Mamadysh	RU	dm	24	=mamadysch
+Mamadysh	RU	dm	24	
+Mamadysh	RU	dm	24	=mamadysj
+Mamafubedu	ZA	aa	24	
+Mamaia-Sat	RO	a1	13	=mamaia sat
+Mamayvtsi	UA	3s	19	=mamaivtsi
+Mamakan	RU	88	15	
+Mamala	PH	1w	21	
+Mamali	PH	3v	15	
+Mahabalipuram	IN	4	24	=mamallapuram
+Mamalyha	UA	3s	16	
+Mamanguape	BR	42	29	
+Mamantel	MX	bk	12	
+Mamaroneck	US	c	25	
+Mamathes	LS		21	
+Mamatid	PH	1w	29	
+Mamayvtsi	UA	3s	19	
+Mambago	PH	4p	16	
+Mambaí	BR	3j	21	=mambai
+Mambajao	PH	3u	22	
+Mambali	TZ	zj	27	
+Mambang Di Awan	MY	bg	23	
+Mambatangan	PH	3u	16	
+Mambayaan	PH	3u	16	
+Mambog	PH	1n	17	
+Mambolo	SL	f1	20	
+Mamboma	SL	c1	19	
+Mamborê	BR	1v	23	=mambore
+Mambuk	ET	1me	26	
+Mambulo	PH	22	20	
+Mamburao	PH	3z	26	
+Mambusao	PH	1h	19	
+Mamedkala	RU	6c	21	
+Mamehdal	IR	ae	17	
+Mamela Pli	CI	2x	12	
+Mamello	ZA	e0	13	
+Mamelodi	ZA	4m	17	
+Mamer	LU	sz	19	
+Mamers	FR	t	20	
+Mametz	FR	b	14	
+Mamfe	CM	w7	25	
+Māmidālapādu	IN	3d	27	=mamidalapadu
+Maminigui	CI	1u	20	
+Mamirolle	FR	1j	13	
+Mimizan	FR	a	20	=mamisan
+Mamit	IN	lk	21	
+Mamithí	MX	1s	14	=mamithi
+Mámmari	CY	ll	12	=mammari
+Mammelzen	DE	q	11	
+Mammendorf	DE	1	18	
+Mamming	DE	1	16	
+Mammola	IT	2k	15	
+Mammoth	US	4h	13	
+Mammoth Lakes	US	6	21	
+Mamnūr	IN	57	20	=mamnur
+Mamoiada	IT	37	15	
+Mamonas	BR	f	20	
+Mamonit	PH	1n	15	
+Mamonovo	RU	jj	20	
+Mamontovka	RU	2v	21	
+Mamontovo	RU	7g	22	
+Mamou	US	35	17	
+Mamougou	CI	2c	16	
+Mamouroula	CI	95	13	
+Mampikony	MG	kc	27	
+Mampituba	BR	18	16	
+Mampong	GH	v1	30	
+Mamporal	VE	p7	28	
+Mampurog	PH	22	15	
+Mamqān	IR	5c	23	=mamqan
+Mamre	ZA	6e	22	
+Mamrux	AZ	1lq	15	
+Mamsapuram	IN	4	25	
+Mamu	CN	hh	16	
+Mamu Kanjan	PK	z	28	
+Mamuju	ID	1xx	28	
+Mamun	IN	z	28	
+Mamungan	PH	3u	21	
+Māmūnīyeh	IR	di	27	=mamuniyeh
+Mamurras	AL	155	21	
+Mamuša	XK	z8	20	=mamusa
+Man Ga leik	MM	38	16	
+Man Wein	MM	ix	14	
+Mana	GF	t5	19	
+Mana-Camp	IN	4s	23	=mana camp
+Manaca Civil	PA	dy	12	
+Manaca Norte	PA	dy	12	
+Manacor	ES	af	29	
+Manacsac	PH	1n	15	
+Manadhoo	MV	2hw	17	
+Manadoun	CI	95	14	
+Manafwa	UG	jr	25	
+Managa	PH	4p	17	
+Manage	BE	g	26	
+Managok	PH	3u	20	
+Manahawkin	US	x	15	
+Manaia	NZ	tt	11	
+Mănăilești	RO	8y	11	=manailesti
+Manaíra	BR	42	22	=manaira
+Manakara	MG	1a3	33	
+Manakkody	IN	14	20	
+Manakkudi Mukkuvartura	IN	4	18	
+Manakunnam	IN	14	29	
+Manalad	PH	1h	16	
+Manali	IN	4	28	
+Manāli	IN	bw	21	=manali
+Manalisco	MX	1t	12	
+Manaloal	PH	4p	17	
+Manalongon	PH	23	22	
+Manalur	IN	14	25	
+Manalūrpettai	IN	4	21	=manalurpettai
+Manamadurai	IN	4	28	
+Manamodu	IN	4	22	
+Manamrag	PH	22	16	
+Mananara	MG	144	28	
+Mananbri	CI	3b	17	
+Mananjary	MG	1r6	27	
+Mānantheri	IN	14	24	=manantheri
+Manantiales	MX	l	11	
+Mananum	PH	3u	15	
+Mananwala	PK	z	27	
+Manaoag	PH	2y	30	
+Manapa	PH	6m	18	
+Manapakkam	IN	4	23	
+Manapla	PH	1h	28	
+Manappakkam	IN	4	21	
+Manapparai	IN	4	29	
+Manaquiri	BR	bc	25	
+Manaquiri	BR	bc	22	
+Manari	BR	52	27	
+Manaring	PH	43	15	
+Manas	RU	6c	20	
+Manāsa	IN	1b	27	=manasa
+Manasia	RO	b4	19	
+Manaskent	RU	6c	18	
+Manasota Key	US	k	12	
+Manasquan	US	x	19	
+Manassas	US	2f	30	
+Manassas Park	US	2f	25	
+Manasterz	PL	3l	12	
+Mânăstirea	RO	aq	21	=manastirea
+Mănăstirea	RO	5q	11	=manastirea
+Mănăstirea Humorului	RO	5o	18	=manastirea humorului
+Mânăstireni	RO	9g	15	=manastireni
+Mănăştiur	RO	7w	15	=manastiur
+Mănăștur	RO	8e	12	=manastur
+Manat	PH	4p	20	
+Manat	PH	4p	16	
+Manatal	PH	1n	15	
+Manatee Road	US	k	15	
+Manatí	PR	1uj	28	=manati
+Manatí	CO	np	26	=manati
+Manatí	CU	1av	24	=manati
+Manato	MG	1d1	20	
+Manatee Road	US	k	15	=manattee road
+Manatutu	TL	22x	18	
+Mânău	RO	8i	12	=manau
+Manaul	PH	3z	16	
+Manaulanan	PH	3v	15	
+Manaung	MM	w2	30	
+Manaure	CO	vn	23	
+Manaure Balcón del Cesar	CO	mt	23	=manaure balcon del cesar
+Mānāvadar	IN	21	27	=manavadar
+Manavālakurichi	IN	4	22	=manavalakurichi
+Manavalassery	IN	14	21	
+Manaveli	IN	137	24	
+Manavgat	TR	7h	34	
+Manawa	US	1q	12	
+Manawan	CA	1p	13	
+Manāwar	IN	1b	27	=manawar
+Manay	PH	4p	25	
+Manay	PH	4p	18	
+Manazuru	JP	f0	20	
+Manba	JP	hj	13	
+Manbij	SY	rx	34	=manbidsch
+Manbij	SY	rx	34	
+Manbij	SY	rx	34	=manbiy
+Manby	GB	0	13	
+Mancad	IN	4	19	
+Mancelona	US	1k	12	
+Mancha Real	ES	y	22	
+Manchaca	US	9	12	
+Manchar	IN	w	25	
+Manchenky	UA	79	12	
+Mancherial	IN	57	32	
+Manchester	US	4z	27	
+Manchester	US	27	25	
+Manchester	US	2z	23	
+Manchester	US	34	20	
+Manchester	US	1y	19	
+Manchester	US	24	19	
+Manchester	US	25	18	
+Manchester	US	5	16	
+Manchester	US	3f	15	
+Manchester	US	1k	15	
+Manchester	US	r	14	
+Manchester	US	r	14	
+Manchester	US	3g	14	
+Manchester	US	c	13	
+Manchester	US	1q	11	
+Manchester-by-the-Sea	US	1g	19	=manchester by the sea
+Manchester Center	US	as	15	
+Manchester	US	c	13	=manchester new york
+Manching	DE	1	23	
+Manchioneal	JM	1k6	15	
+Manciano	IT	29	16	
+Mancieulles	FR	e	13	
+Mancilang	PH	23	18	
+Mâncio Lima	BR	os	25	=mancio lima
+Máncora	PE	ka	22	=mancora
+Mancos	US	4g	13	
+Mancuernas	MX	11	14	
+Mand-e Bālā	IR	bu	12	=mand e bala
+Manda	TZ	1bc	21	
+Mānda	IN	w	21	=manda
+Mandaguaçu	BR	1v	27	=mandaguacu
+Mandaguari	BR	1v	28	
+Mandai	IN	1b	20	
+Mandākād	IN	4	23	=mandakad
+Māndal	IN	2m	26	=mandal
+Māndal	IN	21	23	=mandal
+Mandal	NO	nn	23	
+Māndalgarh	IN	2m	26	=mandalgarh
+Mandalgovi	MN	2fb	27	
+Mandalī	IQ	17b	27	=mandali
+Mándalo	GR	3o	12	=mandalo
+Mandamarri	IN	57	31	
+Mandan	US	du	27	
+Mandangoa	PH	3u	16	
+Mandanou	CI	2x	14	
+Mandaon	PH	22	17	
+Mandapam	IN	4	25	
+Mandapeta	IN	3d	30	
+Mandas	IT	37	15	
+Mandasa	IN	3d	22	
+Mandelieu-la-Napoule	FR	1m	25	=mandatluec
+Mandatoriccio	IT	2k	15	
+Māndavla	IN	2m	20	=mandavla
+Mandāwa	IN	2m	26	=mandawa
+Mandāwar	IN	13	26	=mandawar
+Mandāwar	IN	2m	22	=mandawar
+Mandela	GH	u5	32	
+Mandelia	TD	1di	25	
+Mandelieu-la-Napoule	FR	1m	25	=mandelieu la napoule
+Mandello del Lario	IT	2	22	
+Mandeni	ZA	6z	28	
+Manderfeld	BE	g	12	
+Manderscheid	DE	q	12	
+Dobřejovice	CZ	3p	12	=manderscheid bez eule
+Mandeure	FR	1j	19	
+Mandeville	JM	1jf	33	
+Mandeville	US	35	23	
+Mandeville	CA	1p	14	
+Mandholi Kalān	IN	5t	18	=mandholi kalan
+Mandi	IN	bw	27	
+Mandi Dabwāli	IN	5t	30	=mandi dabwali
+Mandiana	GN	yv	26	
+Mandideep	IN	1b	31	
+Mandih	PH	6i	17	
+Mandili	PH	1n	18	
+Mandinari	GM	er	22	
+Mandir Hasaud	IN	4s	23	
+Mandirituba	BR	1v	27	
+Mandlā	IN	1b	30	=mandla
+Māndleshwar	IN	1b	23	=mandleshwar
+Mando	NG	t7	21	
+Mándok	HU	a4	18	=mandok
+Mandoli	IN	2m	17	
+Mandougou	CI	3b	13	
+Mandouri	TG	1kp	19	
+Mándra	GR	6j	23	=mandra
+Mândra	RO	c3	17	=mandra
+Mandrem	IN	ar	21	
+Mandres-les-Roses	FR	p	18	=mandres les roses
+Mândrești	RO	9w	12	=mandresti
+Mândrești	RO	7l	11	=mandresti
+Mandriola-Sant'Agostino	IT	o	19	=mandriola santagostino
+Mandrogne	IT	15	13	
+Mândruloc	RO	8e	11	=mandruloc
+Māndu	IN	1b	22	=mandu
+Māndu	IN	3r	22	=mandu
+Manduel	FR	h	20	
+Manduel	FR	h	20	=manduelh
+Manduri	BR	u	22	
+Manduria	IT	2u	27	
+Māndvi	IN	21	30	=mandvi
+Māndvi	IN	21	25	=mandvi
+Mandza	KM	g6	13	
+Mané	CI	33	17	=mane
+Mane	FR	1m	12	
+Manea	GB	0	15	
+Măneciu-Ungureni	RO	5d	16	=maneciu ungureni
+Mānegaon	IN	1b	23	=manegaon
+Manéglise	FR	12	12	=maneglise
+Manendragarh	IN	4s	28	
+Maner	IN	3a	29	
+Manera	IT	2	12	
+Manerba del Garda	IT	2	17	
+Manerbio	IT	2	23	
+Maneromango	TZ	rm	22	
+Mānesar	IN	5t	26	=manesar
+Manesseno	IT	77	15	
+Măneşti	RO	5d	21	=manesti
+Măneşti	RO	5s	19	=manesti
+Manethi	IN	5t	19	
+Manětín	CZ	9s	12	=manetin
+Manevychi	UA	b8	24	
+Manfla	CI	1u	23	
+Manfredonia	IT	2u	30	
+Manfrinópolis	BR	1v	16	=manfrinopolis
+Măng Đen	VN	18s	21	=mang den
+Manga	BF	1mp	31	
+Manga	BR	f	25	
+Manga	PH	3v	17	
+Manga	PH	22	15	
+Manga	PH	43	15	
+Mangai	CD	1ar	31	
+Mangajou	YT	25l	13	
+Mangalam	IN	3d	25	
+Mangalam	IN	4	25	
+Mangalam	IN	4	23	
+Mangalam	IN	4	22	
+Mangalapādi	IN	14	23	=mangalapadi
+Mangaldai	IN	3x	27	
+Mangaldan	PH	2y	32	
+Mangalia	RO	a1	30	
+Mangalmé	TD	1nh	24	=mangalme
+Mangalvedha	IN	w	26	
+Mangampeta	IN	3d	19	
+Mangan	IN	13m	18	
+Mangaratiba	BR	7t	29	
+Mangarine	PH	3z	17	
+Mangas	PH	1w	19	
+Mangas	MX	1s	17	
+Mangasamudram	IN	3d	21	
+Mangatarem	PH	2y	23	
+Mangattidam	IN	14	25	
+Mangawān	IN	1b	24	=mangawan
+Mangawhai	NZ	o1	13	
+Mangawhai Heads	NZ	o1	16	
+Mangbang	CN	76	29	
+Mangbara	CI	3b	15	
+Mangbwalu	CD	1nu	29	
+Mange	SL	f1	17	
+Mangere	NZ	co	26	
+Mangero	PH	1w	17	
+Mangêsh	IQ	wt	12	=mangesh
+Mangga	PH	1n	15	
+Manggahan	PH	1w	24	
+Manggar	ID	1he	30	
+Manghit	UZ	10m	28	
+Mangilao Village	GU	22y	28	
+Mangili	PH	4p	16	
+Mangina	CD	xi	30	
+Mangistau	KZ	xf	27	
+Mangla	PK	z	24	
+Manglai	CN	5j	26	
+Manglaur	IN	ek	29	
+Manglisi	GE	sf	13	
+Mānglya	IN	1b	22	=manglya
+Mangnai Zhen	CN	ly	25	
+Mango	TG	1kp	28	
+Mango	US	k	23	
+Mango	CI	3c	12	
+Mango Hill	AU	4c	21	
+Mangochi	MW	tp	32	
+Mangodara	BF	1mk	22	
+Mangonia Park	US	k	14	
+Mangorei	NZ	tt	15	
+Mangoso	PH	1h	15	
+Mangotsfield	GB	0	28	
+Mangouin	CI	10	16	
+Māngrol	IN	21	31	=mangrol
+Māngrol	IN	2m	26	=mangrol
+Mangrove Bay	CN	4i	19	
+Mangrove Bight	HN	1d5	11	
+Mangrūl Pīr	IN	w	27	=mangrul pir
+Mangshi	CN	76	29	
+Mangualde	PT	m3	22	
+Mangueirinha	BR	1v	24	
+Manguito	CU	rf	16	
+Mangulile	HN	kq	12	
+Mangum	US	3k	17	
+Mangusu	PH	6i	17	
+Manguzi	ZA	6z	19	
+Māngvādi	IN	w	21	=mangvadi
+Manhala	PK	z	27	
+Manhasset	US	c	21	
+Manhasset Hills	US	c	17	
+Manhattan	US	4o	31	
+Manhattan	US	n	21	
+Manhattan	US	8x	13	
+Manhattan Beach	US	6	28	
+Manhattan Hill	HK	iw	16	
+Manhay	BE	g	16	
+Manheim	US	5	19	
+Manhiça	MZ	10r	32	=manhica
+Manhuaçu	BR	f	33	=manhuacu
+Manhumirim	BR	f	25	
+Manhush	UA	4q	22	
+Mani	BF	128	24	
+Maní	CO	ty	24	=mani
+Mani	MX	4t	18	
+Mani Mājra	IN	5t	24	=mani majra
+Maniace	IT	1r	17	
+Maniago	IT	53	22	
+Maniákoi	GR	lf	16	=maniakoi
+Maniar	IN	13	25	
+Maniava	UA	9o	17	
+Manibaug Pasig	PH	1n	26	
+Manica	MZ	1et	29	
+Manicahan	PH	6i	21	
+Manicaragua	CU	q1	30	
+Manicoré	BR	bc	30	=manicore
+Manihāri	IN	3a	27	=manihari
+Maniitsoq	GL	252	15	
+Manika	PH	1h	16	
+Manikchari	BD	ge	26	
+Mānikganj	BD	eu	31	=manikganj
+Mānikkāpuram	IN	4	20	=manikkapuram
+Manikling	PH	4p	15	
+Mānikpur	IN	13	24	=manikpur
+Manila	US	49	17	
+Manilla	AU	2j	15	
+Manilva	ES	y	24	
+Manimutharu	IN	4	23	
+Maningrida	AU	ri	15	
+Maninihon	PH	23	20	
+Maniowy	PL	28	15	
+Manipura	IN	26	19	
+Manises	ES	2t	27	
+Manismata	ID	19g	25	
+Manistee	US	1k	21	
+Manistique	US	1k	17	
+Manito	PH	22	16	
+Manito	US	n	13	
+Manitou Beach-Devils Lake	US	1k	14	=manitou beach devils lake
+Manitou Springs	US	4g	19	
+Manitouwadge	CA	2g	14	
+Manitowoc	US	1q	29	
+Maniwa	JP	lx	30	
+Maniwaki	CA	1p	18	
+Māniyūr	IN	14	26	=maniyur
+Maniyur	IN	14	23	
+Manjacaze	MZ	14p	23	
+Manjai Kunda	GM	11p	26	
+Manjakandriana	MG	q2	26	
+Manjakollai	IN	4	19	
+Manjalumoodu	IN	4	20	
+Manjanādi	IN	26	22	=manjanadi
+Manjathala	IN	4	24	
+Maniava	UA	9o	17	=manjawa
+Manjeri	IN	14	33	
+Manjēshvar	IN	14	21	=manjeshvar
+Manjhanpur	IN	13	25	
+Manjīl	IR	8n	24	=manjil
+Manjīlābād	IR	6s	16	=manjilabad
+Manjimup	AU	8d	18	
+Manjo	CM	qg	29	
+Manjoy	PH	1h	15	
+Mank	AT	2o	14	
+Mankāchar	IN	rg	27	=mankachar
+Mankāpur	IN	13	22	=mankapur
+Mankato	US	2a	30	
+Mankayan	PH	bp	24	
+Mankera	PK	z	24	
+Mankesim	GH	d8	29	
+Mankesim	GH	d8	29	=mankessim
+Mankivka	UA	9i	22	
+Mankivka	UA	9i	22	=mankiwka
+Mankoeng	ZA	a6	23	
+Mankono	CI	3b	26	
+Mānkuwa	IN	21	23	=mankuwa
+Mankweng	ZA	a6	30	
+Manlio Fabio Altamirano	MX	l	20	
+Manlio Fabio Altamirano	MX	l	12	
+Manlius	US	c	18	
+Manlleu	ES	2q	25	
+Manlucahoc	PH	1h	19	
+Manly	US	34	12	
+Manmād	IN	w	32	=manmad
+Manmin	CI	2x	12	
+Mannachanallur	IN	4	27	
+Mannanchōri	IN	14	28	=mannanchori
+Mannar	LK	f1	28	
+Mannarai	IN	4	25	
+Mannārakkāt	IN	14	30	=mannarakkat
+Mannargudi	IN	4	31	
+Männedorf	CH	6p	21	=mannedorf
+Manners Sutton	CA	5v	14	
+Mannersdorf am Leithagebirge	AT	2o	17	
+Manneville-sur-Risle	FR	12	11	=manneville sur risle
+Mannford	US	3k	16	
+Mannheim	CA	2g	11	
+Manning	US	3i	19	
+Manning	US	34	13	
+Manning	CA	7b	12	
+Mannington	US	60	14	
+Manningtree	GB	0	19	
+Mannswörth	AT	2o	14	=mannsworth
+Mannum	AU	7y	16	
+Maño	PH	23	16	=mano
+Manoa	US	4x	26	
+Manoc-Manoc	PH	1h	20	=manoc manoc
+Manocalzati	IT	17	12	
+Manoel Emídio	BR	48	19	=manoel emidio
+Manoel Ribas	BR	1v	24	
+Manoel Urbano	BR	os	22	
+Manoel Viana	BR	18	20	
+Manoel Vitorino	BR	1o	23	
+Manogpi	PH	1n	16	
+Manohar Thāna	IN	2m	23	=manohar thana
+Manoharpur	IN	2m	27	
+Manoharpur	IN	hg	24	
+Manoharpur	IN	3r	23	
+Manoharpur	BD	fr	12	
+Manoláda	GR	9f	13	=manolada
+Manoleasa	RO	7l	18	
+Manom	FR	e	16	
+Manono	CD	163	32	
+Manoppello Scalo	IT	61	17	
+Manor	IN	w	22	
+Manor	US	9	21	
+Manor	US	5	17	
+Manor Park	GB	0	24	
+Manorhamilton	IE	gw	13	
+Manorhaven	US	c	20	
+Manorota	CI	2c	16	
+Manorville	US	c	24	
+Manosque	FR	1m	26	=manosca
+Manosque	FR	1m	26	
+Manouba	TN	188	32	
+Manoufla	CI	1u	21	
+Manowa	SL	9q	18	
+Mānpur	IN	1b	21	=manpur
+Manquiring	PH	22	17	
+Manresa	ES	2q	32	
+Mānsa	IN	z	32	=mansa
+Mānsa	IN	21	27	=mansa
+Mansa Konko	GM	sh	18	
+Mansabá	GW	1ff	20	=mansaba
+Mansac	FR	a	12	
+Mansalay	PH	3z	26	
+Mansar	IN	w	20	
+Manschnow	DE	3y	12	
+Mansehra	PK	cc	32	
+Mansfeld	DE	2b	17	
+Mansfield	US	9	31	
+Mansfield	US	r	30	
+Mansfield	US	1g	26	
+Mansfield	US	35	20	
+Mansfield	AU	4w	19	
+Mansfield	US	5	17	
+Mansfield	US	27	12	
+Mansfield	US	49	11	
+Mansfield Center	US	1g	21	
+Mansfield City	US	4z	27	
+Mansfield Woodhouse	GB	0	25	
+Manshīyat al Qanāţir	EG	wz	25	=manshiyat al qanatir
+Manshīyet Zabda	IL	6b	13	=manshiyet zabda
+Mansidão	BR	1o	24	=mansidao
+Mansigné	FR	t	13	=mansigne
+Mansilla de las Mulas	ES	3e	14	
+Mansle	FR	a	13	
+Mansôa	GW	1ff	22	=mansoa
+Manson	US	34	13	
+Manson	US	1y	13	
+Mansoûra	DZ	wb	30	=mansoura
+Mansourah	DZ	1dd	26	
+Manston	GB	0	19	
+Mansuè	IT	o	16	=mansue
+Mansur Chak	IN	3a	19	
+Mansura	US	35	13	
+Manşūrābād	IR	5l	15	=mansurabad
+Manşūrīyeh	IR	9d	19	=mansuriyeh
+Manta	IT	15	17	
+Manta	CO	8v	14	
+Manta Rota	PT	e8	12	
+Mantachie	US	4k	12	
+Mantalongon	PH	23	20	
+Mantalongon	PH	23	15	
+Mantamádos	GR	jb	14	=mantamados
+Mantang	PH	3m	15	
+Mantasoa	MG	q2	22	
+Manchenky	UA	79	12	=mantchenky
+Manteca	US	6	32	
+Mantegazza	IT	2	13	
+Manteigas	PT	12b	19	
+Mantel	DE	1	16	
+Mantena	BR	f	27	
+Manteno	US	n	21	
+Mantenópolis	BR	au	23	=mantenopolis
+Manteo	US	1i	14	
+Mantes-la-Jolie	FR	p	29	=mantes la jolie
+Mantes-la-Ville	FR	p	25	=mantes la ville
+Mantgum	NL	8a	11	
+Manthani	IN	57	24	
+Manthelan	FR	1d	12	
+Manti	US	5i	18	
+Manticao	PH	3u	21	
+Mantiglia di Ardea	IT	2h	12	
+Mantignana	IT	8p	14	
+Mantignano-Ugnano	IT	29	16	=mantignano ugnano
+Mantin	MY	k6	19	
+Mantin Heights	HK	hy	17	
+Mantiquil	PH	23	15	
+Manto	HN	kq	23	
+Manto del Río Ejido	MX	7	12	=manto del rio ejido
+Manton	US	1k	13	
+Mantongouiné	CI	10	19	=mantongouine
+Mantorp	SE	il	17	
+Mantorville	US	2a	13	
+Mantoúdi	GR	92	15	=mantoudi
+Mantua	IT	2	30	=mantoue
+Mantoukoua	CI	3c	12	
+Manturovo	RU	lu	25	=mantourovo
+Mantua	IT	2	30	=mantova
+Mäntsälä	FI	6v	26	=mantsala
+Manchenky	UA	79	12	=mantschenky
+Mantsebo	LS		22	
+Mantsonyane	LS	1ge	20	
+Mänttä	FI	ia	20	=mantta
+Mantua	IT	2	30	
+Mantua	CU	135	22	
+Mantua	US	2f	20	
+Mantua	US	r	11	
+Mantua	US	r	11	
+Manturovo	RU	lu	25	
+Manturovo	RU	i9	16	
+Manturovo	RU	lu	25	=manturowo
+Manchenky	UA	79	12	=mantxenki
+Mäntyharju	FI	qs	20	=mantyharju
+Manu	IN	hg	21	
+Manu Bans Grunt	IN	ek	14	
+Manuangan	PH	3v	18	
+Manubul	PH	5f	18	
+Manuel	ES	2t	15	
+Manuel Ávila Camacho	MX	1s	16	=manuel avila camacho
+Manuel Ávila Camacho	MX	v	12	=manuel avila camacho
+Manuel Ávila Camacho (Ponte Duro)	MX	v	14	=manuel avila camacho ponte duro
+Manuel Edgardo Ávalos (San Isidro)	MX	m	11	=manuel edgardo avalos san isidro
+Manuel J. Cobo	AR	58	19	=manuel j cobo
+Manuel Lazos	MX	v	14	
+Manuel León	MX	l	15	=manuel leon
+Manuel María Contreras	MX	l	15	=manuel maria contreras
+Manuel Ojinaga	MX	7m	26	
+Manuel Roxas	PH	3v	18	
+Manuel Villalongín	MX	1c	14	=manuel villalongin
+Manuguru	IN	57	28	
+Manūjān	IR	cs	25	=manujan
+Manuk Mangkaw	PH	5f	19	
+Manukan	PH	6i	23	
+Manup	PH	1h	15	
+Manurewa	NZ	co	29	
+Manvel	US	9	21	
+Mānvi	IN	26	29	=manvi
+Manville	US	x	22	
+Manwāl	IN	z	20	=manwal
+Manwath	IN	w	28	
+Many	US	35	17	
+Mány	HU	ds	15	=many
+Many Farms	US	4h	12	
+Manyakatana	ZA	4m	18	
+Manyama	ZM	xj	27	
+Manyana	BW	10u	17	
+Manyas	TR	kj	20	
+Manyérékoro	CI	3b	14	=manyerekoro
+Manyinga	ZM	xj	25	
+Manyoni	TZ	tn	26	
+Manyue	CN	i	22	
+Manzat	FR	3	13	=manzac
+Manzana de San Luis	MX	1c	16	
+Manzana la Cofradía	MX	1c	11	=manzana la cofradia
+Manzana Quinta (La Cañada)	MX	7	15	=manzana quinta la canada
+Manzana Segunda	MX	7	11	
+Manzana Sexta Parte Centro	MX	7	14	
+Manzana Tercera de Santa Cruz Tepexpan	MX	7	17	
+Manzanares	ES	36	25	
+Manzanares	CO	nb	25	
+Manzanares el Real	ES	70	20	
+Manzaneda	ES	4b	12	
+Manzanilla	ES	y	15	
+Manzano	IT	53	19	
+Manzanoua	CI	3h	23	
+Manz̧arīyeh	IR	5u	20	=manzariyeh
+Manzat	FR	3	13	
+Manzë	AL	yi	20	=manze
+Manzherok	RU	ot	14	
+Manzhouli	CN	hx	30	
+Manziana	IT	2h	20	
+Manziat	FR	3	14	
+Manzolino	IT	1e	13	
+Manzurka	RU	88	11	
+Manzya	RU	9p	15	
+Mao	DO	16d	34	
+Maoba	CN	i	21	
+Maocun	CN	5w	30	
+Maogong	CN	96	23	
+Maoli	IN	2m	22	
+Maonon	PH	22	16	
+Maoping	CN	7e	16	
+Maoping	CN	96	12	
+Ma’or	IL	g1	13	=maor
+Maoyon	PH	3z	12	
+Maozhou	CN	4i	32	
+Mapachapa	MX	l	17	
+Mapalacsiao	PH	1n	19	
+Mapalad	PH	1n	17	
+Mapaleng A	ZA	4m	15	
+Mapalo	ZM	yg	27	
+Mapanas	PH	3m	17	
+Mapandan	PH	2y	23	
+Mapaniqui	PH	1n	18	
+Mapastepec	MX	v	25	
+Mapello	IT	2	19	
+Mapholaneng	LS	236	17	
+Mapili	PH	1h	15	
+Mapimí	MX	73	20	=mapimi
+Mapina	CI	2c	12	
+Mapinga	TZ	rm	29	
+Mapingcun	CN	7c	17	
+Mapiri	BO	ep	16	
+Mapiripán	CO	me	21	=mapiripan
+Maple Bay	CA	4d	16	
+Maple Bluff	US	1q	12	
+Maple Creek	CA	cy	15	
+Maple Cross	GB	0	16	
+Maple Glen	US	5	21	
+Maple Glen	US	5	20	
+Maple Grove	US	2a	31	
+Maple Heights	US	r	26	
+Maple Heights-Lake Desire	US	1y	16	=maple heights lake desire
+Maple Hills	CA	5v	22	
+Maple Lake	US	2a	15	
+Maple Park	US	n	12	
+Maple Plain	US	2a	14	
+Maple Ridge	CA	4d	32	
+Maple Shade	US	x	25	
+Maple Shade	US	x	25	=maple shade township
+Maple Valley	US	1y	27	
+Mapleton	US	5i	22	
+Mapleton	US	2a	14	
+Mapleton	US	34	12	
+Maplewood	US	2a	29	
+Maplewood	US	x	26	
+Maplewood	US	27	21	
+Maplewood	US	1y	19	
+Mapo	CN	5w	28	
+Mapolopolo	PH	2y	15	
+Maposeni	TZ	13c	25	
+Mapoteng	LS	1md	24	
+Mapou	MU	qn	12	
+Mappano	IT	15	20	
+Mappano	IT	15	20	=mappano torinese
+Mappilaiurani	IN	4	29	
+Mapri	CI	33	13	
+Mapua	NZ	1gb	14	
+Mapusa	IN	ar	29	=mapuca
+Mapulaca	HN	nd	18	
+Mapulaneng View	ZA	4m	18	
+Mapulo	PH	1w	16	
+Mapulot	PH	1w	16	
+Mapun	PH	3z	27	
+Mapusa	IN	ar	29	
+Mapusaga	AS	16g	14	
+Mapusagafou	AS	16g	14	
+Maputi	PH	3u	15	
+Maputsoe	LS	1j7	31	
+Maqanshy	KZ	ss	25	
+Maqat	KZ	v2	24	
+Maqin County	CN	ly	31	
+Maquela do Zombo	AO	16b	29	
+Maquiapo	PH	1n	15	
+Maquiling	PH	1h	18	
+Maquinchao	AR	he	17	
+Maquiné	BR	18	21	=maquine
+Maquoketa	US	34	21	
+Mar de Ajó	AR	58	26	=mar de ajo
+Mar de Espanha	BR	f	23	
+Mar del Tuyú	AR	58	33	=mar del tuyu
+Mar-Mac	US	1i	17	=mar mac
+Mar?S?	IN	lk	15	=mar s
+Mar Vermelho	BR	8l	17	
+Mara	RO	8i	12	
+Mara Rosa	BR	3j	22	
+Maraã	BR	bc	25	=maraa
+Maraã	BR	bc	18	=maraa
+Mārāb	IR	mx	12	=marab
+Marabá Paulista	BR	u	18	=maraba paulista
+Marabadjassa	CI	2x	16	=marabadiassa
+Marabadjassa	CI	2x	16	
+Marabba	SD	zo	23	
+Marabella	TT	1wm	27	
+Maracaçumé	BR	44	26	=maracacume
+Maracaí	BR	u	23	=maracai
+Maracajá	BR	2n	21	=maracaja
+Maracaju	BR	aw	29	
+Maracalagonis	IT	37	20	
+Maracanã	BR	68	27	=maracana
+Maracás	BR	1o	25	=maracas
+Maracena	ES	y	26	
+Mărăcineni	RO	78	21	=maracineni
+Mărăcineni	RO	66	19	=maracineni
+Marādah	LY	1cw	15	=maradah
+Maradong	MY	cj	25	
+Maradu	IN	14	29	
+Maraetai	NZ	co	16	
+Maragogi	BR	8l	28	
+Maragogipe	BR	1o	29	
+Maragondahalli	IN	26	21	
+Maragondon	PH	1w	29	
+Maragua	KE	18i	21	
+Marāḩ Rabbāḩ	PS	2d	12	=marah rabbah
+Maraharé	KM	h7	13	=marahare
+Mārahra	IN	13	25	=marahra
+Marahui	CI	3c	24	
+Marahui-Ahinifié	CI	3c	12	=marahui ahinifie
+Marāi Kalān	IN	3r	22	=marai kalan
+Maraial	BR	52	22	
+Maraimalainagar	IN	4	32	
+Maraita	HN	gh	20	
+Marajá do Sena	BR	44	20	=maraja do sena
+Marakabeis	LS	1ge	13	=marakabei
+Marakabeis	LS	1ge	13	
+Marakkanam	IN	4	26	
+Maralal	KE	1ki	31	
+Marale	HN	gh	13	
+Marālīa	IN	6n	18	=maralia
+Maralik	AM	hu	19	
+Maramarua	NZ	i5	14	
+Maramba	TZ	ts	27	
+Marampilly	IN	14	26	
+Marana	US	4h	29	
+Maranama	CI	2c	17	
+Māranchēri	IN	14	28	=marancheri
+Mārāndahalli	IN	4	23	=marandahalli
+Marandala	CI	3b	18	
+Maranding	PH	3u	24	
+Maranello	IT	1e	22	
+Marang	MY	rs	26	
+Maranganí	PE	gf	17	=marangani
+Marange-Silvange	FR	e	19	=marange silvange
+Maranhãozinho	BR	44	24	=maranhaozinho
+Marano	IT	o	14	
+Marano di Napoli	IT	17	30	
+Marano Lagunare	IT	53	14	
+Marano Marchesato	IT	2k	17	
+Marano Principato	IT	2k	16	
+Marano sul Panaro	IT	1e	17	
+Marano Ticino	IT	15	13	
+Marano Vicentino	IT	o	22	
+Maranola-Trivio	IT	2h	16	=maranola trivio
+Marans	FR	a	18	
+Marantao	PH	5f	17	
+Marao	PH	1w	15	
+Marapanim	BR	68	27	
+Marapoama	BR	u	17	
+Marapong	ZA	a6	27	
+Marār	IN	3r	19	=marar
+Mărășești	RO	8z	22	=marasesti
+Măraşu	RO	df	18	=marasu
+Marāt	SA	o4	21	=marat
+Maratá	BR	18	15	=marata
+Marataizes	BR	au	28	
+Maratea	IT	8u	16	
+Marathókampos	GR	jb	15	=marathokambos
+Marathókampos	GR	jb	15	=marathokampos
+Marathon	US	k	21	
+Marathónas	GR	6j	20	=marathon
+Marathon	US	1q	13	
+Marathónas	GR	6j	20	=marathonas
+Marathónas	GR	6j	20	=marato
+Marathónas	GR	6j	20	=maraton
+Marathónas	GR	6j	20	=maratona
+Marattakara	IN	14	24	
+Marau	BR	18	29	
+Maraú	BR	1o	25	=marau
+Maraussan	FR	h	17	=maraucan
+Marausa	IT	1r	12	
+Maraussan	FR	h	17	
+Maravatío de Ocampo	MX	1c	29	=maravatio de ocampo
+Maravatío del Encinal	MX	19	17	=maravatio del encinal
+Maravilha	BR	2n	27	
+Maravilha	BR	8l	22	
+Maravilhas	BR	f	21	
+Maravilla	PH	23	15	
+Maravilla Tenejapa	MX	v	14	
+Maravillas	MX	55	15	
+Maravillas	MX	9a	15	
+Las Maravillas	MX	v	15	=maravillas
+Maravillas	MX	4u	13	
+Maravillas	MX	v	12	
+Maravillas	MX	80	11	
+Marawa	PH	1n	17	
+Marawis	PH	1h	15	
+Marayur	IN	14	26	
+Marazion	GB	0	12	
+Marazliyivka	UA	2p	13	=marazliivka
+Marazliyivka	UA	2p	13	
+Marbach am Neckar	DE	8	24	
+Marbach am Neckar	DE	8	24	=marbach de neckar
+Marbache	FR	e	14	
+Marbais	BE	g	16	
+Marbais	BE	g	16	=marbeek
+Marbel	PH	3v	17	
+Marble Falls	US	9	20	
+Marble Hall	ZA	4m	17	
+Marble Hill	US	27	14	
+Marblehead	US	1g	25	
+Marbleton	US	e5	11	
+Marbletown	US	c	19	
+Marboué	FR	1d	12	=marboue
+Marburg an der Lahn	DE	1z	32	=marbourg
+Marboz	FR	3	15	
+Marburg an der Lahn	DE	1z	32	=marburg
+Marburg an der Lahn	DE	1z	32	
+Marburg an der Lahn	DE	1z	32	=marburgo
+Marbury	US	2r	13	
+Marca	RO	bl	17	
+Marcabelí	EC	yj	19	=marcabeli
+Marsat	FR	3	12	=marcac de riam
+Marcação	BR	42	21	=marcacao
+Marcala	HN	ep	22	
+Marcali	HU	je	24	
+Marcallo	IT	2	18	
+Marcallo	IT	2	18	=marcallo con casone
+Marcamps	FR	a	13	
+Marčana	HR	nc	12	=marcana
+Marcavelica	PE	ka	26	
+Marcelândia	BR	6l	23	=marcelandia
+Marceline	US	27	15	
+Marcelino Ramos	BR	18	18	
+Marcelino Rodríguez (San Ignacio)	MX	5m	14	=marcelino rodriguez san ignacio
+Marcelino Vieira	BR	5a	21	
+Marčelji	HR	g4	15	=marcelji
+Marcellaz-Albanais	FR	3	13	=marcellaz albanais
+Marcelli	IT	4r	13	
+Marcelli	IT	4r	13	=marcelli di numana
+Marcellina	IT	2h	20	
+Marcellina	IT	2k	14	
+Marcellinara	IT	2k	14	
+Marcellus	US	c	14	
+Marcellus	US	1k	12	
+Marcelová	SK	7s	17	=marcelova
+Mărcești	RO	5s	14	=marcesti
+Marcey-les-Grèves	FR	12	12	=marcey les greves
+March	GB	0	26	
+March Air Force Base	US	6	12	
+Marcham	GB	0	14	
+Marchamalo	ES	36	18	
+Marcheprime	FR	a	17	=marchaprima
+Marche-en-Famenne	BE	g	24	=marche en famenne
+Marche-les-Dames	BE	g	11	=marche les dames
+Marche-lez-Écaussinnes	BE	g	15	=marche lez ecaussinnes
+Marchegg	AT	2o	15	
+Marchena	ES	y	25	
+Marcheno	IT	2	16	
+Marcheprime	FR	a	17	
+Marchesino-Bovo	IT	o	14	=marchesino bovo
+Marchiennes	FR	b	18	=marchienne
+Marchienne-au-Pont	BE	g	24	=marchienne au pont
+Marchiennes	FR	b	18	
+Marchihue	CL	mh	15	
+Marchin	BE	g	19	
+Marchirolo	IT	2	17	
+Marchtrenk	AT	4l	21	
+Marchwiel	GB	39	11	
+Marchwood	GB	0	20	
+Marshyntsi	UA	3s	19	=marchyntsi
+Marciac	FR	h	12	
+Marciana Marina	IT	29	14	
+Marcianise	IT	17	29	
+Marciano della Chiana	IT	29	16	
+Marcignago	IT	2	14	
+Marcignana	IT	29	12	
+Marcigny	FR	1j	14	
+Marcilla	ES	c0	16	
+Marcillac	FR	a	11	
+Marcillac-Vallon	FR	h	13	=marcillac vallon
+Marcilly-le-Châtel	FR	3	12	=marcilly
+Marcilly-en-Villette	FR	1d	14	=marcilly en villette
+Marcilly-le-Châtel	FR	3	12	=marcilly le chatel
+Marcilly-sur-Eure	FR	12	12	=marcilly sur eure
+Marcilly-sur-Tille	FR	1j	13	=marcilly sur tille
+Marcinelle	BE	g	26	
+Marcionílio Souza	BR	1o	22	=marcionilio souza
+Marciszów	PL	4j	13	=marciszow
+Marck	FR	b	22	
+Marckolsheim	FR	e	17	
+Marco	BR	4y	27	
+Marco	US	k	24	
+Marco	IT	4v	16	
+Marco da Oliveirinha	PT	c9	19	
+Marco de Canavezes	PT	5y	23	=marco de canaveses
+Marco de Canavezes	PT	5y	23	
+Marco Island	US	k	25	
+Marco Simone	IT	2h	20	
+Marcoing	FR	b	14	
+Marcolândia	BR	48	21	=marcolandia
+Marcon-Gaggio-Colmello	IT	o	23	=marcon
+Marçon	FR	t	11	=marcon
+Marcon-Gaggio-Colmello	IT	o	23	=marcon gaggio colmello
+Marconia	IT	8u	21	
+Marconne	FR	b	12	
+Marconnelle	FR	b	12	
+Marcorignan	FR	h	12	
+Marcos Juárez	AR	5g	27	=marcos juarez
+Marcos Parente	BR	48	18	
+Marcoussis	FR	p	21	
+Marcovia	HN	r3	26	
+Mark	BE	g	17	=marcq
+Marcq-en-Barœul	FR	b	28	=marcq en baroeul
+Mărculeşti	MD	1t6	15	=marculesti
+Mărculești	RO	b4	14	=marculesti
+Marcus	US	34	11	
+Marcus Hook	US	5	15	
+Mardā	PS	2d	15	=marda
+Mardakan	AZ	ky	24	
+Mardarivka	UA	2p	12	
+Marden	GB	0	15	
+Mardeuil	FR	e	13	
+Mardié	FR	1d	15	=mardie
+Mardimago	IT	o	13	
+Mare La Chaux	MU	q6	14	
+Mareau-aux-Prés	FR	1d	12	=mareau aux pres
+Marechal Cândido Rondon	BR	1v	30	=marechal candido rondon
+Marechal Deodoro	BR	8l	31	
+Marechal Floriano	BR	au	25	
+Marechal Thaumaturgo	BR	os	25	
+Mareeba	AU	4c	21	
+Mareil-Marly	FR	p	17	=mareil marly
+Mareil-sur-Mauldre	FR	p	14	=mareil sur mauldre
+Marema	BR	2n	15	
+Marene	IT	15	15	
+Marengo	US	n	21	
+Marengo	US	34	16	
+Marenne	BE	g	11	
+Marennes	FR	a	19	
+Marennes	FR	3	13	
+Mareno di Piave	IT	o	21	
+Marereni	KE	12n	20	
+Mareș	RO	66	11	=mares
+Maresso	IT	2	14	
+Mareth	TN	wy	25	
+Maretz	FR	b	13	
+Mareuil	FR	a	12	
+Mareuil-le-Port	FR	e	12	=mareuil le port
+Mareuil-lès-Meaux	FR	p	14	=mareuil les meaux
+Mareuil-sur-Ay	FR	e	12	=mareuil sur ay
+Mareuil-sur-Cher	FR	1d	11	=mareuil sur cher
+Mareuil-sur-Lay-Dissais	FR	t	16	=mareuil sur lay dissais
+Mareuil-sur-Ourcq	FR	b	13	=mareuil sur ourcq
+Marëvo	RU	jc	16	=marevo
+Marfa	US	9	15	
+Marfil	MX	19	27	
+Marfino	RU	2v	18	
+Marfino	RU	2v	17	
+Marfino	RU	i6	17	
+Marga	RO	9z	13	
+Margahayukencana	ID	cm	32	
+Margahovit	AM	h1	17	
+Margara	AM	9y	13	
+Margaret	US	2r	18	
+Margaret River	AU	8d	21	
+Margarethen am Moos	AT	2o	12	
+Marguerittes	FR	h	21	=margaridas
+Margaride	PT	5y	22	
+Margarita	CO	dx	23	
+Margarita	PA	od	17	
+Margarita	IT	15	11	
+Margarita Belén	AR	e6	20	=margarita belem
+Margarita Belén	AR	e6	20	=margarita belen
+Margarita Huitepec	MX	11	11	
+Margaritas	MX	1t	15	
+Margaríti	GR	fo	14	=margariti
+Margasari	ID	a5	27	
+Margate	GB	0	31	
+Margate	US	k	30	
+Margate	ZA	6z	28	
+Margate	AU	fx	17	
+Margate City	US	x	20	
+Mărgău	RO	9g	15	=margau
+Margaux	FR	a	13	
+Margecany	SK	fh	14	
+Margen	PH	3m	16	
+Margencel	FR	3	13	
+Margency	FR	p	16	
+Margetshöchheim	DE	1	17	=margetshochheim
+Margham	AE	10b	12	
+Marghera	IT	o	27	
+Margherita	IN	3x	27	
+Margherita di Savoia	IT	2u	23	
+Marghita	RO	6q	25	
+Margina	RO	7w	16	
+Margine Coperta-Traversagna	IT	29	20	=margine coperta traversagna
+Marginea	RO	5o	23	
+Mărgineni	RO	75	19	=margineni
+Mărgineni	RO	65	17	=margineni
+Mărgineni-Munteni	RO	65	21	=margineni munteni
+Mărgineni Slobozia	RO	6a	11	=margineni slobozia
+Mărginenii de Jos	RO	5d	17	=marginenii de jos
+Mărginenii de Sus	RO	5s	12	=marginenii de sus
+Margita	RS	4e	13	
+Margny-lès-Compiègne	FR	b	20	=margny les compiegne
+Margon	FR	1d	12	
+Margonin	PL	4a	16	
+Margos	PH	6i	15	
+Margosatubig	PH	6i	24	
+Mārgown	IR	vm	16	=margown
+Margraten	NL	62	17	
+Magrè sulla Strada del Vino	IT	4v	11	=margreid an der weinstrasse
+Marguerittes	FR	h	21	
+Marhamat	UZ	s0	24	
+Marhamat	UZ	s0	24	
+Marhana	CI	3b	11	
+Marhanets	UA	7z	30	
+Marhanets	UA	7z	30	=marhanez
+Marhaura	IN	3a	27	
+Marhi	IN	6n	18	
+Mari	BR	42	26	
+Mari-Turek	RU	my	19	=mari turek
+María	ES	y	13	=maria
+Maria	CA	1p	12	
+Maria Aalter	BE	d	14	
+Maria Alm am Steinernen Meer	AT	8c	11	
+Maria Antonia	PR	1tb	13	
+Maria-Anzbach	AT	2o	13	=maria anzbach
+Maria Aurora	PH	1n	20	
+María Chiquita	PA	od	12	=maria chiquita
+Maria da Fé	BR	f	24	=maria da fe
+María de Huerva	ES	82	15	=maria de huerva
+Maria de la Salut	ES	af	15	
+María de la Torre	MX	l	14	=maria de la torre
+María Elena	CL	16p	21	=maria elena
+Maria Ellend	AT	2o	11	
+Maria Enzersdorf	AT	2o	21	
+María Grande	AR	cp	20	=maria grande
+Gugging	AT	2o	12	=maria gugging
+Maria Helena	BR	1v	19	
+María la Baja	CO	dx	27	=maria la baja
+Maria Lankowitz	AT	5r	14	
+Maria Lanzendorf	AT	2o	15	
+María Lombardo de Caso	MX	11	17	=maria lombardo de caso
+María Lombardo de Caso	MX	11	17	=maria lombardo de casso
+María Magdalena	AR	b9	17	=maria magdalena
+Maria Neustift	AT	4l	13	
+María Pinto	CL	nl	14	=maria pinto
+Maria Rain	AT	cg	11	
+Maria Saal	AT	cg	11	
+María Teresa	AR	bs	17	=maria teresa
+Mariager	DK	ei	16	
+Mariahof	AT	5r	12	
+Mariahout	NL	40	12	
+Mariāhu	IN	13	26	=mariahu
+Mariakani	KE	12n	28	
+Mariakerke	BE	d	25	
+Marialva	BR	1v	28	
+Marian	AU	4c	17	
+Mariana	BR	f	31	
+Mariana	PH	1w	23	
+Mariana Pimentel	BR	18	18	
+Mariāni	IN	3x	26	=mariani
+Maryanivka	UA	2p	12	=marianivka
+Marianka	SK	bn	15	
+Marianna	US	k	23	
+Marianna	US	49	18	
+Marianne	US	5	12	
+Mariannelund	SE	hk	13	
+Mariano	PH	3u	31	
+Mariano Colón	PR	1mu	15	=mariano colon
+Mariano Comense	IT	2	26	
+Mariano del Friuli	IT	53	12	
+Mariano Escobedo	MX	1c	17	
+Mariano Escobedo	MX	l	17	
+Mariano I. Loza	AR	fn	14	=mariano i loza
+Mariano Matamoros	MX	7m	17	
+Mariano Matamoros	MX	v	13	
+Mariano Moreno	AR	n3	15	
+Mariano Moro	BR	18	14	
+Mariano Roque Alonso	PY	t0	31	
+Marianopoli	IT	1r	14	
+Marianópolis do Tocantins	BR	6y	18	=marianopolis do tocantins
+Mariánské Lázně	CZ	gc	24	=marianske lazne
+Mariapfarr	AT	8c	13	
+Máriapócs	HU	a4	15	=mariapocs
+Mariápolis	BR	u	17	=mariapolis
+Mariaposching	DE	1	13	
+Marianka	SK	bn	15	=mariatal
+Mariatal	AT	5b	13	
+Mariaveen	DE	1a	16	
+Mariazell	AT	5r	12	
+Ma'rib	YE	2en	28	=marib
+Maribo	DK	9v	20	
+Maribojoc	PH	23	15	
+Maribondo	BR	8l	23	
+Maribong	PH	1h	17	
+Maricaban	PH	23	16	
+Maricalom	PH	1h	18	
+Maricao	PR	2ez	16	
+Marićka	BA	9u	17	=maricka
+Maricopa	US	4h	30	
+Maricopa	US	6	12	
+Maridi	SS	1y0	28	
+Marieberg	SE	jq	12	
+Mariefred	SE	n5	18	
+Marieholm	SE	7j	13	
+Marieholm	SE	hk	13	
+Mariekerke	BE	d	15	
+Mariel	CU	wm	28	
+Marielund	SE	ln	14	
+Mariembourg	BE	g	14	
+Mariemont	US	r	17	
+Mariánské Lázně	CZ	gc	24	=marienbad
+Marienberg	DE	1f	24	
+Malbork	PL	6f	28	=marienburg
+Feldioara	RO	c3	20	=marienburg
+Mariënburg	SR	1hz	18	=marienburg
+Marienhafe	DE	j	14	
+Marienheide	DE	1a	24	
+Marienrachdorf	DE	q	11	
+Mariental	NA	12d	28	
+Mariental	DE	j	12	
+Marienville	US	5	16	
+Kwidzyn	PL	6f	28	=marienwerder
+Marienwerder	DE	j	15	
+Marienwerder	DE	3y	14	
+Mariestad	SE	6w	25	
+Marietta	US	25	31	
+Marietta	US	r	25	
+Marietta	US	3k	17	
+Marietta	US	1y	16	
+Marietta	US	5	16	
+Marietta-Alderwood	US	1y	18	=marietta alderwood
+Marieville	CA	1p	19	
+Marigat	KE	1d4	22	
+Mariglianella	IT	17	20	
+Marigliano	IT	17	27	
+Marignane	FR	1m	28	
+Marigné-Laillé	FR	t	13	=marigne laille
+Marignier	FR	3	19	
+Marigny	FR	12	14	
+Marigny-Brizay	FR	a	12	=marigny brizay
+Marigny-le-Châtel	FR	e	13	=marigny le chatel
+Marigny-les-Usages	FR	1d	12	=marigny les usages
+Marigot	DM	w3	16	
+Marigot	HT	196	14	
+Marihatag	PH	6m	17	
+Mariia	UA	6k	12	
+Mariinsk	RU	bz	29	
+Mariinskiy Posad	RU	lg	22	
+Marija Bistrica	HR	xa	12	
+Marijampolė	LT	189	32	=marijampole
+Marikana	ZA	e2	26	
+Marilac	BR	f	18	
+Marilândia	BR	au	23	=marilandia
+Marilândia do Sul	BR	1v	21	=marilandia do sul
+Marilao	PH	1n	32	
+Marilena	BR	1v	20	
+Mariluz	BR	1v	22	
+Marimanti	KE	1xg	16	
+Marín	ES	4b	27	=marin
+Marín	MX	97	17	=marin
+Marin	FR	3	13	
+Marin	RO	bl	12	
+Marin City	US	6	16	
+Marin-Epagnier	CH	n2	18	=marin epagnier
+Marina	US	6	26	
+Marina	IT	2k	12	
+Marina	IT	2k	12	
+Marina	HR	ck	12	
+Marína	GR	3o	11	=marina
+Marina di Altidona	IT	4r	15	
+Marina di Andora	IT	77	19	
+Marina di Ardea-Tor San Lorenzo	IT	2h	25	=marina di ardea tor san lorenzo
+Marina di Camerota	IT	17	16	
+Marina di Campo	IT	29	15	
+Marina di Caronia	IT	1r	11	
+Marina di Carrara	IT	29	26	
+Marina di Casal Velino	IT	17	12	
+Marina di Cerveteri	IT	2h	13	
+Marina di Davoli	IT	2k	17	
+Marina di Fuscaldo	IT	2k	16	
+Marina di Ginosa	IT	2u	19	
+Marina di Gioiosa Ionica	IT	2k	19	
+Marina di Grosseto	IT	29	15	
+Marina di Massa	IT	29	25	
+Marina di Montemarciano	IT	4r	19	
+Marina di Pisa	IT	29	18	
+Marina di Ragusa	IT	1r	17	
+Marina di Ravenna	IT	1e	17	
+Marina di San Vito	IT	61	12	
+Marina di Schiavonea	IT	2k	21	
+Marina di Vasto	IT	61	15	
+Mar’ina Gorka	BY	9x	25	=marina gorka
+Marina Romea	IT	1e	12	
+Marinaleda	ES	y	16	
+Marinaut	PH	5f	16	
+Marindia	UY	k1	17	
+Marine City	US	1k	18	
+Marine Corps Base Hawaii - MCBH	US	4x	22	=marine corps base hawaii mcbh
+Marine Parade	SG		29	
+Marinella	IT	1r	13	
+Marinella	IT	1r	13	=marinella di selinunte
+Marineo	IT	1r	20	
+Marines	FR	p	16	
+Marines	ES	2t	14	
+Marinette	US	1q	23	
+Maring-Noviand	DE	q	13	=maring noviand
+Maringues	FR	3	16	=maringas
+Maringouin	US	35	11	
+Maringues	FR	3	16	
+Marinha Grande	PT	eh	28	
+Marinhais	PT	fu	19	
+Marignane	FR	1m	28	=marinhana
+Marinhas	PT	b0	20	
+Marinići	HR	g4	17	=marinici
+Marinilla	CO	7p	31	
+Mar'yinka	UA	4q	23	=marinka
+Marino	IT	2h	29	
+Marino	MK	1nr	15	
+Marinópolis	BR	u	14	=marinopolis
+Marintoc	PH	22	15	
+Mário Campos	BR	f	24	=mario campos
+Marion	US	r	29	
+Marion	US	34	28	
+Marion	US	2e	28	
+Marion	US	n	26	
+Marion	US	49	24	
+Marion	US	1i	22	
+Marion	US	3i	21	
+Marion	US	2f	21	
+Marion	US	1g	19	
+Marion	US	2r	18	
+Marion	AU	7y	17	
+Marion	US	3g	17	
+Marion	US	4o	15	
+Marion	US	4k	13	
+Marion	US	c	13	
+Marion	US	1q	12	
+Marion	US	9	12	
+Marion Bridge	CA	81	14	
+Marion Center	US	1g	12	
+Marion Oaks	US	k	25	
+Marionville	US	27	15	
+Mariópolis	BR	1v	20	=mariopolis
+Mariotto	IT	2u	13	
+Maripá	BR	1v	20	=maripa
+Maripá de Minas	BR	f	17	=maripa
+Maripa	MX	45	13	
+Maripá de Minas	BR	f	17	=maripa de minas
+Maripasoula	GF	t5	21	
+Maripí	CO	ak	13	=maripi
+Mariposa	US	6	16	
+Mariscal Subikuski	MX	v	11	
+Mariscala	UY	1ej	13	
+Mariscala de Juárez	MX	11	14	=mariscala de juarez
+Mărişel	RO	9g	14	=marisel
+Mărişelu	RO	ap	16	=mariselu
+Marissa	US	n	14	
+Marite	ZA	4m	21	
+Măriței	RO	5o	14	=maritei
+Maritsá	GR	i3	14	=maritsa
+Marittima	IT	2u	14	
+Mariyampil	UA	9o	11	
+Māriyāt	IN	14	18	=mariyat
+Mariz	PT	b0	12	
+Marizópolis	BR	42	20	=marizopolis
+Marj Al Hamam	JO	143	32	
+Marjaghal	IR	8n	20	
+Märjamaa	EE	1k7	17	=marjamaa
+Mark	BE	g	17	
+Markala	ML	xp	30	
+Mārkāpur	IN	3d	31	=markapur
+Markaryd	SE	pt	19	
+Markat	AL	wf	14	
+Markaz-e Ḩukūmat-e Darwēshān	AF	1e4	22	=markaz e hukumat e darweshan
+Markaz-e Sayyidābād	AF	22t	21	=markaz e sayyidabad
+Markaz-e Woluswalī-ye Āchīn	AF	1vf	24	=markaz e woluswali ye achin
+Markdale	CA	2g	12	
+Mārkdeh	IR	at	13	=markdeh
+Markdorf	DE	8	23	
+Marke	BE	d	21	
+Marked Tree	US	49	15	
+Markelo	NL	d2	17	
+Marken	NL	5n	14	
+Markersbach	DE	1f	14	
+Markersdorf	DE	1f	18	
+Markersdorf an der Pielach	AT	2o	13	
+Markesan	US	1q	13	
+Market Bosworth	GB	0	15	
+Market Deeping	GB	0	23	
+Market Drayton	GB	0	23	
+Market Harborough	GB	0	26	
+Market Lavington	GB	0	15	
+Market Rasen	GB	0	18	
+Market Shop	KN	2jz	20	
+Market Warsop	GB	0	22	
+Market Weighton	GB	0	20	
+Markfield	GB	0	19	
+Markgröningen	DE	8	24	=markgroningen
+Markha	RU	ce	23	
+Markham	US	n	23	
+Markham	US	9	11	
+Marki	PL	3t	26	
+Markīd	IR	5c	16	=markid
+Markinch	GB	16	15	
+Mirosławiec	PL	99	16	=markisch friedland
+Markivka	UA	6k	21	
+Markivtsi	UA	d9	13	
+Markivka	UA	6k	21	=markiwka
+Mārkkayankottai	IN	4	20	=markkayankottai
+Markkleeberg	DE	1f	26	
+Markle	US	2e	11	
+Marklkofen	DE	1	17	
+Marklohe	DE	j	18	
+Markłowice	PL	2w	19	=marklowice
+Marknesse	NL	q7	18	
+Markneukirchen	DE	1f	20	
+Markópoulo	GR	6j	22	=markopoulo
+Markópoulo Oropoú	GR	6j	15	=markopoulo oropou
+Markova	RU	88	25	
+Markova	UA	9o	16	
+Markovac Našički	HR	ii	13	=markovac nasicki
+Markovac Trojstveni	HR	y7	12	
+Markovo	RU	88	20	
+Markovo	RU	gy	12	
+Markowa	PL	3l	18	
+Markranstädt	DE	1f	23	=markranstadt
+Marks	RU	d3	28	
+Marks	US	4k	14	
+Marks Tey	GB	0	17	
+Markstay-Warren	CA	2g	16	=markstay warren
+Marksuhl	DE	2l	17	
+Marksville	US	35	20	
+Markt Allhau	AT	9m	12	
+Markt Berolzheim	DE	1	13	
+Markt Bibart	DE	1	14	
+Markt Einersheim	DE	1	12	
+Železná Ruda	CZ	9s	13	=markt eisenstein
+Markt Erlbach	DE	1	19	
+Markt Indersdorf	DE	1	22	
+Kastl	DE	1	16	=markt kastl
+Markt Nordheim	DE	1	12	
+Markt Piesting	AT	2o	15	
+Markt Rettenbach	DE	1	17	
+Markt Schwaben	DE	1	22	
+Simbach	DE	1	17	=markt simbach
+Markt Taschendorf	DE	1	11	
+Markt Wald	DE	1	15	
+Marktbergel	DE	1	13	
+Marktbreit	DE	1	17	
+Marktgraitz	DE	1	12	
+Marktheidenfeld	DE	1	22	
+Marktl	DE	1	16	
+Marktl	DE	1	16	=marktl am inn
+Marktleugast	DE	1	17	
+Marktleuthen	DE	1	17	
+Marktoberdorf	DE	1	25	
+Marktoffingen	DE	1	13	
+Marktredwitz	DE	1	25	
+Marktrodach	DE	1	18	
+Marktschellenberg	DE	1	14	
+Marktschorgast	DE	1	13	
+Marktsteft	DE	1	14	
+Marktzeuln	DE	1	14	
+Markušovce	SK	fh	18	=markusovce
+Markuszów	PL	6u	13	=markuszow
+Markvartovice	CZ	5x	15	
+Markyate	GB	0	16	
+Marl	DE	1a	33	
+Marlboro	US	x	29	
+Marlboro	US	c	17	
+Marlboro Meadows	US	24	17	
+Marlboro Village	US	24	22	
+Marlborough	US	1g	29	
+Marlborough	GB	0	21	
+Marlborough	US	27	15	
+Marlborough	US	5e	11	
+Marldon	GB	0	14	
+Marle	FR	b	15	
+Marlengo	IT	4v	14	
+Marlenheim	FR	e	17	
+Marles-en-Brie	FR	p	13	=marles en brie
+Marles-les-Mines	FR	b	20	=marles les mines
+Marlette	US	1k	14	
+Marlhes	FR	3	13	=marlhas
+Marlhes	FR	3	13	
+Marliéria	BR	f	18	=marlieria
+Marlin	US	9	20	
+Marlengo	IT	4v	14	=marling
+Marlinton	US	60	12	
+Marloffstein	DE	1	13	
+Marloth Park	ZA	4m	12	
+Marlow	GB	0	25	
+Marlow	DE	3n	19	
+Marlow	US	3k	18	
+Marlow Heights	US	24	19	
+Marlton	US	x	22	
+Marlton	US	24	22	
+Marly	FR	b	23	
+Marly	FR	e	22	
+Marly	CH	fp	21	
+Marly-la-Ville	FR	p	20	=marly la ville
+Marly-le-Roi	FR	p	25	=marly le roi
+Marma	IN	3r	18	
+Marmaduke	US	49	12	
+Marmagne	FR	1d	14	
+Marmagne	FR	1j	12	
+Marmande	FR	a	25	=marmanda
+Marmande	FR	a	25	
+Marmara	TR	kj	16	
+Marmara Ereğlisi	TR	13v	23	=marmara ereglisi
+Marmaracık	TR	13v	20	=marmaracik
+Marmarashen	AM	ao	17	
+Marmárion	GR	92	14	=marmarion
+Marmashen	AM	hu	13	
+Marmat	IR	64	14	
+Marmato	CO	nb	14	
+Marmelade	HT	zw	15	
+Marmeleiro	BR	1v	24	
+Marmelete	PT	e8	11	
+Marmelópolis	BR	f	17	=marmelopolis
+Marmet	US	60	13	
+Marmirolo	IT	2	19	
+Marmolejo	ES	y	21	
+Marmora	CA	2g	13	
+Marmoutier	FR	e	16	
+Marnate	IT	2	20	
+Marnay	FR	1j	12	
+Marnaz	FR	3	19	
+Marnes-la-Coquette	FR	p	13	=marnes la coquette
+Marneuli	GE	sf	28	
+Marnheim	DE	q	13	
+Marnhull	GB	0	13	
+Maro	TD	1jg	26	
+Māro	IN	4s	20	=maro
+Maroa	IN	3x	18	
+Maroa	US	n	14	
+Maroantsetra	MG	144	29	
+Marocchi	IT	15	12	
+Marœuil	FR	b	16	=maroeuil
+Marogong	PH	5f	17	
+Maroilles	FR	b	13	
+Marola	IT	o	14	
+Marolambo	MG	16r	27	
+Maroldsweisach	DE	1	17	
+Marolles-en-Hurepoix	FR	p	19	=marolles en hurepoix
+Marolles-les-Braults	FR	t	15	=marolles les braults
+Marolles-sur-Seine	FR	p	13	=marolles sur seine
+Maromandia	MG	kc	28	
+Maromitsa	RU	by	14	
+Maromme	FR	12	23	
+Marone	IT	2	16	
+Marong	AU	4w	13	
+Maroon Town	JM	1ke	16	
+Maros	ID	13p	28	
+Maroslele	HU	i7	15	
+Marostica	IT	o	22	
+Marotta	IT	4r	20	
+Maroúsi	GR	6j	31	=marousi
+Marovantaza	MG	kc	22	
+Marovatolena	MG	kc	21	
+Marovoay	MG	1hi	29	
+Marpara North	IN	lk	15	
+Marpent	FR	b	16	
+Marpingen	DE	dj	23	
+Marple	GB	0	23	
+Marquain	BE	g	12	
+Marquard	ZA	aa	25	
+Marquartstein	DE	1	16	
+Marquefave	FR	h	11	
+Marquelia	MX	1l	21	
+Marques de Souza	BR	18	18	
+Marquetalia	CO	nb	24	
+Marquette	US	1k	27	
+Marquette-en-Ostrevant	FR	b	13	=marquette en ostrevant
+Marquette Heights	US	n	16	
+Marquette-lez-Lille	FR	b	22	=marquette lez lille
+Marquillies	FR	b	13	
+Marquinho	BR	1v	18	
+Marquion	FR	b	11	
+Marquise	FR	b	18	
+Marracuene	MZ	10r	23	
+Marradi	IT	29	14	
+Marratxí	ES	af	28	=marratxi
+Marrero	US	35	28	
+Marriott-Slaterville	US	5i	14	=marriott slaterville
+Marromeu	MZ	191	29	
+Marroquín	MX	19	12	=marroquin
+Marrubiu	IT	37	18	
+Marrum	NL	8a	12	
+Marrupa	MZ	1bb	22	
+Mars	US	5	13	
+Mars Hill	US	1i	15	
+Marsa	MT	2cm	23	
+Mârșa	RO	bt	17	=marsa
+Mârşa	RO	93	17	=marsa
+Marsabit	KE	1jh	32	
+Marsac-en-Livradois	FR	3	13	=marsac en livradois
+Marsac-sur-Don	FR	t	12	=marsac sur don
+Marsada	PH	5f	16	
+Marsala	IT	1r	32	
+Marsannay-la-Côte	FR	1j	19	=marsannay la cote
+Marsanne	FR	3	11	
+Marsassoum	SN	10o	22	
+Marsat	FR	3	12	
+Marsaxlokk	MT	2f2	21	
+Marsberg	DE	1a	26	
+Marschacht	DE	j	17	
+Marsciano	IT	8p	22	
+Marsden	GB	0	17	
+Marseillan	FR	h	20	
+Marseille 01	FR	1m	29	
+Marseille 02	FR	1m	27	
+Marseille 03	FR	1m	29	
+Marseille 04	FR	1m	29	
+Marseille 05	FR	1m	29	
+Marseille 06	FR	1m	29	
+Marseille 07	FR	1m	28	
+Marseille 08	FR	1m	32	
+Marseille 09	FR	1m	32	
+Marseille 10	FR	1m	30	
+Marseille 10	FR	1m	30	=marseille 10eme
+Marseille 11	FR	1m	30	
+Marseille 11	FR	1m	30	=marseille 11eme
+Marseille 12	FR	1m	30	
+Marseille 12	FR	1m	30	=marseille 12eme
+Marseille 13	FR	1m	32	
+Marseille 13	FR	1m	32	=marseille 13eme
+Marseille 14	FR	1m	31	
+Marseille 14	FR	1m	31	=marseille 14eme
+Marseille 15	FR	1m	32	
+Marseille 15	FR	1m	32	=marseille 15eme
+Marseille 16	FR	1m	25	
+Marseille 16	FR	1m	25	=marseille 16eme
+Marseille 01	FR	1m	29	=marseille 1er
+Marseille 02	FR	1m	27	=marseille 2eme
+Marseille 03	FR	1m	29	=marseille 3eme
+Marseille 04	FR	1m	29	=marseille 4eme
+Marseille 05	FR	1m	29	=marseille 5eme
+Marseille 06	FR	1m	29	=marseille 6eme
+Marseille 07	FR	1m	28	=marseille 7eme
+Marseille 08	FR	1m	32	=marseille 8eme
+Marseille 09	FR	1m	32	=marseille 9eme
+Marseilles	US	n	19	
+Marsella	CO	ti	25	
+Marsens	CH	fp	13	
+Marsh Harbour	BS	29p	23	
+Marshall	US	9	27	
+Marshall	US	2a	24	
+Marshall	US	27	24	
+Marshall	US	1k	21	
+Marshall	US	1q	18	
+Marshall	US	n	18	
+Marshall	US	2f	13	
+Marshall	US	49	13	
+Marshallton	US	5	13	
+Marshalltown	US	34	28	
+Marshallville	US	25	12	
+Marshalswick	GB	0	21	
+Marshfield	US	1q	25	
+Marshfield	US	27	21	
+Marshfield	US	1g	18	
+Marshfield	GB	39	16	
+Marshfield	GB	0	13	
+Marshfield Hills	US	1g	15	
+Marshville	US	1i	16	
+Marshyntsi	UA	3s	19	
+Marsia	IT	4r	11	
+Marsico Nuovo	IT	8u	13	
+Marsiling	SG		26	
+Marsillargues	FR	h	20	
+Marsilly	FR	a	15	
+Marsing	US	9j	12	
+Marske-by-the-Sea	GB	0	21	=marske by the sea
+Mårslet	DK	8q	19	=marslet
+Maršová-Rašov	SK	ai	11	=marsova rasov
+Marssac-sur-Tarn	FR	h	15	=marssac sur tarn
+Marsum	NL	8a	12	=marssum
+Märsta	SE	bb	27	=marsta
+Marstal	DK	85	14	
+Märstetten-Dorf	CH	gm	16	=marstetten
+Märstetten-Dorf	CH	gm	16	=marstetten dorf
+Marston	GB	0	17	
+Marston Moretaine	GB	0	17	
+Marstons Mills	US	1g	21	
+Marsum	NL	8a	12	
+Marsure	IT	53	12	
+Mart	US	9	14	
+Marta	IT	2h	17	
+Martaban	MM	z0	30	
+Martan-Chu	RU	b1	19	=martan chu
+Martano	IT	2u	22	
+Marte	NG	na	25	
+Marte R. Gómez	MX	v	12	=marte r gomez
+Marte R. Gómez (Tobarito)	MX	6d	21	=marte r gomez tobarito
+Martel	FR	h	13	
+Martelange	BE	g	13	
+Martellago	IT	o	20	
+Martelli-Laganosa	IT	2k	12	=martelli laganosa
+Marten	DE	1a	22	
+Martensrade	DE	1x	11	
+Martensville	CA	cy	22	
+Martfeld	DE	j	16	
+Martha Lake	US	1y	24	
+Marthalen	CH	6p	13	
+Martham	GB	0	17	
+Marthandam	IN	4	26	
+Marthasville	US	27	12	
+Marthod	FR	3	13	
+Martí	CU	rf	24	=marti
+Marti	IT	29	12	
+Martignacco	IT	53	19	
+Martignana di Po	IT	2	14	
+Martignano	IT	2u	14	
+Martignas-sur-Jalle	FR	a	20	=martignas sur jalle
+Martignat	FR	3	13	
+Martigné-Briand	FR	t	14	=martigne briand
+Martigné-Ferchaud	FR	s	16	=martigne ferchaud
+Martigné-sur-Mayenne	FR	t	13	=martigne sur mayenne
+Martigny-Combe	CH	cz	14	=martigny combe
+Martigny-Ville	CH	cz	26	=martigny ville
+Martigues	FR	1m	29	
+Martil	MA	i4	31	
+Martillac	FR	a	15	
+Martin	SK	ai	31	
+Martin	US	2z	22	
+Martin	US	ba	12	
+Martín de la Jara	ES	y	16	=martin de la jara
+Martin-Église	FR	12	13	=martin eglise
+Martin Kertváros	HU	9c	20	=martin kertvaros
+Martina Franca	IT	2u	28	
+Martinborough	NZ	hv	14	
+Martindale	US	9	12	
+Martinengo	IT	2	21	
+Mărtineşti	RO	bx	12	=martinesti
+Martinez	US	6	29	
+Martinez	US	25	28	
+Martinez	MX	4u	11	
+Martínez de la Torre	MX	l	32	=martinez de la torre
+Martínez Domínguez	MX	55	13	=martinez dominguez
+Martinhagen	DE	1z	13	
+Martignas-sur-Jalle	FR	a	20	=martinhas
+Martinho Campos	BR	f	24	
+Mărtiniş	RO	al	17	=martinis
+Martinlaakso	FI	6v	24	
+Martinniemi	FI	h3	16	
+Martínon	GR	92	14	=martinon
+Martinópole	BR	4y	23	=martinopole
+Martinópolis	BR	u	26	=martinopolis
+Martins	BR	5a	21	
+Martins Ferry	US	r	20	
+Martins Soares	BR	f	21	
+Martinsburg	US	60	26	
+Martinsburg	US	5	14	
+Martinsheim	DE	1	11	
+Martinshöhe	DE	q	14	=martinshohe
+Martinsicuro	IT	61	22	
+Martinsville	US	2f	24	
+Martinsville	US	2e	24	
+Martinsville	US	x	23	
+Martinsville	US	n	12	
+Martinvast	FR	12	12	
+Apango	MX	1l	19	=martir de cuilapan
+Mártires	AR	b9	12	=martires
+Martizay	FR	1d	11	
+Martyush	RU	6h	18	=martjus
+Martyush	RU	6h	18	=martjusch
+Marto-Ivanivka	UA	a0	12	=marto ivanivka
+Martock	GB	0	18	
+Marton	NZ	qh	19	
+Martonosha	UA	a0	13	
+Martonvásár	HU	ds	20	=martonvasar
+Martorell	ES	2q	27	
+Martorell	PR	1gr	16	
+Martos	ES	y	26	
+Mart’q’opi	GE	sf	21	=martqopi
+Martres-Tolosane	FR	h	14	=martres tolosane
+Marttila	FI	f3	15	
+Martūbah	LY	1i4	22	=martubah
+Martuk	KZ	wj	21	
+Martuni	AM	fv	23	
+Martūru	IN	14	25	=marturu
+Martvili	GE	uq	19	
+Martynivka	UA	5h	14	
+Martynivske	UA	63	16	
+Martynovo	RU	7g	13	
+Martyush	RU	6h	18	
+Maru	NG	zq	24	
+Măru	RO	9z	11	=maru
+Marudi	MY	cj	33	
+Marudo	IT	2	13	
+Marudūr	IN	4	22	=marudur
+Meyrueis	FR	h	11	=marueis
+Marvejols	FR	h	20	=maruejols
+Maruggio	IT	2u	18	
+Maruim	BR	b6	24	
+Marulan	AU	2j	12	
+Marulanda	CO	nb	13	
+Marull	AR	5g	14	
+Marum	NL	cr	19	
+Marumbi	BR	1v	18	
+Marumori	JP	i1	23	
+Marungūr	IN	4	23	=marungur
+Mărunţei	RO	6a	19	=maruntei
+Mărunțișu	RO	78	12	=maruntisu
+Maruobara	JP	g5	29	
+Maruoka	JP	pp	28	
+Mārupe	LV	1ul	29	=marupe
+Marupit	PH	22	17	
+Marutharōd	IN	14	26	=marutharod
+Marvão	PT	rl	17	=marvao
+Marvast	IR	n7	22	
+Marvejols	FR	h	20	
+Marvell	US	49	11	
+Marvila	PT	74	28	
+Marvin	US	1i	20	
+Marwad	IN	t2	21	
+Marwar Junction	IN	2m	23	
+Marks	RU	d3	28	=marx
+Marxen	DE	j	12	
+Marxheim	DE	1	16	
+Mary Esther	US	k	18	
+Mary-sur-Marne	FR	p	12	=mary sur marne
+Maryānaj	IR	d1	22	=maryanaj
+Maryanivka	UA	b8	16	
+Maryanivka	UA	2p	12	
+Mar’yanovka	RU	hr	21	=maryanovka
+Mar’yanovka	UA	30	15	=maryanovka
+Mar’yanskaya	RU	3q	23	=maryanskaya
+Maryborough	AU	4c	27	
+Maryborough	AU	4w	21	
+Maryburgh	GB	16	12	
+Mar'yinka	UA	4q	23	=maryinka
+Maryland City	US	24	24	
+Maryland Heights	US	27	27	
+Marynivka	UA	63	15	
+Maryport	GB	0	22	
+Marystown	CA	c6	19	
+Marysville	US	1y	31	
+Marysville	US	r	27	
+Marysville	US	6	24	
+Marysville	US	1k	22	
+Marysville	US	4o	18	
+Marysville	US	5	15	
+Marysville	CA	5v	15	
+Maryville	US	2z	28	
+Maryville	US	27	24	
+Maryville	US	n	21	
+Marz	AT	9m	14	
+Marz Dasht	IR	8n	11	
+Marzabotto	IT	1e	14	
+Marzagão	BR	3j	16	=marzagao
+Marzan	FR	s	14	
+Marzan Kalāteh	IR	cq	13	=marzan kalateh
+Marzanābād	IR	64	20	=marzanabad
+Marzanello	IT	17	16	
+Mârzăneşti	RO	6o	19	=marzanesti
+Marzano Appio	IT	17	16	
+Marzano di Nola	IT	17	13	
+Marzījarān	IR	di	18	=marzijaran
+Marzling	DE	1	16	
+Marzy	FR	1j	17	
+Mas de las Matas	ES	82	13	
+Masaba	PH	23	15	
+Masachapa	NI	12s	19	
+Masagua	GT	yl	30	
+Masaguisi	PH	3z	15	
+Masaka	SL	f1	17	
+Masakeng	ZA	4m	11	
+Masakhane	ZA	4m	19	
+Masaki-chō	JP	nt	27	=masaki cho
+Māsāl	IR	8n	26	=masal
+Masalani	KE	1l1	29	
+Masalavés	ES	2t	13	=masalaves
+Masaling	PH	1h	17	
+Masalipit	PH	1n	15	
+Masally	AZ	233	26	
+Masalovka	RU	86	21	
+Masalukot Uno	PH	1w	22	
+Masamba	ID	13p	29	
+Mazamet	FR	h	23	=masamet
+Masana	ZA	4m	13	
+Masandra	UA	30	20	
+Masantol	PH	1n	29	
+Masany	UA	d9	27	
+Masapang	PH	1w	18	
+Masaraway	PH	22	17	
+Masarayao	PH	3m	15	
+Masaryktown	US	k	11	
+Masasi	TZ	pu	32	
+Masate	IT	2	17	
+Masatepe	NI	15a	27	
+Masaurhi Buzurg	IN	3a	31	
+Masaya Sur	PH	43	19	
+Masbate	PH	22	29	
+Masburg	DE	q	11	
+Mâsca	RO	8e	17	=masca
+Mascali	IT	1r	22	
+Mascalucia	IT	1r	28	
+Mascherode	DE	j	17	
+Maschito	IT	8u	13	
+Mascot	US	2z	15	
+Mascota	MX	1t	22	
+Mascote	BR	1o	24	
+Mascotte	US	k	19	
+Mascouche	CA	1p	28	
+Mascoutah	US	n	21	
+Masdar City	AE	wi	24	
+Masdenverge	ES	2q	11	
+Maselheim	DE	8	18	
+Maseno	KE	1ap	20	
+Maser	IT	o	13	
+Masera	IT	15	12	
+Maserà di Padova	IT	o	19	=masera di padova
+Maserada sul Piave	IT	o	18	
+Mazères-Lezons	FR	a	15	=maseras e leson
+Masevaux	FR	e	17	
+Maşfūţ	AE	1rm	21	=masfut
+Mash‘én	IL	9e	11	=mash en
+Masḩah	PS	2d	14	=mashah
+Masham	GB	0	12	
+Mashāt	IN	t2	23	=mashat
+Mashava	ZW	1ok	23	
+Mashhad-e Elkūbeh	IR	di	13	=mashhad e elkubeh
+Mashhad Rīzeh	IR	7k	22	=mashhad rizeh
+Mashi	NG	qe	22	
+Mashike	JP	59	18	
+Mashiko	JP	kt	27	
+Lydenburg	ZA	4m	30	=mashishing
+Mashivka	UA	5h	18	
+Mashkat	IR	5u	19	
+Mashpee	US	1g	24	
+Mashtān	IR	5l	16	=mashtan
+Mashtūl as Sūq	EG	om	32	=mashtul as suq
+Masi	IT	o	11	
+Masi-Manimba	CD	1ar	29	=masi manimba
+Masi-Torello	IT	1e	12	=masi torello
+Masiaca	MX	6d	13	
+Maside	ES	4b	16	
+Masiga	PH	3z	16	
+Masii	KE	t9	17	
+Masila	IN	4f	23	
+Māsināyakkanpatti	IN	4	22	=masinayakkanpatti
+Masindi Port	UG	cn	21	
+Masingbi	SL	f1	19	
+Masinigudi	IN	4	22	
+Masinloc	PH	1n	30	
+Masipi West	PH	43	16	
+Maşīrah	OM	1x4	24	=masirah
+Masis	AM	ao	26	
+Masis	AM	ao	13	
+Masjed-e ‘Olyā	IR	d1	14	=masjed e olya
+Maskall	BZ	11s	12	
+Maskinongé	CA	1p	11	=maskinonge
+Masku	FI	f3	22	
+Maslianico	IT	2	17	
+Maślice	PL	4j	23	=maslice
+Maşloc	RO	7w	19	=masloc
+Maslog	PH	3m	18	
+Maslog	PH	22	17	
+Maslova Pristan’	RU	gt	19	=maslova pristan
+Maslovare	BA	9u	19	
+Maslovka	RU	bh	21	
+Maslovo	UA	30	15	
+Masłów	PL	ay	13	=maslow
+Maslyanino	RU	ed	23	
+Masnières	FR	b	16	=masnieres
+Masnuy-Saint-Jean	BE	g	16	=masnuy saint jean
+Masnuy-Saint-Jean	BE	g	16	=masnuy st jean
+Masny	FR	b	18	
+Masohi	ID	159	29	
+Masoko	TZ	qi	23	
+Masoli	PH	22	16	
+Mason	US	r	28	
+Mason	US	1k	21	
+Mason	US	9	16	
+Mason	US	2z	13	
+Mason	US	5e	12	
+Mason City	US	34	28	
+Mason City	US	n	15	
+Mason Vicentino	IT	o	14	
+Masonboro	US	1i	24	
+Masone	IT	77	17	
+Masonogan	PH	1h	15	
+Masontown	US	5	17	
+Masonville	US	3g	11	
+Masoyila	SL	f1	17	
+Masquefa	ES	2q	20	
+Masrātu	IN	3r	20	=masratu
+Massa	IT	29	32	
+Massa di Somma	IT	17	19	
+Massa Finalese	IT	1e	18	
+Massa Fiscaglia	IT	1e	17	
+Massa Lombarda	IT	1e	22	
+Massa Lubrense	IT	17	22	
+Massa Marittima	IT	29	19	
+Massa Martana	IT	8p	12	
+Massac	US	3g	18	
+Massacre	DM	1kg	13	
+Massadougou	CI	3c	18	
+Massafonwavogo-Fapaha	CI	2c	17	=massafonwavogo fapaha
+Massafra	IT	2u	27	
+Massagno	CH	ej	19	
+Massaguet	TD	1nj	27	
+Massah	LY	11i	21	
+Massakory	TD	1nj	33	
+Massala	CI	3b	18	
+Massala-Assolo	CI	3b	15	=massala assolo
+Massala-Gouran	CI	3b	11	=massala gouran
+Masalani	KE	1l1	29	=massalani
+Masalavés	ES	2t	13	=massalaves
+Massalengo-Motta Vigana	IT	2	18	=massalengo motta vigana
+Massamá	PT	74	27	=massama
+Massamagrell	ES	2t	24	
+Massandji	CI	31	14	
+Masandra	UA	30	20	=massandra
+Massanetta Springs	US	2f	19	
+Massanutten	US	2f	15	
+Massanzago-Ca' Baglioni-San Dono	IT	o	17	=massanzago ca baglioni san dono
+Massawa	ER	246	30	=massaoua
+Massapê	BR	4y	28	=massape
+Massapê do Piauí	BR	48	19	=massape do piaui
+Massapequa	US	c	26	
+Massapequa Park	US	c	25	
+Massaranduba	BR	2n	25	
+Massaranduba	BR	42	24	
+Massarelos	PT	5y	20	
+Massarosa	IT	29	26	
+Massasso-Bas-Yani	CI	3b	16	=massasso bas yani
+Massawa	ER	246	30	=massaua
+Massawa	ER	246	30	
+Massay	FR	1d	12	
+Maßbach	DE	1	19	=massbach
+Masséguéré	CI	2c	14	=masseguere
+Massemen	BE	d	16	
+Massena	US	c	22	
+Massenbachhausen	DE	8	17	
+Massenhoven	BE	d	12	
+Massenya	TD	1di	22	
+Massenzatico	IT	1e	15	
+Masserano	IT	15	13	
+Masserberg	DE	2l	16	
+Masseria Vecchia Ovest	IT	17	12	
+Masseube	FR	h	13	
+Masseube	FR	h	13	=masseuva
+Massey Drive	CA	c6	13	
+Massiac	FR	3	14	
+Massieux	FR	3	15	
+Massillon	US	r	28	
+Massing	DE	1	18	
+Massinga	MZ	12k	26	
+Massiogo	ML	xs	29	
+Massongy	FR	3	12	
+Maßweiler	DE	q	12	=massweiler
+Massy	FR	p	28	
+Massy	KG	sb	26	
+Mast-e Soflá	IR	di	15	=mast e sofla
+Mastacăn	RO	75	14	=mastacan
+Măstăcani	RO	9w	20	=mastacani
+Maştağa	AZ	ky	29	=mastaga
+Mastaiciai	LT	pr	12	
+Mastara	AM	hm	16	
+Mastershausen	DE	q	12	
+Masterton	NZ	hv	27	
+Mastic	US	c	24	
+Mastic Beach	US	c	24	
+Mastung	PK	gr	28	
+Masuda	JP	qq	30	
+Masuda	JP	gx	21	
+Masuguru	TZ	pu	21	
+Masullas	IT	37	12	
+Masumbwe	TZ	129	30	
+Masunga	BW	1bf	21	
+Mussoorie	IN	ek	27	=masuri
+Masury	US	r	14	
+Maswa	TZ	111	26	
+Maşyāf	SY	x0	29	=masyaf
+Maszewo	PL	99	17	
+Maszewo Duże	PL	3t	12	=maszewo duze
+Maszkienice	PL	28	13	
+Mat-i	PH	3u	17	=mat i
+Mata	BR	18	18	
+Mata de Indio	MX	l	13	
+Mata de Plátano	HN	gh	12	=mata de platano
+Mata de São João	BR	1o	29	=mata de sao joao
+Mata del Nance	PA	dy	11	
+Mata Grande	BR	8l	26	
+Mata Loma	MX	l	14	
+Mata Naranjo	MX	l	11	
+Mata Obscura	MX	l	13	
+Mata Roma	BR	44	25	
+Mata Tenatito (Casco Hacienda)	MX	l	13	=mata tenatito casco hacienda
+Mata Verde	BR	f	22	
+Mataas Na Lupa	PH	1w	18	
+Matabao	PH	6m	17	
+Mātābhānga	IN	4f	26	=matabhanga
+Matacapan	MX	l	12	
+Matachí	MX	7m	15	=matachi
+Mătăcina	RO	8z	15	=matacina
+Matacon	PH	22	18	
+Matadepera	ES	2q	21	
+Matagami	CA	1p	14	
+Matagbak	PH	1w	16	
+Mataguži	ME	1pr	12	=mataguzi
+Matai	TZ	1bw	26	
+Matala	AO	14x	32	
+Matala	PH	1w	16	
+Matalam	PH	3v	22	
+Matale	LK	r2	28	
+Matallana de Torío	ES	3e	13	=matallana de torio
+Matalom	PH	3m	18	
+Matam	SN	vu	31	
+Matamata	NZ	i5	20	
+Matamba	TZ	1bc	22	
+Matamey	NE	11e	28	
+Matamoras	US	5	16	
+Matamoras	US	5	15	
+Matamoros	MX	80	31	
+Matamoros	MX	bk	13	
+Matan	IL	7u	17	
+Matana	BI	1sf	17	
+Matanao	PH	4p	20	
+Matancillas (San Isidro Matancillas)	MX	1t	18	=matancillas san isidro matancillas
+Matane	CA	1p	24	
+Matangad	PH	3u	16	
+Mat’ani	GE	vh	18	=matani
+Matanza	CO	ey	14	
+Oradour-sur-Glane	FR	a	15	=matanza de oradour sur glane
+Matanzas	DO	1fl	18	
+Matanzas	MX	1t	12	
+Matão	BR	u	32	=matao
+Mataporquera	ES	f6	12	
+Matapozuelos	ES	3e	11	
+Mataquescuintla	GT	1e6	22	
+Matara	LK	c1	32	
+Mataraca	BR	42	21	
+Mataránga	GR	9f	12	=mataranga
+Matarbari	IN	hg	20	
+Matari	FI	6v	15	
+Matarnia	PL	6f	20	
+Mătăsari	RO	aj	20	=matasari
+Mătăsaru	RO	5s	20	=matasaru
+Matatiele	ZA	6z	24	
+Matatlán	MX	1t	14	=matatlan
+Mățău	RO	66	11	=matau
+Mataundh	IN	13	21	
+Mataura	NZ	13q	13	
+Matavai	WS	213	12	
+Matavera	CK	259	11	
+Matawan	US	x	21	
+Maţāy	EG	10s	32	=matay
+Matay	KZ	zr	18	
+Mataya	PH	5f	16	
+Matayaya	DO	18x	11	
+Matayumtayum	PH	1n	16	
+Mataywanac	PH	1w	15	
+Matca	RO	9w	24	
+Mateare	NI	12s	32	
+Mateeşti	RO	8y	18	=mateesti
+Matehuala	MX	4u	33	
+Matei	RO	ap	17	
+Mateiros	BR	6y	16	
+Matejce	MK	1ay	16	
+Matelândia	BR	1v	25	=matelandia
+Matelica	IT	4r	21	
+Matémandia	CI	3c	12	=matemandia
+Mateo	HN	gh	11	
+Mater	BE	d	15	
+Materdomini	IT	2u	14	
+Matéri	BJ	11n	26	=materi
+Materlândia	BR	f	18	=materlandia
+Mătești	RO	78	13	=matesti
+Mátészalka	HU	a4	26	=mateszalka
+Mateur	TN	tx	28	
+Mateus Leme	BR	f	28	
+Matfors	SE	m2	17	
+Matha	FR	a	15	
+Mathadahatti	IN	26	19	
+Mathakola	BW	d8	12	
+Mathambgwane	BW	d8	18	
+Mathangwane	BW	d8	19	
+Mathapanichara	BD	ge	18	
+Mathathane	BW	d8	14	
+Mathay	FR	1j	15	
+Mathba	BD	q4	27	
+Matheny	US	6	12	
+Mātherān	IN	w	19	=matheran
+Mathews	US	35	15	
+Mathi	IT	15	17	
+Mathias Lobato	BR	f	16	
+Mathibela	ZA	a6	20	
+Mathieu	FR	12	14	
+Mathis	US	9	19	
+Mathur	IN	4	27	
+Mathurāpur	IN	3a	21	=mathurapur
+Mati	PH	6m	17	
+Matiao	PH	4p	16	
+Matiari	PK	72	26	
+Matias Barbosa	BR	f	24	
+Matias Cardoso	BR	f	21	
+Matias Olímpio	BR	48	22	=matias olimpio
+Matías Romero Avendaño	MX	11	25	=matias romero
+Matías Romero Avendaño	MX	11	25	=matias romero avendano
+Maticmatic	PH	2y	17	
+Matigara	IN	3r	19	
+Matignon	FR	s	13	
+Matiguás	NI	18b	23	=matiguas
+Matiiovo	UA	2s	11	
+Matilda Estate	SG		30	
+Matina	BR	1o	22	
+Matina	CR	156	15	
+Matinella	IT	17	14	
+Matingain	PH	1w	18	
+Matinha	BR	44	26	
+Matinhas	BR	42	18	
+Matinhos	BR	1v	28	
+Matino	IT	2u	22	
+Matiompong	PH	3v	15	
+Matipó	BR	f	25	=matipo
+Matiri	TZ	13c	25	
+Matlahuacales Aquiles Serdán	MX	m	11	=matlahuacales aquiles serdan
+Matlang	PH	3m	19	
+Matlapa	MX	4u	18	
+Matli	PK	72	30	
+Matlock	GB	0	25	
+Matmata	MA	da	16	
+Matmata	TN	wy	15	
+Matnog	PH	22	20	
+Matnog	PH	22	16	
+Mato Castelhano	BR	18	15	
+Mato Leitão	BR	18	19	=mato leitao
+Mato Queimado	BR	18	14	
+Mato Rico	BR	1v	17	
+Mato Verde	BR	f	23	
+Matoaca	US	2f	15	
+Matões	BR	44	28	=matoes
+Matões do Norte	BR	44	25	=matoes do norte
+Matonga	TZ	111	23	
+Matongo	TZ	ta	25	
+Matos Costa	BR	2n	16	
+Matosinhos	PT	5y	28	
+Matour	FR	1j	11	
+Matoury	GF	t5	27	
+Matozinhos	BR	f	28	
+Mátraderecske	HU	eg	15	=matraderecske
+Mátranovák	HU	k8	14	=matranovak
+Mátraterenye	HU	k8	14	=matraterenye
+Mátraverebély	HU	k8	15	=matraverebely
+Matrei in Osttirol	AT	5b	15	
+Matrinchã	BR	3j	18	=matrincha
+Matriz de Camaragibe	BR	8l	26	
+Matroska	UA	2p	15	
+Matrosy	RU	g8	13	
+Matsamo	ZA	4m	15	
+Matsavana	ZA	4m	19	
+Matshaye	ZA	4m	13	
+Matsieng	LS		18	
+Matsliaẖ	IL	7u	12	=matsliah
+Matsubara	JP	j0	20	
+Matsubase	JP	fa	27	
+Matsubushi	JP	av	27	
+Matsuda-sōryō	JP	f0	22	=matsuda soryo
+Matsulu	ZA	4m	29	
+Matsumae	JP	59	20	
+Matsumaru	JP	nt	17	
+Matsushige	JP	ml	24	
+Matsushima	JP	i1	24	
+Matsuura	JP	oi	27	
+Matsuva	IL	6b	12	
+Matsuzaki	JP	qx	24	
+Matsuzaki	JP	g5	20	
+Mattaldi	AR	5g	14	
+Mattan	IN	6n	22	
+Mattanur	IN	14	29	
+Mattapan	US	1g	28	
+Mattapoisett	US	1g	20	
+Mattapoisett Center	US	1g	16	
+Mattarello	IT	4v	19	
+Mattawa	US	1y	18	
+Mattawa	CA	2g	14	
+Mattawan	US	1k	14	
+Matten	CH	5z	17	
+Matten	CH	5z	17	=matten b i
+Matten	CH	5z	17	=matten bei interlaken
+Mattersburg	AT	9m	22	
+Matteson	US	n	25	
+Matthews	US	1i	27	
+Matti	PH	4p	18	
+Mattighofen	AT	4l	20	
+Mattigiri	IN	4	26	
+Mattinata	IT	2u	19	
+Mattishall	GB	0	15	
+Mattituck	US	c	18	
+Mattoon	US	n	25	
+Mattru Jong	SL	c1	21	
+Mattsee	AT	8c	17	
+Māttūr	IN	4	19	=mattur
+Mattydale	US	c	20	
+Matu	MY	cj	23	
+Mātuail	BD	eu	28	=matuail
+Matucana	PE	jl	18	
+Matui	TZ	ts	25	
+Matuizos	LT	zv	12	
+Matulji	HR	g4	18	
+Matunda	KE	1gi	22	
+Matundasi	TZ	qi	27	
+Matupá	BR	6l	26	=matupa
+Maturanoc	PH	1n	19	
+Maturéia	BR	42	20	=matureia
+Matutina	BR	f	17	
+Matuu	KE	t9	23	
+Matveyev Kurgan	RU	86	25	
+Matveyevka	RU	f2	17	
+Matviivka	UA	7x	17	
+Matzaco	MX	m	16	
+Matzam	MX	v	13	
+Matzen	AT	2o	14	
+Matzendorf	AT	2o	14	
+Matzendorf	CH	gl	12	
+Matzendorf	CH	gl	12	=matzendorf so
+Matzenheim	FR	e	12	
+Matzingen	CH	gm	15	
+Mau	IN	1b	25	
+Mau Aimma	IN	13	25	=mau aima
+Mau Aimma	IN	13	25	
+Mau Narok	KE	qj	23	
+Maua	KE	1b5	26	
+Mauá da Serra	BR	1v	22	=maua da serra
+Mauban	PH	1w	31	
+Maubara	TL	22n	24	
+Maubec	FR	1m	13	
+Maubec	FR	3	13	
+Maubert	CI	3h	12	
+Maubeuge	FR	b	28	
+Maubin	MM	sv	29	
+Mauboh	PH	5f	15	
+Maubourguet	FR	h	15	=mauborguet
+Maubourguet	FR	h	15	
+Maubray	BE	g	12	
+Maussane-les-Alpilles	FR	1m	15	=maucana
+Mauchline	GB	16	18	
+Maud	US	3k	11	
+Maud	US	9	11	
+Mauda	IN	w	24	
+Maudaha	IN	13	28	
+Mauensee	CH	db	12	
+Mauer	DE	8	17	
+Mauer bei Amstetten	AT	2o	15	
+Mauerbach	AT	2o	17	
+Morje	SI	1v3	11	=mauerbach
+Mauerkirchen	AT	4l	15	
+Mauern	DE	1	16	
+Mauerstetten	DE	1	16	
+Maués	BR	bc	31	=maues
+Mauganj	IN	1b	27	
+Maugansville	US	24	16	
+Maugat West	PH	1w	16	
+Maugeri	IT	1r	15	
+Maugerville	CA	5v	14	
+Mauguio	FR	h	25	
+Mauguio	FR	h	25	=mauguou
+Mauhao	PH	3z	15	
+Maulavi Bāzār	BD	160	30	=maulavi bazar
+Maulawin	PH	1w	20	
+Maulbronn	DE	8	20	
+Maulburg	DE	8	18	
+Maulden	GB	0	15	
+Mauldin	US	3i	26	
+Maule	CL	mz	21	
+Maule	FR	p	20	
+Mauléon-Licharre	FR	a	17	=maule lextarre
+Mauléon-Licharre	FR	a	17	=mauleon
+Mauléon-Licharre	FR	a	17	=mauleon licharre
+Maulévrier	FR	t	16	=maulevrier
+Mauli Jagran	IN	1hv	22	
+Maullín	CL	p3	24	=maullin
+Maumee	US	r	24	
+Maumelle	US	49	25	
+Maumere	ID	tz	33	
+Maunabo	PR	1um	19	
+Maunatlala	BW	d8	17	
+Maunawili	US	4x	17	
+Maungatapere	NZ	o1	11	
+Maungu	KE	1ky	18	
+Maur	IN	z	28	
+Maura	NO	hw	18	
+Maurach	AT	5b	15	
+Maurage	BE	g	19	
+Maurānwān	IN	13	24	=mauranwan
+Mauraro	PH	22	17	
+Maure-de-Bretagne	FR	s	16	=maure de bretagne
+Maurecourt	FR	p	17	
+Maureilhan	FR	h	13	
+Maureillas-las-Illas	FR	h	15	=maureillas
+Maureillas-las-Illas	FR	h	15	=maureillas las illas
+Mauren	LI	2f3	22	
+Măureni	RO	9z	16	=maureni
+Maurepas	FR	p	25	
+Mauriac	FR	3	18	
+Maurice	US	35	12	
+Mauriceville	US	9	17	
+Maurik	NL	50	17	
+Maurilândia	BR	3j	22	=maurilandia
+Maurilândia do Tocantins	BR	6y	17	=maurilandia do tocantins
+Mauriti	BR	4y	29	
+Mauron	FR	s	17	
+Maurs	FR	3	15	
+Maury	US	1i	13	
+Mozac	FR	3	17	=mausac
+Maussane-les-Alpilles	FR	1m	15	=maussane
+Maussane-les-Alpilles	FR	1m	15	=maussane les alpilles
+Mauston	US	1q	19	
+Mautern	AT	2o	16	
+Mautern in Steiermark	AT	5r	12	
+Mauterndorf	AT	8c	12	
+Mauth	DE	1	16	
+Mauves	FR	3	12	
+Mauves-sur-Loire	FR	t	16	=mauves sur loire
+Mauvezin	FR	h	14	
+Mauzé-sur-le-Mignon	FR	a	15	=mauze sur le mignon
+Mauzé-Thouarsais	FR	a	14	=mauze thouarsais
+Mav Patoda	IN	w	12	
+Maval	IN	w	24	
+Mavarz	IR	at	12	
+Māvelikara	IN	14	27	=mavelikara
+Mavikent	TR	7h	20	
+Maviljan A	ZA	4m	20	
+Maviljan B	ZA	4m	18	
+Mavinga	AO	206	22	
+Mavingouni	KM	g6	13	
+Mavis Bank	JM	w3	14	
+Mavitāyi	IN	14	23	=mavitayi
+Mavoor	IN	14	27	
+Mavoro	MX	7	13	
+Mavou	CI	33	15	
+Mavrinci	HR	g4	11	
+Mavrochóri	GR	lf	13	=mavrochori
+Mavrodin	RO	6o	20	
+Mavrodin	RO	5s	11	
+Mavrommáti	GR	ah	13	=mavrommati
+Mavrothálassa	GR	3o	13	=mavrothalassa
+Mavrovoúni	GR	3o	11	=mavrovouni
+Mawai	MY	8h	12	
+Mawalgama	LK	cf	14	
+Mawāna	IN	13	32	=mawana
+Mawang	CN	i	28	
+Mawet	IQ	13s	14	
+Mawlai-Mawïong	IN	rg	30	=mawlai mawiong
+Mawlaik	MM	jo	29	
+Mawlamyinegyunn	MM	sv	28	
+Mawpat	IN	rg	20	
+Mawu	CN	i	28	
+Mawu	CN	20	22	
+Mawu	CN	i	21	
+Maxaranguape	BR	5a	22	
+Maxcanú	MX	4t	24	=maxcanu
+Maxdorf	DE	q	20	
+Maxela	MX	1l	12	
+Maxent	FR	s	12	
+Maxenu	RO	78	14	
+Maxéville	FR	e	22	=maxeville
+Maxhütte-Haidhof	DE	1	22	=maxhutte haidhof
+Maxilly-sur-Léman	FR	3	12	=maxilly sur leman
+Maximiliano de Almeida	BR	18	18	
+Máximo Paz	AR	58	24	=maximo paz
+Máximo Serdán	MX	m	18	=maximo serdan
+Măxineni	RO	df	18	=maxineni
+Maxingal	PH	43	15	
+Maxsain	DE	q	12	
+Maxtleca de Galeana	MX	7	12	
+Maxton	US	1i	15	
+Maxut	RO	5q	15	
+Maxwell	US	6	11	
+May	IN	21	15	
+May Cadera	ET	qw	27	
+May Pen	JM	176	33	
+May-sur-Orne	FR	12	14	=may sur orne
+Maya	PH	23	21	
+Maya Balam	MX	dc	14	
+Maya Tecún I	MX	bk	12	=maya tecun i
+Māyābandar	IN	145	26	=mayabandar
+Mayabon	PH	23	20	
+Mayachnyy	RU	8m	17	
+Mayahi	NE	12u	27	
+Mayakoffikro	CI	33	21	
+Māyakonda	IN	26	20	=mayakonda
+Mayakovski	AM	g9	15	
+Mayaky	UA	2p	20	
+Mayana	PH	23	15	
+Mayanalán	MX	1l	16	=mayanalan
+Mayāng Imphāl	IN	i0	26	=mayang imphal
+Mayanhe	CN	20	21	
+Mayantoc	PH	1n	20	
+Mayapan	MX	4t	17	
+Māyāpur	IN	4f	22	=mayapur
+Mayapusi	PH	23	15	
+Māyar	IN	5t	20	=mayar
+Maya Tecún I	MX	bk	12	=mayatecun
+Maybole	GB	16	18	
+Maybrook	US	c	17	
+Maych’ew	ET	qw	30	=maychew
+Ejido Mayocoba	MX	45	13	=maycoba
+Maydanetske	UA	9i	14	=maydanets
+Maydanetske	UA	9i	14	
+Maydanshakhr	AF	22t	17	
+Maydolong	PH	3m	19	
+Mayen	DE	q	25	
+Mayenne	FR	t	24	
+Mayéoua	CI	33	17	=mayeoua
+Mayer	US	2a	14	
+Mayer	US	4h	13	
+Mayerthorpe	CA	7b	12	
+Mayet	FR	t	16	
+Mayfield	GB	16	24	
+Mayfield	US	3g	23	
+Mayfield	US	r	17	
+Mayfield	US	r	17	
+Mayfield	US	5	14	
+Mayfield	US	5	14	
+Mayfield	GB	0	12	
+Mayfield Heights	US	r	25	
+Mayflower	US	49	15	
+Mayflower Village	US	6	19	
+Mayford	GB	0	14	
+Maygatasan	PH	6m	18	
+Mayilādi	IN	4	22	=mayiladi
+Mayiladuthurai	IN	4	32	
+Maying	CN	20	24	
+Mayisad	HT	ig	19	
+Mayisyan	AM	9y	14	
+Mayisyan	AM	hu	12	
+Maykopskoye	RU	3q	18	
+Maykor	RU	a3	17	
+Mayland	GB	0	17	
+Maylands	AU	8d	23	
+Mayma	RU	ot	24	
+Mayna	RU	h5	21	
+Mayna	RU	ps	19	
+Maynard	US	1g	22	
+Maynardville	US	2z	16	
+Mayngaran	PH	22	16	
+Maynooth	IE	51	25	
+Mayo	US	24	21	
+Mayo	PH	4p	16	
+Mayo	US	3i	13	
+Mayo	US	k	13	
+Mayo-Belwa	NG	zt	21	=mayo belwa
+Mayodan	US	1i	15	
+Mayor Buratovich	AR	58	20	
+Capitán Pablo Lagerenza	PY	1rq	12	=mayor pablo lagerenza
+Mayorazgo de León	MX	7	18	=mayorazgo de leon
+Mayorga	PH	3m	16	
+Mayorga	ES	3e	14	
+Mayoubli	CI	10	12	
+Maypangdan	PH	3m	15	
+Mayqayyng	KZ	xl	21	
+Mayrán	MX	80	13	=mayran
+Mayrtup	RU	b1	22	
+Mays Chapel	US	24	23	
+Mays Landing	US	x	16	
+Mayskiy	RU	86	23	
+Mayskiy	RU	gt	21	
+Mayskiy	RU	gz	16	
+Mayskiy	RU	ef	14	
+Mayskoye	UA	30	14	
+Mayskoye	RU	cx	12	
+Maysville	US	3g	22	
+Maysville	US	25	14	
+Maysville	US	3k	12	
+Maysville	US	27	12	
+Maysville	US	1i	11	
+Maythalūn	PS	2d	20	=maythalun
+Maytown	US	5	17	
+Mayuan	CN	20	23	
+Mayuge	UG	jr	26	
+Mayumba	GA	1pc	20	
+Mayville	US	1q	19	
+Mayville	US	du	14	
+Mayville	US	c	14	
+Maywood	US	6	27	
+Maywood	US	n	26	
+Maywood	US	x	22	
+Mayya	RU	ce	20	
+Mayyanād	IN	14	29	=mayyanad
+Mayyīl	IN	14	23	=mayyil
+Mazad	AF	1fc	18	
+Mazagão	BR	rz	26	=mazagao
+Mazagón	ES	y	18	=mazagon
+Mazaltepec	MX	11	15	
+Mazamari	PE	lj	20	
+Mazamet	FR	h	23	
+Mazamitla	MX	1t	22	
+Mazan	FR	1m	19	
+Mazańcowice	PL	2w	17	=mazancowice
+Mazanka	UA	30	15	
+Mazapa	MX	5k	14	
+Mazapa de Madero	MX	v	14	
+Mazapiltepec	MX	m	14	
+Mazara del Vallo	IT	1r	30	
+Mazara II	IT	1r	12	
+Mazarambroz	ES	36	12	
+Mazāri‘ al ‘Abdalī	KW	1yg	20	=mazari al abdali
+Mazaricos	ES	4b	19	
+Mazarrón	ES	ad	28	=mazarron
+Mazatán	MX	v	21	=mazatan
+Mazatán	MX	6d	13	=mazatan
+Mazatecochco	MX	5k	23	
+Mazatepec	MX	5m	19	
+Mazatepec	MX	m	13	
+Mazateupa	MX	3w	15	
+Mazatlán	MX	1l	19	=mazatlan
+San Juan Mazatlán	MX	11	14	=mazatlan
+Mazāyjān	IR	5l	16	=mazayjan
+Mazdeh	IR	7k	16	
+Mazé	FR	t	18	=maze
+Mazeikiai	LT	1ce	28	
+Mazenod	LS	12v	23	
+Mazenzele	BE	d	13	
+Mazeras	KE	xb	24	
+Mazères	FR	h	16	=mazeres
+Mazères-Lezons	FR	a	15	=mazeres lezons
+Mazet-Saint-Voy	FR	3	11	=mazet saint voy
+Mazet-Saint-Voy	FR	3	11	=mazet st voy
+Mazgā	IR	64	12	=mazga
+Mazgirt	TR	1ci	17	
+Mazha	CN	5j	23	
+Mazhan	CN	76	27	
+Māzhīn	IR	mb	13	=mazhin
+Mazhuang	CN	7f	13	
+Mazıdağı	TR	bq	24	=mazidagi
+Mazières-de-Touraine	FR	1d	11	=mazieres de touraine
+Mazières-en-Mauges	FR	t	11	=mazieres en mauges
+Macín Chico	MX	11	12	=mazin chico
+Mazín Grande	MX	11	13	=mazin grande
+Mazīnān	IR	7k	13	=mazinan
+Mazinde	TZ	ts	25	
+Mazingarbe	FR	b	21	
+Mazkeret Batya	IL	7u	24	
+Mazmanlı	TR	ez	13	=mazmanli
+Mazo	ES	8f	18	
+Mazomanie	US	1q	14	
+Mazor	IL	7u	12	
+Mazouna	DZ	1bt	26	
+Mazowe	ZW	18a	22	
+Mazsalaca	LV	1r4	15	
+Māzūbon-e Soflá	IR	64	11	=mazubon e sofla
+Mazuko	PE	1eo	17	
+Mazumiapam	MX	l	15	
+Mazy	BE	g	12	
+Mazzano	IT	2	15	
+Mazzano Romano	IT	2h	15	
+Mazzarino	IT	1r	23	
+Mazzarrà Sant'Andrea	IT	1r	12	=mazzarra santandrea
+Mazzarrone	IT	1r	17	
+Mazze	IT	15	12	
+Mbabrasso	CI	2i	13	
+Mbagne	MR	103	18	
+M’Bahiakro	CI	2i	25	=mbahiakro
+Mbaïki	CF	1ob	30	=mbaiki
+Mbala	ZM	f1	29	
+Mbala	CI	2c	17	
+Mbalmayo	CM	ig	32	
+Mbamba Bay	TZ	13c	21	
+Mbandjok	CM	ig	27	
+Mbang	CM	t4	12	
+Mbanga	CM	qg	29	
+Mbankomo	CM	ig	15	
+Mbaoussiéssou	CI	3h	20	=mbaoussiessou
+M’basso agni	CI	3h	16	=mbasso agni
+Mbasso-Atié	CI	31	15	=mbasso atie
+M’Batto	CI	3h	26	=mbatto
+Mbattra	CI	31	14	
+Mbéboussou	CI	2i	12	=mbeboussou
+Mbekenyera	TZ	157	23	
+Mbékro	CI	fd	15	=mbekro
+M’Bengué	CI	2c	27	=mbengue
+Mbengwi	CM	nf	22	
+Mbéni	KM	g6	19	=mbeni
+Mbera	MR	12h	30	
+M’bérié	CI	31	18	=mberie
+Mberubu	NG	u1	21	
+Mbeuleukhé	SN	182	13	=mbeuleukhe
+Mbia	CI	2c	12	
+Mbigou	GA	15j	20	
+Mbinda	CG	1fa	20	
+Mbinga	TZ	13c	31	
+Mbini	GQ	1el	18	
+Mbita	KE	14v	24	
+Mbocayaty	PY	17m	15	
+Mbohouin	CI	31	15	
+Mbonouan	CI	hi	17	
+Mborje	AL	1aq	17	
+Mborla-Dioulasso	CI	2x	19	=mborla dioulasso
+Mboro	SN	qu	29	
+Mborou	CI	31	21	
+Mbos	SN	12l	18	
+Mbos Ndiamb	SN	10e	18	
+Mbouba	SN	nj	19	
+Mbouda	CM	pg	31	
+Mbouédio	CI	2i	11	=mbouedio
+Mboursou Léré	TD	1un	25	=mboursou lere
+Mboutt	MR	14q	20	
+Mboyo	SN	nj	15	
+M’Brago I	CI	hi	15	=mbrago i
+Mbrati	CI	3h	13	
+Mbrés	CF	23z	22	=mbres
+Mbrimbo	CI	31	18	
+Mbuguni	TZ	v0	30	
+Mbulu	TZ	vt	29	
+Mbumi	TZ	rm	18	
+Mburucuyá	AR	fn	23	=mburucuya
+Mbutuý	PY	yb	13	=mbutuy
+Mbuyapey	PY	10w	15	
+Heijen	NL	62	13	=mc heijen
+McAdam	CA	5v	12	
+McAdoo	US	5	15	
+McAlester	US	3k	26	
+McAlmont	US	49	14	
+McArthur	US	r	14	
+McCall	US	9j	16	
+McCamey	US	9	14	
+McCaysville	US	25	11	
+Joint Base Lewis McChord	US	1y	22	=mcchord air force base
+McChord Air Force Base	US	1y	15	
+McCleary	US	1y	13	
+McCloud	US	6	11	
+McColl	US	3i	14	
+McComb	US	4k	23	
+McComb	US	r	13	
+McConnell AFB	US	4o	14	
+McConnellsburg	US	5	12	
+McConnellstown	US	5	12	
+McConnelsville	US	r	15	
+McCook	US	7r	22	
+McCord	US	3k	13	
+McCordsville	US	2e	19	
+McCormick	US	3i	17	
+McCrory	US	49	13	
+McCullom Lake	US	n	11	
+McDonald	US	r	16	
+McDonald	US	5	15	
+McDonough	US	25	27	
+Mtsensk	RU	mi	29	=mcensk
+McEwen	US	2z	14	
+McEwen	CA	5v	13	
+McFarland	US	6	24	
+McFarland	US	1q	21	
+McGehee	US	49	18	
+McGill	US	cw	12	
+McGovern	US	5	16	
+McGraw	US	c	11	
+McGregor	US	k	21	
+McGregor	US	9	19	
+McGregor	ZA	6e	17	
+McGregor	CA	2g	13	
+McGuire AFB	US	x	17	
+McHenry	US	n	27	
+Mchinji	MW	dq	28	
+McIntosh	US	69	13	
+McKail	AU	8d	17	
+McKees Rocks	US	5	20	
+McKeesport	US	5	25	
+McKenzie	US	2z	19	
+McKinley	PH	23	15	
+McKinley Heights	US	r	11	
+McKinleyville	US	6	24	
+McKownville	US	c	16	
+McLean	US	2f	30	
+McLeansboro	US	n	17	
+McLeansville	US	1i	11	
+McLendon-Chisholm	US	9	15	=mclendon chisholm
+Mcleodganj	IN	bw	22	
+McLoud	US	3k	18	
+McMasterville	CA	1p	20	
+McMechen	US	60	14	
+McMillin	US	1y	13	
+McMinnville	US	47	29	
+McMinnville	US	2z	25	
+McMurray	US	5	18	
+McPherson	US	4o	24	
+McQueeney	US	9	15	
+McRae	US	25	20	
+McSherrystown	US	5	16	
+M’Daourouch	DZ	1x2	28	=mdaourouch
+M’dhilla	TN	1a5	23	=mdhilla
+Mdiq	MA	i4	32	
+Me Pa Li	MM	38	14	
+Me Taw	MM	116	23	
+Mead	US	1y	20	
+Mead	US	4g	18	
+Mead Valley	US	6	25	
+Meade	US	4o	14	
+Meadela	PT	11b	22	
+Meadow Glade	US	1y	15	
+Meadow Lake	CA	cy	19	
+Meadow Lake	US	69	18	
+Meadow Lakes	US	bi	21	
+Meadow Oaks	US	k	15	
+Meadow Vista	US	6	17	
+Meadow Woods	US	k	26	
+Meadowbrook	US	2f	25	
+Meadowbrook	US	2r	21	
+Meadowbrook	US	6	17	
+Meadowdale	US	1y	16	
+Meadowlakes	US	9	14	
+Meadowood	US	5	16	
+Meadows	AU	7y	12	
+Meadows Place	US	9	18	
+Meadview	US	4h	12	
+Meadville	US	5	24	
+Meaford	CA	2g	19	
+Méagui	CI	33	32	=meagui
+Mealhada	PT	c9	19	
+Meámbar	HN	ih	23	=meambar
+Meana Sardo	IT	37	14	
+Meaño	ES	4b	19	=meano
+Meano	IT	4v	15	
+Méantouo	CI	10	17	=meantouo
+Measham	GB	0	19	
+Méaudre	FR	3	12	=meaudre
+La Meauffe	FR	12	11	=meauffe
+Méaulte	FR	b	12	=meaulte
+Meaux	FR	p	30	
+Mebane	US	1i	24	
+Mèbifon	CI	31	18	=mebifon
+Mebisa	BT	1mr	16	
+Mébo	CI	2x	14	=mebo
+Meca	PT	74	14	
+Mecapaca	BO	ep	23	
+Mecapalapa	MX	m	16	
+Mecatán	MX	7d	16	=mecatan
+Mecatepec	MX	3w	15	
+Mecatlán	MX	l	20	=mecatlan
+Mecatlán	MX	1s	14	=mecatlan
+Mecayapan	MX	l	21	
+Mecca	US	6	21	
+Mechanic Falls	US	3f	15	
+Mechanicsburg	US	5	21	
+Mechanicsburg	US	r	13	
+Mechanicstown	US	c	20	
+Mechanicsville	US	2f	28	
+Mechanicsville	US	5	16	
+Mechanicsville	US	24	13	
+Mechanicsville	US	34	11	
+Mechanicville	US	c	19	
+Mechcheri	IN	4	27	
+Mechelen	BE	d	32	
+Mechelen	NL	62	13	
+Mechelen-aan-de-Maas	BE	d	24	=mechelen aan de maas
+Mechelen-Bovelingen	BE	d	13	=mechelen bovelingen
+Mechelen	BE	d	32	=mecheln
+Mecheria	DZ	1v8	31	
+Mechernich	DE	1a	27	
+Mechetinskaya	RU	86	20	
+Mukhaylá	LY	1i4	14	=mechili
+Mechita	AR	58	13	
+Mechoacanejo	MX	1t	16	
+Měcholupy	CZ	9h	11	=mecholupy
+Méchouar de Casablanca	MA	gd	16	=mechouar de casablanca
+Méchouar-Kasba	MA	fj	25	=mechouar kasba
+Mechraa Bel Ksiri	MA	hs	28	
+Meshchovsk	RU	fq	18	=mechtchovsk
+Mechterstädt	DE	2l	12	=mechterstadt
+Měčín	CZ	9s	12	=mecin
+Mecitözü	TR	14l	20	=mecitozu
+Meckenbeuren	DE	8	23	
+Meckenheim	DE	1a	26	
+Meckenheim	DE	q	17	
+Meckesheim	DE	8	19	
+Mécleuves	FR	e	11	=mecleuves
+Meclov	CZ	9s	12	
+Meco	ES	70	23	
+Mecoacán	MX	3w	15	=mecoacan
+Mecoacán 2da. Sección (San Lorenzo)	MX	3w	14	=mecoacan 2da seccion san lorenzo
+Meconta	MZ	tc	22	
+Mecseknádasd	HU	mp	13	=mecseknadasd
+Meda	IT	2	26	
+Mêda	PT	12b	20	=meda
+Međa	RS	4e	13	=meda
+Medak	IN	57	29	
+Médan	FR	p	13	=medan
+Medanitos	AR	hn	11	
+Medankarwadi	IN	w	23	
+Médanos	AR	58	21	=medanos
+Medar	TR	lw	14	
+Medchal	IN	57	29	
+Meddappakkam	IN	4	29	
+Meddersheim	DE	q	12	
+Mede	IT	2	20	
+Medebach	DE	1a	21	
+Médého	DJ	1fe	18	=medeho
+Medeiros	BR	f	18	
+Medeiros Neto	BR	1o	26	
+Medellin	PH	23	23	
+Medellín	ES	56	15	=medellin
+Medellín de Bravo	MX	l	17	=medellin de bravo
+Medellín y Madero Segunda Sección	MX	3w	21	=medellin y madero segunda seccion
+Medemblik	NL	5n	21	
+Medenychi	UA	71	17	
+Medenychi	UA	71	17	=medenyci
+Medenychi	UA	71	17	=medenytschi
+Mederdra	MR	13w	20	
+Medesano	IT	1e	17	
+Medfield	US	1g	20	
+Medford	US	47	33	
+Medford	US	1g	30	
+Medford	US	c	26	
+Medford	US	1q	19	
+Medford	US	2a	12	
+Medford Lakes	US	x	18	
+Medgidia	RO	a1	30	
+Medgyesegyháza	HU	h9	18	=medgyesegyhaza
+Medha	IN	w	18	
+Media	US	5	20	
+Media Luna	CU	yo	25	
+Medianeira	BR	1v	29	
+Mediapolis	US	34	13	
+Mediaş	RO	bt	31	=medias
+Medias Aguas	MX	l	12	
+Mediaş	RO	bt	31	=mediasch
+Médibli	CI	10	14	=medibli
+Medical Lake	US	1y	19	
+Medicilândia	BR	68	28	=medicilandia
+Medicina-Buda	IT	1e	21	=medicina
+Medicina-Buda	IT	1e	21	=medicina buda
+Medicine Hat	CA	7b	31	
+Medicine Lodge	US	4o	15	
+Medieşu Aurit	RO	9t	21	=mediesu aurit
+Mediglia	IT	2	14	
+Medina	US	r	28	
+Medina	BR	f	25	
+Medina	MX	19	24	
+Medina	PH	3u	22	
+Medina	CO	8v	21	
+Medina	US	2a	20	
+Medina	US	c	19	
+Medina	US	2z	18	
+Medina	US	9	18	
+Medina	US	9	17	
+Medina	US	1y	17	
+Medina de las Torres	ES	56	13	
+Medina de Pomar	ES	3e	19	
+Medina de Ríoseco	ES	3e	19	=medina de rioseco
+Medina del Campo	ES	3e	26	
+Médina Gounas	SN	10o	28	=medina gounas
+Medina Sidonia	ES	y	23	
+Médina-Yorofoula	SN	10o	16	=medina yorofoula
+Medinah	US	n	15	
+Medindie	AU	7y	12	
+Medininagar	IN	3r	32	
+Medio Sitio	MX	19	13	
+Mediona	ES	2q	14	
+Mediouna	MA	gd	26	
+Médis	FR	a	15	=medis
+Medjez el Bab	TN	16x	26	
+Međugorje	BA	5p	15	=medjugorie
+Međugorje	BA	5p	15	=medjugorje
+Medzhybizh	UA	f9	12	=medjybij
+Medkovets	BG	8x	17	
+Medlánky	CZ	46	19	=medlanky
+Medlingen	DE	1	11	
+Medlov	CZ	7a	14	
+Medné	SK	a7	18	=medne
+Mednogorsk	RU	f2	27	
+Mednogorskiy	RU	k4	18	
+Medolago	IT	2	15	
+Medole	IT	2	17	
+Medolla	IT	1e	19	
+Médon	CI	33	18	=medon
+Médouneu	GA	1lk	16	=medouneu
+Medpalli	IN	57	22	
+Medranos	MX	19	13	
+Medraz	AT	5b	12	
+Médréac	FR	s	13	=medreac
+Mędrzechów	PL	28	12	=medrzechow
+Međugorje	BA	5p	15	=medugorje
+Medulin	HR	nc	17	
+Medulla	US	k	21	
+Meduna di Livenza	IT	o	15	
+Meduno	IT	53	12	
+Medvedevka	UA	30	12	
+Medvedevo	RU	my	26	
+Medvedevo	UA	30	14	
+Medveditskiy	RU	em	13	
+Medvedok	RU	by	14	
+Medvedovskaya	RU	3q	25	
+Medvezh’i Ozëra	RU	2v	15	=medvezhi ozera
+Medvezh’yegorsk	RU	g8	24	=medvezhyegorsk
+Medvode	SI	23l	23	
+Medway	US	1g	23	
+Medway	US	3f	13	
+Medyka	PL	3l	16	
+Medyn	RU	fq	21	
+Medzev	SK	fh	18	
+Medzhybizh	UA	f9	12	
+Medzibrod	SK	fz	13	
+Medzilaborce	SK	ci	19	
+Medziphema	IN	oh	21	
+Mee Pya	MM	38	19	
+Meeden	NL	cr	13	
+Meeder	DE	1	18	
+Meedhoo	MV	267	14	
+Medlov	CZ	7a	14	=meedl
+Meeker	US	4g	16	
+Meeker	US	3k	12	
+Meeme	US	1q	13	
+Meenambakkam	IN	4	26	
+Meensel-Kiezegem	BE	d	12	=meensel kiezegem
+Meer	BE	d	17	
+Meerane	DE	1f	25	
+Meerbeck	DE	j	15	
+Meerbeek	BE	d	15	
+Meerbeke	BE	d	19	
+Meerbusch	DE	1a	30	
+Meerdonk	BE	d	15	
+Meerdorf	DE	j	12	
+Meerhout	BE	d	22	
+Meerle	BE	d	17	
+Meerlo	NL	62	13	
+Meerpet	IN	57	28	
+Meersburg	DE	8	19	
+Meerssen	NL	62	19	
+Meerzorg	SR	1hz	23	
+Mées	FR	a	13	=mees
+Meethari Marwar	IN	2m	24	
+Meetse	ZA	a6	14	
+Meeuwen	BE	d	19	
+Mefallesim	IL	9e	11	
+Mefallesim	IL	9e	11	=mefalsim
+Meftah	DZ	sy	29	
+Mēga	ET	an	20	=mega
+Megadim	IL	g1	12	
+Megála Kalývia	GR	ah	15	=megala kalyvia
+Megáli Khóra	GR	9f	13	=megali khora
+Megáli Panagía	GR	3o	16	=megali panagia
+Megalochóri	GR	ah	13	=megalochori
+Megalópoli	GR	8g	19	=megalopoli
+Megalópoli	GR	8g	19	=megalopolis
+Mégara	GR	6j	26	=megara
+Mégara	GR	6j	26	=megare
+Megarine	DZ	1qx	28	
+Megen	NL	40	13	
+Meget	RU	88	21	
+Megève	FR	3	19	=megeve
+Meggen	CH	db	20	
+Meggett	US	3i	12	
+Meghahatuburu	IN	3r	20	
+Meghnagar	IN	1b	23	
+Meghradzor	AM	g9	15	
+Meghraj	IN	21	23	
+Meghrashen	AM	hu	12	
+Meghri	AM	tq	17	
+Megion	RU	fg	30	
+Megliadino San Fidenzio	IT	o	14	
+Megliadino San Vitale	IT	o	13	
+Meghri	AM	tq	17	=megri
+Mégrine	TN	13y	27	=megrine
+Megion	RU	fg	30	=meguion
+Megyaszó	HU	9c	16	=megyaszo
+Mehadia	RO	9z	19	
+Meharrize	EH		23	=mehaires
+Mehal Mēda	ET	dl	26	=mehal meda
+Méhana	NE	ut	29	=mehana
+Mehar	PK	72	27	
+Meharrize	EH		23	
+Mehatpur	IN	z	19	
+Mehatpur Basdehra	IN	bw	22	
+Mehdī Rajeh	IR	64	14	=mehdi rajeh
+Mehdia daira de meghila	DZ	1cf	27	
+Mehdiabad	AZ	wh	25	
+Mehdīābād	IR	fl	13	=mehdiabad
+Mehdīābād	IR	5u	11	=mehdiabad
+Mehdya	MA	hs	27	
+Mehendiganj	BD	q4	29	
+Mehestan	IR	j4	32	
+Mehidpur	IN	1b	28	
+Mehkar	IN	w	29	
+Méhkerék	HU	h9	15	=mehkerek
+Mehlbach	DE	q	12	
+Mehlebān	IR	64	14	=mehleban
+Mehlingen	DE	q	17	
+Mehlmeisel	DE	1	13	
+Mehltheuer	DE	1f	13	
+Mehlville	US	27	27	
+Mehmand	IN	4s	21	
+Mehmand Chak	PK	z	19	
+Mehmāndār-e Soflá	IR	5c	11	=mehmandar e sofla
+Mehmood Pora	IN	6n	22	
+Mehnagar	IN	13	24	
+Mehndāwal	IN	13	26	=mehndawal

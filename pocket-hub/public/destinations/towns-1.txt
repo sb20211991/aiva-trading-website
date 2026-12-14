@@ -1,0 +1,4395 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Amuquhu	CN	20	23	
+Āmūr	IN	57	31	=amur
+Amurrio	ES	94	22	
+Amursk	RU	gz	29	
+Amurskoye	UA	30	16	
+Amurzet	RU	u7	19	
+Amvrosiyivka	UA	4q	26	
+Amygdaleónas	GR	c4	16	=amygdaleonas
+Amýntaio	GR	lf	17	=amyndeo
+Amýntaio	GR	lf	17	=amyntaio
+Amzacea	RO	a1	17	
+Amzya	RU	8m	19	
+An Bá	VN	18s	17	=an ba
+Dungloe	IE	jp	12	=an clochan liath
+Dingle	IE	a2	14	=an daingean
+An Hà	VN	gg	21	=an ha
+An Hải	VN	gg	32	=an hai
+An Hòa	VN	yh	22	=an hoa
+An Khê	VN	1dx	32	=an khe
+An Muileann gCearr	IE	51	27	
+An Nabī Ilyās	PS	2d	12	=an nabi ilyas
+An Nabk	SY	ok	31	
+An-Najaylah	EG	15b	25	=an najaylah
+An Najdah	OM	1x4	14	
+An Nāqūrah	PS	2d	13	=an naqurah
+An Nāşirīyah	EG	zx	26	=an nasiriyah
+An Nāşirīyah	LY	1cu	25	=an nasiriyah
+An Naşr	PS	mu	20	=an nasr
+An Naşşārīyah	PS	2d	13	=an nassariyah
+An Nazlah	PS	mu	15	
+An Nazlah ash Sharqīyah	PS	2d	13	=an nazlah ash sharqiyah
+An Nimas	SA	11g	26	
+An Nūbārīyah	EG	q5	26	=an nubariyah
+An Nuşayrāt	PS	mu	28	=an nusayrat
+An Nuway‘imah	PS	2d	12	=an nuway imah
+Lorient	FR	s	30	=an oriant
+An Ros	IE	51	22	
+An Thới	VN	no	14	=an thoi
+An Trạch	VN	s3	27	=an trach
+Ānā Khātūn	IR	5c	21	=ana khatun
+‘Anabtā	PS	2d	20	=anabta
+Anacapri	IT	17	20	
+Anacleto Canabal 2da. Sección	MX	3w	19	=anacleto canabal 2da seccion
+Anacleto Canabal 3ra. Sección	MX	3w	16	=anacleto canabal 3ra seccion
+Anaconda	US	8x	23	
+Anacortes	US	1y	25	
+Anacostia	US	ev	23	
+Anadarko	US	3k	21	
+Anadia	BR	8l	25	
+Anadyr	RU	173	28	=anadir
+Anadolukavağı	TR	9n	13	=anadolukavagi
+Anadyr	RU	173	28	
+Anagé	BR	1o	26	=anage
+Anagni	IT	2h	22	
+Anagni	IT	2h	22	=anagnia
+‘Anah	IQ	16n	28	=anah
+Anahawan	PH	3m	16	
+Anahim Lake	CA	4d	13	
+Anahola	US	4x	15	
+Anáhuac	MX	97	25	=anahuac
+Anahuac	MX	l	24	
+Anáhuac	MX	98	17	=anahuac
+Anahuac	US	9	16	
+Anahy	BR	1v	16	
+Anaimalai	IN	4	25	
+Anaime	CO	dk	27	
+Ānaiyūr	IN	4	31	=anaiyur
+Anajás	BR	68	27	=anajas
+Anajatuba	BR	44	26	
+Anak	KP	1be	25	
+Anak Bukit	SG		26	
+Anak Bukit	MY	8w	24	
+Anaka	UG	k9	26	
+Anakan	PH	3u	17	
+Anakao	MG	zz	16	
+Anakapalle	IN	3d	32	
+Anakasiá	GR	ah	11	=anakasia
+Anakikro	CI	3c	12	
+Anaklia	GE	uq	12	
+Analalava	MG	kc	22	
+Analândia	BR	u	18	=analandia
+Analco de Ponciano Arriaga (Santa Cruz Analco)	MX	m	15	=analco de ponciano arriaga santa cruz analco
+Anamã	BR	bc	22	=anama
+Anamakro	CI	2i	12	
+Anamas	TR	vf	16	
+Anambongan	PH	2y	15	
+Anamizu	JP	pq	25	
+Anamorós	SV	17z	16	=anamoros
+Anamosa	US	34	20	
+Anamur	TR	c5	31	
+Anan	JP	ml	32	
+Ananás	BR	6y	22	=ananas
+Ananbin	MM	38	21	
+Anand Nagar	IN	3x	14	
+Ananda	CI	2i	17	
+Anandanagar	IN	hg	24	
+Anandnagar	IN	13	23	
+Anandpar	IN	21	23	
+Anandpur	IN	41	29	
+Anandpur	IN	z	24	
+Anandravy	MG	1gj	18	
+Ananguié	CI	31	23	=ananguie
+Ananyiv	UA	2p	21	=ananiv
+Anantabati	IN	4f	22	
+Anantapuram	IN	4	20	
+Anantpur	IN	w	20	
+Ananyiv	UA	2p	21	
+Anao	PH	1n	18	
+Anao	GU	1y2	15	
+Anapa	RU	3q	31	
+Anapoima	CO	8v	20	
+Anapskaya	RU	3q	24	
+Anapu	BR	68	27	
+Anapurus	BR	44	24	
+Anār	IR	cs	25	=anar
+Anār Darah	AF	20z	23	=anar darah
+Anār Marz	IR	64	13	=anar marz
+Anārak	IR	5u	14	=anarak
+Anarcs	HU	a4	14	
+Anārestān	IR	bj	17	=anarestan
+Añasco	PR	1lz	24	=anasco
+Anastácio	BR	aw	26	=anastacio
+Anastasiyevka	RU	86	13	
+Anastasiyevskaya	RU	3q	23	
+‘Anātā	PS	2d	23	=anata
+Anatolí	GR	fo	23	=anatoli
+Anatolikó	GR	3o	16	=anatoliko
+Añatuya	AR	px	26	=anatuya
+Anau	PF	1aw	13	
+Anaurilândia	BR	aw	21	=anaurilandia
+Anávra	GR	ah	12	=anavra
+Anávyssos	GR	6j	20	=anavyssos
+Anayazı	TR	ez	15	=anayazi
+Anbār Ālūm	IR	cq	20	=anbar alum
+‘Anbarābād	IR	cs	26	=anbarabad
+‘Anbarān	IR	h8	19	=anbaran
+Anbī	IR	ae	12	=anbi
+Anbyŏn-ŭp	KP	1iw	28	=anbyon up
+Ançã	PT	ho	16	=anca
+Ankaran	SI	2fm	21	=ancarano
+Ancaster	CA	2g	29	
+Ancaster	GB	0	12	
+Ancasti	AR	hn	17	
+Ancenis	FR	t	21	
+Ancerville	FR	e	16	
+Ancharakandy	IN	14	26	
+Anchau	NG	t7	25	
+Anchieta	BR	au	27	
+Anchieta	BR	2n	20	
+Anchione	IT	29	12	
+Anchor Point	US	bi	14	
+Anchorage	US	3g	15	
+Anchovy	JM	1ke	18	
+Ancien-Prozi	CI	1u	27	=ancien prozi
+Ancient Oaks	US	5	20	
+Les Ancizes	FR	3	14	=ancizes comps
+Ancón	PA	pa	25	=ancon
+Ancône	FR	3	11	=ancone
+Ancud	CL	p3	29	
+Ancuya	CO	cv	20	
+Ancy-le-Franc	FR	1j	11	=ancy le franc
+Ancy-sur-Moselle	FR	e	13	=ancy sur moselle
+Anda	PH	2y	16	
+Andabīl	IR	h8	12	=andabil
+Andacollo	CL	v9	22	
+Andacollo	AR	n3	17	
+Andada	IN	21	24	
+Andaeuk Haeb	KH	16w	19	
+Andahuaylas	PE	1m2	25	
+Andalan	PH	5f	16	
+Andalen	SE	6w	14	
+Andalgalá	AR	hn	25	=andalgala
+Andalo	IT	4v	11	
+Åndalsnes	NO	n0	16	=andalsnes
+Andalucía	CO	gn	26	=andalucia
+Andalusia	US	2r	23	
+Andalusia	US	n	12	
+Andance	FR	3	11	=andanca
+Andance	FR	3	11	
+Andancette	FR	3	12	
+Andanía	GR	8g	14	=andania
+Andapa	MG	1g1	28	
+Andarāb	IR	5c	15	=andarab
+Andaraí	BR	1o	23	=andarai
+Andarak	KG	pk	21	
+Andard	FR	t	15	
+Andarvar	IR	64	13	
+Andau	AT	9m	15	
+Andé	CI	3h	24	=ande
+Andé	CI	31	16	=ande
+Andé	FR	12	11	=ande
+Andechs	DE	1	17	
+Andel	NL	40	15	
+Andelfingen	CH	6p	13	
+Andelnans	FR	1j	12	
+Andelsbuch	AT	c7	15	
+Andelst	NL	50	16	
+Andenes	NO	lm	17	
+Andenne	BE	g	26	
+Andéranboukan	ML	1ur	25	=anderanboukan
+Anderlues	BE	g	23	
+Andermatt	CH	16c	12	
+Andernach	DE	q	27	
+Andernos-les-Bains	FR	a	22	=andernos les bains
+Anderslöv	SE	7j	14	=anderslov
+Anderson	US	2e	31	
+Anderson	US	3i	28	
+Anderson	US	6	22	
+Anderson	US	27	14	
+Anderstorp	SE	hk	19	
+Anderstorp	SE	6w	19	
+Andes	CO	7p	24	
+Andeville	FR	b	16	
+Andezeno	IT	15	14	
+Andi	RU	6c	19	
+Andianou	CI	2i	12	
+Andijk	NL	5n	21	
+Andilamena	MG	16m	30	
+Andili	PH	4p	18	
+Andilly	FR	p	15	
+Andilly	FR	a	14	
+Andipalayam	IN	4	26	
+Āndippatti	IN	4	27	=andippatti
+Andirá	BR	1v	25	=andira
+Andırın	TR	vg	22	=andirin
+Antirrio	GR	9f	16	=andirrio
+Andkhoy	AF	210	29	
+Andlau	FR	e	14	
+Ando-Zumé	CI	2x	13	=ando zume
+Andoain	ES	94	24	
+Hell-Ville	MG	179	30	=andoany
+Andobo	CI	2x	13	
+Andocs	HU	je	12	
+Andokro	CI	2x	12	
+Andol	IN	57	26	
+Andolsheim	FR	e	15	
+Andop	PH	4p	22	
+Andora	IT	77	20	
+Andorf	AT	4l	16	
+Andorinha	BR	1o	24	
+Andornaktálya	HU	eg	16	=andornaktalya
+Andorno Cacciorna	IT	15	16	
+Andorno Cacciorna	IT	15	16	=andorno micca
+Andorra	ES	82	21	
+Andosilla	ES	c0	16	
+Andou Mbatto	CI	3h	16	
+Andoufoué	CI	2x	13	=andoufoue
+Andouillé	FR	t	15	=andouille
+Andoung Pou	KH	x6	18	
+Andoung Thma	KH	1pu	20	
+Andoung Trabaek	KH	1qo	19	
+Andoung Tuek	KH	1eb	13	
+Andovce	SK	7s	14	
+Andover	GB	0	29	
+Andover	US	2a	28	
+Andover	US	4o	23	
+Andover	US	k	22	
+Andover	US	1g	21	
+Andover	US	5e	15	
+Andover	US	r	12	
+Andover	US	c	11	
+Andovoranto	MG	16r	22	
+Andra	RU	fg	14	
+Andradas	BR	f	30	
+Andradina	BR	u	30	
+Andrano	IT	2u	17	
+Andrăşeşti	RO	b4	16	=andrasesti
+Andratx	ES	af	23	
+Andravída	GR	9f	17	=andravida
+André da Rocha	BR	18	12	=andre da rocha
+Andreapol’	RU	d6	22	=andreapol
+Andrei Șaguna	RO	8e	14	=andrei saguna
+Andreiaşu de Jos	RO	8z	15	=andreiasu de jos
+Andrelândia	BR	f	23	=andrelandia
+Andreotta	IT	2k	20	
+Andres	FR	b	13	
+Andres Bonifacio	PH	1h	20	
+Andrés Quintana Roo	MX	3w	11	=andres quintana roo
+Andresito	AR	b9	24	
+Andrespol	PL	8b	17	
+Andrest	FR	h	12	
+Andrésy	FR	p	23	=andresy
+Andretta-Mattinella	IT	17	13	=andretta
+Andretta-Mattinella	IT	17	13	=andretta mattinella
+Andrews	US	9	25	
+Andrews	US	3i	16	
+Andrews	US	1i	14	
+Andrews	US	2e	12	
+Andrews Air Force Base	US	24	16	
+Andreyevka	RU	2v	21	
+Andreyevo	RU	dn	19	
+Andreyevskoye	RU	2v	25	
+Andrezé	FR	t	14	=andreze
+Andrézieux-Bouthéon	FR	3	22	=andrezieux
+Andrézieux-Bouthéon	FR	3	22	=andrezieux boutheon
+Andria	IT	2u	34	
+Andrid	RO	9t	17	
+Andrieşeni	RO	5q	19	=andrieseni
+Andriyevo-Ivanivka	UA	2p	14	=andriievo ivanivka
+Andriyivka	UA	7x	16	=andriivka
+Andriivka	UA	2p	12	
+Andrijaševci	HR	kf	15	=andrijasevci
+Andrijevica	ME	281	15	
+Andrimont	BE	g	20	
+Andrivka	UA	7x	13	
+Andriyevo-Ivanivka	UA	2p	14	=andriyevo ivanivka
+Andriyivka	UA	79	22	
+Andriyivka	UA	7x	16	
+Andriyivka	UA	4q	16	
+Andriyivka	UA	xq	13	
+Andriyivka	UA	4q	11	
+Andro	IN	i0	21	
+Andros	GR	i3	18	
+Andros Town	BS	244	15	
+Andrott	IN	154	23	
+Androúsa	GR	8g	14	=androusa
+Andrushivka	UA	do	22	
+Andrychów	PL	28	26	=andrychow
+Andújar	ES	y	28	=andujar
+Andulo	AO	100	30	
+Anduze	FR	h	17	=andusa
+Anduze	FR	h	17	
+Andwil	CH	br	14	
+Andwil	CH	br	14	=andwil sg
+Andzhiyevskiy	RU	7i	20	
+Aneby	SE	hk	18	
+Åneby	NO	hw	13	=aneby
+Aného	TG	1b2	29	=aneho
+Anekal	IN	26	29	
+Anékouadiokro	CI	3h	16	=anekouadiokro
+Añelo	AR	n3	21	=anelo
+Anenecuilco	MX	5m	23	
+Anenii Noi	MD	1m0	25	
+Annesse-et-Beaulieu	FR	a	12	=anessa e beuluoc
+Anet	FR	1d	16	
+Ins	CH	5z	16	=anet
+Anetz	FR	t	13	
+Änew	TM	f4	31	=anew
+Aneykro	CI	3h	15	
+Anéza	GR	fo	12	=aneza
+Anfu	CN	i	29	
+Anfu	CN	20	28	
+Ang Thong	TH	1h4	28	
+Anga	CI	3h	12	
+Angad	PH	bp	15	
+Angadanan	PH	43	18	
+Angagui	CI	33	20	
+Angahuan	MX	1c	19	
+Angamacutiro de la Unión	MX	1c	20	=angamacutiro de la union
+Angamāli	IN	14	28	=angamali
+Angamankro	CI	2x	12	
+Angan-Konankro	CI	2i	11	=angan konankro
+Angār	IN	3a	20	=angar
+Angaston	AU	7y	14	
+Angat	PH	1n	31	
+Angatel	PH	2y	15	
+Angath	AT	5b	11	
+Angatuba	BR	u	26	
+Angaye	CI	3c	12	
+Angbavia	CI	2i	12	
+Angboudjou	CI	3h	12	
+Ånge	SE	m2	17	=ange
+Ange-Gardien	CA	1p	15	=ange gardien
+Angeghakot	AM	tq	12	
+Angeiras	PT	5y	19	
+Jaltenango de la Paz	MX	v	23	=angel albino corzo
+Ángel Albino Corzo (Guadalupe)	MX	v	13	=angel albino corzo guadalupe
+Angel Fire	US	69	12	
+Ángel Gallardo	AR	bs	13	=angel gallardo
+Ángel R. Cabada	MX	l	24	=angel r cabada
+Ángel R. Cabada	MX	l	24	=angel r cabadas
+Angelândia	BR	f	21	=angelandia
+Ángeles	CR	1a9	12	=angeles
+Ängelholm	SE	7j	27	=angelholm
+Angelim	BR	52	22	
+Angelina	BR	2n	19	
+Angelochóri	GR	3o	13	=angelochori
+Angelochóri	GR	3o	12	=angelochori
+Angelókastro	GR	9f	13	=angelokastro
+Angelópolis	CO	7p	15	=angelopolis
+Angels Camp	US	6	16	
+Angera	IT	2	18	
+Angerberg	AT	5b	12	
+Angered	SE	6w	11	
+Angeren	NL	50	15	
+Angerlo	NL	50	12	
+Angermünde	DE	3y	24	=angermunde
+Angern	DE	2b	13	
+Angern an der March	AT	2o	13	
+Angersdorf	DE	2b	12	
+Angerville	FR	p	17	
+Angerville-l'Orcher	FR	12	13	=angerville lorcher
+Angervilliers	FR	p	13	
+Angevillers	FR	e	12	
+Anghelești	RO	8z	12	=anghelesti
+Anghiari	IT	29	16	
+Angiari	IT	o	13	
+Angical	BR	1o	24	
+Angical do Piauí	BR	48	20	=angical do piaui
+Angico	BR	6y	16	
+Angicos	BR	5a	23	
+Angicourt	FR	b	13	
+Angier	US	1i	19	
+Ângk Tasaôm	KH	162	24	=angk tasaom
+Angkor Angk	KH	1bp	19	
+Ângkôr Chey	KH	p1	18	=angkor chey
+Angkor Meas	KH	p1	20	
+Angkor Sar	KH	1bp	22	
+Angkoul	KH	1tt	21	
+Anglanou	CI	3h	15	
+Anglès	ES	2q	19	=angles
+Angles	FR	t	14	
+Anglesea	AU	4w	15	
+Anglesola	ES	2q	12	
+Anglet	FR	a	29	
+Angleton	US	9	26	
+Angleur	BE	g	22	
+Angoakro	CI	2i	17	
+Angobila	CI	3c	12	
+Angoda	CI	2i	18	
+Angoikoi	CI	31	13	
+Angol	CL	jg	30	
+Angola	US	2e	22	
+Angola	US	c	15	
+Angola on the Lake	US	c	13	
+Angolo Terme	IT	2	15	
+Angolokaha	CI	2x	13	
+Angostura	MX	45	20	
+Angostura	CO	7p	18	
+Angouassi	CI	fd	12	
+Angoubékoua	CI	31	16	=angoubekoua
+Angoulême	FR	a	31	=angouleme
+Angoulins	FR	a	17	
+Angovia	CI	1u	19	
+Angra do Heroísmo	PT	f5	23	=angra do heroismo
+Angres	FR	b	18	
+Angresse	FR	a	12	
+Angri	IT	17	28	
+Anguera	BR	1o	23	
+Anguil	AR	hz	15	
+Anguillara Sabazia	IT	2h	24	
+Anguillara Veneta	IT	o	16	
+Angul	IN	41	29	
+Angoulême	FR	a	31	=angulema
+Ângulo	BR	1v	17	=angulo
+Anguo	CN	5w	32	
+Angus	CA	2g	22	
+Angústias	PT	f5	15	=angustias
+Angut	IR	h8	16	
+Angwin	US	6	16	
+Angy	FR	b	12	
+Anhausen	DE	q	12	
+Anhchanh Rung	KH	10j	19	
+Anhée	BE	g	20	=anhee
+Anhembi	BR	u	19	
+Anhiers	FR	b	11	
+Anhua	CN	20	27	
+Anhumas	BR	u	18	
+Ani-e	PH	3u	17	=ani e
+Ania-Assikasso	CI	2i	17	=ania assikasso
+Anialesso	CI	3h	14	
+Aniane	FR	h	15	
+Aniassué	CI	3h	23	=aniassue
+Anibongan	PH	4p	15	
+Aniche	FR	b	22	
+Anicuns	BR	3j	25	
+Anié	TG	sn	28	=anie
+Anières	CH	kk	16	=anieres
+Anieș	RO	ap	13	=anies
+Anif	AT	8c	14	
+Anihar	IN	z	11	
+Anıl	TR	ca	13	=anil
+Anilao	PH	3z	16	
+Animaná	AR	dd	13	=animana
+Animas	PR	1h7	13	
+Ánimas Trujano	MX	11	18	=animas trujano
+‘Anīn	PS	2d	17	=anin
+Anina	RO	9z	22	
+Anini	IN	kx	15	
+Aninoasa	RO	5s	20	
+Aninoasa	RO	bx	20	
+Aninoasa	RO	aj	19	
+Aninoasa	RO	66	18	
+Aniołki	PL	6f	18	=aniolki
+Anísio de Abreu	BR	48	22	=anisio de abreu
+Añisoc	GQ	1gq	24	=anisoc
+Añisoc	GQ	1gq	24	=anisok
+Anita Garibaldi	BR	2n	21	
+Anitápolis	BR	2n	17	=anitapolis
+Anito	PH	3m	14	
+Anitrella-Chiaiamari	IT	2h	15	=anitrella chiaiamari
+Aniva	RU	ht	21	
+Aniva	RU	ht	21	=aniwa
+Anoixi	GR	6j	20	=anixi
+Anizy-le-Château	FR	b	14	=anizy le chateau
+Anjad	IN	1b	27	
+Anjangaon	IN	w	30	
+Anjani Budruk	IN	w	19	
+Anjani Khurd	IN	w	16	
+Anjanvel	IN	w	13	
+Anjār	IN	21	32	=anjar
+‘Anjarah	JO	1cs	25	=anjarah
+Anjepy	MG	q2	20	
+Anjiang	CN	7e	30	
+Anjira	IN	41	20	
+Anjozorobe	MG	q2	26	
+Anju	KP	zi	30	
+Anju	CN	i	26	
+Anjugramam	IN	4	22	
+Anjuna	IN	ar	22	
+Anjūr	IN	14	22	=anjur
+Anka	NG	zq	24	
+Ankang	CN	76	23	
+Ankaran	SI	2fm	21	
+Ankarsrum	SE	jt	12	
+Ankazoabo	MG	zz	27	
+Ankazobe	MG	q2	27	
+Ankazondandy	MG	q2	24	
+Ankeny	US	34	30	
+Ankeveen	NL	5n	13	
+Anklam	DE	3n	24	
+Anklav	IN	21	26	
+Ankleshwar	IN	21	32	
+Anklesvar INA	IN	21	26	
+Ankola	IN	26	26	
+Ankpa	NG	t8	25	
+Ankum	DE	j	20	
+Anlan	CN	i	27	
+Anle Garden	CN	4i	21	
+Anloga	GH	19f	28	
+Anlong	CN	96	32	
+Anlong Phe	KH	1x8	18	
+Anlong Reab	KH	1w5	19	
+Anlong Romiet	KH	17t	19	
+Anlong Run	KH	16w	18	
+Anlong Thnaot	KH	1w5	22	
+Anlong Veaeng	KH	18p	31	
+Anlu	CN	e1	31	
+Anmenkou	CN	20	21	
+Anmore	CA	4d	15	
+Anna	RU	bh	25	
+Anna	US	9	23	
+Anna	US	n	18	
+Anna	ES	2t	16	
+Anna	CI	hi	15	
+Anna	US	r	13	
+Anna Maria	US	k	13	
+Anna Paulowna	NL	5n	21	
+Anna Regina	GY	2iz	27	
+Anna Valley	GB	0	16	
+Annaberg-Buchholz	DE	1f	26	=annaberg buchholz
+Annaburg	DE	2b	17	
+Annacotty	IE	a2	16	
+Annahilt	GB	7v	12	
+Annaka	JP	hj	31	
+Annāl Agrahāram	IN	4	23	=annal agraharam
+Annalong	GB	7v	14	
+Annāmalainagar	IN	4	24	=annamalainagar
+Annan	GB	16	21	
+Annandale	US	2f	29	
+Annandale	US	2a	17	
+Annandale	US	x	14	
+Annapolis	US	24	33	
+Annavāsal	IN	4	21	=annavasal
+Annay	FR	b	18	
+Anneberg	SE	jq	13	
+Annecy	FR	3	31	
+Annecy-le-Vieux	FR	3	26	=annecy le vieux
+Annékrou	CI	3h	12	=annekrou
+Annelund	SE	6w	12	
+Annemasse	FR	3	27	
+Annen	NL	dz	17	
+Annépé	CI	31	19	=annepe
+Annequin	FR	b	15	
+Annesse-et-Beaulieu	FR	a	12	=annesse et beaulieu
+Annet-sur-Marne	FR	p	16	=annet sur marne
+Annetta	US	9	13	
+Anneyron	FR	3	17	
+Annezin	FR	b	19	
+Annfield Plain	GB	0	22	
+Annicco	IT	2	13	
+Annigeri	IN	26	27	
+Annino	RU	7o	17	
+Anniston	US	2r	27	
+Anno	CI	31	21	
+Annoeullin	FR	b	22	
+Annonay	FR	3	25	
+Annone di Brianza	IT	2	15	
+Annone Veneto	IT	o	16	
+Annopol	PL	6u	16	
+Annot	FR	1m	11	
+Annotto Bay	JM	18v	19	
+Annunziata	IT	17	17	
+Annur	IN	4	25	
+Annville	US	5	18	
+Annville	US	3g	11	
+Annweiler am Trifels	DE	q	21	
+Ano Arhanes	GR	d0	18	
+Áno Kómi	GR	lf	12	=ano komi
+Áno Lekhónia	GR	ah	12	=ano lekhonia
+Áno Liósia	GR	6j	28	=ano liosia
+Áno Merá	GR	i3	13	=ano mera
+Áno Sýros	GR	i3	12	=ano syros
+Anógeia	GR	d0	15	=anogeia
+Anoia Inferiore	IT	2k	11	=anoia
+Anoia Inferiore	IT	2k	11	
+Anoia Superiore	IT	2k	12	
+Anoixi	GR	6j	20	
+Anoka	US	2a	26	
+Anolaima	CO	8v	23	
+Annonay	FR	3	25	=anonai
+Anonang	PH	23	19	
+Anonkro	CI	3h	13	
+Anopino	RU	dn	14	
+Anopog	PH	23	16	
+Anor	FR	b	17	
+Añora	ES	y	13	=anora
+Anori	BR	bc	25	
+Anoring	PH	1h	16	
+Annot	FR	1m	11	=anot
+Anouanze Bokaha	CI	2i	11	
+Anougbakro	CI	3h	17	
+Anould	FR	e	16	
+Anoumaba	CI	3h	21	
+Anoumabo	CI	2i	16	
+Anoumabou	CI	32	16	
+Añover de Tajo	ES	36	19	=anover de tajo
+Anpachi	JP	gx	24	
+Anping	CN	i	26	
+Anping	CN	7e	16	
+Anröchte	DE	1a	22	=anrochte
+Ans	BE	g	27	
+Ans	DK	8q	14	
+Ansalta	RU	6c	19	
+Ansauvillers	FR	b	11	
+Ansbach	DE	1	29	
+Anzhero-Sudzhensk	RU	bz	32	=anschero sudschensk
+Anse	FR	3	19	
+Anse à Galets	HT	rk	20	=anse a galets
+Anse-à-Pitre	HT	196	14	=anse a pitre
+Anse-à-Veau	HT	12a	14	=anse a veau
+Anse aux Pins	SC	284	18	
+Anse-Bertrand	GP	mv	19	=anse bertrand
+Anse Boileau	SC	282	22	
+Anse Ger	LC	1f0	13	
+Anse La Raye	MU		20	
+Anse La Raye	LC	1ym	16	
+Anse Rouge	HT	zw	18	
+Anse Royale	SC	283	21	
+Anse-Vata	NC	114	17	=anse vata
+Anselfingen	DE	8	13	
+Anseong	KR	l0	31	
+Anseremme	BE	g	15	
+Anserma	CO	ti	28	
+Ansermanuevo	CO	gn	24	
+Anseroeul	BE	g	11	
+Ansfelden	AT	4l	25	
+Ansheng	CN	i	21	
+Anshing	IN	w	25	
+Ansião	PT	eh	13	=ansiao
+Ansihuacuaro	MX	1c	12	
+Ansouis	FR	1m	12	=ansois
+Anson	US	9	16	
+Ansongo	ML	1dw	17	
+Ansonia	US	4z	25	
+Ansonia	US	r	12	
+Ansouis	FR	1m	12	
+Anstaing	FR	b	12	
+Ansted	US	60	13	
+Anstey	GB	0	20	
+Anstruther	GB	16	17	
+Ant	IN	13	21	
+Ant	IN	13	15	
+Anta	IN	2m	28	
+Anta	PT	5y	22	
+Anta	PE	gf	19	
+Anta Gorda	BR	18	20	
+Antagan Segunda	PH	43	18	
+Antāgarh	IN	4s	20	=antagarh
+Antakotako	MG	144	22	
+Antalaha	MG	1g1	31	
+Antaliya	IN	21	20	
+Antalovtsi	UA	2s	11	
+Antanandava	MG	16m	23	
+Antanhol	PT	ho	19	
+Antanifotsy	MG	1cm	31	
+Antanimena	MG	zz	18	
+Antarjal	IN	21	23	
+Antas	BR	1o	24	
+Antas	ES	y	17	
+Antdorf	DE	1	11	
+Antegnate	IT	2	16	
+Antella	IT	29	16	
+Antella	ES	2t	13	
+Antelope	US	6	29	
+Antelope Valley-Crestview	US	e5	13	=antelope valley crestview
+Antequera	ES	y	29	
+Antequera	PY	ze	16	
+Antessano	IT	17	17	
+Antheit	BE	g	18	
+Anthering	AT	8c	13	
+Anthicad	IN	14	22	
+Anthíli	GR	92	14	=anthili
+Anthisnes	BE	g	18	
+Anthiyur	IN	4	26	
+Rasun Anterselva - Rasen-Antholz	IT	4v	16	=antholz
+Anthony	US	69	22	
+Anthony	US	9	19	
+Anthony	US	4o	16	
+Anthoúsa	GR	6j	15	=anthousa
+Anthy-sur-Léman	FR	3	14	=anthy sur leman
+Anticala	PH	6m	17	
+Edelira	PY	p0	14	=antidia de matiauda
+Goa Velha	IN	ar	19	=antiga goa
+Antigny	FR	t	12	
+Antigo	US	1q	22	
+Antigonish	CA	81	19	
+Antigua Guatemala	GT	tj	33	=antigua
+Antigua	ES	8f	23	
+Antigua Guatemala	GT	tj	33	
+Stara Nekrasivka	UA	2p	16	=antigua nekrasivka
+Antigua Ocotepeque	HN	te	14	
+Antiguo Cuscatlán	SV	153	28	=antiguo cuscatlan
+Antiguo Morelos	MX	98	16	
+Antikyra	GR	92	13	
+Antimácheia	GR	i3	15	=antimacheia
+Antioch	US	n	24	
+Antipino	RU	ib	19	
+Antipolo	PH	1h	21	
+Antipolo	PH	22	19	
+Antipolo	PH	23	18	
+Antipolo	PH	1n	17	
+Antipolo	PH	22	15	
+Antipovka	RU	em	16	
+Antirrio	GR	9f	16	=antirion
+Antirrio	GR	9f	16	
+Anzio	IT	2h	29	=antium
+Bar	ME	1ma	28	=antivari
+Antlers	US	3k	16	
+Antofagasta de la Sierra	AR	hn	13	
+Antoing	BE	g	21	
+Antón	PA	lh	21	=anton
+Anton	BG	kc	14	
+Anton	US	9	12	
+Antón Lizardo	MX	l	20	=anton lizardo
+Antón Ruiz	PR	1iq	14	=anton ruiz
+Antonne	FR	a	12	=antona e trigonant
+Antonina	BR	1v	25	
+Antonina do Norte	BR	4y	20	
+Antoniny	UA	f9	15	
+Antônio Almeida	BR	48	16	=antonio almeida
+Antonio Amaro	MX	73	17	
+Antônio Cardoso	BR	1o	23	=antonio cardoso
+Antônio Carlos	BR	2n	23	=antonio carlos
+Antônio Carlos	BR	f	22	=antonio carlos
+Antônio Dias	BR	f	22	=antonio dias
+Antonio Escobedo	MX	1t	19	
+Antônio Gonçalves	BR	1o	22	=antonio goncalves
+Antonio J Bermúdez	MX	l	13	=antonio j bermudez
+Antônio João	BR	aw	22	=antonio joao
+Antônio Martins	BR	5a	20	=antonio martins
+Antônio Olinto	BR	1v	20	=antonio olinto
+Antônio Prado	BR	18	23	=antonio prado
+Antônio Prado de Minas	BR	f	13	=antonio prado
+Antônio Prado de Minas	BR	f	13	=antonio prado de minas
+Antonio Rosales	MX	6d	15	
+Antonio Rosales	MX	6d	11	
+Antonivka	UA	7n	23	
+Antonivka	UA	7n	14	
+Antonne	FR	a	12	
+Antonovo	BG	1l2	13	
+Antony	FR	p	31	
+Anton’yevka	RU	7g	13	=antonyevka
+Antopal’	BY	j6	13	=antopal
+Antratsyt	UA	6k	31	=antracyt
+Antrain	FR	s	13	
+Antran	FR	a	12	
+Antratsyt	UA	6k	31	
+Antratsyt	UA	6k	31	=antrazyt
+Antri	IN	1b	22	
+Antriftal	DE	1z	14	
+Antrim	GB	7v	26	
+Antrim	US	5e	13	
+Antrodoco	IT	2h	15	
+Antropovo	RU	lu	17	
+Antsahé	KM	h7	12	=antsahe
+Antsalova	MG	1om	30	
+Antsirabe Afovoany	MG	kc	23	
+Antsohihy	MG	kc	33	
+Antsohimbondrona	MG	179	28	
+Antu	CN	eo	30	
+Antu	IN	13	21	
+Antuco	CL	j5	17	
+Antúnez	MX	1c	21	=antunez
+Antúnez (Morelos)	MX	1c	22	=antunez morelos
+Antunovac	HR	ii	15	
+Antwerp	US	r	14	
+Anūch	IR	d1	14	=anuch
+Anuchino	RU	9k	18	
+Anulid	PH	2y	15	
+Anuling	PH	5f	22	
+Anuling	PH	1w	18	
+Anuling	PH	22	16	
+Anūpgarh	IN	2m	28	=anupgarh
+Anuppānadi	IN	4	27	=anuppanadi
+Anuppankulam	IN	4	23	
+Anūppur	IN	1b	25	=anuppur
+Anūpshahr	IN	13	26	=anupshahr
+Anushavan	AM	hu	14	
+Anvaing	BE	g	12	
+Anwaram	IN	57	20	
+Anwāri	IN	3a	20	=anwari
+Ānwén	CN	hh	30	=anwen
+Anwen	CN	i	27	
+Anxi	CN	i	20	
+Anxiang	CN	g7	28	
+Anyanfoutou	CI	3h	16	
+Anyinam	GH	s6	27	
+Anykščiai	LT	1gm	22	=anyksciai
+Anyós	AD	1u1	11	=anyos
+Anyuan	CN	20	29	
+Anza	US	6	16	
+‘Anzah	PS	2d	14	=anzah
+Anzano del Parco	IT	2	13	
+Anzegem	BE	d	24	
+Anzhero-Sudzhensk	RU	bz	32	=anzhero sudzhensk
+Anzi	CN	i	23	
+Anzi	IT	8u	12	
+Anzin	FR	b	24	
+Anzin-Saint-Aubin	FR	b	16	=anzin saint aubin
+Anzin-Saint-Aubin	FR	b	16	=anzin st aubin
+Anzing	DE	1	17	
+Anzio	IT	2h	29	
+Anzoátegui	CO	dk	16	=anzoategui
+Anzola dell'Emilia	IT	1e	21	=anzola dellemilia
+Ao Luek	TH	1ed	23	
+Aoi	JP	8r	25	
+Aoiz	ES	c0	15	
+Aoji-ri	KP	ne	28	=aoji ri
+Aojingchong	CN	4i	22	
+Aoki	JP	bf	18	
+Aokokro	CI	2x	12	
+Aonla	IN	13	30	
+Aoshi	CN	96	22	
+Aosta	IT	m5	32	
+Aouste-sur-Sye	FR	3	15	=aosta
+Aosta	IT	m5	32	=aoste
+Aoste	FR	3	14	
+Aotea	NZ	hv	18	
+Aouabo	CI	31	19	
+Aouakamissi	CI	2i	11	
+Aouan	CI	2i	12	
+Aoufous	MA	m9	12	
+Aougrout	DZ	zl	21	
+Aoulef	DZ	o8	26	
+Aoulouz	MA	lc	25	
+Auly	UA	7z	18	=aouly
+Aouniafoutou	CI	2x	12	
+Aounienfoutou	CI	3h	17	
+Aounyassou	CI	2i	13	
+Aounzé	CI	2x	13	=aounze
+Aourir	MA	lc	28	
+Aourossua	CI	3c	16	
+Aousja	TN	tx	19	
+Aoussakomoékrou	CI	2i	15	=aoussakomoekrou
+Aousserd	MA	20a	19	
+Aouste-sur-Sye	FR	3	15	=aouste sur sye
+Aoxi	CN	l4	32	
+Aoyama-hane	JP	ju	23	=aoyama hane
+Aozou	TD	1xh	14	
+Ấp Bình Chánh	VN	no	22	=ap binh chanh
+Ấp Bình Châu	VN	ir	24	=ap binh chau
+Ấp Hô Phòng	VN	s3	26	=ap ho phong
+Ấp Hòa Thanh	VN	xe	13	=ap hoa thanh
+Ap Lei Chau Estate	HK	9e	23	
+Ấp Long Thạnh	VN	no	28	=ap long thanh
+Ấp Long Thọ	VN	19e	16	=ap long tho
+Ấp Một	VN	s4	29	=ap mot
+Ấp Phú Hòa	VN	no	23	=ap phu hoa
+Ấp Phước Tĩnh	VN	ir	26	=ap phuoc tinh
+Ấp Tân Mỹ	VN	yh	21	=ap tan my
+Ấp Tân Ngãi	VN	19e	21	=ap tan ngai
+Ấp Xuân Sơn	VN	ir	22	=ap xuan son
+Apa	RO	9t	17	
+Apa Asău	RO	65	13	=apa asau
+Apac	UG	k9	32	
+Apache	US	3k	13	
+Apache Junction	US	4h	28	
+Apad	PH	22	16	
+Apaga	AM	9y	15	
+Apagy	HU	a4	15	
+Apahida	RO	9g	22	
+Apaj	HU	6r	12	
+Apalachicola	US	k	16	
+Apalachin	US	c	12	
+Apalani	MX	1l	13	
+Apam	GH	d8	25	
+Apan	MX	1s	28	
+Apango	MX	1l	19	
+San Isidro Apango	MX	11	11	=apango
+Apango de Zaragoza	MX	m	15	
+Apantéopan	MX	m	13	=apanteopan
+Apantla	MX	1l	11	
+Apapantilla	MX	m	14	
+Apapátaro	MX	4n	12	=apapataro
+Aparagra	CI	32	15	
+Aparan	AM	hm	20	
+Aparecida	BR	u	28	
+Aparecida	BR	42	21	
+Aparecida do Rio Doce	BR	3j	16	
+Aparecida do Rio Negro	BR	6y	19	
+Aparecida do Taboado	BR	aw	27	
+Aparecida d'Oeste	BR	u	18	=aparecida doeste
+Aparhant	HU	k0	12	
+Aparri	PH	43	31	
+Apartadó	CO	7p	33	=apartado
+Apas	PH	23	26	
+Apas	MX	v	13	
+Apaseo el Alto	MX	19	28	
+Apaseo el Grande	MX	19	28	
+Apastepeque	SV	1wn	19	
+Apastovo	RU	dm	18	
+Apastovo	RU	dm	18	=apastowo
+Apaţa	RO	c3	17	=apata
+Apatauyan	MX	m	14	
+Apateu	RO	8e	18	
+Apátfalva	HU	i7	16	=apatfalva
+Apatin	RS	4e	25	
+Apatity	RU	ij	31	=apatiti
+Apatity	RU	ij	31	
+Apatou	GF	t5	22	
+Apatzingán	MX	3w	11	=apatzingan
+Apaxco de Ocampo	MX	7	25	
+Apc	HU	eg	16	
+Apsheronsk	RU	3q	30	=apcheronsk
+Apecchio	IT	4r	12	
+Apelação	PT	74	20	=apelacao
+Apele Vii	RO	6x	16	
+Apelern	DE	j	16	
+Apen	DE	j	22	
+Apengjiang	CN	i	25	
+Aabenraa	DK	85	25	=apenrade
+Apensen	DE	j	16	
+Apeo	MX	1c	14	
+Aperibé	BR	7t	23	=aperibe
+Apetatitlán Antonio Carbajal	MX	5k	20	=apetatitlan antonio carbajal
+Apetlon	AT	9m	14	
+Apex	US	1i	29	
+Apfeldorf	DE	1	11	
+Apfelstädt	DE	2l	13	=apfelstadt
+Apía	CO	ti	21	=apia
+Apiacá	BR	au	20	=apiaca
+Apiacás	BR	6l	21	=apiacas
+Apiadji	CI	31	16	
+Apiaí	BR	u	26	=apiai
+Apicum-Açu	BR	44	25	=apicum acu
+Apipilulco	MX	1l	15	
+Apison	US	2z	15	
+Apitong	PH	3z	15	
+Apiúna	BR	2n	22	=apiuna
+Apizaco	MX	5k	31	
+Aplahoué	BJ	1ec	27	=aplahoue
+Aplaya	PH	3u	17	
+Aplaya	PH	1w	17	
+Aplington	US	34	11	
+Apo	MX	1c	14	
+Apoderado	MX	45	14	
+Apodi	BR	5a	28	
+Apold	RO	7q	17	
+Apolda	DE	2l	26	
+Apoldu de Jos	RO	bt	14	
+Apolinario Saravia	AR	dd	22	
+Apollensdorf	DE	2b	13	
+Apollo	US	5	13	
+Apollo Bay	AU	4w	13	
+Apollo Beach	US	k	24	
+Apollosa	IT	17	12	
+Apomu	NG	ql	32	
+Apopka	US	k	30	
+Aporá	BR	1o	25	=apora
+Aporé	BR	3j	18	=apore
+Áporka	HU	6r	12	=aporka
+Aporo	MX	1c	16	
+Apostag	HU	9b	15	
+Apostolache	RO	5d	16	
+Apóstoles	AR	b9	27	=apostoles
+Apostolove	UA	7z	25	
+Apostolove	UA	7z	25	=apostolowe
+Apoya	PH	23	15	
+Apozol	MX	55	17	
+Appalachia	US	2f	13	
+Appel	DE	j	14	
+Appels	BE	d	16	
+Appelscha	NL	8a	18	
+Appelscha	NL	8a	18	=appelskea
+Appelterre-Eichem	BE	d	16	=appelterre eichem
+Appen	DE	1x	19	
+Appenheim	DE	q	13	
+Appenzell	CH	1ru	23	
+Appiakro	CI	2i	11	
+Appiano Gentile	IT	2	20	
+Appietto	FR	f7	12	
+Appignano	IT	4r	16	
+Appignano del Tronto	IT	4r	11	
+Appimandoum	CI	3c	16	
+Appin	AU	2j	16	
+Appingedam	NL	cr	23	
+Apple Creek	US	r	12	
+Apple Mountain Lake	US	2f	13	
+Apple Valley	US	6	31	
+Apple Valley	US	2a	30	
+Apple Valley	US	r	19	
+Appleby-in-Westmorland	GB	0	16	=appleby in westmorland
+Appledore	GB	0	15	
+Apples	CH	b7	12	
+Appleton	US	1q	33	
+Appleton	US	2a	12	
+Appleton	US	3f	12	
+Appleton City	US	27	11	
+Appleton Thorn	GB	0	12	
+Applewood	US	4g	20	
+Appley Bridge	GB	0	19	
+Appoigny	FR	1j	16	
+Appomattox	US	2f	15	
+Appouasso	CI	3h	21	
+Appouessou	CI	3h	23	
+Apprieu	FR	3	16	
+Apprompron	CI	3h	20	
+Āppukkudal	IN	4	22	=appukkudal
+Apra	IN	z	20	
+Apra Harbor	GU	263	16	
+Aparhant	HU	k0	12	=aprehant
+Aprelevka	RU	2v	25	
+Aprelevka	RU	2v	25	=aprelewka
+Apremont	FR	t	12	
+Aprica	IT	2	13	
+Apricena	IT	2u	23	
+Aprigliano	IT	2k	13	
+Aprilia	IT	2h	32	
+Apriltsi	BG	183	17	
+Apron-Pronou	CI	3h	19	=apron pronou
+Aprozi	RO	aq	12	
+Ápsalos	GR	3o	12	=apsalos
+Apsheronsk	RU	3q	30	=apscheronsk
+Apsheronsk	RU	3q	30	=apseronsk
+Apsheronsk	RU	3q	30	
+Apsley	GB	0	16	
+Apt	FR	1m	23	
+Āpta	IN	w	18	=apta
+Aptos	US	6	20	
+Aptos Hills-Larkin Valley	US	6	15	=aptos hills larkin valley
+Apuarema	BR	1o	20	
+Apud	PH	22	14	
+Apuí	BR	bc	26	=apui
+Apuiarés	BR	4y	24	=apuiares
+Apulco	MX	55	14	
+Apúlia	PT	b0	18	=apulia
+Apulo	CO	8v	19	
+Apurawan	PH	3z	16	
+Aputzio de Juárez	MX	1c	13	=aputzio de juarez
+Apsheronsk	RU	3q	30	=apxeronsk
+Āq Bolāgh-e Āqdāgh	IR	d1	13	=aq bolagh e aqdagh
+Āq Kahrīzak	IR	7k	11	=aq kahrizak
+Āq Qalā	IR	cq	29	=aq qala
+Āq Qāyeh	IR	cq	21	=aq qayeh
+Āqā Bābā	IR	fl	15	=aqa baba
+Āqābād	IR	cq	19	=aqabad
+Aqadyr	KZ	jk	22	
+Āqār	LY	1go	19	=aqar
+Aqda	IR	n7	14	
+Āqdāsh	IR	di	16	=aqdash
+Āqkand	IR	5c	16	=aqkand
+Aqqan	CN	5j	21	
+‘Aqrabā	PS	2d	21	=aqraba
+‘Aqrabā	SY	r4	18	=aqraba
+‘Aqrah	IQ	18k	27	=aqrah
+Aqsay	KZ	uw	28	
+Aqshataū	KZ	jk	19	=aqshatau
+Aqtoghay	KZ	ss	19	
+Agua de Dios	CO	8v	23	=aqua de dios
+Aqua Marine	HK	iw	18	
+Aquebogue	US	c	15	
+Aquem	IN	ar	20	
+Aquia Harbour	US	2f	20	
+Aquidabã	BR	b6	26	=aquidaba
+Aquidauana	BR	aw	30	
+L'Aquila	IT	61	32	=aquila
+Aquila	MX	1c	14	
+Aquileia	IT	53	16	=aquilee
+Aquileia	IT	53	16	
+Aquiles Serdán	MX	3w	18	=aquiles serdan
+Aquiles Serdán	MX	1c	13	=aquiles serdan
+Aquiles Serdán 1ra. Sección	MX	3w	13	=aquiles serdan
+Aquiles Serdán	MX	l	13	=aquiles serdan
+Aquiles Serdán	MX	v	12	=aquiles serdan
+Aquiles Serdán	MX	3w	11	=aquiles serdan
+Aquiles Serdán	MX	7d	11	=aquiles serdan
+Aquiles Serdán 1ra. Sección	MX	3w	13	=aquiles serdan 1ra seccion
+Aquiles Serdán (San Fernando)	MX	3w	18	=aquiles serdan san fernando
+Aquilonia	IT	17	14	
+Aquin	HT	xu	19	
+Aquino	IT	2h	17	
+Aquino	PH	1h	16	
+Aquiraz	BR	4y	32	
+Aquismón	MX	4u	16	=aquismon
+Aquitania	CO	ak	20	
+‘Ar‘ara BaNegev	IL	9e	25	=ar ara banegev
+La Baule-Escoublac	FR	t	25	=ar baol skoubleg
+Ar Rabbah	JO	10l	18	
+Ar Radīsīyah Qiblī	EG	rn	24	=ar radisiyah qibli
+Ar Rahad	SD	1p9	28	
+Ar-Raḥaībāt	LY	ys	22	=ar rahaibat
+Ar Raḩmānīyah	EG	q5	29	=ar rahmaniyah
+Ar Rām wa Ḑāḩiyat al Barīd	PS	2d	26	=ar ram wa dahiyat al barid
+Ar Ramāḑīn	PS	2d	17	=ar ramadin
+Ar Rams	AE	1pz	23	
+Ar Rass	SA	qz	32	
+Ar Rastan	SY	12i	31	
+Ar-Rawḍah	EG	14m	27	=ar rawdah
+Ar Rayāyinah	LY	ys	24	=ar rayayinah
+Ar Rayn	SA	o4	16	
+Ar Rayna	IL	6b	24	
+Ar Rīḩīyah	PS	2d	17	=ar rihiyah
+Ar Riqqah	KW	19l	30	
+Ar Riyāḑ	EG	x5	26	=ar riyad
+Ar Rommani	MA	hs	23	
+Ar Rudayyif	TN	1a5	27	
+Ar Rujbān	LY	ys	20	=ar rujban
+Ar Rumaythah	IQ	23v	30	
+Ar Ruţbah	IQ	16n	27	=ar rutbah
+Ar Ruways	AE	wi	26	
+Ar Ruways	QA	1uf	17	
+Arā	IN	3r	23	=ara
+Ara Ali	ET	an	26	
+‘Ara-‘Ar‘ara	IL	g1	26	=ara ar ara
+Ara Damansara	MY	9l	31	
+Ara-dong	KR	14z	29	=ara dong
+Ara Nova	IT	2h	20	
+Araal	PH	1h	16	
+Arab	US	2r	21	
+‘Arab ar Rashāydah	PS	2d	13	=arab ar rashaydah
+Araban	TR	gi	24	
+Arabi	US	35	17	
+Arabutã	BR	2n	18	=arabuta
+Araç	TR	qd	20	=arac
+Araçagi	BR	42	24	=aracagi
+Araçaí	BR	f	15	=aracai
+Araçariguama	BR	u	26	=aracariguama
+Araçás	BR	1o	23	=aracas
+Aracataca	CO	md	30	
+Aracati	BR	4y	30	
+Aracatu	BR	1o	23	
+Araceli	PH	3z	16	
+Aracena	ES	y	21	
+Arachchalūr	IN	4	23	=arachchalur
+Arâches-la-Frasse	FR	3	14	=araches la frasse
+Арачиново	MK	286	27	=arachinovo
+Aráchova	GR	92	15	=arachova
+Araci	BR	1o	30	
+Araci	RO	es	13	
+Aracitaba	BR	f	14	
+Aracoiaba	BR	4y	26	
+Araçoiaba	BR	52	25	=aracoiaba
+Araçoiaba da Serra	BR	u	28	=aracoiaba da serra
+Aracruz	BR	au	33	
+Araçu	BR	3j	17	=aracu
+Araçuaí	BR	f	28	=aracuai
+Arad	IL	9e	27	
+Arada	HN	fm	16	
+Aradac	RS	4e	17	
+Ārādān	IR	qp	21	=aradan
+Aradas	PT	c9	22	
+Aradeo	IT	2u	22	
+Aradíppou	CY	nx	26	=aradippou
+Arafo	ES	8f	19	
+Aragarças	BR	3j	25	=aragarcas
+Aragats	AM	hm	17	
+Aragats	AM	9y	16	
+Aragatsavan	AM	hm	20	
+Aragoiânia	BR	3j	22	=aragoiania
+Aragominas	BR	6y	19	
+Aragon	US	25	12	
+Aragona	IT	1r	21	
+Aragua de Barcelona	VE	s1	29	
+Araguacema	BR	6y	20	
+Araguaçu	BR	6y	21	=araguacu
+Araguaiana	BR	6l	17	
+Araguainha	BR	6l	11	
+Araguanã	BR	44	23	=araguana
+Araguanã	BR	6y	18	=araguana
+Araguapaz	BR	3j	20	
+Araguatins	BR	6y	28	
+Aragüita	VE	s1	18	=araguita
+Aragyugh	AM	g9	12	
+Arai	JP	h2	27	
+Arai	JP	g5	25	
+Araia	ES	94	13	
+Araioses	BR	44	29	
+Aráchova	GR	92	15	=arajova
+Arak	IN	3a	20	
+Ārak	IN	w	13	=arak
+Arakandanallūr	IN	4	19	=arakandanallur
+Arakkonam	IN	4	32	
+Araklı	TR	rt	28	=arakli
+Araks	AM	9y	15	
+Araks	AM	9y	13	
+Aral	KZ	xd	28	
+Aral Moreira	BR	aw	22	
+Aralez	AM	ao	16	
+Aralgoria	IN	3r	18	
+Aralık	TR	oy	20	=aralik
+Aralık	TR	ca	14	=aralik
+Ārāllū	IR	h8	16	=arallu
+Aral	KZ	xd	28	=aralsk
+Aramari	BR	1o	22	
+Aramawayan	PH	3z	17	
+Aramayuan	PH	3z	17	
+Arāmbāgh	IN	4f	31	=arambagh
+Arambaré	BR	18	18	=arambare
+Aramberri	MX	97	16	
+Arambol	IN	ar	22	
+Aramboli	IN	4	26	
+Arame	BR	44	26	
+Aramecina	HN	wc	20	
+Aramil	RU	6h	24	
+Aramina	BR	u	19	
+Aramoko-Ekiti	NG	wu	33	=aramoko ekiti
+Aramon	FR	h	18	
+‘Aramsha	IL	6b	13	=aramsha
+Aramus	AM	g9	18	
+Aran	AZ	27d	20	
+Aran	TR	bq	12	
+Ārān Bīdgol	IR	5u	32	=aran bidgol
+Aranas Sur	PH	1h	18	
+Aranda	PH	1h	16	
+Aranda de Duero	ES	3e	28	
+Arandas	MX	1t	31	
+Arandas	MX	19	21	
+Aranđelovac	RS	67	26	=arandelovac
+Arandis	NA	126	20	
+Arandu	BR	u	20	
+Arang	IN	4s	25	
+Aranga	ES	4b	15	
+Ārangaon	IN	w	27	=arangaon
+Aranguren	AR	cp	13	
+Arani	BO	ov	18	
+Aranjuez	ES	70	30	
+Aranos	NA	12d	18	
+Ara Nova	IT	2h	20	=aranova
+Aransas Pass	US	9	21	
+Arantāngi	IN	4	29	=arantangi
+Arantepacua	MX	1c	16	
+Arantina	BR	f	16	
+Aranyaprathet	TH	1w9	26	
+Aranyosapáti	HU	a4	15	=aranyosapati
+Aranza	MX	1c	14	
+Aranzazu	CO	nb	23	
+Arao	JP	fa	31	
+Araouane	ML	26m	18	
+Arapahoe	US	e5	13	
+Arapahoe	US	7r	11	
+Arapeí	BR	u	15	=arapei
+Arapgala	TM	f4	18	
+Arapgir	TR	uh	23	
+Arapi	AM	hu	13	
+Arapoema	BR	6y	19	
+Araponga	BR	f	21	
+Araporã	BR	f	21	=arapora
+Arapoti	BR	1v	27	
+Arapuã	BR	1v	17	=arapua
+Arapuá	BR	f	16	=arapua
+Araputanga	BR	6l	24	
+Araquari	BR	2n	29	
+Arara	BR	42	23	
+Araranguá	BR	2n	31	=ararangua
+Ararat	AM	ao	25	
+Ararat	AU	4w	21	
+Ararat village	AM	ao	21	
+Ararendá	BR	4y	22	=ararenda
+Arari	BR	44	27	
+Arāria	IN	3a	32	=araria
+Araricá	BR	18	21	=ararica
+Araripe	BR	4y	25	
+Araripina	BR	52	33	
+Araró	MX	1c	13	=araro
+Araruna	BR	42	25	
+Araruna	BR	1v	24	
+Aras-asan	PH	6m	19	=aras asan
+Ārāsanj-e Bālā	IR	fl	17	=arasanj e bala
+Ārāsanj-e Pā’īn	IR	fl	12	=arasanj e pain
+Arashiyama	JP	l7	30	
+Arasūr	IN	4	23	=arasur
+Arata	AR	hz	12	
+Arataca	BR	1o	22	
+Aratashen	AM	9y	16	
+Araţeh	IR	64	22	=arateh
+Aratiba	BR	18	20	
+Aratichanguio	MX	1l	13	
+Aratoca	CO	ey	16	
+Aratokō	JP	j0	23	=aratoko
+Aratuba	BR	4y	23	
+Aratuípe	BR	1o	21	=aratuipe
+Arauá	BR	b6	22	=araua
+Arauco	CL	j5	26	
+Arauco	AR	j8	24	
+Araújos	BR	f	22	=araujos
+Araulí	HN	ma	12	=arauli
+Arauquita	CO	1cy	23	
+Aravakkurichchi	IN	4	23	
+Aravissós	GR	3o	13	=aravissos
+Arawa	PG	1se	30	
+Araya	VE	115	27	
+Arayat	PH	1n	32	
+Arazap	AM	9y	14	
+Arazede	PT	ho	19	
+Arba	IT	53	11	
+Arbaa Laaounate	MA	gd	19	
+Arbaoua	MA	hs	17	
+Arbat	AM	ao	15	
+Arbatache	DZ	y8	25	
+Arbaţān	IR	5c	13	=arbatan
+Arbatax	IT	37	15	
+Arbazh	RU	by	18	
+Arbeca	ES	2q	14	
+Arbeláez	CO	8v	20	=arbelaez
+Arbent	FR	3	18	
+Arberg	DE	1	15	
+Arbia	IT	29	13	
+Arbizzano-Santa Maria	IT	o	19	=arbizzano santa maria
+Arbo	ES	4b	18	
+Arboga	SE	q0	23	
+Arbois	FR	1j	18	
+Arbolada los Sauces	MX	7	19	
+Arboleas	ES	y	16	
+Arboleda	CO	cv	14	
+Arboledas	CO	jv	17	
+Arboledas	MX	l	15	
+Arboledas Paso Blanco [Fraccionamiento]	MX	9a	17	=arboledas paso blanco fraccionamiento
+Arboletes	CO	7p	22	
+Arbolillo	MX	l	11	
+Arbon	CH	gm	25	
+Arbonne	FR	a	13	=arbona
+Arbonne	FR	a	13	
+Arbonne-la-Forêt	FR	p	11	=arbonne la foret
+Arbora	PK	cc	21	
+Arbore	RO	5o	21	
+Arborea	IT	37	14	
+Arborg	CA	fi	12	
+Arbouans	FR	1j	11	
+Arbuzynka	UA	63	21	=arbouzynka
+Arbrå	SE	li	14	=arbra
+Arbroath	GB	16	26	
+Arbuckle	US	6	16	
+Arbus	IT	37	19	
+Arbus	FR	a	11	
+Arbuzynka	UA	63	21	=arbusynka
+Arbutus	US	24	25	
+Arbuzynka	UA	63	21	=arbuzinka
+Arbuzynka	UA	63	21	
+Arc-et-Senans	FR	1j	13	=arc et senans
+Arc-lès-Gray	FR	1j	16	=arc les gray
+Arc-sur-Tille	FR	1j	15	=arc sur tille
+Arçabil	TM	f4	16	=arcabil
+Arcabuco	CO	ak	14	
+Arcachon	FR	a	23	
+Arcadas	BR	u	23	
+Arcade	IT	o	17	
+Arcade	US	c	14	
+Arcade	US	25	14	
+Arcadia	US	6	30	
+Arcadia	US	k	22	
+Arcadia	CA	5v	17	
+Arcadia	US	35	17	
+Arcadia	US	1q	16	
+Arcadia	US	3i	16	
+Arcadia	US	2e	13	
+Arcahaie	HT	12z	18	
+Arcachon	FR	a	23	=arcaishon
+Arcangel	PH	1h	17	
+Arcangues	FR	a	16	
+Arcani	RO	aj	14	
+Arcanum	US	r	15	
+Arcata	US	6	25	
+Arcavacata	IT	2k	14	
+Arce	ES	f6	16	
+Arce	IT	2h	15	
+Arceburgo	BR	f	22	
+Arcelia	MX	1l	26	
+Arcelia del Progreso	MX	1l	13	=arcelia de rodriguez
+Arcelia del Progreso	MX	1l	13	
+Arcen	NL	62	21	
+Arcene	IT	2	18	
+Arceto	IT	1e	18	
+Arcevia	IT	4r	13	
+Arcey	FR	1j	12	
+Arch	CH	5z	13	
+Archaía Olympía	GR	9f	23	=archaia olympia
+Archamps	FR	3	12	
+Archángelos	GR	i3	21	=archangelos
+Arkhara	RU	gp	22	=archara
+Archbald	US	5	20	
+Archbold	US	r	18	
+Archdale	US	1i	23	
+Archena	ES	ad	25	
+Archennes	BE	g	13	
+Archer	US	k	12	
+Archer City	US	9	15	
+Archer Lodge	US	1i	18	
+Archers Post	KE	1ki	18	
+Arches	FR	e	14	
+Archettes	FR	e	11	
+Archidona	ES	y	21	
+Archidona	EC	240	21	
+Archie	US	27	12	
+Archigny	FR	a	11	
+Archiş	RO	8e	14	=archis
+Archis	AM	kd	11	
+Archontochóri	GR	9f	12	=archontochori
+Arci-Empolitana	IT	2h	11	=arci empolitana
+Arcidosso	IT	29	14	
+Asilah	MA	i4	28	=arcila
+Arcila	MX	4n	17	
+El Lucero	MX	73	16	=arcinas
+Arcinas	MX	73	13	
+Arcinazzo Romano	IT	2h	11	
+Arcis-sur-Aube	FR	e	16	=arcis sur aube
+Arcisate	IT	2	21	
+Arçman	TM	f4	20	=arcman
+Arco	IT	4v	23	
+Arco da Calheta	PT	j9	17	
+Arco da Calheta	PT	j9	17	=arco da calheta madeira
+Arco-Íris	BR	u	14	=arco iris
+Arcola	IT	77	20	
+Arcola	US	n	16	
+Arcola	US	9	13	
+Arcole	IT	o	17	
+Arconate	IT	2	20	
+Arçonnay	FR	t	15	=arconnay
+Arcore	IT	2	24	
+Arcos	BR	f	29	
+Arcos	PT	b0	20	
+Arcos	PT	c9	20	
+Arcos de Jalón	ES	3e	14	=arcos de jalon
+Arcos de la Frontera	ES	y	27	
+Arcos de Valdevez	PT	11b	26	
+Arcot	IN	4	30	
+Arcoverde	BR	52	32	
+Arcozelo	PT	5y	24	
+Arcueil	FR	p	25	
+Arcugnano-Torri	IT	o	15	=arcugnano
+Arcugnano-Torri	IT	o	15	=arcugnano torri
+Arcuș	RO	es	13	=arcus
+Ard	IR	5l	19	
+Ardahan	TR	1cz	30	=ardaa
+Ardagger Stift	AT	2o	11	
+Ardahan	TR	1cz	30	
+Ardakān	IR	n7	31	=ardakan
+Ārdaḵān	IR	5l	25	=ardakan
+Ardal	IR	at	23	
+Ardales	ES	y	16	
+Årdalstangen	NO	el	14	=ardalstangen
+'Ārdamatā	SD	1xz	30	=ardamata
+Ardanovo	UA	2s	13	
+Ardanuç	TR	11m	20	=ardanuc
+Ardāq	IR	fl	19	=ardaq
+Ardatov	RU	84	21	
+Ardatov	RU	ja	21	
+Ardatov	RU	ja	21	=ardatow
+Ardea	IT	2h	25	
+Ardee	IE	51	19	
+Arden	DK	ei	15	
+Arden-Arcade	US	6	33	=arden arcade
+Arden Hills	US	2a	22	
+Arden on the Severn	US	24	14	
+Ardenno	IT	2	16	
+Ardentes	FR	1d	17	
+Ardeoani	RO	65	16	
+Ardersier	GB	16	11	
+Ardeşen	TR	1bu	32	=ardesen
+Ardesio	IT	2	15	
+Ardestān	IR	5u	25	=ardestan
+Ardglass	GB	7v	13	
+Ardıçlı	TR	ez	17	=ardicli
+Ardin	FR	a	12	
+Ardingly	GB	0	12	
+Ardino	BG	1iy	17	
+Ardmore	US	3k	27	
+Ardmore	US	5	23	
+Ardmore	US	2z	12	
+Ardmore	CA	4d	11	
+Ardnacrusha	IE	a2	13	
+Ardole San Marino	IT	2	12	
+Ardon	RU	n4	25	
+Ardon’	RU	dp	16	=ardon
+Ardon	CH	cz	15	
+Ardon	CH	cz	15	=ardon vs
+Ardooie	BE	d	22	
+Ardore Marina	IT	2k	17	
+Ardres	FR	b	18	
+Ardrishaig	GB	16	12	
+Ardrossan	GB	16	22	
+Ardrossan	CA	7b	12	
+Ardrossan	AU	7y	12	
+Ardsley	US	c	18	
+Ardud	RO	9t	21	
+Ardusat	RO	8i	16	
+Åre	SE	x2	17	=are
+Area Produttiva	IT	2h	15	
+Areado	BR	f	24	
+Areaks Tnaot	KH	vj	21	
+Areal	BR	7t	23	
+Arealva	BR	u	21	
+Aretxabaleta	ES	94	20	=arechavaleta
+Aredioú	CY	ll	12	=arediou
+Areeiro	PT	74	26	
+Arefu	RO	66	12	
+Areguá	PY	t0	27	=aregua
+Areia	BR	42	26	
+Areia Branca	BR	5a	26	
+Areia Branca	BR	b6	25	
+Areia de Baraúnas	BR	42	14	=areia de baraunas
+Areial	BR	42	20	
+Areias	BR	u	17	
+Areiópolis	BR	u	22	=areiopolis
+Āreka	ET	nm	32	=areka
+Arlon	BE	g	27	=arel
+Arele	CN	5j	25	
+Arele	CN	5j	25	
+Arellano	MX	9a	13	
+Arempudi	IN	3d	19	
+Arena 1ra. Sección	MX	3w	16	=arena 1ra seccion
+Arena 6ta. Sección (La Bolsa)	MX	3w	12	=arena 6ta seccion la bolsa
+Arena de Hidalgo	MX	3w	12	
+Arenal	MX	7	20	
+Arenal	CO	dx	20	
+Arenal	HN	gb	14	
+Arenal de Álvarez (Arenal de Paco)	MX	1l	12	=arenal de alvarez arenal de paco
+Arenal Santa Ana	MX	l	13	
+Arenápolis	BR	6l	22	=arenapolis
+Arenas	VE	115	20	
+Arenas	PH	1n	18	
+Arenas	ES	y	12	
+Arenas de Iguña	ES	f6	14	=arenas de iguna
+Arenas de San Juan	ES	36	11	
+Arenas de San Pedro	ES	3e	20	
+Arenas del Rey	ES	y	14	
+Arenas Valley	US	69	13	
+Arendal	NO	nn	31	
+Arendonk	BE	d	23	
+Areni	AM	uu	14	
+Arenillas	EC	yj	27	
+Arenópolis	BR	3j	16	=arenopolis
+Arenoso	DO	17e	16	
+Kuressaare	EE	25h	27	=arensburg
+Arenshausen	DE	2l	11	
+Arenthon	FR	3	12	
+Arenys de Mar	ES	2q	24	
+Arenys de Munt	ES	2q	21	
+Arenzano	IT	77	23	
+Areosa	PT	5y	24	
+Areosa	PT	11b	18	
+Areraj	IN	3a	27	
+Arerti	ET	11h	26	
+Arês	BR	5a	23	=ares
+Ares	ES	4b	19	
+Arès	FR	a	19	=ares
+Arese	IT	2	25	
+Aresing	DE	1	16	
+Arette	FR	a	12	=areta
+Arette	FR	a	12	
+Aretxabaleta	ES	94	20	
+Arevabuyr	AM	ao	13	
+Arévalo	ES	3e	21	=arevalo
+Arevashat	AM	9y	14	
+Arevashogh	AM	h1	15	
+Arevik	AM	9y	16	
+Arevik	AM	hu	13	
+Arevshat	AM	hu	14	
+Arevshat	AM	ao	14	
+Arewusitang	CN	5j	25	
+Āreza	ER	1do	18	=areza
+Arfa Moussaïa	GN	10d	24	=arfa moussaia
+Arfará	GR	8g	12	=arfara
+Arfoud	MA	m9	28	
+Argáka	CY	z4	11	=argaka
+Argalant	MN	1mm	15	
+Argalastí	GR	ah	12	=argalasti
+Argamasilla de Alba	ES	36	20	
+Argamasilla de Calatrava	ES	36	19	
+Argancy	FR	e	12	
+Arganda	ES	70	30	
+Arganda	ES	70	30	=arganda del rey
+Arganil	PT	ho	24	
+Argao	PH	23	20	
+Argási	GR	l2	13	=argasi
+Argavand	AM	9y	16	
+Argavand	AM	ao	14	
+Argayash	RU	ag	22	
+Argel	AM	g9	17	
+Argel	RO	5o	11	
+Argelato	IT	1e	16	
+Argeles	FR	h	22	=argelers
+Argeles	FR	h	22	
+Argelès-Gazost	FR	h	17	=argeles gazost
+Argeles	FR	h	22	=argeles sur mer
+Argelia	CO	if	19	
+Argelia	CO	7p	18	
+Argelia	CO	gn	18	
+Argeliers	FR	h	12	
+Argences	FR	12	17	
+Argent-sur-Sauldre	FR	1d	15	=argent sur sauldre
+Argenta	IT	1e	20	
+Argentan	FR	12	25	
+Argentat	FR	a	16	
+Argenteau	BE	g	12	
+Argenthal	DE	q	13	
+Argentine	US	1k	15	
+Argenton-les-Vallées	FR	a	11	=argenton les vallees
+Argenton-sur-Creuse	FR	1d	19	=argenton sur creuse
+Argentona	ES	2q	23	
+Argentré	FR	t	15	=argentre
+Argentré-du-Plessis	FR	s	18	=argentre du plessis
+Argés	ES	36	20	=arges
+Argeșelu	RO	66	13	=argeselu
+Argetoaia	RO	6x	20	
+Arghā	IR	7k	16	=argha
+Arghira	RO	5o	12	
+Argelès-Gazost	FR	h	17	=argilers
+Argine	IT	1e	12	
+Argir	FO	1qk	15	
+Argirita	BR	f	16	
+Gjirokastër	AL	1a7	30	=argirocastro
+Argithéa	GR	6j	11	=argithea
+Argivai	PT	5y	15	
+Árgos	GR	8g	26	=argo
+Argo	SD	1bg	21	
+Argo	US	2r	18	
+Argun	RU	b1	27	=argoen
+Argoncilhe	PT	c9	21	
+Argoños	ES	f6	13	=argonos
+Árgos	GR	8g	26	=argos
+Argos	US	2e	14	
+Argos Orestiko	GR	lf	21	
+Argun	RU	b1	27	=argoun
+Argudan	RU	ea	21	
+Arguedas	ES	c0	15	
+Argun	RU	b1	27	
+Argungu	NG	r9	30	
+Arguvan	TR	uh	18	
+Argyle	US	9	18	
+Argyropoúli	GR	ah	12	=argyropouli
+Argyroúpoli	GR	6j	28	=argyroupoli
+Arhavi	TR	11m	25	
+Arhribs	DZ	pz	26	
+Aría	GR	8g	17	=aria
+Aria	GR	8g	14	
+Arial	US	3i	15	
+Ariano	IT	o	14	
+Ariano	IT	17	14	
+Ariano Irpino-Martiri	IT	17	22	=ariano irpino
+Ariano Irpino-Martiri	IT	17	22	=ariano irpino martiri
+Ariano	IT	o	14	=ariano nel polesine
+Arias	AR	5g	20	
+Aribinda	BF	1kd	29	
+Aricagua	VE	115	22	
+Arıcak	TR	wv	20	=aricak
+Aricanduva	BR	f	18	
+Ariccia	IT	2h	25	
+Ariceştii-Rahtivani	RO	5d	22	=aricestii rahtivani
+Ariccia	IT	2h	25	=aricia
+Arida	JP	kg	28	
+Aridaía	GR	3o	20	=aridaia
+Aridaía	GR	3o	20	=aridea
+Ariel	IL	21p	29	
+Aire-sur-la-Lys	FR	b	22	=arien aan de leie
+Arienzo	IT	17	19	
+Arieşeni	RO	90	15	=arieseni
+Ariguaní	CO	mt	27	=ariguani
+Arijejen	NR	1yd	15	
+Arıklı	TR	bq	17	=arikli
+Arikokaha	CI	2x	13	
+Arikokro	CI	2i	15	
+Arıköy	TR	9n	14	=arikoy
+Arilje	RS	67	20	
+Arima	TT	298	32	
+Arimalam	IN	4	21	
+Arimatea	MX	v	12	
+Arimís	HN	kq	14	=arimis
+Aringay	PH	2y	27	
+Arini	RO	65	12	
+Ariniş	RO	8i	13	=arinis
+Arinj	AM	g9	21	
+Arino	IT	o	14	
+Arinos	BR	f	25	
+Arinsal	AD	1u1	13	
+Arinthod	FR	1j	12	
+Ario de Rayón	MX	1c	21	=ario de rayon
+Ario de Rosales	MX	1c	25	
+Ariogala	LT	pr	17	
+Aripuanã	BR	6l	26	=aripuana
+Arıqdam	AZ	1if	15	=ariqdam
+Arıqıran	AZ	1if	16	=ariqiran
+Ariquemes	BR	ex	33	
+Ariranha	BR	u	21	
+Ariranha do Ivaí	BR	1v	15	=ariranha do ivai
+Arys	KZ	mm	28	=aris
+Áris	GR	8g	11	=aris
+Arisdorf	CH	gs	13	
+Aristau	CH	89	12	
+Aristóbulo del Valle	AR	b9	24	=aristobulo del valle
+Aristocrat Ranchettes	US	4g	12	
+Aristoménis	GR	8g	14	=aristomenis
+Arísvi	GR	c4	11	=arisvi
+Arita	JP	pw	25	
+Aritao	PH	43	21	
+Aritzo	IT	37	12	
+Arivaca Junction	US	4h	11	
+Arivonimamo	MG	1nt	27	
+Arix	CN	5j	25	
+Ariyallur	IN	14	26	
+Ariyalūr	IN	4	27	=ariyalur
+Ariyānkuppam	IN	137	27	=ariyankuppam
+Ariyur	IN	4	20	
+Ariza	ES	82	12	
+Arizona	HN	pj	26	
+Arizona City	US	4h	22	
+Arizpe	MX	6d	15	
+Arizzano	IT	15	14	
+Årjäng	SE	mn	18	=arjang
+Arkhara	RU	gp	22	=arjara
+Arjeplog	SE	ln	15	
+Arjomand	IR	6s	12	
+Arjona	CO	dx	31	
+Arjona	ES	y	19	
+Arjonilla	ES	y	18	
+Arjunda	IN	4s	19	
+Arjut	AM	h1	11	
+Arjyapalli Marine	IN	41	21	
+Arkadak	RU	d3	24	
+Arkadelphia	US	49	23	
+Arcadia	US	3i	16	=arkadia
+Arkalgūd	IN	26	24	=arkalgud
+Arkalyk	KZ	rb	29	=arkalik
+Arkalochóri	GR	d0	21	=arkalochori
+Arkalyk	KZ	rb	29	
+Arkansas City	US	4o	23	
+Arkavaz	IR	mb	24	
+Arkel	NL	6g	16	
+Arkhaía Kórinthos	GR	8g	14	=arkhaia korinthos
+Arkhangel’skoye	RU	2v	17	=arkhangelskoye
+Arkhangel’skoye	RU	2v	17	=arkhangelskoye
+Arkhanhelska Sloboda	UA	7n	12	
+Arkhanhelske	UA	7n	14	
+Arkhara	RU	gp	22	
+Arkhipo-Osipovka	RU	3q	21	=arkhipo osipovka
+Arkhipovka	RU	gy	14	
+Arkhonskaya	RU	n4	21	
+Arki	IN	bw	17	
+Arklow	IE	51	23	
+Arkoma	US	3k	14	
+Arkoúdi	GR	9f	12	=arkoudi
+Arkul’	RU	by	15	=arkul
+Arkula	IN	26	19	
+Arkum	TR	c5	14	
+Ärla	SE	n5	12	=arla
+Arlanc	FR	3	14	
+Arlate	IT	2	13	
+Arles	FR	1m	30	=arle
+Arles	FR	1m	30	
+Arles	FR	h	16	
+Arles	FR	h	16	=arles sur tech
+Arlesega	IT	o	11	
+Arlesey	GB	0	19	
+Arlesheim	CH	gs	23	
+Arleux	FR	b	16	
+Arlington	US	1g	29	
+Arlington	US	1y	25	
+Arlington	US	2z	23	
+Arlington	ZA	aa	18	
+Arlington	US	c	18	
+Arlington	US	24	16	
+Arlington	US	2a	15	
+Arlington	US	r	13	
+Arlington	US	25	13	
+Arlington	US	7r	12	
+Arlington	US	as	12	
+Arlington Heights	US	n	32	
+Arlington Heights	US	5	20	
+Arlington Heights	US	1y	15	
+Arló	HU	9c	17	=arlo
+Arlon	BE	g	27	
+Arlöv	SE	7j	23	=arlov
+Arluno	IT	2	22	
+Arma	US	4o	13	
+Árma	GR	92	11	=arma
+Armação	BR	2n	15	=armacao
+Armada	US	1k	14	
+Armadale	GB	16	23	
+Armagh	GB	7v	25	
+Arman’	RU	si	13	=arman
+Armant	EG	zb	32	
+Ārmardeh	IR	mx	15	=armardeh
+Armăşeşti	RO	b4	21	=armasesti
+Armash	AM	ao	16	
+Armavir	AM	9y	31	
+Armavir	AM	9y	17	
+Armavir	AM	9y	31	=armawir
+Armazém	BR	2n	21	=armazem
+Armbouts-Cappel	FR	b	16	=armbouts cappel
+Armébé	CI	31	13	=armebe
+Arméni	GR	ah	14	=armeni
+Armenia	SV	192	24	
+Armenia	PH	22	17	
+Armenia	BZ	ou	15	
+Armenia	CO	7p	15	
+Armenia	HN	gb	13	
+Armeniş	RO	9z	17	=armenis
+Armeno	IT	15	13	
+Arménoi	GR	d0	16	=armenoi
+Armenonville-les-Gâtineaux	FR	1d	12	=armenonville les gatineaux
+Armenta	HN	e7	16	
+Armentières	FR	b	27	=armentieres
+Armentières-en-Brie	FR	p	12	=armentieres en brie
+Armentières	FR	b	27	=armentiers
+Ciudad de Armería	MX	ip	25	=armeria
+Armero-Guyabal	CO	dk	23	=armero guyabal
+Armetta	IT	2h	12	
+Armissan	FR	h	12	=armican
+Armidale	AU	2j	26	
+Armilla	ES	y	26	
+Arminia	PH	1n	17	
+Armissan	FR	h	12	
+Armistead Gardens	US	24	17	
+Armitage	GB	0	18	
+Armizonskoye	RU	ib	18	
+Armona	US	6	18	
+Armonk	US	c	18	
+Armoy	FR	3	11	
+Armsheim	DE	q	16	
+Armstrong	AR	bs	23	
+Armstrong	CA	4d	19	
+Armthorpe	GB	0	23	
+Armutlu	TR	st	11	
+Armyansk	UA	30	27	
+Arnac-Pompadour	FR	a	12	=arnac e pompador
+Arnac-la-Poste	FR	a	11	=arnac la poste
+Arnac-Pompadour	FR	a	12	=arnac pompadour
+Arnage	FR	t	20	
+Arnaía	GR	3o	15	=arnaia
+Arnas	FR	3	17	
+Arnaudville	US	35	11	
+Arnavutköy	TR	9n	17	=arnavutkoy
+Arnay-le-Duc	FR	1j	14	=arnay le duc
+Arnbruck	DE	1	14	
+Arne	GB	0	12	
+Arnaía	GR	3o	15	=arnea
+Arneburg	DE	2b	14	
+Arnedo	ES	j8	24	
+Arneiroz	BR	4y	21	
+Arnèke	FR	b	13	=arneke
+Arnemuiden	NL	dv	19	
+Årnes	NO	hw	18	=arnes
+Arnesano	IT	2u	15	
+Arni	IN	4	31	
+Arnières-sur-Iton	FR	12	13	=arnieres sur iton
+Árnissa	GR	3o	13	=arnissa
+Arniston	ZA	6e	13	
+Arnö	SE	n5	18	=arno
+Arnö	SE	bb	18	=arno
+Arno	MH	288	18	
+Arnold	GB	0	28	
+Arnold	US	24	26	
+Arnold	US	27	26	
+Arnold	US	5	19	
+Arnold	US	6	17	
+Arnold	US	2a	16	
+Arnold Line	US	4k	14	
+Arnolds Park	US	34	12	
+Arnoldstein	AT	cg	14	
+Arnót	HU	9c	15	=arnot
+Arnouville	FR	p	23	
+Arnprior	CA	2g	21	
+Arnsberg	DE	1a	33	
+Arnschwang	DE	1	14	
+Arnside	GB	0	15	
+Arnstadt	DE	2l	27	
+Arnstein	DE	1	21	
+Arnstorf	DE	1	20	
+Aroa	VE	11c	29	
+Aroab	NA	x7	14	
+Aroanía	GR	9f	12	=aroania
+Aroazes	BR	48	19	
+Arobo	CI	3h	19	
+Aroche	ES	y	16	
+Arochukwu	NG	1cq	23	
+Aroeiras	BR	42	25	
+Aroeiras do Itaim	BR	48	16	
+Arões	PT	b0	19	=aroes
+Ároktő	HU	9c	12	=arokto
+Arola-Preazzano	IT	17	16	=arola preazzano
+Aroma	SD	1o0	23	
+Aromas	US	6	16	
+Aromashevo	RU	ib	19	
+Aromatne	UA	30	14	
+Āron	IN	1b	27	=aron
+Aron	FR	t	13	
+Arona	ES	8f	32	
+Arona	IT	15	23	
+Aroneanu	RO	5q	17	
+Aroor	IN	14	29	
+Aroroy	PH	22	17	
+Åros	NO	hw	12	=aros
+Arosa	CH	ha	15	
+Arosio	IT	2	19	
+Arou	CN	ly	16	
+Arouca	PT	c9	27	
+Arouca	TT	1xn	23	
+Årøysund	NO	sq	14	=aroysund
+Arpaçay	TR	qc	16	=arpacay
+Arpaçbahşiş	TR	c5	20	=arpacbahsis
+Arpaia	IT	17	14	
+Arpajon	FR	p	22	
+Arpajon-sur-Cère	FR	3	19	=arpajon sur cere
+Arpāra	BD	fr	14	=arpara
+Arpaşu de Jos	RO	bt	17	=arpasu de jos
+Arpașu de Sus	RO	bt	12	=arpasu de sus
+Arpi	AM	uu	12	
+Arpino	IT	17	25	
+Arpino	IT	2h	13	
+Arpke	DE	j	16	
+Arkalyk	KZ	rb	29	=arqalyq
+Arquà Polesine	IT	o	14	=arqua polesine
+Arquata Scrivia	IT	15	19	
+Arquennes	BE	g	16	
+Arques	FR	b	22	
+Arques-la-Bataille	FR	12	16	=arques la bataille
+Arquillos	ES	y	14	
+‘Arrābah	PS	2d	22	=arrabah
+Arrach	DE	1	16	
+Arradon	FR	s	19	
+Arraguié	CI	31	18	=arraguie
+Arrah	CI	3h	28	
+Arraial	BR	48	18	
+Arraial do Cabo	BR	7t	28	
+Arraias	BR	6y	22	
+Arraiján	PA	nh	33	=arraijan
+‘Arrānah	PS	2d	14	=arranah
+Arcangues	FR	a	16	=arrangoitze
+Arranhó	PT	74	15	=arranho
+Arras	FR	b	30	
+Arras	AL	122	16	
+Arrasate / Mondragón	ES	94	26	=arrasate
+Arrasate / Mondragón	ES	94	26	=arrasate mondragon
+Arre	IT	o	12	
+Arrecifes	AR	58	28	
+Arrentela	PT	gk	27	
+Arriaga	MX	v	27	
+Arrianá	GR	c4	24	=arriana
+Arriate	ES	y	17	
+Arrifana	PT	c9	20	
+Arrifes	PT	f5	20	
+Arrigorriaga	ES	94	23	
+Arris	DZ	y5	28	
+Arroio do Meio	BR	18	26	
+Arroio do Padre	BR	18	16	
+Arroio do Sal	BR	18	22	
+Arroio do Tigre	BR	18	23	
+Arroio dos Ratos	BR	18	24	
+Arroio Grande	BR	18	25	
+Arroio Trinta	BR	2n	17	
+Arronches	PT	rl	18	
+Arrone	IT	8p	13	
+Arróniz	ES	c0	12	=arroniz
+Arrou	FR	1d	14	
+Arrowtown	NZ	lo	15	
+Arroyito	AR	5g	25	
+Arroyo	PR	1m3	25	
+Arroyo Cabral	AR	5g	16	
+Arroyo Chical (Nuevo Arroyo Chicali)	MX	11	12	=arroyo chical nuevo arroyo chicali
+Arroyo Choápam	MX	11	13	=arroyo choapam
+Arroyo de Banco	MX	11	12	
+Arroyo de Enmedio	MX	11	13	
+Arroyo de la Encomienda	ES	3e	23	
+Arroyo de la Luz	ES	56	20	
+Arroyo de la Miel	ES	y	25	
+Arroyo de San Serván	ES	56	18	=arroyo de san servan
+Arroyo del Maíz Uno	MX	l	17	=arroyo del maiz uno
+Arroyo del Medio	AR	b9	15	
+Arroyo del Ojanco	ES	y	16	
+Arroyo del Potrero	MX	l	12	
+Arroyo Grande	US	6	25	
+Arroyo Grande	MX	v	12	
+Arroyo Granizo	MX	v	12	
+Arroyo Hondo	MX	l	15	
+Arroyo Hondo Abejonal	MX	3w	13	=arroyo hondo
+Arroyo Hondo Abejonal	MX	3w	13	
+Arroyo Leyes	AR	bs	18	
+Arroyo Limón	MX	11	13	=arroyo limon
+Arroyo Palenque	MX	v	12	
+Arroyo Salado	DO	1ev	14	
+Arroyo San Isidro	MX	l	11	
+Arroyo Seco	AR	bs	25	
+Arroyo Seco	US	69	14	
+Arroyo Seco	MX	4n	14	
+Arroyo Vista Hermosa	MX	7	17	
+Arroyo Zapotillo	MX	11	12	
+Arroyohondo	CO	dx	18	
+Arroyomolinos	ES	70	27	
+Arroyos	MX	4u	12	
+Arroyos y Esteros	PY	wr	15	
+Arruda dos Vinhos	PT	74	21	
+Arrufo	AR	bs	15	
+Aars	DK	ei	22	=ars
+Ars-en-Ré	FR	a	13	=ars en re
+Ars-sur-Formans	FR	3	12	=ars sur formans
+Ars-sur-Moselle	FR	e	19	=ars sur moselle
+Arsac	FR	a	16	
+Arsago Seprio	IT	2	18	
+Arsaki	RU	dn	16	
+Arsande	IN	3r	22	
+Arsanjān	IR	5l	26	=arsanjan
+Arsbeck	DE	1a	16	
+Arsenal	MU	qm	16	
+Arsénio	GR	3o	13	=arsenio
+Arsen’yev	RU	9k	30	=arsenyev
+Arsen’yevo	RU	ef	19	=arsenyevo
+Arshakunti	IN	26	22	
+Arshaluys	AM	9y	18	
+Arshan’	RU	ua	17	=arshan
+Arsi Negele	ET	an	33	
+Arsiero	IT	o	16	
+Arsikere	IN	26	30	
+Arsimont	BE	g	15	
+Arsin	TR	rt	25	
+Arsk	RU	dm	25	
+Arslanbey	TR	mw	18	
+Årslev	DK	85	18	=arslev
+Arsodiya	IN	21	19	
+Arsoli	IT	2h	13	
+Årsunda	SE	li	11	=arsunda
+Arsura	RO	8j	15	
+Ārt Khwājah	AF	1l0	25	=art khwajah
+Art-sur-Meurthe	FR	e	13	=art sur meurthe
+Arta	DJ	289	29	
+Árta	GR	fo	27	=arta
+Artà	ES	af	20	=arta
+Arta Terme	IT	53	13	
+Artashat	AM	ao	30	=artachat
+Artajona	ES	c0	13	
+Artana	ES	2t	14	
+Artane	IE	51	19	
+Artannes-sur-Indre	FR	1d	15	=artannes sur indre
+Arţās	PS	2d	17	=artas
+Artas	FR	3	13	
+Artashat	AM	ao	30	=artasat
+Artashat	AM	ao	30	=artaschat
+Artashar	AM	9y	12	
+Artashat	AM	ao	30	
+Artashat	AM	ao	30	=artasjat
+Artashat	AM	ao	30	=artaxata
+Arteaga	MX	1c	23	
+Arteaga	MX	80	22	
+Arteche	PH	3m	19	
+Artegna	IT	53	16	
+Arteixo	ES	4b	27	
+Artemare	FR	3	11	
+Artémida	GR	6j	26	=artemida
+Artemio Treviño	MX	97	14	=artemio trevino
+Artemísio	GR	92	17	=artemisio
+Artemivka	UA	79	12	
+Artemovsk	RU	9p	15	
+Artëmovskiy	RU	6h	28	=artemovskiy
+Artena	IT	2h	22	
+Artenara	ES	8f	13	
+Artenay	FR	1d	14	
+Arteni	AM	hm	17	
+Artern	DE	2l	20	
+Artern	DE	2l	20	=artern unstrut
+Artés	ES	2q	19	=artes
+Arthez-de-Béarn	FR	a	13	=artes de biarn
+Artesa de Segre	ES	2q	17	
+Artesia	US	6	25	
+Artesia	US	69	23	
+Artesia	BW	1al	14	
+Artesianó	GR	ah	13	=artesiano
+Arth	CH	lz	22	
+Arth	CH	lz	22	=arth sz
+Arthaz-Pont-Notre-Dame	FR	3	12	=arthaz pont notre dame
+Arthès	FR	h	15	=arthes
+Arthez-de-Béarn	FR	a	13	=arthez de bearn
+Arthon	FR	1d	11	
+Arthon-en-Retz	FR	t	16	=arthon en retz
+Arthur	US	n	15	
+Arthurs Point	NZ	lo	12	
+Arthur’s Seat	ZA	4m	13	=arthurs seat
+Arthur’s Town	BS	29m	16	=arthurs town
+Arti	RU	6h	23	
+Artix	FR	a	17	=artics
+Artículo Primero Constitucional	MX	m	12	=articulo primero constitucional
+Artiguelouve	FR	a	12	=artigaloba
+Artigas	UY	1d0	33	
+Artigues-près-Bordeaux	FR	a	20	=artigas de bordeu
+Artiguelouve	FR	a	12	
+Artigues-près-Bordeaux	FR	a	20	=artigues pres bordeaux
+Artik	AM	hu	25	
+Artimet	AM	9y	15	
+Artist Village	IN	w	20	
+Artix	FR	a	17	
+Artjärvi	FI	xk	13	=artjarvi
+Artlenburg	DE	j	13	
+Artogne	IT	2	16	
+Artondale	US	1y	23	
+Artova	TR	118	21	
+Artres	FR	b	11	
+Artsvaberd	AM	kd	16	
+Artsvanist	AM	fv	16	
+Artsyz	UA	2p	24	
+Artur Nogueira	BR	u	30	
+Arturo Martínez Adame	MX	73	12	=arturo martinez adame
+Artvin	TR	11m	31	
+Artybash	RU	ot	12	
+Artyshta	RU	bz	16	
+Aru	CD	1nu	29	
+Arua	UG	k9	32	
+Aruanã	BR	3j	21	=aruana
+Arucas	ES	8f	28	
+Aruch	AM	hm	12	
+Arudy	FR	a	15	=arudi
+Arudy	FR	a	15	
+Arue	PF	of	22	
+‘Arugot	IL	9e	12	=arugot
+Arujá	BR	u	34	=aruja
+Aruküla	EE	kl	16	=arukula
+Arukutti	IN	14	25	
+Arumanai	IN	4	24	
+Arumbanūr	IN	4	20	=arumbanur
+Arumbāvūr	IN	4	23	=arumbavur
+Arumuganeri	IN	4	27	
+Arundel	US	3f	17	
+Arundel	GB	0	17	
+Årup	DK	85	17	=arup
+Aruppukkottai	IN	4	32	
+Ārūq	IR	5c	18	=aruq
+Aruvankad	IN	4	19	
+Arvand Kenār	IR	9d	23	=arvand kenar
+Arvayheer	MN	1vw	31	
+Arvenza Uno	MX	v	11	
+Arvert	FR	a	16	
+Arveyres	FR	a	14	
+Ārvi	IN	w	29	=arvi
+Arviat	CA	um	16	
+Arvidsjaur	SE	ln	19	
+Arvika	SE	mn	25	
+Arville	BE	g	11	
+Arvin	US	6	26	
+Árvore	PT	5y	19	=arvore
+Arvoredo	BR	2n	15	
+Arvorezinha	BR	18	22	
+Oravský Podzámok	SK	ai	12	=arwaburg
+Arwal	IN	3a	30	
+Arwani	IN	6n	23	
+Ar’ya	RU	84	18	=arya
+Ārya	IN	1b	13	=arya
+Arys	KZ	mm	28	
+Orzysz	PL	a8	20	=arys
+Arzachena	IT	37	20	
+Arzago d'Adda	IT	2	16	=arzago dadda
+Arzakan	AM	g9	16	
+Arzana	IT	37	15	
+Arzanaq	IR	5c	12	
+Arzano	IT	17	28	
+Arzano	FR	s	13	
+Arzbach	DE	q	14	
+Arzberg	DE	1	20	
+Arzberg	DE	1f	15	
+Arzene	IT	53	12	
+Arzens	FR	h	11	
+Arzergrande	IT	o	15	
+Arzew	DZ	z2	30	
+Arzfeld	DE	q	12	
+Arzgir	RU	7i	24	
+Arzier	CH	b7	14	
+Arzier	CH	b7	14	=arzier le muids
+Arzignano	IT	o	26	
+Asilah	MA	i4	28	=arzila
+Arzl im Pitztal	AT	5b	14	
+Arzni	AM	g9	17	
+Arzo	CH	ej	12	
+Arzon	FR	s	15	
+Arzúa	ES	4b	20	=arzua
+Aš	CZ	gc	23	=as
+Ås	NO	hw	22	=as
+As	BE	d	20	
+Ås	SE	x2	13	=as
+Ås	SE	m2	11	=as
+‘As ‘Êla	DJ	1i6	19	=as ela
+As Pontes de García Rodríguez	ES	4b	23	=as pontes de garcia rodriguez
+Aş Şaff	EG	wz	31	=as saff
+As Saffānīyah	SA	9q	20	=as saffaniyah
+As Safīrah	SY	rx	32	=as safirah
+As Sāḩil	EG	zx	30	=as sahil
+Aş Şalāḩāt	EG	po	29	=as salahat
+As Salamīyah	SY	x0	34	=as salamiyah
+Aş Şāliḩīyah al Jadīdah	EG	om	31	=as salihiyah al jadidah
+As Sallūm	EG	15b	24	=as sallum
+As Samū‘	PS	2d	25	=as samu
+As Sanad	TN	1a5	22	
+Aş Şanamayn	SY	r4	28	=as sanamayn
+Es Senia	DZ	z2	29	=as saniyya
+As Sanţah	EG	17k	29	=as santah
+As Sars	TN	yw	23	
+As Sarw	EG	14m	27	
+As Sawānī	LY	1cu	30	=as sawani
+As Sāwiyah	PS	2d	15	=as sawiyah
+As Sibā‘īyah	EG	19o	26	=as siba iyah
+Zintan	LY	ys	28	=as sintan
+As Sūkī	SD	15x	28	=as suki
+As Sulayyil	SA	o4	26	
+Aş Şūrrah	PS	2d	14	=as surrah
+As Sūsah	SY	1dp	21	=as susah
+Aş Şuwayrah	IQ	1li	33	=as suwayrah
+Åsa	SE	j7	20	=asa
+Asadābād	AF	22e	34	=asadabad
+Asadābād	IR	d1	31	=asadabad
+Asagaya-minami	JP	8r	25	=asagaya minami
+Ashaghi Aghjakand	AZ	1nb	11	=asagi agcakənd
+Aşağı Beğdeş	TR	jy	12	=asagi begdes
+Aşağı Karafakılı	TR	ez	12	=asagi karafakili
+Aşağı Karaman	TR	7h	13	=asagi karaman
+Aşağı Kocayatak	TR	7h	13	=asagi kocayatak
+Aşağı Küngüt	AZ	1ww	12	=asagi kungut
+Aşağıerhacı	TR	oy	18	=asagierhaci
+Aşağıışıklı	TR	zn	15	=asagiisikli
+Aşağı Karaman	TR	7h	13	=asagikaraman
+Aşağıokçular	TR	ez	14	=asagiokcular
+Aşağıyakacık	TR	a9	13	=asagiyakacik
+Asahi	JP	bo	32	
+Asahi	JP	ju	22	
+Asahi	JP	pp	22	
+Asahi	JP	op	22	
+Asahimachi	JP	59	17	
+Asaita	ET	11h	29	
+Asaka	UZ	s0	32	
+Asakawa	JP	dh	20	
+Asakuchi	JP	lx	29	
+Asakura	JP	cb	31	
+Asālem	IR	8n	22	=asalem
+Asamankese	GH	s6	29	
+Asan	KR	v8	33	
+Āsan Khurd	IN	5t	20	=asan khurd
+Asan-Maina Village	GU	28a	19	=asan maina village
+Āsandh	IN	5t	27	=asandh
+Åsane	NO	el	29	=asane
+Asangaon	IN	w	23	
+Āsānnagar	BD	fr	16	=asannagar
+Asanovo	RU	8m	14	
+Asāra	IN	13	24	=asara
+Āsara	IN	w	17	=asara
+Āsārā	IR	j4	12	=asara
+Asarcık	TR	jx	16	=asarcik
+Asarganj	IN	3a	20	
+Āsasa	ET	an	29	=asasa
+Asau	WS	2nb	24	
+Asău	RO	65	22	=asau
+Āsāvleh	IR	mx	21	=asavleh
+Asaita	ET	11h	29	=asayita
+Asbach	DE	q	20	
+Asbach-Bäumenheim	DE	1	18	=asbach baumenheim
+Āsbe Teferī	ET	an	27	=asbe teferi
+Asbest	RU	6h	32	
+Val-des-Sources	CA	1p	20	=asbestos
+Asbestovskiy	RU	6h	12	
+Åsbro	SE	ng	12	=asbro
+Asbury	US	34	19	
+Asbury Lake	US	k	21	
+Asbury Park	US	x	24	
+Ascain	FR	a	17	
+Ascea	IT	17	12	
+Ascención	MX	7m	23	=ascencion
+Ascencion	PE	1th	22	
+Ascención de Guarayos	BO	hf	25	=ascencion de guarayos
+Ascensión	BO	hf	24	=ascension
+Ascensión	MX	7m	24	=ascension
+Aš	CZ	gc	23	=asch
+Shalateen	EG	rn	23	=asch schalatin
+Ascha	DE	1	13	
+Aschach an der Donau	AT	4l	14	
+Aschach an der Steyr	AT	4l	13	
+Aschaffenburg	DE	1	31	=aschaffenbourg
+Aschaffenburg	DE	1	31	
+Aschau	AT	5b	13	
+Aschau am Inn	DE	1	16	
+Aschau im Chiemgau	DE	1	19	
+Aschau im Zillertal	AT	5b	14	
+Aschbach Markt	AT	2o	14	
+Ascheberg	DE	1a	24	
+Ascheberg	DE	1x	17	
+Aschères-le-Marché	FR	1d	12	=ascheres le marche
+Aschersleben	DE	2b	26	
+Aschheim	DE	1	20	
+Oshmyany	BY	js	25	=aschmjany
+Ashtarak	AM	hm	29	=aschtarak
+Asciano	IT	29	18	
+Asciano	IT	29	15	
+Ascó	ES	2q	13	=asco
+Ascoli Piceno	IT	4r	30	
+Ascoli Satriano	IT	2u	19	
+Ascona	CH	ej	19	
+Ascope	PE	lv	24	
+Ascot	GB	0	25	
+Ascot	AU	8d	16	
+Ascot	AU	4w	14	
+Ascurra	BR	2n	21	
+Åseda	SE	pt	16	=aseda
+Asekeyevo	RU	f2	19	
+Åsele	SE	ic	15	=asele
+Asendorf	DE	j	16	
+Asendorf	DE	j	14	
+Asenjān	IR	5c	14	=asenjan
+Asenovgrad	BG	so	30	
+Asentamiento Humano Nicolas de Pierola	PE	jl	19	
+Aseri	EE	yy	13	
+Aserrí	CR	lb	27	=aserri
+Aserrío de Gariché	PA	dy	14	=aserrio de gariche
+Asfarvarīn	IR	fl	23	=asfarvarin
+Asfestān	IR	5c	12	=asfestan
+Asfordby	GB	0	15	
+‘Asgarān	IR	5u	19	=asgaran
+Åsgårdstrand	NO	sq	16	=asgardstrand
+Aşgharābād	IR	5u	20	=asgharabad
+Ash	GB	0	16	
+Ash	GB	0	15	
+Ash Flat	US	49	12	
+Ash Grove	US	27	13	
+Ash Sha‘m	AE	1pz	13	=ash sha m
+Ash Shafā	SA	vv	31	=ash shafa
+Ash Shajarah	JO	mc	23	
+Ash Shallāl	SD	1mf	23	=ash shallal
+Ash Shāmīyah	IQ	1h1	31	=ash shamiyah
+Ash Shamli	SA	1ni	19	
+Ash-Shaqīq	SA	t6	18	=ash shaqiq
+Ash Shaykh Sa‘d	PS	2d	14	=ash shaykh sa d
+Ash-Shaykh Zāyid	EG	wz	33	=ash shaykh zayid
+Ash Shaykh Zuwayd	EG	1pa	28	
+Ash Shīḩānīyah	QA	1lx	25	=ash shihaniyah
+Ash-Shūbak	JO	1b1	18	=ash shubak
+Ash Shuhadā’	EG	12x	32	=ash shuhada
+Ash Shuhadā’	PS	2d	14	=ash shuhada
+Ash Shuqayrī	SA	t6	20	=ash shuqayri
+Ash Shuyūkh	PS	2d	21	=ash shuyukh
+Ash Vale	GB	0	19	
+Asha	RU	ag	28	
+Ashaghi Aghjakand	AZ	1nb	11	
+Ashaghi Guzdak	AZ	wh	21	
+Asham	IN	6n	19	
+Āshān	IR	5c	12	=ashan
+Ashanagro Koto	PK	cc	12	
+Āshār	IR	bu	17	=ashar
+Ashaur	IN	z	12	
+Ashaway	US	fc	13	
+Ashbourne	IE	51	23	
+Ashbourne	GB	0	21	
+Ashburn	US	2f	29	
+Ashburn	US	25	18	
+Ashburnham	US	1g	19	
+Ashburton	NZ	en	26	
+Ashburton	GB	0	17	
+Ashburton	ZA	6z	16	
+Ashby	US	1g	16	
+Ashby-de-la-Zouch	GB	0	23	=ashby de la zouch
+Ashchysay	KZ	mm	19	
+Ashcroft	CA	4d	13	
+Ashdot Ya‘aqov Iẖud	IL	6b	11	=ashdot ya aqov ihud
+Ashdown	US	49	19	
+Asheboro	US	1i	28	
+Asherton	US	9	11	
+Asheville	US	1i	34	
+Ashfield	US	1g	14	
+Ashford	GB	0	31	
+Ashford	GB	0	27	
+Ashford	US	2r	15	
+Ashford	US	1q	14	
+Ashford	IE	51	13	
+Ashgill	GB	16	13	
+Ashhurst	NZ	qh	17	
+Ashibetsu	JP	59	26	
+Ashida	JP	bf	20	
+Ashigakubo	JP	av	12	
+Ashill	GB	0	12	
+Ashil’ta	RU	6c	14	=ashilta
+Ashington	GB	0	27	
+Ashington	GB	0	15	
+Ashitkovo	RU	2v	17	
+Ashiya	JP	ff	34	
+Ashiya	JP	cb	24	
+Ashkāsham	AF	1hb	23	=ashkasham
+Ashkez̄ar	IR	n7	25	=ashkezar
+Āshkhāneh	IR	sj	27	=ashkhaneh
+Ashland	US	6	26	
+Ashland	US	3g	26	
+Ashland	US	47	26	
+Ashland	US	r	26	
+Ashland	US	1g	24	
+Ashland	US	1q	22	
+Ashland	US	x	21	
+Ashland	US	2f	21	
+Ashland	US	27	17	
+Ashland	US	5	16	
+Ashland	US	7r	15	
+Ashland	US	2r	15	
+Ashland	US	n	12	
+Ashland	US	5e	12	
+Ashland City	US	2z	19	
+Ashley	US	5	16	
+Ashley	US	r	12	
+Oshmyany	BY	js	25	=ashmiany
+Ashmont	US	1g	27	
+Ashmuji Khalsa	IN	6n	19	
+Ashnak	AM	hm	12	
+Āshnestān	IR	fl	11	=ashnestan
+Ashoknagar	IN	1b	32	=ashok nagar
+Ashokapuram	IN	4	23	
+Ashoknagar	IN	1b	32	
+Ashoro	JP	59	20	
+Ashotsk	AM	hu	17	
+Ashta	IN	1b	30	
+Ashta	IN	w	28	
+Ashtabula	US	r	25	
+Ashtarak	AM	hm	29	
+Ashtead	GB	0	23	
+Ashti	IN	w	23	
+Āshti	IN	w	23	=ashti
+Āshtīān	IR	di	22	=ashtian
+Ashton	ZA	6e	24	
+Ashton	US	9j	11	
+Ashton in Makerfield	GB	0	27	
+Ashton Keynes	GB	0	13	
+Ashton-Sandy Spring	US	24	19	=ashton sandy spring
+Ashton-under-Lyne	GB	0	30	=ashton under lyne
+Ashukino	RU	2v	20	
+Ashurst	GB	0	17	
+Ashville	US	r	18	
+Ashville	US	2r	15	
+Ashwaubenon	US	1q	25	
+Ashwell	GB	0	14	
+Asia	PH	1h	26	
+Asiago	IT	o	17	
+Asientos	MX	9a	19	
+Asifābād	IN	57	27	=asifabad
+Asigliano Vercellese	IT	15	12	
+Āsika	IN	41	26	=asika
+Asikkala	FI	xk	21	
+Asilah	MA	i4	28	
+Azille	FR	h	11	=asilha
+Asímion	GR	d0	12	=asimion
+Āsind	IN	2m	24	=asind
+Asingan	PH	2y	21	
+Asíni	GR	8g	19	=asini
+Asino	RU	m0	27	
+Asīr	IR	5l	16	=asir
+‘Aşīrah al Qiblīyah	PS	2d	15	=asirah al qibliyah
+‘Aşīrah ash Shamālīyah	PS	2d	21	=asirah ash shamaliyah
+Assisi	IT	8p	17	=asis
+Ask	NO	hw	21	
+Askainen	FI	f3	11	
+Aşkale	TR	ox	24	=askale
+Askam in Furness	GB	0	17	
+Askaniya-Nova	UA	7n	16	=askaniia nova
+Askaniya-Nova	UA	7n	16	=askaniya nova
+Askyaran	AZ	221	13	=askaran
+Askarovo	RU	8m	22	
+Askeaton	IE	a2	12	
+Asker	NO	hw	32	
+Askyaran	AZ	221	13	=askeran
+Askeriye	TR	pl	13	
+Askern	GB	0	19	
+Askersund	SE	ng	19	
+Askim	NO	sk	24	
+Askino	RU	8m	20	
+Askisto	FI	6v	14	
+Askiz	RU	ps	20	
+Askiz	RU	ps	19	
+Askola	FI	6v	18	
+Askós	GR	3o	11	=askos
+Askyaran	AZ	221	13	
+Aşlān Dūz	IR	h8	20	=aslan duz
+Aslanapa	TR	ud	16	
+Aslockton	GB	0	13	
+Asmalı	TR	c8	11	=asmali
+Āsmānābād	IR	mb	20	=asmanabad
+Āsmār	AF	22e	25	=asmar
+Oshmyany	BY	js	25	=asmjany
+Asmundtorp	SE	7j	13	
+Asnæs	DK	9v	16	=asnaes
+Asni	MA	fj	25	
+Asnières-sur-Nouère	FR	a	11	=asnieres sur nouere
+Asnières-sur-Oise	FR	p	16	=asnieres sur oise
+Asnières-sur-Seine	FR	p	32	=asnieres sur seine
+Asnyezhytsy	BY	j6	12	
+Aso	JP	fa	28	
+Asola	IN	87	23	
+Asola	IT	2	20	
+Asola	FI	6v	19	
+Asolo	IT	o	17	
+Āsopās	IR	5l	14	=asopas
+Asopía	GR	92	13	=asopia
+Asopós	GR	8g	18	=asopos
+Asotin	US	1y	13	
+Ásotthalom	HU	i7	18	=asotthalom
+Azov	RU	86	33	=asow
+Azovs'ke	UA	7x	15	=asowske
+Aspe	ES	2t	25	=asp
+Zasip	SI	23b	11	=asp
+Aspach	DE	8	21	
+Aspach	FR	e	11	
+Aspach-le-Bas	FR	e	12	=aspach le bas
+Aspach-le-Haut	FR	e	12	=aspach le haut
+Aspang Markt	AT	2o	14	
+Asparetto	IT	o	14	
+Asparn an der Zaya	AT	2o	11	
+Aspásia	BR	u	14	=aspasia
+Aspatria	GB	0	15	
+Aspe	ES	2t	25	
+Aspelare	BE	d	13	
+Aspelt	LU	oe	14	
+Aspen	US	4g	21	
+Aspen Hill	US	24	30	
+Asper	BE	d	18	
+Asperg	DE	8	23	
+Aspet	FR	h	12	
+Āspīch	IR	bu	16	=aspich
+Aspindza	GE	zd	16	
+Aspinwall	US	5	16	
+Aspiran	FR	h	12	
+Aspremont	FR	1m	14	
+Asprókhoma	GR	8g	12	=asprochoma
+Asprókhoma	GR	8g	12	=asprokhoma
+Asprópyrgos	GR	6j	27	=aspropyrgos
+Asproválta	GR	3o	15	=asprovalta
+Asram	IR	64	18	
+Assa	MA	12c	24	
+Assab	ER	26i	30	
+Assabli-Komenankro	CI	2i	12	=assabli komenankro
+Assabonou	CI	2i	13	
+Assafarge	PT	ho	19	
+Assafou	CI	2i	11	
+Assago	IT	2	21	
+Assahara	CI	3h	13	
+Assaí	BR	1v	24	=assai
+Assaie-kouassikro	CI	3h	22	=assaie kouassikro
+Assakra	CI	2i	17	
+Assakra	CI	2x	13	
+Assakro	CI	2x	13	
+Assam Jawa	MY	9l	17	
+Assamstadt	DE	8	15	
+Assangbadji	CI	31	21	
+Assanou	CI	fd	18	
+Assaoufoué	CI	3h	21	=assaoufoue
+Assaré	BR	4y	26	=assare
+Assarékro	CI	3h	16	=assarekro
+Assas	FR	h	13	
+Assat	FR	a	13	
+Assas	FR	h	13	=assats
+Asaita	ET	11h	29	=assayta
+Asse	BE	d	27	
+Assé-Assasso	CI	3h	17	=asse assasso
+Assé Ngatakro	CI	2i	14	=asse ngatakro
+Assebroek	BE	d	25	
+Assékouamékro	CI	2i	12	=assekouamekro
+Asselfingen	DE	8	11	
+Asseln	DE	1a	21	
+Assémanou	CI	2i	15	=assemanou
+Assembo	CI	2i	12	
+Assemini	IT	37	26	
+Assendelft	NL	5n	26	
+Assenede	BE	d	23	
+Assengou	CI	2x	16	
+Assengoukpri	CI	2x	12	
+Assenois	BE	g	13	
+Assens	DK	85	21	
+Assens	DK	ei	13	
+Assent	BE	d	13	
+Assentoft	DK	8q	18	
+Assenzé	CI	2x	13	=assenze
+Asseolié	CI	31	17	=asseolie
+Assérac	FR	t	13	=asserac
+Assesse	BE	g	20	
+Asseudji	CI	31	17	
+Asséyokro	CI	3b	11	=asseyokro
+Assi Bou Nif	DZ	z2	30	
+Assiasso	CI	3c	12	
+Assié Akpessé	CI	3h	20	=assie akpesse
+Assié-Kokore	CI	3h	16	=assie kokore
+Assié koumassi	CI	3h	22	=assie koumassi
+Assika-Kayabo	CI	2i	13	=assika kayabo
+Assika-Kpolessou	CI	2i	13	=assika kpolessou
+Assikasso	CI	3h	14	
+Assikoa	CI	31	18	
+Assikoun	CI	31	19	
+Assikro	CI	2i	12	
+Asilah	MA	i4	28	=assila
+Asilah	MA	i4	28	=assilah
+Assimpao	KM	h7	12	
+Assin Foso	GH	d8	28	
+Assindi	CI	3c	17	
+Assiniboia	CA	cy	15	
+Assinie-Mafia	CI	3h	21	=assinie mafia
+Asino	RU	m0	27	=assino
+Assinovskaya	RU	b1	22	
+Assinzé	CI	2i	13	=assinze
+Assinzé	CI	31	12	=assinze
+Ássiros	GR	3o	17	=assiros
+Assisi	IT	8p	17	=assis
+Assis Brasil	BR	os	21	
+Assis Chateaubriand	BR	1v	28	
+Assisi	IT	8p	17	=assise
+Assisi	IT	8p	17	
+Aßlar	DE	1z	24	=asslar
+Jesenice	SI	1ow	27	=assling
+Aßling	DE	1	18	=assling
+Asso	JP	kg	24	
+Asso	IT	2	17	
+Assomada	CV	2n	30	
+Assomlan	CI	3h	13	
+Asson	FR	a	14	
+Assonet	US	1g	18	
+Assoro	IT	1r	18	
+Ássos	GR	8g	14	=assos
+Assouakro	CI	3h	17	
+Assouakro	CI	2x	12	
+Assouba	CI	3h	21	
+Assoum	CI	3c	14	
+Assoumou-Kouassikro	CI	2i	12	=assoumou kouassikro
+Assoumoukro	CI	3h	20	
+Assounvouè	CI	2i	14	=assounvoue
+Assuako	CI	3c	14	
+Assuamakro	CI	3c	12	
+Assuamé	CI	3h	13	=assuame
+Assué Un	CI	3h	17	=assue un
+Assuéfri	CI	3c	23	=assuefri
+Assuéti	CI	2i	14	=assueti
+Assuétya	CI	3c	14	=assuetya
+Assuikro	CI	2i	14	
+Assumption	US	n	12	
+Assunção	BR	42	18	=assuncao
+Assunção do Piauí	BR	48	21	=assuncao do piaui
+Astaffort	FR	a	14	
+Astakós	GR	9f	19	=astakos
+Astanababa	TM	ny	23	
+Āstāneh	IR	di	20	=astaneh
+Āstāneh-ye Ashrafīyeh	IR	8n	30	=astaneh ye ashrafiyeh
+Astapa	MX	3w	12	
+Āstārā	IR	8n	30	=astara
+Astara	AZ	1yp	28	
+Ashtarak	AM	hm	29	=astarak
+Astatula	US	k	14	
+Asteasu	ES	94	13	
+Asten	NL	40	22	
+Asten	AT	4l	17	
+Asten	AT	4l	17	=asten linz land
+Astene	BE	d	19	
+Astghadzor	AM	fv	18	
+Astheim	DE	1z	16	
+Asti	IT	15	33	
+Astigarraga	ES	94	18	
+Aştileu	RO	6q	18	=astileu
+Astolfo Dutra	BR	f	24	
+Aston	GB	0	13	
+Aston Clinton	GB	0	18	
+Aston-on-Trent	GB	0	15	=aston on trent
+Astor	US	k	13	
+Astorga	BR	1v	27	
+Astorga	ES	3e	23	
+Astorga	PH	4p	22	
+Astoria	US	47	23	
+Astoria	US	n	11	
+Åstorp	SE	7j	23	=astorp
+Astrakhanka	KZ	n9	20	
+Astrakhanka	UA	7x	12	
+Astrashytski Haradok	BY	9x	15	
+Astraviec	BY	js	24	
+Astraviec	BY	js	24	=astraviets
+Astrea	CO	mt	26	
+Astromerítis	CY	ll	15	=astromeritis
+Ástros	GR	8g	15	=astros
+Astudillo	ES	3e	12	
+Asturga	PH	1h	16	
+Asturias	PH	23	21	
+Astwood Bank	GB	0	16	
+Astypálaia	GR	i3	12	=astypalaia
+Asuaju de Sus	RO	8i	14	
+Asubulak	KZ	ow	19	
+Asudubi	IN	3x	21	
+Asuka	JP	ik	19	
+Asunción Ixtaltepec	MX	11	20	=asuncion ixtaltepec
+Asunción Mita	GT	sc	31	=asuncion mita
+Asunción Nochixtlán	MX	11	24	=asuncion nochixtlan
+Asunción Ocotlán	MX	11	17	=asuncion ocotlan
+Ásványráró	HU	g0	14	=asvanyraro
+Asvestochóri	GR	3o	20	=asvestochori
+Asvieja	BY	jf	12	
+Asyqata	KZ	mm	23	
+Aşyr Kakabaýew	TM	109	22	=asyr kakabayew
+Aszaló	HU	9c	14	=aszalo
+Ászár	HU	h0	13	=aszar
+Aszód	HU	6r	20	=aszod
+At-Bashi	KG	1js	25	=at bashi
+Aţ Ţafīlah	JO	26k	30	=at tafilah
+At Tāj	LY	1ro	29	=at taj
+At Tall	SY	ok	31	
+At Tall al Kabīr	EG	om	29	=at tall al kabir
+Aţ Ţaraf	SA	9q	26	=at taraf
+Aţ Ţārif	EG	1jt	28	=at tarif
+Aţ Ţaybah	PS	2d	15	=at taybah
+Aţ Ţaybah	PS	2d	13	=at taybah
+At-Taybeh	JO	1b1	18	=at taybeh
+Aţ Ţayyibah	JO	mc	24	=at tayyibah
+Aţ Ţīrah	PS	2d	12	=at tirah
+At Tūbī	SA	9q	21	=at tubi
+Aţ Ţurrah	JO	mc	24	=at turrah
+‘Aţāābād	IR	cq	19	=ataabad
+Atabayan	PH	1h	15	
+Atabey	TR	vf	24	
+Atacco	MX	1t	12	
+Atacheo de Regalado	MX	1c	13	
+Ataco	CO	dk	24	
+Ataeymir	TR	a9	11	
+Atagay	RU	88	14	=atagai
+Atagay	RU	88	14	=atagaj
+Atagay	RU	88	14	
+Atakent	KZ	mm	23	
+Atakent	TR	c5	21	
+Ataköy	TR	jx	14	=atakoy
+Ataköy	TR	a9	11	=atakoy
+Atakrou	CI	3c	11	
+Atalaia	BR	8l	29	
+Atalaia	BR	1v	18	
+Atalaia	PT	rl	14	
+Atalaia do Norte	BR	bc	24	
+Atalanta	BR	2n	17	
+Atalánti	GR	92	19	=atalanti
+Atalar	TR	gi	16	
+Atalar	TR	c5	13	
+Atalaya	PE	16a	24	
+Atalaya	PA	uv	17	
+Ataléia	BR	f	24	=ataleia
+Atalpan	MX	m	13	
+Atamanovka	RU	bv	22	
+Atamanskaya	RU	3q	18	
+Atamaría	ES	ad	27	=atamaria
+Atambua	ID	tz	33	
+Atameken	KZ	zr	19	
+Atami	JP	g5	29	
+Atan	NG	o2	18	
+Átány	HU	eg	19	=atany
+Atapan	MX	1c	15	
+Atapaneo	MX	1c	14	
+Ataq	YE	1wv	32	
+Ataq	YE	1wv	32	=ataque
+Atar	MR	o8	31	
+‘Aţārah	PS	2d	15	=atarah
+Atarfe	ES	y	24	
+Atarra	IN	13	29	
+Atarrabia	ES	c0	22	
+‘Aţārūt	PS	2d	26	=atarut
+Atascadero	US	6	27	
+Atasta	MX	bk	15	
+Atatürk	TR	125	11	=ataturk
+Ataun	ES	94	13	
+Atauro	TL	1mx	22	
+Atawhai	NZ	1p4	16	
+Āt’aye	ET	dl	27	=ataye
+Atayurt	TR	c5	20	
+Atbasar	KZ	n9	28	
+Atbasar	KZ	n9	28	=atbassar
+Atburgazı	TR	a9	14	=atburgazi
+Atça	TR	a9	21	=atca
+Atchegouakro	CI	2i	17	
+Atchison	US	4o	23	
+Achkhoy-Martan	RU	b1	25	=atchkhoi martan
+Atco	US	x	23	
+Atebubu	GH	1hk	28	
+Ateca	ES	82	14	
+Atecax	MX	m	13	
+Atecucario de la Constitución (Atecuario)	MX	1c	17	=atecucario de la constitucion atecuario
+Aţel	RO	bt	18	=atel
+Ateli Mandi	IN	5t	21	
+Atella	IT	8u	16	
+Atemajac de Brizuela	MX	1t	20	
+Atemar	RU	ja	18	
+Atempan	MX	m	20	
+Atena Lucana	IT	17	11	
+Atenango del Río	MX	1l	17	=atenango del rio
+Atenas	CR	oa	20	
+Atenas de San Cristóbal	HN	pj	14	=atenas de san cristobal
+Atencingo	MX	m	22	
+San Juan Atenco	MX	m	14	=atenco
+Atengo	MX	1s	17	
+Atengo	MX	1t	14	
+Atenguillo	MX	1t	14	
+Atenguillo	MX	7	11	
+Atenxoxola	MX	1l	14	
+Ateptsevo	RU	2v	17	
+Atequiza	MX	1t	20	
+Aterazawa	JP	j0	21	
+Atescatempa	GT	sc	24	
+Atessa	IT	61	18	
+Atexcatzingo	MX	5k	18	
+Aţfīḩ	EG	wz	27	=atfih
+Ātgāon	BD	uo	18	=atgaon
+Atglen	US	5	13	
+Ath	BE	g	27	
+Athabasca	CA	7b	16	
+Āthagarh	IN	41	25	=athagarh
+Athani	IN	26	29	
+Athboy	IE	51	15	
+Athée-sur-Cher	FR	1d	15	=athee sur cher
+Athelstone	AU	7y	21	
+Athena	US	47	12	
+Athenry	IE	gw	18	
+Athens	US	r	27	
+Athens	US	2r	27	
+Athens	US	2z	24	
+Athens	US	9	24	
+Athens	US	5	17	
+Athens	US	n	14	
+Athens	US	c	13	
+Athens	US	1q	11	
+Athens	US	1k	11	
+Atherstone	GB	0	23	
+Atherton	GB	0	26	
+Atherton	AU	4c	21	
+Atherton	US	6	20	
+Athgarvan	IE	51	12	
+Athhmuqam	PK	q3	21	
+Athi River	KE	t9	32	
+Athiémé	BJ	1ji	24	=athieme
+Athíenou	CY	nx	19	=athienou
+Athies-sous-Laon	FR	b	15	=athies sous laon
+Athíkia	GR	8g	14	=athikia
+Athis-de-l'Orne	FR	12	16	=athis de lorne
+Athis-Mons	FR	p	27	=athis mons
+Athiyannur	IN	14	29	
+Athlone	IE	51	26	
+Athmallik	IN	41	23	=athmalik
+Athmallik	IN	41	23	
+Athner	IN	1b	23	
+Athol	US	1g	21	
+Atholi	IN	14	27	
+Atholville	CA	5v	17	
+Athus	BE	g	21	
+Athy	IE	51	22	
+Áthyra	GR	3o	14	=athyra
+Ati	TD	1s0	31	
+Aticama	MX	7d	13	
+Atid	RO	al	17	
+At’idzt’a	GE	fy	14	=atidzta
+Atig	RU	6h	17	
+Atikokan	CA	2g	16	
+Atilio Vivacqua	BR	au	22	
+Atima	HN	fm	25	
+Atimonan	PH	1w	27	
+Atina Inferiore	IT	2h	13	
+Atins	BR	44	14	
+Aţintiş	RO	7q	14	=atintis
+Atipuluhan	PH	1h	18	
+Atiquizaya	SV	16k	22	
+Atitalaquia	MX	1s	20	
+Atitiasso	CI	3c	16	
+Atizapán	MX	7	20	=atizapan
+Atkár	HU	eg	14	=atkar
+Atkaracalar	TR	yc	20	
+Atkarsk	RU	d3	27	
+Atkins	US	49	16	
+Atkins	US	34	14	
+Atkins	US	2f	12	
+Atkinson	US	5e	20	
+Atkinson	US	7r	12	
+Atla	MX	m	15	
+Atlacahualoya	MX	5m	17	
+Atlacholoaya	MX	5m	18	
+Atlacomulco de Fabela	MX	7	27	
+Atlahuilco	MX	l	12	
+Atlamajac	MX	1l	14	
+Atlamajalcingo del Río	MX	1l	12	=atlamajalcingo del rio
+Atlanta	US	9	19	
+Atlanta	US	n	13	
+Atlantic	US	34	21	
+Atlantic Beach	US	k	23	
+Atlantic Beach	US	c	14	
+Atlantic Beach	US	1i	13	
+Atlantic City	US	x	29	
+Atlantic Highlands	US	x	18	
+Atlantic Mine	US	1k	15	
+Atlántida	UY	k1	19	=atlantida
+Atlantis	ZA	6e	32	
+Atlantis	US	k	15	
+Atlapexco	MX	1s	15	
+Atlashevo	RU	lg	17	
+Atlasovo	RU	vi	19	
+Atlatlahucan	MX	5m	22	
+Atlatongo	MX	7	19	
+Atlautla	MX	7	22	
+Atlequizayan	MX	m	14	
+Atlı	TR	bq	14	=atli
+Atliaca	MX	1l	20	
+Atlıhisar	TR	go	13	=atlihisar
+Atlit	IL	g1	21	
+Atlixco	MX	m	32	
+Atlixtac	MX	1l	18	
+Atlzayanca	MX	5k	17	
+Atmakūr	IN	3d	28	=atmakur
+Atmākūr	IN	57	23	=atmakur
+Atmalı	TR	j2	14	=atmali
+Atmore	US	2r	22	
+Atocha	BO	w0	14	
+Atok	PH	bp	15	
+Atoka	US	2z	22	
+Atoka	US	3k	17	
+Atoka	US	69	11	
+Atokouadiokro	CI	3c	17	
+Atokoum	CI	3c	11	
+Atokro	CI	2i	15	
+Atolina	BY	9x	12	
+Atolinga	MX	55	14	
+Atoluca	MX	m	19	
+Atonalisco	MX	7d	14	
+Atongo	MX	4n	17	
+Atop-atop	PH	23	16	=atop atop
+Atotonilco	MX	5m	17	
+Atotonilco	MX	1c	13	
+Horcasitas	MX	1l	14	=atotonilco de horcasitas
+Atotonilco de Tula	MX	1s	21	
+Atotonilco el Alto	MX	1t	28	
+Atotonilco el Bajo	MX	1t	15	
+Atotonilco el Grande	MX	1s	20	
+Atotonilquillo	MX	1t	20	
+Atouguia da Baleia	PT	eh	21	
+Atoyac	MX	1t	20	
+Atoyac	MX	l	16	
+Atoyac de Álvarez	MX	1l	26	=atoyac de alvarez
+Atoyatempan	MX	m	21	
+Aţrab	IR	64	13	=atrab
+Atraulī	IN	13	29	=atrauli
+Atraulia	IN	13	23	
+Atri	IT	61	19	
+Atripalda	IT	17	21	
+Atrobou	CI	31	22	
+Atronie	GH	19t	27	
+Atru	IN	2m	23	
+Atsabe	TL	20w	24	
+Ács	HU	h0	20	=atsch
+Achkhoy-Martan	RU	b1	25	=atschchoi martan
+Achit	RU	6h	19	=atschit
+Atsikí	GR	jb	15	=atsiki
+Atsipópoulo	GR	d0	19	=atsipopoulo
+‘Atsmon Segev	IL	6b	12	=atsmon segev
+Attainville	FR	p	14	
+Attalens	CH	fp	15	
+Attalla	US	2r	19	
+Attāni	IN	4	21	=attani
+Attanūr	IN	4	22	=attanur
+Attapeu	LA	1yq	22	
+Attard	MT	28f	27	
+Attawapiskat	CA	2g	13	
+Attayampatti	IN	4	24	
+Attendorn	DE	1a	26	
+Attenhofen	DE	1	12	
+Attenhoven	BE	d	14	
+Attenkirchen	DE	1	16	
+Attenrode	BE	d	11	
+Attenweiler	DE	8	14	
+Attert	BE	g	18	
+Atti	IN	z	13	
+Attibele	IN	26	25	
+Attica	US	2e	16	
+Attica	US	c	15	
+Attiches	FR	b	15	
+Attichy	FR	b	14	
+Attiégouakro	CI	fd	18	=attiegouakro
+Attiékoi	CI	hi	17	=attiekoi
+Attien Kouassikro	CI	2i	11	
+Attigliano	IT	8p	14	
+Attignat	FR	3	15	
+Attigny	FR	e	12	
+‘Attīl	PS	2d	22	=attil
+Attili	IN	3d	31	
+Attimarappatti	IN	4	26	
+Attimis	IT	53	11	
+Atting	DE	1	14	
+Attingal	IN	14	28	
+Attinghausen	CH	16c	13	
+Attinguié	CI	31	22	=attinguie
+Attinguié	CI	hi	22	=attinguie
+Attippatti	IN	4	21	
+Attippattu	IN	4	22	
+Attiswil	CH	5z	13	
+Attleboro	US	1g	29	
+Attleborough	GB	0	22	
+Attleborough	GB	0	22	
+Attnang-Puchheim	AT	4l	21	=attnang puchheim
+Attobro	CI	3h	13	
+Attossè	CI	1u	18	=attosse
+Attoutou	CI	31	13	
+Attur	IN	4	31	
+Attūr	IN	4	23	=attur
+Atul	IN	21	17	
+Atulayan	PH	43	20	
+Atuncolla	PE	lp	23	
+Atuntaqui	EC	1is	25	
+Atuona	PF	231	14	
+Atur	FR	a	13	
+Åtvidaberg	SE	il	21	=atvidaberg
+Atwater	US	6	27	
+Atwater	US	2a	12	
+Atwood	US	4o	13	
+Atwood	US	n	12	
+Atworth	GB	0	14	
+Atyashevo	RU	ja	20	
+Atyrá	PY	wr	18	=atyra
+Atzacan	MX	l	22	
+Atzacoaloya	MX	1l	15	
+Atzala	MX	m	12	
+Atzalan	MX	l	15	
+Atzalán	MX	m	13	=atzalan
+Adzaneta	ES	2t	13	=atzaneta del maestrat
+Atzara	IT	37	12	
+Atzendorf	DE	2b	13	
+Atzendorf	DE	2b	13	=atzendorf stassfurt
+Atzeneta d'Albaida	ES	2t	12	=atzeneta dalbaida
+San Juan Atzingo	MX	m	14	=atzingo
+Atzingo (La Cumbre)	MX	m	17	=atzingo la cumbre
+Atzitzintla	MX	m	18	
+‘Atsmon Segev	IL	6b	12	=atzmon
+Au	CH	br	20	
+Au	CH	6p	19	
+Au	AT	8c	12	
+Au	DE	8	12	
+Au	AT	c7	11	
+Au am Rhein	DE	8	17	
+Au an der Traun	AT	4l	14	
+Au	DE	8	12	=au bei freiburg
+Au in der Hallertau	DE	1	19	
+Au Leon	LC	20f	13	
+Au Long	MY	bg	19	
+Au Sable	US	1k	13	
+Le Cendre	FR	3	19	=au sandre
+Au	CH	br	20	=au sg
+Aūa	AS	dr	15	=aua
+Aual	GQ	1yl	20	
+Auas	HN	17l	13	
+Aub	DE	1	13	
+Aubagne	FR	1m	29	
+Aubais	FR	h	15	
+Aubange	BE	g	24	
+Aubagne	FR	1m	29	=aubanha
+Aube-sur-Rîle	FR	12	13	=aube sur rile
+Aubière	FR	3	22	=aubeira
+Aubel	BE	g	18	
+Aubenas	FR	3	23	
+Auberchicourt	FR	b	18	
+Aubergenville	FR	p	23	
+Auberives-sur-Varèze	FR	3	13	=auberives sur vareze
+Auberry	US	6	15	
+Aubers	FR	b	13	
+Aubervilliers	FR	p	31	
+Aubevoye	FR	12	18	
+Aubie	FR	a	11	=aubia e espessas
+Aubie	FR	a	11	
+Aubière	FR	3	22	=aubiere
+Aubiet	FR	h	11	
+Aubignan	FR	1m	18	
+Aubigné-Racan	FR	t	15	=aubigne racan
+Aubigny	FR	t	15	
+Aubigny-au-Bac	FR	b	11	=aubigny au bac
+Aubigny-en-Artois	FR	b	13	=aubigny en artois
+Aubigny-sur-Nère	FR	1d	20	=aubigny sur nere
+Aubin	FR	h	18	
+Aubin	FR	h	18	=aubinh
+Aubignan	FR	1m	18	=aubinhan
+Aubonne	CH	b7	16	
+Aubonne	CH	b7	16	=aubonne vd
+Aubord	FR	h	15	
+Aubord	FR	h	15	=auborn
+Auboué	FR	e	16	=auboue
+Aubrey	US	9	17	
+Aubry-du-Hainaut	FR	b	13	=aubry du hainaut
+Le Bugue	FR	a	16	=aubuga
+Auburn	US	1y	32	
+Auburn	US	2r	31	
+Auburn	US	c	28	
+Auburn	US	3f	27	
+Auburn	US	6	25	
+Auburn	US	1g	24	
+Auburn	US	2e	24	
+Auburn	US	25	21	
+Auburn	US	5e	19	
+Auburn	US	n	18	
+Auburn	US	7r	18	
+Auburn	US	1k	15	
+Auburn	US	3g	12	
+Auburn	US	4o	12	
+Auburn Hills	US	1k	26	
+Auburn Lake Trails	US	6	17	
+Auburndale	US	k	24	
+Auburndale	US	1g	20	
+Aubusson	FR	a	19	
+Auby	FR	b	21	
+Aucamville	FR	h	20	
+Auce	LV	1sw	19	
+Auch	FR	h	27	
+Auchel	FR	b	23	
+Auchi	NG	14n	32	
+Auchinleck	GB	16	17	
+Auchterarder	GB	16	19	
+Auchtermuchty	GB	16	15	
+Auchy-lès-Hesdin	FR	b	14	=auchy les hesdin
+Auchy-les-Mines	FR	b	18	=auchy les mines
+Auckley	GB	0	13	
+Oudenaarde	BE	d	28	=audenarde
+Audenge	FR	a	19	
+Audenge	FR	a	19	=audenja
+Auderghem	BE	r1	28	
+Auderghem	BE	r1	28	=auderghem oudergem
+Audhan	IN	w	18	
+Audierne	FR	s	16	
+Audincourt	FR	1j	24	
+Audlem	GB	0	13	
+Audley	GB	0	19	
+Audoin Santé	CI	hi	18	=audoin sante
+Odos	FR	h	17	=audos
+Audru	EE	133	13	
+Audruicq	FR	b	18	
+Audubon	US	x	21	
+Audubon	US	5	21	
+Audubon	US	34	15	
+Audubon Park	US	3g	13	
+Audubon Park	US	x	11	
+Audun-le-Roman	FR	e	15	=audun le roman
+Audun-le-Tiche	FR	e	20	=audun le tiche
+Aue	DE	1f	25	
+Auénou	CI	3h	14	=auenou
+Ora	IT	4v	17	=auer
+Auerbach	DE	1f	26	
+Auerbach	DE	1	22	
+Auerbach	DE	1	15	
+Auersthal	AT	2o	14	
+Auezov	KZ	ss	18	
+Auffargis	FR	p	14	
+Auffay	FR	12	14	
+Aufhausen	DE	1	14	
+Aufseß	DE	1	13	=aufsess
+Augan	FR	s	13	
+Ogeu-les-Bains	FR	a	12	=augeu
+Auggen	DE	8	15	
+Aughnacloy	GB	7v	11	
+Aughrim	IE	51	13	
+Augier	LC	1lg	14	
+Augny	FR	e	16	
+Augrabies	ZA	hl	17	
+August	US	6	21	
+August Pine Ridge	BZ	vy	15	
+Augusta	US	25	30	
+Augusta	US	3f	29	
+Augusta	IT	1r	27	
+Augusta	US	4o	22	
+Augusta	US	60	19	
+Augusta	US	49	15	
+Augusta	US	c	14	
+Augusta	US	1q	13	
+Augusta	AU	8d	12	
+Augusta	US	3g	12	
+Augustdorf	DE	1a	22	
+Augustenborg	DK	85	17	
+Augustin	RO	c3	13	
+Augustinusga	NL	8a	11	
+Augusto Corrêa	BR	68	29	=augusto correa
+Augusto de Lima	BR	f	18	
+Augusto Gómez Villanueva	MX	ip	11	=augusto gomez villanueva
+Augusto Pestana	BR	18	20	
+Augustów	PL	cd	27	=augustow
+Augustówka	PL	3t	11	=augustowka
+Augustusburg	DE	1f	19	
+Augy	FR	1j	12	
+Auhagen	DE	j	12	
+Auhammadpur Mājri	IN	87	25	=auhammadpur majri
+Auhausen	DE	1	11	
+Aujla	IN	z	14	
+Aujla Dhak	IN	z	12	
+Auk Kyaung	MM	38	15	
+Auka	HN	17l	12	
+Auki	SB	2et	24	
+Aukrug	DE	1x	17	
+Auleben	DE	2l	11	
+Aulendorf	DE	8	22	
+Auletta	IT	17	13	
+Aulhausen	DE	1z	12	
+Auli	NO	hw	16	
+Aulla	IT	29	18	
+Aulnat	FR	3	18	=aulnac
+Aulnat	FR	3	18	
+Aulnay	FR	a	13	
+Aulnay-sous-Bois	FR	p	32	=aulnay sous bois
+Aulnay-sur-Mauldre	FR	p	12	=aulnay sur mauldre
+Aulnois	BE	g	11	
+Aulnois-sous-Laon	FR	b	12	=aulnois sous laon
+Aulnoy-lez-Valenciennes	FR	b	21	=aulnoy lez valenciennes
+Aulnoye-Aymeries	FR	b	22	=aulnoye aymeries
+Oloron-Sainte-Marie	FR	a	23	=auloron e senta maria
+Ault	FR	b	14	
+Ault	US	4g	13	
+Ault Field	US	1y	13	
+Auly	UA	7z	18	
+Auma	DE	2l	17	
+Aumale	FR	12	16	
+Aumbay	PH	3u	17	
+Aumetz	FR	e	15	
+Aumont-Aubrac	FR	h	11	=aumont aubrac
+Aumsville	US	47	18	
+Ahun	FR	a	13	=aun
+Auna	NG	o0	21	
+Aunay-sous-Auneau	FR	1d	13	=aunay sous auneau
+Aunay-sur-Odon	FR	12	16	=aunay sur odon
+Auneau	FR	1d	18	
+Auneuil	FR	b	16	
+Aung Myay	MM	jo	12	
+Aungban	MM	ix	27	
+Auning	DK	8q	17	
+Oppède le Vieux	FR	1m	12	=aupeda
+Aups	FR	1m	15	
+Aur	IN	z	18	
+Aura	FI	f3	18	
+Aura im Sinngrund	DE	1	11	
+Aurach	AT	5b	12	
+Aurād	IN	26	25	=aurad
+Auraiya	IN	13	31	
+Aurangabad Cantonment	IN	w	25	
+Aurās	IN	13	20	=auras
+Auray	FR	s	23	
+Aure	NO	n0	18	
+Áurea	BR	18	17	=aurea
+Aurec-sur-Loire	FR	3	19	=aurec de leir
+Aurec-sur-Loire	FR	3	19	=aurec sur loire
+Aureilhan	FR	h	21	
+Aureille	FR	1m	13	
+Aureille	FR	1m	13	=aurelha
+Aurelia	IT	2h	12	
+Aurelino Leal	BR	1o	23	
+Aurelio Manrique	MX	4u	15	
+Aurelliana	PH	1h	15	
+Orange	FR	1m	27	=aurenja
+Auriac-sur-Vendinelle	FR	h	11	=auriac sur vendinelle
+Auribeau-sur-Siagne	FR	1m	16	=auribeau sur siagne
+Auribeau-sur-Siagne	FR	1m	16	=auribeu
+Aurich	DE	j	29	
+Auriflama	BR	u	24	
+Aurignac	FR	h	12	
+Aurilândia	BR	3j	17	=aurilandia
+Aurillac	FR	3	29	
+Aurignac	FR	h	12	=aurinhac
+Auriol	FR	1m	22	
+Auriol	FR	1m	22	=auriou
+Aurisina	IT	53	15	
+Aurolzmünster	AT	4l	12	=aurolzmunster
+Auronzo	IT	o	17	
+Auronzo	IT	o	17	=auronzo di cadore
+Aurora	CA	2g	30	
+Aurora	BR	4y	26	
+Aurora	PH	1w	24	
+Aurora	US	r	24	
+Aurora	PH	6i	22	
+Aurora	US	27	21	
+Aurora	BR	2n	20	
+Aurora	US	7r	19	
+Aurora	PH	43	18	
+Aurora	US	2e	17	
+Aurora	PH	3z	17	
+Aurora	PH	6m	16	
+Aurora	US	2a	13	
+Aurora	US	9	12	
+Aurora	US	5i	11	
+Aurora do Pará	BR	68	28	=aurora do para
+Aurora Ermita	MX	v	12	
+Aurora Esquipulas	MX	v	14	
+Auroville	IN	4	14	
+Aursmoen	NO	hw	15	
+Aurukun	AU	4c	12	
+Aus	NA	x7	12	
+Ausa	IN	w	28	
+Oświęcim	PL	28	28	=auschwitz
+Auşeu	RO	6q	17	=auseu
+Auch	FR	h	27	=aush
+Aushiger	RU	ea	19	
+Ausleben	DE	2b	14	
+Aussenkehr	NA	x7	19	
+Ausserbraz	AT	c7	11	
+Außernzell	DE	1	13	=aussernzell
+Aussillon	FR	h	21	
+Aussonne	FR	h	18	
+Ossun	FR	h	15	=aussun de tarba
+Austell	US	25	20	
+Slavkov u Brna	CZ	46	20	=austerlitz
+Austerlitz	NL	c2	13	
+Austevoll	NO	el	19	
+Austin	US	2a	27	
+Austin	US	2e	18	
+Austin	US	49	17	
+Austins Ferry	AU	fx	15	
+Austintown	US	r	27	
+Australia	CU	rf	19	
+Hautefort	FR	a	12	=autafort
+Aután	MX	7d	14	=autan
+Autazes	BR	bc	29	
+Autelbas	BE	g	15	
+Le Taillan-Médoc	FR	a	21	=autelhan
+Auterive	FR	h	21	
+Authie	FR	12	11	
+Authon-du-Perche	FR	1d	12	=authon du perche
+Autlán de Navarro	MX	1t	30	=autlan de navarro
+Aumont-Aubrac	FR	h	11	=autmont daubrac
+Autol	ES	j8	18	
+Autrans	FR	3	14	
+Autre-Église	BE	g	12	=autre eglise
+Autry-le-Châtel	FR	1d	11	=autry le chatel
+Autsho	BT	22m	13	
+Auttoinen	FI	xk	12	
+Autun	FR	1j	25	
+Auvillar	FR	h	11	=autvilar
+Auvelais	BE	g	21	
+Auvernier	CH	n2	13	
+Auvers-le-Hamon	FR	t	13	=auvers le hamon
+Auvers-Saint-Georges	FR	p	12	=auvers saint georges
+Auvers-Saint-Georges	FR	p	12	=auvers st georges
+Auvers-sur-Oise	FR	p	20	=auvers sur oise
+Auvillar	FR	h	11	
+Auw	CH	89	13	
+Auxerre	FR	1j	30	
+Auxi-le-Château	FR	b	16	=auxi le chateau
+Auxon-Dessous	FR	1j	12	=auxon dessous
+Auxonne	FR	1j	21	
+Auxy	FR	1j	11	
+Auzances	FR	a	13	
+Auzat-la-Combelle	FR	3	14	=auzat
+Auzat-la-Combelle	FR	3	14	=auzat la combelle
+Auzebosc	FR	12	12	
+Auzeville-Tolosane	FR	h	16	=auzeville tolosane
+Auzielle	FR	h	14	
+Auzouer-en-Touraine	FR	1d	13	=auzouer en touraine
+Ava	US	27	17	
+Āvadattūr	IN	4	22	=avadattur
+Avagou	CI	31	15	
+Avaí	BR	u	18	=avai
+Availles-Limouzine	FR	a	13	=availles limouzine
+Āvājīq	IR	ae	13	=avajiq
+Avalēpalli	IN	4	25	=avalepalli
+Availles-Limouzine	FR	a	13	=avalha lemosina
+Avallon	FR	1j	21	
+Avalon	US	5	18	
+Avalon	US	6	17	
+Avalon	US	x	12	
+Avalpūndurai	IN	4	23	=avalpundurai
+Avanca	PT	c9	20	
+Avane	IT	29	12	
+Avanhandava	BR	u	23	
+Avanhard	UA	2p	19	
+Avanigadda	IN	3d	27	
+Avaniyāpuram	IN	4	32	=avaniyapuram
+Avanhard	UA	2p	19	=avanjard
+Avanne-Aveney	FR	1j	14	=avanne aveney
+Avanoor	IN	14	19	
+Avanos	TR	18j	24	
+Avanton	FR	a	13	
+Ávanuorri	NO	wx	13	=avanuorri
+Āvānūr	IN	14	21	=avanur
+Avaré	BR	u	33	=avare
+Āvārpuri	IN	w	19	=avarpuri
+Āvarzamān	IR	d1	13	=avarzaman
+Avdiyivka	UA	4q	29	=avdiivka
+Avdiyivka	UA	4q	29	
+Avdiyivka	UA	d9	14	
+Avdiyivske	UA	4q	15	
+Avdon	RU	8m	19	
+Ave Maria	US	k	20	
+Avedøre	DK	ab	30	=avedore
+Avegno	IT	77	15	
+Āveh	IR	di	18	=aveh
+Aveiras de Cima	PT	74	18	
+Aveiro	BR	68	24	
+Aveize	FR	3	11	
+Aveizieux	FR	3	12	
+Avelar	PT	eh	13	
+Aveleda	PT	b0	20	
+Aveley	GB	0	21	
+Avelgem	BE	d	22	
+Avelin	FR	b	15	
+Avelino Lopes	BR	48	22	
+Avelinópolis	BR	3j	16	=avelinopolis
+Avella	IT	17	21	
+Avellaneda	AR	bs	26	
+Avellaneda	ES	94	15	
+Avellino	IT	17	31	
+Avenal	US	6	23	
+Avenches	CH	b7	16	
+Avenel	US	x	25	
+Avenel	AU	4w	11	
+Avenhorn	NL	5n	17	
+Avening	GB	0	11	
+Avensan	FR	a	14	
+Aventura	US	k	28	
+Avenue B and C	US	4h	18	
+Aver-o-Mar	PT	5y	22	=aver o mar
+Averbode	BE	d	17	
+Averill Park	US	c	14	
+Avermes	FR	3	17	
+Aversa	IT	17	30	
+Aversa	IN	26	18	
+Avery Creek	US	1i	14	
+Aves	PT	5y	21	
+Avesnelles	FR	b	16	
+Avesnes-le-Comte	FR	b	14	=avesnes le comte
+Avesnes-le-Sec	FR	b	12	=avesnes le sec
+Avesnes-les-Aubert	FR	b	17	=avesnes les aubert
+Avessac	FR	t	15	
+Avesta	SE	iq	24	
+Avetrana	IT	2u	20	
+Avèze	FR	h	12	=aveze
+Avezzano	IT	61	28	
+Avgórou	CY	su	19	=avgorou
+Avhustivka	UA	2p	13	
+Avhustynivka	UA	7x	11	
+Avía	GR	8g	14	=avia
+Avia Terai	AR	e6	20	
+Aviano	IT	53	21	
+Aviano-Castello	IT	53	19	=aviano castello
+Aviatorske	UA	7z	16	
+Aviemore	GB	16	16	
+Avigliana	IT	15	22	
+Avigliano	IT	8u	19	
+Avigliano Umbro	IT	8p	13	=avigliano
+Avigliano Umbro	IT	8p	13	
+Avignonet-Lauragais	FR	h	12	=avignonet lauragais
+Ávila	ES	3e	31	=avila
+Avila	PH	1h	15	
+Avila Beach	US	6	13	
+Avilala	IN	3d	26	
+Avilés	ES	d7	32	=aviles
+Avilla	US	2e	15	
+Avilly-Saint-Léonard	FR	b	11	=avilly saint leonard
+Avilly-Saint-Léonard	FR	b	11	=avilly st leonard
+Avinashi	IN	4	27	
+Avine	TR	bq	18	
+Avinissery	IN	14	24	
+Avintes	PT	5y	23	
+Avinyó	ES	2q	15	=avinyo
+Avio	IT	4v	14	
+Avion	FR	b	25	
+Avión	ES	4b	16	=avion
+Aviron	FR	12	12	
+Avis	PT	rl	19	
+Avis	US	5	13	
+Aviston	US	n	15	
+Avize	FR	e	14	
+Avlón	GR	8g	12	=avlon
+Avlónas	GR	6j	17	=avlona
+Avlonárion	GR	92	12	=avlonarion
+Avlónas	GR	6j	17	=avlonas
+Avlum	DK	8q	17	
+Avoca	US	5	16	
+Avoca	US	34	13	
+Avoca	US	1k	12	
+Avoca	AU	4w	12	
+Avocado Heights	US	6	24	
+Avoine	FR	1d	14	
+Avola	IT	1r	27	
+Avon	US	r	26	
+Avon	US	4z	25	
+Avon	US	2e	24	
+Avon	FR	p	24	
+Avon	US	4g	20	
+Avon	US	1g	18	
+Avon	US	c	17	
+Avon	US	5	13	
+Avon	US	2a	13	
+Avon-by-the-Sea	US	x	14	=avon by the sea
+Avon Center	US	r	24	
+Avon Lake	US	r	26	
+Avon Park	US	k	22	
+Avondale	US	4h	32	
+Avondale	NZ	co	27	
+Avondale	US	35	19	
+Avondale	US	5	13	
+Avondale Estates	US	25	16	
+Avonia	US	5	12	
+Avord	FR	1d	16	
+Avra Valley	US	4h	20	
+Avram Iancu	RO	90	15	
+Avrămeni	RO	7l	20	=avrameni
+Avrămeşti	RO	al	16	=avramesti
+Avranches	FR	12	22	
+Avrankou	BJ	1bk	25	
+Avrechy	FR	b	12	
+Avrig	RO	bt	25	
+Avrillé	FR	t	24	=avrille
+Avrillé	FR	t	11	=avrille
+Avry-sur-Matran	CH	fp	12	=avry fr
+Avry-sur-Matran	CH	fp	12	=avry sur matran
+Avsallar	TR	7h	23	
+Avşar	AZ	1rk	19	=avsar
+Avshar	AM	ao	19	
+Avsuyu	TR	ez	19	
+Avsyunino	RU	2v	19	
+Avtopoligon	RU	2v	12	
+Avtury	RU	b1	25	
+Avully	CH	kk	14	
+Avzikent	TJ	ko	22	
+Awa	JP	ml	29	
+Awahikro	CI	3c	15	
+Awaji	JP	ff	30	
+Awakeri	NZ	mr	15	
+Awala-Yalimapo	GF	t5	13	=awala yalimapo
+Awalézo	CI	32	17	=awalezo
+Awallan	PH	43	15	
+Awancang	CN	20	20	
+Awang	PH	5f	21	
+Avanhard	UA	2p	19	=awanhard
+Awano	JP	bf	18	
+Awans	BE	g	21	
+Awantipur	IN	6n	23	
+Awara	JP	pp	28	
+‘Awartā	PS	2d	19	=awarta
+Awarua Plains	NZ	13q	11	
+Āwash	ET	11h	28	=awash
+Awasi	KE	1ap	19	
+Awati	CN	5j	26	
+Avdiyivka	UA	4q	29	=awdijiwka
+Aweil	SS	245	32	
+Awendaw	US	3i	13	
+Awendo	KE	1b6	24	
+Awendo	KE	14v	24	
+Awgu	NG	u1	27	
+Aviatorske	UA	7z	16	=awiatorske
+Awirs	BE	g	12	
+Awjilah	LY	1cw	19	
+Awlād Şaqr	EG	om	28	=awlad saqr
+Awoshi	GH	u5	28	
+Awoshi	GH	u5	28	=awoshie
+Awsīm	EG	wz	33	=awsim
+Awsworth	GB	0	16	
+Awu	CN	20	22	
+Awuliya	CN	5j	24	
+Ax-les-Thermes	FR	h	13	=ax les thermes
+Axams	AT	5b	19	
+Axapusco	MX	7	18	
+Axaxacualco	MX	1l	12	
+Axbridge	GB	0	14	
+Ajdir	MA	i4	19	=axdir
+Axel	NL	dv	21	
+Axente Sever	RO	bt	19	
+Axia	CN	20	12	
+Axintele	RO	b4	17	
+Axioúpoli	GR	3o	18	=axioupoli
+Axixá	BR	44	23	=axixa
+Axixá do Tocantins	BR	6y	22	=axixa do tocantins
+Axixintla	MX	1l	13	
+Axminster	GB	0	19	
+Axochiapan	MX	5m	26	=axochiapa
+Axochiapan	MX	5m	26	
+Axochío	MX	l	13	=axochio
+Axós	GR	3o	12	=axos
+Axotlán	MX	7	18	=axotlan
+Axpe-San Bartolome	ES	94	14	=axpe de busturia
+Axpe-San Bartolome	ES	94	14	=axpe san bartolome
+Axstedt	DE	j	12	
+Axtla de Terrazas	MX	4u	22	
+Aksum	ET	qw	33	=axum
+Axuxco	MX	m	13	
+Axvall	SE	6w	12	
+Ay	FR	e	18	
+Ay-sur-Moselle	FR	e	13	=ay sur moselle
+Aya	JP	mf	20	
+Aya	PH	1w	16	
+Aya	RU	7g	16	
+Aya Nagar	IN	87	28	
+Aya Prikro	CI	2i	13	
+Ayabaca	PE	ka	19	
+Ayabe	JP	l7	29	
+Ayacucho	AR	58	26	
+Ayagoz	KZ	ss	28	
+Ayahualulco	MX	1l	18	
+Ayahualulco	MX	l	17	
+Ayahualulco	MX	l	12	
+Ayakod	IN	4	21	
+Ayakudi	IN	4	27	
+Ayamé	CI	3h	23	=ayame
+Ayamonte	ES	y	26	
+Ayan	RU	gz	12	
+Āyana	ET	an	26	=ayana
+Ayanavelikulangara Vadakku	IN	14	26	
+Āyanchēri	IN	14	27	=ayancheri
+Ayancık	TR	1c3	24	=ayancik
+Ayang-ni	KP	qr	24	=ayang ni
+Ayaou-Sokpa	CI	2x	23	=ayaou sokpa
+Ayapa	MX	3w	19	
+Ayapa	HN	gb	13	
+Ayapango	MX	7	20	
+Ayapata	PE	lp	16	
+Ayapel	CO	m8	31	
+Ayaş	TR	kv	21	=ayas
+Ayaş	TR	c5	16	=ayas
+Ayas	IT	m5	12	
+Ayase	JP	f0	33	
+Āyask	IR	rr	19	=ayask
+Ayat	KZ	rb	16	
+Ayatskiy	KZ	rb	17	
+Ayaviri	PE	lp	26	
+Ayazlı	TR	tf	21	=ayazli
+Aydar	UA	6k	23	
+Aydarken	KG	pk	23	
+Aydat	FR	3	14	
+Ayden	US	1i	19	
+Aydıncık	TR	c5	21	=aydincik
+Aydıncık	TR	zp	21	=aydincik
+Aydınkonak	TR	mq	12	=aydinkonak
+Aydınocak	TR	zn	11	=aydinocak
+Aydınpınar	TR	125	16	=aydinpinar
+Aydıntepe	TR	1s4	22	=aydintepe
+Aydoilles	FR	e	11	
+Aye	BE	g	16	
+Ayébo	CI	3h	16	=ayebo
+Ayegui	ES	c0	12	
+Ayyelet HaShaẖar	IL	6b	12	=ayelet hashahar
+Aielo de Malferit	ES	2t	18	=ayelo de malferit
+Ayene	GQ	1gq	17	
+Ayeneux	BE	g	15	
+Ayénoua	CI	3h	20	=ayenoua
+Ayent	CH	cz	17	
+Ayer	US	1g	16	
+Ayer Baloi	MY	8h	14	
+Ayer Hangat	MY	8w	22	
+Ayer Hitam	MY	8h	20	
+Ayer Itam	MY	ew	25	
+Ayer Molek	MY	it	22	
+Ayer Tawar	MY	bg	16	
+Ayerbe	ES	82	11	
+Ayer's Cliff	CA	1p	12	=ayers cliff
+Ayéwahi	CI	hi	13	=ayewahi
+Aygavan	AM	ao	18	
+Aygedzor	AM	kd	13	
+Aygehovit	AM	kd	17	
+Aygek	AM	9y	13	
+Aygepat	AM	ao	13	
+Aygeshat	AM	9y	15	
+Aygeshat	AM	9y	14	
+Aygestan	AM	ao	15	
+Aygevan	AM	9y	14	
+Aygezard	AM	ao	17	
+Ayguemorte-les-Graves	FR	a	11	=ayguemorte les graves
+Ayguesvives	FR	h	14	
+Aygün	TR	ca	13	=aygun
+Ayía Triás	GR	8g	12	=ayia trias
+Āykel	ET	dl	28	=ayikel
+Āyikudi	IN	4	24	=ayikudi
+Aying	DE	1	18	
+Áyioi Apóstoloi	GR	6j	14	=ayioi apostoloi
+Áyios Adhrianós	GR	8g	11	=ayios adhrianos
+Áyios Konstandínos	GR	9f	20	=ayios konstandinos
+Áyios Konstandínos	GR	92	16	=ayios konstandinos
+Áyios Nikólaos	GR	92	17	=ayios nikolaos
+Áyios Thomás	GR	92	12	=ayios thomas
+Áyios Vasílios	GR	8g	11	=ayios vasilios
+Ayjān	IR	di	12	=ayjan
+Āykel	ET	dl	28	=aykel
+Aykhal	RU	ce	24	
+Aykino	RU	fs	17	
+Aykol	CN	5j	23	
+Ayl	DE	q	13	
+Ayla Patakata	BD	q4	25	
+Aylesbury	GB	0	33	
+Aylesford	GB	0	18	
+Aylesham	GB	0	17	
+Aylestone	GB	0	23	
+Ayllón	ES	3e	12	=ayllon
+Aylmer	CA	1p	30	
+Aylmer	CA	2g	21	
+Aylsham	GB	0	20	
+Aymanam	IN	14	28	
+Aymavilles	IT	m5	15	
+‘Ayn al ‘Arab	SY	rx	31	=ayn al arab
+‘Ayn al Bayḑā	PS	2d	12	=ayn al bayda
+‘Ayn ‘Arīk	PS	2d	13	=ayn arik
+Ayn Ibn Fuhayd	SA	qz	20	
+‘Ayn Jannā	JO	1cs	22	=ayn janna
+‘Ayn Yabrūd	PS	2d	16	=ayn yabrud
+Ayna	PE	11o	18	
+‘Aynabūs	PS	2d	15	=aynabus
+Aynalı	TR	ca	11	=aynali
+Ayní	TJ	ks	16	=ayni
+Ayntap	AM	ao	22	
+Ayodhya	IN	13	30	
+Ayodhyāpattanam	IN	4	23	=ayodhyapattanam
+Ayolas	PY	18e	23	
+Ayometitla	MX	5k	14	
+Ayoquezco de Aldama	MX	11	18	
+Ayora	ES	2t	19	
+Ayorou	NE	ut	27	
+Ayotitlán	MX	1t	12	=ayotitlan
+Ayotla	MX	m	13	
+Ayotlán	MX	1t	24	=ayotlan
+Ayotoxco de Guerrero	MX	m	17	
+Ayotuxtla	MX	l	14	
+Ayotzinapa	MX	1l	14	
+Ayotzintepec	MX	11	17	
+Ayoun El Atrous	MR	1np	31	
+Ayr	GB	16	30	
+Ayr	AU	4c	21	
+Ayr	CA	2g	19	
+Ayron	FR	a	11	
+Ayrum	AM	kd	14	
+Ayse	FR	3	14	
+Aysha	RU	dm	16	
+Aystetten	DE	1	16	
+Novokazalinsk	KZ	xd	28	=ayteke bi
+Aytos	BG	ob	26	
+Aytré	FR	a	21	=aytre
+San Luis Ayucan	MX	7	17	=ayucan
+Ayugan	PH	22	16	
+Ayusan Uno	PH	1w	17	
+Ayutinskiy	RU	86	22	
+Ayutla	MX	1t	21	
+Ayutla	MX	m	16	
+Ayutla de los Libres	MX	1l	25	
+Ayutuxtepeque	SV	tk	26	
+Ayvacık	TR	m7	21	=ayvacik
+Ayvacık	TR	jx	20	=ayvacik
+Ayvalık	TR	kj	32	=ayvalik
+Ayveri	TR	ca	13	
+Aywaille	BE	g	22	
+‘Ayy	JO	10l	22	=ayy
+Ayyalur	IN	4	25	
+Ayyampālaiyam	IN	4	23	=ayyampalaiyam
+Ayyampettāi	IN	4	24	=ayyampettai
+Ayyānūr Teppakkuttai	IN	4	20	=ayyanur teppakkuttai
+Ayyelet HaShaẖar	IL	6b	12	=ayyelet hashahar
+Ayyūbīyah	SY	x0	14	=ayyubiyah
+Ayzan-Kouamikro	CI	2i	11	=ayzan kouamikro
+Az Za‘ayyim	PS	2d	17	=az za ayyim
+Az Zabābidah	PS	2d	17	=az zababidah
+Az Zabadānī	SY	ok	28	=az zabadani
+Az̧ Z̧abyah	SA	t6	23	=az zabyah
+Az̧ Z̧āhirīyah	PS	2d	27	=az zahiriyah
+Az Zahrā’	LY	1cu	27	=az zahra
+Az Zallāq	BH	1qj	22	=az zallaq
+Az Zarqā	EG	14m	27	=az zarqa
+Az Zāwiyah	PS	2d	19	=az zawiyah
+Az Zawr	KW	1rn	19	
+Az Zaynīyah Qiblī	EG	1og	25	=az zayniyah qibli
+Az Zaytūnīyah	PS	2d	20	=az zaytuniyah
+Az Zubaydāt	PS	2d	13	=az zubaydat
+Az̧ Z̧ulayl	JO	1rh	30	=az zulayl
+Az Zuwāydah	PS	mu	24	=az zuwaydah
+Az Zuwaytīnah	LY	1cw	26	=az zuwaytinah
+‘Az̄āb	IR	ae	13	=azab
+Azabu-jūban	JP	8r	20	=azabu juban
+Azacualpa	HN	fm	25	
+Azacualpa	HN	fm	20	
+Āzādī	IR	9d	19	=azadi
+Āzādshahr	IR	cq	30	=azadshahr
+Azagra	PH	23	18	
+Azagra	ES	c0	17	
+Azaguié	CI	31	25	=azaguie
+Azaguié Blida	CI	hi	15	=azaguie blida
+Azalea Park	US	k	23	
+Azambuja	PT	74	27	
+Azamino	JP	f0	25	
+Azángaro	PE	lp	23	=azangaro
+Azanka	RU	6h	17	
+Azanovo	RU	my	14	
+Azara	IN	3x	21	
+Azara	AR	b9	18	
+Āz̄arshahr	IR	5c	30	=azarshahr
+Azatamut	AM	kd	16	
+Azatan	AM	hu	19	
+Azatavan	AM	ao	16	
+Azay-le-Brûlé	FR	a	13	=azay le brule
+Azay-le-Ferron	FR	1d	11	=azay le ferron
+Azay-le-Rideau	FR	1d	17	=azay le rideau
+Azay-sur-Cher	FR	1d	16	=azay sur cher
+Azazga	DZ	pz	27	
+Azkoitia	ES	94	23	=azcoitia
+Azdavay	TR	qd	18	
+Azé	FR	t	17	=aze
+Azé	FR	1d	11	=aze
+Azeglio	IT	15	11	
+Azeitão	PT	gk	25	=azeitao
+Azemmour	MA	gd	29	
+Azenha	PT	5y	23	
+Azevedo	PT	5y	24	
+Azhagiapāndipuram	IN	4	23	=azhagiapandipuram
+Azhatebage	CN	5j	24	
+Azhikkal	IN	14	21	
+Azhikkōd	IN	14	26	=azhikkod
+Azhiyūr	IN	14	27	=azhiyur
+Azhoor	IN	14	27	
+Azilal	MA	gu	29	
+Azilda	CA	2g	18	
+Azille	FR	h	11	
+Azimpur	BD	eu	33	
+Azinhaga	PT	74	19	
+Azinhaga	PT	fu	13	
+Azitan	CN	20	20	
+Aziz	DZ	15c	23	
+Ascain	FR	a	17	=azkaine
+Peralta	ES	c0	19	=azkoien
+Azkoitia	ES	94	23	
+Azla	MA	i4	26	
+Azle	US	9	23	
+Āzmanābād	IR	bu	14	=azmanabad
+‘Azmūţ	PS	2d	16	=azmut
+Aznā	IR	nz	30	=azna
+Aznā	IR	nz	29	=azna
+Aznakayevo	RU	dm	28	
+Aznalcázar	ES	y	17	=aznalcazar
+Aznalcóllar	ES	y	19	=aznalcollar
+Aznāv	IR	d1	19	=aznav
+Azogues	EC	1si	32	
+Azoia	PT	74	15	
+Azor	IL	w9	23	
+Azov	RU	86	33	
+Azovo	RU	hr	19	
+Azovskaya	RU	3q	18	
+Azovske	UA	30	17	
+Azovs'ke	UA	7x	15	=azovske
+Azovske	UA	7n	15	
+Azoyú	MX	1l	19	=azoyu
+Azpeitia	ES	94	24	
+‘Azriqam	IL	9e	13	=azrikam
+‘Azriqam	IL	9e	13	=azriqam
+Azrou	MA	da	31	
+Azrou	MA	da	31	=azru
+Aztalan	US	1q	13	
+Aztec	US	69	21	
+Azteca	MX	v	14	
+Aztlán	MX	v	12	=aztlan
+Barrio Aztlán	MX	1s	11	=aztlan
+Azuaga	ES	56	21	
+Azueira	PT	74	18	
+Azuga	RO	5d	20	
+Azul	AR	58	32	
+Azumbilla	MX	m	18	
+Azumino	JP	bf	34	
+Azun Atme	PS	2d	14	
+Azuqueca de Henares	ES	36	28	=azuqueca
+Azuqueca de Henares	ES	36	28	
+Azuretti	CI	3h	13	
+Azusa	US	6	30	
+Azyartso	BY	9x	12	
+Azzaba	DZ	1g3	28	
+Azzano	IT	2	11	
+Azzano Decimo	IT	53	23	
+Azzano Mella	IT	2	16	
+Azzano San Paolo	IT	2	20	
+Azzate	IT	2	18	
+‘Azzūn	PS	2d	21	=azzun
+Ba	FJ	er	25	
+Ba	VN	gg	18	
+Ba Chúc	VN	no	23	=ba chuc
+Bà Nà	VN	gg	24	=ba na
+Baa	ID	tz	13	
+Baabda	LB	18g	25	
+Baal	BE	d	20	
+Baalbek	LB	147	31	=baalbeck
+Baalbek	LB	147	31	
+Baalberge	DE	2b	13	
+Baalder	NL	d2	17	
+Baambrugge	NL	c2	11	
+Baao	PH	22	25	
+Baar	CH	16j	25	
+Baar-Ebenhausen	DE	1	19	=baar ebenhausen
+Baardegem	BE	d	14	
+Baardheere	SO	1ii	29	
+Bargaal	SO	16t	20	=baargaal
+Baarle-Hertog	BE	d	15	=baarle hertog
+Baarle-Nassau	NL	40	20	=baarle nassau
+Baarlo	NL	62	19	
+Baarn	NL	c2	26	
+Baasrode	BE	d	20	
+Baay	PH	2y	16	
+Baazra	CI	1u	11	
+Báb	SK	7s	12	=bab
+Bāb Anār	IR	5l	20	=bab anar
+Bab Taza	MA	i4	20	
+Baba	EC	12o	21	
+Baba Ana	RO	5d	19	
+Bāba Bakāla	IN	z	21	=baba bakala
+Bābā Ḩeydar	IR	at	23	=baba heydar
+Babaarap	TM	f4	22	
+Bababé	MR	103	21	=bababe
+Babaçulândia	BR	6y	21	=babaculandia
+Babadag	RO	d5	23	
+Babadağ	TR	hp	19	=babadag
+Babadaýhan	TM	f4	23	=babadaijan
+Babadaýhan	TM	f4	23	=babadayhan
+Babadaykhan	TM		23	
+Babaeski	TR	151	28	
+Babag	PH	4p	17	
+Balingasag	PH	3u	22	=babagasag
+Bābai	IN	1b	24	=babai
+Babai	IN	2m	22	
+Babayevo	RU	h6	23	=babaievo
+Băbăiţa	RO	6o	21	=babaita
+Babayevo	RU	h6	23	=babajewo
+Babak	AZ	ui	21	
+Babakro	CI	2i	15	
+Babamba	CD	1qz	32	
+Bābān	IR	d1	16	=baban
+Babana	NG	o0	25	
+Băbana	RO	66	17	=babana
+Babanango	ZA	6z	15	
+Babanka	UA	9i	15	
+Babanki	CM	nf	22	
+Babanūsah	SD	1cn	28	=babanusah
+Babasso	CI	3b	15	
+Babat	ID	b2	27	
+Babatngon	PH	3m	20	
+Babayağmur	TR	zp	11	=babayagmur
+Babayevo	RU	h6	23	
+Babayi	UA	79	20	
+Babayurt	RU	6c	24	
+Babberich	NL	50	13	
+Babbitt	US	2a	13	
+Babchyntsi	UA	az	16	
+Bābelābād	IR	ae	12	=babelabad
+Baben	IN	21	24	
+Babenhausen	DE	1z	25	
+Babenhausen	DE	1	19	
+Băbeni	RO	8y	23	=babeni
+Băbeni	RO	bl	15	=babeni
+Băbeni	RO	78	12	=babeni
+Băbeni-Oltețu	RO	8y	11	=babeni oltetu
+Babensham	DE	1	16	
+Baberu	IN	13	24	
+Babiak	PL	4a	13	
+Babica	PL	3l	12	
+Babice	CZ	8k	14	
+Babice	PL	28	13	
+Babice	PL	28	13	
+Babice nad Svitavou	CZ	46	13	
+Băbiciu	RO	6a	16	=babiciu
+Babien	CI	3b	19	
+Babīlā	SY	ok	30	=babila
+Babīlē	ET	an	28	=babile
+Babimost	PL	b5	18	
+Babīna	IN	13	28	=babina
+Babina Greda	HR	kf	17	
+Babinda	AU	4c	12	
+Babino	RU	84	15	
+Babirwa	ZA	a6	19	
+Bablāi	IN	5t	27	=bablai
+Babli Yaya	CI	10	14	
+Bably	CI	10	22	
+Babo-Pangulo	PH	1n	24	=babo pangulo
+Babócsa	HU	je	14	=babocsa
+Babushkin	RU	dg	18	=baboesjkin
+Babokoon-Appolo	CI	32	11	=babokoon appolo
+Bábolna	HU	h0	17	=babolna
+Bābolsar	IR	64	30	=babolsar
+Babor	DZ	18y	25	
+Baborigame	MX	7m	17	
+Baborów	PL	9r	16	=baborow
+Baboszewo	PL	3t	14	
+Babót	HU	g0	12	=babot
+Babócsa	HU	je	14	=babotscha
+Baboua	CF	1p1	28	
+Babushkin	RU	dg	18	=babouchkine
+Bābra	IN	21	26	=babra
+Babrāla	IN	13	24	=babrala
+Babroukro	CI	2x	11	
+Babson Park	US	k	12	
+Babstovo	RU	u7	17	
+Babța	RO	9t	11	=babta
+Bavtugay	RU	6c	19	=babtugai
+Babu	CN	f8	31	
+Babug	PH	3z	19	
+Babugarh	IN	13	20	
+Babugent	RU	ea	16	
+Babushkin	RU	dg	18	=babuixkin
+Babura	NG	u8	21	
+Baburía	MX	45	13	=baburia
+Babushkin	RU	dg	18	=babuschkin
+Babushara	GE	fy	16	
+Babushkin	RU	dg	18	
+Babushkin	RU	dg	18	=babuskin
+Babworth	GB	0	12	
+Babylon	US	c	23	
+Babyn	UA	3s	15	
+Babynino	RU	fq	18	
+Bắc Kạn	VN	wa	33	=bac kan
+Bắc Lũng	VN	y4	20	=bac lung
+Baca	MX	4t	18	
+Bacabac	PH	1n	15	
+Bacabachi	MX	6d	13	
+Bacabchén	MX	bk	15	=bacabchen
+Bacabeira	BR	44	25	
+Bacacay	PH	22	24	
+Bacadéhuachi	MX	6d	13	=bacadehuachi
+Bacag	PH	2y	19	
+Bacalan	PH	1h	14	
+Bacalar	MX	dc	23	
+Băcălești	RO	6o	13	=bacalesti
+Bacame Nuevo	MX	6d	17	
+Bacanda	CI	31	23	
+Băcani	RO	8j	17	=bacani
+Bacarra	PH	2y	22	
+Bacayawan	PH	5f	17	
+Baccarat	FR	e	19	
+Bacchus Marsh	AU	4w	26	
+Bacea	RO	6a	13	
+Bacerac	MX	6d	12	
+Băceşti	RO	8j	19	=bacesti
+Bach	DE	1	14	
+Bäch	CH	lz	13	=bach
+Baş Göynük	AZ	1ww	13	=bach goynuk
+Bạch Mai	VN	bm	33	=bach mai
+Bäch	CH	lz	13	=bach sz
+Bachajón	MX	v	19	=bachajon
+Bachant	FR	b	15	
+Bacharach	DE	q	15	
+Bachatskiy	RU	bz	24	
+Bachauan	PH	23	16	
+Bettlach	CH	gl	19	=bache
+Bacheli	IN	4s	26	
+Bachenbülach	CH	6p	16	=bachenbulach
+Bachhagel	DE	1	15	
+Bachhraon	IN	13	27	
+Bachhrāwān	IN	13	23	=bachhrawan
+Bachi-Yurt	RU	b1	24	=bachi yurt
+Bachigualatito	MX	45	11	
+Bächingen an der Brenz	DE	1	12	=bachingen
+Bächingen an der Brenz	DE	1	12	=bachingen an der brenz
+Bachíniva	MX	7m	16	=bachiniva
+Bashmakovo	RU	fw	22	=bachmakovo
+Bakhmut	UA	4q	33	=bachmoet
+Bakhmut	UA	4q	33	=bachmut
+Bachoco	MX	45	17	
+Bachomobampo Número Dos	MX	45	12	=bachomobampo numero dos
+Bachowice	PL	28	15	
+Bachrā	IN	3r	23	=bachra
+Bashtanka	UA	63	24	=bachtanka
+Bashtankiv	UA	2p	13	=bachtankiv
+Bachte-Maria-Leerne	BE	d	14	=bachte maria leerne
+Bakhchysaray	UA	30	28	=bachtschyssaraj
+Bakhchysaray	UA	30	28	=bachtsjisaraj
+Bachy	FR	b	12	
+Băcia	RO	bx	15	=bacia
+Băcioiu	RO	65	14	=bacioiu
+Baciu	RO	9g	22	
+Baciu	RO	6o	12	
+Back Bay	US	1g	25	
+Back Mountain	US	5	27	
+Back of the Hill	US	1g	20	
+Backa	SE	ic	13	
+Bačka Palanka	RS	4e	27	=backa palanka
+Bačka Topola	RS	4e	24	=backa topola
+Bački Breg	RS	4e	14	=backi breg
+Bački Petrovac	RS	4e	20	=backi petrovac
+Backnang	DE	8	28	
+Bačko Gradište	RS	4e	19	=backo gradiste
+Bačko Petrovo Selo	RS	4e	21	=backo petrovo selo
+Backworth	GB	0	13	
+Baclaran	PH	1w	28	
+Bacliff	US	9	21	
+Bacnar	PH	2y	18	
+Bacnor East	PH	43	15	
+Bacnotan	PH	2y	16	
+Baco	PH	3z	16	
+Bacoachi	MX	6d	12	
+Bacobampo	MX	6d	21	
+Bacoli	IT	17	26	
+Bacolod	PH	3u	19	
+Bacolod	PH	22	16	
+Bacolod	PH	6m	15	
+Bacon	CI	31	23	
+Bacon	PH	22	19	
+Bacong	PH	23	19	
+Bacong	PH	23	15	
+Bacorehuis	MX	45	14	
+Bacova	RO	7w	13	
+Bacqueville-en-Caux	FR	12	14	=bacqueville en caux
+Bácsalmás	HU	9b	22	=bacsalmas
+Bacsay	PH	1n	16	
+Bácsbokod	HU	9b	16	=bacsbokod
+Bácsborsód	HU	9b	12	=bacsborsod
+Bácsszőlős	HU	9b	13	=bacsszolos
+Bactad Proper	PH	2y	17	
+Bacton	GB	0	12	
+Bâcu	RO	93	13	=bacu
+Bacu Abis	IT	37	13	
+Bacuag	PH	6m	19	
+Bacubirito	MX	45	12	
+Baculin	PH	4p	16	
+Baculongan	PH	bp	23	
+Bácum	MX	6d	19	=bacum
+Bacundao Weste	PH	2y	15	
+Bacungan	PH	3z	18	
+Bacup	GB	0	23	
+Bacuri	BR	44	25	
+Bacurituba	BR	44	19	
+Bacuyangan	PH	1h	21	
+Bād	IN	13	24	=bad
+Bād	IN	3a	14	=bad
+Bad Abbach	DE	1	23	
+Bad Aibling	DE	1	25	
+Bad Alexandersbad	DE	1	12	
+Bad Arolsen	DE	1z	24	
+Bad Aussee	AT	5r	11	
+Bad Axe	US	1k	17	
+Bad Bellingen	DE	8	17	
+Bad Belzig	DE	3y	23	
+Bad Bentheim	DE	j	24	
+Bad Bergzabern	DE	q	21	
+Bad Berka	DE	2l	21	
+Bad Berleburg	DE	1a	25	
+Bad Berneck im Fichtelgebirge	DE	1	18	
+Bad Bevensen	DE	j	21	
+Bad Bibra	DE	2b	15	
+Bad Birnbach	DE	1	19	
+Bad Blankenburg	DE	2l	21	
+Bad Bocklet	DE	1	18	
+Bad Brambach	DE	1f	15	
+Bad Bramstedt	DE	1x	23	
+Bad Breisig	DE	q	21	
+Bad Brückenau	DE	1	20	=bad bruckenau
+Bad Buchau	DE	8	18	
+Bad Camberg	DE	1z	24	
+Bad Deutsch-Altenburg	AT	2o	14	=bad deutsch altenburg
+Bad Ditzenbach	DE	8	17	
+Bad Doberan	DE	3n	23	
+Bad Driburg	DE	1a	25	
+Bad Düben	DE	1f	21	=bad duben
+Bad Dürkheim	DE	q	25	=bad durkheim
+Bad Dürrenberg	DE	2b	23	=bad durrenberg
+Bad Dürrheim	DE	8	23	=bad durrheim
+Bad Eilsen	DE	j	15	
+Bad Elster	DE	1f	17	
+Bad Ems	DE	q	22	
+Bad Endbach	DE	1z	21	
+Bad Endorf	DE	1	21	
+Bad Erlach	AT	2o	16	
+Bad Essen	DE	j	24	
+Bad Fallingbostel	DE	j	23	
+Bad Feilnbach	DE	1	20	
+Bad Fischau	AT	2o	15	
+Świeradów-Zdrój	PL	4j	18	=bad flinsberg
+Bad Frankenhausen	DE	2l	22	
+Bad Frankenhausen	DE	2l	22	=bad frankenhausen kyffhauser
+Bad Fredeburg	DE	1a	18	
+Bad Freienwalde	DE	3y	23	
+Bad Friedrichshall	DE	8	25	
+Bad Füssing	DE	1	20	=bad fussing
+Bad Gandersheim	DE	j	22	
+Bad Gastein	AT	8c	18	
+Bad Gleichenberg	AT	5r	13	
+Bad Goisern	AT	4l	14	
+Bad Goisern	AT	4l	14	=bad goisern am hallstattersee
+Bad Griesbach	DE	1	21	
+Bad Griesbach	DE	1	21	=bad griesbach im rottal
+Bad Grund	DE	j	15	
+Bad Hall	AT	4l	19	
+Bad Häring	AT	5b	16	=bad haring
+Bad Harzburg	DE	j	26	
+Bad Heilbrunn	DE	1	17	
+Bad Herrenalb	DE	8	21	
+Bad Hersfeld	DE	1z	27	
+Bad Hofgastein	AT	8c	16	
+Bad Homburg vor der Höhe	DE	1z	30	=bad homburg
+Bad Homburg vor der Höhe	DE	1z	30	=bad homburg vor der hohe
+Bad Honnef	DE	1a	26	
+Bad Hönningen	DE	q	19	=bad honningen
+Bad Iburg	DE	j	23	
+Bad Ischl	AT	4l	14	
+Bad Karlshafen	DE	1z	18	
+Bād Khowreh	IR	d1	14	=bad khowreh
+Bad Kissingen	DE	1	26	
+Bad Kleinen	DE	3n	17	
+Bad Klosterlausnitz	DE	2l	17	
+Bad Kohlgrub	DE	1	15	
+Bad König	DE	1z	22	=bad konig
+Bad Königshofen im Grabfeld	DE	1	20	=bad konigshofen
+Bad Königshofen im Grabfeld	DE	1	20	=bad konigshofen im grabfeld
+Bad Kösen	DE	2b	19	=bad kosen
+Bad Köstritz	DE	2l	18	=bad kostritz
+Bad Kreuznach	DE	q	29	
+Kudowa-Zdrój	PL	4j	22	=bad kudowa
+Bad Laasphe	DE	1a	24	
+Bad Laer	DE	j	22	
+Bad Langensalza	DE	2l	24	
+Bad Lauchstädt	DE	2b	19	=bad lauchstadt
+Bad Lausick	DE	1f	22	
+Bad Lauterberg im Harz	DE	j	23	=bad lauterberg
+Bad Lauterberg im Harz	DE	j	23	
+Bad Liebenstein	DE	2l	18	
+Bad Liebenwerda	DE	3y	22	
+Bad Liebenzell	DE	8	22	
+Bad Lippspringe	DE	1a	24	
+Bad Lobenstein	DE	2l	19	
+Bad Marienberg	DE	q	19	
+Bad Mergentheim	DE	8	26	
+Mitterndorf im Steirischen Salzkammergut	AT	5r	11	=bad mitterndorf
+Mondorf-les-Bains	LU	1k9	16	=bad mondorf
+Bad Münder am Deister	DE	j	25	=bad munder
+Bad Münder am Deister	DE	j	25	=bad munder am deister
+Bad Münstereifel	DE	1a	19	=bad munstereifel
+Bad Muskau	DE	1f	18	
+Bad Nauheim	DE	1z	27	
+Bad Nenndorf	DE	j	22	
+Bad Neualbenreuth	DE	1	13	
+Bad Neuenahr-Ahrweiler	DE	q	27	=bad neuenahr ahrweiler
+Bad Neustadt an der Saale	DE	1	24	=bad neustadt a d saale
+Bad Neustadt an der Saale	DE	1	24	
+Bad Oeynhausen	DE	1a	30	
+Bad Oldesloe	DE	1x	26	
+Bad Orb	DE	1z	22	
+Bad Peterstal-Griesbach	DE	8	16	=bad peterstal griesbach
+Bad Pirawarth	AT	2o	12	
+Bad Pyrmont	DE	j	26	
+Bad Radkersburg	AT	5r	12	
+Bad Ragaz	CH	br	19	
+Bad Rappenau	DE	8	25	
+Bad Reichenhall	DE	1	25	
+Duszniki-Zdrój	PL	4j	19	=bad reinerz
+Bad Rippoldsau-Schapbach	DE	8	15	=bad rippoldsau schapbach
+Bad Rothenfelde	DE	j	20	
+Bād Rūd	IR	5u	24	=bad rud
+Bad Saarow	DE	3y	18	
+Bad Sachsa	DE	j	21	
+Bad Säckingen	DE	8	24	=bad sackingen
+Bad Salzdetfurth	DE	j	24	
+Bad Salzschlirf	DE	1z	17	
+Bad Salzuflen	DE	1a	30	
+Bad Salzungen	DE	2l	24	
+Bad Sankt Leonhard im Lavanttal	AT	cg	18	
+Bad Sassendorf	DE	1a	23	
+Bad Sauerbrunn	AT	9m	15	
+Bad Saulgau	DE	8	25	
+Bad Schallerbach	AT	4l	18	
+Bad Schandau	DE	1f	16	
+Bad Schlema	DE	1f	19	
+Bad Schmiedeberg	DE	2b	18	
+Bad Schussenried	DE	8	21	
+Bad Schwalbach	DE	1z	23	
+Bad Schwartau	DE	1x	25	
+Bad Segeberg	DE	1x	24	
+Bad Sobernheim	DE	q	20	
+Bad Soden am Taunus	DE	1z	26	
+Bad Soden-Salmünster	DE	1z	24	=bad soden salmunster
+Bad Sooden-Allendorf	DE	1z	21	=bad sooden allendorf
+Bad Sankt Leonhard im Lavanttal	AT	cg	18	=bad st leonhard im lavanttal
+Bad Staffelstein	DE	1	22	
+Bad Steben	DE	1	17	
+Bad Suderode	DE	2b	14	
+Bad Sulza	DE	2l	16	
+Bad Sülze	DE	3n	14	=bad sulze
+Tabarz	DE	2l	18	=bad tabarz
+Bad Teinach-Zavelstein	DE	8	16	=bad teinach zavelstein
+Bad Tennstedt	DE	2l	15	
+Bad Tölz	DE	1	25	=bad tolz
+Bad Überkingen	DE	8	18	=bad uberkingen
+Bad Urach	DE	8	23	
+Bad Vigaun	AT	8c	15	
+Bad Vilbel	DE	1z	28	
+Bad Vöslau	AT	2o	21	=bad voslau
+Bad Waldsee	DE	8	25	
+Bad Waltersdorf	AT	5r	11	
+Cieplice Śląskie Zdrój	PL	4j	24	=bad warmbrunn
+Bad Weißenstadt	DE	1	17	=bad weissenstadt
+Bad Wiessee	DE	1	18	
+Bad Wildbad	DE	8	22	
+Bad Wildbad	DE	8	22	=bad wildbad im schwarzwald
+Bad Wildungen	DE	1z	25	
+Bad Wilsnack	DE	3y	16	
+Bad Wimpfen	DE	8	20	
+Bad Windsheim	DE	1	23	
+Bad Wörishofen	DE	1	24	=bad worishofen
+Bad Wünnenberg	DE	1a	23	=bad wunnenberg
+Bad Wurzach	DE	8	24	
+Bad Zell	AT	4l	13	
+Bad Zurzach	CH	89	19	
+Bad Zwischenahn	DE	j	27	
+Bāda	IN	2m	25	=bada
+Bada	RU	bv	19	
+Bada	CI	3b	17	
+Bada Barabīl	IN	41	30	=bada barabil
+Bada Malhera	IN	1b	25	
+Badacsonytomaj	HU	le	15	
+Badadon	CI	31	12	
+Badagabettu	IN	26	22	
+Badagal Ulipādi	IN	26	20	=badagal ulipadi
+Badagara	IN	14	32	
+Badāgrāma	IN	26	21	=badagrama
+Badagry	NG	p2	28	
+Badak	PH	5f	20	
+Badakodanda	IN	41	19	
+Badalābād	IR	ae	22	=badalabad
+Badalasco	IT	2	11	
+Badaling	CN	149	22	
+Badalovo	UA	2s	14	
+Bādalpār	IN	1b	15	=badalpar
+Badalucco	IT	77	11	
+Badamba	IN	41	20	
+Badamdar	AZ	ky	23	
+Bādāmi	IN	26	27	=badami
+Badāmibāgh	IN	6n	26	=badamibagh
+Badamsha	KZ	wj	19	
+Badaogu	CN	7f	15	
+Badar	RU	88	13	
+Badarganj	BD	uo	28	
+Badarpur	IN	3x	23	
+Badarpur Railway Town	IN	3x	21	
+Badarwās	IN	1b	23	=badarwas
+Badasso	CI	31	18	
+Badayo I	CI	33	14	
+Badbergen	DE	j	18	
+Baddeckenstedt	DE	j	17	
+Baddi	IN	bw	27	
+Baddomalhi	PK	z	25	
+Baddowāl	IN	z	20	=baddowal
+Bădeana	RO	8j	12	=badeana
+Badebalia	IN	4f	14	
+Badeggi	NG	o0	21	
+Bādeleh	IR	64	14	=badeleh
+Badem	DE	q	12	
+Bademağacı	TR	7h	12	=bademagaci
+Bademler	TR	cu	15	
+Bademli	TR	cu	16	
+Bademli	TR	cu	12	
+Bademli	TR	cu	12	
+Baden	AT	2o	27	
+Baden	CH	89	26	
+Baden	CA	2g	19	
+Baden	US	5	18	
+Baden	FR	s	17	
+Baden	US	24	15	
+Baden	CH	89	26	=baden ag
+Baden-Baden	DE	8	30	=baden baden
+Baden	AT	2o	27	=baden bei wien
+Dättwil	CH	89	17	=baden dattwil
+Badenhausen	DE	j	14	
+Bădeni	RO	5q	12	=badeni
+Bădeni	RO	5s	11	=badeni
+Badenweiler	DE	8	17	
+Bādepalli	IN	57	28	=badepalli
+Badesi	IT	37	12	
+Badessa	ET	nm	28	
+Bădești	RO	66	13	=badesti
+Bădeuți	RO	5o	13	=badeuti
+Badgām	IN	6n	24	=badgam
+Badger	US	bi	25	
+Badh Malak	IN	5t	20	
+Badhni Kalān	IN	z	20	=badhni kalan
+Badhoevedorp	NL	5n	24	
+Badi	IN	1b	25	
+Badi	IN	13	22	
+Badia al Pino	IT	29	12	
+Badia Calavena	IT	o	13	
+Badia Polesine	IT	o	20	
+Badian	PH	23	17	
+Badian	PH	22	16	
+Badié	CI	32	12	=badie
+Badiéboué	CI	33	12	=badieboue
+Badiéfla	CI	1u	13	=badiefla
+Badiépa	CI	32	14	=badiepa
+Badikaha	CI	2x	20	
+Badiké	CI		11	=badike
+Badile	IT	2	12	
+Badín	SK	fz	14	=badin
+Badin	US	1i	14	
+Badiraguato	MX	45	18	
+Badīyah	OM	1vn	25	=badiyah
+Badja Kunda	GM	oq	21	
+Badlan	PH	1h	14	
+Badmal	IN	41	19	
+Badme	ER	1n7	13	
+Badnāwar	IN	1b	26	=badnawar
+Badoc	PH	2y	18	
+Badoere	IT	o	15	
+Badolato Marina	IT	2k	15	
+Badolatosa	ES	y	17	
+Badon	CI	2c	13	
+Badonviller	FR	e	13	
+Bădoși	RO	6x	11	=badosi
+Badou	TG	sn	26	
+Badoua	CI	3h	13	
+Badouboua	CI	1u	12	

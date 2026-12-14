@@ -1,0 +1,4360 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Benito Juárez (La Playita)	MX	3w	13	=benito juarez la playita
+Benito Juárez Uno	MX	bk	12	=benito juarez uno
+Benito Juárez (Vinatería)	MX	45	15	=benito juarez vinateria
+Benito Soliven	PH	43	19	
+Benjamin	US	5i	12	
+Benjamín Aceval	PY	1w3	21	=benjamin aceval
+Benjamin Constant	BR	bc	29	
+Benjamin Constant do Sul	BR	18	15	
+Benjamín Hill	MX	6d	20	=benjamin hill
+Benkanhalli	IN	26	22	
+Benken	CH	br	15	
+Benken	CH	br	15	=benken sg
+Benkovac	HR	n8	16	
+Benkro	CI	32	14	
+Benld	US	n	13	
+Benllech	GB	39	15	
+Benna	IT	15	12	
+Bennane Bodheur	TN	iv	24	
+Benndorf	DE	2b	15	
+Bennebroek	NL	5n	19	
+Benneckenstein	DE	2b	15	
+Bennecourt	FR	p	14	
+Bennekom	NL	50	24	
+Bennett	US	4g	15	
+Bennett Springs	AU	8d	19	
+Bennetts End	GB	0	20	
+Bennettsville	US	3i	22	
+Benning	US	ev	21	
+Benning Road	US	ev	22	
+Benningen	DE	1	15	
+Benningen am Neckar	DE	8	19	
+Bennington	US	as	22	
+Bennington	US	7r	13	
+Bennstedt	DE	2b	13	
+Bennsville	US	24	23	
+Bennungen	DE	2b	11	
+Bennwihr	FR	e	12	
+Benoa	ID	mo	29	
+Bénodet	FR	s	16	=benodet
+Benoor	IN	4s	15	
+Benou	CI	1u	15	
+Bénoufla	CI	1u	17	=benoufla
+Bénouville	FR	12	14	=benouville
+Benoy	TD	1j8	25	
+Benoy-Yurt	RU	b1	19	=benoy yurt
+Benoy	TD	1j8	25	=benoye
+Benque Viejo el Carmen	BZ	ou	20	
+Benquet	FR	a	13	
+Bensafrim	PT	e8	14	
+Bensalem	US	5	31	
+Bensdorf	DE	3y	12	
+Bensekrane	DZ	wb	26	
+Bensenville	US	n	25	
+Benshausen	DE	2l	16	
+Bensheim	DE	1z	29	
+Bensley	US	2f	19	
+Benslimane	MA	gd	31	
+Benson	GB	0	19	
+Benson	US	4h	19	
+Benson	US	2a	18	
+Benson	US	1i	17	
+Benson	US	5i	13	
+Bent	IR	bu	19	
+Bent Creek	US	1i	12	
+Benthuizen	NL	6g	25	
+Bentiu	SS	26u	25	
+Bentivoglio	IT	1e	12	
+Bentley	GB	0	28	
+Bentley	AU	8d	21	
+Bentley	CA	7b	11	
+Bentleyville	US	5	15	
+Bento de Abreu	BR	u	16	
+Bento Fernandes	BR	5a	19	
+Benton	US	49	29	
+Benton	US	n	21	
+Benton	US	3g	19	
+Benton	US	3f	16	
+Benton	US	35	15	
+Benton	US	2z	13	
+Benton City	US	1y	17	
+Benton Harbor	US	1k	22	
+Benton Heights	US	1k	18	
+Bentong Town	MY	fb	30	
+Bentonville	US	49	30	
+Bentung	MY	fb	29	
+Bentveld	NL	5n	11	
+Bentwisch	DE	3n	15	
+Bentzin	DE	3n	11	
+Benwell	GB	0	20	
+Benwood	US	60	12	
+Benzra	CI	1u	20	
+Benzú	ES	200	14	=benzu
+Beohāri	IN	1b	26	=beohari
+Beolgyo	KR	r6	25	
+Béon-Gohouo	CI	10	15	=beon gohouo
+Béoua	CI	10	19	=beoua
+Béoua-Zarabaon	CI	10	12	=beoua zarabaon
+Béoué	CI	10	17	=beoue
+Béoué	CI	10	16	=beoue
+Béoumi	CI	2x	28	=beoumi
+Bepleu	CI	10	13	
+Bépleu	CI	10	11	=bepleu
+Bequimão	BR	44	26	=bequimao
+Bera	BD	tg	29	
+Bera	ES	c0	17	
+Beranci	MK	1oo	12	
+Berane	ME	1za	26	
+Berango	ES	94	20	
+Berani	PK	72	22	
+Berāsb	IR	ae	11	=berasb
+Berasia	IN	1b	27	
+Berastagi	ID	i2	30	
+Bérat	FR	h	13	=berat
+Beratzhausen	DE	1	19	
+Beroun	CZ	3p	26	=beraun
+Berbenno	IT	2	12	
+Berbenno di Valtellina	IT	2	17	
+Berber	SD	1fv	27	
+Berbeşti	RO	8y	20	=berbesti
+Berbești	RO	8i	14	=berbesti
+Berbroek	BE	d	13	
+Berca	RO	78	23	
+Bercel	HU	k8	14	
+Berceni	RO	5d	21	
+Berceni	RO	ch	19	
+Berceto	IT	1e	11	
+Bershad	UA	az	24	=berchad
+Berchem	BE	d	29	
+Berchem	BE	d	15	
+Berchem-Sainte-Agathe	BE	r1	26	=berchem sainte agathe
+Berchem-Sainte-Agathe	BE	r1	26	=berchem sainte agathe sint agatha berchem
+Berchem-Sainte-Agathe	BE	r1	26	=berchem ste agathe
+Berchidda	IT	37	16	
+Berching	DE	1	21	
+Berchișești	RO	5o	15	=berchisesti
+Berchtesgaden	DE	1	21	
+Berck	FR	b	24	
+Berck-Plage	FR	b	24	=berck plage
+Berd	AM	kd	20	
+Berdavan	AM	kd	17	
+Berdigestyakh	RU	ce	20	
+Berdsk	RU	ed	33	
+Berdyaush	RU	ag	19	
+Berdychiv	UA	do	32	
+Berdychiv	UA	do	32	=berdyciv
+Berdychiv	UA	do	32	=berdytchiv
+Berdychiv	UA	do	32	=berdytschiw
+Berdychiv	UA	do	32	=berdytsjiv
+Béré	TD	1qq	24	=bere
+Bere Alston	GB	0	15	
+Bere Regis	GB	0	12	
+Berea	US	r	25	
+Berea	ZA	6z	24	
+Berea	US	3g	24	
+Berea	US	3i	24	
+Béréblo	CI		19	=bereblo
+Bereeda	SO	16t	23	=bereda
+Bereeda	SO	16t	23	
+Beregazzo	IT	2	11	
+Beregazzo con Figliaro	IT	2	15	
+Beregovoy	RU	hr	21	
+Beregsău Mare	RO	7w	13	=beregsau mare
+Bereguardo	IT	2	15	
+Berehomet	UA	3s	21	
+Berehove	UA	2s	27	
+Berehove	UA	30	15	
+Berehove	UA	2s	27	=berehowe
+Berehuifalu	UA	2s	14	
+Bereina	PG	r2	13	
+Berezhany	UA	eb	25	=berejany
+Bereket	TM	id	26	
+Bereket	TM	f4	22	
+Bereketli zaman	TM	f4	13	
+Berekhya	IL	9e	12	
+Berekua	DM	1kf	20	
+Berekum	GH	19t	31	
+Béreldange	LU	p4	18	=bereldange
+Béreldange	LU	p4	18	=bereldingen
+Béréman	CI	3b	16	=bereman
+Beremend	HU	mp	16	
+Berendeyevo	RU	j1	13	
+Béréni-Dialla	CI	3b	19	=bereni dialla
+Berente	HU	9c	11	
+Berenţīn	IR	am	19	=berentin
+Berezhany	UA	eb	25	=bereschany
+Beresfield	AU	2j	16	
+Beresford	CA	5v	18	
+Beresford	US	ba	14	
+Bereshneh	IR	5l	17	
+Bereslavka	RU	em	19	
+Berezna	UA	d9	19	=beresna
+Berezovo	UA	2s	16	=beresowo
+Berestechko	UA	b8	13	
+Berești	RO	9w	17	=beresti
+Berești	RO	65	13	=beresti
+Bereşti-Bistriţa	RO	65	18	=beresti bistrita
+Bereşti-Sat	RO	9w	18	=beresti sat
+Bereşti-Tazlău	RO	65	20	=beresti tazlau
+Berestove	UA	4q	12	
+Berestove	UA	4q	12	=berestowe
+Berestya	UA	e3	16	
+Berestyn	UA	79	27	
+Berettyóújfalu	HU	g2	25	=berettyoujfalu
+Berevoeşti	RO	66	18	=berevoesti
+Berezan	UA	83	24	
+Berezan	UA	2p	12	
+Berezanka	UA	63	19	
+Berezanskaya	RU	3q	20	
+Berezayka	RU	d6	15	
+Berezeni	RO	8j	20	
+Berezhany	UA	eb	25	
+Berezivka	UA	2p	23	
+Berezivka	UA	79	14	
+Berezivka	UA	79	13	
+Berezivske	UA	79	11	
+Berezna	UA	d9	19	
+Berezne	UA	e3	24	
+Bereznehuvate	UA	63	22	=bereznehouvate
+Bereznehuvate	UA	63	22	
+Berëznik	RU	de	20	=bereznik
+Bereznyaki	RU	88	12	
+Bereznyky	UA	2s	16	
+Berezotocha	UA	5h	13	
+Berezova Luka	UA	5h	12	
+Berezova Rudka	UA	5h	14	
+Berezove	UA	e3	17	
+Berëzovka	RU	9p	26	=berezovka
+Berezovka	UA	30	12	
+Berëzovka	RU	7g	12	=berezovka
+Berëzovo	RU	fg	20	=berezovo
+Berezovo	UA	2s	16	
+Berëzovskiy	RU	bz	30	=berezovskiy
+Berëzovyy	RU	gz	19	=berezovyy
+Soborne	UA	2p	17	=berezyne
+Berg	DE	1	21	
+Berg	BE	d	17	
+Berg	NL	62	17	
+Berg	CH	gm	16	
+Berg	DE	1	15	
+Berg	DE	q	15	
+Berg	NL	62	14	
+Berg	DE	q	13	
+Berg	AT	4l	13	
+Berg	SE	il	12	
+Berg	NL	62	14	=berg aan de maas
+Berg en Dal	NL	50	14	
+Berg im Gau	DE	1	12	
+Bergen op Zoom	NL	40	31	=berg op zoom
+Berg	CH	gm	16	=berg tg
+Berga	ES	2q	25	
+Berga	DE	2l	17	
+Berga	DE	2b	14	
+Bergama	TR	cu	30	
+Bergantino	IT	o	14	
+Bergara	ES	94	24	
+Bergatreute	DE	8	16	
+Bergby	SE	li	13	
+Berge	DE	j	17	
+Bergeforsen	SE	m2	14	
+Bergeggi	IT	77	12	
+Bergeijk	NL	40	25	
+Bergem	LU	oe	13	
+Mons	BE	g	33	=bergen
+Bergen	NL	5n	28	
+Bergen	DE	j	23	
+Bergen	DE	1	18	
+Bergen	US	c	12	
+Bergen	DE	1f	11	
+Bergen	DE	1	11	
+Bergen an der Dumme	DE	j	13	
+Bergen auf Rügen	DE	3n	23	=bergen auf rugen
+Bergen auf Rügen	DE	3n	23	=bergen en rugen
+Bergen	DE	j	23	=bergen niedersachsen
+Bergen	NL	5n	28	=bergen nord holland
+Bergen op Zoom	NL	40	31	
+Bergenfield	US	x	27	
+Berger	NO	v6	12	
+Bergerac	FR	a	27	
+Bergern	AT	4l	12	
+Bergham	AT	4l	12	
+Bergharen	NL	50	13	
+Berghaupten	DE	8	15	
+Bergheim	DE	1a	31	
+Bergheim	AT	8c	16	
+Bergheim	FR	e	14	
+Bergheim	AT	8c	16	=bergheim bei salzburg
+Berghem	NL	40	20	
+Berghin	RO	90	16	
+Bergholtz	FR	e	11	
+Berghülen	DE	8	14	=berghulen
+Berģi	LV	1q5	20	=bergi
+Le Rouret	FR	1m	17	=bergier
+Bergkamen	DE	1a	30	
+Bergkirchen	DE	1	20	
+Bergkvara	SE	jt	11	
+Bergland	AT	2o	14	
+Berglern	DE	1	15	
+Bergnäset	SE	ln	17	=bergnaset
+Bergnek	ZA	a6	14	
+Bergneustadt	DE	1a	25	
+Bergondo	ES	4b	20	
+Bergrheinfeld	DE	1	19	
+Bergschenhoek	NL	6g	24	
+Bergshamra	SE	bb	20	
+Bergsjö	SE	li	13	=bergsjo
+Bergstoep	NL	6g	12	
+Bergsviken	SE	ln	15	
+Bergtheim	DE	1	17	
+Bergues	FR	b	18	
+Bergville	ZA	6z	13	
+Bergwitz	DE	2b	13	
+Berh	MN	1td	17	
+Berhait	IN	3r	22	
+Berhida	HU	le	19	
+Berehomet	UA	3s	21	=berhometh am sereth
+Beri Khās	IN	5t	24	=beri
+Beri Khās	IN	5t	24	=beri khas
+Bériaboukro	CI	2i	13	=beriaboukro
+Beriáin	ES	c0	16	=beriain
+Bériéoa	CI	32	17	=berieoa
+Berikon	CH	89	18	
+Berilo	BR	f	22	
+Berincang	MY	fb	12	
+Beringe	NL	62	14	
+Beringel	PT	ms	12	
+Beringen	BE	d	29	
+Beringen	CH	zg	17	
+Beringen	LU	15e	12	
+Beringen	CH	zg	17	=beringen sh
+Beringovskiy	RU	173	14	
+Berino	US	69	13	
+Berīs	IR	bu	18	=beris
+Berīs	IR	h8	12	=beris
+Berislăveşti	RO	8y	17	=berislavesti
+Berisso	AR	58	33	
+Beristain	MX	m	15	
+Beriu	RO	bx	18	
+Berīwāla	IN	2m	23	=beriwala
+Berizal	BR	f	18	
+Berizky	UA	63	12	
+Berja	ES	y	24	
+Berkach	DE	1z	12	
+Berkakit	RU	ce	18	
+Berkanush	AM	ao	14	
+Berkarar	TM	f4	16	
+Berkarar	TM	p6	13	
+Berkel en Rodenrijs	NL	6g	25	
+Berkeley	US	27	22	
+Berkeley	US	n	19	
+Berkeley	GB	0	14	
+Berkeley Heights	US	x	24	
+Berkeley Lake	US	25	14	
+Borculo	NL	50	22	=berkelland
+Berkenbrück	DE	3y	11	=berkenbruck
+Berkenthin	DE	1x	14	
+Berkenwoude	NL	6g	13	
+Berh	MN	1td	17	=berkh
+Berkhamsted	GB	0	26	
+Berkheim	DE	8	16	
+Berkhout	NL	5n	16	
+Berkley	US	1k	24	
+Berkley	US	4g	23	
+Berkley	US	1g	19	
+Berkovets	UA	152	13	
+Berkovitsa	BG	8x	25	
+Berkshire Heights	US	1g	17	
+Berkum	DE	1a	15	
+Berla	IN	4s	19	
+Berlaar	BE	d	22	
+Berlaimont	FR	b	17	
+Berlanga	ES	56	16	
+Berlanga de Duero	ES	3e	11	
+Berlare	BE	d	24	
+Berlicum	NL	40	18	
+Berltsum	NL	8a	15	=berlikum
+Berlín	SV	11a	23	=berlin
+Berlin	US	5e	22	
+Berlin	US	x	21	
+Berlin	US	1q	19	
+Berlin	US	24	19	
+Berlin	US	1g	15	
+Berlin	US	5	14	
+Berlín	HN	fm	11	=berlin
+Berlingerode	DE	2l	12	
+Berlingo	IT	2	13	
+Berlişte	RO	9z	13	=berliste
+Berlohy	UA	9o	12	
+Berloz	BE	g	16	
+Berltsum	NL	8a	15	
+Berlyn	UA	71	12	
+Bermagui	AU	2j	13	
+Bermatingen	DE	8	17	
+Bermejillo	MX	73	22	
+Bermejo	BO	1l3	28	
+Bermeo	ES	94	25	
+Bermillo de Sayago	ES	3e	12	
+Bermo	IN	3r	25	
+Bermo	NE	12u	16	
+Bermuda Dunes	US	6	20	
+Bermuda Run	US	1i	15	
+Bernal	PE	ka	19	
+Bernal	MX	4n	18	
+Bernalda	IT	8u	22	
+Bernalillo	US	69	22	
+Bernardino Batista	BR	42	17	
+Bernardino de Campos	BR	u	23	
+Bernardo de Irigoyen	AR	b9	23	
+Bernardo de Irigoyen	AR	b9	23	=bernardo dirigoyen
+Bernardo do Mearim	BR	44	19	
+Bernardo Larroudé	AR	hz	13	=bernardo larroude
+Bernardo Sayão	BR	6y	18	=bernardo sayao
+Bernardston	US	1g	15	
+Bernardsville	US	x	21	
+Bernardswiller	FR	e	12	
+Bernareggio	IT	2	22	
+Bernartice	CZ	8t	12	
+Bernasconi	AR	hz	15	
+Bernate Ticino	IT	2	14	
+Bernau bei Berlin	DE	3y	28	=bernau
+Bernau	DE	8	14	
+Bernau am Chiemsee	DE	1	20	
+Bernau bei Berlin	DE	3y	28	
+Bernaville	FR	b	11	
+Bernay	FR	12	23	
+Bernbeuren	DE	1	15	
+Bernburg	DE	2b	28	=bernbourg
+Bernburg	DE	2b	28	
+Berndorf	AT	2o	22	
+Berndorf	AT	5r	15	
+Berndorf bei Salzburg	AT	8c	12	
+Berne	US	2e	18	
+Berne	US	c	16	
+Berné	FR	s	12	=berne
+Bernes-sur-Oise	FR	p	15	=bernes sur oise
+Berneval-le-Grand	FR	12	11	=berneval le grand
+Bernex	CH	kk	22	
+Bernex	CH	kk	22	=bernex ge
+Bernezzo	IT	15	13	
+Berngau	DE	1	15	
+Bernhards Bay	US	c	12	
+Bernhardswald	DE	1	19	
+Bernice	US	35	13	
+Bernie	US	27	14	
+Bernières-sur-Mer	FR	12	14	=bernieres sur mer
+Bernin	FR	3	16	
+Bernis	FR	h	16	
+Bernissart	BE	g	23	
+Bernitt	DE	3n	14	
+Bernkastel-Kues	DE	q	20	=bernkastel kues
+Bernolákovo	SK	bn	22	=bernolakovo
+Bernove	UA	3s	12	
+Bernovo	RU	d6	12	
+Bernried	DE	1	19	
+Bernried	DE	1	19	=bernried bayer wald
+Bernsbach	DE	1f	18	
+Bernsdorf	DE	1f	19	
+Bernsdorf	DE	1f	16	
+Bernstadt	DE	1f	18	
+Bernstadt	DE	8	14	
+Beromünster	CH	db	16	=beromunster
+Beroroha	MG	zz	25	
+Beroun	CZ	3p	26	
+Berovo	MK	1s6	28	
+Berra	IT	1e	14	
+Berre-les-Alpes	FR	1m	12	=berra
+Berrahal	DZ	1h5	25	
+Berre-les-Alpes	FR	1m	12	=berre les alpes
+Berre-l'Étang	FR	1m	24	=berre letang
+Berri	AU	7y	18	
+Berriane	DZ	1n9	27	
+Berriatua	ES	94	12	
+Berric	FR	s	11	
+Berridale	AU	2j	12	
+Berrien	FR	s	11	
+Berrien Springs	US	1k	14	
+Berrigan	AU	2j	12	
+Berriobeiti	ES	c0	14	
+Berriobeiti	ES	c0	14	=berrioplano
+Berriozábal	MX	v	28	=berriozabal
+Berriozar	ES	c0	21	
+Berriz	ES	94	18	
+Berrotarán	AR	5g	20	=berrotaran
+Berrouaghia	DZ	15c	30	
+Berrwiller	FR	e	11	
+Berry	AU	2j	16	
+Berry	US	2r	12	
+Berry Creek	US	6	13	
+Berry Mills Heights	CA	5v	18	
+Berryville	US	49	19	
+Berryville	US	2f	19	
+Berryville	US	9	11	
+Bershad	UA	az	24	=berschad
+Bersée	FR	b	15	=bersee
+Bersenbrück	DE	j	21	=bersenbruck
+Bershad	UA	az	24	
+Bershet’	RU	a3	17	=bershet
+Berson	FR	a	13	
+Berstadt	DE	1z	14	
+Berstett	FR	e	14	
+Bertea	RO	5d	18	
+Berteaucourt-les-Dames	FR	b	12	=berteaucourt les dames
+Bertem	BE	d	22	
+Bretenoux	FR	h	12	=bertenons
+Berteştii de Jos	RO	df	18	=bertestii de jos
+Bertha Shaft Village	ZA	aa	15	
+Berthecourt	FR	b	13	
+Berthelsdorf	DE	1f	14	
+Berthierville	CA	1p	18	
+Burgdorf	CH	5z	24	=berthoud
+Berthoud	US	4g	20	
+Bertinoro	IT	1e	13	
+Bertioga	BR	u	32	
+Bertiolo	IT	53	14	
+Bertipaglia	IT	o	14	
+Bertogne	BE	g	16	
+Bertolínia	BR	48	19	=bertolinia
+Bertópolis	BR	f	18	=bertopolis
+Bertram	US	9	13	
+Bertrand	CA	5v	12	
+Bertrange	LU	p4	19	
+Bertrange	FR	e	15	
+Bertrix	BE	g	21	
+Bertry	FR	b	15	
+Bertsch-Oceanview	US	6	15	=bertsch oceanview
+Bertsdorf-Hörnitz	DE	1f	16	=bertsdorf hornitz
+Beruas	MY	bg	22	
+Béruges	FR	a	12	=beruges
+Berumbur	DE	j	15	
+Beruniy	UZ	10m	31	
+Beruri	BR	bc	25	
+Beruwala	LK	cf	28	
+Berveni	RO	9t	18	
+Berwick	US	5	22	
+Berwick	US	35	18	
+Berwick	CA	81	15	
+Berwick	US	3f	15	
+Berwick-Upon-Tweed	GB	0	23	=berwick upon tweed
+Berwyn	US	n	30	
+Berwyn	US	5	17	
+Berwyn Heights	US	24	17	
+Beryozovsky	RU	6h	29	
+Beryslav	UA	7n	24	
+Beryslav	UA	7n	24	=beryslaw
+Berzantina	IT	1e	12	
+Berzasca	RO	9z	14	
+Berzék	HU	9c	11	=berzek
+Ceglédbercel	HU	6r	18	=berzel
+Berzence	HU	je	16	
+Berzo Inferiore	IT	2	15	
+Berzo San Fermo	IT	2	12	
+Berzovia	RO	9z	19	
+Berzunţi	RO	65	20	=berzunti
+Besalampy	MG	1om	23	
+Besalú	ES	2q	15	=besalu
+Besana in Brianza	IT	2	21	
+Besano	IT	2	15	
+Besao	PH	bp	15	
+Besate	IT	2	14	
+Besātīn	IR	bj	12	=besatin
+Besbes	DZ	1dt	31	
+Bescanó	ES	2q	17	=bescano
+Bezhetsk	RU	d6	27	=beschezk
+Beselare	BE	d	16	
+Besenello	IT	4v	15	
+Bezenchuk	RU	cx	26	=besentschuk
+Besenyőtelek	HU	eg	16	=besenyotelek
+Besenyszög	HU	g3	17	=besenyszog
+Beşeylül	TR	a9	13	=beseylul
+Besh-Badam	KG	sb	14	=besh badam
+Beshariq	UZ	r5	34	
+Beshenkovichi	BY	jf	20	
+Beshinji Zobujug	AZ	1a4	12	
+Beshkent	UZ	139	25	
+Beshpagir	RU	7i	18	
+Béziers	FR	h	32	=besiers
+Besigheim	DE	8	23	
+Beşikdüzü	TR	rt	29	=besikduzu
+Bezimenne	UA	4q	16	=besimenne
+Beşiri	TR	mq	23	=besiri
+Besisahar	NP	1nz	19	
+Beška	RS	4e	20	=beska
+Besko	PL	3l	17	
+Briscous	FR	a	15	=beskoitze
+Beslan	RU	n4	28	
+Besleney	RU	k4	17	
+Besleneyevskaya	RU	3q	13	
+Besleti	GE	fy	15	
+Bezliudivka	UA	79	22	=besljudiwka
+Besnate	IT	2	19	
+Besné	FR	t	15	=besne
+Besni	TR	j2	30	
+Bezouce	FR	h	15	=besoca
+Besozzo	IT	2	21	
+Beşpınar	TR	ca	13	=bespinar
+Beşpınar	TR	mq	12	=bespinar
+Beşpınar	TR	jx	11	=bespinar
+Besqaraghay	KZ	ss	18	
+Bezruky	UA	79	15	=besruky
+Bessan	FR	h	18	
+Bessancourt	FR	p	21	
+Bessarabske	UA	2p	20	
+Bessay-sur-Allier	FR	3	13	=bessay sur allier
+Besse-et-Saint-Anastaise	FR	3	13	=besse et saint anastaise
+Besse-et-Saint-Anastaise	FR	3	13	=besse et st anastaise
+Bessé-sur-Braye	FR	t	16	=besse sur braye
+Besse-sur-Issole	FR	1m	14	=besse sur issole
+Bessedi Anon	CI	31	20	
+Bessèges	FR	h	17	=besseges
+Bessèges	FR	h	17	=besseja
+Bessemer	US	2r	27	
+Bessemer	US	1k	15	
+Bessemer	US	5	11	
+Bessemer City	US	1i	19	
+Bessenay	FR	3	15	
+Bessières	FR	h	16	=bessieres
+Bessines	FR	a	13	
+Bessines-sur-Gartempe	FR	a	16	=bessines sur gartempe
+Besskorbnaya	RU	3q	19	
+Bessonovka	RU	fw	22	
+Bessonovka	RU	gt	16	
+Best	NL	40	27	
+Batang Berjuntai	MY	9l	25	=bestari jaya
+Bestensee	DE	3y	20	
+Beștepe	RO	d5	15	=bestepe
+Bestobe	KZ	n9	20	
+Bestovje	HR	fe	15	
+Bestwig	DE	1a	23	
+Bestwina	PL	2w	18	
+Bestwinka	PL	2w	13	
+Bestyakh	RU	ce	13	
+Besuki	ID	b2	30	
+Beswān	IN	13	19	=beswan
+Bet Alfa	IL	6b	11	
+Bet ‘Arif	IL	7u	12	=bet arif
+Bet Arye	PS	2d	19	
+Bet Dagan	IL	7u	20	
+Bet El‘azari	IL	7u	20	=bet el azari
+Bet ‘Ezra	IL	9e	12	=bet ezra
+Bet Gamli’él	IL	7u	11	=bet gamliel
+Bet Guvrin	IL	9e	11	
+Bet HaShitta	IL	6b	12	
+Bet H̱ashmonay	IL	7u	15	=bet hashmonay
+Bet H̱ilqiyya	IL	7u	12	=bet hilqiyya
+Beit Jann	IL	6b	23	=bet jan
+Bet Qama	IL	9e	13	=bet kama
+Bet Qama	IL	9e	13	
+Bet Rabban	IL	7u	11	
+Bet She’an	IL	6b	24	=bet schean
+Bet She’an	IL	6b	24	=bet shean
+Bet Trang	KH	1pu	18	
+Bet Yehoshua‘	IL	7u	11	=bet yehoshua
+Bet Yitsẖaq Sha’ar H̱efer	IL	7u	14	=bet yitshaq shaar hefer
+Bet Zayit	IL	l3	14	
+Betafo	MG	1cm	28	
+Betamcherla	IN	3d	29	
+Betânia	BR	52	23	=betania
+Betania	CO	7p	18	
+Betania	MX	1t	16	
+Betania	MX	v	15	
+Betania	MX	3w	12	
+Betânia do Piauí	BR	48	20	=betania do piaui
+Al ‘Ayzarīyah	PS	2d	25	=betania lazaro
+Al ‘Ayzarīyah	PS	2d	25	=betania lazzaro
+Betanzos	ES	4b	23	
+Betanzos	BO	w0	19	
+Bétaré Oya	CM	t4	23	=betare oya
+Betekom	BE	d	19	
+Bétéma	CI	3b	13	=betema
+Bétera	ES	2t	25	=betera
+Bétérou	BJ	14c	23	=beterou
+Beteza	MG	16o	20	
+Bethal	ZA	4m	31	
+Bethalto	US	n	22	
+Bethamangala	IN	26	22	
+Bethania	MX	11	14	
+Bethanie	NA	x7	22	
+Al ‘Ayzarīyah	PS	2d	25	=bethanie lazare
+Al ‘Ayzarīyah	PS	2d	25	=bethanie lazarus
+Al ‘Ayzarīyah	PS	2d	25	=bethanien lazarus
+Bethany	US	47	25	
+Bethany	US	3k	25	
+Bethany	US	27	17	
+Bethany	US	n	12	
+Bethany	US	60	11	
+Bethany Beach	US	et	12	
+Bethausen	RO	7w	17	
+Bethel	US	4z	22	
+Bethel	US	bi	20	
+Bethel	US	1y	17	
+Bethel	US	r	16	
+Bethel	US	r	15	
+Bethel	US	3f	15	
+Bethel	US	1i	13	
+Bethel Acres	US	3k	16	
+Bethel Heights	US	49	15	
+Bethel Island	US	6	15	
+Bethel Park	US	5	28	
+Bethel Town	JM	140	15	
+Betheln	DE	j	11	
+Béthencourt-sur-Mer	FR	b	11	=bethencourt sur mer
+Bétheny	FR	e	20	=betheny
+Bethesda	US	24	31	
+Bethesda	GB	39	18	
+Bethesda	US	r	12	
+Béthisy-Saint-Martin	FR	b	12	=bethisy saint martin
+Béthisy-Saint-Pierre	FR	b	17	=bethisy saint pierre
+Béthisy-Saint-Martin	FR	b	12	=bethisy st martin
+Béthisy-Saint-Pierre	FR	b	17	=bethisy st pierre
+Bethlehem	PS	2d	28	=bethleem
+Bethlehem	ZA	aa	33	
+Bethlehem	US	5	32	
+Bethlehem	PS	2d	28	
+Bethlehem	NZ	mr	22	
+Bethlehem	US	1i	18	
+Bethlehem	US	60	16	
+Bethlehem	US	60	15	
+Bethlehem	US	60	16	=bethlehem condado de harrison
+Bethlehem Village	US	4z	14	
+Bethoncourt	FR	1j	20	
+Bethpage	US	c	24	
+Bethulie	ZA	aa	21	
+Béthune	FR	b	27	=bethune
+Bétié	CI	2i	13	=betie
+Bétigogoua	CI	1u	12	=betigogoua
+Betio Village	KI	vc	23	
+Betioky	MG	zz	27	
+Bethlehem	PS	2d	28	=betlem
+Bethlehem	PS	2d	28	=betlemme
+Betley	GB	0	11	
+Betlitsa	RU	fq	17	
+Betma	IN	1b	24	
+Betong	MY	cj	28	
+Betong	TH	27b	28	
+Bétou	CG	1ek	24	=betou
+Betroka	MG	1m1	25	
+Betschdorf	FR	e	18	
+Hajdúböszörmény	HU	g2	29	=betschermen
+Betsiamites	CA	1p	15	
+Bettancourt-la-Ferrée	FR	e	14	=bettancourt la ferree
+Bettange-sur-Mess	LU	sz	13	=bettange sur mess
+Bettembourg	LU	oe	21	
+Bettembourg	LU	oe	21	=bettemburg
+Bettendorf	US	34	28	
+Bettendorf	LU	17a	11	
+Béttié	CI	3h	22	=bettie
+Bettingen	CH	1ry	12	
+Bettingen	DE	q	11	
+Bettingen	CH	1ry	12	=bettingen bs
+Bettlach	CH	gl	19	
+Bettola	IT	1e	17	
+Bettola	IT	2	11	
+Bettola-Zeloforomagno	IT	2	24	=bettola zeloforomagno
+Bettolle	IT	29	16	
+Betton	FR	s	22	
+Betty’s Bay	ZA	6e	13	=bettys bay
+Betty's Goed	ZA	4m	14	=bettys goed
+Betūl Bazār	IN	1b	22	=betul bazar
+Betulia	CO	7p	25	
+Betulia	CO	ey	15	
+Betulia	MX	1t	14	
+Betwagan	PH	bp	15	
+Betws	GB	39	15	
+Betws-y-Coed	GB	39	12	=betws y coed
+Betxí	ES	2t	19	=betxi
+Betz	FR	b	11	
+Betzdorf	DE	q	22	
+Betzendorf	DE	j	12	
+Betzigau	DE	1	16	
+Beuca	RO	6o	14	
+Beaucaire	FR	h	24	=beucaire
+Belgentier	FR	1m	14	=beujancia
+Beulah	US	du	17	
+Beulaville	US	1i	12	
+Beaulieu-sur-Mer	FR	1m	17	=beuluec de mar
+Beaumont-de-Pertuis	FR	1m	11	=beumont date
+Beaumont-de-Lomagne	FR	h	17	=beumont de lomanha
+Beaumont-lès-Valence	FR	3	18	=beumont de valenca
+Beuna	DE	2b	11	
+Beuningen	NL	50	26	
+Beure	FR	1j	13	
+Beuren	DE	8	17	
+Beusichem	NL	50	16	
+Beutelsbach	DE	1	11	
+Beuville	FR	12	15	
+Beuvillers	FR	12	12	
+Beuvrages	FR	b	21	
+Beuvry	FR	b	22	
+Beuzec-Cap-Sizun	FR	s	11	=beuzec cap sizun
+Beuzet	BE	g	12	
+Beuzeville	FR	12	17	
+Beuzeville-la-Grenier	FR	12	11	=beuzeville la grenier
+Bevagna	IT	8p	16	
+Bevaix	CH	n2	17	
+Bevel	BE	d	15	
+Bevenrode	DE	j	13	
+Bevent	US	1q	12	
+Bever	BE	d	15	
+Bever	BE	d	14	
+Bévercé	BE	g	18	=beverce
+Bevere	BE	d	24	
+Beveren	BE	d	29	
+Beveren	BE	d	16	
+Beveren-Leie	BE	d	19	=beveren leie
+Beverley	GB	0	28	
+Beverlo	BE	d	21	
+Beverly	US	1g	29	
+Beverly	US	x	15	
+Beverly	US	9	15	
+Beverly	US	r	12	
+Beverly Cove	US	1g	29	
+Beverly Hills	US	1k	22	
+Beverly Hills	US	k	21	
+Beverly Hills	US	9	14	
+Bevern	DE	j	18	
+Beverst	BE	d	19	
+Beverstedt	DE	j	18	
+Beverungen	DE	1a	24	
+Beverwijk	NL	5n	28	
+Bevil Oaks	US	9	12	
+Bevilacqua	IT	o	11	
+Bévilard	CH	5z	14	=bevilard
+Béville-le-Comte	FR	1d	13	=beville le comte
+Bévogo	CI	2c	12	=bevogo
+Bewar	IN	13	26	
+Bewbush	GB	0	22	
+Bewdley	GB	0	21	
+Bex	CH	b7	20	
+Bexbach	DE	dj	25	
+Bexhill-on-Sea	GB	0	29	=bexhill on sea
+Bexley	US	r	23	
+Bexon	LC	11y	11	
+Beya	RU	ps	19	
+Beychac	FR	a	14	
+Beykonak	TR	7h	27	
+Beyla	GN	18n	26	
+Beylagan	AZ	1d6	28	
+Beylerce	TR	jx	11	
+Beylikova	TR	127	20	
+Beymelek	TR	7h	17	
+Beynat	FR	a	12	
+Beyne-Heusay	BE	g	23	=beyne heusay
+Beynes	FR	p	21	
+Beyneu	KZ	xf	24	
+Beynost	FR	3	19	
+Béyo	CI	32	16	=beyo
+Beypazarı	TR	kv	29	=beypazari
+Beypore	IN	14	31	
+Beyram	IR	5l	20	
+Beyşehir	TR	l5	30	=beysehir
+Beytüşşebap	TR	h4	22	=beytussebap
+Beyẕā	IR	5l	20	=beyza
+Bezhanitsy	RU	la	18	=bezanicy
+Bezanjerd	IR	7k	12	
+Bezannes	FR	e	12	
+Bezau	AT	c7	14	
+Bezborodky	UA	9i	12	
+Bezdead	RO	5s	20	
+Bezhetsk	RU	d6	27	=bezeck
+Bezenchuk	RU	cx	26	
+Bezenjān	IR	cs	18	=bezenjan
+Bezenchuk	RU	cx	26	=bezentsjoek
+Bezenye	HU	g0	13	
+Bezerros	BR	52	31	
+Bezhanitsy	RU	la	18	
+Bezhetsk	RU	d6	27	
+Bezhta	RU	6c	18	
+Béziaka	CI	1u	13	=beziaka
+Bézibouo	CI	1u	12	=bezibouo
+Béziers	FR	h	32	=beziers
+Bezimenne	UA	4q	16	
+Bezirgân	TR	7h	15	=bezirgan
+Wufeng	TW	d4	31	=bezirk wufeng
+Bezhanitsy	RU	la	18	=bezjanitsy
+Bezhetsk	RU	d6	27	=bezjetsk
+Bezliudivka	UA	79	22	=bezlioudivka
+Bezliudivka	UA	79	22	
+Bezliudivka	UA	79	22	=bezlyudivka
+Beznea	RO	6q	13	
+Bezons	FR	p	27	
+Bezopasnoye	RU	7i	20	
+Bezouce	FR	h	15	
+Bezruky	UA	79	15	
+Bézu-Saint-Éloi	FR	12	12	=bezu saint eloi
+Bézu-Saint-Éloi	FR	12	12	=bezu st eloi
+Bha Lê	VN	gg	15	=bha le
+Bhābhar	IN	21	26	=bhabhar
+Bhābhra	IN	1b	22	=bhabhra
+Bhabhua	IN	3a	30	
+Bhachāu	IN	21	29	=bhachau
+Bhadarwāh	IN	6n	23	=bhadarwah
+Bhādāsar	IN	2m	28	=bhadasar
+Bhadaur	IN	z	25	
+Bhadgaon	IN	w	28	
+Bhadkodara	IN	21	23	
+Bhadohi	IN	13	32	
+Bhādra	IN	2m	29	=bhadra
+Bhadrāchalam	IN	57	30	=bhadrachalam
+Bhadrapur	NP	yx	25	
+Bhadravati	IN	w	31	
+Bhādson	IN	z	20	=bhadson
+Bhag	PK	gr	24	
+Bhāgal Jagāna	IN	21	20	=bhagal jagana
+Bhagdawada	IN	21	23	
+Bhāgīrathpur	IN	3a	19	=bhagirathpur
+Bhagirathpur	IN	3a	17	
+Bhagowal	PK	z	23	
+Bhagta	IN	z	24	
+Bhagur	IN	w	23	
+Bhagwānpur Desua	IN	3a	22	=bhagwanpur desua
+Bhagwānpur Kamla	IN	3a	19	=bhagwanpur kamla
+Bhagwantnagar	IN	13	20	
+Bhainsa	IN	1b	19	
+Bhainsdehi	IN	1b	24	
+Bhairabi	IN	3x	18	
+Bhairamgarh	IN	4s	22	
+Bhairāpura	IN	26	24	=bhairapura
+Bhaisa	IN	57	30	
+Bhakarsahi	IN	41	20	
+Bhakhāra	IN	4s	21	=bhakhara
+Bhākli	IN	5t	22	=bhakli
+Bhalil	MA	da	24	
+Bhālki	IN	26	29	=bhalki
+Bhalpara	IN	21	24	
+Bhalukdubi	IN	3x	22	
+Bhalwal	PK	z	32	=bhalwai
+Bhalwal	PK	z	32	
+Bhamal	IN	3r	19	
+Bhamdoûn el Mhatta	LB	18g	19	=bhamdoun
+Bhamdoun	LB	18g	13	
+Bhamdoûn el Mhatta	LB	18g	19	=bhamdoun el mhatta
+Bhamiān Kalān	IN	z	23	=bhamian kalan
+Bhamo	MM	x4	30	
+Bhan	PK	72	25	
+Bhandāra	IN	w	33	=bhandara
+Bhandārdaha	IN	4f	19	=bhandardaha
+Bhāndāria	BD	q4	27	=bhandaria
+Bhānder	IN	1b	26	=bhander
+Bhandra	IN	3r	18	
+Bhanga	BD	eu	29	
+Bhanjanagar	IN	41	25	
+Bhankarpur	IN	z	22	
+Bhānpura	IN	1b	26	=bhanpura
+Bhānpurī	IN	4s	25	=bhanpuri
+Bhānumukkala	IN	3d	24	=bhanumukkala
+Bhānupratāppur	IN	4s	21	=bhanupratappur
+Bhānūr	IN	57	22	=bhanur
+Bhānvad	IN	21	26	=bhanvad
+Bhapur	IN	41	20	
+Bharanikāvu Tekku	IN	14	24	=bharanikavu tekku
+Bhardua	IN	3a	19	
+Bharthana	IN	13	29	
+Bharthana Kosad	IN	21	19	
+Bharuch INA	IN	21	17	
+Bharwāri	IN	13	24	=bharwari
+Bharwelī	IN	1b	22	=bharweli
+Bhat	IN	21	20	
+Bhata	PK	z	18	
+Bhātāpāra	IN	4s	30	=bhatapara
+Bhatgaon	IN	4s	23	
+Bhatgaon	IN	4s	21	
+Bhati	IN	87	25	
+Bhatkal	IN	26	28	
+Bhatli	IN	41	19	
+Bhatpal	IN	4s	12	
+Bhātpāra Abhaynagar	BD	fr	29	=bhatpara abhaynagar
+Bhattarai Danda	NP	17j	19	
+Bhattiān	IN	z	22	=bhattian
+Bhattiprolu	IN	3d	25	
+Bhaun	PK	z	26	
+Bhauri	IN	2m	24	
+Bhavāni	IN	4	29	=bhavani
+Bhavanisagar	IN	4	21	
+Bhawāni Mandi	IN	1b	29	=bhawani mandi
+Bhawānīgarh	IN	z	26	=bhawanigarh
+Bhawānipatna	IN	41	31	=bhawanipatna
+Bhawanipur	IN	3a	27	
+Bhāyāvadar	IN	21	25	=bhayavadar
+Bhelai	IN	4s	27	
+Bhera	PK	z	28	
+Bherāghāt	IN	1b	20	=bheraghat
+Bherāmāra	BD	fr	28	=bheramara
+Bhigvan	IN	w	21	
+Bhikangaon	IN	1b	24	
+Bhīkhi	IN	z	25	=bhikhi
+Bhikkiwind Uttār	IN	z	25	=bhikkiwind uttar
+Bhikshāndārkovil	IN	4	25	=bhikshandarkovil
+Bhilad	IN	21	22	
+Bhilai Charoda	IN	4s	33	
+Bhilakhedi	IN	1b	22	
+Bhiloda	IN	21	24	
+Bhim	IN	2m	23	
+Bhim Kanari	IN	3r	19	
+Bhīm Tāl	IN	ek	20	=bhim tal
+Bhimarayanagudi	IN	26	21	
+Bhīmavaram	IN	57	24	=bhimavaram
+Bhimber	PK	q3	27	
+Bhimdatta	NP	1g7	32	
+Bhīmnagar	IN	w	24	=bhimnagar
+Bhimpur	IN	t2	22	
+Bhīmunipatnam	IN	3d	30	=bhimunipatnam
+Bhindār	IN	2m	25	=bhindar
+Bhinga	IN	13	26	
+Bhīnmāl	IN	2m	29	=bhinmal
+Bhiria	PK	72	24	
+Bhisiyāna	IN	z	19	=bhisiyana
+Bhit Shah	PK	72	25	
+Bhitarwār	IN	1b	25	=bhitarwar
+Bhogpur	IN	z	25	
+Bhojpur	NP	yx	17	
+Bhojpur	NP	1b0	16	
+Bhojudih	IN	3r	22	
+Bhokar	IN	w	28	
+Bhokardan	IN	w	26	
+Bhokra	IN	w	21	
+Bhola	BD	q4	33	
+Bholav	IN	21	26	
+Bhongaon	IN	13	27	
+Bhongīr	IN	57	31	=bhongir
+Bhonrāsa	IN	1b	23	=bhonrasa
+Bhoom	IN	w	25	
+Bhopālpatnam	IN	4s	18	=bhopalpatnam
+Bhopalwala	PK	z	25	
+Bhor	IN	w	25	
+Bhore	IN	6n	20	
+Bhorgarh	IN	87	21	
+Bhota	IN	bw	13	
+Bhowali	IN	ek	19	
+Bhuban	IN	41	26	
+Bhucho Mandi	IN	z	24	
+Bhudgaon	IN	w	24	
+Bhūgor	IN	2m	21	=bhugor
+Bhuindhara	IN	3a	20	
+Bhuja Bhuja Nellore	IN	3d	22	
+Bhulath Gharbi	IN	z	22	
+Bhulwāl	IN	6n	24	=bhulwal
+Bhoom	IN	w	25	=bhum
+Bhuma	IN	2m	19	
+Bhundsi	IN	5t	25	
+Bhuntar	IN	bw	18	
+Bhunya	SZ	1eu	16	
+Bhupalpally	IN	57	29	
+Bhuragaon Rev. Town	IN	3x	22	=bhuragaon rev town
+Bhuran	IN	5t	19	
+Bhurivel	IN	21	19	
+Bhusawar	IN	2m	25	
+Bhuwāna	IN	2m	25	=bhuwana
+Bhuwaneshwar	IN	w	21	
+Bī Kāh	IR	am	20	=bi kah
+Biabas	PH	23	15	
+Biabou	VC	1dj	11	
+Biache-Saint-Vaast	FR	b	18	=biache saint vaast
+Biache-Saint-Vaast	FR	b	18	=biache st vaast
+Biak	ID	18r	30	
+Biakalé	CI	10	17	=biakale
+Biakou	CI	32	18	
+Biała	PL	9r	16	=biala
+Biała Piska	PL	a8	18	=biala piska
+Biała Podlaska	PL	6u	31	=biala podlaska
+Biała	PL	9r	16	=biala prudnicka
+Biała Rawska	PL	8b	17	=biala rawska
+Białaczów	PL	8b	13	=bialaczow
+Bialata	CI	1u	12	
+Białe Błota	PL	8o	20	=biale blota
+Białka	PL	28	15	=bialka
+Białka Tatrzańska	PL	28	15	=bialka tatrzanska
+Białobrzegi	PL	3t	22	=bialobrzegi
+Białobrzegi	PL	3l	15	=bialobrzegi
+Białobrzegi	PL	3t	12	=bialobrzegi
+Białogard	PL	99	26	=bialogard
+Bialong	PH	3v	21	
+Białośliwie	PL	4a	16	=bialosliwie
+Białowieża	PL	cd	16	=bialowieza
+Biały Bór	PL	99	15	=bialy bor
+Biały Dunajec	PL	28	18	=bialy dunajec
+Biancade	IT	o	16	
+Biancavilla	IT	1r	26	
+Bianco	IT	2k	17	
+Biandrate	IT	15	12	
+Biandronno	IT	2	17	
+Bianhitouo	CI	10	14	
+Biankouma	CI	10	26	
+Bianouan	CI	3h	25	
+Biantang	CN	5w	29	
+Biantouo	CI	10	20	
+Bianzè	IT	15	14	=bianze
+Bianzhuang	CN	54	31	
+Bianzone	IT	2	12	
+Biao	PH	4p	23	
+Biao	PH	1h	20	
+Biaokou	CN	7f	21	
+Biaora	IN	1b	30	
+Biar	ES	2t	17	
+Biard	FR	a	13	
+Biars-sur-Cère	FR	h	15	=biars sur cere
+Bias	FR	a	16	
+Bias Fortes	BR	f	17	
+Biasca	CH	ej	19	
+Biasong	PH	23	15	
+Biasso	CI	31	20	
+Biassono	IT	2	22	
+Biate	IN	lk	15	
+Biatorbágy	HU	6r	21	=biatorbagy
+Biay	PH	1n	15	
+Bibā	EG	14b	33	=biba
+Bibai	JP	59	28	
+Bibala	AO	1jq	22	
+Bibano	IT	o	13	
+Bibbiano	IT	1e	19	
+Bibbiena	IT	29	20	
+Bibbona	IT	29	12	
+Biberach an der Riß	DE	8	28	=biberach
+Biberach	DE	8	17	
+Biberach	DE	8	17	
+Biberach an der Riß	DE	8	28	=biberach an der riss
+Biberach	DE	8	17	=biberach baden
+Biberbach	DE	1	17	
+Biberbach	AT	2o	15	
+Biberist	CH	gl	21	
+Bibiana	IT	15	15	
+Bibiani	GH	2ns	28	
+Bibiclat	PH	1n	20	
+Bibikoréfla	CI	1u	12	=bibikorefla
+Bībīnagar	IN	57	21	=bibinagar
+Bibinje	HR	n8	19	
+Bibione	IT	o	15	
+Bibir Hat	BD	ge	32	
+Bibita	CI	10	15	
+Bible Hill	CA	81	19	
+Biblis	DE	1z	21	
+Byblos	LB	18g	26	=biblo
+Byblos	LB	18g	26	=biblos
+Bibo	CN	96	25	
+Bibrka	UA	71	17	
+Biburg	DE	1	12	
+Bical Norte	PH	2y	17	
+Bicas	BR	f	24	
+Wenceslau Braz	BR	f	15	=bicas do meio
+Bicaz	RO	75	22	
+Bicaz	RO	8i	13	
+Bicaz-Chei	RO	75	17	=bicaz chei
+Bicazu Ardelean	RO	75	19	
+Biccari	IT	2u	15	
+Bicester	GB	0	28	
+Bích Chu	VN	sm	20	=bich chu
+Bichena	ET	dl	28	
+Bichhiā	IN	1b	22	=bichhia
+Bichigiu	RO	ap	13	
+Bichiş	RO	7q	12	=bichis
+Bichl	DE	1	14	
+Bicholi Hapsi	IN	1b	21	
+Bicholim	IN	ar	25	
+Bichri	IN	2m	18	
+Bichura	RU	dg	22	
+Bich’vinta	GE	fy	18	=bichvinta
+Bickenbach	DE	1z	19	
+Bickley	GB	0	24	
+Bicknacre	GB	0	16	
+Bicknell	US	2e	16	
+Bicos	PH	1n	18	
+Bicske	HU	ds	23	
+Bicurga	GQ	1sl	15	
+Bidache	FR	a	12	
+Bidadi	IN	26	22	
+Bidache	FR	a	12	=bidaishe
+Bīdak	IR	sj	17	=bidak
+Bidart	FR	a	19	
+Bidart	FR	a	19	=bidarte
+Bīdāsar	IN	2m	28	=bidasar
+Bidache	FR	a	12	=bidaxune
+Bidbid	OM	19i	26	
+Biddeford	US	3f	26	
+Biddenden	GB	0	12	
+Biddinghuizen	NL	q7	19	
+Biddū	PS	2d	20	=biddu
+Biddulph	GB	0	25	
+Bideford	GB	0	27	
+Bīdestān	IR	fl	25	=bidestan
+Bidford-on-Avon	GB	0	19	=bidford on avon
+Bidhūna	IN	13	27	=bidhuna
+Bidihé	CI	32	19	=bidihe
+Bidingen	DE	1	14	
+Bidiouan	CI	1u	20	
+Bīdkhūn	IR	bj	21	=bidkhun
+Bīdokht	IR	7k	19	=bidokht
+Bidur	MY	bg	27	
+Bidyā	PS	2d	21	=bidya
+Biebelried	DE	1	12	
+Biebesheim	DE	1z	20	
+Biéby	CI	31	26	=bieby
+Biecz	PL	28	18	
+Biedenkopf	DE	1z	24	
+Biederitz	DE	2b	18	
+Biedermannsdorf	AT	2o	16	
+Biegon	CI	1u	16	
+Biéguhé II	CI	1u	11	=bieguhe ii
+Biei	JP	59	22	
+Biekou	CN	i	21	
+Biel/Bienne	CH	5z	31	=biel
+Biel/Bienne	CH	5z	31	=biel bienne
+Bielany Wrocławskie	PL	4j	17	=bielany wroclawskie
+Bielawa	PL	4j	27	
+Biélé	CI	10	14	=biele
+Bieliny	PL	ay	14	
+Bieliny	PL	3l	11	
+Biella	IT	15	30	
+Bielou-carrefour	CI	3b	19	=bielou carrefour
+Bielsk	PL	3t	16	
+Bielsk Podlaski	PL	cd	27	
+Biely Kostol	SK	8s	15	
+Bien Unido	PH	23	19	
+Bieńczyce	PL	28	29	=bienczyce
+Biendorf	DE	3n	11	
+Bienenbüttel	DE	j	20	=bienenbuttel
+Bieniewice	PL	3t	12	
+Bieńkówka	PL	28	15	=bienkowka
+Biel/Bienne	CH	5z	31	=bienna
+Biel/Bienne	CH	5z	31	=bienne
+Bienno	IT	2	17	
+Biénoufla	CI	1u	16	=bienoufla
+Bienrode	DE	j	14	
+Bientina	IT	29	19	
+Bienvenida	ES	56	15	
+Bienvenido	MX	m	12	
+Bienville	FR	e	14	
+Bierawa	PL	9r	13	
+Bierazino	BY	9x	23	
+Bierbeek	BE	d	21	
+Biercée	BE	g	12	=biercee
+Bierdzany	PL	9r	11	
+Biere	DE	2b	15	
+Bière	CH	b7	13	=biere
+Bierne	FR	b	14	=bieren
+Bierges	BE	g	19	
+Bierghes	BE	g	14	
+Bierne	FR	b	14	
+Bierset	BE	g	13	
+Biertan	RO	bt	17	
+Bierton	GB	0	15	
+Bieruń	PL	2w	26	=bierun
+Bieruń Nowy	PL	2w	21	=bierun nowy
+Bierutów	PL	4j	19	=bierutow
+Bierzwnik	PL	99	12	
+Biesenthal	DE	3y	19	
+Biesheim	FR	e	15	
+Biesles	FR	e	13	
+Biesme	BE	g	15	
+Biessenhofen	DE	1	18	
+Bietigheim	DE	8	20	
+Bietigheim-Bissingen	DE	8	29	=bietigheim bissingen
+Bieupleu	CI	10	13	
+Bieutouo	CI	10	16	
+Bever	BE	d	15	=bievene
+Biéville-Beuville	FR	12	15	=bieville beuville
+Bièvre	BE	g	17	=bievre
+Bièvres	FR	p	18	=bievres
+Biez	BE	g	12	
+Bieżuń	PL	3t	14	=biezun
+Bifuka	JP	59	18	
+Big Bass Lake	US	5	12	
+Big Bear City	US	6	23	
+Big Bear Lake	US	6	19	
+Big Beaver	US	5	14	
+Big Bend	SZ	1az	20	
+Big Bend	US	1q	12	
+Big Coppitt Key	US	k	15	
+Big Eddy	CA	4d	14	
+Big Flats	US	c	19	
+Big Flats Airport	US	c	21	
+Big Lake	US	2a	22	
+Big Lake	US	9	18	
+Big Lake	US	bi	17	
+Big Lake	US	1y	14	
+Big Park	US	4h	20	
+Big Pine	US	6	14	
+Big Pine Key	US	k	18	
+Big Rapids	US	1k	23	
+Big River	US	6	12	
+Big Rock	US	n	12	
+Big Sandy	US	9	13	
+Big Sky	US	8x	15	
+Big Spring	US	9	28	
+Big Stone Gap	US	2f	19	
+Big Timber	US	8x	14	
+Biga	TR	m7	32	
+Biga	PH	1w	18	
+Biga	PH	1w	16	
+Biga	PH	3u	16	
+Biga	PH	1n	15	
+Bigaa	PH	22	24	
+Bigaan	PH	6m	16	
+Bigadiç	TR	kj	25	=bigadic
+Biganos	FR	a	21	
+Bigastro	ES	2t	19	=bigastre
+Bigastro	ES	2t	19	
+Bigfork	US	8x	18	
+Biggar	GB	16	15	
+Biggar	CA	cy	14	
+Biggin Hill	GB	0	22	
+Biggleswade	GB	0	24	
+Biggs	US	6	14	
+Bīghāpur Khurd	IN	13	20	=bighapur khurd
+Biglen	CH	5z	14	
+Biglerville	US	5	12	
+Bignan	FR	s	15	
+Bignay Uno	PH	1w	26	
+Bignona	SN	1cp	27	
+Bignoux	FR	a	11	
+Bigolino	IT	o	13	
+Bigouin	CI	10	13	
+Biguaçu	BR	2n	31	=biguacu
+Bigues i Riells	ES	2q	20	
+Biguglia	FR	f7	19	
+Bihać	BA	5p	33	=bihac
+Bihain	BE	g	13	
+Biharamulo	TZ	r8	28	
+Biharia	RO	6q	18	
+Bihārīganj	IN	3a	28	=bihariganj
+Biharkeresztes	HU	g2	18	
+Biharnagybajom	HU	g2	16	
+Bihāt	IN	3a	31	=bihat
+Bihorel	FR	12	21	
+Bihpuria	IN	3x	23	
+Bihpuriāgaon	IN	3x	23	=bihpuriagaon
+Bihtā	IN	3a	29	=bihta
+Bīhūd	IR	rr	13	=bihud
+Biia	RO	90	13	
+Bijagua	CR	oa	11	
+Bijaipur	IN	1b	25	
+Bījāpur	IN	4s	24	=bijapur
+Bījār	IR	mx	30	=bijar
+Bijāwar	IN	1b	25	=bijawar
+Bijaynagar	IN	2m	28	
+Bijaynagar	BD	fr	16	
+Bijbehara	IN	6n	26	
+Bijela	BA	5p	17	
+Bijela	ME	1te	15	
+Bijeljina	BA	9u	29	
+Bijelo Brdo	HR	ii	13	
+Bijelo Polje	ME	28x	28	
+Bijepur	IN	41	20	
+Bijeraghogarh	IN	1b	21	
+Bijghir	RO	65	14	
+Bijilo	GM	er	21	
+Bijni	IN	3x	23	
+Bijnor	IN	13	32	
+Bijolia	IN	2m	24	
+Bijrauni	IN	1b	19	
+Bijuri	IN	1b	28	
+Bijvanck	NL	5n	18	
+Bīkāpur	IN	13	23	=bikapur
+Bikassi	CI	3b	13	
+Bikenibeu Village	KI	vc	20	
+Bikin	RU	gz	25	
+Bikin	RU	gz	25	=bikine
+Biking	PH	23	16	
+Bikkatti	IN	4	19	
+Bikou	CN	20	24	
+Bikram	IN	3a	26	
+Bikramganj	IN	3a	30	
+Bil‘īn	PS	2d	13	=bil in
+Bil-Loca	PH	2y	15	=bil loca
+Bila	BA	5p	18	
+Bila	UA	eb	17	
+Bila Krynytsya	UA	7n	12	=bila krynytsia
+Bila Krynytsia	UA	do	11	
+Bila Krynytsya	UA	7n	12	
+Bílá Lhota	CZ	7a	11	=bila lhota
+Bílá Třemešná	CZ	b3	12	=bila tremesna
+Bila Tserkva	UA	2s	16	
+Bilac	BR	u	21	
+Bilad	PH	1n	16	
+Bilaigarh	IN	4s	19	
+Bilajari	AZ	ky	29	
+Bilajer	AZ	ky	21	
+Bīland	IR	7k	19	=biland
+Bilao	PH	1h	19	
+Bilaodi	CI	3c	13	
+Bilāra	IN	2m	29	=bilara
+Bilaran	PH	1w	18	
+Bilāri	IN	13	27	=bilari
+Bilariāganj	IN	13	23	=bilariaganj
+Bilāsipāra	IN	3x	28	=bilasipara
+Bīlāspur	IN	13	29	=bilaspur
+Bilaspur	IN	bw	24	
+Bilāspur	IN	5t	23	=bilaspur
+Bīlāspur	IN	13	21	=bilaspur
+Bilaua	IN	1b	23	
+Bilaur	IN	6n	19	
+Bilbor	RO	al	17	
+Bilca	RO	5o	18	
+Bilche-Zolote	UA	eb	14	=bilche zolote
+Bilshivtsi	UA	9o	14	=bilchivtsi
+Bilciureşti	RO	5s	15	=bilciuresti
+Bildeston	GB	0	11	
+Bile	UA	6k	20	
+Bileća	BA	9u	24	=bileca
+Biled	RO	7w	21	
+Bīleh Savār	IR	h8	25	=bileh savar
+Bilek	TR	gi	16	
+Bilene	MZ	14p	22	
+Bilenke	UA	4q	22	
+Bilenke	UA	7x	19	
+Bilenke	UA	2p	12	
+Biletskivka	UA	5h	14	
+Bīlevār	IR	ae	12	=bilevar
+Bilga	IN	z	22	
+Bilgi	IN	26	25	
+Bilgi	TR	zn	11	
+Biłgoraj	PL	6u	28	=bilgoraj
+Bilgrām	IN	13	27	=bilgram
+Bilajer	AZ	ky	21	=bilgəh
+Bilha	IN	4s	22	
+Bilhaur	IN	13	25	
+Billom	FR	3	18	=bilhom
+Bilhorod-Dnistrovskyi	UA	2p	29	=bilhorod dnistrovski
+Bilhorod-Dnistrovskyi	UA	2p	29	=bilhorod dnistrovsky
+Bilhorod-Dnistrovskyi	UA	2p	29	=bilhorod dnistrovskyi
+Bilhorod-Dnistrovskyi	UA	2p	29	=bilhorod dnistrovskyj
+Bilhorod-Dnistrovskyi	UA	2p	29	=bilhorod dnistrowskyj
+Bili Oslavy	UA	9o	18	
+Bilyayivka	UA	2p	23	=biliaivka
+Bilibino	RU	173	19	
+Bilice	HR	xr	16	
+Bilicenii Vechi	MD	1x0	24	
+Biliești	RO	8z	16	=biliesti
+Bilieu	FR	3	11	
+Bilikéhi	CI	3c	11	=bilikehi
+Bilimbay	RU	6h	19	
+Bilimono	CI	2c	17	
+Bílina	CZ	9h	24	=bilina
+Biliran	PH	3m	18	
+Biliri	NG	vd	24	
+Bilisht	AL	1aq	20	
+Bilivtsi	UA	3s	12	
+Biljača	RS	67	15	=biljaca
+Biljača	RS	67	15	=biljace
+Bilyayivka	UA	2p	23	=biljaivka
+Bilyayivka	UA	2p	23	=biljajiwka
+Bilje	HR	ii	18	
+Bilje	SI	23n	12	
+Bilkha	IN	21	24	
+Bilky	UA	2s	21	
+Billahio	CI	32	19	
+Billdal	SE	6w	24	
+Billeberga	SE	7j	11	
+Billerbeck	DE	1a	23	
+Billère	FR	a	24	=billere
+Billerica	US	1g	29	
+Billericay	GB	0	28	
+Billesholm	SE	7j	16	
+Billigheim	DE	8	19	
+Billigheim-Ingenheim	DE	q	18	=billigheim ingenheim
+Billingborough	GB	0	14	
+Billinge	GB	0	19	
+Billingham	GB	0	28	
+Billinghay	GB	0	14	
+Billings	US	27	11	
+Billingsfors	SE	6w	11	
+Billingshurst	GB	0	20	
+Billingstad	NO	hw	15	
+Billington	GB	0	13	
+Billington Heights	US	c	13	
+Billom	FR	3	18	
+Billund	DK	85	21	
+Billy-Berclau	FR	b	18	=billy berclau
+Billy-Montigny	FR	b	21	=billy montigny
+Billy-sur-Aisne	FR	b	12	=billy sur aisne
+Billy White	BZ	ou	11	
+Bilma	NE	142	20	
+Bilmak	UA	7x	21	
+Biloela	AU	4c	20	
+Bilog-Bilog	PH	1w	23	=bilog bilog
+Bilohorivka	UA	6k	12	=bilogorivka
+Bilohirya	UA	f9	20	=bilohiria
+Bilohirsk	UA	30	25	
+Bilohirya	UA	f9	20	
+Bilohorivka	UA	6k	12	
+Bilohorivka	UA	6k	12	=bilohoriwka
+Bilohorodka	UA	83	26	
+Bilohorodka	UA	f9	14	
+Biloiarivka	UA	4q	13	
+Bilokorovychi	UA	do	15	
+Bilokurakyne	UA	6k	22	
+Biloli	IN	w	24	
+Bilolissya	UA	2p	15	=bilolissia
+Bilolissya	UA	2p	15	
+Bilolutsk	UA	6k	17	
+Bilousivka	UA	3s	16	=bilooussivka
+Bilopillia	UA	e4	25	
+Bilorichenskyi	UA	6k	17	
+Bilozerske	UA	4q	24	=biloserske
+Bilousivka	UA	3s	16	
+Bilousivka	UA	9i	13	
+Bilousivka	UA	63	12	
+Bílovec	CZ	5x	21	=bilovec
+Bílovice	CZ	8k	13	=bilovice
+Bílovice nad Svitavou	CZ	46	17	=bilovice nad svitavou
+Bílovice	CZ	8k	13	=bilovice u uherskeho hradiste
+Bilovod	UA	e4	11	
+Bilovods'k	UA	6k	21	=bilovodsk
+Biloxi	US	4k	29	
+Bilozerka	UA	7n	23	
+Bilozerske	UA	4q	24	
+Bilozirka	UA	63	14	
+Bilozirya	UA	9i	21	
+Bilpura	IN	1b	24	
+Bilsanda	IN	13	24	
+Bilshivtsi	UA	9o	14	=bilschiwzi
+Bilsdale	GB	0	14	
+Bilshausen	DE	j	15	
+Bilshivtsi	UA	9o	14	
+Bilsi	IN	13	27	
+Bilshivtsi	UA	9o	14	=bilsivci
+Bilska Volya	UA	e3	14	
+Bilstain	BE	g	13	
+Bilsthorpe	GB	0	17	
+Bilston	GB	0	19	
+Bilston	GB	16	12	
+Bilten	CH	10f	14	
+Bilthoven	NL	c2	26	
+Bilthra	IN	13	25	
+Biltine	TD	1xu	32	
+Biltmore Forest	US	1i	13	
+Bīlverdī	IR	5c	12	=bilverdi
+Bilwang	PH	3m	16	
+Bilyarsk	RU	dm	15	
+Bilyayivka	UA	2p	23	
+Bilychi	UA	152	29	
+Bilyi Kolodiaz	UA	79	17	
+Bilyky	UA	5h	19	
+Bilyn	UA	2s	14	
+Bilyne	UA	2p	14	
+Bilytske	UA	4q	21	
+Bilzen	BE	d	27	
+Bỉm Sơn	VN	165	30	=bim son
+Bimbaletes Aguascalientes (El Álamo)	MX	9a	12	=bimbaletes aguascalientes el alamo
+Bimbila	GH	15m	28	
+Bimbila	GH	15m	28	=bimbilla
+Bimbini	KM	h7	14	
+Bimenes	ES	d7	14	
+Bin-Houyé	CI	10	22	=bin houye
+Bin Jawwād	LY	1xd	24	=bin jawwad
+Bin Xian	CN	ac	31	
+Bin Yauri	NG	r9	23	
+Bīna	IN	1b	31	=bina
+Bina	IN	3a	24	
+Bíňa	SK	7s	13	=bina
+Binabaan	PH	1h	16	
+Binabalian	PH	2y	17	
+Binaced	ES	82	13	
+Binagadi	AZ	ky	24	
+Binago	IT	2	18	
+Binahaan	PH	1w	19	
+Binalan	PH	43	15	
+Binalbagan	PH	1h	28	
+Binalonan	PH	2y	21	
+Binantocan	PH	1h	18	
+Binanwanaan	PH	22	16	
+Binarowa	PL	28	14	
+Binasco	IT	2	20	
+Binatang	MY	cj	21	
+Binatlı	TR	mq	15	=binatli
+Binau	DE	8	12	
+Binay	PH	1w	16	
+Binche	BE	g	28	
+Bincoñgan	PH	4p	17	=bincongan
+Binday	PH	2y	15	
+Bindi	SL	f1	17	
+Bindki	IN	13	28	
+Bindlach	DE	1	20	
+Bindolo	CI	2x	11	
+Bindoon	AU	8d	12	
+Binéfar	ES	82	21	=binefar
+Bīneh	IR	j4	13	=bineh
+Binetto	IT	2u	14	
+Binga	CD	1oq	33	
+Binga	ZW	1b4	18	
+Bingara	AU	2j	13	
+Bingassou	CI	2i	17	
+Bingawan	PH	1h	17	
+Bingen	DE	8	16	
+Bingen am Rhein	DE	q	27	
+Bingerville	CI	hi	32	
+Bingham	GB	0	22	
+Bingham Farms	US	1k	12	
+Binghamton	US	c	30	
+Bingley	GB	0	25	
+Bingtuan Sanshiliu Tuan	CN	5j	21	
+Binguang	PH	43	15	
+Binguébougou	CI	2c	14	=binguebougou
+Bình Long	VN	10a	24	=binh long
+Bình Minh	VN	19e	34	=binh minh
+Binic	FR	s	17	
+Binidayan	PH	5f	17	
+Binika	IN	41	24	
+Bining	FR	e	12	
+Binissalem	ES	af	21	
+Binitayan	PH	22	18	
+Binitinan	PH	3u	16	
+Binyamina-Giv‘at ‘Ada	IL	g1	24	=binjamina
+Binji	NG	13o	21	
+Binkolo	SL	f1	24	
+Binkom	BE	d	13	
+Binlod	PH	23	16	
+Binmaley	PH	2y	29	
+Binnen	DE	j	11	
+Binningen	CH	gs	24	
+Binningup	AU	8d	12	
+Binnish	SY	yr	27	
+Binodegahan	PH	22	15	
+Binon-an	PH	1h	17	=binon an
+Binonga	PH	1h	32	
+Binoufla	CI	1u	14	
+Binpınar	TR	ox	13	=binpinar
+Binsfeld	DE	q	11	
+Binswangen	DE	1	12	
+Bintacay	PH	3z	16	
+Bintawan	PH	43	19	
+Bintuni	ID	1xw	27	
+Binuang	PH	5f	16	
+Binuangan	PH	3u	19	
+Binuatan	PH	6i	15	
+Binubusan	PH	1w	20	
+Binucayan	PH	6m	16	
+Binulasan	PH	1w	15	
+Biny Selo	AZ	ky	26	
+Binyamina-Giv‘at ‘Ada	IL	g1	24	=binyamina
+Binyamina-Giv‘at ‘Ada	IL	g1	24	=binyamina giv at ada
+Binyamina-Giv'at Ada	IL	g1	24	=binyamina givat ada
+Binz	CH	6p	13	
+Binzen	DE	8	16	
+Biny Selo	AZ	ky	26	=binə
+Bioggio	CH	ej	14	
+Biograd na Moru	HR	n8	20	
+Biol	FR	3	12	
+Biola	US	6	13	
+Bione	IT	2	13	
+Biongouiné	CI	10	13	=biongouine
+Biorki	RU	2v	13	
+Biot	FR	1m	21	
+Biota	ES	82	12	
+Bioul	BE	g	15	
+Bippen	DE	j	16	
+Biquinhas	BR	f	15	
+Bi’r al ‘Abd	EG	1pa	28	=bir al abd
+Bīr al Bāshā	PS	2d	12	=bir al basha
+Bi’r al Ghanam	LY	19p	18	=bir al ghanam
+Bir Ali Ben Khalifa	TN	tl	19	
+Bir Anzarane	EH		12	
+Bir el Ater	DZ	1gd	31	
+Bir el Djir	DZ	z2	31	
+Bir el Hafey	TN	13k	20	
+Bīr el Maksūr	IL	6b	20	=bir el maksur
+Bir Ganduz	EH		18	=bir gandouz
+Bir Ganduz	EH		18	
+Bir Ghaghar	IN	5t	19	
+Bir Ghandouz	EH		18	
+Bir Hadaj	IL	9e	19	
+Bir Jdid	MA	gd	27	
+Bir Lahmar	TN	1gc	21	
+Bir M’cherga	TN	1gs	21	=bir mcherga
+Bir Mogran	MR	1qu	14	
+Bîr Mogreïn	MR	1qu	13	=bir mogrein
+Bīr Nabālā	PS	2d	18	=bir nabala
+Bīr Zayt	PS	2d	20	=bir zait
+Bīr Zayt	PS	2d	20	=bir zayt
+Bīr Zayt	PS	2d	20	=bir zeit
+Bira	RU	u7	18	
+Brak	LY	1go	24	=birak
+Birakan	RU	u7	15	
+Biral	BD	uo	24	
+Birao	CF	26z	25	
+Birata	TM	ny	24	
+Biratori	JP	59	19	
+Birbash	KG	sa	15	
+Birbhaddar	IN	ek	23	
+Birch Bay	US	1y	21	
+Birch Run	US	1k	13	
+Birch Tree Hill	KY		18	
+Birchington-on-Sea	GB	0	22	=birchington on sea
+Birchiş	RO	8e	15	=birchis
+Birchwil	CH	6p	11	
+Birchwood	US	2a	12	
+Birchwood Lakes	US	5	13	
+Birchwood	US	2a	12	=birchwood village
+Bircii	RO	6a	12	
+Bircotes	GB	0	21	
+Bircza	PL	3l	11	
+Birda	RO	7w	12	
+Birdham	GB	0	12	
+Birdsboro	US	5	19	
+Birdwell	GB	0	16	
+Birecik	TR	jy	30	
+Birenbach	DE	8	14	
+Bireun	ID	y0	29	
+Birgi	TR	cu	14	
+Birgitz	AT	5b	13	
+Birgte	DE	1a	14	
+Vittoriosa	MT	2ch	19	=birgu
+Biri	PH	3m	16	
+Birinci Aşıqlı	AZ	1d6	14	=birinci asiqli
+Birine	DZ	124	27	
+Birinji Zobujug	AZ	1a4	13	
+Biritiba Mirim	BR	u	27	
+Biritinga	BR	1o	24	
+Birkat as Sab‘	EG	12x	30	=birkat as sab
+Birkeland	NO	nn	17	
+Birkelane	SN	1e7	20	
+Birken-Honigsessen	DE	q	16	=birken honigsessen
+Birkenau	DE	1z	22	
+Birkenfeld	DE	8	22	
+Birkenfeld	DE	q	20	
+Birkenfeld	DE	1	15	
+Birkenheide	DE	q	17	
+Birkenwerder	DE	3y	20	
+Birkerød	DK	ab	26	=birkerod
+Birkfeld	AT	5r	13	
+Birkhadem	DZ	ry	31	
+Birkirkara	MT	290	30	
+Birky	UA	79	16	
+Birky	UA	71	16	
+Birky	UA	b8	13	
+Birky	UA	5h	12	
+Birlenbach	DE	q	13	
+Birlestik	KZ	xh	12	
+Birmensdorf	CH	6p	18	
+Birmensdorf	CH	6p	18	=birmensdorf zh
+Birmenstorf	CH	89	15	
+Birmingham	US	1k	26	
+Birmitrapur	IN	41	28	
+Międzychód	PL	4a	23	=birnbaum
+Birni N Konni	NE	xv	32	
+Birnin Gaouré	NE	17d	26	=birnin gaoure
+Birnin Kudu	NG	u8	28	
+Birniwa	NG	u8	23	
+Birpara	IN	4f	27	
+Bīrpur	IN	3a	25	=birpur
+Bīrpur	IN	6n	20	=birpur
+Birqīn	PS	2d	19	=birqin
+Birr	IE	51	19	
+Birr	CH	89	17	
+Birr	CH	89	17	=birr ag
+Birresborn	DE	q	12	
+Birsfelden	CH	gs	22	
+Birsinghpur	IN	1b	24	
+Birsk	RU	8m	29	
+Birstall	GB	0	23	
+Birstein	DE	1z	20	
+Birštonas	LT	pr	15	=birstonas
+Biruaca	VE	1h6	33	
+Biruch	RU	gt	20	
+Biruinţa	MD	1x0	18	=biruinta
+Birūr	IN	26	26	=birur
+Birvādi	IN	w	21	=birvadi
+Biryusinsk	RU	88	22	
+Birzai	LT	18q	24	
+Birżebbuġa	MT	291	27	=birzebbuga
+Bīr Zayt	PS	2d	20	=birzeit
+Bize-Minervois	FR	h	11	=bisa
+Bisaccia Nuova	IT	17	14	
+Bisacquino	IT	1r	18	
+Bisālgarh	IN	hg	26	=bisalgarh
+Bīsalpur	IN	13	31	=bisalpur
+Bisamberg	AT	2o	18	
+Bisambharpur	IN	4s	19	
+Bisauli	IN	13	28	
+Bisbee	US	4h	20	
+Bisbin	TR	h4	17	
+Biscarrosse	FR	a	22	=biscarrossa
+Biscarrosse	FR	a	22	
+Biscayne Park	US	k	17	
+Bisceglie	IT	2u	30	
+Bsharri	LB	1vm	26	=bischarri
+Bischberg	DE	1	19	
+Bischbrunn	DE	1	14	
+Bischheim	FR	e	25	
+Bischoffen	DE	1z	17	
+Bischofferode	DE	2l	15	
+Bischofferode	DE	2l	15	=bischofferode am ohmberg
+Bischoffsheim	FR	e	16	
+Bischofsgrün	DE	1	14	=bischofsgrun
+Bischofsheim	DE	1z	23	
+Bischofsheim in der Rhön	DE	1	19	=bischofsheim in der rhon
+Bischofshofen	AT	8c	21	
+Bischofsmais	DE	1	17	
+Bisztynek	PL	a8	15	=bischofstein
+Bischofswerda	DE	1f	22	
+Bischofswiesen	DE	1	21	
+Bischweier	DE	8	17	
+Bischwiller	FR	e	23	
+Biscoe	US	1i	14	
+Biscoitos	PT	f5	13	
+Bisee	LC	11y	23	
+Bisenda Buzurg	IN	13	22	
+Bzenec	CZ	46	18	=bisenz
+Bisert’	RU	6h	22	=bisert
+Bishan	CN	i	25	
+Bishkul	KZ	xh	19	
+Bishnāh	IN	6n	23	=bishnah
+Bishnupur	IN	4f	31	
+Bishnupur	IN	i0	24	
+Bishop	US	6	17	
+Bishop	US	9	16	
+Bishop Auckland	GB	0	27	
+Bishop Middleham	GB	0	12	
+Bishop Sutton	GB	0	12	
+Bishopbriggs	GB	16	26	
+Bishop's Castle	GB	0	14	=bishops castle
+Bishops Cleeve	GB	0	24	
+Bishop's Falls	CA	c6	16	=bishops falls
+Bishops Lydeard	GB	0	14	
+Bishops Stortford	GB	0	29	
+Bishops Waltham	GB	0	20	
+Bishopsteignton	GB	0	15	
+Bishopstoke	GB	0	25	
+Bishopston	GB	39	17	
+Bishopthorpe	GB	0	17	
+Bishopton	GB	16	18	
+Bishopville	US	3i	18	
+Bishrāmpur	IN	3r	29	=bishrampur
+Bishrampur	IN	4s	23	
+Bishungarh	IN	3r	19	
+Bishunpur Hakīmābād	IN	3a	22	=bishunpur hakimabad
+Bishunpur Urf Mahārājganj	IN	13	21	=bishunpur urf maharajganj
+Bisidougou	CI	2c	16	
+Bisignano	IT	2k	19	
+Bisingen	DE	8	22	
+Bisira	PA	1f9	14	
+Biskamzha	RU	ps	14	
+Biskupice Radłowskie	PL	28	11	=biskupice radlowskie
+Biskupiec	PL	a8	22	
+Biskupiec	PL	a8	14	
+Biskupin-Sępolno-Dąbie-Bartoszowice	PL	4j	25	=biskupin sepolno dabie bartoszowice
+Bislig	PH	6m	33	
+Bislig	PH	3m	16	
+Bislig	PH	6m	33	=bislig city
+Bismarck	US	27	13	
+Bismark	DE	2b	17	
+Bismark	DE	2b	17	=bismark altmark
+Bismil	TR	ca	33	
+Bisoca	RO	78	17	
+Bisokhar	IN	13	24	
+Bispingen	DE	j	20	
+Bissaguhé	CI	1u	16	=bissaguhe
+Bissamcuttack	IN	41	21	
+Bissassé	CI	3c	15	=bissasse
+Bissāu	IN	2m	26	=bissau
+Bissegem	BE	d	19	
+Bissen	LU	15e	15	
+Bissendorf	DE	j	24	
+Bissikrima	GN	10d	27	
+Bissingen	DE	1	17	
+Bissingen an der Teck	DE	8	17	
+Bissorã	GW	1ff	23	=bissora
+Bissorã	GW	1ff	23	=bissora
+Bistagno	IT	15	12	
+Bistra	RO	90	20	
+Bistra	RO	8i	19	
+Bistra	RO	6q	11	
+Bistra Mureșului	RO	7q	11	=bistra muresului
+Bistreț	RO	6x	16	=bistret
+Bistrica	MK	1d8	18	
+Bistrica ob Dravi	SI	23p	12	
+Bistrica pri Tržiču	SI	23t	16	=bistrica pri trzicu
+Bistrinci	HR	ii	12	
+Bistrița	RO	75	14	=bistrita
+Bistrița	RO	ax	13	=bistrita
+Bistrița	RO	8y	12	=bistrita
+Bisuschio	IT	2	18	
+Biswān	IN	13	30	=biswan
+Biswanath Chariali	IN	3x	26	
+Biszcza	PL	6u	14	
+Bisztynek	PL	a8	15	
+Bitadtun	PH	1h	16	
+Bitag Grande	PH	43	18	
+Bitam	GA	1lk	28	
+Bitangan	PH	1w	17	
+Bitanjuan	PH	3m	16	
+Bitaogan	PH	4p	15	
+Bitapia	CI	1u	14	
+Bitburg	DE	q	23	
+Bitburg	DE	q	23	=bitburgo
+Bitche	FR	e	19	
+Bitetto	IT	2u	23	
+Bithlo	US	k	21	
+Bithūr	IN	13	22	=bithur
+Bitica	GQ	1el	13	
+Bitkine	TD	1nh	29	
+Bitonto	IT	2u	30	
+Bitoon	PH	23	15	
+Bytosh’	RU	dp	18	=bitosj
+Bitou	CN	4i	19	
+Bitritto	IT	2u	22	
+Bitche	FR	e	19	=bitsch
+Bitschwiller-lès-Thann	FR	e	15	=bitschwiller les thann
+Bitswijk	NL	40	18	
+Bitterfeld-Wolfen	DE	2b	28	=bitterfeld wolfen
+Bittermark	DE	1a	16	
+Bitti	IT	37	16	
+Bittou	BF	14f	27	
+Bituñgol	PH	1n	18	=bitungol
+Bituruna	BR	1v	24	
+Bitz	DE	8	17	
+Biu	NG	na	34	
+Bivange	LU	oe	11	
+Biviers	FR	3	16	
+Bivio di Capanelle	IT	2h	14	
+Bivio San Polo	IT	2h	12	
+Bivio Santa Cecilia	IT	17	15	
+Bivolari	RO	5q	19	
+Bivolărie	RO	5o	16	=bivolarie
+Bivona	IT	1r	17	
+Bivongi	IT	2k	13	
+Biwang	PH	3v	15	
+Bixad	RO	9t	22	
+Bixad	RO	es	15	
+Bixby	US	3k	26	
+Biyalā	EG	x5	32	=biyala
+Biyang	CN	io	28	
+Bıyıklı	TR	a9	12	=biyikli
+Biyong	CN	7e	13	
+Biyuk-Onlar	UA	30	22	=biyuk onlar
+Bīzakī	IR	64	14	=bizaki
+Bizana	ZA	6t	22	
+Bizanet	FR	h	12	
+Bizanos	FR	a	19	
+Bizau	AT	c7	11	
+Bize-Minervois	FR	h	11	=bize minervois
+Bizen	JP	lx	30	
+Bizhbulyak	RU	8m	20	
+Bizovac	HR	ii	15	
+Biẕẕaron	IL	9e	12	=bizzaron
+Bizzarone	IT	2	12	
+Bjæverskov	DK	9v	17	=bjaeverskov
+Bjärnum	SE	7j	16	=bjarnum
+Bjärred	SE	7j	22	=bjarred
+Bjästa	SE	m2	14	=bjasta
+Bjelovar	HR	y7	30	
+Bjerkvik	NO	lm	11	
+Bjerringbro	DK	8q	21	
+Lunde	NO	zk	13	=bjervamoen
+Bjni	AM	g9	16	
+Björboholm	SE	6w	11	=bjorboholm
+Bjørkelangen	NO	hw	16	=bjorkelangen
+Björklinge	SE	jq	17	=bjorklinge
+Björkö	SE	6w	13	=bjorko
+Björlanda	SE	6w	26	=bjorlanda
+Björneborg	SE	mn	12	=bjorneborg
+Bjørnevatn	NO	wx	15	=bjornevatn
+Byureghavan	AM	g9	23	=bjureghawan
+Bjurholm	SE	ic	12	
+Bjursås	SE	iq	14	=bjursas
+Bjuv	SE	7j	23	
+Bla	ML	xp	29	
+Bla	CI	1u	12	
+Blaasveld	BE	d	18	
+Blablata	CI	1u	19	
+Blaby	GB	0	20	
+Blacé	FR	3	12	=blace
+Blachownia	PL	2w	22	
+Black Canyon City	US	4h	16	
+Black Creek	US	1q	12	
+Black Diamond	US	1y	18	
+Black Diamond	CA	7b	17	
+Black Diamond	US	k	11	
+Black Earth	US	1q	13	
+Black Forest	US	4g	23	
+Black Jack	US	27	20	
+Black Lick	US	5	13	
+Black Mountain	US	1i	21	
+Black Notley	GB	0	14	
+Black Point-Green Point	US	6	12	=black point green point
+Black River	JM	13r	22	
+Black River	US	c	12	
+Black River Falls	US	1q	18	
+Black River-Hardwicke	CA	5v	11	=black river hardwicke
+Black Rock	US	69	12	
+Blackall	AU	4c	12	
+Blackburn	GB	16	19	
+Blackburn	GB	16	16	
+Blackburn Hamlet	CA	2g	21	
+Blackfalds	CA	7b	22	
+Blackfoot	US	9j	24	
+Blackhawk	US	6	22	
+Blackhawk	US	ba	16	
+Blackheath	GB	0	26	
+Blacklick Estates	US	r	21	
+Blackmoorfoot	GB	0	17	
+Blackridge	GB	16	14	
+Blackrock	IE	51	21	
+Blackrock	IE	51	19	
+Blackrod	GB	0	19	
+Blacksburg	US	2f	29	
+Blacksburg	US	3i	14	
+Blackshear	US	25	18	
+Blackstone	US	1g	22	
+Blackstone	US	2f	17	
+Blackville	US	3i	15	
+Blackwater	AU	4c	20	
+Blackwater	US	4h	11	
+Blackwell	US	3k	20	
+Blackwell	GB	0	16	
+Blackwood	GB	39	24	
+Blackwood	US	x	18	
+Blackwood	GB	16	14	
+Blacon	GB	0	23	
+Bladel	NL	40	22	
+Bladenboro	US	1i	14	
+Bladensburg	US	24	22	
+Blades	US	et	12	
+Blaenau-Ffestiniog	GB	39	18	=blaenau ffestiniog
+Blaenavon	GB	39	19	
+Blaengwynfi	GB	39	12	
+Blaesheim	FR	e	13	
+Blagaj	BA	5p	18	
+Blagbanié	CI	33	16	=blagbanie
+Blagdon	GB	0	11	
+Blăgeşti	RO	65	21	=blagesti
+Blăgeşti	RO	8j	15	=blagesti
+Blagnac	FR	h	26	
+Blagny	FR	e	12	
+Blagodarnyy	RU	7i	28	
+Blagodatnoye	RU	7i	19	
+Blagodatnoye	RU	9k	15	
+Blagoyevo	RU	fs	15	=blagoevo
+Blagoyevo	RU	fs	15	=blagoievo
+Blagoyevo	RU	fs	15	=blagojewo
+Blagouin	CI	10	15	
+Blagounon	CI	2c	11	
+Blagoveshchenka	RU	7g	23	=blagovechtchenka
+Blagoveshchensk	RU	8m	28	=blagovechtchensk
+Blagoveshchenka	RU	7g	23	=blagovescenka
+Blagoveshchensk	RU	8m	28	=blagovescensk
+Blagoveshchensk	RU	8m	28	=blagoveschensk
+Blagoveshchenka	RU	7g	23	
+Blagoveshchensk	RU	8m	28	
+Blagoveshchenka	RU	7g	23	=blagovesjtsjenka
+Blagovetschenskaya	RU	3q	16	
+Blagoveshchenka	RU	7g	23	=blagoweschtschenka
+Blagoveshchensk	RU	8m	28	=blagoweschtschensk
+Blagoyevo	RU	fs	15	
+Blaguiéhi	CI	10	22	=blaguiehi
+Blahodatne	UA	b8	18	
+Blahodatne	UA	4q	17	
+Blahodatne	UA	9i	17	
+Blahodatne	UA	63	14	
+Blahodatne	UA	4q	12	
+Blahodatne	UA	7n	11	
+Blahou	CI	33	22	
+Blahovishchenske	UA	a0	21	=blahovichtchenske
+Blahovishchenka	UA	7x	16	
+Blahovishchenske	UA	a0	21	
+Blaye	FR	a	19	=blaia
+Blaye-les-Mines	FR	h	17	=blaia
+Blaibach	DE	1	15	
+Blaichach	DE	1	19	
+Blain	FR	t	21	
+Blaincourt-lès-Précy	FR	b	12	=blaincourt les precy
+Blaine	US	2a	31	
+Blaine	US	1y	19	
+Blaine	US	2z	14	
+Blainville	CA	1p	29	
+Blainville-Crevon	FR	12	12	=blainville crevon
+Blainville-sur-Mer	FR	12	12	=blainville sur mer
+Blainville-sur-Orne	FR	12	18	=blainville sur orne
+Blair	US	7r	22	
+Blair	US	1q	12	
+Blair Athol	AU	7y	18	
+Blair Athol	AU	2j	16	
+Blairgowrie and Rattray	GB	16	21	
+Blairmore	CA	7b	13	
+Blairsville	US	5	17	
+Blaison-Gohier	FR	t	11	=blaison gohier
+Blaj	RO	90	26	
+Blăjani	RO	78	13	=blajani
+Blăjel	RO	bt	16	=blajel
+Blăjeni	RO	bx	14	=blajeni
+Blakely	US	5	20	
+Blakely	US	25	20	
+Blakes	KY		19	
+Blakstad	NO	hw	14	
+Blama	SL	9q	21	
+Blamont	FR	1j	12	
+Le Blanc	FR	1d	20	=blanc
+Blanca	ES	ad	20	
+Blanca Espuma	MX	l	13	
+Blancafort	FR	1d	11	
+Blanchard	US	3k	21	
+Blanchard	US	35	16	
+Blanchardstown	IE	51	24	
+Blanchester	US	r	18	
+Blanco	US	9	14	
+Blancos	ES	4b	12	
+Blanden	BE	d	15	
+Blandford Forum	GB	0	23	
+Blândiana	RO	90	13	=blandiana
+Blanding	US	5i	17	
+Blandon	US	5	20	
+Blanes	ES	2q	29	
+Blangpidie	ID	y0	27	
+Blangwa	CM	ww	27	
+Blangy-sur-Bresle	FR	12	17	=blangy sur bresle
+Blagnac	FR	h	26	=blanhac
+Blankenbach	DE	1	13	
+Blankenberge	BE	d	25	
+Blankenburg	DE	2b	24	
+Blankenfelde	DE	3y	23	
+Blankenfelde-Mahlow	DE	3y	27	=blankenfelde mahlow
+Blankenfelde	DE	3y	23	=blankenfelde mahlow
+Blankenhain	DE	2l	20	
+Blankenheim	DE	1a	21	
+Blankenheim	DE	2b	13	
+Blankenrath	DE	q	14	
+Blankensee	DE	3n	14	
+Blanoufla	CI	1u	18	
+Blanquefort	FR	a	24	
+Blanquillo	UY	19z	11	
+Blansko	CZ	46	25	
+Blantyre	GB	16	25	
+Blanzat	FR	3	18	=blanzac
+Blanzat	FR	3	18	
+Blânzi	RO	9w	12	=blanzi
+Blanzy	FR	1j	21	
+Blapleu	CI	10	20	
+Blaricum	NL	5n	19	
+Blaringhem	FR	b	14	=blaringem
+Blaringhem	FR	b	14	
+Blarney	IE	a2	15	
+Blasdell	US	c	16	
+Blasillo 1ra. Sección (Nicolás Bravo)	MX	3w	14	=blasillo 1ra seccion nicolas bravo
+Błaszki	PL	8b	15	=blaszki
+Blatec	MK	1r8	14	
+Blatná	CZ	8t	20	=blatna
+Blatné	SK	bn	14	=blatne
+Blatnica	BA	9u	19	
+Blatnice pod Svatým Antonínkem	CZ	46	14	=blatnice pod svatym antoninkem
+Blato	HR	vb	18	
+Blaton	BE	g	18	
+Blaubeuren	DE	8	23	
+Blaufelden	DE	8	19	
+Blaugies	BE	g	13	
+Blauzac	FR	h	11	=blausac
+Blausasc	FR	1m	12	
+Blauvelt	US	c	19	
+Blauwput	BE	d	27	
+Blauzac	FR	h	11	
+Blavozy	FR	3	13	
+Blawara	CI	2c	12	
+Blawnox	US	5	13	
+Blaxland	AU	2j	20	
+Blaydon-on-Tyne	GB	0	24	=blaydon on tyne
+Blaye	FR	a	19	
+Blaye-les-Mines	FR	h	17	=blaye les mines
+Blayney	AU	2j	17	
+Blažovice	CZ	46	11	=blazovice
+Błażowa	PL	3l	15	=blazowa
+Blé	CI	1u	19	=ble
+Blean	GB	0	13	
+Bléanianda	CI	32	20	=bleanianda
+Blechepsin	RU	o9	16	=blecepsin
+Blechepsin	RU	o9	16	
+Bleckede	DE	j	22	
+Blédi	CI	2x	11	=bledi
+Blédi Diéya	CI	10	20	=bledi dieya
+Blédiéméné	CI	2c	14	=blediemene
+Bledos	MX	4u	14	
+Blédouagui	CI	33	19	=bledouagui
+Błędów	PL	3t	11	=bledow
+Bledzew	PL	b5	12	
+Bleggio Superiore	IT	4v	13	
+Blégny	BE	g	23	=blegny
+Bléharies	BE	g	12	=bleharies
+Bleialf	DE	q	12	
+Bleiburg/Pliberk	AT	cg	18	=bleiburg
+Bleiburg/Pliberk	AT	cg	18	=bleiburg pliberk
+Bleicherode	DE	2l	20	
+Bleiswijk	NL	6g	22	
+Blejeşti	RO	6o	19	=blejesti
+Blejoi	RO	5d	22	
+Blekendorf	DE	1x	14	
+Blékoua	CI	32	15	=blekoua
+Blékoum	CI	3h	18	=blekoum
+Blendecques	FR	b	19	
+Blendecques	FR	b	19	=blendeke
+Blender	DE	j	16	
+Bléneau	FR	1j	13	=bleneau
+Blenfla	CI	1u	18	
+Blenheim	NZ	1ew	31	
+Bléniméouin	CI	10	25	=blenimeouin
+Blennerhassett	US	60	16	
+Blénod-lès-Pont-à-Mousson	FR	e	19	=blenod les pont a mousson
+Blénod-lès-Toul	FR	e	11	=blenod les toul
+Blentarp	SE	7j	13	
+Bléoulékro	CI	3h	14	=bleoulekro
+Blépleu	CI	10	18	=blepleu
+Blera	IT	2h	15	
+Blérancourt	FR	b	12	=blerancourt
+Bléré	FR	1d	18	=blere
+Blerick	NL	62	24	
+Bleskensgraaf	NL	6g	16	
+Blésségue	CI	2c	20	=blessegue
+Blésséoua	CI	33	17	=blesseoua
+Blessington	IE	51	19	
+Bletchingley	GB	0	15	
+Bletchley	GB	0	30	
+Blechepsin	RU	o9	16	=bletschepsin
+Blechepsin	RU	o9	16	=bletsjepsin
+Bletterans	FR	1j	13	
+Blechepsin	RU	o9	16	=bletxepsin
+Blevio	IT	2	12	
+Blewbury	GB	0	13	
+Blideşti	RO	90	17	=blidesti
+Blidö	SE	bb	12	=blido
+Blidworth	GB	0	18	
+Plombières	BE	g	22	=blieberg
+Bliedersdorf	DE	j	14	
+Bliesbruck	FR	e	11	
+Bliesdorf	DE	3y	12	
+Blieskastel	DE	dj	25	
+Bligny-lès-Beaune	FR	1j	12	=bligny les beaune
+Blijham	NL	cr	14	
+Blijnii Hutor	MD	ru	20	
+Blimea	ES	d7	17	
+Blind Bay	CA	4d	15	
+Blind River	CA	2g	17	
+Blindenmarkt	AT	2o	16	
+Blindheim	DE	1	14	
+Blindley Heath	GB	0	12	
+Blingkong	PH	3v	19	
+Blinkpan	ZA	4m	13	
+Blinleu	CI	10	12	
+Blinsung	PH	5f	18	
+Bliss Corner	US	1g	19	
+Blissfield	US	1k	17	
+Blisworth	GB	0	13	
+Blita	CI	10	16	
+Blitta	TG	1mo	22	
+Blitterswijck	NL	62	11	
+Blížejov	CZ	9s	11	=blizejov
+Blizhne-Pesochnoye	RU	84	16	=blizhne pesochnoye
+Blizhnye	UA	30	16	
+Blížkovice	CZ	46	12	=blizkovice
+Blizne	PL	3l	17	
+Blyzniuky	UA	79	18	=blizniuki
+Bliżyn	PL	ay	14	=blizyn
+Blockley	GB	0	11	
+Blodelsheim	FR	e	13	
+Blodi	CI	10	22	
+Bloemendaal	NL	5n	20	
+Bloemhof	ZA	e2	28	
+Bloho	CI	33	15	
+Blois	FR	1d	31	
+Blokzijl	NL	d2	11	
+Blolé	CI	10	17	=blole
+Bloléquin	CI	10	29	=blolequin
+Bloleu	CI	10	12	
+Bloma	CI	10	13	
+Blomberg	DE	1a	25	
+Blomberg	DE	j	13	
+Blomstermåla	SE	jt	15	=blomstermala
+Blon’	BY	9x	14	=blon
+Blonay	CH	b7	19	
+Błonie	PL	3t	23	=blonie
+Blonleu	CI	10	16	
+Blonville-sur-Mer	FR	12	13	=blonville sur mer
+Bloomer	US	1q	17	
+Bloomfield	US	x	30	
+Bloomfield	US	4z	26	
+Bloomfield	US	69	21	
+Bloomfield	US	34	17	
+Bloomfield	US	2e	16	
+Bloomfield	US	27	15	
+Bloomfield	US	5	11	
+Bloomfield	US	3g	11	
+Bloomfield Hills	US	1k	18	
+Blooming Prairie	US	2a	14	
+Bloomingdale	US	k	26	
+Bloomingdale	US	n	26	
+Bloomingdale	US	2z	22	
+Bloomingdale	US	x	21	
+Bloomingdale	US	x	21	
+Bloomingdale	US	ev	19	
+Bloomingdale	US	25	16	
+Bloomington	US	2e	33	
+Bloomington	US	n	33	
+Bloomington	US	2a	32	
+Bloomington	US	6	26	
+Bloomington	US	9	15	
+Bloomsburg	US	5	25	
+Blora	ID	a5	31	
+Blossburg	US	5	13	
+Blossom	US	9	13	
+Blossom Park	CA	2g	24	
+Blossvale	US	c	16	
+Bloteu	CI	10	14	
+Blotilé	CI	10	19	=blotile
+Blotzheim	FR	e	17	
+Blountstown	US	k	16	
+Blountsville	US	2r	14	
+Blountville	US	2z	17	
+Blovice	CZ	9s	18	
+Blovstrød	DK	ab	16	=blovstrod
+Blowatz	DE	3n	12	
+Blowing Rock	US	1i	12	
+Bloxham	GB	0	17	
+Bloxwich	GB	0	29	
+Blučina	CZ	46	14	=blucina
+Bludenz	AT	c7	25	
+Bludesch	AT	c7	15	
+Bludov	CZ	7a	16	
+Blue Ash	US	r	23	
+Blue Ball	US	5	11	
+Blue Bell	US	5	20	
+Blue Earth	US	2a	18	
+Blue Grass	US	34	13	
+Blue Hills	US	4z	16	
+Blue Hills Settlements	TC		12	
+Blue Island	US	n	26	
+Blue Lake	US	6	12	
+Blue Mound	US	9	15	
+Blue Mound	US	n	12	
+Blue Point	US	c	18	
+Blue Ridge	US	2f	16	
+Blue Ridge	US	25	13	
+Blue Ridge	US	2r	12	
+Blue Ridge Manor	US	25	12	
+Blue Springs	US	27	30	
+Blue Valley	MY	fb	12	
+Bluefield	US	60	22	
+Bluefield	US	2f	19	
+Bluefields	NI	15z	33	
+Bluefields	JM	140	16	
+Bluewater	CA	2g	20	
+Bluewater	AU	4c	12	
+Bluewell	US	60	15	
+Bluff	NZ	13q	14	
+Bluff City	US	2z	14	
+Bluffdale	US	5i	22	
+Bluffton	US	3i	24	
+Bluffton	US	2e	23	
+Bluffton	US	r	18	
+Blumau	AT	2o	14	
+Blumberg	DE	8	22	
+Blumenstein	CH	5z	12	
+Blumenstein	CH	5z	12	=blumenstein be
+Bluntisham	GB	0	16	
+Blyzniuky	UA	79	18	=blysnjuky
+Blyth	GB	0	28	
+Blyth	GB	0	12	
+Blythe	US	6	25	
+Blytheville	US	49	24	
+Blythewood	US	3i	16	
+Blyton	GB	0	12	
+Blyzniuky	UA	79	18	=blyzniouky
+Blyzniuky	UA	79	18	
+Bne Dror	IL	7u	12	
+Bne Re’em	IL	7u	13	=bne reem
+Bnei Ayish	IL	7u	20	
+Bni Bouayach	MA	i4	25	
+Bni Drar	MA	ga	23	
+Bni Hadifa	MA	i4	15	
+Bni Tajjit	MA	ga	22	
+Bo	VN	sm	25	
+Bø	NO	zk	16	=bo
+Bo‘ka	UZ	pe	25	=bo ka
+Bo Phloi	TH	yu	25	
+Bo Rai	TH	166	24	
+Boa Cica	BR	5a	16	
+Boa Entrada	CV	2n	11	
+Boa Esperança	BR	f	29	=boa esperanca
+Boa Esperança	BR	au	23	=boa esperanca
+Boa Esperança do Norte	BR	6l	19	=boa esperanca
+Boa Esperança	BR	1v	18	=boa esperanca
+Boa Esperança do Iguaçu	BR	1v	15	=boa esperanca do iguacu
+Boa Esperança do Norte	BR	6l	19	=boa esperanca do norte
+Boa Esperança do Sul	BR	u	23	=boa esperanca do sul
+Boa Hora	BR	48	20	
+Boa Nova	BR	1o	24	
+Boa Saúde	BR	5a	22	=boa saude
+Boa Ventura	BR	42	19	
+Boa Ventura de São Roque	BR	1v	20	=boa ventura de sao roque
+Boa Viagem	BR	4y	30	
+Boa Vista	BR	42	20	
+Boa Vista	PT	eh	12	
+Boa Vista da Aparecida	BR	1v	21	
+Boa Vista das Missões	BR	18	14	=boa vista das missoes
+Boa Vista do Buricá	BR	18	20	=boa vista do burica
+Boa Vista do Cadeado	BR	18	15	
+Boa Vista do Gurupi	BR	44	21	
+Boa Vista do Incra	BR	18	15	
+Boa Vista do Sul	BR	18	16	
+Boa Vista do Tupim	BR	1o	24	
+Boac	PH	3z	20	
+Boaco	NI	1d9	31	
+Boadikro	CI	3h	15	
+Boadilla del Monte	ES	70	30	
+Boahia	CI	3c	19	
+Boajibu	SL	9q	21	
+Boal	ES	d7	13	
+Boali	CF	1fg	25	
+Boalo	ES	70	19	
+Boalsburg	US	5	17	
+Boambee	AU	2j	13	
+Boane	MZ	10r	27	
+Boara Pisani	IT	o	13	
+Boardman	US	r	28	
+Boardman	US	47	17	
+Boornbergum	NL	8a	13	=boarnburgum
+Bozouls	FR	h	15	=boason
+Boaventura	PT	j9	12	
+Boavista dos Pinheiros	PT	ms	13	
+Boavita	CO	ak	18	
+Boaz	US	2r	22	
+Boaz	US	60	12	
+Bobadela	PT	74	21	
+Bobangui	CF	1ob	24	
+Bobashi de Guadalupe	MX	7	14	
+Bobbau	DE	2b	14	
+Bobbili	IN	3d	30	
+Bobbio	IT	1e	15	
+Bobcaygeon	CA	2g	17	
+Bobéadougou	CI	32	13	=bobeadougou
+Bobenheim-Roxheim	DE	q	22	=bobenheim roxheim
+Bobi	CI	3b	20	
+Bobia	CI	32	13	
+Bobiceşti	RO	6a	18	=bobicesti
+Bobigny	FR	p	30	
+Böbing	DE	1	14	=bobing
+Bobingen	DE	1	24	
+Böbingen an der Rems	DE	8	18	=bobingen
+Böbingen an der Rems	DE	8	18	=bobingen an der rems
+Bobitz	DE	3n	12	
+Bobivtsi	UA	3s	14	
+Böblingen	DE	8	29	=boblingen
+Boboc	RO	78	13	
+Bobohalma	RO	7q	13	
+Boboiești	RO	75	13	=boboiesti
+Bobokro	CI	2x	11	
+Bobolia	RO	5d	11	
+Bobolice	PL	99	18	
+Boboloua	CI	32	17	
+Bobon	PH	3m	18	
+Bobon	PH	4p	18	
+Bobon Second	PH	1n	18	
+Bobonan	PH	2y	15	
+Bobonaro	TL	1zc	20	
+Boboniessoko	CI	1u	27	
+Bobonong	BW	d8	26	
+Boborás	ES	4b	15	=boboras
+Boboshevo	BG	1at	14	
+Bobosso	CI	2x	11	
+Bobosso-Tiénigbé	CI	3b	23	=bobosso tienigbe
+Bobota	RO	bl	19	
+Bobota	HR	kf	12	
+Boboua	CI	1u	19	
+Bobov Dol	BG	1at	21	
+Bobovo	UA	2s	15	
+Bobovyshche	UA	2s	15	
+Bobowa	PL	28	16	
+Bobowo	PL	6f	12	
+Bobr	BY	9x	11	
+Böbrach	DE	1	13	=bobrach
+Bobréguhé	CI	1u	13	=bobreguhe
+Bobrivnyk	UA	5h	12	
+Bobrov	RU	bh	25	
+Bobrovka	RU	ag	17	
+Bobrovka	RU	7g	16	
+Bobrovo	RU	2v	24	
+Bobrovskiy	RU	6h	19	
+Bobrovytsia	UA	d9	23	
+Bobrowniki	PL	2w	16	
+Bobrowniki	PL	8b	12	
+Bobruwada	IN	26	19	
+Bobryk Pershyy	UA	2p	16	=bobryk perchyi
+Bobryk Pershyy	UA	2p	16	
+Bobrynets	UA	a0	23	
+Bobulești	RO	7l	12	=bobulesti
+Bobuo II	CI	33	18	
+Bobures	VE	o7	22	
+Bộc Bố	VN	wa	18	=boc bo
+Bouc-Bel-Air	FR	1m	23	=boc de gardana
+Boca Chica	DO	1wr	29	
+Boca da Mata	BR	8l	26	
+Boca de Aroa	VE	u2	22	
+Boca de Parita	PA	10h	13	
+Boca Raton	US	k	33	=boca de ratones
+Boca de Uchire	VE	s1	23	
+Boca de Yuma	DO	1j5	14	
+Boca Del Mar	US	k	26	
+Boca del Monte	MX	l	19	
+Boca del Monte	MX	l	11	
+Boca del Rio	MX	l	23	
+Boca de Yuma	DO	1j5	14	=boca del yuma
+Boca do Acre	BR	bc	28	
+Boca Pointe	US	k	18	
+Boca Raton	US	k	33	
+Boca Suno	EC	24d	25	
+Bocabo	CI	2i	12	
+Bocage	LC	11y	13	
+Bocaina	BR	u	23	
+Bocaina	BR	48	18	
+Bocaina de Minas	BR	f	19	
+Bocaina do Sul	BR	2n	17	
+Bocairent	ES	2t	18	
+Bocairent	ES	2t	18	=bocairente
+Bocaiúva	BR	f	29	=bocaiuva
+Bocaiúva do Sul	BR	1v	23	=bocaiuva do sul
+Bocana	PH	1h	18	
+Bocana de Paiwas	NI	15z	22	
+Bocanda	CI	2i	24	
+Bocaneo (San Pedro)	MX	1c	15	=bocaneo san pedro
+Bočar	RS	4e	15	=bocar
+Bocaranga	CF	1vv	28	
+Bocas	MX	4u	11	
+Bocas del Toro	PA	wn	23	
+Bocaue	PH	1n	33	
+Bocchigliero	IT	2k	13	
+Bochalema	CO	jv	16	
+Bochil	MX	v	24	
+Bochkivtsi	UA	3s	14	
+Bochnia	PL	28	28	
+Bochojbo Alto	MX	v	11	
+Bocholt	DE	1a	32	
+Bocholt	BE	d	23	
+Bocholtz	NL	62	18	
+Bochov	CZ	gc	14	
+Bochum	ZA	a6	23	
+Wattenscheid	DE	1a	32	=bochum wattenscheid
+Bocicoiu Mare	RO	8i	19	
+Bockau	DE	1f	16	
+Bockelwitz	DE	1f	16	
+Bockenau	DE	q	12	
+Bockenem	DE	j	23	
+Bockenheim	DE	q	15	
+Bockenheim	DE	q	15	=bockenheim an der weinstrasse
+Bockfließ	AT	2o	12	=bockfliess
+Bockhorn	DE	j	21	
+Bockhorn	DE	1	17	
+Bockhorst	DE	j	11	
+Boćki	PL	cd	13	=bocki
+Böcklersiedlung-Bugenhagen	DE	1x	20	=bocklersiedlung bugenhagen
+Boconó	VE	167	32	=bocono
+Boconoito	VE	15q	26	
+Bocos	PH	bp	15	
+Bőcs	HU	9c	16	=bocs
+Bocşa	RO	9z	25	=bocsa
+Bocşa	RO	bl	18	=bocsa
+Bócsa	HU	9b	14	=bocsa
+Bocsig	RO	8e	18	
+Bod	RO	c3	18	
+Boda	CF	1ob	23	
+Bodafors	SE	hk	14	
+Bodajk	HU	ds	18	
+Bodaybo	RU	88	24	
+Boddam	GB	16	12	
+Bodden Town	KY	293	28	
+Boddington	AU	8d	12	
+Bodé	SN	nj	15	=bode
+Bode Saadu	NG	xc	25	
+Bodedern	GB	39	11	
+Bödefeld	DE	1a	11	=bodefeld
+Bodega	PH	1n	15	
+Bodega Bay	US	6	11	
+Sint-Martens-Bodegem	BE	d	16	=bodeghem saint martin
+Bodegraven	NL	6g	25	
+Bodeli	IN	21	23	
+Bodelshausen	DE	8	20	
+Bodelwyddan	GB	39	14	
+Boden	SE	ln	25	
+Bodenfelde	DE	j	17	
+Bodenheim	DE	q	20	
+Bodenkirchen	DE	1	19	
+Bodenmais	DE	1	17	
+Bodensdorf	AT	cg	11	
+Bodenwerder	DE	j	20	
+Bodenwöhr	DE	1	18	=bodenwohr
+Bodeşti	RO	75	19	=bodesti
+Bodești	RO	8y	12	=bodesti
+Bodeștii de Jos	RO	75	14	=bodestii de jos
+Bodfish	US	6	14	
+Bodh Gaya	IN	3a	28	
+Bodhan	IN	57	32	
+Bodh Gaya	IN	3a	28	=bodhgaya
+Bodi	CI	3c	14	
+Bodiba	CI	32	16	
+Bodilis	FR	s	13	
+Bodināyakkanūr	IN	4	32	=bodinayakkanur
+Bodio	IT	2	14	
+Bodio	CH	ej	11	
+Bodio Lomnago	IT	2	14	
+Bodio	CH	ej	11	=bodio ti
+Bodītī	ET	nm	31	=boditi
+Bodle Street	GB	0	12	
+Bodman-Ludwigshafen	DE	8	18	=bodman ludwigshafen
+Bodmin	GB	0	25	
+Bodnegg	DE	8	16	
+Bodø	NO	lm	32	=bodo
+Bodo	TD	1di	22	
+Bodo	CI	31	19	
+Bodó	BR	5a	15	=bodo
+Bodoc	RO	es	16	
+Bodocó	BR	52	28	=bodoco
+Bodokro	CI	2x	19	
+Bodolz	DE	1	16	
+Bodonal de la Sierra	ES	56	11	
+Bodoquena	BR	aw	21	
+Bodossipa	CI	32	12	
+Bodrī	IN	4s	25	=bodri
+Bodri	IN	1b	24	
+Boduaso	CI	1u	18	
+Bodupāl	IN	57	29	=bodupal
+Bodzanów	PL	3t	12	=bodzanow
+Bodzentyn	PL	ay	15	
+Boé	FR	a	18	=boe
+Boe Ba	MM	38	14	
+Boe Hpyu Chaung	MM	38	12	
+Boé Sowada	CI	32	16	=boe sowada
+Boe Yin Ka Lay	MM	38	16	
+Boechout	BE	d	23	
+Boecillo	ES	3e	16	
+Boëge	FR	3	13	=boege
+Boeil-Bezing	FR	a	11	=boeil bezing
+Buinsk	RU	dm	25	=boeinsk
+Buynaksk	RU	6c	32	=boejnaksk
+Boekel	NL	40	19	
+Boekhoute	BE	d	15	
+Boën-sur-Lignon	FR	3	17	=boen sur lignon
+Boeng Kak Muoy	KH	z7	24	
+Boeng Kak Pir	KH	z7	26	
+Boeng Mealea	KH	13l	16	
+Boé	FR	a	18	=boer
+Boerne	US	9	24	
+Bœrsch	FR	e	15	=boersch
+Burshtyn	UA	9o	24	=boersjtyn
+Boeschepe	FR	b	14	
+Boet Din	MM	38	12	
+Bucha	UA	83	29	=boetsja
+Buchach	UA	eb	24	=boetsjatsj
+Boezinge	BE	d	14	
+Bofésso Douma	CI	10	13	=bofesso douma
+Bofete	BR	u	22	
+Boffa	GN	v5	23	
+Boffalora d'Adda	IT	2	13	=boffalora dadda
+Boffalora Sopra Ticino	IT	2	18	
+Bofferdange	LU	15e	12	
+Bofferdange	LU	15e	12	=bofferdingen
+Boffzen	DE	j	16	
+Bofia	CI	2i	13	
+Bofia	CI	2i	12	
+Bofoué-Ngatakro	CI	2i	12	=bofoue ngatakro
+Bog Walk	JM	10y	23	
+Bogács	HU	9c	15	=bogacs
+Bogādi	IN	26	22	=bogadi
+Bogahakumbura	LK	19d	13	
+Bogale	MM	sv	31	
+Bogalusa	US	35	23	
+Bogandé	BF	128	27	=bogande
+Bogandinskiy	RU	ib	22	
+Bogarra	ES	36	12	
+Bogart	US	25	11	
+Bogashevo	RU	m0	17	
+Bogata	RO	7q	15	
+Bogata	RO	5o	13	
+Bogata	US	9	12	
+Bogaţi	RO	66	20	=bogati
+Bogatić	RS	67	20	=bogatic
+Bogatoye	RU	cx	20	
+Bogatynia	PL	4j	24	
+Bogatyr’	RU	cx	11	=bogatyr
+Bogatyye Saby	RU	dm	20	
+Boğazkent	TR	7h	19	=bogazkent
+Boğazören	TR	h4	12	=bogazoren
+Bogbam	CI	1u	24	
+Bogd	MN	1vw	27	
+Dunabogdány	HU	6r	16	=bogdan
+Bogdan Vodă	RO	8i	18	=bogdan voda
+Bogdana	RO	6o	17	
+Bogdanci	MK	1zd	25	
+Bogdand	RO	9t	18	
+Bogdăneşti	RO	5o	19	=bogdanesti
+Bogdăneşti	RO	65	17	=bogdanesti
+Bogdănești	RO	8j	12	=bogdanesti
+Bogdaniec	PL	b5	11	
+Bogdăniţa	RO	8j	14	=bogdanita
+Bogdanovich	RU	6h	28	
+Bogei	RO	6q	12	
+Bogen	DE	1	22	
+Bogense	DK	85	19	
+Boggabri	AU	2j	12	
+Bogheşti	RO	8z	15	=boghesti
+Boghicea	RO	75	13	
+Boghiș	RO	bl	14	=boghis
+Boghni	DZ	pz	30	
+Bogliasco	IT	77	17	
+Bognankro	CI	2i	13	
+Bognonzra	CI	1u	24	
+Bognor Regis	GB	0	31	
+Bogo	CM	ww	28	
+Bogo	PH	23	26	
+Bogo	PH	23	22	
+Bogo	PH	23	26	=bogo city
+Bogoboua	CI	32	16	
+Bogojevo	RS	4e	15	
+Bogolo	CI	3b	13	
+Bogolyubovo	RU	dn	18	
+Bogomila	MK	202	12	
+Bogopenfla	CI	1u	17	
+Bogoroditsk	RU	ef	27	=bogorodick
+Bogoroditsk	RU	ef	27	
+Bogoroditsk	RU	ef	27	=bogorodizk
+Bogorodsk	RU	84	28	
+Bogorodskoye	RU	2v	22	
+Bogorodskoye	RU	2v	22	
+Bogorodskoye	RU	gz	18	
+Bogorodskoye	RU	by	16	
+Bogorodskoye	RU	gy	16	
+Bogosavac	RS	67	12	
+Bogoslovka	RU	fw	18	
+Bogota	US	x	21	
+Bogotol	RU	9p	26	
+Bogouayo	CI	32	17	
+Bogouiné	CI	10	17	=bogouine
+Bogouiné II	CI	10	12	=bogouine ii
+Bogovarovo	RU	lu	15	
+Bogovë	AL	ie	11	=bogove
+Bogovinje	MK	1sa	28	
+Bograd	RU	ps	18	
+Bogrényoa	CI	32	13	=bogrenyoa
+Bogtong	PH	2y	18	
+Boguchany	RU	9p	23	
+Boguchar	RU	bh	24	
+Boguchwała	PL	3l	19	=boguchwala
+Bogué	MR	103	25	=bogue
+Boguédia	CI	1u	20	=boguedia
+Boguszów-Gorce	PL	4j	24	=boguszow gorce
+Boguty-Pianki	PL	3t	14	=boguty pianki
+Bogyiszló	HU	k0	15	=bogyiszlo
+Bogza	RO	8z	12	
+Boh	IN	z	21	
+Bohain-en-Vermandois	FR	b	20	=bohain en vermandois
+Bohari	IN	3x	21	
+Bohars	FR	s	17	
+Bohdalov	CZ	cl	11	
+Bohdan	UA	2s	16	
+Bohdanivka	UA	7z	19	
+Bohdanivka	UA	83	16	
+Bohdanivka	UA	63	14	
+Bohdanivka	UA	7z	19	=bohdaniwka
+Bohdanovce nad Trnavou	SK	8s	13	
+Bohdíkov	CZ	7a	12	=bohdikov
+Bohechío	DO	18x	15	=bohechio
+Böheimkirchen	AT	2o	16	=boheimkirchen
+Bohemia	US	c	22	
+Bohi	CI	3c	12	
+Bohibli	CI	10	13	
+Bohicon	BJ	1gt	34	
+Bohinjska Bistrica	SI	2fn	18	
+Bohinou	CI	1u	21	
+Bohizra	CI	1u	14	
+Bóly	HU	mp	18	=bohl
+Böhl-Iggelheim	DE	q	22	=bohl iggelheim
+Böhlen	DE	1f	20	=bohlen
+Böhmenkirch	DE	8	19	=bohmenkirch
+Český Dub	CZ	dt	16	=bohmisch aicha
+Česká Lípa	CZ	dt	28	=bohmisch leipa
+Česká Skalice	CZ	b3	19	=bohmisch skalitz
+Bohmte	DE	j	23	
+Bohn	CI	31	11	
+Bohners Lake	US	1q	15	
+Bohnice	CZ	ee	24	
+Boho	CI	10	12	
+Bohodukhiv	UA	79	26	=bohodochiv
+Bohodukhiv	UA	79	26	=bohodoukhiv
+Bohodukhiv	UA	79	26	=bohoduchiw
+Bohodukhiv	UA	79	26	
+Bohodukhivka	UA	9i	15	
+Böhönye	HU	je	15	=bohonye
+Bohorodchany	UA	9o	22	
+Bohorodchany	UA	9o	22	=bohorodtchany
+Bohotin	RO	5q	13	
+Bohoubli	CI	10	17	
+Bohouléma	CI	3b	11	=bohoulema
+Bohu	CN	5j	26	
+Bohumín	CZ	5x	25	=bohumin
+Bohunice	CZ	46	23	
+Bohuňovice	CZ	7a	15	=bohunovice
+Bohuslav	UA	83	25	
+Bohuslavice	CZ	5x	14	
+Bohuslavice	CZ	b3	11	
+Bohuslavka	UA	79	12	
+Bohušovice nad Ohří	CZ	9h	15	=bohusovice nad ohri
+Bohutín	CZ	3p	13	=bohutin
+Bohynivka	UA	7z	11	
+Boi	NG	nq	20	
+Boiany	UA	3s	18	=boian
+Boian	RO	bt	13	
+Boianchuk	UA	3s	11	
+Boianchuk	UA	3s	11	=boiantchouk
+Boianu Mare	RO	6q	14	
+Boiany	UA	3s	18	
+Boignikro	CI	33	17	
+Boigny-sur-Bionne	FR	1d	15	=boigny sur bionne
+Boikivshchyna	UA	9i	13	
+Boykivske	UA	4q	19	=boikivske
+Boiling Spring Lakes	US	1i	19	
+Boiling Springs	US	3i	21	
+Boiling Springs	US	3i	19	
+Boiling Springs	US	1i	18	
+Boiling Springs	US	5	17	
+Boimorto	ES	4b	15	
+Boinești	RO	9t	14	=boinesti
+Boipelo	ZA	e2	19	
+Boiro	ES	4b	25	
+Bois-Colombes	FR	p	26	=bois colombes
+Bois-d'Amont	FR	1j	13	=bois damont
+Bois-d'Arcy	FR	p	23	=bois darcy
+Bois-de-Céné	FR	t	12	=bois de cene
+Bois-de-Lessines	BE	g	13	=bois de lessines
+Bois-de-Villers	BE	g	17	=bois de villers
+Bois des Amourettes	MU	yn	14	
+Bois-des-Filion	CA	1p	21	=bois des filion
+Bois-d'Haine	BE	g	18	=bois dhaine
+Bois-Grenier	FR	b	13	=bois grenier
+Bois-Guillaume	FR	12	24	=bois guillaume
+Bois-Joli	CA	5v	18	=bois joli
+Bois-le-Roi	FR	p	19	=bois le roi
+Boisar	IN	w	28	
+Boisbriand	CA	1p	27	
+Boischatel	CA	1p	21	
+Boiscommun	FR	1d	11	
+Boise City	US	3k	13	
+Boisgervilly	FR	s	12	
+Boismé	FR	a	12	=boisme
+Boişoara	RO	8y	14	=boisoara
+Boissano	IT	77	15	
+Boisseron	FR	h	15	
+Boisset	FR	h	15	
+Boisseuil	FR	a	14	
+Boissevain	CA	fi	13	
+Boissise-le-Roi	FR	p	18	=boissise le roi
+Boissy-le-Châtel	FR	p	16	=boissy le chatel
+Boissy-le-Cutté	FR	p	12	=boissy le cutte
+Boissy-Saint-Léger	FR	p	24	=boissy saint leger
+Boissy-sous-Saint-Yon	FR	p	17	=boissy sous saint yon
+Boissy-sous-Saint-Yon	FR	p	17	=boissy sous st yon
+Boissy-Saint-Léger	FR	p	24	=boissy st leger
+Boița	RO	bt	14	=boita
+Boituva	BR	u	32	
+Boiu	RO	7q	13	
+Boiu Mare	RO	8i	13	
+Boizenburg	DE	3n	22	
+Boizenburg	DE	3n	22	=boizenburg delba
+Boizenburg	DE	3n	22	=boizenburg elbe
+Bojacá	CO	8v	19	=bojaca
+Bojadła	PL	b5	12	=bojadla
+Bojane	MK	q9	13	
+Bojano	IT	ft	20	
+Bojano	PL	6f	15	
+Bojanów	PL	3l	12	=bojanow
+Bojanowo	PL	4a	16	
+Bojanowo Stare	PL	4a	14	
+Boiany	UA	3s	18	=bojany
+Boyarka	UA	83	28	=bojarka
+Bojia	CN	7e	26	
+Boykivske	UA	4q	19	=bojkiwske
+Bojkovice	CZ	8k	18	
+Bojnice	SK	a7	19	
+Bōjo	JP	pw	22	=bojo
+Bojon-Lova	IT	o	18	=bojon lova
+Bojonegoro	ID	b2	33	
+Bojszowy	PL	2w	17	
+Bojszowy Nowe	PL	2w	12	
+Boju	NG	y6	23	
+Boka	CI	31	19	
+Boka	RS	4e	15	
+Bokaa	BW	1al	22	
+Bokabo	CI	fd	12	
+Bokajān	IN	3x	25	=bokajan
+Bokākhāt	IN	3x	22	=bokakhat
+Bokakokoré	CI	3h	17	=bokakokore
+Bokala	CI	2x	15	
+Boucau	FR	a	21	=bokale
+Bokani	NG	o0	21	
+Bokaréguhé	CI	1u	16	=bokareguhe
+Bokassi	CI	3h	17	
+Boké	CI	33	16	=boke
+Bokéda	CI	32	19	=bokeda
+Bokeelia	US	k	14	
+Bokel	DE	j	16	
+Bokhan	RU	88	19	
+Bokholt-Hanredder	DE	1x	12	=bokholt hanredder
+Bokhtariyon	TJ	ko	21	
+Bokino	RU	jz	18	
+Bokkos	NG	10x	24	
+Boko	CG	121	14	
+Boko	KZ	ss	11	
+Bokoba	MX	4t	14	
+Bokod	HU	h0	15	
+Bokombayevskoye	KG	sa	25	
+Bököny	HU	a4	17	=bokony
+Bokoré	CI	3c	14	=bokore
+Bokoro	TD	1nj	27	
+Bokovo-Khrustalne	UA	6k	23	=bokovo khrustalne
+Bokovskaya	RU	86	20	
+Bokpyin	MM	116	19	
+Boksitogorsk	RU	7o	25	
+Bokurdak	TM	f4	21	
+Bola	CN	20	19	
+Bolama	GW	1zf	26	
+Bolanden	DE	q	15	
+Bolands	AG	18v	17	
+Bolānīkhodān	IN	41	23	=bolanikhodan
+Bolanon	PH	1h	21	
+Bolaños de Calatrava	ES	36	23	=bolanos de calatrava
+Bolaoit	PH	2y	15	
+Bolārum	IN	57	28	=bolarum
+Bolătău	RO	65	11	=bolatau
+Bolatice	CZ	5x	18	
+Bolatlı	TR	c5	14	=bolatli
+Bolayır	TR	m7	11	=bolayir
+Bolbaite	ES	2t	12	=bolbait
+Bolbaite	ES	2t	12	
+Bolbasovo	BY	jf	17	
+Bolbec	FR	12	23	
+Bolboc	PH	1w	15	
+Bolboşi	RO	aj	18	=bolbosi
+Bölcek	TR	cu	11	=bolcek
+Bolkhov	RU	mi	23	=bolchov
+Bolkhov	RU	mi	23	=bolchow
+Bölcske	HU	k0	16	=bolcske
+Boldājī	IR	at	23	=boldaji
+Boldeşti	RO	5d	15	=boldesti
+Boldeşti-Scăeni	RO	5d	24	=boldesti scaeni
+Boldog	HU	eg	16	
+Boldu	RO	78	16	
+Boldumsaz	TM	109	29	
+Boldur	RO	7w	16	
+Boldva	HU	9c	15	
+Bolè	CI	3c	14	=bole
+Bolekhiv	UA	9o	22	=bolechiw
+Bolechowice	PL	28	13	
+Bolęcin	PL	28	14	=bolecin
+Bolekhiv	UA	9o	22	=bolejiv
+Bolekhiv	UA	9o	22	
+Bollène	FR	1m	24	=bolena
+Boleng	IN	kx	16	
+Bolenge	CD	1n1	32	
+Boleráz	SK	8s	15	=boleraz
+Boles Acres	US	69	13	
+Bolesław	PL	28	15	=boleslaw
+Bolesławiec	PL	4j	29	=boleslawiec
+Bolesławiec	PL	8b	13	=boleslawiec
+Bolešov	SK	a7	13	=bolesov
+Boleszkowice	PL	99	12	
+Boley	US	3k	12	
+Bolgar	RU	dm	21	
+Bolgare	IT	2	19	
+Bolhan	UA	az	11	
+Bouillargues	FR	h	19	=bolhargues
+Bolheim	DE	8	17	
+Bolhrad	UA	2p	25	
+Boli	CN	ac	33	
+Boli	CI	2i	22	
+Bolia	CI	1u	17	
+Bouliac	FR	a	17	=boliac
+Boliden	SE	ic	13	
+Bolila	PH	4p	15	
+Bolilao	PH	1h	16	
+Bolinas	US	6	13	
+Bolindale	US	r	15	
+Boling	US	9	12	
+Bolingbrook	US	n	32	
+Bolingit	PH	2y	16	
+Bolintin Deal	RO	93	21	
+Bolintin Vale	RO	93	24	
+Boliqueime	PT	e8	18	
+Bolisong	PH	23	16	
+Bolitoc	PH	1n	16	
+Bolivar	US	27	23	
+Bolívar	CO	ey	23	=bolivar
+Bolivar	US	2z	20	
+Bolívar	CO	gn	19	=bolivar
+Bolivar	US	c	12	
+Bolivar	US	60	11	
+Bolivar	US	c	11	
+Bolivar Peninsula	US	9	15	
+Boljevci	RS	67	18	
+Boljoon	PH	23	17	
+Bolkhov	RU	mi	23	=boljov
+Bolków	PL	4j	19	=bolkenhain
+Bolkhov	RU	mi	23	
+Bolków	PL	4j	19	=bolkow
+Boll	DE	8	19	
+Bolla-Tau	ZA	4m	23	=bolla tau
+Bolladello-Peveranza	IT	2	17	=bolladello peveranza
+Bollate	IT	2	28	
+Bollebygd	SE	6w	18	
+Bollendorf	DE	q	13	
+Bollène	FR	1m	24	=bollene
+Bollengo	IT	15	12	
+Bollezeele	FR	b	13	
+Bollezeele	FR	b	13	=bollezele
+Bolligen	CH	5z	20	
+Bollingstedt	DE	1x	13	
+Bollington	GB	0	20	
+Bollnäs	SE	li	25	=bollnas
+Bollschweil	DE	8	15	
+Bollstabruk	SE	m2	14	
+Bolluca	TR	9n	21	
+Bollullos par del Condado	ES	y	24	
+Bollwiller	FR	e	17	
+Bölme	TR	119	16	=bolme
+Bolnes	NL	6g	21	
+Bolnisi	GE	sf	22	
+Bolnisi	GE	sf	22	=bolnissi
+Bolo	PH	1w	21	
+Bolo	PH	1h	18	
+Bolo	PH	2y	16	
+Bolo	PH	22	15	
+Bolo Bolo	PH	3u	16	
+Bolobo	CD	1eq	29	
+Bolognano-Vignole	IT	4v	16	=bolognano vignole
+Bologne	FR	e	14	
+Bolognetta	IT	1r	16	
+Bologoye	RU	d6	27	
+Bologoye-4	RU	d6	22	=bologoye 4
+Bolokhovo	RU	ef	22	
+Bolón	MX	4t	13	=bolon
+Bolona	CI	2c	20	
+Bolonchén de Rejón	MX	bk	18	=bolonchen
+Bolonchén de Rejón	MX	bk	18	=bolonchen de rejon
+Bolondrón	CU	rf	20	=bolondron
+Bolong	PH	6i	19	
+Bolong	PH	1h	16	
+Boulogne-sur-Mer	FR	b	29	=bolonha sobre o mar
+Bolorouko	CI	33	18	
+Bolotana	IT	37	16	
+Boloteşti	RO	8z	19	=bolotesti
+Bolotnoye	RU	ed	25	
+Bolovăniș	RO	65	11	=bolovanis
+Bolpur	IN	4f	31	
+Bolsena	IT	2h	17	
+Bol’shakovo	RU	jj	15	=bolshakovo
+Bol’shaya Izhora	RU	7o	17	=bolshaya izhora
+Bol’shaya Murta	RU	9p	20	=bolshaya murta
+Bol’shaya Rechka	RU	88	16	=bolshaya rechka
+Bol’shaya Tura	RU	bv	12	=bolshaya tura
+Bol’sherech’ye	RU	hr	23	=bolsherechye
+Bol’sheust’ikinskoye	RU	8m	20	=bolsheustikinskoye
+Bol’shiye Dvory	RU	2v	19	=bolshiye dvory
+Bol'shiye Vyazëmy	RU	2v	19	=bolshiye vyazemy
+Bol'shoe Isakovo	RU	jj	17	=bolshoe isakovo
+Bol’shoy Karay	RU	d3	15	=bolshoy karay
+Bol’shoy Khomutets	RU	l8	12	=bolshoy khomutets
+Bol’shoy Kunaley	RU	dg	12	=bolshoy kunaley
+Bol’shoye Boldino	RU	84	19	=bolshoye boldino
+Bol’shoye Gryzlovo	RU	2v	12	=bolshoye gryzlovo
+Bol’shoye Kozino	RU	84	20	=bolshoye kozino
+Bol’shoye Murashkino	RU	84	20	=bolshoye murashkino
+Bol’shoye Polpino	RU	dp	19	=bolshoye polpino
+Bol’shoye Selo	RU	j1	17	=bolshoye selo
+Bol’shoye Skuratovo	RU	ef	12	=bolshoye skuratovo
+Bol’shoye Soldatskoye	RU	i9	16	=bolshoye soldatskoye
+Bol'šoj Kamen'	RU	9k	29	=bolsoj kamen
+Bolsover	GB	0	23	
+Bolsterlang	DE	1	11	
+Bolsward	NL	8a	22	
+Bolszewo	PL	6f	20	
+Bolţāq	IR	5u	13	=boltaq
+Bělotín	CZ	7a	13	=bolten
+Boltiere	IT	2	19	
+Boltigen	CH	5z	13	
+Bolton	CA	2g	27	
+Bolton	US	1g	18	
+Bolton le Sands	GB	0	20	
+Bolton upon Dearne	GB	0	23	
+Bölükyayla	TR	j2	14	=bolukyayla
+Bolvadin	TR	go	31	
+Bóly	HU	mp	18	=boly
+Bolyarovo	BG	1rf	12	
+Bolzano Vicentino	IT	o	17	
+Bom Conselho	BR	52	29	
+Bom Despacho	BR	f	30	
+Bom Jardim	BR	52	29	
+Bom Jardim	BR	44	28	
+Bom Jardim	BR	7t	27	
+Bom Jardim	BR	44	23	
+Dirceu Arcoverde	BR	48	20	=bom jardim
+Bom Jardim da Serra	BR	2n	18	
+Bom Jardim de Goiás	BR	3j	21	=bom jardim de goias
+Bom Jardim de Minas	BR	f	20	
+Bom Jesus	BR	48	26	
+Bom Jesus de Goiás	BR	3j	26	=bom jesus
+Bom Jesus	BR	18	23	
+Bom Jesus	BR	5a	22	
+Bom Jesus	BR	2n	16	
+Bom Jesus	BR	42	15	
+Bom Jesus da Lapa	BR	1o	31	
+Bom Jesus da Penha	BR	f	18	
+Bom Jesus da Serra	BR	1o	22	
+Bom Jesus das Selvas	BR	44	27	
+Bom Jesus de Goiás	BR	3j	26	=bom jesus de goias
+Bom Jesus do Amparo	BR	f	19	
+Bom Jesus do Araguaia	BR	6l	21	
+Bom Jesus do Galho	BR	f	24	
+Bom Jesus do Itabapoana	BR	7t	28	
+Bom Jesus do Norte	BR	au	22	
+Bom Jesus do Oeste	BR	2n	15	
+Bom Jesus do Sul	BR	1v	18	
+Bom Jesus do Tocantins	BR	68	25	
+Bom Jesus do Tocantins	BR	6y	18	
+Bom Jesus dos Perdões	BR	u	26	=bom jesus dos perdoes
+Bom Lugar	BR	44	23	
+Bom Princípio	BR	18	23	=bom principio
+Bom Princípio do Piauí	BR	48	19	=bom principio do piaui
+Bom Progresso	BR	18	15	
+Bom Repouso	BR	f	23	
+Bom Retiro	BR	2n	21	
+Bom Retiro do Sul	BR	18	23	
+Bom Sossego	CV	1s9	13	
+Bom Sucesso	BR	f	25	
+Bom Sucesso	BR	1v	20	
+Bom Sucesso	BR	42	18	
+Bom Sucesso de Itararé	BR	u	17	=bom sucesso de itarare
+Bom Sucesso do Sul	BR	1v	17	
+Boma la Ngombe	TZ	x9	28	
+Bomaderry	AU	2j	20	
+Bomadi	NG	va	22	
+Bomal	BE	g	13	
+Bomanxotha	MX	1s	14	
+Bomarsund	AX	zu	11	
+Bomarzo	IT	2h	13	
+Bombala	AU	2j	13	
+Bombardopolis	HT	12z	14	
+Bombarral	PT	eh	20	
+Bombe	ET	nm	23	
+Bombinhas	BR	2n	25	
+Bombo	UG	dq	27	
+Bombokro	CI	2i	15	
+Bombom	ST	24x	14	
+Bombon	PH	22	19	
+Bomdila	IN	kx	21	
+Bomet	KE	1sb	27	
+Bomi	SL	c1	19	
+Bomintzha	MX	1s	17	
+Bomizambo	CI	2i	14	
+Bomlitz	DE	j	20	
+Bommasandra Industrial Area	IN	26	24	
+Bommināyakkanpatti	IN	4	23	=bomminayakkanpatti
+Bompas	FR	h	21	
+Bompietro	IT	1r	13	
+Bomporto	IT	1e	17	
+Babimost	PL	b5	18	=bomst
+Bon Accord	CA	7b	13	
+Bon Accueil	MU	q6	20	
+Bon Air	US	2f	24	
+Bon Aqua Junction	US	2z	12	
+Bon-Encontre	FR	a	20	=bon encontre
+Bon-Secours	BE	g	13	=bon secours
+Bonāb	IR	5c	33	=bonab
+Bonabéri	CM	qg	21	=bonaberi
+Bonnac-la-Côte	FR	a	13	=bonac
+Bonadelle Ranchos-Madera Ranchos	US	6	21	=bonadelle ranchos madera ranchos
+Bonaduz	CH	ha	16	
+Tonnara di Bonagia	IT	1r	11	=bonagia
+Bonaigarh	IN	41	20	
+Bonan	CN	76	30	
+Bonanza	NI	1jx	21	
+Bonanza	US	25	16	
+Bonaouin	CI	31	23	
+Boñar	ES	3e	15	=bonar
+Bonarcado	IT	37	13	
+Bonares	ES	y	19	
+Bonate Sopra	IT	2	20	
+Bonate Sotto	IT	2	20	
+Bonaventure	CA	1p	16	
+Bonavicina	IT	o	13	
+Bonavista	CA	c6	17	
+Bonawon	PH	23	22	
+Bonbon	PH	23	20	
+Bonbon	PH	3u	15	
+Boncelles	BE	g	19	
+Bonchamp-lès-Laval	FR	t	19	=bonchamp les laval
+Boncourt	CH	r7	12	
+Boncourt	CH	r7	12	=boncourt ju
+Bondantila	IN	26	19	
+Bondārūz	IR	bj	17	=bondaruz
+Bondeno	IT	1e	21	
+Bondeno	IT	2	12	
+Bondié Kouamanakro	CI	2i	15	=bondie kouamanakro
+Bondo	KE	190	26	
+Bondo	CD	1rx	25	
+Bondo	KE	190	21	
+Bondo-Dioula	CI	3c	20	=bondo dioula
+Bondojito	MX	1s	13	
+Bondorf	DE	8	19	
+Bondoufle	FR	p	22	
+Bondowoso	ID	b2	31	
+Bondoyo	CI	3c	14	
+Bondsville	US	1g	14	
+Bonduel	US	1q	13	
+Bondues	FR	b	23	
+Bondurant	US	34	19	
+Bondy	FR	p	30	
+Bone South	PH	43	20	
+Bonea	IT	17	12	
+Bönebüttel	DE	1x	14	=bonebuttel
+Bonefeld	DE	q	11	
+Bonéfla	CI	1u	11	=bonefla
+Bonefro	IT	ft	13	
+Boneh Gaz	IR	bj	17	
+Boneh Kenār	IR	64	12	=boneh kenar
+Boneh-ye ‘Alvān	IR	9d	20	=boneh ye alvan
+Bonemerse	IT	2	12	
+Bönen	DE	1a	25	=bonen
+Bon-Encontre	FR	a	20	=bonencontre
+Bo’ness	GB	16	24	=boness
+Bonete	ES	36	12	
+Bonferraro	IT	o	12	
+Bonfim	BR	up	24	
+Bonfim	BR	f	21	
+Bonfim do Piauí	BR	48	19	=bonfim do piaui
+Bonfinópolis	BR	3j	22	=bonfinopolis
+Bonfinópolis de Minas	BR	f	19	=bonfinopolis de minas
+Bonga	ET	1c6	30	
+Bonga	PH	22	20	
+Bonga	PH	22	15	
+Bongabār	IN	3r	19	=bongabar
+Bongabon	PH	1n	31	
+Bongaigaon	IN	3x	31	
+Boñgalon	PH	2y	15	=bongalon
+Bongana	CI	2c	12	
+Bongandanga	CD	1oq	18	
+Bongao	PH	5f	27	
+Bongawan	MY	jd	19	
+Bongobo	CI	2i	13	
+Bongofla	CI	1u	16	
+Bongouanou	CI	3h	29	
+Bongoville	GA	yp	17	
+Bongued	PH	5f	16	
+Bonguéra	CI	2i	18	=bonguera
+Bonham	US	9	23	
+Bonheiden	BE	d	14	
+Bonhill	GB	16	22	
+Boniérédougou	CI	2x	17	=bonieredougou
+Bonifacio	FR	f7	16	
+Bonifacio García	MX	5m	15	=bonifacio garcia
+Bonifacio Moreno (El Aguaje)	MX	1c	15	=bonifacio moreno el aguaje
+Bonifay	US	k	17	
+Bonifacio	FR	f7	16	=bonifaziu
+Bönigen	CH	5z	15	=bonigen
+Bönigen	CH	5z	15	=bonigen b interlaken
+Bonikouassikro	CI	2i	12	
+Bonikro	CI	2i	17	
+Bonikro	CI	31	14	
+Boninal	BR	1o	24	
+Boniswil	CH	89	13	
+Bonita	US	6	23	
+Bonita Springs	US	k	30	
+Bonito	BR	52	29	
+Bonito	BR	aw	26	
+Bonito	BR	68	24	
+Bonito	BR	1o	24	
+Bonito	IT	17	12	
+Bonito de Minas	BR	f	22	
+Bonito de Santa Fé	BR	42	23	=bonito de santa fe
+Bonito Oriental	HN	ns	17	
+Bonnieux	FR	1m	12	=bonius
+Bonjār	IR	bu	17	=bonjar
+Bonjoia	PT	5y	21	
+Bonlez	BE	g	11	
+Boulieu-lès-Annonay	FR	3	15	=bonluec
+Bonnac-la-Côte	FR	a	13	=bonnac la cote
+Bonnanaro	IT	37	11	
+Bonnat	FR	a	12	
+Bonndorf	DE	8	20	
+Bonne	FR	3	15	
+Bonne Terre	US	27	20	
+Bonneau Beach	US	3i	14	
+Bonneauville	US	5	14	
+Bonnefamille	FR	3	11	
+Bonnelles	FR	p	14	
+Bonnemain	FR	s	12	
+Bonner Springs	US	4o	21	
+Bonner-West Riverside	US	8x	13	=bonner west riverside
+Bonners Ferry	US	9j	16	
+Bonnert	BE	g	18	
+Bonnes	FR	a	13	
+Bonnétable	FR	t	18	=bonnetable
+Bonneuil-Matours	FR	a	14	=bonneuil matours
+Bonneuil-sur-Marne	FR	p	25	=bonneuil sur marne
+Bonneval	FR	1d	18	
+Bonneville	FR	3	23	
+Bonneville	BE	g	12	
+Bonney Lake	US	1y	25	
+Bonyhád	HU	k0	24	=bonnhard
+Bonnières-sur-Seine	FR	p	18	=bonnieres sur seine
+Bonnieux	FR	1m	12	
+Bonnievale	ZA	6e	22	
+Bönnigheim	DE	8	21	=bonnigheim
+Bönningstedt	DE	1x	18	=bonningstedt
+Bonny	NG	13b	25	
+Bonny Doon	US	6	16	
+Bonny Hills	AU	2j	16	
+Bonny-sur-Loire	FR	1d	14	=bonny sur loire
+Bonnybridge	GB	16	19	
+Bonnyrigg	GB	16	25	
+Bonnyville	CA	7b	20	
+Bono	IT	37	17	
+Bono	US	49	15	
+Bono	FR	s	14	
+Bonópolis	BR	3j	17	=bonopolis
+Bonorva	IT	37	17	
+Bonoua	CI	3h	30	
+Bonoufla	CI	1u	27	
+Bonpland	AR	b9	15	
+Bonpland	AR	fn	11	
+Bonriki Village	KI	vc	15	
+Bons-en-Chablais	FR	3	18	=bons en chablais
+Bonsall	US	6	18	
+Bonson	FR	3	17	
+Bonstetten	CH	6p	15	
+Bonstetten	DE	1	12	
+Bontapalli	IN	57	20	
+Bonthe	SL	c1	22	
+Bonti	CI	2i	11	
+Bonțida	RO	9g	17	=bontida
+Bontoc	PH	bp	26	
+Bontrug	ZA	6t	22	
+Bonville	AU	2j	15	
+Bőny	HU	g0	15	=bony
+Bonyhád	HU	k0	24	=bonyhad
+Bonyoa	CI	32	14	
+Bonzi	CI	1u	19	
+Bonzi	CI	fd	15	
+Bonzo	CI	3b	15	
+Boo	ES	f6	17	
+Bood	PH	23	15	
+Booda	CI	32	21	
+Boofzheim	FR	e	11	
+Booischot	BE	d	20	
+Booker	US	9	13	
+Boom	BE	d	24	
+Boon Lay	SG		27	
+Boonah	AU	4c	15	
+Boone	US	1i	26	
+Boone	US	34	24	
+Booneville	US	4k	22	
+Booneville	US	49	17	
+Boonsboro	US	24	17	
+Boonton	US	x	21	
+Boonville	US	27	22	
+Boonville	US	2e	21	
+Boonville	US	c	14	
+Boonville	US	1i	12	
+Boonville	US	6	11	
+Booral	AU	4c	13	
+Boornbergum	NL	8a	13	
+Boorowa	AU	2j	13	
+Boorsem	BE	d	15	
+Boortmeerbeek	BE	d	23	
+Boos	FR	12	16	
+Boos	DE	1	14	
+Boosbeck	GB	0	12	
+Boostedt	DE	1x	18	
+Boot	PH	1w	19	
+Boothapandi	IN	4	24	
+Boothbay	US	3f	16	
+Boothbay Harbor	US	3f	11	
+Boothwyn	US	5	19	
+Bootle	GB	0	30	
+Booué	GA	1pd	20	=booue
+Bopal	IN	21	28	
+Boparai	IN	z	17	
+Bopfingen	DE	8	23	
+Bopleu	CI	10	12	
+Bopolu	LR	2bd	22	
+Boppard	DE	q	24	
+Boqueirão	BR	42	25	=boqueirao
+Boqueirão	BR	5a	15	=boqueirao
+Boqueirão do Leão	BR	18	20	=boqueirao do leao
+Boqueirão do Piauí	BR	48	20	=boqueirao do piaui
+Vila Assis	BR	5a	15	=boqueirao vila um
+Boquerón	PR	1ho	14	=boqueron
+Boquerón	PA	dy	14	=boqueron
+Boqueron	PR	1o7	12	
+Boquete	PA	dy	20	
+Boquiapa	MX	3w	12	
+Boquilla de Babisas (La Boquilla de Conchos)	MX	7m	12	=boquilla de babisas la boquilla de conchos
+Boquilla de las Perlas	MX	80	14	
+Boquillas	MX	19	14	
+Boquim	BR	b6	26	
+Boquiñeni	ES	82	11	=boquineni
+Boquira	BR	1o	26	
+Bor	RU	84	32	
+Bor	SS	2dd	31	
+Bor	RS	67	30	
+Bor	TR	1ju	29	
+Bor	CZ	9s	19	
+Bor	RU	9p	15	
+Bor	RU	9p	15	
+Bor	SE	hk	12	
+Bor-Öndör	MN	1td	21	=bor ondor
+Bor	CZ	9s	19	=bor u tachova
+Bora	IN	1b	22	
+Bora Bassa	IT	1e	12	
+Boracéia	BR	u	19	=boraceia
+Boradigah	AZ	233	19	
+Borāj	IN	2m	21	=boraj
+Boran-sur-Oise	FR	b	15	=boran sur oise
+Borănești	RO	b4	15	=boranesti
+Borås	SE	6w	32	=boras
+Borăscu	RO	aj	18	=borascu
+Boraure	VE	11c	27	
+Borāwar	IN	2m	26	=borawar
+Borba	BR	bc	29	
+Borba	PT	17i	19	
+Borbon	PH	23	18	
+Borbon	PH	6m	15	
+Borborema	BR	u	24	
+Borborema	BR	42	18	
+Borca	RO	75	21	
+Borča	RS	67	12	=borca
+Borcea	RO	aq	23	
+Borshchiv	UA	eb	23	=borchtchiv
+Borchtlombeek	BE	d	15	
+Borek Wielkopolski	PL	4a	15	=borck
+Borçka	TR	11m	23	=borcka
+Borculo	NL	50	22	
+Borcut	RO	8i	11	
+Borda da Mata	BR	f	25	
+Bordány	HU	i7	16	=bordany
+Bordeasca Veche	RO	8z	14	
+Bordei Verde	RO	df	17	
+Bordelum	DE	1x	14	
+Bordenii Mari	RO	5d	13	
+Bordentown	US	x	17	
+Bordertown	AU	7y	16	
+Bordes	FR	a	15	
+Bordesholm	DE	1x	21	
+Bordeşti	RO	8z	15	=bordesti
+Bordighera	IT	77	22	
+Bordils	ES	2q	13	
+Bording Kirkeby	DK	8q	15	
+Bordj el Bahri	DZ	ry	30	
+Bordj Ghdir	DZ	1dd	28	
+Bordj Menaïel	DZ	y8	29	=bordj menaiel
+Bordj Zemoura	DZ	1dd	25	
+Borjomi	GE	zd	23	=bordjomi
+Bordo Blanco	MX	4n	16	
+Bordon	GB	0	26	
+Bords	FR	a	12	
+Borjomi	GE	zd	23	=bordschomi
+Borjomi	GE	zd	23	=bordshomi
+Borduşani	RO	b4	20	=bordusani
+Borjomi	GE	zd	23	=bordzjomi
+Borebi	BR	u	16	
+Boreham	GB	0	17	
+Boreham	GB	0	17	
+Borehamwood	GB	0	28	
+Borek	PL	4j	23	
+Borek	PL	28	12	
+Borek	CZ	8t	12	
+Borek Wielkopolski	PL	4a	15	
+Borello	IT	1e	14	
+Borensberg	SE	il	16	
+Bořetice	CZ	46	12	=boretice
+Boretto	IT	1e	19	
+Börezli	TR	kj	16	=borezli
+Bourg-en-Bresse	FR	3	30	=borg
+Borgagne	IT	2u	14	
+Borgaon	IN	w	25	
+Borgaon	IN	1b	21	
+Borgarello	IT	2	15	
+Borgarnes	IS	pg	18	
+Borgarnes	IS	pg	14	
+Borgaro Torinese	IT	15	23	
+Borgata Marina	IT	2k	11	
+Borgentreich	DE	1a	22	
+Borger	US	9	23	
+Borger	NL	dz	18	
+Börger	DE	j	16	=borger
+Börgerende-Rethwisch	DE	3n	14	=borgerende rethwisch
+Borgerhout	BE	d	29	
+Borgetto	IT	1r	20	
+Borgharen	NL	62	14	
+Borghetto	IT	4r	17	
+Borghetto Lodigiano	IT	2	17	
+Borghetto-Melara	IT	29	14	=borghetto melara
+Borghetto Santo Spirito	IT	77	19	
+Borgholm	SE	jt	19	
+Borgholzhausen	DE	1a	21	
+Borgia	IT	2k	18	
+Borgio	IT	77	15	
+Borgloon	BE	d	22	
+Borgne	HT	p9	18	
+Borgo	FR	f7	19	
+Borgo	IT	17	12	
+Borgo	IT	15	12	
+Borgo a Buggiano	IT	29	20	
+Borgo a Mozzano	IT	29	13	
+Borgo d'Ale	IT	15	15	=borgo dale
+Borgo di Terzo	IT	2	11	
+Borgo Fornari-Pieve	IT	77	12	=borgo fornari pieve
+Borgo Grappa	IT	2h	11	
+Borgo Hermada	IT	2h	16	
+Borgo Lotti	IT	2h	11	
+Borgo Maggiore	SM	1sc	24	
+Borgo Massano	IT	4r	12	
+Borgo Melano	IT	15	14	
+Borgo Podgora	IT	2h	13	
+Borgo Sabotino-Foce Verde	IT	2h	14	=borgo sabotino foce verde
+Borgo San Dalmazzo	IT	15	23	
+Borgo San Giacomo	IT	2	17	
+Borgo San Giovanni	IT	2	14	
+Borgo San Lorenzo	IT	29	22	
+Borgo San Martino	IT	15	13	
+Borgo San Michele	IT	2h	15	
+Borgo Santa Maria	IT	4r	17	
+Borgo Santa Maria Immacolata	IT	61	15	
+Borgo Stazione	IT	4r	18	
+Borgo Ticino	IT	15	18	
+Borgo Tossignano	IT	1e	15	
+Borgo Val di Taro	IT	1e	19	
+Borgo Valsugana	IT	4v	20	
+Borgo Vercelli	IT	15	15	
+Borgoforte	IT	2	11	
+Borgofranco d'Ivrea	IT	15	16	=borgofranco divrea
+Borgolai Grant No.11	IN	3x	19	=borgolai grant no 11
+Borgolavezzaro	IT	15	14	
+Borgomanero	IT	15	25	
+Borgone Susa	IT	15	14	
+Bourganeuf	FR	a	17	=borgonnuou
+Borgonovo Valtidone	IT	1e	19	=borgonovo val tidone
+Borgonovo Valtidone	IT	1e	19	
+Borgonuovo	IT	1e	18	
+Borgoricco-San Michele delle Badesse-Sant'Eufemia	IT	o	20	=borgoricco
+Borgoricco-San Michele delle Badesse-Sant'Eufemia	IT	o	20	=borgoricco san michele delle badesse santeufemia
+Borgosatollo	IT	2	21	
+Borgosesia	IT	15	22	
+Borgstedt	DE	1x	13	
+Borgustanskaya	RU	7i	18	
+Bori	NG	13b	24	
+Borī	IN	w	23	=bori
+Boriavi	IN	21	25	
+Borigam	IN	41	19	
+Borigumma	IN	4s	22	=boriguma
+Borigumma	IN	4s	22	
+Borikhan	LA	1db	26	
+Borim	IN	ar	21	
+Borino	BG	112	17	
+Borinskoye	RU	l8	20	
+Borio	IN	3r	20	
+Borisoglebsk	RU	bh	31	
+Borisoglebskiy	RU	j1	19	
+Borisova Griva	RU	7o	11	
+Borisovka	RU	gt	24	
+Borisoglebsk	RU	bh	31	=borissoglebsk
+Borisovka	RU	gt	24	=borissowka
+Bořitov	CZ	46	12	=boritov
+Borivali Tarf Rahur	IN	w	19	
+Borivske	UA	6k	19	
+Borivtsi	UA	3s	13	
+Boriziny	MG	kc	26	
+Borj Cedria	TN	14a	28	
+Borj el Amri	TN	188	20	
+Borj Mejen Bel Abbès	TN	10n	20	=borj mejen bel abbes
+Borja	ES	82	18	
+les Borges del Camp	ES	2q	14	=borjas del campo
+Borjomi	GE	zd	23	
+Borken	DE	1a	29	
+Borken	DE	1z	23	
+Borkenes	NO	13x	14	
+Borkheide	DE	3y	14	
+Borkhera	IN	2m	17	
+Borkherī	IN	w	23	=borkheri
+Børkop	DK	85	17	=borkop
+Borkum	DE	j	19	
+Borkwalde	DE	3y	13	
+Borla	IN	4s	19	
+Borlai Panchaitan	IN	w	20	
+Borlänge	SE	iq	30	=borlange
+Borleşti	RO	75	22	=borlesti
+Borlova	RO	9z	13	
+Bormes-les-Mimosas	FR	1m	20	=bormas
+Bormes-les-Mimosas	FR	1m	20	=bormes les mimosas
+Bormida-Genepro	IT	77	17	=bormida genepro
+Bormio	IT	2	17	
+Bormujos	ES	y	25	
+Born	NL	62	15	
+Born	DE	3n	12	
+Borna	DE	1f	25	
+Bornasco	IT	2	13	
+Bornato	IT	2	16	
+Borne	NL	d2	27	
+Borne	DE	2b	13	
+Borne Sulinowo	PL	99	18	
+Bornel	FR	b	17	
+Bornem	BE	d	25	
+Bornheim	DE	1a	30	
+Bornheim	DE	q	12	
+Bornhöved	DE	1x	17	=bornhoved
+Bornich	DE	q	11	
+Börnichen	DE	1f	12	=bornichen
+Borno	IT	2	15	
+Bournoncle-Saint-Pierre	FR	3	11	=bornoncle de sant peire
+Bornos	ES	y	21	
+Börnsen	DE	1x	17	=bornsen
+Bornu Yassu	NG	na	19	
+Boroaia	RO	5o	19	
+Borod	RO	6q	19	
+Borodianka	UA	83	25	
+Borodino	RU	9p	25	
+Budzhak	UA	2p	13	=borodino
+Borodinskiy	RU	ef	20	
+Borodianka	UA	83	25	=borodjanka
+Borodulikha	KZ	ss	20	
+Borogontsy	RU	ce	19	
+Borohrádek	CZ	b3	15	=borohradek
+Borok	RU	j1	14	
+Borokodala	CI	3b	13	
+Borolong	BW	d8	21	
+Boromlia	UA	e4	18	
+Boromlia	UA	e4	18	=boromlja
+Boromo	BF	11w	26	
+Boron	CI	2c	21	
+Boron	US	6	15	
+Boronda	US	6	14	
+Borongan	PH	3m	31	
+Borongan	PH	3m	31	=borongan city
+Boroniava	UA	2s	17	
+Boronów	PL	2w	16	=boronow
+Boroon	PH	3u	24	
+Borore	IT	37	15	
+Boroşneu Mare	RO	es	17	=borosneu mare
+Borosoaia	RO	5q	13	
+Borota	HU	9b	12	
+Borotapia	CI	1u	13	
+Borotou	CI	3b	16	
+Borotou-Koro	CI	3b	24	=borotou koro
+Freehold	US	x	24	=borough de freehold
+Petersburg	US	bi	16	=borough di petersburg
+Borough Green	GB	0	18	
+Boroughbridge	GB	0	18	
+Boroumba	CI	3c	18	
+Borova	UA	83	20	
+Borova	UA	79	20	
+Borovan	BG	13z	16	
+Borovany	CZ	8t	18	
+Borovce	SK	8s	12	
+Borove	UA	e3	14	
+Borovichi	RU	jc	30	
+Borovichi	RU	jc	30	=borovici
+Borovikha	RU	7g	20	
+Borovichi	RU	jc	30	=borovitchi
+Borovichi	RU	jc	30	=borovitsji
+Borovlyany	BY	9x	19	
+Borovnica	SI	2fo	19	
+Borovo	HR	kf	18	
+Borovo	BG	18t	16	
+Borovoy	RU	bz	20	
+Borovoy	RU	g8	16	
+Borovoy	RU	fs	14	
+Borovsk	RU	fq	23	
+Borovskiy	RU	ib	24	
+Borovskoy	KZ	rb	22	
+Borowa	PL	3l	13	
+Borovichi	RU	jc	30	=borowitschi
+Borowno	PL	2w	12	
+Borovsk	RU	fq	23	=borowsk
+Borox	ES	36	16	
+Boroyaradougou	CI	2x	11	
+Borpukhuri	IN	3x	21	
+Borrazópolis	BR	1v	21	=borrazopolis
+Borrego Springs	US	6	17	
+Borrentin	DE	3n	11	
+Burriana	ES	2t	28	=borriana
+Borriol	ES	2t	18	
+Borrowash	GB	0	19	
+Borş	RO	6q	18	=bors
+Borşa	RO	8i	28	=borsa
+Borşa	RO	9g	15	=borsa
+Borsad	IN	21	31	
+Borsbeek	BE	d	22	
+Borsbeke	BE	d	15	
+Borsdorf	DE	1f	21	
+Borsec	RO	al	17	
+Borshchi	UA	2p	14	
+Borshchiv	UA	eb	23	
+Borshchivka	UA	79	16	
+Boršice	CZ	8k	15	=borsice
+Borskoye	RU	cx	22	
+Borský Mikuláš	SK	8s	18	=borsky mikulas
+Borský Svätý Jur	SK	8s	13	=borsky svaty jur
+Borso del Grappa	IT	o	18	
+Borsodnádasd	HU	9c	16	=borsodnadasd
+Boršov nad Vltavou	CZ	8t	15	=borsov nad vltavou
+Borssele	NL	dv	26	
+Börßum	DE	j	15	=borssum
+Borstel	DE	j	13	
+Borstel-Hohenraden	DE	1x	14	=borstel hohenraden
+Borstendorf	DE	1f	12	
+Bort-les-Orgues	FR	a	17	=bort
+Bort-les-Orgues	FR	a	17	=bort les orgues
+Borth	GB	39	12	
+Bortigali	IT	37	12	
+Börtlingen	DE	8	14	=bortlingen
+Bortnychi	UA	152	24	
+Borucin	PL	2w	12	
+Borūjen	IR	at	31	=borujen
+Borup	DK	9v	19	
+Borup	DK	9v	19	
+Boryeong	KR	v8	34	
+Borynia	UA	71	13	
+Borysivka	UA	2p	14	
+Boryslav	UA	71	28	
+Boryslav	UA	71	28	=boryslaw
+Boryspil	UA	83	32	
+Borzano	IT	1e	12	
+Borzęcin	PL	28	17	=borzecin
+Borzeshābād	IR	7k	12	=borzeshabad
+Borzęta	PL	28	12	=borzeta
+Borzhava	UA	2s	13	
+Borzhavske	UA	2s	16	
+Borzna	UA	d9	23	
+Borzoy	RU	b1	18	
+Borzya	RU	bv	27	
+Bosa	IT	37	21	
+Bošáca	SK	a7	12	=bosaca
+Bosanci	RO	5o	21	
+Bosanska Krupa	BA	5p	24	
+Bosansko Grahovo	BA	5p	19	
+Bošany	SK	a7	18	=bosany
+Bősárkány	HU	g0	15	=bosarkany
+Bosaro	IT	o	11	
+Bosau	DE	1x	17	
+Bosbokrand	ZA	4m	15	
+Bosc-le-Hard	FR	12	13	=bosc le hard
+Boscawen	US	5e	18	
+Bosch en Duin	NL	c2	13	
+Boschetto	IT	2	14	
+Bosco	IT	o	14	
+Bosco Chiesanuova	IT	o	12	
+Bosco Ex Parmigiano	IT	2	12	
+Bosco Marengo	IT	15	13	
+Bosco Mesola	IT	1e	14	
+Boscobel	US	1q	17	
+Boscochiaro	IT	o	12	
+Bosconero	IT	15	16	
+Bosconia	CO	mt	30	
+Bosconia	CO	8v	28	
+Boscoreale	IT	17	27	
+Boscotrecase	IT	17	22	
+Bosdak	PH	1w	15	
+Bosdarros	FR	a	11	
+Bösdorf	DE	1x	13	=bosdorf
+Bösel	DE	j	21	=bosel
+Bösenbrunn	DE	1f	13	=bosenbrunn
+Boseong	KR	r6	29	
+Bosfontein	ZA	4m	21	
+Bosham	GB	0	16	
+Boshchorbogh	TJ	ko	18	
+Boshindó	MX	7	12	=boshindo
+Boshkengash	TJ	20l	26	
+Boshnyakovo	RU	ht	13	
+Boshof	ZA	aa	22	
+Boshrūyeh	IR	rr	25	=boshruyeh
+Bosia	RO	5q	15	
+Bouzigues	FR	h	12	=bosiga
+Bosilovo	MK	1mg	27	
+Pezinok	SK	bn	27	=bosing
+Bösingen	DE	8	17	=bosingen
+Bösingen	CH	fp	16	=bosingen
+Bösingen	CH	fp	16	=bosingen fr
+Bosisio Parini	IT	2	17	
+Boskamp	NL	d2	12	
+Boskoop	NL	6g	24	
+Boskovice	CZ	46	23	
+Boskovice	CZ	46	23	=boskowitz
+Bosmie-l'Aiguille	FR	a	15	=bosmie laiguille
+Bošnjaci	HR	kf	17	=bosnjaci
+Bosobolo	CD	1vj	24	
+Bosonohy	CZ	46	15	
+Bosoord	ZA	4m	12	
+Boşorod	RO	bx	16	=bosorod
+Bošovice	CZ	46	11	=bosovice
+Bosque de Saloya	MX	3w	21	
+Bosque Farms	US	69	17	
+Bosques de la Magdalena	MX	7	16	
+Bosques de San Pedro	MX	97	14	
+Buşrá ash Shām	SY	r4	11	=bosra
+Bosschenhoofd	NL	40	14	
+Bossematié	CI	3h	12	=bossematie
+Bossembélé	CF	1fg	25	=bossembele
+Bossemtele I	CF	1vv	23	
+Bossier City	US	35	31	
+Bossière	BE	g	11	=bossiere
+Bossignamienkro	CI	3c	13	
+Bosso	NE	1dq	20	
+Bossoroca	BR	18	19	
+Bossut-Gottechain	BE	g	15	=bossut gottechain
+Bost	BE	d	13	
+Bostān	IR	9d	21	=bostan
+Bostānābād	IR	5c	27	=bostanabad
+Bostanbükü	TR	1ix	19	=bostanbuku
+Bostancı	TR	h4	15	=bostanci
+Bostānū	IR	am	14	=bostanu
+Boston	GB	0	29	
+Boston	US	c	21	
+Boston	PH	4p	16	
+Boston	US	25	12	
+Boston Heights	US	r	12	
+Boston Spa	GB	0	20	
+Bostonia	US	6	24	
+Buşrá ash Shām	SY	r4	11	=bostra
+Bosut	RS	4e	12	
+Boswell	US	5	12	
+Boswell's Corner	US	2f	13	=boswells corner
+Botabano	KY		18	
+Botafogo	BR	7t	32	
+Botafogo	BR	7t	32	=botafogo quartiere
+Botanicheskoye	UA	30	13	
+Botao	PH	2y	16	
+Botashyurt	RU	6c	17	
+Botataung	MM	38	28	
+Botayurt	RU	6c	18	
+Bochkivtsi	UA	3s	14	=botchkivtsi
+Botelhos	BR	f	24	
+Boteni	RO	66	17	
+Bötersen	DE	j	11	=botersen
+Botesdale	GB	0	14	
+Boţeşti	RO	8j	16	=botesti
+Boţeşti	RO	66	13	=botesti
+Botevgrad	BG	kc	26	
+Botha’s Hill	ZA	6z	16	=bothas hill
+Bothaville	ZA	aa	31	
+Bothel	DE	j	15	
+Bothell	US	1y	29	
+Bothell East	US	1y	21	
+Bothell West	US	1y	24	
+Bothfeld	DE	j	25	
+Bothwell	GB	16	20	
+Boticas	PT	tu	20	
+Botifla	CI	1u	14	
+Botigues	PH	23	16	
+Botiieve	UA	7x	13	
+Botindé	CI	31	18	=botinde
+Botindin	CI	31	14	
+Botiz	RO	9t	19	
+Botiza	RO	8i	17	
+Botkins	US	r	12	
+Botley	GB	0	15	
+Botlhapatlou	BW	sg	11	
+Botngård	NO	m1	13	=botngard
+Botolan	PH	1n	26	
+Boton	PH	22	15	
+Botongouiné	CI	10	13	=botongouine
+Botoroaga	RO	6o	21	
+Botoš	RS	4e	16	=botos
+Botoşana	RO	5o	20	=botosana
+Botou	CN	hc	31	
+Botricello	IT	2k	19	
+Botrivier	ZA	6e	20	
+Botro	CI	2x	23	
+Botrugno	IT	2u	16	
+Bottanuco	IT	2	19	
+Bottega	IT	4r	14	
+Bottelare	BE	d	14	
+Bottens	CH	b7	11	
+Bottesford	GB	0	17	
+Botticino	IT	2	22	
+Bottighofen	CH	gm	14	
+Bottineau	US	du	16	
+Böttingen	DE	8	13	=bottingen
+Bottisham	GB	0	15	
+Bottmingen	CH	gs	19	
+Bottrighe	IT	o	14	
+Botumirim	BR	f	19	
+Botuofeinuochunshuian	CN	4i	22	
+Botuporã	BR	1o	22	=botupora
+Botuverá	BR	2n	19	=botuvera
+Botwood	CA	c6	16	
+Bötzingen	DE	8	19	=botzingen
+Bou Arada	TN	13n	23	
+Boû Arfa	DZ	sy	29	=bou arfa
+Bou Arkoub	TN	n1	23	
+Bou Attouche	TN	wy	16	
+Bou Chemma	TN	wy	23	
+Bou Fekrane	MA	da	24	
+Bou Ficha	TN	to	22	
+Bou Hadjar	DZ	1dt	24	
+Bou Hadjar	TN	iv	20	
+Bou Hanifia el Hamamat	DZ	1ex	27	
+Bou Ismaïl	DZ	1l7	29	=bou ismail
+Bou Izakarn	MA	12c	24	
+Bou Merdès	TN	ug	18	=bou merdes
+Bou Salem	TN	17q	24	
+Bou Tlelis	DZ	z2	27	
+Boua	CI	33	19	
+Boua Kako	CI	32	13	
+Bouafla	CI	1u	19	
+Bouafla	CI	1u	15	
+Bouafle	FR	p	15	
+Bouafoukro	CI	3h	13	
+Bouagleu I	CI	10	11	
+Bouaka	CI	3b	19	
+Bouan Houyé	CI	10	15	=bouan houye
+Bouandougou	CI	3b	23	
+Bouansa	CG	16y	27	
+Bouanzé	MR	14s	20	=bouanze
+Bouapé	CI	31	19	=bouape
+Bouarfa	MA	ga	27	
+Bouaye	FR	t	19	
+Boubélé	CI	33	14	=boubele
+Boubker	MA	ga	14	
+Bouboury	CI	31	18	
+Bouc-Bel-Air	FR	1m	23	=bouc bel air
+Bouca	CF	1vu	25	
+Boucau	FR	a	21	
+Bouchain	FR	b	18	
+Bouchemaine	FR	t	20	
+Boucherville	CA	1p	29	
+Bushtyno	UA	2s	21	=bouchtyno
+Bouctouche	CA	5v	15	
+Bouda	DZ	o8	15	
+Buda-Kashalyova	BY	l1	22	=bouda kachaliova
+Boudaï	LB	147	21	=boudai
+Budey	UA	2p	12	=boudei
+Boudenib	MA	m9	23	
+Boudépé	CI	31	21	=boudepe
+Bouderbala	MA	da	21	
+Boudjima	DZ	pz	25	
+Boudouaou	DZ	y8	30	
+Boudry	CH	n2	19	
+Budy	UA	79	20	=boudy
+Boué	FR	b	12	=boue
+Bouébly	CI	10	13	=bouebly
+Bouedianfla	CI	1u	16	
+Bouéni	YT	1sd	23	=boueni
+Bouénneu	CI	10	16	=bouenneu
+La Bouëxière	FR	s	18	=bouexiere
+Boufarik	DZ	sy	30	
+Bouffémont	FR	p	19	=bouffemont
+Boufféré	FR	t	14	=bouffere
+Bouffioulx	BE	g	19	
+Bougaa	DZ	18y	28	
+Bougado	PT	5y	26	
+Bougadoum	MR	12h	29	
+Bougara	DZ	sy	28	
+Bouge	BE	g	18	
+Boughton	GB	0	22	
+Bougival	FR	p	21	
+Bougou	CI	2c	18	
+Bougouloboua	CI	1u	14	
+Bougouma	CI	3b	12	
+Bougouni	ML	xs	33	
+Buguruslan	RU	f2	30	=bougourouslan
+Bougousso	CI	95	14	
+Bouguenais	FR	t	24	
+Bougzoul	DZ	15c	24	
+Bouhdida	MR	103	21	
+Bouillargues	FR	h	19	
+Bouillé-Loretz	FR	a	11	=bouille loretz
+Bouillon	BE	g	19	
+Bouilly	FR	e	12	
+Bouin	FR	t	15	
+Bouinan	DZ	sy	27	
+Buinsk	RU	dm	25	=bouinsk
+Bouitafla	CI	1u	15	
+Bouizazarene Ihaddadene	MA	ga	24	
+Boujan-sur-Libron	FR	h	16	=boujan sur libron
+Boujdour	EH		29	
+Boujniba	MA	gu	25	
+Boukadir	DZ	14j	27	
+Bukachivtsi	UA	9o	12	=boukatchivtsi
+Boukébo	CI	2x	16	=boukebo
+Bouknadel	MA	hs	27	
+Bouko	CI	3b	18	
+Bouko	CI	3c	15	
+Boukoumbé	BJ	11n	26	=boukoumbe
+Buky	UA	9i	14	=bouky
+Boulange	FR	e	14	
+Boulay-Moselle	FR	e	18	=boulay moselle
+Boulbon	FR	1m	13	
+Boulder	US	8x	13	
+Boulder City	US	cw	24	
+Boulder Creek	US	6	19	
+Boulder Hill	US	n	21	
+Bouldercombe	AU	4c	11	
+Boulemane	MA	da	21	
+Boulenouar	MR	1ss	14	
+Bouleu	CI	10	13	
+Bouleurs	FR	p	12	
+Boulevard Gardens	US	k	12	
+Boulevard Park	US	1y	19	
+Bouliac	FR	a	17	
+Boulieu-lès-Annonay	FR	3	15	=boulieu les annonay
+Bouligny	FR	e	16	
+Boulleret	FR	1d	13	
+Bouloc	FR	h	17	
+Boulogne-sur-Gesse	FR	h	13	=boulogne sur gesse
+Boulogne-sur-Mer	FR	b	29	=boulogne sur mer
+Bouloire	FR	t	14	
+Bouloupari	NC	114	15	
+Boulsa	BF	172	27	
+Boult-sur-Suippe	FR	e	12	=boult sur suippe
+Bouly	MR	14s	24	
+Boumagueur	DZ	y5	21	
+Boumahra Ahmed	DZ	1ng	26	
+Boumalne Dades	MA	m9	23	
+Boumango	GA	yp	12	
+Boumerdas	DZ	y8	31	
+Boumia	MA	gu	25	
+Bouna	CI	3c	27	
+Bounadougou	CI	2x	13	
+Bounafla	CI	1u	19	
+Bou’nane	MA	ga	17	=bounane
+Bounantinfla	CI	1u	19	
+Bound Brook	US	x	22	
+Boundiali	CI	2c	31	
+Boundji	CG	121	22	
+Boungouéni	KM	h7	15	=boungoueni
+Bouni	KM	g6	11	
+Bouniakro	CI	2i	13	
+Bounkiling	SN	15w	20	
+Bounta	CI	10	21	
+Bounta	CI	10	16	
+Bountiful	US	5i	29	
+Bountou	CI	3b	15	
+Bouobly	CI	10	15	
+Bouoissué	CI	3h	21	=bouoissue
+Bourail	NC	114	19	
+Buran	UA	6k	11	=bouran
+Bouray-sur-Juine	FR	p	14	=bouray sur juine
+Bourbon	US	2e	14	
+Bourbon	US	27	13	
+Bourbon-Lancy	FR	1j	19	=bourbon lancy
+Bourbon-l'Archambault	FR	3	15	=bourbon larchambault
+Bourbonnais	US	n	25	
+Bourbonne-les-Bains	FR	e	15	=bourbonne les bains
+La Bourboule	FR	3	15	=bourboule
+Bourbourg	FR	b	20	
+Bourbriac	FR	s	15	
+Bourcefranc-le-Chapus	FR	a	17	=bourcefranc le chapus
+Burshtyn	UA	9o	24	=bourchtyn
+Bourébo	CI	3b	11	=bourebo
+Boureït	MA	i4	19	=boureit
+Bourem	ML	1dw	30	
+Boureni	RO	5q	13	
+Boureni	RO	5q	13	
+Boureni	RO	6x	13	
+Bourg	US	35	16	
+Bourg	FR	a	15	
+Bourg-Achard	FR	12	16	=bourg achard
+Bourg-Argental	FR	3	16	=bourg argental
+Bourg-Blanc	FR	s	17	=bourg blanc
+Bourg de Joué-sur-Erdre	FR	t	14	=bourg de joue sur erdre
+Bourg-de-Péage	FR	3	22	=bourg de peage
+Bourg-de-Thizy	FR	3	16	=bourg de thizy
+Bourg-des-Comptes	FR	s	15	=bourg des comptes
+Bourg-en-Bresse	FR	3	30	=bourg en bresse
+Bourg-la-Reine	FR	p	25	=bourg la reine
+Leopoldsburg	BE	d	24	=bourg leopold
+Bourg-lès-Valence	FR	3	25	=bourg les valence
+la Guingueta d'Ix	FR	h	12	=bourg madame
+Bourg-Saint-Andéol	FR	3	21	=bourg saint andeol
+Bourg-Saint-Maurice	FR	3	21	=bourg saint maurice
+Bourg-Saint-Andéol	FR	3	21	=bourg st andeol
+Bourg-Saint-Maurice	FR	3	21	=bourg st maurice
+Bourganeuf	FR	a	17	
+Burgeta	IL	7u	12	=bourgata
+Bourgbarré	FR	s	15	=bourgbarre
+Bourges	FR	1d	32	
+Bourget	CA	2g	12	
+Bourghelles	FR	b	13	
+Bourgneuf	FR	a	12	
+Bourgneuf-en-Retz	FR	t	16	=bourgneuf en retz
+Bourgodon	CI	3c	13	
+Bourgogne	FR	e	11	
+Bourgtheroulde-Infreville	FR	12	16	=bourgtheroulde infreville
+Bourguébus	FR	12	12	=bourguebus
+Bourgueil	FR	1d	18	
+Burj Islām	SY	1u7	27	=bourj islam
+Bourke	AU	2j	14	
+Bourlon	FR	b	12	
+Bourne	GB	0	24	
+Bourne	US	1g	13	
+Bourne End	GB	0	19	
+Bournezeau	FR	t	16	
+Bournoncle-Saint-Pierre	FR	3	11	=bournoncle saint pierre
+Bournoncle-Saint-Pierre	FR	3	11	=bournoncle st pierre
+Bourogne	FR	1j	15	
+Bouroukponko	CI	3c	17	
+Bouroukrou	CI	3c	13	
+Bouroumasso	CI	95	11	
+Bourounon	CI	3b	16	
+Bourron-Marlotte	FR	p	16	=bourron marlotte
+Bourth	FR	12	12	
+Bourton	GB	0	13	
+Bourton on the Water	GB	0	17	
+Burylove	UA	63	12	=bourylove
+Bourzanga	BF	172	27	
+Bous	DE	dj	21	
+Bousbecque	FR	b	18	
+Le Bouscat	FR	a	26	=bouscat
+Bousies	FR	b	14	
+Boussac	FR	a	13	
+Boussay	FR	t	15	
+Boussé	BF	1k4	27	=bousse
+Bousse	FR	e	15	
+Boussières	FR	1j	11	=boussieres
+Bousso	TD	1di	24	
+Boussois	FR	b	17	
+Boussoit	BE	g	12	
+Boussoukro	CI	31	15	
+Boussu	BE	g	25	
+Boussy-Saint-Antoine	FR	p	20	=boussy saint antoine
+Boussy-Saint-Antoine	FR	p	20	=boussy st antoine
+Bousteila	MR	12h	21	
+Bousval	BE	g	17	
+Bout-du-Pont-de-Larn	FR	h	12	=bout du pont de larn
+Buchach	UA	eb	24	=boutchatch
+Boutersem	BE	d	21	
+Boutiers-Saint-Trojan	FR	a	13	=boutiers saint trojan
+Boutiers-Saint-Trojan	FR	a	13	=boutiers st trojan
+Boutigny-sur-Essonne	FR	p	17	=boutigny sur essonne
+Boutilimitt	MR	13w	27	
+Boutouo II	CI	10	14	
+Buturlinovka	RU	bh	27	=boutourlinovka
+Boutte	US	35	16	
+Bouttencourt	FR	b	11	
+Bouvesse-Quirieu	FR	3	11	=bouvesse quirieu
+Bouvignies	FR	b	13	
+Bouvigny-Boyeffles	FR	b	16	=bouvigny boyeffles
+Bouville	FR	12	11	
+Bouvron	FR	t	16	
+Bouwel	BE	d	16	
+Bouxières-aux-Chênes	FR	e	12	=bouxieres aux chenes
+Bouxières-aux-Dames	FR	e	18	=bouxieres aux dames
+Bouxwiller	FR	e	18	
+Bouyabo	CI	2i	13	
+Bouyouni	YT	1hc	14	
+Bouza	NE	xv	25	
+Bouzigues	FR	h	12	
+Bouzillé	FR	t	12	=bouzille
+Bouzke	UA	63	14	
+Buzke	UA	63	13	=bouzke
+Bouznika	MA	gd	29	
+Bouzonville	FR	e	18	
+Buzuluk	RU	f2	32	=bouzoulouk
+Bouzoupalégnoa	CI	32	12	=bouzoupalegnoa
+Bouzov	CZ	7a	13	
+Buzovytsya	UA	3s	13	=bouzovytsia
+Bouzy-la-Forêt	FR	1d	11	=bouzy la foret
+Buzinove	UA	2p	11	=bouzynove
+Bova Marina	IT	2k	18	
+Bovalino	IT	2k	21	
+Bovalino Superiore	IT	2k	21	
+Bovec	SI	2fp	17	
+Bovegno	IT	2	12	
+Bovekerke	BE	d	11	
+Boven-Hardinxveld	NL	6g	18	=boven hardinxveld
+Boven-Leeuwen	NL	50	15	=boven leeuwen
+Bovenau	DE	1x	11	
+Bovenden	DE	j	24	
+Bovenkarspel	NL	5n	22	
+Boves	IT	15	20	
+Boves	FR	b	16	
+Bovey Tracey	GB	0	18	
+Bovezzo	IT	2	21	
+Bovigny	BE	g	12	
+Bovina	US	9	14	
+Bovingdon	GB	0	19	
+Bovington Camp	GB	0	16	
+Bovino	IT	2u	17	
+Bovisio-Masciago	IT	2	24	=bovisio masciago
+Bovolenta	IT	o	13	
+Bovolone	IT	o	24	
+Bovril	AR	cp	21	
+Bow	GB	0	11	
+Bow Bog	US	5e	21	
+Bow Island	CA	7b	14	
+Bow Street	GB	39	13	
+Bowangshan	CN	be	29	
+Bowburn	GB	0	17	
+Bowden	CA	7b	12	
+Bowdon	GB	0	20	
+Bowdon	US	25	14	
+Bowen	AU	4c	24	
+Bowen	AR	hq	20	
+Bowen Island	CA	4d	18	
+Bowen Mountain	AU	2j	13	
+Bowga	TM	f4	18	
+Bowie	US	24	30	
+Bowie	US	9	19	
+Bowil	CH	5z	13	
+Bowleys Quarters	US	24	20	
+Bowling Green	US	3g	32	
+Bowling Green	US	r	28	
+Bowling Green	US	27	20	
+Bowling Green	US	k	16	
+Bowling Green	US	2f	13	
+Bowling Green	US	24	11	
+Bowluvada	IN	3d	19	
+Bowman	US	du	15	
+Bowmansville	US	5	14	
+Bowmanville	CA	2g	29	
+Bowral	AU	2j	22	
+Bowraville	AU	2j	11	
+Bowser	CA	4d	14	
+Bowthorpe	GB	0	25	
+Box	FI	6v	11	
+Box Elder	US	ba	22	
+Boxasní	MX	4n	13	=boxasni
+Boxberg	DE	8	20	
+Boxberg	DE	1f	16	
+Boxberg	DE	1f	16	=boxberg o l
+Boxberg	DE	1f	16	=boxberg oberlausitz
+Boxborough	US	1g	19	
+Boxford	US	1g	15	
+Boxgrove	GB	0	16	
+Boxholm	SE	il	18	
+Boxmeer	NL	40	23	
+Boxted	GB	0	11	
+Boxtel	NL	40	27	
+Boyabat	TR	1c3	28	
+Boyaklı	TR	bq	14	=boyakli
+Boyakro	CI	3b	18	
+Boyalıca	TR	gv	15	=boyalica
+Boyalık	TR	9n	23	=boyalik
+Boyampālaiyam	IN	4	29	=boyampalaiyam
+Boyang	CN	7e	14	
+Boyanup	AU	8d	12	
+Boyāpalli	IN	57	22	=boyapalli
+Boyard-Ville	FR	a	16	=boyard ville
+Boyarka	UA	83	28	
+Boyceville	US	1q	11	
+Boychinovtsi	BG	8x	16	
+Boyd	US	9	12	
+Boyé	MX	4n	14	=boye
+Boyertown	US	5	18	
+Boyes Hot Springs	US	6	20	
+Boyette	US	k	20	
+Boykivske	UA	4q	19	
+Boykoponura	RU	3q	14	
+Boyle	IE	gw	16	
+Boylston	US	1g	18	
+Boyne City	US	1k	17	
+Boyne Island	AU	4c	18	
+Boynes	FR	1d	11	
+Boynton Beach	US	k	32	
+Boynuyoğun	TR	c8	13	=boynuyogun
+Boynuyoğun	TR	ez	13	=boynuyogun
+Boyo	CI	2c	19	
+Boyolali	ID	a5	32	
+Boyolangu	ID	b2	28	
+Boysun	UZ	1qn	27	
+Boyu	CN	20	18	
+Boyuibe	BO	hf	16	
+Böyük Qaramurad	AZ	1if	16	=boyuk qaramurad
+Boyunlu	TR	ca	12	
+Boz-Beshik	KG	sa	19	=boz beshik
+Bozalan	TR	h4	14	
+Bozan	TR	127	14	
+Bozano	BR	18	15	
+Bozarmut	TR	jm	15	
+Bozbāz	IR	bj	15	=bozbaz
+Bozbulun	KG	sa	12	
+Bozcaada	TR	m7	17	
+Bozdar Wada	PK	72	22	
+Bozdoğan	TR	a9	22	=bozdogan
+Bozdoğan	TR	c5	14	=bozdogan
+Bozeat	GB	0	14	
+Bozel	FR	3	14	
+Bozeman	US	8x	30	
+Bozhedarivka	UA	7z	16	
+Bozhkivske	UA	5h	12	
+Bozhou	CN	7e	12	
+Bozhurishte	BG	kc	18	
+Bozhüyük	TR	go	14	=bozhuyuk
+Bozhüyük	TR	o5	12	=bozhuyuk
+Božice	CZ	46	13	=bozice
+Bozieni	RO	75	17	
+Bozioru	RO	78	13	
+Bozkır	TR	l5	23	=bozkir
+Bozkow	PL	4j	13	
+Bozköy	TR	a9	11	=bozkoy
+Bozkurt	TR	qd	21	
+Bozkurt	TR	hp	19	
+Bozoğlak	TR	j3	12	=bozoglak
+Bozön	TR	c5	12	=bozon
+Bozouls	FR	h	15	
+Bozoum	CF	1vv	29	
+Bozova	TR	jy	27	
+Bozovici	RO	9z	18	
+Bozüyük	TR	11u	31	=bozuyuk
+Bozyazı	TR	c5	27	=bozyazi
+Bozyurt	TR	a9	14	
+Bozzolo	IT	2	18	
+Bra	IT	15	26	
+Braås	SE	pt	14	=braas
+Brabander	NL	62	13	
+Brabeți	RO	6x	13	=brabeti
+Brabodougou Douzarékro	CI	32	15	=brabodougou douzarekro
+Brabori	CI	32	14	
+Brabova	RO	6x	15	
+Brassac-les-Mines	FR	3	17	=bracac
+Braccagni	IT	29	11	
+Bracciano	IT	2h	23	
+Bracebridge	CA	2g	24	
+Bracebridge Heath	GB	0	19	
+Bracey	US	2f	13	
+Brak	LY	1go	24	=brach
+Brachbach	DE	q	15	
+Brachenfeld-Ruthenberg	DE	1x	22	=brachenfeld ruthenberg
+Brachterbeek	NL	62	12	
+Bracieux	FR	1d	12	
+Bracigliano	IT	17	19	
+Bräcke	SE	x2	14	=bracke
+Brackel	DE	1a	26	
+Brackel	DE	j	13	
+Brackenheim	DE	8	24	
+Brackenridge	US	5	17	
+Brackettville	US	9	14	
+Brackley	GB	0	23	
+Bracknell	GB	0	33	
+Braço do Norte	BR	2n	28	=braco do norte
+Braço do Trombudo	BR	2n	18	=braco do trombudo
+Bracquegnies	BE	g	21	
+Brad	RO	bx	25	
+Bradash	XK	15s	16	
+Bradbury	US	6	11	
+Braddock	US	5	15	
+Braddock Heights	US	24	16	
+Braddock Hills	US	5	14	
+Brădeanu	RO	78	17	=bradeanu
+Brădeni	RO	bt	14	=bradeni
+Bradenton	US	k	31	
+Bradenton Beach	US	k	12	
+Brades	MS	1wd	11	
+Brădeşti	RO	6x	19	=bradesti
+Brădeşti	RO	al	18	=bradesti
+Bradfield	GB	0	12	
+Bradford	CA	2g	28	
+Bradford	US	5	21	
+Bradford	US	r	14	
+Bradford	US	fc	13	
+Bradford	US	3f	12	
+Bradford	US	2z	11	
+Bradford on Avon	GB	0	22	
+Bradford Woods	US	5	12	
+Brădicești	RO	5q	12	=bradicesti
+Brading	GB	0	14	
+Bradley	US	n	24	
+Bradley	US	60	14	
+Bradley	US	3f	12	
+Bradley Beach	US	x	18	
+Bradley Gardens	US	x	24	

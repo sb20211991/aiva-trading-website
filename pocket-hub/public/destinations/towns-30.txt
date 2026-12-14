@@ -1,0 +1,4383 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Surab	PK	gr	23	
+Surahammar	SE	q0	21	
+Suraia	RO	8z	22	
+Sūrajgarh	IN	2m	26	=surajgarh
+Surajpur	IN	4s	26	
+Sūrak	IR	64	23	=surak
+Surallah	PH	3v	33	=surala
+Surallah	PH	3v	33	
+Surami	GE	18z	21	
+Sūrampatti	IN	4	29	=surampatti
+Şūrān	SY	x0	27	=suran
+Sūrandai	IN	4	28	=surandai
+Suranga	IN	3r	18	
+Surani	RO	5d	15	
+Surankōt	IN	6n	20	=surankot
+Surano	IT	2u	13	
+Šurany	SK	7s	22	=surany
+Sūrappattu	IN	4	22	=surappattu
+Suratgarh	IN	2m	31	
+Srîfa	LB	193	18	=surayfa
+Surazh	RU	dp	23	
+Surberg	DE	1	17	
+Surbiton	GB	0	28	
+Surbo	IT	2u	23	
+Surbourg	FR	e	13	
+Surčin	RS	67	23	=surcin
+Surdā	PS	2d	11	=surda
+Șurdești	RO	8i	13	=surdesti
+Surdila-Găiseanca	RO	df	17	=surdila gaiseanca
+Surdila-Greci	RO	df	14	=surdila greci
+Surdo	IT	2k	13	
+Surduc	RO	bl	19	
+Surduk	RS	4e	12	
+Surdulești	RO	66	12	=surdulesti
+Sorède	FR	h	16	=sureda
+Sürekli	TR	bq	15	=surekli
+Surenavan	AM	ao	16	
+Sūreshjān	IR	at	23	=sureshjan
+Suresnes	FR	p	29	
+Surf City	US	1i	15	
+Surf City	US	x	12	
+Surfside	US	k	20	
+Surfside Beach	US	3i	18	
+Surgāna	IN	w	20	=surgana
+Surgères	FR	a	19	=surgeres
+Surgoinsville	US	2z	14	
+Surgut	RU	cx	18	
+Surhuisterveen	NL	8a	19	
+Surhuisterveen	NL	8a	19	=surhusterfean
+Súria	ES	2q	20	=suria
+Surian	IR	5l	26	
+Suriānwān	IN	13	25	=surianwan
+Surif City	PS	2d	26	=surif
+Surif City	PS	2d	26	
+Surigao	PH	6m	33	
+Surigao	PH	6m	33	=surigao city
+Surin	TH	2lz	33	
+Surinam	MU	13f	22	
+Surjya Narayanpur	BD	eu	18	
+Surkhakhi	RU	oz	24	
+Surkhpur	PK	z	25	
+Şurmān	LY	19p	32	=surman
+Sürmene	TR	rt	26	=surmene
+Surok	RU	my	16	
+Surovatikha	RU	84	18	
+Surovikino	RU	em	25	
+Surovikino	RU	em	25	=surowikino
+Surrey	US	du	12	
+Surry	US	3f	13	
+Sursee	CH	db	23	
+Sursk	RU	fw	21	
+Sursko-Lytovske	UA	7z	18	=sursko lytovske
+Sursko-Mykhaylivka	UA	7z	15	=sursko mychajliwka
+Sursko-Mykhaylivka	UA	7z	15	=sursko mykhaylivka
+Surskoye	RU	h5	21	=surskoje
+Surskoye	RU	h5	21	
+Surtainville	FR	12	11	
+Surte	SE	6w	20	
+Surubim	BR	52	31	
+Surup	PH	4p	15	
+Survepalle Bit ? II	IN	3d	19	=survepalle bit ii
+Survilliers	FR	p	17	
+Surwold	DE	j	18	
+Sury-le-Comtal	FR	3	19	=sury le comtal
+Sūryampālaiyam	IN	4	27	=suryampalaiyam
+Suryaraopeta	IN	3d	26	
+Surzur	FR	s	16	
+Shūsh	IR	9d	33	=susa
+Shusha	AZ	2l6	29	=susa
+Susa	IT	15	19	
+Susa	CO	8v	14	
+Suze-la-Rousse	FR	3	13	=susa de bolena
+Susacón	CO	ak	13	=susacon
+Sūsah	LY	11i	20	=susah
+Susaki	JP	k5	28	
+Susami	JP	kg	17	
+Sūsangerd	IR	9d	31	=susangerd
+Şuşani	RO	8y	18	=susani
+Susanino	RU	lu	18	
+Šušanj	ME	1ma	15	=susanj
+Susanville	US	6	25	
+Suzdal’	RU	dn	23	=susdal
+Shūsh	IR	9d	33	=suse
+Susa	IT	15	19	=suse
+Susegana	IT	o	17	
+Suşehri	TR	rp	28	=susehri
+Süsel	DE	1x	19	=susel
+Suseni	RO	al	20	
+Suseni	RO	66	18	
+Suseni	RO	7q	16	
+Suseni	RO	66	11	
+Suseni Socetu	RO	5s	11	
+Susenii Bârgăului	RO	ap	13	=susenii bargaului
+Shushenskoye	RU	9p	25	=susenskoe
+Suseya	PS	2d	12	
+Sušica	MK	248	14	=susica
+Sušice	CZ	9s	22	=susice
+Susiec	PL	6u	12	
+Susitna North	US	bi	12	
+Suskovo	UA	2s	13	
+Suslonger	RU	my	17	
+Suslovo	RU	bz	16	
+Susner	IN	1b	24	
+Suso	PH	2y	15	
+Susono	JP	g5	31	
+Suspiro Picacho	MX	4u	13	
+Susquehanna	US	5	14	
+Susquehanna Trails	US	5	15	
+Susques	AR	qb	13	
+Sussargues	FR	h	15	
+Süßen	DE	8	22	=sussen
+Sussex	US	1q	22	
+Sussex	CA	5v	19	
+Sussex	US	x	14	
+Sussex Corner	CA	5v	13	
+Sussex Inlet	AU	2j	17	
+Sussu Yakro	CI	2i	12	
+Sussuapara	BR	48	20	
+Susuman	RU	si	21	=sussuman
+Süstedt	DE	j	13	=sustedt
+Sustinente	IT	2	12	
+Sustrum	DE	j	12	
+Susuman	RU	si	21	
+Suzun	RU	ed	24	=susun
+Susurluk	TR	kj	27	
+Susuz	TR	qc	15	
+Susz	PL	a8	19	
+Suszec	PL	2w	18	
+Sutamarchán	CO	ak	14	=sutamarchan
+Sutaşı	TR	ez	20	=sutasi
+Sutatausa	CO	8v	13	
+Sütçüler	TR	vf	18	=sutculer
+Sutera	IT	1r	13	
+Şuţeşti	RO	df	19	=sutesti
+Suthālia	IN	1b	22	=suthalia
+Sutherland	US	7r	12	
+Sutherlin	US	47	21	
+Sutjeska	RS	4e	15	
+Šuto Orizare	MK	q9	26	=suto orizare
+Sutomore	ME	1ma	14	
+Sutrāpāra	IN	21	27	=sutrapara
+Sutri	IT	2h	18	
+Sutrio	IT	53	12	
+Sutter	US	6	16	
+Sutter Creek	US	6	15	
+Sutterton	GB	0	12	
+Süttő	HU	h0	14	=sutto
+Sutton	US	1g	22	
+Sutton	IE	51	19	
+Sutton	CA	1p	18	
+Sutton	GB	0	17	
+Sutton	AU	2j	15	
+Sutton	US	5e	13	
+Sutton	US	7r	13	
+Sutton-Alpine	US	bi	13	=sutton alpine
+Sutton Benger	GB	0	11	
+Sutton Bonington	GB	0	12	
+Sutton Bridge	GB	0	17	
+Sutton Courtenay	GB	0	15	
+Sutton in Ashfield	GB	0	28	
+Sutton on Trent	GB	0	12	
+Suttsu	JP	59	16	
+Sutukoba	GM	oq	16	
+Sutukung	GM	sh	13	
+Sutysky	UA	az	20	
+Suurbraak	ZA	6e	16	
+Suure-Jaani	EE	1gn	13	=suure jaani
+Suva Reka	XK	z8	32	
+Suvani	IN	41	21	
+Suvarlı	TR	j2	14	=suvarli
+Suveren	TR	oy	17	
+Suvereto	IT	29	15	
+Suvorov	RU	ef	26	
+Suvorove	UA	30	12	
+Suvorovo	BG	wd	18	
+Suvorovskaya	RU	7i	25	
+Suvorovskoye	UA	30	17	
+Suwa	JP	bf	31	
+Suwałki	PL	cd	32	=suwalki
+Suwanee	US	25	25	
+Suwannaphum	TH	1bv	24	
+Suwāsra	IN	1b	23	=suwasra
+Suwayḩān	AE	wi	19	=suwayhan
+Şuwayr	SA	1gx	21	=suwayr
+Suya	NG	xc	21	
+Suyan	PH	3v	20	
+Suyangshan	CN	5w	31	
+Suykbulak	KZ	ss	12	
+Suyo	PH	2y	22	
+Suyuan	CN	20	20	
+Suz-on	PH	4p	16	=suz on
+Sūzā	IR	am	19	=suza
+Suzak	KG	sb	28	
+Suzaka	JP	bf	31	
+Suzanápolis	BR	u	17	=suzanapolis
+Suzdal’	RU	dn	23	=suzdal
+Suze-la-Rousse	FR	3	13	=suze la rousse
+Suzëmka	RU	dp	22	=suzemka
+Suzu	JP	pq	24	
+Suzun	RU	ed	24	
+Suzzara	IT	2	24	
+Svalyava	UA	2s	25	=svaliava
+Svalöv	SE	7j	18	=svalov
+Svalsta	SE	n5	11	
+Svalyava	UA	2s	25	
+Svaneke	DK	ab	11	
+Svanesund	SE	6w	14	
+Svängsta	SE	s2	14	=svangsta
+Svärdsjö	SE	iq	12	=svardsjo
+Svärtinge	SE	il	17	=svartinge
+Svarychiv	UA	9o	19	
+Svarychiv	UA	9o	19	=svaryciv
+Svatava	CZ	gc	13	
+Svatkovo	RU	2v	14	
+Svatobořice-Mistřín	CZ	46	17	=svatoborice mistrin
+Svätoplukovo	SK	7s	12	=svatoplukovo
+Svatove	UA	6k	25	
+Svätý Anton	SK	fz	12	=svaty anton
+Svätý Jur	SK	bn	20	=svaty jur
+Svätý Peter	SK	7s	16	=svaty peter
+Svay Rieng	KH	1qo	30	
+Svay Rumpea	KH	1ai	22	
+Svebølle	DK	9v	15	=svebolle
+Svecha	RU	by	19	
+Svedala	SE	7j	24	
+Svederník	SK	ai	14	=svedernik
+Sveg	SE	x2	16	
+Sveio	NO	el	14	
+Svejbæk	DK	8q	17	=svejbaek
+Svelgen	NO	el	13	
+Svelvik	NO	v6	19	
+Sven’	RU	dp	17	=sven
+Švenčionėliai	LT	qy	18	=svencioneliai
+Švenčionys	LT	qy	19	=svencionys
+Svendborg	DK	85	28	
+Svenljunga	SE	6w	18	
+Svensson Heights	AU	4c	17	
+Svenstrup	DK	ei	21	
+Svenstrup	DK	ei	21	
+Šventoji	LT	vl	14	=sventoji
+Sverdlovskiy	RU	2v	19	
+Svesa	UA	e4	20	
+Svesa	UA	e4	20	=svessa
+Sveta Marija	HR	l9	14	
+Sveta Nedjelja	HR	fe	13	
+Sveti Anton	SI	1cl	14	
+Sveti Duh	SI	26e	11	
+Sveti Filip i Jakov	HR	n8	14	
+Sveti Ivan Žabno	HR	ra	12	=sveti ivan zabno
+Sveti Ivan Zelina	HR	fe	17	
+Sveti Nikole	MK	26j	27	
+Sveti Petar u Šumi	HR	nc	12	=sveti petar u sumi
+Sveti Vlas	BG	ob	17	
+Světice	CZ	3p	13	=svetice
+Světlá Hora	CZ	5x	12	=svetla hora
+Světlá nad Sázavou	CZ	cl	20	=svetla nad sazavou
+Svetlaya	RU	9k	11	
+Svetlogorsk	BY	l1	32	
+Svetlogorsk	RU	jj	23	
+Svetlogorsk	RU	9p	13	
+Svetlograd	RU	7i	29	
+Svetlopolyansk	RU	by	17	=svetlopoljansk
+Svetlopolyansk	RU	by	17	
+Svetloye	UA	30	13	
+Svetlyy	RU	jj	26	
+Svetlyy	RU	d3	23	
+Svetlyy	RU	f2	21	
+Svetlyy	RU	m0	21	
+Svetlyy Yar	RU	em	23	
+Svetogorsk	RU	7o	24	
+Svetovrachane	BG	1c4	15	
+Sviadnov	CZ	5x	12	
+Svyatohirsk	UA	4q	18	=sviatogirsk
+Svidník	SK	ci	23	=svidnik
+Švihov	CZ	9s	13	=svihov
+Svilengrad	BG	12e	25	
+Sviniţa	RO	ax	12	=svinita
+Svinná	SK	a7	13	=svinna
+Svinninge	DK	9v	20	
+Svinninge	DK	9v	16	
+Svirsk	RU	88	24	
+Svishtov	BG	we	27	
+Svislach	BY	js	20	
+Svislach	BY	9x	18	
+Svislach	BY	js	20	=svislatch
+Svit	SK	ci	21	
+Svitávka	CZ	46	14	=svitavka
+Svitavy	CZ	bd	24	
+Svitle	UA	4q	12	
+Svitle	UA	4q	11	
+Svitlodarsk	UA	4q	23	
+Svitlodolynske	UA	2p	11	
+Svitlohirske	UA	5h	16	
+Svitlovodsk	UA	a0	30	
+Schwyz	CH	lz	28	=svitto
+Svityaz	UA	b8	14	
+Sviyazhsk	RU	dm	17	
+Svyatohirsk	UA	4q	18	=svjatohirsk
+Svoboda nad Úpou	CZ	b3	14	=svoboda nad upou
+Svobodnyy	RU	gp	31	
+Svobodnyy	RU	6h	22	
+Svobodnyy	RU	d3	15	
+Svobody	RU	7i	25	
+Svodín	SK	7s	15	=svodin
+Svodna	BA	9u	18	
+Svoge	BG	kc	21	
+Svogerslev	DK	9v	18	
+Svojat	BA		17	
+Svolvær	NO	lm	19	=svolvaer
+Svorónos	GR	3o	14	=svoronos
+Svortland	NO	el	17	
+Svratka	CZ	cl	13	
+Svrčinovec	SK	ai	17	=svrcinovec
+Svyato-Pokrovske	UA	4q	11	=svyato pokrovske
+Svyatohirsk	UA	4q	18	
+Svyatopetrivske	UA	83	24	
+Svyatylivka	UA	5h	13	
+Swabi	PK	cc	34	
+Swadlincote	GB	0	28	
+Swaffham	GB	0	20	
+Swainsboro	US	25	22	
+Svalyava	UA	2s	25	=swaljawa
+Swalluwnest	ZA	4m	15	
+Swāmimalai	IN	4	20	=swamimalai
+Swampscott	US	1g	24	
+Swan Hill	AU	4w	23	
+Swan Hills	CA	7b	14	
+Swan River	CA	fi	18	
+Swanage	GB	0	22	
+Zvanivka	UA	4q	12	=swaniwka
+Swanley	GB	0	26	
+Swanmore	GB	0	16	
+Swannanoa	US	1i	18	
+Swannanoa	NZ	en	11	
+Swansboro	US	1i	16	
+Swanscombe	GB	0	24	
+Swansea	US	1g	24	
+Swansea	US	n	23	
+Swanton	US	r	17	
+Swanton	US	as	15	
+Swanville	US	3f	13	
+Swanzey	US	5e	20	
+Swarthmoor	GB	0	11	
+Swarthmore	US	5	20	
+Swartklip	ZA	a6	18	
+Swartkop	ZA	hl	14	
+Swartruggens	ZA	e2	23	
+Swartz	US	35	18	
+Swartz Creek	US	1k	19	
+Swartzville	US	5	15	
+Svarychiv	UA	9o	19	=swarytschiw
+Swarzędz	PL	4a	27	=swarzedz
+Svatove	UA	6k	25	=swatowe
+Swavesey	GB	0	15	
+Sway	GB	0	15	
+Swedesboro	US	x	16	
+Swedru	GH	d8	30	
+Sweeny	US	9	17	
+Sweet Home	US	47	22	
+Sweet Springs	US	27	13	
+Sweetser	US	2e	12	
+Sweetwater	US	k	26	
+Sweetwater	US	9	23	
+Sweetwater	US	2z	20	
+Swellendam	ZA	6e	26	
+Zvenigovo	RU	my	23	=swenigowo
+Zvenyhorodka	UA	9i	25	=swenyhorodka
+Zvenyhorodka	UA	a0	11	=swenyhorodka
+Swepsonville	US	1i	12	
+Zverevo	RU	86	26	=swerewo
+Svesa	UA	e4	20	=swessa
+Swetes	AG	1kg	14	
+Svetlogorsk	RU	jj	23	=swetlogorsk
+Svetlograd	RU	7i	29	=swetlograd
+Svetlyy	RU	jj	26	=swetly
+Svetogorsk	RU	7o	24	=swetogorsk
+Świątniki Górne	PL	28	15	=swiatniki gorne
+Vicam	MX	6d	21	=swicht
+Świdnica	PL	4j	32	=swidnica
+Świdnica	PL	b5	13	=swidnica
+Świdnik	PL	6u	29	=swidnik
+Świdwin	PL	99	24	=swidwin
+Świebodzice	PL	4j	26	=swiebodzice
+Świebodzin	PL	b5	27	=swiebodzin
+Świecie	PL	8o	27	=swiecie
+Święciechowa	PL	4a	16	=swieciechowa
+Świekatowo	PL	8o	11	=swiekatowo
+Swieqi	MT	2d0	28	
+Świeradów-Zdrój	PL	4j	18	=swieradow zdroj
+Świerklaniec	PL	2w	17	=swierklaniec
+Świerklany Dolne	PL	2w	17	=swierklany dolne
+Świerklany Górne	PL	2w	18	=swierklany gorne
+Świerzawa	PL	4j	15	=swierzawa
+Święta Katarzyna	PL	4j	14	=swieta katarzyna
+Świętajno	PL	a8	14	=swietajno
+Swiętajno	PL	a8	13	=swietajno
+Świętochłowice	PL	2w	31	=swietochlowice
+Swift Current	CA	cy	24	
+Swift Trail Junction	US	4h	16	
+Swifterbant	NL	q7	20	
+Świlcza	PL	3l	16	=swilcza
+Swillington	GB	0	16	
+Świnoujście	PL	99	30	=swinemunde
+Swineshead	GB	0	15	
+Swinford	IE	gw	13	
+Świnice Warckie	PL	8b	13	=swinice warckie
+Świnna	PL	2w	14	=swinna
+Świnoujście	PL	99	30	=swinoujscie
+Swinton	GB	0	26	
+Zvirove	UA	4q	11	=swirowe
+Svirsk	RU	88	24	=swirsk
+Swissvale	US	5	21	
+Svitlovodsk	UA	a0	30	=switlowodsk
+Zvyahel	UA	do	31	=swjahel
+Svyatohirsk	UA	4q	18	=swjatohirsk
+Svobody	RU	7i	25	=swobody
+Swords	IE	51	33	
+Swoyersville	US	5	19	
+Swroop Nagar	IN	1b	20	
+Syamzha	RU	h6	17	
+Syas’stroy	RU	7o	23	=syasstroy
+Syava	RU	84	17	
+Syburg	DE	1a	13	
+Sycamore	US	n	26	
+Sychavka	UA	2p	14	
+Sychëvka	RU	iz	21	=sychevka
+Sychëvka	RU	7g	15	=sychevka
+Sychëvo	RU	2v	16	=sychevo
+Sychëvo	RU	2v	16	=sychevo
+Syców	PL	4j	22	=sycow
+Sydenham	CA	2g	17	
+Sydney Forks	CA	81	11	
+Sydney Mines	CA	81	23	
+Syenitsa	BY	9x	19	
+Syeverne	UA	4q	23	
+Syfteland	NO	el	12	
+Syke	DE	j	26	
+Sykesville	US	24	18	
+Sykesville	US	5	12	
+Sykiá	GR	3o	15	=sykia
+Sykiés	GR	3o	29	=sykies
+Sykoúrio	GR	ah	15	=sykourio
+Sylacauga	US	2r	23	
+Sylva	RU	a3	21	
+Sylva	US	1i	17	
+Sylva	RU	6h	12	
+Sylvan Beach	US	c	11	
+Sylvan Lake	CA	7b	25	
+Sylvan Lake	US	1k	14	
+Sylvan Springs	US	2r	13	
+Sylvania	US	r	25	
+Sylvania	US	25	16	
+Sylvania	US	2r	14	
+Sylvester	US	25	21	
+Sými	GR	i3	15	=symi
+Symington	GB	16	11	
+Zymohirya	UA	6k	22	=symohirja
+Symoniv	UA	e3	14	
+Synelnykove	UA	7z	28	
+Synelnykove	UA	7z	28	=synelnykowe
+Synevyr	UA	2s	18	
+Synevyrska Poliana	UA	2s	12	
+Syniukhyn Brid	UA	63	14	=synioukhyn brid
+Syniukhyn Brid	UA	63	14	
+Synoikismós Chavaríou	GR	9f	13	=synoikismos chavariou
+Syntul	RU	gj	14	
+Synya	RU	fs	11	
+Syomkava	BY	9x	13	
+Syosset	US	c	25	
+Sypaldouo	CI	3c	11	
+Sypniewo	PL	4a	12	
+Sypniewo	PL	8o	12	
+Syracuse	US	5i	27	
+Syracuse	US	2e	16	
+Syracuse	US	7r	14	
+Syracuse	US	4o	14	
+Syrau	DE	1f	14	
+Zyryanka	RU	ce	17	=syrjanka
+Shyrokolanivka	UA	63	14	=syrokolanivka
+Syrostan	RU	ag	12	
+Syrotyne	UA	6k	13	
+Syrove	UA	63	13	
+Syrovice	CZ	46	15	
+Syrskoye	RU	l8	17	
+Syrtych	RU	6c	18	
+Syrynia	PL	2w	16	
+Sysert’	RU	6h	26	=sysert
+Sysmä	FI	xk	17	=sysma
+Syston	GB	0	23	
+Sytkivtsi	UA	az	15	
+Syumsi	RU	ke	19	
+Syvaske	UA	7n	18	
+Sywell	GB	0	12	
+Szabadbattyán	HU	ds	18	=szabadbattyan
+Szabadkígyós	HU	h9	16	=szabadkigyos
+Szabadszállás	HU	9b	20	=szabadszallas
+Szada	HU	6r	17	
+Szadek	PL	8b	14	
+Szaflary	PL	28	15	
+Szajol	HU	g3	18	
+Szakmár	HU	9b	12	=szakmar
+Szakoly	HU	a4	16	
+Szalkszentmárton	HU	9b	16	=szalkszentmarton
+Szamocin	PL	4a	18	
+Szamosszeg	HU	a4	15	
+Szamotuły	PL	4a	26	=szamotuly
+Szank	HU	9b	15	
+Szany	HU	g0	15	
+Szárliget	HU	ds	15	=szarliget
+Szarów	PL	28	12	=szarow
+Szarvas	HU	h9	26	
+Szászvár	HU	mp	16	=szaszvar
+Szatymaz	HU	i7	18	
+Százhalombatta	HU	6r	25	=szazhalombatta
+Szczaniec	PL	b5	13	
+Szczawnica	PL	28	20	
+Szczawno-Zdrój	PL	4j	19	=szczawno zdroj
+Szczebrzeszyn	PL	6u	19	
+Szczecinek	PL	99	28	
+Szczekociny	PL	2w	17	
+Szczepanów	PL	4j	14	=szczepanow
+Szczepin	PL	4j	25	
+Szczerbice	PL	2w	15	
+Szczerców	PL	8b	17	=szczercow
+Szczucin	PL	28	18	
+Szczuczyn	PL	cd	17	
+Szczurowa	PL	28	14	
+Szczyrk	PL	2w	19	
+Szczytna	PL	4j	19	
+Szczytno	PL	a8	27	
+Szécsény	HU	k8	21	=szecseny
+Szedres	HU	k0	15	
+Szeghalom	HU	h9	23	
+Szegvár	HU	i7	18	=szegvar
+Székkutas	HU	i7	16	=szekkutas
+Szekszárd	HU	k0	32	=szekszard
+Szelevény	HU	g3	12	=szeleveny
+Szemud	PL	6f	13	
+Szendrő	HU	9c	18	=szendro
+Szentendre	HU	6r	27	
+Szentes	HU	i7	28	
+Szentgotthárd	HU	rv	21	=szentgotthard
+Szentistván	HU	9c	16	=szentistvan
+Szentkirály	HU	9b	14	=szentkiraly
+Szentkirályszabadja	HU	le	14	=szentkiralyszabadja
+Szentlőrinc	HU	mp	21	=szentlorinc
+Szentlőrinckáta	HU	6r	14	=szentlorinckata
+Szentmártonkáta	HU	6r	19	=szentmartonkata
+Szepietowo	PL	cd	15	
+Szeremle	HU	9b	13	
+Szerencs	HU	9c	23	
+Szerszenie	PL	cd	24	
+Szerzyny	PL	28	15	
+Szigetcsép	HU	6r	15	=szigetcsep
+Szigethalom	HU	6r	23	
+Szigetszentmiklós	HU	6r	27	=szigetszentmiklos
+Szigetújfalu	HU	6r	15	=szigetujfalu
+Szigetvár	HU	mp	24	=szigetvar
+Szihalom	HU	eg	15	
+Szikszó	HU	9c	21	=szikszo
+Szilvásvárad	HU	eg	14	=szilvasvarad
+Szirák	HU	k8	11	=szirak
+Szirmabesenyő	HU	9c	18	=szirmabesenyo
+Szklarska Poręba	PL	4j	20	=szklarska poreba
+Szlachta	PL	6f	12	
+Szlichtyngowa	PL	b5	13	
+Szob	HU	6r	17	
+Sződ	HU	6r	16	=szod
+Sződliget	HU	6r	18	=szodliget
+Szomód	HU	h0	14	=szomod
+Szpetal Górny	PL	8o	14	=szpetal gorny
+Szprotawa	PL	b5	23	
+Szreńsk	PL	3t	12	=szrensk
+Sztum	PL	6f	22	
+Sztutowo	PL	6f	16	
+Szubin	PL	8o	22	
+Szumowo	PL	cd	11	
+Szurdokpüspöki	HU	k8	14	=szurdokpuspoki
+Szydłów	PL	ay	11	=szydlow
+Szydłowiec	PL	3t	24	=szydlowiec
+Szynwałd	PL	28	16	=szynwald
+t Harde	NL	50	20	
+t Loo	NL	50	12	
+t Veld	NL	5n	15	
+'t Zand	NL	5n	16	=t zand
+Ta Dar Chaung	MM	38	20	
+Ta Dar U	MM	re	13	
+Ta Ge Hle	MM	38	17	
+Ta Gu Pon	MM	38	13	
+Ta Gun Daing	MM	38	16	
+Ta Hlaing Hmi	MM	38	18	
+Ta Lok Taw	MM	38	16	
+Ta Loke Htaw	MM	38	16	
+Ta Man Gyi Ta Khun Taing	MM	38	16	
+Ta Mar Ta Kaw Ah Htet	MM	38	13	
+Sannat	MT	2kq	17	=ta sannat
+Ta’ Xbiex	MT	2mb	18	=ta xbiex
+Taal	PH	1w	29	
+Taastrup	DK	ab	29	
+Tát	HU	h0	19	=taath
+Tab	HU	je	20	
+Tabaan	PH	bp	16	
+Tabacao	PH	1n	17	
+Tabachnoye	UA	30	13	
+Tabachnoye	UA	30	12	
+Tabaco	PH	22	30	
+Tabaco	PH	22	30	=tabaco city
+Tabādakān	IR	7k	13	=tabadakan
+Tabaga	RU	ce	17	
+Tabagné	CI	3c	20	=tabagne
+Tabaí	BR	18	18	=tabai
+Tabaka	KE	150	16	
+T’abakhmela	GE	117	14	=tabakhmela
+Tabaky	UA	2p	15	=tabaki
+Tabakoro	CI	3b	12	
+Tabakoro-Dierré	CI	3b	13	=tabakoro dierre
+Tabakoroni	CI	2c	15	
+Tabaky	UA	2p	15	
+Tabālah	SA	11g	19	=tabalah
+Tabalong	PH	23	15	
+Tabaloslos	PE	pc	20	
+Tabalosos	PE	pc	24	
+Tabanac	FR	a	11	
+Tabanan	ID	mo	29	
+Tabango	PH	3m	19	
+Tabanović	RS	67	12	=tabanovic
+Tabaporã	BR	6l	22	=tabapora
+Tabapuã	BR	u	23	=tabapua
+Ţabaqdeh	IR	64	14	=tabaqdeh
+La Tabaquera	MX	11	12	=tabaquera
+Tabaquite	TT	1dm	17	
+Tabăra	RO	5q	11	=tabara
+Tábara Arriba	DO	y3	17	=tabara arriba
+Tăbărăști	RO	78	14	=tabarasti
+Tabarteh	IR	di	11	
+Tabarz	DE	2l	18	
+Tabas	IR	n7	30	
+Tabas	IR	n7	30	=tabas gilaki
+Tabasalu	EE	kl	18	
+Tabasco	MX	55	22	
+Tabatinga	BR	bc	31	
+Tabatinga	BR	u	24	
+Tabay	VE	vw	27	
+Tabāzīn	IR	6s	12	=tabazin
+Tabdi	HU	9b	12	
+Taber	CA	7b	21	
+Taberg	SE	hk	18	
+Tabernas	ES	y	17	
+Tavernes Blanques	ES	2t	22	=tabernes blanques
+Tabi	AO	lr	23	
+Tabiago-Cibrone	IT	2	14	=tabiago cibrone
+Tabiauan	PH	5f	15	
+Tabid	PH	3u	16	
+Tabina	PH	6i	19	
+Tabinay	PH	3z	15	
+Tabing	PH	3m	15	
+Tabio	CO	8v	19	
+Tabio	PH	bp	17	
+Tabira	BR	52	27	
+Ţabl	IR	am	18	=tabl
+Tablac	PH	2y	16	
+Tablas	PH	5f	15	
+Tablazo Norte	PE	ka	18	
+Tabléguikou Gopli	CI	32	14	=tableguikou gopli
+Tabligbo	TG	1b2	26	
+Tabo	CI	31	21	
+Taboada	ES	4b	17	
+Taboadela	ES	4b	13	
+Taboc	PH	3u	15	
+Fortaleza do Tabocão	BR	6y	17	=tabocao
+Tabocas do Brejo Velho	BR	1o	23	
+Taboitien	CI	31	18	
+Taboleiro Grande	BR	5a	15	
+Tabon	PH	3z	17	
+Tabon	PH	23	17	
+Tabon	PH	23	16	
+Tabon	PH	1n	15	
+Tabonoc	PH	3m	16	
+Tabonok	PH	23	16	
+Tabontabon	PH	3m	15	
+Tábor	CZ	8t	28	=tabor
+Tabor City	US	1i	18	
+Táborfalva	HU	6r	17	=taborfalva
+Taborivka	UA	63	14	
+Tabory	RU	6h	14	
+Tabossi	AR	cp	12	
+Taboth	CI	31	11	
+Tabou	CI	33	27	
+Tabount	MA	m9	28	
+Tabu	PH	1h	20	
+Tábua	PT	ho	24	=tabua
+Tabuaço	PT	m3	21	=tabuaco
+Tabuan	PH	23	19	
+Tabuating	PH	1n	18	
+Tabubil	PG	cf	22	
+Tabuc Pontevedra	PH	1h	19	
+Tabuelan	PH	23	18	
+Tabug	PH	2y	17	
+Tabuleiro	BR	f	18	
+Tabuleiro do Norte	BR	4y	27	
+Tabunok	PH	23	16	
+Tabuny	RU	7g	18	
+Tabureli	TR	c5	11	
+Tabursuq	TN	16x	26	
+Tabuse	JP	or	24	
+Tabwakea Village	KI	1oa	14	
+Täby	SE	bb	31	=taby
+Santa Cruz Tacache de Mina	MX	11	15	=tacache
+Tacadang	PH	bp	15	
+Tacaimbó	BR	52	24	=tacaimbo
+Tacámbaro de Codallos	MX	1c	28	=tacambaro de codallos
+Tacaná	GT	mj	21	=tacana
+Tacaratu	BR	52	26	
+Tacarigua	VE	105	31	
+Tacátzcuaro	MX	1c	15	=tacatzcuaro
+Tacherting	DE	1	19	
+Tachiarai	JP	cb	24	
+Tachikawa	JP	l7	21	
+Tachilek	MM	ix	30	
+Taching am See	DE	1	14	=taching a see
+Taching am See	DE	1	14	
+Tashir	AM	h1	21	=tachir
+Tachott Brana	MR	14s	17	
+Tachov	CZ	9s	24	
+Taciba	BR	u	20	
+Tacícuaro	MX	1c	13	=tacicuaro
+Tacima	BR	42	21	
+Tatsinskaya	RU	86	23	=tacinskaja
+Tacir	TR	gv	14	
+Tacligan	PH	3z	16	
+Taclobo	PH	3z	18	
+Taco Pozo	AR	e6	21	
+Tacoaleche	MX	55	21	
+Tacoignières	FR	p	11	=tacoignieres
+Tacopan	MX	m	18	
+Tacoronte	ES	8f	26	
+Tacotalpa	MX	3w	22	
+Tacourably	CI	10	22	
+Tactic	GT	uz	21	
+Tacuarendí	AR	bs	16	=tacuarendi
+Tacuatí	PY	ze	15	=tacuati
+Tacub	PH	3u	16	
+Tacuba	SV	16k	19	
+Tacuba Nueva	MX	v	12	
+Tacubaya	MX	80	13	
+Tacuro (Santa María Tacuro)	MX	1c	14	=tacuro santa maria tacuro
+Tacuru	BR	aw	22	
+Tăcuta	RO	8j	18	=tacuta
+Ţād	IR	5u	17	=tad
+Tada Khandrika	IN	3d	20	
+Tādāli	IN	w	19	=tadali
+Tadami	JP	dh	18	
+Tadaoka-higashi	JP	fk	24	=tadaoka higashi
+Tadcaster	GB	0	20	
+Taden	FR	s	14	
+Tādepalle	IN	3d	31	=tadepalle
+Tadian	PH	bp	16	
+Tādif	SY	rx	28	=tadif
+Tādigadapa	IN	3d	25	=tadigadapa
+Tadikārakonam	IN	4	20	=tadikarakonam
+Tādikombu	IN	4	25	=tadikombu
+Tadim	PT	b0	12	
+Tadine	NC	1uc	21	=tadin
+Tadine	NC	1uc	21	
+Tadjenanet	DZ	18d	29	
+Tadjoura	DJ	1qp	29	
+Tadjoura	DJ	1qp	29	=tadjourah
+Tadley	GB	0	24	
+Tadmaït	DZ	pz	26	=tadmait
+Tadmur	SY	12i	31	
+Tadó	CO	oc	26	=tado
+Tadotsu	JP	sd	26	
+Tadten	AT	9m	12	
+Tadworth	GB	0	20	
+T’aebaek	KR	u3	30	=taebaek
+Taesal-li	KR	v8	26	=taesal li
+T’aet’an-ŭp	KP	qr	31	=taetan up
+Tafalla	ES	c0	23	
+Ţafas	SY	r4	27	=tafas
+Täferrot	DE	8	11	=taferrot
+Tafers	CH	fp	17	
+Tafersit	MA	ga	17	
+Tafetachte	MA	fj	13	
+Tafetán	MX	1c	14	=tafetan
+Taffūḩ	PS	2d	22	=taffuh
+Tafí del Valle	AR	xx	19	=tafi del valle
+Tafí Viejo	AR	xx	31	=tafi viejo
+Tafīhān	IR	5l	20	=tafihan
+Tafiré	CI	2x	26	=tafire
+Tafissou	CI	2i	16	
+Tafo	GH	v1	30	
+Tafolo	CI	2x	16	
+Tafraout	MA	lc	20	
+Tafresh	IR	di	25	
+Taft	IR	n7	25	
+Taft	US	6	22	
+Taft	PH	3m	18	
+Taft	US	9	16	
+Taft	US	k	15	
+Taft Heights	US	6	14	
+Taft Southwest (historical)	US	9	13	=taft southwest
+Taft Southwest (historical)	US	9	13	=taft southwest historical
+Taftan	PK	gr	25	
+Täfteå	SE	ic	12	=taftea
+Tāfuna	AS	16g	21	=tafuna
+Taga	JP	pd	20	
+Ţaga	RO	9g	16	=taga
+Tagāb	AF	21s	20	=tagab
+Tagadi	CI	3c	20	
+Tagaytay	PH	1w	32	=tagaitai
+Tagajō-shi	JP	i1	32	=tagajo shi
+Tagakpan	PH	4p	18	
+Tagami	JP	h2	23	
+Tagana-an	PH	6m	18	=tagana an
+Tagana-an	PH	6m	18	=taganaan
+Taganak	PH	5f	16	
+Tagarádes	GR	3o	15	=tagarades
+Tagas	PH	22	24	
+Tagasilay	PH	6i	17	
+Tagāw-Bāy	AF	1c1	22	=tagaw bay
+Tagawa	JP	cb	31	
+Tagaytay	PH	1w	32	
+Tagbacan Ibaba	PH	1w	19	
+Tagbak	PH	3z	18	
+Tagbanasso	CI	31	12	
+Tagbayo	CI	33	15	
+Tagbilaran City	PH	23	33	=tagbilaran
+Tagbilaran City	PH	23	33	
+Tagbina	PH	6m	29	
+Tagbita	PH	3z	15	
+Tagboagui	CI	33	11	
+Tagbubungang Diot	PH	3m	15	
+Tagburos	PH	3z	18	
+Tagcatong	PH	6m	16	
+Tagdanua	PH	4p	18	
+Tage'erqi	CN	5j	28	=tageerqi
+Tagelswangen	CH	6p	13	
+Tägerwilen	CH	gm	17	=tagerwilen
+Taggì	IT	o	16	=taggi
+Taggia	IT	77	23	
+Tagirkent-Kazmalyar	RU	6c	16	=tagirkent kazmalyar
+Tagkawayan Sabang	PH	1w	21	
+Tagliacozzo	IT	61	18	
+Tagliaferro	IT	15	15	
+Taglio	IT	o	24	
+Taglio di Po	IT	o	20	
+Tagmersheim	DE	1	11	
+Tagnakro	CI	2i	13	
+Tagnanan	PH	4p	18	
+Tago	PH	6m	20	
+Tagob	TJ	th	15	
+Tagoloan	PH	3u	27	
+Tagonai	JP	kh	16	
+Tagondaing	MM	x8	19	
+Tagoura	CI	1u	14	
+Tagoytoy	PH	22	15	
+Tagtabazar	TM	p6	23	
+Taguaí	BR	u	23	=taguai
+Taguatinga	BR	6y	25	
+Tagudin	PH	2y	28	
+Tagudin	PH	2y	16	
+Taguilalett	MR	13w	16	
+Taguing	PH	43	15	
+Taguisa	PH	3v	16	
+Taguitic	PH	6i	17	
+Tagum Norte	PH	23	15	
+Tagusao	PH	3z	16	
+Tah	MA		13	
+Tahably Glodé	CI	10	19	=tahably glode
+Tahakro	CI	3h	15	
+Tahannout	MA	fj	23	=tahannaout
+Tahannout	MA	fj	23	
+Tahapleu	CI	10	12	
+Tahara	JP	dw	32	
+Tahara	CI	95	18	
+Tahdzibichen	MX	4t	14	
+Tahdziu	MX	4t	17	
+Tahe	CN	ac	31	
+Ţāher Gūrāb	IR	8n	12	=taher gurab
+Ţāherābād	IR	5u	16	=taherabad
+Tahibli	CI	10	14	
+Tahir	TR	j3	13	
+Tahiraguhé	CI	1u	18	=tahiraguhe
+Tahitótfalu	HU	6r	18	=tahitotfalu
+Tahla	MA	da	27	
+Tahlequah	US	3k	25	
+Tahmek	MX	4t	17	
+Tahmoor	AU	2j	19	
+Tahoe Vista	US	6	13	
+Tahoka	US	9	17	
+Tahoma	US	6	12	
+Tahtaköprü	TR	jx	14	=tahtakopru
+Tahtaköprü	TR	gv	13	=tahtakopru
+Tahtalıkaradut	TR	1ao	12	=tahtalikaradut
+Tahuna	ID	18l	28	
+Tahunanui	NZ	1p4	16	
+Taï	CI	10	21	=tai
+Tai Hang	HK	dr	23	
+Tai Hang Estate (East & West)	HK	iw	20	=tai hang estate east west
+Tai Kok Tsui	HK	sr	28	
+Tai Koo	HK	dr	28	
+Tai Mei Tuk	HK	197	25	
+Tai Mong Tsai	HK	1fw	23	
+Tai O	HK	x1	17	
+Tai On Lau	HK	dr	18	
+Tai Shui Hang	HK	ol	25	
+Tai Wai	HK	ol	25	
+Tai Wo	HK	197	23	
+Tai Wo Hau	HK	1j4	26	
+Tai Yuen Estate	HK	197	23	
+Taiaçu	BR	u	19	=taiacu
+Tai’an	CN	i	26	=taian
+Tai’an	CN	i	25	=taian
+Taibach	GB	39	18	
+Taibao	TW	d4	29	
+Taïbet	DZ	1qx	26	=taibet
+Taibon Agordino	IT	o	14	
+Taifa	GH	u5	29	
+Taifu	CN	be	30	
+Taihape	NZ	qh	14	
+Taihe	CN	i	31	
+Taihe	CN	i	22	
+Taiji	CN	i	21	
+Taiji	JP	kg	16	
+Taik Gyi	MM	38	14	
+Taik Tee	MM	jo	12	
+Taiki	JP	59	19	
+Taikkyi	MM	38	32	
+Taikoo Shing	HK	dr	28	
+Tailai	CN	ac	31	
+Tailândia	BR	68	31	=tailandia
+Tailem Bend	AU	7y	13	
+Taillades	FR	1m	14	
+Taillecourt	FR	1j	11	
+Tailong	CN	i	24	
+Tain	GB	16	17	
+Tain-l'Hermitage	FR	3	19	=tain lhermitage
+Tainai	JP	h2	28	
+Taïneste	MA	da	14	=taineste
+Taino	IT	2	17	
+Tainter Lake	US	1q	15	
+Taintignies	BE	g	16	
+Taintrux	FR	e	13	
+Taió	BR	2n	25	=taio
+Taio	IT	4v	12	
+Taiobeiras	BR	f	28	
+Taiohae	PF	231	16	
+Taipa	NZ	o1	14	
+Taipalsaari	FI	py	18	
+Taipas	PT	b0	19	
+Taipas do Tocantins	BR	6y	15	
+Taipi Duidam	IN	kx	20	
+Taiping	CN	76	27	
+Taiping	CN	i	26	
+Taiping	CN	i	25	
+Taiping	CN	be	16	
+Taipingba	CN	i	17	
+Taipingchang	CN	i	22	
+Taipu	BR	5a	23	
+Taira	JP	gx	14	
+Taira	JP	hd	13	
+Tairan Camp	PH	5f	16	
+Tairov	AM	9y	16	
+Tayirove	UA	2p	17	=tairove
+Tairua	NZ	i5	13	
+Tayshet	RU	88	28	=taischet
+Taishi	JP	fk	23	
+Taishi	CN	20	17	
+Taishihe	CN	20	19	
+Taissy	FR	e	15	
+Taitou	CN	54	31	
+Taiúva	BR	u	20	=taiuva
+Taivalkoski	FI	h3	17	
+Taivassalo	FI	f3	14	
+Taixing	CN	5w	32	
+Taiyiba	IL	6b	14	
+Taiynsha	KZ	xh	23	
+Taiyuan	CN	i	21	
+Taytsy	RU	7o	16	=taizy
+Taj Pul	IN	87	31	
+Tajao	PH	23	19	
+Taytsy	RU	7o	16	=tajcy
+Tajerouine	TN	yw	25	
+Tajiri	JP	fk	21	
+Tājpur	IN	13	25	=tajpur
+Tajpura	IN	4	21	
+Tajrīsh	IR	6s	33	=tajrish
+Tajumulco	GT	mj	19	
+Tak	TH	1kz	30	
+Tak Bai	TH	1jr	26	
+Tak Long Estate	HK	hy	25	
+Takāb	IR	ae	31	=takab
+Takaba	KE	1es	26	
+Takabō	JP	ml	26	=takabo
+Takada	JP	gx	27	
+Takahagi	JP	e9	28	
+Takahama	JP	dw	31	
+Takahama	JP	pp	22	
+Takahara	JP	ik	12	
+Takaharu	JP	mf	21	
+Takahashi	JP	lx	28	
+Takahata	JP	j0	26	
+Takai	NG	10k	23	
+Takaike	JP	kg	15	
+Takaishi	JP	fk	32	
+Takajō	JP	mf	19	=takajo
+Takaka	NZ	1gb	13	
+Tākalghāt	IN	w	23	=takalghat
+Takamaka	SC	2m4	20	
+Takamori	JP	fa	20	
+Takan Wari Pora	IN	6n	14	
+Takanabe	JP	mf	25	
+Takanini	NZ	co	25	
+Takanodai	JP	8r	24	
+Takanomachi	JP	bf	22	
+Takanosu	JP	kh	25	
+Takanosu	JP	ec	22	
+Takanuki	JP	dh	19	
+Takapuna	NZ	co	23	
+Takasago	JP	ff	33	
+Takasaka	JP	av	24	
+Takashima	JP	pd	30	
+Takasu	JP	59	20	
+Takatsukadai	JP	ik	25	
+Takaungu	KE	12n	22	
+Takayama	JP	gx	33	
+Takefu	JP	pp	32	
+Takehara	JP	km	28	
+Takeley	GB	0	17	
+Takelsa	TN	n1	26	
+Takenotsuka	JP	8r	25	
+Takenouchi	JP	op	15	
+Takeo	JP	pw	29	
+Tākestān	IR	fl	32	=takestan
+Taketoyo	JP	dw	29	
+Takhatgarh	IN	2m	25	
+Takhatpur	IN	4s	25	
+Takhlibilar Pathar	IN	3x	20	
+Takht	IR	am	16	
+Takht-e Qeyşar	IR	9d	12	=takht e qeysar
+Takhtamukay	RU	o9	20	
+Takhtamygda	RU	gp	12	
+Takhtaulove	UA	5h	15	
+Tāki	IN	4f	29	=taki
+Taki	CI	33	14	
+Taki-Salékro	CI	2i	13	=taki salekro
+Takiéta	NE	11e	23	=takieta
+Takikawa	JP	59	30	
+Takikro	CI	2i	13	
+Takikro	CI	2i	12	
+Takikroum	CI	3c	14	
+Takinomiya	JP	sd	26	
+Takinoue	JP	59	16	
+Takizawa	JP	ji	31	
+Takko	JP	gq	19	
+Takkolam	IN	4	24	
+Tākli	IN	w	22	=takli
+Tako	JP	bo	24	
+Takoa	CI	32	14	
+Takobéri	CI	32	12	=takoberi
+Takoma Park	US	24	25	
+Takoréagui	CI	33	22	=takoreagui
+Takouabli	CI	10	12	
+Takouahio	CI	1u	16	
+Takpalakaha	CI	2x	13	
+Taksony	HU	6r	20	=taks
+Taksimo	RU	dg	22	
+Taksony	HU	6r	20	
+Taktaharkány	HU	9c	18	=taktaharkany
+Taktaszada	HU	9c	14	
+Taku	JP	pw	26	
+Takua Pa	TH	1po	30	
+Takub	PH	4p	15	
+Takum	NG	y6	26	
+Tāl	IN	1b	24	=tal
+Tal El	IL	6b	12	
+Tal I Mun Doc	PH	1n	17	
+Tal Shaẖar	IL	l3	13	=tal schachar
+Tal Shaẖar	IL	l3	13	=tal shahar
+Tal-y-bont	GB	39	13	=tal y bont
+Talā	EG	12x	31	=tala
+Tala	MX	1t	29	
+Tala	KE	t9	23	
+Tala	UY	k1	19	
+Tala	PH	1w	18	
+Tala	CI	3b	18	
+Tála	CY	z4	13	=tala
+Tala Bay	JO	1yn	14	
+Talabaan	PH	6i	17	
+Talaban	PH	1h	21	
+Talacogon	PH	6m	24	
+Talaga	PH	1n	18	
+Talaga	PH	1w	17	
+Talagang	PK	z	32	
+Talagante	CL	nl	31	
+Talagutong	PH	4p	21	
+Talahib Payap	PH	1w	16	
+Talahiban I	PH	1w	17	
+Talahini	CI	3c	17	
+Talahini-Tomora	CI	3c	17	=talahini tomora
+Talaibon	PH	1w	16	
+Talaigua Viejo	CO	dx	20	
+Talaināyar Agrahāram	IN	4	23	=talainayar agraharam
+Talaiyūr	IN	4	23	=talaiyur
+Talāja	IN	21	27	=talaja
+Talakag	PH	3u	21	
+Talakan	RU	gp	20	
+Talakivka	UA	4q	18	
+Talakkād	IN	14	28	=talakkad
+Talakkolattur	IN	14	27	
+Tālakkudi	IN	4	19	=talakkudi
+Talala	IN	21	26	
+Talalaivka	UA	d9	20	
+Talalaivka	UA	d9	19	
+Talalora	PH	3m	15	
+Talamanca de Jarama	ES	70	14	
+Talamba	PK	z	27	
+Talamello	IT	1e	11	
+Talamona	IT	2	18	
+Talang	PH	1n	15	
+Talanga	HN	gh	23	
+Talange	FR	e	21	
+Talangnan	PH	23	17	
+Talant	FR	1j	23	
+Talara	PE	ka	33	
+Tallard	FR	1m	14	=talarn
+Talarrubias	ES	56	17	
+Talas	KG	1xf	33	
+Talas	TR	vk	29	
+Talashkino	RU	iz	13	
+Talat-n-Ya’qoub	MA	fj	21	=talat n yaqoub
+Talata Mafara	NG	zq	30	
+Talattala	IN	14	28	
+Talavera	PH	1n	31	
+Talavera	PE	1m2	21	
+Talavera de la Reina	ES	36	32	
+Talavera La Real	ES	56	19	
+Talawakele	LK	r2	17	
+Talayuela	ES	56	21	
+Tālbahat	IN	13	24	=talbahat
+Tālcher	IN	41	29	=talcher
+Taldan	RU	gp	17	
+Taldom	RU	2v	23	
+Talea	RO	5d	13	
+Ţāleb ābād	IR	6s	19	=taleb abad
+Ţāleb Khān	IR	5c	16	=taleb khan
+Ţālebābād	IR	8n	15	=talebabad
+Talegaon Dābhāde	IN	w	30	=talegaon dabhade
+Taleigao	IN	ar	25	
+Ţālem Seh Shanbeh	IR	8n	16	=talem seh shanbeh
+Talen	IN	1b	22	
+Talence	FR	a	29	=talenca
+Talence	FR	a	29	
+Talensac	FR	s	15	
+Talent	US	47	20	
+Ţāleqān	IR	j4	18	=taleqan
+Tālera	IN	2m	20	=talera
+Tālesh Maḩalleh	IR	8n	11	=talesh mahalleh
+Talfīt	PS	2d	16	=talfit
+Talgarth	GB	39	12	
+Talghar	KZ	wk	29	
+Tālgrām	IN	13	22	=talgram
+Talgua	HN	nd	22	
+Talhanly	TM	f4	13	
+Talheim	DE	8	18	
+Talheim	DE	8	12	
+Talibon	PH	23	23	
+Talitsa	RU	6h	25	=talica
+Taligaman	PH	6m	21	
+Talihina	US	3k	11	
+Talikkulam	IN	14	26	
+Tālīkota	IN	26	28	=talikota
+Talin	AM	hm	18	
+Talinding	GM	11p	30	
+Talinka	RU	fg	17	
+Taliouine	MA	lc	21	
+Tālipādi	IN	26	20	=talipadi
+Talipan	PH	1w	18	
+Talipapa	PH	jn	29	
+Taliparamba	IN	14	31	
+Talipaw	PH	5f	20	
+Talisay	PH	1w	26	
+Talisay	PH	22	21	
+Talisay	PH	1w	19	
+Talisay	PH	1w	18	
+Talisay	PH	4p	16	
+Talisay	PH	1w	15	
+Talisay	PH	6m	15	
+Talisayan	PH	6i	19	
+Talisayan	PH	3u	18	
+Talisayan	PH	3m	15	
+Talismã	BR	6y	15	=talisma
+Talismán	MX	v	12	=talisman
+Talitay	PH	5f	25	
+Talitsa	RU	6h	25	
+Talitsy	RU	gy	20	
+Taliwang	ID	ux	31	
+Talitsa	RU	6h	25	=taliza
+Talkhapur Dumra	IN	3a	21	
+Tall Būmeh	IR	9d	12	=tall bumeh
+Tall Rif‘at	SY	rx	27	=tall rif at
+Tallaboa	PR	1pn	12	
+Tallaboa Alta	PR	1pn	15	
+Talladega	US	2r	25	
+Tallaght	IE	51	33	
+Tallang-dong	KR	14z	30	=tallang dong
+Tallangatta	AU	4w	11	
+Tallapoosa	US	25	17	
+Tallard	FR	1m	14	
+Tallassee	US	2r	18	
+Tallbīsah	SY	12i	28	=tallbisah
+Tallboda	SE	il	17	
+Tallende	FR	3	12	
+Talléré	CI	2c	21	=tallere
+Tallkalakh	SY	12i	28	
+Tallkayf	IQ	18k	27	
+Tallmadge	US	r	25	
+Talloires	FR	3	13	
+Tallulah	US	35	21	
+Ţallūzah	PS	2d	16	=talluzah
+Tállya	HU	9c	15	=tallya
+Tallymerjen	TM	ny	17	
+Tălmăcel	RO	bt	13	=talmacel
+Tălmaciu	RO	bt	20	=talmaciu
+Talmage	US	6	12	
+Talmas	FR	b	11	
+Talmassons	IT	53	18	
+Tal’menka	RU	7g	25	=talmenka
+Talmest	MA	fj	18	
+Talmine	DZ	zl	11	
+Talmon	IL		18	
+Talnakh	RU	9p	30	
+Talne	UA	9i	24	
+Talni	IN	w	19	
+Taloc	PH	1h	25	
+Talod	IN	21	25	
+Taloda	IN	w	27	
+Talodi	SD	1ku	23	
+Talofofo Village	GU	2m6	21	
+Taloje	IN	w	24	
+Talokgañgan	PH	1h	15	=talokgangan
+Talol	MX	1s	12	
+Talomo	PH	4p	17	
+Talon	PH	1h	15	
+Talospatang	PH	2y	16	
+Talovaya	RU	bh	23	
+Talove	UA	6k	13	
+Talovyy	RU	86	19	
+Taloy	PH	bp	17	
+Taloy	PH	2y	15	
+Talpa de Allende	MX	1t	22	
+Talpa-Ogrăzile	RO	6o	12	=talpa ograzile
+Talpa-Trivalea	RO	6o	15	=talpa trivalea
+Talpādi	IN	26	22	=talpadi
+Talparo	TT	1dm	13	
+Talpe	LK	c1	16	
+Tălpigi	RO	9w	14	=talpigi
+Talponada	IT	o	16	
+Talpoș	RO	6q	14	=talpos
+Talshik	KZ	xh	16	
+Talsi	LV	1ca	25	
+Talsint	MA	ga	22	
+Taltal	CL	16p	23	
+Taltal	PH	1n	19	
+Talty	US	9	14	
+Talubatib	PH	22	17	
+Talugtug	PH	1n	20	
+Taluker Char Doani	BD	fr	26	
+Taluksangay	PH	6i	21	
+Talūr	IR	cq	11	=talur
+Talusan	PH	6i	19	
+Taluya	PH	3v	19	
+Taluyers	FR	3	14	
+Talwandi Bhai	IN	z	25	
+Talwandi Sābo	IN	z	25	=talwandi sabo
+Talwāra	IN	z	26	=talwara
+Talwara	IN	6n	19	
+Talysarn	GB	39	11	
+Tam Giang	VN	s3	26	
+Tam O'Shanter Ridge	CA	81	15	=tam oshanter ridge
+Tama	US	34	16	
+Tamabo	CI	31	18	
+Tămădău Mare	RO	aq	17	=tamadau mare
+Tamafrou	CI	3b	17	
+Tamaghzah	TN	1gf	16	
+Tamahú	GT	uz	11	=tamahu
+Tamai	IT	53	14	
+Tamala	RU	fw	21	
+Tamalameque	CO	mt	20	
+Tamalín	MX	l	20	=tamalin
+Tamallalt	MA	fj	25	
+Tamalous	DZ	1g3	28	
+Tamalpais-Homestead Valley	US	6	22	=tamalpais homestead valley
+Tamalpais Valley	US	6	20	
+Tamamura	JP	hj	28	
+Taman	RU	3q	22	
+Tamán	MX	4u	12	=taman
+Taman Desa	MY	is	26	
+Taman Dusun Setia	MY	k6	15	
+Taman Greenwood	MY	9l	29	
+Taman Ikan Emas	MY	is	22	
+Taman Kota Sarang Semut	MY	8w	18	
+Taman Melati	MY	is	30	
+Taman Melawati	MY	9l	33	
+Taman Mount Austin	MY	8h	18	
+Taman Mount Austin	MY	8h	18	=taman mt austin
+Taman Naga Emas	MY	is	15	
+Taman OUG	MY	is	27	
+Taman Pelangi	MY	8h	28	
+Taman Permas Jaya	MY	8h	29	
+Taman Rajawali	MY	jd	22	
+Taman Scientex	MY	8h	27	
+Taman Senai	MY	8h	32	
+Taman Senawang Indah	MY	k6	31	
+Taman Sepang Putra	MY	9l	18	
+Taman Seremban Jaya	MY	k6	27	
+Taman Sri Sinar	MY	is	29	
+Taman Tun Dr Ismail	MY	is	28	
+Taman Universiti	MY	8h	27	
+Tamana	JP	fa	32	
+Tamanar	MA	fj	23	
+Tamandaré	BR	52	27	=tamandare
+Tamándaro	MX	1c	13	=tamandaro
+Tamania	CI	2c	12	
+Tamano	JP	lx	32	
+Tamanoi	JP	dh	21	
+Tamanredjo	SR	1hz	20	
+Tamansourt	MA	fj	27	
+Tamápatz	MX	4u	11	=tamapatz
+Tamaqua	US	5	20	
+Támara	HN	gh	16	=tamara
+Támara	CO	ty	15	=tamara
+Tamarac	US	k	31	
+Tamaraceite	ES	8f	23	
+Tāmaraikkulam	IN	4	23	=tamaraikkulam
+Tamarakutamkudiyiruppu	IN	4	23	
+Tamarana	BR	1v	24	
+Tamarin	MU	11v	22	
+Tamarindo	CR	u6	20	
+Tamarit de Llitera / Tamarite de Litera	ES	82	17	=tamarit de llitera
+Tamarit de Llitera / Tamarite de Litera	ES	82	17	=tamarit de llitera tamarite de litera
+Tamarit de Llitera / Tamarite de Litera	ES	82	17	=tamarite de litera
+Tamaru	JP	ju	24	
+Tamaryne	UA	63	11	
+Tamasane	BW	d8	11	
+Tămașda	RO	6q	12	=tamasda
+Tămăşeni	RO	75	22	=tamaseni
+Tamási	HU	k0	23	=tamasi
+Tamaşi	RO	65	21	=tamasi
+Tamași	RO	ch	13	=tamasi
+Tamasopo	MX	4u	18	
+Tamassint	MA	i4	14	
+Tamaulipas	MX	v	13	
+Tamayo	DO	19s	20	
+Tamayo	PH	2y	19	
+Tamayong	PH	4p	19	
+Tamazula	MX	45	17	
+Tamazula	MX	19	12	
+Tamazula de Gordiano	MX	1t	26	
+Tamazula de Victoria	MX	73	16	
+Tamazulápam del Espíritu Santo	MX	11	16	=tamazulapam del espiritu santo
+Tamazulapam Villa del Progreso	MX	11	19	
+Tamazulapam Villa del Progreso	MX	11	19	=tamazulapan del progreso
+Tamazulita	MX	1t	13	
+Tamazunchale	MX	4u	27	
+Tamba	JP	ff	31	
+Tamba-Sasayama	JP	ff	29	=tamba sasayama
+Tambac	PH	1h	16	
+Tambaca	MX	4u	17	
+Tambach-Dietharz	DE	2l	18	=tambach dietharz
+Tambak	PH	3v	15	
+Tambalan	PH	23	15	
+Tambalisa	PH	1h	16	
+Tambaú	BR	u	26	=tambau
+Tambilil	PH	3v	18	
+Tambo	PE	11o	19	
+Tambo	PH	22	17	
+Tambo	PH	23	17	
+Tambo	PH	22	16	
+Tambo	PH	4p	15	
+Tambo Grande	PE	ka	27	
+Tamboara	BR	1v	19	
+Tambolaka	ID	tz	29	
+Tambong	PH	3z	15	
+Tambongon	PH	23	16	
+Tambopata	PE	1eo	28	
+Tambores	UY	1kx	13	
+Tamboril	BR	4y	27	
+Tamboril	DO	zf	26	
+Tamboril do Piauí	BR	48	16	=tamboril do piaui
+Tamborine Mountain	AU	4c	21	
+Tambovka	RU	gp	21	
+Tambovka	RU	i6	17	
+Tambulig	PH	6i	21	
+Tambunan	MY	jd	27	
+Tambura	SS	1y0	26	
+Tambuwal	NG	13o	27	
+Tamchekett	MR	1np	16	
+Tamchekett	MR	1np	16	=tamchekket
+Tamcuime	MX	4u	14	
+Tame	CO	1cy	28	
+Tamenglong	IN	i0	25	
+Tamentit	DZ	o8	19	
+Tamer-e Qarah Qūzī	IR	cq	18	=tamer e qarah quzi
+Támesis	CO	7p	21	=tamesis
+Tameslouht	MA	fj	22	
+Tamesna	MA	hs	27	
+Tamest	DZ	o8	12	
+Tamgaon	IN	w	19	
+Tamiahua	MX	l	20	
+Tamiami	US	k	30	
+Taminango	CO	cv	17	
+Tamines	BE	g	21	
+Tamins	CH	ha	12	
+Tamisan	PH	4p	16	
+Tamiso	PH	23	16	
+Ţāmiyah	EG	1a2	32	=tamiyah
+Tamlang	PH	1h	15	
+Tamlūk	IN	4f	30	=tamluk
+Tamm	DE	8	23	
+Tammampatti	IN	4	26	
+Tammela	FI	se	19	
+Tammisto	FI	6v	17	
+Ţammūn	PS	2d	22	=tammun
+Tâmna	RO	ax	18	=tamna
+Tamnag	PH	3v	20	
+Tamontaka	PH	3v	19	
+Tamoowoug	MM	x8	14	
+Tamorong	PH	2y	15	
+Tamos	MX	l	17	
+Tampacán	MX	4u	15	=tampacan
+Tampakan	PH	3v	22	
+Tampakan	PH	5f	21	
+Tampamolón Corona	MX	4u	17	=tampamolon corona
+Tamparan	PH	5f	15	
+Tampate	MX	4u	17	
+Tampayan	PH	3z	16	
+Tampemoche	MX	4u	14	
+Tampico Alto	MX	l	16	
+Tampilisan	PH	6i	17	
+Tampin	MY	k6	27	
+Tampiquito	MX	98	11	
+Tampocon	PH	23	17	
+Tamra	IL	6b	27	
+Tamsalu	EE	yy	15	
+Tamsweg	AT	8c	17	
+Tamu	MM	jo	29	
+Tamugan	PH	4p	21	
+Tamuín	MX	4u	25	=tamuin
+Tamulté de las Sabanas	MX	3w	21	=tamulte de las sabanas
+Tamuning-Tumon-Harmon Village	GU	2m8	29	=tamuning tumon harmon village
+Tamura	JP	dh	29	
+Tamworth	GB	0	32	
+Tamworth	AU	2j	30	
+Tamworth	US	5e	16	
+Tamzāwah	LY	1go	21	=tamzawah
+Tân Hiệp	VN		15	=tan hiep
+Tân Ninh	VN	yh	21	=tan ninh
+Tan-Tan	MA	12c	33	=tan tan
+Tân Uyên	VN	ir	31	=tan uyen
+Tanabe	JP	kg	32	
+Tanabe	JP	l7	31	
+Tanabi	BR	u	26	
+Tanaco	MX	1c	16	
+Tanacu	RO	8j	21	
+Tanaf	SN	15w	19	
+Tanagura	JP	dh	24	
+Tanah Merah	MY	kn	27	
+Tanah Rata	MY	fb	21	
+Tanaina	US	bi	21	
+Tanais	RU	86	14	
+Tanakkangulam	IN	4	24	
+Tanakpur	IN	ek	25	
+Tānālūr	IN	14	29	=tanalur
+Tanamacoyan	MX	m	14	
+Tananger	NO	jw	20	
+Tanaquillo	MX	1c	13	
+Tănăsoaia	RO	8z	16	=tanasoaia
+Tanauan	PH	1w	31	
+Tanauan	PH	3m	24	
+Tanauan	PH	1w	31	=tanauan city
+Tanay	PH	1w	31	
+Tanay	CH	cz	12	
+Tanba	JP	ff	32	
+Tanbi	CI	3c	20	
+Tancacha	AR	5g	19	
+Tancanhuitz	MX	4u	17	
+Tancanhuitz	MX	4u	17	=tancanhuitz de santos
+Tancarville	FR	12	12	
+Tancazahuela	MX	l	12	
+Tanchang Chengguanzhen	CN	20	28	
+Tancítaro	MX	1c	20	=tancitaro
+Tancoco	MX	l	14	
+Tāndā	IN	13	32	=tanda
+Tānda	IN	13	29	=tanda
+Tanda	CI	3c	28	
+Tandag	PH	6m	28	
+Tandag	PH	6m	28	=tandag city
+Tandahimba	TZ	pu	25	
+Tandai	SB	1ta	26	
+Tandaltī	SD	zo	27	=tandalti
+Ţăndărei	RO	b4	23	=tandarei
+Tandayag	PH	23	17	
+Tandjouaré	TG	1kp	13	=tandjouare
+Tandlianwala	PK	z	28	
+Tando Jam	PK	72	31	
+Tando Mitha Khan	PK	72	16	
+Tandoc	PH	2y	17	
+Tāndoni	IN	4	30	=tandoni
+Tandragee	GB	7v	16	
+Tandur	IN	57	31	
+Tandzumadz	MX	4u	13	
+Tandzut	AM	9y	15	
+Taneatua	NZ	mr	13	
+Taneto	IT	1e	13	
+Tanetze de Zaragoza	MX	11	12	
+Taneytown	US	24	20	
+Tanfang	CN	54	33	
+Tanfield	GB	0	13	
+Tăng Krâsăng	KH	x6	23	=tang krasang
+Tangal	PH	3z	17	
+Tangalle	LK	c1	22	=tangalla
+Tangalle	LK	c1	22	
+Tangamourou	CI	3c	15	
+Tangancícuaro de Arista	MX	1c	24	=tangancicuaro
+Tangancícuaro de Arista	MX	1c	24	=tangancicuaro de arista
+Tanganhuato	MX	1l	17	
+Tânganu	RO	ch	15	=tanganu
+Tangapur	IN	57	21	
+Tangará	BR	5a	23	=tangara
+Tangará	BR	2n	21	=tangara
+Tangba	CN	i	29	
+Tangbian	CN	4i	19	
+Tangdhār	IN	6n	22	=tangdhar
+Tange	CN	20	28	
+Tangelo Park	US	k	15	
+Tangent	US	47	12	
+Tangerhütte	DE	2b	20	=tangerhutte
+Tangerine	US	k	16	
+Tangermünde	DE	2b	22	=tangermunde
+Tangfang	CN	i	25	
+Tangga’an	CN	20	16	=tanggaan
+Tanggulangin	ID	b2	28	
+Tanghe	CN	i	24	
+Tangi	PK	cc	28	
+Tāngi	IN	41	18	=tangi
+Tangiteroria	NZ	o1	14	
+Tangjiafang	CN	7e	13	
+Tangjiazhuang	CN	hc	32	
+Tangjin	KR	v8	28	
+Tangkak	MY	8h	28	
+Tangke	PH	23	17	
+Tangkou	CN	7c	18	
+Tangla	IN	3x	25	
+Tanglang	CN	4i	16	
+Tanglewilde	US	1y	19	
+Tanglewilde-Thompson Place	US	1y	19	=tanglewilde
+Tanglewilde-Thompson Place	US	1y	19	=tanglewilde thompson place
+Tangmere	GB	0	17	
+Tangnan	PH	23	16	
+Tañgo	PH	3v	15	=tango
+Tangob	PH	1w	16	
+Tangoumassou	CI	2i	14	
+Tangping	CN	4i	32	
+Tangstedt	DE	1x	20	
+Tangstedt	DE	1x	14	
+Tanguá	BR	7t	28	=tangua
+Tangua	CO	cv	18	
+Tangub	PH	3u	27	
+Tanguiéta	BJ	11n	27	=tanguieta
+Tangwani	PK	72	22	
+Tangwei	CN	4i	20	
+Tangwu	CN	54	33	
+Tangxiang	CN	i	31	
+Tangyan	MM	ix	28	
+Tangzhai	CN	io	31	
+Tangzhang	CN	5w	30	
+Tanhaçu	BR	1o	25	=tanhacu
+Tanhasso	CI	95	13	
+Tanhuato de Guerrero	MX	1c	23	
+Tanhuixco	MX	m	12	
+Taninges	FR	3	17	
+Tanintharyi	MM	116	19	
+Taniperla	MX	v	15	
+Şān al Ḩajar al Qiblīyah	EG	om	27	=tanis
+Tanjay	PH	23	32	
+Tanjay	PH	23	32	=tanjay city
+Tanji	GM	er	25	
+Tanjia	CN	i	24	
+Tanjong Malim	MY	bg	31	
+Tanjung	ID	1g5	29	
+Tanjung Balai	ID	1kb	30	
+Tanjung Bungah	MY	ew	24	
+Tanjung Piandang	MY	bg	21	
+Tanjung Rambutan	MY	bg	12	
+Tanjung Sepat	MY	9l	26	
+Tanjung Tokong	MY	ew	23	
+Tanjungagung	ID	194	30	
+Tanjungtiram	ID	i2	26	
+Tank	PK	cc	29	
+Tankamān	IR	j4	18	=tankaman
+Tankāra	IN	21	22	=tankara
+Tankerton	GB	0	19	
+Tankéssi	CI	3c	20	=tankessi
+Tankhoy	RU	dg	11	
+Tanki Leendert	AW		26	
+Tankovoye	UA	30	13	
+Tankuché	MX	bk	11	=tankuche
+Tanlad	PH	4p	15	
+Tanlajás	MX	4u	13	=tanlajas
+Tanlay	FR	1j	12	
+Tann	DE	1z	18	
+Tann	DE	1	18	
+Tann	CH	6p	16	
+Tanna	DE	2l	18	
+Tannenberg	DE	1f	12	
+Tannenbergsthal	DE	1f	13	
+Tanner	US	1y	11	
+Tanneron	FR	1m	13	
+Tannersville	US	5	16	
+Tännesberg	DE	1	13	=tannesberg
+Tannhausen	DE	8	14	
+Tannheim	DE	8	15	
+Tannheim	AT	5b	11	
+Tannum Sands	AU	4c	19	
+Tano	JP	k5	16	
+Tano Sakassou	CI	2x	11	
+Tanokuchi	JP	g5	20	
+Tanolong	PH	2y	16	
+Tanosso	CI	3h	18	
+Tanou	CI	2x	11	
+Tanout	NE	11e	28	
+Tanping	CN	20	23	
+Tanque	ES	8f	16	
+Tanque d'Arca	BR	8l	19	=tanque darca
+Tanque do Piauí	BR	48	15	=tanque do piaui
+Tanque Novo	BR	1o	25	
+Tanque Verde	US	4h	25	
+Tanques	MX	45	13	
+Tanquián de Escobedo	MX	4u	23	=tanquian de escobedo
+Tanquinho	BR	1o	21	
+Tanr Balidih	IN	3r	21	
+Tansa	RO	5q	17	
+Tansa	RO	5q	11	
+Tānsen	NP	1b0	26	=tansen
+Tansley	GB	0	12	
+Tantangan	PH	3v	22	
+Ţânţăreni	RO	aj	16	=tantareni
+Tântava	RO	93	12	=tantava
+Tantima	MX	l	13	
+Tantou	CN	7c	31	
+Tantoyuca	MX	l	28	
+Tantramar	CA	5v	24	
+Tanuku	IN	3d	32	
+Tanumshede	SE	6w	15	=tanum
+Tanuma	JP	kt	27	
+Tanūmah	SA	qz	23	=tanumah
+Tanumshede	SE	6w	15	
+Tanunda	AU	7y	18	
+Tanushimarumachi-toyoki	JP	cb	26	=tanushimarumachi toyoki
+Tanute	MX	4u	13	
+Tanvald	CZ	dt	20	
+Tanwan	CN	7e	13	
+Tanza	PH	1h	17	
+Tanza	PH	1h	16	
+Tanzybey	RU	9p	14	
+Taobin	CN	20	22	
+Taobly	CI	10	22	
+Taolin	CN	54	28	
+Taoluo	CN	54	31	
+Taopingxiang	CN	20	23	
+Tāoru	IN	5t	26	=taoru
+Taos	US	69	20	
+Taos	US	27	12	
+Taos Pueblo	US	69	12	
+Taoudenni	ML	26m	20	=taoudeni
+Taoudenni	ML	26m	20	
+Taoudi	CI	3c	19	
+Taounate	MA	da	29	
+Taoyan	CN	20	19	
+Taoyuan	CN	5w	30	
+Taoyuan	CN	76	28	
+Taoyuan	CN	4i	22	
+Taoyuan Ju	CN	4i	20	
+Taozhuang	CN	54	31	
+Tapa	IN	z	26	
+Tapa	EE	yy	20	
+Teresina de Goiás	BR	3j	16	=tapa olho
+Tapah Road	MY	bg	27	
+Tapalapa	MX	v	15	
+Tapalapan	MX	l	15	
+Tapalpa	MX	1t	20	
+Tapalqué	AR	58	23	=tapalque
+Tapanalá	MX	11	13	=tapanala
+San Pedro Tapanatepec	MX	11	21	=tapanatepec
+Taparuba	BR	f	17	
+Tapas	PH	1h	15	
+Tapauá	BR	bc	25	=tapaua
+Tapayan	PH	5f	17	
+Tapéguhé	CI	1u	17	=tapeguhe
+Tapéguia	CI	1u	17	=tapeguia
+Tapejara	BR	18	26	
+Tapejara	BR	1v	24	
+Tapel	PH	43	15	
+Tapera	BR	18	22	
+Tapera	BR	2n	13	
+Taperakan	AM	ao	18	
+Tapéré	CI	2c	12	=tapere
+Taperoá	BR	1o	26	=taperoa
+Taperoá	BR	42	24	=taperoa
+Tapes	BR	18	24	
+Tapéyo	CI	33	11	=tapeyo
+Tapfheim	DE	1	18	
+Taphan Hin	TH	1fp	27	
+Tapi	AL	ie	14	
+Tapia	PH	4p	16	
+Tapia de Casariego	ES	d7	17	
+Tapias de Santa Cruz (Pedro Ruiz González)	MX	55	13	=tapias de santa cruz pedro ruiz gonzalez
+Gvardeysk	RU	jj	24	=tapiau
+Tapijulapa	MX	3w	16	
+Tapikan	PH	5f	15	
+Tapilon	PH	23	21	
+Tapilula	MX	v	22	
+Taping	IN	3r	19	
+Tápióbicske	HU	6r	17	=tapiobicske
+Tápiógyörgye	HU	6r	17	=tapiogyorgye
+Tápióság	HU	6r	16	=tapiosag
+Tápiószecső	HU	6r	20	=tapioszecso
+Tápiószele	HU	6r	20	=tapioszele
+Tápiószentmárton	HU	6r	19	=tapioszentmarton
+Tápiószőlős	HU	6r	16	=tapioszolos
+Tapira	BR	1v	19	
+Tapira	BR	f	18	
+Tapiraí	BR	u	21	=tapirai
+Tapiraí	BR	f	14	=tapirai
+Tapiramutá	BR	1o	25	=tapiramuta
+Tapiratiba	BR	u	23	
+Táplánszentkereszt	HU	rv	15	=taplanszentkereszt
+Tapleu	CI	10	12	
+Taplow	GB	0	15	
+Tapolca	HU	le	26	
+Tapon	PH	23	19	
+Tapon	PH	23	15	
+Taponnat	FR	a	12	=taponac e florinhac
+Taponnat	FR	a	12	
+Tapotzingo	MX	3w	16	
+Tappahannock	US	2f	16	
+Tappan	US	c	20	
+Tappeh-ye Esmā‘īlābād	IR	5c	14	=tappeh ye esma ilabad
+Tappenbeck	DE	j	12	
+Tapukrāh	IN	2m	22	=tapukrah
+Tapulikaupunki	FI	6v	21	
+Tapurah	BR	6l	24	
+Ţāqānak	IR	at	20	=taqanak
+Taquara	BR	18	30	
+Taquaraçu de Minas	BR	f	18	=taquaracu de minas
+Taquaral de Goiás	BR	3j	18	=taquaral
+Taquaral	BR	u	16	
+Taquaral de Goiás	BR	3j	18	=taquaral de goias
+Taquarana	BR	8l	25	
+Taquari	BR	18	26	
+Taquaritinga	BR	u	30	
+Taquaritinga do Norte	BR	52	26	
+Taquarituba	BR	u	26	
+Taquarivaí	BR	u	20	=taquarivai
+Taquaruçu do Sul	BR	18	16	=taquarucu do sul
+Taquarussu	BR	aw	17	
+Taquile	PE	lp	14	
+Tār	IN	3a	20	=tar
+Tar	HU	k8	14	
+Tar	HR	nc	13	
+Tar	HR	nc	13	=tar bei porec
+Tara	RU	hr	27	
+Tara	JP	pw	22	
+Tara	AU	4c	15	
+Tara	PH	22	14	
+Tara Hills	US	6	19	
+Tarabai	BR	u	20	
+Tarabha	IN	41	21	
+Felipe Carrillo Puerto	MX	73	14	=tarabillas
+Tarabuco	BO	1hy	15	
+Taraclia	MD	26n	27	
+Taraco	PE	lp	14	
+Taradeau	FR	1m	14	
+Taradell	ES	2q	19	
+Tarāghin	LY	1f2	21	=taraghin
+Taragi	JP	fa	22	
+Taragual	HN	nd	11	
+Tarakaniv	UA	e3	13	
+Tarakea	TZ	x9	25	
+Tarakeswar	IN	4f	27	
+Taraklı	TR	w4	18	=tarakli
+Taraclia	MD	26n	27	=tarakliya
+Tarama	JP	hd	12	
+Tāramangalam	IN	4	27	=taramangalam
+Tarāna	IN	1b	26	=tarana
+Tārānagar	IN	2m	28	=taranagar
+Taranagar	IN	hg	24	
+Tarancón	ES	36	24	=tarancon
+Tarandacuao	MX	19	21	
+Tarangnan	PH	3m	16	
+Tarapacá	CO	1rs	16	=tarapaca
+Tārāpur	IN	w	21	=tarapur
+Tārāpur	IN	3a	21	=tarapur
+Tarapur Pt VI	IN	3x	21	
+Tarapur VII	IN	3x	20	
+Tarará	CU	yq	18	=tarara
+Tarare	FR	3	22	
+Tarariras	UY	108	20	
+Taraš	RS	4e	12	=taras
+Tarascon	FR	1m	24	=tarasco
+Tarascon	FR	1m	24	
+Tarascon-sur-Ariège	FR	h	17	=tarascon sur ariege
+Tarascon	FR	1m	24	=tarascona
+Tarashcha	UA	83	24	
+Tarasivka	UA	2s	16	
+Tarasivka	UA	5h	12	
+Tarasivka	UA	7n	12	
+Tarasivka	UA	5h	11	
+Tarasivtsi	UA	3s	19	
+Tarasovka	RU	2v	16	
+Tarasovskiy	RU	86	22	
+Tarasivtsi	UA	3s	19	=tarassivtsi
+Tarazona	ES	82	23	=tarassona
+Tarata	BO	ov	21	
+Tarata	PE	161	16	
+Tarato	CI	2c	15	
+Tarauacá	BR	os	29	=tarauaca
+Tarazona	ES	82	23	
+Tarazona	ES	82	23	=tarazona de aragon
+Tarazona de la Mancha	ES	36	20	
+Tarbes	FR	h	31	=tarba
+Tarbagatay	RU	dg	18	
+Tarbagatay	RU	bv	15	
+Tarbaj	KE	1gp	16	
+Tarbert	GB	16	12	
+Tarbes	FR	h	31	
+Tarbolton	GB	16	14	
+Tarbor-e Lāy Bīsheh	IR	5l	13	=tarbor e lay bisheh
+Tarboro	US	1i	24	
+Tărcaia	RO	6q	16	=tarcaia
+Tarcal	HU	9c	17	
+Tarcău	RO	75	18	=tarcau
+Tarcea	RO	6q	17	
+Tarcento	IT	53	20	
+Tarch’a Sodo	ET	1c6	26	=tarcha sodo
+Tarcienne	BE	g	15	
+Tarczyn	PL	3t	18	
+Tard	HU	9c	11	
+Tardienta	ES	82	11	
+Tardos	HU	h0	13	
+Tare	RW	f1	17	
+Tarecuato	MX	1c	21	
+Taree	AU	2j	24	
+Tarejero	MX	1c	13	
+Taremskoye	RU	84	16	
+Tarentum	US	5	18	
+Taretan	MX	1c	20	
+Taretán	MX	19	12	=taretan
+Tarfaya	MA	1o5	19	
+Tarforst	DE	q	13	
+Targanice	PL	28	17	
+Targon	FR	a	14	
+Targovishte	BG	1l2	32	=targovichte
+Targovishte	BG	1l2	32	
+Targovishte	BG	1l2	32	=targovisjte
+Targovishte	BG	1l2	32	=targoviste
+Targovishte	BG	1l2	32	=targovixte
+Targovishte	BG	1l2	32	=targowischte
+Targowisko	PL	28	13	
+Târgşoru Vechi	RO	5d	22	=targsoru vechi
+Târgu Bujor	RO	9w	19	=targu bujor
+Târgu Cărbuneşti	RO	aj	22	=targu carbunesti
+Târgu Frumos	RO	5q	25	=targu frumos
+Târgu Neamţ	RO	75	26	=targu neamt
+Târgu Ocna	RO	65	24	=targu ocna
+Târgu Secuiesc	RO	es	26	=targu secuiesc
+Târgu Trotuş	RO	65	20	=targu trotus
+Targuist	MA	i4	24	
+Târguşor	RO	a1	17	=targusor
+Tarhit Ouled Hellal	DZ	y5	16	
+Tarhjicht	MA	12c	21	
+Tarhuna	LY	1gz	30	
+Tari	PG	2cc	25	
+Tarján	HU	h0	16	=tarian
+Tăriceni	RO	5d	15	=tariceni
+Tarīchar Kalān	IN	1b	21	=tarichar kalan
+Ţarīf Kalbā	AE	1id	30	=tarif kalba
+Tarifa	ES	y	25	
+Tariffville	US	4z	12	
+Ţarigrad	MD	1sy	18	=tarigrad
+Tariji	PH	1n	15	
+Tarikere	IN	26	28	
+Tarímbaro	MX	1c	20	=tarimbaro
+Tarimoro	MX	19	24	
+Tarinkot	AF	24g	26	
+Tariric	PH	22	15	
+Tariverde	RO	a1	12	
+Tarján	HU	h0	16	=tarjan
+Tarkastad	ZA	6t	20	
+Tarkhankut	UA	30	15	
+Tarki	RU	6c	22	
+Tarkio	US	27	13	
+Tarko-Sale	RU	ph	25	=tarko sale
+Tarkwa	GH	er	30	
+Tarlapalli	IN	57	22	
+Tarleton	GB	0	21	
+Tărlungeni	RO	c3	21	=tarlungeni
+Tarm	DK	8q	18	
+Tarma	PE	lj	30	
+Tarmstedt	DE	j	17	
+Tarn Taran	IN	z	31	
+Tarna Mare	RO	9t	15	
+Tarnalelesz	HU	eg	14	
+Tarnaörs	HU	eg	14	=tarnaors
+Târnava	RO	6o	14	=tarnava
+Târnava	RO	bt	13	=tarnava
+Târnăveni	RO	7q	28	=tarnaveni
+Tarnawa Dolna	PL	28	13	
+Tarnawatka	PL	6u	11	
+Tårnby	DK	ab	23	=tarnby
+Tarnobrzeg	PL	3l	31	
+Tarnogaj	PL	4j	22	
+Tarnogród	PL	6u	17	=tarnogrod
+Tarnogskiy Gorodok	RU	h6	19	
+Tárnok	HU	6r	21	=tarnok
+Tarnos	FR	a	23	
+Târnova	RO	8e	21	=tarnova
+Târnova	RO	9z	15	=tarnova
+Tarnow	DE	3n	12	
+Tarnów Opolski	PL	9r	17	=tarnow opolski
+Tarnowiec	PL	28	13	
+Tarnowiec	PL	3l	12	
+Tarnowskie Góry	PL	2w	32	=tarnowitz
+Tarnówka	PL	4a	12	=tarnowka
+Tarnowo Podgórne	PL	4a	18	=tarnowo podgorne
+Tarnowskie Góry	PL	2w	32	=tarnowskie gory
+Tärnsjö	SE	jq	12	=tarnsjo
+Taro	SB	29y	15	
+Taromske	UA	7z	23	
+Tarong	PH	1h	15	
+Taronik	AM	9y	15	
+Tarouca	PT	m3	18	
+Taroudant	MA	lc	32	=taroudannt
+Taroudant	MA	lc	32	
+Tarusa	RU	fq	22	=taroussa
+Bessarabske	UA	2p	20	=taroutyne
+Tarp	DE	1x	19	
+Tarpa	HU	a4	15	
+Tarpey Village	US	6	17	
+Tarpon Springs	US	k	26	
+Tarporley	GB	0	16	
+Tarqui	CO	i8	25	
+Tarquinia	IT	2h	23	
+Tarqūmyā	PS	2d	24	=tarqumya
+Tarrafal	CV	1qr	27	
+Tarrafal de São Nicolau	CV	2m9	22	=tarrafal de san nicolas
+Tarrafal de São Nicolau	CV	2m9	22	=tarrafal de sao nicolau
+Tarrafas	BR	4y	21	
+Tarragona	PH	4p	17	
+Tarrant	US	2r	20	
+Tàrrega	ES	2q	24	=tarrega
+Tarrenz	AT	5b	14	
+Tarro	AU	2j	13	
+Tarrytown	US	c	23	
+Tårs	DK	ei	14	=tars
+Tarsadi	IN	21	27	
+Tarsali	IN	21	19	
+Tarxien	MT	2m2	25	=tarscen
+Tarsia	IT	2k	13	
+Tarsīāb	IR	64	14	=tarsiab
+Tarskoye	RU	n4	18	
+Tarso	CO	7p	17	
+Tartagal	AR	dd	32	
+Tartar	AZ	2ma	29	
+Tartaro	PH	1n	19	
+Tartarugalzinho	BR	rz	25	
+Tartas	FR	a	16	
+Tărtăşeşti	RO	5s	20	=tartasesti
+Tartiki	TJ	ko	15	
+Tarub	ID	a5	32	
+Taroudant	MA	lc	32	=tarudante
+Tarui	JP	gx	27	
+Tarumã	BR	u	24	=taruma
+Tarumirim	BR	f	24	
+Tarumizu	JP	ec	26	
+Tarumovka	RU	6c	19	
+Tarusa	RU	fq	22	
+Tarusan	PH	3z	16	
+Tārūt	SA	9q	32	=tarut
+Bessarabske	UA	2p	20	=tarutine
+Tarutung	ID	i2	30	
+Bessarabske	UA	2p	20	=tarutyne
+Tarvasjoki	FI	f3	14	
+Tarvin	GB	0	15	
+Tarvisio	IT	53	15	
+Ţarvīzak	IR	fl	11	=tarvizak
+Tarxien	MT	2m2	25	
+Tarzo	IT	o	13	
+Tășad	RO	6q	12	=tasad
+Taşağıl	TR	7h	18	=tasagil
+Tasbuget	KZ	xd	24	
+Taşca	RO	75	17	=tasca
+Tashir	AM	h1	21	=taschir
+Tasco	CO	ak	15	
+Taseyevo	RU	9p	21	
+Tāsgaon	IN	w	28	=tasgaon
+Tash-Kumyr	KG	sb	26	=tash kumyr
+Tashan	CN	5w	30	
+Tashanta	RU	ot	14	
+Tashara	RU	ed	17	
+Tashir	AM	h1	21	
+Tashiro	JP	gq	23	
+Tāshkūh-e Soflá	IR	64	11	=tashkuh e sofla
+Tashqorghan	CN	5j	21	=tashkurgan
+Tashla	RU	f2	20	
+Tashlyk	UA	9i	14	
+Tashqorghan	CN	5j	21	
+Tashtagol	RU	bz	26	
+Tashtyp	RU	ps	20	
+Tasiilaq	GL	1wu	14	
+Taşkent	TR	l5	24	=taskent
+Tasker	NE	11e	13	
+Taşköprü	TR	qd	26	=taskopru
+Taşköprü	TR	16h	16	=taskopru
+Taşlı	TR	o5	11	=tasli
+Taşlıçay	TR	j3	21	=taslicay
+Tăşnad	RO	9t	23	=tasnad
+Taşobası	TR	c5	11	=tasobasi
+Taşova	TR	11l	26	=tasova
+Tasovčići	BA	5p	14	=tasovcici
+Tasovice	CZ	46	12	
+Tasqala	KZ	uw	20	
+Tasquillo	MX	1s	17	
+Tass	HU	9b	16	
+Tassara	NE	xv	16	
+Tassila	MA	lc	23	
+Tassin-la-Demi-Lune	FR	3	25	=tassin la demi lune
+Tasso Fragoso	BR	44	21	
+Tassullo	IT	4v	13	
+Tasovice	CZ	46	12	=tasswitz
+Tasti Tea Garden	IN	4f	19	
+Tasty	KZ	rb	12	
+Taşucu	TR	c5	24	=tasucu
+Tasūj	IR	5c	21	=tasuj
+Ţasūj	IR	5l	18	=tasuj
+Taszár	HU	je	14	=taszar
+Tát	HU	h0	19	=tat
+Tata	HU	h0	27	
+Tata	MA	lc	25	
+Tataháza	HU	9b	12	=tatahaza
+Tatahuicapá	MX	11	13	=tatahuicapa
+Tatahuicapan	MX	l	22	
+Tatakamotonga	TO	sp	14	
+Tataltepec de Valdés	MX	11	16	=tataltepec de valdes
+Tatamy	US	5	12	
+Tătărani	RO	5s	20	=tatarani
+Tătărani	RO	5d	16	=tatarani
+Tătăranu	RO	8z	20	=tataranu
+Tătărăștii de Jos	RO	6o	15	=tatarastii de jos
+Tătărăștii de Sus	RO	6o	13	=tatarastii de sus
+Tatarbunary	UA	2p	22	=tatarbounary
+Tatarbunary	UA	2p	22	
+Tatariv	UA	9o	13	
+Tatarka	RU	7i	20	
+Tatarsk	RU	ed	26	
+Tatarskaya Kargala	RU	f2	17	
+Tatarskaya Pishlya	RU	ja	16	
+Tătaru	RO	df	15	=tataru
+Tătaru	RO	5d	13	=tataru
+Tătăruşi	RO	5q	20	=tatarusi
+Tatau	MY	cj	28	
+Tataurovo	RU	dg	15	
+Tatauzoquico	MX	m	14	
+Tatebayashi	JP	hj	33	
+Tateishi	JP	ji	20	
+Tateyama	JP	bo	31	
+Tathra	AU	2j	13	
+Tāti	IN	3r	23	=tati
+Tati Siding	BW	1bf	23	
+Tating	DE	1x	11	
+Tatinghem	FR	b	14	
+Tatishchevo	RU	d3	21	
+Tatkavaklı	TR	gv	17	=tatkavakli
+Tatkon	MM	jo	29	
+Tatou	CN	7c	18	
+Tatoxcac	MX	m	18	
+Tatsinskaya	RU	86	23	
+Tatsugō	JP	ec	20	=tatsugo
+Tatsuiwa	JP	hj	17	
+Tatsuno	JP	ff	33	
+Tatsuno	JP	bf	25	
+Tatsuno-kita	JP	ik	26	=tatsuno kita
+Tatsunochō-tominaga	JP	ff	29	=tatsunocho tominaga
+Tattānkuttai	IN	4	26	=tattankuttai
+Tāttayyangārpettai	IN	4	23	=tattayyangarpettai
+Tattendorf	AT	2o	13	
+Tattenhall	GB	0	14	
+Tătuleşti	RO	6a	13	=tatulesti
+Tatum	US	9	13	
+Tatura	AU	4w	18	
+Tatvan	TR	101	33	
+Taxadho	MX	1s	13	=tatxadho
+Tau	NO	jw	17	
+Tauá	BR	4y	30	=taua
+Tauberbischofsheim	DE	8	23	
+Taucha	DE	1f	24	
+Tauche	DE	3y	18	
+Täuffelen	CH	5z	15	=tauffelen
+Taufkirchen	DE	1	25	
+Taufkirchen	DE	1	21	
+Taufkirchen	DE	1	12	
+Taugl	AT	8c	12	
+Taujica	HN	ns	12	
+Tokār	SD	rn	28	=taukar
+Taukkyan	MM	38	23	
+Taulabé	HN	ih	18	=taulabe
+Taulé	FR	s	16	=taule
+Taulignan	FR	3	13	
+Taulignan	FR	3	13	=taulinhan
+Taulov	DK	85	17	
+Taumarunui	NZ	qh	19	
+Taung Chaung	MM	38	13	
+Taung Kone	MM	38	15	
+Taungdwingyi	MM	12q	31	
+Taungoh	PH	5f	15	
+Taungtalok	MM	38	16	
+Taungup	MM	w2	27	
+Taunoa	PF	of	18	
+Taunton	GB	0	32	
+Taunton	US	1g	31	
+Taunusstein	DE	1z	27	
+Taupiri	NZ	i5	15	
+Taupo	NZ	i5	27	
+Taupont	FR	s	14	
+Taura	DE	1f	16	
+Taurage	LT	1l5	30	
+Tauramena	CO	ty	27	
+Taurano	IT	17	13	
+Taurasi	IT	17	14	
+Tăureni	RO	al	11	=taureni
+Tauriac	FR	a	13	
+Tauriano	IT	53	11	
+Taurianova	IT	2k	23	
+Taurisano	IT	2u	22	
+Taurage	LT	1l5	30	=tauroggen
+Domažlice	CZ	9s	22	=taus
+Taūshyq	KZ	xf	16	=taushyq
+Tauste	ES	82	21	=taust
+Tauste	ES	82	21	
+Tauţ	RO	8e	16	=taut
+Tăut	RO	6q	11	=taut
+Tautenhain	DE	2l	12	
+Tăuteu	RO	6q	19	=tauteu
+Tăuții-Măgherăuș	RO	8i	17	=tautii magheraus
+Tautira	PF	of	15	
+Tauxigny	FR	1d	12	
+Tavagnacco	IT	53	23	
+Tabanac	FR	a	11	=tavanac
+Tavannes	CH	5z	17	
+Tavarede	PT	ho	21	
+Tavares	US	k	25	
+Tavares	BR	42	24	
+Tavares	BR	18	19	
+Tavarnelle Val di Pesa	IT	29	20	
+Tavarnuzze	IT	29	18	
+Tavas	TR	hp	24	
+Tavaux	FR	1j	18	
+Tavazzano	IT	2	19	
+Tavda	RU	6h	29	
+Tafers	CH	fp	17	=tavel
+Tavel	FR	h	13	
+Tavera	MX	1c	11	
+Taverna	IT	2k	17	
+Taverna	IT	2k	15	
+Taverna Ravindola	IT	ft	12	
+Taverne D'Arbia	IT	29	15	=taverne darbia
+Tavernelle	IT	8p	17	
+Tavernelle	IT	4r	14	
+Tavernelle	IT	o	13	
+Tavernerio	IT	2	19	
+Tavernes Blanques	ES	2t	22	
+Tavernes de la Valldigna	ES	2t	25	
+Tavernier	US	k	15	
+Tavernola Bergamasca	IT	2	14	
+Taverny	FR	p	27	
+Tavers	FR	1d	12	
+Taveta	KE	1ky	26	
+Taviano	IT	2u	23	
+Tavier	BE	g	12	
+Tavildara	TJ	th	21	
+Tavilzhanka	UA	79	14	
+Taviran	PH	5f	16	
+Tavistock	GB	0	23	
+Tavistock	CA	2g	16	
+Tavo	IT	o	11	
+Tavrichanka	RU	9k	21	
+Tavricheskoye	RU	hr	23	
+Tavriia	UA	7n	12	
+Tavriysk	UA	7n	22	=tavriisk
+Tavriiske	UA	7n	15	
+Tavriiske	UA	7x	12	
+Tavriysk	UA	7n	22	
+Távros	GR	6j	24	=tavros
+Tavrychanka	UA	7n	13	
+Tavryiske	UA	7x	17	
+Tavşancıl	TR	mw	17	=tavsancil
+Tavşanlı	TR	ud	31	=tavsanli
+Tavşanlı	TR	mw	14	=tavsanli
+Tavua	FJ	er	21	
+Tavullia	IT	4r	15	
+Tavush	AM	kd	13	
+Taw Kha Lu	MM	38	14	
+Taw Kha Yan Lay	MM	38	18	
+Taw Ku Ah Shey	MM	38	15	
+Taw Lan	MM	38	15	
+Taw Pyar	MM	116	21	
+Tawagan	PH	6i	16	
+Tawakule	CN	5j	27	
+Tawala	PH	23	16	
+Tawan tawan	PH	4p	17	
+Tawang Town	IN	kx	23	
+Tawara	CI	2c	20	
+Tawaramoto	JP	ik	28	
+Tawas City	US	1k	15	
+Tavda	RU	6h	29	=tawda
+Tawern	DE	q	15	
+Taxa Cheya	IQ	wt	16	
+Taxach	AT	8c	17	
+Taxadho	MX	1s	13	
+Taxco de Alarcón	MX	1l	31	=taxco
+Taxco	MX	3w	14	
+Tlaxco (Santiago Tlaxco)	MX	m	14	=taxco
+Taxco de Alarcón	MX	1l	31	=taxco de alarcon
+Taxco el Viejo	MX	1l	17	
+Taxe Cheya Azadiye	IQ	wt	16	
+Taxiárches	GR	ah	12	=taxiarches
+Taxisco	GT	w5	20	
+Taxkowrük	CN	5j	25	=taxkowruk
+Los Taxtes	MX	45	14	=taxtes
+Tây Đằng	VN	bm	24	=tay dang
+Tây Mỗ	VN	bm	29	=tay mo
+Tây Tựu	VN	bm	29	=tay tuu
+Tayabas Ibaba	PH	1w	15	
+Tayabo	PH	1n	18	
+Tayahua	MX	55	15	
+Tayaman	PH	3z	19	
+Tayan	KG	pk	14	
+Tayāsīr	PS	2d	15	=tayasir
+Tāybād	IR	7k	29	=taybad
+Tayeeglow	SO	1m8	15	
+Tayga	RU	bz	26	
+Tayginka	RU	ag	13	
+Tayikkād	IN	14	20	=tayikkad
+Tayirove	UA	2p	17	
+Taylor	US	1k	31	
+Taylor	US	9	24	
+Taylor	US	5	20	
+Taylor	US	4h	18	
+Taylor	US	2r	15	
+Taylor	US	2r	14	
+Taylor	CA	4d	12	
+Taylor Creek	US	k	18	
+Taylor Lake Village	US	9	17	
+Taylor Mill	US	3g	20	
+Taylors	US	3i	26	
+Taylors Falls	US	2a	11	
+Taylorsville	US	5i	31	
+Taylorsville	US	1i	15	
+Taylorsville	US	4k	12	
+Taylorsville	US	3g	12	
+Taylorville	US	n	23	
+Taymā’	SA	1kw	28	=tayma
+Tayo	CI	33	20	
+Tayoltita	MX	73	19	
+Taypano	PH	3u	16	
+Tayport	GB	16	18	
+Taysan	PH	1w	19	
+Tayshet	RU	88	28	
+Taytay	PH	3z	21	
+Taytay	PH	3u	16	
+Taytay	PH	1w	16	
+Taytay	PH	23	13	
+Taytayan	PH	4p	20	
+Taytayan	PH	23	17	
+Taytsy	RU	7o	16	=taytsi
+Taytsy	RU	7o	16	
+Tayturka	RU	88	19	
+Tayu	ID	a5	27	
+Tayud	PH	23	21	
+Tayug	PH	2y	23	
+Tayum	PH	bp	15	
+Taywanak Ilaya	PH	1w	16	
+Ţayyibat al Imām	SY	x0	27	=tayyibat al imam
+Tayzhina	RU	bz	19	
+Taza de Agua Ojo Zarco	MX	l	13	
+Tazacorte	ES	8f	19	
+Tāzah Khūrmātū	IQ	227	26	=tazah khurmatu
+Babak	AZ	ui	21	=tazakend
+Tazaquil	MX	4u	11	
+Tazarka	TN	n1	22	
+Täze eýýam	TM	f4	19	=taze eyyam
+Täzedurmuş	TM	f4	20	=tazedurmus
+Tāzeh Kand	IR	5c	14	=tazeh kand
+Tāzeh Kand-e Khūsheh Mehr	IR	5c	12	=tazeh kand e khusheh mehr
+Tāzeh Qal‘eh	IR	5c	18	=tazeh qal eh
+Tāzeh Shahr	IR	ae	21	=tazeh shahr
+Tāzehābād	IR	64	19	=tazehabad
+Tāzehābād	IR	64	13	=tazehabad
+Tāzehābād Kolā	IR	64	14	=tazehabad kola
+Tazewell	US	2f	19	
+Tazewell	US	2z	15	
+Tāzhakudi	IN	4	21	=tazhakudi
+Tāzīān	IR	am	18	=tazian
+Tatsinskaya	RU	86	23	=tazinskaja
+Tāzirbū	LY	1ro	21	=tazirbu
+Tázlár	HU	9b	14	=tazlar
+Tazlău	RO	75	17	=tazlau
+Taznakht	MA	m9	21	
+Tazoult-Lambese	DZ	y5	29	=tazoult lambese
+Tazovsky	RU	ph	20	
+Tazumbos	MX	1t	12	=tazumbo
+Tazumbos	MX	1t	12	
+Tbeng Meanchey	KH	1bo	30	
+Tbilisskaya	RU	3q	27	
+Chabany	UA	83	19	=tchabany
+Chahor	UA	3s	21	=tchahor
+Chakvi	GE	141	20	=tchakvi
+Tchamatché	CI	33	12	=tchamatche
+Tchamba	TG	1mo	27	
+Chany	RU	ed	21	=tchany
+Tchaourou	BJ	14c	29	
+Chapayevsk	RU	cx	31	=tchapaievsk
+Chaplynka	UA	7n	23	=tchaplynka
+Tchassanankaha	CI	2c	12	
+Chachersk	BY	l1	21	=tchatchersk
+Chausy	BY	iu	23	=tchavoussy
+Tchébloguhé	CI	1u	16	=tchebloguhe
+Tchéboa	CM	130	28	=tcheboa
+Tchédjélet	CI	32	14	=tchedjelet
+Chekhov	RU	2v	32	=tchekhov
+Chemerivtsi	UA	f9	20	=tchemerivtsi
+Chepelare	BG	112	19	=tchepelare
+Cheponosy	UA	3s	13	=tcheponossy
+Cherkaske	UA	7z	18	=tcherkaske
+Cherlenivka	UA	3s	15	=tcherlenivka
+Chernelytsia	UA	9o	13	=tchernelytsia
+Chernihivka	UA	7x	20	=tchernihivka
+Chernivtsi	UA	az	17	=tchernivtsi
+Chernogolovka	RU	2v	25	=tchernogolovka
+Chernushka	RU	a3	28	=tchernouchka
+Chervone	UA	do	16	=tchervone
+Chervonohryhorivka	UA	7z	20	=tchervonohryhorivka
+Tchétaly	CI	33	23	=tchetaly
+Chechelnyk	UA	az	20	=tchetchelnyk
+Tchibanga	GA	1pc	32	
+Tchigouéla	CI	95	13	=tchigouela
+Tchikapika	CG	121	12	
+Tchimokro	CI	2i	11	
+Tchimou-Assékro	CI	2x	13	=tchimou assekro
+Tchin Tabaradèn	NE	xv	26	=tchin tabaraden
+Tchinkoula	CI	10	16	
+Tchintchébé	CI	3h	15	=tchintchebe
+Chiprovtsi	BG	8x	14	=tchiprovtsi
+Tchirozérine	NE	142	24	=tchirozerine
+Tcholliré	CM	130	26	=tchollire
+Chop	UA	2s	21	=tchop
+Chopovychi	UA	do	14	=tchopovytchi
+Chornivka	UA	3s	15	=tchornivka
+Chornobay	UA	9i	21	=tchornobai
+Chornobaivka	UA	7n	21	=tchornobaivka
+Chornomorka	UA	63	15	=tchornomorka
+Chornomorske	UA	2p	20	=tchornomorske
+Chornukhy	UA	5h	16	=tchornoukhy
+Chortkiv	UA	eb	28	=tchortkiv
+Chortomlyk	UA	7z	12	=tchortomlyk
+Chudovo	RU	jc	25	=tchoudovo
+Chuhuyiv	UA	79	29	=tchouhouiv
+Chulakivka	UA	7n	16	=tchoulakivka
+Chunkiv	UA	3s	13	=tchounkiv
+Chusovoy	RU	a3	30	=tchoussovoi
+Chutove	UA	5h	21	=tchoutove
+Chudovo	RU	jc	25	=tchudovo
+Tchula	US	4k	14	
+Chusovoy	RU	a3	30	=tchussovoi
+Chyhyryn	UA	9i	21	=tchyhyryn
+Chynadiyovo	UA	2s	20	=tchynadiiovo
+Tczew	PL	6f	32	
+Te Anau	NZ	13q	16	
+Te Aroha	NZ	i5	18	
+Te Awamutu	NZ	i5	24	
+Te Kauwhata	NZ	i5	17	
+Te Kuiti	NZ	i5	19	
+Te Puke	NZ	mr	22	
+Tea	US	ba	19	
+Tea Gardens	AU	2j	16	
+Tea Tree Gully	AU	7y	17	
+Teabo	MX	4t	20	
+Teaca	RO	ap	21	
+Teacalco de Dorantes (San José Teacalco)	MX	m	13	=teacalco de dorantes san jose teacalco
+Teacapán	MX	45	18	=teacapan
+Teague	US	9	17	
+Teahupoo	PF	of	13	
+Teakettle Village	BZ	ou	14	
+Teaneck	US	x	29	
+Teano	IT	17	19	
+Teaoraereke Village	KI	vc	18	
+Teapa	MX	3w	28	
+Téapleu-Cavally	CI	10	11	=teapleu cavally
+Tearce	MK	1qs	30	
+Teasc	RO	6x	15	
+Chieti	IT	61	30	=teate
+Teaticket	US	1g	14	
+Macvilhó	MX	v	12	=teatiks
+Teavaro	PF	of	15	
+Teayo	MX	l	12	
+Teays Valley	US	60	23	
+Teba	ES	y	18	
+Tebag East	PH	2y	16	
+Thívai	GR	92	28	=tebas
+Tebedu	MY	cj	26	
+Tebela	ET	nm	25	
+Tebengau	MY	8w	19	
+Tebesbest	DZ	1qx	29	
+Tébikoua	CI	31	12	=tebikoua
+Tebnine	LB	1jo	19	
+Tebosa	PT	b0	12	
+Teboulba	TN	iv	29	
+Teboulbou	TN	wy	25	
+Tebourba	TN	188	27	
+Tecacahuaco	MX	1s	13	
+Tecajec	MX	5m	13	
+Tecali	MX	m	20	
+Tecalitlán	MX	1t	24	=tecalitlan
+Tecalpulco	MX	1l	13	
+Tecama	MX	l	11	
+Tecámac de Felipe Villanueva	MX	7	24	=tecamac de felipe villanueva
+Tecamachalco	MX	m	28	
+Tecamalucan	MX	l	15	
+Tecario	MX	1c	15	
+Tecate	MX	91	32	
+Tecax	MX	4t	27	
+Tecaxic	MX	7	17	
+Tecchiena	IT	2h	19	
+Tece	TR	c5	13	
+Techachalco	MX	m	12	
+Techachaltitla	MX	7	14	
+Techaluta de Montenegro	MX	1t	16	
+Techichili	MX	7	11	
+Techirghiol	RO	a1	21	
+Techuchulco de Allende	MX	7	18	
+Teck Whye	SG		26	
+Tecklenburg	DE	1a	22	=tecklembourg
+Tecklenburg	DE	1a	22	
+Teckomatorp	SE	7j	14	
+Tecoac (Santa María Nativitas)	MX	7	17	=tecoac santa maria nativitas
+Tecoanapa	MX	1l	19	
+Tekoh	MX	4t	22	=tecoh
+Tecolapan	MX	l	15	
+Tecolcuautla	MX	1l	11	
+Tecoluta 2da. Sección	MX	3w	14	=tecolma segunda seccion
+Tecolotes	MX	91	19	
+Tecolotlán	MX	1t	23	=tecolotlan
+Tecoltepec	MX	m	12	
+Tecoluca	SV	1i2	16	
+Tecoluta 2da. Sección	MX	3w	14	=tecoluta 2da seccion
+Tecolutilla	MX	3w	22	
+Tecolutla	MX	l	19	
+Tecomán	MX	ip	33	=tecoman
+Tecomatán	MX	1c	11	=tecomatan
+Tecomatepec	MX	7	14	
+Tecomates	MX	1t	13	
+Tecomatlán	MX	m	16	=tecomatlan
+Tecomavaca	MX	11	13	
+Tecomaxtlahuaca	MX	11	15	
+Tecominoacán	MX	3w	15	=tecominoacan
+Tečovice	CZ	8k	12	=tecovice
+Tecozautla	MX	1s	19	
+Técpan de Galeana	MX	1l	25	=tecpan de galeana
+Tecpán Guatemala	GT	t1	29	=tecpan guatemala
+Tecpantzacoalco	MX	m	15	
+Tecpatán	MX	v	19	=tecpatan
+Tecuala	MX	7d	25	
+Tecualilla	MX	45	12	
+Tecualtitán	MX	1t	12	=tecualtitan
+Tecuanipa	MX	m	13	
+Tecuanipan	MX	m	15	
+Tecuci	RO	9w	30	
+Tecuci	RO	6o	12	
+Tecuexcomac	MX	5k	16	
+Tecuexcontitlán (Tecoescontitlán)	MX	1l	12	=tecuexcontitlan tecoescontitlan
+San Miguel Tecuitlapa	MX	m	13	=tecuitlapa
+Teculután	GT	16i	21	=teculutan
+Tecumseh	CA	2g	26	
+Tecumseh	US	1k	21	
+Tecumseh	US	3k	20	
+Tecumseh	US	7r	14	
+Tedder	US	k	15	
+Teddington	GB	0	22	
+Tedim	MM	1hw	23	
+Teegalpahad	IN	57	23	
+Teeli	RU	o3	17	
+Teeriniemi	FI	oj	13	
+Teesdale	AU	4w	14	
+Teesdorf	AT	2o	14	
+Tefé	BR	bc	32	=tefe
+Tefenni	TR	pl	20	
+Tefeya	SL	9q	17	
+Tega Cay	US	3i	22	
+Tegallinggah	ID	mo	15	
+Aléa	GR	8g	16	=tegea
+Aléa	GR	8g	16	=tegeia
+Tegelen	NL	62	25	
+Tegerfelden	CH	89	11	
+Tegernheim	DE	1	18	
+Tegernsee	DE	1	17	
+Teggiano-Macchiaroli	IT	17	15	=teggiano
+Teggiano-Macchiaroli	IT	17	15	=teggiano macchiaroli
+Tegh	AM	tq	15	
+Tegheria	IN	3x	19	
+Teghra	IN	3a	30	
+Teghut	AM	kd	13	
+Tegina	NG	o0	26	
+Tegizchil	KG	sa	14	
+Téglás	HU	g2	20	=teglas
+Teglio	IT	2	12	
+Teglio Veneto	IT	o	13	
+Tegoleto	IT	29	13	
+Teguajinal	HN	gb	12	
+Téguéla	CI	3b	14	=teguela
+Tegueste	ES	8f	22	
+Teguise	ES	8f	25	
+Tegul’det	RU	m0	18	=teguldet
+Tehachapi	US	6	23	
+Téhini	CI	3c	17	=tehini
+Tehri	IN	ek	27	
+Tehuetlán	MX	1s	16	=tehuetlan
+Téhui	CI	3c	13	=tehui
+Tehuilotepec	MX	1l	15	
+Tehuipango	MX	l	15	
+Tehuitzingo	MX	m	19	
+Tehuixtla	MX	5m	20	
+Tehuixtla	MX	1l	12	
+Teià	ES	2q	19	=teia
+Teicha	DE	2b	13	
+Teichwolframsdorf	DE	2l	16	
+Teignmouth	GB	0	24	
+Teykovo	RU	gy	28	=teikovo
+Teillé	FR	t	13	=teille
+Le Teilleul	FR	12	13	=teilleul
+Teyran	FR	h	18	=teiran
+Téiri	CI	32	23	=teiri
+Teiș	RO	5s	15	=teis
+Teişani	RO	5d	19	=teisani
+Teisendorf	DE	1	22	
+Teising	DE	1	14	
+Teisnach	DE	1	16	
+Teistungen	DE	2l	16	
+Teiu	RO	66	15	
+Teiuş	RO	90	21	=teius
+Teixeira	BR	42	24	
+Teixeira Soares	BR	1v	22	
+Teixeiras	BR	f	23	
+Teixeirópolis	BR	ex	18	=teixeiropolis
+Teixoso	PT	106	18	
+Tejalpa	MX	7	16	
+Tejaluca	MX	m	11	
+Tejar	CR	lb	26	
+Tejeda	ES	8f	15	
+Tejen	TM	f4	31	
+Téjépé	CI	3b	17	=tejepe
+Las Tejerías	VE	146	30	=tejerias
+Teykovo	RU	gy	28	=tejkovo
+Tejocote de Calera	MX	19	13	
+Tejuçuoca	BR	4y	25	=tejucuoca
+Tejupá	BR	u	18	=tejupa
+Tejupa	MX	m	15	
+Tejupilco de Hidalgo	MX	7	27	
+Tejutla	GT	mj	17	
+Teka Mahala	ZA	4m	15	
+Tekal de Venegas	MX	4t	15	
+Tekamah	US	7r	15	
+Tékane	MR	13w	26	=tekane
+Tekanpur	IN	1b	23	
+Tekanto	MX	4t	16	
+Tekāri	IN	3a	26	=tekari
+Tecax	MX	4t	27	=tekax
+Tekeler	TR	a9	14	
+Tekik de Regil	MX	4t	14	
+Tekirova	TR	7h	16	
+Tekit	MX	4t	22	
+Tekkalakote	IN	26	27	
+Tekkali	IN	3d	27	
+Tekkeköy	TR	jx	26	=tekkekoy
+Tekkeköy	TR	7h	11	=tekkekoy
+Tekkumbāgam	IN	14	22	=tekkumbagam
+Tekman	TR	ox	22	
+Teknāf	BD	ge	27	=teknaf
+Téko	CI	3c	11	=teko
+Teko Springs	ZA	6t	14	
+Tekoh	MX	4t	22	
+Tekom	MX	4t	15	
+Tekovo	UA	2s	13	
+Tekovské Lužany	SK	7s	16	=tekovske luzany
+Tekovské Nemce	SK	7s	11	=tekovske nemce
+Tekwane	ZA	4m	25	
+Tel ‘Adashim	IL	6b	13	=tel adashim
+Tel Qatsir	IL	6b	16	=tel katzir
+Tel Mond	IL	7u	23	
+Tel Qatsir	IL	6b	16	
+Tel Qatsir	IL	6b	16	=tel qatzir
+Tel Sheva‘	IL	9e	25	=tel scheva
+Tel Sheva‘	IL	9e	25	=tel sheva
+Tel Yitsẖaq	IL	7u	11	=tel yitshaq
+Tela	HN	pj	27	
+Telabastagan	PH	1n	27	
+Telafas	PH	3v	15	
+Telaga Batu	MY	ew	22	
+Telaga Mas	MY	8w	17	
+Telamba	BN	169	23	
+Telavi	GE	vh	29	
+Telavi	GE	vh	29	=telawi
+Telbang	PH	2y	16	
+Telč	CZ	cl	19	=telc
+Telçeker	TR	j3	12	=telceker
+Telchac Pueblo	MX	4t	17	
+Telchac Puerto	MX	4t	15	
+Telchaquillo	MX	4t	13	
+Telcișor	RO	ap	12	=telcisor
+Telciu	RO	ap	20	
+Telcruz	MX	1t	12	
+Télébokan	CI	2x	12	=telebokan
+Télébopri	CI	2x	13	=telebopri
+Telega	RO	5d	21	
+Telêmaco Borba	BR	1v	32	=telemaco borba
+Telén	AR	hz	13	=telen
+Teleneşti	MD	26p	24	=telenesti
+Teleormanu	RO	6o	12	
+Telerghma	DZ	18d	27	
+Telese Terme	IT	17	19	
+Teleşti	RO	aj	17	=telesti
+Telford	US	5	19	
+Telfs	AT	5b	24	
+Telgárt	SK	fz	13	=telgart
+Telgate	IT	2	18	
+Telgruc-sur-Mer	FR	s	14	=telgruc sur mer
+Telgte	DE	1a	25	
+Telha	BR	b6	17	
+Telhāra	IN	w	26	=telhara
+Teliamura	IN	hg	26	
+Telica	NI	vp	22	
+Telihati	IN	4f	15	
+Télimélé	GN	17x	28	=telimele
+Telisai	BN	169	23	
+Teliu	RO	c3	18	
+Teliucu Inferior	RO	bx	16	
+Telixtac	MX	5m	18	
+Telkap	IN	3a	18	
+Telkheh Chār	IR	cs	16	=telkheh char
+Telki	HU	6r	14	
+Telkwa	CA	4d	13	
+Tell City	US	2e	21	
+Tellicherry	IN	14	33	
+Tellico Village	US	2z	19	
+Tellin	BE	g	15	
+Tellingstedt	DE	1x	16	
+Tello	CO	i8	23	
+Telluride	US	4g	16	
+Tel’ma	RU	88	18	=telma
+Țelna	RO	90	12	=telna
+Telnice	CZ	46	13	
+Telo	IN	3r	24	
+Teloché	FR	t	16	=teloche
+Telões	PT	5y	18	=teloes
+Teloi Kanan	MY	8w	25	
+Teluk Mas	MY	it	22	=telok mas
+Teloloapan	MX	1l	27	
+Teloxtoc	MX	m	12	
+Telpaneca	NI	186	15	
+Telpatlán	MX	m	15	=telpatlan
+Telsiai	LT	1ce	30	
+Telti	IT	37	13	
+Teltipán de Juárez	MX	1s	18	=teltipan de juarez
+Teltow	DE	3y	25	
+Telč	CZ	cl	19	=teltsch
+Teluk Bahang	MY	ew	15	
+Teluk Dalam	ID	i2	28	
+Teluk Mas	MY	it	22	
+Teluk Nibung	ID	i2	26	
+Teluk Panglima Garang	MY	9l	30	
+Telve	IT	4v	14	
+Telwa	IN	3a	22	
+Tema New Town	GH	u5	33	
+Temaiku Village	KI	vc	14	
+Temalacaco	MX	4u	13	
+Temalacayuca	MX	m	15	
+Temamatla	MX	7	20	
+Temango	MX	1s	12	
+Temanūr	IN	4	23	=temanur
+Temapache	MX	l	14	
+Temascal	MX	11	20	
+Temascalapa	MX	7	21	
+Temascalcingo de José María Velasco	MX	7	24	=temascalcingo de jose maria velasco
+Temascalcingo de José María Velasco	MX	7	24	=temascalcingo de jose maria velazco
+Temascaltepec de González	MX	7	16	=temascaltepec
+Temascaltepec de González	MX	7	16	=temascaltepec de gonzalez
+Temastián (La Cantera)	MX	1t	13	=temastian la cantera
+Temax	MX	4t	20	
+Temaxcaltepec	MX	11	13	
+Tembedgha	MR	12h	25	
+Temblador	VE	1b8	29	
+Tembleque	ES	36	15	
+Temeke	CN	5j	18	
+Temelec	US	6	13	
+Témeni	GR	9f	12	=temeni
+Temerluh	MY	fb	31	
+Temextla	MX	m	15	
+Temizhbekskaya	RU	3q	20	=temijbekskaia
+Temimilcingo	MX	5m	13	
+Temin	CI	3h	19	
+Teminabuan	ID	1x5	26	
+Temir	KZ	wj	15	
+Temiraul	RU	6c	17	
+Temirgoyevskaya	RU	3q	21	
+Temirlanovka	KZ	mm	23	
+Temirtau	RU	bz	18	
+Témiscaming	CA	1p	14	=temiscaming
+Cabano	CA	1p	17	=temiscouata sur le lac
+Temiskaming Shores	CA	2g	22	
+Temixco	MX	5m	34	
+Temizhbekskaya	RU	3q	20	
+Temizhbekskaya	RU	7i	17	
+Tëmkino	RU	iz	16	=temkino
+Temnikov	RU	ja	21	
+Temnikov	RU	ja	21	=temnikow
+Temoac	MX	5m	19	
+Temoaya	MX	7	18	
+Temora	AU	2j	18	
+Témoris	MX	7m	15	=temoris
+Temósachic	MX	7m	15	=temosachi
+Temósachic	MX	7m	15	=temosachic
+Temozon	MX	4t	20	
+Temperance	US	1k	21	
+Tempio Pausania	IT	37	23	
+Temple	US	9	31	
+Temple	US	25	18	
+Temple	US	5	14	
+Temple	US	5e	13	
+Temple City	US	6	28	
+Temple Hills	US	24	21	
+Temple Terrace	US	k	27	
+Temple View	NZ	i5	13	
+Templecombe	GB	0	13	
+Templemars	FR	b	17	
+Templemore	IE	a2	14	
+Templepatrick	GB	7v	13	
+Templer Bestari	MY	9l	20	
+Templeton	US	6	21	
+Templeton	US	1g	20	
+Templeton	NZ	en	14	
+Templeuve	BE	g	17	
+Templeuve-en-Pévèle	FR	b	19	=templeuve en pevele
+Templin	DE	3y	25	
+Temploux	BE	g	14	
+Tempoal de Sánchez	MX	l	24	=tempoal de sanchez
+Temriuk	UA	4q	14	=temriouk
+Temriuk	UA	4q	14	
+Temriuk	UA	4q	14	=temrjuk
+Temryuk	RU	3q	29	
+Temse	BE	d	27	
+Temuka	NZ	en	19	
+Temyasovo	RU	8m	17	
+Ten Boer	NL	cr	18	
+Ten Hills	US	1g	20	
+Ten Hills	US	24	12	
+Ten Mile Run	US	x	14	
+Tena	EC	240	29	
+Tenabo	MX	bk	22	
+Tenafly	US	x	24	
+Tenaha	US	9	12	
+Tenamaxtlán	MX	1t	19	=tenamaxtlan
+Tenambākkam	IN	4	24	=tenambakkam
+Tenampa	MX	l	15	
+Tenampulco	MX	m	12	
+Tenancingo	MX	5k	24	
+Tenancingo	SV	1i2	11	
+Tenancingo de Degollado	MX	7	25	
+Tenango	MX	v	18	
+Tenango	MX	v	18	
+Tenango	MX	5m	14	
+Tenango	MX	1s	12	
+Tenango de Arista	MX	7	27	
+Tenango de Doria	MX	1s	16	
+Tenango de las Flores	MX	m	21	
+Tenango del Aire	MX	7	19	
+Tenantitla	MX	l	12	
+Tenares	DO	1no	21	
+Tenay	FR	3	12	
+Tenayuca	MX	1t	14	
+Tenbury Wells	GB	0	17	
+Tenby	GB	39	18	
+Tence	FR	3	16	=tenca
+Tencarola	IT	o	20	
+Tence	FR	3	16	
+Tencin	FR	3	12	
+Tenczynek	PL	28	17	
+Tende	FR	1m	14	
+Tendō	JP	j0	32	=tendo
+Tendrara	MA	ga	22	
+Tendūkheda	IN	1b	24	=tendukheda
+Bozcaada	TR	m7	17	=tenedos
+Ténéfero	CI	1u	16	=tenefero
+Tenejapa	MX	v	15	
+Ténémasa	CI	3b	14	=tenemasa
+Tenenexpan	MX	l	15	
+Ténenkou	ML	1b9	22	=tenenkou
+Tenente Ananias	BR	5a	22	
+Tenente Laurentino Cruz	BR	5a	19	
+Tenente Portela	BR	18	24	
+Tenería	MX	7	13	=teneria
+Tenería del Santuario	MX	19	18	=teneria del santuario
+Ténès	DZ	14j	27	=tenes
+Tenexio	MX	4u	12	
+Tenexpa	MX	1l	14	
+San Miguel Tenextatiloyan	MX	m	18	=tenextatiloyan
+Tenextepango	MX	5m	21	
+Tengampudūr	IN	4	24	=tengampudur
+Tengelic	HU	k0	15	
+Tengen	DE	8	18	
+Tengréla	CI	2c	30	=tengrela
+Tengüecho	MX	1c	11	=tenguecho
+Ten’gushevo	RU	ja	18	=tengushevo
+Colonia Teñhe	MX	1s	16	=tenhe
+Tenhult	SE	hk	16	
+Natalio	PY	p0	15	=teniente primero domingo robledo
+Ténikro	CI	fd	13	=tenikro
+Knin	HR	xr	22	=tenin
+Ténindéri	CI	2x	11	=teninderi
+Teningen	DE	8	23	
+Tenino	US	1y	14	
+Tenistoye	UA	30	12	
+Tenixtepec	MX	l	15	
+Tenja	HR	ii	20	
+Tenjay	MX	7	12	
+Tenjo	CO	8v	18	
+Tenkanidiyūr	IN	26	20	=tenkanidiyur
+Tenleytown	US	ev	19	
+Tenman	JP	qx	22	
+Tennala	IN	14	30	
+Tennant Creek	AU	ri	16	
+Tennenbronn	DE	8	17	
+Tennessee Ridge	US	2z	12	
+Tenneville	BE	g	15	
+Tennie	FR	t	11	
+Tennille	US	25	14	
+Tennō	JP	kh	26	=tenno
+Teno	CL	mz	20	
+Tenochtitlán	MX	l	14	=tenochtitlan
+Tenom	MY	jd	19	
+Thenon	FR	a	12	=tenon
+Tenório	BR	42	16	=tenorio
+Tenosique	MX	3w	29	
+Tenri	JP	ik	32	
+Tensa	IN	41	18	
+Tenteling	FR	e	11	
+Tenterden	GB	0	20	
+Tenterfield	AU	2j	18	
+Tentic	MX	v	12	
+Tentirupperai	IN	4	19	
+Tenu	IN	3r	18	
+Tenza	CO	ak	13	
+Teo	ES	4b	25	
+Teocalco	MX	1s	12	
+Teocaltiche	MX	1t	27	
+Teocelo	MX	l	23	
+Teococuilco de Marcos Pérez	MX	11	11	=teococuilco de marcos perez
+Teocuitatlán de Corona	MX	1t	19	=teocuitatlan de corona
+Teodoro Sampaio	BR	u	26	
+Teodoro Sampaio	BR	1o	20	
+Teodoro Schmidt	CL	jg	24	
+Feodosiya	UA	30	32	=teodosia
+Teofani	MX	1s	12	
+Teofilândia	BR	1o	26	=teofilandia
+Teofipol	UA	f9	21	
+Teok	IN	3x	21	
+Teolândia	BR	1o	24	=teolandia
+Teolocholco	MX	5k	24	
+Teoloyucan	MX	7	31	
+Teontepec	MX	m	19	
+Teonthar	IN	1b	25	
+Teopantlán	MX	m	17	=teopantlan
+Teopisca	MX	v	25	
+Teor	IT	53	12	
+Teora	IT	17	11	
+Teotihuacán de Arista	MX	7	26	=teotihuacan de arista
+Teotitlán de Flores Magón	MX	11	22	=teotitlan de flores magon
+Teotitlán del Valle	MX	11	19	=teotitlan del valle
+Teotlalco	MX	m	14	
+Teotlaltzingo	MX	m	20	
+Teotônio Vilela	BR	8l	29	=teotonio vilela
+Tepa	GH	v1	25	
+Tepache	MX	6d	13	
+Tepakan	MX	4t	14	
+Tepakán	MX	bk	14	=tepakan
+Tepalcatepec	MX	1c	25	
+Tepalcatepec	MX	7	14	
+Tepalcingo	MX	5m	24	
+Tepalcingo	MX	5m	24	=tepalcingo de hidalgo
+Tepanco	MX	m	17	
+Tepango	MX	m	17	
+Tepanguare	HN	ep	11	
+Tepapayeca	MX	m	12	
+Tepatepec	MX	1s	22	
+Tepatitlán de Morelos	MX	1t	34	=tepatitlan de morelos
+Tepatlaxco	MX	l	13	
+Tepatlaxco de Hidalgo	MX	m	24	
+Tepazolco	MX	m	13	
+Tepeaca	MX	m	28	
+Tepealtı	TR	bq	12	=tepealti
+Tepeapulco	MX	1s	25	
+Tepebağ	TR	bq	14	=tepebag
+Tepec	MX	1t	14	
+Tepechicotlán	MX	1l	13	=tepechicotlan
+Tepechitlán	MX	55	19	=tepechitlan
+Tepecik	TR	9n	26	
+Tepecik	TR	a9	17	
+Tepecik	TR	cu	16	
+Tepecikören	TR	c8	11	=tepecikoren
+Tepecoacuilco de Trujano	MX	1l	21	=tepecoa
+Tepecoacuilco de Trujano	MX	1l	21	
+Tepehan	TR	ez	15	
+Tepehuacán de Guerrero	MX	1s	11	=tepehuacan de guerrero
+Tepeitic	MX	1s	13	
+Tepeji del Río de Ocampo	MX	1s	32	=tepeji del rio de ocampo
+Tepeköy	TR	cu	12	=tepekoy
+Tepelenë	AL	1a7	24	=tepelena
+Tepelenë	AL	1a7	24	=tepelene
+Tepenixtlahuaca	MX	11	15	
+Tepeojuma	MX	m	19	
+Tepepa	MX	1s	19	
+Tepetarla	TR	9n	18	
+Tepetates	MX	9a	13	
+Tepeteno de Iturbide	MX	m	13	
+Tepetitán	MX	3w	13	=tepetitan
+Tepetitán Reyeshogpan de Hidalgo	MX	m	12	=tepetitan reyeshogpan de hidalgo
+Tepetitla	MX	5k	22	
+Tepetitla	MX	1s	12	
+Tepetitlán	MX	7	15	=tepetitlan
+Tepetixtla	MX	1l	17	
+Tepetlacolco	MX	m	12	
+Tepetlán	MX	l	16	=tepetlan
+Tepetlaoxtoc de Hidalgo	MX	7	21	
+Tepetlixpa	MX	7	24	
+Tepetongo	MX	55	14	
+Tepetongo	MX	1c	13	
+Tepetzingo	MX	7	15	
+Tepetzingo	MX	5m	15	
+Tepetzingo	MX	m	14	
+Tepetzintla	MX	l	20	
+Tepetzintla	MX	m	13	
+Tepetzitzintla	MX	m	17	
+Tepetzitzintla	MX	m	13	
+Tepeüstü	TR	bq	13	=tepeustu
+Tepexco	MX	m	13	
+Tepexco	MX	m	12	
+Tepexi	MX	m	19	
+Tepexititla	MX	1s	12	
+El Tepeyac	MX	1s	13	=tepeyac
+Tepeyanco	MX	5k	18	
+Tepeyehualco de Hidalgo	MX	m	13	
+Tepezalá	MX	9a	19	=tepezala
+Tēpī	ET	1c6	31	=tepi
+Tepich	MX	dc	16	
+Teplá	CZ	gc	16	=tepl
+Teplá	CZ	gc	16	=tepla
+Tëplaya Gora	RU	a3	18	=teplaya gora
+Teple	UA	6k	19	
+Teplice	CZ	9h	30	
+Teplice nad Metují	CZ	b3	14	=teplice nad metuji
+Teplička nad Váhom	SK	ai	18	=teplicka nad vahom
+Teplice	CZ	9h	30	=teplitz
+Teplivka	UA	5h	11	
+Teplodar	UA	2p	22	
+Teplovka	UA	30	14	
+Tëploye	RU	ef	19	=teploye
+Teplychne	UA	6k	13	
+Teplyk	UA	az	21	
+Teplytsia	UA	2p	13	
+Tépo	CI	33	13	=tepo
+Tepojaco	MX	1s	18	
+Teposcolula	MX	11	14	
+Tepotzotlán	MX	7	29	=tepotzotlan
+Tepoxtepec	MX	7	13	
+Tepozcuautla	MX	1l	12	
+Tepoztlán	MX	5m	25	=tepoztlan
+Ţepu	RO	9w	16	=tepu
+Tepusco	MX	1t	13	
+Tepusteca	HN	gb	13	
+Salto de Tepuxtepec	MX	1c	14	=tepuxtepec
+Tequepexpan	MX	7d	11	
+Tequesquite	MX	1t	12	
+Tequesquitengo	MX	5m	17	
+Tequesquitlán	MX	1t	14	=tequesquitlan
+Tequesta	US	k	19	
+Tequexquináhuac	MX	7	19	=tequexquinahuac
+Tequicuilco	MX	1l	11	
+Tequila	MX	1t	28	
+Tequila	MX	l	18	
+Tequila 1ra. Sección (La Aurora)	MX	3w	12	=tequila 1ra seccion la aurora
+Tequisistlán	MX	7	20	=tequisistlan
+Ejido de Tequisistlán Primero	MX	7	22	=tequisistlan primero
+Tequisquiapan	MX	4n	27	
+Tequisquiapan	MX	19	13	
+Tequixquiac	MX	7	26	
+Ter Aar	NL	6g	22	
+Ter Apel	NL	cr	17	
+Téra	NE	ut	30	=tera
+Tera Kora	CW		18	
+Teralba	AU	2j	13	
+Teralfene	BE	d	18	
+Teramo	IT	61	31	
+Terang	AU	4w	15	
+Teras	MY	fb	20	
+Terbanggi Besar	ID	1o6	30	
+Terborg	NL	50	18	
+Terbuny	RU	l8	20	
+Tercan	TR	17g	24	
+Tercé	FR	a	11	=terce
+Tercera Manzana de Zaragoza	MX	7	13	
+Terchová	SK	ai	18	=terchova
+Tercis-les-Bains	FR	a	12	=tercis les bains
+Terdāl	IN	26	27	=terdal
+Terebeşti	RO	9t	14	=terebesti
+Terebleche	UA	3s	13	
+Tereblia	UA	2s	17	
+Terebovlia	UA	eb	24	
+Teregova	RO	9z	19	
+Teregova	RO	9z	19	=teregowa
+Terek	RU	ea	26	
+Terekli-Mekteb	RU	6c	21	=terekli mekteb
+Terekti	KZ	uw	19	
+Teremendo de los Reyes	MX	1c	12	
+Teremia Mare	RO	7w	19	
+Teren’ga	RU	h5	19	=terenga
+Terengköl	KZ	xl	21	=terengkol
+Terenos	BR	aw	25	
+Terenozek	KZ	xd	22	
+Terento	IT	4v	12	=terenten
+Terento	IT	4v	12	
+Terenure	IE	51	21	
+Teresa	PH	1w	28	
+Tereshky	UA	5h	15	
+Teresin	PL	3t	15	
+Teresina de Goiás	BR	3j	16	=teresina de goias
+Teresita	PH	3v	16	
+Terespol	PL	6u	20	
+Teresva	UA	2s	21	
+Teresva	UA	2s	21	=tereswa
+Tereszpol	PL	6u	12	
+Tereze	RU	k4	20	
+Terezín	CZ	9h	16	=terezin
+Terezinha	BR	52	20	
+Terezópolis de Goias	BR	3j	21	=terezopolis de goias
+Tergnier	FR	b	24	
+Terhagen	BE	d	16	
+Terheijden	NL	40	19	
+Teribërka	RU	ij	12	=teriberka
+Terjola	GE	s9	20	
+Terkoest	BE	d	15	
+Terku Kallikulam	IN	4	20	
+Terlano	IT	4v	14	=terlan
+Terlano	IT	4v	14	
+Těrlicko	CZ	5x	19	=terlicko
+Terlizzi	IT	2u	27	
+Termas de Río Hondo	AR	px	28	=termas de rio hondo
+Terme	TR	jx	28	
+Terme	IT	1r	19	
+Termeno	IT	4v	16	
+Térmens	ES	2q	13	=termens
+Termi	IN	3r	19	
+Terminal de Providencia	MX	55	12	
+Termini Imerese	IT	1r	26	
+Termoli	IT	ft	27	
+Dendermonde	BE	d	29	=termonde
+Termonfeckin	IE	51	13	
+Ternaard	NL	8a	12	
+Terney	RU	9k	17	=ternaie
+Ternat	BE	d	24	
+Ternate	PH	1w	25	
+Ternate	IT	2	15	
+Ternavka	UA	3s	16	
+Ternay	FR	3	19	
+Ternberg	AT	4l	17	
+Terneuzen	NL	dv	27	
+Ternevskaya	RU	3q	20	
+Terney	RU	9k	17	
+Ternitz	AT	2o	21	
+Ternivka	UA	7z	27	
+Ternivka	UA	xq	14	
+Ternivka	UA	7z	27	=terniwka
+Terno d'Isola	IT	2	21	=terno disola
+Ternova	UA	79	16	
+Ternovka	RU	bh	18	
+Ternovo	UA	2s	18	
+Ternuvate	UA	7x	12	
+Ternuvate	UA	7x	12	=ternuwate
+Terny	UA	e4	17	
+Teruel	ES	82	29	=terol
+Terung	MY	bg	13	=terong
+Terontola	IT	29	13	
+Teror	ES	8f	23	
+Terpeziţa	RO	6x	15	=terpezita
+Terpinnia	UA	7x	18	
+Terpní	GR	3o	13	=terpni
+Terpsithéa	GR	ah	14	=terpsithea
+Terra Alta	BR	68	22	
+Terra Alta	US	60	13	
+Terra Bella	US	6	17	
+Terra Boa	BR	1v	25	
+Terra de Areia	BR	18	23	
+Terra Mar	US	k	16	
+Terra Nova	BR	1o	23	
+Terra Nova	BR	1o	22	
+Terra Nova	BR	52	21	
+Terra Nova do Norte	BR	6l	22	
+Terra Preta	BR	u	24	
+Terra Rica	BR	1v	25	
+Terra Roxa	BR	1v	25	
+Terra Roxa	BR	1v	22	
+Terra Roxa	BR	u	21	
+Terra Santa	BR	68	25	
+Terrabona	NI	18b	15	
+Terrace	CA	4d	25	
+Terrace Bay	CA	2g	13	
+Terrace Heights	US	1y	20	
+Terrace Park	US	r	15	
+Terracina	IT	2h	27	
+Terradillos	ES	3e	17	
+Terradura	IT	o	12	
+Terralba	IT	37	22	
+Terramuggus	US	4z	11	
+Terranova da Sibari	IT	2k	19	
+Terranova di Pollino	IT	8u	11	
+Terranuova Bracciolini	IT	29	20	
+Terrarossa	IT	29	12	
+Terrasini	IT	1r	22	
+Terrassa Padovana	IT	o	12	
+Terrasse-des-Pins	CA	1p	18	=terrasse des pins
+Terrasson-Lavilledieu	FR	a	20	=terrasson
+Terrasson-Lavilledieu	FR	a	20	=terrasson lavilledieu
+Terravecchia	IT	2k	11	
+Terrazas del Valle	MX	91	25	
+Terrazzo	IT	o	12	
+Terre du Lac	US	27	15	
+Terre Haute	US	2e	32	
+Terre Haute	US	27	15	
+Terre Hill	US	5	13	
+Terre Rouge	MU	qm	23	
+Terrebonne	US	47	12	
+Terrell	US	9	25	
+Terrenate	MX	5k	20	
+Terricciola	IT	29	11	
+Terrier Rouge	HT	10v	26	
+Terrinches	ES	36	11	
+Terrington St Clement	GB	0	17	=terrington saint clement
+Terrington Saint John	GB	0	14	
+Terrington St Clement	GB	0	17	
+Terrington Saint John	GB	0	14	=terrington st john
+Terrossa	IT	o	12	
+Terrugem	PT	74	18	
+Terry	US	4k	11	
+Terrytown	US	35	26	
+Terrytown	US	7r	12	
+Terryville	US	c	23	
+Terryville	US	4z	19	
+Tersa	RU	d3	14	
+Terschuur	NL	50	13	
+Tersefánou	CY	nx	11	=tersefanou
+Terskaya	RU	n4	16	
+Terskol	RU	ea	14	
+Tertenia	IT	37	16	
+Tartar	AZ	2ma	29	=terter
+Tertnes	NO	el	17	
+Tertre	BE	g	18	
+Teruel	ES	82	29	
+Teruel	CO	i8	19	
+Terung	MY	bg	13	
+Terūr	IN	4	21	=terur
+Tervakoski	FI	se	18	
+Tervel	BG	19y	21	
+Tērvete	LV	1sw	17	=tervete
+Terville	FR	e	20	
+Tervo	FI	mg	13	
+Tervola	FI	nw	16	
+Tervuren	BE	d	25	
+Terwinselen	NL	62	17	
+Terwolde	NL	50	12	
+Teryayevo	RU	2v	12	
+Terzigno	IT	17	25	
+Terzo d'Aquileia	IT	53	16	=terzo daquileia
+Théza	FR	h	13	=tesa
+Tesalia	CO	i8	19	
+Tešanj	BA	5p	21	=tesanj
+Tešanjka	BA	5p	19	=tesanjka
+Těšany	CZ	46	12	=tesany
+Tesárske Mlyňany	SK	7s	14	=tesarske mlynany
+Cieszyn	PL	2w	28	=teschen
+Tesechoacan	MX	l	20	
+Tešedíkovo	SK	7s	17	=tesedikovo
+Tesero	IT	4v	15	
+Těšetice	CZ	7a	12	=tesetice
+Teseyeh	IR	8n	14	
+Teshikaga	JP	59	21	
+Teshio	JP	59	17	
+Teshnīz	IR	at	13	=teshniz
+Teșila	RO	5d	18	=tesila
+Teslić	BA	9u	21	=teslic
+Teslui	RO	6a	17	
+Tesoco	MX	4t	12	
+Téson	CI	10	12	=teson
+Tesouro	BR	6l	16	
+Tespe	DE	j	18	
+Tessaoua	NE	12u	31	
+Tessé-la-Madeleine	FR	12	12	=tesse la madeleine
+Tesselaarsdal	ZA	6e	13	
+Tessenderlo	BE	d	24	
+Tessera	IT	o	12	
+Tesserete	CH	ej	13	
+Tessin	DE	3n	18	
+Tessit	ML	1dw	23	
+Tessodouo	CI	3c	12	
+Tessy-sur-Vire	FR	12	13	=tessy sur vire
+Testelt	BE	d	16	
+Testerazo	MX	7d	15	
+Testour	TN	16x	23	
+Tét	HU	g0	19	=tet
+Tétange	LU	oe	18	=tetange
+Tetbury	GB	0	19	
+Tețcoiu	RO	5s	11	=tetcoiu
+Tetecala	MX	5m	20	
+Tetecalita	MX	5m	16	
+Tetecolala	MX	5m	13	
+Téteghem	FR	b	21	=teteghem
+Tetela	MX	11	17	
+Tetela de Ocampo	MX	m	19	
+Tetela del Volcán	MX	5m	22	=tetela del volcan
+Tetelcingo	MX	m	11	
+Tetelco	MX	kp	18	
+Teteles de Avila Castillo	MX	m	18	
+Tetelilla	MX	5m	17	
+Teteltzingo	MX	l	18	
+Tetepango	MX	1s	21	
+San Miguel Tetepelcingo	MX	11	14	=tetepelcingo
+Teteringen	NL	40	20	
+Teterivka	UA	do	15	
+Teterow	DE	3n	22	
+Tétessi	CI	2i	13	=tetessi
+Tetela	MX	11	17	=tetetla
+Teteven	BG	183	22	
+Tetiiv	UA	83	25	
+Tetillas	MX	55	14	
+Tetima	BA	9u	12	
+Teting-sur-Nied	FR	e	12	=teting sur nied
+Tétange	LU	oe	18	=tetingen
+Tetipac	MX	1l	14	
+Tetirlik	TR	vg	11	
+Tetitlán	MX	1l	13	=tetitlan
+Tetitlán	MX	7d	11	=tetitlan
+Tetiz	MX	4t	18	
+Tëtkino	RU	i9	17	=tetkino
+Tetla	MX	5k	25	
+Tetla	MX	l	16	
+Tetlanohcán	MX	5k	22	=tetlanohcan
+Tetlatlahuca	MX	5k	19	
+Tetlatzinga	MX	l	11	
+Tetlaxco	MX	l	13	
+Tetney	GB	0	13	
+Tetoiu	RO	8y	17	
+Tetra	IN	3r	15	
+Tetritsqaro	GE	sf	20	
+Děčín	CZ	9h	29	=tetschen
+Tettau	DE	1	15	
+Tettenweis	DE	1	14	
+Tetti Neirotti	IT	15	12	
+Tettnang	DE	8	25	
+Tetu	KE	131	29	
+Tetyushi	RU	dm	23	
+Tetzacual	MX	l	11	
+Teublitz	DE	1	21	
+Teuchel	DE	2b	11	
+Teuchern	DE	2b	17	
+Teuchitlán	MX	1t	18	=teuchitlan
+Teufen	CH	y2	19	
+Teufen	CH	y2	19	=teufen ar
+Teufenthal	CH	89	13	
+Teugn	DE	1	13	
+Teúl de González Ortega	MX	55	18	=teul de gonzalez ortega
+Théoule-sur-Mer	FR	1m	12	=teula de mar
+Teulada	ES	2t	24	
+Teulada	IT	37	17	
+Teunz	DE	1	14	
+Teupasenti	HN	ma	29	
+Teupitz	DE	3y	14	
+Teuschnitz	DE	1	15	
+Teustepe	NI	1d9	19	
+Teutila	MX	11	11	
+Teutônia	BR	18	28	=teutonia
+Teutopolis	US	n	13	
+Teutschenthal	DE	2b	20	
+Teuva	FI	n6	18	
+Tevaitoa	PF	1aw	14	
+Tevāram	IN	4	24	=tevaram
+La Plaza	ES	d7	14	=teverga
+Teverola	IT	17	23	
+Teviston	US	6	12	
+Tevragh Zeina	MR	247	34	
+Tevriz	RU	hr	20	
+Tewkesbury	GB	0	25	
+Tewksbury	US	1g	27	
+Tewulike	CN	5j	28	
+Texalpan de Abajo	MX	l	14	
+Texalpan de Arriba	MX	l	15	
+Texan de Palomeque	MX	4t	17	
+Texanna	US	3k	15	
+Texarkana	US	9	28	
+Texarkana	US	49	28	
+Texas City	US	9	29	
+Texca	MX	1l	15	
+Texcaco	MX	1s	12	
+Texcala	MX	5m	13	
+Texcala	MX	m	12	
+Texcalac	MX	5k	20	
+Texcalapa de Juárez	MX	m	14	=texcalapa de juarez
+Texcaltepec	MX	1s	14	
+Texcaltic	MX	v	14	
+Texcaltitán Xoteapan (Texcaltitán)	MX	l	15	=texcaltitan xoteapan texcaltitan
+Texcaltitlán	MX	7	17	=texcaltitlan
+Texcapa	MX	1s	14	
+Texcapilla	MX	7	13	
+Texcatepec	MX	1s	14	
+Texcatepec	MX	l	13	
+Texhuacán	MX	l	15	=texhuacan
+Texico	US	69	12	
+Texíguat	HN	ma	11	=texiguat
+Texin	MX	l	11	
+Texistepec	MX	l	23	
+Texistepeque	SV	1c0	15	
+Texmola	MX	l	13	
+Texocoyohuac	MX	m	11	
+Teya	RU	9p	20	
+Teya	MX	4t	14	
+Santiago Teyahualco	MX	7	30	=teyahualco
+Teyateyaneng	LS	1md	31	
+Teykovo	RU	gy	28	
+Teynham	GB	0	16	
+Teyran	FR	h	18	
+Tezapotla	MX	4u	16	
+Tezhuatepec	MX	m	14	
+Tézié	CI	1u	21	=tezie
+Tezonapa	MX	l	20	
+Tezonteopan de Bonilla	MX	m	15	=tezonteopan
+Tezonteopan de Bonilla	MX	m	15	
+Tezontepec	MX	1s	20	
+Tezontepec de Aldama	MX	1s	18	
+Tezoquipa	MX	1s	16	
+Tezoyuca	MX	7	26	
+Tezoyuca	MX	5m	18	
+Tezpur	IN	3x	32	
+Tezu	IN	kx	25	
+Tezze	IT	o	18	
+Tezze	IT	o	14	
+Tezze	IT	o	18	=tezze sul brenta
+Tha Bawt Chaung	MM	38	13	
+Tha Bo	TH	1jv	29	
+Tha Byu San	MM	38	13	
+Tha Kham	TH	13t	28	
+Tha Khanon	TH	13t	21	
+Tha Khut Pin	MM	38	17	
+Tha Mai	TH	1dh	27	
+Tha Maka	TH	yu	30	
+Tha Meit	MM	38	14	
+Tha Min Chan	MM	38	11	
+Tha Muang	TH	yu	28	
+Tha Nat Pin Chin	MM	38	13	
+Tha Nat Pyin	MM	38	16	
+Tha Pyay Kone	MM	38	21	
+Tha Ruea	TH	1bn	26	
+Tha Wun Taw	MM	38	21	
+Tha Yang	TH	1pp	29	
+Tha Yaw Tan	MM	38	13	
+Tha Yet Kone	MM	x4	15	
+Tha Yet Pin Chaung	MM	38	16	
+Tha Yet Taw	MM	38	12	
+Thaba Nchu	ZA	aa	31	
+Thaba-Tseka	LS	1ge	28	=thaba tseka
+Thabakgolo	ZA	4m	20	
+Thabana Morena	LS		20	
+Thabazimbi	ZA	a6	28	
+Thabeban	AU	4c	16	
+Thabo Mbeki	ZA	a6	16	
+Thạch Hà	VN	hb	24	=thach ha
+Thái Hòa	VN	uj	31	=thai hoa
+Thaikattussery	IN	14	21	
+Thaikkattussery	IN	14	26	
+Thairé	FR	a	12	=thaire
+Thairé	FR	a	12	=thaire daunis
+Thakurdwara	IN	13	29	
+Thākurganj	IN	3a	25	=thakurganj
+Thakutpin	MM	38	14	
+Thal	PK	cc	27	
+Thal	CH	br	20	
+Thal	AT	5r	15	
+Thal	DE	2l	14	
+Thal	CH	br	20	=thal sg
+Thala	TN	10n	25	
+Tellicherry	IN	14	33	=thalassery
+Thale	DE	2b	23	
+Thaleischweiler-Fröschen	DE	q	17	=thaleischweiler froschen
+Thalfang	DE	q	14	
+Thalgau	AT	8c	15	
+Thalheim	DE	1f	20	
+Thalheim	DE	2b	13	
+Thalheim bei Wels	AT	4l	18	
+Thalla	IN	z	15	
+Thallwitz	DE	1f	17	
+Thalmässing	DE	1	19	=thalmassing
+Thalmassing	DE	1	17	
+Thalwil	CH	6p	23	
+Tham Phannara	TH	15h	21	
+Thamaga	BW	sg	26	
+Thamarīt	OM	20h	22	=thamarit
+Thambon Na Mueang	TH	pb	25	
+Thame	GB	0	23	
+Thames	NZ	i5	20	
+Thames Ditton	GB	0	20	
+Thamesford	CA	2g	16	
+Thamesmead	GB	0	28	
+Thamewali	PK	z	20	
+Thān	IN	21	29	=than
+Than-Khamharia	IN	4s	21	=than khamharia
+Than Man Chaung	MM	38	15	
+Than Pu Yar Khon	MM	38	16	
+Than Uyên	VN	1u4	20	=than uyen
+Thāna Bhawan	IN	13	28	=thana bhawan
+Thanatpin	MM	tw	28	
+Thanbyuzayat	MM	z0	30	
+Thandla	IN	1b	24	
+Thang	IN	1eh	13	
+Thanganellūr	IN	14	18	=thanganellur
+Thanh Liệt	VN	bm	32	=thanh liet
+Thanh Lộc	VN	hb	18	=thanh loc
+Thanh Nguyên	VN	1fd	20	=thanh nguyen
+Thành Phố Uông Bí	VN	xn	31	=thanh pho uong bi
+Thạnh Phú	VN	19e	23	=thanh phu
+Thanhlyin	MM	38	32	
+Thanlyin	MM	38	31	
+Thann	FR	e	21	
+Thanna Mandi	IN	6n	19	
+Thanneermukkom	IN	14	27	
+Thannhausen	DE	1	20	
+Thanniyam	IN	14	22	
+Thanstein	DE	1	11	
+Thaon	FR	12	13	
+Thaon-les-Vosges	FR	e	21	=thaon les vosges
+Thap Khlo	TH	1fp	25	
+Thap Than	TH	1le	25	
+Thar Yar Kone	MM	re	18	
+Thara	IN	21	25	
+Tharād	IN	21	27	=tharad
+Tharandt	DE	1f	19	
+Tharangambadi	IN	4	26	
+Thariāl	IN	z	19	=tharial
+Tharīke	IN	z	23	=tharike
+Tharu Shah	PK	72	25	
+Tharyarwady	MM	tw	30	
+Thásos	GR	c4	17	=thasos
+Thāsra	IN	21	25	=thasra
+Thásos	GR	c4	17	=thassos
+That Phanom	TH	1vd	25	
+Thatcham	GB	0	26	
+Thatcher	US	4h	19	
+Thatta	PK	72	30	
+Thaur	AT	5b	18	
+Thawi Watthana	TH	ct	33	
+Thaxted	GB	0	15	
+Thayer	US	27	15	
+Thayetmyo	MM	12q	33	
+Thayngen	CH	zg	19	
+Thazhakara	IN	14	24	
+Thazhecode	IN	14	26	
+The Acreage	US	k	28	
+The Belcher's	HK	yd	20	=the belchers
+The Bight Settlements	TC		15	
+The Blue Mountains	CA	2g	22	
+The Boldons	GB	0	23	
+The Central Park	HK	sr	17	
+The Colony	US	9	29	
+The Common	KY		18	
+The Crossings	US	k	26	
+The Dalles	US	47	25	
+The Entrance North	AU	2j	13	
+The Galena Territory	US	n	11	
+The Hammocks	US	k	30	
+The Hideout	US	5	16	
+The Hills	US	9	16	
+The Latitude	HK	in	17	
+The Long Beach	HK	sr	18	
+The Meadows	US	k	18	
+The Merton	HK	yd	15	
+The Moorings	KY	2lc	12	
+The Mountain	KY		23	
+The Mountain	CO	1wl	15	
+The Oaks	AU	2j	15	
+The Pacifica	HK	iw	19	
+The Palm Jumeirah	AE	10b	26	
+The Parks At Walter Reed	US	ev	21	
+The Pas	CA	fi	19	
+The Peak	HK	yd	25	
+The Pinery	US	4g	22	
+The Plains	US	r	16	
+The Rock	AU	2j	12	
+The Rocks	AU	2j	14	
+The Trails of Frisco	US	9	30	
+The Vale	MU	qn	17	
+The Village	US	3k	22	
+The Village of Indian Hill	US	r	19	
+The Villages	US	k	30	
+The Waterfront	HK	sr	18	
+The Wharf	US	ev	23	
+The Woodlands	US	9	33	
+Theale	GB	0	16	
+Thebarton	AU	7y	13	
+Thívai	GR	92	28	=theben
+Devín	SK	bn	15	=theben
+Devínska Nová Ves	SK	bn	25	=theben neudorf
+Thívai	GR	92	28	=thebes
+Théding	FR	e	15	=theding
+Thedinghausen	DE	j	18	
+Theereheide	NL	40	18	
+Thegur	IN	26	14	
+Le Theil-de-Bretagne	FR	s	12	=theil de bretagne
+Theilheim	DE	1	15	
+Theillay	FR	1d	12	
+Hsenwi	MM	ix	22	=theinni
+Theisseil	DE	1	12	
+Theißen	DE	2b	14	=theissen
+Theix	FR	s	19	
+Theix	FR	s	19	=theix noyalo
+Theizé	FR	3	11	=theize
+Thekashu Pt-I	IN	3x	18	=thekashu pt i
+Thekashu Pt.-II	IN	3x	19	=thekashu pt ii
+Thekkumkara	IN	14	24	
+Thelepte	TN	10n	20	
+Thélus	FR	b	11	=thelus
+Them	DK	8q	15	
+Themar	DE	2l	16	
+Thembalethu	ZA	6z	13	
+Thembisile	ZA	e0	15	
+Thénac	FR	a	12	=thenac
+Thénezay	FR	a	13	=thenezay
+Thenhippalam	IN	14	28	
+Thenia	DZ	y8	24	
+Theniet el Had	DZ	1xj	27	
+Thenkasi	IN	4	31	
+Thenon	FR	a	12	
+Thenzawl	IN	lk	20	
+Theobroma	BR	ex	21	
+Theodore	US	2r	20	
+Feodosiya	UA	30	32	=theodosie
+Theog	IN	bw	18	
+Théoule-sur-Mer	FR	1m	12	=theoule sur mer
+Theresa	US	1q	12	
+Theresienfeld	AT	2o	17	
+Terezín	CZ	9h	16	=theresienstadt
+Thermal	US	6	16	
+Thermalito	US	6	20	
+Thérmi	GR	3o	24	=thermi
+Thérmo	GR	9f	14	=thermo
+Thermopolis	US	e5	17	
+Thérouanne	FR	b	11	=therouanne
+Therwil	CH	gs	22	
+Thésée	FR	1d	12	=thesee
+Thespiés	GR	92	13	=thespies
+Thesprotikó	GR	fo	17	=thesprotiko
+Thessalon	CA	2g	12	
+Thetford	GB	0	26	
+Thetford-Mines	CA	1p	27	=thetford mines
+Theuma	DE	1f	12	
+Theunissen	ZA	aa	28	
+Theux	BE	g	23	
+Thevūr	IN	4	21	=thevur
+Theydon Bois	GB	0	17	
+Theys	FR	3	14	
+Théza	FR	h	13	=theza
+Thézan-lès-Béziers	FR	h	15	=thezan les beziers
+Thị Trấn Ba Chẽ	VN	xn	25	=thi tran ba che
+Thị Trấn Ba Hàng	VN	wa	23	=thi tran ba hang
+Thị Trấn Bảo Lạc	VN	11x	19	=thi tran bao lac
+Thị Trấn Bình Liêu	VN	xn	23	=thi tran binh lieu
+Thị Trấn Bình Minh	VN	1fd	22	=thi tran binh minh
+Thị Trấn Cái Rồng	VN	xn	20	=thi tran cai rong
+Thị Trấn Cao Lộc	VN	180	22	=thi tran cao loc
+Thị Trấn Đầm Hà	VN	xn	29	=thi tran dam ha
+Thị Trấn Đất Đỏ	VN	ir	26	=thi tran dat do
+Thị Trấn Đình Cả	VN	wa	17	=thi tran dinh ca
+Thị Trấn Đồng Đăng	VN	180	21	=thi tran dong dang
+Thị Trấn Đông Khê	VN	11x	23	=thi tran dong khe
+Thị Trấn Đồng Văn	VN	xy	22	=thi tran dong van
+Thị Trấn Khánh Yên	VN	vo	21	=thi tran khanh yen
+Thị Trấn Lam Sơn	VN	165	28	=thi tran lam son
+Thị Trấn Mạo Khê	VN	xn	31	=thi tran mao khe
+Thị Trấn Mèo Vạc	VN	xy	21	=thi tran meo vac
+Thị Trấn Mường Khương	VN	vo	23	=thi tran muong khuong
+Thị Trấn Na Dương	VN	180	26	=thi tran na duong
+Thị Trấn Na Hang	VN	xy	23	=thi tran na hang
+Thị Trấn Na Sầm	VN	180	25	=thi tran na sam
+Thị Trấn Ngải Giao	VN	ir	31	=thi tran ngai giao
+Thị Trấn Nguyên Bình	VN	11x	21	=thi tran nguyen binh
+Thị Trấn Nước Hai	VN	11x	26	=thi tran nuoc hai
+Thị Trấn Phố Bảng	VN	xy	16	=thi tran pho bang
+Thị Trấn Phố Lu	VN	vo	29	=thi tran pho lu
+Thị Trấn Phố Ràng	VN	vo	22	=thi tran pho rang
+Thị Trấn Phước Bửu	VN	ir	31	=thi tran phuoc buu
+Thị Trấn Sao Vàng	VN	165	29	=thi tran sao vang
+Thị Trấn Sìn Hồ	VN	1u4	20	=thi tran sin ho
+Thị Trấn Tân Yên	VN	xy	22	=thi tran tan yen
+Thị Trấn Thanh Hà	VN	sm	20	=thi tran thanh ha
+Thị Trấn Thất Khê	VN	180	26	=thi tran that khe
+Thị Trấn Tiên Yên	VN	xn	26	=thi tran tien yen
+Thị Trấn Tĩnh Túc	VN	11x	19	=thi tran tinh tuc
+Thị Trấn Trạm Tấu	VN	vo	17	=thi tran tram tau
+Thị Trấn Trùng Khánh	VN	11x	26	=thi tran trung khanh
+Thị Trấn Vân Du	VN	165	26	=thi tran van du
+Thị Trấn Việt Quang	VN	xy	25	=thi tran viet quang
+Thị Trấn Vĩnh Tuy	VN	xy	20	=thi tran vinh tuy
+Thị Trấn Xuân Hoà	VN	11x	19	=thi tran xuan hoa
+Thị Trấn Yên Bình	VN	vo	23	=thi tran yen binh
+Thị Trấn Yên Minh	VN	xy	22	=thi tran yen minh
+thị xã Quảng Trị	VN	un	26	=thi xa quang tri
+Thiadiaye	SN	qu	25	
+Thiais	FR	p	27	
+Thiant	FR	b	16	
+Thiaumont	BE	g	11	
+Hsipaw	MM	ix	26	=thibaw
+Thiberville	FR	12	13	
+Thibodaux	US	35	25	
+Thief River Falls	US	2a	22	
+Thiells	US	c	19	
+Thiên Cầm	VN	hb	18	=thien cam
+Thiên Lộc	VN	hb	20	=thien loc
+Thiendorf	DE	1f	15	
+Thiene	IT	o	26	
+Tienen	BE	d	28	=thienen
+Thiensville	US	1q	17	
+Thierachern	CH	5z	14	
+Thierhaupten	DE	1	17	
+Thiers	FR	3	24	
+Thiers-sur-Thève	FR	b	11	=thiers sur theve
+Thiersheim	DE	1	15	
+Thierstein	DE	1	12	
+Thierville-sur-Meuse	FR	e	17	=thierville sur meuse
+Thiesi	IT	37	16	
+Thieu	BE	g	14	
+Thieusies	BE	g	11	
+Thil	FR	e	13	
+Thil	FR	3	11	
+Thilay	FR	e	11	
+Thilogne	SN	vu	24	
+Thilouze	FR	1d	12	
+Thiméon	BE	g	15	=thimeon
+Thimiri	IN	4	24	
+Thimister	BE	g	17	
+Thin Gan Kyun Gyi	MM	38	29	
+Thinadhoo	MV	212	24	
+Thio	NC	114	17	
+Thionville	FR	e	29	
+Thiotte	HT	196	15	
+Third Lake	US	n	12	
+Thirlmere	AU	2j	18	
+Thiron Gardais	FR	1d	12	
+Thirsk	GB	0	22	
+Thirukattupalli	IN	4	23	
+Thirumittacode-II	IN	14	23	=thirumittacode ii
+Thirunavaya	IN	14	26	
+Thiruthani	IN	4	29	
+Thiruthuraipoondi	IN	4	26	
+Thiruvaiyaru	IN	4	24	
+Thiruvankulam	IN	14	26	
+Thiruvarur	IN	4	30	
+Thiruvidaimaruthur	IN	4	24	
+Thise	FR	1j	16	
+Thisnes	BE	g	13	
+Thisted	DK	ei	24	
+Thívai	GR	92	28	=thivai
+Thiverny	FR	b	12	
+Thiverval-Grignon	FR	p	11	=thiverval grignon
+Thiviers	FR	a	17	
+Thizy-les-Bourgs	FR	3	16	=thizy les bourgs
+Thổ Châu	VN		14	=tho chau
+Thổ Tăng	VN	sm	24	=tho tang
+Thodiyoor	IN	14	27	
+Thodupuzha	IN	14	30	
+Thoen	TH	22k	26	
+Thới Bình	VN	s3	29	=thoi binh
+Thoiry	FR	3	18	
+Thoiry	FR	p	11	
+Thoissey	FR	3	13	
+Tholen	NL	dv	21	
+Tholey	DE	dj	23	
+Tholur	IN	14	21	
+Thomas	US	3k	12	
+Thomasboro	US	n	12	
+Thomasburg	DE	j	12	
+Thomassique	HT	ig	19	
+Thomaston	US	25	23	
+Thomaston	US	c	16	
+Thomaston	US	4z	14	
+Thomaston	US	3f	14	
+Thomastown	IE	51	15	
+Thomasville	US	1i	27	
+Thomasville	US	25	26	
+Thomasville	US	2r	18	
+Thomazeau	HT	rk	30	
+Thomery	FR	p	17	
+Thomm	DE	q	11	
+Thommen	BE	g	15	
+Thomonde	HT	ig	17	
+Thompson	CA	fi	23	
+Thompson	US	4z	22	
+Thompson	US	du	11	
+Thompson Falls	US	8x	13	
+Thompson's Station	US	2z	17	=thompsons station
+Thompsonville	US	4z	21	
+Thompsonville	US	1g	17	
+Thompsonville	US	5	17	
+Thomson	US	25	21	
+Thon Gwa	MM	38	14	
+Thôn La Vang Chinh	VN	un	18	=thon la vang chinh
+Thondamuthur	IN	4	23	
+Thônes	FR	3	20	=thones
+Thônex	CH	kk	23	=thonex
+Thongju	IN	i0	22	
+Thongwa	MM	38	30	
+Thonon-les-Bains	FR	3	28	=thonon les bains
+Thonotosassa	US	k	23	
+Thorapadi	IN	4	24	
+Thoreau	US	69	14	
+Thorembais-Saint-Trond	BE	g	14	=thorembais saint trond
+Thorembais-Saint-Trond	BE	g	14	=thorembais st trond
+Turda	RO	9g	29	=thorenburg
+Thorens-Glières	FR	3	16	=thorens glieres
+Thorigné	FR	a	11	=thorigne
+Thorigné-sur-Dué	FR	t	13	=thorigne sur due
+Thorigny-sur-Marne	FR	p	22	=thorigny sur marne
+Thorigny-sur-Oreuse	FR	1j	12	=thorigny sur oreuse
+Þorlákshöfn	IS	xt	14	=thorlakshofn
+Thorn	NL	62	15	
+Thornaby-on-Tees	GB	0	26	=thornaby on tees
+Thornbury	GB	0	24	
+Thorndale	US	5	17	
+Thorndale	US	9	12	
+Thorne	GB	0	25	
+Thorner	GB	0	13	
+Thorney	GB	0	14	
+Thorngumbald	GB	0	16	
+Thornhill	GB	39	20	
+Thornhill	ZA	6t	19	
+Thornhill	CA	81	15	
+Thornhill	GB	16	13	
+Thornley	GB	0	15	
+Thornliebank	GB	16	18	
+Thornport	US	r	11	
+Thornton	GB	0	19	
+Thornton	US	n	15	
+Thornton	GB	16	15	
+Thornton	US	5e	14	
+Thornton	US	6	12	
+Thornton-Cleveleys	GB	0	27	=thornton cleveleys
+Thornton Dale	GB	0	14	
+Thornton Heath	GB	0	24	
+Thorntown	US	2e	13	
+Thornwood	US	c	17	
+Thorold	CA	2g	25	
+Thorp	US	1q	13	
+Thorp Arch	GB	0	13	
+Thorpe	GB	0	19	
+Thorpe le Soken	GB	0	13	
+Thorsby	US	2r	14	
+Thorsø	DK	8q	14	=thorso
+Thottada	IN	14	29	
+Thottiyam	IN	4	24	
+Thouarcé	FR	t	14	=thouarce
+Thouaré-sur-Loire	FR	t	20	=thouare sur loire
+Thouars	FR	a	23	
+Thoubāl	IN	i0	29	=thoubal
+Thun	CH	5z	30	=thoune
+Thouría	GR	8g	16	=thouria
+Thourotte	FR	b	19	
+Thousand Palms	US	6	21	
+Thrakomakedónes	GR	6j	21	=thrakomakedones
+Thrapsanón	GR	d0	13	=thrapsanon
+Thrapston	GB	0	20	
+Three Crosses	GB	39	13	
+Three Forks	US	8x	14	
+Three Hills	CA	7b	16	
+Three Lakes	US	k	24	
+Three Lakes	US	1y	17	
+Three Legged Cross	GB	0	13	
+Three Oaks	US	k	17	
+Three Oaks	US	1k	13	
+Three Points	US	4h	19	
+Three Rivers	CA	136	21	
+Three Rivers	US	1k	21	
+Three Rivers	CA	5v	18	
+Three Rivers	US	47	16	
+Three Rivers	US	1g	16	
+Three Rivers	US	6	15	
+Three Rivers	US	9	14	
+Three Way	US	2z	13	
+Throop	US	5	18	
+Thuần Thiện	VN	hb	21	=thuan thien
+Thubelihle	ZA	4m	24	
+Thuellin	FR	3	13	
+Thueyts	FR	3	11	
+Thuillies	BE	g	14	
+Thuin	BE	g	24	
+Thuine	DE	j	14	
+Thuir	FR	h	21	
+Thul	PK	72	32	
+Thulamahashe	ZA	4m	23	
+Thulamahashi	ZA	a6	24	
+Thulani	ZA	a6	13	
+Thuli	ZA	4m	14	
+Thulin	BE	g	16	
+Thulusdhoo	MV	1iv	14	
+Thum	DE	1f	19	
+Thumanë	AL	yi	22	=thumane
+Thumeries	FR	b	17	
+Thumersbach	AT	8c	11	
+Thummalamenta	IN	3d	23	
+Thun	CH	5z	30	
+Thun-Saint-Amand	FR	b	11	=thun saint amand
+Thun-Saint-Amand	FR	b	11	=thun st amand
+Thunderbolt	US	25	16	
+Thundorf in Unterfranken	DE	1	12	=thundorf
+Thundorf	CH	gm	12	
+Thundorf in Unterfranken	DE	1	12	=thundorf i unterfranken
+Thundorf in Unterfranken	DE	1	12	
+Thundorf	CH	gm	12	=thundorf tg
+Thune	DE	j	13	
+Thung Song	TH	15h	28	
+Thüngen	DE	1	13	=thungen
+Thüngersheim	DE	1	16	=thungersheim
+Thunzini	SZ	1az	14	
+Thượng Cát	VN	bm	32	=thuong cat
+Thượng Lộc	VN	hb	19	=thuong loc
+Thường Nga	VN	hb	19	=thuong nga
+Thür	DE	q	13	=thur
+Thuraiyur	IN	4	28	
+Thurayur	IN	14	24	
+Thuré	FR	a	16	=thure
+Thüringen	AT	c7	15	=thuringen
+Thurins	FR	3	16	
+Thurlby	GB	0	15	
+Thurles	IE	a2	21	
+Thurlton	GB	0	11	
+Thurmansbang	DE	1	15	
+Thurmond	US	1i	13	
+Thurmont	US	24	20	
+Thurnau	DE	1	18	
+Thurø By	DK	85	17	=thuro by
+Thursday Island	AU	4c	16	
+Thurso	GB	16	21	
+Thurso	CA	1p	15	
+Thurston	GB	0	16	
+Thury-Harcourt	FR	12	14	=thury harcourt
+Thusang	ZA	a6	12	
+Thusis	CH	ha	16	
+Thuwal	SA	vv	27	
+Thụy Phương	VN	bm	23	=thuy phuong
+Thy-le-Château	BE	g	15	=thy le chateau
+Akhisar	TR	lw	33	=thyatira
+Thyborøn	DK	8q	14	=thyboron
+Thyez	FR	3	19	
+Thymianá	GR	jb	13	=thymiana
+Thyolo	MW	tp	22	
+Thyrnau	DE	1	18	
+Ti Port-de-Paix	HT	12z	28	=ti port de paix
+Ti Rocher	LC	1f0	13	
+Tía Juana	VE	o7	27	=tia juana
+Tia Mare	RO	6a	20	
+Tiachivka	UA	2s	13	
+Tiagba	CI	31	18	
+Tiaha	CI	31	12	
+Tiahouo	CI	1u	16	
+Tiahuanaco	BO	ep	16	
+Tiakur	ID	159	20	
+Tiana	ES	2q	20	
+Tianba	CN	i	22	
+Tianchang	CN	hc	31	
+Tiancheng	CN	i	29	
+Tianchi	CN	20	20	
+Tianeti	GE	12y	18	
+Tianfu	CN	i	27	
+Tianguá	BR	4y	32	=tiangua
+Tianguan	CN	i	21	
+Tianguismanalco	MX	m	20	
+Tianguismanalco	MX	m	18	
+Tianguistengo	MX	1s	13	
+Tianguistengo (La Romera)	MX	1s	18	=tianguistengo la romera
+Tianguistongo	MX	7	14	
+Tianhe	CN	i	24	
+Tianjia	CN	i	24	
+Tianliu	CN	54	31	
+Tianpeng	CN	be	31	
+Tianwei	TW	d4	27	
+Tianxing	CN	i	16	
+Tianxingsi	CN	i	21	
+Tianyuan	CN	i	19	
+Tianzhong	TW	d4	28	
+Tianzhuang	CN	54	31	
+Tiaong	PH	1w	19	
+Tiaoshi	CN	i	27	
+Tiaplé	CI	2c	18	=tiaple
+Tiapoum	CI	3h	19	
+Tiarei	PF		16	
+Tyarlevo	RU	ld	13	=tiarlevo
+Tías	ES	8f	25	=tias
+Tiassalé	CI	31	28	=tiassale
+Tiasso	CI	2c	17	
+Tyachiv	UA	2s	23	=tiatchiv
+Tibacuy	CO	8v	11	
+Tibagi	BR	1v	25	
+Tibagon	PH	4p	18	
+Ţibana	RO	5q	21	=tibana
+Tibaná	CO	ak	15	=tibana
+Tibanbang	PH	4p	21	
+Ţibăneşti	RO	5q	22	=tibanesti
+Tibasosa	CO	ak	18	
+Tibati	CM	zs	28	
+Tibau	BR	5a	19	
+Tibau do Sul	BR	5a	25	
+Tibbetts Turn	KY		12	
+Tibbi Jay Singh	PK	z	22	
+Tibéita	CI	1u	15	=tibeita
+Țibeni	RO	5o	12	=tibeni
+Tiberias	IL	6b	29	=tiberiade
+Tiberias	IL	6b	29	=tiberiades
+Tiberias	IL	6b	29	
+Tibi	ES	2t	13	
+Tibiao	PH	1h	17	
+Tibigan	PH	23	23	
+Tibiri	NE	12u	28	
+Tibiri	NE	17d	21	
+Tiblawan	PH	4p	16	
+Tibnah	JO	mc	19	
+Tebnine	LB	1jo	19	=tibnin
+Tebnine	LB	1jo	19	=tibnine
+Tibolón	MX	4t	13	=tibolon
+Tibri	IN	z	23	
+Tibro	SE	6w	22	
+Tibshelf	GB	0	17	
+Tibú	CO	jv	24	=tibu
+Ţibucani	RO	75	19	=tibucani
+Tivoli	IT	2h	26	=tibur
+Tiburon	US	6	22	
+Tiburon	HT	xu	16	
+Ticala-an	PH	3u	17	=ticala an
+Tice	US	k	18	
+Ticehurst	GB	0	14	
+Tichá	CZ	5x	13	=ticha
+Tichigan	US	1q	19	
+Tichileşti	RO	df	19	=tichilesti
+Tîchît	MR	1g9	13	=tichit
+Tichla	EH		20	
+Tikhoretsk	RU	3q	32	=tichoreck
+Tikhoretsk	RU	3q	32	=tichoretsk
+Tikhvin	RU	7o	31	=tichvin
+Tikhvin	RU	7o	31	=tichwin
+Ticineto	IT	15	12	
+Ticino	AR	5g	14	
+Tickhill	GB	0	19	
+Tickton	GB	0	14	
+Ticlacayán	PE	134	12	=ticlacayan
+Ţicleni	RO	aj	20	=ticleni
+Ticonderoga	US	c	17	
+Ticopó	MX	4t	13	=ticopo
+Ticuantepe	NI	12s	24	
+Ticul	MX	4t	28	
+Ticumán	MX	5m	17	=ticuman
+Ticvaniu Mare	RO	9z	15	
+Tidaholm	SE	6w	22	
+Tidāvūr	IN	4	21	=tidavur
+Tiddas	MA	hs	17	
+Tiddische	DE	j	12	
+Tideswell	GB	0	13	
+Tidjikja	MR	1g9	27	
+Tidmaine	DZ	o8	18	
+Tidman	PH	6m	16	
+Tidnish	CA	81	12	
+Tidworth	GB	0	23	
+Tié-Iné	CI	10	21	=tie ine
+Tié-N'Diékro	CI	2i	17	=tie ndiekro
+Tiébi	CI	2c	13	=tiebi
+Tiébiéssou	CI	31	22	=tiebiessou
+Tiébila	CI	2c	12	=tiebila
+Tiébissou	CI	2i	26	=tiebissou
+Tiébly	CI	10	15	=tiebly
+Tiédio	CI	3c	16	=tiedio
+Tiédrou	CI	10	13	=tiedrou
+Tiefenbach	DE	1	17	
+Tiefenbach	DE	1	15	
+Tiefenbronn	DE	8	19	
+Tiefeng	CN	i	21	
+Tiefenort	DE	2l	18	
+Tiefgraben	AT	4l	13	
+Tiefinzo	CI	95	11	
+Tiefu	CN	5w	32	
+Tiegang	CN	4i	20	
+Tieganlike	CN	ac	19	
+Tiégba	CI	32	23	=tiegba
+Tiégbayo	CI	32	17	=tiegbayo
+Tiegem	BE	d	13	
+Tiékou-Carrefour	CI	2i	21	=tiekou carrefour
+Tièkpoloupleu	CI	10	11	=tiekpoloupleu
+Tiekuang	CN	i	17	
+Tiel	NL	50	29	
+Tielen	BE	d	18	
+Tielmes	ES	70	15	
+Tielou	CN	20	21	
+Tielrode	BE	d	17	
+Tielt	BE	d	25	
+Tielt	BE	d	19	
+Tielt-Winge	BE	d	22	=tielt winge
+Tiéma	CI	3b	16	=tiema
+Tiéme	CI	95	21	=tieme
+Tiémélékro	CI	3h	22	=tiemelekro
+Tiemen	CN	i	19	
+Tien	KH	17t	16	
+Tiến Lộc	VN	hb	17	=tien loc
+Tién Oula	CI	10	17	=tien oula
+Tienen	BE	d	28	
+Tienguédougou	CI	2x	15	=tienguedougou
+Tiéningboué	CI	3b	22	=tieningboue
+Tienko	CI	95	18	
+Tienkouakrou	CI	3c	15	
+Tienray	NL	62	11	
+Tienvolokaha	CI	3b	13	
+Tiény-Séably	CI	10	15	=tieny seably
+Tiéouléoula	CI	10	17	=tieouleoula
+Tiep	PH	2y	15	
+Tiépa	CI	32	13	=tiepa
+Tiépli	CI	2x	12	=tiepli
+Tieqiao	CN	i	29	
+Tiercé	FR	t	18	=tierce
+Tieri	AU	4c	13	
+Horní Těrlicko	CZ	5x	18	=tierlitzko
+Tiérouma	CI	3b	11	=tierouma
+Tierp	SE	jq	20	
+Tierra Amarilla	CL	16q	23	
+Tierra Blanca	MX	l	30	
+Tierra Blanca	MX	4n	16	
+Tierra Blanca	MX	55	15	
+Tierra Blanca	MX	19	15	
+Tierra Blanca	MX	l	14	
+Tierra Blanca	MX	7	12	
+Tierra Blanca	MX	55	12	
+Tierra Blanca	MX	7	12	
+Tierra Blanca	MX	l	12	
+Tierra Blanca	MX	6d	11	
+Tierra Blanca Booxter	MX	l	13	
+Tierra Colorada	MX	1l	24	
+Tierra Colorada	MX	l	12	
+Tierra Colorada	MX	1l	11	
+Tierra Fría	MX	19	17	=tierra fria
+Tierra Larga (Campo Nuevo)	MX	5m	11	=tierra larga campo nuevo
+Tierra Negra	MX	m	11	
+Tierra Nueva	MX	4u	20	
+Tierra Nueva	MX	l	12	
+Tierra Nueva	MX	l	12	
+Tierra Verde	US	k	17	
+Tierra y Libertad	MX	v	16	
+Tierralta	CO	m8	28	
+Tierras Coloradas	MX	1t	13	
+Tierras Coloradas (San Pedro)	MX	1c	12	=tierras coloradas san pedro
+Tierras Nuevas Poniente	PR	1uj	15	
+Tieshan	CN	i	24	
+Tiéssou	CI	2x	11	=tiessou
+Tietê	BR	u	28	=tiete
+Tytsjerk	NL	8a	13	=tietjerk
+Tieton	US	1y	12	
+Tieupleu	CI	10	22	
+Tiévopleu I	CI	10	14	=tievopleu i
+Tifariti	EH		16	
+Tiffauges	FR	t	13	=tifauges
+Ţifeşti	RO	8z	20	=tifesti
+Tiffauges	FR	t	13	
+Tiffin	US	r	26	
+Tiffin	US	34	16	
+Tiflet	MA	hs	33	
+Tifraẖ	IL	9e	15	=tifrah
+Tifton	US	25	25	
+Ţigănaşi	RO	5q	19	=tiganasi
+Ţigăneşti	RO	6o	20	=tiganesti
+Tigao	PH	6m	14	
+Tigaon	PH	22	23	
+Tigard	US	47	30	
+Tigbao	PH	22	15	
+Tigbao	PH	6i	15	
+Tigbauan	PH	1h	23	
+Tigbaw	PH	22	16	
+Tigbinan	PH	22	16	
+Tiger Point	US	k	16	
+Tigerville	US	3i	12	
+Tigery	FR	p	13	
+Tiggiano	IT	2u	16	
+Tighenif	DZ	1ex	29	
+Tighri	IN	87	29	
+Tighza	MA	gu	14	
+Tigil’	RU	vi	14	=tigil
+Tiglauigan	PH	1h	20	
+Tignapalan	PH	3u	18	
+Tignère	CM	zs	18	=tignere
+Tignes	FR	3	15	
+Tignieu	FR	3	19	
+Tignoan	PH	1w	18	
+Tigpalay	PH	6i	19	
+Tigre	AR	58	27	
+Tigrinhos	BR	2n	15	
+Tigtabon	PH	6i	17	
+Tiguha	PH	6i	15	
+Tigui	PH	3z	15	
+Tiguib	PH	23	16	
+Tiguion	PH	3z	16	
+Tiguisan	PH	3z	15	
+Tigum	PH	1h	15	
+Tigveni	RO	66	18	
+Tigy	FR	1d	14	
+Tiha Bârgăului	RO	ap	19	=tiha bargaului
+Tihange	BE	g	16	
+Tihany	HU	le	13	
+Tihău	RO	bl	12	=tihau
+Tiholop	MX	4t	13	
+Tihosuco	MX	dc	19	
+Tihu	IN	3x	18	
+Tihuatlan	MX	l	24	
+Tiinba	CI	95	11	
+Tijāra	IN	2m	26	=tijara
+Tijarafe	ES	8f	16	
+Tijeras	PA	dy	12	
+Tījī	LY	15i	20	=tiji
+Tijnje	NL	8a	12	
+Tíjola	ES	y	17	=tijola
+Tikhoretsk	RU	3q	32	=tijoretsk
+Tijucas	BR	2n	30	
+Tijucas do Sul	BR	1v	25	
+Tikhvin	RU	7o	31	=tijvin
+Tikādi	IN	w	24	=tikadi
+Tikaitnagar	IN	13	21	
+Tikakro	CI	2x	14	
+Tikam Batu	MY	8w	21	
+Tīkamgarh	IN	1b	32	=tikamgarh
+Tikanlı	AZ	1pv	14	=tikanli
+Ṭikāpur	NP	1g7	29	=tikapur
+Tikarapāra	IN	41	21	=tikarapara
+Tikhoretsk	RU	3q	32	
+Tikhvin	RU	7o	31	
+Tikhvin	RU	7o	31	=tikhvine
+Tiki Island	US	9	11	
+Tikil Dingay	ET	dl	27	
+Tikinmul	MX	bk	13	
+Tikiw	PH	1n	16	
+Tikkanbankad	IN	4	24	
+Tikkotti	IN	14	27	
+Tikkurila	FI	6v	21	
+Tiko	CM	w7	33	
+Tīkri	IN	13	23	=tikri
+Tīkri Khurd	IN	87	24	=tikri khurd
+Tikrīt	IQ	13d	33	=tikrit
+Tiksi	RU	ce	20	
+Tikuch	MX	4t	12	
+Tīl	IR	5c	17	=til
+Tila	MX	v	21	
+Tilang Pur Kotla	IN	87	23	
+Tilapa	MX	m	17	
+Tilapan	MX	l	14	
+Tilarán	CR	u6	21	=tilaran
+Tilbury	GB	0	24	
+Tilbury	CA	2g	18	
+Tilcara	AR	qb	20	
+Tilda Newra	IN	4s	28	
+Tildonk	BE	d	18	
+Tileagd	RO	6q	21	
+Tilff	BE	g	19	
+Tilhar	IN	13	30	
+Tilichiki	RU	vi	14	
+Tilik	PH	3z	15	
+Tililan	TR	h4	17	
+Tīlīlī	ET	dl	25	=tilili
+Tiling	PH	1h	17	
+Tilisarao	AR	ur	19	
+Tilişca	RO	bt	14	=tilisca
+Tílisos	GR	d0	15	=tilisos
+Till	PS	2d	18	
+Tillabéri	NE	ut	31	=tillaberi
+Tillamook	US	47	20	
+Tillberga	SE	q0	15	
+Tillé	FR	b	11	=tille
+Tilleur	BE	g	18	
+Tillia	NE	xv	18	
+Tillicoultry	GB	16	19	
+Tillicum	CA	4d	22	
+Tillières	FR	t	12	=tillieres
+Tillières-sur-Avre	FR	12	12	=tillieres sur avre
+Tillmans Corner	US	2r	25	
+Tillmitsch	AT	5r	13	
+Tillo	TR	o5	17	
+Tilloy-lès-Mofflaines	FR	b	13	=tilloy les mofflaines
+Tillson	US	c	13	
+Tillsonburg	CA	2g	25	
+Tilly	BE	g	14	
+Tilly-sur-Seulles	FR	12	12	=tilly sur seulles
+Tilodih	IN	3r	20	
+Tilogne Tokossel	SN	vu	22	
+Tilomar	TL	1sq	21	
+Tilouline	DZ	o8	20	
+Tilpat	IN	5t	25	
+Tilques	FR	b	11	
+Tilst	DK	8q	24	
+Tiltepec	MX	v	14	
+Tiltepec	MX	1s	12	
+Tiltil	CL	nl	19	
+Tilton	US	5e	17	
+Tilton	US	n	16	
+Tilton-Northfield	US	5e	16	=tilton northfield
+Tiltonsville	US	r	12	
+Tilzapotla	MX	5m	18	
+Tim	RU	i9	17	
+Timahdit	MA	da	17	
+Timan	CI	3b	12	
+Timaná	CO	i8	22	=timana
+Timaru	NZ	en	27	
+Timaru	NZ	en	27	=timaru distrikt
+Timashyovsk	RU	3q	30	
+Timau	KE	1b5	22	
+Timayy al Imdīd	EG	po	25	=timayy al imdid
+Timbaúba	BR	52	29	=timbauba
+Timbaúba dos Batistas	BR	5a	15	=timbauba dos batistas
+Timbé	CI	2x	16	=timbe
+Timbé do Sul	BR	2n	19	=timbe do sul
+Tembedgha	MR	12h	25	=timbedgha
+Timber Pines	US	k	19	
+Timberlake	US	2f	23	
+Timberlane	US	35	22	
+Timberlea	CA	81	19	
+Timberville	US	2f	16	
+Timberwood Park	US	9	23	
+Timbiquí	CO	if	27	=timbiqui
+Timbiras	BR	44	27	
+Timbó	BR	2n	29	=timbo
+Timbo	GN	1oi	23	
+Timbó Grande	BR	2n	21	=timbo grande
+Timboon	AU	4w	12	
+Timboroa	KE		18	
+Timboroni	CI	2c	11	
+Timburi	BR	u	15	
+Time	NO	jw	25	
+Timelkam	AT	4l	16	
+Timgad	DZ	y5	23	
+Timiaouine	DZ	296	18	
+Timimoun	DZ	zl	26	
+Timimoun	DZ	zl	26	=timimun
+Timiryazevo	KZ	xh	18	
+Timiryazevskiy	RU	ag	16	
+Timişeşti	RO	75	19	=timisesti
+Timizart	DZ	pz	29	
+Timkovichi	BY	9x	12	
+Timmāpur	IN	57	23	=timmapur
+Timmaspe	DE	1x	12	
+Timmendorfer Strand	DE	1x	22	
+Timmenrode	DE	2b	12	
+Timmerlah	DE	j	15	
+Timmernabben	SE	jt	12	
+Timmins	CA	2g	29	
+Timmonsville	US	3i	15	
+Timokten	DZ	o8	12	
+Timonan	PH	6i	16	
+Timonium	US	24	22	
+Timorossié	CI	3c	12	=timorossie
+Timóteo	BR	f	32	=timoteo
+Timotes	VE	vw	26	
+Tymovskoye	RU	ht	21	=timovskoe
+Tymovskoye	RU	ht	21	=timovskoie
+Timpas	PH	1h	17	
+Timperley	GB	0	23	
+Timpson	US	9	12	
+Timrå	SE	m2	23	=timra
+Timrat	IL	6b	12	
+Timsbury	GB	0	15	
+Timucuy	MX	4t	18	
+Timurni	IN	1b	26	
+Tin Can Bay	AU	4c	15	
+Tin Hau	HK	dr	23	
+Tin Ma Court	HK	in	20	
+Tin Wan	HK	9e	24	
+Tin Wan Estate	HK	9e	21	
+Tinaan	PH	23	20	
+Tinaco	VE	1dl	29	
+Tinagacan	PH	3v	19	
+Tinago	PH	22	18	
+Tinajas	MX	1s	17	
+Tinajas 1ra. Sección	MX	v	11	=tinajas 1ra seccion
+Tinajdad	MA	m9	22	
+Tinajitas	MX	l	15	
+Tinajo	ES	8f	19	
+Tinalmud	PH	22	15	
+Tinambac	PH	22	22	
+Tinambacan	PH	3m	18	
+Tinampo	PH	22	16	
+Tinang	PH	1n	18	
+Tinaogan	PH	23	15	
+Tinasso	CI	2c	18	
+Tinawagan	PH	22	16	
+Tinca	RO	6q	19	
+Tinchebray	FR	12	16	
+Tinchlik	UZ	r5	23	
+Tincontlán	MX	l	12	=tincontlan
+Tindal	IN	4	24	
+Tindala	CI	2c	14	
+Tindara	CI	2c	17	
+Tinde	TZ	15y	26	
+Tindéné	CI	2x	14	=tindene
+Tindikan-Dioulasso	CI	2x	15	=tindikan dioulasso
+Tindikoro	CI	95	11	
+Tindivanam	IN	4	31	
+Tindog	PH	23	17	
+Tindouf	DZ	2mg	33	
+Tindouf	DZ	2mg	33	=tinduf
+Tindwāri	IN	13	22	=tindwari
+Tine Biougra	MA	lc	29	
+Tineo	ES	d7	23	
+Tinghir	MA	m9	30	=tinerhir
+Tinerkouk	DZ	zl	19	
+Ting Kau	HK	19b	25	
+Ting Kok	HK	197	14	
+Tingalāchi	IN	4	23	=tingalachi
+Tingambato	MX	1c	22	
+Tinganga	KE	ub	20	
+Tingdong	CN	96	13	
+Tingewick	GB	0	11	
+Tinghir	MA	m9	30	
+Tingi	TZ	13c	24	
+Tingjiang	CN	7c	19	
+Tinglev	DK	85	16	
+Tingloy	PH	1w	16	
+Tingo María	PE	14w	30	=tingo maria
+Tingsryd	SE	pt	17	
+Tingüindín	MX	1c	20	=tinguindin
+Tingvoll	NO	n0	12	
+Tingwick	CA	1p	13	
+Tinhou	CI	10	20	

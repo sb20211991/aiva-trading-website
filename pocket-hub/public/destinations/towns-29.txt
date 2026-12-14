@@ -1,0 +1,3207 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Saint-Aunès	FR	h	17	=st aunes
+Saint-Aupre	FR	3	11	=st aupre
+St Austell	GB	0	26	
+Saint-Avé	FR	s	21	=st ave
+Saint-Avertin	FR	1d	24	=st avertin
+Saint-Avold	FR	e	25	=st avold
+Saint-Ay	FR	1d	16	=st ay
+Saint-Baldoph	FR	3	16	=st baldoph
+Wartberg	AT	5r	14	=st barbara
+Saint-Barnabé	FR	s	13	=st barnabe
+Saint-Barnabé-Sud	CA	1p	13	=st barnabe sud
+Saint-Barthélemy-de-Vals	FR	3	14	=st barthelemy de vals
+Saint-Basile-le-Grand	CA	1p	24	=st basile le grand
+Saint-Baudelle	FR	t	11	=st baudelle
+Saint-Bauzille-de-Putois	FR	h	12	=st bauzille de putois
+Saint-Beauzire	FR	3	15	=st beauzire
+Saint Bees	GB	0	13	=st bees
+Saint-Benin-d'Azy	FR	1j	12	=st benin dazy
+Saint-Benoît	RE	lq	28	=st benoit
+Saint-Benoît	FR	a	21	=st benoit
+Saint-Benoît-de-Carmaux	FR	h	15	=st benoit de carmaux
+Saint-Benoît-sur-Loire	FR	1d	14	=st benoit sur loire
+Saint-Berain-sous-Sanvignes	FR	1j	11	=st berain sous sanvignes
+Saint Bernard	US	r	18	=st bernard
+Saint-Béron	FR	3	12	=st beron
+Saint-Berthevin	FR	t	20	=st berthevin
+Saint-Blaise	CH	n2	16	=st blaise
+Saint Blazey	GB	0	20	=st blazey
+Saint-Bon-Tarentaise	FR	3	14	=st bon tarentaise
+Saint Bonaventure	US	c	14	=st bonaventure
+Saint-Boniface	CA	1p	11	=st boniface
+Saint Bonifacius	US	2a	15	=st bonifacius
+Saint-Bonnet-de-Mure	FR	3	19	=st bonnet de mure
+Saint-Bonnet-en-Champsaur	FR	1m	13	=st bonnet en champsaur
+Saint-Bonnet-le-Château	FR	3	13	=st bonnet le chateau
+Saint-Bonnet-les-Oules	FR	3	12	=st bonnet les oules
+Saint-Bonnet-près-Riom	FR	3	13	=st bonnet pres riom
+Saint Boswells	GB	16	13	=st boswells
+Saint-Branchs	FR	1d	15	=st branchs
+Saint-Brandan	FR	s	15	=st brandan
+Saint-Brès	FR	h	16	=st bres
+Saint-Brevin-les-Pins	FR	t	22	=st brevin les pins
+Saint-Briac-sur-Mer	FR	s	14	=st briac sur mer
+Saint-Brice	FR	a	11	=st brice
+Saint-Brice-Courcelles	FR	e	17	=st brice courcelles
+Saint-Brice-en-Coglès	FR	s	16	=st brice en cogles
+Saint-Brice-sous-Forêt	FR	p	23	=st brice sous foret
+Saint-Brice-sur-Vienne	FR	a	13	=st brice sur vienne
+Saint-Brieuc	FR	s	31	=st brieuc
+Saint-Bris-le-Vineux	FR	1j	11	=st bris le vineux
+Saint-Brisson-sur-Loire	FR	1d	11	=st brisson sur loire
+Saint-Broladre	FR	s	11	=st broladre
+Saint-Bruno	CA	1p	16	=st bruno
+Saint-Bruno-de-Guigues	CA	1p	11	=st bruno de guigues
+Saint-Bruno-de-Montarville	CA	1p	26	=st bruno de montarville
+Saint-Calais	FR	t	18	=st calais
+Saint-Cannat	FR	1m	19	=st cannat
+Saint-Canut	CA	1p	22	=st canut
+Saint-Caprais-de-Bordeaux	FR	a	16	=st caprais de bordeaux
+Saint-Caradec	FR	s	12	=st caradec
+Saint-Carreuc	FR	s	12	=st carreuc
+Saint-Cassien	FR	3	11	=st cassien
+Saint-Cast-le-Guildo	FR	s	17	=st cast le guildo
+Saint Catherine	EG	1kt	18	=st catherine
+Saint-Céré	FR	h	17	=st cere
+Saint-Cergue	CH	b7	14	=st cergue
+Saint-Cergues	FR	3	16	=st cergues
+Saint-Cernin	FR	3	12	=st cernin
+Saint-Césaire	CA	1p	20	=st cesaire
+Saint-Cézaire-sur-Siagne	FR	1m	17	=st cezaire sur siagne
+Saint-Chaffrey	FR	1m	14	=st chaffrey
+Saint-Chamas	FR	1m	20	=st chamas
+Saint-Chamond	FR	3	28	=st chamond
+Saint-Chaptes	FR	h	12	=st chaptes
+Saint Charles	US	27	32	=st charles
+Saint Charles	US	24	28	=st charles
+St. Charles	US	24	28	=st charles
+St. Charles	US	n	28	=st charles
+Saint Charles	US	2a	17	=st charles
+Saint Charles	US	1k	14	=st charles
+Saint-Charles	CA	1p	13	=st charles
+Saint-Charles-Borromée	CA	1p	24	=st charles borromee
+Saint-Chef	FR	3	17	=st chef
+Saint-Chély-d'Apcher	FR	h	18	=st chely dapcher
+Saint-Chéron	FR	p	18	=st cheron
+Saint-Chinian	FR	h	14	=st chinian
+Santa Cristina Valgardena	IT	4v	13	=st christina in groden
+Saint-Christo-en-Jarez	FR	3	13	=st christo en jarez
+Saint-Christol	FR	h	12	=st christol
+Saint-Christol-les-Alès	FR	h	20	=st christol les ales
+Saint-Christoly-de-Blaye	FR	a	14	=st christoly de blaye
+Saint-Christophe	IT	m5	16	=st christophe
+Saint-Christophe-du-Bois	FR	t	16	=st christophe du bois
+Saint-Christophe-du-Ligneron	FR	t	14	=st christophe du ligneron
+Saint-Christophe-sur-le-Nais	FR	1d	11	=st christophe sur le nais
+Saint-Christophe-Vallon	FR	h	11	=st christophe vallon
+Saint-Ciers-d'Abzac	FR	a	12	=st ciers dabzac
+Saint-Ciers-sur-Gironde	FR	a	17	=st ciers sur gironde
+Saint Clair	US	1k	19	=st clair
+Saint Clair	US	27	18	=st clair
+Saint Clair	US	5	16	=st clair
+Saint Clair	NZ	lo	15	=st clair
+Saint-Clair-de-la-Tour	FR	3	16	=st clair de la tour
+Saint-Clair-du-Rhône	FR	3	17	=st clair du rhone
+Saint Clair Shores	US	1k	31	=st clair shores
+Saint Clairsville	US	r	20	=st clairsville
+Saint-Claud	FR	a	11	=st claud
+Saint-Claude	FR	1j	23	=st claude
+Saint-Claude	GP	mv	22	=st claude
+Saint-Claude-de-Diray	FR	1d	13	=st claude de diray
+Saint Clears	GB	39	13	=st clears
+Saint-Clément	FR	1j	16	=st clement
+Saint-Clément	FR	a	11	=st clement
+Saint-Clément-de-la-Place	FR	t	13	=st clement de la place
+Saint-Clément-de-Rivière	FR	h	19	=st clement de riviere
+Saint-Clément-des-Levées	FR	t	11	=st clement des levees
+St. Clements	CA	2g	12	=st clements
+Saint Cloud	US	2a	32	=st cloud
+Saint Cloud	US	k	28	=st cloud
+Saint-Cloud	FR	p	27	=st cloud
+Saint Columb Major	GB	0	17	=st columb major
+Saint-Côme--Linière	CA	1p	15	=st come liniere
+Saint-Constant	CA	1p	27	=st constant
+Saint-Contest	FR	12	15	=st contest
+Saint-Cosme-en-Vairais	FR	t	14	=st cosme en vairais
+Saint-Coulomb	FR	s	15	=st coulomb
+Saint-Crépin-Ibouvillers	FR	b	11	=st crepin ibouvillers
+Saint-Crespin-sur-Moine	FR	t	13	=st crespin sur moine
+Saint Croix Falls	US	1q	15	=st croix falls
+Saint-Cyprien	FR	3	15	=st cyprien
+Saint-Cyprien	FR	a	13	=st cyprien
+Saint-Cyprien-Plage	FR	h	22	=st cyprien plage
+Saint-Cyr	FR	3	12	=st cyr
+Saint-Cyr-en-Bourg	FR	t	12	=st cyr en bourg
+Saint-Cyr-en-Val	FR	1d	17	=st cyr en val
+Saint-Cyr-l'École	FR	p	24	=st cyr lecole
+Saint-Cyr-sous-Dourdan	FR	p	11	=st cyr sous dourdan
+Saint-Cyr-sur-le-Rhône	FR	3	12	=st cyr sur le rhone
+Saint-Cyr-sur-Loire	FR	1d	25	=st cyr sur loire
+Saint-Cyr-sur-Menthon	FR	3	13	=st cyr sur menthon
+Saint-Cyr-sur-Mer	FR	1m	23	=st cyr sur mer
+Saint-Cyr-sur-Morin	FR	p	14	=st cyr sur morin
+Saint-Cyrille-de-Wendover	CA	1p	12	=st cyrille de wendover
+Saint Cyrus	GB	16	11	=st cyrus
+Saint-Damase	CA	1p	12	=st damase
+Saint David	US	4h	14	=st david
+Saint David’s	GD	1wc	16	=st davids
+Saint Davids	GB	39	14	=st davids
+Saint-Denis	FR	p	33	=st denis
+Saint-Denis	BE	g	13	=st denis
+Saint-Denis	BE	g	12	=st denis
+Saint-Denis-de-Cabanne	FR	3	12	=st denis de cabanne
+Saint-Denis-de-Gastines	FR	t	14	=st denis de gastines
+Saint-Denis-de-Pile	FR	a	18	=st denis de pile
+Saint-Denis-d'Oléron	FR	a	12	=st denis doleron
+Saint-Denis-en-Bugey	FR	3	15	=st denis en bugey
+Saint-Denis-en-Val	FR	1d	21	=st denis en val
+Saint-Denis-la-Chevasse	FR	t	14	=st denis la chevasse
+Saint-Denis-lès-Bourg	FR	3	19	=st denis les bourg
+Saint-Denis-les-Ponts	FR	1d	13	=st denis les ponts
+Saint-Denis-sur-Richelieu	CA	1p	11	=st denis sur richelieu
+Saint-Denis-sur-Sarthon	FR	12	11	=st denis sur sarthon
+Saint Dennis	US	3g	22	=st dennis
+Saint Dennis	GB	0	15	=st dennis
+Saint-Désir	FR	12	14	=st desir
+Saint-Didier	FR	1m	14	=st didier
+Saint-Didier	FR	s	13	=st didier
+Saint-Didier-de-Formans	FR	3	14	=st didier de formans
+Saint-Didier-de-la-Tour	FR	3	13	=st didier de la tour
+Saint-Didier-en-Velay	FR	3	16	=st didier en velay
+Saint-Didier-sous-Riverie	FR	3	12	=st didier sous riverie
+Saint-Didier-sur-Chalaronne	FR	3	15	=st didier sur chalaronne
+Saint-Dié-des-Vosges	FR	e	26	=st die des vosges
+Saint-Dizier	FR	e	28	=st dizier
+Saint-Dolay	FR	s	15	=st dolay
+Saint-Domineuc	FR	s	13	=st domineuc
+Saint-Donan	FR	s	13	=st donan
+Saint-Donat-de-Montcalm	CA	1p	12	=st donat de montcalm
+Saint-Doulchard	FR	1d	22	=st doulchard
+Saint-Drézéry	FR	h	14	=st drezery
+Saint-Dyé-sur-Loire	FR	1d	11	=st dye sur loire
+Saint-Édouard	CA	1p	13	=st edouard
+Saint-Égrève	FR	3	24	=st egreve
+Saint-Élie-de-Caxton	CA	1p	14	=st elie de caxton
+Saint Elmo	US	n	13	=st elmo
+Saint-Éloi	FR	1j	14	=st eloi
+Saint-Éloy-de-Gy	FR	1d	13	=st eloy de gy
+Saint-Éloy-les-Mines	FR	3	18	=st eloy les mines
+Saint-Elzéar	CA	1p	11	=st elzear
+Saint-Émilion	FR	a	16	=st emilion
+Sankt Englmar	DE	1	13	=st englmar
+Saint-Épain	FR	1d	13	=st epain
+Saint-Éphrem-de-Beauce	CA	1p	13	=st ephrem de beauce
+Saint-Erblon	FR	s	15	=st erblon
+Saint-Erme-Outre-et-Ramecourt	FR	b	14	=st erme outre et ramecourt
+Saint-Esprit	MQ	p5	21	=st esprit
+Saint-Esprit	CA	1p	14	=st esprit
+Saint-Estèphe	FR	a	14	=st estephe
+Saint-Estève	FR	h	22	=st esteve
+Saint-Étienne-au-Mont	FR	b	19	=st etienne au mont
+Saint-Étienne-de-Baïgorry	FR	a	13	=st etienne de baigorry
+Saint-Étienne-de-Chigny	FR	1d	13	=st etienne de chigny
+Saint-Étienne-de-Crossey	FR	3	16	=st etienne de crossey
+Saint-Etienne-de-Cuines	FR	3	12	=st etienne de cuines
+Saint-Étienne-de-Fontbellon	FR	3	15	=st etienne de fontbellon
+Saint-Étienne-de-Mer-Morte	FR	t	11	=st etienne de mer morte
+Saint-Étienne-de-Montluc	FR	t	20	=st etienne de montluc
+Saint-Étienne-de-Saint-Geoirs	FR	3	15	=st etienne de saint geoirs
+Saint-Étienne-de-Tinée	FR	1m	12	=st etienne de tinee
+Saint-Etienne-de-Tulmont	FR	h	16	=st etienne de tulmont
+Saint-Étienne-des-Oullières	FR	3	14	=st etienne des oullieres
+Saint-Étienne-du-Bois	FR	3	15	=st etienne du bois
+Saint-Étienne-du-Bois	FR	t	13	=st etienne du bois
+Saint-Étienne-du-Grès	FR	1m	15	=st etienne du gres
+Saint-Étienne-du-Rouvray	FR	12	27	=st etienne du rouvray
+Saint-Étienne-en-Coglès	FR	s	13	=st etienne en cogles
+Saint-Étienne-lès-Remiremont	FR	e	18	=st etienne les remiremont
+Saint-Étienne-sur-Chalaronne	FR	3	12	=st etienne sur chalaronne
+Saint-Eusèbe	FR	1j	11	=st eusebe
+Saint-Eustache	CA	1p	29	=st eustache
+Saint-Eustache-la-Forêt	FR	12	12	=st eustache la foret
+Saint-Évarzec	FR	s	16	=st evarzec
+Saint-Fargeau	FR	1j	13	=st fargeau
+Saint-Fargeau-Ponthierry	FR	p	23	=st fargeau ponthierry
+Saint-Félicien	CA	1p	22	=st felicien
+Saint-Félicien	FR	3	12	=st felicien
+Saint-Féliu-d'Avall	FR	h	15	=st feliu davall
+Saint-Félix	FR	3	14	=st felix
+Saint-Félix-de-Valois	CA	1p	20	=st felix de valois
+Saint-Félix-Lauragais	FR	h	13	=st felix lauragais
+Saint-Fiacre-sur-Maine	FR	t	11	=st fiacre sur maine
+Saint-Florent	FR	f7	13	=st florent
+Saint-Florent-des-Bois	FR	t	16	=st florent des bois
+Saint-Florent-le-Vieil	FR	t	16	=st florent le vieil
+Saint-Florent-sur-Auzonnet	FR	h	12	=st florent sur auzonnet
+Saint-Florent-sur-Cher	FR	1d	20	=st florent sur cher
+Saint-Florentin	FR	1j	20	=st florentin
+Saint-Flour	FR	3	21	=st flour
+Saint-Folquin	FR	b	15	=st folquin
+Saint-Fons	FR	3	24	=st fons
+Saint-Forgeux	FR	3	13	=st forgeux
+Saint-Fort	FR	t	13	=st fort
+Saint Francis	US	1q	22	=st francis
+Saint Francis	US	2a	20	=st francis
+Saint Francis	US	4o	13	=st francis
+Saint Francisville	US	35	15	=st francisville
+Saint-François	FR	3	23	=st francois
+Saint-François	GP	mv	23	=st francois
+Saint-Fulgence	CA	1p	14	=st fulgence
+Saint-Fulgent	FR	t	17	=st fulgent
+Saint Gabriel	US	35	20	=st gabriel
+Saint-Gabriel	CA	1p	16	=st gabriel
+Sankt Gallenkappel	CH	br	14	=st gallenkappel
+Sankt Gallenkirch	AT	c7	13	=st gallenkirch
+Saint-Galmier	FR	3	19	=st galmier
+Saint-Gatien-des-Bois	FR	12	12	=st gatien des bois
+Saint-Gaudens	FR	h	23	=st gaudens
+Saint-Gaultier	FR	1d	14	=st gaultier
+Saint-Gédéon	CA	1p	14	=st gedeon
+Saint-Gelais	FR	a	13	=st gelais
+Saint-Gély-du-Fesc	FR	h	21	=st gely du fesc
+Saint-Gence	FR	a	13	=st gence
+Saint-Genès-Champanelle	FR	3	16	=st genes champanelle
+Saint-Genest-Lerpt	FR	3	19	=st genest lerpt
+Saint-Genest-Malifaux	FR	3	16	=st genest malifaux
+Saint-Gengoux-le-National	FR	1j	11	=st gengoux le national
+Saint-Geniès-Bellevue	FR	h	14	=st genies bellevue
+Saint-Geniès-de-Comolas	FR	h	14	=st genies de comolas
+Saint-Geniès-de-Fontedit	FR	h	12	=st genies de fontedit
+Saint-Geniès-de-Malgoirès	FR	h	14	=st genies de malgoires
+Saint-Geniès-des-Mourgues	FR	h	14	=st genies des mourgues
+Saint-Geniez-d'Olt	FR	h	14	=st geniez dolt
+Saint-Genis-de-Saintonge	FR	a	11	=st genis de saintonge
+Saint-Génis-des-Fontaines	FR	h	16	=st genis des fontaines
+Saint-Genis-Laval	FR	3	26	=st genis laval
+Saint-Genis-les-Ollières	FR	3	19	=st genis les ollieres
+Saint-Genis-Pouilly	FR	3	21	=st genis pouilly
+Saint-Genix-sur-Guiers	FR	3	14	=st genix sur guiers
+Saint-Geoire-en-Valdaine	FR	3	15	=st geoire en valdaine
+Saint George	US	5i	31	=st george
+St. George	CA	2g	17	=st george
+Saint George	US	k	16	=st george
+Saint George	US	3f	16	=st george
+Saint George	US	3i	16	=st george
+Saint George	BM	2jx	14	=st george
+St. George	CA	5v	13	=st george
+Saint George	US	27	12	=st george
+St. George Parish	AG	18u	21	=st george parish
+Sankt Georgen im Attergau	AT	4l	16	=st georgen im attergau
+St. Georgen im Schwarzwald	DE	8	23	=st georgen im schwarzwald
+Saint-Georges	CA	1p	27	=st georges
+Saint-Georges	GF	t5	16	=st georges
+St. George's	CA	c6	12	=st georges
+St. Georges Basin	AU	2j	16	=st georges basin
+Saint-Georges-Buttavent	FR	t	13	=st georges buttavent
+Saint-Georges-de-Commiers	FR	3	14	=st georges de commiers
+Saint-Georges-de-Didonne	FR	a	19	=st georges de didonne
+Saint-Georges-de-Luzençon	FR	h	12	=st georges de luzencon
+Saint-Georges-de-Mons	FR	3	15	=st georges de mons
+Saint-Georges-de-Montaigu	FR	t	17	=st georges de montaigu
+Saint-Georges-de-Pointindoux	FR	t	12	=st georges de pointindoux
+Saint-Georges-de-Reintembault	FR	s	14	=st georges de reintembault
+Saint-Georges-de-Reneins	FR	3	18	=st georges de reneins
+Saint-Georges-des-Coteaux	FR	a	15	=st georges des coteaux
+Saint-Georges-des-Groseillers	FR	12	17	=st georges des groseillers
+Saint-Georges-du-Bois	FR	t	14	=st georges du bois
+Saint-Georges-du-Bois	FR	a	13	=st georges du bois
+Saint-Georges-Haute-Ville	FR	3	12	=st georges haute ville
+Saint-Georges-lès-Baillargeaux	FR	a	17	=st georges les baillargeaux
+Saint-Georges-les-Bains	FR	3	14	=st georges les bains
+St George's Parish	BM	2k0	19	=st georges parish
+Saint-Georges-sur-Allier	FR	3	11	=st georges sur allier
+Saint-Georges-sur-Baulche	FR	1j	17	=st georges sur baulche
+Saint-Georges-sur-Cher	FR	1d	15	=st georges sur cher
+Saint-Georges-sur-Eure	FR	1d	15	=st georges sur eure
+Saint-Georges-sur-Loire	FR	t	17	=st georges sur loire
+Saint-Georges-sur-Meuse	BE	g	20	=st georges sur meuse
+Saint-Geours-de-Maremne	FR	a	14	=st geours de maremne
+Saint-Gérand-le-Puy	FR	3	11	=st gerand le puy
+Saint-Gérard	BE	g	16	=st gerard
+Saint-Géréon	FR	t	16	=st gereon
+Saint-Germain	FR	e	15	=st germain
+Saint-Germain	FR	1j	12	=st germain
+Saint-Germain-de-Grantham	CA	1p	17	=st germain de grantham
+Saint-Germain-de-la-Grange	FR	p	14	=st germain de la grange
+Saint-Germain-de-Lusignan	FR	a	12	=st germain de lusignan
+Saint-Germain-de-Marencennes	FR	a	12	=st germain de marencennes
+Saint-Germain-de-Prinçay	FR	t	13	=st germain de princay
+Saint-Germain-des-Fossés	FR	3	17	=st germain des fosses
+Saint-Germain-des-Prés	FR	1d	14	=st germain des pres
+Saint-Germain-des-Prés	FR	t	12	=st germain des pres
+Saint-Germain-du-Bois	FR	1j	14	=st germain du bois
+Saint-Germain-du-Corbéis	FR	12	18	=st germain du corbeis
+Saint-Germain-du-Plain	FR	1j	14	=st germain du plain
+Saint-Germain-du-Puch	FR	a	15	=st germain du puch
+Saint-Germain-du-Puy	FR	1d	19	=st germain du puy
+Saint-Germain-en-Coglès	FR	s	14	=st germain en cogles
+Saint-Germain-en-Laye	FR	p	29	=st germain en laye
+Saint-Germain-la-Blanche-Herbe	FR	12	15	=st germain la blanche herbe
+Saint-Germain-Laprade	FR	3	17	=st germain laprade
+Saint-Germain-Laval	FR	p	16	=st germain laval
+Saint-Germain-Laval	FR	3	13	=st germain laval
+Saint-Germain-Lembron	FR	3	14	=st germain lembron
+Saint-Germain-lès-Arpajon	FR	p	21	=st germain les arpajon
+Saint-Germain-les-Belles	FR	a	12	=st germain les belles
+Saint-Germain-lès-Corbeil	FR	p	21	=st germain les corbeil
+Saint-Germain-Lespinasse	FR	3	12	=st germain lespinasse
+Saint-Germain-Nuelles	FR	3	12	=st germain nuelles
+Saint-Germain-sur-Avre	FR	12	12	=st germain sur avre
+Saint-Germain-sur-Moine	FR	t	16	=st germain sur moine
+Saint-Germain-sur-Morin	FR	p	16	=st germain sur morin
+Saint-Germain-Village	FR	12	13	=st germain village
+Saint-Germer-de-Fly	FR	b	14	=st germer de fly
+Saint-Gervais	FR	t	14	=st gervais
+Saint-Gervais	FR	a	12	=st gervais
+Saint-Gervais-d'Auvergne	FR	3	13	=st gervais dauvergne
+Saint-Gervais-en-Belin	FR	t	14	=st gervais en belin
+Saint-Gervais-la-Forêt	FR	1d	17	=st gervais la foret
+Saint-Gervais-les-Bains	FR	3	19	=st gervais les bains
+Saint-Gervais-les-Trois-Clochers	FR	a	12	=st gervais les trois clochers
+Saint-Gervasy	FR	h	13	=st gervasy
+Saint-Ghislain	BE	g	26	=st ghislain
+Saint-Gildas-de-Rhuys	FR	s	13	=st gildas de rhuys
+Saint-Gildas-des-Bois	FR	t	17	=st gildas des bois
+Sankt Gilgen	AT	8c	12	=st gilgen
+Saint-Gilles	BE	r1	30	=st gilles
+Saint-Gilles	FR	h	23	=st gilles
+Saint-Gilles	FR	s	17	=st gilles
+Saint-Gilles-Croix-de-Vie	FR	t	20	=st gilles croix de vie
+Saint-Girons	FR	h	20	=st girons
+Sankt Goar	DE	q	16	=st goar
+Saint-Gobain	FR	b	15	=st gobain
+Saint-Gonnery	FR	s	11	=st gonnery
+Saint-Gratien	FR	p	25	=st gratien
+Saint-Grégoire	FR	s	21	=st gregoire
+Saint-Héand	FR	3	17	=st heand
+Saint Hedwig	US	9	15	=st hedwig
+Saint Helen	US	1k	16	=st helen
+Saint-Hélen	FR	s	11	=st helen
+Saint Helena	US	6	19	=st helena
+St Helena	AU	4w	16	
+Saint Helena Bay	ZA	6e	24	=st helena bay
+Saint Helens	US	47	24	=st helens
+St Helens	AU	fx	14	
+St. Helens	GB	0	12	=st helens
+Saint-Henri	CA	1p	19	=st henri
+Saint Henry	US	r	15	=st henry
+Saint-Herblain	FR	t	29	=st herblain
+Saint-Herblon	FR	t	14	=st herblon
+Saint-Hilaire	FR	3	14	=st hilaire
+Saint-Hilaire	FR	a	13	=st hilaire
+Saint-Hilaire-de-Brethmas	FR	h	18	=st hilaire de brethmas
+Saint-Hilaire-de-Chaléons	FR	t	14	=st hilaire de chaleons
+Saint-Hilaire-de-Clisson	FR	t	14	=st hilaire de clisson
+Saint-Hilaire-de-la-Côte	FR	3	12	=st hilaire de la cote
+Saint-Hilaire-de-Loulay	FR	t	17	=st hilaire de loulay
+Saint-Hilaire-de-Riez	FR	t	22	=st hilaire de riez
+Saint-Hilaire de Talmont	FR	t	19	=st hilaire de talmont
+Saint-Hilaire-de-Villefranche	FR	a	12	=st hilaire de villefranche
+Saint-Hilaire-des-Loges	FR	t	14	=st hilaire des loges
+Saint-Hilaire-du-Harcouët	FR	12	19	=st hilaire du harcouet
+Saint-Hilaire-du-Rosier	FR	3	14	=st hilaire du rosier
+Saint-Hilaire-la-Palud	FR	a	13	=st hilaire la palud
+Saint-Hilaire-lez-Cambrai	FR	b	13	=st hilaire lez cambrai
+Saint-Hilaire-Petitville	FR	12	13	=st hilaire petitville
+Saint-Hilaire-Saint-Mesmin	FR	1d	16	=st hilaire saint mesmin
+Saint-Hippolyte	CA	1p	21	=st hippolyte
+Saint-Hippolyte	FR	h	14	=st hippolyte
+Saint-Hippolyte	FR	a	12	=st hippolyte
+Saint-Hippolyte	FR	e	11	=st hippolyte
+Saint-Hippolyte	FR	1j	11	=st hippolyte
+Saint-Hippolyte-du-Fort	FR	h	17	=st hippolyte du fort
+Saint-Honoré	CA	1p	20	=st honore
+Saint-Hubert	BE	g	19	=st hubert
+Saint Hubert	MU	yn	18	=st hubert
+Saint-Hyacinthe	CA	1p	30	=st hyacinthe
+Saint Ignace	US	1k	16	=st ignace
+Saint-Ignace-de-Loyola	CA	1p	14	=st ignace de loyola
+Saint-Imier	CH	5z	19	=st imier
+Saint-Isidore	CA	1p	12	=st isidore
+Saint-Ismier	FR	3	20	=st ismier
+Saint Ives	GB	0	24	=st ives
+St Ives	GB	0	19	
+Saint Jacob	US	n	11	=st jacob
+St. Jacobs	CA	2g	14	=st jacobs
+Saint-Jacques-de-la-Lande	FR	s	21	=st jacques de la lande
+Saint-Jacques-le-Mineur	CA	1p	13	=st jacques le mineur
+Saint-Jacques-sur-Darnétal	FR	12	15	=st jacques sur darnetal
+Saint-Jacut-les-Pins	FR	s	13	=st jacut les pins
+Saint James	US	c	23	=st james
+Saint James	KY		21	=st james
+Saint James	US	2a	19	=st james
+Saint James	US	27	18	=st james
+Saint James	US	1i	17	=st james
+Saint-James	FR	12	16	=st james
+Saint James	US	24	16	=st james
+Saint-James	MF		14	=st james
+Saint James City	US	k	17	=st james city
+Saint-Jans-Cappel	FR	b	13	=st jans cappel
+Saint-Jean	FR	h	22	=st jean
+Saint-Jean	FR	t	13	=st jean
+Saint-Jean-Baptiste	CA	1p	14	=st jean baptiste
+Saint-Jean-Bonnefonds	FR	3	20	=st jean bonnefonds
+Saint-Jean-Brévelay	FR	s	16	=st jean brevelay
+Saint-Jean-Cap-Ferrat	FR	1m	15	=st jean cap ferrat
+Saint-Jean-d'Angély	FR	a	20	=st jean dangely
+Saint-Jean-d'Aulps	FR	3	12	=st jean daulps
+Saint-Jean-de-Boiseau	FR	t	19	=st jean de boiseau
+Saint-Jean-de-Bournay	FR	3	18	=st jean de bournay
+Saint-Jean-de-Braye	FR	1d	25	=st jean de braye
+Saint-Jean-de-Fos	FR	h	12	=st jean de fos
+Saint-Jean-de-Gonville	FR	3	12	=st jean de gonville
+Saint-Jean-de-la-Ruelle	FR	1d	25	=st jean de la ruelle
+Saint-Jean-de-Liversay	FR	a	14	=st jean de liversay
+Saint-Jean-de-Losne	FR	1j	12	=st jean de losne
+Saint-Jean-de-Luz	FR	a	24	=st jean de luz
+Saint-Jean-de-Matha	CA	1p	19	=st jean de matha
+Saint-Jean-de-Maurienne	FR	3	22	=st jean de maurienne
+Saint-Jean-de-Moirans	FR	3	16	=st jean de moirans
+Saint-Jean-de-Monts	FR	t	21	=st jean de monts
+Saint-Jean-de-Muzols	FR	3	15	=st jean de muzols
+Saint-Jean-de-Niost	FR	3	12	=st jean de niost
+Saint-Jean-de-Sauves	FR	a	13	=st jean de sauves
+Saint-Jean-de-Sixt	FR	3	11	=st jean de sixt
+Saint-Jean-de-Soudain	FR	3	11	=st jean de soudain
+Saint-Jean-de-Thouars	FR	a	13	=st jean de thouars
+Saint-Jean-de-Védas	FR	h	22	=st jean de vedas
+Saint-Jean-des-Baisants	FR	12	11	=st jean des baisants
+Saint-Jean-des-Champs	FR	12	12	=st jean des champs
+Saint-Jean-des-Mauvrets	FR	t	13	=st jean des mauvrets
+Saint-Jean-d'Illac	FR	a	20	=st jean dillac
+Saint-Jean-du-Cardonnay	FR	12	12	=st jean du cardonnay
+Saint-Jean-du-Falga	FR	h	15	=st jean du falga
+Saint-Jean-du-Gard	FR	h	16	=st jean du gard
+Saint-Jean-en-Royans	FR	3	16	=st jean en royans
+Saint-Jean-la-Poterie	FR	s	13	=st jean la poterie
+Saint-Jean-le-Blanc	FR	1d	22	=st jean le blanc
+Saint-Jean-le-Vieux	FR	3	13	=st jean le vieux
+Saint-Jean-les-Deux-Jumeaux	FR	p	12	=st jean les deux jumeaux
+Saint-Jean-Pied-de-Port	FR	a	14	=st jean pied de port
+St. Jean-Pla-de-Corts	FR	h	14	=st jean pla de corts
+St-Jean-Port-Joli	CA	1p	17	=st jean port joli
+Saint-Jean-sur-Couesnon	FR	s	11	=st jean sur couesnon
+Saint-Jean-sur-Mayenne	FR	t	12	=st jean sur mayenne
+Saint-Jean-sur-Richelieu	CA	1p	33	=st jean sur richelieu
+Saint-Jean-sur-Veyle	FR	3	11	=st jean sur veyle
+Saint-Jeannet	FR	1m	17	=st jeannet
+Saint-Jeoire	FR	3	16	=st jeoire
+Saint-Jérôme	CA	1p	30	=st jerome
+Saint Jo	US	9	11	=st jo
+Saint-Joachim	FR	t	18	=st joachim
+Sankt Johann im Pongau	AT	8c	18	=st johann im pongau
+Sankt Johann in Tirol	AT	5b	22	=st johann in tirol
+Saint John	CA	5v	31	=st john
+Saint John	US	2e	24	=st john
+Saint John	US	27	20	=st john
+Saint John	JE	2lp	16	=st john
+Saint John	US	4o	13	=st john
+Saint John East	CA	5v	24	=st john east
+Saint John West	CA	5v	24	=st john west
+Saint Johns	US	1k	22	=st johns
+Saint Johns	US	27	21	=st johns
+Saint Johns	US	4h	18	=st johns
+St Johnsbury	US	as	21	
+Saint Johnsbury	US	as	21	=st johnsbury
+Saint Johnsville	US	c	14	=st johnsville
+Saint-Jorioz	FR	3	19	=st jorioz
+Saint-Jory	FR	h	18	=st jory
+Saint Joseph	US	27	33	=st joseph
+Saint-Joseph	RE	lq	28	=st joseph
+Saint-Joseph	MQ	p5	25	=st joseph
+Saint Joseph	US	1k	22	=st joseph
+Saint Joseph	US	2a	20	=st joseph
+Saint Joseph	DM	25p	19	=st joseph
+Saint Joseph	US	n	18	=st joseph
+Saint-Joseph	CA	1p	16	=st joseph
+Saint-Joseph	FR	3	14	=st joseph
+Saint Joseph	US	35	13	=st joseph
+Saint-Joseph-de-Beauce	CA	1p	19	=st joseph de beauce
+Saint-Joseph-de-Coleraine	CA	1p	12	=st joseph de coleraine
+Saint-Joseph-de-Rivière	FR	3	11	=st joseph de riviere
+Saint-Joseph-de-Sorel	CA	1p	13	=st joseph de sorel
+Saint-Joseph-du-Lac	CA	1p	20	=st joseph du lac
+Saint-Josse	FR	b	11	=st josse
+Saint-Josse-ten-Noode	BE	r1	27	=st josse ten noode
+Saint-Jouan-des-Guérets	FR	s	16	=st jouan des guerets
+Saint-Jouin-Bruneval	FR	12	13	=st jouin bruneval
+Saint-Jouvent	FR	a	13	=st jouvent
+Saint-Juéry	FR	h	20	=st juery
+Saint Julien	MU	q6	17	=st julien
+Saint-Julien	FR	s	14	=st julien
+Saint-Julien	FR	1m	13	=st julien
+Saint-Julien	FR	1j	12	=st julien
+Saint-Julien-Chapteuil	FR	3	14	=st julien chapteuil
+Saint-Julien-de-Concelles	FR	t	20	=st julien de concelles
+Saint-Julien-de-Peyrolas	FR	h	12	=st julien de peyrolas
+Saint-Julien-des-Landes	FR	t	12	=st julien des landes
+Saint-Julien-du-Sault	FR	1j	15	=st julien du sault
+Saint-Julien-en-Born	FR	a	13	=st julien en born
+Saint-Julien-en-Genevois	FR	3	22	=st julien en genevois
+Saint-Julien-en-Saint-Alban	FR	3	11	=st julien en saint alban
+Saint-Julien-lès-Metz	FR	e	17	=st julien les metz
+Saint-Julien-les-Rosiers	FR	h	16	=st julien les rosiers
+Saint-Julien-les-Villas	FR	e	20	=st julien les villas
+Saint-Julien-Molin-Molette	FR	3	12	=st julien molin molette
+Saint-Junien	FR	a	23	=st junien
+Saint-Just	FR	h	16	=st just
+St Just	GB	0	14	
+Saint-Just	FR	12	13	=st just
+Saint-Just	FR	s	11	=st just
+Saint-Just-Chaleyssin	FR	3	15	=st just chaleyssin
+Saint-Just-d'Ardèche	FR	3	12	=st just dardeche
+Saint-Just-de-Claix	FR	3	12	=st just de claix
+Saint-Just-en-Chaussée	FR	b	19	=st just en chaussee
+Saint-Just-en-Chevalet	FR	3	12	=st just en chevalet
+Saint-Just-la-Pendue	FR	3	13	=st just la pendue
+Saint-Just-le-Martel	FR	a	14	=st just le martel
+Saint-Just-Luzac	FR	a	13	=st just luzac
+Saint-Just-Malmont	FR	3	18	=st just malmont
+Saint-Just-Saint-Rambert	FR	3	24	=st just saint rambert
+Saint-Just-Sauvage	FR	e	13	=st just sauvage
+Saint-Lambert-de-Lauzon	CA	1p	15	=st lambert de lauzon
+Saint-Lambert-du-Lattay	FR	t	13	=st lambert du lattay
+Saint-Lambert-la-Potherie	FR	t	15	=st lambert la potherie
+Saint-Lary-Soulan	FR	h	11	=st lary soulan
+Saint-Lattier	FR	3	12	=st lattier
+Saint-Laurent	FR	e	12	=st laurent
+Saint-Laurent-Blangy	FR	b	19	=st laurent blangy
+Saint-Laurent-de-Brévedent	FR	12	13	=st laurent de brevedent
+Saint-Laurent-de-Chamousset	FR	3	14	=st laurent de chamousset
+Saint-Laurent-de-la-Plaine	FR	t	13	=st laurent de la plaine
+Saint-Laurent-de-la-Prée	FR	a	13	=st laurent de la pree
+Saint-Laurent-de-la-Salanque	FR	h	21	=st laurent de la salanque
+Saint-Laurent-de-Mure	FR	3	18	=st laurent de mure
+Saint-Laurent-des-Arbres	FR	h	14	=st laurent des arbres
+Saint-Laurent-des-Autels	FR	t	13	=st laurent des autels
+Saint-Laurent-du-Maroni	GF	t5	27	=st laurent du maroni
+Saint-Laurent-du-Pape	FR	3	12	=st laurent du pape
+Saint-Laurent-du-Pont	FR	3	18	=st laurent du pont
+Saint-Laurent-du-Var	FR	1m	27	=st laurent du var
+Saint-Laurent-en-Grandvaux	FR	1j	14	=st laurent en grandvaux
+Saint-Laurent-en-Royans	FR	3	12	=st laurent en royans
+Saint-Laurent-Nouan	FR	1d	17	=st laurent nouan
+Saint-Laurent-sur-Gorre	FR	a	13	=st laurent sur gorre
+Saint-Laurent-sur-Saône	FR	3	14	=st laurent sur saone
+Saint-Laurent-sur-Sèvre	FR	t	18	=st laurent sur sevre
+St Lawrence	JE		19	
+Saint Lawrence	US	5	14	=st lawrence
+St. Lawrence	CA	c6	12	=st lawrence
+Saint-Lazare	CA	1p	25	=st lazare
+Saint-Léger	BE	g	16	=st leger
+Saint-Léger-de-Montbrun	FR	a	12	=st leger de montbrun
+Saint-Léger-des-Bois	FR	t	13	=st leger des bois
+Saint-Léger-des-Vignes	FR	1j	15	=st leger des vignes
+Saint-Léger-du-Bourg-Denis	FR	12	17	=st leger du bourg denis
+Saint-Léger-en-Yvelines	FR	p	13	=st leger en yvelines
+Saint-Léger-lès-Domart	FR	b	14	=st leger les domart
+Saint-Léger-les-Vignes	FR	t	12	=st leger les vignes
+Saint-Léger-sous-Cholet	FR	t	16	=st leger sous cholet
+Saint-Léger-sur-Dheune	FR	1j	12	=st leger sur dheune
+Saint-Léger-sur-Roanne	FR	3	11	=st leger sur roanne
+Saint Leo	US	k	12	=st leo
+Saint-Léon-sur-l'Isle	FR	a	14	=st leon sur lisle
+Saint-Léonard	FR	b	18	=st leonard
+Saint-Léonard	CA	5v	16	=st leonard
+Saint-Léonard	CH	cz	14	=st leonard
+Saint-Léonard	FR	12	14	=st leonard
+Saint-Léonard	FR	e	12	=st leonard
+Saint-Léonard-d'Aston	CA	1p	12	=st leonard daston
+Saint-Léonard-de-Noblat	FR	a	18	=st leonard de noblat
+St Leonards	GB	0	20	
+Saint Leonards	AU	4w	15	=st leonards
+Saint Leonards-on-Sea	GB	0	22	=st leonards on sea
+Sankt Leonhard	AT	8c	11	=st leonhard
+San Leonardo in Passiria	IT	4v	13	=st leonhard in passeier
+Saint-Leu	RE	lq	28	=st leu
+Saint-Leu	FR	1j	27	=st leu
+Saint-Leu-la-Forêt	FR	p	24	=st leu la foret
+Saint-Liboire	CA	1p	14	=st liboire
+Saint-Lin-Laurentides	CA	1p	25	=st lin laurentides
+Saint-Lizier	FR	h	14	=st lizier
+Saint-Lô	FR	12	27	=st lo
+San Lorenzo di Sebato	IT	4v	12	=st lorenzen
+Saint-Loubès	FR	a	21	=st loubes
+Saint-Louis	RE	lq	30	=st louis
+Saint-Louis	FR	e	26	=st louis
+Saint Louis	US	1k	21	=st louis
+Saint-Louis-de-Montferrand	FR	a	14	=st louis de montferrand
+Saint-Louis-du-Ha Ha	CA	1p	12	=st louis du ha ha
+Saint-Louis du Nord	HT	12z	23	=st louis du nord
+Saint-Louis du Sud	HT	xu	13	=st louis du sud
+St. Louis Heights	US	4x	18	=st louis heights
+Saint Louis Park	US	2a	29	=st louis park
+Saint-Loup-Cammas	FR	h	14	=st loup cammas
+Saint-Loup-sur-Semouse	FR	1j	18	=st loup sur semouse
+Saint-Lubin-des-Joncherets	FR	1d	18	=st lubin des joncherets
+Saint Lucia	ZA	6z	12	=st lucia
+Saint-Lumine-de-Clisson	FR	t	13	=st lumine de clisson
+Saint-Lumine-de-Coutais	FR	t	14	=st lumine de coutais
+Saint-Lunaire	FR	s	15	=st lunaire
+Saint-Lupicin	FR	1j	15	=st lupicin
+Saint-Lyé	FR	e	16	=st lye
+Saint-Lyphard	FR	t	17	=st lyphard
+Saint-Lys	FR	h	20	=st lys
+Saint-Macaire	FR	a	14	=st macaire
+Saint-Macaire-en-Mauges	FR	t	20	=st macaire en mauges
+Saint-Maixant	FR	a	13	=st maixant
+Saint-Malo	FR	s	30	=st malo
+Saint-Malo-de-Guersac	FR	t	17	=st malo de guersac
+Saint-Malô-du-Bois	FR	t	12	=st malo du bois
+Saint-Mamert-du-Gard	FR	h	12	=st mamert du gard
+Saint-Mamet-la-Salvetat	FR	3	12	=st mamet la salvetat
+Saint-Mammès	FR	p	17	=st mammes
+Saint-Mandé	FR	p	26	=st mande
+Saint-Mandrier-sur-Mer	FR	1m	20	=st mandrier sur mer
+Saint-Manvieu	FR	12	13	=st manvieu
+Saint-Manvieu-Norrey	FR	12	13	=st manvieu norrey
+Saint-Marc	BE	g	13	=st marc
+Saint-Marc-des-Carrières	CA	1p	15	=st marc des carrieres
+Saint-Marc-Jaumegarde	FR	1m	12	=st marc jaumegarde
+Saint-Marc-le-Blanc	FR	s	12	=st marc le blanc
+Saint-Marcel	FR	12	19	=st marcel
+Saint-Marcel	FR	1j	19	=st marcel
+Saint-Marcel	FR	1d	13	=st marcel
+Saint-Marcel-d'Ardèche	FR	3	15	=st marcel dardeche
+Saint-Marcel-lès-Annonay	FR	3	12	=st marcel les annonay
+Saint-Marcel-lès-Sauzet	FR	3	12	=st marcel les sauzet
+Saint-Marcel-lès-Valence	FR	3	18	=st marcel les valence
+Saint-Marcel-sur-Aude	FR	h	12	=st marcel sur aude
+Saint-Marcellin	FR	3	21	=st marcellin
+Saint-Marcellin-en-Forez	FR	3	17	=st marcellin en forez
+Saint-Mard	FR	p	17	=st mard
+Saint-Mard	BE	g	16	=st mard
+St. Margaret	BZ	ou	13	=st margaret
+Sankt Margarethen im Burgenland	AT	9m	16	=st margarethen im burgenland
+Sankt Märgen	DE	8	14	=st margen
+Sankt Margrethen	CH	br	19	=st margrethen sg
+Saint-Mariens	FR	a	12	=st mariens
+Saint Maries	US	9j	16	=st maries
+Saint-Mars-de-Coutais	FR	t	15	=st mars de coutais
+Saint-Mars-d'Outillé	FR	t	15	=st mars doutille
+Saint-Mars-du-Désert	FR	t	18	=st mars du desert
+Saint-Mars-la-Brière	FR	t	15	=st mars la briere
+Saint-Mars-la-Jaille	FR	t	15	=st mars la jaille
+Saint Martin	US	4k	21	=st martin
+St Martin	JE	2lq	18	
+Saint-Martin-au-Laërt	FR	b	17	=st martin au laert
+Saint-Martin-Belle-Roche	FR	1j	12	=st martin belle roche
+Saint-Martin-Bellevue	FR	3	14	=st martin bellevue
+Saint-Martin-Boulogne	FR	b	23	=st martin boulogne
+Saint-Martin-d'Auxigny	FR	1d	15	=st martin dauxigny
+Saint-Martin-de-Belleville	FR	3	17	=st martin de belleville
+Saint-Martin-de-Boscherville	FR	12	13	=st martin de boscherville
+Saint-Martin-de-Crau	FR	1m	23	=st martin de crau
+Saint-Martin-de-Fontenay	FR	12	14	=st martin de fontenay
+Saint-Martin-de-Hinx	FR	a	12	=st martin de hinx
+Saint-Martin-de-la-Place	FR	t	12	=st martin de la place
+Saint-Martin-de-Landelles	FR	12	12	=st martin de landelles
+Saint-Martin-de-Londres	FR	h	15	=st martin de londres
+Saint-Martin-de-Nigelles	FR	1d	12	=st martin de nigelles
+Saint-Martin-de-Queyrières	FR	1m	11	=st martin de queyrieres
+Saint-Martin-de-Ré	FR	a	16	=st martin de re
+Saint-Martin-de-Seignanx	FR	a	18	=st martin de seignanx
+Saint-Martin-de-Valamas	FR	3	13	=st martin de valamas
+Saint-Martin-de-Valgalgues	FR	h	18	=st martin de valgalgues
+Saint-Martin-des-Besaces	FR	12	11	=st martin des besaces
+Saint-Martin-des-Champs	FR	s	19	=st martin des champs
+Saint-Martin-des-Champs	FR	12	15	=st martin des champs
+Saint-Martin-des-Noyers	FR	t	15	=st martin des noyers
+Saint-Martin-d'Hères	FR	3	28	=st martin dheres
+Saint-Martin-du-Fouilloux	FR	t	13	=st martin du fouilloux
+Saint-Martin-du-Frêne	FR	3	12	=st martin du frene
+Saint-Martin-du-Manoir	FR	12	13	=st martin du manoir
+Saint-Martin-du-Mont	FR	3	13	=st martin du mont
+Saint-Martin-du-Tertre	FR	p	15	=st martin du tertre
+Saint-Martin-du-Tertre	FR	1j	13	=st martin du tertre
+Saint-Martin-du-Var	FR	1m	15	=st martin du var
+Saint-Martin-du-Vivier	FR	12	13	=st martin du vivier
+Saint-Martin-en-Bresse	FR	1j	14	=st martin en bresse
+Saint-Martin-en-Campagne	FR	12	11	=st martin en campagne
+Saint-Martin-en-Haut	FR	3	17	=st martin en haut
+San Martino in Passiria	IT	4v	14	=st martin in passeier
+Saint-Martin-la-Plaine	FR	3	17	=st martin la plaine
+Saint-Martin-Lacaussade	FR	a	12	=st martin lacaussade
+Saint-Martin-Lalande	FR	h	11	=st martin lalande
+Saint-Martin-le-Beau	FR	1d	16	=st martin le beau
+Saint-Martin-le-Vinoux	FR	3	19	=st martin le vinoux
+Saint-Martin-Longueau	FR	b	13	=st martin longueau
+St. Martin of Tennengebirge	AT	8c	11	=st martin of tennengebirge
+Saint-Martin-Osmonville	FR	12	11	=st martin osmonville
+Saint-Martin sous Mouzeuil	FR	t	12	=st martin sous mouzeuil
+Saint-Martin-sur-Ocre	FR	1d	12	=st martin sur ocre
+Saint-Martin-sur-Oust	FR	s	13	=st martin sur oust
+Saint-Martin-Vésubie	FR	1m	12	=st martin vesubie
+Saint Martins	US	27	12	=st martins
+Saint Martinville	US	35	21	=st martinville
+St. Mary Parish	AG	18v	21	=st mary parish
+St. Marys	US	25	25	=st marys
+Saint Marys	US	5	23	=st marys
+Saint Marys	US	r	21	=st marys
+St. Marys	CA	2g	21	=st marys
+Saint Marys	US	4o	16	=st marys
+Saint Marys	US	4o	15	=st marys
+Saint Marys	US	60	15	=st marys
+St Mary's	GB	0	13	=st marys
+St Mary's Bay	GB	0	16	=st marys bay
+Saint-Mathieu	CA	1p	14	=st mathieu
+Saint-Mathieu	FR	a	12	=st mathieu
+Saint-Mathieu-de-Tréviers	FR	h	18	=st mathieu de treviers
+Saint-Mathurin	FR	t	12	=st mathurin
+Saint-Mathurin-sur-Loire	FR	t	15	=st mathurin sur loire
+Saint Matthews	US	3g	25	=st matthews
+Saint Matthews	US	3i	15	=st matthews
+St. Matthew's	BZ	ou	13	=st matthews
+Saint-Maur	FR	1d	17	=st maur
+Saint-Maur-des-Fossés	FR	p	32	=st maur des fosses
+Saint-Maurice	FR	p	24	=st maurice
+Saint-Maurice	CH	cz	18	=st maurice
+Saint Maurice	IT	m5	15	=st maurice
+Saint-Maurice-de-Beynost	FR	3	18	=st maurice de beynost
+Saint-Maurice-de-Gourdans	FR	3	15	=st maurice de gourdans
+Saint-Maurice-de-Lignon	FR	3	14	=st maurice de lignon
+Saint-Maurice-en-Gourgois	FR	3	12	=st maurice en gourgois
+Saint-Maurice-la-Clouère	FR	a	11	=st maurice la clouere
+Saint-Maurice-la-Souterraine	FR	a	11	=st maurice la souterraine
+Saint-Maurice-Montcouronne	FR	p	13	=st maurice montcouronne
+Saint-Maurice-sur-Fessard	FR	1d	11	=st maurice sur fessard
+Saint-Maurice-sur-Moselle	FR	e	13	=st maurice sur moselle
+Saint-Max	FR	e	23	=st max
+Saint-Maximin	FR	b	16	=st maximin
+Saint-Maximin-la-Sainte-Baume	FR	1m	24	=st maximin la sainte baume
+Saint-Maxire	FR	a	12	=st maxire
+Saint-Médard-de-Guizières	FR	a	15	=st medard de guizieres
+Saint-Médard-de-Mussidan	FR	a	13	=st medard de mussidan
+Saint-Médard-d'Eyrans	FR	a	16	=st medard deyrans
+Saint-Médard-en-Jalles	FR	a	27	=st medard en jalles
+Saint-Médard-sur-Ille	FR	s	12	=st medard sur ille
+Saint-Méen-le-Grand	FR	s	18	=st meen le grand
+Saint-Melaine-sur-Aubance	FR	t	14	=st melaine sur aubance
+Saint-Méloir-des-Ondes	FR	s	17	=st meloir des ondes
+Saint-Même-le-Tenu	FR	t	12	=st meme le tenu
+Saint-Même-les-Carrières	FR	a	11	=st meme les carrieres
+Saint-Memmie	FR	e	19	=st memmie
+Saint-Menges	FR	e	11	=st menges
+Saint-Mesmin	FR	t	14	=st mesmin
+Saint-Mexant	FR	a	11	=st mexant
+Saint Michael	US	2a	24	=st michael
+Sankt Michael im Lungau	AT	8c	14	=st michael im lungau
+Saint Michaels	US	4h	13	=st michaels
+Saint Michaels	US	24	11	=st michaels
+Saint-Michel	CA	1p	30	=st michel
+Saint-Michel	FR	b	17	=st michel
+Saint-Michel	FR	a	16	=st michel
+Saint-Michel-Chef-Chef	FR	t	17	=st michel chef chef
+Saint-Michel de l'Atalaye	HT	zw	33	=st michel de latalaye
+Saint-Michel-de-Maurienne	FR	3	17	=st michel de maurienne
+Saint-Michel-des-Saints	CA	1p	12	=st michel des saints
+Saint-Michel-le-Cloucq	FR	t	12	=st michel le cloucq
+Saint-Michel-l'Observatoire	FR	1m	12	=st michel lobservatoire
+Saint-Michel-Mont-Mercure	FR	t	14	=st michel mont mercure
+Saint-Michel-sur-Meurthe	FR	e	14	=st michel sur meurthe
+Saint-Michel-sur-Orge	FR	p	26	=st michel sur orge
+St. Michiel	CW		19	=st michiel
+Saint-Mihiel	FR	e	19	=st mihiel
+Saint-Mitre-les-Remparts	FR	1m	19	=st mitre les remparts
+Saint-Molf	FR	t	16	=st molf
+Saint Monans	GB	16	12	=st monans
+Saint-Morillon	FR	a	12	=st morillon
+Saint-Nabord	FR	e	18	=st nabord
+Saint-Narcisse	CA	1p	14	=st narcisse
+Saint-Nauphary	FR	h	12	=st nauphary
+Saint-Nazaire	FR	t	31	=st nazaire
+Saint-Nazaire	FR	h	16	=st nazaire
+Saint-Nazaire	FR	h	12	=st nazaire
+Saint-Nazaire-d'Aude	FR	h	14	=st nazaire daude
+Saint-Nazaire-les-Eymes	FR	3	15	=st nazaire les eymes
+Saint Neots	GB	0	27	=st neots
+Saint-Nicolas	BE	g	26	=st nicolas
+Saint-Nicolas	FR	b	19	=st nicolas
+Saint-Nicolas-d'Aliermont	FR	12	18	=st nicolas daliermont
+Saint-Nicolas-de-Bourgueil	FR	1d	12	=st nicolas de bourgueil
+Saint-Nicolas-de-la-Grave	FR	h	15	=st nicolas de la grave
+Saint-Nicolas-de-la-Taille	FR	12	11	=st nicolas de la taille
+Saint-Nicolas-de-Port	FR	e	21	=st nicolas de port
+Saint-Nicolas-de-Redon	FR	t	16	=st nicolas de redon
+Saint-Nicolas-du-Pélem	FR	s	14	=st nicolas du pelem
+Fertőszentmiklós	HU	g0	17	=st niklau
+Sankt Niklaus	CH	cz	15	=st niklaus vs
+Saint-Nizier-sous-Charlieu	FR	3	13	=st nizier sous charlieu
+Saint-Nolff	FR	s	17	=st nolff
+Saint-Nom-la-Bretêche	FR	p	19	=st nom la breteche
+Saint-Norbert	CA	1p	11	=st norbert
+Saint-Omer	FR	b	25	=st omer
+Saint-Omer-en-Chaussée	FR	b	12	=st omer en chaussee
+Saint-Orens-de-Gameville	FR	h	23	=st orens de gameville
+Sankt Oswald bei Freistadt	AT	4l	13	=st oswald bei freistadt
+Saint Osyth	GB	0	15	=st osyth
+Saint-Ouen	FR	p	29	=st ouen
+Saint-Ouen	FR	1d	17	=st ouen
+Saint-Ouen	FR	b	15	=st ouen
+Saint-Ouen-de-Thouberville	FR	12	14	=st ouen de thouberville
+Saint-Ouen-des-Alleux	FR	s	11	=st ouen des alleux
+Saint-Ouën-des-Toits	FR	t	13	=st ouen des toits
+Saint-Ouen-du-Tilleul	FR	12	13	=st ouen du tilleul
+Saint-Ouen-en-Belin	FR	t	12	=st ouen en belin
+Saint-Ouen-l'Aumône	FR	p	26	=st ouen laumone
+Saint-Ours	FR	3	13	=st ours
+Saint-Pabu	FR	s	13	=st pabu
+Saint-Pacôme	CA	1p	11	=st pacome
+Saint-Paër	FR	12	12	=st paer
+Saint-Pair-sur-Mer	FR	12	17	=st pair sur mer
+Saint-Pal-de-Mons	FR	3	14	=st pal de mons
+Saint-Palais	FR	a	14	=st palais
+Saint-Palais-sur-Mer	FR	a	17	=st palais sur mer
+Saint-Pamphile	CA	1p	15	=st pamphile
+Saint-Pantaléon-de-Larche	FR	a	17	=st pantaleon de larche
+Saint-Pardoux	FR	a	12	=st pardoux
+Saint-Pardoux-Isaac	FR	a	12	=st pardoux isaac
+Saint-Pardoux-la-Rivière	FR	a	12	=st pardoux la riviere
+Saint-Pargoire	FR	h	13	=st pargoire
+Saint Paris	US	r	15	=st paris
+Saint-Parize-le-Châtel	FR	1j	12	=st parize le chatel
+Saint-Parres-aux-Tertres	FR	e	16	=st parres aux tertres
+Saint-Pascal	CA	1p	17	=st pascal
+Saint-Paterne	FR	t	13	=st paterne
+Saint-Paterne-Racan	FR	1d	13	=st paterne racan
+Saint-Pathus	FR	p	19	=st pathus
+St. Paul	CA	7b	19	=st paul
+Saint Paul	US	7r	16	=st paul
+Saint Paul	US	27	14	=st paul
+Saint-Paul	FR	b	13	=st paul
+Saint-Paul	FR	3	12	=st paul
+Saint-Paul	FR	a	12	=st paul
+Saint Paul	US	9	11	=st paul
+Saint Paul	US	2e	11	=st paul
+Saint-Paul-Cap-de-Joux	FR	h	11	=st paul cap de joux
+Saint-Paul-de-Fenouillet	FR	h	14	=st paul de fenouillet
+Saint-Paul-de-Jarrat	FR	h	12	=st paul de jarrat
+Saint-Paul-de-Varax	FR	3	12	=st paul de varax
+Saint-Paul-de-Varces	FR	3	14	=st paul de varces
+Saint-Paul-de-Vence	FR	1m	16	=st paul de vence
+Saint-Paul-des-Landes	FR	3	12	=st paul des landes
+Saint-Paul-en-Chablais	FR	3	14	=st paul en chablais
+Saint-Paul-en-Forêt	FR	1m	12	=st paul en foret
+Saint-Paul-en-Jarez	FR	3	18	=st paul en jarez
+Saint-Paul-en-Pareds	FR	t	11	=st paul en pareds
+St. Paul Parish	AG	1kg	21	=st paul gemeinde
+Saint-Paul-lès-Dax	FR	a	23	=st paul les dax
+Saint-Paul-lès-Romans	FR	3	13	=st paul les romans
+St. Paul Parish	AG	1kg	21	=st paul parish
+Saint Paul Park	US	2a	19	=st paul park
+Saint-Paul-Trois-Châteaux	FR	3	21	=st paul trois chateaux
+Saint-Paulet-de-Caisson	FR	h	14	=st paulet de caisson
+Saint-Paulien	FR	3	15	=st paulien
+Saint Paul’s	KN	2kb	19	=st pauls
+Saint Pauls	US	1i	14	=st pauls
+San Paolo	IT	4v	13	=st pauls
+Saint-Pé-de-Bigorre	FR	h	13	=st pe de bigorre
+Saint-Pée-sur-Nivelle	FR	a	18	=st pee sur nivelle
+Saint-Péray	FR	3	20	=st peray
+Saint-Perdon	FR	a	11	=st perdon
+Saint-Père-en-Retz	FR	t	17	=st pere en retz
+Saint-Père-Marc-en-Poulet	FR	s	14	=st pere marc en poulet
+Saint-Père-sur-Loire	FR	1d	11	=st pere sur loire
+Saint-Perreux	FR	s	12	=st perreux
+Saint Pete Beach	US	k	22	=st pete beach
+Saint Peter	US	2a	24	=st peter
+Saint Peter	US	1q	13	=st peter
+St. Peter Parish	AG	1we	19	=st peter parish
+Saint Peters	US	27	30	=st peters
+St. Peter's	CA	81	16	=st peters
+Sankt Peterzell	CH	br	12	=st peterzell
+Saint-Philbert-de-Bouaine	FR	t	15	=st philbert de bouaine
+Saint-Philbert-de-Grand-Lieu	FR	t	20	=st philbert de grand lieu
+Saint-Philbert-du-Peuple	FR	t	12	=st philbert du peuple
+Saint-Philibert	FR	s	12	=st philibert
+St. Philip Parish	AG	1we	17	=st philip parish
+Saint-Philippe	CA	1p	21	=st philippe
+Saint-Philippe	RE	lq	19	=st philippe
+Saint-Piat	FR	1d	12	=st piat
+Saint-Pie	CA	1p	19	=st pie
+Saint-Pierre	RE	lq	32	=st pierre
+Saint Pierre	MU	12w	24	=st pierre
+Saint-Pierre	MQ	p5	18	=st pierre
+Saint-Pierre	IT	m5	16	=st pierre
+Saint-Pierre	BE	g	14	=st pierre
+Saint-Pierre-d'Aurillac	FR	a	12	=st pierre daurillac
+Saint-Pierre-de-Bœuf	FR	3	12	=st pierre de boeuf
+Saint-Pierre-de-Chandieu	FR	3	18	=st pierre de chandieu
+Saint-Pierre-de-Plesguen	FR	s	15	=st pierre de plesguen
+Saint-Pierre-de-Varengeville	FR	12	15	=st pierre de varengeville
+Saint-Pierre-des-Corps	FR	1d	24	=st pierre des corps
+Saint-Pierre-des-Échaubrognes	FR	a	12	=st pierre des echaubrognes
+Saint-Pierre-des-Fleurs	FR	12	12	=st pierre des fleurs
+Saint-Pierre-des-Nids	FR	t	14	=st pierre des nids
+Saint-Pierre-d'Irube	FR	a	19	=st pierre dirube
+Saint-Pierre-d'Oléron	FR	a	20	=st pierre doleron
+Saint Pierre du Bois Parish	GG	2ls	14	=st pierre du bois parish
+Saint-Pierre-du-Chemin	FR	t	13	=st pierre du chemin
+Saint-Pierre-du-Mont	FR	a	21	=st pierre du mont
+Saint-Pierre-du-Perray	FR	p	20	=st pierre du perray
+Saint-Pierre-du-Regard	FR	12	12	=st pierre du regard
+Saint-Pierre-du-Vauvray	FR	12	13	=st pierre du vauvray
+Saint-Pierre-Église	FR	12	14	=st pierre eglise
+Saint-Pierre-en-Val	FR	12	11	=st pierre en val
+Saint-Pierre-la-Cour	FR	t	14	=st pierre la cour
+Saint-Pierre-la-Palud	FR	3	15	=st pierre la palud
+Saint-Pierre-le-Moûtier	FR	1j	14	=st pierre le moutier
+Saint-Pierre-lès-Elbeuf	FR	12	21	=st pierre les elbeuf
+Saint-Pierre-lès-Nemours	FR	p	20	=st pierre les nemours
+Saint-Pierre-Montlimart	FR	t	17	=st pierre montlimart
+Saint-Pierre-Quiberon	FR	s	15	=st pierre quiberon
+Saint-Pierre-sur-Dives	FR	12	17	=st pierre sur dives
+Saint-Placide	CA	1p	14	=st placide
+Saint-Planchers	FR	12	12	=st planchers
+Saint-Pol-de-Léon	FR	s	21	=st pol de leon
+Saint-Pol-sur-Mer	FR	b	26	=st pol sur mer
+Saint-Pol-sur-Ternoise	FR	b	19	=st pol sur ternoise
+Sankt Pölten	AT	2o	30	=st polten
+Saint-Pons-de-Thomières	FR	h	16	=st pons de thomieres
+Saint-Porchaire	FR	a	13	=st porchaire
+Saint-Porquier	FR	h	11	=st porquier
+Saint-Pouange	FR	e	11	=st pouange
+Saint-Pourçain-sur-Sioule	FR	3	19	=st pourcain sur sioule
+Saint-Prest	FR	1d	15	=st prest
+Saint-Prex	CH	b7	18	=st prex
+Saint-Priest	FR	3	29	=st priest
+Saint-Priest	FR	3	12	=st priest
+Saint-Priest-en-Jarez	FR	3	19	=st priest en jarez
+Saint-Priest-sous-Aixe	FR	a	13	=st priest sous aixe
+Saint-Priest-Taurion	FR	a	16	=st priest taurion
+Saint-Prime	CA	1p	11	=st prime
+Saint-Privat	FR	3	13	=st privat
+Saint-Privat	FR	a	12	=st privat
+Saint-Privat-des-Vieux	FR	h	18	=st privat des vieux
+Saint-Privat-la-Montagne	FR	e	13	=st privat la montagne
+Saint-Prix	FR	p	20	=st prix
+Saint-Projet	FR	a	11	=st projet
+Saint-Prouant	FR	t	13	=st prouant
+Saint-Pryvé-Saint-Mesmin	FR	1d	19	=st pryve saint mesmin
+Saint-Python	FR	b	11	=st python
+Saint-Quay-Perros	FR	s	13	=st quay perros
+Saint-Quay-Portrieux	FR	s	16	=st quay portrieux
+Saint-Quentin	FR	b	30	=st quentin
+Saint-Quentin	CA	5v	15	=st quentin
+Saint-Quentin-de-Baron	FR	a	11	=st quentin de baron
+Saint-Quentin-en-Mauges	FR	t	11	=st quentin en mauges
+Saint-Quentin-Fallavier	FR	3	20	=st quentin fallavier
+Saint-Quentin-la-Poterie	FR	h	16	=st quentin la poterie
+Saint-Quentin-sur-Isère	FR	3	12	=st quentin sur isere
+Saint-Quentin-sur-le-Homme	FR	12	12	=st quentin sur le homme
+Saint-Rambert-en-Bugey	FR	3	15	=st rambert en bugey
+Saint-Raphaël	HT	p9	28	=st raphael
+Saint-Raphaël	FR	1m	28	=st raphael
+Saint-Raphaël	CA	1p	15	=st raphael
+Saint-Raphaël	CA	1p	12	=st raphael
+Saint-Raymond	CA	1p	23	=st raymond
+Saint-Raymond	CA	1p	17	=st raymond
+Saint Regis Park	US	3g	13	=st regis park
+Saint-Rémi	CA	1p	20	=st remi
+Saint-Rémy	FR	1j	20	=st remy
+Saint-Remy	BE	g	12	=st remy
+Saint-Rémy	FR	12	11	=st remy
+Saint-Rémy-de-Maurienne	FR	3	11	=st remy de maurienne
+Saint-Rémy-de-Provence	FR	1m	22	=st remy de provence
+Saint-Rémy-en-Mauges	FR	t	12	=st remy en mauges
+Saint-Rémy-en-Rollat	FR	3	13	=st remy en rollat
+Saint-Rémy-lès-Chevreuse	FR	p	21	=st remy les chevreuse
+Saint-Rémy-sur-Avre	FR	1d	17	=st remy sur avre
+Saint-Rémy-sur-Durolle	FR	3	14	=st remy sur durolle
+Saint-Renan	FR	s	20	=st renan
+Saint-Restitut	FR	3	12	=st restitut
+Saint-Riquier	FR	b	12	=st riquier
+Saint Robert	US	27	18	=st robert
+Saint-Roch-de-l'Achigan	CA	1p	19	=st roch de lachigan
+Saint-Rogatien	FR	a	14	=st rogatien
+Saint-Romain-de-Benet	FR	a	13	=st romain de benet
+Saint-Romain-de-Colbosc	FR	12	18	=st romain de colbosc
+Saint-Romain-de-Jalionas	FR	3	16	=st romain de jalionas
+Saint-Romain-de-Popey	FR	3	12	=st romain de popey
+Saint-Romain-en-Gal	FR	3	13	=st romain en gal
+Saint-Romain-la-Motte	FR	3	13	=st romain la motte
+Saint-Romain-le-Puy	FR	3	16	=st romain le puy
+Saint-Romain-sur-Cher	FR	1d	12	=st romain sur cher
+Saint-Romans	FR	3	13	=st romans
+Saint Romuald	CA	1p	23	=st romuald
+Saint Rose	US	35	21	=st rose
+Saint-Saëns	FR	12	16	=st saens
+Saint Sampson	GG	2lt	25	=st sampson
+Saint-Samson-sur-Rance	FR	s	12	=st samson sur rance
+Saint-Satur	FR	1d	14	=st satur
+Saint-Saturnin	FR	t	15	=st saturnin
+Saint-Saturnin	FR	a	12	=st saturnin
+Saint-Saturnin	FR	3	11	=st saturnin
+Saint-Saturnin-lès-Apt	FR	1m	15	=st saturnin les apt
+Saint-Saturnin-lès-Avignon	FR	1m	18	=st saturnin les avignon
+Saint-Saturnin-sur-Loire	FR	t	12	=st saturnin sur loire
+Saint-Saulve	FR	b	23	=st saulve
+Saint-Sauvant	FR	a	12	=st sauvant
+Saint-Sauves-d'Auvergne	FR	3	11	=st sauves dauvergne
+Saint-Sauveur	CA	1p	22	=st sauveur
+Saint-Sauveur	FR	1j	15	=st sauveur
+Saint-Sauveur	BE	g	14	=st sauveur
+Saint-Sauveur	FR	3	14	=st sauveur
+Saint-Sauveur	FR	b	14	=st sauveur
+Saint-Sauveur	FR	b	13	=st sauveur
+Saint-Sauveur	FR	h	13	=st sauveur
+Saint-Sauveur	FR	a	12	=st sauveur
+Saint-Sauveur	FR	a	11	=st sauveur
+Saint-Sauveur-d'Aunis	FR	a	13	=st sauveur daunis
+Saint-Sauveur-de-Montagut	FR	3	12	=st sauveur de montagut
+Saint-Sauveur-des-Landes	FR	s	12	=st sauveur des landes
+Saint-Sauveur-des-Monts	CA	1p	21	=st sauveur des monts
+Saint-Sauveur-en-Rue	FR	3	12	=st sauveur en rue
+Saint-Sauveur-le-Vicomte	FR	12	15	=st sauveur le vicomte
+Saint-Sauveur-Lendelin	FR	12	13	=st sauveur lendelin
+Saint-Sauveur-sur-École	FR	p	12	=st sauveur sur ecole
+Saint-Savin	FR	3	16	=st savin
+Saint-Savin	FR	a	15	=st savin
+Saint-Savin	FR	a	11	=st savin
+Saint-Savinien	FR	a	16	=st savinien
+Saint-Savournin	FR	1m	16	=st savournin
+Saint-Sébastien-de-Morsent	FR	12	18	=st sebastien de morsent
+Saint-Sébastien-sur-Loire	FR	t	27	=st sebastien sur loire
+Saint-Selve	FR	a	14	=st selve
+Saint-Senier-sous-Avranches	FR	12	11	=st senier sous avranches
+Saint-Senoux	FR	s	12	=st senoux
+Saint-Sernin	FR	3	12	=st sernin
+Saint-Sernin-du-Bois	FR	1j	14	=st sernin du bois
+Saint-Servais	BE	g	22	=st servais
+Saint-Seurin-sur-l'Isle	FR	a	16	=st seurin sur lisle
+Saint-Sever	FR	a	19	=st sever
+Saint-Sever-Calvados	FR	12	13	=st sever calvados
+Saint-Siméon	CA	1p	12	=st simeon
+Saint-Siméon-de-Bressieux	FR	3	16	=st simeon de bressieux
+Saint-Simon	FR	3	11	=st simon
+Saint Simon Mills	US	25	24	=st simon mills
+Saint Simons Island	US	25	23	=st simons island
+Saint-Sorlin-en-Bugey	FR	3	11	=st sorlin en bugey
+Saint-Sorlin-en-Valloire	FR	3	13	=st sorlin en valloire
+Saint-Souplet	FR	b	12	=st souplet
+Saint-Soupplets	FR	p	17	=st soupplets
+Sankt Stephan	CH	5z	12	=st stephan
+St. Stephen	CA	5v	18	=st stephen
+Saint Stephen	GB	0	15	=st stephen
+Saint Stephen	US	3i	14	=st stephen
+Saint Stephens	US	1i	21	=st stephens
+Paris 06 Luxembourg	FR	p	29	=st sulpice
+Saint-Sulpice	FR	a	18	=st sulpice
+Saint-Sulpice	FR	b	12	=st sulpice
+Saint-Sulpice-de-Cognac	FR	a	12	=st sulpice de cognac
+Saint-Sulpice-de-Faleyrens	FR	a	14	=st sulpice de faleyrens
+Saint-Sulpice-de-Pommeray	FR	1d	14	=st sulpice de pommeray
+Saint-Sulpice-de-Royan	FR	a	15	=st sulpice de royan
+Saint-Sulpice-la-Forêt	FR	s	13	=st sulpice la foret
+Saint-Sulpice-la-Pointe	FR	h	20	=st sulpice la pointe
+Saint-Sulpice-le-Guérétois	FR	a	14	=st sulpice le gueretois
+Saint-Sulpice-les-Feuilles	FR	a	12	=st sulpice les feuilles
+Saint-Sulpice-sur-Lèze	FR	h	14	=st sulpice sur leze
+Saint-Sulpice-sur-Risle	FR	12	13	=st sulpice sur risle
+Saint-Sylvain	FR	12	12	=st sylvain
+Saint-Sylvestre-Cappel	FR	b	11	=st sylvestre cappel
+Saint-Sylvestre-sur-Lot	FR	a	15	=st sylvestre sur lot
+Saint-Symphorien	BE	g	17	=st symphorien
+Saint-Symphorien	FR	a	13	=st symphorien
+Saint-Symphorien	FR	a	13	=st symphorien
+Saint-Symphorien-de-Lay	FR	3	13	=st symphorien de lay
+Saint-Symphorien-sur-Coise	FR	3	17	=st symphorien sur coise
+Saint-Thégonnec	FR	s	15	=st thegonnec
+Saint-Thibault-des-Vignes	FR	p	20	=st thibault des vignes
+Saint-Thibéry	FR	h	15	=st thibery
+St. Thomas	CA	2g	28	=st thomas
+Saint-Thomas	CA	1p	17	=st thomas
+Saint Thomas Mount	IN	4	29	=st thomas mount
+Saint-Thonan	FR	s	12	=st thonan
+Saint-Thurial	FR	s	14	=st thurial
+Saint-Thuriau	FR	s	14	=st thuriau
+Saint-Tite	CA	1p	17	=st tite
+Saint-Trivier-de-Courtes	FR	3	11	=st trivier de courtes
+Saint-Trivier-sur-Moignans	FR	3	13	=st trivier sur moignans
+Saint-Trojan-les-Bains	FR	a	13	=st trojan les bains
+Saint-Ubalde	CA	1p	13	=st ubalde
+Saint-Ulric	CA	1p	13	=st ulric
+Ortisei	IT	4v	18	=st ulrich in groden
+Saint-Urbain	FR	s	12	=st urbain
+Saint-Urbain	FR	t	12	=st urbain
+Saint-Usage	FR	1j	11	=st usage
+Saint-Usuge	FR	1j	11	=st usuge
+Saint-Uze	FR	3	14	=st uze
+Saint-Vaast	BE	g	20	=st vaast
+Saint-Vaast-la-Hougue	FR	12	15	=st vaast la hougue
+Sankt Valentin	AT	2o	22	=st valentin
+Saint-Valère	CA	1p	12	=st valere
+Saint-Valérien	FR	1j	13	=st valerien
+Saint-Valery-en-Caux	FR	12	19	=st valery en caux
+Saint-Valery-sur-Somme	FR	b	16	=st valery sur somme
+Saint-Vallier	FR	1j	22	=st vallier
+Saint-Vallier	FR	3	18	=st vallier
+Saint-Vallier-de-Thiey	FR	1m	15	=st vallier de thiey
+Saint-Varent	FR	a	15	=st varent
+Saint-Vaury	FR	a	14	=st vaury
+Sankt Veit an der Glan	AT	cg	23	=st veit an der glan
+Sankt Veit im Pongau	AT	8c	17	=st veit im pongau
+Saint-Venant	FR	b	17	=st venant
+Saint-Vérand	FR	3	13	=st verand
+Saint-Vérand	FR	3	11	=st verand
+Saint-Viance	FR	a	13	=st viance
+Saint-Viâtre	FR	1d	12	=st viatre
+Saint-Viaud	FR	t	14	=st viaud
+Saint-Victor	FR	3	14	=st victor
+Saint-Victor	CA	1p	12	=st victor
+Saint-Victor-de-Cessieu	FR	3	14	=st victor de cessieu
+Saint-Victor-la-Coste	FR	h	13	=st victor la coste
+Saint-Victoret	FR	1m	20	=st victoret
+Saint-Victurnien	FR	a	13	=st victurnien
+Saint-Vigor-le-Grand	FR	12	14	=st vigor le grand
+Saint-Vincent	IT	m5	18	=st vincent
+Saint-Vincent-de-Mercuze	FR	3	13	=st vincent de mercuze
+Saint-Vincent-de-Paul	CA	1p	24	=st vincent de paul
+Saint-Vincent-de-Paul	FR	a	16	=st vincent de paul
+Saint-Vincent-de-Paul	FR	a	12	=st vincent de paul
+Saint-Vincent-de-Tyrosse	FR	a	19	=st vincent de tyrosse
+Saint-Vincent-des-Landes	FR	t	13	=st vincent des landes
+Saint-Vincent-sur-Graon	FR	t	12	=st vincent sur graon
+Saint-Vincent-sur-Oust	FR	s	12	=st vincent sur oust
+Saint-Vit	FR	1j	18	=st vit
+Saint-Vite	FR	a	12	=st vite
+Saint-Vith	BE	g	22	=st vith
+Saint-Vivien-de-Médoc	FR	a	13	=st vivien de medoc
+Saint-Vrain	FR	p	16	=st vrain
+Saint-Wandrille-Rançon	FR	12	12	=st wandrille rancon
+Saint-Witz	FR	p	15	=st witz
+Sankt Wolfgang im Salzkammergut	AT	4l	16	=st wolfgang im salzkammergut
+Saint-Xandre	FR	a	18	=st xandre
+Saint-Yan	FR	1j	12	=st yan
+Saint-Yorre	FR	3	16	=st yorre
+Saint-Yrieix-la-Perche	FR	a	21	=st yrieix la perche
+Saint-Yrieix-sur-Charente	FR	a	20	=st yrieix sur charente
+Saint-Yvi	FR	s	16	=st yvi
+Saint-Yzan-de-Soudiac	FR	a	13	=st yzan de soudiac
+Saint-Zacharie	FR	1m	18	=st zacharie
+Saint-Zotique	CA	1p	20	=st zotique
+Staad	DE	8	14	
+Stabat	ID	i2	27	
+Stabbia	IT	29	14	
+Stäbelow	DE	3n	12	=stabelow
+Castellammare di Stabia	IT	17	31	=stabiae
+Stabio	CH	ej	18	
+Stabroek	BE	d	25	
+Stachy	CZ	8t	12	
+Stacy	US	2a	13	
+Hansestadt Stade	DE	j	29	=stade
+Stadecken-Elsheim	DE	q	18	=stadecken elsheim
+Stadelhofen	DE	1	12	
+Staden	BE	d	22	
+Stadensen	DE	j	13	
+Stadl-Hausruck	AT	4l	12	=stadl hausruck
+Stadl-Traun	AT	4l	17	=stadl traun
+Stadskanaal	NL	cr	25	
+Schwedt (Oder)	DE	3y	28	=stadt schwedt oder
+Usedom	DE	3n	14	=stadt usedom
+Stadt Wehlen	DE	1f	14	
+Stadt Winterthur (Kreis 1)	CH	6p	24	=stadt winterthur kreis 1
+Stadtallendorf	DE	1z	26	
+Stadtbergen	DE	1	24	
+Stadthagen	DE	j	26	
+Stadtilm	DE	2l	19	
+Stadtkyll	DE	q	13	
+Stadtlauringen	DE	1	18	
+Stadtlengsfeld	DE	2l	16	
+Stadtlohn	DE	1a	25	
+Stadtoldendorf	DE	j	20	
+Stadtprozelten	DE	1	14	
+Stadtroda	DE	2l	20	
+Stadtsteinach	DE	1	17	
+Stadum	DE	1x	11	
+Stäfa	CH	6p	19	=stafa
+Staffanstorp	SE	7j	25	
+Staffelbach	CH	89	11	
+Staffelfelden	FR	e	17	
+Staffolo	IT	4r	12	
+Stafford	GB	0	32	
+Stafford	US	9	25	
+Stafford	US	4z	23	
+Stafford	US	2f	19	
+Stafford	US	47	13	
+Stafford Springs	US	4z	19	
+Stagecoach	US	cw	14	
+Staggia	IT	29	15	
+Šťáhlavy	CZ	9s	16	=stahlavy
+Stahnsdorf	DE	3y	23	
+Staig	DE	8	17	
+Stainach	AT	5r	14	
+Stainburn	GB	0	13	
+Staindrop	GB	0	12	
+Staines	GB	0	30	
+Staines	GB	0	30	=staines upon thames
+Stainforth	GB	0	20	
+Stains	FR	p	28	
+Stainz	AT	5r	13	
+Kadiyivka	UA	6k	33	=stajanov
+Stajićevo	RS	4e	14	=stajicevo
+Stakeford	GB	0	22	
+Kadiyivka	UA	6k	33	=stakhanov
+Stalbridge	GB	0	15	
+Stalden	CH	cz	12	
+Stalden	CH	cz	12	=stalden vs
+Staletti	IT	2k	14	
+Stalham	GB	0	18	
+Stallarholmen	SE	n5	13	
+Stallavena-Lugo	IT	o	16	=stallavena lugo
+Stallhofen	AT	5r	12	
+Stallingborough	GB	0	11	
+Stallings	US	1i	24	
+Stallion Springs	US	6	15	
+Stallwang	DE	1	13	
+Stalnivtsi	UA	3s	15	
+Stal’noye	UA	30	12	=stalnoye
+Stalowa Wola	PL	3l	32	
+Stâlpeni	RO	66	20	=stalpeni
+Stâlpu	RO	78	18	=stalpu
+Stalybridge	GB	0	27	
+Stamáta	GR	6j	16	=stamata
+Stamate	RO	5o	14	
+Stamboliyski	BG	so	23	
+Stambruges	BE	g	15	
+Stamford	GB	0	25	
+Stamford	US	9	16	
+Stamford	US	c	11	
+Stamford Bridge	GB	0	17	
+Stammbach	DE	1	16	
+Stammham	DE	1	17	
+Stammham	DE	1	11	
+Stamps	US	49	13	=stamp
+Stampersgat	NL	40	12	
+Stupava	SK	bn	23	=stampfen
+Stampriet	NA	12d	15	
+Stamps	US	49	13	
+Stams	AT	5b	13	
+Stamsried	DE	1	15	
+Stamullin	IE	51	17	
+Stan-Bekhtemir	RU	7g	11	=stan bekhtemir
+Stâna	RO	9t	11	=stana
+Stanaford	US	60	12	
+Stanari	BA	9u	18	
+Stanberry	US	27	12	
+Stanbridge	GB	0	11	
+Stânca	RO	75	12	=stanca
+Stancea	RO	aq	15	
+Stăncești	RO	78	13	=stancesti
+Stâncești	RO	7l	11	=stancesti
+Stăncuţa	RO	df	18	=stancuta
+Standdaarbuiten	NL	40	14	
+Standish	US	1k	14	
+Standlake	GB	0	12	
+Standon	GB	0	17	
+Stăneşti	RO	93	18	=stanesti
+Stăneşti	RO	aj	17	=stanesti
+Stanfield	US	47	15	
+Stanfield	US	1i	13	
+Stanford	US	6	24	
+Stanford	ZA	6e	19	
+Stanford	US	3g	18	
+Stanford in the Vale	GB	0	15	
+Stanford-le-Hope	GB	0	27	=stanford le hope
+Stångby	SE	7j	14	=stangby
+Stange	NO	jh	16	
+Stanghella	IT	o	16	
+Stanhope	US	x	17	
+Stanhope	GB	0	13	
+Stănileşti	RO	8j	20	=stanilesti
+Stănişeşti	RO	65	19	=stanisesti
+Stanišić	RS	4e	19	=stanisic
+Stanislav	UA	7n	18	
+Stanislavchyk	UA	az	16	
+Stanislavka	UA	2p	12	
+Stanislav	UA	7n	18	=stanislaw
+Stanisław Dolny	PL	28	15	=stanislaw dolny
+Stanisław Górny	PL	28	11	=stanislaw gorny
+Stanisławice	PL	28	12	=stanislawice
+Stanisławów	PL	3t	15	=stanislawow
+Stanisławów Pierwszy	PL	3t	12	=stanislawow pierwszy
+Stăniţa	RO	75	16	=stanita
+Stanivtsi	UA	3s	16	
+Stan’kava	BY	9x	14	=stankava
+Staňkov	CZ	9s	16	=stankov
+Stanley	GB	0	27	
+Chek Chue	HK	9e	25	=stanley
+Stanley	US	1i	17	
+Stanley	US	1q	17	
+Stanley	US	du	17	
+Stanley	US	2f	13	
+Stanley	GB	16	13	
+Stanleytown	US	2f	13	
+Stanmore	GB	0	18	
+Stános	GR	9f	12	=stanos
+Stanovoye	RU	l8	19	
+Stanowice	PL	2w	15	
+Stanowice	PL	4j	12	
+Stans	CH	15k	25	
+Stans	AT	5b	14	
+Stansbury park	US	5i	19	
+Stansstad	CH	15k	18	
+Stanstead	CA	1p	16	
+Stansted Mountfitchet	GB	0	19	
+Stanthorpe	AU	4c	19	
+Stanton	US	6	28	
+Stanton	US	9	17	
+Stanton	US	3g	17	
+Stanton	US	7r	14	
+Stanton	US	1k	14	
+Stantsia Staritsa	RU	d6	11	
+Stantsiyne	UA	63	13	=stantsiine
+Stantsionno-Oyashinskiy	RU	ed	18	=stantsionno oyashinskiy
+Stantsiya Novyy Afon	GE	fy	27	
+Stantsiyne	UA	63	13	
+Stanwell	GB	0	23	
+Stanwick	GB	0	14	
+Stanwood	US	1y	20	
+Stanytsya-Luhanska	UA	6k	24	=stanytsya luhanska
+Stapelburg	DE	2b	13	
+Stapelfeld	DE	1x	13	
+Staphorst	NL	d2	24	
+Stapleford	GB	0	24	
+Staplehurst	GB	0	19	
+Staples	US	2a	16	
+Stąporków	PL	ay	20	=staporkow
+Star	US	9j	21	
+Star’	RU	dp	19	=star
+Star City	US	49	16	
+Star City	US	60	14	
+Star Dojran	MK	2ar	21	
+Star Valley	US	4h	15	
+Star Valley Ranch	US	e5	13	
+Stará Bystrica	SK	ai	16	=stara bystrica
+Stará Huť	CZ	3p	12	=stara hut
+Stara Zhadova	UA	3s	15	=stara jadova
+Stara Kamienica	PL	4j	12	
+Stara Kiszewa	PL	6f	13	
+Stara Kulna	UA	2p	11	=stara koulna
+Stara Kresna	BG	r0	17	
+Stara Kulna	UA	2p	11	
+Stará Ľubovňa	SK	ci	25	=stara lubovna
+Stara Mykolayivka	UA	e3	11	
+Stara Nekrasivka	UA	2p	16	
+Stara Nekrasivka	UA	2p	16	=stara nekrassivka
+Stara Nekrasivka	UA	2p	16	=stara nekrassiwka
+Stara Ushytsya	UA	f9	15	=stara ouchytsia
+Stará Paka	CZ	b3	14	=stara paka
+Stara Pazova	RS	4e	24	
+Stara Sil	UA	71	11	
+Stara Synyava	UA	f9	20	
+Stara Tsarychanka	UA	2p	14	
+Stara Tsarychanka	UA	2p	14	=stara tsarytchanka
+Stará Turá	SK	a7	21	=stara tura
+Stara Ushytsya	UA	f9	15	
+Stará Ves nad Ondřejnicí	CZ	5x	16	=stara ves nad ondrejnici
+Stara Vyzhivka	UA	b8	20	=stara vyjivka
+Stara Vyzhivka	UA	b8	20	
+Stara Vyzhivka	UA	b8	20	=stara vyzivka
+Stara Wieś	PL	3l	16	=stara wies
+Stara Vyzhivka	UA	b8	20	=stara wyschiwka
+Stara Zburivka	UA	7n	16	
+Stara Zhadova	UA	3s	15	
+Starachowice	PL	ay	31	
+Staraya Kulatka	RU	h5	20	=staraia koulatka
+Staraya Kulatka	RU	h5	20	=staraja kulatka
+Staraya Ladoga	RU	7o	14	=staraja ladoga
+Staraya Russa	RU	jc	28	=staraja roessa
+Staraya Russa	RU	jc	28	=staraja russa
+Staranzano	IT	53	20	
+Staraya	RU	7o	18	
+Staraya Akkermanovka	RU	f2	12	
+Staraya Kulatka	RU	h5	20	
+Staraya Kupavna	RU	2v	26	
+Staraya Ladoga	RU	7o	14	
+Staraya Mayna	RU	h5	20	
+Staraya Poltavka	RU	em	18	
+Staraya Russa	RU	jc	28	
+Staraya Stanitsa	RU	86	21	
+Staraya Stanitsa	RU	3q	20	
+Staraya Sunzha	RU	b1	21	
+Staraya Toropa	RU	d6	15	
+Staraya Vichuga	RU	gy	19	
+Starbuck	US	2a	12	
+Starcevica	BA	9u	15	
+Starčevo	RS	4e	20	=starcevo
+Starchiojd	RO	5d	21	
+Stârciu	RO	bl	12	=starciu
+Starcross	GB	0	14	
+Starcza	PL	2w	12	
+Stare Babice	PL	3t	12	
+Stare Bogaczowice	PL	4j	13	
+Staré Hodějovice	CZ	8t	13	=stare hodejovice
+Staré Hradiště	CZ	bd	14	=stare hradiste
+Stare Juchy	PL	a8	14	
+Staré Křečany	CZ	9h	12	=stare krecany
+Stare Kurowo	PL	b5	15	
+Staré Město	CZ	8k	20	=stare mesto
+Staré Město	CZ	7a	13	=stare mesto
+Staré Město	CZ	5x	13	=stare mesto
+Staré Město	CZ	ee	12	=stare mesto
+Staré Město	CZ	bd	11	=stare mesto
+Staré Město	CZ	7a	13	=stare mesto pod sneznikem
+Staré Město	CZ	8k	20	=stare mesto u uherskeho hradiste
+Stare Miasto	PL	4j	21	
+Stare Miasto	PL	3l	13	
+Stare Miasto	PL	4a	13	
+Staré Nechanice	CZ	b3	15	=stare nechanice
+Stare Pole	PL	6f	14	
+Stare Selo	UA	e3	16	
+Stare Selo	UA	71	15	
+Stare Selo	UA	e4	14	
+Staré Strašnice	CZ	ee	28	=stare strasnice
+Stařeč	CZ	cl	13	=starec
+Stargard	PL	99	32	
+Stari Banovci	RS	4e	17	
+Stari Bar	ME	1ma	13	
+Stari Bohorodchany	UA	9o	17	
+Stari Bohorodchany	UA	9o	17	=stari bohorodtschany
+Stari Broskivtsi	UA	3s	15	
+Stari Grad	HR	ck	14	
+Stari Grad	HR	n8	14	
+Stari Grad	HR	ck	14	=stari grad insel hvar
+Stari Jankovci	HR	kf	13	
+Stari Kodaky	UA	7z	13	
+Stari Kuty	UA	9o	19	
+Stari Lec	RS	4e	12	
+Stari Mikanovci	HR	kf	15	
+Stari Sanzhary	UA	5h	12	
+Stari Troyany	UA	2p	15	=stari troiany
+Stari Troyany	UA	2p	15	=stari trojany
+Stari Troyany	UA	2p	15	
+Stari Žednik	RS	4e	14	=stari zednik
+Staříč	CZ	5x	15	=staric
+Staritsa	RU	d6	22	=starica
+Starigrad	HR	ra	15	
+Starigrad	HR	n8	11	
+Starigrad	HR	n8	11	=starigrad paklenica
+Starychi	UA	71	17	=staritchi
+Staritsa	RU	d6	22	
+Staritsa	RU	d6	22	=stariza
+Starke	US	k	20	
+Starkenberg	DE	2l	14	
+Starksboro	US	as	14	
+Starkville	US	4k	27	
+Starnberg	DE	1	26	
+Старо Нагоричане	MK	2lu	22	=staro nagorichane
+Staro Petrovo Selo	HR	nr	13	
+Staroaleyskoye	RU	7g	19	
+Starobachaty	RU	bz	18	
+Starobaltachevo	RU	8m	19	
+Starobesheve	UA	4q	21	=starobecheve
+Starobesheve	UA	4q	21	=starobeixeve
+Starobelokurikha	RU	7g	13	
+Starobesheve	UA	4q	21	=starobeschewe
+Starobesheve	UA	4q	21	=starobeseve
+Starobesheve	UA	4q	21	
+Starobilsk	UA	6k	25	
+Starobin	BY	9x	20	
+Starobohdanivka	UA	7x	11	
+Starocherkasskaya	RU	86	19	=starocerkasskaja
+Starocherkasskaya	RU	86	19	
+Staroderevyankovskaya	RU	3q	23	
+Starodub	RU	dp	25	=starodoub
+Starodub	RU	dp	25	
+Starodubskoye	RU	7i	18	
+Starodzhereliyevskaya	RU	3q	16	
+Starogard Gdański	PL	6f	29	=starogard gdanski
+Starohorozhene	UA	63	11	=starohorojene
+Starohorozhene	UA	63	11	
+Starokorsunskaya	RU	3q	22	
+Starokozache	UA	2p	19	=starokosatsche
+Starokostyantyniv	UA	f9	29	=starokostiantyniv
+Starokostyantyniv	UA	f9	29	=starokostjantyniw
+Starokostyantyniv	UA	f9	29	
+Starokozache	UA	2p	19	
+Starokozache	UA	2p	19	=starokozatche
+Starokrzepice	PL	2w	12	
+Starokucherganovka	RU	i6	19	
+Staroleushkovskaya	RU	3q	19	
+Starominskaya	RU	3q	28	
+Staromlynivka	UA	4q	17	
+Staromykhailivka	UA	4q	19	
+Staromyshastovskaya	RU	3q	22	
+Staronizhestebliyevskaya	RU	3q	22	=staronijesteblievskaia
+Staronizhestebliyevskaya	RU	3q	22	=staronischesteblijewskaja
+Staronizhestebliyevskaya	RU	3q	22	
+Staropavlovskaya	RU	7i	16	
+Staropesterevo	RU	bz	17	
+Staropyshminsk	RU	6h	13	
+Staroshcherbinovskaya	RU	3q	26	
+Starosillya	UA	2p	13	=starosillia
+Starosillya	UA	2p	13	
+Starosillya	UA	2p	13	=starossillia
+Starosubkhangulovo	RU	8m	18	
+Starocherkasskaya	RU	86	19	=starotcherkasskaia
+Starotimoshkino	RU	h5	18	=starotimoixkino
+Starotimoshkino	RU	h5	18	
+Starotimoshkino	RU	h5	18	=starotimosjkino
+Starotitarovskaya	RU	3q	23	
+Starotitarovskaya	RU	3q	23	=starotitarowskaja
+Starocherkasskaya	RU	86	19	=starotsjerkasskaja
+Starocherkasskaya	RU	86	19	=starotxerkasskaia
+Staroutkinsk	RU	6h	17	
+Starovë	AL	ie	11	=starove
+Starovelichkovskaya	RU	3q	23	
+Starovirivka	UA	79	17	
+Starowa Góra	PL	8b	12	=starowa gora
+Staroye Arakchino	RU	dm	20	
+Staroye Drozhzhanoye	RU	dm	17	
+Staroyur’yevo	RU	jz	20	=staroyuryevo
+Starozhilovo	RU	gj	19	
+Staroźreby	PL	3t	15	=starozreby
+Starup	DK	85	15	
+Starý Jičín	CZ	5x	15	=stary jicin
+Starý Kolín	CZ	3p	13	=stary kolin
+Starý Lískovec	CZ	46	23	=stary liskovec
+Starý Plzenec	CZ	9s	19	=stary plzenec
+Stary Sącz	PL	28	21	=stary sacz
+Stary Targ	PL	6f	12	
+Stary Wiśnicz	PL	28	14	=stary wisnicz
+Starychi	UA	71	17	
+Staryi Bilous	UA	d9	15	
+Staryi Chortoryisk	UA	b8	14	
+Staryi Dobrotvir	UA	71	12	
+Staryi Krym	UA	30	22	
+Staryi Krym	UA	4q	20	
+Staryi Liubar	UA	do	13	
+Staryi Saltiv	UA	79	17	
+Staryi Sambir	UA	71	20	
+Staryi Uhryniv	UA	9o	11	
+Staryy Vovchynets	UA	3s	14	=staryi vovtchynets
+Starychi	UA	71	17	=starytschi
+Staryy Cherek	RU	ea	20	
+Staryy Malgobek	RU	oz	29	
+Staryy Merchyk	UA	79	14	
+Staryy Nadym	RU	ph	16	
+Staryy Togul	RU	7g	13	
+Staryy Urukh	RU	ea	17	
+Staryy Vovchynets	UA	3s	14	
+Staryye Atagi	RU	b1	22	
+Staryye Dorogi	BY	9x	23	
+Staryye Ozinki	RU	d3	22	
+Starza Vecchia	IT	17	16	
+Stasi	UA	5h	15	
+Staškov	SK	ai	16	=staskov
+Staßfurt	DE	2b	26	=stassfurt
+Staszów	PL	ay	25	=staszow
+State Center	US	34	13	
+State College	US	5	29	
+State Line	US	5	16	
+Stateburg	US	3i	13	
+Statenice	CZ	3p	13	
+Statenville	US	25	12	
+Statesboro	US	25	28	
+Statesville	US	1i	28	
+Statham	US	25	16	
+Stathmós Mourión	GR	3o	11	=stathmos mourion
+Statte	IT	2u	24	
+Tashqorghan	CN	5j	21	=statte der steinernen stadt
+Stăuceni	MD	14i	19	=stauceni
+Stăuceni	RO	7l	18	=stauceni
+Stauchitz	DE	1f	17	
+Staudach-Egerndach	DE	1	12	=staudach egerndach
+Staudernheim	DE	q	13	
+Staufen	CH	89	15	
+Staufenberg	DE	1z	21	
+Staunton	US	2f	27	
+Staunton	US	n	19	
+Stăvaru	RO	6a	11	=stavaru
+Stavchany	UA	3s	15	
+Stavchany	UA	3s	14	
+Staveley	GB	0	27	
+Staveley	GB	0	13	
+Stavelot	BE	g	20	
+Stavenisse	NL	dv	13	
+Stavern	NO	sq	19	
+Stavkove	UA	2p	11	
+Stavky	UA	do	12	
+Stavne	UA	2s	13	
+Stavnsholt	DK	ab	19	
+Stavráki	GR	fo	13	=stavraki
+Stavrós	GR	3o	17	=stavros
+Stavrós	GR	92	15	=stavros
+Stavrós	GR	3o	13	=stavros
+Stavroúpoli	GR	3o	29	=stavroupoli
+Stavrove	UA	2p	12	
+Stavrovo	RU	dn	21	
+Stavsnäs	SE	bb	14	=stavsnas
+Stavchany	UA	3s	14	=stavtchany
+Stavtrup	DK	8q	17	
+Stavyshche	UA	83	21	
+Stawell	AU	4w	19	
+Stawiguda	PL	a8	13	
+Stawiski	PL	cd	15	
+Stawiszyn	PL	4a	13	
+Stavrovo	RU	dn	21	=stawrowo
+Stayky	UA	83	15	
+Stayton	US	47	21	
+Stazione	IT	4r	15	
+Stazione	IT	29	14	
+Stazione di Allerona	IT	8p	11	
+Stazione di Padule	IT	8p	11	
+Stazione-Fornola	IT	77	16	=stazione fornola
+Stazione Masotti	IT	29	12	
+Stazione Montalto-Coretto	IT	2k	14	=stazione montalto coretto
+Stazzano	IT	15	14	
+Sainte-Adèle	CA	1p	22	=ste adele
+Sainte-Adresse	FR	12	21	=ste adresse
+Sainte-Agathe-des-Monts	CA	1p	22	=ste agathe des monts
+Sainte-Agnès	FR	1m	12	=ste agnes
+Sainte-Anastasie-sur-Issole	FR	1m	13	=ste anastasie sur issole
+Sainte-Anne	GP	mv	26	=ste anne
+Sainte-Anne	MQ	p5	18	=ste anne
+Ste. Anne	CA	fi	16	=ste anne
+Sainte-Anne-d'Auray	FR	s	15	=ste anne dauray
+Sainte-Anne-de-Bellevue	CA	1p	19	=ste anne de bellevue
+Sainte-Anne-de-la-Pérade	CA	1p	14	=ste anne de la perade
+Sainte-Anne-des-Monts	CA	1p	19	=ste anne des monts
+Sainte-Anne-des-Plaines	CA	1p	22	=ste anne des plaines
+Sainte-Anne-sur-Brivet	FR	t	15	=ste anne sur brivet
+Sainte-Bazeille	FR	a	16	=ste bazeille
+Sainte-Béatrix	CA	1p	14	=ste beatrix
+Sainte-Catherine	CA	1p	24	=ste catherine
+Sainte-Catherine	CA	1p	24	=ste catherine
+Sainte-Catherine	FR	b	16	=ste catherine
+Sainte Catherine de la Jacques Cartier	CA	1p	19	=ste catherine de la jacques cartier
+Sainte-Cécile	FR	t	13	=ste cecile
+Sainte-Cécile-les-Vignes	FR	1m	15	=ste cecile les vignes
+Sainte-Claire	CA	1p	17	=ste claire
+Sainte-Clotilde-de-Horton	CA	1p	13	=ste clotilde de horton
+Sainte-Colombe	FR	3	14	=ste colombe
+Sainte-Colombe	FR	p	14	=ste colombe
+Sainte-Colombe-en-Bruilhois	FR	a	13	=ste colombe en bruilhois
+Sainte-Consorce	FR	3	14	=ste consorce
+Sainte-Croix	CH	b7	18	=ste croix
+Sainte-Croix	CA	1p	13	=ste croix
+Sainte-Croix-aux-Mines	FR	e	15	=ste croix aux mines
+Sainte-Croix-en-Plaine	FR	e	15	=ste croix en plaine
+Sainte-Élisabeth	CA	1p	13	=ste elisabeth
+Sainte-Eulalie	FR	a	18	=ste eulalie
+Sainte-Euphémie	FR	3	12	=ste euphemie
+Sainte-Féréole	FR	a	13	=ste fereole
+Sainte-Feyre	FR	a	15	=ste feyre
+Sainte-Flaive-des-Loups	FR	t	14	=ste flaive des loups
+Sainte-Florine	FR	3	17	=ste florine
+Sainte-Fortunade	FR	a	14	=ste fortunade
+Sainte-Foy	FR	t	13	=ste foy
+Sainte-Foy-de-Peyrolières	FR	h	13	=ste foy de peyrolieres
+Sainte-Foy-la-Grande	FR	a	17	=ste foy la grande
+Sainte-Foy-l'Argentière	FR	3	12	=ste foy largentiere
+Sainte-Foy-lès-Lyon	FR	3	26	=ste foy les lyon
+Sainte-Gauburge-Sainte-Colombe	FR	12	12	=ste gauburge sainte colombe
+Sainte-Gemme-la-Plaine	FR	t	14	=ste gemme la plaine
+Sainte-Gemmes-sur-Loire	FR	t	18	=ste gemmes sur loire
+Sainte Genevieve	US	27	18	=ste genevieve
+Sainte-Geneviève	FR	b	16	=ste genevieve
+Sainte-Geneviève-de-Batiscan	CA	1p	11	=ste genevieve de batiscan
+Sainte-Geneviève-des-Bois	FR	p	28	=ste genevieve des bois
+Sainte-Geneviève-des-Bois	FR	1d	11	=ste genevieve des bois
+Sainte-Geneviève-sur-Argence	FR	h	11	=ste genevieve sur argence
+Sainte-Hélène	FR	a	14	=ste helene
+Sainte-Hélène	FR	s	11	=ste helene
+Sainte-Hélène-sur-Isère	FR	3	11	=ste helene sur isere
+Sainte-Hermine	FR	t	15	=ste hermine
+Sainte-Honorine-du-Fay	FR	12	12	=ste honorine du fay
+Sainte-Jamme-sur-Sarthe	FR	t	14	=ste jamme sur sarthe
+Sainte-Jeanne-d'Arc	CA	1p	11	=ste jeanne darc
+Sainte-Julie	CA	1p	27	=ste julie
+Sainte-Julienne	CA	1p	17	=ste julienne
+Sainte-Livrade-sur-Lot	FR	a	20	=ste livrade sur lot
+Sainte-Lizaigne	FR	1d	12	=ste lizaigne
+Sainte-Luce	MQ	p5	22	=ste luce
+Sainte-Luce-sur-Loire	FR	t	23	=ste luce sur loire
+Sainte-Madeleine	CA	1p	14	=ste madeleine
+Sainte-Marguerite	FR	e	15	=ste marguerite
+Sainte-Marguerite-du-Lac-Masson	CA	1p	17	=ste marguerite du lac masson
+Sainte-Marguerite-sur-Duclair	FR	12	13	=ste marguerite sur duclair
+Sainte-Marie	RE	lq	28	=ste marie
+Sainte-Marie	MQ	p5	25	=ste marie
+Sainte-Marie	CA	1p	23	=ste marie
+Sainte-Marie	FR	s	14	=ste marie
+Sainte-Marie-aux-Chênes	FR	e	17	=ste marie aux chenes
+Sainte-Marie-aux-Mines	FR	e	20	=ste marie aux mines
+Sainte-Marie-de-Gosse	FR	a	11	=ste marie de gosse
+Sainte-Marie-de-Ré	FR	a	16	=ste marie de re
+Sainte-Marie-des-Champs	FR	12	13	=ste marie des champs
+Sainte-Marie-Kerque	FR	b	13	=ste marie kerque
+Sainte-Marie-Plage	FR	h	18	=ste marie plage
+Sainte-Marie-sur-Semois	BE	g	13	=ste marie sur semois
+Sainte-Marthe-sur-le-Lac	CA	1p	23	=ste marthe sur le lac
+Sainte-Martine	CA	1p	15	=ste martine
+Sainte-Maure	FR	e	13	=ste maure
+Sainte-Maure-de-Touraine	FR	1d	18	=ste maure de touraine
+Sainte-Maxime	FR	1m	23	=ste maxime
+Sainte-Menehould	FR	e	19	=ste menehould
+Sainte-Mère-Église	FR	12	13	=ste mere eglise
+Sainte-Monique	CA	1p	24	=ste monique
+Sainte-Ode	BE	g	15	=ste ode
+Sainte-Pazanne	FR	t	17	=ste pazanne
+Sainte-Perpétue	CA	1p	14	=ste perpetue
+Sainte-Radegonde	FR	a	14	=ste radegonde
+Sainte-Radegonde	FR	h	13	=ste radegonde
+Sainte-Reine-de-Bretagne	FR	t	14	=ste reine de bretagne
+Sainte-Rose	GP	mv	25	=ste rose
+Sainte-Rose	RE	lq	20	=ste rose
+Sainte-Savine	FR	e	23	=ste savine
+Sainte-Sigolène	FR	3	19	=ste sigolene
+Sainte-Solange	FR	1d	12	=ste solange
+Sainte-Sophie	CA	1p	13	=ste sophie
+Sainte-Soulle	FR	a	16	=ste soulle
+Sainte-Suzanne	RE	lq	26	=ste suzanne
+Sainte-Suzanne	FR	1j	13	=ste suzanne
+Sainte-Suzanne	FR	t	11	=ste suzanne
+Sainte-Terre	FR	a	14	=ste terre
+Sainte-Thècle	CA	1p	12	=ste thecle
+Sainte-Thérèse	CA	1p	26	=ste therese
+Sainte-Tulle	FR	1m	17	=ste tulle
+Sainte-Verge	FR	a	13	=ste verge
+Steamboat Springs	US	4g	24	
+Stearns	US	3g	13	
+Stebliv	UA	9i	17	
+Steblivka	UA	2s	15	
+Stebliv	UA	9i	17	=stebliw
+Stebnyk	UA	71	25	
+Stěbořice	CZ	5x	12	=steborice
+Štěchovice	CZ	3p	13	=stechovice
+Štěchovice	CZ	3p	13	=stechovice u prahy
+Steckborn	CH	gm	17	
+Stedesdorf	DE	j	14	
+Stedman	US	1i	11	
+Stedten	DE	2b	12	
+Steeden	DE	1z	13	
+Steele	US	27	15	
+Steele	US	2r	11	
+Steeleville	US	n	14	
+Steelpoort	ZA	4m	12	
+Steelton	US	5	20	
+Steelville	US	27	15	
+Steenbecque	FR	b	13	
+Steenbecque	FR	b	13	=steenbeke
+Steenbergen	NL	40	26	
+Steenderen	NL	50	14	
+Steendorp	BE	d	17	
+Steene	FR	b	12	
+Steenhuffel	BE	d	16	
+Steenhuize-Wijnhuize	BE	d	14	=steenhuize wijnhuize
+Bintuni	ID	1xw	27	=steenkool
+Steenokkerzeel	BE	d	22	
+Estaimpuis	BE	g	22	=steenput
+Steensel	NL	40	12	
+Steenvoorde	FR	b	18	
+Steenwerck	FR	b	17	
+Steenwerck	FR	b	17	=steenwerk
+Steenwijk	NL	d2	25	
+Steenwijkerwold	NL	d2	14	
+Steep Falls	US	3f	12	
+Steeple Bumpstead	GB	0	13	
+Steeple Claydon	GB	0	15	
+Steeton	GB	0	18	
+Ştefan cel Mare	RO	75	18	=stefan cel mare
+Ştefan cel Mare	RO	8j	18	=stefan cel mare
+Ștefan cel Mare	RO	aq	18	=stefan cel mare
+Ştefan cel Mare	RO	66	17	=stefan cel mare
+Ştefan cel Mare	RO	6a	16	=stefan cel mare
+Ştefan Vodă	MD	1x6	25	=stefan voda
+Ştefan Vodă	RO	aq	16	=stefan voda
+Ștefan Vodă	RO	65	11	=stefan voda
+Stefanaconi	IT	2k	15	
+Ştefăneşti	RO	66	24	=stefanesti
+Ştefăneşti	RO	8y	18	=stefanesti
+Ștefănești	RO	7l	13	=stefanesti
+Ştefăneşti-Sat	RO	7l	19	=stefanesti sat
+Ştefăneştii de Jos	RO	ch	18	=stefanestii de jos
+Štefanov	SK	8s	13	=stefanov
+Stefanovíkeio	GR	ah	14	=stefanovikeio
+Ştefeşti	RO	5d	16	=stefesti
+Steffisburg	CH	5z	24	
+Stegaurach	DE	1	20	
+Stege	DK	9v	17	
+Stegen	DE	8	18	
+Steger	US	n	22	
+Estaires	FR	b	20	=stegers
+Stegersbach	AT	9m	16	
+Stegna	PL	6f	14	
+Stehag	SE	7j	12	
+Stehelčeves	CZ	3p	12	=stehelceves
+Ștei	RO	6q	21	=stei
+Anina	RO	9z	22	=steierdorf
+Steilacoom	US	1y	20	
+Steimbke	DE	j	15	
+Steimel	DE	q	12	
+Stein	DE	1	24	
+Stein	NL	62	23	
+Stein	CH	89	15	
+Stein	NL	6g	11	
+Stein am Rhein	CH	zg	17	
+Steina	DE	1f	14	
+Steinabrückl	AT	2o	14	=steinabruckl
+Steinach	DE	2l	18	
+Steinach	DE	8	18	
+Steinach	DE	1	16	
+Steinach am Brenner	AT	5b	16	
+Steinau an der Straße	DE	1z	23	=steinau an der strasse
+Steinbach	CA	fi	24	
+Steinbach am Taunus	DE	1z	22	=steinbach
+Steinbach	DE	1	17	
+Steinbach	DE	2l	12	
+Steinbach	FR	e	12	
+Steinbach am Taunus	DE	1z	22	
+Steinbach-Hallenberg	DE	2l	22	=steinbach hallenberg
+Steinberg	DE	1x	11	
+Steinbergkirche	DE	1x	13	
+Steinbourg	FR	e	14	
+Pontpierre	LU	oe	12	=steinbrucken
+Steinbrunn	AT	9m	16	
+Steinen	DE	8	22	
+Steinen	CH	lz	16	
+Steinenbronn	DE	8	20	
+Steinfeld	DE	j	22	
+Steinfeld	DE	1	15	
+Steinfeld	DE	q	14	
+Steinfeld	AT	cg	12	
+Steinfeld	AT	4l	11	
+Steinfeld	DE	j	22	=steinfeld oldenburg
+Steinfort	LU	sz	15	
+Steinfurt	DE	1a	28	
+Steingaden	DE	1	16	
+Steinhagen	DE	1a	25	
+Steinhagen	DE	3n	16	
+Steinhatchee	US	k	11	
+Steinhausen	CH	16j	21	
+Steinheid	DE	2l	12	
+Steinheim	DE	1a	24	
+Steinheim	DE	1	16	
+Steinheim am Albuch	DE	8	22	
+Steinheim an der Murr	DE	8	23	
+Steinhöfel	DE	3y	18	=steinhofel
+Steinhöring	DE	1	17	=steinhoring
+Steinhorst	DE	j	13	
+Steinigtwolmsdorf	DE	1f	17	
+Steinkirchen	DE	j	13	
+Steinkirchen	DE	1	12	
+Steinkjer	NO	m1	27	
+Steinmauern	DE	8	16	
+Steinmaur	CH	6p	13	
+Steinsel	LU	p4	14	
+Steinsfeld	DE	1	12	
+Steinweiler	DE	q	14	
+Steinwenden	DE	q	15	
+Steinwiesen	DE	1	17	
+Steíri	GR	92	11	=steiri
+Steißlingen	DE	8	18	=steisslingen
+Stejari	RO	aj	17	
+Stejaru	RO	d5	16	
+Stejaru	RO	6o	16	
+Stejaru	RO	75	11	
+Stekene	BE	d	25	
+Stella	ZA	e2	19	
+Stella	IT	4r	16	
+Stella	PR	25c	12	
+Stellarton	CA	81	18	
+Stelle	DE	j	22	
+Stelnica	RO	b4	15	
+Stelzenberg	DE	q	12	
+Stembert	BE	g	21	
+Stenay	FR	e	16	
+Stendal	DE	2b	28	
+Stende	LV	1ca	13	
+Stene	BE	d	20	
+Steene	FR	b	12	=stene
+Stenhamra	SE	bb	17	
+Stenhousemuir	GB	16	22	
+Steninge	SE	j7	12	
+Stenkullen	SE	6w	14	
+Stenlille	DK	9v	14	
+Stenløse	DK	ab	26	=stenlose
+Štěnovice	CZ	9s	13	=stenovice
+Stenstorp	SE	6w	14	
+Stenstorp	SE	il	13	
+Stensved	DK	9v	13	
+Stenungsund	SE	6w	24	
+Stornoway	GB	16	22	=steornabhagh
+Stepan	UA	e3	18	
+Stepanavan	AM	h1	23	
+Stepanhorod	UA	e3	14	
+Stepanivka	UA	e4	19	
+Stepanivka	UA	2p	14	
+Stepanivka Persha	UA	7x	12	
+Štěpánkovice	CZ	5x	16	=stepankovice
+Štěpánov	CZ	7a	17	=stepanov
+Štěpánov	CZ	7a	17	=stepanov
+Stepanovićevo	RS	4e	14	=stepanovicevo
+Stepantsevo	RU	dn	16	
+Stepantsi	UA	9i	14	
+Stepantsminda	GE	12y	14	
+Stepekolk	NL	40	14	
+Stephanshart	AT	2o	11	
+Stephanskirchen	DE	1	22	
+Stephansposching	DE	1	16	
+Stephens City	US	2f	14	
+Stephenville	US	9	26	
+Stephenville	CA	c6	20	
+Stephenville Crossing	CA	c6	13	
+Stepkivka	UA	63	12	
+Stepne	UA	5h	14	
+Stepney	GB	0	24	
+Stepnica	PL	99	14	
+Stepnogorsk	KZ	n9	29	=stepnogor
+Stepnogorsk	KZ	n9	29	
+Stepnohirsk	UA	7x	18	
+Stepnoye	RU	d3	24	
+Stepnoye	RU	7i	19	
+Stepnoye	UA	30	13	
+Stepnoye Ozero	RU	7g	19	
+Stepnyak	KZ	n9	19	
+Stepojevac	RS	67	16	
+Stepove	UA	63	14	
+Stepove	UA	2p	13	
+Stepps	GB	16	20	
+Sterche	UA	3s	12	
+Sterkstroom	ZA	6t	21	
+Sterlibashevo	RU	8m	19	
+Sterling	US	2f	27	
+Sterling	US	4g	25	
+Sterling	US	n	24	
+Sterling	US	1g	21	
+Sterling	US	bi	19	
+Sterling	US	25	15	
+Sterling	US	4o	15	
+Sterling City	US	9	12	
+Sterlington	US	35	15	
+Sternatia	IT	2u	15	
+Sternberg	DE	3n	19	
+Šternberk	CZ	7a	23	=sternberk
+Sternenfels	DE	8	16	
+Sterpoaia	RO	aj	11	
+Sterrebeek	BE	d	21	
+Sterup	DE	1x	13	
+Vipiteno	IT	4v	19	=sterzing
+Stęszew	PL	4a	19	=steszew
+Štětí	CZ	9h	22	=steti
+Stetseva	UA	9o	16	
+Stetson	US	3f	11	
+Stetten	DE	1	12	
+Stetten	AT	2o	12	
+Stetten	CH	zg	11	
+Stetten am Kalten Markt	DE	8	19	
+Stetten	CH	zg	11	=stetten sh
+Stettfeld	DE	1	12	
+Stettfurt	CH	gm	11	
+Stettlen	CH	5z	16	
+Stettler	CA	7b	19	
+Steuben	US	3f	12	
+Steubenville	US	r	26	
+Stevenage	GB	0	33	
+Stevens Point	US	1q	28	
+Stevenson	US	2r	14	
+Stevenson	US	1y	14	
+Stevenson Ranch	US	6	25	
+Stevenston	GB	16	22	
+Stevensville	US	24	20	
+Stevensville	US	8x	14	
+Stevensville	US	1k	12	
+Steventon	GB	0	13	
+Stevoort	BE	d	17	
+Stewart Manor	US	c	14	
+Stewartby	GB	0	12	
+Stewarton	GB	16	20	
+Stewartstown	US	5	15	
+Stewartville	US	2a	20	
+Stewartville	US	2r	14	
+Stewiacke	CA	81	13	
+Stewkley	GB	0	14	
+Steyerberg	DE	j	19	
+Steyerberg	DE	j	19	=steyerberg flecken
+Steyl	NL	62	17	
+Steyning	GB	0	22	
+Steynsburg	ZA	6t	21	
+Steynsrus	ZA	aa	22	
+Steynton	GB	39	16	
+Steyr	AT	4l	28	
+Steyregg	AT	4l	19	
+Steytlerville	ZA	6t	19	
+Stěžery	CZ	b3	13	=stezery
+Stężyca	PL	6f	15	=stezyca
+Stężyca	PL	6u	14	=stezyca
+Stezzano	IT	2	23	
+Setti Fatma	MA	fj	26	=sti fadma
+Stia	IT	29	15	
+Stiava	IT	29	16	
+Štiavnik	SK	ai	18	=stiavnik
+Stickney	US	n	20	
+Stickney	GB	0	12	
+Sticlăria	RO	5q	13	=sticlaria
+Stiefenhofen	DE	1	14	
+Stiens	NL	8a	20	
+Stienta	IT	o	14	
+Štěpánov	CZ	7a	17	=stiepanau
+Stift Quernheim	DE	1a	19	
+Stige	DK	85	15	
+Stigler	US	3k	17	
+Stigliano	IT	8u	18	
+Stigliano	IT	o	13	
+Stigtomta	SE	n5	14	
+Stijena	BA	5p	22	
+Stilbaai	ZA	6e	21	
+Stiles	US	5	12	
+Stilfontein	ZA	e2	33	
+Still	FR	e	13	
+Stilling	DK	8q	17	
+Stillington	GB	0	12	
+Stillman Valley	US	n	11	
+Stillwater	US	3k	31	
+Stillwater	US	2a	26	
+Stillwater	US	c	14	
+Stillwater Lake	CA	81	17	
+Stilo	IT	2k	14	
+Stilton	GB	0	15	
+Stilwell	US	3k	19	
+Stimigliano	IT	2h	12	
+Stimpfach	DE	8	16	
+Stinatz	AT	9m	12	
+Stinnett	US	9	15	
+Stintino	IT	37	12	
+Shtip	MK	2l5	34	=stip
+Stiring-Wendel	FR	e	23	=stiring wendel
+Stirling	GB	16	29	
+Stirling	AU	7y	16	
+Stirling	CA	2g	14	
+Štitar	RS	67	15	=stitar
+Štitar	HR	kf	14	=stitar
+Štitáre	SK	7s	11	=stitare
+Stithians	GB	0	13	
+Štítina	CZ	5x	12	=stitina
+Štítná nad Vláří-Popov	CZ	8k	15	=stitna nad vlari popov
+Stittsville	CA	2g	29	
+Štíty	CZ	7a	14	=stity
+Ştiubieni	RO	7l	17	=stiubieni
+Ştiuca	RO	7w	15	=stiuca
+Stizhkivske	UA	4q	18	
+Stjepan-Polje	BA	5p	18	=stjepan polje
+Stjørdal	NO	m1	24	=stjordal
+Stjørdalshalsen	NO	m1	24	=stjordalshalsen
+Stobreč	HR	ck	16	=stobrec
+Stobykhivka	UA	b8	14	
+Stochov	CZ	3p	19	
+Stock	GB	0	13	
+Stock Island	US	k	18	
+Stockach	DE	8	24	
+Stockaryd	SE	hk	11	
+Stockbridge	US	25	27	
+Stockbridge	US	1g	15	
+Stockbridge	US	1k	12	
+Stockdale	US	9	13	
+Stockelsdorf	DE	1x	24	
+Stockerau	AT	2o	24	
+Stockheim	DE	1	19	
+Stockheim	DE	1	12	
+Stocksbridge	GB	0	23	
+Stöckse	DE	j	13	=stockse
+Stocksfield	GB	0	16	
+Stockstadt am Main	DE	1	21	
+Stockstadt am Rhein	DE	1z	19	
+Stockton	US	27	15	
+Stockton	US	n	14	
+Stockton	US	4o	13	
+Stockton	GB	0	12	
+Stockton Heath	GB	0	20	
+Stockton-on-Tees	GB	0	33	=stockton on tees
+Stockton Springs	US	3f	13	
+Stockum	DE	1a	19	
+Stockvik	SE	m2	15	
+Stoczek Łukowski	PL	6u	16	=stoczek lukowski
+Stod	CZ	9s	17	
+Stodolishche	RU	iz	17	
+Stödtlen	DE	8	14	=stodtlen
+Stodůlky	CZ	ee	31	=stodulky
+Stoeneşti	RO	66	19	=stoenesti
+Stoeneşti	RO	8y	18	=stoenesti
+Stoeneşti	RO	93	16	=stoenesti
+Stoeneşti	RO	6a	16	=stoenesti
+Stoenești	RO	93	14	=stoenesti
+Stoenești	RO	5d	12	=stoenesti
+Stupino	RU	2v	31	=stoepino
+Stoholm	DK	8q	15	
+Stoicăneşti	RO	6a	17	=stoicanesti
+Stoileşti	RO	8y	19	=stoilesti
+Stoina	RO	aj	17	
+Stojakovo	MK	1zd	15	
+Stoke	NZ	1p4	25	
+Stoke Ferry	GB	0	13	
+Stoke Gabriel	GB	0	11	
+Stoke Gifford	GB	0	23	
+Stoke Golding	GB	0	13	
+Stoke Poges	GB	0	18	
+Stoke Prior	GB	0	14	
+Stoke-sub-Hamdon	GB	0	14	=stoke sub hamdon
+Stokenchurch	GB	0	18	
+Stokesdale	US	1i	19	
+Stokesley	GB	0	18	
+Stokke	NO	sq	24	
+Stokkem	BE	d	17	
+Stokmarknes	NO	lm	18	
+Stokrooie	BE	d	14	
+Štoky	CZ	cl	13	=stoky
+Stolac	BA	5p	21	
+Stolberg	DE	1a	30	
+Stolberg	DE	2b	13	
+Stolberg	DE	1a	30	=stolberg rheinland
+Stolbishchi	RU	dm	17	
+Stolbovaya	RU	2v	19	
+Stolbovoye	UA	30	11	
+Stolin	BY	j6	24	
+Stolin	BY	j6	24	=stoline
+Stollberg	DE	1f	23	
+Stollberg	DE	1f	23	=stollberg erzgeb
+Stollhofen	AT	2o	11	
+Stolniceni	RO	8y	14	
+Stolniceni-Prăjescu	RO	5q	20	=stolniceni prajescu
+Stolnici	RO	66	18	
+Słupsk	PL	6f	34	=stolp
+Stolpe	DE	1x	12	
+Stolpen	DE	1f	20	
+Ustka	PL	6f	24	=stolpmunde
+Stolwijk	NL	6g	17	
+Stolzenau	DE	j	21	
+Stompetoren	NL	5n	15	
+Stonava	CZ	5x	14	
+Stone	GB	0	24	
+Stone	GB	0	20	
+Stone	GB	0	20	
+Stone	GB	0	14	
+Stone Mountain	US	25	20	
+Stone Park	US	n	19	
+Stone Ridge	US	c	12	
+Stoneboro	US	5	11	
+Stonecrest	US	25	30	
+Stonegate	US	4g	21	
+Stoneham	US	1g	26	
+Stonehaven	GB	16	23	
+Stonehouse	GB	0	21	
+Stonehouse	GB	16	19	
+Stonesfield	GB	0	13	
+Stoneville	US	1i	11	
+Stonewall	CA	fi	18	
+Stonewall	US	35	15	
+Stonewall	US	4k	11	
+Stonewood	US	60	14	
+Stoney Creek	CA	2g	32	
+Stoney Point	CA	2g	11	
+Stoney Point/Pointe-aux-Roches	CA	2g	13	=stoney point pointe aux roches
+Stoney Stanton	GB	0	17	
+Stoneyburn	GB	16	14	
+Stonington	US	3f	12	
+Stony Brook	US	c	24	
+Stony Creek Mills	US	5	11	
+Stony Hill	JM	w3	21	
+Stony Plain	CA	7b	25	
+Stony Point	US	c	23	
+Stony Point	US	1k	14	
+Stony Point	US	1k	14	
+Stony Point	US	1i	12	
+Stony Prairie	US	r	12	
+Stonybrook	US	5	15	
+Stoob	AT	9m	13	
+Stöpen	SE	6w	13	=stopen
+Stopnica	PL	ay	13	
+Storå	SE	ng	14	=stora
+Stora Höga	SE	6w	16	=stora hoga
+Štore	SI	2ha	19	=store
+Store Heddinge	DK	9v	18	
+Store Merløse	DK	9v	12	=store merlose
+Storebø	NO	el	14	=storebo
+Storebro	SE	jt	11	
+Storeşti	RO	7l	23	=storesti
+Storfors	SE	mn	16	
+Storkow	DE	3y	22	
+Storm Lake	US	34	23	
+Stormsrivier	ZA	6t	14	
+Stormstown	US	5	15	
+Stornara	IT	2u	19	
+Stornarella	IT	2u	19	
+Stornești	RO	5q	11	=stornesti
+Stornoway	GB	16	22	
+Störnstein	DE	1	13	=stornstein
+Storo	IT	4v	15	
+Storobăneasa	RO	6o	18	=storobaneasa
+Storozhynets	UA	3s	25	=storojynets
+Storozhevaya	RU	k4	21	
+Storozhnytsia	UA	2s	16	
+Storozhnytsia	UA	2s	16	=storozhnytsya
+Storozhynets	UA	3s	25	
+Storozhynets	UA	3s	25	=storozynetz
+Storrington	GB	0	21	
+Storrs	US	4z	24	
+Storslett	NO	13x	14	
+Storsteinnes	NO	13x	12	
+Storuman	SE	ic	16	
+Storvik	SE	ic	15	
+Storvik	SE	li	15	
+Storvorde	DK	ei	17	
+Storvreta	SE	jq	20	
+Story City	US	34	17	
+Stoßdorf	DE	1a	14	=stossdorf
+Stößen	DE	2b	12	=stossen
+Stosswihr	FR	e	12	
+Stoszowice	PL	4j	11	
+Stotfold	GB	0	20	
+Stötten am Auerberg	DE	1	14	=stotten am auerberg
+Stottville	US	c	13	
+Stöttwang	DE	1	14	=stottwang
+Stotzheim	FR	e	11	
+Stouffville	CA	2g	28	
+Stoughton	US	1g	27	
+Stoughton	US	1q	23	
+Stoumont	BE	g	16	
+Stupino	RU	2v	31	=stoupino
+Stourbridge	GB	0	30	
+Stourport-on-Severn	GB	0	25	=stourport on severn
+Stover	US	27	11	
+Støvring	DK	ei	23	=stovring
+Stow	US	r	28	
+Stow	US	1g	20	
+Stow on the Wold	GB	0	14	
+Stowbtsy	BY	9x	25	
+Stowe	US	as	18	
+Stowe	US	5	17	
+Stowell	US	9	14	
+Stowmarket	GB	0	26	
+Stra	IT	o	20	
+Strà-Montanara-Pieve	IT	o	18	=stra montanara pieve
+Strabane	GB	7v	25	
+Strabychovo	UA	2s	17	
+Strachocina	PL	3l	11	
+Strada	IT	4r	13	
+Strada in Casentino	IT	29	11	
+Strada in Chianti	IT	29	15	
+Stradbally	IE	51	12	
+Stradbroke	GB	0	11	
+Stradella	IT	2	22	
+Stradella	IT	2	11	
+Straelen	DE	1a	24	
+Strafford	US	5e	17	
+Strafford	US	27	15	
+Strahoninec	HR	l9	17	
+Strai	NO	nn	12	
+Strait Shores	CA	5v	14	
+Straja	RO	5o	20	
+Straja	RO	65	12	
+Strakonice	CZ	8t	26	
+Strakonice	CZ	8t	26	=strakonitz
+Straldzha	BG	1rf	19	
+Stralendorf	DE	3n	13	
+Stralsund	DE	3n	30	
+Strâmbeni	RO	66	12	=strambeni
+Štramberk	CZ	5x	17	=stramberk
+Strambino	IT	15	18	
+Stramproy	NL	62	18	
+Strâmtura	RO	8i	19	=stramtura
+Strâmtura	RO	5o	12	=stramtura
+Strančice	CZ	3p	16	=strancice
+Strand	NO	jw	23	
+Stranda	NO	n0	17	
+Strandby	DK	ei	15	
+Strande	DE	1x	13	
+Strandhill	IE	gw	14	
+Strängnäs	SE	n5	25	=strangnas
+Strání	CZ	8k	17	=strani
+Stranraer	GB	16	22	
+Străoane	RO	8z	19	=straoane
+Strasburg	US	2f	20	
+Strasburg	DE	3n	20	
+Strasburg	US	5	16	
+Strasburg	US	r	16	
+Strasburg	US	4g	15	
+Strasburg	DE	3n	20	=strasburg uckermark
+Strășeni	MD	1x7	29	=straseni
+Strašice	CZ	9s	15	=strasice
+Straškov-Vodochody	CZ	9h	11	=straskov vodochody
+Strass	AT	2o	13	
+Strass	AT	2o	13	=strass im strassertale
+Straß in Steiermark	AT	5r	13	=strass in steiermark
+Hegyeshalom	HU	g0	17	=strass sommerein
+Straßberg	DE	8	16	=strassberg
+Aiud	RO	90	28	=strassburg
+Straßburg-Stadt	AT	cg	12	=strassburg stadt
+Strassen	LU	p4	20	
+Strassham	AT	4l	14	
+Strasshof an der Nordbahn	AT	2o	22	
+Straßkirchen	DE	1	17	=strasskirchen
+Straßlach-Dingharting	DE	1	16	=strasslach dingharting
+Strážnice	CZ	46	19	=strassnitz
+Strasswalchen	AT	8c	17	
+Straszydle	PL	3l	14	
+Straszyn	PL	6f	16	
+Străteni	RO	7l	11	=strateni
+Stratfield Mortimer	GB	0	17	
+Stratford	US	4z	30	
+Stratford	GB	0	28	
+Stratford	CA	2g	27	
+Stratford	CA	136	22	
+Stratford	US	x	20	
+Stratford	NZ	tt	20	
+Stratford	AU	4w	15	
+Stratford	US	9	15	
+Stratford	US	1q	13	
+Stratford	US	3k	13	
+Stratford	US	6	12	
+Stratford	US	5e	11	
+Stratford-upon-Avon	GB	0	27	=stratford upon avon
+Strathalbyn	AU	7y	20	
+Stratham Station	US	5e	20	
+Strathaven	GB	16	21	
+Strathblane	GB	16	14	
+Strathcona Park	CA	2g	16	
+Strathmerton	AU	4w	11	
+Strathmore	CA	7b	23	
+Strathmore	US	x	20	
+Strathmore	US	6	16	
+Strathpeffer	GB	16	11	
+Strathroy	CA	2g	26	
+Stratmoor	US	4g	20	
+Strátos	GR	9f	18	=stratos
+Stratton	GB	0	16	
+Straubing	DE	1	29	
+Straumen	NO	m1	14	
+Straupitz	DE	3y	11	
+Strausberg	DE	3y	27	
+Straußfurt	DE	2l	14	=straussfurt
+Stravaj	AL	u0	15	
+Stravignino	IT	2	11	
+Strawberry	US	6	19	
+Strawberry Hill	CA	4d	29	
+Strawberry Point	US	34	12	
+Strawczyn	PL	ay	11	
+Stráž	CZ	9s	11	=straz
+Stráž nad Nisou	CZ	dt	15	=straz nad nisou
+Stráž pod Ralskem	CZ	dt	17	=straz pod ralskem
+Straža	SI	2hb	18	=straza
+Strazhitsa	BG	we	19	
+Strážnice	CZ	46	19	=straznice
+Strážov	CZ	9s	12	=strazov
+Strážske	SK	fh	18	=strazske
+Štrba	SK	ci	17	=strba
+Streaky Bay	AU	7y	13	
+Streamwood	US	n	29	
+Streatham	GB	0	30	
+Streatley	GB	0	11	
+Streator	US	n	23	
+Středokluky	CZ	3p	12	=stredokluky
+Strée	BE	g	13	=stree
+Strée-lez-Huy	BE	g	13	=stree lez huy
+Street	GB	0	23	
+Streetly	GB	0	23	
+Streetsboro	US	r	24	
+Strehaia	RO	ax	24	
+Strehla	DE	1f	18	
+Strejeşti	RO	6a	18	=strejesti
+Strejeștii de Sus	RO	6a	14	=strejestii de sus
+Strejnicu	RO	5d	19	
+Strekov	SK	7s	14	
+Strelcha	BG	z5	18	
+Strelci	MK	1an	13	
+Střelice	CZ	46	17	=strelice
+Střelice	CZ	46	17	=strelice u brna
+Strelitsa	RU	bh	18	
+Strelka	RU	9p	19	
+Strelka	RU	3q	19	
+Strellc i Epërm	XK	u4	20	=strellc i eperm
+Strellc i Ulët	XK	u4	16	=strellc i ulet
+Strel'na	RU	ld	23	=strelna
+Stremţ	RO	90	17	=stremt
+Strengelbach	CH	89	18	
+Strengen	AT	5b	12	
+Strengen	AT	5b	12	=strengen am arlberg
+Strensall	GB	0	20	
+Strépy-Bracquegnies	BE	g	21	=strepy bracquegnies
+Střešovice	CZ	ee	20	=stresovice
+Stretford	GB	0	30	
+Stretham	GB	0	14	
+Strettoia	IT	29	16	
+Strevi	IT	15	13	
+Streženice	SK	a7	11	=strezenice
+Strezhevoy	RU	m0	29	
+Striano	IT	17	21	
+Strib	DK	85	19	
+Stříbro	CZ	9s	21	=stribro
+Fordon	PL	8o	31	=striesau
+Strigno	IT	4v	13	
+Esztergom	HU	h0	28	=strigonio
+Strijen	NL	6g	22	
+Strijp	NL	6g	18	
+Strijpen	BE	d	18	
+Strilecha	UA	79	15	
+Striletskyy Kut	UA	3s	14	=striletskyi kout
+Striletskyy Kut	UA	3s	14	
+Strilkove	UA	7n	13	
+Strimnica	MK	1lr	14	
+Striukove	UA	2p	14	
+Strizhi	RU	by	17	
+Strizivojna	HR	ii	15	
+Střížkov	CZ	ee	16	=strizkov
+Strmec	HR	fe	18	
+Strmilov	CZ	8t	13	
+Ströbeck	DE	2b	12	=strobeck
+Strobl	AT	8c	13	
+Strøby Egede	DK	9v	16	=stroby egede
+Stroeder	AR	58	15	
+Stroeşti	RO	8y	17	=stroesti
+Stroești	RO	66	12	=stroesti
+Strogonovka	UA	30	17	
+Stroiești	RO	5o	16	=stroiesti
+Stroiești	RO	7l	11	=stroiesti
+Stroine	UA	2s	16	
+Stroyntsi	UA	3s	13	=strointsi
+Stroitel	RU	gt	25	
+Strombeek-Bever	BE	d	24	=strombeek
+Strombeek-Bever	BE	d	24	=strombeek bever
+Stromberg	DE	q	17	
+Stromberg	DE	q	17	
+Strömma	SE	bb	15	=stromma
+Strømmen	NO	hw	23	=strommen
+Stromness	GB	16	15	
+Stromsburg	US	7r	12	
+Strömsnäsbruk	SE	pt	15	=stromsnasbruk
+Strömstad	SE	6w	21	=stromstad
+Strömsund	SE	x2	18	=stromsund
+Stromyn’	RU	2v	20	=stromyn
+Stroncone	IT	8p	15	
+Strong	US	3f	12	
+Strongoli	IT	2k	17	
+Strongsville	US	r	29	
+Stronie	PL	28	12	
+Stronie Śląskie	PL	4j	20	=stronie slaskie
+Stropkov	SK	ci	23	
+Stroppiana	IT	15	12	
+Stroud	GB	0	31	
+Stroud	US	3k	16	
+Stroud	US	3k	16	=stroud oklahoma
+Stroudsburg	US	5	19	
+Strumok	UA	2p	14	=stroumok
+Strunino	RU	dn	24	=strounino
+Strövelstorp	SE	7j	12	=strovelstorp
+Stróvolos	CY	ll	31	=strovolos
+Stroyntsi	UA	3s	13	
+Stróża	PL	28	16	=stroza
+Strožanac - Donji	HR	ck	13	=strozanac donji
+Štrpce	XK	1ic	21	=strpce
+Strudà	IT	2u	13	=struda
+Struer	DK	8q	24	
+Struga	MK	195	32	
+Strugari	RO	65	17	
+Strugi-Krasnyye	RU	la	21	=strugi krasnyye
+Struisbaai	ZA	6e	19	
+Strullendorf	DE	1	21	
+Strum	US	1q	12	
+Strumica	MK	1kv	32	
+Strumień	PL	2w	17	=strumien
+Strumok	UA	2p	14	
+Strumyani	BG	r0	11	
+Strunga	RO	5q	19	
+Strunino	RU	dn	24	
+Strunkovice nad Blanicí	CZ	8t	12	=strunkovice nad blanici
+Struppen	DE	1f	16	
+Struthers	US	r	22	
+Struvenhütten	DE	1x	11	=struvenhutten
+Stryi	UA	71	31	
+Stryi	UA	71	31	=stryj
+Stryzhavka	UA	az	22	=stryjavka
+Stryker	US	r	12	
+Stryków	PL	8b	17	=strykow
+Strymba	UA	2s	12	
+Strymonikó	GR	3o	15	=strymoniko
+Stryn	NO	el	21	
+Stryszawa	PL	28	19	
+Stryszów	PL	28	15	=stryszow
+Stryzhavka	UA	az	22	
+Strzałkowo	PL	4a	19	=strzalkowo
+Strzebiń	PL	2w	18	=strzebin
+Strzegom	PL	4j	24	
+Strzegowo	PL	3t	14	
+Strzelce Krajeńskie	PL	b5	23	=strzelce krajenskie
+Strzelce Opolskie	PL	9r	26	
+Strzelce Wielkie	PL	8b	11	
+Strzeleczki	PL	9r	14	
+Strzelin	PL	4j	23	
+Strzelno	PL	8o	20	
+Strzelno	PL	6f	11	
+Strzyża	PL	6f	19	=strzyza
+Strzyżów	PL	3l	22	=strzyzow
+Strzyżowice	PL	2w	14	=strzyzowice
+Stuart	US	k	25	
+Stuart	US	2f	14	
+Stuart	US	34	13	
+Stuarts Draft	US	2f	22	
+Stubbekøbing	DK	9v	15	=stubbekobing
+Stubenberg	DE	1	13	
+Stubičke Toplice	HR	xa	14	=stubicke toplice
+Stubline	RS	67	16	
+Stubno	PL	3l	13	
+Studená	CZ	8t	15	=studena
+Studenec	CZ	dt	14	
+Studeničani	MK	1ql	29	=studenicani
+Studénka	CZ	5x	22	=studenka
+Studenok	UA	79	13	
+Studienka	SK	bn	14	
+Studina	RO	6a	19	
+Studinița	RO	6a	13	=studinita
+Studley	GB	0	20	
+Studzionka	PL	2w	14	
+Stueng Chhay	KH	1eb	16	
+Stuhlfelden	AT	8c	12	
+Stühlingen	DE	8	19	=stuhlingen
+Stuhr	DE	j	28	
+Stukovo	RU	7g	12	
+Stulln	DE	1	13	
+Stulovo	RU	by	17	
+Stulpicani	RO	5o	21	
+Stumm	AT	5b	14	
+Blândiana	RO	90	13	=stumpach
+Stung Treng	KH	1x8	30	
+Stupari	BA		18	
+Stupava	SK	bn	23	
+Stupino	RU	2v	31	
+Sturbridge	US	1g	15	
+Sturefors	SE	il	15	
+Sturgeon	US	5	14	
+Sturgeon Bay	US	1q	22	
+Sturgeon Falls	CA	2g	20	
+Sturgis	US	1k	22	
+Sturgis	US	ba	21	
+Sturgis	US	3g	14	
+Sturkö	SE	s2	12	=sturko
+Šturlić	BA	5p	19	=sturlic
+Sturminster Marshall	GB	0	13	
+Sturminster Newton	GB	0	17	
+Sturno	IT	17	14	
+Štúrovo	SK	7s	22	=sturovo
+Sturry	GB	0	21	
+Sturtevant	US	1q	20	
+Stutterheim	ZA	6t	28	
+Stuttgart	US	49	22	
+Stuttgart	US	49	22	=stuttgart arkansas usa
+Stützengrün	DE	1f	18	=stutzengrun
+Stützerbach	DE	2l	14	=stutzerbach
+Štvrtok na Ostrove	SK	8s	14	=stvrtok na ostrove
+Stykkishólmur	IS	pg	12	=stykkisholmur
+Styla	UA	4q	15	
+Stylída	GR	92	19	=stylida
+Stymfalía	GR	8g	14	=stymfalia
+Stýpsi	GR	jb	11	=stypsi
+Styrsö	SE	6w	12	=styrso
+Sū Kahrīz	IR	m4	15	=su kahriz
+Su-ngai Kolok	TH	1jr	30	=su ngai kolok
+Su Planu	IT	37	18	
+Sua	BW	d8	16	
+Suai	TL	1sq	30	
+Suaita	CO	ey	17	
+Suakin	SD	rn	29	
+Sual	PH	2y	19	
+Suamékro	CI	2i	11	=suamekro
+Suamico	US	1q	23	
+Suan	CO	np	23	
+Suances	ES	f6	20	
+Suakin	SD	rn	29	=suaquem
+Suaqui Grande	MX	6d	12	
+Suār	IN	13	27	=suar
+Suardi	AR	bs	20	
+Suárez	CO	if	26	=suarez
+Suárez	PR	1ua	15	=suarez
+Suárez	CO	dk	13	=suarez
+Suarlée	BE	g	13	=suarlee
+Suatu	RO	9g	15	
+Suaza	CO	i8	16	
+Suba	PH	3z	16	
+Subachoque	CO	8v	19	
+Sonepur	IN	41	25	=subarnapur
+Sūbāshī	IR	d1	13	=subashi
+Subaşı	TR	9n	13	=subasi
+Subaykhān	SY	1dp	26	=subaykhan
+Subbiano	IT	29	17	
+Subcetate	RO	al	15	
+Subiaco	IT	2h	20	
+Subiakro	CI	fd	17	
+Subic	PH	1n	31	
+Subic	PH	1w	21	
+Subingen	CH	gl	16	
+Subirana	HN	gb	12	
+Subirats	ES	2q	16	
+Subkhankulovo	RU	8m	19	
+Subkowy	PL	6f	14	
+Sublette	US	4o	14	
+Sublimity	US	47	16	
+Subok	BN	m6	16	
+Subottsi	UA	a0	16	=subotsi
+Subottsi	UA	a0	16	
+Subottsi	UA	a0	16	=subotzi
+Zubra	UA	71	18	=subra
+Subtanjalla	PE	s8	22	
+Subteniente López	MX	dc	14	=subteniente lopez
+Subukia	KE	qj	22	
+Subulia	IN	41	19	
+Subusub	PH	2y	20	
+Zubtsov	RU	d6	21	=subzow
+Suc-Tuc	MX	bk	12	=suc tuc
+Sucaf Ci Village	CI	2x	20	
+Sucaf Cité	CI	2x	15	=sucaf cite
+Sučany	SK	ai	18	=sucany
+Succasunna	US	x	22	
+Succivo	IT	17	21	
+Sucé-sur-Erdre	FR	t	20	=suce sur erdre
+Suceagu	RO	9g	12	
+Suceveni	RO	9w	16	
+Suceviţa	RO	5o	17	=sucevita
+Sucha	PL	3t	12	
+Sucha Beskidzka	PL	28	23	
+Suchá Loz	CZ	8k	11	=sucha loz
+Suchá nad Parnou	SK	8s	15	=sucha nad parnou
+Sučany	SK	ai	18	=suchan
+Suchań	PL	99	13	=suchan
+Suchdol	CZ	ee	20	
+Suchdol	CZ	3p	11	
+Suchdol nad Lužnicí	CZ	8t	17	=suchdol nad luznici
+Suchdol nad Odrou	CZ	5x	16	
+Suchedniów	PL	ay	22	=suchedniow
+Suchdol nad Lužnicí	CZ	8t	17	=suchenthal an der lainsitz
+Sucheveny	UA	3s	13	
+Suchiapa	MX	v	25	
+Súchil	MX	73	19	=suchil
+Suchilapan del Río	MX	l	15	=suchilapan del rio
+Suchindram	IN	4	23	
+Sukhinichi	RU	fq	24	=suchinici
+Suchitlán	MX	ip	18	=suchitlan
+Suchitlán	MX	19	13	=suchitlan
+Suchitoto	SV	1i2	19	
+San Miguel Suchixtepec	MX	11	14	=suchixtepec
+Suchohrdly	CZ	46	11	
+Suchowola	PL	cd	15	
+Suchy Las	PL	4a	18	
+Sucilá	MX	4t	18	=sucila
+Suciu de Jos	RO	8i	13	
+Suciu de Sus	RO	8i	21	
+Sucopó	MX	4t	13	=sucopo
+Sucre	CO	o6	27	
+Sucre	EC	vs	24	
+Sucre	CO	if	16	
+Sucre	CO	ey	12	
+Sucúa	EC	1ot	21	=sucua
+Sucupira	BR	6y	13	
+Sucupira do Norte	BR	44	22	
+Sucupira do Riachão	BR	44	19	=sucupira do riachao
+Sucy-en-Brie	FR	p	26	=sucy en brie
+Sūd Jān	IR	at	19	=sud jan
+Sud Mennucci	BR	u	21	
+Suda	RU	h6	19	
+Sudak	UA	30	25	
+Sudbrooke	GB	0	14	
+Sudbury	GB	0	26	
+Sudbury	US	1g	25	
+Sudbury	GB	0	24	
+Sudche	UA	b8	11	
+Sudden Valley	US	1y	20	
+Suddendorf	DE	j	11	
+Süderbrarup	DE	1x	17	=suderbrarup
+Suderburg	DE	j	18	
+Südergellersen	DE	j	13	=sudergellersen
+Süderlügum	DE	1x	15	=suderlugum
+Süderstapel	DE	1x	11	=suderstapel
+Sudiivka	UA	5h	12	
+Sudislavl’	RU	lu	19	=sudislavl
+Sudiţi	RO	b4	16	=suditi
+Sudiți	RO	78	13	=suditi
+Sudkov	CZ	7a	12	
+Sudley	US	2f	24	
+Südlohn	DE	1a	22	=sudlohn
+Sudogda	RU	dn	23	
+Sudoměřice	CZ	46	12	=sudomerice
+Sudova Vyshnia	UA	71	20	
+Sudoverf’	RU	j1	15	=sudoverf
+Sudowol	GM	oq	13	
+Sudzha	RU	i9	20	=sudscha
+Südstadt	DE	j	16	=sudstadt
+Sudugunu	TR	v4	12	
+Sudwalde	DE	j	12	
+Sudzal	MX	4t	12	
+Sudzha	RU	i9	20	
+Sue	JP	cb	27	
+Sueca	ES	2t	27	
+Suéfla	CI	1u	19	=suefla
+Suelli	IT	37	12	
+Suello	IT	2	13	
+Suesca	CO	8v	20	
+Sessa Aurunca	IT	17	19	=suessa
+Suèvres	FR	1d	13	=suevres
+Sueyoshichō-ninokata	JP	ec	25	=sueyoshicho ninokata
+Sūf	JO	17r	23	=suf
+Sufālat Samā’il	OM	19i	29	=sufalat samail
+Suffern	US	c	22	
+Suffield Depot	US	4z	12	
+Suffolk	US	2f	33	
+Suffolk Downs Station	US	1g	24	
+Suffolk Park	AU	2j	17	
+Şūfīān	IR	5c	22	=sufian
+Şūfīān	IR	cq	13	=sufian
+Sufipind	IN	z	22	
+Sug-Aksy	RU	o3	16	=sug aksy
+Suga-inadazutsumi	JP	f0	19	=suga inadazutsumi
+Şugag	RO	90	18	=sugag
+Sugahama	JP	pp	22	
+Sugai	JP	l7	28	
+Sugal	PH	4p	16	
+Sugar City	US	9j	12	
+Sugar Creek	US	27	17	
+Sugar Factory	AG	1bx	11	
+Sugar Grove	US	n	22	
+Sugar Hill	US	25	26	
+Sugar Land	US	9	32	
+Sugarcreek	US	5	19	
+Sugarcreek	US	r	15	
+Sugarcreek Police Dept	US	r	15	
+Sugarland Run	US	2f	23	
+Sugarmill Woods	US	k	21	
+Sugbongkogon	PH	3u	15	
+Sugcad	PH	22	16	
+Zugdidi	GE	uq	33	=sugdidi
+Sugenheim	DE	1	15	
+Siġġiewi	MT	2cz	25	=suggeui
+Sugi	JP	k5	17	
+Sugita	JP	f0	26	
+Sugito	JP	av	29	
+Sugod	PH	22	14	
+Suguta	KE	1ki	15	
+Sūhā	IR	h8	14	=suha
+Suhāgi	IN	1b	24	=suhagi
+Suhaia	RO	6o	19	
+Suharău	RO	7l	20	=suharau
+Sühbaatar	MN	1wt	30	=suhbaatar
+Suhe	CN	20	25	
+Suhindol	BG	we	15	
+Suhl	DE	2l	29	
+Suhlendorf	DE	j	16	
+Suho Polje	BA	9u	13	
+Suhopolje	HR	16f	16	
+Suhr	CH	89	22	
+Suhr	CH	89	22	=suhr ag
+Zuhres	UA	4q	25	=suhres
+Suhuleț	RO	5q	13	=suhulet
+Suhum	GH	s6	30	
+Suhurlui	RO	9w	14	
+Şuhut	TR	go	25	=suhut
+Suibara	JP	h2	25	
+Suibun	JP	fk	19	
+Şuici	RO	66	17	=suici
+Suiling	CN	ac	30	
+Suipacha	AR	58	23	
+Suippes	FR	e	18	
+Suisio	IT	2	17	
+Suisun	US	6	27	
+Suitland	US	24	27	
+Suitland-Silver Hill	US	24	28	=suitland silver hill
+Suixi	CN	io	32	
+Shuya	RU	gy	31	=suja
+Sujānpur	IN	z	27	=sujanpur
+Sukagawa	JP	dh	33	
+Sukasada	ID	mo	21	
+Sukayama	JP	bo	23	
+Sukekawa	JP	j0	21	
+Suket	IN	2m	26	
+Sukha	UA	2s	14	
+Sukhanivka	UA	4q	12	
+Sukhaya Buyvola	RU	7i	17	
+Sühbaatar	MN	1wt	30	=sukhbaatar
+Sukheke Mandi	PK	z	29	
+Sukhinichi	RU	fq	24	
+Sukhobezvodnoye	RU	84	20	
+Sukhobuzimskoye	RU	9p	18	
+Sukhodilsk	UA	6k	25	
+Sukhodol	RU	cx	24	
+Sukholuzhzhia	UA	2p	12	
+Sukhothai	TH	1g8	32	
+Sukhoverkhiv	UA	3s	14	
+Sukhovolya	UA	71	17	
+Sukhoy Log	RU	6h	28	
+Sukhpar	IN	21	23	
+Sukhpur Solhani	IN	3a	22	
+Sukhyi Lyman	UA	2p	12	
+Sukhyi Yelanets	UA	63	11	
+Sukko	RU	3q	14	
+Sukkozero	RU	g8	14	
+Suklayin	PH	1n	19	
+Sukma	IN	4s	24	
+Sūknah	LY	1lw	23	=suknah
+Sukošan	HR	n8	17	=sukosan
+Sükösd	HU	9b	18	=sukosd
+Sukow	DE	3n	13	
+Sukpak	RU	o3	17	
+Suksun	RU	a3	21	
+Sukth	AL	yi	23	
+Sukumo	JP	k5	26	
+Sukuta	GM	er	30	
+Sukuta	GM	pm	12	
+Sul Brasil	BR	2n	16	
+Sula	PH	1n	17	
+Sula	HN	fm	15	
+Sulaco	HN	gb	25	
+Sulak	RU	6c	20	
+Sulak	TR	h4	13	
+Sulak	TR	h4	13	
+Sulakyurt	TR	1ea	21	
+Sūlam	IL	6b	16	=sulam
+Sulangan	PH	23	18	
+Sulangan	PH	3m	16	
+Sulangan	PH	1h	15	
+Sulat	PH	3m	18	
+Sulbiate	IT	2	18	
+Sulbiny Górne	PL	3t	11	=sulbiny gorne
+Sulebhāvi	IN	26	21	=sulebhavi
+Sulechów	PL	b5	25	=sulechow
+Sulęcin	PL	28	23	=sulecin
+Sulęczyno	PL	6f	13	=suleczyno
+Sulejów	PL	8b	20	=sulejow
+Sulejówek	PL	3t	25	=sulejowek
+Sülek	TR	7h	11	=sulek
+Sülekler	TR	7h	11	=sulekler
+Sūleqān	IR	6s	19	=suleqan
+Sūleswaranpatti	IN	4	25	=suleswaranpatti
+Şuletea	RO	8j	16	=suletea
+Süleymanlı	TR	lw	17	=suleymanli
+Süleymanobası	TR	gi	14	=suleymanobasi
+Sülfeld	DE	1x	17	=sulfeld
+Sulgen	CH	gm	17	
+Sulgen	CH	gm	17	=sulgen tg
+Sūlibele	IN	26	22	=sulibele
+Sulice	CZ	3p	16	
+Sulików	PL	4j	14	=sulikow
+Sulina	RO	d5	19	
+Sulina	BR	1v	17	
+Sulingen	DE	j	23	
+Sulit	PH	3v	19	
+Sulița	RO	7l	13	=sulita
+Sulkava	FI	qs	15	
+Sułkowice	PL	28	20	=sulkowice
+Sułkowice	PL	28	19	=sulkowice
+Sułkowice	PL	3t	11	=sulkowice
+Sülldorf	DE	1nk	22	=sulldorf
+Sullya	IN	26	25	=sullia
+Sulligent	US	2r	14	
+Sullivan	US	27	20	
+Sullivan	US	n	19	
+Sullivan	US	2e	19	
+Sullivan	US	3f	12	
+Sullivan City	US	9	18	
+Sullivans Island	US	3i	14	
+Sully-sur-Loire	FR	1d	20	=sully sur loire
+Sullya	IN	26	25	
+Sulmierzyce	PL	4a	16	
+Sulmierzyce	PL	8b	13	
+Sulmona	IT	61	26	=sulmo
+Sulmona	IT	61	26	
+Sulniac	FR	s	15	
+Sulop	PH	4p	20	
+Sułoszowa	PL	28	18	=suloszowa
+Sułów	PL	4j	13	=sulow
+Sułów	PL	6u	12	=sulow
+Sulphur	US	35	25	
+Sulphur	US	3k	20	
+Sulphur Springs	US	9	25	
+Sulphur Springs	US	49	11	
+Sulsted	DK	ei	13	
+Sülstorf	DE	3n	11	=sulstorf
+Sultan	US	1y	18	
+Sulţān	LY	1hd	17	=sultan
+Sultan	TR	10c	12	
+Sultan Hamud	KE	12r	21	
+Sultan Naga Dimaporo	PH	3u	20	
+Sultan Pur	IN	87	24	
+Sultan sa Barongis	PH	5f	29	
+Sultana	RO	aq	12	
+Sultandağı	TR	go	22	=sultandagi
+Sultānganj	IN	3a	30	=sultanganj
+Sultanhisar	TR	a9	21	
+Sultanköy	TR	13v	16	=sultankoy
+Sultanpur	IN	z	25	
+Sultānpur	IN	1b	22	=sultanpur
+Sultanpur	IN	w	21	
+Sultānpur	IN	ek	21	=sultanpur
+Sultepec de Pedro Ascencio de Alquisiras	MX	7	18	
+Sultonobod	UZ	s0	25	
+Suluca	TR	c8	18	
+Sulucan	PH	1n	19	
+Suluktu	KG	pk	24	
+Suluova	TR	11l	30	
+Sulur	IN	4	27	
+Sūlūru	IN	3d	28	=suluru
+Sulusaray	TR	118	19	
+Sullya	IN	26	25	=sulya
+Sülysáp	HU	6r	21	=sulysap
+Sulz	AT	c7	15	
+Sulz	CH	6p	12	
+Sulz	CH	89	12	
+Sulz	CH	89	12	=sulz ag
+Sulz am Neckar	DE	8	23	
+Sulzano	IT	2	13	
+Sulzbach	DE	dj	24	
+Sulzbach	DE	1z	21	
+Sülzbach	DE	8	14	=sulzbach
+Sulzbach am Main	DE	1	20	
+Sulzbach an der Murr	DE	8	19	
+Sulzbach-Rosenberg	DE	1	25	=sulzbach rosenberg
+Sulzbach	DE	dj	24	=sulzbach saar
+Sulzberg	DE	1	18	
+Sulzberg	AT	c7	13	
+Sulzburg	DE	8	16	
+Sulzdorf	DE	1	12	
+Sulzemoos	DE	1	15	
+Sulzemoos	DE	1	15	=sulzermoos
+Sulzfeld	DE	8	18	
+Sulzfeld	DE	1	14	
+Sulzfeld am Main	DE	1	12	
+Sulzheim	DE	1	14	
+Sulzheim	DE	q	11	
+Suma de Hidalgo	MX	4t	14	
+Sumabnit	PH	2y	18	
+Sumacàrcer	ES	2t	12	=sumacarcel
+Sumacàrcer	ES	2t	12	=sumacarcer
+Sumag	PH	1h	25	
+Sumagui	PH	3z	17	
+Sumalig	PH	6i	16	
+Sumampa	AR	px	20	
+Sumas	US	1y	13	
+Šumatac	BA	5p	19	=sumatac
+Sumbal	IN	6n	24	
+Sumbatan-diza	AZ	ui	11	=sumbatan diza
+Sumbawa Besar	ID	ux	32	
+Sumber	ID	cm	34	
+Sumberpucung	ID	b2	28	
+Sumbuya	SL	c1	20	
+Sumé	BR	42	25	=sume
+Sümeg	HU	le	20	=sumeg
+Sumène	FR	h	13	=sumena
+Sumène	FR	h	13	=sumene
+Sumenep	ID	b2	33	
+Sumerganj Mandi	IN	2m	17	
+Shumerlya	RU	lg	28	=sumerlja
+Sumerpur	IN	2m	29	
+Sumiainen	FI	ls	12	
+Simiane-Collongue	FR	1m	19	=sumiana e caulonga
+Šumice	CZ	8k	14	=sumice
+Shumikha	RU	l6	25	=sumicha
+Sumidero	MX	l	18	
+Sumidero	PR	1rl	12	
+Sumidouro	BR	7t	24	
+Sumilao	PH	3u	19	
+Sumirago	IT	2	19	
+Sumisip	PH	5f	17	
+Sumiswald	CH	5z	19	
+Sumiton	US	2r	15	
+Sumiyoshi	JP	g5	27	
+Sumiyoshi	JP	8r	19	
+Sumkino	RU	ib	18	
+Summaga	IT	o	13	
+Summerdale	US	2r	12	
+Summerfield	US	24	22	
+Summerfield	US	1i	22	
+Summerland	CA	4d	23	
+Summerland	US	6	13	
+Summerlin South	US	cw	26	
+Summerset	US	ba	15	
+Summerside	CA	136	24	
+Summerside	US	r	19	
+Summersville	US	60	18	
+Summerville	US	3i	30	
+Summerville	US	25	19	
+Summit	US	x	26	
+Summit	US	n	23	
+Summit	US	1y	21	
+Summit	US	4h	19	
+Summit	US	4k	13	
+Summit Hill	US	5	16	
+Summit Park	US	5i	21	
+Summit View	US	1y	20	
+Sumner	US	1y	22	
+Sumner	NZ	en	17	
+Sumner	US	n	17	
+Sumner	US	34	14	
+Sumoto	JP	ff	30	
+Sumpango	GT	tj	28	
+Šumperk	CZ	7a	26	=sumperk
+Sumpong	PH	3u	21	
+Sumrall	US	4k	14	
+Sumter	US	3i	30	
+Sumulicë	RS	67	15	=sumulic
+Sumulicë	RS	67	15	=sumulice
+Sumusţā al Waqf	EG	14b	31	=sumusta al waqf
+Sumusţā as Sulţānī	EG	14b	28	=sumusta as sultani
+Šumvald	CZ	7a	13	=sumvald
+Sun City	US	4h	28	
+Sun City	ZA	e2	13	
+Sun City Center	US	k	25	
+Sun City West	US	4h	26	
+Sun Kunda	GM	oq	12	
+Sun Lakes	US	4h	24	
+Sun Peaks	CA	4d	13	
+Sun Prairie	US	1q	28	
+Sun Prairie	US	8x	13	
+Sun Tin Wai	HK	ol	24	
+Sun Valley	US	cw	25	
+Sun Valley	US	5	15	
+Sun Valley	US	5	15	
+Sun Valley	US	4h	14	
+Sun Valley	US	9j	13	
+Sun Village	US	6	23	
+Sun Village	ZA	e2	13	
+Suna	RU	by	15	
+Sunabeda	IN	41	30	
+Sunagawa	JP	59	26	
+Sunākhala	IN	41	20	=sunakhala
+Sunām	IN	z	31	=sunam
+Sunāmganj	BD	160	32	=sunamganj
+Sunan	KP	1bq	28	
+Sunapee	US	5e	17	
+Sunār Khurd	IN	z	11	=sunar khurd
+Sunāri Kalān	IN	5t	21	=sunari kalan
+Sunbury	US	5	23	
+Sunbury	US	r	19	
+Sunbury-on-Thames	GB	0	27	=sunbury on thames
+Sunbury-York South	CA	5v	21	=sunbury york south
+Sunchales	AR	bs	25	
+Sünching	DE	1	14	=sunching
+Suncho Corral	AR	px	21	
+Suncoast Estates	US	k	18	
+Suncook	US	5e	19	
+Şuncuiuş	RO	6q	18	=suncuius
+Sund	AX	zu	12	
+Sundakkāmpālaiyam	IN	4	24	=sundakkampalaiyam
+Sundance	US	e5	13	
+Sundar	MY	cj	20	
+Sundarapāndiyam	IN	4	21	=sundarapandiyam
+Sundarapāndiyanpattanam	IN	4	18	=sundarapandiyanpattanam
+Sundergarh	IN	41	29	=sundargarh
+Sundarnagar	IN	bw	26	
+Sundby	DK	9v	17	
+Sundbyberg	SE	bb	29	
+Sunderbani	IN	6n	20	
+Sundergarh	IN	41	29	
+Sunderland	US	1g	17	
+Sundern	DE	1a	27	
+Sundhoffen	FR	e	14	
+Sundhouse	FR	e	12	
+Sundown	US	9	13	
+Sundre	CA	7b	16	
+Sundridge	GB	0	13	
+Sunds	DK	8q	17	
+Sundsbruk	SE	m2	15	
+Sundsvall	SE	m2	31	
+Sundumbili	ZA	6z	23	
+Sunel	IN	2m	24	
+Sunflower	US	4k	11	
+Sung Noen	TH	vx	25	
+Sung Wong Toi	HK	hy	25	
+Sungai	PH	3u	15	
+Sungai Baharu	MY	8w	13	
+Sungai Bakap	MY	ew	18	
+Sungai Besar	MY	9l	27	
+Sungai Chenaam	MY	ew	15	
+Sungai Dua	MY	ew	27	
+Sungai Durian	MY	bg	15	
+Sungai Hanching	BN	m6	20	
+Sungai Jawi	MY	ew	25	
+Sungai Kob	MY	8w	19	
+Sungai Koyan	MY	fb	23	
+Sungai Lalang	MY	8w	28	
+Sungai Lembing	MY	fb	19	
+Sungai Pelek New Village	MY	9l	24	
+Sungai Raya	ID	19g	29	
+Sungai Simpang	SG		25	
+Sungai Siput	MY	bg	30	
+Sungai Sumun	MY	bg	22	
+Sungai Udang	MY	it	27	
+Sŭngam-nodongjagu	KP	ne	23	=sungam nodongjagu
+Sŭngho 1-tong	KP	1bq	29	=sungho 1 tong
+Sŭngjibaegam	KP	1ln	23	=sungjibaegam
+Sungkai	MY	bg	28	
+Sungurlare	BG	ob	17	
+Sungurlu	TR	14l	29	
+Suni	IT	37	12	
+Sunja	HR	w6	13	
+Sunjia	CN	i	22	
+Sunland Park	US	69	24	
+Sunlou	CN	5w	29	
+Sunman	US	2e	11	
+Sunndalsøra	NO	n0	19	=sunndalsora
+Sunne	SE	mn	20	
+Sunninghill	GB	0	23	
+Sunny Brae	CA	5v	15	
+Sunny Isles Beach	US	k	26	
+Sunnyside	US	1y	24	
+Sunnyside	US	25	12	
+Sunnyside-Tahoe City	US	6	13	=sunnyside tahoe city
+Sunnyslope	US	6	19	
+Sunnyslope	US	1y	17	
+Sunnyvale	US	9	20	
+Suno	IT	15	14	
+Sunray	US	9	14	
+Sunrise	US	k	32	
+Sunrise Lake	US	5	13	
+Sunriver	US	47	13	
+Sunzha	RU	oz	31	=sunscha
+Sunset	US	k	24	
+Sunset	US	5i	19	
+Sunset	US	35	16	
+Sunset Beach	US	1i	17	
+Sunset Beach-Pūpūkea	US	4x	19	=sunset beach pupukea
+Sunset Hills	US	27	21	
+Sunshine Beach	AU	4c	15	
+Sunshine Ranches	US	k	14	
+Suntar	RU	ce	21	
+Suntikoppa	IN	26	17	
+Suntu	ET	an	25	
+Sunzha	RU	oz	31	
+Sunzha	RU	n4	23	
+Suochi	CN	20	22	
+Suodenniemi	FI	ia	12	
+Suối Nghệ	VN	ir	23	=suoi nghe
+Suolahti	FI	ls	19	
+Suomusjärvi	FI	f3	12	=suomusjarvi
+Suomussalmi	FI	10i	20	
+Suonenjoki	FI	mg	20	
+Suong	KH	1cd	31	
+Suoyarvi	RU	g8	22	
+Suozhen	CN	54	30	
+Supatá	CO	8v	15	=supata
+Supaul	IN	3a	31	
+Supaul	IN	3a	20	
+Supe	PE	jl	24	
+Supe Puerto	PE	jl	23	
+Superior	US	1q	28	
+Superior	US	4g	23	
+Superior	US	4h	16	
+Superior	US	7r	14	
+Supersano	IT	2u	18	
+Supetar	HR	ck	18	
+Supía	CO	nb	28	=supia
+Supino	IT	2h	18	
+Șupitca	RO	7l	11	=supitca
+Suplac	RO	7q	16	
+Suplacu de Barcău	RO	6q	17	=suplacu de barcau
+Süplingen	DE	2b	11	=suplingen
+Suponevo	RU	dp	21	
+Süpplingen	DE	j	14	=supplingen
+Supraśl	PL	cd	18	=suprasl
+Supreme	US	35	11	
+Suprunivka	UA	5h	18	
+Supsekh	RU	3q	20	
+Supuru de Jos	RO	9t	18	
+Suquamish	US	1y	18	
+Súr	HU	h0	12	=sur
+Şūr Bāhir	PS	2d	24	=sur bahir
+Sur Les	CI	32	14	
+Sura	RU	fw	15	
+Şura Mare	RO	bt	17	=sura mare
+Şura Mică	RO	bt	16	=sura mica
+Sūrā Posht	IR	8n	13	=sura posht

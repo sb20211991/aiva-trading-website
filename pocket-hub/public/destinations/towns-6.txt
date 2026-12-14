@@ -1,0 +1,3926 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Chinnalapatti	IN	4	27	
+Chinnamanali	IN	4	20	
+Chinnamanūr	IN	4	29	=chinnamanur
+Chinnāmpālaiyam	IN	4	21	=chinnampalaiyam
+Chinnamudalippatti	IN	4	21	
+Chinnasekkadu	IN	4	23	
+Chinnatadāgam	IN	4	21	=chinnatadagam
+Chinnavādampatti	IN	4	25	=chinnavadampatti
+Chinniyampālaiyam	IN	4	21	=chinniyampalaiyam
+Chinnor	GB	0	19	
+Chinnūr	IN	57	26	=chinnur
+Chino	US	6	32	
+Chino	JP	bf	31	
+Chino Hills	US	6	32	
+Chino Valley	US	4h	23	
+Chinobampo	MX	45	13	
+Chinobod	UZ	s0	26	
+Chinon	FR	1d	22	
+Chinook	US	8x	13	
+Chinoz	UZ	pe	26	
+Chinsali	ZM	1jl	32	
+Chintalavalasa	IN	3d	19	
+Chintamani	IN	26	32	
+Chintapalle	IN	3d	21	
+Chinteni	RO	9g	17	
+Chintinici	RO	75	11	
+Chinú	CO	m8	31	=chinu
+Chiny	BE	g	19	
+Chios	GR	jb	27	=chio
+Chiochiş	RO	ap	18	=chiochis
+Chioggia	IT	o	29	
+Chiojdeanca	RO	5d	15	
+Chiojdeni	RO	8z	16	
+Chiojdu	RO	78	18	
+Chions	IT	53	13	
+Chios	GR	jb	27	
+Chipahuatlán	MX	m	12	=chipahuatlan
+Chipaque	CO	8v	17	
+Chipeni	MW	dq	22	
+Chipilo de Francisco Javier Mina	MX	m	17	
+Chipindo	AO	14x	22	
+Chipinge	ZW	12t	28	
+Chipiona	ES	y	25	
+Chipispaya	PE	161	14	
+Chipley	US	k	18	
+Chiplūn	IN	w	30	=chiplun
+Chipman	CA	5v	12	
+Chipoka	MW	dq	20	
+Chippawa	CA	2g	20	
+Chippenham	GB	0	28	
+Chippewa Falls	US	1q	25	
+Chipping Campden	GB	0	15	
+Chipping Norton	GB	0	19	
+Chipping Ongar	GB	0	18	
+Chipping Sodbury	GB	0	19	
+Chippis	CH	cz	13	
+Chippubetsu	JP	59	15	
+Chiprovtsi	BG	8x	14	
+Chipstead	GB	0	16	
+Chīpurupalle	IN	3d	27	=chipurupalle
+Chiquihuitlán de Benito Juárez	MX	11	15	=chiquihuitlan de benito juarez
+Chiquilá	MX	dc	13	=chiquila
+Chiquilistlán	MX	1t	19	=chiquilistlan
+Chiquilistlán	MX	1t	17	=chiquilistlan
+Chiquimitío	MX	1c	13	=chiquimitio
+Chiquimulilla	GT	w5	23	
+Chiquinival	MX	v	11	
+Chiquinquirá	CO	ak	30	=chiquinquira
+Chiquinquirá	VE	o7	25	=chiquinquira
+Chiquinshulum	MX	v	13	
+Chirac	FR	h	11	
+Chiradzulu	MW	tp	14	
+Chiraftei	RO	9w	15	
+Chirakkal	IN	14	29	
+Chīrāla	IN	3d	33	=chirala
+Chiramanangād	IN	14	22	=chiramanangad
+Chiranellūr	IN	14	22	=chiranellur
+Chīras	AF	1c1	23	=chiras
+Chircești	RO	8j	12	=chircesti
+Chiredzi	ZW	1ok	29	
+Chirens	FR	3	14	
+Chirgaon	IN	13	24	
+Chiria	IN	3r	18	
+Chiriacu	RO	93	14	
+Chiriguaná	CO	mt	28	=chiriguana
+Chirilagua	SV	10z	20	
+Chirimoya (Estación Chirimoya)	MX	19	11	=chirimoya estacion chirimoya
+Chiriquí	PA	dy	15	=chiriqui
+Chiriquí Grande	PA	wn	14	=chiriqui grande
+Chirivel	ES	y	14	
+Chirk	GB	39	18	
+Chirkey	RU	6c	21	
+Chirkunda	IN	3r	29	
+Chirnogeni	RO	a1	18	
+Chirnogi	RO	aq	22	
+Chirnside	GB	16	13	
+Chirongui	YT	1hx	24	
+Chironkamba	KM	h7	15	
+Chiroqchi	UZ	139	25	
+Chirpan	BG	us	24	
+Chirpăr	RO	bt	14	=chirpar
+Chirundu	ZM	c1	28	
+Chirundu	ZW	xg	14	
+Chiry-Ourscamp	FR	b	12	=chiry ourscamp
+Chiryū	JP	dw	32	=chiryu
+Chisago City	US	2a	19	
+Chisankane	ZM	uf	29	
+Chisasa	ZM	xj	25	
+Chisasibi	CA	1p	19	
+Chiscani	RO	df	20	
+Chișcăreni	RO	5q	13	=chiscareni
+Chiscas	CO	ak	13	
+Chisec	GT	uz	26	
+Chiseldon	GB	0	15	
+Chiselet	RO	aq	18	
+Chishang	TW	d4	21	
+Chīshīn	IR	d1	13	=chishin
+Chishmy	RU	8m	26	
+Chisholm	US	2a	19	
+Chisholm	AU	2j	18	
+Chisholm	US	3f	13	
+Chisindia	RO	8e	14	
+Chişineu-Criş	RO	8e	21	=chisineu cris
+Chişlaz	RO	6q	18	=chislaz
+Chislehurst	GB	0	24	
+Chișoda	RO	7w	14	=chisoda
+Cerveteri	IT	2h	24	=chisra
+Chissamba	AO	100	21	
+Chissay-en-Touraine	FR	1d	11	=chissay en touraine
+Chisten’koye	UA	30	19	=chistenkoye
+Chistogorskiy	RU	bz	18	
+Chistoozërnoye	RU	ed	19	=chistoozernoye
+Chistopol’	RU	dm	31	=chistopol
+Chistopolye	UA	30	14	
+Chistoye	RU	84	11	
+Chistyye Bory	RU	lu	19	
+Chisumulu	MW	k9	18	
+Chiswell Green	GB	0	20	
+Chita	JP	dw	33	
+Chita	CO	ak	17	
+Chītāb	IR	vm	12	=chitab
+Chitagá	CO	jv	18	=chitaga
+Chitaguppa	IN	26	26	
+Chītalwāna	IN	2m	21	=chitalwana
+Chītāpur	IN	26	27	=chitapur
+Chitarpur	IN	3r	26	
+Chiţcani	MD	1ml	21	=chitcani
+Chitegaon	IN	w	23	
+Chitejé de Garabato	MX	4n	13	=chiteje de garabato
+Chitembo	AO	100	26	
+Chitenay	FR	1d	11	
+Chitila	RO	ch	24	
+Chitipa	MW	k9	26	
+Chitkul	IN	57	19	
+Chițoc	RO	8j	11	=chitoc
+Chițorani	RO	5d	12	=chitorani
+Chitose	JP	59	34	
+Chitrakoot Dham	IN	13	26	
+Chitral	PK	cc	31	
+Chitré	PA	10h	25	=chitre
+Chitre	NP	17j	16	
+Chitrouni	KM	h7	11	
+Chittanda	IN	14	20	
+Chittanūr	IN	4	22	=chittanur
+Chittaranjan	IN	4f	29	
+Chittarkonda	IN	41	20	
+Chittayankottai	IN	4	23	
+Chittenango	US	c	19	
+Chittenden	US	as	12	
+Chittilapilli	IN	14	20	
+Chittode	IN	4	21	
+Chittūr	IN	14	28	=chittur
+Chitu	CN	7f	21	
+Chityāl	IN	57	24	=chityal
+Chiuduno	IT	2	19	
+Jiufen	TW	xw	16	=chiufen
+Chiugiana-La Commenda	IT	8p	22	=chiugiana la commenda
+Chiuiești	RO	9g	15	=chiuiesti
+Chiungutwa	TZ	pu	23	
+Chiuppano	IT	o	15	
+Chiúre	MZ	171	28	=chiure
+Chiuro	IT	2	14	
+Chiusa	IT	4v	15	
+Chiusa di Pesio	IT	15	15	
+Chiusa di San Michele	IT	15	13	
+Chiusa Sclafani	IT	1r	16	
+Chiusano di San Domenico	IT	17	13	
+Chiusi	IT	29	15	
+Chiusi Scalo	IT	29	18	
+Chiuza	RO	ap	16	
+Chiva	ES	2t	24	
+Chivacoa	VE	11c	32	
+Chivana	HN	e7	11	
+Chivasso	IT	15	26	
+Chivay	PE	kw	18	
+Chivhu	ZW	1b3	23	
+Chivilcoy	AR	58	32	
+Chivolo	CO	md	26	
+Chivor	CO	ak	14	
+Chiwan	CN	4i	20	
+Chixi	CN	7c	17	
+Chixtontic	MX	v	13	
+Chizu	JP	qx	20	
+Chkalovo	UA	30	11	
+Chkalovsk	RU	84	23	
+Chkalovskoye	RU	9k	17	
+Chkhorotsqu	GE	uq	16	
+Chłapowo	PL	6f	11	=chlapowo
+Chlebičov	CZ	5x	11	=chlebicov
+Chlewiska	PL	3t	11	
+Khlibodarske	UA	2p	16	=chlibodarske
+Chlói	GR	lf	16	=chloi
+Chlórakas	CY	z4	20	=chlorakas
+Ch’lou	GE	fy	13	=chlou
+Chlum u Třeboně	CZ	8t	15	=chlum u trebone
+Chlumčany	CZ	9s	15	=chlumcany
+Chlumec	CZ	9h	18	
+Chlumec nad Cidlinou	CZ	b3	19	
+Chmielnik	PL	ay	18	
+Chmielnik	PL	3l	17	
+Chmielno	PL	6f	13	
+Chmielowice	PL	9r	13	
+Khmilnyk	UA	az	27	=chmilnyk
+Chminianska Nová Ves	SK	ci	12	=chminianska nova ves
+Chmistâr	LB	147	27	=chmistar
+Chmyrivka	UA	6k	18	
+Chợ Mới	VN	no	24	=cho moi
+Chợ Mới	VN	wa	16	=cho moi
+Chợ Rã	VN	wa	17	=cho ra
+Choa Saidan Shah	PK	z	29	
+Choa Saidan Shah	PK	z	29	=choa saidanshah
+Choachí	CO	8v	19	=choachi
+Chob Ta Trav	KH	13l	18	
+Chobham	GB	0	16	
+Chocamán	MX	l	23	=chocaman
+Choccolocco	US	2r	16	
+Choceň	CZ	bd	21	=chocen
+Chochkan	AM	h1	14	
+Chocholá	MX	4t	18	=chochola
+Chocholná-Velčice	SK	a7	13	=chocholna velcice
+Chocianów	PL	4j	21	=chocianow
+Chociwel	PL	99	17	
+Chocontá	CO	8v	22	=choconta
+Chocope	PE	lv	28	
+Chocques	FR	b	16	
+Choctaw	US	3k	23	
+Choctaw Lake	US	r	13	
+Chocz	PL	4a	14	
+Choczewo	PL	6f	12	
+Chocznia	PL	28	19	
+Chodavaram	IN	3d	27	
+Chodecz	PL	8o	14	
+Chodel	PL	6u	13	
+Khodoriv	UA	71	21	=chodoriw
+Chodov	CZ	ee	30	
+Chodov	CZ	gc	23	
+Chodová Planá	CZ	9s	14	=chodova plana
+Chodzież	PL	4a	25	=chodziez
+Choele Choel	AR	he	24	
+Choghādak	IR	bj	25	=choghadak
+Choghāmīsh	IR	9d	14	=choghamish
+Choglamsar	IN	1eh	22	
+Chogoria	KE	1xg	21	
+Choi Fai Estate	HK	in	18	
+Choi Hung	HK	in	24	
+Choi Hung Estate	HK	in	25	
+Choi Wan	HK	in	28	
+Choi Wan Estate (I & II)	HK	in	26	=choi wan estate i ii
+Choibalsan	MN	20o	33	
+Choiseul	LC	29x	24	
+Choisey	FR	1j	11	
+Choisy	FR	3	13	
+Choisy-au-Bac	FR	b	17	=choisy au bac
+Choisy-en-Brie	FR	p	12	=choisy en brie
+Choisy-le-Roi	FR	p	28	=choisy le roi
+Choix	MX	45	22	
+Chojna	PL	99	21	
+Chojnice	PL	6f	28	
+Chojnów	PL	4j	24	=chojnow
+Chok Chai	TH	vx	27	
+Chokhatauri	GE	17o	14	
+Chokkanāthapuram	IN	4	24	=chokkanathapuram
+Chokurdakh	RU	ce	15	
+Chokwé	MZ	14p	32	=chokwe
+Cholapuram	IN	4	20	
+Cholapuram	IN	4	20	
+Cholargós	GR	6j	27	=cholargos
+Cholchol	CL	jg	18	
+Cholet	FR	t	30	
+Cholīcheh	IR	at	19	=cholicheh
+Kholmskiy	RU	3q	25	=cholmskaja
+Kholmske	UA	2p	16	=cholmske
+Kholmy	UA	d9	16	=cholmy
+Kholodne	UA	4q	13	=cholodne
+Cholpon-Ata	KG	sa	25	=cholpon ata
+Cholsey	GB	0	16	
+Cholul	MX	4t	19	
+Cholul Cantón	MX	4t	18	=cholul canton
+Chom Bueng	TH	1br	25	
+Chom Thong	TH	ye	24	
+Chomérac	FR	3	16	=chomerac
+Chomon	IN	z	17	
+Chomonyn	UA	2s	15	
+Chomutov	CZ	9h	29	
+Chon Daen	TH	1fo	26	
+Chōnan	JP	bo	21	=chonan
+Chonchi	CL	p3	23	
+Chone	EC	vs	29	
+Chonegal	MX	l	12	
+Chong Chien Court - Wyler Gardens	HK	hy	20	=chong chien court wyler gardens
+Chŏng Kal	KH	18p	19	=chong kal
+Chŏngju-si	KP	z3	27	=chongju si
+Chongkan	CN	i	27	
+Chonglong	CN	be	30	
+Chongoroi	AO	sx	23	
+Chongoyape	PE	nv	24	
+Chongru	CN	7c	16	
+Chongwe	ZM	uf	30	
+Chongxing	CN	k7	29	
+Chongxing	CN	i	23	
+Chonhar	UA	7n	13	
+Khoni	GE	s9	21	=choni
+Chontalcoatlán	MX	1l	12	=chontalcoatlan
+Chontalpa	MX	3w	21	
+Chontaul	RU	6c	21	
+Chontla	MX	l	16	
+Choornikkara	IN	14	29	
+Choozhal	IN	4	20	
+Chop	UA	2s	21	
+Chopan	IN	13	23	
+Chopda	IN	w	31	
+Chopinzinho	BR	1v	25	
+Chopovychi	UA	do	14	
+Choppington	GB	0	16	
+Chopwell	GB	0	16	
+Khor	RU	gz	23	=chor
+Chóra	GR	8g	16	=chora
+Chóra	GR	jb	12	=chora
+Chorbane	TN	ug	19	
+Chorbogh	TJ	ks	20	
+Chorfa	DZ	1hl	25	
+Chorges	FR	1m	14	
+Chorin	DE	3y	16	
+Choristí	GR	c4	15	=choristi
+Chorley	GB	0	28	
+Chorleywood	GB	0	23	
+Chorna	UA	2p	15	
+Chorna Tysa	UA	2s	16	
+Chornianka	UA	7n	17	
+Chornivka	UA	3s	15	
+Chornobaivka	UA	7n	21	
+Chornobay	UA	9i	21	
+Chornoholova	UA	2s	12	
+Chornohuzy	UA	3s	16	
+Chornoliztsi	UA	9o	16	
+Chornomorka	UA	63	15	
+Chornomors’k	UA	2p	31	=chornomorsk
+Chornomorske	UA	30	23	
+Chornomorske	UA	2p	20	
+Chornorudka	UA	do	11	
+Chornotysiv	UA	2s	15	
+Chornoye	RU	2v	18	
+Chornukhyne	UA	6k	19	=chornujine
+Chornukhy	UA	5h	16	
+Chornukhyne	UA	6k	19	
+Chornyi Potik	UA	2s	11	
+Chornyi Potik	UA	2s	11	
+Choró	BR	4y	23	=choro
+Chōrōd	IN	14	28	=chorod
+Choroń	PL	2w	12	=choron
+Khorosheve	UA	79	18	=choroschewe
+Khoroshiv	UA	do	21	=choroschiw
+Choroszcz	PL	cd	19	
+Chorotis	AR	e6	13	
+Chorozinho	BR	4y	25	
+Chorrochó	BR	1o	23	=chorrocho
+Chortiátis	GR	3o	25	=chortiatis
+Chortkiv	UA	eb	28	
+Chortomlyk	UA	7z	12	=chortomlik
+Chortomlyk	UA	7z	12	
+Chortoq	UZ	z1	31	
+Chorvátsky Grob	SK	bn	21	=chorvatsky grob
+Chorvátsky Grob - Čierna Voda	SK	bn	21	=chorvatsky grob cierna voda
+Chorwād	IN	21	26	=chorwad
+Chorzele	PL	3t	16	
+Chos Malal	AR	n3	24	
+Ch’ŏsal-li	KP	zi	29	=chosal li
+Choshi	JP	bo	31	
+Chosica	PE	jl	32	
+Chosto de los Jarros	MX	7	14	
+Choszczno	PL	99	24	
+Chota	PE	14d	24	
+Chota Haibor	IN	3x	20	
+Choteau	US	8x	15	
+Chotěboř	CZ	cl	22	=chotebor
+Chotěbuz	CZ	5x	13	=chotebuz
+Chotepe	HN	e7	13	
+Chotěšov	CZ	9s	16	=chotesov
+Chotila	IN	21	26	
+Chotoviny	CZ	8t	14	
+Chottanikkara	IN	14	22	
+Khotyn	UA	3s	22	=chotyn
+Chouani	KM	g6	16	
+Shubranets	UA	3s	14	=choubranets
+Shusha	AZ	2l6	29	=choucha
+Choudwar	IN	41	30	
+Shuya	RU	gy	31	=chouia
+Choulex	CH	kk	12	
+Choum	MR	o8	12	
+Shumerlya	RU	lg	28	=choumerlia
+Shumikha	RU	l6	25	=choumikha
+Shumsk	UA	eb	20	=choumsk
+Chouteau	US	3k	15	
+Chouzé-sur-Loire	FR	1d	15	=chouze sur loire
+Chouzy-sur-Cisse	FR	1d	14	=chouzy sur cisse
+Chowari	IN	bw	16	
+Chowchilla	US	6	25	
+Chowki Jamali	PK	gr	14	
+Chowplū	IR	ae	14	=chowplu
+Chowwara	IN	14	24	
+Choya	RU	ot	14	
+Choyr	MN	217	26	
+Choyr	MN	217	22	
+Chozas de Abajo	ES	3e	14	
+Chozas de Canales	ES	36	14	
+Shpola	UA	9i	25	=chpola
+Shpykiv	UA	az	16	=chpykiv
+Chrak Khley	KH	p1	12	
+Chrang Chamreh Muoy	KH	z7	26	
+Chrast	CZ	bd	17	
+Chrást	CZ	9s	14	=chrast
+Chrášťany	CZ	3p	12	=chrastany
+Chrastava	CZ	dt	20	
+Chrenovec-Brusno	SK	a7	13	=chrenovec brusno
+Khreshchatytske	UA	4q	12	=chrescatycke
+Khreshchatytske	UA	4q	12	=chreschtschatyzke
+Khreshchatytske	UA	4q	12	=chresjtsjqtytske
+Khrestivka	UA	7n	14	=chrestiwka
+Chřibská	CZ	9h	13	=chribska
+Chrisman	US	n	12	
+Chrissiesmeer	ZA	4m	18	
+Christazhofen	DE	8	11	
+Christchurch	GB	0	27	
+Christiana	ZA	e2	26	
+Christiana	US	2z	22	
+Christiana	US	5	12	
+Christiansfeld	DK	85	16	=christianfeld
+Christiansburg	US	2f	27	
+Christiansfeld	DK	85	16	
+Christiansted	VI	25n	14	
+Christina Lake	CA	4d	12	
+Christmas	US	k	12	
+Christopher	US	n	16	
+Chrlice	CZ	46	16	
+Khromove	UA	4q	11	=chromowe
+Chropyně	CZ	8k	19	=chropyne
+Chróścice	PL	9r	16	=chroscice
+Chróścina	PL	9r	14	=chroscina
+Chrościna	PL	9r	13	=chroscina
+Chroustovice	CZ	bd	12	
+Chrudim	CZ	bd	26	
+Chrustenice	CZ	3p	11	
+Chruszczobród	PL	2w	13	=chruszczobrod
+Chrysavgí	GR	3o	11	=chrysavgi
+Chrysó	GR	3o	13	=chryso
+Chrysochórafa	GR	3o	11	=chrysochorafa
+Chrysochóri	GR	c4	14	=chrysochori
+Chrysoúpolis	GR	c4	21	=chrysoupolis
+Chryston	GB	16	16	
+Chrzanów	PL	28	29	=chrzanow
+Chrzanów	PL	6u	17	=chrzanow
+Chrząstowice	PL	9r	12	=chrzastowice
+Shchaslyve	UA	63	11	=chtchaslyve
+Shchigry	RU	i9	25	=chtchigry
+Shchyrets	UA	71	19	=chtchyrets
+Chtelnica	SK	8s	15	
+Chualar	US	6	12	
+Chuanwang	CN	20	23	
+Chuāri Khās	IN	bw	17	=chuari khas
+Chowari	IN	bw	16	=chuari khas
+Chuarrancho	GT	s7	21	
+Chūbar	IR	8n	19	=chubar
+Chūbar	IR	8n	11	=chubar
+Chubbuck	US	9j	24	
+Chubek	TJ	ko	25	
+Chūbīn Dar	IR	fl	21	=chubin dar
+Chubu	CN	20	17	
+Chuburná	MX	4t	14	=chuburna
+Chucándiro	MX	1c	14	=chucandiro
+Chucarit	MX	6d	13	
+Chucena	ES	y	14	
+Chuchelná	CZ	5x	12	=chuchelna
+Chucher-Sandevo	MK	2a0	25	=chucher sandevo
+Chuchkovo	RU	gj	18	
+Chuckey	US	2z	22	
+Chudei	UA	3s	19	
+Chudleigh	GB	0	18	
+Chudleigh Knighton	GB	0	12	
+Chudniv	UA	do	20	
+Chudovo	RU	jc	25	
+Chū’ebdeh-ye Yek	IR	9d	21	=chuebdeh ye yek
+Chufarovo	RU	h5	16	
+Chugānwān	IN	z	19	=chuganwan
+Chuguyevka	RU	9k	23	
+Chuhal	IN	z	20	
+Chuhar Jamali	PK	72	25	
+Chuhar Kana	PK	z	31	
+Chuheki	IN	z	14	
+Chuhuyiv	UA	79	29	
+Chuhynka	UA	6k	14	
+Chui	UY	15u	22	
+Chuí	BR	18	20	=chui
+Chuk Yuen	HK	in	27	
+Chuk Yuen North Estate	HK	in	25	
+Chuk Yuen South Estate	HK	in	24	
+Chuka	KE	1xg	27	
+Chukhloma	RU	lu	19	
+Chula Vista	MX	80	13	
+Chulakivka	UA	7n	16	
+Chulisshēri	IN	14	19	=chulissheri
+Chul’man	RU	ce	22	=chulman
+Chulmleigh	GB	0	11	
+Chulucanas	PE	ka	31	
+Chulum Cárdenas	MX	v	12	=chulum cardenas
+Chulum Juárez	MX	v	15	=chulum juarez
+Chulumani	BO	ep	16	
+Chuluota	US	k	15	
+Chulym	RU	ed	23	
+Chum Phae	TH	1e9	30	
+Chumalovo	UA	2s	16	
+Chumatlán	MX	l	15	=chumatlan
+Chumbicha	AR	hn	20	
+Chumi	CN	96	17	
+Chumikan	RU	gz	12	
+Chumukedima	IN	oh	27	
+Chun Man Court	HK	hy	19	
+Chunār	IN	13	28	=chunar
+Chunchintok	MX	bk	11	
+Chunchucmil	MX	4t	11	
+Chunchupally	IN	57	25	
+Chūndal	IN	14	23	=chundal
+Chunggang	KP	14g	29	
+Chunghwa	KP	1bq	25	
+Chunhuhub	MX	dc	18	
+Chuniapan de Arriba	MX	l	15	
+Chunkiv	UA	3s	13	
+Chunox	BZ	s5	14	
+Chunoyar	RU	9p	17	
+Chunskiy	RU	88	24	
+Chūō	JP	ku	28	=chuo
+Chupa	RU	g8	18	
+Chupaca	PE	lj	22	
+Chupaderos	MX	55	16	
+Chūpānān	IR	5u	14	=chupanan
+Chupinguaia	BR	ex	22	
+Chupio	MX	1c	15	
+Chupryakovo	RU	2v	14	
+Chuquitira	PE	161	18	
+Chur	CH	ha	32	
+Churāchāndpur	IN	i0	29	=churachandpur
+Churapcha	RU	ce	20	
+Church	GB	0	18	
+Church Fenton	GB	0	12	
+Church Hill	US	2z	20	
+Church Hill	US	5	13	
+Church Point	US	35	18	
+Church Rock	US	69	12	
+Church Stretton	GB	0	17	
+Churchdown	GB	0	23	
+Churchill	AU	4w	18	
+Churchill	US	5	16	
+Churchill	US	r	15	
+Churchill	GB	0	13	
+Churchville	US	5	18	
+Churchville	US	c	14	
+Churhat	IN	1b	24	
+Churi	IN	3r	26	
+Churintzio	MX	1c	16	
+Churipitzeo	MX	19	15	
+Churovichi	RU	dp	12	
+Churra	ES	ad	19	
+Churriana de la Vega	ES	y	23	
+Chūrs	IR	ae	15	=churs
+Churt	GB	0	11	
+Churubusco	US	2e	14	
+Churumuco de Morelos	MX	1c	19	
+Churuquita Chiquita	PA	lh	12	
+Churuquita Grande	PA	lh	13	
+Churwalden	CH	ha	12	
+Chusovoy	RU	a3	30	=chusovoi
+Chusovoy	RU	a3	30	
+Khust	UA	2s	28	=chust
+Chute-aux-Outardes	CA	1p	14	=chute aux outardes
+Khutir-Mykhaylivskyi	UA	e4	19	=chutir mychajliwskyj
+Chutivka	UA	5h	12	
+Chutove	UA	5h	21	
+Chuvisca	BR	18	18	
+Chuzelles	FR	3	15	
+Chūzūk	IR	m4	14	=chuzuk
+Chvalčov	CZ	8k	13	=chvalcov
+Chvaletice	CZ	bd	17	
+Chvalšiny	CZ	8t	12	=chvalsiny
+Khvalynsk	RU	d3	23	=chvalynsk
+Chwałowice	PL	3l	11	=chwalowice
+Khvalynsk	RU	d3	23	=chwalynsk
+Chwaszczyno	PL	6f	16	
+Chwele	KE	16z	22	
+Chybie	PL	2w	17	
+Shyshaky	UA	5h	18	=chychaky
+Chyhyryn	UA	9i	21	
+Shylivtsi	UA	3s	16	=chylivtsi
+Chynadiyovo	UA	2s	20	
+Chyňava	CZ	3p	14	=chynava
+Chýně	CZ	3p	19	=chyne
+Chýnov	CZ	8t	15	=chynov
+Chyorny Yar	RU	i6	21	
+Shyryayeve	UA	2p	21	=chyriaieve
+Shyrivtsi	UA	3s	14	=chyrivtsi
+Khyriv	UA	71	18	=chyriw
+Shyroke	UA	7z	23	=chyroke
+Shyroke	UA	4q	11	=chyroke
+Chyrvonaya Slabada	BY	9x	18	
+Chyshky	UA	71	15	
+Chyšky	CZ	8t	11	=chysky
+Chyst’	BY	9x	19	=chyst
+Chystyakove	UA	4q	30	
+Chystyliv	UA	eb	11	
+Chyżne	PL	28	11	=chyzne
+Ciacova	RO	7w	21	
+Ciaculli	IT	1r	20	
+Ciales	PR	2a2	21	
+Ciampino	IT	2h	28	
+Cianciana	IT	1r	17	
+Ciano	IT	o	13	
+Ciano d'Enza	IT	1e	15	=ciano denza
+Cianorte	BR	1v	33	
+Ciasna	PL	2w	14	
+Ciavolo	IT	1r	13	
+Čibača	HR	vb	14	=cibaca
+Cibakháza	HU	g3	18	=cibakhaza
+Cibecue	US	4h	14	
+Cibelichle	ZA	6z	15	
+Cyberjaya	MY	9l	32	=ciberjaya
+Cibitoke	BI	2a3	32	
+Cibolo	US	9	28	
+Ciboure	FR	a	20	
+Cicacalco	MX	55	11	
+Cicagna	IT	77	14	
+Cicârlău	RO	8i	15	=cicarlau
+Cicciano	IT	17	23	
+Çiçektepe	TR	go	12	=cicektepe
+Cicero	US	n	32	
+Cicero	US	c	28	
+Cicero	US	2e	19	
+Cícero Dantas	BR	1o	28	=cicero dantas
+Ciceron	LC	11y	15	
+Ciceu	RO	al	16	
+Ciceu-Giurgeşti	RO	ap	19	=ciceu giurgesti
+Ciciliano	IT	2h	12	
+Ciclova-Română	RO	9z	14	=ciclova romana
+Ciconia	IT	8p	18	
+Číčov	SK	7s	12	=cicov
+Cicuco	CO	dx	22	
+Cicurug	ID	cm	32	
+Polonnaruwa	LK	1vk	24	=cidade antiga de polonnaruva
+Ciudad de la Paz	GQ	2aq	14	=cidade da paz
+Cidade Gaúcha	BR	1v	23	=cidade gaucha
+Vigan	PH	2y	30	=cidade historica de vigan
+Cidade Nova	BR	7t	18	
+Cidade Ocidental	BR	3j	33	
+Ciudad Piar	VE	dx	31	=cidade pilar
+Ciudad Rodrigo	ES	3e	24	=cidade rodrigo
+Cidade Velha	CV	25b	21	
+Staré Město	CZ	ee	12	=cidade velha
+Cide	TR	qd	24	
+Cidelândia	BR	44	24	=cidelandia
+Cidra	PR	1mt	23	
+Cidreag	RO	9t	11	
+Cidreira	BR	18	25	
+Ciechanów	PL	3t	30	=ciechanow
+Ciechanowiec	PL	cd	19	
+Ciechocinek	PL	8o	22	
+Ciechów	PL	4j	13	=ciechow
+Ciecierzyn	PL	6u	13	
+Cięcina	PL	2w	18	=ciecina
+Cielądz	PL	8b	11	=cieladz
+Cielmice	PL	2w	12	
+Ciempozuelos	ES	70	26	
+Ciénaga	CO	md	33	=cienaga
+Ciénaga de Oro	CO	m8	26	=cienaga de oro
+Ciénega	CO	ak	13	=cienega
+Ciénega de Flores	MX	97	25	=cienega de flores
+Ciénega de Nuestra Señora de Guadalupe	MX	73	14	=cienega de nuestra senora de guadalupe
+Ciénega de Zimatlán	MX	11	17	=cienega de zimatlan
+Ciénega Grande	MX	9a	17	=cienega grande
+Cienega Springs	US	4h	14	
+Cienegas Terrace	US	9	17	
+Cieneguilla	MX	73	14	
+Cieneguillas	MX	55	13	=cieneguilla
+Cieneguilla	MX	11	12	
+Cieneguilla	MX	19	12	
+Cieneguilla	MX	73	14	=cieneguillas
+Cieneguillas	MX	55	13	
+Cieneguitas	MX	55	16	
+Cieplice Śląskie Zdrój	PL	4j	24	=cieplice slaskie zdroj
+Ciepłowody	PL	4j	12	=cieplowody
+Čierna Voda	SK	8s	13	=cierna voda
+Čierne	SK	ai	18	=cierne
+Čierne Kľačany	SK	7s	12	=cierne klacany
+Čierny Balog	SK	fz	19	=cierny balog
+Ciervo Petiso	AR	e6	11	
+Cieszanów	PL	3l	14	=cieszanow
+Cieszków	PL	4j	14	=cieszkow
+Cieszyn	PL	2w	28	
+Cieza	ES	ad	28	
+Ciężkowice	PL	28	15	=ciezkowice
+Cífer	SK	8s	19	=cifer
+Çifteler	TR	127	23	=cifteler
+Çiftepınar	TR	c5	12	=ciftepinar
+Çiftlikköy	TR	16h	20	=ciftlikkoy
+Çiftlikköy	TR	j3	13	=ciftlikkoy
+Çiftlikköyü	TR	h4	14	=ciftlikkoyu
+Cifuentes	CU	q1	29	
+Cifuentes	ES	36	14	
+Cigales	ES	3e	17	
+Cigánd	HU	9c	18	=cigand
+Cigaras	PH	1w	16	
+Cigeľ	SK	a7	12	=cigel
+Çığır	TR	h4	14	=cigir
+Çığlı	TR	10g	14	=cigli
+Cigliano	IT	15	17	
+Cigole	IT	2	13	
+Cihadiye	TR	c8	14	
+Cihanbeyli	TR	l5	25	
+Cihuatlán	MX	1t	29	=cihuatlan
+Cijuela	ES	y	14	
+Cikcilli	TR	7h	26	
+Cilaos	RE	lq	20	
+Cilavegna	IT	2	19	
+Cilibia	RO	78	15	
+Cilieni	RO	6a	18	
+Čilizská Radvaň	SK	8s	12	=cilizska radvan
+Cilleros	ES	56	14	
+Cillie	ZA	hl	15	
+Cim	BA	5p	18	
+Cima del Sol (Fraccionamiento Cima del Sol)	MX	1t	15	=cima del sol fraccionamiento cima del sol
+Cimadolmo	IT	o	13	
+Cimarron	US	4o	16	
+Cimbro	IT	2	11	
+Čimelice	CZ	8t	11	=cimelice
+Čimice	CZ	ee	20	=cimice
+Cimin	TR	17g	30	
+Ciminna	IT	1r	17	
+Cimişlia	MD	1so	27	=cimislia
+Cimitarra	CO	ey	31	
+Cimitile	IT	17	20	
+Çınaraltı	TR	bq	12	=cinaralti
+Çınarcık	TR	16h	22	=cinarcik
+Çınarköy	TR	ca	11	=cinarkoy
+Chinarli	AZ	13g	20	=cinarli
+Çinarlı	AZ	1pw	20	=cinarli
+Çınarlı	TR	m7	14	=cinarli
+Çınarlık	TR	jx	13	=cinarlik
+Cincinnatus	US	c	11	
+Cinco de Febrero	MX	73	12	
+Cinco de Mayo	MX	73	15	
+Cinco de Mayo	MX	45	15	
+Cinco de Mayo	MX	m	14	
+Cinco Ranch	US	9	25	
+Cinco Saltos	AR	he	27	
+Cincu	RO	c3	15	
+Cinderford	GB	0	23	
+Çine	TR	a9	27	=cine
+Ciney	BE	g	24	
+Cingoli	IT	4r	17	
+Çinik	TR	jx	12	=cinik
+Cinisello Balsamo	IT	2	32	
+Cinisi	IT	1r	23	
+Cinkansé	BF	14f	25	=cinkanse
+Cinnaminson	US	x	24	
+Cinq-Mars-la-Pile	FR	1d	16	=cinq mars la pile
+Cinquefrondi	IT	2k	20	
+Cinqueux	FR	b	13	
+Cintalapa	MX	v	13	
+Cintalapa de Figueroa	MX	v	29	
+Cintegabelle	FR	h	15	
+Cintei	RO	8e	12	
+Cinto Caomaggiore	IT	o	15	
+Cintolese	IT	29	16	
+Cintra	AR	5g	11	
+Cintré	FR	s	13	=cintre
+Cintruénigo	ES	c0	20	=cintruenigo
+Cintsa Mouth West	ZA	6t	15	
+Cinzano	IT	15	13	
+Ciobanu	RO	a1	18	
+Ciocănari	RO	5s	12	=ciocanari
+Ciocăneşti	RO	5s	20	=ciocanesti
+Ciocăneşti	RO	aq	20	=ciocanesti
+Ciocănești	RO	5o	13	=ciocanesti
+Ciocârlia	RO	a1	17	=ciocarlia
+Ciocârlia de Sus	RO	a1	12	=ciocarlia de sus
+Ciochina	RO	b4	18	
+Ciocile	RO	df	17	
+Ciofliceni	RO	ch	12	
+Ciofrângeni	RO	66	17	=ciofrangeni
+Ciohorăni	RO	5q	15	=ciohorani
+Tsiolkovskiy	RU	gp	20	=ciolkovskij
+Ciolpani	RO	ch	19	
+Ciomăgeşti	RO	66	13	=ciomagesti
+Ciorani	RO	8z	11	
+Cioranii de Jos	RO	5d	20	
+Cioranii de Sus	RO	5d	16	
+Ciorăşti	RO	8z	18	=ciorasti
+Ciorăști	RO	9w	12	=ciorasti
+Ciorescu	MD	14i	20	
+Cioroboreni	RO	ax	11	
+Ciorogârla	RO	ch	20	=ciorogarla
+Ciorteşti	RO	5q	19	=ciortesti
+Cipău	RO	7q	11	=cipau
+Çıplak	TR	bq	13	=ciplak
+Çıplaklı	TR	7h	22	=ciplakli
+Ciplet	BE	g	12	
+Cipó	BR	1o	25	=cipo
+Cipolleto	IT	8p	11	
+Cipolletti	AR	he	33	
+Cipotânea	BR	f	19	=cipotanea
+Cipreses	MX	1s	15	
+Ciprian Porumbescu	RO	5o	21	
+Chiprovtsi	BG	8x	14	=ciprovci
+Ciranjang-hilir	ID	cm	32	=ciranjang hilir
+Circasia	CO	zc	28	
+Circle D-KC Estates	US	9	15	=circle d kc estates
+Circle Pines	US	2a	19	
+Circleville	US	r	25	
+Cerknica	SI	23c	22	=circonio
+Ciré-d'Aunis	FR	a	12	=cire daunis
+Cirencester	GB	0	25	
+Cires-lès-Mello	FR	b	17	=cires les mello
+Cireșoaia	RO	65	14	=ciresoaia
+Cireșoaia	RO	ap	14	=ciresoaia
+Cireşu	RO	df	18	=ciresu
+Cirey-sur-Vezouze	FR	e	14	=cirey sur vezouze
+Ciríaco	BR	18	18	=ciriaco
+Ciriè	IT	15	25	=cirie
+Cirimido	IT	2	14	
+Církvice	CZ	3p	12	=cirkvice
+Ciro	ET	wq	31	
+Cirò	IT	2k	16	=ciro
+Cirò Marina	IT	2k	24	=ciro marina
+Ciro Redondo	CU	174	28	
+Crikvenica	HR	g4	21	=cirquenizza
+Çırtıman	TR	ez	14	=cirtiman
+Ciry-le-Noble	FR	1j	15	=ciry le noble
+Cisano Bergamasco	IT	2	18	
+Cisco	US	9	17	
+Cisek	PL	9r	13	
+Ciserano	IT	2	19	
+Cisiec	PL	2w	17	
+Cislago	IT	2	21	
+Cislău	RO	78	20	=cislau
+Cisliano	IT	2	17	
+Cîşliţa-Prut	MD	1sg	11	=cislita prut
+Cișmele	RO	9w	11	=cismele
+Cisnădie	RO	bt	25	=cisnadie
+Cisneros	CO	7p	22	
+Cison di Valmarino	IT	o	12	
+Cisownica	PL	2w	14	
+Kíssamos	GR	d0	18	=cissamos
+Cissé	FR	a	15	=cisse
+Cisterna di Latina	IT	2h	27	
+Cistérniga	ES	3e	20	=cisterniga
+Cisternino	IT	2u	19	
+Cistierna	ES	3e	17	
+Citala	MX	1t	12	
+City of London	GB	0	21	=cite de londres
+Citilcum	MX	4t	15	
+Citlaltépec	MX	l	20	=citlaltepec
+Čitluk	BA	5p	19	=citluk
+Citong	TW	d4	26	
+Cítov	CZ	3p	11	=citov
+Citra	US	k	19	
+Citronelle	US	2r	17	
+Citrus	US	6	22	
+Citrus City	US	9	15	
+Citrus Heights	US	6	32	
+Citrus Hills	US	k	21	
+Citrus Park	US	k	26	
+Citrus Park	US	4h	18	
+Citrus Ridge	US	k	23	
+Citrus Springs	US	k	21	
+Citrusdal	ZA	6e	21	
+Città della Pieve	IT	8p	17	=citta della pieve
+Città di Castello	IT	8p	26	=citta di castello
+Città Giardino	IT	1r	15	=citta giardino
+Nové Město	CZ	ee	27	=citta nuova
+Città Sant'Angelo	IT	61	15	=citta santangelo
+Staré Město	CZ	ee	12	=citta vecchia
+Vecrīga	LV	1q5	15	=citta vecchia di riga
+Cittadella	IT	o	24	
+Cittadella del Capo	IT	2k	12	
+Cittaducale	IT	2h	15	
+Cittanova	IT	2k	22	
+Starigrad	HR	n8	11	=cittavecchia
+Cittiglio	IT	2	17	
+City Garden	HK	dr	24	
+City of Isabela	PH	5f	32	
+City of London	GB	0	21	
+City of Milford (balance)	US	4z	30	=city of milford balance
+City of Sammamish	US	1y	29	
+City One	HK	ol	24	
+City View	US	3i	12	
+Ciuani	RO	6o	17	
+Ciucani	RO	al	12	
+Ciucea	RO	9g	19	
+Ciuchici	RO	9z	13	
+Ciucsângeorgiu	RO	al	20	=ciucsangeorgiu
+Ciucurova	RO	d5	16	
+Ciudad Altamirano	MX	1l	27	
+Ciudad Antigua	NI	18m	15	
+Ciudad Apaxtla de Castrejón	MX	1l	21	=ciudad apaxtla de castrejon
+Ciudad Arce	SV	153	22	
+Ciudad Ayala	MX	5m	20	
+Ciudad Barrios	SV	10z	21	
+Ciudad Bolívar	CO	7p	27	=ciudad bolivar
+Ciudad Bolivia	VE	11q	31	
+Ciudad Camargo	MX	98	22	
+José Cardel	MX	l	26	=ciudad cardel
+Daliyat al Karmel	IL	g1	26	=ciudad carmel
+Ciudad Cerralvo	MX	97	21	
+Ciudad Chemuyil	MX	dc	13	
+Ciudad Coahuila	MX	91	21	
+Ciudad Coahuila (Kilómetro Cincuenta y Siete)	MX	91	19	=ciudad coahuila kilometro cincuenta y siete
+Ciudad Constitución	MX	ki	30	=ciudad constitucion
+Ciudad Cuauhtémoc	MX	l	23	=ciudad cuauhtemoc
+Ciudad Cuauhtémoc	MX	v	15	=ciudad cuauhtemoc
+Ciudad Darío	NI	18b	24	=ciudad dario
+Ciudad de Allende	MX	97	28	
+Apizaco	MX	5k	31	=ciudad de apizaco
+Ciudad de Armería	MX	ip	25	=ciudad de armeria
+Ciudad de Chiautla de Tapia	MX	m	22	
+Ciudad de Cuetzalan	MX	m	20	
+Cuetzalan	MX	m	20	=ciudad de cuetzalan
+General Roca	AR	he	32	=ciudad de general roca
+Ciudad de Huajuapan de León	MX	11	31	=ciudad de huajuapan de leon
+Ciudad de Huitzuco	MX	1l	26	
+Ciudad de Jocotitlán	MX	7	22	=ciudad de jocotitlan
+Ciudad de la Paz	GQ	2aq	14	
+Bahía Solano	CO	oc	22	=ciudad de mutis
+Ciudad de Nanacamilpa	MX	5k	24	
+Pailin	KH	24l	29	=ciudad de pailin
+Rapotín	CZ	7a	17	=ciudad de rapotin
+Ciudad de Tlatlauquitepec	MX	m	22	
+Ŏdŏngk	KH	x6	21	=ciudad de udong
+Ciudad de Villaldama	MX	97	17	
+Yilan	TW	d4	34	=ciudad de yilan
+Ciudad del Maíz	MX	4u	23	=ciudad del maiz
+Ciudad Gustavo Díaz Ordaz	MX	98	24	=ciudad diaz ordaz
+Ciudad Fernández	MX	4u	29	=ciudad fernandez
+Frontera	MX	80	32	=ciudad frontera
+Ciudad General Terán	MX	97	21	=ciudad general teran
+Ciudad Guadalupe Victoria	MX	91	25	
+Guadalupe Victoria	MX	73	25	=ciudad guadalupe victoria
+Ciudad Guerrero	MX	7m	22	
+Ciudad Gustavo Díaz Ordaz	MX	98	24	=ciudad gustavo diaz ordaz
+Ciudad Guzmán [CERESO]	MX	1t	11	=ciudad guzman cereso
+Ciudad Hidalgo	MX	1c	32	
+Ciudad Hidalgo	MX	v	25	
+Ciudad Insurgentes	MX	ki	21	
+Ciudad Mante	MX	98	33	
+Ciudad Manuel Doblado	MX	19	25	
+Melchor de Mencos	GT	z6	23	=ciudad melchor de mencos
+Ciudad Melchor Múzquiz	MX	80	29	=ciudad melchor muzquiz
+Ciudad Mendoza	MX	l	29	
+Ciudad Miguel Alemán	MX	98	26	=ciudad miguel aleman
+Ciudad Morelos	MX	91	14	
+Ocampo	MX	98	20	=ciudad ocampo
+Ciudad Piar	VE	dx	31	
+Ciudad Quesada	ES	2t	23	
+Ciudad Real	ES	36	33	
+Ciudad Río Bravo	MX	98	34	=ciudad rio bravo
+Ciudad Rodrigo	ES	3e	24	
+Sabinas	MX	80	31	=ciudad sabinas
+Ciudad Sabinas Hidalgo	MX	97	29	
+Fray Bernardino de Sahagún	MX	1s	27	=ciudad sahagun
+Ciudad Sandino	NI	12s	31	
+Ciudad Satelite	PE	kw	32	
+Ciudad Satélite	MX	4u	13	=ciudad satelite
+Ciudad Satélite del Norte	MX	97	17	=ciudad satelite del norte
+Ciudad Serdán	MX	m	27	=ciudad serdan
+Ciudad Tecún Umán	GT	mj	24	=ciudad tecun uman
+Ciudad Tula	MX	98	23	
+Ciudad Vieja	GT	tj	29	
+Staré Město	CZ	ee	12	=ciudad vieja
+Ciugheș	RO	65	14	=ciughes
+Ciugud	RO	90	17	
+Ciulniţa	RO	b4	16	=ciulnita
+Ciulnița	RO	66	11	=ciulnita
+Ciumani	RO	al	19	
+Ciumbrud	RO	90	13	
+Ciumeghiu	RO	6q	19	
+Ciumești	RO	9t	14	=ciumesti
+Ciuperceni	RO	6o	15	
+Ciuperceni	RO	aj	15	
+Ciuperceni	RO	6o	13	
+Ciupercenii Noi	RO	6x	21	
+Ciupercenii Vechi	RO	6x	16	
+Ciurea	RO	5q	23	
+Ciurila	RO	9g	14	
+Ciuruleasa	RO	90	13	
+Ciușlea	RO	8z	12	=ciuslea
+Árgos	GR	8g	26	=ciutat dargos
+Autun	FR	1j	25	=ciutat dautun
+Ŏdŏngk	KH	x6	21	=ciutat dudong
+Ciutelec	RO	6q	11	
+Civate	IT	2	18	
+Civens	FR	3	12	
+Civesio	IT	2	18	
+Civezzano	IT	4v	14	
+Cividale del Friuli	IT	53	22	=cividale
+Cividale del Friuli	IT	53	22	
+Cividate al Piano	IT	2	19	
+Cividate Camuno	IT	2	16	
+Tiahuanaco	BO	ep	16	=civilizacao tiahuanaco
+Civita Castellana	IT	2h	23	
+Civitanova Alta	IT	4r	16	
+Civitanova Marche	IT	4r	29	
+Civitavecchia	IT	2h	29	
+Civitella di Romagna	IT	1e	13	
+Civitella Roveto	IT	61	16	
+Civitella San Paolo	IT	2h	12	
+Civray	FR	a	16	
+Civray-de-Touraine	FR	1d	13	=civray de touraine
+Civrieux	FR	3	12	
+Çivril	TR	hp	25	=civril
+Ciyun	CN	i	25	
+Cizer	RO	bl	16	
+Cizhu	CN	i	26	
+Cizhu	CN	i	19	
+Čížkovice	CZ	9h	12	=cizkovice
+Cizzago-Comezzano	IT	2	17	=cizzago comezzano
+Ckochas	BO	w0	24	
+Čkyně	CZ	8t	13	=ckyne
+Clabecq	BE	g	18	
+Clackamas	US	47	20	
+Clackmannan	GB	16	17	
+Clacton-on-Sea	GB	0	30	=clacton on sea
+Claiborne	US	35	23	
+Claira	FR	h	16	
+Clairac	FR	a	15	
+Clairmont	CA	7b	16	
+Clairoix	FR	b	14	
+Clairton	US	5	20	
+Clairvaux-les-Lacs	FR	1j	13	=clairvaux les lacs
+Claix	FR	3	21	
+Clamart	FR	p	30	
+Clamecy	FR	1j	18	
+Clancy	US	8x	13	
+Clane	IE	51	20	
+Clanton	US	2r	22	
+Clanwilliam	ZA	6e	22	
+Clapham	GB	0	18	
+Clapham Junction	GB	0	21	
+Clapiers	FR	h	19	
+Clara	IE	51	17	
+Clara City	US	2a	12	
+Claraval	BR	f	18	
+Clarborough	GB	0	12	
+Clarcona	US	k	16	
+Clare	AU	7y	17	
+Clare	US	1k	16	
+Clare	GB	0	14	
+Clare A	ZA	4m	15	
+Claregalway	IE	gw	12	
+Krasnaya Polyana	RU	3q	18	=clareira vermelha
+Claremont	US	6	28	
+Claremont	ZA	6e	24	
+Claremont	US	5e	23	
+Claremont	AU	8d	21	
+Claremont	US	1i	12	
+Claremore	US	3k	26	
+Claremorris	IE	gw	17	
+Clarence	US	c	16	
+Clarence Center	US	c	15	
+Clarence-Rockland	CA	2g	25	=clarence rockland
+Clarence Town	BS	2ek	18	
+Clarence Town	AU	2j	14	
+Clarendon	US	9	15	
+Clarendon	US	49	14	
+Clarendon Hills	US	1g	21	
+Clarendon Hills	US	n	21	
+Clarendon Marine	ZA	6t	16	
+Clarens	ZA	aa	21	
+Clarensac	FR	h	17	
+Clarenville	CA	c6	20	
+Clarenville-Shoal Harbour	CA	c6	17	=clarenville shoal harbour
+Claresholm	CA	7b	17	
+Claret	FR	h	12	
+Clarin	PH	3u	20	
+Clarin	PH	23	17	
+Clarinda	US	34	20	
+Clarines	VE	s1	27	
+Clarion	US	5	21	
+Clarion	US	34	17	
+Clark	US	x	24	
+Clark	US	ba	12	
+Clark-Fulton	US	r	25	=clark fulton
+Clark Mills	US	c	14	
+Clarkdale	US	4h	18	
+Clarke's Beach	CA	c6	13	=clarkes beach
+Clarkesville	US	25	15	
+Clarks	US	35	11	
+Clarks Beach	NZ	co	13	
+Clarks Green	US	5	13	
+Clarks Summit	US	5	19	
+Clarks Town	JM	1ch	16	
+Clarksburg	US	60	25	
+Clarksburg	US	24	24	
+Clarksdale	US	4k	25	
+Clarkson	AU	8d	24	
+Clarkson	US	c	18	
+Clarkson	ZA	6t	15	
+Clarkson Valley	US	27	16	
+Clarkston	US	25	23	
+Clarkston	GB	16	22	
+Clarkston	US	1y	21	
+Clarkston	US	1k	11	
+Clarkston Heights-Vineland	US	1y	20	=clarkston heights vineland
+Clarksville	US	2e	26	
+Clarksville	US	49	23	
+Clarksville	US	9	18	
+Clarksville	US	34	13	
+Clarksville	US	2f	12	
+Clarkton	US	27	12	
+Clarkville	NZ	en	13	
+Claro	CH	ej	15	
+Claro dos Poções	BR	f	20	=claro dos pocoes
+Claro	CH	ej	15	=claro ti
+Claromecó	AR	58	15	=claromeco
+Clary	FR	b	12	
+Claryville	US	3g	15	
+Classe	IT	1e	14	
+Clatskanie	US	47	14	
+Claude	US	9	13	
+Claudelands	NZ	i5	20	
+Cláudia	BR	6l	22	=claudia
+Cláudio	BR	f	27	=claudio
+Clausen	DE	q	13	
+Claußnitz	DE	1f	17	=claussnitz
+Clausthal-Zellerfeld	DE	j	24	=clausthal zellerfeld
+Claver	PH	6m	19	
+Claveria	PH	43	22	
+Claveria	PH	3u	21	
+Claveria	PH	22	21	
+Claveria	PH	3u	21	=claveria de jaman
+Clavier	BE	g	18	
+Claville	FR	12	11	
+Clawson	US	1k	23	
+Claxton	US	25	16	
+Claxton Bay	TT	1dm	19	
+Clay	US	c	30	
+Clay	US	2r	22	
+Clay	US	5	13	
+Clay	US	6	12	
+Clay	US	3g	12	
+Clay Center	US	4o	19	
+Clay Center	US	4o	18	
+Clay City	US	3g	11	
+Clayburn	CA	4d	23	
+Claycomo	US	27	13	
+Claydon	GB	0	18	
+Claydon	GB	0	18	
+Claye-Souilly	FR	p	22	=claye souilly
+Claymont	US	et	21	
+Claypole	GB	0	13	
+Claypool	US	4h	13	
+Claypool Hill	US	2f	14	
+Claysburg	US	5	13	
+Clayton	US	1i	25	
+Clayton	US	27	25	
+Clayton	US	r	23	
+Clayton	US	6	23	
+Clayton	US	x	21	
+Clayton	US	2r	17	
+Clayton	US	69	17	
+Clayton	US	et	16	
+Clayton	US	25	16	
+Clayton	US	c	14	
+Clayton	US	25	16	=clayton georgia
+Clayton le Moors	GB	0	21	
+Clayton-le-Woods	GB	0	24	=clayton le woods
+Clayton	US	27	25	=clayton missouri
+Clayton	US	69	17	=clayton new mexico
+Clayton	US	1i	25	=clayton north carolina
+Clayton West	GB	0	21	
+Cle Elum	US	1y	14	
+Cleanov	RO	6x	14	
+Clear Lake	US	34	21	
+Clear Lake	US	ba	13	
+Clear Lake	US	1q	11	
+Clear Lake	US	1y	11	
+Clear Lake Riviera	US	6	16	
+Clear Lake Shores	US	9	12	
+Clearbrook Park	US	x	16	=clearbrook
+Clearbrook Park	US	x	16	
+Clearfield	US	5i	27	
+Clearfield	US	5	21	
+Clearlake	US	6	24	
+Clearlake Oaks	US	6	15	
+Clearview	US	1y	17	
+Clearwater	US	3i	18	
+Clearwater	US	4o	15	
+Clearwater	CA	4d	15	
+Clearwater	US	2a	14	
+Cleary	US	4k	13	
+Cleator Moor	GB	0	20	
+Cleburne	US	9	28	
+Cleckheaton	GB	0	27	
+Clécy	FR	12	12	=clecy
+Cléden-Poher	FR	s	12	=cleden poher
+Cléder	FR	s	17	=cleder
+Cleebronn	DE	8	16	
+Cleethorpes	GB	0	29	
+Cléguer	FR	s	17	=cleguer
+Cléguérec	FR	s	16	=cleguerec
+Cleja	RO	65	21	
+Clejani	RO	93	18	
+Cleland	GB	16	16	
+Clemencia	CO	dx	25	
+Clémencia	MU	q6	14	=clemencia
+Clemency	LU	sz	14	
+Clement Town	IN	ek	26	
+Clementina	BR	u	20	
+Clementon	US	x	19	
+Clemmons	US	1i	25	
+Clemson	US	3i	24	
+Clenchwarton	GB	0	14	
+Clendenin	US	60	12	
+Clenze	DE	j	15	
+Clenze	DE	j	15	=clenze flecken
+Cleobury Mortimer	GB	0	16	
+Cléon	FR	12	20	=cleon
+Cleona	US	5	15	
+Cleora	US	3k	13	
+Clérac	FR	a	11	=clerac
+Cléré-les-Pins	FR	1d	12	=clere les pins
+Clères	FR	12	12	=cleres
+Clérieux	FR	3	14	=clerieux
+Clerkenwell	GB	0	19	
+Clermont	US	k	28	
+Clermont	FR	b	22	
+Clermont	AU	4c	17	
+Clermont	BE	g	15	
+Clermont	US	2e	13	
+Clermont-Créans	FR	t	11	=clermont creans
+Clermont-en-Argonne	FR	e	13	=clermont en argonne
+Clermont-sous-Huy	BE	g	11	=clermont sous huy
+Clerval	FR	1j	11	
+Clervaux	LU	204	12	
+Cléry-Saint-André	FR	1d	16	=clery saint andre
+Cléry-Saint-André	FR	1d	16	=clery st andre
+Cles	IT	4v	19	
+Cleve	AU	7y	12	
+Clevedon	GB	0	26	
+Clevedon	NZ	co	13	
+Cleveland	US	2z	30	
+Cleveland	US	4k	23	
+Cleveland	US	9	21	
+Cleveland	US	25	18	
+Cleveland	US	3k	17	
+Cleveland	US	k	16	
+Cleveland	US	1q	13	
+Cleveland	US	2r	12	
+Cleveland Heights	US	r	29	
+Cleveland Park	US	ev	22	
+Clevelândia	BR	1v	24	=clevelandia
+Cleveleys	GB	0	24	
+Clever	US	27	15	
+Kleve	DE	1a	30	=cleveris
+Kleve	DE	1a	30	=cleves
+Cleves	US	r	17	
+Clewiston	US	k	21	
+Clichy	FR	p	30	
+Clichy-sous-Bois	FR	p	27	=clichy sous bois
+Clifden	IE	gw	13	
+Cliffe	GB	0	15	
+Cliffside Park	US	x	26	
+Cliffwood Beach	US	x	17	
+Clifton	US	x	32	
+Clifton	US	4g	25	
+Clifton	US	4h	18	
+Clifton	US	9	17	
+Clifton	US	2z	16	
+Clifton	NZ	en	14	
+Clifton	AU	4c	13	
+Clifton	US	n	13	
+Clifton Beach	AU	4c	17	
+Clifton	US	4g	25	=clifton colorado
+Clifton Forge	US	2f	17	
+Clifton Heights	US	5	20	
+Clifton Park	US	c	28	
+Clifton Springs	AU	4w	20	
+Clifton Springs	US	c	15	
+Clifton	US	9	17	=clifton texas
+Clinceni	RO	ch	20	
+Clinchamps-sur-Orne	FR	12	11	=clinchamps sur orne
+Clingen	DE	2l	11	
+Clint	US	9	12	
+Clinton	US	24	28	
+Clinton	US	34	28	
+Clinton	US	4k	26	
+Clinton	US	5i	26	
+Clinton	US	2z	23	
+Clinton	US	3k	22	
+Clinton	US	27	22	
+Clinton	US	1i	22	
+Clinton	US	3i	21	
+Clinton	US	1g	21	
+Clinton	US	n	21	
+Clinton	US	2e	19	
+Clinton	US	4z	17	
+Clinton	CA	2g	16	
+Clinton	US	x	16	
+Clinton	US	49	16	
+Clinton	US	1k	15	
+Clinton	US	1q	15	
+Clinton	US	c	14	
+Clinton	US	35	14	
+Clinton	US	3f	13	
+Clinton	US	3g	13	
+Clinton	US	r	12	
+Clinton	US	8x	11	
+Clinton Corners	US	c	17	
+Clinton Township	US	1k	33	
+Clintondale	US	c	13	
+Clintonville	US	1q	18	
+Clintwood	US	2f	13	
+Clio	US	1k	15	
+Clio	US	2r	13	
+Clion	FR	1d	12	
+Çlirim	AL	ie	11	=clirim
+Cliserio Alanís (San Gaspar)	MX	5m	15	=cliserio alanis san gaspar
+Clisson	FR	t	20	
+Clit	RO	5o	12	
+Clitheroe	GB	0	24	
+Clive	US	34	24	
+Clive	NZ	12f	15	
+Clivio	IT	2	13	
+Cliza	BO	ov	21	
+Clocotici	RO	9z	11	
+Clodomira	AR	px	22	
+Cloete	MX	80	18	
+Clogherhead	IE	51	15	
+Clohars-Carnoët	FR	s	18	=clohars carnoet
+Clohars-Fouesnant	FR	s	14	=clohars fouesnant
+Clonakilty	IE	a2	18	
+Clonas-sur-Varèze	FR	3	13	=clonas sur vareze
+Cloncurry	AU	4c	17	
+Clondalkin	IE	51	24	
+Clones	IE	jp	14	
+Clophill	GB	0	15	
+Cloppenburg	DE	j	27	
+Cloquet	US	2a	23	
+Clorinda	AR	q8	25	
+Cloșani	RO	aj	12	=closani
+Closepet	IN	26	33	
+Closter	US	x	21	
+Clouange	FR	e	17	
+Clover	US	3i	19	
+Clover Hill	US	24	17	
+Cloverdale	US	6	21	
+Cloverdale	US	2f	16	
+Cloverdale	US	2e	15	
+Cloverdale	US	2e	15	=cloverdale indiana
+Cloverdale	US	6	21	=cloverdale kalifornien
+Cloverly	US	24	24	
+Cloverport	US	3g	12	
+Clovis	US	69	30	
+Clowne	GB	0	21	
+Cloyes-sur-le-Loir	FR	1d	16	=cloyes sur le loir
+Cloyne	IE	a2	14	
+Cluain Meala	IE	a2	26	
+Cluis	FR	1d	11	
+Clunes	AU	4w	14	
+Cluny	FR	1j	18	
+Cluny	MU	yn	13	
+Clusane	IT	2	15	
+Cluses	FR	3	25	
+Clusone	IT	2	21	
+Clute	US	9	23	
+Clutton	GB	0	16	
+Clydach	GB	39	25	
+Clyde	US	r	20	
+Clyde	US	9	17	
+Clyde	US	c	14	
+Clyde	US	1i	12	
+Clyde Hill	US	1y	17	
+Clyde River	CA	um	12	
+Clydebank	GB	16	26	
+Clydesdale	ZA	6t	25	
+Clymer	US	c	14	
+Clymer	US	5	12	
+Ćmielów	PL	ay	17	=cmielow
+Cmolas	PL	3l	18	
+Cnra	CI	32	17	
+Cổ Đô	VN	bm	31	=co do
+Cổ Lóa	VN	bm	24	=co loa
+Cô Tô	VN	no	27	=co to
+Cô Tô	VN	xn	21	=co to
+Coachella	US	6	29	
+Coachimalco	MX	1l	11	
+Coachiti	MX	19	14	
+Coacoatzintla	MX	l	21	
+Coacotla	MX	l	20	
+Coacoatzintla	MX	l	21	=coacotzintla
+Coacoyula de Álvarez	MX	1l	16	=coacoyula de alvarez
+Coacoyulichán	MX	1l	13	=coacoyulichan
+Coacoyulillo	MX	1l	14	
+Coacuilco	MX	1s	17	
+Coada Izvorului	RO	5d	11	
+Coahuayana de Hidalgo	MX	1c	21	
+Coahuayana Viejo	MX	1c	15	
+Coahuayutla de Guerrero	MX	1l	14	
+Coahuitlán	MX	l	16	=coahuitlan
+Coahuixco	MX	m	16	
+Coahuixtla	MX	5m	11	
+Coajomulco	MX	5m	15	
+Coal City	US	n	19	
+Coal City	US	60	14	
+Coal Creek	US	4g	15	
+Coal Fork	US	60	12	
+Coal Grove	US	r	15	
+Coal Hill	US	49	11	
+Coal Run Village	US	3g	13	
+Coal Valley	US	n	17	
+Coalburn	GB	16	12	
+Coalcomán de Vázquez Pallares	MX	1c	25	=coalcoman de vazquez pallares
+Coaldale	CA	7b	21	
+Coaldale	US	5	15	
+Coalfield	US	2z	15	
+Coalgate	US	3k	15	
+Coalhurst	CA	7b	16	
+Coaling	US	2r	13	
+Coalinga	US	6	24	
+Coalisland	GB	7v	20	
+Coalville	GB	0	28	
+Coalville	US	5i	14	
+Coamiles	MX	7d	16	
+Coamilpa de Juárez	MX	7	14	=coamilpa de juarez
+Coamo	PR	1mu	27	
+Coaña	ES	d7	17	=coana
+Santa Ana Coapan	MX	m	13	=coapan
+Coapilla	MX	v	18	
+Coaraci	BR	1o	24	
+Coari	BR	bc	32	
+Coarnele Caprei	RO	5q	17	
+Coarraze	FR	a	15	=coarrasa
+Coarraze	FR	a	15	
+Coarsegold	US	6	14	
+Coaș	RO	8i	14	=coas
+Coassolo Torinese	IT	15	13	
+Coatbridge	GB	16	29	
+Coatecas Altas	MX	11	17	
+Coatepec	MX	l	31	
+Coatepec	MX	7	21	
+Coatepec	MX	m	13	
+Coatepec Costales	MX	1l	12	
+Coatepec Harinas	MX	7	20	
+Coatepeque	SV	1c0	19	
+Coates	GB	0	15	
+Coatesville	US	5	23	
+Coatetelco	MX	5m	22	
+Coatetelco	MX	5m	22	=coatetelco centro
+Coaticook	CA	1p	20	
+Coatlán del Río	MX	5m	15	=coatlan del rio
+Coats	US	1i	15	
+Coatzingo	MX	m	16	
+Coatzintla	MX	l	29	
+Coazze	IT	15	16	
+Coba	MX	dc	12	
+Cobadin	RO	a1	22	
+Çobansığnaq	AZ	1cg	13	=cobansignaq
+Cobar	AU	2j	18	
+Cobatillas	ES	ad	14	
+Cobb	US	6	14	
+Cobb Island	US	24	12	
+Cobblebank	AU	4w	17	
+Cobden	AU	4w	14	
+Cobden	US	n	12	
+Cobden	CA	2g	11	
+Cobeja	ES	36	14	
+Cobeña	ES	70	21	=cobena
+Cobh	IE	a2	24	
+Cobham	GB	0	24	
+Cobija	BO	2ij	31	
+Cobisa	ES	36	16	
+Koblenz	CH	89	13	=coblenca
+Cobleskill	US	c	18	
+Cobly	BJ	11n	26	
+Coburg	DE	1	29	=cobourg
+Cobourg	CA	2g	25	
+Cobquecura	CL	td	19	
+Cobram	AU	4w	20	
+Cobre	PT	74	12	
+Coburg	DE	1	29	
+Coburg	US	47	11	
+Coburg	DE	1	29	=coburgo
+Coca	ES	3e	14	
+Coussac-Bonneval	FR	a	13	=cocac
+Cocachacra	PE	kw	21	
+Cocagne	CA	5v	16	
+Cocal	BR	48	27	
+Cocal de Telha	BR	48	19	
+Cocal do Sul	BR	2n	25	
+Cocal dos Alves	BR	48	20	
+Cocalinho	BR	6l	20	
+Cocalzinho de Goiás	BR	3j	25	=cocalzinho de goias
+Coccaglio	IT	2	21	
+Coccanile-Cesta	IT	1e	12	=coccanile cesta
+Cocentaina	ES	2t	23	
+Cochamó	CL	p3	18	=cochamo
+Cochem	DE	q	19	
+Cocheren	FR	e	17	
+Cochirleanca	RO	78	20	
+Cochituate	US	1g	20	
+Cochoapa	MX	1l	18	
+Cochoapa el Grande	MX	1l	17	
+Cochran	US	25	19	
+Cochrane	CA	7b	28	
+Cochrane	CA	2g	19	
+Cochrane	CL	1h9	16	
+Cochranton	US	5	11	
+Cochstedt	DE	2b	12	
+Cocieri	MD	20k	22	
+Cociu	RO	ap	12	
+Cociuba Mare	RO	6q	18	
+Cockenzie	GB	16	19	
+Cockermouth	GB	0	22	
+Cockeysville	US	24	25	
+Cockfield	GB	0	13	
+Cockington	GB	0	22	
+Coclé	PA	lh	12	=cocle
+Coco	PR	1by	19	
+Cocoa	US	k	25	
+Cocoa Beach	US	k	23	
+Cocoa West	US	k	19	
+Cocobeach	GA	1a1	16	
+Cocohital	MX	3w	16	
+El Chocolate	MX	11	11	=cocolate
+Cocohital	MX	3w	16	=cocomietal
+Coconi	RO	aq	12	
+Coconut Creek	US	k	31	
+Coconut Grove	US	k	25	
+Cocora	RO	b4	18	
+Cocorăștii Mislii	RO	5d	15	=cocorastii mislii
+Cocoreni	RO	aj	12	
+Cócorit	MX	6d	21	=cocorit
+Cocorná	CO	7p	25	=cocorna
+Cocorote	VE	11c	31	
+Cocos	BR	1o	25	
+Cocotitlán	MX	7	23	=cocotitlan
+Cocoyoc	MX	5m	22	
+Cocoyol	MX	dc	11	
+Cocoyotla	MX	5m	13	
+Cocquio	IT	2	17	
+Cocquio	IT	2	17	=cocquio trevisago
+Cocu	RO	66	17	
+Cocucho	MX	1c	16	
+Cocula	MX	1t	27	
+Cocula	MX	1l	19	
+Codăeşti	RO	8j	19	=codaesti
+Codajás	BR	bc	27	=codajas
+Codaruina	IT	37	16	
+Codcod	PH	1h	23	
+Codegua	CL	mh	20	
+Codemondo-Quaresimo	IT	1e	12	=codemondo quaresimo
+Codevigo	IT	o	13	
+Codicote	GB	0	22	
+Codigoro	IT	1e	20	
+Codisotto	IT	1e	12	
+Codiverno	IT	o	14	
+Codlea	RO	c3	25	
+Coudoux	FR	1m	16	=codoc
+Codognan	FR	h	15	
+Codognè	IT	o	16	=codogne
+Codogno	IT	2	24	
+Codrington	AG	1z3	16	
+Codroipo	IT	53	23	
+Codrongianos	IT	37	12	
+Codru	MD	14i	24	
+Codsall	GB	0	23	
+Cody	US	e5	23	
+Coeburn	US	2f	14	
+Coecillo	MX	19	18	
+Coedpoeth	GB	39	19	
+Coelemu	CL	td	24	
+Coelho Neto	BR	44	30	
+Coello	CO	dk	22	
+Coeneo de la Libertad	MX	1c	18	
+Coesfeld	DE	1a	28	
+Coësmes	FR	s	12	=coesmes
+Coëtmieux	FR	s	12	=coetmieux
+Coetzala	MX	l	13	
+Coeur d'Alene	US	9j	30	=coeur dalene
+Coevorden	NL	dz	24	
+Coëx	FR	t	16	=coex
+Coffeyville	US	4o	22	
+Coffs Harbour	AU	2j	32	
+Cofimvaba	ZA	6t	22	
+Cofradía	HN	e7	25	=cofradia
+Cofradía	MX	ip	20	=cofradia
+Cofradía	MX	1t	14	=cofradia
+Cofradía	HN	gh	12	=cofradia
+Cofradía de Juárez	MX	ip	20	=cofradia de juarez
+Cofradía de Morelos	MX	ip	15	=cofradia de morelos
+Cofradía de Navolato (Cofradía de los Rocha)	MX	45	13	=cofradia de navolato cofradia de los rocha
+Cofradía de Suchitlán	MX	ip	14	=cofradia de suchitlan
+Cogan	PH	23	31	
+Cogealac	RO	a1	21	
+Cogeasca	RO	5q	14	
+Cogenhoe	GB	0	13	
+Coggeshall	GB	0	18	
+Coggiola	IT	15	13	
+Cogliate	IT	2	21	
+Cognac	FR	a	26	
+Cognac-la-Forêt	FR	a	11	=cognac la foret
+Cognac-la-Forêt	FR	a	11	=cognac le frold
+Cognin	FR	3	20	
+Cogny	FR	3	11	
+Cogo	GQ	1el	18	
+Cogoleto	IT	77	20	
+Cogolin	FR	1m	22	
+Cogollo del Cengio	IT	o	16	
+Cogon	PH	1h	17	
+Cogon	PH	23	17	
+Cogon	PH	23	15	
+Cogon	PH	23	15	
+Cogon	PH	4p	15	
+Cogon Cruz	PH	23	16	
+Cogtong	PH	23	16	
+Cogua	CO	8v	19	
+Cohasset	US	1g	21	
+Cohasset	US	2a	16	
+Cohoe	US	bi	12	
+Cohoes	US	c	24	
+Cohuecán	MX	m	14	=cohuecan
+Cohuibampo	MX	45	16	
+Cohuna	AU	4w	15	
+Coignières	FR	p	18	=coignieres
+Coihueco	CL	td	26	
+Coimbra	BR	f	20	
+Coín	ES	y	26	=coin
+Coincy	FR	b	12	
+Chur	CH	ha	32	=coira
+Chur	CH	ha	32	=coire
+Coirós	ES	4b	14	=coiros
+Couiza	FR	h	12	=coisan
+Coise	FR	3	11	
+Coishco	PE	wl	24	
+Coité do Nóia	BR	8l	22	=coite do noia
+Coity	GB	39	29	
+Coivaras	BR	48	18	
+Cox	ES	2t	20	=coix
+Cojasca	RO	5s	21	
+Cojata	PE	lp	13	
+Cojímar	CU	yq	25	=cojimar
+Cojocna	RO	9g	19	
+Cojumatlán de Régules	MX	1c	20	=cojumatlan de regules
+Cojutepeque	SV	1i2	34	
+Čoka	RS	4e	19	=coka
+Cokato	US	2a	16	
+Čokešina	RS	67	12	=cokesina
+Chokurdakh	RU	ce	15	=cokurdach
+Col San Martino	IT	o	21	
+Colà	IT	o	11	=cola
+Colà	IT	o	11	=cola di lazise
+Colac	AU	4w	22	
+Colachel	IN	4	26	
+Colacu	RO	5s	11	
+Çolaklı	TR	7h	20	=colakli
+Colares	BR	68	23	
+Colares	PT	74	21	
+Colatlán	MX	l	13	=colatlan
+Colayrac-Saint-Cirq	FR	a	16	=colayrac saint cirq
+Colayrac-Saint-Cirq	FR	a	16	=colayrac st cirq
+Cölbe	DE	1z	20	=colbe
+Colbert	US	3k	12	
+Colbitz	DE	2b	17	
+Colbún	CL	mz	25	=colbun
+Colby	US	4o	20	
+Colby	US	1q	14	
+Colcapirhua	BO	ov	30	
+Colceag	RO	5d	20	
+Colchane	CL	1cc	14	
+Colchani	BO	w0	23	
+Colchester	US	as	25	
+Colchester	US	4z	18	
+Colchester	ZA	6t	15	
+Colchester	CA	2g	15	
+Colchester	US	n	12	
+Cold Ash	GB	0	15	
+Cold Lake	CA	7b	23	
+Cold Norton	GB	0	11	
+Cold Spring	US	3g	20	
+Cold Spring	US	2a	18	
+Cold Spring	US	c	14	
+Cold Spring Harbor	US	c	19	
+Cold Springs	US	cw	21	
+Coldbrook	CA	81	12	
+Colden Common	GB	0	17	
+Colditz	DE	1f	21	
+Coldstream	CA	4d	23	
+Coldstream	ZA	6t	14	
+Coldstream	GB	16	14	
+Coldstream	US	3g	12	
+Coldwater	US	1k	23	
+Coldwater	US	r	18	
+Coldwater	US	4k	13	
+Coldwater	US	4k	13	
+Cole Camp	US	27	11	
+Coleambally	AU	2j	12	
+Colebrook	US	5e	13	
+Coleford	GB	0	22	
+Colelia	RO	b4	14	
+Coleman	US	9	19	
+Coleman	CA	7b	13	
+Coleman	US	1k	12	
+Colenso	ZA	6z	21	
+Coleraine	GB	7v	28	
+Coleraine	US	2a	14	
+Colerne	GB	0	15	
+Coles	ES	4b	16	
+Colesberg	ZA	hl	23	
+Colesville	US	24	24	
+Coleyville	JM	1jf	17	
+Colfax	US	1y	17	
+Colfax	US	34	14	
+Colfax	US	6	14	
+Colfax	US	35	14	
+Colfax	US	1q	12	
+Colfax	US	n	11	
+Colfontaine	BE	g	25	
+Colgong	IN	3a	28	
+Colibaşi	RO	93	18	=colibasi
+Colibași	RO	66	14	=colibasi
+Colico Piano	IT	2	20	=colico
+Colico Piano	IT	2	20	
+Colíder	BR	6l	28	=colider
+Coligny	ZA	e2	25	
+Coligny	FR	3	12	
+Colijnsplaat	NL	dv	13	
+Colimes	EC	nu	22	
+Colina	BR	u	25	
+Colinas	BR	44	29	
+Colinas	BR	18	15	
+Colinas de Plata	MX	1s	19	
+Colinas de Santa Cruz Segunda Sección	MX	4n	17	=colinas de santa cruz segunda seccion
+Colinas del Aeropuerto	MX	97	17	
+Colinas del Roble	MX	1t	19	
+Colinas del Sol	MX	91	12	
+Colinas del Sol	MX	91	12	
+Colinas do Tocantins	BR	6y	28	
+Colindres	ES	f6	20	
+Colinton	GB	16	21	
+Colipa	MX	l	16	
+Colipapa	PH	1h	21	
+Collado Mediano	ES	70	21	
+Collado-Villalba	ES	70	31	=collado villalba
+Collalbo	IT	4v	14	
+Collantes	MX	11	15	
+Collbató	ES	2q	18	=collbato
+Colle Brianza	IT	2	13	
+Colle Campano-Scrima	IT	2h	14	=colle campano scrima
+Colle del Pino	IT	2h	11	
+Colle di Fuori	IT	2h	14	
+Colle di Val d'Elsa	IT	29	24	=colle di val delsa
+Colle Isarco	IT	4v	11	
+Colle Mainello	IT	2h	12	
+Colle Sannita	IT	17	12	
+Colle Spina	IT	2h	11	
+Colle Umberto	IT	o	12	
+Colle Verde	IT	2h	18	
+Collebeato	IT	2	18	
+Collecchio	IT	1e	21	
+Collecorvino	IT	61	14	
+Colleferro	IT	2h	25	
+Collefontana-Fontana Liri Inferiore	IT	2h	15	=collefontana fontana liri inferiore
+College	US	bi	23	
+College Park	US	24	28	
+College Park	US	25	24	
+College Place	US	1y	22	
+Collegedale	US	2z	22	
+Collegeville	US	5	19	
+Collegeville	US	2a	17	
+Collégien	FR	p	17	=collegien
+Collegno	IT	15	29	
+Collelongo	IT	61	12	
+Collemeto	IT	2u	14	
+Collepasso	IT	2u	20	
+Collepepe	IT	8p	12	
+Colleranesco	IT	61	13	
+Colleret	FR	b	13	
+Collesalvetti	IT	29	17	
+Collesano	IT	1r	17	
+Colletorto	IT	ft	15	
+Colleverde II	IT	2h	18	
+Colleville-Montgomery	FR	12	15	=colleville montgomery
+Colleyville	US	9	26	
+Colli del Tronto	IT	4r	12	
+Colli di Enea	IT	2h	14	
+Colliano	IT	17	13	
+Collie	AU	8d	21	
+Colliers	KY		18	
+Collierville	US	2z	30	
+Collierville	US	6	14	
+Collingdale	US	5	21	
+Collingham	GB	0	16	
+Collings Lakes	US	x	14	
+Collingswood	US	x	24	
+Collingwood	CA	2g	26	
+Collins	US	4k	17	
+Collinsburg	US	5	12	
+Collinsville	US	n	26	
+Collinsville	US	2f	21	
+Collinsville	US	3k	20	
+Collinsville	US	4z	17	
+Collinsville	US	2r	14	
+Collinsville	US	4k	14	
+Collinsville	US	9	13	
+Collinsville	AU	4c	12	
+Collinwood	US	r	28	
+Collio	IT	2	12	
+Collioure	FR	h	17	
+Collipulli	CL	jg	26	
+Collioure	FR	h	17	=colliure
+Collo	DZ	1g3	27	
+Collobrières	FR	1m	13	=collobrieres
+Collombey	CH	cz	20	
+Collonges	FR	3	12	
+Collonges-sous-Salève	FR	3	17	=collonges sous saleve
+Collooney	IE	gw	13	
+Colloredo di Monte Albano	IT	53	15	
+Colloredo di Prato	IT	53	12	
+Colma	US	6	13	
+Colmar	FR	e	32	
+Colmar Manor	US	24	13	
+Colmberg	DE	1	15	
+Colméia	BR	6y	22	=colmeia
+Colmenar	ES	y	17	
+Colmenar de Oreja	ES	70	20	
+Colmenar del Arroyo	ES	70	12	
+Colmenar Viejo	ES	70	29	
+Colmenarejo	ES	70	20	
+Colnbrook	GB	0	19	
+Colne	GB	0	25	
+Colniza	BR	6l	29	
+Colo Vale	AU	2j	13	
+Luhuan	MO	25o	28	=coloane
+Colobraro	IT	8u	12	
+Collobrières	FR	1m	13	=colobrieras
+Independencia	MX	7m	11	=cologachic
+Cologna-Caraverio	IT	2	13	=cologna caraverio
+Cologna Spiaggia	IT	61	16	
+Cologna Veneta	IT	o	19	
+Cologne	IT	2	20	
+Cologne	US	2a	13	
+Cologno al Serio	IT	2	23	
+Cologno Monzese	IT	2	29	
+Colognola ai Colli	IT	o	15	
+Cololaca	HN	nd	11	
+Coloma	US	1k	13	
+Colomadu	ID	a5	27	
+Colomars	FR	1m	17	
+Colomba	GT	ni	30	
+Colombaro	IT	1e	13	
+Colombaro-Timoline	IT	2	18	=colombaro timoline
+Colombe	FR	3	13	
+Colombella	IT	8p	17	
+Colombelles	FR	12	20	
+Colombes	FR	p	32	
+Colombey-les-Belles	FR	e	13	=colombey les belles
+Colombia	CU	1av	26	
+Colombia	CO	i8	21	
+Colômbia	BR	u	20	=colombia
+Colombia de Guadalupe	MX	1l	12	
+Colombier	MF		17	
+Colombier-Fontaine	FR	1j	13	=colombier fontaine
+Colombiera-Molicciara	IT	77	20	=colombiera molicciara
+Colombiers	FR	h	15	
+Colombiers	FR	a	13	
+Colombiès	FR	h	11	=colombies
+Colomera	ES	y	13	
+Colomi	BO	ov	18	
+Colomiers	FR	h	27	
+Colomoncagua	HN	17p	25	
+Colón	CU	rf	32	=colon
+Colón	VE	tr	32	=colon
+Colón	AR	cp	31	=colon
+Colón	AR	58	28	=colon
+Colón	CR	lb	22	=colon
+Colón	MX	4n	21	=colon
+Colón	CO	za	17	=colon
+Colon	US	1k	12	
+Colona	US	n	19	
+Coloncito	VE	tr	27	
+Coronel Brandsen	AR	58	27	=colonel brandsen
+Coronel Vidal	AR	58	22	=colonel vidal
+Colonelganj	IN	13	26	
+Coloneşti	RO	6a	16	=colonesti
+Coloneşti	RO	65	16	=colonesti
+Colongulo	PH	3v	18	
+Coulounieix-Chamiers	FR	a	22	=colonhes e champsniers
+Colonia	US	x	25	
+Colonia	FM	2nw	25	
+Colonia	PH	5f	16	
+Colonia	PH	23	15	
+Colonia 18 de Marzo	MX	19	14	
+Colonia 2 de Septiembre	MX	7	17	
+Colonia 24 de Febrero	MX	45	13	
+Colonia 28 de Mayo (Santa Rosa)	MX	1s	14	=colonia 28 de mayo santa rosa
+Colonia 3 de Mayo	MX	7	11	
+Colonia 3 de Mayo (La Cruz)	MX	7	12	=colonia 3 de mayo la cruz
+Colonia Abraham González (La Quemada)	MX	7m	13	=colonia abraham gonzalez la quemada
+Colonia Adolfo López Mateos	MX	7	14	=colonia adolfo lopez mateos
+Colonia Adolfo Ruiz Cortines (Colonia Obrera)	MX	l	14	=colonia adolfo ruiz cortines colonia obrera
+Colonia Aeropuerto	MX	1l	13	
+Colonia Agrícola Álvaro Obregón	MX	7	14	=colonia agricola alvaro obregon
+Colonia Agrícola Analco	MX	7	14	=colonia agricola analco
+Colonia Agrícola de Ocotepec (Colonia San José)	MX	m	14	=colonia agricola de ocotepec colonia san jose
+Punaú	BR	5a	17	=colonia agricola de punau
+Colonia Agrícola México (Palmitas)	MX	45	16	=colonia agricola mexico palmitas
+Ajuchitlancito	MX	4n	17	=colonia ajuchitlancito
+Colonia Alberdi	AR	b9	11	
+Colonia Alborada	MX	1l	11	
+Allende	MX	6d	14	=colonia allende
+Colonia Álvaro Obregón Tlalmimilolpan	MX	7	17	=colonia alvaro obregon
+Colonia Álvaro Obregón	MX	4u	12	=colonia alvaro obregon
+Colonia Álvaro Obregón Tlalmimilolpan	MX	7	17	=colonia alvaro obregon tlalmimilolpan
+Colonia Anáhuac	MX	7m	22	=colonia anahuac
+Colonia Ángel Bocanegra (Adolfo López Mateos)	MX	5m	12	=colonia angel bocanegra adolfo lopez mateos
+Colonia Antorcha Campesina (Santa Rosa)	MX	1c	14	=colonia antorcha campesina santa rosa
+Colonia Aquiles Córdoba Morán	MX	1c	12	=colonia aquiles cordoba moran
+Colonia Arboledas (San Andrés)	MX	7	12	=colonia arboledas san andres
+Colonia Aurora	AR	b9	21	
+Colonia Aviación Autopan	MX	7	13	=colonia aviacion autopan
+Colonia Azteca	MX	7	13	
+Colonia Barón	AR	hz	17	=colonia baron
+Colonia Bellavista	MX	7	12	
+Colonia Benítez	AR	e6	17	=colonia benitez
+Colonia Bod	RO	c3	14	
+Colonia Campesina	MX	7m	15	
+Carlos Antonio López	PY	p0	13	=colonia carlos antonio lopez
+Colonia Caroya	AR	5g	26	
+Colonia Chalchihuecan	MX	l	13	
+Colonia Constitución	MX	1l	12	=colonia constitucion
+Colonia Cuauhtémoc	MX	7	14	=colonia cuauhtemoc
+Colonia Cuauhtémoc	MX	7	11	=colonia cuauhtemoc
+Colonia Cuauhtémoc	MX	5k	11	=colonia cuauhtemoc
+Colonia de Guadalupe	MX	1c	12	
+Colònia de Sant Jordi	ES	af	16	=colonia de sant jordi
+Colonia del Sacramento	UY	108	32	
+Colonia del Sol	MX	ki	29	
+Colonia Diana Laura Riojas de Colosio	MX	80	14	
+Colônia do Gurguéia	BR	48	20	=colonia do gurgueia
+Colonia del Sacramento	UY	108	32	=colonia do sacramento
+Colonia Doctor Gustavo Baz	MX	7	13	
+Colonia Doctor Gustavo Baz	MX	7	11	
+Doctor Juan León Mallorquín	PY	11k	21	=colonia doctor juan leon mallorquin
+Colonia Dora	AR	px	15	
+Colonia Ecológica Asociación de Lucha Social (Lucha Social)	MX	1c	12	=colonia ecologica asociacion de lucha social lucha social
+El Blanco	MX	4n	16	=colonia el blanco
+Colonia el Florido	MX	5m	11	
+Colonia el Mirador	MX	7	12	
+Colonia el Mirador (Llano del Ejido)	MX	1c	11	=colonia el mirador llano del ejido
+Colonia el Pedregal	MX	1l	13	
+Colonia el Pirame	MX	7	12	
+Colonia el Refugio	MX	7	14	
+Colonia el Renacimiento	MX	l	15	
+Colonia el Salado	MX	7	17	
+Colonia Elía	AR	cp	13	=colonia elia
+Colonia Elisa	AR	e6	19	
+Colonia Emiliano Zapata	MX	7m	21	
+Colonia Emiliano Zapata	MX	7	17	
+Colonia Emiliano Zapata	MX	7d	13	
+Colonia Emiliano Zapata	MX	7	12	
+Colonia Emiliano Zapata	MX	bk	12	
+Colonia Emiliano Zapata Ejido de Tenancingo	MX	7	15	
+Colonia Emiliano Zapata (San Juan Zitácuaro)	MX	1c	14	=colonia emiliano zapata san juan zitacuaro
+Epigmenio González	MX	4n	16	=colonia epigmenio gonzalez
+Colonia Fabricii	RO	7w	12	
+Colonia Felipe Ángeles	MX	1s	14	=colonia felipe angeles
+Colonia Felipe Ángeles	MX	7m	12	=colonia felipe angeles
+Colonia Felipe Ángeles	MX	55	11	=colonia felipe angeles
+Yataity del Norte	PY	ze	13	=colonia felipe matiauda
+Colonia Fraccionamiento el Puente	MX	19	11	
+Francisco García Salinas	MX	55	14	=colonia francisco garcia salinas
+Colonia Francisco Javier Mina	MX	19	12	
+Colonia General Alfredo Stroessner	PY	yb	23	
+General Elizardo Aquino	PY	ze	16	=colonia general elizardo aquino
+Colonia Gómez Morín	MX	91	12	=colonia gomez morin
+Colonia Guadalupana	MX	1t	12	
+Colonia Guadalupe	MX	1s	12	
+Colonia Guadalupe	MX	7	12	
+Colonia Guadalupe Victoria	MX	7	14	
+Colonia Guadalupe Victoria (La Capilla)	MX	7	15	=colonia guadalupe victoria la capilla
+Colonia Gustavo Baz Prada	MX	7	17	
+Colonia Hidalgo	MX	73	14	
+Colonia Hidalgo (El Tecolote)	MX	55	12	=colonia hidalgo el tecolote
+Colonia Ignacio Allende	MX	5k	14	
+Colonia Independencia	MX	1c	12	
+Colonia Isidro Fabela	MX	7	13	
+Colonia Jordán	MX	11	12	=colonia jordan
+Colonia José María Morelos	MX	55	12	=colonia jose maria morelos
+Colonia Juárez	MX	11	16	=colonia juarez
+Colonia Juárez	MX	7	12	=colonia juarez
+Colonia Juárez	MX	7	12	=colonia juarez
+Colonia Juárez	MX	7m	11	=colonia juarez
+Colonia la Asunción	MX	7	16	=colonia la asuncion
+Colonia la Calzada (La Olla)	MX	19	11	=colonia la calzada la olla
+Colonia la Central	MX	11	12	
+Colonia la Libertad	MX	7	12	
+La Tigrilla	MX	v	15	=colonia la tigrilla
+Colonia las Arboledas	MX	5m	13	
+Colonia las Flores	MX	l	16	
+Colonia las Malvinas (Colonia Antorcha)	MX	1c	15	=colonia las malvinas colonia antorcha
+Colonia Latinoamericana	MX	19	14	
+Colonia Lázaro Cárdenas	MX	7	14	=colonia lazaro cardenas
+Colonia Lázaro Cárdenas	MX	7	12	=colonia lazaro cardenas
+Colonia Lázaro Cárdenas (Los Hornos)	MX	7	17	=colonia lazaro cardenas los hornos
+Colonia Lealtad	MX	l	17	
+Colônia Leopoldina	BR	52	24	=colonia leopoldina
+Colonia Libertad	MX	l	17	
+Colonia Libertad	AR	fn	13	
+Colonia Lomas de San Ramón (Triquis)	MX	91	17	=colonia lomas de san ramon triquis
+Colonia los Aguiluchos	MX	7	13	
+Colonia los Ángeles	MX	4n	18	=colonia los angeles
+Colonia los Cedros	MX	7	16	
+Colonia los Cerritos	MX	5m	11	
+Colonia los Remedios	MX	7	12	
+Colonia Luces en el Mar	MX	1l	12	
+Colonia Mauricio José Troche	PY	17m	15	=colonia mauricio jose troche
+Colonia Menno	PY	1dc	19	
+Colonia Michoacana	MX	45	12	
+Colonia Miguel Hidalgo	MX	1c	12	
+Colonia Militar	MX	1s	14	
+Colonia Montemariana (Colonia Mariana)	MX	55	14	=colonia montemariana colonia mariana
+Colonia Morelos	MX	7	16	
+Colonia Morelos	MX	7	15	
+Colonia Morelos	MX	1s	12	
+Colonia Morelos	MX	19	11	
+Colonia Morelos de Guadalupe de Rivera	MX	19	12	
+Colonia Morelos (El Nueve)	MX	1s	15	=colonia morelos el nueve
+Colonia Neuland	PY	1dc	16	
+Colonia Nicolás Bravo (Kilómetro Noventa y Dos)	MX	7m	14	=colonia nicolas bravo kilometro noventa y dos
+Colonia Nicolich	UY	k1	21	
+Colonia Nueva Coneta	AR	hn	16	
+Colonia Nueva Era	MX	91	17	
+Colonia Nueva Germania	PY	ze	13	
+Colonia Nueva Revolución	MX	1l	11	=colonia nueva revolucion
+Colonias Nuevo México	MX	19	17	=colonia nuevo mexico
+Colonia Obrera	MX	v	13	
+Colonia Obrera	MX	5m	12	
+Colonia Obrera	MX	m	12	
+Colonia Padre Hidalgo	MX	19	12	
+Colonia Palma	MX	7	13	
+Colonia Palo Prieto (Chipitongo)	MX	5m	11	=colonia palo prieto chipitongo
+Colonia Paraíso Escondido	MX	7d	15	=colonia paraiso escondido
+Colonia Patria Nueva	MX	19	12	
+Colonia Pedro María Anaya	MX	19	13	=colonia pedro maria anaya
+Colonia Plenitud	MX	55	12	
+Colonia Progreso	MX	11	16	
+Colonia Rafael Corrales Ayala	MX	19	11	
+Colonia Reforma Tlalmimilolpan	MX	7	13	
+Colonia Renacimiento	MX	1l	12	
+Repatriación	PY	yb	20	=colonia repatriacion
+Colonia Revolución	MX	7m	18	=colonia revolucion
+Colonia Ricardo Flores Magón	MX	7	15	=colonia ricardo flores magon
+Colonia Rincón Viejo	MX	11	21	=colonia rincon viejo
+Colonia Rincón Villa del Valle	MX	7	12	=colonia rincon villa del valle
+Colonia Río Lerma (Tic Ti)	MX	7	15	=colonia rio lerma tic ti
+Colonia San Bartolomé	AR	5g	11	=colonia san bartolome
+Colonia San Francisco	MX	5m	11	
+Colonia San Francisco de Asís	MX	7	14	=colonia san francisco de asis
+Colonia San Francisco (San Francisco)	MX	55	12	=colonia san francisco san francisco
+Colonia San Isidro	MX	5k	15	
+Colonia San Juan	MX	1s	12	
+Colonia San Lorenzo	PY	p0	14	
+Colonia San Luis	MX	11	11	
+Colonia San Luis Rey	MX	19	16	
+Colonia San Ramón	MX	7	15	=colonia san ramon
+Colonia Santa Bárbara	MX	l	21	=colonia santa barbara
+Colonia Santa Cecilia (La Sauceda)	MX	1t	17	=colonia santa cecilia la sauceda
+Colonia Segovia	AR	hq	21	
+Colonia Sesenta y Dos	MX	1s	12	
+Temextla	MX	m	15	=colonia temextla
+Colonia Teñhe	MX	1s	16	=colonia tenhe
+Colonia Terrazas	MX	7m	13	
+Colonia Tulteca Teopan	MX	7	14	
+Colonia Úrsulo Galván	MX	l	14	=colonia ursulo galvan
+Colonia Valdense	UY	108	17	
+Colonia Veinte de Noviembre	MX	4u	12	
+Colonia Veintitrés de Mayo	MX	1t	13	=colonia veintitres de mayo
+Colonia Venustiano Carranza	MX	91	20	
+Colonia Venustiano Carranza	MX	80	19	
+Colonia Venustiano Carranza	MX	5k	16	
+Colonia Victoria	AR	b9	15	
+Colonia Vista Bella (Lomas del Peaje)	MX	1c	16	=colonia vista bella lomas del peaje
+Colonia Wanda	AR	b9	24	
+Colonia Wenceslao Labra	MX	7	12	
+Colonia Yucatán	MX	4t	12	=colonia yucatan
+Colonial Beach	US	2f	17	
+Colonial Heights	US	2f	26	
+Colonial Heights	US	2z	20	
+Colonial Park	US	5	23	
+Colonial Pine Hills	US	ba	15	
+Colonias Nuevo México	MX	19	17	=colonias nuevo mexico
+Colonias Pedernales	MX	l	16	
+Colonias Unidas	AR	e6	18	
+Colonie	US	c	21	
+Colonia Elisa	AR	e6	19	=colonie elisa
+Colonna	IT	2h	17	
+Colonnella	IT	61	12	
+Kolonowskie	PL	9r	17	=colonnowska
+Colony Park	US	5	11	
+General Calixto Contreras	MX	73	15	=colorada
+Colorado	BR	1v	26	
+Colorado	BR	18	17	
+Colorado City	US	4h	19	
+Colorado City	US	9	19	
+Colorado City	US	4g	15	
+Colorado do Oeste	BR	ex	24	
+Colorado Triangle	US	ev	23	
+Colorines	MX	7	19	
+Colorines	MX	l	16	
+Colorno	IT	1e	20	
+Colosó	CO	o6	18	=coloso
+Colotenango	GT	lt	15	
+Colotepec	MX	1l	16	
+Colotlán	MX	1t	24	=colotlan
+Colotlipa	MX	1l	17	
+Colovale	IN	ar	19	
+Colpo	FR	s	14	
+Colquechaca	BO	w0	14	
+Campamento Colquiri	BO	ep	18	=colquiri
+Colquitt	US	25	15	
+Colrain	US	1g	14	
+Colsterworth	GB	0	12	
+Colstrip	US	8x	15	
+Coltău	RO	8i	14	=coltau
+Coltauco	CL	mh	19	
+Colţi	RO	78	13	=colti
+Coltishall	GB	0	15	
+Colton	US	6	30	
+Colts Neck	US	x	22	
+Colturano	IT	2	11	
+Santiago Coltzingo	MX	m	16	=coltzingo
+Colubro	IT	2h	12	
+Colucan	MX	m	16	
+Colugna	IT	53	15	
+Columbia	US	24	33	
+Columbia	US	2z	29	
+Columbia	US	5	22	
+Columbia	US	n	22	
+Columbia	US	4k	21	
+Columbia	US	3g	19	
+Columbia	US	6	15	
+Columbia City	US	1y	25	
+Columbia City	US	2e	22	
+Columbia City	US	47	14	
+Columbia Falls	US	8x	19	
+Columbia Heights	US	ev	28	
+Columbia Heights	US	2a	25	
+Columbiana	US	r	20	
+Columbiana	US	2r	19	
+Columbine	US	4g	26	
+Columbine Valley	US	4g	12	
+Columbio	PH	3v	19	
+Columbus	US	2e	30	
+Columbus	US	4k	27	
+Columbus	US	7r	27	
+Columbus	US	x	21	
+Columbus	US	1q	19	
+Columbus	US	2a	18	
+Columbus	US	9	18	
+Columbus	US	4o	17	
+Columbus	US	8x	15	
+Columbus	US	69	13	
+Columbus Air Force Base	US	4k	13	
+Columbus Grove	US	r	14	
+Columbus Junction	US	34	14	
+Coluna	BR	f	21	
+Colunga	ES	d7	17	
+Colusa	US	6	21	
+Colva	IN	ar	23	
+Colville	US	1y	19	
+Colville	NZ	i5	13	
+Colwich	GB	0	15	
+Colwich	US	4o	13	
+Colwood	CA	4d	24	
+Colwyn	US	5	15	
+Colwyn Bay	GB	39	27	
+Colyton	GB	0	16	
+Colzate	IT	2	13	
+Coma-ruga	ES	2q	18	=coma ruga
+Comabbio	IT	2	11	
+Comacchio	IT	1e	21	
+Comachuén	MX	1c	18	=comachuen
+Comagascas	PH	6m	16	
+Comal	ID	a5	30	
+Comala	MX	ip	23	
+Comalapa	GT	t1	29	
+Comalapa	NI	14k	13	
+Comalcalco	MX	3w	30	
+Comales	MX	98	15	
+Comallo	AR	he	13	
+Comaltepec	MX	m	17	
+Comana	RO	93	22	
+Comana	RO	a1	15	
+Comana de Jos	RO	c3	11	
+Comana de Sus	RO	c3	15	
+Comanca	RO	6a	13	
+Comanche	US	9	19	
+Comanche	US	3k	13	
+Comandante Fontana	AR	q8	20	
+Comandante Luis Piedrabuena	AR	nk	22	
+Comandante Nicanor Otamendi	AR	58	20	
+Comandău	RO	es	12	=comandau
+Comăneşti	RO	65	27	=comanesti
+Comănești	RO	5o	13	=comanesti
+Comani	RO	6a	17	
+Comanja	MX	1c	13	
+Comanjilla	MX	19	16	
+Comano	CH	ej	14	
+Comano	CH	ej	14	=comano ti
+Comapa	GT	sc	14	
+Comapa	MX	l	14	
+Comarapa	BO	hf	18	
+Comares	ES	y	13	
+Comarna	RO	5q	19	
+Comarnic	RO	5d	24	
+Coma-ruga	ES	2q	18	=comarruga
+Comazzo	IT	2	13	
+Combaillaux	FR	h	13	
+Combani	YT	187	20	
+Combapata	PE	gf	17	
+Combarbalá	CL	v9	23	=combarbala
+Combarro	ES	4b	14	
+Combe Martin	GB	0	16	
+Combee Settlement	US	k	19	
+Comber	GB	7v	22	
+Comberton	GB	0	15	
+Combes	US	9	16	
+Combinado	BR	6y	19	
+Combine	US	9	15	
+Combined Locks	US	1q	17	
+Combita	CO	ak	11	
+Comblain-au-Pont	BE	g	19	=comblain au pont
+Comblain-Fairon	BE	g	14	=comblain fairon
+Combloux	FR	3	15	
+Combourg	FR	s	19	
+Combrand	FR	a	12	
+Combrée	FR	t	16	=combree
+Combrit	FR	s	17	
+Combronde	FR	3	14	
+Combs-la-Ville	FR	p	26	=combs la ville
+Çömçeli	TR	ca	14	=comceli
+Comé	BJ	19x	29	=come
+Comeana	IT	29	16	
+Comején	MX	l	13	=comejen
+Comendador	DO	1a0	27	
+Comendador Gomes	BR	f	16	
+Comendador Levy Gasparian	BR	7t	22	
+Commentry	FR	3	21	=comentriac
+Comer	US	25	12	
+Comercinho	BR	f	20	
+Comerío	PR	205	22	=comerio
+Comerio	IT	2	15	
+Comfort	US	9	15	
+Comillas	PH	1n	19	
+Comillas	ES	f6	15	
+Comillas Norte	PH	2y	16	
+Comines	FR	b	23	
+Comines	BE	g	21	
+Cominio	IT	61	11	
+Comişani	RO	5s	20	=comisani
+Comisarovca Nouă	MD	ru	11	=comisarovca noua
+Comiso	IT	1r	27	
+Comitancillo	GT	mj	32	
+San Pedro Comitancillo	MX	11	19	=comitancillo
+Comloşu Mare	RO	7w	19	=comlosu mare
+Commack	US	c	28	
+Comandante Fontana	AR	q8	20	=commandant fontana
+Commelle	FR	3	16	
+Commentry	FR	3	21	
+Commequiers	FR	t	15	
+Commer	FR	t	12	
+Commerce	US	6	23	
+Commerce	US	9	21	
+Commerce	US	25	20	
+Commerce	US	3k	15	
+Commerce City	US	4g	30	
+Commercial Point	US	r	13	
+Commercy	FR	e	20	
+Communal	PH	1n	16	
+Communay	FR	3	18	
+Iisaku	EE	14y	14	=commune de iisaku
+Kuusalu	EE	kl	21	=commune de kuusalu
+Raasiku	EE	kl	19	=commune de raasiku
+Rae	EE	kl	13	=commune de rae
+Ridala	EE	1u2	17	=commune de ridala
+Saku	EE	kl	19	=commune de saku
+Sillamäe	EE	14y	24	=commune de sillamae
+Toila	EE	14y	19	=commune de toila
+Tori	EE	133	23	=commune de tori
+Como	US	1q	16	
+Como	US	4k	12	
+Comoapan	MX	l	19	
+Comodoro	BR	6l	25	
+Comonfort	MX	19	27	
+Comoșteni	RO	6x	12	=comosteni
+Comox	CA	4d	24	
+Compertrix	FR	e	11	
+Cómpeta	ES	y	17	=competa
+Compiègne	FR	b	29	=compiegne
+Compiobbi	IT	29	15	
+Complexe	CI	1u	22	
+Comporta	PT	gk	12	
+Compostela	PH	4p	29	
+Compostela	MX	7d	26	
+Compostela	PH	23	25	
+Compreignac	FR	a	13	
+Comps	FR	h	13	
+Compton	US	6	33	
+Compton	GB	0	15	
+Compton	GB	0	13	
+Compuertas	MX	45	18	
+Compuertas	MX	80	11	
+Comrat	MD	1ig	30	
+Comrie	GB	16	14	
+Comstock Northwest	US	1k	19	
+Comstock Park	US	1k	22	
+Roussillon	FR	1m	12	=comtat del rossello
+Comun Nuovo	IT	2	18	
+Babiak	PL	4a	13	=comuna de babiak
+Banie	PL	99	14	=comuna de banie
+Błaszki	PL	8b	15	=comuna de blaszki
+Boćki	PL	cd	13	=comuna de bocki
+Bodzanów	PL	3t	12	=comuna de bodzanow
+Bolków	PL	4j	19	=comuna de bolkow
+Brwinów	PL	3t	23	=comuna de brwinow
+Chełmiec	PL	28	16	=comuna de chelmiec
+Chmielno	PL	6f	13	=comuna de chmielno
+Ciechanowiec	PL	cd	19	=comuna de ciechanowiec
+Cisek	PL	9r	13	=comuna de cisek
+Czyżew	PL	cd	16	=comuna de czyzew osada
+Duszniki	PL	4a	15	=comuna de duszniki
+Główczyce	PL	6f	14	=comuna de glowczyce
+Gołuchów	PL	4a	14	=comuna de goluchow
+Grabów nad Prosną	PL	4a	14	=comuna de grabow nad prosna
+Jedlińsk	PL	3t	14	=comuna de jedlinsk
+Jędrzejów	PL	ay	25	=comuna de jedrzejow
+Jeżewo	PL	8o	14	=comuna de jezewo
+Józefów nad Wisłą	PL	6u	11	=comuna de jozefow nad wisla
+Kalisz Pomorski	PL	99	18	=comuna de kalisz pomorski
+Kiszkowo	PL	4a	14	=comuna de kiszkowo
+Końskie	PL	ay	26	=comuna de konskie
+Koszęcin	PL	2w	18	=comuna de koszecin
+Krasnopol	PL	cd	12	=comuna de krasnopol
+Krośnice	PL	4j	14	=comuna de krosnice
+Książ Wielkopolski	PL	4a	16	=comuna de ksiaz wielkopolski
+Księżpol	PL	6u	12	=comuna de ksiezpol
+Łęczyce	PL	6f	13	=comuna de leczyce
+Łubniany	PL	9r	13	=comuna de lubniany
+Ludwin	PL	6u	19	=comuna de ludwin
+Lutomiersk	PL	8b	13	=comuna de lutomiersk
+Lututów	PL	8b	13	=comuna de lututow
+Lwówek	PL	4a	16	=comuna de lwowek
+Lwówek Śląski	PL	4j	22	=comuna de lwowek slaski
+Mała Wieś	PL	3t	12	=comuna de mala wies
+Michałów	PL	ay	12	=comuna de michalow
+Miękinia	PL	4j	15	=comuna de miekinia
+Mikołajki	PL	a8	17	=comuna de mikolajki
+Modliborzyce	PL	6u	14	=comuna de modliborzyce
+Morawica	PL	ay	13	=comuna de morawica
+Mrozy	PL	3t	17	=comuna de mrozy
+Narew	PL	cd	13	=comuna de narew
+Narol	PL	3l	15	=comuna de narol
+Nasielsk	PL	3t	21	=comuna de nasielsk
+Nowogród Bobrzański	PL	b5	19	=comuna de nowogrod bobrzanski
+Okonek	PL	4a	17	=comuna de okonek
+Opole Lubelskie	PL	6u	22	=comuna de opole lubelskie
+Orla	PL	cd	11	=comuna de orla
+Osięciny	PL	8o	16	=comuna de osieciny
+Pawłów	PL	ay	11	=comuna de pawlow
+Pawłowiczki	PL	9r	12	=comuna de pawlowiczki
+Piaski	PL	4a	16	=comuna de piaski
+Piątek	PL	8b	15	=comuna de piatek
+Piecki	PL	a8	17	=comuna de piecki
+Poddębice	PL	8b	21	=comuna de poddebice
+Połaniec	PL	ay	21	=comuna de polaniec
+Policzna	PL	3t	13	=comuna de policzna
+Polska Cerekiew	PL	9r	13	=comuna de polska cerekiew
+Potęgowo	PL	6f	13	=comuna de potegowo
+Pruszcz	PL	8o	15	=comuna de pruszc
+Przedbórz	PL	8b	17	=comuna de przedbor
+Przywidz	PL	6f	13	=comuna de przywid
+Purda	PL	a8	12	=comuna de purda
+Putanges-Pont-Écrepin	FR	12	11	=comuna de putanges pont ecrepin
+Radzanowo	PL	3t	12	=comuna de radzanowo
+Rudka	PL	cd	13	=comuna de rudka
+Rusiec	PL	8b	13	=comuna de rusiec
+Rybno	PL	a8	15	=comuna de rybno
+Ryczywół	PL	4a	14	=comuna de ryczywol
+Rzeczyca	PL	8b	13	=comuna de rzeczyca
+Sadowne	PL	3t	12	=comuna de sadowne
+Sarnaki	PL	3t	12	=comuna de sarnaki
+Sawin	PL	6u	15	=comuna de sawin
+Siennica	PL	3t	16	=comuna de siennica
+Śliwice	PL	8o	18	=comuna de sliwice
+Sokolniki	PL	8b	12	=comuna de sokolniki
+Sompolno	PL	4a	17	=comuna de sompolno
+Śrem	PL	4a	28	=comuna de srem
+Stąporków	PL	ay	20	=comuna de staporkow
+Strzelin	PL	4j	23	=comuna de strzelin
+Supraśl	PL	cd	18	=comuna de suprasl
+Świebodzin	PL	b5	27	=comuna de swiebodzin
+Świecie	PL	8o	27	=comuna de swiecie
+Szubin	PL	8o	22	=comuna de szubin
+Szydłów	PL	ay	11	=comuna de szydlow
+Teresin	PL	3t	15	=comuna de teresin
+Tuliszków	PL	4a	17	=comuna de tuliszkow
+Widawa	PL	8b	12	=comuna de widawa
+Władysławów	PL	4a	13	=comuna de wladyslawow
+Wodzisław	PL	ay	11	=comuna de wodzislaw
+Żabia Wola	PL	3t	12	=comuna de zabia wola
+Zabierzów	PL	28	18	=comuna de zabierzow
+Zakliczyn	PL	28	13	=comuna de zakliczyn
+Złota	PL	ay	12	=comuna de zlota
+Comuna Radomireşti	RO	6a	16	=comuna radomiresti
+Comunanza	IT	4r	15	
+Comunas	PR	1gr	14	
+Home	US	1y	13	=comunidade anarquista do condado de pierce
+Côn Đảo	VN	ir	23	=con dao
+Côn Sơn	VN	ir	20	=con son
+Conashaugh Lakes	US	5	12	
+Cuenca	ES	36	31	=conca
+Concá	MX	4n	12	=conca
+Concarán	AR	ur	19	=concaran
+Concarneau	FR	s	26	
+Conques-sur-Orbiel	FR	h	15	=concas
+Concepción	PY	1i0	34	=conceicao
+Conceição	BR	42	25	=conceicao
+Sigefredo Pacheco	BR	48	22	=conceicao
+Conceição	PT	e8	15	=conceicao
+Conceição da Aparecida	BR	f	22	=conceicao da aparecida
+Conceição da Barra	BR	au	27	=conceicao da barra
+Conceição da Barra de Minas	BR	f	17	=conceicao da barra de minas
+Conceição da Feira	BR	1o	25	=conceicao da feira
+Conceição das Alagoas	BR	f	27	=conceicao das alagoas
+Conceição das Pedras	BR	f	16	=conceicao das pedras
+Conceição de Ipanema	BR	f	18	=conceicao de ipanema
+Conceição de Macabu	BR	7t	26	=conceicao de macabu
+Conceição do Almeida	BR	1o	24	=conceicao do almeida
+Conceição do Araguaia	BR	68	29	=conceicao do araguaia
+Conceição do Canindé	BR	48	19	=conceicao do caninde
+Conceição do Castelo	BR	au	23	=conceicao do castelo
+Conceição do Coité	BR	1o	31	=conceicao do coite
+Conceição do Jacuípe	BR	1o	28	=conceicao do jacuipe
+Conceição do Lago-Açu	BR	44	24	=conceicao do lago acu
+Conceição do Mato Dentro	BR	f	26	=conceicao do mato dentro
+Conceição do Pará	BR	f	19	=conceicao do para
+Conceição do Rio Verde	BR	f	23	=conceicao do rio verde
+Conceição do Tocantins	BR	6y	18	=conceicao do tocantins
+Conceição dos Ouros	BR	f	22	=conceicao dos ouros
+Concentración 5 de Febrero	MX	45	11	=concentracion 5 de febrero
+Concepción	VE	o7	34	=concepcion
+Concepción	PY	1i0	34	=concepcion
+Concepción	CR	wp	24	=concepcion
+Concepción	PE	lj	23	=concepcion
+Concepción Huista	GT	lt	22	=concepcion
+Concepcion	PH	1h	21	
+Concepción	BO	hf	20	=concepcion
+Concepcion	PH	1h	20	
+Concepción	AR	fn	19	=concepcion
+Concepcion	PH	3z	18	
+Concepcion	PH	1n	18	
+Concepción	GT	rq	18	=concepcion
+Concepcion	PH	1n	17	
+Concepcion	PH	4p	16	
+Concepción	CO	ey	16	=concepcion
+Concepcion	PH	3m	15	
+Concepción	CO	7p	14	=concepcion
+Concepcion	BZ	s5	13	
+Concepción	MX	v	12	=concepcion
+Concepción Batres	SV	11a	17	=concepcion batres
+Concepción Capulac (La Ex-Hacienda)	MX	m	15	=concepcion capulac la ex hacienda
+Concepción Caro	MX	7	11	=concepcion caro
+Concepción Chimalpa	MX	5k	14	=concepcion chimalpa
+Concepción Chiquirichapa	GT	ni	22	=concepcion chiquirichapa
+Concepción Cuautla	MX	m	14	=concepcion cuautla
+Concepción de Ataco	SV	16k	21	=concepcion de ataco
+Concepción de Buenos Aires	MX	1t	19	=concepcion de buenos aires
+Concepción de Guasistagua	HN	ih	13	=concepcion de guasistagua
+Concepción de la Barranca	HN	k2	11	=concepcion de la barranca
+Concepción de la Sierra	AR	b9	21	=concepcion de la sierra
+Concepción del Bermejo	AR	e6	19	=concepcion del bermejo
+Concepción del Monte	MX	7	12	=concepcion del monte
+Concepción del Norte	HN	fm	21	=concepcion del norte
+Concepción del Oro	MX	55	21	=concepcion del oro
+Concepción del Sur	HN	fm	11	=concepcion del sur
+Concepción del Uruguay	AR	cp	32	=concepcion del uruguay
+Concepción Hidalgo	MX	5k	15	=concepcion hidalgo
+Concepción Huista	GT	lt	22	=concepcion huista
+Concepcion Ibaba	PH	1w	26	
+Concepción Jolalpan	MX	7	19	=concepcion jolalpan
+Concepción la Venta	MX	7	12	=concepcion la venta
+Concepción Las Minas	GT	107	13	=concepcion las minas
+Concepción Tutuapa	GT	mj	21	=concepcion tutuapa
+Conception Bay South	CA	c6	27	
+Concesio	IT	2	23	
+Concession	ZW	18a	19	
+Conceşti	RO	7l	15	=concesti
+Conchagua	SV	17z	16	
+Conchal	BR	u	27	
+Conchas	BR	u	24	
+Conches-en-Ouche	FR	12	18	=conches en ouche
+Conches-sur-Gondoire	FR	p	14	=conches sur gondoire
+Conchopata	PE	gf	18	
+Concón	CL	im	29	=concon
+Concord	US	1i	33	
+Concord	US	5e	33	
+Concord	US	1g	24	
+Concord	US	27	24	
+Concord	CA	2g	21	
+Concord	US	1q	14	
+Concord	US	2r	14	
+Concord	US	2f	13	
+Concord	US	1k	11	
+Concórdia	BR	2n	32	=concordia
+Concordia	CO	7p	25	
+Concordia	MX	45	21	
+Concordia	MX	80	21	
+Concordia	CO	md	20	
+Concordia	MF		20	
+Concordia	US	4o	20	
+Concordia	US	x	16	
+Concordia	PH	1h	16	
+Concordia	US	27	15	
+Concordia	HN	kq	12	
+Concórdia do Pará	BR	68	28	=concordia do para
+Concordia Sagittaria	IT	o	21	
+Concordia sulla Secchia	IT	1e	19	
+Concorezzo	IT	2	24	
+Conda	AO	ue	26	
+Conda	US	9j	26	
+Condado	CU	110	28	
+Condado	BR	52	24	
+Mauguio	FR	h	25	=condado de melguelh
+Condat	FR	3	12	
+Condat-sur-Vienne	FR	a	18	=condat sur vienne
+Conde	BR	1o	27	
+Conde	BR	42	26	
+Condé-Sainte-Libiaire	FR	p	13	=conde sainte libiaire
+Condé-Sainte-Libiaire	FR	p	13	=conde ste libiaire
+Condé-sur-Huisne	FR	12	12	=conde sur huisne
+Condé-sur-l'Escaut	FR	b	22	=conde sur lescaut
+Condé-sur-Noireau	FR	12	20	=conde sur noireau
+Condé-sur-Sarthe	FR	12	15	=conde sur sarthe
+Condé-sur-Vesgre	FR	p	11	=conde sur vesgre
+Condé-sur-Vire	FR	12	16	=conde sur vire
+Condeești	RO	b4	15	=condeesti
+Condega	NI	1n3	23	
+Condeixa-a-Nova	PT	ho	26	=condeixa a nova
+Condémbaro	MX	1c	12	=condembaro
+Condette	FR	b	16	
+Condeúba	BR	1o	25	=condeuba
+Condino	IT	4v	13	
+Condobolin	AU	2j	17	
+Condom	FR	h	21	
+Condon	US	2z	14	
+Condor	BR	18	20	
+Condoto	CO	oc	23	
+Condove	IT	15	18	
+Condrieu	FR	3	17	
+Conduaga	PH	3z	19	
+Conduratu	RO	5d	12	
+Conegliano	IT	o	27	
+Cônego Marinho	BR	f	20	=conego marinho
+Conehatta	US	4k	12	
+Conejeras	MX	7	11	
+Conejos	MX	1s	18	
+Conel	PH	3v	21	
+Conemaugh	US	5	12	
+Conestoga	US	5	12	
+Confey	IE	51	19	
+Confienza	IT	2	13	
+Confignon	CH	kk	17	
+Confins	BR	f	21	
+Conflans-en-Jarnisy	FR	e	16	=conflans en jarnisy
+Conflans-Sainte-Honorine	FR	p	28	=conflans sainte honorine
+Conflans-Sainte-Honorine	FR	p	28	=conflans ste honorine
+Confolens	FR	a	16	
+Confolens	FR	a	16	=confolents
+Coufouleux	FR	h	15	=confoleuc
+Confresa	BR	6l	27	
+Congaz	MD	1ig	23	
+Congénies	FR	h	12	=congenhas
+Congénies	FR	h	12	=congenies
+Congers	US	c	21	
+Congis-sur-Thérouanne	FR	p	14	=congis sur therouanne
+Congleton	GB	0	27	
+Conglin	CN	i	25	
+Congo	BR	42	19	
+Congomah	MU	qm	14	
+Congonhal	BR	f	22	
+Congonhas	BR	f	30	
+Congonhas do Norte	BR	f	19	
+Congonhinhas	BR	1v	21	
+Congosto	ES	3e	13	
+Congregación Calles	MX	97	12	=congregacion calles
+Congregación el Tajín	MX	l	12	=congregacion el tajin
+Congregación Hidalgo	MX	l	13	=congregacion hidalgo
+Congregación Ortíz	MX	7m	16	=congregacion ortiz
+Congregación Reforma	MX	v	12	=congregacion reforma
+Congresbury	GB	0	16	
+Congress	US	4h	14	
+Congress Heights	US	ev	21	
+Congrier	FR	t	11	
+Conguaco	GT	sc	18	
+Cognac-la-Forêt	FR	a	11	=conhac
+Conil de la Frontera	ES	y	26	
+Coningsby	GB	0	18	
+Conisbrough	GB	0	24	
+Khajuraho Group of Monuments	IN	1b	27	=conjunto de templos de khajuraho
+Conjunto Habitacional Ecológico SUTEYM	MX	7	16	=conjunto habitacional ecologico suteym
+Conjunto Habitacional el Trébol	MX	1c	13	=conjunto habitacional el trebol
+Conjunto Habitacional Villas del Pedregal	MX	1c	22	
+Hampi	IN	26	22	=conjunto monumental de hampi
+Conjunto Urbano la Loma I	MX	7	20	
+Conkal	MX	4t	21	
+Conklin	US	c	19	
+Conley	US	25	20	
+Conlie	FR	t	14	
+Connantre	FR	e	12	
+Connaux	FR	h	14	
+Conneaut	US	r	23	
+Conneaut Lakeshore	US	5	15	
+Connell	US	1y	19	
+Connellsville	US	5	21	
+Connelly Springs	US	1i	13	
+Conner	PH	bp	15	
+Connerré	FR	t	16	=connerre
+Connersville	US	2e	24	
+Connerton	US	k	15	
+Conning Towers-Nautilus Park	US	4z	21	=conning towers nautilus park
+Connor	GB	7v	14	
+Cono Norte	PE	kw	29	
+Cono Norte	PE	kw	24	
+Conon Bridge	GB	16	14	
+Conop	RO	8e	16	
+Conover	US	1i	21	
+Conquereuil	FR	t	11	
+Conques-sur-Orbiel	FR	h	15	=conques sur orbiel
+Conquista	BR	f	20	
+Conquista d'Oeste	BR	6l	17	=conquista doeste
+Conrad	US	8x	17	
+Conrad	US	34	11	
+Conroe	US	9	32	
+Consacá	CO	cv	16	=consaca
+Consandolo	IT	1e	14	
+Conscio	IT	o	11	
+Conscripto Bernardi	AR	cp	13	
+Consdorf	LU	1t1	12	
+Conselheiro Mairinck	BR	1v	17	
+Conselheiro Pena	BR	f	26	
+Conselice	IT	1e	18	
+Consell	ES	af	16	
+Conselve	IT	o	21	
+Consett	GB	0	27	
+Conshohocken	US	5	21	
+Consiglio di Rumo	IT	2	12	
+Consolação	BR	f	13	=consolacao
+Consolacion	PH	23	30	
+Consolacion	PH	1h	15	
+Consolación del Sur	CU	135	32	=consolacion del sur
+Konstanz	DE	8	32	=constanca
+Konstanz	DE	8	32	=constance
+Constance Bay	CA	2g	15	
+Constancia	MX	45	20	
+Constancia	PH	1h	16	
+Constancia del Rosario	MX	11	13	
+Constancio Farfán (La Pascuala)	MX	5m	14	=constancio farfan la pascuala
+Constant Spring	JM	w3	23	
+Constantí	ES	2q	19	=constanti
+Constantia	ZA	6e	20	
+Constantia	US	c	12	
+Constantin Brâncoveanu	RO	aq	11	=constantin brancoveanu
+Constantin Daicoviciu	RO	9z	17	
+Constantina	BR	18	22	
+Constantina	ES	y	20	
+Constantine	US	1k	14	
+Konstanz	DE	8	32	=constanza
+Constanza	DO	1au	27	
+Constitución	CL	mz	29	=constitucion
+Constitución	MX	3w	16	=constitucion
+Constitución	MX	7m	16	=constitucion
+Constitución	MX	bk	12	=constitucion
+Constitución	MX	v	11	=constitucion
+Constitución Mexicana	MX	11	12	=constitucion mexicana
+Consuegra	ES	36	22	
+Consuegra	PH	3m	17	
+Consuelo	PH	23	19	
+Consuelo	PH	1h	18	
+Consuelo	PH	3u	16	
+Consuelo Ulapa	MX	v	14	
+Contadero	CO	cv	14	
+Contai	IN	4f	32	
+Contamana	PE	vr	26	
+Contamine-sur-Arve	FR	3	13	=contamine sur arve
+Contenda	BR	1v	25	
+Contendas do Sincorá	BR	1o	18	=contendas do sincora
+Contepec	MX	1c	19	
+Contern	LU	p4	11	
+Contes	FR	1m	20	
+Contessa Entellina	IT	1r	14	
+Conţeşti	RO	6o	18	=contesti
+Conțești	RO	5s	14	=contesti
+Conțești	RO	5q	13	=contesti
+Conțești	RO	66	13	=contesti
+Conthey	CH	cz	22	
+Contigliano	IT	2h	15	
+Continental	US	r	12	
+Contla	MX	5k	28	
+Contoocook	US	5e	13	
+Contra Costa Centre	US	6	19	
+Contrada	IT	17	14	
+Contralmirante Cordero	AR	he	16	
+Contramaestre	CU	1kl	32	
+Contratación	CO	ey	18	=contratacion
+Contrecoeur	CA	1p	17	
+Contres	FR	1d	17	
+Contrexéville	FR	e	18	=contrexeville
+Controguerra	IT	61	11	
+Contuboel	GW	1m5	19	
+Contulmo	CL	j5	19	
+Contumil	PT	5y	24	
+Contumo	GW	1d7	29	
+Contursi Terme	IT	17	14	
+Contwig	DE	q	19	
+Conty	FR	b	14	
+Conversano	IT	2u	26	
+Converse	US	9	26	
+Converse	US	2e	12	
+Conversion	PH	1n	16	
+Convoy	IE	jp	13	
+Convoy	US	r	11	
+Convoy Place	CA	81	19	
+Conway	US	49	32	
+Conway	US	3i	27	
+Conway	US	k	23	
+Conway	US	5	15	
+Conway	US	1g	14	
+Conway	US	5e	14	
+Conway Springs	US	4o	12	
+Conwy	GB	39	18	
+Conyers	US	25	25	
+Conyngham	US	5	14	
+Coober Pedy	AU	7y	15	
+Cookeville	US	2z	29	
+Cookham	GB	0	19	
+Cookhouse	ZA	6t	20	
+Cookley	GB	0	13	
+Cookshire	CA	1p	11	
+Cookshire-Eaton	CA	1p	19	=cookshire eaton
+Cookstown	GB	7v	23	
+Cookstown	CA	2g	12	
+Cooktown	AU	4c	17	
+Cool	US	6	18	
+Cool Air	ZA	6z	16	
+Cool Valley	US	27	12	
+Coolah	AU	2j	12	
+Coolamon	AU	2j	15	
+Coolidge	US	4h	23	
+Coolidge Corner	US	1g	19	
+Cooloola Cove	AU	4c	15	
+Cooma	AU	2j	20	
+Coombs	CA	4d	13	
+Coomera	AU	4c	23	
+Coominya	AU	4c	12	
+Coon Rapids	US	2a	31	
+Coon Rapids	US	34	12	
+Coonabarabran	AU	2j	17	
+Coonamble	AU	2j	16	
+Coonoor	IN	4	29	
+Cooper	US	9	15	
+Cooper	US	9	15	
+Cooper City	US	k	28	
+Cooper's Camp	IN	4f	26	=coopers camp
+Cooper’s Town	BS	243	21	=coopers town
+Coopersburg	US	5	15	
+Cooperstown	US	c	15	
+Cooperstown	US	1q	12	
+Coopersville	US	1k	18	
+Coopertown	US	2z	18	
+Coos Bay	US	47	24	
+Coosada	US	2r	12	
+Cootamundra	AU	2j	20	
+Cootehill	IE	jp	14	
+Copa	CI	31	17	
+Copacabana	CO	7p	31	
+Copacabana	BO	ep	20	
+Copăcel	RO	6q	16	=copacel
+Copăcele	RO	9z	13	=copacele
+Copăcelu	RO	8y	13	=copacelu
+Copăceni	RO	8y	17	=copaceni
+Copăceni	RO	ch	16	=copaceni
+Copăceni	RO	9g	12	=copaceni
+Copaciu	RO	93	12	
+Copainalá	MX	v	21	=copainala
+El Copal	MX	v	12	=copal
+Copala	MX	1l	21	
+Copala	MX	1t	16	
+Copălău	RO	7l	21	=copalau
+Copalillo	MX	1l	21	
+Copalnic Mănăştur	RO	8i	20	=copalnic manastur
+Copán Ruinas	HN	k2	20	=copan ruinas
+Copanatoyac	MX	1l	17	
+Copándaro (Copándaro del Cuatro)	MX	1c	13	=copandaro copandaro del cuatro
+Copándaro de Galeana	MX	1c	17	=copandaro de galeana
+Copeland	US	3k	13	
+Coperchia	IT	17	16	
+Copertino	IT	2u	26	
+Copiague	US	c	26	
+Copiano	IT	2	14	
+Copila	MX	m	13	
+Coplay	US	5	17	
+Copley	US	r	23	
+Copmanthorpe	GB	0	17	
+Copoya	MX	v	21	
+Copparo	IT	1e	21	
+Coppell	US	9	29	
+Coppenbrügge	DE	j	21	=coppenbrugge
+Copper Canyon	US	9	13	
+Copperas Cove	US	9	28	
+Copperopolis	US	6	17	
+Coppet	CH	b7	15	
+Coppito	IT	61	16	
+Copplestone	GB	0	12	
+Coppull	GB	0	22	
+Copşa Mică	RO	bt	20	=copsa mica
+Copthorne	GB	0	19	
+Coqueiral	BR	f	22	
+Coqueiro Baixo	BR	18	12	
+Coqueiro Seco	BR	8l	19	
+Coqueiros do Sul	BR	18	15	
+Coquelles	FR	b	15	
+Coquí	PR	1by	17	=coqui
+Coquille	US	47	18	
+Coquimatlán	MX	ip	24	=coquimatlan
+Corabia	RO	6a	26	
+Coração de Jesus	BR	f	26	=coracao de jesus
+Coração de Maria	BR	1o	27	=coracao de maria
+Coracora	PE	11o	21	
+Corail	HT	12a	16	
+Coraki	AU	2j	12	
+Coral Gables	US	k	30	
+Coral Gables	KY		17	
+Coral Harbour	CA	um	11	
+Coral Hills	US	24	22	
+Coral Terrace	US	k	26	
+Ćoralići	BA	5p	19	=coralici
+Coralville	US	34	25	
+Coram	US	c	29	
+Coraopolis	US	5	19	
+Jorat	AZ	1xb	25	=corat
+Corato	IT	2u	29	
+Coray	FR	s	14	
+Corazón	PR	1nf	16	=corazon
+Corbais	BE	g	13	
+Corbanese	IT	o	12	
+Corbara	IT	17	14	
+Corbarieu	FR	h	12	
+Corbas	FR	3	22	
+Corbasca	RO	65	20	
+Corbeanca	RO	ch	18	
+Corbehem	FR	b	15	
+Corbeil-Essonnes	FR	p	29	=corbeil essonnes
+Corbeilles	FR	1d	13	
+Corbélia	BR	1v	25	=corbelia
+Corbelin	FR	3	14	
+Corbenay	FR	1j	13	
+Corbeni	RO	66	20	
+Corbera	ES	2t	16	
+Corbera	ES	2t	16	=corbera de alcira
+Corbera de Llobregat	ES	2q	24	
+Corbetta	IT	2	24	
+Corbi	RO	66	19	
+Corbie	FR	b	20	
+Corbigny	FR	1j	14	
+Corbii Mari	RO	5s	22	
+Corbin	US	3g	21	
+Corbins	ES	2q	13	
+Corbiţa	RO	8z	16	=corbita
+Corbola	IT	o	14	
+Corbolone	IT	o	11	
+Corbreuse	FR	p	13	
+Corbridge	GB	0	16	
+Corbu	RO	a1	20	
+Corbu	RO	6a	17	
+Corbu	RO	al	14	
+Corbu	RO	78	11	
+Corbu Nou	RO	df	11	
+Corby	GB	0	31	
+Corby Glen	GB	0	11	
+Cours-de-Pile	FR	a	13	=corc
+Corcagnano	IT	1e	16	
+Coursan	FR	h	19	=corcan
+Corchiano	IT	2h	16	
+Corcieux	FR	e	13	
+Corcolle	IT	2h	19	
+Corcoran	US	6	26	
+Corcoran	US	2a	19	
+Corcoué-sur-Logne	FR	t	15	=corcoue sur logne
+Corcova	RO	ax	21	
+Corcovado	PR	1io	13	
+Corcovado	MX	4u	13	
+Corcubión	ES	4b	14	=corcubion
+Cordăreni	RO	7l	16	=cordareni
+Cordes-sur-Ciel	FR	h	11	=cordas
+Cordău	RO	6q	13	=cordau
+Cordaville	US	1g	16	
+Cordeiro	BR	7t	26	
+Cordeirópolis	BR	u	26	=cordeiropolis
+Cordeiros	BR	1o	21	
+Cordele	US	25	23	
+Cordell	US	3k	17	
+Cordemais	FR	t	16	
+Cordenons	IT	53	24	
+Cordes Lakes	US	4h	16	
+Cordes-sur-Ciel	FR	h	11	=cordes sur ciel
+Cordignano	IT	o	19	
+Cordilheira Alta	BR	2n	18	
+Cordisburgo	BR	f	21	
+Cordislândia	BR	f	17	=cordislandia
+Córdoba	CO	dx	21	=cordoba
+Córdoba	CO	zc	19	=cordoba
+Córdoba	CO	cv	18	=cordoba
+Córdoba (Santa Leticia)	MX	l	23	=cordoba santa leticia
+Cordobilla de Lácara	ES	56	11	=cordobilla de lacara
+Cordon	PH	43	18	
+Cordon	FR	3	11	
+Cordova	US	2z	31	
+Cordova	PH	1h	16	
+Cordova	US	bi	15	
+Cordova	US	2r	14	
+Cordova	US	1i	14	
+Cordovado	IT	53	16	
+Cordovil	BR	7t	29	
+Cordry Sweetwater Lakes	US	2e	12	
+Cordun	RO	75	21	
+Coreaú	BR	4y	26	=coreau
+Coredo	IT	4v	13	
+Corella	ES	c0	21	
+Coremas	BR	42	24	
+Corenc	FR	3	18	
+Coreno Ausonio	IT	2h	12	
+Corerepe	MX	45	17	
+Coreses	ES	3e	12	
+Corfe Castle	GB	0	12	=corfe
+Corfe Castle	GB	0	12	
+Corgémont	CH	5z	13	=corgemont
+Corgeno	IT	2	12	
+Corgo	ES	4b	18	
+Corguinho	BR	aw	18	
+Cori	IT	2h	20	
+Coria	ES	56	23	
+Coria del Río	ES	y	27	=coria del rio
+Coriano	IT	1e	15	
+Coribe	BR	1o	24	
+Corigliano Calabro	IT	2k	19	
+Corigliano d'Otranto	IT	2u	19	=corigliano dotranto
+Corigliano Scalo	IT	2k	24	
+Corinaldo	IT	4r	16	
+Corinna	US	3f	15	
+Kórinthos	GR	8g	28	=corint
+Corinth	US	9	26	
+Corinth	US	4k	25	
+Corinth	US	c	15	
+Kórinthos	GR	8g	28	=corinthe
+Corinthe	LC	1ik	13	
+Kórinthos	GR	8g	28	=corintia
+Corinto	CO	if	29	
+Kórinthos	GR	8g	28	=corinto
+Corinto	BR	f	26	
+Corinto	NI	14h	26	
+Corinto	SV	1f1	16	
+Corio	IT	15	13	
+Heerlen	NL	62	33	=coriovalo
+Coripata	BO	ep	15	
+Coripe	ES	y	13	
+Coristanco	ES	4b	21	
+Corlăţel	RO	ax	14	=corlatel
+Corlăteni	RO	7l	19	=corlateni
+Corlătești	RO	5d	13	=corlatesti
+Corlay	FR	s	11	
+Corleone	IT	1r	22	
+Corleto Perticara	IT	8u	15	
+Corlim	IN	ar	20	
+Cormaia	RO	ap	22	
+Cormano	IT	2	25	
+Corme-Royal	FR	a	13	=corme royal
+Cormeilles	FR	12	12	
+Cormeilles-en-Parisis	FR	p	26	=cormeilles en parisis
+Cormelles-le-Royal	FR	12	19	=cormelles le royal
+Cormeray	FR	1d	12	
+Cormery	FR	1d	13	
+Cormicy	FR	e	11	
+Corminboeuf	CH	fp	14	
+Corminboeuf	CH	fp	14	=corminboeuf fr
+Cormons	IT	53	19	
+Cormontreuil	FR	e	20	
+Cornebarrieu	FR	h	19	=cornabarriu
+Cornaiano	IT	4v	13	
+Cornaredo	IT	2	25	
+Cornas	FR	3	15	
+Cornate d'Adda	IT	2	21	=cornate dadda
+Cornățel	RO	66	12	=cornatel
+Cornăţelu	RO	5s	15	=cornatelu
+Cornaux	CH	n2	13	
+Cornberg	DE	1z	13	
+Corné	FR	t	16	=corne
+Cornea	RO	9z	16	
+Cornebarrieu	FR	h	19	
+Cornedo Vicentino	IT	o	21	
+Corneilhan	FR	h	14	
+Corneilla-la-Rivière	FR	h	13	=corneilla
+Corneilla-del-Vercol	FR	h	13	=corneilla del vercol
+Corneilla-la-Rivière	FR	h	13	=corneilla la riviere
+Cornelia	US	25	18	
+Cornelia	ZA	aa	17	
+Corneliano d'Alba	IT	15	14	=corneliano dalba
+Cornélio Procópio	BR	1v	29	=cornelio procopio
+Cornelius	US	1i	27	
+Cornelius	US	47	23	
+Cornell	US	1q	13	
+Corneilla-la-Rivière	FR	h	13	=cornella de la ribera
+Cornellà de Llobregat	ES	2q	32	=cornella de llobregat
+Corneilla-del-Vercol	FR	h	13	=cornella del bercol
+Corneno-Galliano-Carella Mariaga	IT	2	14	=corneno galliano carella mariaga
+Corner Brook	CA	c6	25	
+Cornereva	RO	9z	18	
+Cornersville	US	2z	12	
+Corneşti	RO	5s	22	=cornesti
+Corneşti	RO	9g	15	=cornesti
+Cornești	RO	7q	12	=cornesti
+Cornetu	RO	ch	20	
+Cornetu	RO	8z	14	
+Corneville-sur-Risle	FR	12	12	=corneville sur risle
+Cornforth	GB	0	15	
+Cornholme	GB	0	14	
+Corni	RO	7l	21	
+Corni	RO	9w	16	
+Corni-Albești	RO	8j	13	=corni albesti
+Cornier	FR	3	11	
+Cornil	FR	a	13	
+Cornil	FR	a	13	=cornilh
+Cornillon-Confoux	FR	1m	12	=cornilhon e conforc
+Cornillon	HT	rk	21	
+Cornillon-Confoux	FR	1m	12	=cornillon confoux
+Cornimont	FR	e	18	
+Corning	US	c	22	
+Corning	US	6	21	
+Corning	US	49	16	
+Corning	US	34	14	
+Cornish	US	3f	12	
+Corno di Rosazzo	IT	53	16	
+Corno Giovine	IT	2	11	
+Chornobaivka	UA	7n	21	=cornobaivka
+Cournonsec	FR	h	15	=cornon lo sec
+Cournonterral	FR	h	19	=cornon lo terral
+Cornu de Jos	RO	5d	17	
+Cornu de Sus	RO	5d	18	
+Cornu Luncii	RO	5o	21	
+Chornukhy	UA	5h	16	=cornuchy
+Cornuda	IT	o	19	
+Cornuțel	RO	9z	11	=cornutel
+Cornville	US	4h	17	
+Cornville	US	3f	12	
+Cornwall	CA	2g	30	
+Cornwall	CA	136	20	
+Cornwall	US	5	18	
+Cornwall	US	c	16	
+Cornwells Heights	US	5	13	
+Corny-sur-Moselle	FR	e	14	=corny sur moselle
+Coroaci	BR	f	22	
+Coroados	BR	u	19	
+Coronel Xavier Chaves	BR	f	17	=coroas
+Coroatá	BR	44	31	=coroata
+Corocăiești	RO	5o	15	=corocaiesti
+Corocito	HN	ns	16	
+Corocotan	PH	4p	22	
+Corod	RO	9w	22	
+Coroico	BO	ep	15	
+Coroieşti	RO	8j	15	=coroiesti
+Coroisânmartin	RO	7q	14	=coroisanmartin
+Coromandel	BR	f	27	
+Coromandel	NZ	i5	14	
+Coromoro	CO	ey	12	
+Coron	PH	3z	21	
+Coron	FR	t	13	
+Corona	MX	1c	13	
+Corona de Tucson	US	4h	19	
+Coronado	US	6	26	
+Coronado	PT	5y	21	
+Coronango	MX	m	24	
+Coronation	ZA	6z	18	
+Coronda	AR	bs	26	
+Coronel Baigorria	AR	5g	12	
+Coronel Barros	BR	18	16	
+Coronel Belisle	AR	he	14	
+Coronel Bicaco	BR	18	20	
+Coronel Brandsen	AR	58	27	
+Coronel Domingos Soares	BR	1v	19	
+Coronel Dorrego	AR	58	24	
+Coronel Du Graty	AR	e6	22	
+Coronel Ezequiel	BR	5a	19	
+Coronel Freitas	BR	2n	22	
+Coronel João Pessoa	BR	5a	18	=coronel joao pessoa
+Coronel João Sá	BR	1o	24	=coronel joao sa
+Coronel José Dias	BR	48	18	=coronel jose dias
+Coronel Juan Solá	AR	dd	19	=coronel juan sola
+Coronel Macedo	BR	u	18	
+Coronel Marcelino Maridueña	EC	nu	20	=coronel marcelino mariduena
+Coronel Martínez	PY	17m	12	=coronel martinez
+Coronel Martins	BR	2n	14	
+Coronel Moldes	AR	5g	21	
+Coronel Moldes	AR	dd	19	
+Coronel Mollinedo	AR	dd	12	
+Coronel Murta	BR	f	21	
+Coronel Pacheco	BR	f	16	
+Coronel Pilar	BR	18	13	
+Coronel Pringles	AR	58	27	
+Coronel Suárez	AR	58	29	=coronel suarez
+Coronel Tito Hernández	MX	m	15	=coronel tito hernandez
+Coronel Vidal	AR	58	22	
+Coronel Vivida	BR	1v	25	
+Coronel Xavier Chaves	BR	f	17	
+Coroneo	MX	19	19	
+Coronini	RO	9z	13	
+Coronon	PH	4p	20	
+Coropceni	RO	5q	12	
+Çorovodë	AL	ie	19	=corovode
+Corowa	AU	2j	19	
+Corozal	CO	o6	30	
+Corozal	PR	2a6	27	
+Corozal	BZ	s5	26	
+Corozal	HN	pj	15	
+Corozal	MX	l	14	
+Corpeau	FR	1j	11	
+Courpière	FR	3	19	=corpeira
+Corpo Reno	IT	1e	13	
+Corpolò	IT	1e	12	=corpolo
+Ranson	US	60	19	=corporation of ranson
+Corps-Nuds	FR	s	16	=corps nuds
+Corpus	HN	r3	12	
+Corpus Christi	PY	19w	13	
+Corquilleroy	FR	1d	15	
+Corquín	HN	k2	25	=corquin
+Corral	CL	12p	19	
+Corral de Almaguer	ES	36	19	
+Corral de Barrancos	MX	9a	16	
+Corral de Bustos	AR	5g	22	
+Corral de Calatrava	ES	36	12	
+Corral de Piedra	MX	11	11	
+Corral de Piedras de Arriba	MX	19	14	
+Corral del Risco (Punta de Mita)	MX	7d	15	=corral del risco punta de mita
+Corral Falso	MX	1l	16	
+Corral Falso	MX	1l	12	
+Corral Nuevo	MX	l	17	
+Corralejo de Arriba	MX	19	11	
+Corralero	MX	11	14	
+Corrales	US	69	21	
+Corrales	CO	ak	14	
+Corrales	ES	3e	11	
+Corralillo	CU	q1	31	
+Corralillos	MX	l	12	
+Corralito	AR	5g	14	
+Corralitos	US	6	15	
+Correderos	HN	fm	12	
+Correggio	IT	1e	24	
+El Pueblito	MX	4n	32	=corregidora
+Córrego Danta	BR	f	16	=corrego danta
+Córrego do Bom Jesus	BR	f	18	=corrego do bom jesus
+Córrego do Ouro	BR	3j	15	=corrego do ouro
+Córrego Fundo	BR	f	20	=corrego fundo
+Corrego Grande	BR	2n	19	
+Córrego Novo	BR	f	16	=corrego novo
+Correia Pinto	BR	2n	24	
+Corrente	BR	48	27	
+Correntes	BR	52	25	
+Correntina	BR	1o	28	
+Corrèze	FR	a	12	=correze
+Correzzana	IT	2	16	
+Corridonia	IT	4r	21	
+Corriente 1ra. Sección	MX	3w	13	=corriente 1ra seccion
+Corrigan	US	9	13	
+Corriverton	GY	1i9	23	
+Corroios	PT	gk	30	
+Corrooy	PH	2y	15	
+Corropoli	IT	61	16	
+Corroy-le-Château	BE	g	12	=corroy le chateau
+Corroy-le-Grand	BE	g	14	=corroy le grand
+Corrubbio	IT	o	13	
+Corry	US	5	20	
+Corryong	AU	4w	12	
+Coursac	FR	a	13	=corsac
+Corsanico-Bargecchia	IT	29	13	=corsanico bargecchia
+Corsano	IT	2u	19	
+Corse	GB	0	12	
+Corsept	FR	t	15	
+Corseul	FR	s	14	
+Corsham	GB	0	23	
+Corsicana	US	9	27	
+Corsico	IT	2	28	
+Corsier	CH	kk	14	
+Corsier	CH	kk	14	=corsier ge
+Corswarem	BE	g	11	
+Cortaillod	CH	n2	18	
+Cortale	IT	2k	14	
+Cortalim	IN	ar	22	
+Čortanovci	RS	4e	14	=cortanovci
+Cortazar	MX	19	32	
+Corte	FR	f7	20	
+Corte	IT	o	12	
+Corte de' Frati	IT	2	12	=corte de frati
+Corte de Peleas	ES	56	12	
+Corte Franca	IT	2	20	
+Corte Madera	US	6	22	
+Cortegaça	PT	c9	18	=cortegaca
+Cortemaggiore	IT	1e	17	
+Cortemilia	IT	15	14	
+Cortenova	IT	2	12	
+Cortenuova	IT	2	12	
+Corteolona	IT	2	14	
+Cortês	BR	52	22	=cortes
+Cortes	PH	6m	16	
+Cortes de Baza	ES	y	15	
+Cortes de la Frontera	ES	y	17	
+Courthézon	FR	1m	19	=corteson
+Cortez	US	4g	22	
+Cortez	US	k	18	
+Cortez	PH	1h	15	
+Corte	FR	f7	20	=corti
+Cortil-Noirmont	BE	g	14	=cortil noirmont
+Cortland	US	c	26	
+Cortland	US	r	20	
+Cortland	US	n	18	
+Cortland West	US	c	12	
+Cortlandt Manor	US	c	25	
+Cortoghiana	IT	37	15	
+Cortona	IT	29	15	
+Cortona	IT	29	15	=cortone
+Coruche	PT	fu	22	
+Corujeira	PT	5y	18	
+Corujeira de Dentro	PT	j9	19	
+Corullón	ES	3e	12	=corullon
+Corumbá	BR	aw	33	=corumba
+Corumbá de Goiás	BR	3j	23	=corumba de goias
+Corumbaíba	BR	3j	22	=corumbaiba
+Corumbataí	BR	u	18	=corumbatai
+Corumbataí do Sul	BR	1v	17	=corumbatai do sul
+Corumbiara	BR	ex	21	
+Corund	RO	al	21	
+Corunna	CA	2g	19	
+Corunna	US	1k	18	
+Corupá	BR	2n	24	=corupa
+Corupo	MX	1c	14	
+Coruripe	BR	8l	30	
+Corvallis	US	47	31	
+Corvaro	IT	2h	14	
+Corvera de Asturias	ES	d7	24	=corvera
+Corvera	ES	ad	15	
+Corvera de Asturias	ES	d7	24	
+Corvino San Quirico	IT	2	11	
+Corydon	US	2e	17	
+Corydon	US	34	14	
+Corzé	FR	t	13	=corze
+Corzuela	AR	e6	23	
+Cos Cob	US	4z	20	
+Cosalá	MX	45	21	=cosala
+Cosamaloapan	MX	l	28	
+Coșani	RO	8y	13	=cosani
+Cosautlán	MX	l	19	=cosautlan
+Coşbuc	RO	ap	17	=cosbuc
+Cosby	GB	0	17	
+Coscomate del Progreso	MX	7	13	
+Coscomatepec de Bravo	MX	l	25	
+Coşeiu	RO	bl	13	=coseiu
+Cosenza	IT	2k	32	
+Coşereni	RO	b4	21	=cosereni
+Couzeix	FR	a	20	=coses
+Coşeşti	RO	66	20	=cosesti
+Cosham	GB	0	22	
+Coshocton	US	r	24	
+Cosina	PH	3u	16	
+Cosío	MX	9a	20	=cosio
+Cosio Valtellino	IT	2	19	
+Coslada	ES	70	32	
+Cosmeşti	RO	9w	21	=cosmesti
+Cosmeşti	RO	6o	17	=cosmesti
+Cosmeștii-Vale	RO	9w	12	=cosmestii vale
+Cosmópolis	BR	u	32	=cosmopolis
+Cosmopolis	US	1y	13	
+Cosmopolitan Estate	HK	sr	19	
+Cosmorama	BR	u	21	
+Coșna	RO	5o	14	=cosna
+Cosnac	FR	a	15	
+Cosne-Cours-sur-Loire	FR	1j	23	=cosne cours sur loire
+Cosne-d'Allier	FR	3	14	=cosne dallier
+Cosnes	FR	e	15	
+Cosniga-Zoppè	IT	o	15	=cosniga zoppe
+Cosoba	RO	93	16	
+Cosolapa	MX	11	21	
+Cosoleacaque	MX	l	27	
+Coşoveni	RO	6x	20	=cosoveni
+Cospeda	DE	2l	13	
+Cospicua	MT	297	24	
+Cosquín	AR	5g	26	=cosquin
+Cosrou	CI	31	20	
+Cossato	IT	15	24	
+Cossé-le-Vivien	FR	t	16	=cosse le vivien
+Cossonay	CH	b7	16	
+Costa Azul	MX	45	13	
+Costa Azul	UY	15u	11	
+Costa-Barco	IT	2	12	=costa barco
+Costa da Caparica	PT	gk	24	
+Costa de Araujo	AR	hq	19	
+Costa de Caparica	PT	gk	24	
+Costa da Caparica	PT	gk	24	=costa de caparica
+Costa del Este	AR	58	20	
+Costa di Mezzate	IT	2	16	
+Costa di Rovigo	IT	o	15	
+Costa Lambro	IT	2	12	
+Costa Marques	BR	ex	23	
+Costa Masnaga	IT	2	17	
+Costa Rica	BR	aw	27	
+Costa Rica	MX	45	26	
+Costa Rica	BR	aw	23	
+Costa Sant'Abramo	IT	2	13	=costa santabramo
+Costa Volpino	IT	2	21	
+Costabissara	IT	o	17	
+Costacabana	ES	y	12	
+Costache Negri	RO	9w	17	
+Costâna	RO	5o	12	=costana
+Costano	IT	8p	12	
+Konstanz	DE	8	32	=costanza
+Costaroni	IT	2h	13	
+Costasacate	AR	5g	12	
+Costeira do Pirajubae	BR	2n	22	
+Coşteiu	RO	7w	18	=costeiu
+Costessey	GB	0	15	
+Costeşti	RO	66	23	=costesti
+Costeşti	RO	78	19	=costesti
+Costeşti	RO	8y	18	=costesti
+Costeşti	RO	8j	18	=costesti
+Costești	RO	7l	13	=costesti
+Costești	RO	5q	13	=costesti
+Costești	RO	aj	11	=costesti
+Costeștii din Deal	RO	5s	11	=costestii din deal
+Costeştii din Vale	RO	5s	18	=costestii din vale
+Costigliole d'Asti	IT	15	14	=costigliole dasti
+Costigliole Saluzzo	IT	15	16	
+Costineşti	RO	a1	16	=costinesti
+Costişa	RO	75	18	=costisa
+Costitx	ES	af	11	
+Costuleni	RO	5q	20	
+Coșula	RO	7l	13	=cosula
+Coswig	DE	1f	26	
+Coswig	DE	2b	21	
+Cot	CR	wp	20	
+Cota	CO	8v	26	
+Cotacachi	EC	1is	21	
+Santiago de Cotagaita	BO	w0	14	=cotagaita
+Coțatcu	RO	78	13	=cotatcu
+Cotati	US	6	21	
+Cotaxtla	MX	l	12	
+Cote Lai	AR	e6	13	
+Côte-Saint-Luc	CA	1p	27	=cote saint luc
+Côte-Saint-Luc	CA	1p	27	=cote st luc
+Coteana	RO	6a	17	
+Coteau-du-Lac	CA	1p	20	=coteau du lac
+Cotegipe	BR	1o	23	
+Cotenești	RO	66	11	=cotenesti
+Kotdefè	HT	196	15	=cotes de fer
+Coteşti	RO	8z	19	=cotesti
+Cotgrave	GB	0	20	
+Cothen	NL	c2	16	
+Cotignac	FR	1m	15	
+Cotignola	IT	1e	18	
+Cotija de la Paz	MX	1c	24	
+Cotignac	FR	1m	15	=cotinhac
+Cotiporã	BR	18	17	=cotipora
+Collioure	FR	h	17	=cotlliure
+Cotmeana	RO	66	16	
+Cotmon	PH	22	16	
+Cotnari	RO	5q	22	
+Coto De Caza	US	6	24	
+Coto Laurel	PR	24t	17	
+Coto Norte	PR	1lf	13	
+Cotoca	BO	hf	25	
+Coţofăneşti	RO	65	18	=cotofanesti
+Coţofenii din Dos	RO	6x	17	=cotofenii din dos
+Coțofenii din Față	RO	6x	14	=cotofenii din fata
+Cotorina	MX	9a	12	
+Cotorra	CO	m8	25	
+Cotriguaçu	BR	6l	22	=cotriguacu
+Cotronei	IT	2k	19	
+Cottage	MU	qn	17	
+Cottage City	US	24	13	
+Cottage Grove	US	2a	28	
+Cottage Grove	US	47	22	
+Cottage Grove	US	1q	20	
+Cottage Lake	US	1y	26	
+Cottbus	DE	3y	32	
+Cottenham	GB	0	19	
+Cottesloe	AU	8d	20	
+Cottesmore	GB	0	11	
+Cottingham	GB	0	12	
+Cottleville	US	27	18	
+Cotton Tree	BZ	ou	15	
+Cottonport	US	35	14	
+Cottonwood	US	4h	23	
+Cottonwood	US	6	17	
+Cottonwood	US	6	17	
+Cottonwood	US	2r	12	
+Cottonwood	US	2a	12	
+Cottonwood Heights	US	5i	28	
+Cottonwood Shores	US	9	12	
+Cotu Vameș	RO	75	17	=cotu vames
+Cotuí	DO	1wp	33	=cotui
+Cotuit	US	1g	15	
+Cotulla	US	9	19	
+Cotumba	RO	65	13	
+Coţuşca	RO	7l	20	=cotusca
+Coubert	FR	p	13	
+Coublevie	FR	3	18	
+Coubon	FR	3	16	
+Coubron	FR	p	18	
+Couches	FR	1j	13	
+Couchey	FR	1j	12	
+Coucy-le-Château-Auffrique	FR	b	11	=coucy le chateau auffrique
+Coudekerque-Branche	FR	b	26	=coudekerque branche
+Coudekerque-Village	FR	b	12	=coudekerque village
+Coudersport	US	5	16	
+Coudoux	FR	1m	16	
+Coudun	FR	b	11	
+Couëron	FR	t	25	=coueron
+Couffé	FR	t	14	=couffe
+Coufouleux	FR	h	15	
+Courgevaux	CH	fp	11	=cougevaux
+Couhé	FR	a	14	=couhe
+Couillet	BE	g	23	
+Couilly-Pont-aux-Dames	FR	p	14	=couilly pont aux dames
+Couiza	FR	h	12	
+Coulaines	FR	t	21	
+Coulanges-lès-Nevers	FR	1j	17	=coulanges les nevers
+Coulans-sur-Gée	FR	t	12	=coulans sur gee
+Coulee Dam	US	1y	11	
+Coullons	FR	1d	15	
+Coulogne	FR	b	20	
+Coulombiers	FR	a	11	
+Coulombs	FR	1d	12	
+Coulommiers	FR	p	24	
+Coulon	FR	a	15	
+Coulonges-sur-l'Autize	FR	a	15	=coulonges sur lautise
+Coulonges-sur-l'Autize	FR	a	15	=coulonges sur lautize
+Coulounieix-Chamiers	FR	a	22	=coulounieix chamiers
+Coulsdon	GB	0	26	
+Council Bluffs	US	34	32	
+Council Grove	US	4o	16	
+Coundon	GB	0	17	
+Countesthorpe	GB	0	20	
+Country Club	US	k	29	
+Country Club Estates	US	25	21	
+Country Club Estates	US	25	21	
+Country Club Hills	US	n	24	
+Country Club Hills	US	27	12	
+Country Club Village	US	27	15	
+Country Homes	US	1y	19	
+Country Knolls	US	c	15	
+Country Lake Estates	US	x	18	
+Country Park	IT	17	13	
+Country Squire Lakes	US	2e	17	
+Country Walk	US	k	24	
+Countryside	US	2f	22	
+Countryside	US	n	20	
+Coupar Angus	GB	16	15	
+Coupeville	US	1y	15	
+Coupvray	FR	p	16	
+Cour-Cheverny	FR	1d	16	=cour cheverny
+Courbevoie	FR	p	32	
+Courcelles	BE	g	27	
+Courcelles-Chaussy	FR	e	16	=courcelles chaussy
+Courcelles-lès-Lens	FR	b	20	=courcelles les lens
+Courcelles-lès-Montbéliard	FR	1j	11	=courcelles les montbeliard
+Courcelles-sur-Seine	FR	12	13	=courcelles sur seine
+Courchelettes	FR	b	16	
+Courchevel	FR	3	14	
+Courcité	FR	t	11	=courcite
+Courçon	FR	a	12	=courcon
+Courçon	FR	a	12	=courcon daunis
+Courcouronnes	FR	p	24	
+Courcy	FR	e	13	
+Courdimanche	FR	p	20	
+Courfaivre	CH	r7	13	
+Courgenay	CH	r7	15	
+Courgenay	CH	r7	15	=courgenay ju
+Courgevaux	CH	fp	11	
+Courlay	FR	a	15	
+Courlon-sur-Yonne	FR	1j	11	=courlon sur yonne
+Courmayeur	IT	m5	16	
+Courmelles	FR	b	13	
+Cournon-d'Auvergne	FR	3	25	=cournon dauvergne
+Cournonsec	FR	h	15	
+Cournonterral	FR	h	19	
+Courpalay	FR	p	13	
+Courpière	FR	3	19	=courpiere
+Courrendlin	CH	r7	15	
+Courrière	BE	g	13	=courriere
+Courrières	FR	b	22	=courrieres
+Courroux	CH	r7	16	
+Cours-de-Pile	FR	a	13	=cours de pile
+Cours-la-Ville	FR	3	18	=cours la ville
+Cours-les-Barres	FR	1d	12	=cours les barres
+Coursac	FR	a	13	
+Coursan	FR	h	19	
+Courseulles-sur-Mer	FR	12	18	=courseulles sur mer
+Court	CH	5z	12	
+Court	CH	5z	12	=court be
+Court-Saint-Étienne	BE	g	22	=court saint etienne
+Court-Saint-Étienne	BE	g	22	=court st etienne
+Courteilles	FR	12	11	
+Courtelary	CH	5z	12	
+Courtenay	CA	4d	27	
+Courtenay	FR	1d	17	
+Courtételle	CH	r7	15	=courtetelle
+Courthézon	FR	1m	19	=courthezon
+Courtisols	FR	e	16	
+Courtland	US	2f	13	
+Courtown	IE	51	17	
+Kortrijk	BE	d	32	=courtrai
+Courtry	FR	p	20	
+Courville-sur-Eure	FR	1d	16	=courville sur eure
+Courzieu	FR	3	12	
+Cousance	FR	1j	12	
+Coushatta	US	35	15	
+Cousolre	FR	b	15	
+Coussac-Bonneval	FR	a	13	=coussac bonneval
+Coutances	FR	12	22	
+Couterne	FR	12	11	
+Couternon	FR	1j	13	
+Couthuin	BE	g	16	
+Coutiches	FR	b	15	
+Couto de Magalhães de Minas	BR	f	18	=couto de magalhaes
+Couto de Magalhães de Minas	BR	f	18	=couto de magalhaes de minas
+Couto Magalhães	BR	6y	19	=couto magalhaes
+Coutouvre	FR	3	12	
+Coutras	FR	a	21	
+Coutts Crossing	AU	2j	11	
+Couture-Saint-Germain	BE	g	13	=couture saint germain
+Couture-Saint-Germain	BE	g	13	=couture st germain
+Couva	TT	1dm	23	
+Couvet	CH	n2	16	
+Couvin	BE	g	23	
+Couvron-et-Aumencourt	FR	b	13	=couvron et aumencourt
+Coux	FR	3	13	
+Couzeix	FR	a	20	
+Couzon-au-Mont-d'Or	FR	3	15	=couzon au mont dor
+Cova Barro	ST	qo	11	
+Cova da Moura	PT	74	20	
+Cova Figueira	CV	2kr	15	
+Covaleda	ES	3e	14	
+Covăsinţ	RO	8e	17	=covasint
+Covasna	RO	es	23	
+Covasna	RO	5q	13	
+Cové	BJ	1gt	29	=cove
+Cove	GB	16	20	
+Cove	GB	0	20	
+Cove Creek	US	1i	12	
+Covedale	US	r	20	
+Covelo	ES	4b	17	
+Covelo	US	6	12	
+Covelong	IN	4	21	
+Coven	GB	0	16	
+Coventry	US	fc	28	
+Coventry Lake	US	4z	16	
+Covilhã	PT	106	25	=covilha
+Covina	US	6	30	
+Covington	US	3g	29	
+Covington	US	1y	25	
+Covington	US	25	25	
+Covington	US	35	23	
+Covington	US	2z	23	
+Covington	US	2f	20	
+Covington	US	2e	17	
+Covington	US	r	16	
+Covo	IT	2	17	
+Covolo-Levada	IT	o	15	=covolo levada
+Covrigi	RO	aj	12	
+Cow Bay	CA	81	13	
+Cowan	US	2z	14	
+Cowansville	CA	1p	22	
+Cowaramup	AU	8d	14	
+Cowarts	US	2r	14	
+Cowbit	GB	0	12	
+Cowbridge	GB	39	17	
+Cowdenbeath	GB	16	23	
+Cowell	AU	7y	12	
+Cowes	GB	0	26	
+Cowes	AU	4w	18	
+Coweta	US	3k	22	
+Cowfold	GB	0	12	
+Cowichan Bay	CA	4d	16	
+Cowie	GB	16	16	
+Cowley	GB	0	24	
+Cowpen	GB	0	18	
+Cowpen	BZ	w8	13	
+Cowpens	US	3i	15	
+Cowplain	GB	0	21	
+Cowra	AU	2j	22	
+Cox	ES	2t	20	
+Coxcatlán	MX	m	21	=coxcatlan
+Coxcatlán	MX	4u	17	=coxcatlan
+Coxe	AO	lr	19	
+Coxen Hole	HN	1d5	25	
+Coxheath	CA	81	15	
+Coxhoe	GB	0	17	
+Coxilha	BR	18	16	
+Coxim	BR	aw	28	
+Coxixola	BR	42	14	
+Coxolico	MX	m	12	
+Coxquihui	MX	l	19	
+Coxsackie	US	c	16	
+Koksijde	BE	d	26	=coxyde
+Coya	CL	mh	15	
+Coyah	GN	17x	33	
+Coyahualco	MX	1l	12	
+Coyaima	CO	dk	18	
+Coye-la-Forêt	FR	b	18	=coye la foret
+Coyhaique	CL	1h9	33	
+Coylton	GB	16	15	
+Coyoles Central	HN	gb	12	
+Coyolito	MX	l	11	
+Coyomeapan	MX	m	11	
+Coyotepec	MX	7	29	
+Coyotillos	MX	7	16	
+Coyotillos	MX	4n	14	
+Coyotitán	MX	45	13	=coyotitan
+Coyuca de Benítez	MX	1l	24	=coyuca de benitez
+Coyuca de Catalán	MX	1l	21	=coyuca de catalan
+Coyula	MX	1t	27	
+Coyuquilla Norte	MX	1l	13	
+Coyutla	MX	l	22	
+Cozad	US	7r	17	
+Cózar	ES	36	12	=cozar
+Cozes	FR	a	14	
+Cozia	RO	5q	12	
+Cozieni	RO	78	16	
+Cozmeni	RO	al	14	
+Cozmeşti	RO	5q	18	=cozmesti
+Cozotlán Norte	MX	7	13	=cozotlan norte
+Cozzana	IT	2u	13	
+CPF	YE	1jn	20	
+Crab Orchard	US	60	16	
+Crabtree	CA	1p	15	
+Crăcăoani	RO	75	16	=cracaoani
+Cracăul Negru	RO	75	12	=cracaul negru
+Crach	FR	s	17	
+Crăciunei	RO	6a	11	=craciunei
+Crăciunelu de Jos	RO	90	19	=craciunelu de jos
+Crăciuneşti	RO	7q	19	=craciunesti
+Crăciunești	RO	8i	13	=craciunesti
+Cradley Heath	GB	0	19	
+Cradock	ZA	6t	29	
+Crafers	AU	7y	14	
+Crafton	US	5	19	
+Craíbas	BR	8l	27	=craibas
+Craidorolţ	RO	9t	16	=craidorolt
+Crăiești	RO	9w	11	=craiesti
+Crăieşti	RO	7q	11	=craiesti
+Craig	US	4g	22	
+Craig	US	bi	12	
+Craig Beach	US	r	12	
+Craigavon	GB	7v	31	
+Craigburn Farm	AU	7y	15	
+Craigieburn	ZA	6z	23	
+Craiglie	AU	4c	11	
+Craignish	AU	4c	14	
+Craigsville	US	60	15	
+Crail	GB	16	13	
+Crailsheim	DE	8	28	
+Crainville	US	n	13	
+Cramerton	US	1i	18	
+Cramlington	GB	0	28	
+Crâmpoia	RO	6a	17	=crampoia
+Cran-Gevrier	FR	3	25	=cran gevrier
+Cranberry Township	US	5	27	
+Cranbrook	CA	4d	25	
+Cranbrook	GB	0	18	
+Cranbury	US	x	15	
+Cransac-les-Thermes	FR	h	14	=crancac
+Crandall	US	9	17	
+Crandon	US	1q	15	
+Crandon Lakes	US	x	12	
+Crane	US	9	18	
+Crane	US	27	12	
+Cranendonck	NL	40	25	
+Cranfield	GB	0	19	
+Cranford	US	x	26	
+Cranford	GB	0	23	
+Crângeni	RO	6o	18	=crangeni
+Crângu	RO	6o	13	=crangu
+Crângurile de Sus	RO	5s	17	=crangurile de sus
+Cranleigh	GB	0	22	
+Crans-Montana	CH	cz	22	=crans montana
+Cransac-les-Thermes	FR	h	14	=cransac
+Cransac-les-Thermes	FR	h	14	=cransac les thermes
+Cranston	US	fc	32	
+Cranves-Sales	FR	3	19	=cranves sales
+Cranwell	GB	0	13	
+Zelenogradsk	RU	jj	25	=cranz
+Craon	FR	t	19	
+Craponne	FR	3	21	
+Craponne-sur-Arzon	FR	3	16	=craponne sur arzon
+Crasna	RO	bl	21	
+Crasna	RO	aj	20	
+Crasna Vișeului	RO	8i	14	=crasna viseului
+Crasnoe	MD	ru	18	
+Crateús	BR	4y	32	=crateus
+Crauthem	LU	oe	13	
+Cravanche	FR	1j	14	
+Craven Arms	GB	0	15	
+Cravinhos	BR	u	28	
+Cravo Norte	CO	1cy	19	
+Cravolândia	BR	1o	18	=cravolandia
+Crawfordsville	US	2e	25	
+Crawfordville	US	k	18	
+Crawinkel	DE	2l	13	
+Crawley Down	GB	0	18	
+Creaca	RO	bl	17	
+Créances	FR	12	14	=creances
+Creazzo	IT	o	22	
+Crêches-sur-Saône	FR	1j	16	=creches sur saone
+Crécy-en-Ponthieu	FR	b	13	=crecy en ponthieu
+Crécy-sur-Serre	FR	b	13	=crecy sur serre
+Credaro	IT	2	15	
+Credenhill	GB	0	15	
+Crédin	FR	s	13	=credin
+Crediton	GB	0	21	
+Creech Saint Michael	GB	0	14	
+Creech Saint Michael	GB	0	14	=creech st michael
+Creedmoor	US	1i	18	
+Creek	KY		12	
+Creel	MX	7m	19	
+Creglingen	DE	8	19	
+Crégy-lès-Meaux	FR	p	18	=cregy les meaux
+Créhange	FR	e	18	=crehange
+Créhen	FR	s	13	=crehen
+Creighton	CA	cy	12	
+Creighton	US	7r	12	
+Creil	FR	b	28	
+Creil	NL	q7	14	
+Creissan	FR	h	11	
+Creissels	FR	h	13	
+Creixell	ES	2q	15	
+Crema	IT	2	27	
+Cremella	IT	2	14	
+Cremenciug	MD	ru	11	
+Crémieu	FR	3	17	=cremieu
+Cremlingen	DE	j	23	
+Cremona	IT	2	32	
+Cremona	IT	2	32	=cremone
+Cremosano	IT	2	13	
+Qrendi	MT	2cr	20	=crendi
+Creney-près-Troyes	FR	e	13	=creney pres troyes
+Črenšovci	SI	2ft	16	=crensovci
+Creola	US	2r	14	
+Créon	FR	a	16	=creon
+Crepaja	RS	4e	19	
+Crepaldo	IT	o	15	
+Crépy	FR	b	14	=crepy
+Crépy-en-Valois	FR	b	24	=crepy en valois
+Cres	HR	g4	15	
+Cres	HR	g4	15	=cres ciudad
+Cres	HR	g4	15	=cres stad
+Cres	HR	g4	15	=cres stadt
+Cres	HR	g4	15	=cres ville
+Cresaptown	US	24	18	
+Crescencio Morales (San Mateo)	MX	1c	14	=crescencio morales san mateo
+Crescent	US	3k	13	
+Crescent City	US	6	21	
+Crescent City	US	k	13	
+Crescent Head	AU	2j	13	
+Crescent Springs	US	3g	18	
+Crescentino	IT	15	20	
+Cresco	US	5	18	
+Cresco	US	34	18	
+Cresevo	MK	q9	13	
+Crespano del Grappa	IT	o	18	
+Crespellano	IT	1e	18	
+Crespiatica	IT	2	14	
+Crespières	FR	p	13	=crespieres
+Crespin	FR	b	18	
+Crespino	IT	o	12	
+Crespo	AR	cp	25	
+Cresserons	FR	12	12	
+Cressier	CH	n2	14	
+Cresskill	US	x	21	
+Cresson	US	5	13	
+Cressona	US	5	13	
+Cressy	AU	fx	11	
+Crest	FR	3	21	
+Crest	US	6	16	
+Crest Hill	US	n	26	
+Crested Butte	US	4g	13	
+Crestline	US	6	22	
+Crestline	US	r	18	
+Creston	US	34	22	
+Creston	CA	4d	19	
+Creston	US	r	15	
+Crestuma	PT	5y	16	
+Crestview	US	k	27	
+Crestview Hills	US	3g	17	
+Crestwood	US	27	23	
+Crestwood	US	n	22	
+Crestwood	US	3g	19	
+Crestwood Village	US	x	21	
+Creswell	GB	0	19	
+Creswell	US	47	19	
+Creswick	AU	4w	17	
+Crete	US	n	21	
+Crete	US	7r	20	
+Créteil	FR	p	33	=creteil
+Creţeni	RO	8y	17	=creteni
+Crețești	RO	ch	16	=cretesti
+Cretone	IT	2h	12	
+Creully	FR	12	13	
+Creuzier-le-Vieux	FR	3	16	=creuseir lo vielh
+Le Creusot	FR	1j	26	=creusot
+Creußen	DE	1	19	=creussen
+Creutzwald	FR	e	24	
+Creuzburg	DE	2l	16	
+Creuzier-le-Vieux	FR	3	16	=creuzier le vieux
+Crevacuore	IT	15	13	
+Crevalcore	IT	1e	22	
+Hrvatini	SI	1cl	12	=crevatini
+Creve Coeur	US	27	25	
+Creve Coeur	US	n	19	
+Crève Coeur	MU	qm	16	=creve coeur
+Crèvecœur-le-Grand	FR	b	17	=crevecoeur le grand
+Crevedia	RO	5s	21	
+Crevedia Mare	RO	93	20	
+Crevenicu	RO	6o	15	
+Crevillente	ES	2t	27	=crevillent
+Crevillente	ES	2t	27	
+Crevin	FR	s	14	
+Crevoladossola	IT	15	18	
+Crewe	GB	0	32	
+Crewe	US	2f	15	
+Crewkerne	GB	0	21	
+Creys-Mépieu	FR	3	12	=creys mepieu
+Creysse	FR	a	15	
+Crézancy	FR	b	12	=crezancy
+Cricău	RO	90	15	=cricau
+Criccieth	GB	39	14	
+Crichi	IT	2k	15	
+Criccieth	GB	39	14	=cricieth
+Criciova	RO	7w	15	
+Crick	GB	0	14	
+Cricket	US	1i	14	
+Crickhowell	GB	39	14	
+Cricklade	GB	0	18	
+Cricklewood	GB	0	31	
+Cricova	MD	14i	21	
+Cridersville	US	r	14	
+Crieff	GB	16	20	
+Criel-sur-Mer	FR	12	16	=criel sur mer
+Crikvenica	HR	g4	21	
+Crimmitschau	DE	1f	25	
+Crimora	US	2f	15	
+Cringleford	GB	0	15	
+Crinitz	DE	3y	13	
+Cripple Creek	US	4g	13	
+Criquebeuf-sur-Seine	FR	12	11	=criquebeuf sur seine
+Criquetot-l'Esneval	FR	12	15	=criquetot lesneval
+Crişan	RO	d5	13	=crisan
+Crişcior	RO	bx	19	=criscior
+Crişeni	RO	bl	16	=criseni
+Crisfield	US	24	16	
+Crisnée	BE	g	16	=crisnee
+Crisólita	BR	f	19	=crisolita
+Crisolles	FR	b	11	
+Crisópolis	BR	1o	26	=crisopolis
+Crisóstomos	MX	55	12	=crisostomos
+Crispano	IT	17	23	
+Crispi Cavour	IT	o	12	
+Crispiano	IT	2u	23	
+Crissey	FR	1j	15	
+Crissier	CH	b7	20	
+Crissiumal	BR	18	23	
+Cristais	BR	f	23	
+Cristais Paulista	BR	u	22	
+Cristal	BR	18	20	
+Cristal do Sul	BR	18	16	
+Cristalândia	BR	6y	20	=cristalandia
+Cristalândia do Piauí	BR	48	21	=cristalandia do piaui
+Cristália	BR	f	19	=cristalia
+Cristalina	BR	3j	32	
+Cristelo	PT	b0	14	
+Cristeros [Fraccionamiento]	MX	1t	17	=cristeros fraccionamiento
+Cristeşti	RO	7q	20	=cristesti
+Cristeşti	RO	7l	19	=cristesti
+Cristeşti	RO	5q	19	=cristesti
+Cristești	RO	5q	12	=cristesti
+Cristeștii Ciceului	RO	ap	12	=cristestii ciceului

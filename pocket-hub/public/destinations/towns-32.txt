@@ -1,0 +1,3790 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Uyar	RU	9p	23	
+Uychi	UZ	z1	27	
+Uyong	PH	2y	16	
+Uyovu	TZ	129	31	
+Uyskoye	RU	ag	21	
+Uyugan	PH	43	13	
+‘Uyūn al Jiwā’	SA	qz	24	=uyun al jiwa
+Uyuni	BO	w0	22	
+Uyutnoye	UA	30	18	
+‘Uzayr	IL	6b	17	=uzayr
+Uzda	BY	9x	22	
+Uzdin	RS	4e	17	
+Uzein	FR	a	12	
+‘Uzayr	IL	6b	17	=uzeir
+Uzemain	FR	e	11	
+Uzerche	FR	a	16	
+Uzès	FR	h	21	=uzes
+Uzeta	MX	7d	14	
+Uzgen	KG	18o	30	
+Uzhur	RU	9p	24	
+Užice	RS	67	32	=uzice
+Uzlovaya	RU	ef	30	=uzlovaia
+Uzlovaya	RU	ef	30	=uzlovaja
+Uzlovaya	RU	ef	30	
+Uznach	CH	br	19	
+Uznovë	AL	ie	16	=uznove
+Ustaritz	FR	a	19	=uztaritze
+Uzunbağ	TR	ez	16	=uzunbag
+Uzundere	TR	ox	20	
+Uzungeçit	TR	h4	19	=uzungecit
+Uzunkavak	TR	ez	11	
+Uzunköprü	TR	10c	29	=uzunkopru
+Uzunovo	RU	2v	17	
+Uzunu	RO	93	13	
+Uzhur	RU	9p	24	=uzur
+Uzveće	RS	67	12	=uzvece
+Uzwil	CH	br	23	
+Uzyn	UA	83	23	
+V.S.K.Valasai (Dindigul-Dist.)	IN	4	25	=v s k valasai dindigul dist
+VA Boston Healthcare System, Brockton Campus	US	1g	19	=va boston healthcare system brockton campus
+Vaadhoo	MV	212	13	
+Vaafla	CI	1u	21	
+Vaala	FI	10i	16	
+Vaalbank	ZA	4m	25	
+Vaale	DE	1x	12	
+Vaals	NL	62	20	
+Vaalwater	ZA	a6	25	
+Vaarala	FI	6v	16	
+Vaartbroek	NL	40	19	
+Vaas	FR	t	14	
+Vaassen	NL	50	23	
+Vác	HU	6r	28	=vac
+Văcăreni	RO	d5	16	=vacareni
+Văcăreşti	RO	5s	22	=vacaresti
+Vacaria	BR	18	31	
+Vacaville	US	6	33	
+Vaccarizzo Albanese	IT	2k	11	
+Vacchereccia	IT	29	11	
+Vaccheria	IT	15	11	
+Vacenovice	CZ	46	15	
+Vacha	RU	84	20	
+Vacha	DE	2l	17	
+Vachendorf	DE	1	14	
+Vashkivtsi	UA	3s	19	=vachkivtsi
+Vashkivtsi	UA	3s	17	=vachkivtsi
+Václavovice	CZ	5x	15	=vaclavovice
+Vacon	FR	e	13	
+Vacov	CZ	8t	13	
+Vacqueyras	FR	1m	12	
+Vacquiers	FR	h	12	
+Vácszentlászló	HU	6r	15	=vacszentlaszlo
+Văculeşti	RO	7l	16	=vaculesti
+Vad	RU	84	20	
+Vad	RO	9g	16	
+Wageningen	NL	50	28	=vada
+Vāda	IN	w	24	=vada
+Vada	IT	29	17	
+Vadakakarai	IN	14	25	
+Vadakāncheri	IN	14	24	=vadakancheri
+Badagara	IN	14	32	=vadakara
+Vadakarai Kīl Pidāgai	IN	4	26	=vadakarai kil pidagai
+Vadakkanandal	IN	4	26	
+Vadakkankulam	IN	4	22	
+Vadakkēkkād	IN	14	24	=vadakkekkad
+Vadakku Valliyūr	IN	4	27	=vadakku valliyur
+Vadakku Viravanallur	IN	4	25	
+Vadakkumbāgam	IN	14	23	=vadakkumbagam
+Vadakkumkara	IN	14	22	
+Vadāli	IN	21	25	=vadali
+Vadamadurai	IN	4	25	
+Vadanappally	IN	14	27	
+Vadapādam	IN	14	23	=vadapadam
+Vādāsinor	IN	21	29	=vadasinor
+Vădastra	RO	6a	18	=vadastra
+Vădăstriţa	RO	6a	18	=vadastrita
+Vadavalli	IN	4	29	
+Vaddeswaram	IN	3d	20	
+Vaddu	IN	26	23	
+Vădeni	RO	df	19	=vadeni
+Vadghar	IN	w	21	
+Vadi	IN	4	19	
+Vadinsk	RU	fw	18	
+Vadipatti	IN	4	27	
+vadlamuru	IN	3d	22	
+Vadlapūdi	IN	3d	25	=vadlapudi
+Vadnagar	IN	21	27	
+Vadnais Heights	US	2a	23	
+Vado	US	69	17	
+Vado	IT	1e	14	
+Vado Centro	IT	77	19	
+Vado de San Pedro	MX	7d	11	
+Vado Ligure	IT	77	21	
+Vadsø	NO	wx	22	=vadso
+Vadstena	SE	il	20	
+Vadu Crişului	RO	6q	19	=vadu crisului
+Vadu Izei	RO	8i	16	
+Vadu Moldovei	RO	5o	22	
+Vadu Moţilor	RO	90	14	=vadu motilor
+Vadu Părului	RO	5d	15	=vadu parului
+Vadu Paşii	RO	78	23	=vadu pasii
+Vadu Roșca	RO	8z	12	=vadu rosca
+Vadu Sorești	RO	78	13	=vadu soresti
+Vadue	IT	2k	12	
+Vadugappatti	IN	4	23	
+Vadul lui Vodă	MD	14i	19	=vadul lui voda
+Vadum	DK	ei	14	
+Vădurele	RO	75	12	=vadurele
+Vădurele	RO	75	11	=vadurele
+Væggerløse	DK	9v	12	=vaeggerlose
+Værløse	DK	ab	23	=vaerlose
+Vafs	IR	di	13	
+Vågåmo	NO	jh	14	=vagamo
+Vagator	IN	ar	24	
+Vagay	RU	ib	19	
+Vagen	DE	1	14	
+Vaggeryd	SE	hk	20	
+Vāghāpur	IN	w	23	=vaghapur
+Vagharshapat	AM	9y	29	
+Vaghashen	AM	fv	18	
+Vāghodia	IN	21	24	=vaghodia
+Vagholi	IN	w	28	
+Vágia	GR	92	18	=vagia
+Văgiuleşti	RO	aj	17	=vagiulesti
+Vaglio Basilicata	IT	8u	13	
+Vagney	FR	e	17	
+Vagnhärad	SE	n5	17	=vagnharad
+Vago	IT	o	18	
+Vagos	PT	c9	19	
+Vágur	FO	2lx	12	=vagur
+Vahagni	AM	h1	11	
+Vähäheikkilä	FI	f3	12	=vahaheikkila
+Vähäkyrö	FI	oj	18	=vahakyro
+Vahdat	TJ	th	30	
+Vahdat	TJ	th	21	
+Vaḩdattīyeh	IR	bj	23	=vahdattiyeh
+Vahibé	YT	187	20	=vahibe
+Vaḩīdīyeh	IR	6s	28	=vahidiyeh
+Vaḩīdīyeh	IR	6s	28	=vahidiyeh
+Vahrenheide	DE	j	22	
+Varna	IT	4v	14	=vahrn
+Vahto	FI	f3	14	
+Vaiano	IT	29	21	
+Vaiano Cremasco	IT	2	17	
+Vaida	EE	kl	11	
+Vaida-Cămăraș	RO	9g	11	=vaida camaras
+Vaideeni	RO	8y	19	
+Vaie	IT	15	13	
+Vaiges	FR	t	12	
+Vaihingen an der Enz	DE	8	27	
+Vaihingen an der Enz	DE	8	27	=vaihingen sur lenz
+Vaijāpur	IN	w	29	=vaijapur
+Vaikam	IN	14	26	
+Väike-Maarja	EE	yy	16	=vaike maarja
+Vail	US	4h	22	
+Vail	US	4g	19	
+Vailate	IT	2	18	
+Vaileka	FJ	er	20	
+Vailhauquès	FR	h	15	=vailhauques
+Vailly-sur-Aisne	FR	b	15	=vailly sur aisne
+Vailoatai	AS	16g	12	
+Vails Gate	US	c	17	
+Vaimoso	WS	19c	15	
+Vainī	TO	sp	17	=vaini
+Vayrac	FR	h	12	=vairac
+Vairano-Patenora	IT	17	16	=vairano patenora
+Vairão	PT	5y	16	=vairao
+Vairao	PF	of	15	
+Vairé	FR	t	11	=vaire
+Vaires-sur-Marne	FR	p	23	=vaires sur marne
+Vaison-la-Romaine	FR	1m	20	=vaison la romaine
+Bellerive-sur-Allier	FR	3	21	=vaissa
+Vaitape	PF	1aw	19	
+Vaitele	WS		21	
+Vaithīsvarankoil	IN	4	21	=vaithisvarankoil
+Vaitoare	PF	1yr	20	
+Vaitogi	AS	16g	13	
+Vaittilingapuram	IN	4	22	
+Vaiusu	WS	19c	16	
+Vaivre-et-Montoille	FR	1j	15	=vaivre et montoille
+Vaja	HU	a4	17	
+Vājārgāh	IR	8n	18	=vajargah
+Vayk	AM	uu	19	=vajk
+Vajont	IT	53	14	
+Vajszló	HU	mp	14	=vajszlo
+Vakarai	LK	9q	26	
+Vakfıkebir	TR	rt	29	=vakfikebir
+Vakhrushev	RU	ht	16	
+Vakhrushevo	RU	ag	18	
+Vakhrushi	RU	by	22	
+Vakhsh	TJ	ko	25	
+Vakhtan	RU	84	19	
+Vakkam	IN	14	25	
+Vakulenchuk	UA	do	15	=vakoulentchouk
+Vaksince	MK	1ay	15	
+Vakulenchuk	UA	do	15	
+Vál	HU	ds	15	=val
+Val-David	CA	1p	19	=val david
+Val-de-Meuse	FR	e	15	=val de meuse
+Val-de-Reuil	FR	12	24	=val de reuil
+Val della Torre	IT	15	17	
+Val-des-Arbres	CA	1p	29	=val des arbres
+Val-des-Monts	CA	1p	22	=val des monts
+Val-des-Sources	CA	1p	20	=val des sources
+Val di Cava	IT	29	12	
+Val-d'Isère	FR	3	13	=val disere
+Val Dor	MY	ew	32	
+Val-d'Or	CA	1p	26	=val dor
+Val-Meer	BE	d	14	=val meer
+Val-Morin	CA	1p	16	=val morin
+Val Thorens	FR	3	15	
+Val Verde	US	6	15	
+Val Verde Park	US	9	15	
+Valabhīpur	IN	21	25	=valabhipur
+Valadares	PT	5y	26	
+Valadares	PT	5y	22	
+Valadeces	MX	98	14	
+Valado de Frades	PT	eh	16	
+Valady	FR	h	12	
+Valaiyāmpattu	IN	4	22	=valaiyampattu
+Valaliky	SK	fh	18	
+Valandovo	MK	270	21	
+Valangaiman	IN	4	23	
+Vālāntaravai	IN	4	21	=valantaravai
+Vālāshāhr	IR	5l	20	=valashahr
+Valaská	SK	fz	17	=valaska
+Valašská Bystřice	CZ	8k	15	=valasska bystrice
+Valašská Polanka	CZ	8k	12	=valasska polanka
+Valašské Klobouky	CZ	8k	19	=valasske klobouky
+Valašské Meziříčí	CZ	8k	26	=valasske mezirici
+Valathoor	IN	4	19	
+Valatie	US	c	14	
+Vallauris	FR	1m	27	=valauria
+Vālavandānkottai	IN	4	22	=valavandankottai
+Valavanur	IN	4	24	
+Valavilcheleri	IN	14	22	
+Valayam	IN	14	24	
+Valbandon	HR	nc	13	
+Vålberg	SE	mn	16	=valberg
+Valbo	SE	li	20	
+Valbom	PT	5y	24	
+Valbonne	FR	1m	23	
+Valbrona	IT	2	15	
+Valburg	NL	50	13	
+Vălcani	RO	7w	13	=valcani
+Valcanneto	IT	2h	17	
+Valcău de Jos	RO	bl	17	=valcau de jos
+Vâlcele	RO	es	18	=valcele
+Vâlcele	RO	78	14	=valcele
+Vâlcele	RO	6a	11	=valcele
+Vâlcelele	RO	78	15	=valcelele
+Vâlcelele	RO	aq	14	=valcelele
+Vâlcelele de Sus	RO	6a	11	=valcelele de sus
+Valchedram	BG	8x	20	
+Valcheta	AR	he	18	
+Valchidol	BG	wd	17	
+Valcourt	CA	1p	15	
+Valdagno	IT	o	26	
+Valdahon	FR	1j	19	
+Valday	RU	jc	25	=valdai
+Valdaora di Mezzo	IT	4v	13	=valdaora
+Valdaora di Mezzo	IT	4v	13	
+Valday	RU	jc	25	
+Valdecaballeros	ES	56	12	
+Valdeflores	MX	11	11	
+Valdefresno	ES	3e	14	
+Valdefuentes	ES	56	13	
+Valdeganga	ES	36	14	
+Valdelacalzada	ES	56	16	
+Valdemārpils	LV	1ca	12	=valdemarpils
+Valdemarsvik	SE	il	17	
+Valdemorillo	ES	70	22	
+Valdemoro	ES	70	32	
+Valdengo	IT	15	14	
+Valdeolmos	ES	70	15	
+Valdepeñas	ES	36	27	=valdepenas
+Valdepeñas de Jaén	ES	y	18	=valdepenas de jaen
+Valdepolo	ES	3e	13	
+Valderas	ES	3e	14	
+Valderice	IT	1r	20	
+Valderrama	PH	1h	18	
+Valderrobres	ES	82	14	
+Valderrueda	ES	3e	11	
+Valdés	ES	y	23	=valdes
+Valdese	US	1i	18	
+Valdestillas	ES	3e	13	
+Valdetorres	ES	56	12	
+Valdetorres de Jarama	ES	70	19	
+Valdevimbre	ES	3e	11	
+Valdez	EC	1du	23	
+Valdez	US	bi	17	
+Valdezorras	ES	y	16	
+Valdice	CZ	b3	13	
+Valdice	CZ	dt	13	
+Valdilecha	ES	70	15	
+Rožna Dolina	SI	1v4	12	=valdirose
+Valdisotto	IT	2	17	
+Valdivia	CO	7p	23	
+Valdobbiadene	IT	o	20	
+Valdoie	FR	1j	19	
+Valdosta	US	25	31	
+Valdottavo	IT	29	12	
+Valdoviño	ES	4b	20	=valdovino
+Valdragone	SM	1sc	20	
+Valduggia	IT	15	12	
+Vale	GE	zd	19	
+Vale	US	47	15	
+Vale da Amoreira	PT	rl	22	
+Vale de Cambra	PT	c9	22	
+Vale de Figueira	PT	fu	14	
+Vale de Santarém	PT	fu	16	=vale de santarem
+Vale de São Domingos	BR	6l	16	=vale de sao domingos
+Vale do Anari	BR	ex	23	
+Vale do Paraíso	BR	ex	20	=vale do paraiso
+Vale do Sol	BR	18	22	
+Vale of Leven	GB	16	26	
+Vale Parish	GG		22	
+Vale Real	BR	18	20	
+Val Thorens	FR	3	15	=vale thorens
+Vale Verde	BR	18	16	
+Valea Argovei	RO	aq	17	
+Valea Arini	RO	75	12	
+Valea Arinilor	RO	65	12	
+Valea Bolvașnița	RO	9z	11	=valea bolvasnita
+Valea Borcutului	RO	ap	12	
+Valea Călugărească	RO	5d	23	=valea calugareasca
+Valea Cânepii	RO	df	12	=valea canepii
+Valea Chioarului	RO	8i	16	
+Valea Ciorii	RO	b4	15	
+Valea Cireșului	RO	6o	15	=valea ciresului
+Valea Crişului	RO	es	18	=valea crisului
+Valea Cucului	RO	5d	11	
+Valea Danului	RO	66	17	
+Valea Dragului	RO	93	18	
+Valea Dulce	RO	5d	12	
+Valea Grecului	RO	8j	13	
+Valea Iaşului	RO	66	17	=valea iasului
+Valea Ierii	RO	9g	12	
+Valea Izvoarelor	RO	7q	12	
+Valea Largă	RO	7q	15	=valea larga
+Valea Leurzii	RO	5s	13	
+Valea lui Ion	RO	65	13	
+Valea lui Mihai	RO	6q	23	
+Valea Lungă Alba Romania	RO	90	15	=valea lunga alba romania
+Valea Lungă Ogrea	RO	5s	13	=valea lunga ogrea
+Valea Lupului	RO	5q	15	
+Valea Măcrișului	RO	b4	14	=valea macrisului
+Valea Mare	RO	6a	19	
+Valea Mare	RO	8y	18	
+Valea Mare	RO	5s	16	
+Valea Mare	RO	8y	15	
+Valea Mare	RO	es	13	
+Valea Mare	RO	aj	11	
+Valea Mare-Podgoria	RO	66	16	=valea mare podgoria
+Valea Mare Pravăț	RO	66	15	=valea mare pravat
+Valea Mărului	RO	9w	16	=valea marului
+Valea Merilor	RO	6a	12	
+Valea Moldovei	RO	5o	20	
+Valea Nucarilor	RO	d5	19	
+Valea Părului	RO	78	12	=valea parului
+Valea Părului	RO	6o	11	=valea parului
+Valea Popii	RO	66	12	
+Valea Râmnicului	RO	78	15	=valea ramnicului
+Valea Rece	RO	al	15	
+Valea Roșie	RO	aq	15	=valea rosie
+Valea Seacă	RO	65	17	=valea seaca
+Valea Seacă	RO	65	15	=valea seaca
+Valea Seacă	RO	5q	15	=valea seaca
+Valea Seacă	RO	75	13	=valea seaca
+Valea Seacă	RO	9t	12	=valea seaca
+Valea Șoșii	RO	65	12	=valea sosii
+Valea Stanciului	RO	6x	21	
+Valea Strâmbă	RO	al	13	=valea stramba
+Valea Teilor	RO	d5	14	
+Valea Ursului	RO	75	19	
+Valea Viilor	RO	bt	15	
+Valea Vinului	RO	9t	16	
+Valea Vișeului	RO	8i	14	=valea viseului
+Valea Voievozilor	RO	5s	16	
+Válega	PT	c9	20	=valega
+Valeggio sul Mincio	IT	o	21	
+Valemount	CA	4d	11	
+Valença	BR	1o	33	=valenca
+Valença	BR	7t	32	=valenca
+Valence	FR	3	32	=valenca
+Valenza	PT	11b	24	=valenca
+Valença do Piauí	BR	48	26	=valenca do piaui
+Valençay	FR	1d	16	=valencay
+Valence	FR	3	32	
+Valence	FR	h	19	
+Valence-d'Albigeois	FR	h	12	=valence dalbigeois
+Valence-sur-Baïse	FR	h	12	=valence sur baise
+Valencia	EC	12o	25	
+Valencia	CO	m8	23	
+Valencia	PH	23	19	
+Valencia	PH	3m	17	
+Valencia	PH	23	17	
+Valencia	PH	23	15	
+Valencia	US	69	15	
+Valencia de Alcántara	ES	56	20	=valencia de alcantara
+Valencia de Cerro Gordo	MX	19	13	
+Valencia de Don Juan	ES	3e	18	
+Valencia del Ventoso	ES	56	15	
+Valencia West	US	4h	22	
+Valencianita	MX	19	16	
+Valenciennes	FR	b	29	
+Valencin	FR	3	15	
+Valencina de la Concepción	ES	y	21	=valencina de la concepcion
+Valensole	FR	1m	15	=valencola
+Văleni	RO	8j	20	=valeni
+Văleni	RO	6a	18	=valeni
+Văleni	RO	8j	17	=valeni
+Văleni	RO	8i	13	=valeni
+Văleni-Dâmbovița	RO	5s	16	=valeni dambovita
+Văleni-Podgoria	RO	66	11	=valeni podgoria
+Vălenii de Munte	RO	5d	23	=valenii de munte
+Vălenii de Mureș	RO	7q	12	=valenii de mures
+Vălenii Șomcutei	RO	8i	11	=valenii somcutei
+Valensole	FR	1m	15	
+Valentano	IT	2h	16	
+Valente	BR	1o	27	
+Valente Diaz	MX	l	27	
+Valentigney	FR	1j	23	
+Valentim Gentil	BR	u	24	
+Valentín Alsina	AR	58	29	=valentin alsina
+Valentín Gómez Farías	MX	7m	20	=valentin gomez farias
+Valentine	US	7r	17	
+Valenton	FR	p	23	
+Valenza	IT	15	25	
+Valenza	PT	11b	24	
+Valenzano	IT	2u	24	
+Valenzatico	IT	29	14	
+Valenzuela	ES	y	13	
+Våler	NO	jh	13	=valer
+Valera Fratta	IT	2	13	
+Valleraugue	FR	h	11	=valerauga
+Valergues	FR	h	14	
+Valerianovsk	RU	6h	15	
+Valerik	RU	b1	20	
+Valério	BR	6y	18	=valerio
+Valeryanivka	UA	4q	11	
+Vāleshābād	IR	cq	12	=valeshabad
+Valensole	FR	1m	15	=valesole
+Valfabbrica	IT	8p	13	
+Valfenera	IT	15	13	
+Valff	FR	e	12	
+Valfin-lès-Saint-Claude	FR	1j	23	=valfin les saint claude
+Valfin-lès-Saint-Claude	FR	1j	23	=valfin les st claude
+Valframbert	FR	12	13	
+Valga	EE	1xq	27	
+Valga	ES	4b	20	
+Valganna	IT	2	13	
+Valgatara	IT	o	12	
+Valgreghentino	IT	2	16	
+Valguarnera Caropepe	IT	1r	21	
+Valhalla	US	c	16	
+Valī‘aşr	IR	5l	12	=vali asr
+Vālia	IN	21	11	=valia
+Valya Kuzmyna	UA	3s	14	=valia kouzmyna
+Valīābād	IR	64	17	=valiabad
+Valyava	UA	3s	13	=valiava
+Valinda	US	6	26	
+Vălişoara	RO	bx	14	=valisoara
+Valje	SE	7j	11	
+Valjevo	RS	67	32	
+Valka	LV	2nc	22	
+Valkeakoski	FI	ia	26	
+Valkenburg	NL	6g	18	
+Valkenburg	NL	62	17	
+Valkenswaard	NL	40	27	
+Valkó	HU	6r	15	=valko
+Valky	UA	79	23	
+Valderrobres	ES	82	14	=vall de roures
+Vallà	IT	o	15	=valla
+Valla	SE	x2	13	
+Valla	SE	n5	13	
+Valla Beach	AU	2j	12	
+Vallabh Vidyanagar	IN	21	28	
+Vallabrègues	FR	h	12	=vallabregues
+Vallachira	IN	14	23	
+Vallada	ES	2t	17	
+Valladolid	MX	4t	30	
+Valladolid	HN	nd	17	
+Valladolid	MX	9a	13	
+Valladolid	MX	4t	30	=valladolid yucatan
+Vallālappatti	IN	4	21	=vallalappatti
+Vall'Alta	IT	2	13	=vallalta
+Vallam	IN	4	24	
+Vallarsa	IT	4v	13	
+Vallata	IT	17	14	
+Vallauris	FR	1m	27	
+Vallda	SE	j7	18	
+Valldemossa	ES	af	14	
+Valle Aurina - Ahrntal	IT	4v	19	=valle aurina ahrntal
+Valle de Ángeles	HN	gh	18	=valle de angeles
+Valle de Ángeles	HN	ih	11	=valle de angeles
+Valle de Banderas	MX	7d	22	
+Valle de Bravo	MX	7	27	
+Valle de Guadalupe	MX	1t	19	
+Francisco Zarco	MX	91	16	=valle de guadalupe
+Valle de Guanape	VE	s1	25	
+Valle de Ignacio Allende	MX	7m	19	
+Valle de Juárez	MX	1t	19	=valle de juarez
+Valle de Juárez	MX	97	12	=valle de juarez
+Valle de la Serena	ES	56	13	
+Valle de Lincoln	MX	97	19	
+Valle de los Girasoles [Fraccionamiento]	MX	1t	13	=valle de los girasoles fraccionamiento
+Valle de Riscó	PA	wn	12	=valle de risco
+Valle de San José	CO	ey	16	=valle de san jose
+Valle de San Juan	CO	dk	14	
+Valle de Santa Ana	ES	56	12	
+Valle de Santiago	MX	19	32	
+Valle de Vaquerías	MX	97	16	=valle de vaquerias
+Valle de Vázquez	MX	5m	12	=valle de vazquez
+Valle de Zaragoza	MX	7m	16	
+Valle del Guamuez	CO	za	22	
+Valle del Río	MX	1l	13	=valle del rio
+Valle de Riscó	PA	wn	12	=valle del risco
+Valle di Cadore	IT	o	13	
+Valle di Casies - Gsies	IT	4v	15	=valle di casies gsies
+Lenggong	MY	bg	23	=valle di lenggong
+Valle di Maddaloni	IT	17	15	
+Valle di Vado	IT	77	13	
+Valle Dorado Inn	MX	1t	22	
+Valle Hermoso	MX	98	31	
+Valle Hermoso	AR	5g	19	
+Valle Hermoso	PH	23	15	
+Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]	MX	9a	14	=valle huejucar fraccionamiento popular fraccionamiento
+Valle Lomellina	IT	2	14	
+Valle Luz	MX	1l	13	
+Valle Martella	IT	2h	18	
+Valle Mosso	IT	15	14	
+Valle San Bartolomeo	IT	15	12	
+Valle San Francisco	NI	12s	15	
+Valle Santa	IT	2h	14	
+Valle Verde	MX	1c	13	
+Valle Vista	US	6	24	
+Valle Vista	US	4h	13	
+Vallecillo	HN	gh	14	
+Vallecitos de Zaragoza	MX	1l	14	
+Vallecorsa	IT	2h	15	
+Vallecrosia	IT	77	20	
+Valledolmo	IT	1r	17	
+Valledoria	IT	37	17	
+Vallée-des-Rivières	CA	5v	18	=vallee des rivieres
+Vallée-Jonction	CA	1p	14	=vallee jonction
+Vallefiorita	IT	2k	14	
+Valleggia	IT	77	16	
+Jagodje	SI	23i	15	=valleggia
+Vallegrande	BO	hf	21	
+Vallehermosa	ES	8f	16	
+Vallehermoso	PH	23	22	
+Vallehermosa	ES	8f	16	=vallehermoso
+Valleiry	FR	3	15	
+Vallejo (Porvenir Vallejo)	MX	45	11	=vallejo porvenir vallejo
+Vallejuelo	DO	18x	19	
+Vallelunga Pratameno	IT	1r	17	
+Vallenar	CL	16q	30	
+Vallendar	DE	q	21	
+Vallensbæk	DK	ab	25	=vallensbaek
+Vallentuna	SE	bb	29	
+Vallerano	IT	2h	15	
+Valleraugue	FR	h	11	
+Vallermosa	IT	37	13	
+Valleroy	FR	e	15	
+Vallese	IT	o	16	
+Valleseco	ES	8f	18	
+Vallet	FR	t	21	
+Valley	US	2r	22	
+Valley	DE	1	16	
+Valley	GB	39	15	
+Valley	US	7r	15	
+Valley Center	US	6	22	
+Valley Center	US	4o	20	
+Valley City	US	du	21	
+Valley Cottage	US	c	22	
+Valley East	CA	2g	25	
+Valley Falls	US	fc	23	
+Valley Falls	US	3i	20	
+Valley Falls	US	4o	12	
+Valley Grande	US	2r	17	
+Valley Green	US	5	17	
+Valley Hill	US	1i	14	
+Valley Mills	US	9	12	
+Valley of Peace	BZ	ou	17	
+Valley Park	US	27	20	
+Valley Springs	US	6	17	
+Valley Station	US	3g	26	
+Valley Stream	US	c	28	
+Valley View	US	5	16	
+Valley View	US	r	14	
+Valley View	US	5	13	
+Valley Waters	CA	5v	18	
+Valleymount	IE	51	14	
+Valleyview	CA	7b	14	
+Vallfogona de Balaguer	ES	2q	14	
+Vallgorguina	ES	2q	16	
+Valli	IT	o	12	
+Vallières	FR	3	13	=vallieres
+Vallio Terme	IT	2	12	
+Valliquerville	FR	12	12	
+Vallirana	ES	2q	24	
+Vallmoll	ES	2q	13	
+Vallo della Lucania	IT	17	20	
+Ballobar	ES	82	11	=vallobar
+Valloire	FR	3	12	
+Vallon-en-Sully	FR	3	14	=vallon en sully
+Vallon-Pont-d'Arc	FR	3	15	=vallon pont darc
+Vallonga	IT	o	12	
+Vallorbe	CH	b7	16	
+Valls	ES	2q	26	
+Valmadonna	IT	15	13	
+Valmadrera-Caserta	IT	2	23	=valmadrera
+Valmadrera-Caserta	IT	2	23	=valmadrera caserta
+Balmaseda	ES	94	21	=valmaseda
+Valmeyer	US	n	12	
+Valmiera	LV	1r4	30	
+Valmojado	ES	36	16	
+Valmondois	FR	p	12	
+Valmont	FR	e	17	
+Valmontone	IT	2h	23	
+Valmorea	IT	2	15	
+Valognes	FR	12	21	
+Valongo	PT	5y	27	
+Valongo	PT	c9	19	
+Valoua	CI	32	19	
+Valpaços	PT	tu	19	=valpacos
+Valparai	IN	4	33	
+Valparaiso	US	2e	29	
+Valparaíso	BR	u	26	=valparaiso
+Valparaíso	MX	55	24	=valparaiso
+Valparaíso	CO	wo	21	=valparaiso
+Valparaiso	US	k	19	
+Valparaíso	CO	7p	18	=valparaiso
+Valperga	IT	15	15	
+Valpoi	IN	ar	21	
+Valpovo	HR	ii	21	
+Valras-Plage	FR	h	18	=valras plage
+Valréas	FR	1m	22	=valreas
+Valrico	US	k	28	
+Valros	FR	h	12	
+Vals Platz	CH	ha	11	=vals
+Vals-les-Bains	FR	3	17	=vals les bains
+Vals Platz	CH	ha	11	
+Vals-près-le-Puy	FR	3	17	=vals pres le puy
+Valsad INA	IN	21	12	
+Valsequillo de Gran Canaria	ES	8f	21	
+Valsinni	IT	8u	13	
+Valstrona	IT	15	12	
+Valteró	GR	3o	11	=valtero
+Valthe	NL	dz	11	
+Valthermond	NL	dz	17	
+Valtice	CZ	46	17	
+Valtierra	ES	c0	15	
+Valtierrilla	MX	19	23	
+Valtimo	FI	qk	15	
+Valtournenche	IT	m5	15	
+Valu lui Traian	RO	a1	22	
+Valūjā	IR	64	14	=valuja
+Valuyki	RU	gt	28	
+Valvachatottam	IN	4	25	
+Valvasone	IT	53	14	
+Valvedditturai	LK	f1	32	
+Valverde	ES	8f	19	
+Valverde	IT	1r	19	
+Valverde de Júcar	ES	36	13	=valverde de jucar
+Valverde de la Virgen	ES	3e	18	
+Valverde de Leganés	ES	56	17	=valverde de leganes
+Valverde de Mérida	ES	56	12	=valverde de merida
+Valverde del Camino	ES	y	23	
+Valverde del Fresno	ES	56	15	
+Valvedditturai	LK	f1	32	=valvettithurai
+Valya Kuzmyna	UA	3s	14	
+Valyanivske	UA	6k	17	
+Valyava	UA	3s	13	
+Vama	RO	5o	21	
+Vama	RO	9t	18	
+Vamberk	CZ	b3	18	
+Vamdrup	DK	85	19	
+Vammala	FI	ia	24	
+Vamo	US	k	18	
+Vamos Tamaulipas	MX	98	14	
+Vámosgyörk	HU	eg	14	=vamosgyork
+Vámospércs	HU	g2	19	=vamospercs
+Vampolieri l	IT	1r	12	
+Vampula	FI	mk	14	
+Vamvakoú	GR	ah	11	=vamvakou
+Van	US	9	16	
+Van Alstyne	US	9	17	
+Van Buren	US	49	27	
+Van Buren	US	3f	14	
+Van Horn	US	9	15	
+Van Lear	US	3g	11	
+Van Meter	US	34	12	
+Van Ness	US	ev	22	
+Van Stadensrus	ZA	aa	15	
+Van	US	9	16	=van texas
+Vạn Thạnh	VN	1am	18	=van thanh
+Vân Tùng	VN	wa	22	=van tung
+Van Vleck	US	9	14	
+Van Wert	US	r	23	
+Van Wyksvlei	ZA	hl	14	
+Vana-Antsla	EE	274	13	=vana antsla
+Vanadjou	KM	g6	14	
+Vanak	IR	5u	13	
+Vanambouani	KM	g6	13	=vanamboini
+Vanambouani	KM	g6	13	
+Vānān	IR	at	16	=vanan
+Vanand	AM	9y	12	
+Vānāpādi	IN	4	19	=vanapadi
+Vanashen	AM	ao	16	
+Vanáton	GR	l2	12	=vanaton
+Vânători	RO	8z	20	=vanatori
+Vânători	RO	ax	19	=vanatori
+Vânători	RO	9w	19	=vanatori
+Vânători	RO	7q	18	=vanatori
+Vânători	RO	5q	13	=vanatori
+Vânători	RO	5q	12	=vanatori
+Vânători	RO	8e	12	=vanatori
+Vânători-Neamţ	RO	75	20	=vanatori neamt
+Vânătorii Mari	RO	93	13	=vanatorii mari
+Vânătorii Mici	RO	93	20	=vanatorii mici
+Vanavara	RU	9p	16	
+Vanavasi	IN	4	20	
+Vance	US	2r	13	
+Vance	BE	g	12	
+Vanceburg	US	3g	14	
+Vanchikivtsi	UA	3s	16	
+Vancleave	US	4k	19	
+Vandalia	US	r	24	
+Vandalia	US	n	21	
+Vandalia	US	27	18	
+Vandalūr	IN	4	24	=vandalur
+Vandans	AT	c7	16	
+Vandavāsi	IN	4	27	=vandavasi
+Vandenberg Space Force Base	US	6	17	
+Vandenberg Village	US	6	20	
+Vander	US	1i	12	
+Vandercook Lake	US	1k	18	
+Vandergrift	US	5	19	
+Vanderhoof	CA	4d	18	
+Vandiver	US	2r	12	
+Vandiyūr	IN	4	27	=vandiyur
+Vandœuvre-lès-Nancy	FR	e	28	=vandoeuvre les nancy
+Vandœuvres	CH	kk	16	=vandoeuvres
+Vandoies - Vintl	IT	4v	16	=vandoies vintl
+Vändra	EE	133	16	=vandra
+Więcbork	PL	8o	20	=vandsburg
+Vanegas	MX	4u	17	
+Vänersborg	SE	6w	27	=vanersborg
+Vang	NO	jh	14	
+Vang Vieng	LA	1xt	26	
+Vangaindrano	MG	1d1	29	
+Vangani	IN	w	23	
+Vanganūr	IN	4	20	=vanganur
+Vangaži	LV	25f	17	=vangazi
+Vanhakartano	FI	6v	12	
+Vani	GE	s9	17	
+Vaniébotifla	CI	1u	16	=vaniebotifla
+Vanier	CA	2g	25	
+Vanimo	PG	25y	27	
+Vanini	BR	18	14	
+Vanino	RU	gz	25	
+Vaniyambadi	IN	4	33	
+Vāniyamkulam	IN	14	24	=vaniyamkulam
+Vanj	TJ	1dz	17	
+Vânju-Mare	RO	ax	20	=vanju mare
+Vânjuleţ	RO	ax	15	=vanjulet
+Vank	AZ	21r	12	
+North Vanlaiphai	IN	lk	17	=vanlaiphai do norte
+Vānlūjeq	IR	5c	12	=vanlujeq
+Vanmēnād	IN	14	21	=vanmenad
+Vännäs	SE	ic	19	=vannas
+Vännäsby	SE	ic	13	=vannasby
+Vannes	FR	s	31	
+Vanrhynsdorp	ZA	6e	21	
+Vānsada	IN	21	24	=vansada
+Vansbro	SE	iq	15	
+Vanse	NO	nn	14	
+Vantaanlaakso	FI	6v	16	
+Vanchikivtsi	UA	3s	16	=vantchykivtsi
+Vanthli	IN	21	24	
+Vanttila	FI	6v	15	
+Vanūsh	IR	64	16	=vanush
+Vanves	FR	p	27	
+Vanyarc	HU	k8	12	
+Vanzaghello	IT	2	19	
+Vanzago	IT	2	20	
+Vao	NC	114	14	
+Vaou	CI	1u	23	
+Vapaala	FI	6v	18	
+Vápenná	CZ	7a	12	=vapenna
+Vapi INA	IN	21	28	
+Vapleu	CI	10	12	
+Vapnyarka	UA	az	21	=vapniarca
+Vapnyarka	UA	az	21	=vapniarka
+Vapnyarka	UA	az	21	=vapnjarka
+Vapnyarka	UA	az	21	
+Vaprio d'Adda	IT	2	21	=vaprio dadda
+Vaquerías	MX	1t	11	=vaquerias
+Vaqueros	AR	dd	21	
+Vār	IR	ae	19	=var
+Vara	SE	6w	19	
+Varadarājampettai	IN	4	21	=varadarajampettai
+Varades	FR	t	17	
+Vărădia	RO	9z	14	=varadia
+Vărădia de Mureş	RO	8e	16	=varadia de mures
+Varago	IT	o	15	
+Varakļāni	LV	2ne	17	=varaklani
+Varalé	CI	3c	12	=varale
+Varallo	IT	15	19	
+Varallo Pombia	IT	15	18	
+Varallo	IT	15	19	=varallo sesia
+Varam	IN	14	25	
+Varamballi	IN	26	20	
+Varangaon	IN	w	29	
+Varangéville	FR	e	18	=varangeville
+Varano Borghi	IT	2	15	
+Varano De' Melegari	IT	1e	13	=varano de melegari
+Varano De' Melegari	IT	1e	13	=varano demelegari
+Varapodio	IT	2k	15	
+Varappuzha	IN	14	27	
+Varash	UA	e3	29	
+Vărăşti	RO	93	21	=varasti
+Vărăști	RO	aq	12	=varasti
+Văratec	RO	5o	13	=varatec
+Varāvī	IR	5l	18	=varavi
+Varāyneh	IR	d1	14	=varayneh
+Varaždin	HR	pf	32	=varazdin
+Varaždin Breg	HR	pf	13	=varazdin breg
+Varaždinske Toplice	HR	pf	14	=varazdinske toplice
+Varazqān	IR	5c	20	=varazqan
+Varazze	IT	77	23	
+Varberg	SE	j7	29	
+Vărbila	RO	5d	13	=varbila
+Vărbilău	RO	5d	21	=varbilau
+Varbitsa	BG	13j	17	
+Varbo	CI	3c	13	
+Varbó	HU	9c	11	=varbo
+Vårby	SE	bb	22	=varby
+Varca	IN	ar	19	
+Varch’a	GE	fy	16	=varcha
+Vârciorog	RO	6q	16	=varciorog
+Vârciorova	RO	9z	12	=varciorova
+Várda	GR	9f	17	=varda
+Vardablur	AM	h1	11	
+Vardadzor	AM	fv	16	
+Vardaman	US	4k	12	
+Vardanashen	AM	9y	12	
+Vardane	RU	3q	19	
+Vardanjān	IR	at	18	=vardanjan
+Varde	DK	85	25	
+Vardenik	AM	fv	21	
+Vardenis	AM	fv	23	
+Vardø	NO	wx	15	=vardo
+Vare Chiquichuca	MX	7	13	
+Varedo	IT	2	23	
+Vareiá	GR	jb	12	=vareia
+Varel	DE	j	26	
+Vareli	IN	21	22	
+Varen	CH	cz	12	
+Varėna	LT	zv	22	=varena
+Senoji Varėna	LT	zv	11	=varena
+Varennes-sur-Allier	FR	3	18	=varenas
+Varengeville-sur-Mer	FR	12	12	=varengeville sur mer
+Varenikovskaya	RU	3q	24	
+Varennes	CA	1p	26	
+Varennes-Jarcy	FR	p	14	=varennes jarcy
+Varennes-le-Grand	FR	1j	14	=varennes le grand
+Varennes-Saint-Sauveur	FR	1j	11	=varennes saint sauveur
+Varennes-Saint-Sauveur	FR	1j	11	=varennes st sauveur
+Varennes-sur-Allier	FR	3	18	=varennes sur allier
+Varennes-sur-Loire	FR	t	14	=varennes sur loire
+Varennes-sur-Seine	FR	p	17	=varennes sur seine
+Varennes-Vauzelles	FR	1j	22	=varennes vauzelles
+Vareš	BA	5p	20	=vares
+Varese	IT	2	33	
+Varetz	FR	a	14	
+Vârfu Câmpului	RO	7l	16	=varfu campului
+Vârfuri	RO	5s	16	=varfuri
+Vârfurile	RO	8e	18	=varfurile
+Vårgårda	SE	6w	20	=vargarda
+Vargas	PH	1n	16	
+Vargas	MX	l	15	
+Vargashi	RU	l6	22	
+Vărgata	RO	7q	15	=vargata
+Vargeão	BR	2n	17	=vargeao
+Vargem	BR	u	22	
+Vargem	BR	2n	16	
+Vargem Alegre	BR	f	19	
+Vargem Alta	BR	au	25	
+Vargem Bonita	BR	2n	18	
+Vargem Bonita	BR	f	15	
+Vargem Grande	BR	44	30	
+Vargem Grande do Rio Pardo	BR	f	18	
+Vargem Grande do Sul	BR	u	29	
+Vargem Grande Paulista	BR	u	31	
+Vârghiş	RO	es	15	=varghis
+Vargön	SE	6w	19	=vargon
+Varhaug	NO	jw	18	
+Vári	GR	6j	24	=vari
+Vári	GR	i3	12	=vari
+Variaş	RO	7w	21	=varias
+Varilhes	FR	h	16	
+Varín	SK	ai	17	=varin
+Varin	KH	13l	13	
+Varisto	FI	6v	15	
+Varjão	BR	kz	21	=varjao
+Varjão	BR	3j	17	=varjao
+Varjão de Minas	BR	f	20	=varjao de minas
+Varjavī	IR	5c	16	=varjavi
+Varjota	BR	4y	25	
+Varkala	IN	14	29	
+Varkaus	FI	mg	25	
+Vark’etili	GE	117	16	=varketili
+Varlamovo	RU	cx	17	
+Vârlezi	RO	9w	16	=varlezi
+Varmahang	IR	mx	12	
+Varna	RU	ag	22	
+Varna	IT	4v	14	
+Varna	RS	67	13	
+Varnāmkhvāst	IR	5u	25	=varnamkhvast
+Värnamo	SE	hk	26	=varnamo
+Varnávas	GR	6j	14	=varnavas
+Varnavino	RU	84	17	
+Varnell	US	25	14	
+Varniţa	MD	1m0	18	=varnita
+Varnița	RO	5d	11	=varnita
+Varnsdorf	CZ	9h	24	
+Varnville	US	3i	14	
+Varois-et-Chaignot	FR	1j	14	=varois et chaignot
+Városföld	HU	9b	15	=varosfold
+Varoška Rijeka	BA	5p	20	=varoska rijeka
+Varpaisjärvi	FI	mg	16	=varpaisjarvi
+Várpalota	HU	le	27	=varpalota
+Varphalia	IN	w	20	
+Varrains	FR	t	12	
+Varre-Sai	BR	7t	22	=varre sai
+Varreddes	FR	p	14	
+Varrel	DE	j	12	
+Vars	FR	a	13	
+Vărşag	RO	al	14	=varsag
+Varsak	TR	7h	23	
+Varsenare	BE	d	19	
+Varser	AM	fv	13	
+Varshets	BG	8x	22	
+Varsoli	IN	w	22	
+Varsseveld	NL	50	19	
+Vårsta	SE	bb	15	=varsta
+Vartej	IN	21	23	
+Vârteju	RO	ch	14	=varteju
+Vartholomió	GR	9f	20	=vartholomio
+Varto	TR	1f3	26	
+Vârtoapele de Jos	RO	6o	17	=vartoapele de jos
+Vârtoapele de Sus	RO	6o	13	=vartoapele de sus
+Vârtop	RO	6x	15	=vartop
+Vartykivtsi	UA	3s	13	
+Varva	UA	d9	22	
+Varvarivka	UA	5h	14	
+Varvásaina	GR	9f	11	=varvasaina
+Vary	UA	2s	16	
+Varybóbi	GR	6j	14	=varybobi
+Varzaneh	IR	5u	23	
+Várzea	BR	5a	19	=varzea
+Várzea	BR	42	16	=varzea
+Várzea	PT	b0	14	=varzea
+Várzea Alegre	BR	4y	29	=varzea alegre
+Várzea Alegre	BR	4y	26	=varzea alegre
+Várzea Branca	BR	48	19	=varzea branca
+Várzea da Palma	BR	f	28	=varzea da palma
+Várzea da Roça	BR	1o	24	=varzea da roca
+Várzea do Poço	BR	1o	21	=varzea do poco
+Várzea Grande	BR	48	18	=varzea grande
+Várzea Nova	BR	1o	23	=varzea nova
+Varzedo	BR	1o	22	
+Varzelândia	BR	f	25	=varzelandia
+Varzeqān	IR	5c	11	=varzeqan
+Varzi	IT	2	15	
+Varzo	IT	15	14	
+Varzob	TJ	th	15	
+Varzy	FR	1j	13	
+Vășad	RO	6q	11	=vasad
+Vasanello	IT	2h	17	
+Vásárosnamény	HU	a4	23	=vasarosnameny
+Bazas	FR	a	19	=vasats
+Vaşcău	RO	6q	16	=vascau
+Vashkivtsi	UA	3s	19	
+Vashkivtsi	UA	3s	17	
+Vashon	US	1y	22	
+Vashon	US	1y	22	=vashon island
+Vasīān	IR	nz	14	=vasian
+Vasilaţi	RO	aq	22	=vasilati
+Vasilevo	MK	2nf	27	
+Vasiliká	GR	3o	22	=vasilika
+Vasilikí	GR	ah	13	=vasiliki
+Vasilikón	GR	92	20	=vasilikon
+Vasylivka	UA	2p	18	=vasilivka
+Vasylivka	UA	2p	12	=vasilivka
+Vasil’sursk	RU	84	11	=vasilsoersk
+Vasil’sursk	RU	84	11	=vasilsursk
+Vasilyevichy	BY	l1	16	
+Vasilyevka	UA	30	12	
+Vasil’yevo	RU	dm	24	=vasilyevo
+Vasil’yevskiy Mokh	RU	d6	15	=vasilyevskiy mokh
+Vasind	IN	w	25	
+Vasiutyntsi	UA	9i	13	
+Vaskelovo	RU	7o	23	
+Vas’kovo	RU	de	11	=vaskovo
+Vaskút	HU	9b	17	=vaskut
+Vasles	FR	a	13	
+Vaso	IN	21	24	
+Vasoldsberg	AT	5r	18	
+Vassala	MR	12h	22	
+Vassalboro	US	3f	18	
+Vassar	US	1k	16	
+Vasse	AU	8d	15	
+Vasselay	FR	1d	12	
+Vassilies	GR	d0	13	
+Vasil’sursk	RU	84	11	=vassilsoursk
+Vassouras	BR	7t	28	
+Vassy	FR	12	14	
+Vasyliv	UA	3s	12	=vassyliv
+Vasylivka	UA	7x	24	=vassylivka
+Vasylivka	UA	2p	18	=vassylivka
+Vasylivka	UA	3s	13	=vassylivka
+Vasylivka	UA	2p	12	=vassylivka
+Vasylkiv	UA	83	28	=vassylkiv
+Väståboland	FI	f3	24	=vastaboland
+Västervik	SE	jt	27	=vastervik
+Vasto	IT	61	29	
+Västra Frölunda	SE	6w	24	=vastra frolunda
+Västra Hagen	SE	j7	12	=vastra hagen
+Vāsudevanallūr	IN	4	26	=vasudevanallur
+Vasvár	HU	rv	18	=vasvar
+Vasyliv	UA	3s	12	
+Vasylivka	UA	7x	24	
+Vasylivka	UA	2p	18	
+Vasylivka	UA	2p	14	
+Vasylivka	UA	3s	13	
+Vasylivka	UA	2p	12	
+Vasylkiv	UA	83	28	
+Vasylkivka	UA	7z	24	
+Vasyshcheve	UA	79	19	
+Vasyurinskaya	RU	3q	23	
+Vaţa de Jos	RO	bx	18	=vata de jos
+Badagara	IN	14	32	=vatakara
+Vatakemuri	IN	14	22	
+Vatan	FR	1d	14	
+Vataša	MK	21v	16	=vatasa
+Vătava	RO	7q	16	=vatava
+Vaterstetten	DE	1	26	
+Vathí	GR	92	19	=vathi
+Vathý	GR	jb	14	=vathi
+Vathirairuppu	IN	4	24	
+Vathý	GR	jb	14	=vathy
+Vathý	GR	6j	13	=vathy
+Vathýlakkos	GR	3o	14	=vathylakkos
+Vativellupalli	IN	57	18	
+Vatne	NO	n0	15	
+Vatomandry	MG	16r	24	
+Vatouo	CI	10	12	
+Vatra	MD	14i	17	
+Vatra Dornei	RO	5o	25	
+Vatra Moldoviţei	RO	5o	19	=vatra moldovitei
+Vattalkundu	IN	4	26	
+Vattholma	SE	jq	13	
+Vattiyūrkāvu	IN	14	29	=vattiyurkavu
+Vatukoula	FJ	er	19	
+Vatutine	UA	79	12	
+Vatutinki	RU	rh	22	
+Valbonne	FR	1m	23	=vaubona
+Vauchrétien	FR	t	13	=vauchretien
+Vaucouleurs	FR	e	15	
+Vaucresson	FR	p	21	
+Vaudelnay	FR	t	12	
+Vaudreuil-Dorion	CA	1p	27	=vaudreuil dorion
+Wallerfangen	DE	dj	22	=vaudrevange
+Vaudry	FR	12	13	
+Vaugneray	FR	3	18	
+Vaugrigneuse	FR	p	12	
+Vauhallan	FR	p	15	
+Vaujours	FR	p	19	
+Vaukavysk	BY	js	30	
+Vaulnaveys-le-Bas	FR	3	12	=vaulnaveys le bas
+Vaulnaveys-le-Haut	FR	3	17	=vaulnaveys le haut
+Vaulx-en-Velin	FR	3	28	=vaulx en velin
+Vaulx-lez-Tournai	BE	g	12	=vaulx lez tournai
+Vaulx-Milieu	FR	3	15	=vaulx milieu
+Vaulx-Vraucourt	FR	b	12	=vaulx vraucourt
+Vaumoise	FR	b	11	
+Vauréal	FR	p	25	=vaureal
+Valréas	FR	1m	22	=vaurias
+Vauvert	FR	h	22	
+Vaux-en-Bugey	FR	3	11	=vaux en bugey
+Vaux-et-Borset	BE	g	11	=vaux et borset
+Vaux-le-Pénil	FR	p	23	=vaux le penil
+Vaux-sous-Chèvremont	BE	g	20	=vaux sous chevremont
+Vaux-sur-Mer	FR	a	17	=vaux sur mer
+Vaux-sur-Seine	FR	p	18	=vaux sur seine
+Vaux-sur-Sûre	BE	g	18	=vaux sur sure
+Vauxhall	CA	7b	12	
+Vāv	IN	21	23	=vav
+Vavarai	IN	4	21	
+Vavatenina	MG	144	28	
+Vavdi Bujarg	IN	21	22	
+Vavol	IN	21	23	
+Vavoua	CI	1u	32	
+Vavozh	RU	ke	19	
+Vavuniya	LK	f1	31	
+Vaxholm	SE	bb	20	
+Vay	FR	t	12	
+Vayalār	IN	14	26	=vayalar
+Vayilathūr	IN	14	22	=vayilathur
+Vayk	AM	uu	19	
+Vāyqān	IR	5c	18	=vayqan
+Vayrac	FR	h	12	
+Vayres	FR	a	16	
+Vazante	BR	f	25	
+Vazhakkala	IN	14	30	
+Vāzhakulam	IN	14	25	=vazhakulam
+Vazhapadi	IN	4	25	
+Vazhayur	IN	14	28	
+Vazhiny	RU	7o	16	
+Vazhiny	RU	7o	16	=vaziny
+Vazīrābād	IR	5l	16	=vazirabad
+Vazhiny	RU	7o	16	=vazjini
+Vázquez	PR	1by	15	=vazquez
+Vazzano	IT	2k	11	
+Vazzola	IT	o	19	
+Včelná	CZ	8t	15	=vcelna
+Veal Sbov	KH	z7	24	
+Veauche	FR	3	21	
+Veazie	US	3f	14	
+Veberöd	SE	7j	19	=veberod
+Vecchiano-Nodica	IT	29	20	=vecchiano nodica
+Vechec	SK	ci	16	
+Vechelde	DE	j	24	
+Vechigen	CH	5z	18	
+Vechta	DE	j	27	
+Vecindario	ES	8f	24	
+Veckenstedt	DE	2b	13	
+Vecoux	FR	e	12	
+Vecrīga	LV	1q5	15	=vecpilseta
+Vecrīga	LV	1q5	15	=vecriga
+Vecsés	HU	6r	26	=vecses
+Vecumnieki	LV	1s2	19	
+Vedano al Lambro	IT	2	21	
+Vedano Olona	IT	2	20	
+Vedappatti	IN	4	23	
+Vedaraniyam	IN	4	28	
+Vedasandūr	IN	4	23	=vedasandur
+Vedavågen	NO	jw	16	=vedavagen
+Veddige	SE	j7	15	
+Vedea	RO	93	20	
+Vedea	RO	66	19	
+Vedea	RO	6o	17	
+Vedelago	IT	o	18	
+Vedène	FR	1m	22	=vedena
+Vedène	FR	1m	22	=vedene
+Vedeno	RU	b1	13	
+Vedi	AM	ao	23	
+Vedia	AR	58	23	
+Vedmezhe	UA	6k	16	
+Vedra	ES	4b	19	
+Vedrin	BE	g	21	
+Veduggio Con Colzano	IT	2	18	
+Veedersburg	US	2e	15	
+Veen	NL	40	16	
+Veendam	NL	cr	27	
+Veenendaal	NL	c2	31	
+Veenhusen	DE	j	18	
+Veenoord	NL	dz	15	
+Veeraganur	IN	4	23	
+Veere	NL	dv	13	
+Veerle	BE	d	19	
+Vega Alta	PR	1xr	27	
+Vega Alta	CU	q1	11	
+Vega Baja	PR	1lf	31	
+Vega de Alatorre	MX	l	22	
+Vega de Espinareda	ES	3e	16	
+Vega de San Mateo	ES	8f	21	
+Vega del Rosario	MX	v	11	
+Vega del Sol	MX	11	12	
+Vegachí	CO	7p	23	=vegachi
+Vegadeo	ES	d7	18	
+Vegarai	IN	4	22	
+Vegas de la Soledad y Soledad Dos	MX	l	12	
+Veggia-Villalunga	IT	1e	20	=veggia villalunga
+Veggiano	IT	o	15	
+Veghel	NL	40	26	
+Veglie	IT	2u	24	
+Vegreville	CA	7b	19	
+Végueta	PE	jl	20	=vegueta
+Véguien	CI	10	14	=veguien
+Vehicle Factory Area Jabalpur	IN	1b	21	
+Vehmaa	FI	f3	15	
+Vehmersalmi	FI	mg	14	
+Veydelevka	RU	gt	20	=veidelevka
+Veigné	FR	1d	19	=veigne
+Veigy	FR	3	16	
+Veikkari	FI	6v	17	
+Veillyāchi	IN	4	23	=veillyachi
+Veilsdorf	DE	2l	17	
+Veynes	FR	1m	17	=veinet
+Veinge	SE	j7	13	
+Veinte de Noviembre	MX	v	18	
+Veinte de Noviembre	MX	v	15	
+Veinte de Noviembre	MX	80	13	
+Veinte de Noviembre	MX	l	12	
+Veinte de Noviembre	MX	3w	11	
+Veinte de Noviembre (Santa Lucía)	MX	80	11	=veinte de noviembre santa lucia
+25 de Agosto	UY	k	14	=veinticinco de agosto
+Veinticinco de Mayo	AR	58	27	
+Veinticinco de Mayo	AR	hz	23	
+Veinticinco de Mayo	AR	b9	19	
+Veinticinco de Mayo	AR	hq	15	
+25 de Mayo	UY	k	14	=veinticinco de mayo
+Veintidós de Febrero	MX	7	23	=veintidos de febrero
+28 de Noviembre	AR	nk	18	=veintiocho de noviembre
+Veintiuno de Agosto	MX	l	13	
+Veyre-Monton	FR	3	17	=veira e monton
+Veisiejai	LT	zv	13	
+Veitongo	TO	sp	13	
+Veitsbronn	DE	1	20	
+Veitshöchheim	DE	1	22	=veitshochheim
+Vejano	IT	2h	14	
+Vejbystrand	SE	7j	16	
+Veydelevka	RU	gt	20	=vejdelevka
+Vejen	DK	85	22	
+Vejer de la Frontera	ES	y	23	
+Vejprnice	CZ	9s	16	
+Vejprty	CZ	9h	16	
+Veksø	DK	ab	14	=vekso
+Vela	RO	6x	16	
+Vela Luka	HR	vb	18	
+Velabisht	AL	ie	21	
+Velada	ES	36	15	
+Velagići	BA	5p	19	=velagici
+Velaine	BE	g	17	
+Velaine-en-Haye	FR	e	13	=velaine en haye
+Velaines	BE	g	12	
+Velaines	FR	e	11	
+Velampālaiyam	IN	4	32	=velampalaiyam
+Velankanni	IN	4	23	
+Velāppākkam	IN	4	21	=velappakkam
+Velardeña	MX	73	15	=velardena
+Velars-sur-Ouche	FR	1j	13	=velars sur ouche
+Velas	PT	f5	14	
+Velasca	IT	2	14	
+Velaux	FR	1m	21	=velaurs
+Velaux	FR	1m	21	
+Velāyat Rūd	IR	j4	13	=velayat rud
+Velázquez	UY	15u	11	=velazquez
+Velbert	DE	1a	32	
+Velbivka	UA	5h	13	
+Velbivno	UA	e3	14	
+Velburg	DE	1	19	
+Velda Village	US	27	13	
+Velda Village Hills	US	27	11	
+Velddrif	ZA	6e	23	
+Veldegem	BE	d	19	
+Velden	DE	1	20	
+Velden	NL	62	19	
+Velden	DE	1	14	
+Velden am Wörther See	AT	cg	15	=velden am worther see
+Veldhoven	NL	40	19	
+Veldhuizen	NL	c2	22	
+Veldwezelt	BE	d	17	
+Velehrad	CZ	8k	12	
+Velemín	CZ	9h	13	=velemin
+Velen	DE	1a	23	
+Veleň	CZ	3p	14	=velen
+Velence	HU	ds	19	
+Velenje	SI	2n6	30	
+Velleron	FR	1m	16	=veleron
+Velešín	CZ	8t	18	=velesin
+Veleslavín	CZ	ee	20	=veleslavin
+Velešovice	CZ	46	12	=velesovice
+Velesta	MK	195	21	
+Velestíno	GR	ah	16	=velestino
+Vélez	CO	ey	26	=velez
+Vélez-Blanco	ES	y	14	=velez blanco
+Vélez de Benaudalla	ES	y	16	=velez de benaudalla
+Vélez-Málaga	ES	y	32	=velez malaga
+Velez Rubio	ES	y	20	
+Velgast	DE	3n	14	
+Velizh	RU	iz	21	=velij
+Velika	HR	15r	14	
+Velyka Bilozerka	UA	7x	21	=velika bilozerka
+Velika Gorica	HR	fe	28	
+Velika Greda	RS	4e	13	
+Velika Ivanča	RS	67	13	=velika ivanca
+Velika Kladuša	BA	5p	25	=velika kladusa
+Velika Kopanica	HR	nr	14	
+Velika Mlaka	HR	fe	17	
+Velika Moštanica	RS	67	16	=velika mostanica
+Velyka Novosilka	UA	4q	20	=velika novosilka
+Velika Obarska	BA	9u	17	
+Velyka Oleksandrivka	UA	7n	21	=velika oleksandrivka
+Velika Ostrna	HR	fe	12	
+Velyka Pysarivka	UA	e4	20	=velika pissarivka
+Velika Sočanica	BA	9u	13	=velika socanica
+Velyka Dobron	UA	2s	19	=velikaya dobron
+Velikent	RU	6c	18	
+Velykyi Burluk	UA	79	20	=veliki burluk
+Veliki Gaj	RS	4e	11	
+Veliki Grđevac	HR	y7	12	=veliki grdevac
+Veliki Preslav	BG	13j	22	
+Velyki Sorochyntsi	UA	5h	18	=veliki sorotxintsi
+Velikiy Ustyug	RU	h6	28	
+Veliko Polje	HR	rw	15	
+Veliko Središte	RS	4e	14	=veliko srediste
+Veliko Trgovišće	HR	xa	13	=veliko trgovisce
+Veliko Trojstvo	HR	y7	12	
+Velikodvorskiy	RU	dn	15	
+Velikooktyabr’skiy	RU	d6	15	=velikooktyabrskiy
+Velikopetrovka	RU	ag	12	
+Velikovechnoye	RU	3q	19	
+Velilla de San Antonio	ES	70	23	
+Velilla del Río Carrión	ES	3e	13	=velilla del rio carrion
+Velim	CZ	3p	15	
+Velimeşe	TR	13v	21	=velimese
+Vélines	FR	a	12	=velines
+Vélingara	SN	10o	29	=velingara
+Velingrad	BG	z5	26	
+Velizh	RU	iz	21	=veliz
+Velizh	RU	iz	21	
+Velizh	RU	iz	21	=velizj
+Vélizy-Villacoublay	FR	p	26	=velizy villacoublay
+Veljusa	MK	1kv	14	
+Velká Bíteš	CZ	cl	19	=velka bites
+Velká Bystřice	CZ	7a	17	=velka bystrice
+Velká Chuchle	CZ	ee	15	=velka chuchle
+Velká Dobrá	CZ	3p	12	=velka dobra
+Velká Hleďsebe	CZ	gc	15	=velka hledsebe
+Veľká Ida	SK	fh	18	=velka ida
+Veľká Lomnica	SK	ci	19	=velka lomnica
+Velká Losenice	CZ	cl	12	=velka losenice
+Velká nad Veličkou	CZ	46	16	=velka nad velickou
+Velká Polom	CZ	5x	13	=velka polom
+Velké Albrechtice	CZ	5x	12	=velke albrechtice
+Velké Bílovice	CZ	46	17	=velke bilovice
+Veľké Blahovo	SK	8s	13	=velke blahovo
+Velké Březno	CZ	9h	14	=velke brezno
+Veľké Dvorníky	SK	8s	12	=velke dvorniky
+Velké Hamry	CZ	dt	16	=velke hamry
+Velké Heraltice	CZ	5x	13	=velke heraltice
+Velké Hoštice	CZ	5x	13	=velke hostice
+Veľké Janíkovce	SK	7s	13	=velke janikovce
+Veľké Kapušany	SK	fh	21	=velke kapusany
+Velké Karlovice	CZ	8k	15	=velke karlovice
+Veľké Kostoľany	SK	8s	16	=velke kostolany
+Veľké Leváre	SK	bn	17	=velke levare
+Velké Losiny	CZ	7a	16	=velke losiny
+Veľké Ludince	SK	7s	13	=velke ludince
+Velké Meziříčí	CZ	cl	23	=velke mezirici
+Velké Němčice	CZ	46	14	=velke nemcice
+Velké Opatovice	CZ	46	17	=velke opatovice
+Veľké Orvište	SK	8s	11	=velke orviste
+Velké Pavlovice	CZ	46	16	=velke pavlovice
+Velké Popovice	CZ	3p	14	=velke popovice
+Velké Poříčí	CZ	b3	15	=velke porici
+Velké Přílepy	CZ	3p	17	=velke prilepy
+Veľké Rovné	SK	ai	17	=velke rovne
+Velké Svatoňovice	CZ	b3	12	=velke svatonovice
+Veľké Úľany	SK	8s	19	=velke ulany
+Veľké Zálužie	SK	7s	18	=velke zaluzie
+Velký Beranov	CZ	cl	12	=velky beranov
+Veľký Biel	SK	bn	16	=velky biel
+Veľký Cetín	SK	7s	13	=velky cetin
+Veľký Krtíš	SK	fz	23	=velky krtis
+Veľký Kýr	SK	7s	16	=velky kyr
+Veľký Lapáš	SK	7s	14	=velky lapas
+Veľký Meder	SK	8s	21	=velky meder
+Velký Osek	CZ	3p	15	=velky osek
+Veľký Šariš	SK	ci	20	=velky saris
+Velký Šenov	CZ	9h	14	=velky senov
+Velký Týnec	CZ	7a	17	=velky tynec
+Velký Újezd	CZ	7a	13	=velky ujezd
+Vellakkalpatty	IN	4	19	
+Vellakkinar	IN	4	24	
+Vellakkovil	IN	4	29	
+Vellalūr	IN	4	26	=vellalur
+Vellanikkara	IN	14	20	
+Vellānūr	IN	4	20	=vellanur
+Vellarivalli	IN	4	19	
+Vellavādanparappu	IN	4	21	=vellavadanparappu
+Vellberg	DE	8	18	
+Vellereille-les-Brayeux	BE	g	11	=vellereille les brayeux
+Velleron	FR	1m	16	
+Velletri	IT	2h	30	
+Vellezzo Bellini	IT	2	13	
+Vellinge	SE	7j	21	
+Vellmar	DE	1z	25	
+Vellookkara	IN	14	21	
+Velloorkunnam	IN	14	23	
+Vellūr	IN	14	26	=vellur
+Velm	BE	d	16	
+Velm	AT	2o	12	
+Vélo	GR	8g	16	=velo
+Velo d'Astico	IT	o	15	=velo dastico
+Velp	NL	50	25	
+Velpke	DE	j	18	
+Velsen-Zuid	NL	5n	17	=velsen
+Velsen-Noord	NL	5n	24	=velsen noord
+Velsen-Zuid	NL	5n	17	=velsen zuid
+Velserbroek	NL	5n	24	
+Vel’sk	RU	de	26	=velsk
+Veltem-Beisem	BE	d	18	=veltem beisem
+Velten	DE	3y	23	
+Veltheim	CH	89	13	
+Veltheim	DE	j	11	
+Veltruby	CZ	3p	12	
+Veltrusy	CZ	3p	15	
+Velturno	IT	4v	12	
+Velturno	IT	4v	12	=velturno feldthurns
+Velur	IN	4	26	
+Veluthūr	IN	14	23	=veluthur
+Velva	US	du	12	
+Velvary	CZ	3p	16	
+Velventós	GR	lf	17	=velventos
+Velyatyno	UA	2s	13	
+Velyka Andrusivka	UA	a0	13	
+Velyka Bahachka	UA	5h	20	
+Velyka Bahachka	UA	5h	20	=velyka bahatchka
+Velyka Bakta	UA	2s	11	
+Velyka Balka	UA	2p	12	
+Velyka Berezovytsya	UA	eb	21	=velyka berezovytsia
+Velyka Berezovytsya	UA	eb	21	
+Velyka Bilozerka	UA	7x	21	
+Velyka Buda	UA	3s	12	=velyka bouda
+Velyka Buda	UA	3s	12	
+Velyka Burimka	UA	9i	15	
+Velyka Byihan	UA	2s	14	
+Velyka Chernihivka	UA	6k	13	
+Velyka Dobron	UA	2s	19	
+Velyka Dolyna	UA	7z	16	
+Velyka Dymerka	UA	83	22	
+Velyka Hlusha	UA	b8	13	
+Velyka Kardashynka	UA	7n	13	
+Velyka Kopanya	UA	2s	17	
+Velyka Krucha	UA	5h	14	
+Velyka Lepetykha	UA	7n	22	
+Velyka Luka	UA	eb	12	
+Velyka Mechetnya	UA	63	12	
+Velyka Mechetnya	UA	63	12	=velyka metchetnia
+Velyka Mykhaylivka	UA	2p	20	=velyka mykhailivka
+Velyka Mykhaylivka	UA	2p	20	
+Velyka Novosilka	UA	4q	20	
+Velyka Novosilka	UA	4q	20	=velyka novossilka
+Velyka Oleksandrivka	UA	7n	21	
+Velyka Palad	UA	2s	14	
+Velyka Pavlivka	UA	5h	14	
+Velyka Pysarivka	UA	e4	20	
+Velyka Pysarivka	UA	e4	20	=velyka pyssarivka
+Velyka Rublivka	UA	5h	13	
+Velyka Uholka	UA	2s	14	
+Velyka Vyska	UA	a0	15	
+Velyka Znamianka	UA	7x	21	
+Velyki Berehy	UA	2s	16	
+Velyki Birky	UA	eb	17	
+Velyki Budyshcha	UA	5h	12	
+Velyki Budyshcha	UA	5h	11	
+Velyki Heyivtsi	UA	2s	11	
+Velyki Kanivtsi	UA	9i	13	
+Velyki Komiaty	UA	2s	20	
+Velyki Kopani	UA	7n	19	
+Velyki Korovyntsi	UA	do	15	
+Velyki Krynky	UA	5h	15	
+Velyki Lazy	UA	2s	13	
+Velyki Luchky	UA	2s	22	
+Velyki Mezhyrichi	UA	e3	15	=velyki mejyrytchy
+Velyki Mezhyrichi	UA	e3	15	
+Velyki Mosty	UA	71	20	
+Velyki Prokhody	UA	79	11	
+Velyki Sorochyntsi	UA	5h	18	
+Velyki Sorochyntsi	UA	5h	18	=velyki sorocynci
+Velykodolynske	UA	2p	24	
+Velykokomarivka	UA	2p	12	
+Velykomykhaylivka	UA	7z	14	
+Velykoploske	UA	2p	17	
+Velykosillya	UA	3s	11	
+Velykosillya	UA	3s	11	=velykossillia
+Velykotsk	UA	6k	13	
+Velykyy Bychkiv	UA	2s	22	=velykui bytchkiv
+Velykyy Bereznyy	UA	2s	21	=velykyi bereznyi
+Velykyi Burluk	UA	79	20	=velykyi bourlouk
+Velykyi Buialyk	UA	2p	14	
+Velykyi Burluk	UA	79	20	
+Velykyi Dalnyk	UA	2p	21	
+Velykyi Khutir	UA	9i	14	
+Velykyi Kliuchiv	UA	9o	17	
+Velykyy Kuchuriv	UA	3s	13	=velykyi koutchouriv
+Velykyi Liubin	UA	71	18	
+Velykyi Rakovets	UA	2s	18	
+Velykyi Trostianets	UA	5h	12	
+Velykyy Bereznyy	UA	2s	21	
+Velykyy Bychkiv	UA	2s	22	
+Velykyy Kuchuriv	UA	3s	13	
+Velzeke-Ruddershove	BE	d	17	=velzeke ruddershove
+Vemalwāda	IN	57	28	=vemalwada
+Vémars	FR	p	15	=vemars
+Vemb	DK	8q	12	
+Vembadithalam	IN	4	21	
+Ven	NL	40	18	
+Venadillo	CO	dk	24	
+Venado	MX	4u	20	
+Venado Tuerto	AR	bs	31	
+Venafro	IT	ft	22	
+Venâncio Aires	BR	18	31	=venancio aires
+Venansault	FR	t	18	
+Venarey-les-Laumes	FR	1j	17	=venarey les laumes
+Venaria Reale	IT	15	28	
+Venarotta	IT	4r	11	
+Venasca	IT	15	12	
+Venasque	FR	1m	11	=venasca
+Venasque	FR	1m	11	
+Vence	FR	1m	25	=venca
+Vence	FR	1m	25	
+Venceremos	MX	4n	24	
+Venda do Pinheiro	PT	74	22	
+Vendargues	FR	h	19	
+Vendas Novas	PT	17i	24	
+Vendat	FR	3	15	
+Vendays-Montalivet	FR	a	15	=vendays montalivet
+Vendegies-sur-Écaillon	FR	b	11	=vendegies sur ecaillon
+Vendenheim	FR	e	19	
+Vendeuvre-du-Poitou	FR	a	16	=vendeuvre du poitou
+Vendeuvre-sur-Barse	FR	e	16	=vendeuvre sur barse
+Vendeville	FR	b	13	
+Vendin-le-Vieil	FR	b	20	=vendin le vieil
+Vendin-lès-Béthune	FR	b	16	=vendin les bethune
+Vandœuvres	CH	kk	16	=vendoeuvres
+Vendœuvres	FR	1d	11	=vendoeuvres
+Vendôme	FR	1d	25	=vendome
+Vendrennes	FR	t	12	
+Vendres	FR	h	14	
+Vendryně	CZ	5x	18	=vendryne
+Vendychany	UA	az	17	
+Vendychany	UA	az	17	=vendytchany
+Venecia	CO	7p	23	
+Venecia	MX	73	14	
+Venecia	CO	8v	13	
+Venegazzù	IT	o	13	=venegazzu
+Venegono Inferiore	IT	2	20	
+Venegono Superiore	IT	2	20	
+Vénéjan	FR	h	12	=venejan
+Venelles	FR	1m	21	=venela
+Venelles	FR	1m	21	
+Venerque	FR	h	16	=venerca
+Venerque	FR	h	16	
+Venersborg	US	1y	17	
+Veneta	US	47	18	
+Venetian Village	US	n	16	
+Venetico Marina	IT	1r	17	
+Venets	BG	13j	13	
+Venette	FR	b	16	
+Veneux-les-Sablons	FR	p	19	=veneux les sablons
+Venëv	RU	ef	24	=venev
+Veneza	CV	1kn	12	
+Venezuela	CU	174	25	
+Venezzano	IT	1e	13	
+Vengambūr	IN	4	21	=vengambur
+Venganoor	IN	14	28	
+Vengara	IN	14	30	
+Vengattūr	IN	4	26	=vengattur
+Vengavasal	IN	4	23	
+Vengerovo	RU	ed	20	
+Vengikkal	IN	4	25	
+Venginissery	IN	14	19	
+Vengola Kizhakkumbāgam	IN	14	28	=vengola kizhakkumbagam
+Vengurla	IN	w	23	
+Venha-Ver	BR	5a	16	=venha ver
+Venhorst	NL	40	11	
+Venhuizen	NL	5n	18	
+Veniano	IT	2	16	
+Venice	US	k	26	
+Venice	US	n	14	
+Venice Gardens	US	k	20	
+Venilale	TL	1s1	24	
+Venëv	RU	ef	24	=veniov
+Venise-en-Québec	CA	1p	13	=venise en quebec
+Vénissieux	FR	3	30	=venissieux
+Venizel	FR	b	13	
+Venkatachalapuram	IN	4	22	
+Venkatagiri	IN	3d	30	
+Venkatapura	IN	26	20	
+Venkatāpuram	IN	4	21	=venkatapuram
+Venkatraipur	IN	41	18	
+Venkidanga	IN	14	23	
+Vennandur	IN	4	24	
+Vennecy	FR	1d	13	
+Vennesla	NO	nn	24	
+Venosa	IT	8u	23	
+Venoy	FR	1j	14	
+Venray	NL	62	29	
+Venta	LT	tm	17	
+Venta de Baños	ES	3e	19	=venta de banos
+Venta de Bravo	MX	1c	13	
+Venta de Ocotillos	MX	7	12	
+Venta del Moro	ES	2t	13	
+Venta Grande	MX	m	13	
+Ventabren	FR	1m	18	
+Ventanas	EC	12o	28	
+Ventania	BR	1v	22	
+Ventaquemada	CO	ak	14	
+Ventas con Peña Aguilera	ES	36	13	=ventas con pena aguilera
+Ventersburg	ZA	aa	23	
+Ventersdorp	ZA	e2	27	
+Venterstad	ZA	6t	20	
+Venticano	IT	17	15	
+Ventimiglia	IT	77	26	
+Ventimiglia di Sicilia	IT	1r	14	
+Ventiseri	FR	f7	16	
+Ventnor	GB	0	20	
+Ventnor City	US	x	22	
+Ventoquipa	MX	1s	12	
+Ventosa	PT	74	19	
+Ventoso	IT	1e	14	
+Ventspils	LV	2nh	32	
+Ventsy	RU	3q	18	
+Ventura	US	6	34	
+Venturada	ES	70	12	
+Venturina	IT	29	21	
+Venturosa	BR	52	25	
+Venus	US	9	17	
+Venusberg	DE	1f	15	
+Venustiano Carranza	MX	v	25	
+Venustiano Carranza	MX	m	20	
+Venustiano Carranza	MX	v	19	
+Venustiano Carranza	MX	80	18	
+Venustiano Carranza	MX	ip	13	
+Venustiano Carranza	MX	v	12	
+Venustiano Carranza	MX	73	12	
+Venustiano Carranza (Peña Blanca)	MX	l	11	=venustiano carranza pena blanca
+Venzone	IT	53	12	
+Vép	HU	rv	17	=vep
+Vepagunta	IN	3d	27	
+Veparāla	IN	3d	20	=veparala
+Veppathur	IN	4	21	
+Veprinac	HR	g4	11	
+Vepryk	UA	5h	16	
+Ver-sur-Launette	FR	b	11	=ver sur launette
+Ver-sur-Mer	FR	12	13	=ver sur mer
+Vera	AR	bs	26	
+Vera	ES	y	24	
+Vera	BR	6l	23	
+Vera Cruz	BR	1o	29	
+Vera Cruz	BR	1o	27	
+Vera Cruz	BR	18	27	
+Vera Cruz	BR	5a	22	
+Vera Cruz	BR	u	22	
+Vera Cruz do Oeste	BR	1v	21	
+Vera Mendes	BR	48	17	
+Veracruz	PA	nh	25	
+Veracruz	MX	v	11	
+Veracruz	HN	k2	11	
+Veragua Arriba	DO	17h	19	
+Veräjämäki	FI	6v	16	=verajamaki
+Verano Brianza	IT	2	22	
+Veranópolis	BR	18	27	=veranopolis
+Verapaz	MX	v	15	
+Verbania	IT	15	28	
+Verberie	FR	b	17	
+Verbicaro	IT	2k	16	
+Verbier	CH	cz	14	
+Verbilki	RU	2v	20	
+Verbiţa	RO	6x	14	=verbita
+Verbivka	UA	79	17	
+Verbivka	UA	79	17	
+Verbivka	UA	9o	11	
+Verbky	UA	7z	17	
+Verblyany	UA	71	14	
+Verbove	UA	7x	12	
+Verbovets	UA	2s	12	
+Vers-Pont-du-Gard	FR	h	14	=verc
+Verceia	IT	2	11	
+Vercelli	IT	15	30	=verceil
+Vercel-Villedieu-le-Camp	FR	1j	12	=vercel villedieu le camp
+Vercelli	IT	15	30	
+Verchères	CA	1p	18	=vercheres
+Verkhnedneprovskiy	RU	iz	24	=verchnedneprovskiy
+Verchnia Rozhanka	UA	71	12	
+Verkhniye Sergi	RU	6h	20	=verchnieje sergi
+Verkhniy Baskunchak	RU	i6	21	=verchnij baskuncak
+Verkhniy Baskunchak	RU	i6	21	=verchniy baskoentsjak
+Verkhnyaya Inta	RU	fs	14	=verchnjaja inta
+Verkhnyaya Pyshma	RU	6h	30	=verchnjaja pysjma
+Verkhnyaya Pyshma	RU	6h	30	=verchnjaja pysma
+Verkhnyaya Salda	RU	6h	30	=verchnjaja salda
+Verkhnyaya Tura	RU	6h	22	=verchnjaja toera
+Verkhnyaya Tura	RU	6h	22	=verchnjaja tura
+Verkhoyansk	RU	ce	13	=verchojansk
+Vercurago	IT	2	16	
+Verd	SI	23u	14	
+Verdal	NO	m1	22	
+Verde Village	US	4h	23	
+Verdejante	BR	52	22	
+Verdelândia	BR	f	21	=verdelandia
+Verdellino	IT	2	21	
+Verdello	IT	2	21	
+Verden	DE	j	27	
+Verderio Inferiore	IT	2	16	
+Verderio Superiore	IT	2	15	
+Verdi	US	cw	13	
+Verdigris	US	3k	18	
+Verdikoússa	GR	ah	12	=verdikoussa
+Verdú	ES	2q	11	=verdu
+Verdun	FR	e	26	
+Verdun	MU	12w	15	
+Verdun-sur-Garonne	FR	h	17	=verdun de garona
+Verdun-sur-Garonne	FR	h	17	=verdun sur garonne
+Verdun-sur-le-Doubs	FR	1j	12	=verdun sur le doubs
+Verê	BR	1v	21	=vere
+Verea	ES	4b	13	
+Vereda	BR	1o	20	
+Veredinha	BR	f	19	
+Verena	ZA	e0	26	
+Verenchanka	UA	3s	17	
+Verendin	RO	9z	14	
+Veresayevo	UA	30	14	
+Veresegyház	HU	6r	25	=veresegyhaz
+Vereshchagino	RU	a3	26	
+Vereşti	RO	5o	21	=veresti
+Véretz	FR	1d	17	=veretz
+Vereya	RU	2v	19	
+Vereya	RU	2v	18	
+Vereya	RU	2v	14	
+Verfeil	FR	h	16	
+Vergano-Villa	IT	2	11	=vergano villa
+Bergara	ES	94	24	=vergara
+Vergara	UY	1qy	17	
+Vergara	CO	8v	16	
+Vergato	IT	1e	18	
+Vergel	ES	2t	18	
+Vergennes	US	as	16	
+Verges	ES	2q	12	
+Vergèze	FR	h	18	=vergeze
+Vergína	GR	3o	14	=verghina
+Vergiate	IT	2	19	
+Vergigny	FR	1j	13	
+Vergína	GR	3o	14	=vergina
+Vergnasco	IT	15	13	
+Vergongheon	FR	3	14	
+Vergongheon	FR	3	14	=vergonjon
+Vergt	FR	a	13	
+Verguleasa	RO	6a	18	
+Verhulivka	UA	6k	12	
+Veriatsia	UA	2s	14	
+Verín	ES	4b	24	=verin
+Verin Artashat	AM	ao	18	
+Verin Dvin	AM	ao	14	
+Verin Getashen	AM	fv	18	
+Verin Karmiraghbyur	AM	kd	13	
+Verin Ptghni	AM	g9	11	
+Vérines	FR	a	13	=verines
+Veringenstadt	DE	8	15	
+Verishen	AM	tq	15	
+Veríssimo	BR	f	17	=verissimo
+Verkhivtseve	UA	7z	22	=verjivtseve
+Verkhnedneprovskiy	RU	iz	24	=verjnedneprovski
+Verkhniy Baskunchak	RU	i6	21	=verjni baskunchak
+Verkhnyaya Tura	RU	6h	22	=verjniaya tura
+Verkeerdevlei	ZA	aa	15	
+Verkh-Chebula	RU	bz	19	=verkh chebula
+Verkh-Katunskoye	RU	7g	14	=verkh katunskoye
+Verkh-Neyvinskiy	RU	6h	19	=verkh neyvinskiy
+Verkh-Suyetka	RU	7g	16	=verkh suyetka
+Verkh-Tula	RU	ed	19	=verkh tula
+Verkh-Usugli	RU	bv	16	=verkh usugli
+Verkhivtseve	UA	7z	22	
+Verkhnechusovskiye Gorodki	RU	a3	15	
+Verkhnedneprovskiy	RU	iz	24	
+Verkhnedvinsk	BY	jf	21	
+Verkhnetulomskiy	RU	ij	14	
+Verkhneural’sk	RU	ag	22	=verkhneuralsk
+Verkhnevilyuysk	RU	ce	20	
+Verkhneyarkeyevo	RU	8m	22	
+Verkhneye Dubrovo	RU	6h	18	
+Verkhneye Kazanishche	RU	6c	20	
+Verkhniy Baskunchak	RU	i6	21	=verkhni baskuntxak
+Verkhni Petrivtsi	UA	3s	13	
+Verkhni Stanivtsi	UA	3s	14	
+Verkhni Vorota	UA	2s	15	
+Verkhnia Bilka	UA	71	13	
+Verkhnia Krynytsia	UA	7x	13	
+Verkhnia Vyznytsia	UA	2s	13	
+Verkhnyaya Pyshma	RU	6h	30	=verkhniaia pychma
+Verkhnyaya Salda	RU	6h	30	=verkhniaia salda
+Verkhnyaya Tura	RU	6h	22	=verkhniaia toura
+Verkhnyachka	UA	9i	17	=verkhniatchka
+Verkhnie Synevydne	UA	71	17	
+Verkhnii Bystryi	UA	2s	12	
+Verkhnii Koropets	UA	2s	12	
+Verkhniy Rohachyk	UA	7n	20	=verkhnii rohatchyk
+Verkhniy Avzyan	RU	8m	16	
+Verkhniy Baskunchak	RU	i6	21	
+Verkhniy Bekhtemir	RU	7g	12	
+Verkhniy Fiagdon	RU	n4	11	
+Verkhniy Kurkuzhin	RU	ea	16	
+Verkhniy Landekh	RU	gy	14	
+Verkhniy Lomov	RU	fw	18	
+Verkhniy Mamon	RU	bh	21	
+Verkhniy Rohachyk	UA	7n	20	
+Verkhniy Tagil	RU	6h	23	
+Verkhniy Ufaley	RU	ag	28	
+Verkhniy Uslon	RU	dm	18	
+Verkhniy Yasenov	UA	9o	12	
+Verkhniye Achaluki	RU	oz	22	
+Verkhniye Kayrakty	KZ	jk	12	
+Verkhniye Kigi	RU	8m	20	
+Verkhniye Sergi	RU	6h	20	
+Verkhniye Tatyshly	RU	8m	20	
+Verkhnodniprovsk	UA	7z	25	
+Verkhnosadove	UA	xq	15	
+Verkhnotoretske	UA	4q	16	
+Verkhnya Syrovatka	UA	e4	17	
+Verkhnyachka	UA	9i	17	
+Verkhnyaya Balkariya	RU	ea	18	
+Verkhnyaya Inta	RU	fs	14	
+Verkhnyaya Khava	RU	bh	21	
+Verkhnyaya Pyshma	RU	6h	30	
+Verkhnyaya Salda	RU	6h	30	
+Verkhnyaya Sinyachikha	RU	6h	22	
+Verkhnyaya Sysert’	RU	6h	12	=verkhnyaya sysert
+Verkhnyaya Tishanka	RU	bh	17	
+Verkhnyaya Toyma	RU	de	17	
+Verkhnyaya Tura	RU	6h	22	
+Verkhnye Vodyane	UA	2s	19	
+Verkhoyansk	RU	ce	13	=verkhoiansk
+Verkhoyansk	RU	ce	13	=verkhojansk
+Verkhorechye	UA	30	12	
+Verkhoshizhem’ye	RU	by	18	=verkhoshizhemye
+Verkhotur’ye	RU	6h	21	=verkhoturye
+Verkhovazh’ye	RU	h6	19	=verkhovazhye
+Verkhov’ye	RU	mi	21	=verkhovye
+Verkhovyna	UA	9o	20	
+Verkhoyansk	RU	ce	13	
+Verkhozim	RU	fw	14	
+Verl	DE	1a	26	
+Verlaine	BE	g	17	
+Verlinghem	FR	b	15	
+Vermand	FR	b	11	
+Vermelho Novo	BR	f	19	
+Vermelles	FR	b	18	
+Vermenton	FR	1j	12	
+Vermeş	RO	9z	15	=vermes
+Vermezzo	IT	2	17	
+Vermiglio	IT	4v	14	
+Vermilion	US	r	22	
+Vermilion	CA	7b	18	
+Vermilion Bay	CA	2g	12	
+Vermilion-on-the-Lake	US	r	22	=vermilion on the lake
+Vermillion	US	ba	23	
+Vermoim	PT	5y	24	
+Vern-d'Anjou	FR	t	14	=vern danjou
+Vern-sur-Seiche	FR	s	21	=vern sur seiche
+Verna	IN	ar	20	
+Vernaison	FR	3	18	
+Vernal	US	5i	24	
+Vernante	IT	15	11	
+Vernantes	FR	t	14	
+Vernashen	AM	uu	12	
+Vernayaz	CH	cz	13	
+Vernègues	FR	1m	12	=vernegues
+Verneřice	CZ	9h	11	=vernerice
+Verneşti	RO	78	22	=vernesti
+Vernet	FR	h	15	
+Vernet-les-Bains	FR	h	13	=vernet
+Vernet-les-Bains	FR	h	13	=vernet les bains
+Verneuil-en-Halatte	FR	b	18	=verneuil en halatte
+Verneuil-sur-Avre	FR	12	20	=verneuil sur avre
+Verneuil-sur-Seine	FR	p	24	=verneuil sur seine
+Verneuil-sur-Vienne	FR	a	17	=verneuil sur vienne
+Vernier	CH	kk	27	
+Vernio	IT	29	19	
+Verniolle	FR	h	15	
+Vernioz	FR	3	11	
+Vernoil-le-Fourrier	FR	t	12	=vernoil le fourrier
+Vernole	IT	2u	16	
+Vernon	CA	4d	29	
+Vernon	FR	12	27	
+Vernon	US	9	23	
+Vernon	US	2r	15	
+Vernon	US	c	12	
+Vernon Center	US	x	14	
+Vernon Hills	US	n	27	
+Vernon Valley	US	x	13	
+Vernonia	US	47	15	
+Vernosc-lès-Annonay	FR	3	14	=vernosc
+Vernosc-lès-Annonay	FR	3	14	=vernosc les annonay
+Vernou-la-Celle-sur-Seine	FR	p	16	=vernou la celle sur seine
+Vernou-sur-Brenne	FR	1d	15	=vernou sur brenne
+Vernouillet	FR	1d	23	
+Vernouillet	FR	p	22	
+Vernoux-en-Vivarais	FR	3	14	=vernoux dardeche
+Vernoux-en-Vivarais	FR	3	14	=vernoux en vivarais
+Verny	FR	e	14	
+Vero Beach	US	k	25	
+Vero Beach South	US	k	26	
+Verőce	HU	6r	17	=veroce
+Véroia	GR	3o	30	=veroia
+Verolanuova	IT	2	20	
+Verolavecchia	IT	2	17	
+Verolengo	IT	15	16	
+Veroli	IT	2h	15	
+Veromies	FI	6v	14	
+Véron	FR	1j	14	=veron
+Verona	US	x	23	
+Verona	US	1q	23	
+Verona	US	2f	18	
+Verona	US	4k	16	
+Verona	US	5	15	
+Verona	US	3g	13	
+Verona Walk	US	k	14	
+Veronella	IT	o	13	
+Věrovany	CZ	7a	12	=verovany
+Veřovice	CZ	5x	14	=verovice
+Verpelét	HU	eg	18	=verpelet
+Verplanck	US	c	14	
+Verquin	FR	b	17	
+Verrebroek	BE	d	14	
+Verres	IT	m5	15	
+Verrettes	HT	zw	30	
+Verrières	FR	e	14	=verrieres
+Verrières-le-Buisson	FR	p	24	=verrieres le buisson
+Verrone	IT	15	12	
+Verrua Po	IT	2	12	
+Verrua Savoia	IT	15	13	
+Vers-Pont-du-Gard	FR	h	14	=vers pont du gard
+Versailles	FR	p	33	
+Versailles	US	3g	23	
+Versailles	US	r	16	
+Versailles	US	27	16	
+Versailles	US	2e	16	
+Versailles	US	5	13	
+Versailles	FR	p	33	=versalhes
+Versailles	FR	p	33	=versalles
+Versalles	CO	gn	18	
+Verscio	CH	ej	11	
+Verșeni	RO	5q	12	=verseni
+Verșești	RO	65	11	=versesti
+Vershina Tei	RU	ps	18	
+Vershino-Darasunskiy	RU	bv	20	=vershino darasunskiy
+Vershino-Shakhtaminskiy	RU	bv	13	=vershino shakhtaminskiy
+Versmold	DE	1a	26	
+Versoix	CH	kk	23	
+Verson	FR	12	17	
+Versonnex	FR	3	14	
+Vert-en-Drouais	FR	1d	11	=vert en drouais
+Vert-le-Grand	FR	p	14	=vert le grand
+Vert-le-Petit	FR	p	15	=vert le petit
+Vert-Saint-Denis	FR	p	21	=vert saint denis
+Vert-Saint-Denis	FR	p	21	=vert st denis
+Vertaizon	FR	3	15	
+Vertemate Con Minoprio	IT	2	17	
+Vertente do Lério	BR	52	21	=vertente do lerio
+Vertentes	BR	52	26	
+Vértesszőlős	HU	h0	16	=vertesszolos
+Vertheuil	FR	a	12	
+Vertientes	CU	104	28	
+Vertiyivka	UA	d9	17	
+Verton	FR	b	15	
+Vërtop	AL	ie	19	=vertop
+Vertou	FR	t	26	
+Vertova	IT	2	18	
+Vertrijk	BE	d	14	
+Vertus	FR	e	16	
+Veruela	PH	6m	25	
+Verukulambu	IN	4	25	
+Veruno	IT	15	11	
+Verviers	BE	g	30	
+Vervins	FR	b	16	
+Verwood	GB	0	23	
+Verzenay	FR	e	11	
+Verzino	IT	2k	14	
+Verzuolo	IT	15	19	
+Verzy	FR	e	11	
+Vesanto	FI	mg	14	
+Vescovato	IT	2	17	
+Vescovato	FR	f7	15	
+Vesela Dolyna	UA	2p	12	
+Vesela Hora	UA	6k	12	
+Vesela Tarasivka	UA	6k	12	
+Vesela Tarasivka	UA	6k	12	
+Vesele	UA	7x	23	
+Vesele	UA	30	13	
+Veselé	SK	8s	12	=vesele
+Veselí nad Lužnicí	CZ	8t	20	=veseli nad luznici
+Veselí nad Moravou	CZ	46	22	=veseli nad moravou
+Veselynove	UA	63	20	=veselinove
+Veselovka	UA	30	13	
+Veseloyarsk	RU	7g	19	
+Veselyy Kut	UA	2p	14	=vesely kut
+Veselyi Podil	UA	5h	12	
+Veselynivka	UA	83	13	
+Veselynove	UA	63	20	
+Vesëlyy	RU	86	22	=veselyy
+Veselyy Kut	UA	2p	14	
+Veseuș	RO	90	11	=veseus
+Veshchevo	RU	7o	17	
+Vëshenskaya	RU	86	23	=veshenskaya
+Veshkayma	RU	h5	20	
+Vesilahti	FI	ia	18	
+Vesnyane	UA	63	13	=vesniane
+Vesnyane	UA	63	13	
+Vesoul	FR	1j	26	
+Vespasiano Corrêa	BR	18	14	=vespasiano correa
+Vespolate	IT	15	14	
+Vesseaux	FR	3	12	
+Vesela Dolyna	UA	2p	12	=vessela dolyna
+Vesele	UA	7x	23	=vessele
+Veselyy Kut	UA	2p	14	=vesselyi kout
+Veselynove	UA	63	20	=vesselynove
+Vessem	NL	40	15	
+Vestal	US	c	27	
+Vestavia Hills	US	2r	28	
+Vestbjerg	DK	ei	16	
+Vestby	NO	hw	20	
+Vestbygd	NO	nn	12	
+Vestec	CZ	3p	17	
+Veștem	RO	bt	14	=vestem
+Vestenbergsgreuth	DE	1	13	
+Vester Hassing	DK	ei	16	
+Vester-Skerninge	DK	85	12	=vester skerninge
+Vestiaria	PT	eh	12	
+Vestmanna	FO	1qk	12	
+Vestmannaeyjar	IS	xt	18	
+Vestnes	NO	n0	16	
+Vestone	IT	2	18	
+Vestric-et-Candiac	FR	h	13	=vestric et candiac
+Ves’yegonsk	RU	d6	21	=vesyegonsk
+Vésztő	HU	h9	21	=veszto
+Vetagrande	MX	55	11	
+Vetapālem	IN	3d	28	=vetapalem
+Vetas	CO	ey	13	
+Veţel	RO	bx	17	=vetel
+Veteli	FI	14e	16	
+Veternigo	IT	o	17	
+Veternik	RS	4e	22	
+Vetiş	RO	9t	19	=vetis
+Vetlanda	SE	hk	24	
+Vetluga	RU	84	21	=vetlouga
+Vetluga	RU	84	21	
+Vetluzhskiy	RU	lu	23	
+Vetluzhskiy	RU	84	19	
+Vetly	UA	b8	14	
+Vétouo	CI	10	16	=vetouo
+Vetovo	BG	18t	19	
+Vetralla	IT	2h	23	
+Vétraz-Monthoux	FR	3	20	=vetraz monthoux
+Vetrino	BG	wd	12	
+Vetrişoaia	RO	8j	18	=vetrisoaia
+Větřní	CZ	8t	17	=vetrni
+Vétroz	CH	cz	18	=vetroz
+Vetschau	DE	3y	22	
+Vetschau	DE	3y	22	=vetschau spreewald
+Vettaikkaranpudur	IN	4	25	
+Vettanād	IN	14	27	=vettanad
+Vettavalam	IN	4	24	
+Vettelschoß	DE	q	17	=vettelschoss
+Vettūr	IN	14	28	=vettur
+Vettweiß	DE	1a	22	=vettweiss
+Veurey-Voroize	FR	3	13	=veurey voroize
+Veurne	BE	d	23	
+Vevay	US	2e	14	
+Vevčani	MK	2nj	19	=vevcani
+Veverská Bítýška	CZ	46	16	=veverska bityska
+Vevey	CH	b7	26	
+Vex	CH	cz	13	
+Vex	CH	cz	13	=vex vs
+Veyar	IR	m4	17	
+Veydelevka	RU	gt	20	
+Veymandoo	MV	1qt	15	
+Veynes	FR	1m	17	
+Veyno	BY	iu	14	
+Veyrac	FR	a	14	
+Veyras	FR	3	13	
+Veyre-Monton	FR	3	17	=veyre monton
+Veyrier	CH	kk	22	
+Veyrier-du-Lac	FR	3	15	=veyrier du lac
+Veyrier	CH	kk	22	=veyrier ge
+Veys	IR	9d	24	
+Vézelise	FR	e	13	=vezelise
+Vézénobres	FR	h	13	=vezenobres
+Vezin	BE	g	15	
+Vezin-le-Coquet	FR	s	18	=vezin le coquet
+Vezins	FR	t	13	
+Vezirhan	TR	11u	16	
+Vezirköprü	TR	jx	27	=vezirkopru
+Vezon	BE	g	12	
+Vezza d'Alba	IT	15	13	=vezza dalba
+Vezza d'Oglio	IT	2	12	=vezza doglio
+Vezzano	IT	4v	12	
+Vezzano Ligure	IT	77	13	
+Vezzano sul Crostolo	IT	1e	15	
+Vi	SE	m2	19	
+Vi	SE	m2	18	
+Vị Thanh	VN	s4	30	=vi thanh
+Via Lippia	IT	8p	13	
+Viacha	BO	ep	32	
+Viadana	IT	2	25	
+Viadana	IT	2	12	
+Viadutos	BR	18	18	
+Viagrande	IT	1r	20	
+Viale	AR	cp	21	
+Vialonga	PT	74	24	
+Viamonte	AR	5g	13	
+Vian	US	3k	13	
+Viana	BR	au	32	
+Viana	BR	44	30	
+Vianne	FR	a	12	=viana
+Viana de Cega	ES	3e	14	
+Viana do Castelo	PT	11b	32	
+Vianden	LU	2nk	16	
+Viane	BE	d	14	
+Vianen	NL	c2	25	
+Vianí	CO	8v	14	=viani
+Vianne	FR	a	12	
+Viano	IT	1e	12	
+Vianópolis	BR	3j	24	=vianopolis
+Viareggio	IT	29	31	
+Viarmes	FR	p	19	
+Vias	FR	h	19	
+Viator	ES	y	18	
+Violès	FR	1m	13	=viaules
+Vibble	SE	1nc	14	
+Vibo Valentia	IT	2k	26	
+Viborg	DK	8q	33	
+Vyborg	RU	7o	32	=viborg
+Viborillas	MX	4n	12	
+Vibraye	FR	t	16	
+Viborg	DK	8q	33	=viburgo
+Viby	DK	8q	28	
+Viby	DK	9v	19	
+Vic	ES	2q	29	
+Vic-le-Comte	FR	3	18	=vic
+Vic-sur-Cère	FR	3	14	=vic de cera
+Vic-Fezensac	FR	h	17	=vic de fesensac
+Vic-la-Gardiole	FR	h	16	=vic de la gardiola
+Vic-en-Bigorre	FR	h	19	=vic en bigorre
+Vic-Fezensac	FR	h	17	=vic fezensac
+Vic-la-Gardiole	FR	h	16	=vic la gardiole
+Vic-le-Comte	FR	3	18	=vic le comte
+Vic-sur-Aisne	FR	b	14	=vic sur aisne
+Vic-sur-Cère	FR	3	14	=vic sur cere
+Vic-sur-Seille	FR	e	13	=vic sur seille
+Vicam	MX	6d	21	
+Vícar	ES	y	26	=vicar
+Vicarello	IT	29	16	
+Vicari	IT	1r	15	
+Vicchio	IT	29	17	
+Vice	PE	ka	23	
+Vicência	BR	52	27	=vicencia
+Vicente Camalote	MX	11	20	
+Vicente Dutra	BR	18	18	
+Vicente Guerrero	MX	73	25	
+Vicente Guerrero	MX	11	24	
+Vicente Guerrero	MX	91	23	
+Ciudad Guerrero	MX	7m	22	=vicente guerrero
+Vicente Guerrero	MX	3w	21	
+Vicente Guerrero	MX	bk	17	
+Vicente Guerrero	MX	v	14	
+Vicente Guerrero	MX	v	14	
+Vicente Guerrero	MX	3w	13	
+Vicente Guerrero	MX	1s	13	
+Vicente Guerrero	MX	m	13	
+Vicente Guerrero	MX	v	13	
+Vicente Guerrero	MX	6d	12	
+Vicente Guerrero	MX	l	12	
+Vicente Guerrero (San Javier)	MX	1s	11	=vicente guerrero
+Vicente Guerrero (San Javier)	MX	1s	11	=vicente guerrero san javier
+Vicente Herrera	MX	l	12	
+Vicente Noble	DO	v3	22	
+Vicente Camalote	MX	11	20	=vicente y camalote
+Vicentina	BR	aw	20	
+Vicentinópolis	BR	3j	21	=vicentinopolis
+Vichadero	UY	1q8	17	
+Vichy	FR	3	27	=vichei
+Vichte	BE	d	18	
+Vichuga	RU	gy	29	
+Vichy	FR	3	27	
+Viciomaggio	IT	29	11	
+Vicksburg	US	4k	27	
+Vicksburg	US	1k	17	
+Vicksville	KY		17	
+Vico del Gargano	IT	2u	20	
+Vico Equense	IT	17	23	
+Vicofertile	IT	1e	13	
+Vicoforte	IT	15	15	
+Vicomoscano	IT	2	12	
+Vicopisano	IT	29	19	
+Viçosa	BR	f	32	=vicosa
+Viçosa	BR	8l	26	=vicosa
+Viçosa	BR	5a	14	=vicosa
+Viçosa do Ceará	BR	4y	31	=vicosa do ceara
+Vicovaro	IT	2h	17	
+Vicovu de Jos	RO	5o	21	
+Vicovu de Sus	RO	5o	25	
+Vicq	FR	b	12	
+Vicq-sur-Breuilh	FR	a	12	=vicq sur breuilh
+Vicques	CH	r7	14	
+Vicques	CH	r7	14	=vicques ju
+Victor	US	c	16	
+Victor	US	9j	14	
+Victor Graeff	BR	18	16	
+Victor Harbor	AU	7y	18	
+Vitor Meireles	BR	2n	19	=victor meireles
+Victor Raul	PE	lv	21	
+Víctor Rosales	MX	55	28	=victor rosales
+Victor Verster	ZA	6e	17	
+Victor Vlad Delamarina	RO	7w	17	
+Victoria	US	9	32	
+Victoria	PH	3z	30	
+Victoria	HN	gb	28	
+Victoria	CL	jg	28	
+Victoria	AR	cp	26	
+Victoria	PH	1w	26	
+Victoria	MT	4w	24	
+Victoria	RO	c3	23	
+Victoria	US	2a	21	
+Victoria	CO	nb	19	
+Victoria	RO	5q	19	
+Victoria	RO	df	19	
+Victoria	GD	25q	19	
+Victoria	HN	gb	16	
+Victoria	PH	3m	16	
+Victoria	MX	19	16	
+Victoria	NZ	mr	15	
+Victoria	SV	1zq	14	
+Victoria	US	2f	13	
+Victoria	CA	c6	13	
+Victoria	RO	7l	13	
+Victoria	US	4o	12	
+Victoria de Cortazar	MX	19	18	
+Victoria-Fraserview	CA	4d	27	=victoria fraserview
+Victoria Park	HK	dr	23	
+Victoria West	ZA	hl	21	
+Victorias	PH	1h	32	
+Victorias	PH	1h	32	=victorias city
+Victoriaville	CA	1p	28	
+Victorica	AR	hz	21	
+Victory Gardens	US	x	13	
+Victory Lakes	US	x	15	
+Vicuña	CL	v9	27	=vicuna
+Vicuña Mackenna	AR	5g	21	=vicuna mackenna
+Við Sjógv	FO	1n4	12	=vid sjogv
+Vida Mejor I	MX	v	20	
+Vidago	PT	tu	19	
+Vidais	PT	eh	12	
+Vidal Ramos	BR	2n	20	
+Vidalengo	IT	2	11	
+Vidalia	US	25	22	
+Vidalia	US	35	19	
+Vidardo	IT	2	15	
+Vidauban	FR	1m	21	
+Vidče	CZ	8k	13	=vidce
+Viddalba	IT	37	13	
+Videbæk	DK	8q	18	=videbaek
+Videira	BR	2n	30	
+Videle	RO	6o	24	
+Vidyayevo	RU	ij	20	=vidiaievo
+Vidigal	BR	7t	24	
+Vidigueira	PT	ms	21	
+Vidigulfo	IT	2	18	
+Vidim	RU	88	13	
+Vidin	BG	16e	32	
+Vidyayevo	RU	ij	20	=vidjaevo
+Vidnava	CZ	7a	12	
+Vidnoye	RU	2v	30	
+Vidor	US	9	22	
+Vidor	IT	o	17	
+Vidoši	BA	5p	18	=vidosi
+Vidovci	HR	15r	12	
+Vidra	RO	ch	22	
+Vidra	RO	8z	22	
+Vidyavihar	IN	2m	24	
+Vidyayevo	RU	ij	20	
+Vidzy	BY	jf	13	
+Viechtach	DE	1	21	
+Viechtwang	AT	4l	12	
+Viečiūnai	LT	zv	14	=vieciunai
+Viedma	AR	he	34	
+Visp	CH	cz	22	=viege
+Viehhausen	AT	8c	15	
+Vieil-Aklodj	CI	31	14	=vieil aklodj
+Vieille-Brioude	FR	3	12	=vieille brioude
+Vieille-Église	FR	b	12	=vieille eglise
+Vieille-Toulouse	FR	h	11	=vieille toulouse
+Staré Město	CZ	ee	12	=vieille ville
+Vieillevigne	FR	t	17	
+Vieira de Leiria	PT	eh	19	
+Vieira do Minho	PT	b0	14	
+Vieiras	BR	f	17	
+Vieirópolis	BR	42	19	=vieiropolis
+Viejo Daan Banua	PH	1h	18	
+Viekšniai	LT	1ce	14	=vieksniai
+Villes-sur-Auzon	FR	1m	11	=vielas dauson
+Vielha	ES	2q	19	
+Vielha	ES	2q	19	=vielha e mijaran
+Vielmur-sur-Agout	FR	h	12	=vielhmur
+Vielha	ES	2q	19	=viella mitg aran
+Vielle-Saint-Girons	FR	a	11	=vielle saint girons
+Vielle-Saint-Girons	FR	a	11	=vielle st girons
+Vielmur-sur-Agout	FR	h	12	=vielmur sur agout
+Vielsalm	BE	g	20	
+Vienne	FR	3	28	=viena del delfinat
+Vienenburg	DE	j	23	
+Vienna	US	2f	24	
+Vienna	US	60	22	
+Vienna	US	25	18	
+Vienna	US	n	14	
+Vienna Bend	US	35	12	
+Viennay	FR	a	11	
+Vienne	FR	3	28	
+Vienne-en-Val	FR	1d	13	=vienne en val
+Vieques	PR	1ua	18	
+Viera East	US	k	22	
+Viera West	US	k	20	
+Viereck	DE	3n	13	
+Vieremä	FI	mg	17	=vierema
+Viereth-Trunstadt	DE	1	17	=viereth trunstadt
+Vierkirchen	DE	1	18	
+Vierlanden	ZA	6e	12	
+Viernau	DE	2l	15	
+Viernheim	DE	1z	28	
+Vierpolders	NL	6g	12	
+Vierșani	RO	aj	11	=viersani
+Viersel	BE	d	12	
+Viersen	DE	1a	32	
+Vierset-Barse	BE	g	13	=vierset barse
+Viertola	FI	6v	21	
+Vieru	RO	93	11	
+Vierumäki	FI	6v	13	=vierumaki
+Vierzon	FR	1d	27	
+Viesca	MX	80	18	
+Viesīte	LV	1nv	17	=viesite
+Viesly	FR	b	12	
+Vieste	IT	2u	23	
+Viesville	BE	g	15	
+Vietri di Potenza	IT	8u	14	
+Vietri sul Mare	IT	17	17	
+Vieux Badien	CI	31	13	
+Vieux-Berquin	FR	b	15	=vieux berquin
+Vieux-Boucau-les-Bains	FR	a	13	=vieux boucau les bains
+Breisach am Rhein	DE	8	24	=vieux brisach
+Vieux-Charmont	FR	1j	16	=vieux charmont
+Vieux-Condé	FR	b	22	=vieux conde
+Vieux Fort	LC	1lg	22	
+Vieux Fort	LC	1lg	22	=vieux ft
+Vieux-Genappe	BE	g	14	=vieux genappe
+Vieux-Habitants	GP	mv	21	=vieux habitants
+Vieux-Thann	FR	e	16	=vieux thann
+Oud-Vossemeer	NL	dv	15	=vieux vossemeer
+Vievis	LT	qy	18	
+View Royal	CA	4d	23	
+Viewpark	GB	16	24	
+Vif	FR	3	20	
+Viforâta	RO	5s	15	=viforata
+Viga	PH	22	18	
+Viga	PH	3m	14	
+Vigan	PH	2y	30	
+Vigan	PH	2y	30	=vigan city
+Viganò	IT	2	14	=vigano
+Vigano San Martino	IT	2	11	
+Biganos	FR	a	21	=viganos
+Vigarano Mainarda	IT	1e	18	
+Vigarano Pieve	IT	1e	14	
+Vigardolo	IT	o	12	
+Vigasio	IT	o	20	
+Vigatto	IT	1e	12	
+Vigeland	NO	nn	14	
+Vigeois	FR	a	12	
+Vigevano	IT	2	30	
+Viggiano	IT	8u	15	
+Viggiù	IT	2	16	=viggiu
+Vighignolo	IT	2	18	
+Vighizzolo	IT	2	16	
+Vigia	BR	68	30	
+Vigía del Fuerte	CO	7p	20	=vigia del fuerte
+Vigliano-Bettolino	IT	2	17	=vigliano bettolino
+Vigliano Biellese	IT	15	21	
+Vigliatore 2	IT	1r	11	
+Vignacastrisi	IT	2u	12	
+Vignacourt	FR	b	15	
+Vignale Riotorto	IT	29	13	
+Vignanello	IT	2h	18	
+Vignate	IT	2	21	
+Vigneulles-lès-Hattonchâtel	FR	e	13	=vigneulles les hattonchatel
+Vigneux-de-Bretagne	FR	t	19	=vigneux de bretagne
+Vigneux-sur-Seine	FR	p	27	=vigneux sur seine
+Vignoc	FR	s	12	
+Vignola	IT	1e	26	
+Vignole Borbera	IT	15	14	
+Vignole-Olmi	IT	29	13	=vignole olmi
+Vignolo	IT	15	13	
+Vignot	FR	e	12	
+Vignoux-sur-Barangeon	FR	1d	14	=vignoux sur barangeon
+Vigny	FR	p	11	
+Vigo	PH	3z	15	
+Vigo di Fassa	IT	4v	11	
+Vigodarzere	IT	o	20	
+Vigolo Vattaro	IT	4v	14	
+Vigolzone	IT	1e	14	
+Vigone	IT	15	18	
+Vigonovo	IT	o	17	
+Vigonovo-Fontanafredda	IT	53	21	=vigonovo fontanafredda
+Vigonza	IT	o	24	
+Vigonzone	IT	2	11	
+Vigrestad	NO	jw	15	
+Viguzzolo	IT	15	16	
+Vigy	FR	e	12	
+Vihanti	FI	h3	17	
+Viherlaakso	FI	6v	19	
+Vihiers	FR	t	18	
+Vihti	FI	6v	27	
+VII Dwór	PL	6f	17	=vii dwor
+Viiala	FI	ia	19	
+Viile	RO	9w	14	
+Viile	RO	a1	11	
+Viile Satu Mare	RO	9t	18	
+Viile Tecii	RO	ap	12	
+Viimsi	EE	kl	17	
+Viimsi	EE	kl	13	
+Viiratsi	EE	1gn	12	
+Viişoara	RO	9g	20	=viisoara
+Viişoara	RO	75	19	=viisoara
+Viişoara	RO	8j	18	=viisoara
+Viişoara	RO	7l	16	=viisoara
+Viişoara	RO	6o	16	=viisoara
+Viişoara	RO	7q	14	=viisoara
+Viișoara	RO	a1	13	=viisoara
+Viişoara	RO	6q	13	=viisoara
+Viișoara	RO	5s	12	=viisoara
+Viișoara	RO	65	12	=viisoara
+Viișoara	RO	8z	11	=viisoara
+Vistino	RU	7o	15	=viistina
+Viitasaari	FI	ls	19	
+Viitivka	UA	az	18	
+Vijalpor	IN	21	32	
+Vijāpur	IN	21	28	=vijapur
+Vijayanagar	IN	21	20	
+Vijayapura	IN	26	28	
+Vijayapuram	IN	14	27	
+Vijayapuri	IN	4	20	
+Vijayapuri North	IN	57	24	
+Vijaypur	IN	6n	21	
+Vijes	CO	gn	19	
+Vijfhuizen	NL	5n	18	
+Vijlen	NL	62	12	
+Vik	NO	el	16	
+Vikārābād	IN	57	31	=vikarabad
+Vikarbyn	SE	iq	12	
+Vikāsnagar	IN	ek	23	=vikasnagar
+Viken	SE	7j	19	
+Viken	SE	ic	17	
+Vikersund	NO	v6	18	
+Vikeså	NO	jw	12	=vikesa
+Vikhorevka	RU	88	26	
+Vikindu	TZ	rm	31	
+Viking	CA	7b	11	
+Vikingstad	SE	il	15	
+Vikno	UA	3s	13	
+Vikramasingapuram	IN	4	29	
+Vikramgad	IN	w	20	
+Vikravāndi	IN	4	23	=vikravandi
+Vyksa	RU	84	31	=viksa
+Viktoriia	UA	5h	11	
+Viktring	AT	cg	22	
+Vikulovo	RU	ib	20	
+Vikýřovice	CZ	7a	14	=vikyrovice
+Vila	AD	1n0	13	
+Vila Assis	BR	5a	15	
+Vila Bela da Santíssima Trindade	BR	6l	25	=vila bela da santissima trindade
+Vila Boa	BR	3j	18	
+Vila Chã	PT	c9	18	=vila cha
+Vila Chã de Ourique	PT	fu	16	=vila cha de ourique
+Vila Cova	PT	5y	20	
+Vila Cova	PT	b0	15	
+Vila da Lixa	PT	5y	20	
+Vila de Rei	PT	106	18	
+São Filipe	CV	1km	26	=vila de sao filippe
+Vila do Bispo	PT	e8	20	
+Vila do Conde	PT	5y	28	
+Vila do Maio	CV	22u	22	
+Vila dos Remédios	BR	52	17	=vila dos remedios
+Vila Eduardo Mondlane	MZ	14p	22	
+Vila Flor	BR	5a	17	
+Vila Flores	BR	18	17	
+Vila Franca de Xira	PT	74	26	
+Vila Franca do Campo	PT	f5	19	
+Vila Frescainha	PT	b0	18	
+Vila Galvão	BR	u	27	=vila galvao
+Vila Lângaro	BR	18	14	=vila langaro
+Vila Maria	BR	18	18	
+Vila Meã	PT	5y	19	=vila mea
+Vila Nova da Barquinha	PT	fu	22	
+Vila Nova da Telha	PT	5y	20	
+Vila Nova da Telha	PT	5y	19	
+Vila Nova De Cacela	PT	e8	18	
+Vila Nova de Famalicão	PT	b0	23	=vila nova de famalicao
+Vila Nova de Foz Côa	PT	12b	22	=vila nova de foz coa
+Vila Nova de Gaia	PT	5y	32	
+Vila Nova de Milfontes	PT	ms	18	
+Vila Nova de Paiva	PT	m3	20	
+Vila Nova do Piauí	BR	48	16	=vila nova do piaui
+Vila Nova do Sul	BR	18	17	
+Vila Nova dos Martírios	BR	44	22	=vila nova dos martirios
+Zhongxing New Village	TW	d4	30	=vila nova zhongxing
+Vila Pavão	BR	au	21	=vila pavao
+Vila Praia de Âncora	PT	11b	19	=vila praia de ancora
+Vila Propício	BR	3j	19	=vila propicio
+Vila Punaú	BR	5a	13	=vila punau
+Vila-real	ES	2t	30	=vila real
+Vila Real	PT	tu	29	
+Villeréal	FR	a	12	=vila real
+Vila Real de Santo António	PT	e8	24	=vila real de santo antonio
+Vila Rica	BR	6l	25	
+San Jose Village	MP	2mh	28	=vila san jose
+Vila-seca	ES	2q	26	=vila seca
+Vila Seca	PT	b0	12	
+Vila Valério	BR	au	24	=vila valerio
+Vila Velha de Ródão	PT	106	17	=vila velha de rodao
+Vila Verde	PT	b0	19	
+Vila Verde dos Francos	PT	74	12	
+Vila Viçosa	PT	17i	22	=vila vicosa
+Vilablareix	ES	2q	15	
+Vilaça	PT	b0	13	=vilaca
+Vilāchcheri	IN	4	21	=vilachcheri
+Villecroze	FR	1m	12	=vilacrosa
+Viladecans	ES	2q	31	
+Viladrau	ES	2q	11	
+Villafamés	ES	2t	13	=vilafames
+Vilafant	ES	2q	19	
+Vilaflor	ES	8f	14	
+Vilafranca de Bonany	ES	af	15	
+Villefranche-de-Lauragais	FR	h	17	=vilafranca de lauragues
+Villefranche-sur-Mer	FR	1m	20	=vilafranca de mar
+Villefranche-de-Rouergue	FR	h	24	=vilafranca de roergue
+Villafranca del Cid	ES	2t	15	=vilafranca del maestrat
+Vilafranca del Penedès	ES	2q	28	=vilafranca del penedes
+Vilagarcía de Arousa	ES	4b	28	=vilagarcia de arousa
+Vilaión	ES	d7	14	=vilaion
+Vilajuïga	ES	2q	11	=vilajuiga
+Viļaka	LV	1yy	16	=vilaka
+Villelaure	FR	1m	16	=vilalaura
+Vilalba	ES	4b	24	
+Villalonga	ES	2t	18	=vilallonga
+Villelongue-de-la-Salanque	FR	h	16	=vilallonga de la salanca
+Vilallonga dels Monts	FR	h	12	
+Villeveyrac	FR	h	15	=vilamanda
+Vilamarxant	ES	2t	20	
+Villemolaque	FR	h	11	=vilamulaca
+Villemur-sur-Tarn	FR	h	19	=vilamur de tarn
+Villeneuve-de-Marsan	FR	a	15	=vilanava de marcan
+Villeneuve-Tolosane	FR	h	22	=vilanava de tolosa
+Vilankulo	MZ	12k	29	=vilanculos
+Vilāngudi	IN	4	27	=vilangudi
+Viļāni	LV	2ji	20	=vilani
+Vilankulo	MZ	12k	29	
+Vilankurichi	IN	4	26	
+Villeneuve-la-Rivière	FR	h	12	=vilanova
+Villeneuve-lès-Avignon	FR	h	23	=vilanova davinhon
+Vilanova de Arousa	ES	4b	22	
+Vilanova de Bellpuig	ES	2q	12	
+Villeneuve-de-Berg	FR	3	16	=vilanova de berg
+Villeneuve-lès-Maguelone	FR	h	21	=vilanova de magalona
+Villeneuve-Loubet	FR	1m	24	=vilanova de mar
+Vilanova del Camí	ES	2q	23	=vilanova del cami
+Vilanova i la Geltrú	ES	2q	31	=vilanova i la geltru
+Villeneuve-sur-Lot	FR	a	27	=vilanueva dagen
+Vilappil	IN	14	28	
+Vilar	PT	c9	26	
+Vilār	IN	4	22	=vilar
+Vilar de Andorinho	PT	5y	25	
+Vilar de Figos	PT	b0	14	
+Vilar do Paraíso	PT	5y	24	=vilar do paraiso
+Vilarinho	PT	5y	18	
+Vilasantar	ES	4b	13	
+Vilaseca	ES	2q	25	
+Vilassar de Mar	ES	2q	25	
+Vilassar de Mar	ES	2q	25	=vilassar del mar
+Vilattikulam	IN	4	24	
+Vilavancode	IN	4	21	
+Vilavoorkkal	IN	14	28	
+Vilavūr	IN	4	24	=vilavur
+Vilaxoán	ES	4b	12	=vilaxoan
+Vilce	LV	1nw	13	
+Vilcha	UA	79	13	
+Vilshana	UA	9i	16	=vilchana
+Vilshanka	UA	a0	19	=vilchanka
+Vilches	ES	y	19	
+Vilcún	CL	jg	26	=vilcun
+Vildbjerg	DK	8q	17	
+Vilela	PT	tu	19	
+Vilémov	CZ	cl	11	=vilemov
+Vilémov	CZ	cl	11	=vilemov
+Vilémov	CZ	9h	11	=vilemov
+Vilenka	RU	gj	12	
+Vileyka	BY	9x	28	
+Vilgertshofen	DE	1	15	
+Vilhelmina	SE	ic	18	
+Billère	FR	a	24	=vilhera
+Vilholi	IN	w	20	
+Vília	GR	6j	15	=vilia
+Viligili	MV	2b9	20	
+Vilino	UA	30	20	
+Vilyuysk	RU	ce	22	=viliouisk
+Vilyuchinsk	RU	vi	26	=vilioutchinsk
+Vilyuysk	RU	ce	22	=viliuisk
+Viljakkala	FI	ia	15	
+Viljandi	EE	1gn	29	
+Vilyuysk	RU	ce	22	=viljoejsk
+Viljoenskroon	ZA	aa	30	
+Vilyuchinsk	RU	vi	26	=viljoetsjinsk
+Vilyuchinsk	RU	vi	26	=viljucinsk
+Vilyuysk	RU	ce	22	=viljujsk
+Vilkaviskis	LT	189	23	
+Vilkhivchyk	UA	2s	13	
+Vilkhivka	UA	2s	14	
+Vilkhivka	UA	79	12	
+Vilkhivtsi	UA	2s	17	
+Vilkhivtsi-Lazy	UA	2s	17	=vilkhivtsi lazy
+Vilkhovatyi	UA	2s	12	
+Vilkhovets	UA	9i	16	
+Vilkhuvatka	UA	79	12	
+Vilkija	LT	pr	15	
+Villa	IT	2	15	
+Villa	IT	2	12	
+Villa	IT	15	12	
+Villa Adriana	IT	2h	23	
+Villa Aglipay	PH	1n	18	
+Villa Alberto Andrés Alvarado Arámburo	MX	ki	20	=villa alberto andres alvarado aramburo
+Aldama	MX	3w	19	=villa aldama
+Villa Aldama	MX	l	17	
+Villa Alegre	CL	mz	24	
+Paine	CL	nl	31	=villa alegre de paine
+Villa Alemana	CL	im	33	
+Villa Alta	MX	5k	20	
+Villa Altagracia	DO	15v	29	
+Villa Ángela	AR	e6	30	=villa angela
+Villa Ascasubi	AR	5g	15	
+Villa Atamisqui	AR	px	17	
+Altzayanca	MX	5k	18	=villa atltzayanca de hidalgo
+Villa Atuel	AR	hq	17	
+Villa Avila Camacho	MX	m	21	
+Villa Azueta	MX	l	20	
+Villa Bartolomea	IT	o	17	
+Villa Basilio Nievas	AR	kr	19	
+Villa Berna	AR	5g	19	
+Villa Berthet	AR	e6	24	
+Villa Bisonó	DO	zf	28	=villa bisono
+Villa Borjas	AR	kr	20	
+Villa Bruzual	VE	15q	31	
+Villa Burruyacú	AR	xx	15	=villa burruyacu
+Villa Bustos	AR	j8	15	
+Villa Caldari	IT	61	12	
+Villa Cañás	AR	bs	22	=villa canas
+Villa Carcina	IT	2	22	
+Villa El Carmen	NI	12s	20	=villa carlos fonseca
+Villa Carlos Paz	AR	5g	31	
+Villa Carmen	PA	nh	11	
+Villa Castelli	IT	2u	20	
+Villa Ceccolini	IT	4r	14	
+Villa Chalcatongo de Hidalgo	MX	11	15	
+Chavinda	MX	1c	21	=villa chavinda
+Villa Ciambra	IT	1r	14	
+Villa Comaltitlán	MX	v	21	=villa comaltitlan
+Villa Concepción del Tío	AR	5g	13	=villa concepcion del tio
+Villa Constitución	AR	bs	30	=villa constitucion
+Villa Constitución	UY	1wh	16	=villa constitucion
+Villa Constitución	AR	bs	30	=villa constituicao
+Villa Corona	MX	1t	22	
+Villa Cortese	IT	2	20	
+Villa Corzo	MX	v	23	
+Villa Cuauhtémoc	MX	7	24	=villa cuauhtemoc
+Ciudad Cuauhtémoc	MX	l	23	=villa cuauhtemoc
+Villa Cuauhtémoc	MX	m	12	=villa cuauhtemoc
+Villa Cuauhtémoc	MX	7	24	=villa cuauhtemoc otzolotepec
+Villa Cura Brochero	AR	5g	19	
+Villa d'Adda	IT	2	18	=villa dadda
+Villa d'Agri	IT	8u	17	=villa dagri
+Villa d'Almè	IT	2	20	=villa dalme
+Villa d'Asolo	IT	o	13	=villa dasolo
+Villa de Acambay de Ruíz Castañeda	MX	7	20	=villa de acambay de ruiz castaneda
+Villa de Almoloya de Juárez	MX	7	16	=villa de almoloya de juarez
+Villa de Arista	MX	4u	22	
+Villa de Arriaga	MX	4u	20	
+Villa de Cos	MX	55	20	
+Villa de Cura	VE	146	34	
+Villa de Don Fadrique	ES	36	18	
+Villa de El Carmen Tequexquitla	MX	5k	25	
+Villa de Etla	MX	11	20	
+Fray Bentos	UY	1q6	31	=villa de fray bentos
+Villa de García Márquez	MX	1t	15	=villa de garcia marquez
+Villa de Guadalupe	MX	73	15	
+Villa de la Paz	MX	4u	18	
+Villa de las Flores	MX	l	13	
+Villa de las Rosas	AR	5g	15	
+Villa de Leyva	CO	ak	20	
+Villa de los Niños	MX	1t	13	=villa de los ninos
+Villa de María	AR	5g	21	=villa de maria
+Villa de Mayo	AR	58	29	
+Villa de Ramos	MX	4u	16	
+Villa de Reyes	MX	4u	23	
+Villa de San Antonio	HN	ih	28	
+Villa de San Diego de Ubaté	CO	8v	26	=villa de san diego de ubate
+Villa de San Francisco	HN	gh	22	
+Villa de San Nicolás Coatepec de las Bateas	MX	7	21	=villa de san nicolas coatepec de las bateas
+Villa de Santiago Chazumba	MX	11	15	
+Villa de Soto	AR	5g	20	
+Tezontepec	MX	1s	20	=villa de tezoatepec
+Villa de Zaachila	MX	11	25	
+Dekani	SI	1cl	13	=villa decani
+Villa del Campo	MX	91	24	
+Villa del Carbón	MX	7	22	=villa del carbon
+Villa del Carmen	UY	19z	16	
+Villa del Conte	IT	o	15	
+Villa del Dique	AR	5g	16	
+Ilirska Bistrica	SI	2g4	22	=villa del nevoso
+Villa del Prado	ES	70	20	
+Villa del Prado 2da Sección	MX	91	25	=villa del prado 2da seccion
+Villa del Río	ES	y	21	=villa del rio
+Villa del Rosario	CO	jv	32	
+Villa del Rosario	AR	5g	26	
+Villa del Rosario	AR	cp	17	
+Villa del Totoral	AR	5g	21	
+Villa di Briano	IT	17	19	
+Villa di Chiavenna	IT	2	12	
+Villa di Serio	IT	2	20	
+Villa	IT	2	15	=villa di tirano
+Villa Díaz Ordaz	MX	11	17	=villa diaz ordaz
+Villa d'Ogna	IT	2	14	=villa dogna
+Villa Dolores	AR	5g	27	
+Villa Domínguez	AR	cp	14	=villa dominguez
+Villa Don Bosco	AR	kr	17	
+Villa El Carmen	NI	12s	20	
+Villa El Salvador	AR	kr	21	
+Villa Elisa	PY	t0	31	
+Villa Elisa	AR	cp	22	
+Villa Elisa	DO	18f	12	
+Villa Emiliano Zapata	MX	l	18	
+Villa Emiliano Zapata	MX	1t	16	
+Villa Emilio Carranza	MX	l	19	
+Villa Escolar	AR	q8	12	
+Villa Estense	IT	o	13	
+Villa Florida	PY	18e	15	
+Villa Fontana	IT	1e	13	
+Villa García	MX	55	21	=villa garcia
+Villa General Belgrano	AR	5g	19	
+Villa General Guemes	AR	q8	18	
+Villa General Mitre	AR	px	17	
+Villa General San Martín	AR	kr	28	=villa general san martin
+Villa Gesell	AR	58	26	
+Villa Giardino	AR	5g	18	
+Villa González	DO	zf	22	=villa gonzalez
+Villa González Ortega	MX	55	21	=villa gonzalez ortega
+Villa Gregorio García	MX	73	13	=villa gregorio garcia
+Villa Grove	US	n	15	
+Villa Guardia	IT	2	21	
+Villa Guerrero	MX	7	23	
+Villa Guerrero	MX	1t	18	
+Villa Guerrero	MX	4n	13	
+Villa Hermosa	MX	1l	12	
+Villa Hermosa (Las Pozas)	MX	1l	13	=villa hermosa las pozas
+Villa Hernandarias	AR	cp	19	
+Villa Hidalgo	MX	1t	25	
+Villa Hidalgo	MX	7d	22	
+Villa Hidalgo	MX	55	19	
+Villa Hidalgo	MX	4u	17	
+Villa Hidalgo	MX	v	15	
+Villa Hidalgo	MX	6d	14	
+Villa Hidalgo	MX	v	11	
+Villa Hidalgo (El Cubo)	MX	1l	12	=villa hidalgo el cubo
+Villa Hidalgo Yalálag	MX	11	15	=villa hidalgo yalalag
+Villa Hills	US	3g	21	
+Villa Huidobro	AR	5g	20	
+Villa Independencia	MX	l	24	
+Villa Independencia	AR	kr	14	
+Villa Insurgentes (El Calabazal)	MX	55	12	=villa insurgentes el calabazal
+Villa Iris	AR	58	14	
+Villa Isabela	DO	z9	17	
+Villa Isla	PH	1n	15	
+Villa Jaragua	DO	19s	22	
+Villa Jiménez	MX	1c	18	=villa jimenez
+Villa Azueta	MX	l	20	=villa jose azueta
+Villa Juárez	MX	6d	25	=villa juarez
+Villa Juárez	MX	73	20	=villa juarez
+Villa Juárez	MX	9a	19	=villa juarez
+Villa Juárez	MX	4u	18	=villa juarez
+Villa Juárez	MX	7d	16	=villa juarez
+Villa La Angostura	AR	n3	21	
+La Venta	MX	3w	21	=villa la venta
+Villa Lagarina	IT	4v	14	
+Las Esperanzas	MX	80	16	=villa las esperanzas
+Villa Las Pirquitas	AR	hn	12	
+Villa Lázaro Cárdenas	MX	m	23	=villa lazaro cardenas
+Villa Lempa	IT	61	11	
+Villa Licenciado Jesús Terán (Calvillito)	MX	9a	18	=villa licenciado jesus teran calvillito
+Villa Literno	IT	17	22	
+Villa Luvianos	MX	7	21	
+Villa Madero	MX	1c	20	
+Villa Madero	MX	bk	18	
+Villa Madero	MX	1l	12	
+Villa Magna	MX	1c	18	
+Villa Mantero	AR	cp	13	
+Villa Manzano	AR	he	15	
+Villa María	AR	5g	34	=villa maria
+Villa Mariano Matamoros	MX	5k	21	
+Villa Media Agua	AR	kr	24	
+Villa Mercedes	AR	ur	33	
+Villa Mercedes	AR	kr	13	
+Villa Minetti	AR	bs	20	
+Villa Minozzo	IT	1e	12	
+Villa Montemorelos	MX	73	13	
+Villamontes	BO	1l3	29	=villa montes
+Villa Morelos	MX	1c	15	
+Villa Morelos	MX	ki	12	
+Villa Mugueta	AR	bs	16	
+Villa Musone	IT	4r	15	
+Nanchital de Lázaro Cárdenas del Río	MX	l	27	=villa nanchital
+Villa Nicolás Bravo	MX	1l	16	=villa nicolas bravo
+Villa Nueva	AR	5g	27	
+Villa Nueva	HN	gh	15	
+Villa Ocampo	AR	bs	25	
+Villa Ocampo	MX	73	12	
+Villa Ojo de Agua	AR	px	20	
+Villa Paranacito	AR	cp	19	
+Villa Park	US	n	26	
+Villa Park	US	6	12	
+Parrilla	MX	3w	22	=villa parrilla
+Villa Paula de Sarmiento	AR	kr	25	
+Villa Pedergnano	IT	2	15	
+Villa Pigna	IT	4r	19	
+Villa Poeta José Gálvez Barrenechea	PE	jl	31	=villa poeta jose galvez barrenechea
+Villa Poma	IT	2	13	
+Villa Potenza	IT	4r	15	
+Villa Progreso	MX	4n	19	
+Villa Raspa	IT	61	19	
+Villa Raverio	IT	2	15	
+Villa Reducción	AR	5g	13	=villa reduccion
+Villa Regina	AR	he	27	
+Villa Rica	CO	if	25	
+Villa Rica	US	25	24	
+Villa Rica	PE	134	21	
+Villa Ridge	US	27	16	
+Villa Riva	DO	17e	19	
+Villa Rosa	IT	61	18	
+Villa Rosario	PA	nh	17	
+Villa Rotaria	MX	1l	13	
+Villa Roulet	AR	b9	11	
+Villa Rumipal	AR	5g	14	
+Villa San Agustín	AR	kr	20	=villa san agustin
+Villa San Filippo	IT	4r	11	
+Villa San Giovanni	IT	2k	24	
+Villa San Giovanni in Tuscia	IT	2h	12	
+Villa San Giuseppe	IT	4r	14	
+Villa San Justo	AR	cp	13	
+Villa San Pietro	IT	37	14	
+Villa Sandino	NI	14k	22	
+Villa Santa Maria	IT	61	12	
+Villa Santa Rosa	AR	kr	21	
+Villa Santiago	MX	5m	17	
+Villa Santiago Cuautlalpan	MX	7	23	
+Villa Santina	IT	53	15	
+Villa Sara	UY	1qy	12	
+Villa Sarmiento	AR	58	25	
+Villa Sola de Vega	MX	11	14	
+Villa Soriano	UY	1c5	12	
+Villa Talea de Castro	MX	11	14	
+Villa Tapia	DO	1no	16	
+Tecolutilla	MX	3w	22	=villa tecolutilla
+Villa Tejúpam de la Unión	MX	11	11	=villa tejupam de la union
+Axtla de Terrazas	MX	4u	22	=villa terrazas
+Villa Trinidad	AR	bs	16	
+Villa Tulumaya	AR	hq	24	
+Villa Tulumba	AR	5g	13	
+Tupac Amaru	PE	s8	23	=villa tupac amaru
+Villa Unión	MX	45	23	=villa union
+Villa Unión	MX	73	23	=villa union
+Villa Unión	MX	80	20	=villa union
+Villa Union	MX	80	19	
+Villa Unión	MX	l	12	=villa union
+Villa URBI del Rey	MX	7	17	
+Villa Urquiza	AR	cp	13	
+Villa Valeria	AR	5g	15	
+Villa Vásquez	DO	18f	23	=villa vasquez
+Villa Verucchio	IT	1e	20	
+Villa Vicente Guerrero	MX	5k	32	
+Villa Vicentina	IT	53	12	
+Villa Victoria	MX	7	18	
+Villa Victoria	MX	1c	11	
+Tazacorte	ES	8f	19	=villa y puerto de tazacorte
+Villa Yapacaní	BO	hf	25	=villa yapacani
+Villa Ygatimí	PY	19w	16	=villa ygatimi
+Villa Zaragoza	MX	4u	23	
+Villa Zempoala	MX	l	22	
+Villaba	PH	3m	17	
+Villabassa	IT	4v	13	
+Villabate	IT	1r	25	
+Villabé	FR	p	19	=villabe
+Villablanca	ES	y	15	
+Villablino	ES	3e	21	
+Villabona	ES	94	19	
+Villabrágima	ES	3e	12	=villabragima
+Villabruna-Umin	IT	o	11	=villabruna umin
+Villacañas	ES	36	22	=villacanas
+Es Castell	ES	af	21	=villacarlos
+Villacarriedo	ES	f6	14	
+Villacarrillo	ES	y	23	
+Villacastín	ES	3e	13	=villacastin
+Villach	AT	cg	31	
+Villachiara	IT	2	11	
+Villachuato	MX	1c	18	
+Villacidro	IT	37	23	
+Villach	AT	cg	31	=villaco
+Villaconejos	ES	70	16	
+Villada	ES	3e	12	
+Villadangos del Páramo	ES	3e	11	=villadangos del paramo
+Villadecanes	ES	3e	15	
+Villadiego	ES	3e	14	
+Villadose	IT	o	19	
+Villadossola	IT	15	20	
+Villaescusa	ES	f6	17	
+Villafalletto	IT	15	12	
+Villafamés	ES	2t	13	=villafames
+Villaflores	MX	v	29	
+Villefranche-sur-Mer	FR	1m	20	=villafranca
+Villafranca	ES	c0	16	
+Villafranca	IT	77	12	
+Villafranca d'Asti	IT	15	15	=villafranca dasti
+Villafranca de Córdoba	ES	y	17	=villafranca de cordoba
+Villafranca de los Barros	ES	56	23	
+Villafranca de los Caballeros	ES	36	19	
+Villafranca del Bierzo	ES	3e	17	
+Villafranca del Cid	ES	2t	15	
+Villafranca di Verona	IT	o	24	
+Villafranca in Lunigiana	IT	29	16	
+Villafranca Padovana	IT	o	17	
+Villafranca Piemonte	IT	15	17	
+Villafranca Sicula	IT	1r	13	
+Villafranca Tirrena	IT	1r	21	
+Villafrati	IT	1r	16	
+Villafufre	ES	f6	11	
+Villaganzerla	IT	o	11	
+Villagarcía de la Torre	ES	56	11	=villagarcia de la torre
+Villagarzón	CO	za	20	=villagarzon
+Village Green	US	c	17	
+Village Green-Green Ridge	US	5	21	=village green green ridge
+Village-Neuf	FR	e	17	=village neuf
+Zhongxing New Village	TW	d4	30	=village nouveau zhongxing
+Village of ALAMRAH	YE	1xe	18	
+Village of Campton Hills	US	n	23	
+Clarkston	US	1k	11	=village of clarkston
+Village of Oak Creek (Big Park)	US	4h	20	=village of oak creek big park
+Village of the Branch	US	c	14	
+Village Park	US	4x	22	
+Village Saint George	US	35	20	
+Village Shires	US	5	18	
+Village-Sodefel	CI	2c	13	=village sodefel
+Village Sodesucre	CI	2c	17	
+Village Saint George	US	35	20	=village st george
+Villages of Oriole	US	k	18	
+Villaggio del Pino-Le Ginestre	IT	1r	14	=villaggio del pino le ginestre
+Villaggio del Sole	IT	2	13	
+Villaggio Montegrappa	IT	o	11	
+Villaggio Residenziale	IT	2	12	
+Villagonzalo	ES	56	12	
+Villagonzalo-Pedernales	ES	3e	11	=villagonzalo pedernales
+Villagordo del Júcar	ES	36	12	=villagordo del jucar
+Villagrán	MX	19	28	=villagran
+Villagrán	MX	98	13	=villagran
+Villagrande Strisaili	IT	37	16	
+Villaguattera	IT	o	13	
+Villaguay	AR	cp	29	
+Villahermosa	CO	dk	19	
+Villahermosa	PH	22	15	
+Villahermosa	ES	36	15	
+Villahermosa Yaluma	MX	v	15	
+Villaines-la-Juhel	FR	t	17	=villaines la juhel
+Villair-Amerique	IT	m5	14	=villair amerique
+Villajoyosa	ES	2t	28	
+Vilalba	ES	4b	24	=villalba
+Villalba	PR	2nn	22	
+Villalba	IT	2h	21	
+Villalba	IT	1r	14	
+Villalba de los Barros	ES	56	14	
+Villalba del Alcor	ES	y	17	
+Vill'Albese	IT	2	20	=villalbese
+Villalbilla	ES	70	21	
+Villalón de Campos	ES	3e	14	=villalon de campos
+Villalonga	AR	58	20	
+Villalonga	ES	2t	18	
+Villalpando	ES	3e	13	
+Villalpardo	ES	36	12	
+Villamagna	IT	61	11	
+Villamalea	ES	36	18	
+Villamañán	ES	3e	12	=villamanan
+Villamanín	ES	3e	12	=villamanin
+Villamanrique	ES	36	13	
+Villamanrique de la Condesa	ES	y	17	
+Villamanta	ES	70	14	
+Villamar	MX	1c	17	
+Villamar	IT	37	16	
+Vilamarxant	ES	2t	20	=villamarchante
+Villamaría	CO	nb	29	=villamaria
+Villamartín	ES	y	23	=villamartin
+Villamassargia	IT	37	16	
+Villamayor	ES	3e	18	
+Villamayor de Gállego	ES	82	16	=villamayor de gallego
+Villamayor de Santiago	ES	36	16	
+Villamediana de Iregua	ES	j8	17	
+Villammare	IT	17	11	
+Villamontes	BO	1l3	29	
+Villamor	PH	3v	15	
+Villamorelos	MX	v	13	
+Villamuriel de Cerrato	ES	3e	19	
+Villandro - Villanders	IT	4v	14	=villandro villanders
+Villandry	FR	1d	12	
+Villano Beach	US	k	16	
+Villanova	IT	2h	24	
+Villanova	IT	o	18	
+Villanova	IT	1e	15	
+Villanova	IT	1e	14	
+Villanova	IT	4r	13	
+Villanova	IT	61	13	
+Villanova	IT	2	13	
+Villanova	IT	1e	12	
+Villanova	IT	53	11	
+Villanova	IT	1e	11	
+Villanova Canavese	IT	15	11	
+Villanova d'Albenga	IT	77	15	=villanova dalbenga
+Villanova d'Asti	IT	15	17	=villanova dasti
+Villanova del Battista	IT	17	11	
+Villanova del Ghebbo Canton	IT	o	13	
+Villanova Mondovì	IT	15	18	=villanova mondovi
+Villanova Monferrato	IT	15	14	
+Villanova Monteleone	IT	37	15	
+Villanova Tulo	IT	37	12	
+Villanovafranca	IT	37	13	
+Villanterio	IT	2	16	
+Villanubla	ES	3e	12	
+Villanueva	CO	ty	28	
+Villanueva	HN	e7	27	
+Villanueva	CO	vn	26	
+Villanueva	CO	dx	24	
+Villanueva	MX	55	24	
+Villanueva	PH	3u	21	
+Villanueva	MX	m	20	
+Villanueva	CO	ey	18	
+Villanueva de Alcardete	ES	36	17	
+Villanueva de Algaidas	ES	y	18	
+Villanueva de Castellón	ES	2t	20	=villanueva de castellon
+Villanueva de Córdoba	ES	y	22	=villanueva de cordoba
+Villanueva de Duero	ES	3e	11	
+Villanueva de Gállego	ES	82	17	=villanueva de gallego
+Villanueva de la Cañada	ES	70	24	=villanueva de la canada
+Villanueva de la Fuente	ES	36	16	
+Villanueva de la Jara	ES	36	15	
+Villanueva de la Reina	ES	y	17	
+Villanueva de la Serena	ES	56	27	
+Villanueva de la Torre	ES	36	19	
+Villanueva de la Vera	ES	56	14	
+Villanueva de San Juan	ES	y	13	
+Villanueva de Tapia	ES	y	14	
+Villanueva de Valdegovía	ES	94	11	=villanueva de valdegovia
+Villanueva del Ariscal	ES	y	19	
+Villanueva del Arzobispo	ES	y	21	
+Villanueva del Campo	ES	3e	11	
+Villanueva del Duque	ES	y	13	
+Villanueva del Fresno	ES	56	17	
+Villanueva del Pardillo	ES	70	24	
+Villanueva del Río y Minas	ES	y	19	=villanueva del rio y minas
+Villanueva del Rosario	ES	y	17	
+Villanueva del Trabuco	ES	y	19	
+Villanuova sul Clisi	IT	2	19	
+Villány	HU	mp	16	=villany
+Villapiana	IT	2k	13	
+Villapiana Lido	IT	2k	14	
+Villapinta	IT	2	13	
+Villapinzón	CO	8v	20	=villapinzon
+Villaputzu	IT	37	17	
+Villaquejida	ES	3e	11	
+Villaquilambre	ES	3e	25	
+Villar de Olalla	ES	36	11	
+Villar de Rena	ES	56	13	
+Villar del Arzobispo	ES	2t	17	
+Villar del Olmo	ES	70	14	
+Villar del Rey	ES	56	15	
+Villar Dora	IT	15	15	
+Villar Focchiardo	IT	15	14	
+Villar Perosa	IT	15	18	
+Villar-Saint-Pancrace	FR	1m	13	=villar saint pancrace
+Villar-Saint-Pancrace	FR	1m	13	=villar st pancrace
+Villaralbo	ES	3e	13	
+Villaralto	ES	y	13	
+Villarbasse	IT	15	15	
+Villard-Bonnot	FR	3	21	=villard bonnot
+Villard-de-Lans	FR	3	18	=villard de lans
+Villardompardo	ES	y	12	
+Villareal	PH	3m	17	
+Villarejo de Órbigo	ES	3e	17	=villarejo de orbigo
+Villarejo de Salvanés	ES	70	20	=villarejo de salvanes
+Villares de la Reina	ES	3e	18	
+Villargondran	FR	3	11	
+Villaricca	IT	17	26	
+Villarino de los Aires	ES	3e	11	
+Villarino de los Aires	ES	3e	11	=villarino dels aires
+Villarino de los Aires	ES	3e	11	=villarino dos ares
+Villarosa	IT	1r	18	
+Villarosa	PH	bp	16	
+Villarotta	IT	1e	13	
+Villarpando	DO	y3	16	
+Villarrasa	ES	y	15	
+Villarrica	PY	17m	33	
+Villarrica	CL	jg	30	
+Villarrica	CO	dk	17	
+Villarrobledo	ES	36	27	
+Villarrubia	ES	y	16	
+Villarrubia de los Ojos	ES	36	23	
+Villarrubia de Santiago	ES	36	16	
+Villars	FR	3	21	
+Villars-les-Dombes	FR	3	18	=villars les dombes
+Villars-sur-Ollon	CH	b7	15	=villars ollon
+Villars-sur-Glâne	CH	fp	22	=villars sur glane
+Villars-sur-Ollon	CH	b7	15	=villars sur ollon
+Villarta de San Juan	ES	36	16	
+Villas	US	k	23	
+Villas	US	x	22	
+Villas de Alcalá	MX	97	19	=villas de alcala
+Villas de Irapuato	MX	19	19	
+Villas de la Hacienda [Fraccionamiento]	MX	1t	22	=villas de la hacienda fraccionamiento
+Villas de la Laguna	MX	7	18	
+Villas de la Loma	MX	1c	18	
+Villas del Campo	MX	7	13	
+Villas Fundadores [Fraccionamiento]	MX	4n	14	=villas fundadores fraccionamiento
+Villasabariego	ES	3e	12	
+Villasalto	IT	37	11	
+Villasana de Mena	ES	3e	17	
+Villasanta	IT	2	23	
+Villaseca de la Sagra	ES	36	13	
+Villasequilla de Yepes	ES	36	15	
+Villaseta	IT	1r	20	
+Villasimius	IT	37	16	
+Villasis	PH	2y	31	
+Villasmundo	IT	1r	16	
+Villasor	IT	37	20	
+Villaspeciosa	IT	37	15	
+Villassio	IT	2	11	
+Villastellone	IT	15	18	
+Villata	IT	15	13	
+Villatobas	ES	36	15	
+Villatora	IT	o	20	
+Villatuerta	ES	c0	11	
+Villaturiel	ES	3e	14	
+Villaudric	FR	h	12	
+Villaurbana	IT	37	14	
+Atarrabia	ES	c0	22	=villava
+Villaverde del Río	ES	y	20	=villaverde del rio
+Villaverla	IT	o	18	
+Villaviciosa	ES	d7	24	
+Villaviciosa de Córdoba	ES	y	17	=villaviciosa de cordoba
+Villaviciosa de Odón	ES	70	27	=villaviciosa de odon
+Villavieja	ES	2t	17	
+Villavieja	CO	i8	17	
+Villavieja de Yeltes	ES	3e	11	
+Vilaión	ES	d7	14	=villayon
+Villaz	FR	3	15	
+Villaz-Saint-Pierre	CH	fp	11	=villaz saint pierre
+Villaz-Saint-Pierre	CH	fp	11	=villaz st pierre
+Villazón	BO	w0	27	=villazon
+Villé	FR	e	13	=ville
+Arthur’s Town	BS	29m	16	=ville darthur
+Ville-d'Avray	FR	p	23	=ville davray
+Clarence Town	BS	2ek	18	=ville de clarence
+George Town	BS	2b0	25	=ville de george
+Ville-la-Grand	FR	3	20	=ville la grand
+Ville-Marie	CA	1p	16	=ville marie
+Ville Platte	US	35	21	
+Ville-sous-Anjou	FR	3	11	=ville sous anjou
+Ville-sous-la-Ferté	FR	e	12	=ville sous la ferte
+Ville-sur-Haine	BE	g	14	=ville sur haine
+Villebarou	FR	1d	15	
+Villebernier	FR	t	13	
+Villeblevin	FR	1j	13	
+Villebois	FR	3	11	
+Villebon-sur-Yvette	FR	p	22	=villebon sur yvette
+Villebret	FR	3	11	
+Villecresnes	FR	p	21	
+Villecroze	FR	1m	12	
+Villedieu-la-Blouère	FR	t	15	=villedieu la blouere
+Villedieu-les-Poêles	FR	12	18	=villedieu les poeles
+Villedieu-sur-Indre	FR	1d	15	=villedieu sur indre
+Villedômer	FR	1d	12	=villedomer
+Villefagnan	FR	a	11	
+Villefontaine	FR	3	25	
+Villefranche-d'Albigeois	FR	h	11	=villefranche dalbigeois
+Villefranche-d'Allier	FR	3	12	=villefranche dallier
+Villefranche-de-Lauragais	FR	h	17	=villefranche de lauragais
+Villefranche-de-Rouergue	FR	h	24	=villefranche de rouergue
+Villefranche-sur-Saône	FR	3	28	=villefranche sobre saona
+Villefranche-sur-Cher	FR	1d	15	=villefranche sur cher
+Villefranche-sur-Mer	FR	1m	20	=villefranche sur mer
+Villefranche-sur-Saône	FR	3	28	=villefranche sur saone
+Villefranque	FR	a	15	
+Villegailhenc	FR	h	13	
+Villegouge	FR	a	12	
+Villejuif	FR	p	29	
+Villejust	FR	p	14	
+Villelaure	FR	1m	16	
+Villelongue-de-la-Salanque	FR	h	16	=villelongue
+Villelongue-de-la-Salanque	FR	h	16	=villelongue de la salanque
+Vilallonga dels Monts	FR	h	12	=villelongue dels monts
+Villemandeur	FR	1d	20	
+Villemeux-sur-Eure	FR	1d	13	=villemeux sur eure
+Villemoirieu	FR	3	13	
+Villemoisson-sur-Orge	FR	p	20	=villemoisson sur orge
+Villemolaque	FR	h	11	
+Villemomble	FR	p	27	
+Villemoustaussou	FR	h	16	
+Villemur-sur-Tarn	FR	h	19	=villemur sur tarn
+Villena	ES	2t	28	
+Villenauxe-la-Grande	FR	e	16	=villenauxe la grande
+Villenave-d'Ornon	FR	a	27	=villenave dornon
+Villenbach	DE	1	12	
+Villeneuve	CH	b7	18	
+Villeneuve	FR	1m	17	
+Villeneuve	FR	1m	17	
+Villeneuve	FR	h	15	
+Villeneuve-la-Rivière	FR	h	12	=villeneuve
+Villeneuve	FR	3	11	
+Villeneuve-d'Ascq	FR	b	31	=villeneuve dascq
+Villeneuve-de-Berg	FR	3	16	=villeneuve de berg
+Villeneuve-de-la-Raho	FR	h	18	=villeneuve de la raho
+Villeneuve-de-Marsan	FR	a	15	=villeneuve de marsan
+Villeneuve-de-Rivière	FR	h	13	=villeneuve de riviere
+Villeneuve-d'Olmes	FR	h	12	=villeneuve dolmes
+Villeneuve-la-Comptal	FR	h	12	=villeneuve la comptal
+Villeneuve-la-Garenne	FR	p	26	=villeneuve la garenne
+Villeneuve-la-Guyard	FR	1j	16	=villeneuve la guyard
+Villeneuve-la-Rivière	FR	h	12	=villeneuve la riviere
+Villeneuve-le-Comte	FR	p	14	=villeneuve le comte
+Villeneuve-le-Roi	FR	p	25	=villeneuve le roi
+Villeneuve-lès-Avignon	FR	h	23	=villeneuve les avignon
+Villeneuve-lès-Béziers	FR	h	17	=villeneuve les beziers
+Villeneuve-lès-Bouloc	FR	h	11	=villeneuve les bouloc
+Villeneuve-lès-Maguelone	FR	h	21	=villeneuve les maguelone
+Villeneuve-les-Sablons	FR	b	12	=villeneuve les sablons
+Villeneuve-Loubet	FR	1m	24	=villeneuve loubet
+Villeneuve-Saint-Georges	FR	p	27	=villeneuve saint georges
+Villeneuve-Saint-Germain	FR	b	15	=villeneuve saint germain
+Villeneuve-Saint-Georges	FR	p	27	=villeneuve st georges
+Villeneuve-Saint-Germain	FR	b	15	=villeneuve st germain
+Villeneuve-sur-Bellot	FR	p	12	=villeneuve sur bellot
+Villeneuve-sur-Lot	FR	a	27	=villeneuve sur lot
+Villeneuve-sur-Yonne	FR	1j	19	=villeneuve sur yonne
+Villeneuve-Tolosane	FR	h	22	=villeneuve tolosane
+Villeneuve	CH	b7	18	=villeneuve vd
+Villennes-sur-Seine	FR	p	19	=villennes sur seine
+Villenouvelle	FR	h	11	
+Villenoy	FR	p	17	
+Villeparisis	FR	p	26	
+Villepinte	FR	p	28	
+Villepinte	FR	h	12	
+Villepreux	FR	p	22	
+Villeréal	FR	a	12	=villereal
+Villerest	FR	3	18	
+Villereversure	FR	3	12	
+Villers-Bocage	FR	12	16	=villers bocage
+Villers-Bocage	FR	b	13	=villers bocage
+Villers-Bretonneux	FR	b	18	=villers bretonneux
+Villers-Cotterêts	FR	b	22	=villers cotterets
+Villers-Écalles	FR	12	14	=villers ecalles
+Villers-en-Cauchies	FR	b	12	=villers en cauchies
+Villers-la-Montagne	FR	e	13	=villers la montagne
+Villers-la-Ville	BE	g	22	=villers la ville
+Villers-le-Bouillet	BE	g	20	=villers le bouillet
+Villers-le-Lac	FR	1j	18	=villers le lac
+Villers-le-Temple	BE	g	13	=villers le temple
+Villers-lès-Nancy	FR	e	24	=villers les nancy
+Villers-l'Évêque	BE	g	14	=villers leveque
+Villers-Outréaux	FR	b	15	=villers outreaux
+Villers-Perwin	BE	g	12	=villers perwin
+Villers-Pol	FR	b	12	=villers pol
+Villers-Poterie	BE	g	12	=villers poterie
+Villers-Saint-Paul	FR	b	20	=villers saint paul
+Villers-Semeuse	FR	e	17	=villers semeuse
+Villers-sous-Saint-Leu	FR	b	14	=villers sous saint leu
+Villers-sous-Saint-Leu	FR	b	14	=villers sous st leu
+Villers-Saint-Paul	FR	b	20	=villers st paul
+Villers-sur-Coudun	FR	b	13	=villers sur coudun
+Villers-sur-Mer	FR	12	16	=villers sur mer
+Villersexel	FR	1j	13	
+Villerupt	FR	e	22	
+Villes-sur-Auzon	FR	1m	11	=villes sur auzon
+Villesse	IT	53	13	
+Villeta	PY	t0	28	
+Villeta	CO	8v	26	
+Villetaneuse	FR	p	23	
+Villetelle	FR	h	11	
+Villette-de-Vienne	FR	3	12	=villette de vienne
+Villevaudé	FR	p	14	=villevaude
+Villevêque	FR	t	16	=villeveque
+Villeveyrac	FR	h	15	
+Villevieille	FR	h	12	
+Villevocance	FR	3	12	
+Villey-Saint-Étienne	FR	e	11	=villey saint etienne
+Villey-Saint-Étienne	FR	e	11	=villey st etienne
+Villianur	IN	137	28	
+Villiappally	IN	14	28	
+Villié-Morgon	FR	3	14	=villie morgon
+Villiers	ZA	aa	25	
+Villiers-en-Lieu	FR	e	13	=villiers en lieu
+Villiers-en-Plaine	FR	a	12	=villiers en plaine
+Villiers-le-Bâcle	FR	p	12	=villiers le bacle
+Villiers-le-Bel	FR	p	27	=villiers le bel
+Villiers-le-Morhier	FR	1d	12	=villiers le morhier
+Villiers-Saint-Fréderic	FR	p	16	=villiers saint frederic
+Villiers-Saint-Georges	FR	p	12	=villiers saint georges
+Villiers-Saint-Fréderic	FR	p	16	=villiers st frederic
+Villiers-Saint-Georges	FR	p	12	=villiers st georges
+Villiers-sur-Loir	FR	1d	12	=villiers sur loir
+Villiers-sur-Marne	FR	p	27	=villiers sur marne
+Villiers-sur-Morin	FR	p	13	=villiers sur morin
+Villiers-sur-Orge	FR	p	18	=villiers sur orge
+Villiersdorp	ZA	6e	23	
+Villigen	CH	89	13	
+Villimpenta	IT	2	13	
+Villingen-Schwenningen	DE	8	32	=villingen schwenningen
+Villingendorf	DE	8	17	
+Villisca	US	34	12	
+Villmar	DE	1z	21	
+Villmergen	CH	89	19	
+Villnachern	CH	89	13	
+Vilnyansk	UA	7x	25	=villniansk
+Funes - Villnoess	IT	4v	15	=villnoss
+Villongo	IT	2	21	
+Villoría	ES	3e	13	=villoria
+Villotta	IT	53	13	
+Villukuri	IN	4	24	
+Villupuram	IN	4	33	
+Vilminore di Scalve	IT	2	13	
+Vilna Tereshkivka	UA	5h	13	
+Vilne	UA	7z	19	
+Vilne	UA	2p	13	
+Vilnohirsk	UA	7z	26	
+Vilnyansk	UA	7x	25	
+Viloco	BO	ep	14	
+Vilonia	US	49	18	
+Vilovatovo	RU	my	12	
+Vilovo	RS	4e	11	
+Vilppula	FI	ia	19	
+Vils	AT	5b	13	
+Vilshana	UA	9i	16	=vilsana
+Vilsbiburg	DE	1	23	
+Vilseck	DE	1	20	
+Vilshana	UA	9i	16	
+Vilshanka	UA	a0	19	
+Vilshany	UA	79	20	
+Vilshany	UA	2s	12	
+Vilsheim	DE	1	15	
+Vilshofen	DE	1	24	
+Vilshofen	DE	1	24	=vilshofen an der donau
+Vilufushi	MV	1qt	14	
+Vilvoorde	BE	d	28	
+Vilya	RU	84	17	
+Vilyuchinsk	RU	vi	26	
+Vilyuysk	RU	ce	22	
+Vima Mică	RO	8i	14	=vima mica
+Vimbodí	ES	2q	11	=vimbodi
+Vimeiro	PT	74	13	
+Vimercate	IT	2	26	
+Vimines	FR	3	13	
+Vimmerby	SE	jt	22	
+Vimodrone	IT	2	25	
+Vimory	FR	1d	11	
+Vimoutiers	FR	12	18	
+Vimpeli	FI	n6	16	
+Vimperk	CZ	8t	21	
+Vimy	FR	b	18	
+Viñales	CU	135	28	=vinales
+Vinalesa	ES	2t	16	
+Vinalhaven	US	3f	12	
+Vinalmont	BE	g	13	
+Vinařice	CZ	3p	15	=vinarice
+Vinaròs	ES	2t	27	=vinaros
+Vinaròs	ES	2t	27	=vinaroz
+Viñas del Sol	MX	91	15	=vinas del sol
+Vinassan	FR	h	15	
+Vinay	FR	3	17	
+Vinča	RS	67	20	=vinca
+Vinça	FR	h	14	=vinca
+Vincendo	RE	lq	19	
+Vincennes	FR	p	29	
+Vincennes	US	2e	26	
+Vincent	US	6	24	
+Vincent	US	6	24	
+Vincent	US	2r	15	
+Vincentia	AU	2j	16	
+Vincentown	US	x	26	
+Vinces	EC	12o	28	
+Vincey	FR	e	15	
+Vinchia	IN	21	23	
+Vinchiaturo	IT	ft	14	
+Vinchina	AR	j8	17	
+Vinci	IT	29	13	
+Vinco	US	5	12	
+Vendat	FR	3	15	=vindac
+Vindeby	DK	85	15	
+Vindeln	SE	ic	16	
+Vinderei	RO	8j	19	
+Vinderhoute	BE	d	12	
+Vinderup	DK	8q	16	
+Vindinge	DK	9v	17	
+Vine Grove	US	3g	19	
+Vine Hill	US	6	17	
+Vineland	US	x	31	
+Vineland	CA	2g	18	
+Vineland	US	2a	11	
+Vinerea	RO	90	15	
+Vineuil	FR	1d	20	
+Vineuil	FR	1d	12	
+Vineuil-Saint-Firmin	FR	b	13	=vineuil saint firmin
+Vineuil-Saint-Firmin	FR	b	13	=vineuil st firmin
+Vineyard	US	6	26	
+Vineyard	US	5i	17	
+Vineyard Haven	US	1g	15	
+Vineyards	US	k	17	
+Vinež	HR	nc	12	=vinez
+Vinga	RO	8e	21	
+Vingåker	SE	n5	19	=vingaker
+Vĩnh Lộc	VN	hb	16	=vinh loc
+Vĩnh Thạnh	VN	s4	34	=vinh thanh
+Vĩnh Tường	VN	sm	21	=vinh tuong
+Vĩnh Tuy	VN	bm	32	=vinh tuy
+Vinhais	PT	y9	23	
+Vinhedo	BR	u	33	
+Vinhomes Ocean Park	VN	bm	31	
+Vinhomes Royal City	VN	bm	25	
+Vinhomes Smart City	VN	bm	30	
+Vinhomes Times City	VN	bm	30	
+Vinica	MK	1r8	29	
+Viničné	SK	bn	16	=vinicne
+Viničné Šumice	CZ	46	13	=vinicne sumice
+Vinings	US	25	22	
+Vinita	US	3k	20	
+Vinita	US	3k	20	=vinita city
+Vinita Park	US	27	14	
+Vinkeveen	NL	c2	15	
+Vinkivtsi	UA	f9	21	
+Vinkovci	HR	kf	28	
+Vinkt	BE	d	13	
+Vinnamāla	IN	3d	26	=vinnamala
+Vinné	SK	fh	13	=vinne
+Vinneuf	FR	1j	12	
+Vinni	EE	yy	11	
+Vinninga	SE	6w	11	
+Vinningen	DE	q	14	
+Vinnitsy	RU	7o	15	
+Vinnytske	UA	30	11	
+Vinnytski Khutory	UA	az	20	
+Vynohradne	UA	2p	15	=vinogradne
+Vinogradnyy	RU	3q	17	
+Vinogradovo	RU	2v	22	
+Vinohrady	CZ	46	23	
+Vinon-sur-Verdon	FR	1m	17	=vinon sur verdon
+Vinosady	SK	bn	13	
+Vinovo	IT	15	22	
+Vinsady	RU	7i	21	
+Vinslöv	SE	7j	18	=vinslov
+Vinsobres	FR	3	11	
+Vinsobres	FR	3	11	=vinsobri
+Vinstra	NO	jh	17	
+Vintar	PH	2y	19	
+Vintere	RO	6q	11	
+Vintilă Vodă	RO	78	18	=vintila voda
+Vintileanca	RO	78	11	
+Vintileasca	RO	8z	15	
+Ventimiglia	IT	77	26	=vintimille
+Vintířov	CZ	gc	12	=vintirov
+Vinto	BO	ov	30	
+Vinton	US	2f	21	
+Vinton	US	34	20	
+Vinton	US	35	17	
+Vinton	US	9	14	
+Vintrosa	SE	ng	15	
+Vințu de Jos	RO	90	17	=vintu de jos
+Viñuela	ES	y	13	=vinuela
+Vinuesa	ES	3e	11	
+Vinukonda	IN	3d	31	
+Vinzili	RU	ib	23	
+Vinzons	PH	22	29	
+Viöl	DE	1x	14	=viol
+Viola	US	c	20	
+Violaines	FR	b	17	
+Violay	FR	3	12	
+Violès	FR	1m	13	=violes
+Violet	US	35	19	
+Violetbank D	ZA	4m	17	
+Violetville	US	24	15	
+Violí Charáki	GR	d0	16	=violi charaki
+Vion	FR	t	12	
+Vionnaz	CH	cz	14	
+Vioño	ES	f6	14	=viono
+Viotá	CO	8v	24	=viota
+Vipava	SI	2hg	18	=vipacco
+Vipava	SI	2hg	18	
+Vipereşti	RO	78	18	=viperesti
+Vipingo	KE	12n	23	
+Vipiteno	IT	4v	19	
+Vipperød	DK	9v	15	=vipperod
+Viqueque	TL	273	24	
+Vir	SI	1ou	17	
+Vir	HR	n8	17	
+Virac	PH	22	32	
+Viradouro	BR	u	25	
+Vīraganūr	IN	4	22	=viraganur
+Viraganūr	IN	4	20	=viraganur
+Virajpet	IN	26	25	
+Vīrakeralam	IN	4	26	=virakeralam
+Virālimalai	IN	4	22	=viralimalai
+Viramgām	IN	21	30	=viramgam
+Vīrapāndi	IN	4	30	=virapandi
+Vīrapāndiyanpattanam	IN	4	20	=virapandiyanpattanam
+Vīrappanchathiram	IN	4	32	=virappanchathiram
+Vīrarāghavapuram	IN	4	31	=viraraghavapuram
+Viratnagar	IN	2m	25	
+Virazeil	FR	a	13	
+Virden	US	n	17	
+Virden	CA	fi	16	
+Vire	FR	12	24	
+Virei	AO	1jq	29	
+Vireux-Molhain	FR	e	14	=vireux molhain
+Vireux-Wallerand	FR	e	14	=vireux wallerand
+Virey-le-Grand	FR	1j	12	=virey le grand
+Virgem da Lapa	BR	f	23	
+Virgen	AT	5b	12	
+Virgil	CA	2g	16	
+Cerese	IT	2	21	=virgilio
+Virginal-Samme	BE	g	16	=virginal samme
+Virgínia	BR	f	21	=virginia
+Virginia	US	2a	21	
+Virginia	IE	jp	16	
+Virginia	HN	nd	16	
+Virginia	US	n	14	
+Virginia Gardens	US	k	15	
+Virginia Water	GB	0	16	
+Virginópolis	BR	f	22	=virginopolis
+Virgolândia	BR	f	18	=virgolandia
+Viriat	FR	3	19	
+Viriato	PH	3m	15	
+Virieu	FR	3	11	
+Virieu-le-Grand	FR	3	11	=virieu le grand
+Virinchīpuram	IN	4	21	=virinchipuram
+Viriville	FR	3	12	
+Virje	HR	ra	17	
+Virklund	DK	8q	16	
+Virle Piemonte	IT	15	11	
+Virmond	BR	1v	17	
+Vīrnūr	IN	4	24	=virnur
+Viroflay	FR	p	24	
+Virojoki	FI	10p	12	
+Virolahti	FI	10p	16	
+Viroqua	US	1q	19	
+Virós	GR	l2	12	=viros
+Virovitica	HR	16f	27	
+Virpur	IN	21	22	
+Virrat	FI	ia	20	
+Virserum	SE	jt	14	
+Virtasalmi	FI	qs	12	
+Virton	BE	g	23	
+Virú	PE	lv	25	=viru
+Virudampattu	IN	4	21	
+Virudhachalam	IN	4	32	
+Virudunagar	IN	4	32	
+Virum	DK	ab	24	
+Viry	FR	3	17	
+Viry-Châtillon	FR	p	27	=viry chatillon
+Viry-Noureuil	FR	b	14	=viry noureuil
+Vis	HR	ck	14	
+Visaginas	LT	1gm	26	
+Visan	FR	1m	14	
+Vişani	RO	df	17	=visani
+Visano	IT	2	14	
+Bizanos	FR	a	19	=visanos
+Vīsāvadar	IN	21	25	=visavadar
+Visbek	DE	j	22	
+Visby	SE	1nc	30	
+Vische	IT	15	11	
+Visciano	IT	17	18	
+Visconde do Rio Branco	BR	f	29	
+Viscount Alexander Park	CA	2g	19	
+Viscri	RO	c3	15	
+Visé	BE	g	25	=vise
+Višegrad	BA	9u	21	=visegrad
+Visegrád	HU	6r	14	=visegrad
+Visegrád	HU	6r	14	=visegrado
+Wieselburg	AT	2o	18	=viselburgo
+Viseu	BR	68	30	
+Vişeu de Jos	RO	8i	20	=viseu de jos
+Vişeu de Sus	RO	8i	24	=viseu de sus
+Vishāram	IN	4	29	=visharam
+Vishennoye	UA	30	14	
+Vishnëvogorsk	RU	ag	19	=vishnevogorsk
+Vishnyakovskiye Dachi	RU	2v	14	
+Vishnyeva	BY	js	20	
+Vishow	BY	iu	12	
+Visim	RU	6h	14	
+Vişina	RO	5s	21	=visina
+Vişina	RO	6a	18	=visina
+Vișina Nouă	RO	6a	16	=visina noua
+Vişineşti	RO	5s	16	=visinesti
+Viskafors	SE	6w	17	
+Viškovo	HR	g4	17	=viskovo
+Vislanda	SE	pt	14	
+Visnagar	IN	21	32	
+Vişniovca	MD	1sj	14	=visniovca
+Višnjevac	HR	ii	19	=visnjevac
+Višnjićevo	RS	4e	14	=visnjicevo
+Višňová	CZ	dt	12	=visnova
+Višňové	SK	ai	16	=visnove
+Višňové	CZ	46	12	=visnove
+Viso del Marqués	ES	36	16	=viso del marques
+Visoko	BA	5p	25	
+Visp	CH	cz	22	
+Visperterminen	CH	cz	13	
+Visrampuree	IN	4s	22	
+Visselhövede	DE	j	22	=visselhovede
+Vissenaken	BE	d	13	
+Vissenbjerg	DK	85	17	
+Vista Alegre	PA	nh	21	
+Vista Alegre	PH	1h	16	
+Vista Alegre	BR	18	16	
+Vista Alegre do Alto	BR	u	21	
+Vista Alegre do Prata	BR	18	13	
+Vista Alegre Norte	AR	n3	16	
+Vista Alegre Sur	AR	n3	14	
+Vista Center	US	x	15	
+Vista Gaúcha	BR	18	16	=vista gaucha
+Vista Hermosa	MX	1t	17	
+Vista Hermosa	PA	lh	16	
+Vista Hermosa	MX	11	13	
+Vista Hermosa	MX	l	11	
+Vista Hermosa (Cuasinada)	MX	4n	13	=vista hermosa cuasinada
+Vista Hermosa de Negrete	MX	1c	23	
+Vista Santa Rosa	US	6	16	
+Vista Serrana	BR	42	17	
+Vistahermosa	CO	me	19	
+Vistarino	IT	2	12	
+Vistas del Maguey [Fraccionamiento]	MX	1t	17	=vistas del maguey fraccionamiento
+Visthá	MX	4n	17	=vistha
+Vistino	RU	7o	15	
+Vištuk	SK	bn	12	=vistuk
+Viswanatham	IN	4	26	
+Vita	IT	1r	15	
+Vita-Lytovska	UA	152	15	=vita lytovska
+Vita-Poshtova	UA	83	13	=vita poshtova
+Vitali	PH	6i	22	
+Vităneşti	RO	6o	18	=vitanesti
+Vitănești	RO	6a	15	=vitanesti
+Vite	IN	w	30	
+Viterbo	IT	2h	30	=viterbe
+Viterbo	IT	2h	30	
+Viterbo	CO	nb	24	
+Vitez	BA	5p	21	
+Vítězná	CZ	b3	13	=vitezna
+Vithal Udyognagar INA	IN	21	19	
+Vitigliano	IT	2u	11	
+Vitigudino	ES	3e	16	
+Vitim	RU	ce	17	
+Vitina	XK	1dy	30	
+Vitina	BA	5p	18	
+Vitinia	IT	2h	19	
+Vitis	AT	2o	12	
+Vítkov	CZ	5x	20	=vitkov
+Vito	PH	1h	20	
+Vitomireşti	RO	6a	17	=vitomiresti
+Vitor Meireles	BR	2n	19	
+Vitorchiano	IT	2h	14	
+Vitória Brasil	BR	u	14	=vitoria brasil
+Vitória das Missões	BR	18	17	=vitoria das missoes
+Vitória do Jari	BR	rz	23	=vitoria do jari
+Vitória do Mearim	BR	44	28	=vitoria do mearim
+Vitória do Xingu	BR	68	24	=vitoria do xingu
+Vitorino	BR	1v	22	
+Vitorino Freire	BR	44	27	
+Vitove	UA	9i	12	
+Vitré	FR	s	25	=vitre
+Vitrianka	UA	3s	13	
+Vitrival	BE	g	13	
+Vitrolles	FR	1m	28	
+Vitry-aux-Loges	FR	1d	14	=vitry aux loges
+Vitry-en-Artois	FR	b	18	=vitry en artois
+Vitry-le-François	FR	e	25	=vitry le francois
+Vitry-sur-Orne	FR	e	15	=vitry sur orne
+Vitry-sur-Seine	FR	p	32	=vitry sur seine
+Vittal	IN	26	25	
+Vitteaux	FR	1j	12	
+Vittel	FR	e	19	
+Vittoria	IT	1r	30	
+Vittorio Veneto	IT	o	26	
+Vittoriosa	MT	2ch	19	
+Vittsjö	SE	7j	14	=vittsjo
+Vittuone	IT	2	21	
+Vitulano	IT	17	14	
+Vitulazio	IT	17	20	
+Vityazevo	RU	3q	20	
+Vitznau	CH	db	13	
+Viuz-en-Sallaz	FR	3	17	=viuz en sallaz
+Viuz-la-Chiésaz	FR	3	12	=viuz la chiesaz
+Viva Cárdenas	MX	v	13	=viva cardenas
+Viva México	MX	v	14	=viva mexico
+Vivegnis	BE	g	18	
+Viveiro	ES	4b	24	
+Viver	ES	2t	13	
+Viverone	IT	15	11	
+Vivian	US	35	17	
+Vivier-au-Court	FR	e	17	=vivier au court
+Viviers	FR	3	17	
+Viviers-du-Lac	FR	3	13	=viviers du lac
+Viviers-lès-Montagnes	FR	h	14	=viviers les montagnes
+Viviez	FR	h	13	
+Vivonne	FR	a	16	
+Vivy	FR	t	14	
+Vix	FR	t	14	
+Vizal San Pablo	PH	1n	15	
+Vizal Santo Niño	PH	1n	15	=vizal santo nino
+Vizantea-Mânăstirească	RO	8z	18	=vizantea manastireasca
+Vizarrón de Montes	MX	4n	15	=vizarron de montes
+Vizcachane	PE	kw	18	
+Vize	TR	151	23	
+Vizela	PT	5y	18	
+Vizille	FR	3	21	
+Vizinga	RU	fs	20	
+Viziru	RO	df	21	
+Vīznah	IR	8n	16	=viznah
+Vizovice	CZ	8k	18	
+Vizurești	RO	5s	11	=vizuresti
+Vizzini	IT	1r	20	
+Vizzolo Predabissi	IT	2	16	
+Vkhodnoy	RU	hr	21	
+Vlaardingen	NL	6g	32	
+Vlachiótis	GR	8g	15	=vlachiotis
+Vlachovice	CZ	8k	13	
+Vlachovo Březí	CZ	8t	13	=vlachovo brezi
+Vlad Ţepeş	RO	aq	17	=vlad tepes
+Vlad Țepeș	RO	93	14	=vlad tepes
+Vlădaia	RO	ax	16	=vladaia
+Vlădeni	RO	7l	20	=vladeni
+Vlădeni	RO	5q	19	=vladeni
+Vlădeni	RO	5s	17	=vladeni
+Vlădeni	RO	b4	16	=vladeni
+Vlădeni-Deal	RO	7l	13	=vladeni deal
+Vlădești	RO	66	17	=vladesti
+Vlădeşti	RO	8y	16	=vladesti
+Vlădeşti	RO	9w	16	=vladesti
+Vlădila	RO	6a	16	=vladila
+Vladimirci	RS	67	14	
+Vladimirescu	RO	8e	23	
+Vladimiro-Aleksandrovskoye	RU	9k	19	=vladimiro aleksandrovskoye
+Vladimirovac	RS	4e	19	
+Vladimirovka	GE	fy	13	
+Vladimirovka	RU	gp	12	
+Vladimirovka	UA	30	12	
+Vladimirovo	MK	1s6	12	
+Vladimirskaya	RU	3q	20	
+Vladimirskoye	RU	84	14	
+Vladislav	CZ	cl	12	
+Vladislavovka	UA	30	17	

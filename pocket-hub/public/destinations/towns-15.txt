@@ -1,0 +1,3937 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Kyyjärvi	FI	ls	12	=kyyjarvi
+Kyzburun Pervyy	RU	ea	19	
+Kyzyl-Adyr	KG	1xf	24	=kyzyl adyr
+Kyzyl-Bel’	KG	pk	21	=kyzyl bel
+Kyzyl-Bulak	KG	pk	15	=kyzyl bulak
+Kyzyl-Eshme	KG	18o	11	=kyzyl eshme
+Kyzyl-Jol	KG	pk	20	=kyzyl jol
+Kyzyl-Khaya	RU	o3	18	=kyzyl khaya
+Kyzyl-Kyya	KG	pk	28	=kyzyl kyya
+Kyzyl-Mazhalyk	RU	o3	19	=kyzyl mazhalyk
+Kyzyl-Oktyabr’	KG	sb	17	=kyzyl oktyabr
+Kyzyl-Oktyabr’skiy	RU	k4	17	=kyzyl oktyabrskiy
+Kyzyl-Suu	KG	sa	25	=kyzyl suu
+Kyzyl-Tuu	KG	sa	14	=kyzyl tuu
+Kyzyldzhar	UZ	pe	16	
+Kyzylzhar	KZ	jk	13	
+L.A.Sagaram	IN	3d	25	=l a sagaram
+L-Iklin	MT	2dx	21	=l iklin
+L'Isle-Adam	FR	p	23	=l ile adam
+La Adela	AR	hz	15	
+La Adrada	ES	3e	15	
+La Aguada	VE	u2	20	
+La Alameda	MX	1t	22	
+La Alameda de la Sagra	ES	36	16	
+La Albarrada (San Francisco la Albarrada)	MX	7	12	=la albarrada san francisco la albarrada
+La Alberca	ES	3e	11	
+La Alberca de Záncara	ES	36	14	=la alberca de zancara
+La Albuera	ES	56	14	
+La Aldea	MX	1c	20	
+La Aldea	MX	19	19	
+La Algaba	ES	y	24	
+La Alianza	HN	wc	20	
+La Alianza	PR	1h7	15	
+La Aljorra	ES	ad	18	
+La Almunia de Doña Godina	ES	82	21	=la almunia de dona godina
+La Amistad	MX	1s	13	
+La Angostura	MX	1c	13	
+La Angostura	MX	19	13	
+La Antilla	ES	y	17	
+La Arena	PA	10h	20	
+La Argentina	CO	i8	19	
+La Ascención	MX	97	16	=la ascencion
+La Ascención	MX	97	16	=la ascension
+La Asunción	VE	15n	32	=la asuncion
+La Aurora	MX	19	16	
+La Aurora	MX	5k	12	
+La Azozuca	MX	1l	14	
+La Azulita	VE	vw	26	
+La Baconnière	FR	t	13	=la baconniere
+La Ballena	MX	55	12	
+La Balme-de-Sillingy	FR	3	18	=la balme de sillingy
+La Banda	PE	pc	26	
+La Bañeza	ES	3e	22	=la baneza
+La Barca	MX	1t	29	
+La Barra de Colotepec	MX	11	12	
+Baraqueville	FR	h	16	=la barraca de fraisse
+La Barre-de-Monts	FR	t	14	=la barre de monts
+La Barreta	MX	4n	12	
+Labarthe-sur-Lèze	FR	h	19	=la barta de lesa
+La Barthe-de-Neste	FR	h	12	=la barthe de neste
+La Bassée	FR	b	20	=la bassee
+La Bâtie-Neuve	FR	1m	14	=la bastia nova
+Saint-Amans-Soult	FR	h	14	=la bastida de sant amanc
+Labastide-Saint-Pierre	FR	h	17	=la bastida de sent peire
+La Bastide-des-Jourdans	FR	1m	11	=la bastida dei jordans
+La Bastide-des-Jourdans	FR	1m	11	=la bastide des jourdans
+La Bâthie	FR	3	15	=la bathie
+La Bâtie-Montgascon	FR	3	13	=la batie montgascon
+La Bâtie-Neuve	FR	1m	14	=la batie neuve
+La Baule-Escoublac	FR	t	25	=la baule escoublac
+La Bazoche-Gouet	FR	1d	12	=la bazoche gouet
+La Bazoge	FR	t	16	
+La Bégude-de-Mazenc	FR	3	12	=la begude de mazenc
+La Bélgica	BO	hf	19	=la belgica
+LaBelle	US	k	19	=la belle
+La Belleza	CO	ey	14	
+La Bernardière	FR	t	12	=la bernardiere
+La Bernerie-en-Retz	FR	t	15	=la bernerie en retz
+La Biolle	FR	3	14	
+la Bisbal d'Empordà	ES	2q	22	=la bisbal demporda
+Lablachère	FR	3	13	=la blachera
+La Blanca	US	9	15	
+La Blanca	MX	11	12	
+La Bocana	MX	6d	12	
+La Bohalle	FR	t	12	
+Labouheyre	FR	a	16	=la boheira
+La Boisse	FR	3	16	
+La Boissière-de-Montaigu	FR	t	13	=la boissiere de montaigu
+La Boissière-des-Landes	FR	t	12	=la boissiere des landes
+La Bonneville-sur-Iton	FR	12	15	=la bonneville sur iton
+La Bourboule	FR	3	15	=la borbola
+La Botte	IT	2h	13	
+La Bouëxière	FR	s	18	=la bouexiere
+La Bouilladisse	FR	1m	19	
+La Bourboule	FR	3	15	
+La Boussac	FR	s	11	
+La Bouverie	BE	g	20	
+La Bóveda	MX	1s	11	=la boveda
+La Brea	HN	ns	11	
+La Brecha	MX	45	15	
+La Breita	PE	ka	25	
+La Bresse	FR	e	19	
+La Bridoire	FR	3	12	
+La Broque	FR	e	16	
+La Broquerie	CA	fi	11	
+La Bruffière	FR	t	17	=la bruffiere
+Labruguière	FR	h	19	=la bruguieira
+La Bruyère	BE	g	21	=la bruyere
+La Bueso	HN	e7	12	
+La Buisse	FR	3	16	
+La Cabecera	MX	7	20	
+La Cabecera Concepción	MX	7	13	=la cabecera concepcion
+La Cabrera	ES	70	16	
+La Caja	MX	19	13	
+Qala	MT	2cq	14	=la cala
+La Calamine	BE	g	22	
+La Caldera	AR	dd	18	
+La Calera	CL	im	30	
+La Calera	AR	5g	26	
+La Calera	CO	8v	23	
+La Calera	MX	19	18	
+La Calera	MX	1t	15	
+La Calera	MX	19	14	
+La Calera	MX	19	11	
+La Calera (Nacimientos)	MX	1c	12	=la calera nacimientos
+La Caletta	IT	37	12	
+La California	IT	29	11	
+La Calle	MX	19	13	
+La Calmette	FR	h	14	
+La Calzada de Calatrava	ES	36	18	
+La Camelia	MX	l	15	
+La Campana	ES	y	19	
+La Campanilla	MX	7	14	
+La Cañada	MX	4n	23	=la canada
+La Cañada	MX	7	13	=la canada
+La Cañada	MX	1s	13	=la canada
+La Cañada	MX	m	11	=la canada
+La Cañada	MX	11	11	=la canada
+La Cañada Flintridge	US	6	25	=la canada flintridge
+Lacanau	FR	a	17	=la canau
+La Candelaria	MX	v	14	
+La Candelaria	MX	11	13	
+La Candelaria Teotlalpan	MX	5k	13	
+La Candelaria Tlapala	MX	7	19	
+La Canela	DO	zf	18	
+La Canonja	ES	2q	19	
+La Canourgue	FR	h	15	
+La Cantera	MX	1c	18	
+La Cantera	MX	7d	12	
+Cantera de Villagrán	MX	1s	13	=la cantera de villagran
+Lacapelle-Marival	FR	h	12	=la capela de marival
+La Capelle	FR	b	15	
+La Capelle-lès-Boulogne	FR	b	13	=la capelle les boulogne
+La Capilla	MX	55	13	
+La Capilla	MX	19	13	
+La Capilla	MX	l	13	
+La Capilla	CO	ak	13	
+La Carbonera	MX	4n	12	
+La Caridad	MX	7	12	
+La Carlota	PH	1h	31	
+La Carlota	AR	5g	24	
+La Carlota	ES	y	23	
+La Carolina	ES	y	24	
+La Cassa	IT	15	12	
+La Castellana	PH	1h	26	
+La Casualidad	CU	yz	19	
+La Cavalerie	FR	h	11	=la cavalaria
+La Cavalerie	FR	h	11	
+La Caya	DO	16d	11	
+La Ceiba	MX	3w	13	
+La Ceiba	MX	v	12	
+La Ceja	CO	7p	29	
+La Ceja	MX	4n	14	
+La Celia	CO	ti	20	
+La Celle	FR	1m	12	
+La Celle-Saint-Avant	FR	1d	12	=la celle saint avant
+La Celle-Saint-Cloud	FR	p	26	=la celle saint cloud
+La Celle-Saint-Avant	FR	1d	12	=la celle st avant
+La Celle-Saint-Cloud	FR	p	26	=la celle st cloud
+La Celle-sur-Morin	FR	p	12	=la celle sur morin
+La Center	US	1y	16	
+La Center	US	3g	11	
+La Central	MX	ip	12	
+La Cerlangue	FR	12	12	
+La Cerquilla	MX	l	15	
+La Cesira	AR	5g	12	
+La Chaize-le-Vicomte	FR	t	16	=la chaize le vicomte
+La Chamba	CO	dk	20	
+La Chambre	FR	3	12	
+La Chapelle-Achard	FR	t	11	=la chapelle achard
+La Chapelle-Basse-Mer	FR	t	18	=la chapelle basse mer
+La Chapelle-de-Guinchay	FR	1j	16	=la chapelle de guinchay
+La Chapelle-de-la-Tour	FR	3	13	=la chapelle de la tour
+La Chapelle-des-Fougeretz	FR	s	17	=la chapelle des fougeretz
+La Chapelle-des-Marais	FR	t	17	=la chapelle des marais
+La Chapelle-du-Genêt	FR	t	12	=la chapelle du genet
+La Chapelle-du-Noyer	FR	1d	12	=la chapelle du noyer
+La Chapelle-en-Serval	FR	b	16	=la chapelle en serval
+La Chapelle-Gauthier	FR	p	12	=la chapelle gauthier
+La Chapelle-Heulin	FR	t	14	=la chapelle heulin
+La Chapelle-Janson	FR	s	12	=la chapelle janson
+La Chapelle-la-Reine	FR	p	16	=la chapelle la reine
+La Chapelle-Launay	FR	t	15	=la chapelle launay
+La Chapelle-Réanville	FR	12	11	=la chapelle reanville
+La Chapelle-Saint-Aubin	FR	t	15	=la chapelle saint aubin
+La Chapelle-Saint-Florent	FR	t	12	=la chapelle saint florent
+La Chapelle-Saint-Laurent	FR	a	14	=la chapelle saint laurent
+La Chapelle-Saint-Luc	FR	e	24	=la chapelle saint luc
+La Chapelle-Saint-Mesmin	FR	1d	22	=la chapelle saint mesmin
+La Chapelle-Saint-Ursin	FR	1d	17	=la chapelle saint ursin
+La Chapelle-Saint-Aubin	FR	t	15	=la chapelle st aubin
+La Chapelle-Saint-Florent	FR	t	12	=la chapelle st florent
+La Chapelle-Saint-Laurent	FR	a	14	=la chapelle st laurent
+La Chapelle-Saint-Luc	FR	e	24	=la chapelle st luc
+La Chapelle-Saint-Mesmin	FR	1d	22	=la chapelle st mesmin
+La Chapelle-Saint-Ursin	FR	1d	17	=la chapelle st ursin
+La Chapelle-sur-Crécy	FR	p	18	=la chapelle sur crecy
+La Chapelle-sur-Erdre	FR	t	25	=la chapelle sur erdre
+La Chapelle-sur-Loire	FR	1d	13	=la chapelle sur loire
+La Chapelle-Thouarault	FR	s	15	=la chapelle thouarault
+La Charité-sur-Loire	FR	1j	19	=la charite sur loire
+La Chartre-sur-le-Loir	FR	t	13	=la chartre sur le loir
+La Châtaigneraie	FR	t	16	=la chataigneraie
+La Châtre	FR	1d	18	=la chatre
+La Chaussée-Saint-Victor	FR	1d	18	=la chaussee saint victor
+La Chaussée-Saint-Victor	FR	1d	18	=la chaussee st victor
+La Chaux-de-Fonds	CH	n2	29	=la chaux de fonds
+La Chevrolière	FR	t	19	=la chevroliere
+Encarnación de Díaz	MX	1t	27	=la chona
+La Ciénaga	DO	v3	16	=la cienaga
+La Cienega	US	69	17	
+La Ciénega	MX	7	16	=la cienega
+La Ciénega	MX	19	13	=la cienega
+La Ciénega	MX	1t	11	=la cienega
+La Cieneguita	MX	19	12	
+La Ciotat	FR	1m	28	
+La Ciudad	MX	73	16	
+La Ciotat	FR	1m	28	=la ciutat
+La Clayette	FR	1j	15	
+La Clotilde	AR	e6	17	
+La Clusaz	FR	3	15	
+La Cluse-et-Mijoux	FR	1j	12	=la cluse et mijoux
+La Cocha	AR	xx	21	
+La Codosera	ES	56	15	
+La Colle-sur-Loup	FR	1m	20	=la colle sur loup
+La Colmena	PY	10w	15	
+La Colonia	AR	hq	23	
+La Colonia	MX	1s	16	
+La Colonia	MX	98	13	
+La Colonia	MX	7	12	
+La Colonia Guadalupe	MX	l	12	
+La Colorada	PA	uv	12	
+La Compañia	MX	m	15	=la compania
+Cerro Colorado	MX	7	11	=la compania
+La Compañía	MX	19	11	=la compania
+La Competencia	MX	v	12	
+La Comunidad	MX	7	16	
+La Concepción	PA	dy	26	=la concepcion
+La Concepción	NI	15a	21	=la concepcion
+La Concepción	MX	7	18	=la concepcion
+La Concepción	MX	l	17	=la concepcion
+La Concepción	HN	kq	14	=la concepcion
+La Concepción	MX	1t	13	=la concepcion
+La Concepción	MX	9a	13	=la concepcion
+La Concepción	MX	l	13	=la concepcion
+La Concepción	MX	7	13	=la concepcion
+La Concepción	MX	1l	13	=la concepcion
+La Concepción	MX	55	13	=la concepcion
+La Concepción	MX	l	12	=la concepcion
+La Concepción	MX	45	11	=la concepcion
+La Concepción Coatipac (La Conchita)	MX	7	15	=la concepcion coatipac la conchita
+La Concepción de Hidalgo	MX	7	15	=la concepcion de hidalgo
+La Concepción de los Baños	MX	7	20	=la concepcion de los banos
+La Concepción Enyege	MX	7	15	=la concepcion enyege
+La Concepción (La Concha)	MX	1l	12	=la concepcion la concha
+La Concepción Xochicuautla	MX	7	15	=la concepcion xochicuautla
+La Conception	CA	1p	12	
+La Concha	MX	80	17	
+La Concha (La Concepción)	MX	45	13	=la concha la concepcion
+La Concordia	MX	v	22	
+La Concordia	NI	1ae	16	
+La Concordia	MX	1l	11	
+Constitución	MX	7m	16	=la constitucion
+La Constitución Toltepec	MX	7	20	=la constitucion toltepec
+La Consulta	AR	hq	23	
+La Coquille	FR	a	13	
+La Coronada	ES	56	15	
+La Corregidora	MX	7d	11	
+La Coste	US	9	12	
+La Côte-Saint-André	FR	3	18	=la cote saint andre
+La Côte-Saint-André	FR	3	18	=la cote st andre
+La Couarde-sur-Mer	FR	a	12	=la couarde sur mer
+La Courneuve	FR	p	28	
+La Couronne	FR	a	21	
+La Courtine	FR	a	12	
+La Couture	FR	b	16	
+La Couture-Boussey	FR	12	14	=la couture boussey
+La Crau	FR	1m	25	
+La Crau	FR	1m	25	=la crau dieras
+La Crèche	FR	a	19	=la creche
+La Crescent	US	2a	19	
+La Crescenta-Montrose	US	6	25	=la crescenta montrose
+La Crête	CA	7b	16	=la crete
+La Criba	HN	wc	11	
+La Criolla	AR	cp	14	
+La Croft	US	r	12	
+La Croix-en-Touraine	FR	1d	15	=la croix en touraine
+La Croix-Valmer	FR	1m	16	=la croix valmer
+La Crosse	US	1q	31	
+La Crosse	US	4o	13	
+Lacroix-Falgarde	FR	h	13	=la crotz e falgarda
+La Cruz	CL	im	25	
+La Cruz	MX	45	24	
+La Cruz	CO	cv	22	
+La Cruz	AR	fn	22	
+La Cruz	CR	u6	18	
+La Cruz	MX	19	14	
+La Cruz	MX	1s	14	
+La Cruz	MX	7m	14	
+La Cruz	MX	80	13	
+La Cruz	MX	45	24	=la cruz de elota
+Cruz de Huanacaxtle	MX	7d	17	=la cruz de huanacaxtle
+La Cruz de Loreto	MX	1t	14	
+La Cruz de Río Grande	NI	15z	14	=la cruz de rio grande
+La Cruz del Palmar	MX	19	11	
+La Cruz y Carrizal	MX	7	11	
+La Cuchilla (Extramuros de Tesistán)	MX	1t	14	=la cuchilla extramuros de tesistan
+Zierbena	ES	94	22	=la cuesta
+La Cuesta	ES	3e	19	
+La Cuesta	MX	l	15	
+La Cuesta de Peñones	MX	19	12	=la cuesta de penones
+La Cueva	MX	4n	14	
+La Cuevita	MX	19	14	
+La Cumbre	AR	5g	20	
+La Cumbre	CO	gn	15	
+La Curva	MX	3w	19	
+La Curva	PH	3z	17	
+La Cygne	US	4o	12	
+La D	MX	4n	18	
+La Daguenière	FR	t	12	=la dagueniere
+La Defensa	MX	l	13	
+La Democracia	GT	yl	24	
+La Descubierta	DO	1ab	19	
+La Despensa	MX	45	13	
+La Destrousse	FR	1m	16	=la destroca
+La Destrousse	FR	1m	16	
+La Dicha	PH	6i	16	
+La Dicha	MX	1l	12	
+La Dolores	PR	1kc	17	
+La Dominelais	FR	s	12	
+La Dorada	CO	nb	33	
+La Dorada	CO	za	21	
+La Dormida	AR	hq	17	
+La Eduvigis	AR	e6	17	
+L'Eliana	ES	2t	25	=la eliana
+La Encarnación	MX	1c	14	=la encarnacion
+La Encarnación	HN	te	13	=la encarnacion
+La Enea	PA	rd	11	
+La Entrada	HN	k2	24	
+La Entrada	DO	1ev	12	
+La Ermita	MX	19	25	
+La Ermita	HN	gh	15	
+La Ermita (Nueva Jerusalén)	MX	1c	15	=la ermita nueva jerusalen
+La Erradura	MX	11	11	
+La Escalera	MX	3w	14	
+La Escondida	AR	e6	18	
+La Escondida	MX	19	14	
+La Escondida	MX	9a	12	
+La Esmeralda	MX	80	12	
+La Esperanza	GT	ni	25	
+La Esperanza	HN	17p	23	
+La Esperanza	AR	qb	19	
+La Esperanza	CO	jv	16	
+La Esperanza	MX	v	15	
+La Esperanza	MX	1l	15	
+La Esperanza	MX	4u	14	
+La Esperanza	HN	ns	14	
+La Esperanza	PA	dy	14	
+La Esperanza	MX	45	13	
+La Esperanza	MX	7	13	
+La Esperanza	MX	80	13	
+La Esperanza	MX	7	13	
+La Esperanza	MX	1c	12	
+La Esperanza	MX	v	11	
+La Esperanza (El Zapotal)	MX	v	11	=la esperanza el zapotal
+La Esperanza [Granjas Familiares]	MX	91	12	=la esperanza granjas familiares
+La Espigadilla	PA	rd	12	
+La Esquina	MX	1s	13	
+La Estacada	MX	4n	14	
+La Estación	MX	1l	12	=la estacion
+La Estancia	MX	4n	20	
+La Estancia	HN	gb	13	
+La Estancia	HN	kq	13	
+La Estancia	MX	1s	13	
+La Estancia	MX	1s	12	
+La Estancia	MX	1s	12	
+La Estancia de Amezcua	MX	1c	13	
+La Estancia de San José del Carmen	MX	19	12	=la estancia de san jose del carmen
+La Estancia Sector Uno (La Estancia)	MX	7	11	=la estancia sector uno la estancia
+La Estanzuela	MX	55	16	
+La Estanzuela	MX	1t	15	
+La Estanzuela	MX	1s	14	
+A Estrada	ES	4b	25	=la estrada
+La Estrella	CO	7p	31	
+La Estrella	MX	19	15	
+La Estrella	MX	3w	11	
+La Falda	AR	5g	24	
+La Fare-les-Oliviers	FR	1m	20	=la fara
+La Fare-les-Oliviers	FR	1m	20	=la fare les oliviers
+La Farlède	FR	1m	20	=la farlede
+LaFayette	US	25	21	=la fayette
+La Fe	MX	80	12	
+La Felguera	ES	d7	26	
+La Fère	FR	b	16	=la fere
+La Feria	US	9	21	
+La Fermina	PR	1o7	17	
+La Ferrière	FR	t	18	=la ferriere
+La Ferrière-aux-Étangs	FR	12	14	=la ferriere aux etangs
+La Ferté-Alais	FR	p	18	=la ferte alais
+La Ferté-Bernard	FR	t	22	=la ferte bernard
+La Ferté-Gaucher	FR	p	18	=la ferte gaucher
+La Ferté-Imbault	FR	1d	11	=la ferte imbault
+La Ferté-Macé	FR	12	21	=la ferte mace
+La Ferté-Milon	FR	b	15	=la ferte milon
+La Ferté-Saint-Aubin	FR	1d	20	=la ferte saint aubin
+La Ferté-sous-Jouarre	FR	p	22	=la ferte sous jouarre
+La Ferté-Saint-Aubin	FR	1d	20	=la ferte st aubin
+La Feuillie	FR	12	12	
+La Finca	MX	7	13	
+La Flamengrie	FR	b	11	
+La Flecha	HN	fm	15	
+La Flèche	FR	t	25	=la fleche
+La Flocellière	FR	t	14	=la flocelliere
+La Flor	MX	73	13	
+La Floresta	MX	v	14	
+La Floresta	UY	k1	11	
+La Florida	CO	cv	17	
+La Florida	MX	80	14	
+La Florida	MX	55	11	
+La Flotte	FR	a	16	
+La Foa	NC	114	20	
+La Font de la Figuera	ES	2t	14	
+Torre de la Horadada	ES	2t	16	=la foradada
+La Force	FR	a	15	
+La Forest-Landerneau	FR	s	13	=la forest landerneau
+La Forêt-Fouesnant	FR	s	16	=la foret fouesnant
+La Forêt-sur-Sèvre	FR	a	15	=la foret sur sevre
+La Forma	IT	2h	13	
+La Fortuna	CR	oa	16	
+La Fortuna	PH	3u	15	
+La Fortuna	CR	u6	14	
+La Fortuna	MX	7d	11	
+La Fouillade	FR	h	11	
+La Fouillouse	FR	3	18	
+Lafrançaise	FR	h	16	=la francesa
+La Francheville	FR	e	13	
+La Francia	AR	5g	17	
+La Fresnais	FR	s	15	
+La Frette-sur-Seine	FR	p	18	=la frette sur seine
+La Fría	VE	tr	32	=la fria
+La Fuente	MX	4n	18	
+La Fuente de San Esteban	ES	3e	13	
+La Fuliola	ES	2q	12	
+La Fundición (Quinta Manzana)	MX	1c	14	=la fundicion quinta manzana
+La Gacilly	FR	s	15	
+La Galarza	MX	m	18	
+La Gangosa Vistasol	ES	y	22	
+La Garde-Adhémar	FR	3	12	=la garda daimar
+La Garde	FR	1m	27	
+La Garde-Adhémar	FR	3	12	=la garde adhemar
+La Garde-Freinet	FR	1m	14	=la garde freinet
+Lagardelle-sur-Lèze	FR	h	15	=la gardela de lesa
+La Garde-Freinet	FR	1m	14	=la gardia de grimaud
+La Garenne-Colombes	FR	p	27	=la garenne colombes
+La Garita	MX	1t	11	
+La Garnache	FR	t	17	
+la Garriga	ES	2q	24	
+La Garrovilla	ES	56	15	
+San José la Garzona	MX	11	13	=la garzona
+La Gaubretière	FR	t	16	=la gaubretiere
+La Gaude	FR	1m	20	=la gauda
+La Gaude	FR	1m	20	
+La Gavia	MX	19	13	
+La Génétouze	FR	t	13	=la genetouze
+La Gineta	ES	36	15	
+La Glacerie	FR	12	19	
+La Gleize	BE	g	12	
+La Gloria	CO	mt	25	
+La Gloria	MX	l	16	
+La Gloria	MX	l	15	
+La Gloria	MX	v	14	
+La Gloria	MX	v	14	
+La Gloria	MX	v	13	
+La Glorieta	MX	7	12	
+La Goulette	TN	13y	29	=la goleta
+La Goleta	MX	1c	14	
+La Goma	MX	73	13	
+La Gomera	GT	yl	27	
+La Gorgue	FR	b	19	
+La Gotera	MX	4n	17	
+La Gouesnière	FR	s	12	=la gouesniere
+La Goulette	TN	13y	29	
+La Granada	ES	2q	13	
+La Grand-Croix	FR	3	19	=la grand croix
+La Grande	US	47	24	
+La Grande-Motte	FR	h	21	=la grande motte
+La Grande-Paroisse	FR	p	15	=la grande paroisse
+La Grandeza	MX	v	12	
+La Grange	US	n	24	
+La Grange	US	3g	22	
+La Grange	US	9	19	
+La Grange	US	1i	16	
+La Grange Park	US	n	23	
+Allen	PH	3m	21	=la granja
+La Granja	PH	1h	19	
+La Granja	AR	5g	15	
+San Ildefonso	ES	3e	19	=la granja de san ildefonso
+La Griega	MX	4n	18	
+La Grigonnais	FR	t	12	
+La Grita	VE	tr	29	
+La Grulla	US	9	14	
+La Guacamaya	HN	gb	15	
+La Guadalupana	MX	7	12	
+La Guadalupe	MX	l	12	
+La Guadalupe	MX	l	12	
+La Guadalupe	MX	l	12	
+La Guadalupe	MX	1l	12	
+La Guaira	VE	1r5	30	
+La Guama	HN	e7	12	
+La Guancha	ES	8f	19	
+La Guardia	VE	15n	28	
+La Guardia	ES	36	15	
+La Guardia de Jaén	ES	y	18	=la guardia de jaen
+La Guásima	MX	7d	11	=la guasima
+La Guásima	MX	l	11	=la guasima
+La Guata	HN	kq	23	
+La Guerche-de-Bretagne	FR	s	18	=la guerche de bretagne
+La Guérinière	FR	t	13	=la gueriniere
+la Guingueta d'Ix	FR	h	12	=la guingueta
+la Guingueta d'Ix	FR	h	12	=la guingueta dix
+La Guyonnière	FR	t	16	=la guyonniere
+La Haba	ES	56	12	
+La Habra	US	6	31	
+La Habra Heights	US	6	19	
+La Hacienda	PH	23	17	
+Guadalupe	MX	97	12	=la hacienda
+La Haie-Fouassière	FR	t	18	=la haie fouassiere
+La Harpe	US	n	12	
+La Haye-du-Puits	FR	12	14	=la haye du puits
+La Haye-Malherbe	FR	12	13	=la haye malherbe
+La Haye-Pesnel	FR	12	13	=la haye pesnel
+La Herradura	ES	y	18	
+La Herradura	MX	4u	15	
+La Herradura	MX	4u	12	
+La Erradura	MX	11	11	=la herradura
+La Herradura	MX	7	11	
+La Hestre	BE	g	19	
+La Higuera	CL	v9	18	
+La Higuera	MX	1t	12	
+La Higuerilla (Los Lirios)	MX	1c	11	=la higuerilla los lirios
+La Higuerita (Colonia San Rafael)	MX	1c	12	=la higuerita colonia san rafael
+La Homa	US	9	23	
+La Horqueta (Poblado Doce)	MX	l	13	=la horqueta poblado doce
+La Houssaye-en-Brie	FR	p	13	=la houssaye en brie
+La Huaca	PE	ka	21	
+La Huacana	MX	1c	23	
+La Huánica	MX	7	12	=la huanica
+La Huerta	MX	1t	22	
+La Huerta	US	69	12	
+La Hulpe	BE	g	21	
+La Humedad	MX	11	13	
+La Ibérica (La Gotera)	MX	1c	12	=la iberica la gotera
+Lā‘ie	US	4x	20	=la ie
+La Iguala	HN	nd	27	
+La Independencia	MX	v	17	
+La Independencia (Las Pilas)	MX	v	12	=la independencia las pilas
+La Iruela	ES	y	14	
+La Isla	MX	l	26	
+La Isla	MX	1t	11	
+La Isla de Chapachapa	MX	l	11	
+La Isla (Kilómetro 10)	MX	l	12	=la isla kilometro 10
+La Isla Km 10	MX	l	17	
+La Jagua de Ibirico	CO	mt	27	
+La Jarne	FR	a	15	
+La Jarrie	FR	a	16	
+La Joya	MX	91	27	
+La Joya	MX	5m	24	
+La Joya	MX	5m	23	
+La Joya	US	9	18	
+La Joya	MX	7	17	
+La Joya	MX	73	14	
+La Joya	MX	7	13	
+La Joya	MX	l	12	
+La Joya	MX	bk	11	
+La Joya de Calvillo	MX	19	12	
+La Jubaudière	FR	t	12	=la jubaudiere
+La Julia	DO	1v9	23	
+La Jumellière	FR	t	12	=la jumelliere
+La Junta	MX	7m	21	
+La Junta	US	4g	21	
+La Junta	MX	11	11	
+La Junta	MX	11	11	
+La Jutosa	HN	e7	18	
+La Labor	HN	te	22	
+La Labor	MX	7d	16	
+La Labor	MX	9a	14	
+La Labor	MX	19	13	
+La Laborcita	MX	19	13	
+La Laguna	MX	1s	14	
+La Laguna	MX	m	13	
+La Laguna	MX	v	12	
+La Laguna	MX	l	12	
+La Laguna	MX	55	11	
+La Laguna y Monte del Castillo	MX	l	14	
+La Lagunilla	MX	1s	13	
+La Laja	MX	1t	16	
+La Laja	MX	19	14	
+La Laja	MX	4n	12	
+La Lande-de-Fronsac	FR	a	14	=la lande de fronsac
+La Lande-Patry	FR	12	14	=la lande patry
+La Lantejuela	ES	y	17	
+La Lastrilla	ES	3e	15	
+La Legua - San Jacinto	PE	ka	21	=la legua san jacinto
+La Leonesa	AR	e6	23	
+La Libertad	EC	nu	32	
+La Libertad	SV	153	24	
+La Libertad	GT	z6	22	
+La Libertad	GT	lt	21	
+La Libertad	PH	23	19	
+La Libertad	PH	4p	19	
+La Libertad	HN	ih	18	
+La Libertad	MX	v	18	
+La Libertad	NI	14k	17	
+La Libertad	MX	m	16	
+La Libertad	MX	6d	16	
+La Libertad	MX	v	15	
+La Libertad	MX	7d	13	
+La Libertad	MX	bk	13	
+La Libertad	HN	nd	13	
+La Libertad	MX	98	13	
+La Libertad	MX	l	12	
+La Ligua	CL	im	28	
+La Lima	HN	e7	29	
+La Lima	MX	3w	19	
+La Lima	MX	4u	13	
+La Limouzinière	FR	t	13	=la limouziniere
+Lalinde	FR	a	16	=la linda
+La Línea	MX	v	13	=la linea
+La Línea de la Concepción	ES	y	31	=la linea de la concepcion
+La Lira	MX	4n	20	
+La Llagosta	ES	2q	24	
+La Llanada	CO	cv	17	
+La Llave	MX	4n	19	
+La Lobera	MX	19	13	
+La Loggia	IT	15	21	
+La Loma	MX	73	18	
+La Loma	PA	lh	13	
+La Loma	MX	4n	12	
+La Loma	MX	7	12	
+La Loma	MX	1s	11	
+La Loma Cuexcontitlán	MX	7	11	=la loma cuexcontitlan
+La Loma de los Negritos	MX	9a	13	
+La Loma (La Loma de Quila)	MX	45	12	=la loma la loma de quila
+La Londe-les-Maures	FR	1m	22	=la londa
+La Londe-les-Maures	FR	1m	22	=la londe les maures
+La Longueville	FR	b	15	
+La Loubière	FR	h	12	=la loubiere
+La Loupe	FR	1d	18	
+La Louvière	BE	g	32	=la louviere
+La Lucha	MX	3w	14	
+La Luisa	PR	1uj	16	
+La Luisiana	ES	y	18	
+La Luz	MX	1c	17	
+La Luz	MX	11	15	
+La Luz	MX	80	15	
+La Luz	MX	19	15	
+La Luz	US	69	14	
+La Luz	MX	4n	13	
+La Luz	MX	19	12	
+La Luz	MX	73	12	
+La Luz	MX	55	12	
+La Luz de Juárez	MX	1l	12	=la luz de juarez
+La Macarena	CO	me	17	
+La Machine	FR	1j	17	
+La Maddalena	IT	37	22	
+La Maddalena	IT	37	21	
+La Madeleine	FR	b	26	
+La Madeleine-de-Nonancourt	FR	12	12	=la madeleine de nonancourt
+La Magdalena	MX	7	18	
+La Magdalena	MX	m	13	
+Magdalena Chichicaspa	MX	7	23	=la magdalena chichicaspa
+Magdalena de Araceo	MX	19	14	=la magdalena de araceo
+La Magdalena de los Reyes (La Magdalena)	MX	7	13	=la magdalena de los reyes la magdalena
+La Magdalena Tenexpan	MX	7	12	
+La Magdalena Tetela Morelos	MX	m	20	
+La Magdalena Tlaltelulco	MX	5k	25	
+La Magdalena Yancuitlalpan	MX	m	15	
+La Mailleraye-sur-Seine	FR	12	14	=la mailleraye sur seine
+La Malbaie	CA	1p	21	
+La Maná	EC	1i1	24	=la mana
+La Manga 2da. Sección (El Jobal)	MX	3w	12	=la manga 2da seccion el jobal
+La Manga del Mar Menor	ES	ad	22	
+La Manzanilla	MX	1t	12	
+La Manzanilla de la Paz	MX	1t	16	
+La Mare	RE	lq	15	
+La Marque	US	9	24	
+La Marsa	TN	13y	34	
+La Martella	IT	8u	14	
+La Maruja	AR	hz	13	
+La Masica	HN	pj	18	
+la Massana	AD	1u1	24	
+La Massimina-Casal Lumbroso	IT	2h	23	=la massimina casal lumbroso
+Lamastre	FR	3	16	=la mastra
+La Matanza	PE	ka	19	
+La Matanza de Acentejo	ES	8f	21	
+La Meauffe	FR	12	11	
+La Méaugon	FR	s	12	=la meaugon
+La Meignanne	FR	t	15	
+La Meilleraie-Tillay	FR	t	13	=la meilleraie tillay
+La Meilleraye-de-Bretagne	FR	t	12	=la meilleraye de bretagne
+La Membrolle-sur-Choisille	FR	1d	16	=la membrolle sur choisille
+La Membrolle-sur-Longuenée	FR	t	13	=la membrolle sur longuenee
+La Mendieta	AR	qb	17	
+La Ménitré	FR	t	14	=la menitre
+La Merced	AR	dd	22	
+La Merced	CO	ti	17	
+La Merced	AR	hn	16	
+La Merced	AR	dd	15	
+La Mercy	ZA	6z	16	
+La Mesa	US	6	31	
+La Mesa	CO	8v	27	
+La Mesa	MX	6d	16	
+La Mesa	PA	uv	16	
+La Mesa	MX	7	13	
+La Mesa	PA	pa	13	
+La Mesa	PA	wn	12	
+La Mesa de Chosto	MX	7	15	
+La Mesa de los Conejos	MX	4u	11	
+La Mesa (La Mesa de Cedano)	MX	1c	12	=la mesa la mesa de cedano
+La Mesilla	US	69	14	
+La Mesilla	MX	1s	13	
+La Mézière	FR	s	17	=la meziere
+La Mezquitera	MX	1t	11	
+La Milesse	FR	t	15	
+La Mina	HN	gb	16	
+La Mina	MX	11	13	
+La Minerve	CA	1p	12	
+La Mintzita (Piedra Dura)	MX	1c	11	=la mintzita piedra dura
+La Mira	MX	1c	23	
+La Mirada	US	6	30	
+La Misión	MX	98	11	=la mision
+La Mitra	PA	nh	19	
+La Mohammedia	TN	13y	31	
+La Mohonera	MX	1l	14	
+La Mojonera	ES	y	21	
+La Mojonera	MX	1c	13	
+La Moncada	MX	19	18	
+Lamonzie	FR	a	15	=la mongia e sent martin
+La Monja	MX	4n	12	
+La Monnerie-le-Montel	FR	3	15	=la monnerie le montel
+La Montagne	RE	lq	23	
+La Montagne	FR	t	20	
+La Montañita	CO	wo	18	=la montanita
+La Monte	US	27	12	
+La Mornaghia	TN	188	26	
+La Morra	IT	15	11	
+Lamothe-Montravel	FR	a	12	=la mota de mont ravel
+La Grande-Motte	FR	h	21	=la mota granda
+La Mothe-Achard	FR	t	15	=la mothe achard
+La Mothe-Saint-Héray	FR	a	14	=la mothe saint heray
+La Mothe-Saint-Héray	FR	a	14	=la mothe st heray
+La Motte	FR	1m	15	
+La Motte	FR	s	14	
+La Motte-d'Aveillans	FR	3	14	=la motte daveillans
+La Motte-Saint-Jean	FR	1j	12	=la motte saint jean
+La Motte-Saint-Martin	FR	3	13	=la motte saint martin
+La Motte-Servolex	FR	3	23	=la motte servolex
+La Motte-Saint-Jean	FR	1j	12	=la motte st jean
+La Motte-Saint-Martin	FR	3	13	=la motte st martin
+La Mu Tan Gyi	MM	38	16	
+La Muela	ES	82	19	
+La Mulatière	FR	3	20	=la mulatiere
+La Mure	FR	3	19	
+La Mure	FR	3	19	=la mure disere
+La Murette	FR	3	14	
+La Negreta	MX	4n	21	
+La Neuveville	CH	5z	17	
+Lanouaille	FR	a	11	=la noalha
+La Ñora	ES	ad	18	=la nora
+La Noria	MX	11	15	
+La Noria	MX	4n	13	
+La Noria de San Antonio	MX	45	12	=la noria
+La Noria	MX	45	11	
+La Noria de San Antonio	MX	45	12	
+La Norita	MX	19	14	
+La Norville	FR	p	18	
+New Iberia	US	35	28	=la nouvelle iberie
+Port-La Nouvelle	FR	h	20	=la novella
+la Nucia	ES	2t	25	
+La Nueva Era	MX	l	11	
+La Nueva Victoria	MX	l	14	
+La Oliva	ES	8f	27	
+La Ordeña	MX	19	12	=la ordena
+La Orduña	MX	l	13	=la orduna
+La Orilla	MX	1c	25	
+La Orotava	ES	8f	29	
+La Oroya	PE	lj	28	
+La Ortiga	MX	19	12	
+La Pacaudière	FR	3	12	=la pacaudiere
+La Pahua	MX	m	12	
+La Palma	US	6	24	
+La Palma	PA	1dn	18	
+La Palma	MX	1c	17	
+La Palma	MX	19	15	
+La Palma	MX	4n	15	
+La Palma	MX	1l	13	
+La Palma	MX	3w	13	
+La Palma	MX	l	13	
+La Palma	MX	l	12	
+La Palma	PA	rd	12	
+La Palma	MX	80	12	
+La Palma	MX	6d	12	
+La Palma	PA	rd	12	
+La Palma	MX	7d	12	
+La Palma	MX	45	11	
+La Palma del Condado	ES	y	22	
+La Palma (Las Palmas)	MX	1c	11	=la palma las palmas
+La Palmilla	MX	l	18	
+La Palmita (La Palmita de San Gabriel)	MX	19	12	=la palmita la palmita de san gabriel
+La Palmita y Anexos (La Presita)	MX	45	12	=la palmita y anexos la presita
+La Paloma del Espíritu Santo	PY	19w	18	=la paloma
+La Paloma	UY	15u	17	
+La Paloma	US	9	16	
+La Paloma	UY	19z	13	
+La Paloma del Espíritu Santo	PY	19w	18	=la paloma del espiritu santo
+Lapalud	FR	1m	17	=la palu
+La Panadera	MX	9a	12	
+De Panne	BE	d	22	=la panne
+La Para	AR	5g	16	
+La Paragua	VE	dx	25	
+La Parguera	PR	1u5	12	
+La Parra	ES	56	13	
+La Partida	MX	80	18	
+La Pastoría	MX	7	19	=la pastoria
+La Patria	MX	v	13	
+La Paz	PH	1n	31	
+La Paz	HN	ep	29	
+La Paz	AR	cp	27	
+La Paz	UY	k1	25	
+La Paz	CO	mt	24	
+La Paz	AR	hq	23	
+La Paz	PH	3m	18	
+La Paz	PH	43	18	
+La Paz	PH	6m	17	
+La Paz	PH	bp	17	
+La Paz	PH	4p	16	
+La Paz	PH	6m	15	
+La Paz	PH	1h	14	
+La Paz	CO	ey	13	
+La Paz	MX	1t	12	
+La Paz	MX	1t	11	
+La Paz Centro	NI	vp	27	
+La Paz de Carazo	NI	1de	16	
+La Paz de Ordaz	MX	1t	12	
+La Pe	MX	11	15	
+La Peca	PE	bc	27	
+La Pedraja de Portillo	ES	3e	11	
+La Pedrera	MX	98	11	
+La Penne-sur-Huveaune	FR	1m	20	=la pena
+La Peña	PA	uv	15	=la pena
+La Peña	CO	8v	14	=la pena
+La Pendencia	MX	55	12	
+La Península	MX	3w	13	=la peninsula
+La Peñita de Jaltemba	MX	7d	22	=la penita de jaltemba
+La Peñita de Jaltemba	MX	7d	22	=la penita de jaltomba
+La Penne-sur-Huveaune	FR	1m	20	=la penne sur huveaune
+Little Havana	US	k	30	=la pequena habana
+La Perla	MX	l	19	
+La Pesca	MX	98	14	
+La Pesga	ES	56	11	
+La Peyratte	FR	a	12	
+La Piedad	MX	4n	18	
+La Piedad de Cabadas	MX	1c	33	
+La Pila	MX	4u	20	
+La Pimienta	MX	v	14	
+La Pine	US	47	14	
+La Pineda	ES	2q	25	
+La Pinta	MX	80	12	
+La Pintada	CO	7p	20	
+La Pintada	PA	lh	15	
+La Place	IT	m5	11	
+La Placita de Morelos	MX	1c	13	
+La Plaine	DM	1kf	12	
+La Plaine-des-Palmistes	RE	lq	20	=la plaine des palmistes
+La Plaine-sur-Mer	FR	t	16	=la plaine sur mer
+La Planada	MX	7	15	
+La Planada (El Arenal)	MX	7	12	=la planada el arenal
+La Planche	FR	t	15	
+La Plata	CO	i8	26	
+La Plata	US	24	23	
+La Plata	US	27	12	
+La Playa	PR	1lz	15	
+La Playa	MX	ki	13	
+La Playa	CO	jv	13	
+La Playona	HN	k2	12	
+La Playosa	AR	5g	15	
+La Plaza	ES	d7	14	
+La Plaza del Limón	MX	1c	14	=la plaza del limon
+La Plena	PR	1by	11	
+La Pobla de Claramunt	ES	2q	15	
+La Pobla de Farnals	ES	2t	20	
+la Pobla de Mafumet	ES	2q	13	
+La Pobla de Vallbona	ES	2t	25	
+La Pobla Llarga	ES	2t	18	
+La Pocatière	CA	1p	18	=la pocatiere
+La Pointe	LC	1f0	12	
+La Pola de Gordón	ES	3e	18	=la pola de gordon
+La Pommeraie-sur-Sèvre	FR	t	11	=la pommeraie sur sevre
+La Pommeraye	FR	t	18	
+La Popular	MX	73	17	
+La Porte	US	9	28	
+La Porte	US	2e	26	
+La Porte City	US	34	15	
+La Possession	RE	lq	28	
+La Possonnière	FR	t	15	=la possonniere
+La Pouëze	FR	t	13	=la poueze
+La Poveda	ES	70	19	
+La Pradera	PE	nv	22	
+La Pradera	MX	4n	20	
+La Prairie	CA	1p	26	
+La Presa	US	6	28	
+La Presa	MX	7d	18	
+La Presa	MX	7d	12	
+La Presa	MX	1t	12	
+La Presita	MX	45	12	
+La Presita Segundo Cuartel	MX	7	11	
+La Presumida	MX	dc	12	
+La Primavera	CO	1r7	23	
+La Primavera	MX	1t	15	
+La Primavera	AR	hq	15	
+La Providencia	MX	6d	19	
+La Providencia	MX	7	17	
+La Providencia	MX	l	17	
+La Providencia	MX	91	12	
+La Providencia Siglo XXI	MX	1s	24	
+La Pryor	US	9	13	
+La Puebla	US	69	12	
+La Puebla de Almoradiel	ES	36	19	
+La Puebla de Cazalla	ES	y	22	
+La Puebla de los Infantes	ES	y	16	
+La Puebla de Montalbán	ES	36	21	=la puebla de montalban
+La Puebla del Río	ES	y	23	=la puebla del rio
+La Pueblanueva	ES	36	15	
+La Puente	US	6	29	
+La Puerta	AR	5g	16	
+La Puerta de Segura	ES	y	16	
+La Puerta del Pilar	MX	7	16	
+La Punta	AR	ur	24	
+La Punta	MX	1t	19	
+La Punta	MX	9a	15	
+La Purificación Tepetitla	MX	7	17	=la purificacion
+La Purificación Tepetitla	MX	7	17	=la purificacion tepetitla
+La Purísima	MX	m	17	=la purisima
+La Purísima	MX	m	16	=la purisima
+La Purísima	MX	19	12	=la purisima
+La Purísima	MX	1t	11	=la purisima
+La Quemada	MX	7m	12	
+La Quemada	MX	1t	12	
+La Queue-en-Brie	FR	p	23	=la queue en brie
+La Queue-les-Yvelines	FR	p	14	=la queue les yvelines
+La Quiaca	AR	qb	25	
+La Quinta	US	6	29	
+La Rambla	ES	y	21	
+La Ravoire	FR	3	20	
+La Raya Zaragoza	MX	3w	13	
+La Reforma	MX	45	20	
+La Reforma	GT	mj	20	
+La Reforma	MX	l	13	
+La Reforma	MX	11	12	
+La Reforma	MX	4u	12	
+La Reforma	MX	1s	12	
+La Reforma	MX	11	11	
+La Regrippière	FR	t	12	=la regrippiere
+La Reid	BE	g	16	
+La Remaudière	FR	t	11	=la remaudiere
+La Remuée	FR	12	12	=la remuee
+La Réole	FR	a	18	=la reole
+La Resolana	MX	1t	24	
+La Resource	LC	1lg	13	
+La Resurrección	MX	m	22	=la resurreccion
+La Réole	FR	a	18	=la reula
+La Ribera	MX	1t	21	
+La Ribera	MX	ki	14	
+La Ricamarie	FR	3	21	
+La Richardais	FR	s	15	
+La Riche	FR	1d	21	
+La Rinconada	ES	y	28	
+La Rinconada	PE	lp	27	
+La Rinconada	MX	1c	18	
+La Rinconada	MX	v	11	
+La Rinconada Ana Maria (La Rinconada)	PE	lp	23	=la rinconada ana maria la rinconada
+La Riviera	US	6	22	
+English River	SC	22g	18	=la riviere anglaise
+La Rivière-de-Corps	FR	e	16	=la riviere de corps
+La Rivière-Saint-Sauveur	FR	12	13	=la riviere saint sauveur
+La Rivière-Saint-Sauveur	FR	12	13	=la riviere st sauveur
+La Robla	ES	3e	18	
+La Roca	MX	1t	15	
+Laroque-des-Albères	FR	h	15	=la roca dalbera
+La Roca de la Sierra	ES	56	13	
+Laroque-Timbaut	FR	a	13	=la roca de timbaut
+La Roca del Vallès	ES	2q	22	=la roca del valles
+La Roche-Chalais	FR	a	16	=la rocha chales
+Roche Caïman	SC	2jm	17	=la roche
+La Roche	CH	fp	13	
+La Roche-Blanche	FR	3	16	=la roche blanche
+La Roche-Chalais	FR	a	16	=la roche chalais
+La Roche-de-Glun	FR	3	16	=la roche de glun
+La Roche-Derrien	FR	s	11	=la roche derrien
+La Roche-des-Arnauds	FR	1m	11	=la roche des arnauds
+La Roche-en-Ardenne	BE	g	18	=la roche en ardenne
+La Roche	CH	fp	13	=la roche fr
+La Roche-Maurice	FR	s	14	=la roche maurice
+La Roche-Posay	FR	a	13	=la roche posay
+La Roche-sur-Foron	FR	3	22	=la roche sur foron
+La Roche-sur-Yon	FR	t	32	=la roche sur yon
+La Roche-Vineuse	FR	1j	13	=la roche vineuse
+La Rochefoucauld	FR	a	17	
+La Rochette	FR	3	17	
+La Rochette	FR	p	16	
+La Roda	ES	36	24	
+La Roda de Andalucía	ES	y	18	=la roda de andalucia
+La Romagne	FR	t	13	
+La Romana	ES	2t	15	
+La Ronge	CA	cy	19	
+La Roque-d'Anthéron	FR	1m	19	=la roque dantheron
+La Roquebrussanne	FR	1m	14	
+La Roquette-sur-Siagne	FR	1m	18	=la roquette sur siagne
+La Rosa	HN	gb	13	
+La Rosa	MX	7	13	
+La Rosa	IT	2u	12	
+La Rotta	IT	29	14	
+La Roxas	PH	3u	15	
+La Rumorosa	MX	91	14	
+La Sabana	HN	e7	13	
+Las Sabanas	NI	186	13	=la sabana
+La Sábana	MX	3w	12	=la sabana
+La Sabana	MX	19	11	
+La Sabinita	MX	1s	15	
+Decazeville	FR	h	20	=la sala
+La Sala (La Caliente)	MX	1s	11	=la sala la caliente
+La Saletta-Tamara	IT	1e	13	=la saletta tamara
+La Salle	US	n	22	
+La Salle	US	4g	14	
+La Salle-et-Chapelle-Aubry	FR	t	11	=la salle et chapelle aubry
+La Salud	CU	yz	27	
+La Salute di Livenza	IT	o	16	
+La Salvetat-Peyralès	FR	h	11	=la salvetat peyrales
+La Salvetat-Saint-Gilles	FR	h	20	=la salvetat saint gilles
+La Salvetat-Saint-Gilles	FR	h	20	=la salvetat st gilles
+La Salvetat-sur-Agout	FR	h	12	=la salvetat sur agout
+La Seyne-sur-Mer	FR	1m	31	=la sanha
+La Sardina	MX	19	12	
+La Sarraz	CH	b7	14	
+La Sarre	CA	1p	21	
+La Sarrosa	HN	gb	15	
+La Sauceda	MX	19	17	
+El Cerro de la Sauceda	MX	1c	16	=la sauceda
+La Sauceda	MX	19	12	
+La Sauceda	MX	1t	12	
+La Saussaye	FR	12	14	
+La Sauve	FR	a	13	
+La Salvetat-Saint-Gilles	FR	h	20	=la sauvetat de sent gili
+La Scala	IT	29	13	
+La Séauve-sur-Semène	FR	3	12	=la seauve sur semene
+La Sebala du Mornag	TN	14a	28	
+La Seca	ES	3e	11	
+La Secuita	ES	2q	12	
+La Séguinière	FR	t	17	=la seguiniere
+La Selle-la-Forge	FR	12	12	=la selle la forge
+La Selva	MX	3w	21	
+La Selva Beach	US	6	16	
+La Selva del Camp	ES	2q	18	
+La Selva del Camp	ES	2q	18	=la selva del campo
+La Sentinelle	FR	b	17	
+La Seu d'Urgell	ES	2q	23	=la seu durgell
+Lasseube	FR	a	13	=la seuva
+La Seyne-sur-Mer	FR	1m	31	=la seyne sur mer
+La Sidra	MX	l	14	
+La Sierpe	CU	110	26	
+La Sierra	CO	if	23	
+La Solana	ES	36	24	
+La Solana	MX	4n	17	
+La Soledad	MX	1l	12	
+La Soledad	MX	19	12	
+La Soledad	MX	4n	12	
+La Soledad	MX	1c	12	
+La Soledad	MX	5k	11	
+La Soledad	MX	m	11	
+La Soledad Barrio	MX	7	14	
+La Soledad Salinas	MX	11	16	
+La Sombra	MX	l	11	
+La Souterraine	FR	a	19	=la sostrana
+La Souterraine	FR	a	19	
+La Spezia	IT	77	34	
+La Subida	MX	4u	13	
+La Suiza	CR	wp	15	
+La Suze-sur-Sarthe	FR	t	17	=la suze sur sarthe
+La Tabaquera	MX	11	12	
+La Talaudière	FR	3	20	=la talaudiere
+La Tardière	FR	t	12	=la tardiere
+La Tebaida	CO	zc	28	
+La Terrasse	FR	3	15	
+La Tesorera	MX	55	13	
+La Tessoualle	FR	t	16	
+La Teste-de-Buch	FR	a	27	=la testa
+La Teste-de-Buch	FR	a	27	=la teste de buch
+La Tigra	AR	e6	18	
+La Tigrilla	MX	v	15	
+La Tijera	MX	1t	23	
+La Tinaja	MX	l	13	
+La Tinaja	MX	19	11	
+La Tiza	PA	rd	12	
+La Tola	CO	cv	20	
+La Toma	AR	ur	21	
+La Toma	MX	l	11	
+La Tordilla	AR	5g	12	
+La Torre de Esteban Hambrán	ES	36	13	=la torre de esteban hambran
+La Tour-sur-Orb	FR	h	12	=la torre dorb
+La Torrecilla	ES	ad	14	
+La Tortuga	MX	4n	14	
+La Tour	FR	3	12	
+La Tour-de-Peilz	CH	b7	22	=la tour de peilz
+La Tour-de-Salvagny	FR	3	17	=la tour de salvagny
+La Tour-de-Trême	CH	fp	17	=la tour de treme
+La Tour-du-Crieu	FR	h	15	=la tour du crieu
+La Tour-du-Pin	FR	3	20	=la tour du pin
+La Tour-en-Jarez	FR	3	12	=la tour en jarez
+La Tour-sur-Orb	FR	h	12	=la tour sur orb
+La Tourlandry	FR	t	12	
+La Tranche-sur-Mer	FR	t	16	=la tranche sur mer
+La Tremblade	FR	a	19	
+Latresne	FR	a	17	=la trena
+La Trinidad	MX	45	18	
+La Trinidad	MX	7	17	
+La Trinidad	MX	4n	14	
+La Trinidad	HN	gb	12	
+La Trinidad	MX	1s	11	
+La Trinidad	MX	19	11	
+La Trinidad	MX	7	11	
+La Trinidad Chautenco	MX	m	18	
+La Trinidad Chimalpa	MX	5k	12	
+La Trinidad Tenexyecac	MX	5k	16	
+La Trinidad Tianguismanalco	MX	m	13	
+La Trinitaria	MX	v	23	
+La Trinité	MQ	p5	24	=la trinite
+La Trinité	FR	1m	22	=la trinite
+Trinity	JE	2mq	17	=la trinite
+La Trinité-sur-Mer	FR	s	13	=la trinite sur mer
+La Troncal	EC	1si	28	
+La Tronche	FR	3	20	
+La Tuque	CA	1p	22	
+La Turballe	FR	t	18	
+La Turbie	FR	1m	17	=la turbia
+La Turbie	FR	1m	17	
+La Unidad Huitzizilapan	MX	7	12	
+La Unión	SV	17z	31	=la union
+La Unión	CO	gn	30	=la union
+La Unión	PE	ka	28	=la union
+La Unión	CL	12p	28	=la union
+La Unión	AR	58	26	=la union
+La Unión	CO	7p	26	=la union
+La Unión	ES	ad	25	=la union
+La Unión	CO	cv	25	=la union
+La Union	PH	4p	19	
+La Unión	MX	6d	19	=la union
+La Unión	CO	o6	19	=la union
+La Unión	PE	14w	18	=la union
+La Union	PH	6m	18	
+La Unión	GT	16i	18	=la union
+La Unión	MX	1l	18	=la union
+La Unión	HN	nd	16	=la union
+La Unión	HN	pj	15	=la union
+La Unión	EC	1ha	13	=la union
+La Unión	MX	m	13	=la union
+La Unión	MX	3w	13	=la union
+La Unión	MX	l	12	=la union
+La Union	US	69	11	
+La Union	MX	dc	11	
+La Unión del Cuatro	MX	1t	17	=la union del cuatro
+La Unión Ejido Mexcaltepec	MX	m	12	=la union ejido mexcaltepec
+La Unión Paso Largo	MX	l	11	=la union paso largo
+La Uvilla	DO	19s	15	
+La Uvita	CO	ak	15	
+Laval-Pradel	FR	h	11	=la val
+La Vale	US	24	17	
+La Valette-du-Var	FR	1m	26	=la valeta
+La Valette-du-Var	FR	1m	26	=la valette du var
+La Valla	MX	4n	19	
+La Valle - Wengen	IT	4v	12	=la valle wengen
+Thôn La Vang Chinh	VN	un	18	=la vang
+La Varenne	FR	t	13	
+La Vaupalière	FR	12	11	=la vaupaliere
+La Vega	CO	8v	19	
+La Vega	CO	if	18	
+La Vega	MX	1t	13	
+La Vela de Coro	VE	u2	29	
+Labenne	FR	a	17	=la vena
+La Venta	MX	3w	21	
+La Venta	MX	11	15	
+La Venta del Astillero	MX	1t	19	
+La Ventana	MX	80	14	
+La Ventilla	MX	4u	14	
+Ocozocoautla de Espinosa	MX	v	30	=la ventosa
+La Ventosa	MX	11	19	
+La Verde	AR	e6	16	
+La Vergne	US	2z	28	
+La Verne	US	6	28	
+La Vernia	US	9	12	
+Lavernose-Lacasse	FR	h	16	=la vernosa e la caca
+La Verpillière	FR	3	20	=la verpilliere
+La Verrie	FR	t	17	
+La Verrière	FR	p	20	=la verriere
+La Versolilla	MX	4n	14	
+Lavérune	FR	h	16	=la veruna
+La Vespière	FR	12	11	=la vespiere
+La Victoria	CO	gn	22	
+La Victoria	MX	55	15	
+La Victoria	ES	y	15	
+La Victoria	MX	6d	14	
+La Victoria	MX	l	14	
+La Victoria	MX	3w	12	
+La Victoria de Acentejo	ES	8f	22	
+La Victoria (La Peñita)	MX	l	13	=la victoria la penita
+Villevocance	FR	3	12	=la vila de vaucanca
+Villajoyosa	ES	2t	28	=la vila joiosa
+Villavieja	ES	2t	17	=la vila vella
+La Villa	US	9	16	
+La Villa del Rosario	VE	o7	33	
+La Ville-aux-Clercs	FR	1d	12	=la ville aux clercs
+La Ville-aux-Dames	FR	1d	19	=la ville aux dames
+La Ville-du-Bois	FR	p	20	=la ville du bois
+La Villedieu-du-Clain	FR	a	13	=la villedieu du clain
+La Viña	AR	dd	16	=la vina
+La Virginia	CO	ti	28	
+La Virtud	HN	nd	12	
+La Vista	US	7r	25	
+La Voulte-sur-Rhône	FR	3	19	=la voulte sur rhone
+La Voulte-sur-Rhône	FR	3	19	=la vouta
+La Vraie-Croix	FR	s	12	=la vraie croix
+La Wantzenau	FR	e	19	
+La Y	MX	7	13	
+La Zacatecana	MX	55	17	
+Zubia	ES	y	25	=la zubia
+La Zumbadora	HN	k2	11	
+Laa an der Thaya	AT	2o	20	
+Laab im Walde	AT	2o	12	
+Laage	DE	3n	21	
+Laagri	EE	kl	19	
+Laajalahti	FI	6v	17	
+Laakirchen	AT	4l	22	
+Laaksolahti	FI	6v	23	
+Laar	DE	j	15	
+Laarne	BE	d	23	
+Lasa	IT	4v	14	=laas
+Laâttaouia	MA	fj	28	=laattaouia
+Laatzen	DE	j	29	
+Laax	CH	ha	12	
+Láb	SK	bn	15	=lab
+Lab-Sar	AF	1d2	11	=lab sar
+Laba	CN	76	24	
+Labadieville	US	35	14	
+Labangan	PH	6i	22	
+Labaroche	FR	e	15	
+LaBarque Creek	US	27	13	
+Labarthe-Rivière	FR	h	12	=labarthe riviere
+Labarthe-sur-Lèze	FR	h	19	=labarthe sur leze
+Labasa	FJ	15m	31	
+Labasan	PH	3z	18	
+Bastida / Labastida	ES	94	12	=labastida
+Labastide-Beauvoir	FR	h	11	=labastide beauvoir
+Labastide-Rouairoux	FR	h	14	=labastide rouairoux
+Labastide-Saint-Georges	FR	h	12	=labastide saint georges
+Labastide-Saint-Pierre	FR	h	17	=labastide saint pierre
+Labastide-Saint-Sernin	FR	h	13	=labastide saint sernin
+Labastide-Saint-Georges	FR	h	12	=labastide st georges
+Labastide-Saint-Pierre	FR	h	17	=labastide st pierre
+Labastide-Saint-Sernin	FR	h	13	=labastide st sernin
+Labastidette	FR	h	13	
+Lábatlan	HU	h0	19	=labatlan
+Labattoir	YT	20n	25	
+Labatut	FR	a	12	
+Labayug	PH	2y	16	
+Labbaikkudikkādu	IN	4	23	=labbaikkudikkadu
+L’Abbayée	LC	11y	12	=labbayee
+Labège	FR	h	17	=labege
+Labégude	FR	3	13	=labegude
+Labège	FR	h	17	=labeja
+LaBelle	US	k	19	
+Labelle	CA	1p	12	
+Labènèkaha	CI	2c	16	=labenekaha
+Labenne	FR	a	17	
+Laberweinting	DE	1	17	
+Łobez	PL	99	22	=labes
+Labeuvrière	FR	b	14	=labeuvriere
+Labico	IT	2h	18	
+Labin	HR	nc	20	
+Labinsk	RU	3q	32	
+Labis	MY	8h	26	
+Łabiszyn	PL	8o	18	=labischin
+Łabiszyn	PL	8o	18	=labiszyn
+Lablachère	FR	3	13	=lablachere
+Labney	PH	2y	15	
+Labnig	PH	22	16	
+Labo	PH	22	25	
+Lábod	HU	je	15	=labod
+Labodougou	CI	32	21	
+Laboe	DE	1x	19	
+Labog	PH	3z	17	
+Laboissière-en-Thelle	FR	b	12	=laboissiere en thelle
+Labor de Peralta	MX	19	13	
+Laborde	AR	5g	19	
+Laborie	LC	2e1	24	
+Laboua	CI	1u	12	
+Labushne	UA	2p	12	=labouchne
+Labouheyre	FR	a	16	
+Laboulaye	AR	5g	26	
+Labourse	FR	b	14	
+Łabowa	PL	28	11	=labowa
+Labrador	PH	2y	15	
+Labrador City	CA	c6	20	
+Labranza	CL	jg	28	
+Lábrea	BR	bc	29	=labrea
+Labrecque	CA	1p	12	
+Labruguière	FR	h	19	=labruguiere
+Labry	FR	e	13	
+Labu-o	PH	3v	17	=labu o
+Labuan	ID	16s	28	
+Labuan	PH	6i	23	
+Labuan Lombok	ID	ux	22	
+Labuha	ID	15l	21	
+Labuhan Deli	ID	i2	30	
+Labuissière	BE	g	12	=labuissiere
+Labuleng	CN	20	26	
+Labuñgan	PH	5f	15	=labungan
+Łabunie	PL	6u	13	=labunie
+Labunista	MK	195	22	
+Labushne	UA	2p	12	
+Labutta	MM	sv	27	
+Labytnangi	RU	ph	27	
+Labytnangi	RU	ph	27	=labytnangui
+Laç	AL	155	24	=lac
+Lac-Alouette	CA	1p	18	=lac alouette
+Lac-au-Saumon	CA	1p	13	=lac au saumon
+Lac-Brome	CA	1p	19	=lac brome
+Lac-Connelly	CA	1p	12	=lac connelly
+Lac du Bonnet	CA	fi	11	
+Lac du Flambeau	US	1q	14	
+Lac du Flambeau	US	1q	14	=lac du flambeau cdp
+Lac La Biche	CA	7b	15	
+Lac-Lapierre	CA	1p	15	=lac lapierre
+Lac-Mégantic	CA	1p	19	=lac megantic
+Lac-Simon	CA	1p	12	=lac simon
+Lacag	PH	22	15	
+Lacanau	FR	a	17	
+Lacandón	MX	v	11	=lacandon
+Lacapan Camallagne	MX	m	12	
+Lacapelle-Marival	FR	h	12	=lacapelle marival
+Lacaron	PH	4p	16	
+Lacaron	PH	1h	15	
+Lacasse	FR	h	15	
+Lacaune	FR	h	16	
+Lacchiarella	IT	2	21	
+Lacco Ameno	IT	17	18	
+Lacdayan	PH	1w	16	
+Laceby	GB	0	17	
+Lacedonia	IT	17	14	
+Lăceni	RO	6o	16	=laceni
+La Center	US	3g	11	=lacenter
+Lacerdópolis	BR	2n	15	=lacerdopolis
+Laces	IT	4v	15	
+Lacey	US	1y	29	
+Laç	AL	155	24	=lach
+Lachapelle-aux-Pots	FR	b	13	=lachapelle aux pots
+Lachapelle-sous-Aubenas	FR	3	12	=lachapelle sous aubenas
+Láchar	ES	y	16	=lachar
+Lachen	CH	lz	22	
+Lachen	DE	1	13	
+Lachen-Speyerdorf	DE	q	19	=lachen speyerdorf
+Lachen	CH	lz	22	=lachen sz
+Lachendorf	DE	j	19	
+Lachi	PK	cc	25	
+Lashkar Gāh	AF	1e4	33	=lachkargah
+Lashkivka	UA	3s	13	=lachkivka
+Lachowice	PL	28	15	
+Lachute	CA	1p	22	
+Laçın	AZ	2e4	19	=lacin
+Laçin	TR	14l	16	=lacin
+Łąck	PL	3t	12	=lack
+Lackawanna	US	c	25	
+Lackenbach	AT	9m	12	
+Łącko	PL	28	16	=lacko
+Lacolle	CA	1p	13	
+Lacombe	CA	7b	24	
+Lacombe	US	35	21	
+Lacon	US	n	15	
+Laconi	IT	37	14	
+Laconia	US	5e	25	
+Lacoochee	US	k	14	
+Lacovia	JM	13r	16	
+Lacroix-Falgarde	FR	h	13	=lacroix falgarde
+Lacroix-Saint-Ouen	FR	b	18	=lacroix saint ouen
+Lacroix-Saint-Ouen	FR	b	18	=lacroix st ouen
+Lacrouzette	FR	h	14	
+Lacson	PH	4p	18	
+Lacu Sărat	RO	df	12	=lacu sarat
+Lacugnano	IT	8p	12	
+Lăculețe	RO	5s	11	=laculete
+Lăcusteni	RO	b4	11	=lacusteni
+Lacy-Lakeview	US	9	20	=lacy lakeview
+Łączany	PL	28	13	=laczany
+Lād	IN	4s	13	=lad
+Lada	ES	d7	16	
+Ladainha	BR	f	24	
+Ladan	UA	d9	20	
+Ladang Seri Kundang	MY	9l	26	
+Ladánybene	HU	9b	13	=ladanybene
+Ladário	BR	aw	26	=ladario
+Ladbergen	DE	1a	20	
+Ladbrooks	NZ	en	14	
+Ladce	SK	a7	15	
+Ladd	US	n	12	
+Lądek-Zdrój	PL	4j	20	=ladek zdroj
+Ladelund	DE	1x	13	
+Ladenburg	DE	8	23	
+Ladendorf	AT	2o	12	
+Ladera	US	6	13	
+Ladera Ranch	US	6	26	
+Lădeşti	RO	8y	16	=ladesti
+Ladhaura	IN	1b	23	
+Ladignac-le-Long	FR	a	12	=ladignac le long
+Ladik	TR	jx	23	
+Ladimirevci	HR	ii	12	
+Ladismith	ZA	6e	21	
+Ladispoli	IT	2h	28	
+Ladná	CZ	46	12	=ladna
+Lādnūn	IN	2m	31	=ladnun
+Staraya Ladoga	RU	7o	14	=ladoga
+Ladoix-Serrigny	FR	1j	14	=ladoix serrigny
+Ladozhskaya	RU	3q	24	=ladojskaia
+Ladon	FR	1d	12	
+Ladonia	US	2r	16	
+Ladozhskaya	RU	3q	24	=ladoschskaja
+Ladovskaya Balka	RU	7i	19	
+Ladozhskaya	RU	3q	24	
+Lādpur	IN	87	19	=ladpur
+Ladrāwan	IN	5t	20	=ladrawan
+Ladrillera (Entronque Pesquería)	MX	97	15	=ladrillera entronque pesqueria
+Ladrilleras de Ocoro	MX	45	12	
+Ladrilleras del Refugio	MX	19	13	
+Ladson	US	3i	24	
+Ladue	US	27	21	
+Ledeuix	FR	a	12	=laduish
+Ladushkin	RU	jj	18	
+Lādwa	IN	5t	27	=ladwa
+Lady Frere	ZA	6t	26	
+Lady Grey	ZA	6t	21	
+Lady Lake	US	k	24	
+Ladybank	GB	16	13	
+Ladybrand	ZA	aa	27	
+Ladyzhyn	UA	az	26	=ladyjyn
+Ladyzhyn	UA	az	26	=ladyschyn
+Ladysmith	CA	4d	21	
+Ladysmith	US	1q	18	
+Ladyville	BZ	11s	21	
+Ladywell	GB	0	24	
+Ladyzhyn	UA	az	26	
+Laela	TZ	1bw	25	
+Laem Chabang	TH	yf	32	
+Laem Ngop	TH	166	26	
+Laem Sing	TH	1dh	25	
+Laer	DE	1a	19	
+Lærdalsøyri	NO	el	13	=laerdal
+Lærdalsøyri	NO	el	13	=laerdalsoyri
+Laersdrift	ZA	a6	16	
+Lafaiete Coutinho	BR	1o	18	
+Lafayette	US	2e	32	
+Lafayette	US	4g	27	
+Lafayette	US	6	27	
+LaFayette	US	25	21	
+Lafayette	US	2z	20	
+Lafayette	US	2z	18	
+Lafayette	US	47	18	
+Lafayette	US	2r	17	
+Lafayette Hill	US	5	15	
+Lafey	KE	1es	26	
+Lafi	CI	2c	17	
+Lafigué	CI	2x	13	=lafigue
+Laflèche	CA	1p	25	=lafleche
+Laflin	US	5	13	
+Lafokpokaha	CI	2c	17	
+LaFollette	US	2z	21	
+Lafrançaise	FR	h	16	=lafrancaise
+Łąg	PL	6f	12	=lag
+Lagamar	BR	f	20	
+Lagan’	RU	ua	24	=lagan
+Lagan	SE	pt	13	
+Lagardelle-sur-Lèze	FR	h	15	=lagardelle sur leze
+Lagarrigue	FR	h	14	
+Lagartera	ES	36	13	
+Lagartera 1ra. Sección	MX	3w	14	=lagartera 1ra seccion
+Lagasit	PH	2y	16	
+Lagawe	PH	bp	26	
+Lagdo	CM	130	28	
+Lage	DE	1a	28	
+Lage Mierde	NL	40	13	
+Lägerdorf	DE	1x	16	=lagerdorf
+Laghetti	IT	4v	12	
+Laghetto	IT	2h	18	
+Laghetto	IT	2h	16	
+Łagiewniki	PL	4j	16	=lagiewniki
+Lagindingan	PH	3u	16	
+Lagja e Poshtme	RS	67	12	
+Lagkadás	GR	3o	28	=lagkadas
+Lagnasco	IT	15	11	
+Lagnes	FR	1m	13	
+Lagnieu	FR	3	20	
+Lagny-le-Sec	FR	b	14	=lagny le sec
+Lagny-sur-Marne	FR	p	25	=lagny sur marne
+Lago	PT	b0	14	
+Lago	IT	2k	12	
+Lago da Pedra	BR	44	29	
+Lago do Junco	BR	44	22	
+Lago Norte	BR	kz	29	
+Lago Puelo	AR	pn	18	
+Lago Ranco	CL	12p	14	
+Lago Sul	BR	kz	27	
+Lago Verde	BR	44	24	
+Lago Vista	US	9	20	
+Lagoa	PT	f5	24	
+Lagoa	PT	e8	21	
+Lagoa	BR	2n	19	
+Lagoa	BR	42	18	
+Lagoa Alegre	BR	48	21	
+Lagoa Bonita do Sul	BR	18	15	
+Lagoa da Canoa	BR	8l	25	
+Lagoa da Confusão	BR	6y	23	=lagoa da confusao
+Lagoa da Prata	BR	f	30	
+Lagoa d'Anta	BR	5a	20	=lagoa danta
+Lagoa de Dentro	BR	42	21	
+Lagoa de Pedras	BR	5a	21	
+Lagoa de São Francisco	BR	48	20	=lagoa de sao francisco
+Lagoa de Velhos	BR	5a	16	
+Lagoa do Barro do Piauí	BR	48	19	=lagoa do barro
+Lagoa do Barro do Piauí	BR	48	19	=lagoa do barro do piaui
+Lagoa do Carro	BR	52	25	
+Lagoa do Itaenga	BR	52	25	
+Lagoa do Mato	BR	44	22	
+Lagoa do Ouro	BR	52	23	
+Lagoa do Piauí	BR	48	19	=lagoa do piaui
+Lagoa do Sal	BR	5a	13	
+Lagoa do Sítio	BR	48	18	=lagoa do sitio
+Lagoa do Tocantins	BR	6y	17	
+Lagoa dos Gatos	BR	52	24	
+Lagoa dos Patos	BR	f	17	
+Lagoa dos Três Cantos	BR	18	14	=lagoa dos tres cantos
+Lagoa Dourada	BR	f	23	
+Lagoa Formosa	BR	f	25	
+Lagoa Grande	BR	52	26	
+Lagoa Grande	BR	f	21	
+Lagoa Grande do Maranhão	BR	44	23	=lagoa grande do maranhao
+Lagoa Nova	BR	5a	24	
+Lagoa Real	BR	1o	24	
+Lagoa Salgada	BR	5a	21	
+Lagoa Santa	BR	f	32	
+Lagoa Santa	BR	3j	13	
+Lagoa Seca	BR	42	27	
+Lagoa Vermelha	BR	18	27	
+Lagoão	BR	18	19	=lagoao
+Lagodekhi	GE	vh	20	
+Lagoinha	BR	u	19	
+Lagoinha do Piauí	BR	48	16	=lagoinha do piaui
+Lagonegro	IT	8u	19	
+Lagonglong	PH	3u	22	
+Lagonoy	PH	22	21	
+Lagor	FR	a	12	
+Lagorce	FR	a	13	
+Lagord	FR	a	20	
+Lagos de Moreno	MX	1t	34	
+Lagosanto	IT	1e	18	
+Lagoukro	CI	2i	15	
+Łagów	PL	b5	13	=lagow
+Łagów	PL	ay	13	=lagow
+Łagów	PL	4j	11	=lagow
+LaGrange	US	25	27	
+Lagrange	US	2e	17	
+Lagrange	US	r	15	
+Lagrave	FR	h	12	
+Lagrépa	CI	32	11	=lagrepa
+Laguardia	ES	94	13	
+Laguenne	FR	a	13	
+Laguilayan	PH	3v	25	
+Laguiole	FR	h	12	
+Laguit Centro	PH	2y	18	
+Laguitas	PH	3u	15	
+Laguna	BR	2n	29	
+Laguna	US	69	12	
+Laguna Beach	US	6	26	
+Laguna Beach	US	k	18	
+Laguna Carapã	BR	aw	20	=laguna carapa
+Laguna Chica (Pueblo Nuevo)	MX	l	14	=laguna chica pueblo nuevo
+Laguna City	HK	1as	26	
+Laguna de Duero	ES	3e	26	
+Laguna de Farfán	MX	l	11	=laguna de farfan
+Laguna de Guadalupe	MX	19	17	
+Laguna de Negrillos	ES	3e	12	
+Laguna de San Vicente	MX	4u	16	
+Laguna de Santa Rita	MX	4u	16	
+Laguna de Tabernillas (El Resbaloso)	MX	7	13	=laguna de tabernillas el resbaloso
+Laguna de Vaquerías	MX	4n	12	=laguna de vaquerias
+Laguna del Cofre	MX	v	11	
+Laguna del Mante	MX	4u	14	
+Laguna del Rey (Químicas del Rey)	MX	80	16	=laguna del rey quimicas del rey
+Laguna Heights	US	9	17	
+Laguna Hills	US	6	28	
+Laguna Larga	AR	5g	21	
+Laguna Larga	MX	19	12	
+Laguna Larga de Cortés	MX	19	16	=laguna larga de cortes
+Laguna Limpia	AR	e6	13	
+Laguna Naick-Neck	AR	q8	15	=laguna naick neck
+Laguna Niguel	US	6	31	
+Laguna Paiva	AR	bs	23	
+Laguna Park	US	9	12	
+Laguna Salada	DO	16d	22	
+Laguna Seca	MX	55	12	
+Laguna Seca	HN	kq	12	
+Laguna Verde	HK	hy	25	
+Laguna Verde	HN	fm	13	
+Laguna Verde (Estate)	HK	hy	23	=laguna verde estate
+Laguna Vista	US	9	17	
+Laguna Woods	US	6	24	
+Laguna Yema	AR	q8	17	
+Lagunas	PE	vr	22	
+San Bernardino Lagunas	MX	m	12	=lagunas
+Lagundo	IT	4v	16	
+Laguneta	MX	l	12	
+Lagunilla	MX	1s	13	
+Lagunilla	MX	5k	13	
+Lagunillas	VE	o7	29	
+Lagunillas	VE	vw	28	
+Lagunillas	MX	1c	16	
+Lagunillas	MX	4n	15	
+Lagunillas	MX	1l	13	
+Lagunillas	MX	1l	12	
+Lagunitas	MX	6d	11	
+Lagunitas-Forest Knolls	US	6	14	=lagunitas forest knolls
+Lagyná	GR	3o	17	=lagyna
+Lahaina	US	4x	23	
+Lahār	IN	1b	28	=lahar
+Laharijan Natun Bosti	IN	3x	15	
+Lāharpur	IN	13	30	=laharpur
+Lahat	ID	194	32	
+Lahat	MY	bg	27	
+Lāhauran Bara	IN	z	22	=lahauran bara
+Lahavot H̱aviva	IL	g1	11	=lahavot haviva
+Lahbab	AE	10b	30	
+Lähden	DE	j	18	=lahden
+Lahe	DE	j	15	
+Lahewa	ID	i2	26	
+Laḩij	YE	1u3	30	=lahij
+Lāhījān	IR	5c	19	=lahijan
+Lahishyn	BY	j6	16	
+Lahnstein	DE	q	25	
+Laholm	SE	j7	21	
+Lahonce	FR	a	14	
+Lahora	CI	2x	11	
+Lahou-Kpanda	CI	31	16	=lahou kpanda
+Lahr	DE	8	30	
+Lahr	DE	8	30	=lahr schwarzwald
+Lahraouyine	MA	gd	31	
+Lāhrūd	IR	h8	15	=lahrud
+Lahuachaca	BO	ep	17	
+Laï	TD	1qq	31	=lai
+Lai Châu	VN	1u4	33	=lai chau
+Lai Chi Van	MO	25o	26	
+Lai Kok Estate	HK	iw	20	
+Lai On Estate	HK	iw	17	
+Lai Tak Tsuen	HK	dr	20	
+Lai Tsui Court	HK	iw	22	
+Lai Vung	VN	yh	32	
+Laishevo	RU	dm	21	=laichevo
+Laichingen	DE	8	22	
+Laidley	AU	4c	17	
+Laigné-en-Belin	FR	t	14	=laigne en belin
+Laigneville	FR	b	18	
+Laigueglia	IT	77	14	
+Laihia	FI	oj	21	
+Laihia	FI	py	12	
+Laikit, Laikit II (Dimembe)	ID	18l	21	=laikit laikit ii dimembe
+Laillé	FR	s	17	=laille
+Lailly-en-Val	FR	1d	15	=lailly en val
+Lainate	IT	2	26	
+Laingsburg	ZA	6e	20	
+Laingsburg	US	1k	12	
+Lais	PH	4p	15	
+Laisamis	KE	1jh	19	
+Laishevo	RU	dm	21	=laischewo
+Laishevo	RU	dm	21	=laisevo
+Laishevo	RU	dm	21	
+Laishevo	RU	dm	21	=laisjevo
+Laissac	FR	h	13	
+Laisu	CN	i	29	
+Laitan	CN	i	26	
+Laitila	FI	f3	21	
+Laitumkhrah	IN	rg	27	
+Laituri	GE	17o	17	
+Laives	IT	4v	22	
+Laishevo	RU	dm	21	=laixevo
+Laiya	PH	1w	21	
+Laiz	FR	3	11	
+Laja	BO	ep	25	
+Laja	CL	j5	23	
+Lajas	CU	175	27	
+Lajas	PR	1u5	23	
+Laje	BR	1o	26	
+Laje	BR	1o	18	
+Laje do Muriaé	BR	7t	21	=laje do muriae
+Lajeado	BR	18	33	
+Lajeado	BR	6y	17	
+Lajeado do Bugre	BR	18	16	
+Lajeado Grande	BR	2n	14	
+Lajeado Novo	BR	44	20	
+Lajedão	BR	1o	17	=lajedao
+Lajedinho	BR	1o	17	
+Lajedo	BR	52	29	
+Lajedo do Tabocal	BR	1o	21	
+Lajere	NG	uy	21	
+Lajes	BR	5a	22	
+Lajes	PT	f5	18	
+Lajes	PT	f5	17	
+Lajes das Flores	PT	f5	18	
+Lajes	PT	f5	18	=lajes do pico
+Lajes Pintadas	BR	5a	18	
+Lajinha	BR	f	26	
+Lajong	PH	22	15	
+Lajoskomárom	HU	ds	15	=lajoskomarom
+Lajosmizse	HU	9b	22	
+L'Ajoupa-Bouillon	MQ	p5	14	=lajoupa bouillon
+Łajski	PL	3t	12	=lajski
+Łąka Prudnicka	PL	9r	12	=laka prudnicka
+Lakang	MM	x4	32	
+Lake Alfred	US	k	19	
+Lake Arbor	US	24	22	
+Lake Arrowhead	US	6	23	
+Lake Arrowhead	US	3f	16	
+Lake Arthur	US	35	16	
+Lake Barcroft	US	2f	22	
+Lake Barrington	US	n	19	
+Lake Belvedere Estates	US	k	17	
+Lake Bluff	US	n	19	
+Lake Brownwood	US	9	13	
+Lake Butler	US	k	24	
+Lake Butler	US	k	15	
+Lake Camelot	US	n	13	
+Lake Cargelligo	AU	2j	13	
+Lake Carmel	US	c	21	
+Lake Catherine	US	n	13	
+Lake Cathie	AU	2j	17	
+Lake Charles	US	35	33	
+Lake City	US	k	24	
+Lake City	US	3i	20	
+Lake City	US	2a	19	
+Lake City	US	5	16	
+Lake City	US	25	16	
+Lake City	US	49	15	
+Rocky Top	US	2z	14	=lake city
+Lake City	US	34	13	
+Lake Clarke Shores	US	k	17	
+Lake Como	US	x	14	
+Lake Country	CA	4d	24	
+Lake Cowichan	CA	4d	17	
+Lake Crystal	US	2a	15	
+Lake Dalecarlia	US	2e	12	
+Lake Dallas	US	9	21	
+Lake Darby	US	r	18	
+Lake Delton	US	1q	16	
+Lake Dunlap	US	9	14	
+Lake Echo	CA	81	15	
+Lake Elmo	US	2a	21	
+Lake Elsinore	US	6	31	
+Lake Erie Beach	US	c	17	
+Lake Fenton	US	1k	19	
+Lake Forest	US	6	32	
+Lake Forest	US	n	25	
+Lake Forest Park	US	1y	23	
+Lake Geneva	US	1q	21	
+Lake Grove	US	c	23	
+Lake Hallie	US	1q	20	
+Lake Hamilton	US	49	15	
+Lake Hamilton	US	k	12	
+Lake Havasu City	US	4h	30	
+Lake Hawea	NZ	lo	15	
+Lake Helen	US	k	16	
+Lake Heritage	US	5	12	
+Lake Hiawatha	US	x	22	
+Lake Holiday	US	n	18	
+Lake Hopatcong	US	x	22	
+Lake in the Hills	US	n	27	
+Lake Isabella	US	6	17	
+Lake Isabella	US	1k	13	
+Lake Jackson	US	9	27	
+Lake Junaluska	US	1i	16	
+Lake Katrine	US	c	15	
+Lake Kiowa	US	9	14	
+Lake Koshkonong	US	1q	12	
+Lake Lakengren	US	r	17	
+Lake Lalla Takerkoust	MA	fj	18	
+Lake Latonka	US	5	11	
+Lake Lorraine	US	k	20	
+Lake Los Angeles	US	6	23	
+Lake Lotawana	US	27	14	
+Lake Lucerne	US	k	22	
+Lake Lure	US	1i	12	
+Lake Luzerne	US	c	12	
+Lake Mack-Forest Hills	US	k	11	=lake mack forest hills
+Lake Magdalene	US	k	27	
+Lake Marcel-Stillwater	US	1y	12	=lake marcel stillwater
+Lake Mary	US	k	24	
+Lake Meade	US	5	15	
+Lake Michigan Beach	US	1k	12	
+Lake Mills	US	1q	19	
+Lake Mills	US	34	14	
+Lake Mohawk	US	x	22	
+Lake Mohawk	US	r	13	
+Lake Mohegan	US	c	20	
+Lake Montezuma	US	4h	18	
+Lake Monticello	US	2f	22	
+Lake Morton-Berrydale	US	1y	22	=lake morton berrydale
+Lake Murray of Richland	US	3i	19	
+Lake Nacimiento	US	6	15	
+Lake Nebagamon	US	1q	11	
+Lake Norman of Catawba	US	1i	19	
+Lake Odessa	US	1k	14	
+Lake of the Pines	US	6	18	
+Lake of the Woods	US	2f	20	
+Lake of the Woods	US	4h	18	
+Lake of the Woods	US	n	16	
+Lake Orion	US	1k	16	
+Lake Oswego	US	47	28	
+Lake Ozark	US	27	14	
+Lake Panasoffkee	US	k	17	
+Lake Panorama	US	34	12	
+Lake Park	US	k	21	
+Lake Park	US	1i	17	
+Lake Park	US	34	12	
+Lake Placid	US	c	15	
+Lake Placid	US	k	15	
+Lake Pocotopaug	US	4z	17	
+Lake Providence	US	35	18	
+Lake Purdy	US	2r	21	
+Lake Ridge	US	2f	29	
+Lake Ripley	US	1q	14	
+Lake Ronkonkoma	US	c	25	
+Lake Saint Croix Beach	US	2a	11	
+Lake Saint Louis	US	27	24	
+Lake Sarasota	US	k	18	
+Lake Sebu	PH	3v	26	
+Lake Secession	US	3i	11	
+Lake Shore	US	24	25	
+Lake Shore	US	1y	20	
+Lake Shore	US	2a	11	
+Lake Saint Croix Beach	US	2a	11	=lake st croix beach
+Lake Saint Louis	US	27	24	=lake st louis
+Lake Station	US	2e	23	
+Lake Stevens	US	1y	27	
+Lake Stickney	US	1y	21	
+Lake Success	US	c	16	
+Lake Summerset	US	n	14	
+Lake Tansi	US	2z	17	
+Lake Telemark	US	x	12	
+Lake View	US	2r	15	
+Lake View	US	34	12	
+Lake Villa	US	n	21	
+Lake Village	US	49	17	
+Lake Waccamaw	US	1i	13	
+Lake Wales	US	k	24	
+Lake Wazeecha	US	1q	16	
+Lake Wildwood	US	6	19	
+Lake Winnebago	US	27	12	
+Lake Wisconsin	US	1q	18	
+Lake Wissota	US	1q	16	
+Lake Wissota	US	1q	16	=lake wissota village
+Lake Worth	US	9	19	
+Lake Worth Beach	US	k	28	
+Lake Worth Corridor	US	k	25	
+Lake Wylie	US	3i	21	
+Lake Wynonah	US	5	16	
+Lake Zurich	US	n	25	
+Lakeburn	CA	5v	19	
+Sparta	GR	8g	25	=lakedaimon
+Lakefield	CA	2g	16	
+Lakefield	US	2a	13	
+Lakehills	US	9	19	
+Lakehurst	US	x	16	
+Lakeland	US	2z	23	
+Lakeland	US	24	19	
+Lakeland	US	25	18	
+Lakeland	US	c	16	
+Lakeland	US	2a	14	
+Lakeland Highlands	US	k	22	
+Lakeland North	US	1y	23	
+Lakeland Ridges	CA	5v	15	
+Lakeland South	US	1y	23	
+Lakeland Village	US	6	23	
+Lakema	IN	oh	19	
+Lakemont	US	5	14	
+Lakemoor	US	n	20	
+Lakemore	US	r	16	
+Lakenheath	GB	0	18	
+Lakeport	US	6	20	
+Lakes	US	bi	21	
+Lakes by the Bay	US	k	23	
+Lakes Entrance	AU	4w	19	
+Lakes of the Four Seasons	US	2e	20	
+Lakeshire	US	27	13	
+Lakeshore	US	35	14	
+Lakeside	US	k	27	
+Lakeside	US	6	25	
+Lakeside	US	2f	23	
+Lakeside	US	8x	16	
+Lakeside	US	47	14	
+Lakeside	US	9	13	
+Lakeside Park	US	3g	16	
+Lakesite	US	2z	14	
+Lakeview	US	c	19	
+Lakeview	US	c	19	
+Lakeview	US	25	19	
+Lakeview	US	47	16	
+Lakeview	US	6	15	
+Lakeview	US	1k	12	
+Lakeview	US	r	11	
+Lakeview	US	1k	11	
+Lakeview Estates	US	25	16	
+Lakeville	US	2a	31	
+Lakeway	US	9	24	
+Lakewood	US	6	32	
+Lakewood	US	1y	31	
+Lakewood	US	x	30	
+Lakewood	US	r	30	
+Lakewood	US	n	17	
+Lakewood	US	3i	16	
+Lakewood	US	c	16	
+Lakewood	US	2z	15	
+Lakewood Club	US	1k	12	
+Lakewood Park	US	k	23	
+Lakewood Shores	US	n	12	
+Lakhanpal	IN	z	12	
+Lakhanpur	IN	4s	20	
+Lakhanpur	IN	6n	17	
+Lakhdaria	DZ	1hl	29	
+Lakhdenpokh’ya	RU	g8	21	=lakhdenpokhya
+Lākheri	IN	2m	27	=lakheri
+Lakhi	PK	72	23	
+Lakhi Nepali	IN	3x	19	
+Lakhipur	IN	3x	24	
+Lakhipur	IN	3x	23	
+Lakhmipur Maheshpatti Deal	IN	3a	23	
+Lakhnā	IN	13	23	=lakhna
+Lakhnādon	IN	1b	25	=lakhnadon
+Lakhsas	MA	12c	19	
+Lakhtar	IN	21	24	
+Lakhyabad	IN	4f	28	
+Laki	BG	so	17	
+Lakihegy	HU	6r	16	
+Lakin	US	4o	16	
+Lakinsk	RU	dn	24	
+Lakitelek	HU	9b	18	
+Lakkampatti	IN	4	23	
+Lakkha Nëvre	RU	b1	19	=lakkha nevre
+Lakki	PK	cc	29	
+Lakkí	GR	i3	15	=lakki
+Lákkoma	GR	3o	12	=lakkoma
+Laklār	IR	5c	18	=laklar
+Lakota	CI	32	28	
+Laksar	IN	ek	25	
+Lakšárska Nová Ves	SK	8s	11	=laksarska nova ves
+Lakselv	NO	wx	16	
+Lākshām	BD	ge	32	=laksham
+Lakshettipet	IN	57	23	
+Lakshmeshwar	IN	26	28	
+Lakshmīnārāyanapuram	IN	4	23	=lakshminarayanapuram
+Lakshmīpur	BD	ge	31	=lakshmipur
+Lakshmipur	BD	ge	21	
+Lakshmipur	BD	fr	18	
+Laktaši	BA	9u	21	=laktasi
+Lāla	IN	3x	23	=lala
+Lala	PH	3v	22	
+Lala Musa	PK	z	31	
+Lalab	PH	1h	15	
+Lalago	TZ	111	26	
+Lalagsan	PH	1h	16	
+Lalaklū	IR	ae	13	=lalaklu
+Lālam	IN	14	21	=lalam
+Lala Musa	PK	z	31	=lalamusa
+Lālān	IR	6s	12	=lalan
+Lalapanzi	ZW	18c	13	
+Lâlapaşa	TR	10c	17	=lalapasa
+Lálas	GR	9f	12	=lalas
+Lalasso	CI	2i	15	
+Lalawigan	PH	3m	14	
+Lalbenque	FR	h	12	=lalbenca
+Lalbenque	FR	h	12	
+l'Alcora	ES	2t	22	=lalcora
+L'Alcúdia	ES	2t	23	=lalcudia
+L'Alcúdia de Crespìns	ES	2t	18	=lalcudia de crespins
+Lālehzār	IR	cs	18	=lalehzar
+Lālejīn	IR	d1	24	=lalejin
+Lalendorf	DE	3n	15	
+Laléraba	CI	2c	13	=laleraba
+Lalevade-d'Ardèche	FR	3	12	=lalevade dardeche
+Lälezar	TM	p6	12	=lalezar
+l'Alfàs del Pi	ES	2t	26	=lalfas del pi
+Lālganj	IN	3a	28	=lalganj
+Lālganj	IN	13	26	=lalganj
+Lalganj	IN	13	26	
+Lālgola	IN	4f	27	=lalgola
+Lalgudi	IN	4	26	
+Algueña	ES	2t	13	=lalguenya
+Lālī	IR	9d	26	=lali
+Lalian	PK	z	30	
+Lalibela	ET	dl	29	
+Lalig	PH	1w	24	
+Laliiékro	CI	2i	13	=laliiekro
+Laliki	PL	2w	11	
+Lalín	ES	4b	25	=lalin
+Lalinde	FR	a	16	
+Lalla Mimouna	MA	hs	25	
+Lake Lalla Takerkoust	MA	fj	18	=lalla takarkoust
+Lake Lalla Takerkoust	MA	fj	18	=lalla takerkoust
+Lallaing	FR	b	20	
+Lallayug	PH	43	15	
+Lalling	DE	1	13	
+Lallio	IT	2	18	
+Lallmatie	MU		23	
+Lalmatie	MU	q6	22	
+Lālmohan	BD	q4	29	=lalmohan
+Lalmonirhat	BD	uo	32	
+Lalo	BJ	1ec	23	
+Lalogo	CI	3b	20	
+Laloşu	RO	8y	17	=lalosu
+Laloubère	FR	h	13	=laloubere
+Lalovo	UA	2s	11	
+Lālpania	IN	3r	17	=lalpania
+Lālpettai	IN	4	24	=lalpettai
+Lālpur	IN	21	24	=lalpur
+L'Alqueria de la Comtessa	ES	2t	13	=lalqueria de la comtessa
+Lālru	IN	z	26	=lalru
+Lalsingi	IN	41	20	
+Lal’sk	RU	by	18	=lalsk
+Lālsot	IN	2m	28	=lalsot
+Lalupon	NG	sl	32	
+Lam	DE	1	16	
+Lâm Đớt	VN	qv	18	=lam dot
+Lam San Village	SG		17	
+Lam Tin	HK	1as	25	
+Lāma	BD	ge	26	=lama
+Lama	ES	4b	16	
+Lama	IT	1e	11	
+Lama dei Peligni	IT	61	12	
+Lama	IT	1e	11	=lama mocogno
+Lama Pezzoli	IT	o	12	
+Lamač	SK	bn	21	=lamac
+Lamadelaine	LU	oe	17	
+Lamadrid	MX	80	15	
+Lamagistère	FR	h	12	=lamagistere
+Lamak	PH	3m	15	
+Lamalou-les-Bains	FR	h	15	=lamalou les bains
+Lamam	LA	1rd	18	
+Laman Permai	MY	9l	21	
+Lamaní	HN	ih	20	=lamani
+Lamanon	FR	1m	14	
+Lamar	US	4g	22	
+Lamar	US	27	19	
+Lamar	US	49	13	
+Lamarão	BR	1o	22	=lamarao
+Lamarche	FR	e	12	
+Lamarche-sur-Saône	FR	1j	12	=lamarche sur saone
+Lamarque	AR	he	22	
+Lamarque	FR	a	11	
+Lamartine	US	1q	14	
+Lamas	PE	pc	24	
+Lamas	PT	c9	19	
+Lămășeni	RO	5o	13	=lamaseni
+Lamastre	FR	3	16	
+Lamba	PH	3v	20	
+Lambach	AT	4l	17	
+Lambakin	PH	1n	22	
+Lambakin	PH	1n	16	
+Lamballe	FR	s	23	
+Lambaréné	GA	1uz	33	=lambarene
+Lambari	BR	f	25	
+Lambari d'Oeste	BR	6l	27	=lambari doeste
+Lambayeque	PE	nv	29	
+Lambayong	PH	3v	32	
+Lamberhurst	GB	0	12	
+Lambermont	BE	g	17	
+Lambersart	FR	b	27	
+Lambert	US	4k	13	
+Lamberts Bay	ZA	6e	21	
+Lambertville	US	1k	22	
+Lambertville	US	x	17	
+Lambesc	FR	1m	21	
+Łambinowice	PL	9r	16	=lambinowice
+Lambira	CI	3c	11	
+Lamboglia	PR	24n	12	
+Lambontong	PH	3v	18	
+Lambourn	GB	0	16	
+Lambrecht	DE	q	18	
+Lambrechtshagen	DE	3n	16	
+Lambres-lez-Douai	FR	b	19	=lambres lez douai
+Lambrinia	IT	2	12	
+Lambrugo	IT	2	15	
+Lambsheim	DE	q	20	
+Lambton Shores	CA	2g	22	
+Lambunao	PH	1h	19	
+Lambusart	BE	g	16	
+Lame	NG	nq	20	
+Lame Deer	US	8x	14	
+Lamego	PT	m3	23	
+Júlio Borges	BR	48	19	=lameirao
+Lamékaha	CI	2c	16	=lamekaha
+Lamentin	GP	mv	24	
+Lamèque	CA	5v	12	=lameque
+Lamerd	IR	5l	28	
+Lamerdingen	DE	1	14	
+Lamesa	US	9	23	
+Lamesley	GB	0	18	
+L'Ametlla del Vallès	ES	2q	21	=lametlla del valles
+Lamezia Terme	IT	2k	31	
+Lami	FJ	d8	26	
+Lamian	PH	3v	18	
+Lamie	IT	2u	13	
+Lamie di Olimpie-Selva	IT	2u	16	=lamie di olimpie selva
+Lamim	BR	f	17	
+Lamin	GM	uk	27	
+Laminusa	PH	5f	21	
+Lamisahan	PH	6i	16	
+Lamitan	PH	4p	17	
+Lamitan City	PH	5f	20	
+Lamlash	GB	16	11	
+Lamme	DE	j	19	
+Lammerenburg	NL	dv	12	
+Lammhult	SE	pt	14	
+Lammi	FI	se	19	
+Lamoli	CI	3c	12	
+Lamon	IT	o	14	
+Lamongan	ID	b2	30	
+Lamoni	US	34	15	
+Lamont	US	6	24	
+Lamont	CA	7b	14	
+Lamonzie	FR	a	15	
+Lamorlaye	FR	b	21	
+Lamothe-Montravel	FR	a	12	=lamothe montravel
+Lamotte-Beuvron	FR	1d	18	=lamotte beuvron
+Lamovita	BA	9u	18	
+Lampa	PE	lp	18	
+Lampari	PH	3v	15	
+Lampasas	US	9	22	
+Lampaul-Guimiliau	FR	s	14	=lampaul guimiliau
+Lampaul-Plouarzel	FR	s	14	=lampaul plouarzel
+Lampazos de Naranjo	MX	97	20	
+Lampedusa	IT	1r	18	
+Lampertheim	DE	1z	28	
+Lampertheim	FR	e	16	
+Lampertswalde	DE	1f	14	
+Lampeter	GB	39	16	
+Lampeter	US	5	13	
+Lamphun	TH	1u6	33	
+Lampitak	PH	3v	15	
+Lampleu	CI	10	14	
+L'Ampolla	ES	2q	15	=lampolla
+Lamporecchio	IT	29	19	
+Lamprechtshausen	AT	8c	14	
+Lamshang	IN	i0	22	
+Lamspringe	DE	j	17	
+Lamstedt	DE	j	17	
+Lamu	KE	1j6	30	
+Lamunin	BN	169	17	
+Lamure-sur-Azergues	FR	3	11	=lamure sur azergues
+Lamut	PH	bp	18	
+Lan Krabue	TH	1tp	22	
+Lan Sak	TH	1le	25	
+Lana	IT	4v	22	
+Lanai City	US	4x	16	
+Lanaja	ES	82	13	
+Lanaken	BE	d	26	
+Lannemezan	FR	h	20	=lanamesa
+Lanao	PH	23	16	
+Lanark	GB	16	21	
+Lanark	US	n	13	
+Lanas	PH	3z	15	
+Lanas	PH	23	15	
+Lanat	PH	1n	15	
+Lanai City	US	4x	16	=lanaʻi city
+Láncara	ES	4b	16	=lancara
+Lancaster	US	5	32	
+Lancaster	US	r	30	
+Lancaster	GB	0	29	
+Lancaster	US	9	28	
+Lancaster	US	c	22	
+Lancaster	US	3i	22	
+Lancaster	US	1g	21	
+Lancaster	US	3g	18	
+Lancaster	US	1q	18	
+Lancaster	US	5e	15	
+Lancaster Mill	US	3i	14	
+Lancefield	AU	4w	15	
+Lancenigo-Villorba	IT	o	24	=lancenigo villorba
+Lanchester	GB	0	17	
+Lanchkhuti	GE	17o	21	
+Lanchyn	UA	9o	21	
+Lanciano	IT	61	28	
+L'Ancienne-Lorette	CA	1p	24	=lancienne lorette
+Lancieux	FR	s	12	
+Lancing	GB	0	25	
+Lanckorona	PL	28	15	
+Lanco	CL	12p	21	
+Lançon-Provence	FR	1m	20	=lancon de provenca
+Lançon-Provence	FR	1m	20	=lancon provence
+Lancrăm	RO	90	13	=lancram
+Lancrans	FR	3	11	
+Lancusi-Penta-Bolano	IT	17	19	=lancusi penta bolano
+Łańcut	PL	3l	26	=lancut
+Land O' Lakes	US	k	28	=land o lakes
+Landa	ES	94	17	
+Landa de Matamoros	MX	4n	14	
+Landang Laum	PH	6i	17	
+Landas	FR	b	15	
+Landau in der Pfalz	DE	q	29	=landau
+Landau an der Isar	DE	1	24	
+Landau in der Pfalz	DE	q	29	
+Landaul	FR	s	13	
+Landázuri	CO	ey	23	=landazuri
+Landé	CI	3c	12	=lande
+Landéan	FR	s	12	=landean
+Landeck	AT	5b	21	
+Landéda	FR	s	16	=landeda
+Landédougou	CI	2x	12	=landedougou
+Landegem	BE	d	17	
+Landegg	AT	2o	11	
+Landeh	IR	vm	23	
+Landéhen	FR	s	11	=landehen
+Landeleau	FR	s	11	
+Landelies	BE	g	12	
+Landemont	FR	t	13	
+Landen	BE	d	24	
+Landen	US	r	20	
+Landenberg	US	5	23	
+Landenne	BE	g	15	
+Lander	US	e5	22	
+Landerneau	FR	s	24	
+Landero y Coss	MX	l	13	
+Landeronde	FR	t	14	
+Landesbergen	DE	j	16	
+Landete	ES	36	13	
+Landévant	FR	s	15	=landevant
+Landi Kotal	PK	cc	15	
+Landín	MX	19	14	=landin
+Landing	US	x	20	
+Landiougou	CI	2c	18	
+Landiras	FR	a	13	
+Landis	US	1i	16	
+Landisville	US	5	14	
+Landivisiau	FR	s	21	
+Landivy	FR	t	12	
+Landmark	US	49	17	
+Landmark	CA	fi	12	
+Landolfshausen	DE	j	12	
+Landounou	CI	2i	12	
+Landover	US	24	26	
+Landover Hills	US	24	14	
+Landquart	CH	ha	22	
+Landrake	GB	0	12	
+Landrecies	FR	b	18	
+Landres	FR	e	11	
+Landrévarzec	FR	s	13	=landrevarzec
+Landri Sales	BR	48	19	
+Landriano	IT	2	19	
+Landrum	US	3i	15	
+Landsberg	DE	2b	18	
+Landsberg am Lech	DE	1	27	
+Landsberied	DE	1	13	
+Landsbro	SE	hk	13	
+Landscheid	DE	q	14	
+Landser	FR	e	14	
+Landshut	DE	1	32	
+Łańcut	PL	3l	26	=landshut
+Lanškroun	CZ	bd	22	=landskron schonhengstgau
+Landskrona	SE	7j	29	
+Landsmeer	NL	5n	22	
+Landstuhl	DE	q	21	
+Landudec	FR	s	12	
+Landunvez	FR	s	13	
+Landvetter	SE	6w	21	
+Laneffe	BE	g	14	
+Lanesborough	US	1g	16	
+Lanesborough	IE	51	13	
+Lanester	FR	s	26	
+Lanett	US	2r	20	
+Laneuveville-devant-Nancy	FR	e	19	=laneuveville devant nancy
+L’ang	KH	p1	20	=lang
+Lăng	VN	gg	14	=lang
+Lăng Cô	VN	qv	22	=lang co
+Lang Suan	TH	1ms	25	
+Láng Thượng	VN	bm	27	=lang thuong
+Langå	DK	8q	16	=langa
+Lagkadás	GR	3o	28	=langadas
+Langama	CI	2x	12	
+Langao Chengguanzhen	CN	kb	28	
+Langar	IR	cs	14	
+Langarūd	IR	8n	32	=langarud
+Langatian	PH	6i	17	
+Langba Okohou	CI	2x	12	
+Langballig	DE	1x	13	
+Langcangan	PH	3u	21	
+Langdale	CA	4d	15	
+Langdon	US	du	15	
+Langdorp	BE	d	21	
+L'Ange-Gardien	CA	1p	17	=lange gardien
+Langeac	FR	3	18	
+Langeais	FR	1d	18	
+Langebaan	ZA	6e	22	
+Langeheit	NL	5n	12	
+Längelmäki	FI	mk	13	=langelmaki
+Langeln	DE	2b	12	
+Langelsheim	DE	j	23	
+Langemark	BE	d	19	
+Langen	DE	1z	28	
+Langen	DE	j	25	
+Langen	AT	c7	13	
+Langen	DE	j	13	
+Langenaltheim	DE	1	15	
+Langenargen	DE	8	21	
+Langenau	DE	8	24	
+Langenaubach	DE	1z	13	
+Langenbach	DE	1	17	
+Langenbach bei Marienberg	DE	q	11	
+Langenberg	DE	1a	21	
+Langenbernsdorf	DE	1f	18	
+Langenbogen	DE	2b	14	
+Langenboom	NL	40	13	
+Langenburg	DE	8	14	=langenbourg
+Langenbrettach	DE	8	17	
+Langenbruck	CH	gs	11	
+Langenburg	DE	8	14	
+Langenburg	CA	cy	12	
+Langendernbach	DE	1z	13	
+Langendorf	CH	gl	17	
+Langendorf	DE	2b	16	
+Dlouhá Loučka	CZ	7a	14	=langendorf
+Langendorf	CH	gl	17	=langendorf so
+Langenegg	AT	c7	12	
+Langeneichstädt	DE	2b	13	=langeneichstadt
+Langenenslingen	DE	8	17	
+Langenfeld	DE	1a	30	
+Längenfeld	AT	5b	18	=langenfeld
+Langenfeld	DE	1	11	
+Langenhagen	DE	j	30	
+Langenhahn	DE	q	13	
+Langenhorn	DE	1x	16	
+Langenlebarn-Oberaigen	AT	2o	13	=langenlebarn oberaigen
+Langenleuba-Niederhain	DE	2l	13	=langenleuba niederhain
+Langenlois	AT	2o	18	
+Langenlonsheim	DE	q	17	
+Langenmosen	DE	1	13	
+Langenneufnach	DE	1	14	
+Langenoord	NL	c2	14	
+Langenorla	DE	2l	13	
+Langenpreising	DE	1	15	
+Langenrohr	AT	2o	12	
+Langenselbold	DE	1z	23	
+Langensendelbach	DE	1	16	
+Langenstein	AT	4l	15	
+Langenstein	DE	2b	14	
+Langenthal	CH	5z	24	
+Langenwang	AT	5r	16	
+Langenwetzendorf	DE	2l	17	
+Langenzenn	DE	1	22	
+Langenzersdorf	AT	2o	21	
+Langeoog	DE	j	14	
+Langepas	RU	fg	29	
+Langerringen	DE	1	17	
+Langerwehe	DE	1a	24	
+Langeskov	DK	85	18	
+Langewiesen	DE	2l	17	
+Langford	CA	4d	29	
+Langford	GB	0	16	
+Langfurth	DE	1	15	
+Langgar	CN	5j	25	
+Langgar	MY	8w	19	
+Langgöns	DE	1z	23	=langgons
+Langham	CA	cy	13	
+Langham	GB	0	13	
+Länghem	SE	6w	11	=langhem
+Langhirano	IT	1e	19	
+Langho	GB	0	14	
+Langholm	GB	16	15	
+Langhorne	US	5	13	
+Langhorne Manor	US	5	13	
+Langiden	PH	bp	17	
+Langlade	FR	h	14	
+Langley	US	3i	13	
+Langley	US	1y	11	
+Langley Green	GB	0	20	
+Langley Park	US	24	25	
+Langley Park	GB	0	18	
+Langlingen	DE	j	15	
+Langmusi	CN	20	19	
+Langnau	CH	5z	22	
+Langnau am Albis	CH	6p	20	
+Langnau	CH	5z	22	=langnau im emmental
+Langoat	FR	s	12	
+Langob	PH	23	16	
+Langogne	FR	h	17	
+Langoiran	FR	a	15	
+Langon	FR	a	20	
+Langon	FR	s	13	
+Langogne	FR	h	17	=langonha
+Langonnet	FR	s	14	
+Langpas	PH	5f	15	
+Langping	CN	i	20	
+Langport	GB	0	16	
+Langquaid	DE	1	19	
+Sama	ES	d7	29	=langreo
+Langres	FR	e	21	
+Langrickenbach	CH	gm	11	
+Langru	CN	5j	24	
+Langrune-sur-Mer	FR	12	14	=langrune sur mer
+Långsele	SE	m2	13	=langsele
+Långsele	SE	ic	13	=langsele
+Långshyttan	SE	iq	13	=langshyttan
+Langstedt	DE	1x	11	
+Langston	US	3k	14	
+Langsur	DE	q	13	
+Langtad	PH	23	19	
+Langtad	PH	23	15	
+Langtang	NG	10x	24	
+Langtoft	GB	0	14	
+Langtoucun	CN	eq	30	
+Lañgub	PH	1h	16	=langub
+Langue	HN	wc	26	
+Languedoc	ZA	6e	19	
+Langueux	FR	s	20	
+Langui	PE	gf	18	
+Languibonou	CI	2x	13	
+Languidic	FR	s	20	
+Langula	DE	2l	12	
+Languyan	PH	5f	21	
+Långvik	SE	bb	12	=langvik
+Langwedel	DE	j	24	
+Langwedel	DE	1x	13	
+Langwedel	DE	j	24	=langwedel flecken
+Langweer	NL	8a	11	
+Langweid	DE	1	21	
+Langweid	DE	1	21	=langweid am lech
+Langxi	CN	i	19	
+Langxiang	CN	ac	30	
+Langzhong	CN	be	31	
+Lanham	US	24	22	
+Lanham-Seabrook	US	24	25	=lanham seabrook
+Lagnes	FR	1m	13	=lanhas
+Lanigan	CA	cy	12	
+Lanigay	PH	22	16	
+Lanikai	US	4x	14	
+Lanipao	PH	3u	18	
+Lanivtsi	UA	eb	22	
+Lānja	IN	w	24	=lanja
+Lanjaghbyur	AM	fv	15	
+Lanjarón	ES	y	17	=lanjaron
+Lanjazat	AM	ao	13	
+Lānjī	IN	1b	23	=lanji
+Lanka	IN	3x	28	
+Lanklaar	BE	d	18	
+Lanli	CN	7e	13	
+Lanmeur	FR	s	15	
+Lanmeur	FR	s	15	
+Lanna	PH	43	17	
+Lanna	UA	5h	14	
+Lannach	AT	5r	12	
+Lannemezan	FR	h	20	
+Lannilis	FR	s	18	
+Lannion	FR	s	26	
+Lannon	US	1q	11	
+Lannoy	FR	b	14	
+Lanobre	FR	3	13	
+Lanoraie	CA	1p	18	
+Lanot	PH	1h	20	
+Lanouaille	FR	a	11	
+Lanouée	FR	s	13	=lanouee
+Lánov	CZ	b3	14	=lanov
+Lanqiao	CN	i	23	
+Lanquetot	FR	12	11	
+Lanquín	GT	uz	15	=lanquin
+Lanrivoaré	FR	s	12	=lanrivoare
+Lanrodec	FR	s	12	
+Lans	AT	5b	11	
+Lans-en-Vercors	FR	3	15	=lans en vercors
+Lansallos	GB	0	13	
+Lansargues	FR	h	16	
+Lansdale	US	5	24	
+Lansdowne	US	5	22	
+Lansdowne	US	24	21	
+Lansdowne	IN	ek	21	
+L'Anse	US	1k	15	=lanse
+Anse-Vata	NC	114	17	=lanse vata
+Lansford	US	5	17	
+Lanshan	CN	5w	30	
+Länsi-Pakila	FI	6v	20	=lansi pakila
+Länsimäki	FI	6v	19	=lansimaki
+Lansing	US	n	27	
+Lansing	US	4o	23	
+Lansing	US	c	17	
+Lanškroun	CZ	bd	22	=lanskroun
+Lanstrop	DE	1a	18	
+Lanta	FR	h	13	
+Lantana	US	k	23	
+Lantana	US	9	20	
+Lantangan	PH	1h	16	
+Lantangan	PH	22	15	
+Lantangan	PH	1h	15	
+Lantapan	PH	3u	19	
+Lanchyn	UA	9o	21	=lantchyn
+Lantian	CN	i	16	
+Lantian	CN	96	12	
+Lantic	FR	s	12	
+Lanton	FR	a	19	
+Lantosque	FR	1m	11	=lantosca
+Lantosque	FR	1m	11	
+Lantrativka	UA	6k	12	
+Lantriac	FR	3	13	
+Lánycsók	HU	mp	16	=lantschuk
+Lanchyn	UA	9o	21	=lantschyn
+Lantz	CA	81	15	
+Lantzville	CA	4d	17	
+Lanurile	RO	df	15	
+Lanusei	IT	37	19	
+Lanuvio	IT	2h	20	
+Lanuza	PH	6m	14	
+Lanvallay	FR	s	17	
+Lanvénégen	FR	s	12	=lanvenegen
+Lanvéoc	FR	s	15	=lanveoc
+Lanvollon	FR	s	13	
+Lanxi	CN	hh	32	
+Lanxi	CN	ac	31	
+Lány	CZ	3p	15	=lany
+Lanyang	CN	k3	26	
+Lánycsók	HU	mp	16	=lanycsok
+Lanying	CN	i	16	
+Lanzada	IT	2	12	
+Lanzara	IT	17	19	
+Lanzendorf	AT	2o	14	
+Lanžhot	CZ	46	17	=lanzhot
+Lanzo d'Intelvi	IT	2	12	=lanzo dintelvi
+Lanzo Torinese	IT	15	19	
+Lao	PH	3m	15	
+Lao Bảo	VN	un	23	=lao bao
+Lao Chải	VN	vo	15	=lao chai
+Laoang	PH	3m	24	
+Laocheng	CN	54	18	
+Laoguié	CI	31	16	=laoguie
+Laojunmiao	CN	20	32	
+Santiago Laollaga	MX	11	15	=laollaga
+Laon	FR	b	28	
+Laouamra	MA	i4	21	
+Laouda	CI	32	20	
+Laoudi	CI	3c	14	
+Laouridou	CI	33	16	
+Lapa	BR	1v	29	
+Lapachito	AR	e6	13	
+Lapaha	TO	sp	14	
+Lapai	NG	o0	25	
+Lapalisse	FR	3	17	
+Lapalud	FR	1m	17	
+Lāpangā	IN	3r	21	=lapanga
+Łapanów	PL	28	11	=lapanow
+Lapão	BR	1o	27	=lapao
+Laparay	PH	6i	15	
+Lapardha Dy	AL	ie	13	
+Lapardha Një	AL	ie	14	=lapardha nje
+Lápas	GR	9f	13	=lapas
+Lapase	PH	3u	16	
+Lapaz	PH	23	16	
+Łapczyca	PL	28	14	=lapczyca
+Lapeer	US	1k	22	
+Lapel	US	2e	14	
+Lapeyrouse-Fossat	FR	h	15	=lapeyrouse fossat
+Lapi	PH	43	16	
+Lapid	IL	7u	15	
+Lapinig	PH	3m	17	
+Lapinigan	PH	6m	18	
+Lapining	PH	3u	17	
+Lapinjärvi	FI	6v	16	=lapinjarvi
+Lapinkylä	FI	6v	13	=lapinkyla
+Lapinlahti	FI	mg	21	
+Lapio	IT	17	12	
+Lápithos	CY	21z	19	=lapithos
+Laplace	US	35	27	
+Laplaigne	BE	g	13	
+Laplje Selo	XK	15s	13	
+Laplume	FR	a	12	
+Lapo	CI	31	15	
+Lapolapo	PH	1w	17	
+La Porte	US	2e	26	=laporte
+Laporte	US	4g	15	
+Lăpoș	RO	65	13	=lapos
+Lapoutroie	FR	e	15	
+Lapovo	RS	67	21	
+Lappajärvi	FI	n6	16	=lappajarvi
+Lappe	CA	2g	13	
+Lappersdorf	DE	1	23	
+Lappi	FI	mk	17	
+Laprida	AR	58	23	
+Lapseki	TR	m7	23	
+Łapsze Niżne	PL	28	13	=lapsze nizne
+Lapte	FR	3	12	
+Lapua	FI	n6	24	
+Lapuan	PH	4p	17	
+Lăpugiu de Jos	RO	bx	14	=lapugiu de jos
+Lapugnoy	FR	b	17	
+Lapū’ī	IR	5l	21	=lapui
+Lăpuş	RO	8i	18	=lapus
+Lăpușel	RO	8i	12	=lapusel
+Lăpuşnicel	RO	9z	13	=lapusnicel
+Lăpuşnicu Mare	RO	9z	15	=lapusnicu mare
+Lapuyan	PH	6i	19	
+Lapuz	PH	3v	16	
+Lapwai	US	9j	12	
+Łapy	PL	cd	24	=lapy
+Laqiyya	IL	9e	24	
+L'Aquila	IT	61	32	=laquila
+Lār	IR	5l	32	=lar
+Lar	IN	13	27	
+Lar Wa Di	MM	38	15	
+Larabanga	GH	1qe	18	
+Larabia	CI	3h	17	
+Laracha	ES	4b	23	
+Laragne-Montéglin	FR	1m	17	=laragne monteglin
+Larajasse	FR	3	13	
+Laramie	US	e5	29	
+Laragne-Montéglin	FR	1m	17	=laranha e montaiglin
+Laranja da Terra	BR	au	22	
+Laranjal	BR	f	20	
+Laranjal	BR	1v	19	
+Laranjal do Jari	BR	rz	28	
+Laranjal Paulista	BR	u	27	
+Laranjeiras	BR	b6	26	
+Laranjeiras do Sul	BR	1v	28	
+Laranjeiro	PT	gk	26	
+Laranjeiro	PT	e8	25	
+Larap	PH	22	18	
+Larap	PH	5f	18	
+Larbaâ	DZ	sy	30	=larbaa
+L’Arbaa Naït Irathen	DZ	pz	27	=larbaa nait irathen
+Larbert	GB	16	22	
+L'Arbresle	FR	3	20	=larbresle
+Larçay	FR	1d	15	=larcay
+Larce	MK	1lr	13	
+Larch Way	US	1y	17	
+Larchamp	FR	t	11	
+Larche	FR	a	13	
+Larchmont	US	c	20	
+Larderia	IT	1r	15	
+Lardero	ES	j8	20	
+Le Lardin-Saint-Lazare	FR	a	14	=lardin saint lazare
+Lardirago	IT	2	12	
+Lardjem	DZ	1xj	27	
+Lárdos	GR	i3	12	=lardos
+Lardy	FR	p	18	
+Lare	KE	1b5	19	
+Laredo	PE	lv	26	
+Laredo	ES	f6	23	
+Laren	NL	5n	23	
+Laren	NL	50	14	
+Larenguan	CN	20	16	
+Larequille	FR	3	12	
+Lares	PR	2e6	24	
+Larga	RO	65	12	
+Lārgān	IR	5u	15	=largan
+Largentière	FR	3	15	=largentieira
+Largentière	FR	3	15	=largentiere
+Largo	US	k	32	
+Largo	US	24	22	
+Largo	SL	c1	17	
+Largs	GB	16	22	
+Largu	RO	78	15	
+Lari	IT	29	11	
+Lariano	IT	2h	23	
+Lārīm	IR	64	19	=larim
+Lárimna	GR	92	12	=larimna
+Larimore	US	du	12	
+Larino	IT	ft	19	
+Larion Alto	PH	43	16	
+Larzhanka	UA	2p	15	=larjanka
+Lark Hill	GB	0	15	
+Larkfield	GB	0	20	
+Larkfield-Wikiup	US	6	21	=larkfield wikiup
+Larkhall	GB	16	24	
+Larkird	AF	1c1	23	
+Larkollen	NO	sk	13	
+Larkspur	US	6	23	
+Larksville	US	5	18	
+Lormont	FR	a	26	=larmont
+Larmor-Baden	FR	s	11	=larmor baden
+Larmor-Plage	FR	s	22	=larmor plage
+Larne	GB	7v	26	
+Larned	US	4o	19	
+Laroche-Saint-Cydroine	FR	1j	13	=laroche saint cydroine
+Laroche-Saint-Cydroine	FR	1j	13	=laroche st cydroine
+Larochette	LU	15e	13	
+Laroque	FR	h	12	
+Laroque-des-Albères	FR	h	15	=laroque des alberes
+Laroque-d'Olmes	FR	h	16	=laroque dolmes
+Laroque-Timbaut	FR	a	13	=laroque timbaut
+Laroquebrou	FR	3	11	
+Larose	US	35	21	
+Larraga	ES	c0	14	
+Larráinzar	MX	v	16	=larrainzar
+Larressore	FR	a	13	=larresoro
+Larressore	FR	a	13	
+Larreynaga	NI	vp	21	
+Larringes	FR	3	11	
+Larroque	AR	cp	20	
+Larzhanka	UA	2p	15	=larschanka
+Larsmo	FI	oj	20	
+Laruāra	IN	3a	22	=laruara
+Laruns	FR	a	13	
+Laruns	FR	a	13	=laruntz
+Laruscade	FR	a	14	
+Larvik	NO	sq	27	
+Laryne	UA	4q	16	
+Larzhanka	UA	2p	15	
+Las Acequias	AR	5g	15	
+Las Aguamitas	MX	45	13	
+Las Amapolas	MX	l	24	
+Las Animas	US	4g	16	
+Las Ánimas	MX	9a	14	=las animas
+Las Ánimas	MX	1l	13	=las animas
+Las Ánimas	HN	ma	12	=las animas
+Las Ánimas	MX	19	11	=las animas
+Las Arenitas	MX	45	14	
+Las Armas	MX	4u	11	
+Las Barrillas	MX	l	11	
+Las Bocas	MX	6d	11	
+Las Breñas	AR	e6	28	=las brenas
+Las Brisas	MX	45	15	
+Las Brisas	MX	v	14	
+Las Brisas	MX	91	11	
+Las Cabezas de San Juan	ES	y	24	
+Las Cabras	CL	mh	21	
+Las Cañadas	MX	1c	15	=las canadas
+Las Cañas	MX	19	11	=las canas
+Las Cañas	MX	1c	11	=las canas
+Las Catarinas	MX	55	13	
+Las Charcas	DO	y3	18	
+Las Chicharras	MX	v	12	
+Las Choapas	MX	l	30	
+Las Cieneguitas	MX	1c	12	
+Las Colinas	PA	nh	13	
+Las Colonias de Hidalgo	MX	m	17	
+Las Coloradas	MX	4t	12	
+Compuertas	MX	45	18	=las compuertas
+Las Compuertas	MX	1l	11	
+Las Cruces	MX	1l	14	
+Las Cuevas	MX	73	12	
+Las Delicias	MX	91	24	
+Las Delicias	MX	v	15	
+Las Esperanzas	MX	80	16	
+Las Esperanzas (El Ranchito)	MX	55	15	=las esperanzas el ranchito
+Las Flechas	MX	v	13	
+Las Flores	AR	58	27	
+Las Flores	US	6	20	
+Las Flores	AR	kr	12	
+Las Gabias	ES	y	24	
+Las Garcitas	AR	e6	18	
+Las Golondrinas [Fraccionamiento]	MX	1t	12	=las golondrinas fraccionamiento
+Las Grullas Margen Derecha	MX	45	13	
+Las Grullas Margen Izquierda	MX	45	16	
+Las Guacamayas	MX	1c	28	
+Las Guáranas	DO	17e	22	=las guaranas
+Las Heras	AR	nk	26	
+Las Higueras	AR	5g	19	
+Las Higueras	MX	l	12	
+Las Higueras de los Natoches	MX	45	13	
+Las Higuerillas	MX	98	15	
+Las Huertas	MX	7	18	
+Las Huertas Tercera Sección	MX	19	12	=las huertas tercera seccion
+Las Jarretaderas	MX	7d	20	
+Las Jícamas	MX	19	13	=las jicamas
+San Pedro Jácuaro	MX	1c	14	=las joyas
+Las Juntas	MX	1t	22	
+Las Junturas	AR	5g	13	
+Las Khorey	SO	1wo	21	
+Las Lajas	AR	n3	19	
+Las Lajas	PA	nh	17	
+Las Lajas	HN	ih	16	
+Las Lajas	PA	dy	12	
+Las Lajas	MX	m	11	
+Las Lajitas	AR	dd	23	
+Las Lajitas	MX	4n	11	
+Las Letras	MX	1c	12	
+Las Liebres	MX	19	12	
+Las Lomas	PA	dy	23	
+Las Lomas	PE	ka	22	
+Las Lomas	MX	m	17	
+Las Lomas	US	9	16	
+Las Lomas	US	6	16	
+Las Lomas	MX	l	14	
+Las Lomas	MX	l	13	
+Las Lomas	MX	1l	12	
+Las Lomas	MX	l	12	
+Las Lomas de Tacamichapan	MX	l	11	
+Las Lomitas	AR	q8	22	
+Las Manzanas	MX	7	16	
+Las Maravillas	MX	v	15	
+Las Maravillas	US	69	13	
+Las Maravillas	MX	v	12	
+Las Margaritas	MX	v	26	
+Las Margaritas	PA	pa	18	
+Margarita	PA	od	17	=las margaritas
+Las Margaritas	MX	11	14	
+Las Margaritas	MX	ki	13	
+Las Marías	PR	2e7	15	=las marias
+Las Marias	PR	1lz	14	
+Las Masas (La Luz Masas)	MX	19	13	=las masas la luz masas
+Las Matas	ES	70	24	
+Las Matas de Farfán	DO	18x	26	=las matas de farfan
+Las Matas de Santa Cruz	DO	18f	22	
+Les Matelles	FR	h	13	=las matelas
+Las Mercedes [Agropecuaria]	MX	6d	12	=las mercedes agropecuaria
+Las Mesas	MX	1l	16	
+Las Mesas	ES	36	15	
+Mieleras	MX	80	12	=las mieleras
+Las Mojarras	AR	hn	12	
+Las Moras	MX	45	14	
+Las Navajas	MX	1t	14	
+Las Navas	PH	3m	17	
+Las Navas del Marqués	ES	3e	19	=las navas del marques
+Las Nazarenas	PE	11o	24	
+Las Nieves	MX	m	12	
+Las Norias de Ojocaliente	MX	9a	17	
+Las Ochenta	PR	1by	12	
+Las Ollas	PR	1g0	14	
+Las Ollas	MX	v	12	
+Las Ovejas	AR	n3	12	
+Las Palas	ES	ad	12	
+Las Palmas	MX	ki	23	
+Las Palmas	MX	4u	13	
+Las Palmas	PA	uv	13	
+Las Palmas II	US	9	13	
+Las Parejas	AR	bs	23	
+Las Pedroñeras	ES	36	20	=las pedroneras
+Las Peñas	MX	7	13	=las penas
+Las Perdices	AR	5g	18	
+Las Perlas	AR	he	18	
+Las Piedras	UY	k1	31	
+Las Piedras	PR	1o7	24	
+San Vicente de Juárez	MX	5m	13	=las piedras
+Las Pilas	MX	55	12	
+Las Pintas	MX	7	11	
+Las Pintitas	MX	1t	27	
+Las Plazuelas	MX	1l	11	
+Las Praderas	NI	1ae	22	
+Las Primaveras [Invernadero]	MX	1t	11	=las primaveras invernadero
+Las Quemazones	MX	45	12	
+Las Quintas Fronterizas	US	9	17	
+Las Quintas Fronterizas Colonia	US	9	17	
+Pueblo Nuevo de las Raíces	MX	3w	14	=las raices
+Las Ranas	MX	1c	11	
+Las Rosas	MX	v	26	
+Las Rosas	AR	bs	24	
+Las Rosas	MX	7	14	
+Las Rozas de Madrid	ES	70	33	
+Las Sabanas	NI	186	13	
+Las Sabanetas	MX	l	13	
+Las Sabinas	MX	l	12	
+Salles-Curan	FR	h	12	=las salas de curanh
+Salles-la-Source	FR	h	14	=las salas del comtal
+Las Salinas	DO	v3	18	
+Las Tablas	PA	rd	25	
+Las Taponas	MX	4n	14	
+Las Tazas	MX	v	13	
+Las Tejeras	HN	nd	12	
+Las Tejerías	VE	146	30	=las tejerias
+Las Terrenas	DO	1wi	21	
+Las Toninas	AR	58	17	
+Las Torres	MX	97	19	
+Las Torres de Cotillas	ES	ad	26	
+Las Torres de Guadalupe	MX	97	11	
+Las Toscas	AR	bs	23	
+Las Toscas	UY	k1	16	
+Las Trancas	MX	l	12	
+Las Trojas	MX	19	13	
+Las Trojes	HN	ma	20	
+San Antonio del Puente	MX	7	11	=las trojes
+Las Tunas	MX	1l	12	
+Las Varas	MX	7d	24	
+Las Varas	MX	7m	15	
+Las Varas	AR	5g	11	
+Las Varas (Estación Babícora)	MX	7m	13	=las varas estacion babicora
+Las Varillas	AR	5g	25	
+Las Vegas	VE	1dl	26	
+Las Vegas	US	69	24	
+Las Vegas	HN	gb	12	
+Las Vegas, Santa Barbara	HN	fm	21	=las vegas santa barbara
+Las Ventas de Retamosa	ES	36	13	
+Las Veredas	MX	ki	22	
+Las Vigas	MX	1l	18	
+Las Vigas de Ramírez	MX	l	23	=las vigas de ramirez
+Las Virginias	MX	80	13	
+Las Yerbitas [Aserradero]	MX	7m	12	=las yerbitas aserradero
+Lasa	IT	4v	14	
+Lāsalgaon	IN	w	25	=lasalgaon
+LaSalle	CA	2g	28	
+La Salle	US	n	22	=lasalle
+Lasalle	FR	h	12	
+Lasam	PH	43	20	
+Lasang	PH	4p	21	
+Lasara	US	9	11	
+Lasarte	ES	94	25	
+Lasarte	ES	94	25	=lasarte oria
+Lasbek	DE	1x	12	
+Låsby	DK	8q	14	=lasby
+Lascahobas	HT	ig	21	
+Lascano	UY	15u	20	
+Lascari	IT	1r	16	
+L'Ascension-de-Notre-Seigneur	CA	1p	12	=lascension de notre seigneur
+Lasek	PL	28	11	
+Lasem	ID	a5	27	
+Lashibi	GH	u5	30	
+Lashkar Gāh	AF	1e4	33	=lashkar gah
+Lashkarābād	IR	j4	20	=lashkarabad
+Lashkar Gāh	AF	1e4	33	=lashkargah
+Lashkivka	UA	3s	13	
+Lashky	UA	5h	16	
+Lashma	RU	gj	14	
+Lasht-e Neshā	IR	8n	22	=lasht e nesha
+Łasin	PL	8o	17	=lasin
+Lasjan	IN	6n	19	
+Lāsjerd	IR	qp	11	=lasjerd
+Łask	PL	8b	26	=lask
+Łaskarzew	PL	3t	19	=laskarzew
+Laško	SI	2g8	21	=lasko
+Laskowa	PL	28	16	
+Laskū Kalāyeh	IR	8n	13	=lasku kalayeh
+Laslea	RO	bt	17	
+Lasne-Chapelle-Saint-Lambert	BE	g	18	=lasne chapelle saint lambert
+Lasne-Chapelle-Saint-Lambert	BE	g	18	=lasne chapelle st lambert
+Lasoano	ET	on	28	
+Lasologo	CI	2c	19	
+Lassan	DE	3n	13	
+Lassance	BR	f	20	
+Lassay-les-Châteaux	FR	t	16	=lassay les chateaux
+Lassee	AT	2o	15	
+Lasseube	FR	a	13	
+Lassigny	FR	b	12	
+Lassnitzhöhe	AT	5r	16	=lassnitzhohe
+Lassodyāmeri	IN	1b	22	=lassodyameri
+L'Assomption	CA	1p	24	=lassomption
+Lassy	FR	s	12	
+Lastoursville	GA	1vq	24	
+Lastra a Signa	IT	29	23	
+Lastro	BR	42	16	
+Lastrup	DE	j	20	
+Lāsūr	IN	w	19	=lasur
+Lazurne	UA	7n	16	=lasurne
+Łaszczów	PL	6u	15	=laszczow
+Laszki	PL	3l	14	
+Lat Yao	TH	1f6	26	
+Lataha	CI	2c	21	
+Laçın	AZ	2e4	19	=latchine
+Latchingdon and Snoreham	GB	0	12	
+Lātehār	IN	3r	27	=latehar
+Lateri	IN	1b	25	
+Laterina	IT	29	12	
+Laterza	IT	2u	24	
+Latham	US	c	25	
+Lathen	DE	j	19	
+Lāthi	IN	21	26	=lathi
+Lathikata	IN	41	21	
+Lathrop	US	6	26	
+Lathrop	US	27	14	
+Lathrup Village	US	1k	18	
+Lathus-Saint-Rémy	FR	a	12	=lathus saint remy
+Lathus-Saint-Rémy	FR	a	12	=lathus st remy
+Latiano	IT	2u	24	
+Laţīfī	IR	5l	20	=latifi
+Latillé	FR	a	13	=latille
+Latimer	US	4k	20	
+Latina	IT	2h	33	
+Latina Scalo	IT	2h	20	
+Latīngān	IR	64	13	=latingan
+Latīngān	IR	64	13	=latingan
+Latisana	IT	53	21	
+Lativka	UA	2p	16	
+Latnaya	RU	bh	20	=latnaja
+Latnaya	RU	bh	20	
+Latokaha	CI	2x	21	
+Latokaski	FI	6v	19	
+Laton	US	6	14	
+Latoumakaha	CI	2c	13	
+Latour	BE	g	12	
+Latour-Bas-Elne	FR	h	14	=latour bas elne
+Latowicz	PL	3t	13	
+Latresne	FR	a	17	
+Latri Sabiji	GM	er	25	
+Latrobe	US	5	21	
+Latrobe	AU	fx	18	
+Latronico	IT	8u	14	
+Laces	IT	4v	15	=latsch
+Latta	US	3i	12	
+Lattarico	IT	2k	13	
+Lattes	FR	h	25	
+Lattingtown	US	c	14	
+Latung	PH	5f	16	
+Lau	NG	13u	24	
+Lāu	IN	3a	20	=lau
+Lau Fau Shan	HK	x1	15	
+Laubach	DE	1z	22	
+Laubach	DE	q	11	
+Lauben	DE	1	17	
+Lauben	DE	1	12	
+Laucha	DE	2b	15	
+Laucha	DE	2b	15	=laucha an der unstrut
+Lauchhammer	DE	3y	25	
+Lauchheim	DE	8	18	
+Lauchringen	DE	8	21	
+Lauchröden	DE	2l	11	=lauchroden
+Lauda-Königshofen	DE	8	24	=lauda konigshofen
+Laudenbach	DE	8	20	
+Laudenbach	DE	1	13	
+Lauder	GB	16	13	
+Lauderdale	US	2a	15	
+Lauderdale-by-the-Sea	US	k	20	=lauderdale by the sea
+Lauderdale Lakes	US	k	28	
+Lauderhill	US	k	31	
+Laudio / Llodio	ES	94	25	=laudio
+Laudio / Llodio	ES	94	25	=laudio llodio
+Laudun-l'Ardoise	FR	h	19	=laudun
+Laudun-l'Ardoise	FR	h	19	=laudun lardoise
+Lauenau	DE	j	18	
+Lauenbrück	DE	j	15	=lauenbruck
+Lauenburg	DE	1x	23	
+Lauenhagen	DE	j	13	
+Lauf	DE	8	18	
+Lauf an der Pegnitz	DE	1	27	
+Laufach	DE	1	19	
+Läufelfingen	CH	gs	12	=laufelfingen
+Laufen	DE	1	20	
+Laufen	CH	gs	20	
+Laufen	CH	gs	20	=laufen bl
+Laufen	DE	1	20	=laufen salzach
+Laufenburg	DE	8	21	
+Laufenburg	CH	89	18	
+Lauffen am Neckar	DE	8	22	
+Laufen	CH	gs	20	=laufon
+Laug	PH	1n	16	
+Laugar	IS	1jy	11	
+Laughlin	US	cw	21	
+Laughlin Air Force Base	US	9	13	
+Laugna	DE	1	13	
+Lauingen	DE	1	23	
+Laujar de Andarax	ES	y	13	
+Laukaa	FI	ls	25	
+Laukāha	IN	3a	22	=laukaha
+Laukkai	MM	ix	26	
+Lauli’i	WS		15	=laulii
+Louny	CZ	9h	25	=laun
+Launac	FR	h	12	
+Launaguet	FR	h	19	
+Launceston	AU	fx	34	
+Launceston	GB	0	21	
+Laungowāl	IN	z	26	=laungowal
+Launsdorf	AT	cg	12	
+Laupāhoehoe	US	4x	12	=laupahoehoe
+Laupen	CH	5z	16	
+Laupen	CH	5z	16	=laupen be
+Laupersdorf	CH	gl	13	
+Lauperswil	CH	5z	16	
+Laupheim	DE	8	25	
+Laur	PH	1n	25	
+Laura	IT	17	13	
+Laura	MH	1uh	13	
+Laure-Minervois	FR	h	12	=laure minervois
+Laureana di Borrello	IT	2k	19	
+Laurel	US	24	27	
+Laurel	US	4k	25	
+Laurel	US	2f	24	
+Laurel	PH	1w	22	
+Laurel	US	k	21	
+Laurel	US	8x	20	
+Laurel	US	et	18	
+Laurel	US	c	13	
+Laurel Bay	US	3i	19	
+Laurel Hill	US	2f	20	
+Laurel Hill	US	1i	12	
+Laurel Hollow	US	c	14	
+Laurel Lake	US	x	16	
+Laurel Park	US	1i	15	
+Laurel Springs	US	x	14	
+Laureldale	US	5	17	
+Laureles	US	9	17	
+Laureles	CO	dk	14	
+Laurence Harbor	US	x	20	
+Laurencekirk	GB	16	16	
+Laurens	US	3i	23	
+Laurens	US	34	12	
+Laurens	FR	h	11	
+Laurentides	CA	1p	23	
+Laurentino	BR	2n	21	
+Laurenzana	IT	8u	14	
+Lauri	IN	1b	26	
+Lauria	IT	8u	18	
+Lauris	FR	1m	17	=laurias
+Laurieston	GB	16	16	
+Laurignano	IT	2k	14	
+Laurinburg	US	1i	25	
+Laurinlahti	FI	6v	18	
+Laurino	IT	17	11	
+Loriol-du-Comtat	FR	1m	14	=lauriou dau comtat
+Loriol-sur-Drôme	FR	3	19	=lauriou de liuron
+Lauris	FR	1m	17	
+Lávrio	GR	6j	20	=laurium
+Laurium	US	1k	14	
+Lauro	IT	17	16	
+Lauro	IT	17	13	
+Lauro Müller	BR	2n	24	=lauro muller
+Laurys Station	US	5	12	
+Lauscha	DE	2l	18	
+Lausen	CH	gs	19	
+Lausen	CH	gs	19	=lausen bl
+Lauzerte	FR	h	13	=lauserta
+Laussa	AT	4l	12	
+Laußig	DE	1f	15	=laussig
+Laußnitz	DE	1f	15	=laussnitz
+Laussonne	FR	3	11	
+Lautaro	CL	jg	28	
+Lautem	TL	1o8	16	
+Lautenbach	DE	8	14	
+Lautenbach	FR	e	13	
+Lautenbachzell	FR	e	11	
+Lauter	DE	1f	19	
+Lauter	DE	1	12	
+Lauter	DE	1f	19	=lauter bernsbach
+Lauter	DE	1f	19	=lauter sa
+Lauterach	AT	c7	22	
+Lauterbach	DE	1z	24	
+Lauterbach	DE	1z	24	=lauterbach hessen
+Lauterbach/Schwarzwald	DE	8	17	=lauterbach schwarzwald
+Lauterbourg	FR	e	15	
+Lauterbrunnen	CH	5z	16	
+Lauterecken	DE	q	15	
+Lauterhofen	DE	1	17	
+Lauterique	HN	ep	16	
+Lautertal	DE	1	18	
+Lautertal	DE	1z	16	
+Lautrach	DE	1	12	
+Lautrec	FR	h	13	
+Lauw	BE	d	11	
+Lauwe	BE	d	21	
+Lauwin-Planque	FR	b	14	=lauwin planque
+Lauzacco	IT	53	12	
+Lauzerte	FR	h	13	
+Lauzoua	CI	31	18	
+Lavaca	US	49	15	
+Lavachha	IN	21	21	
+Lavagna	IT	77	23	
+Lavagno	IT	o	20	
+Laval	FR	t	31	
+Laval-des-Rapides	CA	1p	28	=laval des rapides
+Laval-en-Belledonne	FR	3	11	=laval en belledonne
+Laval-Pradel	FR	h	11	=laval pradel
+Lavalette	FR	h	12	
+Lavalette	US	60	11	
+Lavallette	US	x	14	
+Lavaltrie	CA	1p	21	
+Lavandeira	BR	6y	13	
+Lavandevīl	IR	8n	23	=lavandevil
+Lavans-lès-Saint-Claude	FR	1j	14	=lavans les saint claude
+Lavans-lès-Saint-Claude	FR	1j	14	=lavans les st claude
+Lavardac	FR	a	15	
+Lavāsān	IR	6s	25	=lavasan
+Lavault-Sainte-Anne	FR	3	12	=lavault sainte anne
+Lavault-Sainte-Anne	FR	3	12	=lavault ste anne
+Lavaur	FR	h	22	
+Lavelanet	FR	h	21	
+Lavelanet	FR	h	21	=lavelhanet
+Lavello	IT	8u	23	
+Lavello	IT	8u	23	=lavelo
+Lavena Ponte Tresa	IT	2	19	
+Lavendon	GB	0	12	
+Lavenham	GB	0	13	
+Laveno	IT	2	21	
+Laveno	IT	2	21	=laveno mombello
+Laventie	FR	b	18	
+Laventille	TT	2kn	30	
+Laventure	MU	q6	20	
+LaVerkin	US	5i	18	
+Laverne	US	3k	12	
+Lavernose-Lacasse	FR	h	16	=lavernose lacasse
+Lavertezzo	CH	ej	12	
+Laverton	AU	4w	19	
+Laverton	AU	8d	15	
+Lavérune	FR	h	16	=laverune
+Lavezares	PH	3m	18	
+Lavezzola	IT	1e	16	
+Lavia	FI	mk	15	
+Pola de Laviana	ES	d7	22	=laviana
+Laviano	IT	17	12	
+Lavilledieu	FR	3	13	
+Lavinaio-Monterosso	IT	1r	13	=lavinaio monterosso
+Lavínia	BR	u	22	=lavinia
+Lavinio	IT	2h	25	
+Lavis	IT	4v	20	
+Lavit	FR	h	13	
+Lavky	UA	2s	12	
+Lavochne	UA	71	12	
+Lavon	US	9	16	
+Lavonia	US	25	15	
+Lavos	PT	ho	18	
+Lavoux	FR	a	11	
+Lavra	PT	5y	22	
+Lavradio	PT	gk	26	
+Lavras da Mangabeira	BR	4y	27	
+Lavras do Sul	BR	18	21	
+Lavrentiya	RU	173	12	
+Lavrica	SI	23s	15	
+Lavrinhas	BR	u	20	
+Lávrio	GR	6j	20	=lavrio
+Lavumisa	SZ	1kq	14	
+Law	GB	16	17	
+Lawa	PK	z	25	
+Lāwa Sardārgarh	IN	2m	20	=lawa sardargarh
+Lawai	US	4x	15	
+Lawalde	DE	1f	15	
+Lawan	IN	4s	21	
+Lawang Kupang	PH	1n	16	
+Lāwar Khās	IN	13	25	=lawar khas
+Lawas	MY	cj	27	
+Lawigan	PH	1h	16	
+Lawksawk	MM	ix	27	
+Lawndale	US	6	28	
+Lawngtlai	IN	lk	26	
+Lawnside	US	x	16	
+Lawnton	US	5	17	
+Lawrence	US	4o	34	
+Lawrence	US	1g	32	
+Lawrence	US	2e	29	
+Lawrence	US	c	20	
+Lawrence	AU	2j	11	
+Lawrence Park	US	5	18	
+Lawrence Park	US	5	18	
+Lawrenceburg	US	3g	23	
+Lawrenceburg	US	2z	23	
+Lawrenceburg	US	2e	20	
+Lawrencetown	CA	81	17	
+Lawrenceville	US	25	28	
+Lawrenceville	US	n	19	
+Lawrenceville	US	x	17	
+Lawrenceville	US	2f	12	
+Lawson	AU	2j	16	
+Lawson	US	27	15	
+Lawson Heights	US	5	15	
+Lawtell	US	35	12	
+Lawton	US	3k	34	
+Lawton	US	1k	14	
+Laxå	SE	ng	17	=laxa
+Laxe	ES	4b	16	
+Laxenburg	AT	2o	16	=laxemburgo
+Laxenburg	AT	2o	16	=laxenbourg
+Laxenburg	AT	2o	16	
+Laxey	IM	2e8	18	
+Laxmangarh	IN	2m	30	
+Laxmidevipally	IN	57	23	
+Laxolo	IT	2	11	
+Laxou	FR	e	24	
+Lāy Bīd	IR	5u	14	=lay bid
+Lay Nưa	VN	123	19	=lay nua
+Lay-Saint-Christophe	FR	e	16	=lay saint christophe
+Lay-Saint-Christophe	FR	e	16	=lay st christophe
+Laya	PH	bp	17	
+Laya	BT	2bc	14	
+Layang Layang	MY	8h	23	
+Layer de la Haye	GB	0	13	
+Layhill	US	24	19	
+Layka	CN	5j	27	
+Laylá	SA	o4	27	=layla
+Laylay	PH	3z	16	
+Laymantown	US	2f	14	
+Layo	PE	gf	18	
+Layo	CI	31	11	
+Layog	PH	5f	16	
+Layrac	FR	a	17	
+Layton	US	5i	32	
+Laytonville	US	6	12	
+Laytown	IE	51	22	
+Laza	RO	8j	21	
+Laza	ES	4b	14	
+Lažani	MK	1i8	14	=lazani
+Lazany	SK	a7	14	
+Lăzarea	RO	al	18	=lazarea
+Lăzăreni	RO	6q	17	=lazareni
+Lăzărești	RO	66	14	=lazaresti
+Lazarev	RU	gz	14	
+Lazarevac	RS	67	26	
+Lazarevo	RS	4e	17	
+Lazarevskoye	RU	3q	27	
+Lázaro Cárdenas	MX	91	24	=lazaro cardenas
+Lázaro Cárdenas	MX	7m	21	=lazaro cardenas
+Lázaro Cárdenas	MX	v	17	=lazaro cardenas
+Lázaro Cárdenas	MX	v	16	=lazaro cardenas
+Lázaro Cárdenas	MX	5k	15	=lazaro cardenas
+Poblado Lázaro Cárdenas (La Veintiocho)	MX	91	15	=lazaro cardenas
+Lázaro Cárdenas	MX	1s	15	=lazaro cardenas
+Lázaro Cárdenas	MX	45	15	=lazaro cardenas
+Lázaro Cárdenas	MX	1c	14	=lazaro cardenas
+Lázaro Cárdenas	MX	1s	14	=lazaro cardenas
+Lázaro Cárdenas	MX	9a	13	=lazaro cardenas
+Lázaro Cárdenas	MX	1s	13	=lazaro cardenas
+Lázaro Cárdenas	MX	v	13	=lazaro cardenas
+Lázaro Cárdenas	MX	11	13	=lazaro cardenas
+Lázaro Cárdenas	MX	1t	13	=lazaro cardenas
+San Diego	MX	1t	12	=lazaro cardenas
+Lázaro Cárdenas	MX	v	12	=lazaro cardenas
+Lázaro Cárdenas	MX	5k	12	=lazaro cardenas
+Lázaro Cárdenas	MX	m	12	=lazaro cardenas
+Lázaro Cárdenas	MX	v	12	=lazaro cardenas
+Lázaro Cárdenas	MX	v	12	=lazaro cardenas
+Lázaro Cárdenas	MX	98	11	=lazaro cardenas
+Lázaro Cárdenas (Chilil)	MX	v	12	=lazaro cardenas chilil
+Lázaro Cárdenas (El Empalme)	MX	5m	13	=lazaro cardenas el empalme
+Lázaro Cárdenas (La Purísima)	MX	1c	12	=lazaro cardenas la purisima
+Lázaro Cárdenas (Rancho Grande)	MX	55	17	=lazaro cardenas rancho grande
+Lázaro Cárdenas (Santana)	MX	l	13	=lazaro cardenas santana
+Lazdijai	LT	zv	18	
+Lazeshchyna	UA	2s	18	
+Lazi	PH	23	17	
+Lazikou	CN	20	17	
+Lazirky	UA	5h	15	
+Łaziska	PL	2w	14	=laziska
+Łaziska Górne	PL	2w	26	=laziska gorne
+Lázně Bělohrad	CZ	b3	17	=lazne belohrad
+Lázně Bohdaneč	CZ	bd	17	=lazne bohdanec
+Lázně Kynžvart	CZ	gc	13	=lazne kynzvart
+Lázně Toušeň	CZ	3p	13	=lazne tousen
+Laznica	RS	67	12	
+Lazo	RU	9k	17	
+Lazo	RU	9k	17	
+Lazurne	UA	7n	16	=lazourne
+Lazūr	IR	6s	12	=lazur
+Lazuri	RO	9t	20	
+Lazuri	RO	5s	14	
+Lazuri de Beiuş	RO	6q	15	=lazuri de beius
+Lazurne	UA	7n	16	
+Łazy	PL	2w	20	=lazy
+Lazy	UA	2s	17	
+Lazy	UA	2s	17	
+Łazy	PL	3t	12	=lazy
+Lazy Mountain	US	bi	13	
+Lazy pod Makytou	SK	a7	12	
+Lazzaro	IT	2k	16	
+Lazzate	IT	2	21	
+Lazzeretto	IT	29	11	
+Lchap	AM	fv	12	
+Lchashen	AM	fv	18	
+Le Ban Saint-Martin	FR	e	18	=le ban saint martin
+Le Ban Saint-Martin	FR	e	18	=le ban st martin
+Le Bar-sur-Loup	FR	1m	16	=le bar sur loup
+Le Barcarès	FR	h	17	=le barcares
+Le Bardo	TN	13y	31	
+Le Barp	FR	a	18	
+Le Beausset	FR	1m	21	
+Le Bic	CA	1p	12	
+Le Bignon	FR	t	16	
+Le Blanc	FR	1d	20	
+Le Blanc-Mesnil	FR	p	30	=le blanc mesnil
+Le Bois-d'Oingt	FR	3	15	=le bois doingt
+Le Bois-Plage-en-Ré	FR	a	15	=le bois plage
+Le Bois-Plage-en-Ré	FR	a	15	=le bois plage en re
+Bono	FR	s	14	=le bono
+Le Bosc-Roger-en-Roumois	FR	12	16	=le bosc roger en roumois
+Le Boulou	FR	h	19	
+Le Boupère	FR	t	16	=le boupere
+Le Bourg-d'Oisans	FR	3	17	=le bourg doisans
+Le Bourget	FR	p	23	
+Le Bourget-du-Lac	FR	3	18	=le bourget du lac
+Le Bourgneuf-la-Forêt	FR	t	13	=le bourgneuf la foret
+Le Bouscat	FR	a	26	
+Le Bousquet-d'Orb	FR	h	13	=le bousquet dorb
+Le Breil-sur-Mérize	FR	t	12	=le breil sur merize
+Le Breuil	FR	1j	17	
+Le Breuil-sur-Couze	FR	3	11	=le breuil sur couze
+Le Broc	FR	1m	11	
+Le Brusquet	FR	1m	11	
+Le Bugue	FR	a	16	
+Le Buisson-de-Cadouin	FR	a	15	=le buisson de cadouin
+Le Cailar	FR	h	15	
+Le Cannet	FR	1m	29	
+Le Cannet-des-Maures	FR	1m	18	=le cannet des maures
+Le Cap d'Agde	FR	h	18	=le cap dagde
+Le Casine-Perignano-Spinelli	IT	29	17	=le casine perignano spinelli
+Le Castella	IT	2k	11	
+Le Castellet	FR	1m	18	
+Le Cellier	FR	t	17	
+Le Cendre	FR	3	19	
+Le Center	US	2a	16	
+Le Chambon-Feugerolles	FR	3	23	=le chambon feugerolles
+Le Chambon-sur-Lignon	FR	3	16	=le chambon sur lignon
+Le Champ-près-Froges	FR	3	12	=le champ pres froges
+Le Champ-Saint-Père	FR	t	13	=le champ saint pere
+Le Champ-Saint-Père	FR	t	13	=le champ st pere
+Le Châtelet	FR	1d	12	=le chatelet
+Le Châtelet-en-Brie	FR	p	19	=le chatelet en brie
+Le Chenit	CH	b7	18	
+Le Chesnay	FR	p	27	
+Le Cheylard	FR	3	17	
+Le Cheylas	FR	3	15	
+Le Claire	US	34	18	
+Le Conquet	FR	s	15	
+Le Coteau	FR	3	21	
+Le Coudray	FR	1d	16	
+Le Coudray-Montceaux	FR	p	16	=le coudray montceaux
+Le Crès	FR	h	21	=le cres
+Le Crest	FR	3	12	
+Le Creusot	FR	1j	26	
+Le Croisic	FR	t	18	
+Le Crotoy	FR	b	15	
+Le Donjon	FR	3	12	
+Le Dorat	FR	a	15	
+Le Doulieu	FR	b	12	
+Le Drennec	FR	s	13	
+Le Faou	FR	s	14	
+Le Faouët	FR	s	16	=le faouet
+Le Fauga	FR	h	13	
+Le Fenouiller	FR	t	17	
+Le Fief-Sauvin	FR	t	13	=le fief sauvin
+Le Fleix	FR	a	13	
+Le Fœil	FR	s	12	=le foeil
+Le Folgoët	FR	s	17	=le folgoet
+Le Forna	IT	2h	12	
+Le Fousseret	FR	h	13	
+Le François	MQ	p5	25	=le francois
+Le Fuilet	FR	t	14	
+Le Garric	FR	h	12	
+Le Gâvre	FR	t	11	=le gavre
+Le Gosier	GP	mv	27	
+Le Grand	US	6	13	
+Le Grand-Bornand	FR	3	15	=le grand bornand
+Le Grand-Bourg	FR	a	12	=le grand bourg
+Le Grand-Lemps	FR	3	16	=le grand lemps
+Le Grand-Lucé	FR	t	14	=le grand luce
+Le Grand-Pressigny	FR	1d	11	=le grand pressigny
+Le Grand-Quevilly	FR	12	27	=le grand quevilly
+Le Grand-Saconnex	CH	kk	22	=le grand saconnex
+Le Grau-du-Roi	FR	h	20	=le grau du roi
+Le Grazie	IT	77	13	
+Le Gros-Morne	MQ	p5	22	=le gros morne
+Le Gua	FR	a	14	
+Le Gua	FR	3	14	
+Le Haillan	FR	a	21	
+Den Helder	NL	5n	31	=le helder
+Le Hochet	MU	qm	24	
+Le Houga	FR	h	12	
+Le Houlme	FR	12	18	
+Le Kram	TN	13y	32	
+Le Kremlin-Bicêtre	FR	p	27	=le kremlin bicetre
+Le Krib	TN	13n	21	
+Le Lamentin	MQ	p5	29	
+Le Landeron	CH	n2	18	
+Le Landreau	FR	t	16	
+Le Langon	FR	t	11	
+Le Lardin-Saint-Lazare	FR	a	14	=le lardin saint lazare
+Le Lardin-Saint-Lazare	FR	a	14	=le lardin st lazare
+Le Lavandou	FR	1m	19	
+Le Locle	CH	n2	23	
+Le Longeron	FR	t	14	
+Le Loroux-Bottereau	FR	t	19	=le loroux bottereau
+Le Lorrain	MQ	p5	21	
+Le Louroux Béconnais	FR	t	15	=le louroux beconnais
+Le Luart	FR	t	11	
+Le Luc	FR	1m	21	
+Le Lude	FR	t	18	
+Le Malzieu-Ville	FR	h	11	=le malzieu ville
+Le Manoir	FR	12	11	
+Le Marin	MQ	p5	21	
+Le Mars	US	34	23	
+Le Mas-d'Agenais	FR	a	13	=le mas dagenais
+Le May-sur-Èvre	FR	t	18	=le may sur evre
+Le Mayet-de-Montagne	FR	3	13	=le mayet de montagne
+Le Mée-sur-Seine	FR	p	26	=le mee sur seine
+Le Ménil	FR	e	12	=le menil
+Le Mesnil-en-Thelle	FR	b	15	=le mesnil en thelle
+Le Mesnil-en-Vallée	FR	t	12	=le mesnil en vallee
+Le Mesnil-Esnard	FR	12	20	=le mesnil esnard
+Le Mesnil-le-Roi	FR	p	20	=le mesnil le roi
+Le Mesnil-Saint-Denis	FR	p	20	=le mesnil saint denis
+Le Mesnil-Saint-Denis	FR	p	20	=le mesnil st denis
+Le Mesnil-sur-Oger	FR	e	11	=le mesnil sur oger
+Le Meux	FR	b	14	
+Le Minihic-sur-Rance	FR	s	12	=le minihic sur rance
+Le Molay-Littry	FR	12	16	=le molay littry
+Le Monastère	FR	h	14	=le monastere
+Le Monastier-sur-Gazeille	FR	3	14	=le monastier sur gazeille
+Le Monêtier-les-Bains	FR	1m	11	=le monetier les bains
+Mont-Dore	FR	3	14	=le mont dore
+Le Mont-sur-Lausanne	CH	b7	19	=le mont sur lausanne
+Le Morne-Rouge	MQ	p5	19	=le morne rouge
+Le Moule	GP	mv	26	
+Le Muy	FR	1m	21	
+Le Neubourg	FR	12	18	
+Le Noirmont	CH	r7	13	
+Le Nouvion-en-Thiérache	FR	b	16	=le nouvion en thierache
+Le Palais	FR	s	16	
+Le Palais-sur-Vienne	FR	a	20	=le palais sur vienne
+Le Pallet	FR	t	16	
+Paradou	FR	1m	12	=le paradou
+The Pas	CA	fi	19	=le pas
+Le Passage	FR	a	22	
+Le Péage-de-Roussillon	FR	3	20	=le peage de roussillon
+Le Pêchereau	FR	1d	14	=le pechereau
+Le Pecq	FR	p	24	
+Le Pecq	FR	p	24	=le pecq sur seine
+Le Pellerin	FR	t	18	
+Le Perray-en-Yvelines	FR	p	20	=le perray en yvelines
+Le Perréon	FR	3	11	=le perreon
+Le Perreux-sur-Marne	FR	p	28	=le perreux sur marne
+Le Perrier	FR	t	13	
+Le Pertre	FR	s	13	
+Le Petit-Quevilly	FR	12	26	=le petit quevilly
+Le Pian-Médoc	FR	a	19	=le pian medoc
+Le Pin	FR	3	12	
+Le Pin	FR	p	12	
+Le Pin	FR	a	11	
+Le Pin-en-Mauges	FR	t	12	=le pin en mauges
+Le Pizou	FR	a	12	
+Le Plan-de-la-Tour	FR	1m	15	=le plan de la tour
+Le Plateau	CA	1p	24	
+Le Plessis-Belleville	FR	b	16	=le plessis belleville
+Le Plessis-Bouchard	FR	p	21	=le plessis bouchard
+Le Plessis-Brion	FR	b	13	=le plessis brion
+Le Plessis-Grammoire	FR	t	15	=le plessis grammoire
+Le Plessis-Macé	FR	t	11	=le plessis mace
+Le Plessis-Pâté	FR	p	18	=le plessis pate
+Le Plessis-Robinson	FR	p	26	=le plessis robinson
+Le Plessis-Trévise	FR	p	25	=le plessis trevise
+Le Poinçonnet	FR	1d	19	=le poinconnet
+Le Poiré-sur-Vie	FR	t	20	=le poire sur vie
+Le Pont-de-Beauvoisin	FR	3	16	=le pont de beauvoisin
+Le Pont-de-Claix	FR	3	23	=le pont de claix
+Le Pontet	FR	1m	24	
+Le Porge	FR	a	13	
+Le Port	RE	lq	28	
+Le Port-Marly	FR	p	18	=le port marly
+Le Portel	FR	b	22	
+Le Pouget	FR	h	13	
+Le Poujol-sur-Orb	FR	h	11	=le poujol sur orb
+Le Pouliguen	FR	t	19	
+Le Pouzin	FR	3	16	
+Le Pradet	FR	1m	23	
+Le Pré-Saint-Gervais	FR	p	25	=le pre saint gervais
+Le Pré-Saint-Gervais	FR	p	25	=le pre st gervais
+Le Puy-en-Velay	FR	3	27	=le puy en velay
+Le Puy-Notre-Dame	FR	t	12	=le puy notre dame
+Le Puy-Sainte-Réparade	FR	1m	19	=le puy sainte reparade
+Le Puy-Sainte-Réparade	FR	1m	19	=le puy ste reparade
+Le Quesnoy	FR	b	19	
+Le Raincy	FR	p	23	
+Le Relecq-Kerhuon	FR	s	23	=le relecq kerhuon
+Le Revest-les-Eaux	FR	1m	17	=le revest les eaux
+Le Rheu	FR	s	20	
+Le Robert	MQ	p5	26	
+Le Roeulx	BE	g	21	
+Le Rouret	FR	1m	17	
+Le Roux	ZA	6e	25	
+Le Roux	BE	g	13	
+Le Rove	FR	1m	18	
+Le Roy	US	c	18	
+Le Roy	US	n	17	
+Le Rughe	IT	2h	16	
+Le Russey	FR	1j	14	
+Le Sappey-en-Chartreuse	FR	3	11	=le sappey en chartreuse
+Le Sequestre	FR	h	12	
+Le Soler	FR	h	20	
+Le Sourn	FR	s	14	
+Le Sud-Ouest	CA	1p	32	=le sud ouest
+Le Sueur	US	2a	18	
+Le Syndicat	FR	e	14	
+Le Taillan-Médoc	FR	a	21	=le taillan medoc
+Le Tallud	FR	a	14	
+Le Tampon	RE	lq	32	
+Le Teich	FR	a	19	
+Le Teil	FR	3	21	
+Le Teilleul	FR	12	13	
+Le Temple-de-Bretagne	FR	t	13	=le temple de bretagne
+Le Theil-Bocage	FR	12	14	=le theil bocage
+Le Theil-de-Bretagne	FR	s	12	=le theil de bretagne
+Le Thillay	FR	p	17	
+Le Thillot	FR	e	18	
+Le Tholonet	FR	1m	15	
+Le Tholy	FR	e	13	
+Le Thor	FR	1m	20	
+Le Thoronet	FR	1m	13	
+Le Thou	FR	a	12	
+Le Thuit-Signol	FR	12	14	=le thuit signol
+Le Tignet	FR	1m	16	
+Le Touquet-Paris-Plage	FR	b	19	=le touquet paris plage
+Le Touvet	FR	3	16	
+Le Trait	FR	12	19	
+Le Tréport	FR	12	20	=le treport
+Le Trévoux	FR	s	13	=le trevoux
+Le Val	FR	1m	17	
+Le Val-Saint-Germain	FR	p	13	=le val saint germain
+Le Val-Saint-Père	FR	12	13	=le val saint pere
+Le Val-Saint-Germain	FR	p	13	=le val st germain
+Le Val-Saint-Père	FR	12	13	=le val st pere
+Le Vauclin	MQ	p5	21	
+Le Vaud	CH	b7	11	
+Le Vaudreuil	FR	12	17	
+Le Verdon-sur-Mer	FR	a	12	=le verdon sur mer
+Le Versoud	FR	3	18	
+Le Vésinet	FR	p	24	=le vesinet
+Le Vieil-Baugé	FR	t	12	=le vieil bauge
+Le Vieux-Marché	FR	s	12	=le vieux marche
+Le Vigan-en-Quercy	FR	h	12	=le vigan en quercy
+Le Vigen	FR	a	14	
+Le Vivier-sur-Mer	FR	s	11	=le vivier sur mer
+Lea Hill	US	1y	23	
+Leacaman	MX	m	14	
+Leachville	US	49	14	
+Lead	US	ba	16	
+Leader	CU	yq	19	
+Leadville	US	4g	17	
+Leadville North	US	4g	14	
+Leadwood	US	27	12	
+League City	US	9	33	
+Lealman	US	k	25	
+Leamington	CA	2g	28	
+Royal Leamington Spa	GB	0	30	=leamington spa
+Leander	US	9	30	
+Leandro Ferreira	BR	f	17	
+Leandro N. Alem	AR	b9	28	=leandro n alem
+Leányfalu	HU	6r	15	=leanyfalu
+Leasingham	GB	0	13	
+Léasso	CI	3b	17	=leasso
+Leatherhead	GB	0	29	
+Leavenworth	US	4o	29	
+Leavenworth	US	1y	14	
+Leavesden Green	GB	0	21	
+Leavittsburg	US	r	14	
+Leawood	US	4o	28	
+Łeba	PL	6f	17	=leba
+Lebach	DE	dj	25	
+Lebachhara	IN	hg	19	
+Lebaksiu	ID	a5	28	
+Lebam	CI	32	11	
+Lébamba	GA	15j	22	=lebamba
+Lebanon	US	2z	28	
+Lebanon	US	5	27	
+Lebanon	US	r	26	
+Lebanon	US	2e	25	
+Lebanon	US	27	25	
+Lebanon	US	47	24	
+Lebanon	US	5e	23	
+Lebanon	US	3g	20	
+Lebanon	US	3f	19	
+Lebanon	US	n	18	
+Lebanon	US	2f	18	
+Lebanon	US	x	13	
+Lebanon Junction	US	3g	14	
+Lebanon South	US	5	15	
+Lebbeke	BE	d	25	
+Lebec	US	6	13	
+Lebedyn	UA	e4	27	=lebedine
+Lebedinovka	KG	11z	27	
+Lebedinyy	RU	ce	12	
+Lebedyan’	RU	l8	26	=lebedyan
+Lebedyn	UA	e4	27	
+Lebedyn	UA	9i	18	
+Lebel-sur-Quévillon	CA	1p	17	=lebel sur quevillon
+Lébény	HU	g0	17	=lebeny
+Lebiazhe	UA	79	13	
+Leblanc	CA	1p	13	
+Leblebitaşı	TR	ca	13	=leblebitasi
+Leblon	BR	7t	28	
+Lebohang	ZA	4m	27	
+Lebon Régis	BR	2n	23	=lebon regis
+Lębork	PL	6f	28	=lebork
+Lebowakgomo	ZA	a6	29	
+Lébré	CI	1u	16	=lebre
+Lebrija	ES	y	27	
+Lebrija	CO	ey	22	
+Lebu	CL	j5	27	
+Lebur Bit ? I	IN	3d	16	=lebur bit i
+Lebus	DE	3y	17	
+Lëbushë	XK	u4	12	=lebushe
+Lebyazh’ye	RU	l6	20	=lebyazhye
+Lebyazh’ye	RU	7o	19	=lebyazhye
+Lebyazh’ye	RU	7g	18	=lebyazhye
+Leça da Palmeira	PT	5y	25	=leca da palmeira
+Leça do Bailio	PT	5y	24	=leca do bailio
+Lecanto	US	k	19	
+Lecce Nei Marsi	IT	61	14	
+Lecco	IT	2	30	
+Lecelles	FR	b	16	
+Lech	KH	10j	18	
+Lech	AT	c7	13	
+Lech	AT	c7	13	=lech am arlberg
+Lechainá	GR	9f	17	=lechaina
+Lékhaio	GR	8g	16	=lechaio
+Lékhaio	GR	8g	16	=lechaion
+Lechaschau	AT	5b	15	
+Lechbruck	DE	1	15	
+LeChee	US	4h	13	
+LeChee	US	4h	13	
+Lékhaio	GR	8g	16	=lecheo
+Lecherías	VE	s1	30	=lecherias
+Lechinkay	RU	ea	18	
+Lechinţa	RO	ap	21	=lechinta
+Lechlade	GB	0	15	
+Leciñena	ES	82	12	=lecinena
+Leck	DE	1x	21	
+Lecka	PL	3l	11	
+Lécluse	FR	b	13	=lecluse
+Lecompte	US	35	12	
+Leconfield	GB	0	15	
+Lécousse	FR	s	17	=lecousse
+Lectoure	FR	h	18	
+Łęczna	PL	6u	27	=leczna
+Łęczyca	PL	8b	25	=leczyca
+Łęczyce	PL	6f	13	=leczyce
+Ledaña	ES	36	14	=ledana
+Ledbetter	US	3g	13	
+Ledbury	GB	0	21	
+Lede	BE	d	24	
+Ledeberg	BE	d	21	
+Ledeberg	BE	d	13	
+Ledeč nad Sázavou	CZ	cl	20	=ledec nad sazavou
+Ledegem	BE	d	13	
+Ledenice	CZ	8t	15	
+Ledenitzen	AT	cg	12	
+Lédenon	FR	h	12	=ledenon
+Ledesma	ES	3e	14	
+Ledeuix	FR	a	12	
+Lédi	CI	3c	12	=ledi
+Lédignan	FR	h	11	=ledignan
+Ledinci	RS	4e	14	
+Lédignan	FR	h	11	=ledinhan
+Ledjean	CI	10	21	
+Ledmozero	RU	g8	15	=ledmosero
+Ledmozero	RU	g8	15	
+Lednice	CZ	46	15	
+Lednické Rovne	SK	a7	17	=lednicke rovne
+Lezoux	FR	3	19	=ledos
+Leduc	CA	7b	24	
+Ledyard	US	4z	24	
+Lędziny	PL	2w	24	=ledziny
+Lee	GB	0	24	
+Lee	US	5e	18	
+Lee	US	1g	14	
+Lee Acres	US	69	19	
+Lee Acres	US	69	19	
+Lee On	HK	ol	24	
+Lee-on-the-Solent	GB	0	20	=lee on the solent
+Leechburg	US	5	14	
+Leeds	US	2r	23	
+Leeds	US	3f	14	
+Leefdaal	BE	d	18	
+Leegebruch	DE	3y	20	
+Leeheim	DE	1z	18	
+Leek	NL	cr	25	
+Leek	GB	0	25	
+Leek Wootton	GB	0	11	
+Leende	NL	40	17	
+Leens	NL	cr	13	
+Leer	SS	26u	29	
+Leer	DE	j	28	
+Leerbeek	BE	d	12	
+Leerdam	NL	c2	25	
+Leerkrans	ZA	hl	13	
+Leernes	BE	g	17	
+Leers	FR	b	22	
+Leers-Nord	BE	g	13	=leers nord
+Leersum	NL	c2	20	
+Lees	GB	0	23	
+Lee's Summit	US	27	33	=lees summit
+Leesburg	US	2f	31	
+Leesburg	US	k	26	
+Leesburg	US	25	17	
+Leesburg	US	r	12	
+Leesburg	US	2r	11	
+Leesburg	US	k	26	=leesburg florida
+Leesburg	US	2f	31	=leesburg virginia
+Leese	DE	j	14	
+Leesport	US	5	14	
+Leest	NL	40	16	
+Leest	BE	d	16	
+Leeston	NZ	en	15	
+Leesville	US	35	21	
+Leesville	US	3i	15	
+Leeswood	GB	39	15	
+Leeton	AU	2j	21	
+Leetonia	US	r	14	
+Leetsdale	US	5	12	
+Leeu-Gamka	ZA	6e	17	=leeu gamka
+Leeudoorn Mine	ZA	e0	14	
+Leeudoringstad	ZA	e2	24	
+Leeupoort	ZA	a6	12	
+Sint-Pieters-Leeuw	BE	d	27	=leeuw saint pierre
+Leeuwen	NL	62	11	
+Leeuwergem	BE	d	14	
+Leezdorf	DE	j	14	
+Leezen	DE	3n	15	
+Leezen	DE	1x	13	
+Leffe	IT	2	18	
+Leffinge	BE	d	15	
+Leffrinckoucke	FR	b	19	
+Leffrinckoucke	FR	b	19	=leffrinkhoeke
+Léfka	CY	ll	21	=lefka
+Lefkímmi	GR	l2	19	=lefkimmi
+Lefkónas	GR	3o	17	=lefkonas
+Lefkónoiko	CY	su	17	=lefkonoiko
+Leforest	FR	b	20	
+Legana	AU	fx	18	
+Leganes	PH	1h	15	
+Legau	DE	1	17	
+Léguevin	FR	h	20	=legavin
+Legden	DE	1a	20	
+Legé	FR	t	18	=lege
+Legen	SI	1r3	11	
+Legend Lake	US	1q	13	
+Leggiuno	IT	2	16	
+Legian	ID	mo	22	
+Legionowo	PL	3t	30	
+Léglise	BE	g	17	=leglise
+Legnago	IT	o	26	
+Legnano	IT	2	30	
+Legnaro	IT	o	20	
+Legnickie Pole	PL	4j	12	
+Legorreta	ES	94	12	
+Łęgowo	PL	6f	16	=legowo
+Legrada	PH	6i	18	
+Léguevin	FR	h	20	=leguevin
+Leh	IN	1eh	28	
+Lehavim	IL	9e	20	
+Lehavim	IL	9e	20	=lehawim
+Lehe	DE	1x	12	
+Lehen	AT	8c	11	
+Lehesten	DE	2l	15	
+Lehi	US	5i	30	
+Lehigh Acres	US	k	32	
+Lehighton	US	5	19	
+Lehliu	RO	aq	17	
+Lehliu-Gară	RO	aq	20	=lehliu gara
+Lehmen	DE	q	13	
+Lehmkuhlen	DE	1x	13	
+Lehnice	SK	8s	16	
+Léhon	FR	s	16	=lehon
+Lehota	SK	7s	15	
+Lehota pod Vtáčnikom	SK	a7	17	=lehota pod vtacnikom
+Lehragaga	IN	z	26	
+Lehrberg	DE	1	16	
+Lehre	DE	j	23	
+Lehrensteinsfeld	DE	8	14	
+Lehrte	DE	j	29	
+Lahonce	FR	a	14	=lehuntze
+Lehurutshe	ZA	e2	21	
+Lehututu	BW	1j0	14	
+Lei Cheng Uk Estate	HK	iw	23	
+Lei King Wan	HK	dr	20	
+Althen-des-Paluds	FR	1m	15	=lei palus
+Les Pennes-Mirabeau	FR	1m	25	=lei penas
+Saintes-Maries-de-la-Mer	FR	1m	15	=lei santas
+Taillades	FR	1m	14	=lei talhadas
+Lei Tung	HK	9e	27	
+Lei Tung Estate	HK	9e	25	
+Lei Yue Mun	CN	4i	21	
+Leiba	CN	20	22	
+Leibertingen	DE	8	15	
+Ľubica	SK	ci	18	=leibitz
+Leiblfing	DE	1	18	
+Leibnitz	AT	5r	21	
+Leibnitz	AT	5r	21	=leibnitz stiria
+Leibstadt	CH	89	12	
+Leicester	US	1g	22	
+Leicester	US	as	12	
+Leicester Forest East	GB	0	24	
+Leicești	RO	66	11	=leicesti
+Leichlingen	DE	1a	27	
+Leiderdorp	NL	6g	27	
+Leidersbach	DE	1	19	
+Leidong	CN	96	22	
+Leifear	IE	jp	14	
+Leifeng	CN	7e	27	
+Leiferde	DE	j	14	
+Laives	IT	4v	22	=leifers
+Leigh	GB	0	29	
+Leigh	NZ	co	17	
+Leighton Buzzard	GB	0	29	
+Leighton Hill	HK	1ra	27	
+Leignon	BE	g	15	
+Leilani Estates	US	4x	13	
+Leimātu'a	TO	271	13	=leimatua
+Leimbach	DE	2l	14	
+Leimen	DE	8	27	
+Leimersheim	DE	q	16	
+Leimuiden	NL	6g	11	
+Leinburg	DE	1	20	
+Leinefelde-Worbis	DE	2l	24	=leinefelde worbis
+Leinfelden-Echterdingen	DE	8	29	=leinfelden echterdingen
+Leingarten	DE	8	22	
+Leini	IT	15	23	
+Leinster	AU	8d	12	
+Leinzell	DE	8	15	
+Leioa	ES	94	27	
+Leipalingis	LT	zv	13	
+Leipheim	DE	1	20	
+Leipsic	US	r	14	
+Leirsund	NO	hw	12	
+Leirvik	NO	el	25	
+Leirvík	FO	1n4	11	=leirvik
+Leisnig	DE	1f	20	
+Leißling	DE	2b	13	=leissling
+Leiston	GB	0	20	
+Leisure City	US	k	27	
+Leisure Knoll	US	x	15	
+Leisure Village	US	x	18	
