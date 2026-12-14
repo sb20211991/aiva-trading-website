@@ -260,7 +260,7 @@
      typed). Villages and resorts it does not know are looked up online after a pause, from three letters on. Any
      text can still be searched as typed: the suggestions only help to find and spell the place. */
   const dest = $('holDest'), wrap = $('holWhere'), box = $('holSuggBox'), list = $('holSugg'), note = $('holSuggMsg');
-  let places = null, ready = null, items = [], active = -1, seq = 0, onlineTimer = 0, revealed = false, chosen = '';
+  let places = null, ready = null, items = [], local = [], active = -1, seq = 0, onlineTimer = 0, revealed = false, chosen = '';
   const loadPlaces = () => (places ||= import('./aiva-destinations.js')
     .then(m => m.loadDestinations().then(world => (ready = { m, world })))
     .catch(err => { places = null; throw err; }));
@@ -291,8 +291,8 @@
   function show(found, message = '') {
     items = found; active = -1;
     list.innerHTML = found.map((r, i) => {
-      const sub = [r.area, r.kind === 'country' ? '' : r.country].filter(Boolean).join(', ');
-      const tag = r.kind === 'country' ? 'Country' : r.label || '';
+      const sub = r.more ? r.sub : [r.area, r.kind === 'country' ? '' : r.country].filter(Boolean).join(', ');
+      const tag = r.more ? '' : r.kind === 'country' ? 'Country' : r.label || '';
       return `<div class="hol-opt" role="option" id="holOpt${i}" data-i="${i}" aria-selected="false"><span class="hol-flag" aria-hidden="true">${esc(r.flag || '📍')}</span>`
         + `<span class="hol-opt-text"><b>${esc(r.name)}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span>${tag ? `<span class="hol-kind">${esc(tag)}</span>` : ''}</div>`;
     }).join('');
@@ -304,6 +304,7 @@
   }
   function choose(r, keyboard) {
     if (!r) return;
+    if (r.more) { const my = ++seq; show(local, 'Searching all places…'); online(r.q, my, true); return; }
     dest.value = chosen = r.value;
     close();
     $('holMsg').textContent = '';
@@ -311,24 +312,31 @@
     if (last) search(false);
   }
 
-  /* Online lookup for what the world list does not have (small villages and resorts), merged under its results. */
-  async function online(q, my, local) {
+  /* Online lookup for what the world list does not have (small villages and resorts), merged under its results.
+     While typing it may only use the search-as-you-type service; if that finds nothing or is down, a last row offers
+     "Search all places", which the traveller taps to run one full search (`asked`). */
+  const moreRow = q => ({ more: true, q, name: `Search all places for “${q}”`, sub: 'Villages and small resorts, from OpenStreetMap', flag: '🔎' });
+  async function online(q, my, asked = false) {
+    let data = null;
     try {
-      const res = await fetch(`/api/travel/destinations?q=${encodeURIComponent(q)}`);
-      const data = res.ok ? await res.json() : null;
-      if (my !== seq) return;
-      if (!Array.isArray(data?.results)) { if (!local.length) show([], noMatch(q)); return; }
-      const seen = new Set(local.map(r => `${textKey(r.name)}|${r.cc}`));
-      const more = data.results.filter(r => r && typeof r.name === 'string' && r.name).map(r => {
-        const cc = String(r.cc || '').toUpperCase().slice(0, 2), country = r.kind === 'Country' ? '' : String(r.country || '');
-        return { name: r.name, cc, country, area: String(r.area || ''), label: String(r.kind || ''), kind: r.kind === 'Country' ? 'country' : 'online',
-          flag: flagOf(cc), value: [r.name, STATES.has(cc) ? r.area : '', country].filter(Boolean).join(', ') };
-      }).filter(r => !seen.has(`${textKey(r.name)}|${r.cc}`));
-      const merged = [...local, ...more].slice(0, 8);
-      show(merged, merged.length ? '' : noMatch(q));
-    } catch {
-      if (my === seq && !local.length) show([], noMatch(q));
+      const res = await fetch(`/api/travel/destinations?q=${encodeURIComponent(q)}${asked ? '&search=1' : ''}`);
+      data = res.ok ? await res.json() : null;
+    } catch { /* offline or blocked: handled below */ }
+    if (my !== seq) return;
+    if (!Array.isArray(data?.results)) {
+      if (!asked) show([...local, moreRow(q)]);
+      else show(local, 'Place search is not available right now. You can still tap Find holidays to search it as written.');
+      return;
     }
+    const seen = new Set(local.map(r => `${textKey(r.name)}|${r.cc}`));
+    const more = data.results.filter(r => r && typeof r.name === 'string' && r.name).map(r => {
+      const cc = String(r.cc || '').toUpperCase().slice(0, 2), country = r.kind === 'Country' ? '' : String(r.country || '');
+      return { name: r.name, cc, country, area: String(r.area || ''), label: String(r.kind || ''), kind: r.kind === 'Country' ? 'country' : 'online',
+        flag: flagOf(cc), value: [r.name, STATES.has(cc) ? r.area : '', country].filter(Boolean).join(', ') };
+    }).filter(r => !seen.has(`${textKey(r.name)}|${r.cc}`));
+    const merged = [...local, ...more].slice(0, 8);
+    if (!asked && !more.length && merged.length < 5) show([...merged, moreRow(q)]);
+    else show(merged, merged.length ? '' : `Nothing found for “${q}”. You can still tap Find holidays to search it as written.`);
   }
 
   async function suggest() {
@@ -337,7 +345,8 @@
     clearTimeout(onlineTimer);
     if (!q) { close(); return; }
     const my = ++seq;
-    let local = [], offline = false;
+    let offline = false;
+    local = [];
     try {
       if (!ready) show([], 'Finding places…');
       const { m, world } = await loadPlaces();
@@ -356,7 +365,7 @@
     }
     if (textKey(q).replace(/\s/g, '').length >= 3 && local.length < 5) {
       if (!local.length) show([], 'Searching more places…');
-      onlineTimer = setTimeout(() => online(raw, my, local), 400);
+      onlineTimer = setTimeout(() => online(raw, my), 400);
     } else if (!local.length) {
       show([], offline ? 'Place suggestions could not load. You can still tap Find holidays to search it as written.' : noMatch(raw));
     }

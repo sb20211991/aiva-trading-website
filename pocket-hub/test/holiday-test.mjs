@@ -177,7 +177,7 @@ assert.match(script, /\['FromAirport', t\.from\], \['Destination', t\.dest\], \[
     calls.push({ url: String(url), ua: init?.headers?.['User-Agent'] || '' });
     return new Response(JSON.stringify({ type: 'FeatureCollection', features }), { headers: { 'Content-Type': 'application/json' } });
   };
-  const ask = (q, fetcher, ip = '203.0.113.9') => dests({ request: new Request(`https://app.aivatrading.uk/api/travel/destinations?q=${encodeURIComponent(q)}`,
+  const ask = (q, fetcher, ip = '203.0.113.9', asked = false) => dests({ request: new Request(`https://app.aivatrading.uk/api/travel/destinations?q=${encodeURIComponent(q)}${asked ? '&search=1' : ''}`,
     { headers: { 'CF-Connecting-IP': ip } }) }, fetcher, false);
   const res = await ask('Sidari', photon([
     feature('Sidari', 'place', 'village'), feature('Sidari Beach Hotel', 'tourism', 'hotel'), feature('Sidari', 'place', 'village'),
@@ -198,17 +198,42 @@ assert.match(script, /\['FromAirport', t\.from\], \['Destination', t\.dest\], \[
   assert.match(calls[0].url, /^https:\/\/photon\.komoot\.io\/api\/\?q=Sidari&limit=15&lang=en$/);
   assert.match(calls[0].ua, /^AivaPocketHub\/[\d.]+ \(\+https:\/\/app\.aivatrading\.uk; Aiva Holidays/);
   assert.equal(res.headers.get('Cache-Control'), 'public, max-age=86400');
-  // Too short, upstream down, too many requests, other methods. Nominatim is never asked.
+  // Too short, upstream down, too many requests, other methods. While typing, Nominatim is never asked.
   assert.equal((await ask('si', photon([]))).status, 400);
   assert.equal((await ask('  ', photon([]))).status, 400);
-  const down = await ask('Kassiopi', async () => new Response('busy', { status: 502 }));
+  const down = await ask('Kassiopi', async url => { calls.push({ url: String(url) }); return new Response('busy', { status: 502 }); });
   assert.equal(down.status, 503);
   assert.match((await down.json()).error, /not available right now/);
+  assert.ok(calls.every(c => !/nominatim/.test(c.url)), 'no Nominatim while typing');
+  // "Search all places" (search=1): Photon first; Nominatim only when Photon is down or finds nothing.
+  const nominatim = [{ place_id: 1, category: 'place', type: 'village', name: 'Agios Gordios', display_name: 'Agios Gordios, Corfu, Ionian Islands, Greece',
+    address: { village: 'Agios Gordios', county: 'Corfu Regional Unit', state: 'Ionian Islands', country: 'Greece', country_code: 'gr' } },
+  { place_id: 2, category: 'tourism', type: 'hotel', name: 'Agios Gordios Hotel', address: { country_code: 'gr' } }];
+  const both = (photonOk) => async (url, init) => {
+    const u = String(url);
+    calls.push({ url: u, ua: init?.headers?.['User-Agent'] || '' });
+    if (u.startsWith('https://photon.komoot.io/')) return photonOk ? new Response(JSON.stringify({ features: [] })) : new Response('down', { status: 503 });
+    return new Response(JSON.stringify(nominatim), { headers: { 'Content-Type': 'application/json' } });
+  };
+  for (const photonOk of [false, true]) {
+    calls.length = 0;
+    const r = await ask('Agios Gordios', both(photonOk), '203.0.113.20', true);
+    assert.equal(r.status, 200);
+    const b = await r.json();
+    assert.deepEqual(b.results, [{ name: 'Agios Gordios', area: 'Ionian Islands', country: 'Greece', cc: 'GR', kind: 'Village' }]);
+    assert.match(b.source, /^Nominatim · © OpenStreetMap contributors$/);
+    assert.deepEqual(calls.map(c => new URL(c.url).hostname), ['photon.komoot.io', 'nominatim.openstreetmap.org']);
+    assert.match(calls[1].url, /\/search\?q=Agios\+Gordios&format=jsonv2&addressdetails=1&limit=10&accept-language=en$/);
+    assert.match(calls[1].ua, /Aiva Holidays/);
+  }
+  calls.length = 0;
+  const viaPhoton = await (await ask('Sidari', photon([feature('Sidari', 'place', 'village')]), '203.0.113.21', true)).json();
+  assert.equal(viaPhoton.results[0].name, 'Sidari');
+  assert.deepEqual(calls.map(c => new URL(c.url).hostname), ['photon.komoot.io'], 'Nominatim only when Photon has nothing');
   for (let i = 0; i < 60; i++) assert.equal(allowed('198.51.100.7'), true);
   assert.equal(allowed('198.51.100.7'), false);
   assert.equal((await ask('Paleokastritsa', photon([]), '198.51.100.7')).status, 429);
   assert.equal(destsOther().status, 405);
-  assert.ok(calls.every(c => !/nominatim/.test(c.url)));
 }
 
 // ---- The card uses the worldwide search, and keeps it in the offline app shell.
@@ -217,7 +242,8 @@ assert.match(script, /\['FromAirport', t\.from\], \['Destination', t\.dest\], \[
   assert.doesNotMatch(ui, /<datalist|list="holPlaces"/);
   assert.match(ui, /role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="holSugg"/);
   assert.match(ui, /import\('\.\/aiva-destinations\.js'\)/);
-  assert.match(ui, /\/api\/travel\/destinations\?q=/);
+  assert.match(ui, /\/api\/travel\/destinations\?q=\$\{encodeURIComponent\(q\)\}\$\{asked \? '&search=1' : ''\}/);
+  assert.match(ui, /Search all places for/);
   assert.match(ui, /Places: GeoNames · OpenStreetMap contributors/);
   assert.match(readFileSync(new URL('../public/service-worker.js', import.meta.url), 'utf8'), /'\.\/aiva-destinations\.js'/);
 }

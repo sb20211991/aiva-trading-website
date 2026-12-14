@@ -17,11 +17,15 @@ const errors = []; page.on('pageerror', e => errors.push(String(e).slice(0, 300)
 const online = [];
 await page.route(/^https:\/\/.*/, r => r.abort());
 await page.route('**/api/travel/holiday-options', r => r.fulfill(j({ affiliate: '', seller: '', links: {} })));
+/* Stand-in for /api/travel/destinations: Paleokastritsa found while typing; Agios Gordios only by "Search all places"
+   (the typing lookup is down); nothing for nonsense. */
 await page.route('**/api/travel/destinations?**', r => {
-  const q = new URL(r.request().url()).searchParams.get('q');
-  online.push(q);
-  r.fulfill(j({ query: q, results: /paleokastr/i.test(q)
-    ? [{ name: 'Paleokastritsa', area: 'Ionian Islands', country: 'Greece', cc: 'GR', kind: 'Village' }] : [], source: 'Photon (komoot) · © OpenStreetMap contributors' }));
+  const u = new URL(r.request().url()), q = u.searchParams.get('q'), asked = u.searchParams.get('search') === '1';
+  online.push(q + (asked ? ' [search]' : ''));
+  if (/agios gordios/i.test(q) && !asked) return r.fulfill({ status: 503, ...j({ error: 'Place search is not available right now.' }) });
+  const results = /paleokastr/i.test(q) ? [{ name: 'Paleokastritsa', area: 'Ionian Islands', country: 'Greece', cc: 'GR', kind: 'Village' }]
+    : /agios gordios/i.test(q) ? [{ name: 'Agios Gordios', area: 'Ionian Islands', country: 'Greece', cc: 'GR', kind: 'Village' }] : [];
+  r.fulfill(j({ query: q, results, source: 'OpenStreetMap contributors' }));
 });
 await page.route('**/api/**', r => (/\/api\/travel\/(destinations|holiday-options)/.test(r.request().url()) ? r.fallback() : r.fulfill(j({}))));
 
@@ -75,10 +79,22 @@ try {
   const r4 = await waitFor(async () => { const o = await options(); return o.some(x => x.name === 'Paleokastritsa' && x.tag === 'Village') && o; }, 8000);
   log('villages come from the online lookup', !!r4 && online.some(q => /Paleokastritsa/.test(q)), { r: r4, online });
 
-  const asked = online.length;
+  await typeIn('Agios Gordios');
+  const more = await waitFor(async () => { const o = await options(); const i = o.findIndex(x => /^Search all places for “Agios Gordios”$/.test(x.name)); return i >= 0 && { i, o }; }, 8000);
+  log('when the typing lookup is down, "Search all places" is offered', !!more, { more, online: online.slice(-2) });
+  if (more) await page.tap(`#holOpt${more.i}`);
+  const r5 = await waitFor(async () => { const o = await options(); return o.some(x => x.name === 'Agios Gordios' && x.tag === 'Village') && o; }, 8000);
+  log('"Search all places" runs one full search', !!r5 && online.includes('Agios Gordios [search]'), { r: r5, online: online.slice(-3) });
+  const gi = r5 ? r5.findIndex(x => x.name === 'Agios Gordios') : -1;
+  if (gi >= 0) await page.tap(`#holOpt${gi}`);
+  log('a village from the full search can be chosen', await page.inputValue('#holDest') === 'Agios Gordios, Greece', { value: await page.inputValue('#holDest') });
+
+  const before = online.length;
   await typeIn('Qzxqzxq');
-  const msg = await waitFor(async () => { const t = await page.textContent('#holSuggMsg'); return /No match/.test(t) && t; }, 8000);
-  log('no match says the text can still be searched', !!msg, { msg, online: online.slice(asked) });
+  const more2 = await waitFor(async () => { const o = await options(); const i = o.findIndex(x => /^Search all places for “Qzxqzxq”$/.test(x.name)); return i >= 0 && i; }, 8000);
+  if (more2 !== undefined && more2 !== false) await page.tap(`#holOpt${more2}`);
+  const msg = await waitFor(async () => { const t = await page.textContent('#holSuggMsg'); return /Nothing found/.test(t) && t; }, 8000);
+  log('nothing found says the text can still be searched', !!msg, { msg, online: online.slice(before) });
 
   await typeIn('Ma');
   await waitFor(async () => (await options()).length >= 5);
