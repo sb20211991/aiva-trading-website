@@ -1,0 +1,4359 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Bradner	CA	4d	17	
+Bradner	US	r	11	
+Bradninch	GB	0	14	
+Bradu	RO	66	20	
+Bradu	RO	bt	11	
+Brăduleţ	RO	66	16	=bradulet
+Brăduţ	RO	es	19	=bradut
+Bradwell	GB	0	22	
+Brady	US	9	20	
+Brædstrup	DK	8q	18	=braedstrup
+Braemar Hill	HK	dr	24	
+Braemar Hill Mansions	HK	dr	16	
+Brăeşti	RO	5q	18	=braesti
+Brăeşti	RO	78	16	=braesti
+Brăeşti	RO	7l	16	=braesti
+Braffédon	CI	31	18	=braffedon
+Brafouéby	CI	31	15	=brafoueby
+Braga	BR	18	17	
+Bragadiru	RO	ch	22	
+Bragadiru	RO	6o	19	
+Bragado	AR	58	29	
+Bragança	PT	y9	32	=braganca
+Bragança	PT	y9	32	=bragance
+Braganey	BR	1v	19	
+Bragança	PT	y9	32	=braganza
+Bragin	BY	l1	19	
+Braham	US	2a	14	
+Brăhășești	RO	9w	17	=brahasesti
+Brăhăşeştii de Sus	RO	9w	21	=brahasestii de sus
+Brahéri	CI	32	17	=braheri
+Brahima	CI	3b	17	
+Brahmakulam	IN	14	24	
+Brāhmana Periya Agrahāram	IN	4	26	=brahmana periya agraharam
+Brāhmanān di Bāri	IN	6n	24	=brahmanan di bari
+Brāhmani	IN	w	22	=brahmani
+Brahmenau	DE	2l	11	
+Braidwood	US	n	20	
+Braidwood	AU	2j	13	
+Brăiești	RO	5o	12	=braiesti
+Brayiliv	UA	az	18	=brailiv
+Brain-sur-Allonnes	FR	t	14	=brain sur allonnes
+Braine	FR	b	15	
+Braine-l'Alleud	BE	g	28	=braine lalleud
+Braine-le-Château	BE	g	22	=braine le chateau
+Braine-le-Comte	BE	g	25	=braine le comte
+Brainerd	US	2a	24	
+Brains	FR	t	15	
+Braintree	GB	0	30	
+Braintree	US	1g	28	
+Braives	BE	g	19	
+Brajarajnagar	IN	41	32	
+Brak	LY	1go	24	
+Brakaguhé	CI	1u	12	=brakaguhe
+Brake (Unterweser)	DE	j	24	=brake unterweser
+Brakel	DE	1a	25	
+Brakel	BE	d	20	
+Brakel	NL	50	15	
+Bräkne-Hoby	SE	s2	14	=brakne hoby
+Brålanda	SE	6w	13	=bralanda
+Bralin	PL	4a	15	
+Braloştiţa	RO	6x	18	=bralostita
+Bram	FR	h	17	
+Braman Corners	US	c	11	
+Bramberg am Wildkogel	AT	8c	15	
+Brambleton	US	2f	22	
+Bramcote	GB	0	22	
+Bramford	GB	0	14	
+Bramhabarada	IN	41	22	
+Bramhall	GB	0	25	
+Bramham	GB	0	13	
+Bramhapuri	IN	w	28	
+Bramhope	GB	0	17	
+Bramley	GB	0	18	
+Bramley	GB	0	18	
+Bramming	DK	85	20	
+Brampton	GB	0	19	
+Brampton	GB	0	18	
+Bramsche	DE	j	27	
+Bramstedt	DE	j	14	
+Bran	RO	c3	20	
+Braňany	CZ	9h	12	=branany
+Branč	SK	7s	15	=branc
+Branca	PT	c9	19	
+Brancaleone	IT	2k	17	
+Brancaleone-Marina	IT	2k	16	=brancaleone marina
+Brânceni	RO	6o	17	=branceni
+Branchport	US	c	13	
+Brâncoveanca	RO	6o	13	=brancoveanca
+Brâncoveni	RO	6a	18	=brancoveni
+Brand	NL	40	12	
+Brand	DE	1	12	
+Brand-Erbisdorf	DE	1f	23	=brand erbisdorf
+Brande	DK	8q	20	
+Brande-Hörnerkirchen	DE	1x	13	=brande hornerkirchen
+Brandenburg an der Havel	DE	3y	31	=brandebourg sur la havel
+Neumark	DE	1f	17	=brandeburgo oriental
+Brandenburg an der Havel	DE	3y	31	=brandeburgo sulla havel
+Brandenberg	AT	5b	12	
+Brandenburg	US	3g	17	
+Brandenburg an der Havel	DE	3y	31	
+Neumark	DE	1f	17	=brandenburg oriental
+Brandérion	FR	s	11	=branderion
+Brandermill	US	2f	23	
+Brandesburton	GB	0	12	
+Brandico	IT	2	13	
+Brandis	DE	1f	22	
+Brandizzo	IT	15	21	
+Brando	FR	f7	13	
+Brandon	CA	fi	30	
+Brandon	US	4k	27	
+Brandon	US	ba	22	
+Brandon	GB	0	22	
+Brandon	GB	0	21	
+Brandon	US	as	13	
+Brandon	AU	4c	11	
+Brandshagen	DE	3n	12	
+Brandvlei	ZA	hl	16	
+Brandvlei	ZA	6e	12	
+Brandwag	ZA	6e	14	
+Brandýs nad Labem-Stará Boleslav	CZ	3p	26	=brandys nad labem stara boleslav
+Brandýs nad Orlicí	CZ	bd	13	=brandys nad orlici
+Brandýsek	CZ	3p	15	=brandysek
+Brandywine	US	24	20	
+Brăneşti	RO	5s	23	=branesti
+Brăneşti	RO	ch	22	=branesti
+Brăneşti	RO	aj	16	=branesti
+Braneț	RO	6a	13	=branet
+Branford	US	4z	27	
+Branford Center	US	4z	19	
+Branges	FR	1j	15	
+Branice	PL	9r	15	
+Braniewo	PL	a8	26	
+Braník	CZ	ee	17	=branik
+Brănişca	RO	bx	15	=branisca
+Brăniștari	RO	93	12	=branistari
+Braniştea	RO	5s	19	=branistea
+Braniştea	RO	9w	19	=branistea
+Braniştea	RO	ap	18	=branistea
+Braniștea	RO	ax	15	=branistea
+Braniștea	RO	93	14	=branistea
+Branka u Opavy	CZ	5x	11	
+Branne	FR	a	11	
+Brannenburg	DE	1	19	
+Branoux-les-Taillades	FR	h	13	=branos e las talhadas
+Branoux-les-Taillades	FR	h	13	=branoux les taillades
+Branquinha	BR	8l	22	
+Bransgore	GB	0	17	
+Brańsk	PL	cd	17	=bransk
+Branson	US	27	23	
+Branston	GB	0	17	
+Brańszczyk	PL	3t	11	=branszczyk
+Brant	CA	2g	28	
+Brantice	CZ	5x	12	
+Brantôme	FR	a	15	=brantome
+Bronzolo	IT	4v	15	=branzoll
+Bras	FR	1m	14	
+Bras	BE	g	12	
+Bras-Panon	RE	lq	23	=bras panon
+Brás Pires	BR	f	18	=bras pires
+Braschwitz	DE	2b	12	
+Braselton	US	25	22	
+Brasil Novo	BR	68	26	
+Brasilândia de Minas	BR	f	24	=brasilandia
+Brasilândia	BR	aw	23	=brasilandia
+Brasilândia de Minas	BR	f	24	=brasilandia de minas
+Brasilândia do Sul	BR	1v	17	=brasilandia do sul
+Brasilândia do Tocantins	BR	6y	14	=brasilandia do tocantins
+Brasiléia	BR	os	27	=brasileia
+Brasília de Minas	BR	f	28	=brasilia de minas
+Brasina	RS	67	13	
+Braslav	BY	jf	23	=braslau
+Braslav	BY	jf	23	
+Brasles	FR	b	12	
+Brasnorte	BR	6l	25	
+Brasparts	FR	s	11	
+Brass Castle	US	x	13	
+Brassac	FR	h	13	
+Brassac-les-Mines	FR	3	17	=brassac les mines
+Brasschaat	BE	d	28	
+Brastad	SE	6w	15	
+Brastavățu	RO	6a	19	=brastavatu
+Břasy	CZ	9s	15	=brasy
+Brąszewice	PL	8b	11	=braszewice
+Brataj	AL	wf	16	
+Bratca	RO	6q	20	
+Brateiu	RO	bt	17	
+Bratenahl	US	r	12	
+Brateş	RO	es	14	=brates
+Brătești	RO	5q	14	=bratesti
+Brătești	RO	65	12	=bratesti
+Brătila	RO	65	15	=bratila
+Bratovoești	RO	6x	13	=bratovoesti
+Bratovshchina	RU	2v	13	
+Bratsigovo	BG	z5	18	
+Bratske	UA	63	20	
+Bratske	UA	63	19	
+Bratskoye	UA	30	11	
+Bratslav	UA	az	19	
+Brattleboro	US	as	21	
+Bratton	GB	0	12	
+Brattvåg	NO	n0	16	=brattvag
+Bratunac	BA	9u	19	
+Braubach	DE	q	17	
+Braud-et-Saint-Louis	FR	a	13	=braud et saint louis
+Braud-et-Saint-Louis	FR	a	13	=braud et st louis
+Braúna	BR	u	19	=brauna
+Braúnas	BR	f	18	=braunas
+Broumov	CZ	b3	20	=braunau
+Braunau am Inn	AT	4l	18	
+Brauneberg	DE	q	12	
+Braunfels	DE	1z	23	
+Braunlage	DE	j	19	
+Bräunlingen	DE	8	20	=braunlingen
+Braunsbach	DE	8	15	
+Braunsbedra	DE	2b	20	
+Braniewo	PL	a8	26	=braunsberg ermland
+Brumovice	CZ	5x	13	=braunsdorf
+Braunshardt	DE	1z	19	
+Braunston	GB	0	13	
+Braunstone	GB	0	24	
+Braunton	GB	0	22	
+Bravantice	CZ	5x	11	
+Bravo	MX	4n	13	
+Brawley	US	6	27	
+Brax	FR	h	15	
+Brax	FR	a	14	
+Bray	IE	51	28	
+Bray	BE	g	16	
+Bray	ZA	e2	13	
+Bray	US	3k	12	
+Bray-Dunes	FR	b	18	=bray dunes
+Bray-en-Val	FR	1d	11	=bray en val
+Bray-sur-Seine	FR	p	15	=bray sur seine
+Bray-sur-Somme	FR	b	12	=bray sur somme
+Bray-Dunes	FR	b	18	=brayduinen
+Brayiliv	UA	az	18	
+Brayton	GB	0	16	
+Brazabrantes	BR	3j	18	
+Brazatortas	ES	36	12	
+Brazey-en-Plaine	FR	1j	15	=brazey en plaine
+Brazi	RO	bx	12	
+Brazii	RO	8e	14	
+Brazii de Sus	RO	5d	21	
+Brazil	US	2e	22	
+Brazlândia	BR	kz	30	=brazlandia
+Brazópolis	BR	f	24	=brazopolis
+Brazoria	US	9	16	
+Brazzaville	CI	33	17	
+Brčko	BA	1zi	32	=brcko
+Brckovljani	HR	fe	13	
+Brdarica	RS	67	14	
+Brdovec	HR	fe	17	
+Brdów	PL	4a	11	=brdow
+Brea	US	6	29	
+Brea de Aragón	ES	82	14	=brea de aragon
+Breakers	KY		23	
+Breakeyville	CA	1p	19	
+Bréal-sous-Montfort	FR	s	18	=breal sous montfort
+Bream	GB	0	16	
+Breasta	RO	6x	18	
+Bréauté	FR	12	12	=breaute
+Breaux Bridge	US	35	21	
+Breaza	RO	5d	26	
+Breaza	RO	78	17	
+Breaza	RO	7q	16	
+Breaza	RO	5o	14	
+Breaza	RO	ap	12	
+Breazu	RO	5q	11	
+Breb	RO	8i	12	
+Brebbia	IT	2	16	
+Brebeni	RO	6a	17	
+Brebières	FR	b	18	=brebieres
+Brebu	RO	9z	13	
+Brebu Mânăstirei	RO	5d	20	=brebu manastirei
+Brebu Megieșesc	RO	5d	16	=brebu megiesesc
+Brécé	FR	s	13	=brece
+Brécey	FR	12	15	=brecey
+Brech	FR	s	19	
+Brechin	GB	16	20	
+Brecht	BE	d	24	
+Brechten	DE	1a	22	
+Breckenridge	US	9	20	
+Breckenridge	US	4g	20	
+Breckenridge	US	2a	18	
+Breckenridge	US	1k	12	
+Breckenridge Hills	US	27	18	
+Breckerfeld	DE	1a	22	
+Breckinridge Center	US	3g	14	
+Brecksville	US	r	23	
+Břeclav	CZ	46	28	=breclav
+Bressols	FR	h	16	=brecols
+Brecon	GB	39	21	
+Breda	ES	2q	17	
+Breda	IT	o	15	
+Breda	IT	o	15	=breda di piave
+Bredaryd	SE	hk	13	
+Bredasdorp	ZA	6e	26	
+Bredbury	GB	0	25	
+Bredbyn	SE	m2	12	
+Breddin	DE	3y	11	
+Breddorf	DE	j	12	
+Bredebro	DK	85	13	
+Bredenbek	DE	1x	12	
+Bredene	BE	d	24	
+Bredevoort	NL	50	13	
+Bredeweg	NL	50	15	
+Bredy	RU	ag	22	=bredi
+Bredon	GB	0	14	
+Bredstedt	DE	1x	19	
+Bredsten	DK	85	14	
+Bredy	RU	ag	22	
+Bree	BE	d	24	
+Bredeweg	NL	50	15	=breedeweg
+Breendonk	BE	d	16	
+Breese	US	n	18	
+Breese	DE	3y	14	
+Breezand	NL	5n	18	
+Breezy Castle	KY		20	
+Breezy Point	US	2a	15	
+Bregana	HR	fe	15	
+Breganze	IT	o	19	
+Brégbo	CI	hi	16	=bregbo
+Bregenz	AT	c7	31	=bregence
+Bregenz	AT	c7	31	
+Bregnano	IT	2	19	
+Bregovo	BG	16e	17	
+Bréguiagui	CI	33	19	=breguiagui
+Bréhal	FR	12	16	=brehal
+Bréhand	FR	s	12	=brehand
+Brehme	DE	2l	12	
+Brehna	DE	2b	16	
+Brehuiești	RO	7l	13	=brehuiesti
+Breidenbach	DE	1z	20	
+Breiholz	DE	1x	13	
+Breíl	CH	ha	12	=breil
+Breil-sur-Roya	FR	1m	15	=breil sur roya
+Breinigsville	US	5	18	
+Breisach am Rhein	DE	8	24	=breisach
+Breisach am Rhein	DE	8	24	
+Breitbrunn	DE	1	13	
+Breitbrunn	DE	1	11	
+Breitenau	AT	2o	13	
+Breitenbach	CH	gl	17	
+Breitenbach	DE	1z	14	
+Breitenbach	DE	2l	11	
+Breitenbach am Inn	AT	5b	15	
+Breitenberg	DE	1	15	
+Breitenborn	DE	1z	11	
+Breitenbrunn	DE	1f	19	
+Breitenbrunn	DE	1	17	
+Breitenbrunn	DE	1	15	
+Breitenbrunn	AT	9m	14	
+Breitenbrunn	AT	9m	14	=breitenbrunn am neusiedler see
+Breitenburg	DE	1x	11	
+Breitenfelde	DE	1x	14	
+Breitenfurt bei Wien	AT	2o	19	
+Breitengüßbach	DE	1	18	=breitengussbach
+Breitenthal	DE	1	12	
+Breitenwang	AT	5b	13	
+Breitenworbis	DE	2l	15	
+Breitnau	DE	8	14	
+Breitscheid	DE	1z	19	
+Breitscheidt	DE	q	11	
+Breitungen	DE	2l	18	
+Breitungen	DE	2l	18	=breitungen werra
+Brejão	BR	52	22	=brejao
+Brejetuba	BR	au	23	
+Brejinho	BR	5a	23	
+Brejinho	BR	52	21	
+Brejinho	BR	52	21	
+Brejinho de Nazaré	BR	6y	18	=brejinho de nazare
+Brejning	DK	85	15	
+Brejo	BR	44	28	
+Brejo Alegre	BR	u	15	
+Brejo da Madre de Deus	BR	52	30	
+Brejo de Areia	BR	44	22	
+Brejo do Cruz	BR	42	24	
+Brejo do Piauí	BR	48	18	=brejo do piaui
+Brejo dos Santos	BR	42	19	
+Brejo Grande	BR	b6	21	
+Brejo Grande do Araguaia	BR	68	20	
+Brejo Santo	BR	4y	30	
+Brejões	BR	1o	23	=brejoes
+Brejolândia	BR	1o	22	=brejolandia
+Brekendorf	DE	1x	11	
+Breklum	DE	1x	15	
+Brékoua	CI	32	13	=brekoua
+Brekov	SK	ci	12	
+Brekstad	NO	m1	15	
+Brela	HR	ck	14	
+Breil-sur-Roya	FR	1m	15	=brelh
+Brembate	IT	2	20	
+Brembate di Sopra	IT	2	21	
+Brembilla	IT	2	15	
+Brembio	IT	2	15	
+Bremen	US	25	20	
+Bremen	US	2e	18	
+Bremen	US	r	13	
+Bremerton	US	1y	29	
+Bremervörde	DE	j	25	=bremervorde
+Brêmes	FR	b	12	=bremes
+Bremgarten	CH	89	21	
+Breña	PE	jl	32	=brena
+Breña Alta	ES	8f	20	=brena alta
+Breña Baja	ES	8f	18	=brena baja
+Brenas	PR	1xr	15	
+Brenchley	GB	0	12	
+Brenderup	DK	85	12	
+Brendola	IT	o	17	
+Brenes	ES	y	23	
+Brenham	US	9	25	
+Brenna	PL	2w	19	
+Brenna	IT	2	13	
+Brennberg	DE	1	14	
+Brennero	IT	4v	15	=brenner
+Brennero	IT	4v	15	
+Brennero - Brenner	IT	4v	14	=brennero brenner
+Brenno	PL	4a	12	
+Brenno Useria	IT	2	14	
+Breno	IT	2	17	
+Brenouille	FR	b	15	
+Brens	FR	h	14	
+Brensbach	DE	1z	19	
+Brent	US	k	26	
+Brent	US	2r	19	
+Brent Knoll	GB	0	12	
+Brenta	IT	2	14	
+Brentford	GB	0	22	
+Brentino Belluno	IT	o	13	
+Brentonico	IT	4v	14	
+Brentwood	US	c	31	
+Brentwood	US	6	30	
+Brentwood	GB	0	30	
+Brentwood	US	2z	29	
+Brentwood Village	US	ev	23	=brentwood
+Brentwood	US	5	22	
+Brentwood	US	27	21	
+Brentwood	US	5e	18	
+Brentwood	US	24	17	
+Brentwood Bay	CA	4d	21	
+Brentwood Village	US	ev	23	
+Brenzone	IT	o	15	
+Breo	IT	15	24	
+Bressanone	IT	4v	24	=bresanona
+Brescello	IT	1e	16	
+Breskens	NL	dv	18	
+Breslau	CA	2g	19	
+Bresles	FR	b	18	
+Bressa	IT	53	12	
+Bressana	IT	2	16	
+Bressana	IT	2	16	=bressana bottarone
+Bressanone	IT	4v	24	
+Bressanvido	IT	o	12	
+Bressler	US	5	13	
+Bresso	IT	2	27	
+Bressols	FR	h	16	
+Bressoux	BE	g	23	
+Bressuire	FR	a	25	
+Bresternica	SI	1gl	13	
+Breţcu	RO	es	18	=bretcu
+Breteil	FR	s	17	
+Bretenoux	FR	h	12	
+Breteuil	FR	b	18	
+Breteuil	FR	12	17	
+Bretignolles-sur-Mer	FR	t	17	=bretignolles sur mer
+Brétigny-sur-Orge	FR	p	26	=bretigny sur orge
+Bretoncelles	FR	12	12	
+Brette-les-Pins	FR	t	13	=brette les pins
+Bretten	DE	8	27	
+Bretteville	FR	12	11	
+Bretteville-du-Grand-Caux	FR	12	12	=bretteville du grand caux
+Bretteville-l'Orgueilleuse	FR	12	15	=bretteville lorgueilleuse
+Bretteville-sur-Laize	FR	12	13	=bretteville sur laize
+Bretteville-sur-Odon	FR	12	18	=bretteville sur odon
+Bretzenheim	DE	q	15	
+Bretzfeld	DE	8	23	
+Breu Branco	BR	68	31	
+Breugel	NL	40	11	
+Breuil-le-Sec	FR	b	15	=breuil le sec
+Breuil-le-Vert	FR	b	16	=breuil le vert
+Breuil-Magné	FR	a	12	=breuil magne
+Breuillet	FR	p	21	
+Breuillet	FR	a	15	
+Breuilpont	FR	12	12	
+Breukelen	NL	c2	24	
+Breuna	DE	1z	17	
+Breuschwickersheim	FR	e	12	
+Bréval	FR	p	14	=breval
+Brevard	US	1i	22	
+Brévet	CI	32	17	=brevet
+Bréviandes	FR	e	15	=breviandes
+Brevik	SE	bb	21	
+Brevik	SE	bb	14	
+Brewarrina	AU	2j	12	
+Brewer	US	3f	22	
+Brewerton	US	c	18	
+Brewood	GB	0	16	
+Brewood	GB	0	16	=brewood and coven
+Brewster	US	1y	15	
+Brewster	US	c	15	
+Brewster	US	r	15	
+Brewster	US	1g	14	
+Brewster Hill	US	c	15	
+Brewton	US	2r	20	
+Brey	DE	q	13	
+Breyten	ZA	4m	25	
+Breytovo	RU	j1	17	
+Breza	SK	ai	13	
+Brézé	FR	t	13	=breze
+Březí	CZ	46	13	=brezi
+Brežice	SI	2fq	24	=brezice
+Brezina	DZ	1t2	25	
+Březina	CZ	46	12	=brezina
+Brézins	FR	3	13	=brezins
+Brezje	HR	fe	13	
+Březnice	CZ	3p	17	=breznice
+Březnice	CZ	8k	12	=breznice
+Breznik	BG	1fm	18	
+Brezniţa-Motru	RO	ax	15	=breznita motru
+Brezniţa Ocol	RO	ax	19	=breznita ocol
+Brezno	SK	fz	26	
+Březno	CZ	9h	12	=brezno
+Brezoaele	RO	5s	14	
+Brezoaia	RO	5s	15	
+Brezoi	RO	8y	21	
+Brezolles	FR	1d	14	
+Březolupy	CZ	8k	13	=brezolupy
+Březová	CZ	gc	16	=brezova
+Březová	CZ	5x	12	=brezova
+Březová	CZ	8k	11	=brezova
+Březová nad Svitavou	CZ	bd	13	=brezova nad svitavou
+Březová-Oleško	CZ	3p	13	=brezova olesko
+Brezová pod Bradlom	SK	a7	18	=brezova pod bradlom
+Brezovica pri Ljubljani	SI	1v2	21	
+Brezovo	BG	so	14	
+Brezza	IT	17	11	
+Brgy. Bachaw Norte, Kalibo	PH	1h	13	=brgy bachaw norte kalibo
+Brgy. Bulwang, Numancia	PH	1h	17	=brgy bulwang numancia
+Brgy. Mabilo, New Washington	PH	1h	15	=brgy mabilo new washington
+Brgy. Nalook, kalibo	PH	1h	14	=brgy nalook kalibo
+Brgy. New Buswang, Kalibo	PH	1h	16	=brgy new buswang kalibo
+Brgy. Tinigao, Kalibo	PH	1h	14	=brgy tinigao kalibo
+Bria	CF	21f	33	
+Briagolong	AU	4w	11	
+Briançon	FR	1m	23	=briancon
+Briar	US	9	19	
+Briar Chapel	US	1i	19	
+Briarcliff	US	9	13	
+Briarcliff Manor	US	c	21	
+Briare	FR	1d	20	
+Briatexte	FR	h	14	
+Briatico	IT	2k	14	
+Bribir	HR	g4	14	
+Brice Prairie	US	1q	14	
+Briceni	MD	29b	26	
+Briceni	MD	20j	24	
+Briceño	CO	7p	16	=briceno
+Brices Creek	US	1i	16	
+Bricherasio	IT	15	16	
+Brick	US	x	32	
+Ampasimanolotra	MG	16r	26	=brickaville
+Brickerville	US	5	12	
+Bricket Wood	GB	0	18	
+Brickfields	MY	is	23	
+Bricolo	CI	33	20	
+Bricquebec	FR	12	18	
+Bricy	FR	1d	11	
+Brid	UA	2s	15	
+Briddhanagar	IN	hg	20	
+Bridel	LU	sz	17	
+Bridge	GB	0	13	
+Bridge City	US	9	21	
+Bridge City	US	35	21	
+Bridge of Allan	GB	16	19	
+Bridge of Earn	GB	16	16	
+Bridge of Weir	GB	16	19	
+Bridgehampton	US	c	14	
+Bridgend	GB	39	31	
+Bridgeport	US	60	21	
+Bridgeport	US	1k	20	
+Bridgeport	US	9	20	
+Bridgeport	US	5	18	
+Bridgeport	US	1y	15	
+Bridgeport	US	2r	15	
+Bridgeport	US	r	14	
+Bridgeport	US	n	14	
+Bridgeport	US	7r	14	
+Bridgeport	US	c	13	
+Bridgeport	US	c	13	
+Bridgeton	US	x	27	
+Bridgeton	US	27	23	
+Bridgetown	US	r	24	
+Bridgetown	AU	8d	16	
+Bridgeview	US	n	24	
+Bridgeview	CA	81	15	
+Bridgeville	US	5	19	
+Bridgeville	US	et	15	
+Bridgewater	US	x	29	
+Bridgewater	CA	81	21	
+Bridgewater	US	1g	21	
+Bridgewater	US	2f	19	
+Bridgewater	AU	7y	17	
+Bridgewater	US	5e	11	
+Bridgman	US	1k	15	
+Bridgnorth	GB	0	23	
+Bridgton	US	3f	14	
+Bridgwater	GB	0	29	
+Bridlewood	CA	2g	26	
+Břidličná	CZ	5x	16	=bridlicna
+Bridlington	GB	0	28	
+Bridport	GB	0	23	
+Bridport	AU	fx	13	
+Bridport	US	as	12	
+Brie	FR	a	17	
+Brie-Comte-Robert	FR	p	24	=brie comte robert
+Brié-et-Angonnes	FR	3	14	=brie et angonnes
+Briec	FR	s	19	
+Briec	FR	s	19	=briec de lodet
+Briedel	DE	q	11	
+Brielle	US	x	18	
+Brielle	NL	6g	16	
+Brienne-le-Château	FR	e	17	=brienne le chateau
+Briennon	FR	3	14	
+Brienon-sur-Armançon	FR	1j	17	=brienon sur armancon
+Brienz	CH	5z	16	
+Brienza	IT	8u	16	
+Briéoa	CI	32	16	=brieoa
+Brier	US	1y	20	
+Brierfield	GB	0	22	
+Brierley Hill	GB	0	27	
+Březová	CZ	5x	12	=briesau
+Brieselang	DE	3y	22	
+Briesen	DE	3y	15	
+Brieskow-Finkenheerd	DE	3y	15	=brieskow finkenheerd
+Brietlingen	DE	j	16	
+Brievengat	CW		18	
+Briey	FR	e	19	
+Brifu	GM	oq	12	
+Brig	CH	cz	20	
+Brig	CH	cz	20	=briga glis
+Briga Novarese	IT	15	16	
+Brigantine	US	x	22	
+Breíl	CH	ha	12	=brigels
+Brigg	GB	0	20	
+Brigham City	US	5i	26	
+Brighouse	GB	0	28	
+Brighstone	GB	0	12	
+Bright	US	2e	19	
+Bright	AU	4w	16	
+Brightlingsea	GB	0	21	
+Brighton	US	1g	29	
+Brighton	US	4g	29	
+Brighton	US	c	28	
+Brighton	US	1k	21	
+Brighton	AU	7y	17	
+Brighton	US	2z	16	
+Brighton	US	2r	16	
+Brighton	US	2z	15	
+Brighton	US	n	15	
+Brighton	NZ	lo	13	
+Brightons	GB	16	18	
+Brightwater	NZ	1gb	15	
+Brightwaters	US	c	16	
+Brightwood	US	ev	25	
+Brightwood	US	2f	11	
+Brignais	FR	3	23	
+Brignano Gera d'Adda	IT	2	19	=brignano gera dadda
+Brignoles	FR	1m	24	
+Brigstock	GB	0	12	
+Brig	CH	cz	20	=brigue glis
+Brigueuil	FR	a	11	=briguelh
+Brigueuil	FR	a	11	
+Brihi	CI	32	21	
+Brihuega	ES	36	16	
+Briis-sous-Forges	FR	p	17	=briis sous forges
+Briješće	HR	ii	12	=brijesce
+Brijest	HR	ii	11	
+Brikama Ba	GM	pm	19	
+Brikama Nding	GM	pm	11	
+Brikcha	MA	i4	12	
+Brylivka	UA	7n	18	=brilivka
+Brill	GB	0	12	
+Brilliant	US	r	13	
+Brillion	US	1q	16	
+Brilon	DE	1a	27	
+Brimfield	US	1g	17	
+Brimfield	US	r	17	
+Brimscombe	GB	0	13	
+Brinchang	MY	fb	12	
+Brinckerhoff	US	c	16	
+Brindas	FR	3	19	
+Brindisi	IT	2u	33	
+Brindoukro	CI	3h	17	
+Bringakro	CI	2i	15	
+Brignoles	FR	1m	24	=brinhola
+Brinje	HR	1ax	13	
+Brinkley	US	49	16	
+Brinkleys	KY		22	
+Brinklow	GB	0	11	
+Brinkmann	AR	5g	23	
+Brinon-sur-Sauldre	FR	1d	11	=brinon sur sauldre
+Brinscall	GB	0	15	
+Briollay	FR	t	15	
+Brion	FR	t	11	
+Briona	IT	15	11	
+Brionne	FR	12	18	
+Briosco	IT	2	16	
+Brioude	FR	3	21	
+Brioux-sur-Boutonne	FR	a	13	=brioux sur boutonne
+Briouze	FR	12	13	
+Brissago	CH	ej	14	=brisa
+Brisas del Suchiate	MX	v	24	=brisas barra de suchiate
+Brisas de Zicatela	MX	11	22	
+Brisas del Carrizal	MX	3w	15	
+Brisas del Suchiate	MX	v	24	
+Brisbane	US	6	18	
+Briscous	FR	a	15	
+Brisée Verdière	MU	q6	21	=brisee verdiere
+Briseñas de Matamoros	MX	1c	19	=brisenas de matamoros
+Brisighella	IT	1e	21	
+Brislach	CH	gs	13	
+Brison-Saint-Innocent	FR	3	14	=brison saint innocent
+Brison-Saint-Innocent	FR	3	14	=brison st innocent
+Brissac-Quincé	FR	t	15	=brissac quince
+Brissago	CH	ej	14	
+Brissago	CH	ej	14	=brissago ti
+Bristol	US	4z	31	
+Bristol	US	2z	27	
+Bristol	US	fc	26	
+Bristol	US	2f	26	
+Bristol	US	5	22	
+Bristol	US	1q	19	
+Bristol	US	3f	16	
+Bristol	US	as	14	
+Bristol	US	5e	14	
+Bristol	US	2e	13	
+Bristol	US	fc	26	=bristol rhode island
+Briston	GB	0	16	
+Bristow	US	2f	21	
+Bristow	US	3k	18	
+Britânia	BR	3j	19	=britania
+Brîtel	LB	147	18	=britel
+Brito	PT	b0	19	
+Britof	SI	1gk	14	
+Briton Ferry	GB	39	28	
+Britt	US	34	14	
+Brittany Farms-Highlands	US	5	17	=brittany farms highlands
+Britten	DE	dj	13	
+Brittnau	CH	89	17	
+Britton	US	ba	13	
+Britwell	GB	0	21	
+Britz	DE	3y	15	
+Brioude	FR	3	21	=briude
+Brive-la-Gaillarde	FR	a	30	=briva
+Brive-la-Gaillarde	FR	a	30	=brive la gaillarde
+Brives-Charensac	FR	3	18	=brives charensac
+Briviesca	ES	3e	20	
+Brivio	IT	2	18	
+Brix	FR	12	14	
+Bressanone	IT	4v	24	=brixen
+Brixen im Thale	AT	5b	16	
+Brixham	GB	0	24	
+Brixlegg	AT	5b	14	
+Brixton	GB	0	12	
+Brixton Hill	GB	0	23	
+Brixworth	GB	0	19	
+Brizéboua	CI	1u	22	=brizeboua
+Bryanka	UA	6k	29	=brjanka
+Brka	BA	1zi	16	
+Brloh	CZ	8t	11	
+Brnakot	AM	tq	12	
+Brnaze	HR	ck	16	
+Brněnec	CZ	bd	13	=brnenec
+Brniště	CZ	dt	12	=brniste
+Brno-jih	CZ	46	21	=brno jih
+Brno střed	CZ	46	32	=brno stred
+Bro	SE	bb	21	
+Broager	DK	85	17	=broacker
+Broad Blunsdon	GB	0	14	
+East Windsor	US	4z	18	=broad brook
+Broad Creek	US	1i	15	
+Broad Ripple	US	2e	25	
+Broadalbin	US	c	12	
+Broadfield	GB	0	23	
+Broadford	AU	4w	18	
+Broadlands	US	2f	23	
+Broadmoor	US	6	18	
+Broadstairs	GB	0	26	
+Broadstone	GB	0	22	
+Broadview	US	n	21	
+Broadview Court	HK	9e	18	
+Broadview Heights	US	r	25	
+Broadview Park	US	k	20	
+Broadway	US	2f	17	
+Broadway	GB	0	15	
+Broadway	US	1i	12	
+Broager	DK	85	17	
+Brobo	CI	2x	22	
+Broby	SE	7j	17	
+Broc	CH	fp	15	
+Broc	CH	fp	15	=broc fr
+Broccostella	IT	2h	13	
+Brocēni	LV	25r	20	=broceni
+Brochier	BR	18	19	
+Broshniv-Osada	UA	9o	19	=brochniv ossada
+Brock Hall	US	24	22	
+Brockel	DE	j	13	
+Brockenhurst	GB	0	17	
+Brockley	GB	0	25	
+Brockport	US	c	21	
+Brockton	US	1g	33	
+Brockum	DE	j	11	
+Brockville	CA	2g	26	
+Brockway	US	5	14	
+Brocton	US	c	13	
+Brod	BA	9u	23	
+Brodarica	HR	xr	16	
+Brodek u Přerova	CZ	7a	14	=brodek u prerova
+Brodek u Prostějova	CZ	7a	13	=brodek u prostejova
+Broderstorf	DE	3n	16	
+Brodetske	UA	az	15	
+Brodhead	US	1q	17	
+Brodhead	US	3g	12	
+Brodheadsville	US	5	14	
+Brody	UA	71	27	=brodi
+Brodina	RO	5o	18	
+Brodła	PL	28	11	=brodla
+Brodnica	PL	8o	27	
+Brodokalmak	RU	ag	17	
+Brodoufla	CI	1u	13	
+Brodowski	BR	u	26	
+Brodské	SK	8s	15	=brodske
+Brodski Stupnik	HR	nr	13	
+Brodski Varoš	HR	nr	14	=brodski varos
+Brody	UA	71	27	
+Brody	PL	28	16	
+Brody	PL	ay	14	
+Brody	PL	b5	11	
+Brody-Parcele	PL	3t	13	=brody parcele
+Broechem	BE	d	18	
+Broek in Waterland	NL	5n	16	
+Broek op Langedijk	NL	5n	20	
+Broekhem	NL	62	14	
+Broekhorn	NL	5n	14	
+Brouckerque	FR	b	12	=broekkerke
+Broeksittard	NL	62	13	
+Broeksterwâld	NL	8a	12	=broeksterwald
+Broeksterwâld	NL	8a	12	=broeksterwoude
+Brofodoumé	CI	hi	17	=brofodoume
+Brogden	US	1i	16	
+Brogliano	IT	o	15	
+Broglie	FR	12	12	
+Brognoligo-Costalunga	IT	o	16	=brognoligo costalunga
+Brohl-Lützing	DE	q	16	=brohl lutzing
+Brohouan	CI	1u	12	
+Broitzem	DE	j	19	
+Brugheas	FR	3	12	=brojac
+Brojce	PL	99	12	
+Brójce	PL	b5	11	=brojce
+Brok	PL	3t	14	
+Brokdorf	DE	1x	11	
+Broken Bow	US	3k	18	
+Broken Bow	US	7r	18	
+Broken Hill	AU	2j	25	
+Brokohio	CI	32	17	
+Brokopondo	SR	1zk	28	
+Brokstedt	DE	1x	15	
+Brolo	IT	1r	19	
+Broma	CI	1u	15	
+Brombach	DE	8	20	
+Bromborough	GB	0	24	
+Brome	DE	j	17	
+Brome	DE	j	17	=brome flecken
+Bromham	GB	0	18	
+Bromölla	SE	7j	22	=bromolla
+Bromont	CA	1p	17	
+Brompton	GB	0	14	
+Bromsgrove	GB	0	28	
+Bromskirchen	DE	1z	14	
+Bromyard	GB	0	18	
+Bron	FR	3	28	
+Bronda	CI	32	15	
+Brøndby Strand	DK	ab	23	=brondby strand
+Brøndbyvester	DK	ab	26	=brondbyvester
+Brønderslev	DK	ei	24	=bronderslev
+Brongio	IT	2	12	
+Broni	IT	2	21	
+Broniszewice	PL	4a	11	
+Bronka	UA	2s	14	
+Bronkhorstspruit	ZA	e0	29	
+Bronnitsy	RU	2v	25	=bronnicy
+Bronnitsy	RU	2v	25	=bronnitsi
+Bronnitsy	RU	2v	25	
+Bronnitsy	RU	2v	25	=bronnizy
+Brønnøysund	NO	lm	20	=bronnoysund
+Bronnytsia	UA	az	12	
+Bronów	PL	2w	11	=bronow
+Bronschhofen	CH	br	18	
+Bronson	US	1k	15	
+Bronson	US	k	12	
+Bronte	IT	1r	25	
+Bronxville	US	c	20	
+Bronytsia	UA	b8	12	
+Bronzani Majdan	BA	9u	18	
+Bronzolo	IT	4v	15	
+Brook Farm	US	1g	20	
+Brook Highland	US	2r	20	
+Brook Park	US	r	25	
+Brookdale	US	x	22	
+Brookdale	US	3i	19	
+Brookdale	US	6	14	
+Brooke	KE	17v	21	
+Brooke	GB	0	12	
+Brookes Point	PH	3z	32	
+Brookfield	US	1q	28	
+Brookfield	US	n	25	
+Brookfield	US	27	18	
+Brookfield Center	US	r	12	
+Brookhaven	US	25	30	
+Brookhaven	US	4k	24	
+Brookhaven	US	5	21	
+Brookhaven	US	60	19	
+Brookhaven	US	c	17	
+Brookings	US	ba	27	
+Brookings	US	47	20	
+Brookland	US	ev	21	
+Brookland	US	49	16	
+Brooklawn	US	x	14	
+Brooklet	US	25	13	
+Brooklin	CA	2g	26	
+Brookline	US	1g	30	
+Brookline	US	5e	18	
+Brooklyn	US	r	22	
+Brooklyn	US	24	22	
+Brooklyn	NZ	hv	17	
+Brooklyn	US	2e	13	
+Brooklyn	US	1q	13	
+Brooklyn	US	34	13	
+Brooklyn	US	1k	12	
+Brooklyn Center	US	2a	27	
+Brooklyn Heights	US	r	13	
+Brooklyn Park	US	2a	32	
+Brooklyn Park	US	24	24	
+Brookmans Park	GB	0	18	
+Brookmont	US	24	17	
+Brookneal	US	2f	12	
+Brookridge	US	k	18	
+Brooks	CA	7b	24	
+Brooks	US	3g	15	
+Brooks	US	3f	11	
+Brookshire	US	9	19	
+Brookside	US	et	24	
+Brookside	CA	81	13	
+Brookside	US	2r	12	
+Brookside Village	US	9	13	
+Brookston	US	2e	13	
+Brooksville	US	k	22	
+Brooksville	US	4k	12	
+Brooktrails	US	6	17	
+Brookville	US	r	19	
+Brookville	US	5	18	
+Brookville	US	c	17	
+Brookville	US	2e	17	
+Brookwood	US	2r	14	
+Broomall	US	5	22	
+Broome	AU	8d	24	
+Broomfield	US	4g	32	
+Broons	FR	s	15	
+La Broque	FR	e	16	=broque
+Brora	GB	16	12	
+Brørup	DK	85	18	=brorup
+Broscăuţi	RO	7l	18	=broscauti
+Broshniv-Osada	UA	9o	19	=broschniw ossada
+Broseley	GB	0	19	
+Broshniv-Osada	UA	9o	19	=broshniv osada
+Broska	UA	2p	17	
+Zbrosławice	PL	2w	15	=broslawitz
+Broshniv-Osada	UA	9o	19	=brosniv osada
+Brossard	CA	1p	31	
+Broşteni	RO	5o	21	=brosteni
+Broşteni	RO	ax	17	=brosteni
+Broşteni	RO	8z	16	=brosteni
+Broșteni	RO	b4	13	=brosteni
+Broșteni	RO	5s	12	=brosteni
+Broșteni	RO	5o	12	=brosteni
+Broût-Vernet	FR	3	12	=brot e lo vernet
+Brotas	BR	u	26	
+Brotas de Macaúbas	BR	1o	22	=brotas de macaubas
+Brothertown	US	1q	12	
+Brotterode	DE	2l	16	
+Brotton	GB	0	19	
+Brocēni	LV	25r	20	=brotzen
+Brou	FR	1d	17	
+Brou akpaousso	CI	3h	22	
+Brou-Attakro	CI	3h	18	=brou attakro
+Brou-sur-Chantereine	FR	p	18	=brou sur chantereine
+Brou Totokro	CI	2i	12	
+Brouafla	CI	1u	18	
+Brouafla-nattis	CI	1u	22	=brouafla nattis
+Brouagui	CI	33	19	
+Broubrou	CI	31	19	
+Broubrou-Sokoura	CI	2x	11	=broubrou sokoura
+Brouch	LU	15e	11	
+Brouckerque	FR	b	12	
+Broudoukou-Kpenda	CI	32	22	=broudoukou kpenda
+Broudoumé	CI	32	16	=broudoume
+Brough	GB	0	25	
+Broughshane	GB	7v	16	
+Broughton	GB	39	20	
+Broughton	GB	0	18	
+Broughton	GB	0	15	
+Broughton Astley	GB	0	21	
+Broukro	CI	3h	21	
+Broukro	CI	31	13	
+Broukro Ahoué	CI	2x	12	=broukro ahoue
+Broulee	AU	2j	13	
+Broumov	CZ	b3	20	
+Broussard	US	35	23	
+Brusenky	UA	3s	11	=broussenky
+Broût-Vernet	FR	3	12	=brout vernet
+Brouta	CI	1u	19	
+Brouwershaven	NL	dv	12	
+Brouzra	CI	1u	12	
+Brovarky	UA	5h	11	
+Brovst	DK	ei	16	
+Broward Estates	US	k	17	
+Brown City	US	1k	12	
+Brown Deer	US	1q	23	
+Brownfield	US	9	23	
+Brownfield	US	3f	12	
+Brownhills	GB	0	23	
+Browning	US	8x	11	
+Brownlee Park	US	1k	15	
+Browns Lake	US	1q	14	
+Browns Mills	US	x	23	
+Browns Point	US	1y	12	
+Brownsboro	US	9	11	
+Brownsburg	US	2e	26	
+Brownsburg-Chatham	CA	1p	20	=brownsburg chatham
+Brownsfield	US	35	19	
+Brownstown	US	2e	17	
+Brownstown	US	5	16	
+Brownsville	US	k	24	
+Brownsville	US	2z	23	
+Brownsville	US	35	18	
+Brownsville	US	5	15	
+Brownsville	US	47	14	
+Brownsweg	SR	1zk	18	
+Browntown	US	5	13	
+Brownville	US	x	15	
+Brownville	US	3f	12	
+Brownville	US	c	12	
+Brownville	US	c	11	
+Brownwood	US	9	26	
+Broxbourne	GB	0	23	
+Broxburn	GB	16	24	
+Broxton	US	25	12	
+Brozan	CI	32	21	
+Brozany nad Ohří	CZ	9h	12	=brozany nad ohri
+Brozas	ES	56	14	
+Brozzo	IT	2	11	
+Brtnice	CZ	cl	17	
+Bruay-la-Buissière	FR	b	26	=bruay la buissiere
+Bruay-sur-l'Escaut	FR	b	23	=bruay sur lescaut
+Bruce	US	4k	14	
+Bruceton	US	2z	13	
+Bruceville-Eddy	US	9	13	=bruceville eddy
+Lom	CZ	9h	17	=bruch
+Brouch	LU	15e	11	=bruch
+Bruchem	NL	50	13	
+Bruchhausen-Vilsen	DE	j	20	=bruchhausen vilsen
+Bruchin	PS	2d	11	
+Bruchköbel	DE	1z	25	=bruchkobel
+Bruchmühlbach-Miesau	DE	q	21	=bruchmuhlbach miesau
+Bruchsal	DE	8	29	
+Bruchweiler-Bärenbach	DE	q	14	=bruchweiler barenbach
+Bruck	DE	1	18	
+Brück	DE	3y	18	=bruck
+Bruck	DE	1	12	
+Bruck an der Leitha	AT	2o	20	
+Bruck an der Mur	AT	5r	22	
+Bruck	DE	1	18	=bruck i d opf
+Bruckberg	DE	1	19	
+Bruckberg	DE	1	13	
+Alcántara	ES	56	14	=brucke von alcantara
+Brücken	DE	q	15	=brucken
+Brücken	DE	q	12	=brucken
+Brückl	AT	cg	13	=bruckl
+Bruckmühl	DE	1	24	=bruckmuhl
+Bruckneudorf	AT	9m	16	
+Brucoli	IT	1r	11	
+Brudzew	PL	4a	13	
+Brüel	DE	3n	16	=bruel
+Brufut	GM	er	27	
+Brugelette	BE	g	17	
+Bruges	FR	a	23	
+Brugg	CH	89	24	
+Brügg	CH	5z	17	=brugg
+Brügge	DE	1x	11	=brugge
+Brüggen	DE	1a	24	=bruggen
+Brüggen	DE	j	11	=bruggen
+Brugheas	FR	3	12	
+Brugherio	IT	2	28	
+Brugine	IT	o	15	
+Brugnato	IT	77	12	
+Brugnera	IT	53	19	
+Bruguières	FR	h	18	=bruguieras
+Bruguières	FR	h	18	=bruguieres
+Brühl	DE	1a	29	=bruhl
+Brühl	DE	8	24	=bruhl
+Bruille-lez-Marchiennes	FR	b	12	=bruille lez marchiennes
+Bruille-Saint-Amand	FR	b	13	=bruille saint amand
+Bruille-Saint-Amand	FR	b	13	=bruille st amand
+Bruinisse	NL	dv	16	
+Bruino	IT	15	21	
+Brûlon	FR	t	13	=brulon
+Brumadinho	BR	f	28	
+Brumado	BR	1o	31	
+Brumath	FR	e	22	
+Brumby	DE	2b	11	
+Brummen	NL	50	26	
+Brumov-Bylnice	CZ	8k	19	=brumov bylnice
+Brumovice	CZ	5x	13	
+Brumovice	CZ	46	11	
+Brumunddal	NO	jh	23	
+Bruna	IT	8p	12	
+Brunate	IT	2	13	
+Brundall	GB	0	20	
+Brundidge	US	2r	14	
+Brunico	IT	4v	23	=bruneck
+Brunehault	BE	g	21	
+Brunete	ES	70	21	
+Brunflo	SE	x2	18	
+Brunico	IT	4v	23	
+Brunn	DE	1	12	
+Brunn	DE	3n	12	
+Brunn	SE	bb	12	
+Brunn	AT	5r	11	
+Brunn am Gebirge	AT	2o	23	
+Brunn an der Schneebergbahn	AT	2o	12	
+Brunna	SE	bb	18	
+Brunna	SE	iq	17	
+Brunnen	DE	1	13	
+Brünninghausen	DE	1a	18	=brunninghausen
+Brunnthal	DE	1	18	
+Brunópolis	BR	2n	15	=brunopolis
+Brunoy	FR	p	26	
+Brunsbüttel	DE	1x	24	=brunsbuttel
+Brunssum	NL	62	27	
+Brunstatt	FR	e	19	
+Brunswick	US	r	28	
+Brunswick	US	25	25	
+Brunswick	US	3f	24	
+Brunswick	US	24	20	
+Brunswick	US	1i	12	
+Brunswick Heads	AU	2j	14	
+Bruntál	CZ	5x	24	=bruntal
+Brūqīn	PS	2d	17	=bruqin
+Brus Laguna	HN	17l	23	
+Brusaporto	IT	2	19	
+Brusartsi	BG	8x	15	
+Brusasco	IT	15	12	
+Brusciano	IT	17	24	
+Brusenky	UA	3s	11	
+Brüsewitz	DE	3n	15	=brusewitz
+Brush	US	4g	19	
+Brush Fork	US	60	12	
+Brush Prairie	US	1y	16	
+Brushy Creek	US	9	26	
+Brusio	CH	ha	12	
+Brusly	US	35	16	
+Brusnengo	IT	15	14	
+Brusno	SK	fz	15	
+Brusno	SK	a7	15	
+Brusnytsia	UA	3s	15	
+Brušperk	CZ	5x	17	=brusperk
+Brussegem	BE	d	16	
+Brussels	CA	2g	12	
+Brussels	US	1q	11	
+Brüssow	DE	3y	15	=brussow
+Brustem	BE	d	16	
+Brusturi	RO	75	19	
+Brusturi	RO	6q	19	
+Brusturoasa	RO	65	18	
+Brusy	PL	6f	18	
+Brusyanka	RU	ef	17	
+Brusyliv	UA	do	19	
+Bruton	GB	0	16	
+Brütten	CH	6p	13	=brutten
+Bruttig-Fankel	DE	q	12	=bruttig fankel
+Brüttisellen	CH	6p	17	=bruttisellen
+Most	CZ	9h	31	=brux
+Bruyères	FR	e	17	=bruyeres
+Bruyères-et-Montbérault	FR	b	13	=bruyeres et montberault
+Bruyères-le-Châtel	FR	p	17	=bruyeres le chatel
+Bruyères-sur-Oise	FR	p	17	=bruyeres sur oise
+Bruz	FR	s	24	
+Bruzolo	IT	15	13	
+Brvenica	MK	1mh	28	
+Brwinów	PL	3t	23	=brwinow
+Bry-sur-Marne	FR	p	24	=bry sur marne
+Bryan	US	9	33	
+Bryan	US	r	22	
+Bryanka	UA	6k	29	
+Bryans Road	US	24	20	
+Bryant	US	49	25	
+Bryant	US	1y	14	
+Brylivka	UA	7n	18	
+Brylivka	UA	7n	18	=bryliwka
+Brymbo	GB	39	25	
+Bryn Athyn	US	5	13	
+Bryn Mawr	US	5	19	
+Bryn Mawr	US	5	17	
+Bryn Mawr-Skyway	US	1y	24	=bryn mawr skyway
+Brynamman	GB	39	19	
+Bryne	NO	jw	24	
+Brynmawr	GB	39	24	
+Brynna	GB	39	20	
+Bryson City	US	1i	14	
+Brytivka	UA	2p	16	
+Bryukhovetskaya	RU	3q	27	
+Bryukhovychi	UA	71	20	
+Brzączowice	PL	28	12	=brzaczowice
+Brzeg	PL	9r	29	
+Brzeg Dolny	PL	4j	23	
+Brześć Kujawski	PL	8o	18	=brzesc kujawski
+Brzesko	PL	28	25	
+Brzeszcze	PL	28	22	
+Brzezinka	PL	28	15	
+Brzeziny	PL	8b	24	
+Brzeziny	PL	ay	14	
+Brzeźnica	PL	3l	16	=brzeznica
+Brzeźnica	PL	28	12	=brzeznica
+Brzeźnica	PL	28	12	=brzeznica
+Brzeźnio	PL	8b	12	=brzeznio
+Brzostek	PL	3l	16	
+Brzóza Królewska	PL	3l	17	=brzoza krolewska
+Brzóza Stadnicka	PL	3l	12	=brzoza stadnicka
+Brzozie	PL	8o	13	
+Brzozów	PL	3l	22	=brzozow
+Brzyska	PL	3l	14	
+Bsharri	LB	1vm	26	
+Bû	FR	1d	14	=bu
+Bu Craa	EH		15	
+Bū ol Kheyr	IR	bj	15	=bu ol kheyr
+Bua	SE	j7	14	
+Bua Yai	TH	vx	25	
+Bu’aale	SO	1on	29	=buaale
+Buadtasan	PH	3v	15	
+Bual	PH	3v	18	
+Bual	PH	3v	16	
+Buala	SB	2d1	20	
+Bualan	PH	5f	17	
+Bualan	PH	5f	16	
+Bu’aale	SO	1on	29	=buale
+Buan	KR	x3	26	
+Buan	PH	5f	16	
+Buan	PH	5f	16	
+Buang	PH	22	15	
+Buanoy	PH	23	22	
+Buansa	PH	5f	17	
+Buaran	ID	a5	28	
+Buarcos	PT	ho	21	
+Buawan	PH	3v	15	
+Buayan	PH	3v	24	
+Buayan	PH	3v	19	
+Bu'ayna-Nujaydat	IL	6b	22	=buayna nujaydat
+Buaysiacobe	MX	6d	18	
+Buayums	MX	6d	12	
+Buba	GW	254	25	
+Bubano	IT	1e	13	
+Bubanza	BI	1zl	31	
+Bubaque	GW	1zf	22	
+Bubbiano	IT	2	15	
+Bubendorf	CH	gs	18	
+Bubenreuth	DE	1	18	
+Bubesheim	DE	1	13	
+Bubikon	CH	6p	14	
+Bubnivska Slobidka	UA	9i	11	
+Bubq	AL	yi	18	
+Bubry	FR	s	15	
+Bubsheim	DE	8	11	
+Bububu	TZ	2o4	19	
+Būbūkābād	IR	d1	11	=bubukabad
+Buc	FR	p	20	
+Buč	SI	1ox	12	=buc
+Buchach	UA	eb	24	=bucac
+Bucak	TR	pl	28	
+Bucaq	AZ	24a	12	
+Bucca	AU	4c	11	
+Bakar	HR	g4	13	=buccari
+Buccheri	IT	1r	14	
+Bucchianico	IT	61	14	
+Bucciano	IT	17	13	
+Buccino	IT	17	16	
+Bucecea	RO	7l	20	
+Bucelas	PT	74	18	
+Bucerías	MX	7d	24	=bucerias
+Buceş	RO	bx	16	=buces
+Bucești	RO	9w	18	=bucesti
+Buch	DE	1	17	
+Buch	DE	1	17	
+Buch am Ahorn	DE	8	15	
+Buch am Buchrain	DE	1	12	
+Buch in Tirol	AT	5b	15	
+Bucha	UA	83	29	
+Bucha	DE	2l	12	
+Buchach	UA	eb	24	
+Buchanan	US	1k	18	
+Buchanan	US	c	15	
+Buchanan	US	25	13	
+Buchanan	US	2f	12	
+Buchanan Dam	US	9	13	
+Buchbach	DE	1	16	
+Buchbrunn	DE	1	11	
+Buchdorf	DE	1	13	
+Büchel	DE	q	12	=buchel
+Buchelay	FR	p	15	
+Büchen	DE	1x	19	=buchen
+Buchen in Odenwald	DE	8	25	
+Büchenbach	DE	1	19	=buchenbach
+Buchenbach	DE	8	17	
+Buchenberg	DE	1	17	
+Büchenbeuren	DE	q	13	=buchenbeuren
+Buchères	FR	e	13	=bucheres
+Buchholterberg	CH	5z	13	
+Buchholz	DE	j	14	
+Buchholz	DE	1x	12	
+Buchholz in der Nordheide	DE	j	29	
+Buchin	RO	9z	15	
+Büchlberg	DE	1	18	=buchlberg
+Buchloe	DE	1	23	
+Buchlovice	CZ	8k	15	
+Buchrain	CH	db	19	
+Buchs	CH	br	22	
+Buchs	CH	89	20	
+Buchs	CH	89	20	=buchs ag
+Buchs	CH	br	22	=buchs sg
+Bouxwiller	FR	e	18	=buchsweiler
+Buchten	NL	62	14	
+Buchy	FR	12	12	
+Bučin	MK	22b	12	=bucin
+Bucine	IT	29	16	
+Bucinişu	RO	6a	16	=bucinisu
+Bucium	RO	90	14	
+Bucium-Orlea	RO	bx	17	=bucium orlea
+Buciumeni	RO	5s	19	
+Buciumeni	RO	9w	17	
+Buciumeni	RO	ch	15	
+Buciumi	RO	bl	17	
+Buciumi	RO	65	14	
+Buckden	GB	0	16	
+Bückeburg	DE	j	25	=buckeburg
+Bückeburg	DE	j	25	=buckeburgo
+Bücken	DE	j	15	=bucken
+Bücken	DE	j	15	=bucken flecken
+Buckenhof	DE	1	17	
+Buckeye	US	4h	30	
+Buckeye Lake	US	r	16	
+Buckeystown	US	24	11	
+Buckfastleigh	GB	0	17	
+Buckfield	US	3f	14	
+Buckhall	US	2f	24	
+Buckhannon	US	60	20	
+Buckhaven	GB	16	18	
+Buckhead Ridge	US	k	13	
+Buckhorn	US	6	15	
+Buckhurst Hill	GB	0	23	
+Buckie	GB	16	21	
+Buckingham	CA	1p	24	
+Buckingham	GB	0	23	
+Buckingham	US	k	18	
+Buckland	US	1g	14	
+Buckley	GB	39	31	
+Buckley	US	1y	18	
+Buckner	US	3g	19	
+Buckner	US	27	16	
+Buckow	DE	3y	13	
+Bucksport	US	3f	16	
+Buclad	PH	4p	16	
+Bucloc	PH	bp	15	
+Buco	AO	10q	23	
+Buco	PH	1w	23	
+Buco Zau	AO	1mj	29	
+Bucoşniţa	RO	9z	17	=bucosnita
+Bucov	RO	5d	23	
+Bucova	RO	9z	11	
+Bucovăţ	RO	6x	19	=bucovat
+Bucovăț	RO	7w	15	=bucovat
+Bucovăţ	MD	1x7	13	=bucovat
+Bučovice	CZ	46	20	=bucovice
+Bucovineni	RO	7l	17	
+Bucquoy	FR	b	12	
+Bucsa	HU	h9	15	
+Bucşani	RO	5s	21	=bucsani
+Bucşani	RO	93	19	=bucsani
+Bucșenești	RO	66	11	=bucsenesti
+Bucșenești-Lotași	RO	66	11	=bucsenesti lotasi
+Bucșești	RO	65	12	=bucsesti
+Bucșoaia	RO	5o	13	=bucsoaia
+Buctzotz	MX	4t	21	
+Bucu	RO	b4	20	
+Bucureşci	RO	bx	15	=bucuresci
+Bucy-le-Long	FR	b	14	=bucy le long
+Bucyrus	US	r	24	
+Buczkowice	PL	2w	18	
+Buda	US	9	24	
+Buda	RO	78	18	
+Buda	RO	65	14	
+Buda	UA	3s	13	
+Buda	RO	8j	12	
+Buda	RO	5d	12	
+Buda	RO	5q	12	
+Buda-Kashalyova	BY	l1	22	=buda kashalyova
+Budacu de Jos	RO	ap	17	
+Budacu de Sus	RO	ap	13	
+Budadiri	UG	jr	25	
+Budagovo	RU	88	14	
+Budai	TW	d4	25	
+Budăi	RO	5q	11	=budai
+Budajenő	HU	6r	13	=budajeno
+Budaka	UG	jr	28	
+Budakalász	HU	6r	11	=budakalasz
+Budakeszi	HU	6r	25	
+Budakovo	XK	z8	13	
+Buđanovci	RS	4e	14	=budanovci
+Budaörs	HU	6r	26	=budaors
+Budaševo	HR	w6	13	=budasevo
+Budd Lake	US	x	21	
+Büddenstedt	DE	j	16	=buddenstedt
+Buddusò	IT	37	18	=budduso
+Bude	GB	0	20	
+Bude	US	4k	11	
+Budeasa Mică	RO	66	17	=budeasa mica
+Budel	NL	40	21	
+Budel-Dorplein	NL	40	13	=budel dorplein
+Budel-Schoot	NL	40	14	=budel schoot
+Büdelsdorf	DE	1x	22	=budelsdorf
+Budenets	UA	3s	12	
+Budenheim	DE	q	21	
+Budeni	RO	5o	13	
+Budenovetc	RU	2v	12	
+Budeşti	RO	aq	23	=budesti
+Budeşti	RO	8y	20	=budesti
+Budeşti	RO	8i	18	=budesti
+Budeşti	RO	ap	15	=budesti
+Budești	RO	8z	14	=budesti
+Budești	RO	75	11	=budesti
+Budey	UA	2p	12	
+Budge Budge	IN	4f	32	
+Budha Thēh	IN	z	22	=budha theh
+Budhāna	IN	13	28	=budhana
+Budhapanka	IN	41	20	
+Budhikhamari	IN	41	12	
+Budhlāda	IN	z	27	=budhlada
+Budhni	IN	1b	24	
+Budhpura	IN	2m	19	
+Budy	UA	79	20	=budi
+Budila	RO	c3	18	
+Büdingen	DE	1z	26	=budingen
+Budingen	BE	d	16	
+Būdipuram	IN	4	22	=budipuram
+Budišov	CZ	cl	12	=budisov
+Budišov nad Budišovkou	CZ	5x	16	=budisov nad budisovkou
+Budleigh Salterton	GB	0	19	
+Budmerice	SK	bn	15	
+Budogoshch’	RU	7o	17	=budogoshch
+Budoia	IT	53	15	
+Budoni	IT	37	12	
+Budrio	IT	1e	21	
+Budrio	IT	1e	17	
+Budrovci	HR	ii	11	
+Budrus	PS	2d	13	
+Budzhak	UA	2p	13	=budschak
+Budschop	NL	62	13	
+Budu	MY	cj	18	
+Buduburam	GH	d8	31	
+Buduran	ID	b2	30	
+Budureasa	RO	6q	17	
+Buduslău	RO	6q	15	=buduslau
+Budy	UA	79	20	
+Budzhak	UA	2p	13	=budyak
+Budyně nad Ohří	CZ	9h	14	=budyne nad ohri
+Budyonnovsk	RU	7i	31	
+Budzhak	UA	2p	13	
+Budzów	PL	28	15	=budzow
+Budzów	PL	4j	11	=budzow
+Budzyń	PL	4a	19	=budzyn
+Buechel	US	3g	20	
+Bued	PH	2y	15	
+Bued	PH	2y	15	
+Buedu	SL	9q	19	
+Bueil	FR	12	13	
+Boeil-Bezing	FR	a	11	=buelh e vesinc
+Buellas	FR	3	13	
+Buellton	US	6	19	
+Buen Retiro (El Retiro)	MX	45	12	=buen retiro el retiro
+Buena	US	x	18	
+Buena Esperanza	AR	ur	16	
+Buena Park	US	6	32	
+Buena Vista	US	2f	21	
+Buena Vista	US	1k	20	
+Buena Vista	BO	hf	18	
+Buena Vista	PA	od	18	
+Buena Vista	US	4g	16	
+Buena Vista	US	25	16	
+Buena Vista	MX	1l	15	
+Buena Vista	PR	1m3	14	
+Buena Vista	MX	97	14	
+Buena Vista	PY	19u	13	
+Buena Vista	MX	m	12	
+Buena Vista	MX	l	11	
+Buena Vista 1ra. Sección	MX	3w	16	=buena vista 1ra seccion
+Buena Vista (Apasco)	MX	3w	13	=buena vista apasco
+Buena Vista de la Salud	MX	1l	15	
+Buena Vista (Puxcatán)	MX	3w	13	=buena vista puxcatan
+Buenavista Tomatlán	MX	1c	22	=buena vista tomatlan
+Buenaventura Lakes	US	k	27	
+Buenavista	PH	6m	31	
+Buenavista	PH	6i	20	
+Buenavista	CO	m8	19	
+Buenavista	MX	3w	18	
+Buenavista	PH	23	18	
+Buenavista	CO	md	18	
+Buenavista	MX	l	18	
+Buenavista	MX	4n	18	
+Buenavista	PH	1h	18	
+Buenavista	PH	1h	17	
+Buenavista	PH	22	16	
+Buenavista	PH	3z	16	
+Buenavista	MX	1t	16	
+Buenavista	PH	1h	16	
+Buenavista	CO	zc	16	
+Buenavista	PH	6m	15	
+Buenavista	MX	1c	15	
+Buenavista	MX	7	15	
+Buenavista	PH	23	15	
+Buenavista	PH	1h	15	
+Buenavista	PH	23	15	
+Buenavista	PH	22	15	
+Buenavista	MX	1t	15	
+Buenavista	MX	l	15	
+Buenavista	MX	1t	14	
+Buenavista	MX	v	13	
+Buenavista	MX	7	12	
+Buenavista	MX	v	12	
+Buenavista	MX	m	11	
+Buenavista de Allende	MX	1l	14	
+Buenavista de Benito Juárez	MX	m	12	=buenavista de benito juarez
+Buenavista de Cortés	MX	19	12	=buenavista de cortes
+Buenavista de Cuéllar	MX	1l	21	=buenavista de cuellar
+Buenavista de Juárez	MX	m	14	=buenavista de juarez
+Buenavista de Trujillo	MX	55	13	
+Buenavista del Norte	ES	8f	19	
+Buenavista (Matasanos)	MX	v	12	=buenavista matasanos
+Buenavista Tetela	MX	m	12	
+Buenavista Tomatlán	MX	1c	22	=buenavista tomatlan
+Bueng Kan	TH	1zn	26	
+Bueng Na Rang	TH	1fp	20	
+Buenlag	PH	1n	15	
+Buenlag	PH	2y	15	
+Bueno Brandão	BR	f	22	=bueno brandao
+Buenópolis	BR	f	22	=buenopolis
+Buenos Aires	CR	w1	23	
+Buenos Aires	MX	1c	22	
+Buenos Aires	PE	ka	21	
+Buenos Aires	MX	v	18	
+Buenos Aires	CO	if	15	
+Buenos Aires	NI	13a	15	
+Buenos Aires	MX	l	14	
+Buenos Aires	MX	91	14	
+Buenos Aires	MX	m	14	
+Buenos Aires	MX	7	13	
+Buenos Aires	MX	1c	12	
+Buenos Aires	HN	k2	12	
+Buenos Aires (San Isidro)	MX	l	11	=buenos aires san isidro
+Buensuseso	PH	1n	17	
+Buerarema	BR	1o	25	
+Buesaco	CO	cv	26	
+Buești	RO	b4	13	=buesti
+Bueu	ES	4b	23	
+Bufalo	PR	1mb	11	
+Buff Bay	JM	1k6	16	
+Buffalo	US	2a	25	
+Buffalo	US	e5	19	
+Buffalo	US	27	17	
+Buffalo	US	9	14	
+Buffalo	US	3k	13	
+Buffalo	US	34	12	
+Buffalo	US	3i	12	
+Buffalo	US	60	12	
+Buffalo Grove	US	n	29	
+Buffalo Narrows	CA	cy	11	
+Buffalora-Bettole	IT	2	14	=buffalora bettole
+Buffeljagsrivier	ZA	6e	14	
+Bufleben	DE	2l	11	
+Buford	US	25	24	
+Buftea	RO	ch	26	
+Buga	NG	1ba	22	
+Buga	PH	1h	20	
+Buga	PH	22	17	
+Bugaan	PH	1w	18	
+Bugaba	PA	dy	17	
+Bugac	HU	9b	16	
+Būgai	LT	1l5	14	=bugai
+Bugalaga	ID	1mn	17	
+Bugalagrande	CO	gn	24	
+Bugallon	PH	2y	23	
+Bugana	NG	t8	22	
+Bugang	PH	1h	20	
+Bugaragara	RW	9q	24	
+Bugarama	TZ	r8	28	
+Bugarama	RW	cf	27	
+Bugas	PH	23	15	
+Bugasan	PH	5f	21	
+Bugasong	PH	1h	16	
+Bugbrooke	GB	0	16	
+Bugcaon	PH	3u	18	
+Bugdaýly	TM	id	16	=bugdayly
+Bugdaýly	TM	f4	15	=bugdayly
+Bugeac	MD	1ig	14	
+Bugeat	FR	a	11	
+Bugembe	UG	jr	28	
+Bugene	TZ	r8	22	
+Búger	ES	af	11	=buger
+Buggenhout	BE	d	23	
+Buggerru	IT	37	11	
+Borgo a Buggiano	IT	29	20	=buggiano
+Buggingen	DE	8	17	
+Bughea de Jos	RO	66	17	
+Bughea de Jos	RO	5d	11	
+Bughea de Sus	RO	66	17	
+Bugho	PH	3m	16	
+Bugiri	UG	jr	29	
+Bugko	PH	3m	16	
+Bugle	GB	0	16	
+Bugo	PH	3u	29	
+Bugojno	BA	5p	29	
+Bugre	BR	f	18	
+Bugry	RU	7o	20	
+Bugsoc	PH	23	16	
+Buguda	IN	41	24	
+Buguey	PH	43	17	
+Buguggiate	IT	2	16	
+Buguias	PH	bp	20	
+Bugulma	RU	dm	33	
+Buguruslan	RU	f2	30	
+Bugyi	HU	6r	19	
+Buhayivka	UA	6k	16	=buhajiwka
+Buhalnița	RO	5q	13	=buhalnita
+Buhangin	PH	4p	18	
+Buharkent	TR	a9	22	
+Buhas	UA	4q	13	
+Buhatan	PH	22	15	
+Buhayivka	UA	6k	16	
+Buhayivka	UA	5h	13	
+Buhesi	UG	cn	24	
+Buhi	PH	22	27	
+Buhimba	UG	cn	25	
+Bühl	DE	8	27	=buhl
+Buhl	US	9j	18	
+Buhl	FR	e	17	
+Bühler	CH	y2	13	=buhler
+Buhler	US	4o	12	
+Bühler	CH	y2	13	=buhler ar
+Bühlertal	DE	8	21	=buhlertal
+Bühlertann	DE	8	16	=buhlertann
+Bühlerzell	DE	8	14	=buhlerzell
+Buhoci	RO	65	19	
+Buhodle	SO	1qv	23	
+Buhovo	BG	1c4	17	
+Bühren	DE	j	12	=buhren
+Buhuşi	RO	65	26	=buhusi
+Bùi Xá	VN	hb	20	=bui xa
+Buia	IT	53	20	
+Buialyk	UA	2p	18	
+Buje	HR	nc	16	=buie
+Buies Creek	US	1i	16	
+Buikwe	UG	dq	26	
+Builth Wells	GB	39	16	
+Buin	CL	nl	31	
+Bū’īn	IR	m4	12	=buin
+Bū’īn Zahrā	IR	fl	27	=buin zahra
+Buynaksk	RU	6c	32	=buinaksk
+Buinsk	RU	dm	25	
+Buinsk	RU	lg	13	
+Buíque	BR	52	30	=buique
+Buironfosse	FR	b	12	
+Buis-les-Baronnies	FR	3	15	=buis les baronnies
+Le Buisson-de-Cadouin	FR	a	15	=buisson de cadouin
+Buissonville	BE	g	11	
+Buitenpost	NL	8a	19	
+Buitrago del Lozoya	ES	70	14	
+Bushtyno	UA	2s	21	=buixtino
+Buizingen	BE	d	20	
+Buj	HU	a4	15	
+Bugeat	FR	a	11	=bujac
+Buhayivka	UA	6k	16	=bujaivka
+Buják	HU	k8	15	=bujak
+Bujaków	PL	2w	15	=bujakow
+Bujalance	ES	y	21	
+Bujan	AL	1j3	15	
+Bujari	BR	os	23	
+Bujaru	BR	68	27	
+Buje	HR	nc	16	
+Bujoreni	RO	8y	18	
+Bujoru	RO	6o	15	
+Buk	PL	4a	20	
+Bük	HU	rv	17	=buk
+Bukachacha	RU	bv	17	
+Bukachivtsi	UA	9o	12	
+Bukal	PH	1w	17	
+Bukal	PH	1w	17	
+Bukal Sur	PH	1w	16	
+Bukachivtsi	UA	9o	12	=bukatschiwzi
+Bukay Pait	PH	3v	17	
+Bukene	TZ	zj	21	
+Bukid	PH	4p	15	
+Bukit Beruntung	MY	9l	25	
+Bukit Damansara	MY	is	19	
+Bukit Gambir	MY	8h	29	
+Bukit Gemuroh	MY	ew	25	
+Bukit Ibam	MY	fb	16	
+Bukit Indah	MY	8h	31	
+Bukit Jambul	MY	ew	14	
+Bukit Kayu Hitam	MY	8w	19	
+Bukit Kerinchi	MY	is	28	
+Bukit Mandai Village	SG		15	
+Bukit Pinang	MY	8w	19	
+Bukit Rambai	MY	it	25	
+Bukit Tambun	MY	ew	26	
+Bukit Tengah	MY	ew	30	
+Bukit Timah	SG		32	
+Bükkösd	HU	mp	12	=bukkosd
+Bükkszentkereszt	HU	9c	12	=bukkszentkereszt
+Bukomero	UG	dq	24	
+Bukonyo	TZ	ta	18	
+Bukor	RS	67	12	
+Bukovany	CZ	gc	14	
+Bukove	UA	2s	15	
+Bukovec	CZ	5x	13	
+Bukovik	MK	q9	12	
+Bukovlje	HR	nr	15	
+Bukowiec	PL	8o	12	
+Bukowina Tatrzańska	PL	28	16	=bukowina tatrzanska
+Bukowno	PL	28	22	
+Bukowsko	PL	3l	14	
+Bükri	TM	f4	15	=bukri
+Bukuru	NG	10x	25	
+Bukuya	UG	dq	27	
+Buky	UA	9i	14	
+Bula	PH	22	24	
+Bula	GW	19v	22	
+Bula	PH	1h	16	
+Bula Atumba	AO	lr	27	
+Bulacan	PH	1n	32	
+Bulacan	PH	4p	18	
+Bulacani	MK	q9	11	
+Bülach	CH	6p	26	=bulach
+Bulacnin	PH	1w	21	
+Bulad	PH	1h	14	
+Bulahdelah	AU	2j	13	
+Bulakamba	ID	a5	27	
+Bulakbaşı	TR	oy	13	=bulakbasi
+Bulalacao	PH	3z	23	
+Bulalacao	PH	3z	19	
+Bulalacao	PH	bp	16	
+Bulan	PH	22	27	
+Bulanash	RU	6h	23	
+Bulancak	TR	ym	30	
+Bulanda	IN	z	11	
+Bulanık	TR	1f3	28	=bulanik
+Bularit	PH	1n	15	
+Bulasa	PH	23	17	
+Bulata	PH	1h	19	
+Bulatukan	PH	3v	18	
+Bulawin	PH	1n	17	
+Bulayevo	KZ	xh	22	
+Bulbucata	RO	93	14	
+Bulciago	IT	2	16	
+Buldan	TR	hp	25	
+Buldāna	IN	w	31	=buldana
+Buldern	DE	1a	19	
+Bulembu	SZ	1ip	15	
+Bulford	GB	0	22	
+Bulgakovo	RU	8m	17	
+Bulgan	MN	1hm	29	
+Bulgarograsso	IT	2	17	
+Bulgăruș	RO	7w	14	=bulgarus
+Bulgnéville	FR	e	13	=bulgneville
+Bulgorello	IT	2	11	
+Bulgunnyakhtakh	RU	ce	13	
+Bulgurca	TR	cu	14	
+Bulihan	PH	1w	24	
+Bulihan	PH	1n	19	
+Bulihan	PH	1w	17	
+Bulihan	PH	1w	15	
+Buliisa	UG	cn	23	
+Buliok	PH	3v	17	
+Buliran	PH	1n	16	
+Buliran Segundo	PH	1n	17	
+Bulit	PH	3v	15	
+Buliwao	PH	43	15	
+Bulqizë	AL	122	28	=bulkiza
+Bull Run	US	2f	24	
+Bull Run Mountain Estates	US	2f	12	
+Bull Savannah	JM	13r	20	
+Bull Shoals	US	49	14	
+Bull Valley	US	n	11	
+Bullange	BE	g	19	
+Bullard	US	9	16	
+Bullas	ES	ad	23	
+Bullay	DE	q	13	
+Bulle	CH	fp	26	
+Bullerup	DK	85	16	
+Bullas	ES	ad	23	=bulles
+Bullet Tree Falls	BZ	ou	18	
+Bullhead City	US	4h	29	
+Bullange	BE	g	19	=bullingen
+Bullion	FR	p	14	
+Bulls	NZ	qh	15	
+Bully	FR	3	14	
+Bully	FR	12	12	
+Bully-les-Mines	FR	b	23	=bully les mines
+Bulnes	CL	td	24	
+Bulo	PH	22	16	
+Bulod	PH	23	15	
+Bulog	PH	2y	22	
+Buloh Kasap	MY	8h	23	
+Bulok	GM	er	15	
+Bulolo	PG	1os	24	
+Bulowice	PL	28	18	
+Bulphan	GB	0	11	
+Bulqizë	AL	122	28	=bulqize
+Bulri	PK	72	19	
+Bultei	IT	37	11	
+Bultfontein	ZA	aa	27	
+Bulu	PH	43	16	
+Bulualto	PH	1n	16	
+Buluan	PH	5f	31	
+Buluang	PH	22	19	
+Buluang	PH	3z	16	
+Buluangan	PH	1h	23	
+Bulungu	CD	1ar	32	
+Bulung’ur Shahri	UZ	xo	28	=bulungur shahri
+Bulusan	PH	22	20	
+Bulutlu	TR	jy	12	
+Bulverde	US	9	19	
+Bulwer	ZA	6z	12	
+Bulz	RO	6q	16	
+Bulzeşti	RO	6x	15	=bulzesti
+Bum	AZ	1pv	19	
+Būmahen	IR	6s	32	=bumahen
+Bumbeşti-Jiu	RO	aj	23	=bumbesti jiu
+Bumbuna	SL	f1	17	
+Bumpe	SL	c1	24	
+Buna	US	9	15	
+Buna Hir	IN	6n	20	
+Bunawan	PH	6m	30	
+Bunbury	AU	8d	33	
+Bunbury	GB	0	12	
+Bunche Park	US	k	18	
+Bunclody	IE	51	14	
+Bunclody	IE	51	14	=bunclody carrickduff
+Buncrana	IE	jp	20	
+Bundaberg	AU	4c	32	
+Bundanoon	AU	2j	16	
+Bünde	DE	1a	29	=bunde
+Bunde	DE	j	21	
+Bunde	NL	62	19	
+Bundenbach	DE	q	11	
+Bundenthal	DE	q	12	
+Bundia	IN	41	18	
+Bundibugyo	UG	cn	27	
+Bundoc	PH	1n	18	
+Bundoran	IE	jp	14	
+Būndu	IN	3r	26	=bundu
+Buneşti	RO	8y	17	=bunesti
+Buneşti	RO	8j	16	=bunesti
+Buneşti	RO	c3	16	=bunesti
+Bunga	PH	3m	17	
+Bunga	PH	3m	14	
+Bungabon	PH	4p	17	
+Bungad	PH	jn	20	
+Bungahan	PH	1w	17	
+Bungal	IN	z	19	
+Bungay	GB	0	19	
+Bungendore	AU	2j	18	
+Bungetu	RO	5s	12	
+Bungku	ID	1hs	27	
+Bungo-Takada-shi	JP	rj	27	=bungo takada shi
+Bungoy	PH	1w	17	
+Bungsuan	PH	1h	18	
+Bungu	TZ	rm	27	
+Bunguiao	PH	6i	20	
+Bunhe	UA	4q	23	
+Buni	PK	cc	30	
+Buninyong	AU	4w	17	
+Bunjwah	IN	6n	24	
+Bunk Foss	US	1y	17	
+Bunkeflostrand	SE	7j	23	
+Bunker Hill	US	n	14	
+Bunker Hill	US	47	13	
+Bunkerville	US	cw	12	
+Bunkie	US	35	18	
+Bunnell	US	k	17	
+Bunnik	NL	c2	20	
+Bunog	PH	3z	15	
+Buñol	ES	2t	22	=bunol
+Bunol	PH	1n	16	
+Bunsbeek	BE	d	14	
+Bunschoten	NL	c2	16	
+Bunschoten	NL	c2	16	=bunschoten spakenburg
+Spakenburg	NL	c2	10	=bunschoten spakenburg
+Bunteşti	RO	6q	19	=buntesti
+Buntingford	GB	0	19	
+Buñuel	ES	c0	15	=bunuel
+Bunumbu	SL	9q	21	
+Bununu	NG	nq	20	
+Port Victoria	KE	170	23	=bunyala
+Bünyan	TR	vk	24	=bunyan
+Buñol	ES	2t	22	=bunyol
+Bunyola	ES	af	19	
+Bolesławiec	PL	4j	29	=bunzlau
+Buochs	CH	15k	19	
+Buôn Trấp	VN	t3	27	=buon trap
+Buôn Tur	VN	t3	21	=buon tur
+Buonabitacolo	IT	17	14	
+Buonalbergo	IT	17	12	
+Buonconvento	IT	29	16	
+Buota Village	KI	vc	13	
+Buq‘ātā	SY	1px	20	=buq ata
+Buqei‘a	IL	6b	19	=buqei a
+Bur Dubai	AE	10b	25	
+Būr Fu’ād	EG	1ps	32	=bur fuad
+Bura	KE	1ih	20	
+Bura Tana	KE	1l1	23	
+Būrabay	KZ	n9	20	=burabay
+Burabod	PH	22	15	
+Buraca	PT	74	24	
+Buracan	PH	22	15	
+Burago di Molgora	IT	2	18	
+Burām	SD	1c8	31	=buram
+Buran	UA	6k	11	
+Burang	CN	oo	19	
+Burano	IT	o	16	
+Burastan	AM	ao	14	
+Burauen	PH	3m	30	
+Buray	PH	1h	17	
+Burayevo	RU	8m	21	
+Burbach	DE	1a	24	
+Burbage	GB	0	14	
+Burbank	US	n	27	
+Burbank	US	1y	17	
+Burbure	FR	b	16	
+Burca	RO	8z	13	
+Burcei	IT	37	16	
+Burchak	UA	7x	13	
+Burchmulla	UZ	pe	18	
+Burcht	BE	d	21	
+Burdaard	NL	8a	12	
+Burdalyk	TM	ny	18	
+Burdeos	PH	1w	18	
+Burdinne	BE	g	16	
+Burē	ET	dl	29	=bure
+Bureå	SE	ic	15	=burea
+Burela de Cabo	ES	4b	21	
+Büren	DE	1a	26	=buren
+Buren	NL	50	17	
+Bureng	GM	sh	13	
+Bürenhayrhan	MN	21g	15	=burenhayrhan
+Bures Saint Mary	GB	0	13	
+Bures Saint Mary	GB	0	13	=bures st mary
+Bures-sur-Yvette	FR	p	22	=bures sur yvette
+Burevestnik	RU	84	16	
+Bureya	RU	gp	19	
+Burford	CA	2g	13	
+Burford	GB	0	12	
+Burg	DE	3y	18	
+Burg	DE	1x	18	
+Burg	DE	j	17	
+Burg bei Magdeburg	DE	2b	26	
+Burg	DE	3y	18	=burg spreewald
+Burg Stargard	DE	3n	18	
+Burgau	DE	1	22	
+Prundu Bârgăului	RO	ap	19	=burgau
+Burgau	AT	5r	11	
+Burgaw	US	1i	19	
+Burgaz	TR	9n	13	
+Burgberg	DE	1	16	
+Burgberg	DE	1	16	=burgberg im allgau
+Burgbernheim	DE	1	16	
+Burgbrohl	DE	q	17	
+Burgdorf	DE	j	27	
+Burgdorf	CH	5z	24	
+Burgebrach	DE	1	20	
+Bürgel	DE	2l	17	=burgel
+Burgeo	CA	c6	12	
+Burgersdorp	ZA	6t	25	
+Burgersfort	ZA	4m	21	
+Burgess Hill	GB	0	27	
+Burgeta	IL	7u	12	
+Burgettstown	US	5	12	
+Burgfried	AT	8c	17	
+Burgfried	AT	4l	14	
+Burggen	DE	1	13	
+Burgh by Sands	GB	0	12	
+Burgh le Marsh	GB	0	14	
+Burghaslach	DE	1	15	
+Burghaun	DE	1z	20	
+Burghausen	DE	1	25	
+Burghead	GB	16	14	
+Burgheim	DE	1	18	
+Burgio	IT	1r	16	
+Burgistein	CH	5z	11	
+Burgkirchen an der Alz	DE	1	22	
+Burgkunstadt	DE	1	20	
+Burglauer	DE	1	13	
+Bürglen	CH	16c	18	=burglen
+Bürglen	CH	gm	16	=burglen
+Bürglen	CH	gm	16	=burglen tg
+Bürglen	CH	16c	18	=burglen ur
+Burglengenfeld	DE	1	23	
+Burgoberbach	DE	1	17	
+Burgohondo	ES	3e	12	
+Burgos	PH	1n	27	
+Burgos	PH	43	20	
+Burgos	PH	1n	17	
+Burgos	PH	6m	17	
+Burgos	PH	1n	16	
+Burgos	PH	43	15	
+Burgos	MX	98	14	
+Burgpreppach	DE	1	13	
+Burgrieden	DE	8	17	
+Burgsalach	DE	1	12	
+Burgschwalbach	DE	q	12	
+Burgsinn	DE	1	16	
+Burgstädt	DE	1f	23	=burgstadt
+Bürgstadt	DE	1	18	=burgstadt
+Postal	IT	4v	13	=burgstall
+Burgstetten	DE	8	17	
+Burgthann	DE	1	23	
+Burguillos	ES	y	18	
+Burguillos de Toledo	ES	36	14	
+Burguillos del Cerro	ES	56	17	
+Burgum	NL	8a	22	
+Burgwerben	DE	2b	11	
+Burgwindheim	DE	1	13	
+Burhai	IN	3r	15	
+Burham	GB	0	12	
+Burhaniye	TR	kj	29	
+Burhānuddin	BD	q4	29	=burhanuddin
+Burhar	IN	1b	25	
+Buri	BR	u	25	
+Buri Ram	TH	1hn	31	
+Burias	PH	1h	18	
+Burias	PH	3v	18	
+Buriaș	RO	ch	13	=burias
+Buribay	RU	8m	18	
+Burica	PA	dy	12	
+Būrīdar	IR	mx	12	=buridar
+Burie	FR	a	12	
+Burien	US	1y	30	
+Burila Mare	RO	ax	17	
+Būrīn	PS	2d	15	=burin
+Burin	CA	c6	15	
+Buri Ram	TH	1hn	31	=buriram
+Burirao	PH	3z	16	
+Burirchar	BD	q4	27	
+Buritama	BR	u	25	
+Buriti	BR	44	27	
+Buriti Alegre	BR	3j	22	
+Buriti Bravo	BR	44	26	
+Buriti de Goiás	BR	3j	16	=buriti de goias
+Buriti do Tocantins	BR	6y	22	
+Buriti dos Lopes	BR	48	25	
+Buriti dos Montes	BR	48	21	
+Buriticá	CO	7p	16	=buritica
+Buriticupu	BR	44	30	
+Buritinópolis	BR	3j	16	=buritinopolis
+Buritirama	BR	1o	26	
+Buritirama	BR	44	23	
+Buritis	BR	ex	29	
+Buritis	BR	f	26	
+Buritizal	BR	u	18	
+Buritizeiro	BR	f	26	
+Būriya	IN	5t	22	=buriya
+Burj al ‘Arab	EG	1ly	26	=burj al arab
+Burj al ‘Arab al Jadīdah	EG	1ly	29	=burj al arab al jadidah
+Burj Islām	SY	1u7	27	=burj islam
+Burjassot	ES	2t	28	
+Burk	DE	1	12	
+Burkardroth	DE	1	21	
+Burkau	DE	1f	16	
+Burkburnett	US	9	22	
+Burke	US	2f	29	
+Burkesville	US	3g	14	
+Burkhardtsdorf	DE	1f	20	
+Burla	IN	41	29	
+Burla	RU	7g	18	
+Burla	RO	5o	15	
+Burlacha Balka	UA	2p	11	
+Burlata	ES	c0	25	=burlada
+Burladingen	DE	8	23	
+Burlata	ES	c0	25	
+Burlats	FR	h	14	
+Burlatskoye	RU	7i	17	
+Burleson	US	9	29	
+Burley	US	9j	23	
+Burley	US	1y	14	
+Burley	GB	0	13	
+Burley in Wharfedale	GB	0	20	
+Burlin	KZ	uw	17	
+Burlingame	US	6	27	
+Burlington	US	1i	30	
+Burlington	US	as	30	
+Burlington	US	34	27	
+Burlington	US	1g	26	
+Burlington	US	3g	25	
+Burlington	US	1q	22	
+Burlington	US	x	22	
+Burlington	US	1y	21	
+Burlington	ZA	4m	18	
+Burlington	US	4g	18	
+Burlington	US	4o	17	
+Burlington	US	r	16	
+Burlington	US	r	16	
+Burlington	US	du	12	
+Burmā	JO	17r	18	=burma
+Burmakino	RU	j1	17	
+Bürmoos	AT	8c	19	=burmoos
+Burneside	GB	0	11	
+Burnet	US	9	21	
+Burnett Heads	AU	4c	16	
+Burnettown	US	3i	16	
+Burney	US	6	16	
+Burngreave	GB	0	27	
+Burnham	GB	0	23	
+Burnham	US	n	18	
+Burnham	US	5	14	
+Burnham	NZ	en	12	
+Burnham	US	3f	12	
+Burnham-on-Crouch	GB	0	21	=burnham on crouch
+Burnham-on-Sea	GB	0	26	=burnham on sea
+Burnhaupt-le-Bas	FR	e	12	=burnhaupt le bas
+Burnhaupt-le-Haut	FR	e	13	=burnhaupt le haut
+Burnie	AU	fx	26	
+Burniston	GB	0	13	
+Burnopfield	GB	0	17	
+Burns	US	47	17	
+Burns	US	2z	13	
+Burns Flat	US	3k	14	
+Burns Harbor	US	2e	13	
+Burns Lake	CA	4d	14	
+Burnside	CA	81	21	
+Burnsville	US	2a	31	
+Burnsville	US	1i	14	
+Burnsville	US	1i	13	
+Burnt Church	CA	5v	14	
+Burnt Forest	KE	1gi	18	
+Burnt Store Marina	US	k	14	
+Burntisland	GB	16	20	
+Burntwood	GB	0	27	
+Büron	CH	db	14	=buron
+Buronga	AU	2j	12	
+Buros	FR	a	13	
+Burow	DE	3n	12	
+Burpham	GB	0	19	
+Burqah	PS	2d	17	
+Burqah	PS	2d	15	
+Burqin	CN	5j	25	
+Burquitlam	CA	4d	24	
+Burr Ridge	US	n	22	
+Burra	AU	7y	12	
+Burradoo	AU	2j	16	
+Burrel	AL	122	22	
+Burrell Boom	BZ	11s	16	
+Burriana	ES	2t	28	
+Burrill Lake	AU	2j	13	
+Burringham	GB	0	12	
+Burrum Heads	AU	4c	15	
+Burry Port	GB	39	21	
+Bürs	AT	c7	17	=burs
+Burscheid	DE	1a	25	
+Burshtyn	UA	9o	24	=burschtyn
+Burscough	GB	0	21	
+Bursera	IN	3r	18	
+Burshtyn	UA	9o	24	
+Bursledon	GB	0	20	
+Burst	BE	d	16	
+Bürstadt	DE	1z	24	=burstadt
+Burstwick	GB	0	14	
+Burshtyn	UA	9o	24	=burstyn
+Bursuceni	RO	5o	13	
+Burswood	AU	8d	16	
+Burt	US	1k	12	
+Burtenbach	DE	1	17	
+Burton	US	1k	27	
+Burton	US	3i	20	
+Burton	GB	0	18	
+Burton	US	r	13	
+Burton Joyce	GB	0	17	
+Burton Latimer	GB	0	20	
+Burton on the Wolds	GB	0	12	
+Burton upon Stather	GB	0	15	
+Burtonsville	US	24	21	
+Burtonwood	GB	0	17	
+Burträsk	SE	ic	13	=burtrask
+Burtunay	RU	6c	18	
+Buruienești	RO	75	17	=buruienesti
+Burujón	ES	36	13	=burujon
+Buruk	TR	c8	14	
+Burumburum	NG	t7	23	
+Burunday	KZ	wk	26	
+Bururi	BI	1sf	24	
+Burutu	NG	va	25	
+Burwash	GB	0	12	
+Burwell	GB	0	20	
+Burwell	GB	0	20	
+Burwell	US	7r	13	
+Burwood	AU	4w	24	
+Bury	GB	0	32	
+Bury	FR	b	16	
+Bury St Edmunds	GB	0	29	=bury saint edmunds
+Bury St Edmunds	GB	0	29	
+Burylove	UA	63	12	
+Buryn	UA	e4	22	
+Burzaco	AR	58	33	
+Burzenin	PL	8b	11	
+Burzuc	RO	6q	12	
+Busachi	IT	37	12	
+Busalla	IT	77	19	
+Busano	IT	15	13	
+Busay	PH	1h	19	
+Buşayrā	JO	26k	21	=busayra
+Bousbecque	FR	b	18	=busbeke
+Busby	GB	16	17	
+Busca	IT	15	19	
+Bușca	RO	6a	11	=busca
+Buscate	IT	2	18	
+Buscemi	IT	1r	11	
+Bushtyno	UA	2s	21	=buschtyno
+Buscoldo	IT	2	13	
+Busdi	PH	3u	15	
+Busembatia	UG	jr	24	
+Busenberg	DE	q	13	
+Buseresere	TZ	129	30	
+Busesa	UG	jr	28	
+Buzet-sur-Tarn	FR	h	14	=buset de tarn
+Buzet-sur-Baïse	FR	a	12	=buseth
+Buseto Palizzolo	IT	1r	16	
+Buševec	HR	fe	11	=busevec
+Bushekeri	RW	cf	27	
+Bushenge	RW	cf	26	
+Bushey	GB	0	27	
+Būshkān	IR	bj	15	=bushkan
+Bushland	US	9	13	
+Bushmills	GB	7v	12	
+Bushnell	US	k	17	
+Bushnell	US	n	16	
+Bushtyno	UA	2s	21	
+Bushyhead	US	3k	12	
+Busia	UG	jr	32	
+Buziaş	RO	7w	22	=busiasch
+Busigny	FR	b	15	
+Busilak	PH	43	16	
+Busing	PH	22	14	
+Businga	CD	1vj	30	
+Büsingen	DE	8	13	=busingen
+Büsingen	DE	8	13	=busingen am hochrhein
+Busk	UA	71	22	
+Busko-Zdrój	PL	ay	26	=busko zdroj
+Busnago	IT	2	20	
+Büsnau	DE	8	16	=busnau
+Busnes	FR	b	12	
+Buso	IT	o	11	
+Busogo	RW	f1	27	
+Busok	PH	3v	17	
+Busolwe	UG	jr	24	
+Busot	ES	2t	15	
+Busovača	BA	5p	18	=busovaca
+Buşrá ash Shām	SY	r4	11	=busra ash sham
+Bussac-sur-Charente	FR	a	12	=bussac sur charente
+Bussang	FR	e	14	
+Busselton	AU	8d	28	
+Büsserach	CH	gl	14	=busserach
+Bussero	IT	2	21	
+Busseto	IT	1e	18	
+Bussi sul Tirino	IT	61	15	
+Bussière-Galant	FR	a	13	=bussiera e sent nicolau
+Bussière-Dunoise	FR	a	11	=bussiere dunoise
+Bussière-Galant	FR	a	13	=bussiere galant
+Bussière-Poitevine	FR	a	11	=bussiere poitevine
+Bussières	FR	3	12	=bussieres
+Bussigny	CH	b7	21	
+Busso	IT	ft	11	
+Bussolengo	IT	o	24	
+Bussoleno	IT	15	19	
+Bussum	NL	5n	27	
+Bussy-Saint-Georges	FR	p	22	=bussy saint georges
+Bussy-Saint-Georges	FR	p	22	=bussy st georges
+Bustamante	MX	97	18	
+Bustamante	MX	98	14	
+Bustan HaGalil	IL	6b	12	
+Bustarviejo	ES	70	14	
+Buštěhrad	CZ	3p	18	=bustehrad
+Buşteni	RO	5d	23	=busteni
+Bustillo del Páramo	ES	3e	13	=bustillo del paramo
+Busto Arsizio	IT	2	32	
+Busto Garolfo	IT	2	23	
+Buston	TJ	ks	28	
+Bŭston	TJ	ks	24	=buston
+Bŭstonqal’a	TJ	ko	19	=bustonqala
+Bustos	PH	1n	32	
+Bustuchin	RO	aj	18	
+Bushtyno	UA	2s	21	=bustyno
+Buzuluk	RU	f2	32	=busuluk
+Büsum	DE	1x	19	=busum
+Busumbala	GM	er	27	
+Buta Ranquil	AR	n3	15	
+Butag	PH	22	16	
+Butajīra	ET	wq	32	=butajira
+Butaleja	UG	jr	27	
+Butare	RW	c1	31	
+Butazon	PH	3m	17	
+Butcher's Hill	US	24	14	=butchers hill
+Bute	KE	1gp	24	
+Butea	RO	5q	18	
+Butel	MK	q9	29	
+Butemba	UG	dq	25	
+Buteni	RO	8e	18	
+Butenky	UA	5h	15	
+Butera	IT	1r	18	
+Butere	KE	1ag	23	
+Butgenbach	BE	g	19	
+Butha-Buthe	LS	29h	33	=butha buthe
+Buthidaung Town	MM	w2	30	
+Buti	IT	29	15	
+Butiá	BR	18	26	=butia
+Butiama	TZ	ta	24	
+Butig	PH	5f	20	
+Butigui	PH	bp	15	
+Butimanu	RO	5s	16	
+Butjadingen	DE	j	20	
+Butka	RU	6h	17	
+Butler	US	5	24	
+Butler	US	x	21	
+Butler	US	27	19	
+Butler	US	2e	16	
+Butler	US	25	15	
+Butler	US	2r	15	
+Butler	US	1q	14	
+Butler Beach	US	k	19	
+Butner	US	1i	21	
+Butoieşti	RO	ax	18	=butoiesti
+Butor	MD	ru	16	
+Butry-sur-Oise	FR	p	15	=butry sur oise
+Bucha	UA	83	29	=butscha
+Buchach	UA	eb	24	=butschatsch
+Bütschwil	CH	br	17	=butschwil
+Buttapietra	IT	o	18	
+Butte	US	8x	29	
+Butte	US	bi	17	
+Butte	US	8x	29	=butte silver bow
+Büttelborn	DE	1z	23	=buttelborn
+Buttelstedt	DE	2l	13	
+Buttenheim	DE	1	17	
+Buttenwiesen	DE	1	19	
+Butterfly	HK	168	24	
+Butternut Valley	CA	5v	19	
+Butterwick	GB	0	12	
+Butterworth	ZA	6t	30	
+Bütthard	DE	1	12	=butthard
+Buttigliera Alta	IT	15	17	
+Buttigliera d'Asti	IT	15	13	=buttigliera dasti
+Buttisholz	CH	db	16	
+Buttlar	DE	2l	13	
+Buttonwillow	US	6	13	
+Buttrio	IT	53	18	
+Buttstädt	DE	2l	16	=buttstadt
+Büttstedt	DE	2l	11	=buttstedt
+Buttwil	CH	89	12	
+Butubré I	CI	33	23	=butubre i
+Butubut Norte	PH	2y	17	
+Butucu	AW		24	
+Butulan	PH	4p	15	
+Butunduzi	UG	cn	25	
+Buturlino	RU	84	20	
+Buturlinovka	RU	bh	27	
+Buturugeni	RO	93	19	
+Butzbach	DE	1z	26	
+Bützow	DE	3n	21	=butzow
+Buug	PH	6i	21	
+Buulobarde	SO	1tf	25	
+Buur Gaabo	SO	1jb	16	
+Buurhakaba	SO	1s3	28	
+Buus	CH	gs	11	
+Buvrinnes	BE	g	14	
+Buwenge	UG	jr	27	
+Buxerolles	FR	a	22	
+Buxheim	DE	1	16	
+Buxières-les-Mines	FR	3	12	=buxieres les mines
+Buxin	CN	4i	18	
+Buxted	GB	0	14	
+Buxtehude	DE	j	28	
+Buxton	GB	0	25	
+Buxton	US	3f	21	
+Buxton	AU	2j	14	
+Buxton	GB	0	12	
+Buxton	US	1i	12	
+Buxwaha	IN	1b	22	
+Buxy	FR	1j	15	
+Buy	RU	lu	27	
+Buyabod	PH	3z	16	
+Buyale	UG	cn	28	
+Buyende	UG	jr	28	
+Buyeo	KR	v8	32	
+Buyisonto	ZA	4m	22	
+Buynaksk	RU	6c	32	
+Buynichy	BY	iu	18	
+Buyo	CI	33	28	
+Buyo	PH	22	17	
+Buyo	PH	22	16	
+Buyuan	PH	1h	16	
+Büyük Dalyan	TR	ez	14	=buyuk dalyan
+Büyük Kardeş	TR	bq	11	=buyuk kardes
+Büyük Oluklu	TR	qc	11	=buyuk oluklu
+Büyükçat	TR	ez	13	=buyukcat
+Büyükçavuşlu	TR	9n	17	=buyukcavuslu
+Büyükkarabağ	TR	go	11	=buyukkarabag
+Büyükkılıçlı	TR	9n	12	=buyukkilicli
+Büyükköy	TR	7h	12	=buyukkoy
+Buyuklu	TR	jx	11	
+Büyüksofulu	TR	c8	14	=buyuksofulu
+Buza	RO	9g	14	
+Buzaky	UA	b8	11	
+Buzançais	FR	1d	18	=buzancais
+Buzdohanj	HR	g4	13	
+Buzdyak	RU	8m	22	
+Buzen	JP	cb	28	
+Buzescu	RO	6o	19	
+Buzet	HR	nc	16	
+Buzet	BE	g	14	
+Buzet-sur-Baïse	FR	a	12	=buzet sur baise
+Buzet-sur-Tarn	FR	h	14	=buzet sur tarn
+Buzhakan	AM	g9	13	
+Buzhake	CN	5j	27	
+Buzhanka	UA	9i	14	
+Buzhuang	CN	54	30	
+Buzi	TW	d4	29	
+Búzi	MZ	191	24	=buzi
+Buziaş	RO	7w	22	=buzias
+Bužim	BA	5p	20	=buzim
+Buzin	HR	rw	11	
+Buzinove	UA	2p	11	
+Buzke	UA	63	13	
+Buznea	RO	5q	12	
+Buzō	JP	av	24	=buzo
+Buzoeşti	RO	66	21	=buzoesti
+Buzovna	AZ	ky	26	
+Buzovytsya	UA	3s	13	
+Buzuluk	RU	f2	32	
+Buzurg	IN	1b	24	
+Buzzards Bay	US	1g	17	
+Bwambarangwe	BI	228	20	
+Bwangé	CI	95	12	=bwange
+Bweyogerere	UG	dq	23	
+Bwiam	GM	er	17	
+Bwizibwera	UG	cn	32	
+Byādgi	IN	26	27	=byadgi
+Byahoml’	BY	jf	15	=byahoml
+Byakabanda	UG	dq	21	
+Byala	BG	wd	16	
+Byala Cherkva	BG	we	16	
+Byala Slatina	BG	13z	22	
+Byaroza	BY	j6	28	
+Byarozawka	BY	js	23	
+Byasanagar	IN	41	30	
+Byauk Yoe	MM	38	13	
+Byblos	LB	18g	26	
+Bykhov	BY	iu	25	=bychau
+Bychawa	PL	6u	19	
+Byczyna	PL	9r	17	
+Byelaazyorsk	BY	j6	22	
+Byera Village	VC	1dj	12	
+Byers	US	4g	12	
+Byesville	US	r	15	
+Byfield	GB	0	12	
+Byhalia	US	4k	12	
+Bykhiv	UA	b8	12	
+Bykhov	BY	iu	25	
+Bykivka	UA	do	14	
+Bykivnia	UA	152	16	
+Bykov	RU	ht	18	
+Bykovo	RU	2v	22	
+Bykovo	RU	em	21	
+Bykovo	RU	2v	14	
+Bylas	US	4h	14	
+Bylbasivka	UA	4q	19	
+Bylym	RU	ea	14	
+Byndoor	IN	26	25	
+Byng	US	3k	12	
+Bynum	US	2r	14	
+Byram	US	4k	23	
+Byram	US	4z	18	
+Byram	GB	0	13	
+Byrlivka	UA	9i	14	
+Byrnes Mill	US	27	16	
+Byron	US	2a	19	
+Byron	US	25	19	
+Byron	US	n	17	
+Byron	US	c	15	
+Byron	US	6	12	
+Byron Center	US	1k	19	
+Byšice	CZ	3p	13	=bysice
+Byske	SE	ic	14	
+Býšť	CZ	bd	12	=byst
+Bystra	PL	2w	17	
+Bystra	PL	28	16	
+Bystra	PL	28	13	
+Bystrany	SK	fh	17	
+Bystřany	CZ	9h	14	=bystrany
+Bystrc	CZ	46	26	
+Bystré	CZ	bd	13	=bystre
+Bystré	CZ	bd	13	=bystre u policky
+Bystřec	CZ	bd	11	=bystrec
+Bystričany	SK	a7	14	=bystricany
+Bystřice	CZ	5x	19	=bystrice
+Bystřice	CZ	3p	18	=bystrice
+Bystřice nad Pernštejnem	CZ	cl	21	=bystrice nad pernstejnem
+Bystřice pod Hostýnem	CZ	8k	21	=bystrice pod hostynem
+Bystrogorskiy	RU	86	17	
+Bystrom	US	6	18	
+Bystryanka	RU	7g	14	
+Bystrytsia	UA	2s	11	
+Bystrytsia	UA	9o	11	
+Bystryy Istok	RU	7g	18	
+Bystrzyca	PL	4j	15	
+Bystrzyca Kłodzka	PL	4j	22	=bystrzyca klodzka
+Bytča	SK	ai	24	=bytca
+Bytkiv	UA	9o	18	
+Bytnica	PL	b5	12	
+Bytosh’	RU	dp	18	=bytoch
+Bytom Odrzański	PL	b5	18	=bytom odrzanski
+Bytosh’	RU	dp	18	=bytos
+Bytosh’	RU	dp	18	=bytosch
+Bytosh’	RU	dp	18	=bytosh
+Bytów	PL	6f	25	=bytow
+Byumba	RW	f1	33	
+Byurakan	AM	hm	18	
+Byuravan	AM	ao	12	
+Byureghavan	AM	g9	23	
+ByWard Market	CA	2g	16	
+Bywong	AU	2j	12	
+Bzenec	CZ	46	18	
+Bzibta	GE	fy	19	
+Bzince pod Javorinou	SK	a7	14	
+Bzipi	GE	fy	19	
+Bzou	MA	gu	18	
+Bahramtepe	AZ	21i	21	=bəhramtəpə
+Barda	AZ	1z4	33	=bərdə
+C-32 (Licenciado Francisco Trujillo Gurría)	MX	3w	18	=c 32 licenciado francisco trujillo gurria
+C-41 (Licenciado Carlos A. Madrazo)	MX	3w	17	=c 41 licenciado carlos a madrazo
+C.A. Rosetti	RO	d5	13	=c a rosetti
+Cà Dè Fabbri	IT	1e	14	=ca de fabbri
+Ca' degli Oppi	IT	o	12	=ca degli oppi
+Ca' di Sola	IT	1e	11	=ca di sola
+Cadolive	FR	1m	15	=ca doliva
+Ca' Rainati	IT	o	14	=ca rainati
+Ca' Savio	IT	o	19	=ca savio
+Ca' Tiepolo	IT	o	17	=ca tiepolo
+Caabiangan	PH	2y	15	
+Caaguazú	PY	yb	30	=caaguazu
+Caapiranga	BR	bc	23	
+Caaporã	BR	42	26	=caapora
+Caapucú	PY	10w	15	=caapucu
+Caarapó	BR	aw	27	=caarapo
+Caatiba	BR	1o	20	
+Caazapá	PY	19u	30	=caazapa
+Caba	PH	2y	18	
+Cabacao	PH	3z	18	
+Cabaceiras	BR	42	19	
+Cabaceiras do Paraguaçu	BR	1o	25	=cabaceiras do paraguacu
+Cabacungan	PH	1h	20	
+Cabacuñgan	PH	3m	16	=cabacungan
+Cabadbaran	PH	6m	27	
+Cabadbaran	PH	6m	27	=cabadbaran city
+Cabadiangan	PH	1h	17	
+Cabagan	PH	43	26	
+Cabaiguán	CU	110	30	=cabaiguan
+Cabaj-Čápor	SK	7s	18	=cabaj capor
+Cabalaoangan	PH	2y	16	
+Cabalawan	PH	23	16	
+Cabalitian	PH	2y	15	
+Caballococha	PE	vr	22	
+Cabaluay	PH	6i	17	
+Caban	PR	1lt	18	
+Cabanac-et-Villagrains	FR	a	13	=cabanac e vilagrans
+Cabanac-et-Villagrains	FR	a	13	=cabanac et villagrains
+Cabañas	CU	wm	19	=cabanas
+Cabañas	GT	16i	19	=cabanas
+Cabañas de la Sagra	ES	36	14	=cabanas de la sagra
+Cabanas de Tavira	PT	e8	12	
+Cabanas de Torres	PT	74	11	
+Cabanas de Viriato	PT	m3	13	
+Cabanbanan	PH	1w	18	
+Cabanes	ES	2t	16	
+Cabangahan	PH	23	17	
+Cabangahan	PH	3u	16	
+Cabangan	PH	1n	16	
+Cabanglasan	PH	3u	19	
+Cabanillas del Campo	ES	36	20	
+Cabannes	FR	1m	18	
+Cabannungan Second	PH	43	15	
+Cabano	PH	1h	19	
+Cabano	CA	1p	17	
+Cabaret	HT	rk	18	
+Cabariot	FR	a	12	
+Cabaritan East	PH	43	22	
+Cabarlah	AU	4c	11	
+Cabarroguis	PH	43	20	
+Cabasakan	PH	23	12	
+Cabasse	FR	1m	13	
+Cabatang	PH	1w	18	
+Cabatuan	PH	1h	20	
+Cabatuan	PH	3m	15	
+Cabay	PH	1w	17	
+Cabay	PH	3m	15	
+Cabayangan	PH	4p	24	
+Cabayaoasan	PH	1n	16	
+Cabazon	US	6	15	
+Cabcab	PH	22	16	
+Cabcaben	PH	1n	20	
+Caudete	ES	36	22	=cabdet
+Cabeça Gorda	PT	ms	13	=cabeca gorda
+Cabeceira Grande	BR	f	20	
+Cabeceiras	BR	3j	21	
+Cabeceiras de Basto	PT	b0	25	
+Cabeceiras do Piauí	BR	48	22	=cabeceiras do piaui
+Cabecera de Indígenas	MX	7	11	=cabecera de indigenas
+Cabecicos	ES	ad	14	
+Cabedelo	BR	42	31	
+Cabestany	FR	h	22	
+Căbeşti	RO	6q	15	=cabesti
+Cabeza de Toro	MX	v	17	
+Cabeza del Buey	ES	56	19	
+Cabeza la Vaca	ES	56	13	
+Cabezas	MX	l	20	
+Cabezón	ES	3e	15	=cabezon
+Cabezón de la Sal	ES	f6	21	=cabezon de la sal
+Cabezuela del Valle	ES	56	15	
+Cabiao	PH	1n	30	
+Cabiate	IT	2	21	
+Cabiche	LC	11y	12	
+Cabiguan	PH	22	15	
+Cabilao	PH	1h	16	
+Cabilauan	PH	1h	15	
+Cabildo	CL	im	25	
+Cabin John	US	24	15	
+Cabinteely	IE	51	22	
+Cabinuangan	PH	4p	22	
+Cabiraoan	PH	43	16	
+Cabitan	PH	22	17	
+Cabittaogan	PH	2y	15	
+Cabixi	BR	ex	19	
+Cable Bay	NZ	o1	12	
+Boujdour	EH		29	=cabo bojador
+Cape Canaveral	US	k	22	=cabo canaveral
+Cabo de Palos	ES	ad	11	
+Cabo Rojo	PR	1ho	26	
+Cabo Ruivo	PT	74	19	
+Cabo Verde	BR	f	23	
+Cabodiongan	PH	3m	16	
+Cabog	PH	1n	16	
+Cabognon	PH	22	15	
+Cabool	US	27	15	
+Cabot	US	49	26	
+Cabouco	PT	f5	14	
+Cabourg	FR	12	17	
+Cabra	ES	y	26	
+Cabra	IE	51	18	
+Cabra	PH	3z	17	
+Čabra	XK	15f	12	=cabra
+Cabra del Santo Cristo	ES	y	15	
+Cabral	DO	v3	23	
+Cabrália Paulista	BR	u	18	=cabralia paulista
+Cabras	IT	37	21	
+Cabrera	DO	1ev	19	
+Cabrera	CO	8v	14	
+Cabrera de Mar	ES	2q	18	
+Cabrerizos	ES	3e	16	
+Cabrero	CL	j5	27	
+Cabreúva	BR	u	29	=cabreuva
+Cabricán	GT	ni	27	=cabrican
+Cabrières	FR	h	12	=cabrieres
+Cabriès	FR	1m	21	=cabries
+Cabrils	ES	2q	21	
+Cabris	FR	1m	13	
+Cabrobó	BR	52	28	=cabrobo
+Cabucgayan	PH	3m	16	
+Cabugao	PH	2y	20	
+Cabugao	PH	1h	18	
+Cabugao	PH	22	16	
+Cabul-an	PH	23	17	=cabul an
+Cabulay	PH	43	16	
+Cabungan	PH	2y	16	
+Caburan	PH	4p	23	
+Cabusao	PH	22	15	
+Cabuyaro	CO	me	13	
+Cacabelos	ES	3e	19	
+Caçador	BR	2n	32	=cacador
+Cacahoatán	MX	v	25	=cacahoatan
+Cacahuatal	MX	l	13	
+Cacalchen	MX	4t	20	
+Cacalomacán	MX	7	23	=cacalomacan
+Cacalotán	MX	45	14	=cacalotan
+Cacalotenango	MX	1l	14	
+Cacaloxúchitl	MX	m	16	=cacaloxuchitl
+Cacalutla	MX	1l	14	
+Cacao	PR	1w6	14	
+Cacao	MX	dc	14	
+Cacaopera	SV	1f1	15	
+Caçapava do Sul	BR	18	28	=cacapava do sul
+Cacaté	MX	v	12	=cacate
+Cacaulândia	BR	ex	18	=cacaulandia
+Caccamo	IT	1r	20	
+Xagħra	MT	2d3	21	=caccia
+Caccuri	IT	2k	12	
+Çaçe	TM	f4	19	=cace
+Cacém	PT	74	33	=cacem
+Cacequi	BR	18	23	
+Cáceres	ES	56	34	=caceres
+Cáceres	BR	6l	32	=caceres
+Cáceres	CO	7p	20	=caceres
+Cachan	FR	p	27	
+Cacharí	AR	58	18	=cachari
+Cache	US	3k	16	
+Cache Creek	CA	4d	11	
+Cacheu	GW	19v	26	
+Cachi	AR	dd	16	
+Cachipay	CO	8v	18	
+Cáchira	CO	jv	16	=cachira
+Cachoeira	BR	1o	29	
+Cachoeira Alta	BR	3j	23	
+Cachoeira da Prata	BR	f	17	
+Cachoeira de Goiás	BR	3j	13	=cachoeira de goias
+Cachoeira da Prata	BR	f	17	=cachoeira de macacos
+Cachoeira de Minas	BR	f	23	
+Cachoeira de Pajeú	BR	f	22	=cachoeira de pajeu
+Cachoeira do Arari	BR	68	26	
+Cachoeira do Piriá	BR	68	25	=cachoeira do piria
+Cachoeira do Sul	BR	18	32	
+Cachoeira dos Índios	BR	42	22	=cachoeira dos indios
+Cachoeira Dourada	BR	3j	21	
+Cachoeira Dourada	BR	f	15	
+Cachoeira Paulista	BR	u	27	
+Cachoeiras de Macacu	BR	7t	31	
+Cachoeirinha	BR	52	25	
+Cachón	DO	v3	14	=cachon
+Čachtice	SK	a7	17	=cachtice
+Cacia	PT	c9	20	
+Cacica	RO	5o	19	
+Cacilhas	PT	gk	20	
+Cacimba de Areia	BR	42	17	
+Cacimba de Dentro	BR	42	25	
+Cacimbas	BR	42	20	
+Cacimbinhas	BR	8l	22	
+Čačinci	HR	16f	15	=cacinci
+Cacine	GW	1xk	12	
+Cacique Doble	BR	18	18	
+Căciulați	RO	ch	13	=caciulati
+Cacoal	BR	ex	32	
+Cacocum	CU	14u	30	
+Cacolo	AO	1jd	23	
+Caconda	AO	14x	24	
+Caconde	BR	u	25	
+Cacongo	AO	1mj	24	
+Cácota	CO	jv	14	=cacota
+Cacouna	CA	1p	14	
+Cactus	US	9	17	
+Cactus	US	9	16	
+Cactus Flat	US	4h	13	
+Caçu	BR	3j	24	=cacu
+Cacuia	BR	7t	22	
+Caculé	BR	1o	26	=cacule
+Cacuso	AO	10q	29	
+Cadafais	PT	74	13	
+Cadagmayan Norte	PH	1h	15	
+Cadale	SO	1us	19	
+Cadalen	FR	h	12	
+Cadaqués	ES	2q	16	=cadaques
+Cadaujac	FR	a	19	
+Cadaval	PT	74	25	
+Čadca	SK	ai	27	=cadca
+Caddens	AU	2j	13	
+Caddington	GB	0	16	
+Caddo	US	3k	11	
+Caddo Mills	US	9	13	
+Cade	US	35	14	
+Cadè-Gaida	IT	1e	14	=cade gaida
+Cadea	RO	6q	12	
+Cadegliano-Viconago	IT	2	13	=cadegliano viconago
+Cadelbosco di Sopra	IT	1e	20	
+Cadelbosco di Sotto	IT	1e	13	
+Cadempino	CH	ej	12	
+Caden	FR	s	13	
+Cadenabbia	IT	2	11	
+Cadenazzo	CH	ej	14	
+Cadenberge	DE	j	17	
+Cadenet	FR	1m	18	
+Cadereyta	MX	97	31	
+Cadereyta de Montes	MX	4n	24	
+Cadereyta Jiménez	MX	97	32	=cadereyta jimenez
+Caderousse	FR	1m	16	
+Cádiar	ES	y	13	=cadiar
+Cadillac	US	1k	23	
+Cadillac	FR	a	16	
+Cadine	IT	4v	13	
+Caditaan	PH	22	16	
+Cadiz	US	r	18	
+Cadiz	US	3g	17	
+Cadlan	PH	22	18	
+Cadnam	GB	0	14	
+Cadolive	FR	1m	15	
+Cadolzburg	DE	1	22	
+Cadoneghe	IT	o	16	
+Cadorago-Caslino al Piano	IT	2	20	=cadorago caslino al piano
+Cadott	US	1q	13	
+Cadreita	ES	c0	15	
+Cadrete	ES	82	15	
+Cadrezzate	IT	2	13	
+Cadro	CH	ej	13	
+Caém	BR	1o	22	=caem
+Caerano di San Marco	IT	o	20	
+Caergwrle	GB	39	18	
+Holyhead	GB	39	23	=caergybi
+Caerleon	GB	39	21	
+Caernarfon	GB	39	23	
+Caerphilly	GB	39	27	
+Caerwent	GB	39	12	
+Caesarea	IL	g1	19	
+Caëstre	FR	b	14	=caestre
+Caetanópolis	BR	f	23	=caetanopolis
+Caetanos	BR	1o	24	
+Caeté	BR	f	28	=caete
+Caetés	BR	52	27	=caetes
+Caetité	BR	1o	30	=caetite
+Cafarnaum	BR	1o	25	
+Cafasse	IT	15	15	
+Cafayate	AR	dd	24	
+Capitão Andrade	BR	f	18	=cafe
+Cafe	PH	1n	15	
+Cafeara	BR	1v	16	
+Cafelândia	BR	1v	25	=cafelandia
+Cafelândia	BR	u	24	=cafelandia
+Cafezal do Sul	BR	1v	18	
+Cafunfo	AO	184	32	
+Cagamotan	PH	3m	16	
+Cagayancillo	PH	3z	20	
+Cagbang	PH	1h	17	
+Cagdianao	PH	6m	16	
+Cage Mazumbo	AO	lr	24	
+Caggiano	IT	17	13	
+Kagio	KE	17y	24	=cagio
+Çağlayancerit	TR	vg	25	=caglayancerit
+Cagli	IT	4r	19	
+Cagmanaba	PH	22	16	
+Cagnac-les-Mines	FR	h	15	=cagnac les mines
+Cagnano Varano	IT	2u	21	
+Cagnes-sur-Mer	FR	1m	29	=cagnes sur mer
+Cagno	IT	2	14	
+Cagny	FR	12	13	
+Cagny	FR	b	13	
+Chagoda	RU	h6	20	=cagoda
+Cagsiay	PH	1w	22	
+Cahaba Heights	US	2r	19	
+Cahabón	GT	uz	19	=cahabon
+Cahagnes	FR	12	12	
+Cahama	AO	1mv	31	
+Caherconlish	IE	a2	13	
+Cahersiveen	IE	a2	11	
+Cahir	IE	a2	17	
+Cahersiveen	IE	a2	11	=cahirciveen
+Cahokia	US	n	24	
+Cahors	FR	h	27	
+Cahuanuyo	PE	gf	18	
+Cahuatache	MX	1l	13	
+Cahul	MD	1sg	32	
+Cahuzac-sur-Vère	FR	h	11	=cahuzac sur vere
+Cái Đôi Vàm	VN	s3	29	=cai doi vam
+Cái Răng	VN	s4	33	=cai rang
+Caia	MZ	191	26	
+Caiabu	BR	u	17	
+Caiana	BR	f	19	
+Caianello	IT	17	14	
+Căianu Mic	RO	ap	19	=caianu mic
+Căianu Mic	RO	9g	15	=caianu mic
+Caiapônia	BR	3j	25	=caiaponia
+Caiazzo	IT	17	16	
+Caibarién	CU	q1	30	=caibarien
+Caibaté	BR	18	18	=caibate
+Caibi	BR	2n	20	
+Caibiran	PH	3m	20	
+Caicara	VE	1b8	27	
+Caiçara	BR	42	20	=caicara
+Caiçara	BR	18	19	=caicara
+Caicara del Orinoco	VE	dx	32	
+Caiçara do Norte	BR	5a	20	=caicara do norte
+Caiçara do Rio do Vento	BR	5a	17	=caicara do rio do vento
+Caicedo	CO	7p	14	
+Caicedonia	CO	gn	29	
+Caicó	BR	5a	31	=caico
+Caidian	CN	e1	31	
+Caigangan	PH	3z	15	
+Caijia	CN	i	29	
+Caijiagang	CN	i	28	
+Caijiapu	CN	7f	13	
+Cailloux-sur-Fontaines	FR	3	15	=cailloux sur fontaines
+Cailungo	SM	1sc	14	
+Caimancito	AR	qb	19	
+Caimanero	MX	45	14	
+Caimanero	MX	45	13	
+Caimbambo	AO	sx	24	
+Caimito	CO	o6	17	
+Caimito	PA	dy	11	
+Caimito	PA	lh	11	
+Câinenii Mici	RO	8y	16	=cainenii mici
+Caino	IT	2	14	
+Caió	GW	19v	13	=caio
+Čair	MK	q9	32	=cair
+Caira	IT	2h	13	
+Cairate	IT	2	17	
+Cairima	CN	20	19	
+Cairneyhill	GB	16	15	
+Cairnryan	GB	16	17	
+Cairo	US	25	23	
+Cairo	US	n	15	
+Cairo	US	c	13	
+Cairo Montenotte	IT	77	21	
+Cairon	FR	12	13	
+Cairu	BR	1o	25	
+Cais do Pico	PT	f5	17	
+Caissargues	FR	h	17	
+Caister-on-Sea	GB	0	21	=caister on sea
+Caistor	GB	0	15	
+Caiuá	BR	u	19	=caiua
+Căiuți	RO	65	14	=caiuti
+Caivano	IT	17	28	
+Caja de Agua	MX	7	13	
+Caja Seca	VE	o7	28	
+Cajabamba	PE	14d	23	
+Cajahs Mountain	US	1i	16	
+Cajamar	BR	u	34	
+Cajamarca	CO	dk	22	
+Cajapió	BR	44	23	=cajapio
+Cájar	ES	y	18	=cajar
+Cajarc	FR	h	12	
+Cajari	BR	44	24	
+Cajaruro	PE	bc	20	
+Cajati	BR	u	27	
+Cajazeiras	BR	42	31	
+Cajazeiras do Piauí	BR	48	16	=cajazeiras do piaui
+Cajazeirinhas	BR	42	16	
+Cajelitos	MX	1l	13	
+Čajetina	RS	67	16	=cajetina
+Cajibío	CO	if	18	=cajibio
+Cajicá	CO	8v	31	=cajica
+Cajimos	PH	3z	16	
+Cajititlán	MX	1t	19	=cajititlan
+Čajniče	BA	9u	19	=cajnice
+Cajobi	BR	u	22	
+Cajolá	GT	ni	17	=cajola
+Cajueiro	BR	8l	24	
+Cajueiro	BR	8l	24	
+Cajueiro	BR	5a	18	
+Cajueiro da Praia	BR	48	21	
+Cajuri	BR	f	18	
+Cajuru	BR	u	26	
+Cajvana	RO	5o	21	
+Čakajovce	SK	7s	12	=cakajovce
+Çakılköy	TR	9n	16	=cakilkoy
+Çakırbey	TR	j3	12	=cakirbey
+Çakırca	TR	gv	12	=cakirca
+Çakırkaş	TR	wv	12	=cakirkas
+Çakırkaya	TR	ca	12	=cakirkaya
+Çakırlı	TR	gv	14	=cakirli
+Çakış	TR	7h	14	=cakis
+Ćaklovici Gornji	BA	5p	13	=caklovici gornji
+Çakmak	TR	ca	12	=cakmak
+Čakovec	HR	l9	28	=cakovec
+Čakovice	CZ	ee	23	=cakovice
+Cala	ZA	6t	24	
+Cala Gonone	IT	37	13	
+Cala Norte	MX	m	12	
+Cala Rajada	ES	af	20	
+Cala Sur	MX	m	15	
+Calaba	PH	1n	18	
+Calaba	PH	bp	15	
+Calabaca	PH	22	16	
+Calabanga	PH	22	32	
+Calabasa	PH	6i	15	
+Calabash	US	1i	15	
+Calabazar de Sagua	CU	q1	22	
+Calabritto	IT	17	14	
+Calabugao	PH	3u	20	
+Calaca	PH	1w	28	
+Călacea	RO	6q	12	=calacea
+Calaceite	ES	82	12	=calaceit
+Calaceite	ES	82	12	
+Calachuchi	PH	22	15	
+Calaf	ES	2q	17	
+Calafat	RO	6x	26	
+Calafell	ES	2q	26	
+Calafindeşti	RO	5o	20	=calafindesti
+Calahorra	ES	j8	26	=calagurris
+Calahorra	ES	j8	26	
+Calai	AO	1sr	21	
+Calais	FR	b	32	
+Calais	US	3f	16	
+Calalzo di Cadore	IT	o	15	
+Calamagui East	PH	43	16	
+Calamanda	MX	4n	14	
+Calamar	CO	dx	23	
+Calamar	CO	1ne	18	
+Calamba	PH	3u	20	
+Calamba	PH	23	16	
+Calamba	PH	6m	16	
+Calamocha	ES	82	18	
+Calamonaci	IT	1r	13	
+Calamonte	ES	56	20	
+Calampisauan	PH	1h	15	
+Calamundingan	PH	3z	15	
+Călan	RO	bx	24	=calan
+Calañas	ES	y	18	=calanas
+Calancuasan Norte	PH	1n	15	
+Calanda	ES	82	17	
+Calandula	AO	10q	21	
+Calandula	AO	18h	21	
+Calangain	PH	1n	15	
+Calangianus	IT	37	18	
+Calantac	PH	43	15	
+Calantas	PH	1n	18	
+Calantas	PH	1w	15	
+Calaoagan	PH	43	15	
+Calape	PH	23	17	
+Calape	PH	1h	16	
+Calape	PH	23	16	
+Calape	PH	3m	16	
+Calapor	IN	ar	24	
+Călăraşi	MD	1zs	28	=calarasi
+Călăraşi	RO	aq	24	=calarasi
+Călăraşi	RO	6x	21	=calarasi
+Călăraşi	RO	7l	19	=calarasi
+Călăraşi	RO	9g	16	=calarasi
+Calarcá	CO	zc	33	=calarca
+Calascibetta	IT	1r	17	
+Calasetta	IT	37	15	
+Calasgasan	PH	22	15	
+Calasparra	ES	ad	22	
+Calatabiano	IT	1r	18	
+Calatafimi	IT	1r	18	
+Calatagan	PH	1w	24	
+Calatagan	PH	22	20	
+Calatayud	ES	82	25	=calataiud
+Calatayud	ES	82	25	
+Călăţele	RO	9g	17	=calatele
+Calatorao	ES	82	16	
+Calatrava	PH	1h	22	
+Calatrava	PH	3z	15	
+Calatugas	PH	3z	18	
+Kalawa	DE	3y	22	=calau
+Calauag	PH	1w	31	
+Calauag	PH	3z	18	
+Calauan	PH	1w	32	
+Calaya	PH	1h	16	
+Calayaan	PH	1n	15	
+Calbayog City	PH	3m	31	
+Calbe	DE	2b	23	
+Calbe	DE	2b	23	=calbe an der saale
+Calberlah	DE	j	19	
+Calbiga	PH	3m	16	
+Calbuco	CL	p3	28	
+Calca	PE	gf	22	
+Calçado	BR	52	23	=calcado
+Calcahualco	MX	l	12	
+Calcara	IT	1e	15	
+Calcehtok	MX	4t	13	=calcehtoc
+Calcehtok	MX	4t	13	
+Calceranica al Lago	IT	4v	12	
+Calceta	EC	vs	25	
+Calchani	BO	ov	11	
+Calchaquí	AR	bs	22	=calchaqui
+Calci	IT	29	18	
+Chalkída	GR	92	31	=calcide
+Calcinaia	IT	29	16	
+Calcinate	IT	2	19	
+Calcinato	IT	2	21	
+Calcinelli	IT	4r	19	
+Calcio	IT	2	18	
+Chalkída	GR	92	31	=calcis
+Calcium	US	c	17	
+Calco	IT	2	16	
+Calçoene	BR	rz	23	=calcoene
+Calcot	GB	0	22	
+Calcutta	ZA	4m	28	
+Calcutta	US	r	17	
+Calcutta	SR	1qd	13	
+Căldăraru	RO	66	17	=caldararu
+Căldăraru	RO	ch	12	=caldararu
+Căldărăști	RO	78	14	=caldarasti
+Caldaro sulla Strada del Vino	IT	4v	20	
+Caldarola	IT	4r	12	
+Caldas	CO	7p	33	
+Caldas	BR	f	24	
+Caldas Brandão	BR	42	19	=caldas brandao
+Caldas da Rainha	PT	eh	28	
+Caldas de Reis	ES	4b	22	
+Caldas de Vizela	PT	b0	22	
+Caldas Novas	BR	3j	34	
+Caldazinha	BR	3j	18	
+Caldeirão Grande	BR	1o	23	=caldeirao grande
+Caldeirão Grande do Piauí	BR	48	19	=caldeirao grande do piaui
+Caldelas	PT	b0	19	
+Calden	DE	1z	21	
+Caldera	CL	16q	24	
+Calderara di Reno	IT	1e	20	
+Calderbank	GB	16	13	
+Caldercruix	GB	16	15	
+Calderino	IT	1e	18	
+Calderitas	MX	dc	19	
+Caldes de Montbui	ES	2q	25	
+Caldicot	GB	39	22	
+Caldierino-Rota	IT	o	12	=caldierino rota
+Caldiero	IT	o	19	
+Caldine	IT	29	15	
+Caldogno-Rettorgole-Cresole	IT	o	22	=caldogno
+Caldogno-Rettorgole-Cresole	IT	o	22	=caldogno rettorgole cresole
+Caldonazzo	IT	4v	16	
+Caldono	CO	if	18	
+Caldwell	US	9j	31	
+Caldwell	US	x	21	
+Caldwell	US	9	19	
+Caldwell	US	r	15	
+Caldwell	US	4o	11	
+Calebasses	MU	qm	18	
+Caledon	CA	2g	32	
+Caledon	ZA	6e	24	
+Caledon East	CA	2g	18	
+Caledonia	US	1q	26	
+Caledonia	US	2a	17	
+Caledonia	US	c	15	
+Caledonia	US	1k	13	
+Caledonia	BZ	s5	13	
+Caledonia	US	4k	11	
+Calendário	PT	b0	23	=calendario
+Calenzana	FR	f7	14	
+Calenzano	IT	29	23	
+Calepaan	PH	2y	18	
+Caleppio	IT	2	16	
+Calera	US	2r	23	
+Calera	US	3k	15	
+Calera Chica	MX	5m	19	
+Calera de León	ES	56	11	=calera de leon
+Calera y Chozas	ES	36	18	
+Caleras	MX	ip	14	
+Caleras de Amexhe	MX	19	14	=caleras de ameche
+Caleras de Amexhe	MX	19	14	
+Calería	MX	l	18	=caleria
+Calerno	IT	1e	15	
+Calero	PH	23	17	
+Caleta de Carquín	PE	jl	19	=caleta de carquin
+Caleta Olivia	AR	nk	30	
+Caleufú	AR	hz	15	=caleufu
+Calexico	US	6	29	
+Calhau	CV	1qc	12	
+Calheta de São Miguel	CV	1kn	24	=calheta
+Calheta	PT	f5	17	
+Calheta	PT	j9	13	
+Calheta	CV	22u	11	
+Calheta de São Miguel	CV	1kn	24	=calheta de sao miguel
+Calhoun	US	25	25	
+Calhoun City	US	4k	14	
+Calhoun Falls	US	3i	14	
+Calibishie	DM	w3	11	
+Calibungan	PH	1n	15	
+Calibutbut	PH	1n	19	
+Calice Ligure	IT	77	11	
+Calichar Palma Sola	MX	l	14	
+Cúlico 2da. Sección	MX	3w	13	=calico primera seccion
+Calico Rock	US	49	14	
+Calidñgan	PH	23	17	=calidngan
+Cálido	MX	v	12	=calido
+Caliente	US	cw	11	
+Califon	US	x	11	
+Califórnia	BR	1v	21	=california
+California	TT	1dm	16	
+California	MX	73	11	
+California City	US	6	23	
+Càlig	ES	2t	13	=calig
+Calilayan	PH	1w	16	
+Calilegua	AR	qb	19	
+Călimăneşti	RO	8y	22	=calimanesti
+Calimaya de Díaz González	MX	7	24	=calimaya de diaz gonzalez
+Calimera	IT	2u	20	
+Calimesa	US	6	21	
+Calimete	CU	rf	27	
+Călina	RO	8y	14	=calina
+Calinaoan Malasin	PH	43	15	
+Călineşti	RO	66	23	=calinesti
+Călineşti	RO	6o	19	=calinesti
+Călineşti	RO	8i	18	=calinesti
+Călinești	RO	6a	13	=calinesti
+Călinești	RO	5o	12	=calinesti
+Călineşti-Oaş	RO	9t	19	=calinesti oas
+Calingasta	AR	kr	16	
+Calingcuan	PH	1n	17	
+Kálymnos	GR	i3	23	=calino
+Calinog	PH	1h	19	
+Calintaan	PH	3z	23	
+Calipan	MX	m	18	
+Calipatria	US	6	21	
+Çalışkan	TR	h4	17	=caliskan
+Calistoga	US	6	19	
+Calitri	IT	17	18	
+Calituban	PH	23	18	
+Calitzdorp	ZA	6e	19	
+Calixtlahuaca	MX	7	21	
+Calizo	PH	1h	17	
+Calizzano	IT	77	12	
+Calkiní	MX	bk	25	=calkini
+Callac	FR	s	15	
+Callaguip	PH	2y	15	
+Callahan	US	k	12	
+Callala Bay	AU	2j	15	
+Callan	IE	51	15	
+Callanca	PE	gf	18	
+Callander	CA	2g	18	
+Callander	GB	16	16	
+Callantsoog	NL	5n	15	
+Callas	FR	1m	13	
+Callaway	US	k	24	
+Calle Larga	CL	im	23	
+Calle Real	MX	7	12	
+Callejones	HN	fm	11	
+Callenberg	DE	1f	19	
+Callender	US	6	12	
+Callian	FR	1m	16	
+Calliano	IT	4v	13	
+Calliaqua	VC	18u	26	
+Callington	GB	0	19	
+Calliope	AU	4c	19	
+Callosa de Segura	ES	2t	25	
+Calmar	CA	7b	15	
+Calmasino	IT	o	11	
+Călmăţuiu	RO	6o	17	=calmatuiu
+Calmeca	MX	m	18	
+Calmon	BR	2n	17	
+Calmont	FR	h	14	
+Calmont	FR	h	14	
+Caln	US	5	13	
+Calnali	MX	1s	18	
+Calne	GB	0	25	
+Câlnic	RO	90	17	=calnic
+Câlnic	RO	9z	13	=calnic
+Calò	IT	2	12	=calo
+Caloc-an	PH	6m	17	=caloc an
+Calodyne	MU	qn	20	
+Calog Norte	PH	43	16	
+Calolbon	PH	22	19	
+Calolziocorte	IT	2	24	
+Calomboyan	PH	2y	16	
+Calomfirești	RO	6o	12	=calomfiresti
+Calonamba	AO	14x	24	
+Calongbuyan	PH	2y	15	
+Calonge	ES	2q	22	
+Calonge	ES	af	11	
+Calonne-Ricouart	FR	b	20	=calonne ricouart
+Calonne-sur-la-Lys	FR	b	13	=calonne sur la lys
+Calopăr	RO	6x	14	=calopar
+Calotmul	MX	4t	17	
+Caloto	CO	if	21	
+Caloundra	AU	4c	33	
+Čalovec	SK	7s	12	=calovec
+Caloveto	IT	2k	12	
+Calozzo	IT	2	11	
+Calpanería Atezquilla	MX	m	11	=calpaneria atezquilla
+Çalpınar	TR	bq	12	=calpinar
+Calpulalpan	MX	5k	29	
+Calsib	PH	2y	15	
+Caltabellotta	IT	1r	17	
+Caltagirone	IT	1r	28	
+Caltana	IT	o	16	
+Caltanissetta	IT	1r	32	
+Caltavuturo	IT	1r	18	
+Çaltı	TR	11u	11	=calti
+Caltignaga	IT	15	14	
+Caltimacán	MX	1s	13	=caltimacan
+Caltrano	IT	o	15	
+Caltzontzin	MX	1c	19	
+Calubcub Dos	PH	1w	19	
+Călugăreni	RO	93	21	=calugareni
+Călugăreni	RO	5d	14	=calugareni
+Călui	RO	6a	13	=calui
+Caluire-et-Cuire	FR	3	29	=caluire et cuire
+Calulo	AO	ue	29	
+Calumbi	BR	52	19	
+Calumboyan	PH	23	15	
+Calumet City	US	n	28	=calumet
+Calumet	US	5	12	
+Calumet City	US	n	28	
+Calumet Park	US	n	21	
+Calumpang	PH	jn	24	
+Calumpang	PH	1n	18	
+Calumpang	PH	1w	17	
+Calumpang	PH	1w	15	
+Calumpang	PH	1w	15	
+Caluquembe	AO	14x	27	
+Calusco d'Adda	IT	2	21	=calusco dadda
+Caluso	IT	15	19	
+Caluula	SO	16t	21	
+Calvanico	IT	17	13	
+Calvario Buenavista	MX	7	14	
+Calvario del Carmen	MX	7	18	
+Calvarrasa de Abajo	ES	3e	11	
+Calvatone	IT	2	12	
+Calvello	IT	8u	14	
+Calvenzano	IT	2	18	
+Calvert	US	9	12	
+Calvert City	US	3g	15	
+Calverton	US	24	25	
+Calverton	GB	0	20	
+Calverton	US	c	20	
+Calverton Park	US	27	12	
+Calvi Risorta	IT	17	19	
+Calvià	ES	af	30	=calvia
+Calvillo	MX	9a	26	
+Calvin Park	CA	2g	17	
+Calvini	RO	78	19	
+Calvinia	ZA	hl	21	
+Calvisano	IT	2	18	
+Calvisson	FR	h	17	
+Calvizzano	IT	17	23	
+Calvörde	DE	2b	14	=calvorde
+Calvos	ES	4b	12	
+Calw	DE	8	26	
+Calzada del Tepozán	MX	19	12	=calzada del tepozan
+Calzada Larga	PA	pa	13	
+Calzada Larga	MX	v	11	
+Calzadas	MX	l	17	
+Cẩm Lệ	VN	gg	33	=cam le
+Cam Lộ	VN	un	28	=cam lo
+Cẩm Xuyên	VN	hb	24	=cam xuyen
+Cama Juan	PH	1n	15	
+Camabatela	AO	178	26	
+Camacan	BR	1o	26	
+Camacha	PT	j9	21	
+Camacha	PT	j9	19	
+Camachile	PH	1n	16	
+Camacho	BR	f	16	
+Camacupa	AO	100	30	
+Camaguán	VE	14r	26	=camaguan
+Camaiore	IT	29	27	
+Camajuaní	CU	q1	28	=camajuani
+Camalaú	BR	42	20	=camalau
+Camaley	PH	2y	15	
+Camaligan	PH	22	20	
+Camalò	IT	o	15	=camalo
+Camalobalo	PH	1h	15	
+Camalote	HN	fm	12	
+Camalotita	MX	7d	12	
+Camalú	MX	91	21	=camalu
+Camambugan	PH	23	15	
+Camamu	BR	1o	28	
+Camaná	PE	kw	24	=camana
+Camanche	US	34	18	
+Camandag	PH	1h	18	
+Camanducaia	BR	f	27	
+Camangcamang	PH	1h	18	
+Camano	US	1y	24	
+Camanongue	AO	18h	23	
+Camapuã	BR	aw	23	=camapua
+Camaquã	BR	18	31	=camaqua
+Camăr	RO	bl	15	=camar
+Câmara de Lobos	PT	j9	28	=camara de lobos
+Cămăraşu	RO	9g	17	=camarasu
+Camarate	PT	74	25	
+Camarena	ES	36	16	
+Camarès	FR	h	11	=camares
+Camaret-sur-Aigues	FR	1m	17	=camaret degues
+Camaret-sur-Aigues	FR	1m	17	=camaret sur aigues
+Camaret-sur-Mer	FR	s	16	=camaret sur mer
+Camargo	ES	f6	27	
+Ciudad Camargo	MX	98	22	=camargo
+Camargo	BO	1hy	18	
+Camargo	BR	18	16	
+Camargo	US	3g	12	
+Camarillo	US	6	31	
+Camariñas	ES	4b	20	=camarinas
+Camarma de Esteruelas	ES	70	19	
+Camarón de Tejeda	MX	l	16	=camaron de tejeda
+Camarones	AR	pn	12	
+Cămărzana	RO	9t	17	=camarzana
+Camas	ES	y	27	
+Camas	US	1y	26	
+Çamaş	TR	tf	23	=camas
+Camasca	HN	17p	20	
+Camastra	IT	1r	15	
+Cambados	ES	4b	24	
+Cambanay	PH	23	16	
+Cambanugoy	PH	4p	23	
+Cambará	BR	1v	26	=cambara
+Cambará do Sul	BR	18	20	=cambara do sul
+Camber	GB	0	12	
+Camberley	GB	0	27	
+Cambes	FR	a	12	
+Cambes-en-Plaine	FR	12	13	=cambes en plaine
+Cambewarra Village	AU	2j	12	
+Cambiago	IT	2	19	
+Cambiano	IT	15	19	
+Cambiasca	IT	15	12	
+Cambil	ES	y	16	
+Cambira	BR	1v	22	
+Cambita Garabitos	DO	15v	24	
+Camblain-Châtelain	FR	b	13	=camblain chatelain
+Camblanes	FR	a	15	=camblanas e meinac
+Camblanes	FR	a	15	
+Camblesforth	GB	0	14	
+Cambo-les-Bains	FR	a	18	=cambo les bains
+Camboio	AO	sx	24	
+Cambooya	AU	4c	13	
+Camborne	GB	0	25	
+Cambourne	GB	0	21	
+Cambrai	FR	b	28	
+Cambre	ES	4b	26	
+Cambremer	FR	12	12	
+Cambria	US	6	20	
+Cambria	US	n	12	
+Cambridge	NZ	i5	24	
+Cambridge	US	24	24	
+Cambridge	US	r	23	
+Cambridge	US	2a	22	
+Cambridge	JM	1ke	16	
+Cambridge	US	n	16	
+Cambridge	US	c	14	
+Cambridge	US	1q	13	
+Cambridge	US	7r	11	
+Cambridge Bay	CA	um	14	
+Cambridge City	US	2e	14	
+Cambridge Springs	US	5	15	
+Cambron-Saint-Vincent	BE	g	11	=cambron saint vincent
+Cambron-Saint-Vincent	BE	g	11	=cambron st vincent
+Cambronne-lès-Clermont	FR	b	11	=cambronne les clermont
+Cambronne-lès-Ribécourt	FR	b	14	=cambronne les ribecourt
+Cambuci	BR	7t	24	
+Cambuga	PH	1w	20	
+Cambuí	BR	f	27	=cambui
+Cambundi	AO	10q	25	
+Cambundi	AO	10q	25	
+Cambundi Catembo	AO	10q	25	
+Cambuquira	BR	f	23	
+Camburg	DE	2l	16	
+Cambusbarron	GB	16	17	
+Cambuslang	GB	16	27	
+Camden	US	x	33	
+Camden	US	49	24	
+Camden	US	3i	21	
+Camden	US	2z	18	
+Camden	US	3f	17	
+Camden	US	et	17	
+Camden	US	r	15	
+Camden	US	c	15	
+Camden	US	2r	15	
+Camden	US	r	14	
+Camden Haven	AU	2j	15	
+Camden Town	GB	0	27	
+Camdenton	US	27	18	
+Çamdere	TR	j2	14	=camdere
+Cameia	AO	18h	24	
+Cameia	AO	18h	19	
+Cameley	GB	0	12	
+Camelford	GB	0	15	
+Camelia (Barrio la Camelia)	MX	1s	12	=camelia
+Camelia (Barrio la Camelia)	MX	1s	12	=camelia barrio la camelia
+Camelia Roja	MX	11	13	
+Camelon	GB	16	18	
+Camelote	BZ	ou	16	
+Camémbaro	MX	1c	11	=camembaro
+Camenca	MD	ru	22	
+Camerano	IT	4r	19	
+Camerata Picena	IT	4r	11	
+Cameri	IT	15	22	
+Camerino	IT	4r	18	
+Cameron	US	27	22	
+Cameron	US	9	20	
+Cameron	US	1q	14	
+Cameron Park	US	6	25	
+Cameron Park	US	9	20	
+Cameron Park Colonia	US	9	20	
+Camerota	IT	17	12	
+Camias	PH	1n	21	
+Camichín de Jauja	MX	7d	15	=camichin de jauja
+Camiers	FR	b	15	
+Camigliano	IT	17	14	
+Camili	TR	c8	13	
+Camiling	PH	1n	29	
+Camilla	US	25	20	
+Camilleri-Vallelata	IT	2h	11	=camilleri vallelata
+Camillus	US	c	12	
+Camilo Aldao	AR	5g	19	
+Cămin	RO	9t	14	=camin
+Camiña	CL	1cc	12	=camina
+Caminauit	PH	3z	23	
+Camindangan	PH	1h	19	
+Camingawan	PH	1h	21	
+Camino	US	6	14	
+Caminomorisco	ES	56	12	
+Camiri	BO	hf	27	
+Camisano	IT	2	12	
+Camisano Vicentino	IT	o	21	
+Çamköy	TR	a9	11	=camkoy
+Camlachie	CA	2g	21	
+Çamlıca	TR	7h	12	=camlica
+Çamlıdere	TR	kv	24	=camlidere
+Çamlık	TR	pl	12	=camlik
+Cammarata	IT	1r	19	
+Camnago-Boscone	IT	2	13	=camnago boscone
+Camoapa	NI	1d9	25	
+Camocim	BR	4y	31	
+Camocim de São Félix	BR	52	25	=camocim de sao felix
+Camocuautla	MX	m	13	
+Camogli	IT	77	19	
+Camohaguin	PH	1w	18	
+Camon	FR	b	18	
+Camorino	CH	ej	15	
+Camors	FR	s	15	
+Camotán	GT	107	14	=camotan
+Camotepec	MX	m	15	
+Camotinchan	MX	11	11	
+San Lucas Camotlán	MX	11	16	=camotlan
+Camotlán de Miraflores	MX	ip	14	=camotlan de miraflores
+Camp de Mar	ES	af	13	
+Camp de Masque	MU	q6	16	
+Camp Diable	MU	13f	19	
+Camp Flora	PH	1w	20	
+Camp Hill	US	5	21	
+Camp Ithier	MU	q6	18	
+Camp Lake	US	1q	17	
+Camp Meeker	US	6	15	
+Camp Pendleton North	US	6	19	
+Camp Pendleton South	US	6	22	
+Camp Point	US	n	12	
+Camp Springs	US	24	25	
+Camp Swift	US	9	20	
+Camp Thorel	MU	12w	15	
+Camp Verde	US	4h	23	
+Landa	ES	94	17	=campa
+Campagna	IT	17	16	
+Campagna Lupia	IT	o	18	
+Campagnano di Roma	IT	2h	20	
+Campagne-lès-Hesdin	FR	b	14	=campagne les hesdin
+Campagnola	IT	o	15	
+Campagnola	IT	o	14	
+Campagnola Emilia	IT	1e	18	
+Campalto	IT	o	17	
+Campamento	HN	kq	20	
+Campamento	CO	7p	15	
+Campamento Colquiri	BO	ep	18	
+Campan	FR	h	13	
+Campana	AR	58	33	
+Campana	IT	2k	14	
+Campanarello	IT	17	13	
+Campanario	ES	56	19	
+Campanário	PT	j9	18	=campanario
+Campanário	BR	f	16	=campanario
+Campanario	MX	1l	12	
+Campanella-Gianforma	IT	1r	14	=campanella gianforma
+Campanet	ES	af	15	
+Campanhã	PT	5y	27	=campanha
+Campanha	BR	f	24	
+Câmpani	RO	6q	12	=campani
+Câmpani de Pomezeu	RO	6q	16	=campani de pomezeu
+Campanilla	PR	199	21	
+Camparada	IT	2	14	
+Campaspero	ES	3e	13	
+Campbell	US	6	29	
+Campbell	US	r	21	
+Campbell	US	k	15	
+Campbell	US	27	14	
+Campbell Bay	IN	145	19	
+Campbell River	CA	4d	28	
+Campbellford	CA	2g	17	
+Campbells Bay	NZ	co	16	
+Campbells Creek	AU	4w	14	
+Campbellsport	US	1q	14	
+Campbellsville	US	3g	24	
+Campbellton	CA	5v	20	
+Campbelltown	AU	2j	23	
+Campbelltown	AU	7y	21	
+Campbelltown	US	5	17	
+Campbeltown	GB	16	18	
+Campbon	FR	t	17	
+Campdevànol	ES	2q	17	=campdevanol
+Campechuela	CU	yo	27	
+Campegine	IT	1e	15	
+El Campello	ES	2t	27	=campello
+Campello sul Clitunno	IT	8p	14	
+Campelos	PT	74	17	
+Campénéac	FR	s	13	=campeneac
+Câmpeni	RO	90	22	=campeni
+Camperdown	AU	4w	17	
+Camperdown	ZA	6z	15	
+Campese	IT	o	12	
+Campestre	BR	f	25	
+Campestre	BR	8l	20	
+Campestre da Serra	BR	18	17	
+Campestre de Goiás	BR	3j	17	=campestre de goias
+Campestre do Maranhão	BR	44	23	=campestre do maranhao
+Campestre Flamboyanes	MX	4t	18	
+Campestre las Palomas [Fraccionamiento]	MX	1t	18	=campestre las palomas fraccionamiento
+Campestre Tarímbaro	MX	1c	16	=campestre tarimbaro
+Campestre Villas del Álamo	MX	1s	20	=campestre villas del alamo
+Camphin-en-Carembault	FR	b	13	=camphin en carembault
+Camphin-en-Pévèle	FR	b	13	=camphin en pevele
+Campi Bisenzio	IT	29	28	
+Campi Salentina	IT	2u	22	
+Câmpia Turzii	RO	9g	28	=campia turzii
+Campiglia Marittima	IT	29	13	
+Campiglione	IT	4r	12	
+Campillo de Altobuey	ES	36	14	
+Campillo de Arenas	ES	y	14	
+Campillo de Llerena	ES	56	13	
+Campillos	ES	y	21	
+Campiña	ES	y	31	=campina
+Câmpina	RO	5d	30	=campina
+Campina da Lagoa	BR	1v	24	
+Campina das Missões	BR	18	19	=campina das missoes
+Campina do Monte Alegre	BR	u	20	
+Campina do Simão	BR	1v	18	=campina do simao
+Campina Grande do Sul	BR	1v	29	
+Campina Verde	BR	f	25	
+Campinaçu	BR	3j	17	=campinacu
+Campinápolis	BR	6l	24	=campinapolis
+Campinas	BR	2n	25	
+Campinas	PT	5y	12	
+Campinas do Piauí	BR	48	19	=campinas do piaui
+Campinas do Sul	BR	18	19	
+Câmpineanca	RO	8z	16	=campineanca
+Campinorte	BR	3j	23	
+Campion	US	4g	14	
+Campione	IT	2	15	
+Campione	IT	2	15	=campione ditalia
+Campitello	IT	2	14	
+Campo	PT	5y	21	
+Campo	PT	m3	18	
+Campo	US	6	16	
+Campo	IT	29	12	
+Campo Acosta	MX	1t	16	
+Campo Alegre	BR	8l	28	
+Campo Alegre	BR	2n	23	
+Campo Alegre	CO	dk	11	
+Campo Alegre de Goiás	BR	3j	21	=campo alegre de goias
+Campo Alegre de Lourdes	BR	1o	27	
+Campo Alegre do Fidalgo	BR	48	18	
+Campo Azul	BR	f	17	
+Campo Balbuena	MX	45	13	
+Campo Belo	BR	f	30	
+Campo Belo do Sul	BR	2n	20	
+Campo Bom	BR	18	31	
+Campo Bonito	BR	1v	18	
+Campo Calabro	IT	2k	18	
+Campo Carretero	MX	6d	12	
+Campo Chico	MX	l	14	
+Campo de Águila	MX	l	11	=campo de aguila
+Campo de Besteiros	PT	m3	13	
+Campo de Caso	ES	d7	14	
+Campo de Criptana	ES	36	24	
+Campo de la Cruz	CO	np	27	
+Campo di Carne	IT	2h	17	
+Campo do Brito	BR	b6	25	
+Campo do Meio	BR	f	23	
+Campo do Tenente	BR	1v	20	
+Campo Erê	BR	2n	22	=campo ere
+Campo Florido	BR	f	21	
+Campo Florido	CU	rf	21	
+Campo Formoso	BR	1o	31	
+Campo Gallo	AR	px	20	
+Campo Grande	PT	74	24	
+Campo Grande	AR	b9	23	
+Campo Grande	BR	5a	22	
+Campo Grande	BR	8l	21	
+Campo Grande	MX	l	16	
+Campo Grande do Piauí	BR	48	20	=campo grande do piaui
+Campo Jemini	IT	2h	12	
+Campo la Arrocera	MX	45	14	
+Campo Largo	AR	e6	23	
+Campo Largo do Piauí	BR	48	21	=campo largo do piaui
+Campo Ligure	IT	77	16	
+Campo Limpido-Favale	IT	2h	17	=campo limpido favale
+Campo Limpo Paulista	BR	u	32	=campo limpo
+Campo Limpo de Goiás	BR	3j	21	=campo limpo de goias
+Campo Limpo Paulista	BR	u	32	
+Campo Magro	BR	1v	27	
+Campo Maior	BR	48	29	
+Campo Maior	PT	rl	22	
+Campo nell'Elba	IT	29	18	=campo nellelba
+Campo Novo	BR	18	19	
+Campo Novo de Rondônia	BR	ex	21	=campo novo de rondonia
+Campo Novo do Parecis	BR	6l	28	
+Campo Pequeno	PT	74	21	
+Campo Pequeno	PT	74	21	=campo pequeno lisboa
+Campo Quijano	AR	dd	23	
+Campo Ramón	AR	b9	22	=campo ramon
+Campo Real	ES	70	20	
+Campo Real	MX	1t	14	
+Campo Redondo	BR	5a	22	
+Campo Rico	PR	1hq	17	
+Campo San Martino	IT	o	17	
+Campo Tizzoro	IT	29	16	
+Campo Tures	IT	4v	14	
+Campo Verde	BR	6l	29	
+Campo Verde	BR	aw	26	
+Campo Verde	PE	16a	21	
+Campo Viera	AR	b9	22	
+Campoalegre	CO	i8	27	
+Campobasso	IT	ft	34	
+Campobello di Licata	IT	1r	22	
+Campobello di Mazara	IT	1r	22	
+Campocavallo	IT	4r	13	
+Campochiesa	IT	77	12	
+Campodarsego	IT	o	23	
+Campodipietra	IT	ft	11	
+Campodoro	IT	o	12	
+Campofelice di Roccella	IT	1r	19	
+Campofiorenzo-California	IT	2	12	=campofiorenzo california
+Campofiorito	IT	1r	12	
+Campoformido	IT	53	15	
+Campofranco	IT	1r	16	
+Campogalliano	IT	1e	20	
+Campoleone	IT	2h	12	
+Campolide	PT	74	24	
+Campolongo Maggiore Liettoli	IT	o	17	
+Campomarino	IT	ft	18	
+Campomorone	IT	77	18	
+Camponaraya	ES	3e	17	
+Camponogara	IT	o	22	
+Campora San Giovanni	IT	2k	16	
+Camporeale	IT	1r	17	
+Camporosso	IT	77	18	
+Camporotondo Etneo	IT	1r	16	
+Camporrobles	ES	2t	13	
+Campos	ES	af	22	
+Campos Altos	BR	f	23	
+Campos Belos	BR	3j	25	
+Campos Borges	BR	18	17	
+Campos de Júlio	BR	6l	22	=campos de julio
+Campos del Río	ES	ad	14	=campos del rio
+Campos do Jordão	BR	u	31	=campos do jordao
+Campos Gerais	BR	f	27	
+Campos Lindos	BR	6y	21	
+Campos Novos	BR	2n	28	
+Campos Novos Paulista	BR	u	19	
+Campos Sales	BR	4y	27	
+Campos Verdes	BR	3j	18	
+Camposampiero	IT	o	21	
+Camposano	IT	17	19	
+Camposanto	IT	1e	15	
+Campotéjar	ES	y	13	=campotejar
+Campo Verde	PE	16a	21	=campoverde
+Campoyo	PH	23	16	
+Capendu	FR	h	13	=camppendut
+Camprodon	ES	2q	15	
+Camps-la-Source	FR	1m	13	=camps la source
+Campsall	GB	0	14	
+Campsas	FR	h	11	
+Campt Kridi	CI	10	17	
+Campti	US	35	11	
+Câmpulung la Tisa	RO	8i	16	=campulung la tisa
+Câmpulung Moldovenesc	RO	5o	26	=campulung moldovenesc
+Câmpurelu	RO	93	13	=campurelu
+Câmpuri	RO	8z	16	=campuri
+Campusong	PH	23	15	
+Camrose	CA	7b	25	
+Camucia-Monsigliolo	IT	29	20	=camucia monsigliolo
+Camucuio	AO	1jq	31	
+Camudmud	PH	4p	15	
+Camuñas	ES	36	14	=camunas
+Camutanga	BR	52	21	
+Camuy	PR	1sh	22	
+Çamyuva	TR	7h	20	=camyuva
+Çan	TR	m7	28	=can
+Can-asujan	PH	23	20	=can asujan
+Can-Avid	PH	3m	20	=can avid
+Cần Đước	VN	164	31	=can duoc
+Cần Giờ	VN	ir	31	=can gio
+Can Pastilla	ES	af	19	
+Can Picafort	ES	af	20	
+Qâna	LB	193	22	=cana
+Čaňa	SK	fh	20	=cana
+Cana	US	2f	12	
+Cana Chapetón	DO	18f	14	=cana chapeton
+Carvalhópolis	BR	f	17	=cana do reino
+Cana Verde	BR	f	19	
+Canaã	BR	f	18	=canaa
+Canaã dos Carajás	BR	68	28	=canaa dos carajas
+Canaan	US	3f	15	
+Canaan	US	4z	12	
+Canabrava do Norte	BR	6l	18	
+Canacassala	AO	lr	26	
+Canach	LU	1k9	14	
+Canacona	IN	26	23	
+La Cañada	MX	1s	13	=canada
+Cañada	MX	1s	12	=canada
+Cañada de Bustos	MX	19	17	=canada de bustos
+Cañada de Caracheo	MX	19	15	=canada de caracheo
+Cañada de Cisneros	MX	7	17	=canada de cisneros
+Cañada de Gómez	AR	bs	29	=canada de gomez
+Cañada de Guadarrama	MX	7	13	=canada de guadarrama
+Cañada de Luque	AR	5g	11	=canada de luque
+Cañada de Madero	MX	1s	14	=canada de madero
+Cañada de Negros	MX	19	13	=canada de negros
+Cañada de Ramírez	MX	1c	12	=canada de ramirez
+Cañada del Tabaco	MX	7d	13	=canada del tabaco
+Cañada Rosal	ES	y	16	=canada rosal
+Cañadas de Obregón	MX	1t	17	=canadas de obregon
+Canadensis	US	5	15	
+Canadian	US	9	17	
+Canadian Lakes	US	1k	16	
+Canajoharie	US	c	15	
+Çanakça	TR	9n	16	=canakca
+Canal Fulton	US	r	19	
+Canal Winchester	US	r	21	
+Canala	NC	ul	17	
+Canale	IT	15	18	
+Canale Monterano	IT	2h	14	
+Canalejas	MX	7	17	
+Canalete	CO	m8	24	
+Canalicchio	IT	1r	21	
+Canals	ES	2t	24	
+Canals	AR	5g	21	
+Canaman	PH	22	16	
+Cañamero	ES	56	13	=canamero
+Canan Norte	PH	2y	16	
+Canandaigua	US	c	23	
+Cananea	MX	6d	28	
+Cananéia	BR	u	23	=cananeia
+Kannur	IN	14	31	=cananor
+Canaoalan	PH	2y	18	
+Canapi	BR	8l	24	
+Canápolis	BR	f	22	=canapolis
+Canápolis	BR	1o	22	=canapolis
+Cañar	EC	1si	22	=canar
+Canarana	BR	1o	27	
+Canarana	BR	6l	27	
+Canaries	LC	1ym	14	
+Canaro	IT	o	13	
+Cañas	CR	u6	25	=canas
+Canas	BR	u	19	
+Cañas	MX	55	13	=canas
+Canas de Senhorim	PT	m3	17	
+Cañasgordas	CO	7p	24	=canasgordas
+Canastota	US	c	18	
+Canatlán	MX	73	24	=canatlan
+Canauay	PH	23	17	
+Canavaccio	IT	4r	11	
+Cañaveral	HN	e7	15	=canaveral
+Cañaveral	ES	56	12	=canaveral
+Canavieira	BR	48	17	
+Canavieiras	BR	1o	28	
+Canayan	PH	3u	18	
+Cañazas	PA	uv	18	=canazas
+Canazei	IT	4v	11	
+Canby	US	47	25	
+Canby	US	2a	14	
+Cancale	FR	s	19	
+Cancellara	IT	8u	12	
+Cancelo	CV	nk	14	
+Canchungo	GW	19v	23	
+Canchungo	GW	19v	20	
+Cancon	FR	a	12	
+Cancuc	MX	v	19	
+Candaba	PH	1n	29	
+Candabong	PH	23	15	
+Qandala	SO	16t	25	=candala
+Candangolândia	BR	kz	24	=candangolandia
+Candarave	PE	161	17	
+Çandarlı	TR	cu	19	=candarli
+Candás	ES	d7	20	=candas
+Candating	PH	1n	18	
+Candé	FR	t	16	=cande
+Candé-sur-Beuvron	FR	1d	12	=cande sur beuvron
+Candeal	BR	1o	21	
+Candeias	BR	1o	31	
+Candeias	BR	f	24	
+Candeias do Jamari	BR	ex	26	
+Candela	IT	2u	15	
+Candela	MX	80	14	
+Candelária	BR	18	27	=candelaria
+Candelaria	CO	gn	27	
+Candelaria	ES	8f	26	
+Candelaria	PR	199	25	
+Candelaria	CO	np	25	
+Candelaria	CU	wm	24	
+Candelaria	MX	bk	23	
+Candelaria	AR	b9	22	
+Candelaria	AR	ur	15	
+Candelaria	PH	1h	15	
+Candelaria Arenas	PR	199	19	
+Candelaria de La Frontera	SV	1c0	20	
+Candelaria Loxicha	MX	11	15	
+Candelaria Portezuelo	MX	m	11	
+Candelario	ES	3e	11	
+Candeleda	ES	3e	19	
+Candelero Arriba	PR	1iq	12	
+Candelo	IT	15	21	
+Candelù	IT	o	11	=candelu
+Candi Prambanan	ID	a5	29	
+Candia	US	5e	18	
+Candia Canavese	IT	15	12	
+Candia Lomellina	IT	2	13	
+Candiac	CA	1p	24	
+Candiana	IT	o	12	
+Candiba	BR	1o	24	
+Candida	IT	17	11	
+Cândido de Abreu	BR	1v	24	=candido de abreu
+Cândido Godói	BR	18	20	=candido godoi
+Cândido Mendes	BR	44	25	=candido mendes
+Cândido Mota	BR	u	27	=candido mota
+Cândido Rodrigues	BR	u	16	=candido rodrigues
+Cândido Sales	BR	1o	26	=candido sales
+Candiis	PH	3u	15	
+Candijay	PH	23	18	
+Candillargues	FR	h	12	
+Candiolo	IT	15	19	
+Candiota	BR	18	22	
+Candioti	AR	bs	11	
+Candler-McAfee	US	25	26	=candler mcafee
+Cando	US	du	13	
+Candói	BR	1v	24	=candoi
+Candola	IN	ar	19	
+Candon	PH	2y	23	
+Candoni	PH	1h	20	
+Candoso	PT	b0	17	
+Cane	HN	ep	17	
+Cane Savannah	US	3i	12	
+Caneças	PT	74	22	=canecas
+Canegrate	IT	2	23	
+Canéjan	FR	a	19	=canejan
+Canéjan	FR	a	19	=canejean
+Canela	BR	18	29	
+Canela	CL	v9	22	
+Canelas	PT	5y	24	
+Canelinha	BR	2n	23	
+Canelli	IT	15	21	
+Canelones	UY	k1	30	
+Canena	ES	y	15	
+Canepina	IT	2h	16	
+Căneşti	RO	78	12	=canesti
+Canet	FR	h	14	
+Canet d'En Berenguer	ES	2t	17	=canet de berenguer
+Canet de Mar	ES	2q	24	
+Canet-en-Roussillon	FR	h	23	=canet de rossello
+Canet d'En Berenguer	ES	2t	17	=canet den berenguer
+Canet-en-Roussillon	FR	h	23	=canet en roussillon
+Cañete	CL	j5	28	=canete
+Cañete de las Torres	ES	y	17	=canete de las torres
+Cañete la Real	ES	y	14	=canete la real
+Caneva	IT	53	20	
+Canewdon	GB	0	11	
+Caney	US	4o	14	
+Canfield	US	r	21	
+Cangandala	AO	10q	30	
+Çangarâfa	MR	103	18	=cangarafa
+Cangas de Onís	ES	d7	20	=cangas de onis
+Cangas del Narcea	ES	d7	24	
+Cangas do Morrazo	ES	4b	27	
+Kangema	KE	18i	20	=cangema
+Cangey	FR	1d	11	
+Canggou	CN	i	21	
+Cangkat Jong	MY	bg	26	
+Cangling	CN	i	23	
+Canguaretama	BR	5a	27	
+Canguçu	BR	18	30	=cangucu
+Cangva	MM	1hw	15	
+Cagnes-sur-Mer	FR	1m	29	=canha de mar
+Canhandugan	PH	3m	15	
+Canhas	PT	j9	17	
+Canhaway	PH	23	16	
+Canhoba	BR	b6	17	
+Canhotinho	BR	52	26	
+Caniçado	MZ	14p	20	=canicado
+Caniçal	PT	j9	17	=canical
+Canicattì	IT	1r	28	=canicatti
+Canicattini Bagni	IT	1r	20	
+Caniço	PT	j9	26	=canico
+Canidelo	PT	5y	27	
+Caniezza	IT	o	14	
+Caniles	ES	y	18	
+Canillá	GT	pv	15	=canilla
+Canillas de Aceituno	ES	y	15	
+Canillo	AD	1zu	21	
+Canindé	BR	4y	32	=caninde
+Canindé de São Francisco	BR	b6	27	=caninde de sao francisco
+Caningay	PH	1h	17	
+Canino	IT	2h	19	
+Canisteo	US	c	15	
+Canitar	BR	u	20	
+Cañitas de Felipe Pescador	MX	55	21	=canitas de felipe pescador
+Canjáyar	ES	y	13	=canjayar
+Canjulao	PH	23	16	
+Cankuzo	BI	1zv	23	
+Canlaon	PH	23	29	
+Canmaya Diot	PH	23	16	
+Canmore	CA	7b	24	
+Kannur	IN	14	31	=cannanore
+Cannara	IT	8p	16	
+Cannelton	US	2e	13	
+Cannes-Écluse	FR	p	16	=cannes ecluse
+Le Cannet	FR	1m	29	=cannet
+Canneto	IT	1r	14	
+Canneto Pavese	IT	2	12	
+Canneto sull'Oglio	IT	2	18	=canneto sulloglio
+Canning	IN	4f	29	
+Canning	AR	58	24	
+Canning Town	GB	0	29	
+Cannizzaro-Favara	IT	1r	12	=cannizzaro favara
+Cannobio	IT	15	18	
+Cannock	GB	0	32	
+Cannole	IT	2u	13	
+Cannon Air Force Base	US	69	15	
+Cannon Beach	US	47	14	
+Cannon Falls	US	2a	18	
+Cannonvale	AU	4c	20	
+Cano	PT	rl	11	
+Canoa	PA	1f9	16	
+Canoa	DO	v3	15	
+Canoas	CR	w1	18	
+Canobbio	CH	ej	14	
+Canoe	CA	4d	11	
+Canohès	FR	h	18	=canoes
+Canohès	FR	h	18	=canohes
+Canoinhas	BR	2n	30	
+Canomoy	PH	22	16	
+Canon	FR	12	19	
+Cañon City	US	4g	24	=canon city
+Canonica	IT	2	14	
+Canonica d'Adda	IT	2	18	=canonica dadda
+Canonsburg	US	5	21	
+Canora	CA	cy	14	
+Canosa di Puglia	IT	2u	27	=canosa de pulla
+Canosa di Puglia	IT	2u	27	
+Canova-San Zeno	IT	2	19	=canova san zeno
+Canovanas	PR	1hq	25	
+Canove di Roana	IT	o	12	
+Canovelles	ES	2q	24	=canovellas
+Canovelles	ES	2q	24	
+Cànoves i Samalús	ES	2q	15	=canoves i samalus
+Canowindra	AU	2j	15	
+Canroma	PH	1h	15	
+Cansahcab	MX	4t	18	
+Cansanção	BR	1o	28	=cansancao
+Cansilayan	PH	1h	17	
+Cansolungon	PH	1h	15	
+Cansuje	PH	23	15	
+Cantá	BR	up	25	=canta
+Çanta	TR	9n	19	=canta
+Cantabria	MX	1c	14	
+Cantagallo	CO	dx	21	
+Cantagalo	BR	7t	25	
+Cantagalo	BR	1v	23	
+Cantagalo	BR	f	18	
+Cantagrillo-Casalguidi	IT	29	20	=cantagrillo casalguidi
+Cantalapiedra	ES	3e	12	
+Cantalejo	ES	3e	17	
+Cantalpino	ES	3e	11	
+Cantalupa	IT	15	15	
+Cantalupo	IT	2	16	
+Cantalupo in Sabina	IT	2h	12	
+Cantamayec	MX	4t	14	
+Cantanhede	BR	44	26	
+Cantanhede	PT	ho	22	
+Cantao-an	PH	23	18	=cantao an
+Cantapoy	PH	6m	15	
+Cantaron	FR	1m	12	
+Cantaura	VE	s1	32	
+Cantel	GT	ni	30	
+Cantel	PH	3z	16	
+Canteleu	FR	12	24	
+Cantello	IT	2	17	
+Cantemir	MD	1sj	21	
+Cantenac	FR	a	12	
+Cantenay-Épinard	FR	t	14	=cantenay epinard
+Cantera de Villagrán	MX	1s	13	=cantera de villagran
+Canterbury	GB	0	30	
+Canterbury	US	5e	15	
+Canterwood	US	1y	16	
+Cantiano	IT	4r	12	
+Cantilan	PH	6m	22	
+Cantillana	ES	y	22	
+Cantimpalos	ES	3e	12	
+Cantin	FR	b	13	
+Cantinela	MX	1s	12	
+Cantinella	IT	2k	12	
+Cantioc	MX	v	13	
+Cantley	CA	1p	22	
+Canto del Llano	PA	uv	21	
+Canto do Buriti	BR	48	25	
+Canton	US	1k	32	
+Canton	US	r	32	
+Canton	US	25	27	
+Canton	US	1g	26	
+Canton	US	n	24	
+Canton	US	4k	24	
+Canton	US	24	23	
+Canton	US	c	21	
+Canton	US	1i	18	
+Canton	US	9	18	
+Canton	US	ba	18	
+Canton	US	27	15	
+Canton	US	5	14	
+Canton	US	3f	12	
+Cantón las Delicias	MX	v	11	=canton las delicias
+Nuevo León	GT	lt	22	=canton nuevo leon
+Cantón Rancho Nuevo	MX	v	12	=canton rancho nuevo
+Canton Valley	US	4z	13	
+Cantón Villaflor	MX	v	11	=canton villaflor
+Cantonement	LC	1lg	11	
+Cantoria	ES	y	17	
+Cantoria	PH	2y	15	
+Cantù	IT	2	29	=cantu
+Canterbury	GB	0	30	=cantuaria
+Cantuna	MX	55	11	
+Canturay	PH	1h	19	
+Canubing No 2	PH	3z	22	
+Canudos	BR	1o	24	
+Canudos do Vale	BR	18	13	
+Cañuelas	AR	58	30	=canuelas
+Canungra	AU	4c	12	
+Canutama	BR	bc	24	
+Canutillo	US	9	20	
+Canvey Island	GB	0	28	
+Chany	RU	ed	21	=cany
+Cany-Barville	FR	12	17	=cany barville
+Canyon	US	9	25	
+Canyon Day	US	4h	12	
+Canyon Lake	US	9	26	
+Canyon Lake	US	6	22	
+Canyon Rim	US	5i	22	
+Canyonville	US	47	14	
+Canzo	IT	2	19	
+Cao Ký	VN	wa	16	=cao ky
+Cao Thượng	VN	y4	21	=cao thuong
+Caoayan	PH	2y	17	
+Caobanal 1ra. Sección (Mezcalapa)	MX	3w	11	=caobanal 1ra seccion mezcalapa
+Caobas	MX	dc	13	
+Caochuanpu	CN	20	22	
+Caohe	CN	e1	31	
+Caohui	CN	i	26	
+Caojie	CN	i	29	
+Caol	GB	16	17	
+Caoping	CN	20	21	
+Caoqiao	CN	5w	31	
+Caorle	IT	o	21	
+Caorso	IT	1e	17	
+Caotang	CN	i	27	
+Caotun	TW	d4	33	
+Caowei	CN	4i	21	
+Cap-Acadie	CA	5v	22	=cap acadie
+Cap-aux-Meules	CA	1p	23	=cap aux meules
+Cap-Chat	CA	1p	13	=cap chat
+Kanniyākumāri	IN	4	26	=cap comorin
+Cap-d'Ail	FR	1m	19	=cap dail
+Cap-de-Richibucto	CA	5v	11	=cap de richibucto
+Cape Girardeau	US	27	29	=cap girardeau
+Cap Malheureux	MU	qn	18	
+Cap Negro II	MA	i4	22	
+Cap-Pele	CA	5v	15	=cap pele
+Cap-Santé	CA	1p	16	=cap sante
+Cap Skirring	SN	1cp	14	
+Capac	US	1k	14	
+Capaccio	IT	17	14	
+Capaccio	IT	17	14	=capaccio paestum
+Capaccio Scalo	IT	17	18	
+Capacho	MX	1c	14	
+Capacho Nuevo	VE	tr	30	
+Capaci	IT	1r	22	
+Capácuaro	MX	1c	21	=capacuaro
+Chapayevsk	RU	cx	31	=capaevsk
+Capaga	PH	1h	16	
+Capalaba	AU	4c	25	
+Capalayan	PH	6m	15	
+Căpâlna	RO	6q	14	=capalna
+Căpâlniţa	RO	al	15	=capalnita
+Capalonga	PH	22	18	
+Capandanan	PH	2y	15	
+Capanema	BR	68	31	
+Capanema	BR	1v	25	
+Capanne-Prato-Cinquale	IT	29	21	=capanne prato cinquale
+Capannoli	IT	29	18	
+Capannori	IT	29	29	
+Capão Alto	BR	2n	16	=capao alto
+Capão Bonito	BR	u	29	=capao bonito
+Capão Bonito do Sul	BR	18	14	=capao bonito do sul
+Capão da Canoa	BR	18	31	=capao da canoa
+Capão do Cipó	BR	18	16	=capao do cipo
+Capão do Leão	BR	18	26	=capao do leao
+Santa Fé de Minas	BR	f	17	=capao redondo
+Caparaó	BR	f	19	=caparao
+Alto Caparaó	BR	f	19	=caparao velho
+Capari	MK	1d8	12	
+Caparica	PT	gk	26	
+Caparrapí	CO	8v	23	=caparrapi
+Caparroso	ES	c0	15	
+Caparroso	MX	3w	14	
+Căpățânești	RO	78	17	=capatanesti
+Capayán	AR	hn	20	=capayan
+Capbreton	FR	a	21	=capberton
+Capbreton	FR	a	21	
+Capdenac	FR	h	12	
+Capdenac-Gare	FR	h	11	=capdenac gare
+Capdepera	ES	af	23	
+Cape Canaveral	US	k	22	
+Cape Carteret	US	1i	14	
+Cape Charles	US	2f	11	
+Cape Girardeau	US	27	29	
+Cape May	US	x	17	
+Cape May Court House	US	x	20	
+Cape Neddick	US	3f	16	
+Cape Saint Claire	US	24	21	
+Cape Saint Claire	US	24	21	=cape st claire
+Capel	AU	8d	15	
+Capel	GB	0	12	
+Capel le Ferne	GB	0	13	
+Capel Saint Mary	GB	0	16	
+Capel Saint Mary	GB	0	16	=capel st mary
+Capela	BR	b6	28	
+Capela	BR	8l	24	
+Capela de Santana	BR	18	23	
+Capela do Alto	BR	u	26	
+Capela do Alto Alegre	BR	1o	23	
+Capilla del Señor	AR	58	24	=capela do senhor
+Capela Nova	BR	f	18	
+Capelinha	BR	f	29	
+Capella	AU	4c	11	
+Capellades	ES	2q	19	
+Capellanía	PA	lh	15	=capellania
+Capelle aan den IJssel	NL	6g	31	
+Capellen	LU	sz	16	
+Capena	IT	2h	19	
+Capendu	FR	h	13	
+Căpeni	RO	es	12	=capeni
+Capergnanica	IT	2	13	
+Capestang	FR	h	17	
+Capestang	FR	h	17	=capestanh
+Capesterre-Belle-Eau	GP	mv	25	=capesterre belle eau
+Capetinga	BR	f	20	
+Capezzano-Cologna	IT	17	16	=capezzano cologna
+Capezzano Inferiore	IT	17	14	
+Capiago-Intimiano-Olmeda	IT	2	19	=capiago intimiano olmeda
+Capiibary	PY	ze	17	
+Capilla de Guadalupe	MX	1t	23	
+Capilla de Guadalupe	MX	1t	23	=capilla de guadalupe jal
+Capilla de Milpillas	MX	1t	15	
+Zacoalco de Torres	MX	1t	26	=capilla del cerrito
+Capilla del Monte	AR	5g	22	
+Capilla del Señor	AR	58	24	=capilla del senor
+Capim	BR	42	20	
+Capim Branco	BR	f	22	
+Capim Grosso	BR	1o	28	
+Capinghem	FR	b	13	
+Capinópolis	BR	f	24	=capinopolis
+Capinota	BO	ov	19	
+Capinzal	BR	2n	26	
+Capinzal do Norte	BR	44	23	
+Capioví	AR	b9	19	=capiovi
+Capira	PA	nh	18	
+Capirro	IT	2u	14	
+Capissayan Sur	PH	43	16	
+Capistrano	BR	4y	25	
+Capistrano	IT	2k	11	
+Capistrello	IT	61	18	
+Capitán Sarmiento	AR	58	25	=capitaine sarmiento
+Capitan	US	69	13	
+Capitán Bado	PY	1rr	22	=capitan bado
+Capitán Bermúdez	AR	bs	27	=capitan bermudez
+Capitán Felipe Castellanos Díaz (San Pedro)	MX	3w	14	=capitan felipe castellanos diaz san pedro
+Capitan Loreto	IT	8p	11	
+Capitán Miranda	PY	p0	15	=capitan miranda
+Capitán Montoya	AR	hq	14	=capitan montoya
+Capitán Pablo Lagerenza	PY	1rq	12	=capitan pablo lagerenza
+Capitan Ramon	PH	1h	18	
+Capitán Sarmiento	AR	58	25	=capitan sarmiento
+Capitán Solari	AR	e6	15	=capitan solari
+Capitanejo	CO	ey	18	
+Capitanejo	PR	1af	17	
+Capitão	BR	18	16	=capitao
+Capitão Andrade	BR	f	18	=capitao andrade
+Capitão de Campos	BR	48	22	=capitao de campos
+Capitão Enéas	BR	f	24	=capitao eneas
+Capitão Gervásio Oliveira	BR	48	18	=capitao gervasio oliveira
+Capitão Leônidas Marques	BR	1v	24	=capitao leonidas marques
+Capitão Poço	BR	68	30	=capitao poco
+Capitán Sarmiento	AR	58	25	=capitao sarmiento
+Capitignano	IT	17	13	
+Capitol Gateway	US	ev	21	
+Capitol Heights	US	24	18	
+Capitol Riverfront	US	ev	25	
+Capitola	US	6	22	
+Capitólio	BR	f	23	=capitolio
+Capivari	BR	u	30	
+Capivari de Baixo	BR	2n	26	
+Capivari do Sul	BR	18	18	
+Capixaba	BR	os	23	
+Capizzi	IT	1r	17	
+Caplan	CA	1p	14	
+Căpleni	RO	9t	19	=capleni
+Čapljina	BA	5p	21	=capljina
+Capo di Ponte	IT	2	14	
+Capo d'Orlando	IT	1r	23	=capo dorlando
+Capo Rizzuto	IT	2k	11	
+Capodarco	IT	4r	12	
+Capodimonte	IT	2h	13	
+Koper	SI	1cl	31	=capodistria
+Capodrise	IT	17	22	
+Capoeiras	BR	52	25	
+Capoliveri	IT	29	14	
+Capolona	IT	29	16	
+Capoluca	MX	l	16	
+Caponago	IT	2	19	
+Capoocan	PH	3m	21	
+Caporal Alexa	RO	8e	12	
+Kobarid	SI	2g6	16	=caporetto
+Caposele	IT	17	12	
+Capoterra	IT	37	23	
+Capua	IT	17	24	=capoue
+Cappella Maggiore	IT	o	18	
+Cappelle-en-Pévèle	FR	b	14	=cappelle en pevele
+Cappelle-la-Grande	FR	b	21	=cappelle la grande
+Cappelle sul Tavo	IT	61	17	
+Cappelletta	IT	2	13	
+Cappeln	DE	j	20	
+Cappeln	DE	j	20	=cappeln oldenburg
+Cappone	IT	4r	15	
+Capraia e Limite	IT	29	19	
+Capralba	IT	2	14	
+Capranica	IT	2h	19	
+Caprara	IT	1e	12	
+Caprarica di Lecce	IT	2u	16	
+Caprarola	IT	2h	18	
+Căpreni	RO	aj	16	=capreni
+Capreol	CA	2g	17	
+Capriano	IT	2	15	
+Capriano del Colle	IT	2	18	
+Capriata d'Orba	IT	15	12	=capriata dorba
+Capriate San Gervasio	IT	2	21	
+Capriati A Volturno	IT	17	12	
+Caprie	IT	15	11	
+Capriglia	IT	17	12	

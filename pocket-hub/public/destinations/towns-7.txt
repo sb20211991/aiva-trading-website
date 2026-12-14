@@ -1,0 +1,4433 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Cristian	RO	c3	18	
+Cristian	RO	bt	18	
+Cristiano Otoni	BR	f	18	
+Cristianópolis	BR	3j	17	=cristianopolis
+Cristina	BR	f	22	
+Cristinápolis	BR	b6	25	=cristinapolis
+Cristineşti	RO	7l	18	=cristinesti
+Cristino Castro	BR	48	22	
+Cristo Rey	MX	45	14	
+Cristo Rey	BZ	ou	12	
+Cristóbal	DO	1ab	16	=cristobal
+Cristóbal	PA	od	15	=cristobal
+Cristóbal Colón	MX	v	13	=cristobal colon
+Cristóbal Obregón	MX	v	18	=cristobal obregon
+Cristolţ	RO	bl	14	=cristolt
+Cristópolis	BR	1o	24	=cristopolis
+Cristur	RO	bx	13	
+Cristuru Secuiesc	RO	al	23	
+Crittenden	US	3g	17	
+Criuleni	MD	2a7	24	
+Crivăț	RO	aq	17	=crivat
+Crivești	RO	5q	13	=crivesti
+Crivina	RO	c3	17	
+Crivina	RO	5d	12	
+Crivitz	DE	3n	19	
+Crixás	BR	3j	25	=crixas
+Crizbav	RO	c3	14	
+Crna Bara	RS	67	16	
+Črna na Koroškem	SI	2fu	19	=crna na koroskem
+Crnići	BA	5p	19	=crnici
+Crnilište	MK	1i8	12	=crniliste
+Črnomelj	SI	2fv	23	=crnomelj
+Croatá	BR	4y	25	=croata
+Crocetta del Montello	IT	o	19	
+Crocetta-Nogarè	IT	o	17	=crocetta nogare
+Crocker	US	1y	12	
+Crocker	US	27	11	
+Crockett	US	9	21	
+Crockett	US	6	16	
+Croeserw	GB	39	13	
+Croft	GB	0	14	
+Croft	GB	0	13	
+Crofton	US	24	27	
+Crofton	GB	0	19	
+Crofton	CA	4d	13	
+Crofton Park	GB	0	24	
+Crofty	GB	39	11	
+Krujë	AL	yi	31	=croia
+Croisilles	FR	b	12	
+Croissy-Beaubourg	FR	p	15	=croissy beaubourg
+Croissy-sur-Seine	FR	p	22	=croissy sur seine
+Croitori	RO	5s	11	
+Croix	FR	b	26	
+La Croix-en-Touraine	FR	1d	15	=croix en touraine
+Crolles	FR	3	22	
+Crombach	BE	g	15	
+Cromer	GB	0	21	
+Cromford	GB	0	14	
+Cromínia	BR	3j	17	=crominia
+Crompond	US	c	15	
+Cromwell	US	4z	24	
+Cromwell	NZ	lo	19	
+Crondall	GB	0	12	
+Crone	IT	2	13	
+Crook	GB	0	22	
+Crooked Lake Park	US	k	14	
+Crooks	US	ba	12	
+Crookston	US	2a	22	
+Crooksville	US	r	15	
+Crookwell	AU	2j	16	
+Croom	US	24	16	
+Croom	IE	a2	12	
+Cropalati	IT	2k	11	
+Cropani	IT	2k	13	
+Cropani Marina	IT	2k	14	
+Cropseyville	US	c	14	
+Cropwell Bishop	GB	0	14	
+Croquet Lawn A	ZA	4m	16	
+Crosby	US	2a	15	
+Crosby	US	9	15	
+Crosby	US	du	14	
+Crosbyton	US	9	15	
+Crosne	FR	p	21	
+Cross City	US	k	15	
+Cross Hands	GB	39	18	
+Cross Hills	GB	0	23	
+Cross Lake 19A	CA	fi	14	
+Cross Lanes	US	60	22	
+Cross Mountain	US	9	16	
+Cross Plains	US	1q	18	
+Cross Plains	US	2z	14	
+Crossac	FR	t	15	
+Krosno Odrzańskie	PL	b5	24	=crossen an der oder
+Crossett	US	49	19	
+Crossfield	CA	7b	15	
+Crossford	GB	16	15	
+Crossgar	GB	7v	13	
+Crossgates	GB	16	15	
+Crosshaven	IE	a2	16	
+Crosshaven	IE	a2	16	=crosshaven churchbay
+Crosshouse	GB	16	16	
+Crosslake	US	2a	15	
+Crossmaglen	GB	7v	13	
+Crossmolina	IE	gw	11	
+Crossville	US	2z	24	
+Crossville	US	2r	14	
+Crostau	DE	1f	14	
+Croston	GB	0	16	
+Crostwitz	DE	1f	12	
+Croswell	US	1k	15	
+Croth	FR	12	12	
+Crothersville	US	2e	13	
+Croton-on-Hudson	US	c	21	=croton on hudson
+Crotone	IT	2k	32	=crotona
+Crotone	IT	2k	32	
+Crottendorf	DE	1f	18	
+Crottet	FR	3	13	
+Croulebarbe	FR	p	25	
+Crouy	FR	b	16	
+Crouy-en-Thelle	FR	b	11	=crouy en thelle
+Crouy-sur-Ourcq	FR	p	13	=crouy sur ourcq
+Crovu	RO	5s	12	
+Crow Agency	US	8x	13	
+Crowborough	GB	0	26	
+Crowland	GB	0	18	
+Crowle	GB	0	18	
+Crowley	US	9	24	
+Crowley	US	35	24	
+Crown Heights	US	c	16	
+Crown Point	US	2e	28	
+Crown Point	US	c	14	
+Crownpoint	US	69	15	
+Crownsville	US	24	14	
+Crows Nest	AU	4c	15	
+Crowthorne	GB	0	26	
+Croxley Green	GB	0	23	
+Croy	GB	16	13	
+Croydon	US	5	22	
+Crozet	US	2f	19	
+Crozon	FR	s	21	
+Cruas	FR	3	15	
+Cruce de Arinaga	ES	8f	16	
+Crucea	RO	a1	18	
+Crucea	RO	5o	16	
+Crucea	RO	5q	12	
+Crucecita	MX	11	24	
+Crucero	PE	lp	21	
+Crucero las Pilas	MX	9a	11	
+Cruces	CU	175	27	
+Cruces	MX	7m	12	
+Cruces de Anorí	CO	7p	18	=cruces de anori
+Crucilândia	BR	f	19	=crucilandia
+Crucişor	RO	9t	16	=crucisor
+Cruden Bay	GB	16	13	
+Cruet	FR	3	11	
+Crugers	US	c	13	
+Crugnola	IT	2	14	
+Cruïlles	ES	2q	12	=cruilles
+Crumlin	IE	51	23	
+Crumlin	GB	39	20	
+Crumlin	GB	7v	19	
+Crump	US	2z	13	
+Crumstadt	DE	1z	18	
+Cruquius	NL	5n	15	
+Cruseilles	FR	3	17	
+Crusnes	FR	e	13	
+Crușovu	RO	6a	13	=crusovu
+Cruz	BR	4y	22	
+Cruz	PT	5y	19	
+Cruz Alta	BR	18	30	
+Cruz Alta	AR	5g	20	
+Cruz Bay	VI	2k6	20	
+Cruz Blanca	MX	l	14	
+Cruz Blanca	MX	45	11	
+Cruz das Almas	BR	1o	31	
+Cruz de Huanacaxtle	MX	7d	17	
+Cruz de los Milagros	AR	fn	14	
+Cruz del Eje	AR	5g	28	
+Cruz del Milagro	MX	l	15	
+La Cruz del Palmar	MX	19	11	=cruz del palmar
+Cruz do Espírito Santo	BR	42	25	=cruz do espirito santo
+Cruz Grande	MX	1l	24	
+Cruz Machado	BR	1v	25	
+Cruz Quemada	MX	1l	14	
+Cruz Verde	MX	l	11	
+Cruzália	BR	u	15	=cruzalia
+Cruzaltense	BR	18	13	
+Cruzeiro	BR	u	32	
+Cruzeiro	BR	kz	27	
+Cruzeiro da Fortaleza	BR	f	17	
+Cruzeiro do Iguaçu	BR	1v	18	=cruzeiro do iguacu
+Cruzeiro do Oeste	BR	1v	26	
+Cruzeiro do Sul	BR	os	32	
+Cruzeiro do Sul	BR	18	23	
+Cruzeiro do Sul	BR	1v	18	
+Cruzeta	BR	5a	21	
+Cruzeiro	BR	kz	27	=cruziero
+Cruzília	BR	f	24	=cruzilia
+Cruzmaltina	BR	1v	16	
+Cruztón	MX	v	14	=cruzton
+Crvenka	RS	4e	21	
+Crynant	GB	39	13	
+Crystal	US	2a	26	
+Crystal Beach	CA	2g	22	
+Crystal Brook	AU	7y	13	
+Crystal City	US	9	22	
+Crystal City	US	27	19	
+Crystal Falls	US	1k	14	
+Crystal Lake	US	n	29	
+Crystal Lake	US	k	19	
+Crystal Lake	US	4z	14	
+Crystal Lakes	US	r	13	
+Crystal Lawns	US	n	14	
+Crystal Palace	GB	0	23	
+Crystal River	US	k	16	
+Crystal Springs	US	4k	19	
+Crystal Springs	US	k	12	
+Csabrendek	HU	le	16	
+Csákvár	HU	ds	19	=csakvar
+Csanádapáca	HU	h9	16	=csanadapaca
+Csanádpalota	HU	i7	17	=csanadpalota
+Csány	HU	eg	15	=csany
+Csanytelek	HU	i7	16	
+Császár	HU	h0	14	=csaszar
+Császártöltés	HU	9b	16	=csaszartoltes
+Csátalja	HU	9b	13	=csatalja
+Csávoly	HU	9b	14	=csavoly
+Csemő	HU	6r	18	=csemo
+Csengele	HU	i7	14	
+Csenger	HU	a4	20	
+Csengőd	HU	9b	15	=csengod
+Csepreg	HU	rv	17	
+Cserkeszőlő	HU	g3	15	=cserkeszolo
+Cserszegtomaj	HU	pi	14	
+Csetény	HU	le	14	=cseteny
+Csobánka	HU	6r	16	=csobanka
+Csökmő	HU	g2	15	=csokmo
+Csokonyavisonta	HU	je	13	
+Csolnok	HU	h0	17	
+Csólyospálos	HU	9b	14	=csolyospalos
+Csömör	HU	6r	21	=csomor
+Csongrád	HU	i7	26	=csongrad
+Csopak	HU	le	13	
+Csór	HU	ds	14	=csor
+Csorna	HU	g0	23	
+Csorvás	HU	h9	19	=csorvas
+Csurgó	HU	je	20	=csurgo
+Củ Chi	VN	ir	33	=cu chi
+Cửa Lô	VN	uj	23	=cua lo
+Cửa Nam	VN	bm	30	=cua nam
+Cuacnopalan	MX	m	21	
+Cuacuila	MX	m	16	
+Cuadrilla de Dolores	MX	7	12	
+Cuadrilla Vieja	MX	7	11	
+Cuadros	ES	3e	14	
+Cuajinicuilapa	MX	1l	23	
+Cuajinicuilapa	MX	1l	23	=cuajinicuilapa de santa maria
+Cualác	MX	1l	15	=cualac
+Cualedro	ES	4b	15	
+Cuamba	MZ	1bb	33	
+Cuambog	PH	4p	20	
+Cuamio	MX	1c	15	
+Cuanacaxtitlán	MX	1l	16	=cuanacaxtitlan
+Cuanajo	MX	1c	18	
+Cuanalá	MX	m	20	=cuanala
+Cuango-Luzamba	AO	184	30	=cuango
+Cuango Calumbo	AO	16b	22	
+Cuango-Luzamba	AO	184	30	=cuango luzamba
+Cuapaxtitla	MX	1s	12	
+Cuapiaxtla	MX	5k	22	
+Cuapiaxtla de Madero	MX	m	21	
+Cuapinolito (Azulillo)	MX	11	12	=cuapinolito azulillo
+Cuaracurio	MX	1c	13	
+Cuareim	UY	1d0	11	
+Quart de Poblet	ES	2t	26	=cuart de poblet
+Cuarta Brigada	MX	19	16	
+Cuarte de Huerva	ES	82	16	
+Cuartel la Mesa (El Asoleadero)	MX	1c	11	=cuartel la mesa el asoleadero
+Quartell	ES	2t	13	=cuartell
+Cuartero	PH	1h	17	
+Cuasso al Piano	IT	2	14	
+Cuatolol	MX	1s	14	
+Quatretonda	ES	2t	15	=cuatretonda
+Cuatro Caminos	MX	m	12	
+Cuatro Caminos	MX	1c	12	
+Cuatro Ciénegas de Carranza	MX	80	23	=cuatro cienegas de carranza
+Cuatzoquitengo	MX	1l	14	
+Cuauchichinola	MX	5m	15	
+Cuauhtamazaco	MX	m	11	
+Cuauhtamingo	MX	l	13	
+Cuauhtémoc	MX	ip	22	=cuauhtemoc
+Cuauhtémoc	MX	98	19	=cuauhtemoc
+Cuauhtémoc	MX	v	16	=cuauhtemoc
+Cuauhtémoc	MX	73	16	=cuauhtemoc
+Cuauhtémoc	MX	11	15	=cuauhtemoc
+Cuauhtémoc	MX	m	13	=cuauhtemoc
+Cuauhtémoc	MX	v	12	=cuauhtemoc
+Cuauhtémoc (Campo Cinco)	MX	6d	16	=cuauhtemoc campo cinco
+Cuauhtempan (San Andrés Cuauhtempan)	MX	5m	12	=cuauhtempan san andres cuauhtempan
+Cuauhtenango	MX	1l	11	
+Cuautempan	MX	m	12	
+Cuautepec	MX	1s	26	
+Cuautepec	MX	1l	18	
+Cuautinchán	MX	m	15	=cuautinchan
+Cuautitlán	MX	1t	17	=cuautitlan
+Cuautla	MX	1t	12	
+San Juan Cuautla	MX	m	12	=cuautla
+Cuautlacingo	MX	7	17	
+Cuautlancingo	MX	m	27	
+Cuautlacingo	MX	7	17	=cuautlancingo
+Cuautlapán	MX	l	21	=cuautlapan
+Cuautotola	MX	m	11	
+Cuautotolapan (San José)	MX	m	14	=cuautotolapan san jose
+Cuaxomulco	MX	5k	17	
+Cuaxoxpan	MX	m	13	
+Cuaxuxpa	MX	m	14	
+Cuazáhuatl	MX	1s	11	=cuazahuatl
+Cuba	PT	ms	20	
+Cuba	US	27	17	
+Cuba	US	c	13	
+Cuba	US	n	12	
+Cuba	US	n	12	
+Cuba City	US	1q	14	
+Cubal	AO	sx	33	
+Cubal do Lumbo	AO	sx	25	
+Cubará	CO	ak	14	=cubara
+Cubarral	CO	me	15	
+Cubas	ES	70	20	
+Cubati	BR	42	21	
+Cubelles	ES	2q	24	
+Cubillos del Sil	ES	3e	13	
+Cubiri de Portelas	MX	45	15	
+Cublac	FR	a	13	
+Cublize	FR	3	12	
+Çubuk	TR	kv	32	=cubuk
+Çubuklu	TR	9n	25	=cubuklu
+Cubulco	GT	19r	23	
+Cubulcut	RO	6q	11	
+Cubzac-les-Ponts	FR	a	14	=cubzac les ponts
+Cuca	RO	9w	17	
+Cuca	RO	66	16	
+Cucaita	CO	ak	14	
+Cuxac-Cabardès	FR	h	11	=cuccac de cabardes
+Cucciago	IT	2	17	
+Cuccurano	IT	4r	17	
+Cucerdea	RO	7q	14	
+Cusset	FR	3	24	=cucet
+Cuch Holoch	MX	4t	14	
+Cucharas	MX	l	13	
+Cuchi	AO	1sr	24	
+Cuchicuato	MX	19	16	
+Cuchulumtic	MX	v	12	
+Cuci	RO	7q	16	
+Cuciulata	RO	c3	12	
+Cuckfield	GB	0	17	
+Cucq	FR	b	19	
+Cucuchucho	MX	1c	12	
+Cucueți	RO	6o	11	=cucueti
+Cucuieți	RO	65	15	=cucuieti
+Cucuieți	RO	65	12	=cucuieti
+Cucujães	PT	c9	22	=cucujaes
+Cucunubá	CO	8v	15	=cucunuba
+Cucuron	FR	1m	14	
+Cucuruzu	RO	93	13	
+Cucuteni	RO	5q	14	
+Cucutilla	CO	jv	15	
+Cucuyagua	HN	k2	24	
+Cucuyulapa	MX	3w	18	
+Cudahy	US	6	26	
+Cudahy	US	1q	25	
+Cudalbi	RO	9w	22	
+Cudillero	ES	d7	19	
+Cudjoe Key	US	k	14	
+Chudovo	RU	jc	25	=cudovo
+Cudworth	GB	0	23	
+Cuejdiu	RO	75	12	
+Cuéllar	ES	3e	22	=cuellar
+Cuemba	AO	100	25	
+Cuenca	ES	36	31	
+Cuenca	PH	1w	26	
+Cuencamé de Ceniceros	MX	73	23	=cuencame de ceniceros
+Cuendo	MX	7	13	
+Cuentepec	MX	5m	17	
+Cuers	FR	1m	21	=cuer
+Cuerámaro	MX	19	25	=cueramaro
+Cuero	US	9	21	
+Cuers	FR	1m	21	
+Cuerva	ES	36	12	
+Cuesmes	BE	g	22	
+Cuesta Amarilla	MX	l	12	
+Cuesta Blanca	MX	m	18	
+Cuesta Blanca	AR	5g	17	
+Cuesta de Laja	MX	l	12	
+La Cuesta de Peñones	MX	19	12	=cuesta de penones
+Cueto	CU	14u	27	
+Cuetzala del Progreso	MX	1l	16	
+Cuetzalan	MX	m	20	
+Cuevas	PH	6m	15	
+Cuevas Bajas	ES	y	13	
+Cuevas de San Marcos	ES	y	18	
+Cuevas de Vinromá	ES	2t	14	=cuevas de vinroma
+Cuevas del Almanzora	ES	y	23	
+Cuevas del Becerro	ES	y	14	
+Cuevas del Campo	ES	y	14	
+Cuexcomatitlán	MX	1t	15	=cuexcomatitlan
+Cuexpala	MX	m	12	
+Cuffies	FR	b	13	
+Cuffley	GB	0	18	
+Cuffy	FR	1d	11	
+Cugand	FR	t	17	
+Cuges-les-Pins	FR	1m	18	=cuges les pins
+Cuggiono	IT	2	21	
+Cugir	RO	90	27	
+Cugliate-Fabiasco	IT	2	16	=cugliate fabiasco
+Cuglieri	IT	37	15	
+Cugnasco	CH	ej	12	
+Cugnaux	FR	h	24	
+Cugy	CH	fp	13	
+Cugy	CH	fp	13	=cugy fr
+Cuicatlan	MX	11	18	
+Cuichapa	MX	l	21	
+Cuichapa	MX	l	18	
+Cuihuangkou	CN	7f	18	
+Cuijiaji	CN	54	29	
+Cuijiamatou	CN	7f	14	
+Cuijk	NL	40	17	
+Cuilapa	GT	w5	33	
+Cuilápam de Guerrero	MX	11	24	=cuilapam de guerrero
+Cuilco	GT	lt	15	
+Cuilo	AO	184	27	
+Cuímba	AO	1lo	29	=cuimba
+Cuinchy	FR	b	14	
+Cuincy	FR	b	20	
+Cuise-la-Motte	FR	b	15	=cuise la motte
+Cuiseaux	FR	1j	14	
+Cuisery	FR	1j	13	
+Cuisiat	FR	3	15	
+Cuisillos	MX	1t	17	
+Cuité	BR	42	25	=cuite
+Cuité de Mamanguape	BR	42	20	=cuite de mamanguape
+Cuitegi	BR	42	20	
+Cuitláhuac	MX	l	24	=cuitlahuac
+Cuitzeo del Porvenir	MX	1c	23	
+Cuitzeo (La Estancia)	MX	1t	19	=cuitzeo la estancia
+Cuiyachapa	MX	l	15	
+Cuiyun	CN	i	25	
+Cujmir	RO	ax	18	
+Cujubim	BR	ex	24	
+Cukai	MY	rs	32	
+Cukalat	AL	ie	16	
+Çukurbağ	TR	j3	12	=cukurbag
+Çukurca	TR	10g	22	=cukurca
+Çukurköy	TR	ca	12	=cukurkoy
+Çukuroba	TR	1ao	13	=cukuroba
+Cul de Sac	SX		21	
+Cul-des-Sarts	BE	g	11	=cul des sarts
+Culaba	PH	3m	20	
+Culacling	PH	22	16	
+Culaman	PH	4p	17	
+Culasi	PH	1h	18	
+Culasi	PH	1h	18	
+Culasian	PH	3m	15	
+Culburra Beach	AU	2j	16	
+Culcairn	AU	2j	13	
+Culcheth	GB	0	20	
+Culciu Mic	RO	9t	18	
+Culebra	PR	2a8	17	
+Culemborg	NL	50	27	
+Culemborg	NL	50	27	=culembourg
+Julfa	AZ	ui	25	=culfa
+Culhat	FR	3	11	
+Culiacancito	MX	45	18	
+Culianan	PH	6i	19	
+Culianin	PH	1n	21	
+Cúlico 2da. Sección	MX	3w	13	=culico 2da seccion
+Culion	PH	3z	26	
+Culit	PH	6m	16	
+Cullalabo del Sur	PH	43	19	
+Cúllar-Vega	ES	y	19	=cullar vega
+Cullcuyre	PE	gf	17	
+Cullen	GB	16	13	
+Cullen	US	35	12	
+Cullera	ES	2t	26	
+Culleredo	ES	4b	27	
+Cullinan	ZA	e0	28	
+Cullinan West	HK	iw	19	
+Cullingworth	GB	0	16	
+Cullman	US	2r	25	
+Culloden	GB	16	18	
+Culloden	US	60	16	
+Cullompton	GB	0	21	
+Cullowhee	US	1i	20	
+Cully	CH	b7	15	
+Cully	CH	b7	15	=cully vd
+Cullybackey	GB	7v	15	
+Culmea	RO	a1	11	
+Culmore	GB	7v	17	
+Culoz	FR	3	16	
+Culp Creek	US	47	14	
+Culpeper	US	2f	26	
+Cults	GB	16	17	
+Cultus Lake	CA	4d	12	
+Culubasa	PH	1n	15	
+Culver	US	47	13	
+Culver	US	2e	13	
+Cumadcad	PH	22	19	
+Cumalı	TR	7h	15	=cumali
+Cumanacoa	VE	115	28	
+Cumanayagua	CU	175	29	
+Cumaral	CO	me	24	
+Cumari	BR	3j	16	
+Cumaribo	CO	1r7	27	
+Cumaru	BR	52	24	
+Cumaru do Norte	BR	68	26	
+Cumayeri	TR	125	23	
+Cumbal	CO	cv	22	
+Cumbalum	AU	2j	13	
+Cumbarjua	IN	ar	19	
+Cumbe	BR	b6	17	
+Cumbem	CV	2n	11	
+Cumberland	US	fc	28	
+Cumberland	US	24	26	
+Cumberland	US	2e	19	
+Cumberland	CA	4d	17	
+Cumberland	US	1q	15	
+Cumberland	US	3g	15	
+Cumberland	CA	4d	17	=cumberland british columbia
+Cumberland Center	US	3f	15	
+Cumberland Head	US	c	13	
+Cumberland Hill	US	fc	21	
+Cumbernauld	GB	16	30	
+Cumbitara	CO	cv	20	
+Cumbre de Barranca Honda	MX	1l	12	
+Cumbres III	MX	9a	12	
+Cumbum	IN	4	31	
+Cumbum	IN	3d	26	
+Cumhuriyet	TR	jx	17	
+Cumhuriyet	TR	cu	13	
+Cumiana	IT	15	19	
+Cumming	US	25	20	
+Cumnock	GB	16	21	
+Cumpăna	RO	a1	23	=cumpana
+Cumpas	MX	6d	17	
+Cumpich	MX	bk	13	
+Çumra	TR	l5	30	=cumra
+Cumuapa 1ra. Sección	MX	3w	15	=cumuapa
+Cumuapa 1ra. Sección	MX	3w	15	=cumuapa 1ra seccion
+Cumuatillo	MX	1c	16	
+Cumuato	MX	1c	12	
+Cunac	FR	h	12	
+Cunardo	IT	2	16	
+Cunco	CL	jg	24	
+Cuncolim	IN	ar	24	
+Cuncunul	MX	4t	12	
+Cunday	CO	dk	23	
+Cundletown	AU	2j	14	
+Cunduacán	MX	3w	26	=cunduacan
+Al Qunayţirah	SY	1px	32	=cuneitre
+Cunén	GT	pv	22	=cunen
+Cuneo	IT	15	31	
+Cunettone-Villa	IT	2	13	=cunettone villa
+Cunewalde	DE	1f	19	
+Cung Kiệm	VN	y4	32	=cung kiem
+Cungrea	RO	6a	16	
+Çüngüş	TR	ca	20	=cungus
+Cunha	BR	u	26	
+Cunha Porã	BR	2n	22	=cunha pora
+Cunhataí	BR	2n	14	=cunhatai
+Cugnaux	FR	h	24	=cunhaus
+Cunhinga	AO	100	23	
+Cunit	ES	2q	23	
+Cunlhat	FR	3	13	=cunlhac
+Cunlhat	FR	3	13	
+Cunnamulla	AU	4c	12	
+Cuntis	ES	4b	19	
+Cunzai	CN	4i	16	
+Cuonetzingo	MX	1l	13	
+Cuorgnè	IT	15	21	=cuorgne
+Cupar	GB	16	22	
+Cuparaque	BR	f	18	
+Cuparátaro	MX	1c	11	=cuparataro
+Cupareo	MX	19	14	
+Cubzac-les-Ponts	FR	a	14	=cupcac
+Cupello	IT	61	17	
+Cupertino	US	6	31	
+Cupilco	MX	3w	15	
+Cupira	BR	52	26	
+Cupra Marittima	IT	4r	18	
+Cupramontana	IT	4r	17	
+Ćuprija	RS	67	25	=cuprija
+Cupşeni	RO	8i	18	=cupseni
+Cupuán del Río	MX	1c	12	=cupuan del rio
+Cuquío	MX	1t	19	=cuquio
+Cura Carpignano	IT	2	16	
+Curaçá	BR	1o	28	=curaca
+Curacautín	CL	jg	23	=curacautin
+Curacaví	CL	nl	25	=curacavi
+Curahuara de Carangas	BO	1bj	13	
+Curanilahue	CL	j5	28	
+Curarrehue	CL	jg	20	
+Curăţele	RO	6q	17	=curatele
+Curcani	RO	aq	20	
+Curchorem	IN	ar	26	
+Curdworth	GB	0	12	
+Cureggio	IT	15	13	
+Curepipe	MU	1fs	32	
+Curgies	FR	b	12	
+Curgy	FR	1j	12	
+Curillo	CO	wo	23	
+Curimatá	BR	48	23	=curimata
+Curimeo	MX	1c	12	
+Curinga	IT	2k	16	
+Curionópolis	BR	68	25	=curionopolis
+Curití	CO	ey	24	=curiti
+Curitibanos	BR	2n	29	
+Curiúva	BR	1v	23	=curiuva
+Curno	IT	2	21	
+Curra	AU	4c	14	
+Currais	BR	48	19	
+Currais Novos	BR	5a	29	
+Curral das Freiras	PT	j9	13	
+Curral de Cima	BR	42	19	
+Curral de Dentro	BR	f	21	
+Curral Velho	BR	42	15	
+Curralinho	BR	68	28	
+Curralinhos	BR	48	18	
+Curridabat	CR	lb	28	
+Currie	GB	16	20	
+Currumbin	AU	4c	16	
+Curry	PH	22	15	
+Curry Rivel	GB	0	14	
+Cursi	IT	2u	18	
+Curtarolo	IT	o	12	
+Curtea	RO	7w	13	
+Curtea de Argeş	RO	66	29	=curtea de arges
+Curteşti	RO	7l	19	=curtesti
+Curti	IN	ar	24	
+Curti	IT	17	20	
+Curtice	US	r	13	
+Curtici	RO	8e	23	
+Curtin	FR	3	13	
+Curtina	UY	1kx	11	
+Curtis Bay	US	24	17	
+Curtişoara	RO	6a	19	=curtisoara
+Curtisville	US	5	11	
+Curtorim	IN	ar	23	
+Curtuișeni	RO	6q	17	=curtuiseni
+Curuá	BR	68	24	=curua
+Curuan	PH	6i	20	
+Curuçá	BR	68	29	=curuca
+Čurug	RS	4e	22	=curug
+Curumaní	CO	mt	29	=curumani
+Curundú	PA	pa	24	=curundu
+San Francisco Curungueo	MX	1c	16	=curungueo
+Curup	ID	1z9	30	
+Cururupu	BR	44	27	
+Curuzú Cuatiá	AR	fn	29	=curuzu cuatia
+Curvelândia	BR	6l	19	=curvelandia
+Curvelo	BR	f	32	
+Curwensville	US	5	15	
+Cusago	IT	2	15	
+Cusano	IT	2	25	
+Cusano	IT	2	25	=cusano milanino
+Cusano Mutri	IT	17	11	
+Cuscatancingo	SV	tk	29	
+Cusercoli	IT	1e	11	
+Cushendall	GB	7v	12	
+Cushing	US	3k	21	
+Cushing	US	3f	13	
+Chusovoy	RU	a3	30	=cusovoj
+Cussac	FR	a	12	
+Cussac-Fort-Médoc	FR	a	13	=cussac fort medoc
+Cussac-Fort-Médoc	FR	a	13	=cussac ft medoc
+Cussac-sur-Loire	FR	3	13	=cussac sur loire
+Cusset	FR	3	24	
+Cusseta	US	25	24	
+Custer	US	ba	15	
+Custines	FR	e	16	
+Custódia	BR	52	29	=custodia
+Custoias	PT	12b	25	
+Custonaci	IT	1r	18	
+Cusuna	HN	ns	13	
+Cusy	FR	3	13	
+Cut	RO	75	15	
+Cut	RO	90	14	
+Cut and Shoot	US	9	11	
+Cut Bank	US	8x	17	
+Cut-cut Primero	PH	1n	20	=cut cut primero
+Cut Off	US	35	20	
+Cutchogue	US	c	17	
+Cutelinho	CV	1kn	12	
+Cuthbert	US	25	18	
+Cutias	BR	rz	18	
+Cutler	US	k	25	
+Cutler	US	6	19	
+Cutler Bay	US	k	29	
+Cutler Bay	US	k	29	=cutler ridge
+Cutler Ridge	US	k	27	
+Cutlerville	US	1k	24	
+Cuto de la Esperanza	MX	1c	11	
+Cuto del Porvenir	MX	1c	18	
+Cutral-Có	AR	n3	29	=cutral co
+Cutro	IT	2k	21	
+Cutrofiano	IT	2u	21	
+Cutten	US	6	16	
+Cuttoli-Corticchiato	FR	f7	13	=cuttoli corticchiato
+Cutzamala de Pinzón	MX	1l	20	=cutzamala de pinzon
+Cuveglio	IT	2	16	
+Cuverville	FR	12	14	
+Cuvin	RO	8e	13	
+Cuvio	IT	2	13	
+Cuxac-Cabardès	FR	h	11	=cuxac cabardes
+Cuxhaven	DE	j	30	
+Cuxpala	MX	1t	13	
+Cuxton	GB	0	18	
+Cuyahoga Falls	US	r	30	
+Cuyalí	HN	ma	13	=cuyali
+Cuyamel	HN	e7	19	
+Cuyapo	PH	1n	21	
+Cuyo	PH	3z	21	
+Cuyoaco	MX	m	14	
+Cuyotenango	GT	qt	23	
+Cuyutlán	MX	ip	11	=cuyutlan
+Cuyuxtlahuac	MX	1l	13	
+Cuza Vodă	RO	aq	19	=cuza voda
+Cuza Vodă	RO	9w	17	=cuza voda
+Cuza Vodă	RO	a1	17	=cuza voda
+Cuza Vodă	RO	df	13	=cuza voda
+Cuza Vodă	RO	df	11	=cuza voda
+Cuzama	MX	4t	17	
+Cuzap	RO	6q	12	
+Cuzăplac	RO	bl	15	=cuzaplac
+Cuzdrioara	RO	9g	15	
+Cuzieu	FR	3	13	
+Cvikov	CZ	dt	18	
+Tsvitkove	UA	9i	12	=cvitkove
+Cwm	GB	39	16	
+Cwmafan	GB	39	19	
+Cwmbach	GB	39	18	
+Cwmbran	GB	39	30	
+Cwmtillery	GB	39	18	
+Cyangugu	RW	cf	29	
+Cyato	RW	cf	27	
+Cyberjaya	MY	9l	32	
+Cybinka	PL	b5	16	
+Tsybuliv	UA	9i	17	=cybuliv
+Cyców	PL	6u	12	=cycow
+Cygnet	AU	fx	13	
+Cynków	PL	2w	12	=cynkow
+Cynthiana	US	3g	21	
+Cypress	US	6	30	
+Cypress Gardens	US	k	21	
+Cypress Lake	US	k	23	
+Cypress Quarters	US	k	12	
+Cyril	US	3k	11	
+Cysoing	FR	b	18	
+Czajków	PL	4a	11	=czajkow
+Czaniec	PL	2w	19	
+Czaplinek	PL	99	20	
+Czapury	PL	4a	12	
+Czarków	PL	2w	14	=czarkow
+Czarna	PL	3l	15	
+Czarna	PL	3l	13	
+Czarna Białostocka	PL	cd	22	=czarna bialostocka
+Czarna Dąbrówka	PL	6f	12	=czarna dabrowka
+Czarna Góra	PL	28	13	=czarna gora
+Czarna Woda	PL	6f	17	
+Czarne	PL	6f	20	
+Czarnków	PL	4a	23	=czarnkow
+Czarnochowice	PL	28	12	
+Czarnocin	PL	8b	12	
+Czarnowąsy	PL	9r	16	=czarnowasy
+Czarnożyły	PL	8b	12	=czarnozyly
+Czarny Bór	PL	4j	18	=czarny bor
+Czarny Dunajec	PL	28	17	
+Czastary	PL	8b	11	
+Czaszyn	PL	3l	13	
+Czchów	PL	28	15	=czchow
+Czechowice-Dziedzice	PL	2w	28	=czechowice dziedzice
+Czeladź	PL	2w	28	=czeladz
+Czemierniki	PL	6u	17	
+Czempiń	PL	4a	19	=czempin
+Czeremcha	PL	cd	16	
+Czermin	PL	3l	13	
+Czernica	PL	2w	15	
+Czernica	PL	4j	12	
+Czernichów	PL	28	14	=czernichow
+Czernichów	PL	2w	11	=czernichow
+Czerniejewo	PL	4a	16	
+Czerniewice	PL	8o	11	
+Czernikowo	PL	8o	16	
+Czersk	PL	6f	22	
+Czerwieńsk	PL	b5	18	=czerwiensk
+Czerwińsk Nad Wisłą	PL	3t	12	=czerwinsk nad wisla
+Czerwionka-Leszczyny	PL	2w	27	=czerwionka leszczyny
+Czerwonak	PL	4a	19	
+Czerwonka	PL	a8	11	
+Człopa	PL	99	15	=czlopa
+Człuchów	PL	6f	23	=czluchow
+Czudec	PL	3l	16	
+Czułów	PL	28	12	=czulow
+Czyżew	PL	cd	16	=czyzew
+Czyżew	PL	cd	16	=czyzew osada
+Czyżowice	PL	2w	16	=czyzowice
+Jahri	AZ	ui	22	=cəhri
+Da	CI	10	18	
+Da-an Sur	PH	1h	15	=da an sur
+Dā‘il	SY	r4	27	=da il
+Da La Ban	MM	38	11	
+Da Yei Lu	MM	38	14	
+Daaden	DE	q	18	
+Daako	CI	32	18	
+Da’an	CN	i	30	=daan
+Daanbantayan	PH	23	33	
+Daba Kunda	GM	oq	12	
+Dăbâca	RO	9g	15	=dabaca
+Dabachang	CN	96	11	
+Dabai	NG	r9	20	
+Dabaizhuang	CN	7f	12	
+Dabajuro	VE	u2	28	
+Dabakala	CI	2x	25	
+Dabao	CN	20	22	
+Dabao’anzhen	CN	7f	16	=dabaoanzhen
+Dabaozi	CN	7e	13	
+Dabas	HU	6r	25	
+Dabat	ET	dl	27	
+Dabbūrīya	IL	6b	21	=dabburiya
+Dabégo	CI	33	18	=dabego
+Dabeiba	CO	7p	26	
+Dabel	DE	3n	13	
+Dabhel	IN	t2	30	
+Dabhoi	IN	21	30	
+Dābhol	IN	w	22	=dabhol
+Dąbie	PL	4a	14	=dabie
+Dabīrān	IR	5l	24	=dabiran
+Dabizhuang	CN	7f	19	
+Dabo	ID	1kb	22	
+Dabo	SN	10o	20	
+Dabo	FR	e	16	
+Daboh	IN	1b	25	
+Dabola	GN	10d	28	
+Dabolim	IN	ar	20	
+Dabong	MY	kn	16	
+Dabori	CI	32	16	
+Dabouzra	CI	1u	11	
+Dabra	IN	1b	31	
+Dabra	IN	4s	21	
+Dąbrowa	PL	8o	11	=dabrowa
+Dąbrowa	PL	9r	11	=dabrowa
+Dąbrowa Białostocka	PL	cd	20	=dabrowa bialostocka
+Dąbrowa Chełmińska	PL	8o	13	=dabrowa chelminska
+Dąbrowa Tarnowska	PL	28	24	=dabrowa tarnowska
+Dąbrowice	PL	8b	12	=dabrowice
+Dąbrówno	PL	a8	13	=dabrowno
+Dabudasht	IR	64	14	
+Dăbuleni	RO	6x	24	=dabuleni
+Dabbūrīya	IL	6b	21	=daburiyya
+Dabwāli	IN	5t	31	=dabwali
+Dachang	CN	i	28	
+Dachang Shandao	CN	eq	27	
+Dachau	DE	1	29	
+Dacheng	CN	k3	32	
+Dashiv	UA	az	17	=dachiv
+Dachne	UA	2p	21	
+Dachne	UA	30	16	
+Dachnoye	RU	n4	18	
+Dachsbach	DE	1	14	
+Dachsen	CH	6p	13	
+Dachsenhausen	DE	q	11	
+Dachstein	FR	e	12	
+Dachswald	DE	8	18	
+Dachuan	CN	20	19	
+Dachwig	DE	2l	13	
+Dačice	CZ	8t	20	=dacice
+Dacono	US	4g	18	
+Dacudao	PH	4p	17	
+Dacula	US	25	19	
+Dād	IN	2m	11	=dad
+Dad	HU	h0	11	
+Dadaab	KE	1ih	23	
+Dadamtu	CN	5j	28	
+Daday	TR	qd	20	
+Dade	CN	i	27	
+Deda	RO	7q	19	=dade
+Dade City	US	k	21	
+Dade City North	US	k	16	
+Dadéguhé	CI	1u	18	=dadeguhe
+Dadeng	CN	7c	15	
+Dadeville	US	2r	17	
+Dadhapatna	IN	41	19	
+Dadhar	PK	gr	25	
+Dadiassé	CI	3c	14	=dadiasse
+Dadiékro	CI	2i	11	=dadiekro
+Dadiya	NG	vd	20	
+Dadizele	BE	d	17	
+Dado	PH	5f	19	
+Dadonville	FR	1d	14	
+Dadra	IN	t2	23	
+Dadressio	CI	3h	15	
+Dādri	IN	13	31	=dadri
+Dadunqiu	CN	7f	15	
+Dadus	PH	5f	15	
+Daduwāl	IN	z	16	=daduwal
+Dăeni	RO	d5	16	=daeni
+Dăeşti	RO	8y	16	=daesti
+Daet	PH	22	33	
+Daeum Doung	KH	p1	16	
+Dāfchāh	IR	8n	12	=dafchah
+Dafengdong	CN	96	27	
+Dafrahinou Darinsala	CI	33	23	
+Daga	BT	2aa	19	
+Dagadji	CI	33	26	
+Dagami	PH	3m	18	
+Dagana	SN	nj	26	
+Daganzo de Arriba	ES	70	20	
+Dagatan	PH	1w	16	
+Dagatan	PH	1w	16	
+Dagba	CI	2c	18	
+Dagbaboua	CI	1u	13	
+Dagbao I	CI	33	26	
+Dagbaplé	CI	2c	13	=dagbaple
+Dagda	LV	229	18	
+Dägeling	DE	1x	11	=dageling
+Dagestanskiye Ogni	RU	6c	27	
+Daggakraal	ZA	4m	24	
+Daghāgheleh	IR	9d	19	=daghagheleh
+Dağlıca	TR	h4	12	=daglica
+Dagmersellen	CH	db	17	
+Dagneux	FR	3	18	
+Dagohoy	PH	23	16	
+Dagomys	RU	3q	25	
+Dagotière	MU	12w	21	=dagotiere
+Dabo	FR	e	16	=dagsburg
+Dagshai	IN	bw	16	
+Dagua	CO	gn	24	
+Daguan	CN	i	25	
+Daguan	CN	i	22	
+Daguao	PR	1jp	13	
+Daguikoi	CI	31	16	
+Daguioman	PH	bp	14	
+Daguit	PH	22	17	
+Daguma	PH	3v	17	
+Dagumba-an	PH	3u	20	=dagumba an
+Dagup	PH	2y	15	
+Dagupan	PH	43	15	
+Dagzê	CN	oo	28	=dagze
+Dahali	IN	3x	21	
+Dahaneh Sar-e Shījān	IR	8n	11	=dahaneh sar e shijan
+Dāhānu	IN	w	30	=dahanu
+Daharki	PK	72	33	
+Dahārpāra	BD	fr	16	=daharpara
+Dahay	PH	3v	21	
+Dahbed	UZ	xo	21	
+Dahe	CN	i	21	
+Dahedian	CN	20	21	
+Dahegām	IN	21	29	=dahegam
+Daheli	IN	21	22	
+Dahi	IN	1b	21	
+Dahiépa-Kéhi	CI	32	15	=dahiepa kehi
+Dahili	CI	33	20	
+Dahira	CI	1u	22	
+Dahiri	CI	33	22	
+Dahlem	DE	1a	18	
+Dahlen	DE	1f	19	
+Dahlenburg	DE	j	17	
+Dahlenburg	DE	j	17	=dahlenburg flecken
+Dahlenwarsleben	DE	2b	13	
+Dahlewitz	DE	3y	15	
+Dahlgren	US	2f	16	
+Dahlonega	US	25	21	
+Dahmani	TN	yw	27	
+Dahme	DE	3y	19	
+Dahme	DE	1x	12	
+Dahn	DE	q	19	
+Dahnejerd	IR	d1	11	
+Dahopa	CI	32	14	
+Dahoua	CI	10	19	
+Dara	SN	182	29	=dahra
+Dahuangpu	CN	7f	12	
+Dahuangshan	CN	5w	29	
+Đại Cường	VN	gg	21	=dai cuong
+Đại Đồng	VN	gg	22	=dai dong
+Đại Lộc	VN	gg	25	=dai loc
+Dại Mỗ	VN	bm	31	=dai mo
+Đại Nghĩa	VN	gg	22	=dai nghia
+Đại Quang	VN	gg	22	=dai quang
+Đại Tân	VN	gg	19	=dai tan
+Daia	RO	93	17	
+Daya Nueva	ES	2t	13	=daia nova
+Daia Română	RO	90	17	=daia romana
+Daigo	JP	e9	24	
+Daigyōji	JP	cb	19	=daigyoji
+Daik-u	MM	tw	28	=daik u
+Daikan’yamachō	JP	8r	14	=daikanyamacho
+Dailekh	NP	1nz	26	
+Dailpāra	BD	ge	13	=dailpara
+Daimiel	ES	36	25	
+Daimús	ES	2t	15	=daimus
+Daimús	ES	2t	15	=daimuz
+Dainé II	CI	10	19	=daine ii
+Daingean	IE	51	11	
+Daingerfield	US	9	16	
+Dainville	FR	b	19	
+Daira Din Panah	PK	z	24	
+Dairago	IT	2	19	
+Daireaux	AR	58	25	
+Dairo	CI	32	20	
+Dairy Farm	SG		21	
+Dairy Flat	NZ	co	19	
+Daisen	JP	kh	34	
+Daisendorf	DE	8	13	
+Daitari	IN	41	18	
+Daix	FR	1j	13	
+Daixi	CN	7c	12	
+Daizhuang	CN	5w	29	
+Dajabón	DO	1i3	28	=dajabon
+Dajiedhi	MX	1s	14	=dajedi
+Daji	KM	h7	16	
+Dajia	CN	96	22	
+Dajianchang	CN	7f	11	
+Dajiedhi	MX	1s	14	
+Dajin	CN	i	28	
+Dak Cheung	LA	1rd	18	
+Dak Dam	KH	1op	12	
+Dak Por	KH	1ai	16	
+Dākātia	BD	fr	17	=dakatia
+Dake-onsen	JP	dh	21	=dake onsen
+Dakingari	NG	r9	24	
+Dākor	IN	21	27	=dakor
+Dakoro	NE	12u	30	
+Dakota	US	1q	12	
+Dakota City	US	7r	15	
+Dakota Dunes	US	ba	15	
+Dakota Ridge	US	4g	28	
+Dakouépleu	CI	10	18	=dakouepleu
+Dakougoume	CI	10	15	
+Dakoulitrohoin	CI	32	13	
+Dakoutun	CN	7f	19	
+Đakovo	HR	ii	24	=dakovo
+Dakpadou	CI	33	24	
+Dakshin Māgura	BD	fr	13	=dakshin magura
+Dakshinpāra	BD	ge	18	=dakshinpara
+Dala	AO	1jd	21	
+Dala	AO	100	21	
+Dala	CN	20	15	
+Dalaba	GN	1oi	23	
+Dalachów	PL	9r	12	=dalachow
+Dalaguete	PH	23	21	
+Dalai	CN	eo	33	
+Dalain Hob	CN	hx	25	
+Dālakī	IR	bj	20	=dalaki
+Dalakovo	RU	oz	22	
+Dalama	TR	a9	14	
+Dalandzadgad	MN	24c	30	
+Dalangbo	CI	2c	14	
+Dalangin	PH	6i	16	
+Dalaoig	PH	43	15	
+Dalap-Uliga-Dorrit	MH	1uh	25	=dalap uliga dorrit
+Dalar	AM	ao	16	
+Dalarik	AM	9y	18	
+Dalarö	SE	bb	14	=dalaro
+Dalat	MY	cj	26	
+Dalavaipatti	IN	4	21	
+Dalavaypuram	IN	4	19	
+Dalawaré	CI	3c	13	=dalaware
+Dalbandin	PK	gr	25	
+Dalbeattie	GB	16	18	
+Dalboșeț	RO	9z	12	=dalboset
+Dalby	AU	4c	23	
+Dalby	SE	7j	20	
+Dalcahue	CL	p3	23	
+Dale	US	2e	13	
+Dale	US	2e	13	
+Dale	NO	el	13	
+Dale	NO	el	13	
+Dale	US	5	12	
+Dale City	US	2f	31	
+Dalen	NL	dz	17	
+Daleszyce	PL	ay	16	
+Dallet	FR	3	12	=dalet
+Daleu	CI	10	16	
+Daleville	US	2r	19	
+Daleville	US	2f	15	
+Daleville	US	2e	13	
+Dalfsen	NL	d2	27	
+Dâlga-Gară	RO	aq	13	=dalga gara
+Dalgety Bay	GB	16	22	
+Dalgopol	BG	wd	19	
+Dalhart	US	9	22	
+Dalheim	LU	1k9	12	
+Dalheim	DE	1a	12	
+Dalheim	DE	q	11	
+Dalhem	BE	g	20	
+Dalhousie	IN	bw	21	
+Dalhousie	CA	5v	17	
+Dáli	CY	ll	23	=dali
+Dali Old Town	CN	76	32	
+Dalia	CI	1u	16	
+Daliang	CN	7f	15	
+Dalianwan	CN	eq	30	
+Daliao	PH	3v	15	
+Dalías	ES	y	18	=dalias
+Dalican	PH	5f	24	
+Daliciasao	PH	1h	15	
+Daligépalenyoa	CI	32	19	=daligepalenyoa
+Dalimammadli	AZ	1nb	19	
+Dalingxia	CN	4i	21	
+Dalipey	PH	bp	15	
+Dalipuga	PH	3u	24	
+Dalirig	PH	3u	17	
+Daliyat al Karmel	IL	g1	26	
+Dalj	HR	ii	16	
+Dalkeith	GB	16	24	
+Dalkey	IE	51	20	
+Dalkola	IN	4f	24	
+Dallar	AZ	13g	19	
+Dallas	US	47	25	
+Dallas	US	25	24	
+Dallas	US	1i	18	
+Dallas	US	5	16	
+Dallas Center	US	34	14	
+Dallastown	US	5	18	
+Dallenwil	CH	15k	14	
+Dallesport	US	1y	12	
+Dallet	FR	3	12	
+Dallgow-Döberitz	DE	3y	21	=dallgow doberitz
+Dalli Rājhara	IN	4s	29	=dalli rajhara
+Dallıca	TR	a9	16	=dallica
+Dalmacio Vélez	AR	5g	12	=dalmacio velez
+Dalmatovo	RU	l6	24	
+Dalmatovo	RU	l6	24	=dalmatowo
+Dalmau	IN	13	23	
+Dalmau	IN	13	23	=dalmaw
+Dalmellington	GB	16	13	
+Dalmeny	AU	2j	14	
+Dalmeny	CA	cy	13	
+Dalmine	IT	2	26	
+Dalmuir	GB	16	21	
+Dalnegorsk	RU	9k	28	
+Dalnerechensk	RU	9k	27	
+Dal’neye Konstantinovo	RU	84	18	=dalneye konstantinovo
+Dalnic	RO	es	12	
+Dalnyk	UA	2p	12	
+Dalorong	PH	3u	16	
+Dalou	CI	3h	12	
+Dalovice	CZ	gc	14	
+Dalry	GB	16	19	
+Dalrymple	GB	16	13	
+Dals Långed	SE	6w	13	=dals langed
+Dalserf	GB	16	25	
+Dalsingh Sarai	IN	3a	26	
+Dalsjöfors	SE	6w	17	=dalsjofors
+Dalston	GB	0	12	
+Dalton	US	25	29	
+Dalton	US	1g	20	
+Dalton	US	r	14	
+Dalton	ZA	6z	14	
+Dalton	US	5	12	
+Dalton Gardens	US	9j	15	
+Dalton in Furness	GB	0	21	
+Medininagar	IN	3r	32	=daltonganj
+Dalu	CN	i	30	
+Dalumangcob	PH	5f	22	
+Dalung	ID	mo	27	
+Dalupaon	PH	22	18	
+Dalupirip	PH	bp	16	
+Dalvey	JM	18w	16	
+Dalvík	IS	1jy	12	=dalvik
+Dalwangan	PH	3u	19	
+Dalworthington Gardens	US	9	15	
+Dalyoni Bolo	TJ	ks	26	
+Dalzell	US	3i	16	
+Damabalas	PH	5f	17	
+DAMAC Hills	AE	10b	21	
+Damachava	BY	j6	12	
+Dămăcușeni	RO	8i	11	=damacuseni
+Ḑamad	SA	t6	27	=damad
+Damagaram Takèr	NE	11e	18	=damagaram taker
+Damai	CN	20	17	
+Damaia	PT	74	28	
+Damal	TR	1cz	17	
+Dāmalerimuttūr	IN	4	19	=damalerimuttur
+Daman	IN	t2	33	
+Dāman Jān	IR	5c	14	=daman jan
+Dāmaneh	IR	5u	18	=damaneh
+Damansara Damai	MY	9l	32	
+Damara	CF	1fg	22	
+Damara Patpara	IN	3x	19	
+Damariscotta	US	3f	12	
+Damasak	NG	na	25	
+Damazan	FR	a	13	=damasan
+Damasco	MX	v	15	
+Damascus	US	24	24	
+Damascus	US	47	22	
+Damasławek	PL	4a	15	=damaslawek
+Damachava	BY	j6	12	=damatschawa
+Damatulan	PH	5f	17	
+Damaturu	NG	uy	33	
+Damāvand	IR	6s	28	=damavand
+Damawato	PH	3v	15	
+Damayan	PH	1h	15	
+Damazan	FR	a	13	
+Damba	AO	16b	23	
+Dambach-la-Ville	FR	e	15	=dambach la ville
+Dambai	GH	24h	30	
+Dambatta	NG	10k	22	
+Dâmbău	RO	7q	12	=dambau
+Damboa	NG	na	27	
+Dambořice	CZ	46	13	=damborice
+Dâmbovicioara	RO	5s	12	=dambovicioara
+Dâmbovicioara	RO	66	12	=dambovicioara
+Damboya	ET	wq	26	
+Dâmbroca	RO	78	12	=dambroca
+Dâmbu	RO	5d	13	=dambu
+Dambulla	LK	r2	31	
+Damé	CI	3h	23	=dame
+Dame-Marie	HT	12a	20	=dame marie
+Damelevières	FR	e	16	=damelevieres
+Damêrdjôg	DJ	1i7	19	=damerdjog
+Damery	FR	e	13	
+Damgan	FR	s	13	
+Dāmghān	IR	qp	32	=damghan
+Damian Carmona	MX	4u	15	
+Damianópolis	BR	3j	17	=damianopolis
+Damiao	CN	5w	32	
+Damiao	CN	i	24	
+Damião	BR	42	19	=damiao
+Dămieneşti	RO	65	15	=damienesti
+Damigny	FR	12	16	
+Damilag	PH	3u	22	
+Dammarie	FR	1d	13	
+Dammarie-les-Lys	FR	p	26	=dammarie les lys
+Dammartin-en-Goële	FR	p	21	=dammartin en goele
+Damme	DE	j	24	
+Damme	BE	d	22	
+Dāmnagar	IN	21	25	=damnagar
+Damnak Khchas	KH	13l	20	
+Damnak Sokram	KH	p1	17	
+Damnica	PL	6f	12	
+Damnoen Saduak	TH	1br	27	
+Damodarpur	IN	3a	24	
+Damolândia	BR	3j	16	=damolandia
+Damolog	PH	23	16	
+Damongo	GH	1qe	30	
+Damonojodi	IN	41	21	
+Damortis	PH	2y	15	
+Damoujia	CN	54	29	
+Damp	DE	1x	14	
+Damparis	FR	1j	16	
+Dampier	AU	8d	12	
+Dampierre	FR	1j	12	
+Dampierre-en-Burly	FR	1d	12	=dampierre en burly
+Dampierre-en-Yvelines	FR	p	12	=dampierre en yvelines
+Dampierre-les-Bois	FR	1j	13	=dampierre les bois
+Dampierre-sur-Salon	FR	1j	12	=dampierre sur salon
+Dampit	ID	b2	26	
+Dampmart	FR	p	16	
+Dampol	PH	1n	16	
+Dampremy	BE	g	20	
+Damprichard	FR	1j	14	
+Damrei Choan Khla	KH	x6	20	
+Damrei Phong	KH	rc	22	
+Damrei Slab	KH	x6	17	
+Damu	CN	i	17	
+Damua	IN	1b	26	
+Dămuc	RO	75	17	=damuc
+Damulog	PH	3u	21	
+Damusi	CN	5j	22	
+Damville	FR	12	15	
+Damwâld	NL	8a	19	=damwald
+Damxung	CN	oo	29	
+Damyang	KR	r6	30	
+Dan Gora	NG	10k	21	
+Dan Khun Thot	TH	vx	25	
+Đan Phượng	VN	bm	29	=dan phuong
+Dan Sadau	NG	zq	21	
+Dana	US	1i	17	
+Dana Point	US	6	28	
+Danai	MM	x4	28	
+Danané	CI	10	32	=danane
+Dananon	CI	1u	19	
+Dananyu	CN	20	22	
+Danao	PH	23	31	
+Danao	PH	23	25	
+Danao	PH	23	17	
+Danara	IN	41	18	
+Danbao	CN	20	20	
+Danbury	US	4z	32	
+Danbury	GB	0	20	
+Danbury	US	9	14	
+Danbury	US	5e	12	
+Danby	GB	0	13	
+Danby	US	as	12	
+Dancagan	PH	3u	19	
+Dancalan	PH	1h	22	
+Dănceu	RO	ax	12	=danceu
+Dancheng	CN	g7	31	
+Dănciuleşti	RO	aj	17	=danciulesti
+Dancu	MD	1tg	22	
+Dancu	RO	5q	20	
+Dāndedih	IN	3r	21	=dandedih
+Dandeli	IN	26	30	
+Danderhall	GB	16	16	
+Danderyd	SE	bb	28	
+Dandi	IN	w	21	
+Dandot RS	PK	z	14	
+Dandougou	CI	3b	18	
+Dandridge	US	2z	17	
+Dandu	CN	i	24	
+Dane	US	1q	12	
+Dăneasa	RO	6a	18	=daneasa
+Daneş	RO	7q	19	=danes
+Dānesfahān	IR	fl	22	=danesfahan
+Dăneşti	RO	al	19	=danesti
+Dăneşti	RO	aj	18	=danesti
+Dăneşti	RO	8j	16	=danesti
+Dăneţi	RO	6x	21	=daneti
+Galkynyş	TM	ny	21	=danew
+Dang	VN	gg	13	
+Dang Phlet	KH	1bo	12	
+Dang Sarak	IR	64	11	
+Dangcalan	PH	22	15	
+Dange	NG	13o	24	
+Dangé-Saint-Romain	FR	a	17	=dange saint romain
+Dangé-Saint-Romain	FR	a	17	=dange st romain
+Dângeni	RO	7l	17	=dangeni
+Danghara	TJ	ko	27	
+Dangila	ET	dl	30	
+Dangīzak	IR	j4	13	=dangizak
+Dangjiang	CN	f8	29	
+Dangkao	KH	z7	32	
+Dangoukro	CI	2i	14	
+Dangrézo	CI	3b	12	=dangrezo
+Dangriga	BZ	w8	26	
+Danguineu	CI	10	15	
+Danguira	CI	31	23	
+Danguwapasi	IN	3r	18	
+Dangyang	CN	i	19	
+Dania	CI	1u	21	
+Dania Beach	US	k	27	
+Daniel	US	5i	11	
+Daniels	US	60	14	
+Daniëlskuil	ZA	hl	22	=danielskuil
+Danielson	US	4z	18	
+Dänikon	CH	6p	13	=danikon
+Danilov	RU	j1	24	
+Danilovgrad	ME	20c	23	
+Danilovka	RU	em	20	
+Danilov	RU	j1	24	=danilow
+Danipleu	CI	10	17	
+Dänischenhagen	DE	1x	17	=danischenhagen
+Danja	NG	qe	23	
+Danjiangkou	CN	e1	33	
+Danjoutin	FR	1j	17	
+Dankalwa	NG	uy	19	
+Dankama	NG	qe	20	
+Dankaur	IN	13	23	
+Danki	RU	2v	12	
+Dankov	RU	l8	26	
+Dankov	RU	l8	26	=dankow
+Dankunku	GM	pm	13	
+Danlugan	PH	6i	16	
+Danndorf	DE	j	15	
+Dannemarie	FR	e	14	
+Dannemarie-sur-Crête	FR	1j	13	=dannemarie sur crete
+Dannemora	US	c	17	
+Dannenberg	DE	j	21	
+Dannes	FR	b	12	
+Dannevirke	NZ	qh	19	
+Dannewerk	DE	1x	11	
+Dannhauser	ZA	6z	22	
+Dannstadt-Schauernheim	DE	q	20	=dannstadt schauernheim
+Dano	BF	1qm	28	
+Dansuli	PH	3v	18	
+Dansville	US	c	18	
+Dánszentmiklós	HU	6r	16	=danszentmiklos
+Danta	IN	2m	24	
+Dantewāra	IN	4s	23	=dantewara
+Dantogo	CI	3b	13	
+Dantongouiné	CI	10	12	=dantongouine
+Dantzibojay	MX	1s	11	
+Danvers	US	1g	27	
+Danvers	US	n	12	
+Danville	US	2f	30	
+Danville	US	6	29	
+Danville	US	n	29	
+Danville	US	3g	25	
+Danville	US	2e	23	
+Danville	US	2r	20	
+Danville	US	5	19	
+Danville	US	5e	18	
+Danville	US	49	15	
+Danville	CA	1p	14	
+Danville	US	r	11	
+Dány	HU	6r	18	=dany
+Dānyāl Peyghambar	IR	64	12	=danyal peyghambar
+Danyang	CN	7c	14	
+Danyi-Apéyémé	TG	sn	19	=danyi apeyeme
+Danylivka	UA	83	17	
+Danylovo	UA	2s	14	
+Danzi	CN	i	25	
+Danzourou	CI	2c	11	
+Dao	PH	1h	22	
+Dao	PH	3m	15	
+Daobli	CI	10	19	
+Daocheng	CN	5w	27	
+Daogao	CN	20	19	
+Daokou	CN	g7	30	
+Daoro	CI	33	12	
+Daotian	CN	54	33	
+Daouakro	CI	2i	14	
+Daoulas	FR	s	14	
+Daoulébo	CI	2i	12	=daoulebo
+Daoungbeu	CI	1u	15	
+Daouo	CI	1u	19	
+Daoura	EH		11	
+Dapa	PH	6m	21	
+Dapa	PH	6m	21	=dapa de siargao
+Dapawan	PH	3z	16	
+Dapchi	NG	uy	25	
+Dapdap	PH	3m	15	
+Dapdap	PH	22	15	
+Dapdapan	PH	1h	16	
+Dapeng	CN	5w	30	
+Dapéoua	CI	33	24	=dapeoua
+Daphne	US	2r	26	
+Daphu	BT	1mr	13	
+Dapitan	PH	6i	32	
+Dapitan	PH	23	15	
+Dapo-Iboké	CI	33	14	=dapo iboke
+Dāpoli	IN	w	24	=dapoli
+Daporijo	IN	kx	23	
+Dappar	IN	z	20	
+Dāqdāqābād	IR	d1	18	=daqdaqabad
+Daqiao	CN	20	22	
+Daqiao	CN	7c	18	
+Dar	KH	1cd	26	
+Dar Ali Ben Hassene	TN	iv	19	
+Dār as Salām	EG	zh	28	=dar as salam
+Dar Chabanne	TN	n1	29	
+Dar Chaoui	MA	i4	13	
+Dar Chioukh	DZ	124	27	
+Dar el Barka	MR	103	23	
+Dar el Beïda	DZ	ry	28	=dar el beida
+Dar el Haj Taïeb	TN	tl	27	=dar el haj taieb
+Dar Es	CI	3b	11	
+Dar Haj Ahmed Ben Ameur	TN	yt	16	
+Dar Kebdani	MA	ga	18	
+Dār Kulayb	BH	1qj	31	=dar kulayb
+Dar Ould Zidouh	MA	gu	23	
+Dar Ouled Khalifa	TN	10n	21	
+Dar Salam	KM	h7	11	
+Dara	SN	182	29	
+Dāra	IN	6n	17	=dara
+Dara	RO	9t	12	
+Dārāb	IR	5l	32	=darab
+Dārāb Kolā	IR	64	19	=darab kola
+Darabani	RO	7l	24	
+Daraga	PH	22	20	
+Daragboué	CI	3b	14	=daragboue
+Daragutan	PH	43	15	
+Daraitan	PH	1w	17	
+Daraj	LY	15i	20	
+Darakert	AM	ao	16	
+Darakokaha	CI	2x	21	
+Darala	CI	2x	14	
+Daram	PH	3m	16	
+Dārān	IR	5u	26	=daran
+Darapidap	PH	2y	16	
+Dārapur	IN	6n	21	=darapur
+Dărăşti-Ilfov	RO	ch	17	=darasti ilfov
+Dărăști-Vlașca	RO	93	15	=darasti vlasca
+Darasun	RU	bv	21	
+Dārāsuram	IN	4	24	=darasuram
+Darátsos	GR	d0	18	=daratsos
+Darāw	EG	19o	31	=daraw
+Dārayyā	SY	ok	32	=darayya
+Darazo	NG	nq	26	
+Darb-e Behesht	IR	cs	22	=darb e behesht
+Darb-e Gonbad	IR	nz	15	=darb e gonbad
+Darband	IR	nz	14	
+Darband	TJ	th	13	
+Darbnik	AM	ao	12	
+Darboğaz	TR	1ju	13	=darbogaz
+Darby	US	5	22	
+Dārchulā	NP	1g7	25	=darchula
+Darcinópolis	BR	6y	20	=darcinopolis
+Darda	HR	ii	19	
+Dardagny	CH	kk	12	
+Dardanelle	US	49	18	
+Dardenne Prairie	US	27	23	
+Dardilly	FR	3	21	
+Dardoq	UZ	s0	27	
+Dare	TL	1mx	18	
+Dareda	TZ	vt	25	
+Darende	TR	uh	26	
+Darenth	GB	0	15	
+Darenzhuang	CN	7f	18	
+Daresbury	GB	0	18	
+Darfield	GB	0	21	
+Darfield	NZ	en	17	
+Darfo Boario Terme	IT	2	24	
+Dargahān	IR	am	24	=dargahan
+Dārgān	IR	5u	15	=dargan
+Dargaville	NZ	o1	19	
+Dargaz	IR	7k	29	
+Dargeçit	TR	bq	26	=dargecit
+Dargnies	FR	b	12	
+Dargun	DE	3n	17	
+Dari	IN	3r	20	
+Dariāpur	IN	3a	19	=dariapur
+Dariāwad	IN	2m	23	=dariawad
+Dariba	IN	2m	16	
+Daridougou	CI	3c	17	
+Darien	US	n	26	
+Darien	US	4z	25	
+Darien	CO	gn	24	
+Darien	US	25	14	
+Darien	US	1q	13	
+Dāringbārhi	IN	41	20	=daringbarhi
+Dário Meira	BR	1o	22	=dario meira
+Dārīūn	IR	5l	22	=dariun
+Dariya	IN	1hv	24	
+Darjazīn	IR	d1	12	=darjazin
+Dârjiu	RO	al	13	=darjiu
+Dārkhovīn	IR	9d	19	=darkhovin
+Darkovice	CZ	5x	12	
+Darkton	SZ	1ip	12	
+Darlaston	GB	0	11	
+Darlawn	IN	lk	18	
+Darley	AU	4w	21	
+Darling	ZA	6e	23	
+Darlingerode	DE	2b	15	
+Darlington	GB	0	34	
+Darlington	US	3i	21	
+Darlington	AU	8d	17	
+Darlington	US	1q	16	
+Darlington	AU	7y	11	
+Darlington	AU	2j	8	
+Darlington Point	AU	2j	12	
+Darliston	JM	140	14	
+Dârlos	RO	bt	18	=darlos
+Darłówko	PL	99	13	=darlowko
+Darłowo	PL	99	23	=darlowo
+Dărmăneşti	RO	65	25	=darmanesti
+Dărmăneşti	RO	5s	22	=darmanesti
+Dărmăneşti	RO	5o	20	=darmanesti
+Dărmăneşti	RO	66	18	=darmanesti
+Darmstadt	US	2e	13	
+Darnall	ZA	6z	22	
+Darnestown	US	24	20	
+Darnétal	FR	12	22	=darnetal
+Darney	FR	e	13	
+Darnieulles	FR	e	12	
+Daro	MY	cj	25	
+Daroca	ES	82	15	
+Daromehar	PK	72	22	
+Darong	CN	96	12	
+Daroot-Korgon	KG	18o	21	=daroot korgon
+Darova	RO	7w	14	
+Darova Nouă	RO	7w	16	=darova noua
+Darovskoy	RU	by	20	
+Darpas	AM	h1	14	
+Darque	PT	11b	21	
+Darregueira	AR	58	20	
+Darreh Bīd	IR	5u	15	=darreh bid
+Darreh Bīd	IR	5u	13	=darreh bid
+Darreh Shahr	IR	mb	27	
+Darreh Shahr	IR	mb	27	=darrehshahr
+Darrington	US	1y	13	
+Darrington	GB	0	12	
+Darro	ES	y	13	
+Darsi	IN	3d	28	
+Dartford	GB	0	30	
+Dartmouth	GB	0	19	
+Darton	GB	0	26	
+Daru	PG	cf	28	
+Daru	SL	9q	20	
+Daru Rilwan	GM	uk	11	
+Daruba	ID	15l	27	
+Daruvar	HR	y7	22	
+Dârvari	RO	ax	17	=darvari
+Dârvari	RO	ch	13	=darvari
+Darvel	GB	16	17	
+Darvoy	FR	1d	14	
+Darwen	GB	0	28	
+Dārwha	IN	w	27	=darwha
+Darwin	AR	he	11	
+Darya Boyi	CN	5j	12	
+Darya Khan	PK	z	31	
+Darya Khan Marri	PK	72	21	
+Daryān	IR	5c	18	=daryan
+Daryānah	LY	1hd	21	=daryanah
+Daryāpur	IN	w	28	=daryapur
+Daryāpur Kalān	IN	87	20	=daryapur kalan
+Dârza	RO	5s	14	=darza
+Darzāb	AF	1to	23	=darzab
+Dasà	IT	2k	12	=dasa
+Dasbiyo	DJ	1h2	14	
+Dăscălești	RO	78	11	=dascalesti
+Dascălu	RO	ch	16	=dascalu
+Dashiv	UA	az	17	=daschiw
+Dashahe	CN	5w	30	
+Dashan	CN	76	24	
+Dashava	UA	71	15	
+Dasheng	CN	54	28	
+Dasheng	CN	i	26	
+Dashentang	CN	7f	15	
+Dashi	CN	i	31	
+Dashi	CN	20	27	
+Dashi	CN	i	22	
+Dashinchilling	MN	1hm	16	
+Dashiqiao	CN	eq	32	
+Dashitou	CN	eo	31	
+Dashiv	UA	az	17	
+Dashkasan	AZ	20d	26	
+Dashkawka	BY	iu	13	
+Dasht	IR	sj	13	
+Dasht	AM	9y	11	
+Dasht-e Archī	AF	1ee	21	=dasht e archi
+Dashtak	IR	at	18	
+Dashtavan	AM	ao	15	
+Dashtchī	IR	5u	14	=dashtchi
+Dashtī	IR	am	18	=dashti
+Dashtobod	UZ	17s	28	
+Dashu	CN	i	26	
+Dashun	CN	i	25	
+Dasi	CN	7f	12	
+Dašice	CZ	bd	14	=dasice
+Dāsināyakkanpatti	IN	4	19	=dasinayakkanpatti
+Dasing	DE	1	19	
+Dāsiripuram	IN	4	22	=dasiripuram
+Dasle	FR	1j	13	
+Dāsna	IN	13	27	=dasna
+Dasnapur	IN	57	26	
+Daso	CI	3b	15	
+Dasol	PH	2y	17	
+Daspalla	IN	41	20	
+Dass	NG	nq	22	
+Dassa-Zoumè	BJ	19x	27	=dassa zoume
+Dassel	DE	j	23	
+Dassel	US	2a	13	
+Dassendorf	DE	1x	16	
+Dassoungboho	CI	2c	14	
+Dassow	DE	3n	17	
+Dassun	PH	43	20	
+Dastak	IR	8n	15	
+Dastgerd	IR	5u	25	
+Dastgerd-e Emāmzādeh	IR	at	16	=dastgerd e emamzadeh
+Dastgerd-e Mehr Āvarān	IR	5u	11	=dastgerd e mehr avaran
+Dastjerd	IR	d1	16	
+Dastjerd	IR	5c	13	
+Dastnā’	IR	at	19	=dastna
+Dasūya	IN	z	26	=dasuya
+Daşüz	AZ	1ww	12	=dasuz
+Dasyu Nārāyanpur	BD	eu	15	=dasyu narayanpur
+Daszewice	PL	4a	13	
+Data Kakus	MY	cj	17	
+Dātāganj	IN	13	26	=dataganj
+Datagon	PH	23	16	
+Datangzhuang	CN	7f	15	
+Datas	BR	f	19	
+Datça	TR	jm	22	=datca
+Datchet	GB	0	19	
+Datchworth	GB	0	12	
+Date	JP	dh	32	
+Date	JP	59	29	
+Datianzhuang	CN	7f	15	
+Datong	CN	io	31	
+Datong	CN	i	30	
+Datouzon	CI	10	13	
+Dachne	UA	2p	21	=datschne
+Datta	CI	32	22	
+Datta Khel	PK	cc	11	
+Dattāpur	IN	w	26	=dattapur
+Datteln	DE	1a	28	
+Dattenberg	DE	q	13	
+Dättwil	CH	89	17	=dattwil
+Datu Paglas	PH	5f	17	
+Datu Piang	PH	5f	21	
+Dubá	CZ	dt	14	=dauba
+Dauchingen	DE	8	17	
+Daud Khel	PK	z	27	
+Daudnagar	IN	3a	30	
+Dauendorf	FR	e	13	
+Daugai	LT	zv	12	
+Dauin	PH	23	17	
+Dauis	PH	23	15	
+Daulatābād	IN	w	22	=daulatabad
+Daulatdihi	BD	fr	18	
+Daulatpur	PK	72	24	
+Daulatpur	IN	z	23	
+Daulatpur	IN	4f	21	
+Daulatpur	IN	bw	19	
+Daulatpur	IN	bw	17	
+Daultala	PK	z	23	
+Daumeray	FR	t	13	
+Daun	DE	q	21	
+Daund	IN	w	30	
+Daundi Lohara	IN	4s	20	
+Daunt Gyi	MM	38	14	
+Dauphin	CA	fi	21	
+Dauphin Island	US	2r	12	
+Daura	NG	uy	32	
+Daura	NG	qe	27	
+Daurāla	IN	13	22	=daurala
+Dauriya	RU	bv	18	
+Daux	FR	h	13	=daus
+Dausa	IN	2m	32	
+Dausenau	DE	q	12	
+Dautillos	MX	45	15	
+Daux	FR	h	13	
+Davan	PH	4p	18	
+Dāvān	IR	8n	11	=davan
+Dave	BE	g	13	
+Davel	ZA	4m	13	
+Daveluyville	CA	1p	12	
+Davenport	US	k	17	
+Davenport	US	1y	14	
+Daventry	GB	0	27	
+Daverdisse	BE	g	12	
+Daverio	IT	2	16	
+Davézieux	FR	3	16	=davesiac
+Davézieux	FR	3	16	=davezieux
+David Canabarro	BR	18	18	
+David City	US	7r	17	
+Davideşti	RO	66	17	=davidesti
+Davidson	US	1i	23	
+Davidson	CA	cy	12	
+Davidsonville	US	24	21	
+Davidsville	US	5	12	
+Davila	PH	2y	17	
+Davinópolis	BR	44	24	=davinopolis
+Davinópolis	BR	3j	14	=davinopolis
+Davis	US	6	31	
+Davis	US	3k	16	
+Davis Junction	US	n	15	
+Davis	US	3k	16	=davis oklahoma
+Davisboro	US	25	14	
+Davison	US	1k	19	
+Davle	CZ	3p	14	
+Davlekanovo	RU	8m	26	
+Dávod	HU	9b	15	=davod
+Davoli	IT	2k	11	
+Davor	HR	nr	15	
+Davorlim	IN	ar	24	
+Dāvrapāda	IN	w	19	=davrapada
+Dāvūdābād	IR	6s	20	=davudabad
+Dāvūdābād	IR	di	19	=davudabad
+Davutlar	TR	a9	22	
+Davyd-Haradok	BY	j6	19	=davyd haradok
+Davydiv	UA	71	19	
+Davydiv Brid	UA	7n	12	
+Davydivka	UA	3s	17	
+Davydivtsi	UA	3s	11	
+Davydovka	RU	bh	19	
+Davydovo	RU	2v	22	
+Dawa-Dawa	PH	6i	15	=dawa dawa
+Dawan	CN	i	26	
+Dawangtai	CN	7f	19	
+Dawara	CI	3b	16	
+Dawbon	MM	sv	32	
+Dawlish	GB	0	23	
+Dawson	US	25	19	
+Dawson	US	2a	13	
+Dawson City	CA	1y3	13	=dawson
+Dawson City	CA	1y3	13	
+Dawson Creek	CA	4d	23	
+Dawson Springs	US	3g	16	
+Dawsonville	US	25	16	
+Dax	FR	a	26	
+Daxi	TW	d4	33	
+Daxi	CN	i	23	
+Daxi	CN	i	21	
+Daxi	CN	i	20	
+Daxie	CN	i	24	
+Daxing	CN	76	30	
+Daxing	CN	i	29	
+El Daxtha	MX	1s	15	=daxtha
+Daxu	CN	5w	31	
+Day Da Naw	MM	38	15	
+Day Heights	US	r	16	
+Day Valley	US	6	17	
+Daya	CN	i	17	
+Daya Nueva	ES	2t	13	
+Dayāl Bāgh	IN	13	17	=dayal bagh
+Dayal Pur	IN	87	25	
+Dayang	CN	20	26	
+Dayanggezhuang	CN	7f	15	
+Dayapan	PH	1w	15	
+Dayapar	IN	21	23	
+Dayboro	AU	4c	15	
+Dayē	ET	an	27	=daye
+Daykitin	PH	3z	16	
+Daylesford	AU	4w	16	
+Daýna	TM	id	12	=dayna
+Dayou	CN	i	22	
+Dayr Abū Ḑa‘īf	PS	2d	19	=dayr abu da if
+Dayr Abū Mash‘al	PS	2d	17	=dayr abu mash al
+Dayr al ‘Aşāfīr	SY	ok	20	=dayr al asafir
+Dayr al ‘Asal al Fawqā	PS	2d	14	=dayr al asal al fawqa
+Dayr al Balaḩ	PS	mu	32	=dayr al balah
+Dayr al Ghuşūn	PS	2d	22	=dayr al ghusun
+Dayr al Ḩaţab	PS	2d	15	=dayr al hatab
+Dayr as Sūdān	PS	2d	15	=dayr as sudan
+Dayr Ballūţ	PS	2d	17	=dayr ballut
+Dayr Dibwān	PS	2d	20	=dayr dibwan
+Dayr Ḩāfir	SY	rx	27	=dayr hafir
+Dayr Ibzī‘	PS	2d	14	=dayr ibzi
+Dayr Istiyā	PS	2d	17	=dayr istiya
+Dayr Jarīr	PS	2d	18	=dayr jarir
+Dayr Mākir	SY	ok	17	=dayr makir
+Dayr Mawās	EG	10s	31	=dayr mawas
+Dayr Qiddīs	PS	2d	14	=dayr qiddis
+Dayr Sāmit	PS	2d	20	=dayr samit
+Dayr Sharaf	PS	2d	16	
+Dayr Yūsuf	JO	mc	20	=dayr yusuf
+Dayrestān	IR	am	14	=dayrestan
+Dayton	US	2z	22	
+Dayton	US	cw	21	
+Dayton	US	9	21	
+Dayton	US	x	20	
+Dayton	US	3g	19	
+Dayton	US	2a	19	
+Dayton	US	47	16	
+Dayton	US	1y	16	
+Dayton	US	3f	14	
+Dayton	US	2f	13	
+Dayton	US	2e	13	
+Daytona Beach	US	k	31	
+Daytona Beach Shores	US	k	18	
+Dayu	CN	20	19	
+Dazaifu	JP	cb	33	
+Dazeshan	CN	54	31	
+Dazhaicun	CN	f8	14	
+Dazhong	CN	5w	32	
+Dazhongzhuang	CN	7f	14	
+Dazhou	CN	i	23	
+Dazhuang	CN	20	24	
+Dazkırı	TR	go	21	=dazkiri
+Dazuocun	CN	7c	22	
+Dbarwa	ER	1do	19	
+Dchira	EH		14	
+Ddmashen	AM	fv	16	
+De Aar	ZA	hl	29	
+DeBary	US	k	25	=de bary
+De Bilt	NL	c2	21	
+De Doorns	ZA	6e	23	
+DeFuniak Springs	US	k	20	=de funiak springs
+De Goorn	NL	5n	17	
+De Graff	US	r	12	
+De Haan	BE	d	23	
+Joure	NL	8a	24	=de jouwer
+De Kalb	US	9	13	
+De Kalb	US	4k	12	
+De-Kastri	RU	gz	17	=de kastri
+De Kieviet	NL	6g	12	
+De Klinge	BE	d	17	
+De Knipe	NL	8a	13	=de knijpe
+De Knipe	NL	8a	13	
+De Koog	NL	5n	11	
+De Kwakel	NL	5n	17	
+De la Paz	PH	23	16	
+De la Paz	PH	1h	15	
+DeLand	US	k	28	=de land
+De Land Southwest	US	k	11	
+De Leon	US	9	15	
+De Leon Springs	US	k	16	
+De Lier	NL	6g	23	
+De Lisle	US	4k	12	
+De Meern	NL	c2	26	
+Nollen	NL	5n	13	=de nollen
+De Noord	NL	5n	17	
+De Panne	BE	d	22	
+De Parral	MX	19	12	
+De Pere	US	1q	26	
+De Pinte	BE	d	22	
+De Queen	US	49	21	
+DeRidder	US	35	23	=de ridder
+De Rijp	NL	5n	18	
+De Rust	ZA	6e	18	
+De Smet	US	ba	12	
+De Soto	US	27	20	
+De Soto	US	4o	20	
+De Soto	US	n	13	
+De Soto	US	34	11	
+Tijnje	NL	8a	12	=de tynje
+De Westereen	NL	8a	19	
+De Wijk	NL	dz	15	
+De Witt	US	34	19	
+DeWitt	US	1k	18	=de witt
+De Witt	US	49	17	
+Deadwood	US	ba	13	
+Déagbangompleu	CI	10	12	=deagbangompleu
+Déahouépleu	CI	10	14	=deahouepleu
+Deaj	RO	7q	12	
+Deal	GB	0	27	
+Deale	US	24	19	
+Dealesville	ZA	aa	20	
+Dealu	RO	al	18	
+Dealu	RO	93	12	
+Dealu Aluniș	RO	8y	16	=dealu alunis
+Dealu Frumos	RO	5s	11	
+Dealu Mare	RO	5s	13	
+Dealu Morii	RO	65	17	
+Déamangbeupleu	CI	10	13	=deamangbeupleu
+Deán Funes	AR	5g	26	=dean funes
+Galkynyş	TM	ny	21	=deanew
+Deansboro	US	c	13	
+Deanshanger	GB	0	17	
+Deanwood	US	ev	22	
+Dearborn	US	1k	33	
+Dearborn Heights	US	1k	30	
+Dearham	GB	0	14	
+Death Valley	US	6	12	
+Deatsville	US	2r	12	
+Deauville	FR	12	18	
+Deba	NG	vd	26	
+Deba	ES	94	19	
+Déba	CI	3c	15	=deba
+Debak	MY	cj	21	
+Debaltseve	UA	4q	26	
+Debaltseve	UA	4q	26	=debalzewe
+Débango	CI	3c	15	=debango
+Debant	AT	5b	15	
+Debar	MK	2ae	29	
+Debark’	ET	dl	29	=debark
+Dbarwa	ER	1do	19	=debarwa
+DeBary	US	k	25	
+Debdou	MA	ga	19	
+Debdou	MA	ga	19	=debdu
+Debe	TT	24p	16	
+Dębe Wielkie	PL	3t	16	=debe wielkie
+Débélé	CI	2c	18	=debele
+Debelets	BG	we	18	
+Debeljača	RS	4e	20	=debeljaca
+Debenham	GB	0	15	
+Debert	CA	81	13	
+Debësy	RU	ke	20	=debesy
+Dębica	PL	3l	30	=debica
+Debila	DZ	1ds	28	
+Debīpur	IN	4f	22	=debipur
+Déblablé	CI	33	13	=deblable
+Dęblin	PL	6u	25	=deblin
+Dębnica Kaszubska	PL	6f	17	=debnica kaszubska
+Dębno	PL	99	24	=debno
+Dębno	PL	28	13	=debno
+Dębno	PL	3l	13	=debno
+Débo I	CI	1u	18	=debo i
+Dębów	PL	3l	12	=debow
+Dębowiec	PL	3l	14	=debowiec
+Dębowiec	PL	2w	14	=debowiec
+Debre Sīna	ET	dl	22	=debre sina
+Debre Werk’	ET	dl	22	=debre werk
+Débrimou	CI	31	16	=debrimou
+Debrzno	PL	6f	19	
+Debschwitz	DE	2l	22	
+Deçan	XK	u4	31	=decan
+Decatur	US	n	33	
+Decatur	US	2r	31	
+Decatur	US	25	27	
+Decatur	US	2e	23	
+Decatur	US	9	21	
+Decatur	US	4k	15	
+Decatur	US	1q	14	
+Decatur	US	49	14	
+Decatur	US	1k	14	
+Decatur	US	2z	14	
+Decazeville	FR	h	20	
+Decebal	RO	9t	11	
+Decherd	US	2z	15	
+Dechtice	SK	8s	14	
+Dechy	FR	b	19	
+Decima	IT	1e	19	
+Decimomannu	IT	37	20	
+Decimoputzu	IT	37	17	
+Děčín	CZ	9h	29	=decin
+Decindeni	RO	5s	15	
+Décines-Charpieu	FR	3	26	=decines charpieu
+Decize	FR	1j	20	
+Deckenpfronn	DE	8	16	
+Decollatura	IT	2k	15	
+Decorah	US	34	22	
+DeCordova	US	9	16	
+Decs	HU	k0	18	
+Deda	RO	7q	19	
+Deddington	GB	0	13	
+Dedebağı	TR	hp	14	=dedebagi
+Dedebit	ET	qw	20	
+Dededo Village	GU	2af	33	
+Dédégbeu	CI	1u	16	=dedegbeu
+Dedeköy	TR	11l	13	=dedekoy
+Dedelstorf	DE	j	13	
+Dedemsvaart	NL	d2	23	
+Dedenëvo	RU	2v	20	=dedenevo
+Deder	ET	an	27	
+Dédestapolcsány	HU	9c	12	=dedestapolcsany
+Dedham	US	1g	27	
+Dedham	US	3f	13	
+Dedham	GB	0	11	
+Dediāpāda	IN	21	22	=dediapada
+Dédifla	CI	1u	21	=dedifla
+Dedinka pri Dunaji	SK	bn	17	
+Dédjan	CI	10	15	=dedjan
+Dedoplistsqaro	GE	vh	20	
+Dedovichi	RU	la	22	
+Dedovichi	RU	la	22	=dedovici
+Dedovsk	RU	2v	27	
+Dedovichi	RU	la	22	=dedowitschi
+Dedovsk	RU	2v	27	=dedowsk
+Dedrad	RO	7q	13	
+Dedulești	RO	78	11	=dedulesti
+Dedulești	RO	df	11	=dedulesti
+Dedza	MW	dq	29	
+Deensen	DE	j	13	
+Deenwood	US	25	15	
+Deep Cove	CA	4d	12	
+Deep River	CA	2g	18	
+Deep River Center	US	4z	15	
+Deepcut	GB	0	15	
+Deephaven	US	2a	17	
+Deer Isle	US	3f	14	
+Deer Lake	CA	c6	19	
+Deer Lodge	US	8x	17	
+Deer Park	US	9	28	
+Deer Park	US	c	27	
+Deer Park	US	r	19	
+Deer Park	US	1y	18	
+Deer Park	US	n	17	
+Deer Park	US	n	17	
+Deer Park	US	6	12	
+Deerfield	US	n	25	
+Deerfield	US	5e	18	
+Deerfield	US	1q	15	
+Deerfield Beach	US	k	32	
+Deering	US	5e	14	
+Deerlijk	BE	d	23	
+Deeside	GB	39	28	
+Deest	NL	50	13	
+Defengwei	CN	4i	18	
+Defiance	US	r	25	
+DeForest	US	1q	21	
+Deftinge	BE	d	14	
+DeFuniak Springs	US	k	20	
+Dég	HU	ds	15	=deg
+Degache	TN	1gf	21	
+Degan	CN	i	32	
+Degaña	ES	d7	12	=degana
+Deganwy	GB	39	22	
+Degbézéré	CI	1u	14	=degbezere
+Degeberga	SE	7j	12	
+Degeh Bur	ET	on	29	
+Dégelis	CA	1p	16	=degelis
+Degema Hulk	NG	13b	25	
+Degerfors	SE	ng	21	
+Degersheim	CH	br	17	
+Degersheim	CH	br	17	=degersheim sg
+Deggendorf	DE	1	27	
+Deggingen	DE	8	19	
+Değirmenaltı	TR	101	12	=degirmenalti
+Değirmendere	TR	7h	13	=degirmendere
+Değirmendüzü	TR	j3	16	=degirmenduzu
+Deglur	IN	w	30	
+Dego	IT	77	12	
+Degollado	MX	1t	22	
+Degtyarsk	RU	6h	24	
+Deh Cheshmeh	IR	at	18	
+Deh-e Moḩsen	IR	nz	19	=deh e mohsen
+Deh-e Namak	IR	di	14	=deh e namak
+Deh-e Nowmīlās-e Soflá	IR	at	18	=deh e nowmilas e sofla
+Deh-e Sorkh	IR	5u	17	=deh e sorkh
+Deh-e Torkaman	IR	6s	12	=deh e torkaman
+Deh Ḩasan	IR	6s	12	=deh hasan
+Deh Kheyr	IR	6s	15	
+Deh Mīr	IR	bu	16	=deh mir
+Deh Now	IR	7k	18	
+Deh Now	IR	5l	12	
+Deh Pahn	IR	qf	20	
+Deh Pīsh-e Soflá	IR	cs	14	=deh pish e sofla
+Deh Qā’ed	IR	bj	21	=deh qaed
+Deh Şaḩrā	IR	at	16	=deh sahra
+Deh Shādābād-e Bālā	IR	6s	17	=deh shadabad e bala
+Dehalak’ Kebīr	ER	246	15	=dehalak kebir
+Dehang	CN	7e	16	
+Dehaq	IR	5u	21	
+Dehāqān	IR	5u	26	=dehaqan
+Dehari	IN	21	21	
+Dehdasht	IR	vm	31	
+Dehdez	IR	9d	19	
+Dehesa	MX	l	17	
+Deheshk	IR	rr	13	
+Deheshk	IR	7k	12	
+Dehiba	TN	1gc	18	
+Dehkadeh	IR	9d	16	
+Dehkūyeh	IR	5l	18	=dehkuyeh
+Dehlaq	IR	d1	13	
+Dehlor	IR	qf	11	
+Dehlorān	IR	mb	30	=dehloran
+Dehmollā	IR	qp	11	=dehmolla
+Dehnow	IR	bj	14	
+Déhouépleu	CI	10	13	=dehouepleu
+Déhouninké	CI	33	13	=dehouninke
+Dehram	IR	5l	17	
+Dehri	IN	1b	21	
+Dehrn	DE	1z	15	
+Dehrūd	IR	7k	23	=dehrud
+Dehshīr	IR	n7	12	=dehshir
+Dehu	IN	w	20	
+Dehu Road	IN	w	30	
+Dehua	CN	96	20	
+Deidesheim	DE	q	17	
+Deifontes	ES	y	15	
+Deil	NL	50	14	
+Deilingen	DE	8	13	
+Deining	DE	1	18	
+Deiningen	DE	1	14	
+Deiniolen	GB	39	13	
+Déinneu	CI	10	16	=deinneu
+Deinste	DE	j	15	
+Deinze	BE	d	27	
+Deïr el Ahmar	LB	147	20	=deir el ahmar
+Deir el Asad	IL	6b	23	
+Deir Ḥannā	IL	6b	22	=deir hanna
+Dayr Sharaf	PS	2d	16	=deir sharaf
+Deisenhausen	DE	1	13	
+Deißlingen	DE	8	20	=deisslingen
+Deitingen	CH	gl	15	
+Deizisau	DE	8	20	
+Dej	RO	9g	29	
+Deja	RO	bl	12	
+Degeh Bur	ET	on	29	=dejahabur
+Deje	SE	mn	16	
+Dejen	ET	dl	23	
+Dejești	RO	6a	11	=dejesti
+Dejvice	CZ	ee	26	
+DeKalb	US	n	29	
+Dekan	IN	1b	21	
+Dekani	SI	1cl	13	
+Dekar	BW	1n8	11	
+Dek’emhāre	ER	1do	22	=dekemhare
+Déki-Kouadiokro	CI	2i	14	=deki kouadiokro
+Dekina	NG	t8	23	
+Dekoa	CF	21y	25	
+Dékokaha	CI	2c	13	=dekokaha
+Dékréta	CI	2x	11	=dekreta
+Del Aire	US	6	22	
+Del Campillo	AR	5g	16	
+Del Carmen	PH	1n	18	
+Del Carmen, Surigao del Norte	PH	6m	18	=del carmen surigao del norte
+Del City	US	3k	26	
+Del Gallego	PH	22	18	
+Del Mar	US	6	18	
+Del Monte	PH	1w	22	
+Del Monte	PH	6i	15	
+Del Monte Forest	US	6	18	
+Del Norte	US	4g	14	
+Del Pilar	PH	1n	28	
+Del Pilar	PH	4p	18	
+Del Pilar	PH	1n	17	
+Del Pilar	PH	6m	15	
+Del Remedio	PH	1w	25	
+Del Rey	US	6	13	
+Del Rey Oaks	US	6	14	
+Del Rio	US	9	29	
+Del Rio	US	6	12	
+Del Rosario	PH	22	16	
+Delabole	GB	0	13	
+Delafield	US	1q	20	
+Delanco	US	x	17	
+DeLand	US	k	28	
+Delanggu	ID	a5	26	
+Delano	US	6	30	
+Delano	US	2a	19	
+Delareyville	ZA	e2	23	
+Delavan	US	1q	21	
+Delavan	US	n	13	
+Delavan Lake	US	1q	16	
+Delaware	US	r	29	
+Delaware	CA	2g	15	
+Delaware City	US	et	14	
+Delbrück	DE	1a	27	=delbruck
+Delcambre	US	35	14	
+Delcevo	MK	2ag	29	
+Delden	NL	d2	20	
+Deldoul	DZ	zl	14	
+Delebio	IT	2	17	
+Délegyháza	HU	6r	15	=delegyhaza
+Delémont	CH	r7	27	=delemont
+Delen	UA	2p	14	
+Deleni	RO	5q	23	
+Deleni	RO	8j	17	
+Deleni	RO	a1	16	
+Deleni	RO	65	14	
+Deleni	RO	7q	12	
+Deleşti	RO	8j	20	=delesti
+Delevan	US	c	11	
+Delphi	GR	92	15	=delfi
+Delfim Moreira	BR	f	21	
+Delfino Victoria (Santa Fe)	MX	l	17	=delfino victoria santa fe
+Delfinópolis	BR	f	21	=delfinopolis
+Delphi	GR	92	15	=delfos
+Delft	NL	6g	33	
+Delfzijl	NL	cr	27	
+Delgado	SV	tk	31	
+Delgado de Abajo	MX	19	12	
+Delgado de Arriba	MX	19	14	
+Delgoshā	IR	mb	14	=delgosha
+Delhi	US	6	22	
+Delhi	CA	2g	19	
+Delhi	US	c	17	
+Delhi	US	35	16	
+Delhi Hills	US	r	19	
+Delhi	US	35	16	=delhi louisiana
+Deli Tua	ID	i2	27	
+Delia	IT	1r	18	
+Delianuova	IT	2k	17	
+Delyatyn	UA	9o	21	=deliatyn
+Delice	TR	1ea	24	
+Deliceto	IT	2u	17	
+Delījān	IR	di	29	=delijan
+Deliktaş	TR	cu	13	=deliktas
+Delingsdorf	DE	1x	14	
+Delisle	CA	cy	11	
+Delitzsch	DE	1f	27	
+Delyatyn	UA	9o	21	=deljatyn
+Delzhyler	UA	2p	18	=deljyler
+Dell Rapids	US	ba	17	
+Delle	FR	1j	20	
+Dellfeld	DE	q	13	
+Delligsen	DE	j	21	
+Dello	IT	2	17	
+Dellok	MM	x8	14	
+Dellwood	US	27	19	
+Dellwood	US	2a	11	
+Dellys	DZ	y8	27	
+Delmar	US	c	21	
+Delmar	US	et	14	
+Delmas	ZA	4m	33	
+Delmenhorst	DE	j	32	
+Delmiro Gouveia	BR	8l	30	
+Delmont	US	5	16	
+Delnice	HR	g4	18	
+Délobly	CI	10	16	=delobly
+Delogožda	MK	195	21	=delogozda
+Delong	CN	i	19	
+Deloraine	AU	fx	16	
+Deloraine	CA	fi	11	
+Delph	GB	0	14	
+Delphi	GR	92	15	=delphes
+Delphi	US	2e	17	
+Delphi	GR	92	15	
+Delphos	US	r	20	
+Delray Beach	US	k	31	
+Delsbo	SE	li	15	
+Delzhyler	UA	2p	18	=delschyler
+Delson	CA	1p	21	
+Delta	BR	f	22	
+Delta	US	4g	22	
+Delta	MX	91	19	
+Delta	US	5i	17	
+Delta	US	r	16	
+Delta del Tigre	UY	1bz	25	
+Deltana	US	bi	15	
+Deltaville	US	2f	12	
+Deltebre	ES	2q	23	
+Deltona	US	k	32	
+Delvāda	IN	21	23	=delvada
+Delvār	IR	bj	18	=delvar
+Delvinë	AL	wf	21	=delvina
+Delvináki	GR	fo	13	=delvinaki
+Delvinë	AL	wf	21	=delvine
+Delwāra	IN	2m	18	=delwara
+Delyatyn	UA	9o	21	
+Delzhyler	UA	2p	18	
+Déma	CI	1u	21	=dema
+Demacușa	RO	5o	11	=demacusa
+Demak	ID	a5	28	
+Demarest	US	x	19	
+Demba	CD	21u	26	
+Dèmba	CI	3c	16	=demba
+Demba Kunda	GM	oq	19	
+Dembankané	SN	vu	19	=dembankane
+Dembech’a	ET	dl	27	=dembecha
+Dembeni	YT	1i5	26	
+Dembéni	KM	g6	16	=dembeni
+Dembī Dolo	ET	an	31	=dembi dolo
+Demecser	HU	a4	18	
+Demen	DE	3n	12	
+Demerval Lobão	BR	48	24	=demerval lobao
+Démèt	SN	nj	16	=demet
+Demette	SN	nj	16	
+Demidov	RU	iz	21	
+Demidov	RU	iz	21	=demidow
+Demigny	FR	1j	13	
+Demikhovo	RU	2v	19	
+Deming	US	69	25	
+Demir Hisar	MK	1sv	19	
+Demir Kapija	MK	2ai	22	
+Demirci	TR	lw	27	
+Demirci	TR	gv	24	
+Demirciler	TR	7h	12	
+Demirdöven	TR	ox	11	=demirdoven
+Demirköprü	TR	ez	11	=demirkopru
+Demirli	TR	bq	12	
+Demirözü	TR	1s4	15	=demirozu
+Demirtaş	TR	gv	20	=demirtas
+Demirtaş	TR	7h	17	=demirtas
+Demiryol	TR	mq	13	
+Demitz-Thumitz	DE	1f	16	=demitz thumitz
+Demmin	DE	3n	23	
+Demnate	MA	gu	28	
+Demnya	UA	71	13	
+Demonte	IT	15	12	
+Demopolis	US	2r	20	
+Demorest	US	25	14	
+DeMotte	US	2e	17	
+Démouville	FR	12	17	=demouville
+Demre	TR	7h	25	
+Dem’yanovo	RU	by	20	=demyanovo
+Demyansk	RU	jc	19	
+Demydivka	UA	e3	16	
+Demydove	UA	2p	11	
+Den Burg	NL	5n	20	
+Den Chai	TH	1pq	26	
+Den Dolder	NL	c2	18	
+Den Dungen	NL	40	17	
+Den Ham	NL	d2	14	
+Den Helder	NL	5n	31	
+Den Oever	NL	5n	15	
+Denai Alam	MY	9l	28	
+Denain	FR	b	26	
+Denair	US	6	18	
+Denan	CI	10	15	
+Denbigh	GB	39	21	
+Denby Dale	GB	0	16	
+Denderbelle	BE	d	15	
+Denderhoutem	BE	d	20	
+Denderleeuw	BE	d	25	
+Dendermonde	BE	d	29	
+Denderwindeke	BE	d	17	
+Dendron	ZA	a6	19	
+Denée	FR	t	13	=denee
+Denekamp	NL	d2	22	
+Den’enchōfu	JP	8r	25	=denenchofu
+Deneysville	ZA	aa	26	
+Dengantzha	MX	1s	14	=denganthza
+Dengantzha	MX	1s	14	
+Dengbé	CI	31	12	=dengbe
+Dengbu	CN	l4	31	
+Dengi	NG	10x	21	
+Dengjia	CN	i	17	
+Dengjiapu	CN	7e	16	
+Dengkil	MY	9l	21	
+Denguin	FR	a	13	
+Dengyuantai	CN	7e	15	
+Dengzhou	CN	54	32	
+Denham	GB	0	13	
+Denham Springs	US	35	22	
+Denholme	GB	0	16	
+Denhy	UA	9i	12	
+Denicé	FR	3	12	=denice
+Denigomodu	NR	2aj	14	
+Deniliquin	AU	2j	21	
+Denise	BR	6l	20	
+Denison	US	9	26	
+Denison	US	34	22	
+Denisovka	KZ	rb	19	
+Denizciler	TR	ez	25	
+Deňizhan	TM	p6	18	=denizhan
+Denjhi	MX	7	12	
+Denkanikota	IN	4	26	
+Denkendorf	DE	8	22	
+Denkingen	DE	8	15	
+Denklingen	DE	1	15	
+Denman	AU	2j	14	
+Denman Island	CA	4d	11	
+Denman Island Trust Area	CA	4d	12	
+Denmark	US	3i	17	
+Denmark	AU	8d	16	
+Denmark	US	1q	15	
+Denmark	US	3f	11	
+Denmead	GB	0	20	
+Dennery	LC	20f	27	
+Dennheritz	DE	1f	13	
+Dennington	AU	4w	14	
+Dennis Port	US	1g	16	
+Dennison	US	r	16	
+Denno	IT	4v	12	
+Denny	GB	16	21	
+Dennyloanhead	GB	16	13	
+Denov	UZ	1qn	32	
+Densuş	RO	bx	14	=densus
+Dent	US	r	22	
+Denta	RO	7w	17	
+Dentergem	BE	d	16	
+Dentlein am Forst	DE	1	15	
+Denton	GB	0	27	
+Denton	US	24	19	
+Denton	GM	pm	14	
+Denton	US	1i	13	
+Dentsville	US	3i	24	
+Denver	US	5	17	
+Denver	US	1i	15	
+Denver	US	34	14	
+Denver City	US	9	19	
+Denville	US	x	24	
+Denyshi	UA	do	12	
+Denzlingen	DE	8	23	
+Deoband	IN	13	32	
+Deodápolis	BR	aw	23	=deodapolis
+Deodora	IN	1b	22	
+Deogarh	IN	41	26	
+Deogiri	IN	w	21	
+Deohra	IN	1b	22	
+Deokar	IN	4s	20	
+Deolāli	IN	w	30	=deolali
+Deolali	IN	w	27	
+Deoli	IN	2m	26	
+Deoli	IN	w	25	
+Deolimet	IN	w	24	
+Déols	FR	1d	21	=deols
+Deomali	IN	kx	20	
+Deoraniān	IN	13	25	=deoranian
+Deori	IN	4s	25	
+Deorī	IN	w	24	=deori
+Deori	IN	4s	23	
+Deori Khās	IN	1b	26	=deori khas
+Déoulé	CI	10	14	=deoule
+Dépa	CI	1u	11	=depa
+Dipalpur	PK	z	33	=depalpur
+Depālpur	IN	1b	25	=depalpur
+Depew	US	c	24	
+Dépingo	CI	3c	11	=depingo
+Depoe Bay	US	47	13	
+Deposit	US	c	13	
+Depressa	IT	2u	13	
+Depue	US	n	14	
+Deputado Irapuan Pinheiro	BR	4y	21	
+Deputatsky	RU	ce	17	=deputatski
+Deputatsky	RU	ce	17	=deputatskij
+Deputatsky	RU	ce	17	
+Dêqên	CN	oo	31	=deqen
+Deqing	CN	hh	32	
+DeQuincy	US	35	16	
+Dēra	ET	an	27	=dera
+Dera Bugti	PK	gr	26	
+Dera Colliery Township	IN	41	24	
+Dera Gopipur	IN	bw	19	
+Dera Māndi	IN	87	24	=dera mandi
+Derā Nānak	IN	z	21	=dera nanak
+Dérac	HT	10v	14	=derac
+Déragon	CI	1u	15	=deragon
+Derazhnya	UA	f9	23	=derajnia
+Déraouan	CI	1u	18	=deraouan
+Dérayo	CI	1u	16	=derayo
+Derazhnya	UA	f9	23	
+Derbendîxan	IQ	13s	31	=derbendixan
+Derbent	TR	l5	22	
+Derby	US	4o	26	
+Derby	US	4z	23	
+Derby	US	4g	21	
+Derby	ZA	e2	18	
+Derby	AU	8d	18	
+Derebucak	TR	l5	20	
+Derecske	HU	g2	23	
+Dereli	TR	ym	22	
+Dêrelûk Devera Nihêliya	IQ	wt	29	=dereluk devera niheliya
+Derenburg	DE	2b	16	
+Derendingen	CH	gl	20	
+Derendingen	CH	gl	20	=derendingen so
+Dereseki	TR	9n	13	
+Déressia	TD	1qq	30	=deressia
+Dereyanı	TR	bq	12	=dereyani
+Derga	MY	8w	18	
+Dergachi	RU	d3	22	
+Dergaon	IN	3x	25	
+Dergneau	BE	g	11	
+Derhachi	UA	79	26	
+Derhachi	UA	79	26	=derhaci
+Derhachi	UA	79	26	=derhatchi
+Derhachi	UA	79	26	=derhatschi
+Deri	GB	39	11	
+DeRidder	US	35	23	
+Dérigoué	CI	32	12	=derigoue
+Derinkuyu	TR	18j	24	
+Derinsu	TR	bq	13	
+Derio	ES	94	19	
+Derma	US	4k	11	
+Dermbach	DE	2l	17	
+Dermott	US	49	16	
+Derna	RO	6q	17	
+Dernau	DE	q	14	
+Dernbach	DE	q	15	
+Dernbach	DE	q	11	
+Derne	DE	1a	20	
+Dernekpazarı	TR	rt	21	=dernekpazari
+Hajdúdorog	HU	g2	22	=deroch
+Derramadero Segundo (Infiernillo)	MX	19	11	=derramadero segundo infiernillo
+Derramaderos	MX	4u	13	
+Derrinturn	IE	51	13	
+Derrubadas	BR	18	16	
+Derry	GB	7v	33	
+Derry	US	5e	26	
+Derry	US	5	16	
+Derry	GB	7v	33	=derry londonderry
+Derry Village	US	5e	28	
+Derrybeg	IE	jp	13	
+Dersca	RO	7l	20	
+Derschen	DE	q	11	
+Dersekow	DE	3n	12	
+Derșida	RO	bl	14	=dersida
+Dersingham	GB	0	18	
+Dersum	DE	j	13	
+Dertsen	UA	2s	16	
+Deruta	IT	8p	18	
+Derval	FR	t	16	
+Derventa	BA	9u	23	
+Dervio	IT	2	16	
+Dervíziana	GR	fo	14	=derviziana
+Derwood	US	24	15	
+Derýneia	CY	su	20	=deryneia
+Derzhavinsk	KZ	n9	24	
+Des Allemands	US	35	15	
+Des Arc	US	49	13	
+Des Moines	US	1y	27	
+Des Moines	US	1y	27	=des moines washington
+Des Peres	US	27	21	
+Des Plaines	US	n	30	
+Desa	RO	6x	20	
+Desa Parkcity	MY	is	24	
+Desa Petaling	MY	is	25	
+Desaguadero	BO	ep	21	
+Desaguadero	PE	lp	19	
+Desāīganj	IN	w	27	=desaiganj
+Désaignes	FR	3	12	=desaignes
+Dēsamangalam	IN	14	21	=desamangalam
+Desamparados	CR	oa	24	
+Desana	IT	15	11	
+Desantne	UA	2p	14	
+Désarmes	HT	zw	24	=desarmes
+Desbiens	CA	1p	11	
+Desborough	GB	0	22	
+Descalvado	BR	u	28	
+Descanso	BR	2n	21	
+Descanso	US	6	13	
+Descartes	FR	1d	17	
+Deschutes River Woods	US	47	19	
+Deskle	SI	23j	12	=descla
+Descoberto	BR	f	19	
+Dese	IT	o	12	
+Deseronto	CA	2g	14	
+Desert Aire	US	1y	13	
+Desert Edge	US	6	17	
+Desert Hills	US	4h	15	
+Desert Hot Springs	US	6	27	
+Desert Shores	US	6	11	
+Desert Springs	AU	ri	14	
+Desert View Highlands	US	6	15	
+Désertines	FR	3	18	=desertines
+Deseşti	RO	8i	17	=desesti
+Desfína	GR	92	14	=desfina
+Desford	GB	0	17	
+Deshaies	GP	mv	17	
+Deshler	US	r	14	
+Deshnoke	IN	2m	25	=deshnok
+Deshnoke	IN	2m	25	
+Deshovki	RU	fq	11	
+Deshun	CN	96	23	
+Desio	IT	2	29	
+Deskáti	GR	lf	17	=deskati
+Deskle	SI	23j	12	
+Desloge	US	27	19	
+Desna	UA	d9	20	
+Desná	CZ	dt	17	=desna
+Desna	UA	az	12	
+Desnogorsk	RU	iz	28	
+DeSoto	US	9	30	
+Desoto Lakes	US	k	17	
+Desovo	MK	1i8	12	
+Despard	US	60	11	
+Despatch	ZA	6t	29	
+Despeñaderos	AR	5g	19	=despenaderos
+Despotovo	RS	4e	14	
+Dessau	DE	2b	31	
+Dessel	BE	d	15	
+Desselgem	BE	d	19	
+Dessenheim	FR	e	11	
+Deste	AZ	ui	18	
+Destedt	DE	j	13	
+Destelbergen	BE	d	24	
+Desteldonk	BE	d	11	
+Desterro	BR	42	21	
+Desterro de Entre Rios	BR	f	21	
+Desterro do Melo	BR	f	16	
+Destin	US	k	23	
+Destrehan	US	35	23	
+Desūla	IN	2m	21	=desula
+Desulo	IT	37	15	
+Desūr	IN	4	19	=desur
+Desvres	FR	b	19	
+Deszczno	PL	b5	11	
+Deszk	HU	i7	18	
+Det Udom	TH	1lb	29	
+Deta	RO	7w	21	
+Detchino	RU	fq	19	
+Dete	ZW	1b4	16	
+Detern	DE	j	16	
+Detern	DE	j	16	=detern flecken
+Détikaha	CI	2c	14	=detikaha
+Detiña (San Antonio Detiña)	MX	7	15	=detina san antonio detina
+Dětmarovice	CZ	5x	18	=detmarovice
+Detmerode	DE	j	21	
+Detmold	DE	1a	33	
+Detroit Beach	US	1k	15	
+Detroit Lakes	US	2a	22	
+Detroit-Shoreway	US	r	25	=detroit shoreway
+Détroya	CI	1u	16	=detroya
+Dettelbach	DE	1	20	
+Dettenhausen	DE	8	19	
+Dettighofen	DE	8	11	
+Dettingen	DE	8	15	
+Dettingen	DE	8	15	
+Dettingen an der Erms	DE	8	22	
+Dettingen unter Teck	DE	8	19	
+Dettum	DE	j	12	
+Dettwiller	FR	e	16	
+Detva	SK	fz	23	
+Deuben	DE	2b	12	
+Deuchendorf	AT	5r	19	
+Deuerling	DE	1	15	
+Deuil-la-Barre	FR	p	26	=deuil la barre
+Deûlémont	FR	b	13	=deulemont
+Deūlgaon Rāja	IN	w	27	=deulgaon raja
+Deuna	DE	2l	12	
+Deurle	BE	d	15	
+Deurne	BE	d	32	
+Deurne	BE	d	15	
+Deusen	DE	1a	14	
+Frătăuţii Vechi	RO	5o	19	=deutsch alftratautz
+Deutsch Evern	DE	j	17	
+Iława	PL	a8	28	=deutsch eylau
+Jablonné v Podještědí	CZ	dt	17	=deutsch gabel
+Deutsch Kaltenbrunn	AT	9m	12	
+Wałcz	PL	99	27	=deutsch krone
+Deutsch Schützen-Eisenberg	AT	9m	12	=deutsch schutzen
+Deutsch Schützen-Eisenberg	AT	9m	12	=deutsch schutzen eisenberg
+Deutsch-Wagram	AT	2o	18	=deutsch wagram
+Deutschfeistritz	AT	5r	15	
+Deutschkreutz	AT	9m	16	
+Deutschlandsberg	AT	5r	21	
+Nova Ponente	IT	4v	13	=deutschnofen
+Deutzen	DE	1f	15	
+Deux-Acren	BE	g	17	=deux acren
+Deux-Montagnes	CA	1p	25	=deux montagnes
+Zweibrücken	DE	q	28	=deux ponts
+Deva	RO	bx	32	
+Deba	ES	94	19	=deva
+Devadanapatti	IN	4	25	
+Devadurga	IN	26	27	
+Devakottai	IN	4	30	
+Devanahalli	IN	26	27	
+Devaprayāg	IN	ek	15	=devaprayag
+Devāpur	IN	57	22	=devapur
+Devarkonda	IN	57	27	
+Devarshola	IN	4	26	
+Devasthanam	IN	4	19	
+Dévaványa	HU	h9	21	=devavanya
+Devecey	FR	1j	13	
+Devecser	HU	le	20	
+Develi	TR	vk	29	
+Devendranagar	IN	1b	23	
+Devens	US	1g	14	
+Deventer	NL	d2	33	
+Dever Inder Bug	IN	6n	22	
+Devesel	RO	ax	18	
+Deveselu	RO	6a	18	
+Devetak	BA	5p	15	
+Devgadh Bāriya	IN	21	26	=devgadh bariya
+Devgarh	IN	2m	25	
+Devikāpuram	IN	4	22	=devikapuram
+Deville	US	35	14	
+Deville	FR	e	12	
+Déville-lès-Rouen	FR	12	22	=deville les rouen
+Devils Lake	US	du	22	
+Devin	BG	112	21	
+Devín	SK	bn	15	=devin
+Devine	US	9	18	
+Devínska Nová Ves	SK	bn	25	=devinska nova ves
+Devinuwara	LK	c1	29	
+Devipattinam	IN	4	23	
+Devitsa	RU	bh	18	
+Devizes	GB	0	24	
+Devnya	BG	wd	21	
+Devola	US	r	16	
+Devon	ZA	e0	23	
+Devon	CA	7b	20	
+Devon	US	5	13	
+Devon	CA	5v	13	
+Devonport	AU	fx	27	
+Devonshire Parish	BM	2al	21	
+Devoto	AR	5g	19	
+Devrek	TR	11f	27	
+Devrekani	TR	qd	21	
+Devrukh	IN	w	23	
+Devsar	IN	21	22	
+Dewā	IN	13	24	=dewa
+Déwaké	CI	33	14	=dewake
+Dewart	US	5	13	
+Dewelē	ET	on	17	=dewele
+Dewetsdorp	ZA	aa	23	
+Dewey	US	3k	17	
+Dewey-Humboldt	US	4h	17	=dewey humboldt
+Deweyville	US	9	11	
+Devin	BG	112	21	=dewin
+De Witt	US	34	19	=dewitt
+DeWitt	US	1k	18	
+De Witt	US	49	17	=dewitt
+Dewsbury	GB	0	31	
+Dexheim	DE	q	13	
+Dexter	US	27	21	
+Dexter	US	1k	18	
+Dexter	US	3f	15	
+Dexter	US	69	12	
+Dexter	US	c	11	
+Déxtho de Victoria	MX	1s	13	=dextho de victoria
+Dey-Oboguié	CI	31	12	=dey oboguie
+Deyhūk	IR	rr	16	=deyhuk
+Deylamān	IR	8n	14	=deylaman
+Deysbrook	GB	0	18	
+Deyskoye	RU	ea	18	
+Deyvillers	FR	e	13	
+Dezak	IR	at	16	
+Dezesseis de Novembro	BR	18	15	
+Dézidougou	CI	2i	11	=dezidougou
+Dezmir	RO	9g	12	
+Dezna	RO	8e	14	
+Dézra	CI	1u	17	=dezra
+Dhabad	SO	1dv	28	
+Dhafní	GR	6j	26	=dhafni
+Dhahabān	SA	t6	22	=dhahaban
+Dhahran	SA	9q	33	
+Adh Dhayd	AE	13h	25	=dhaid
+Dhāka	IN	3a	29	=dhaka
+Dhāki	IN	z	18	=dhaki
+Dhakuākhanā	IN	3x	23	=dhakuakhana
+Dhali	IN	4	20	
+Dhāliwāl	IN	z	16	=dhaliwal
+Dhamanagar	IN	41	26	
+Dhamas	SO	1ii	27	
+Dhamda	IN	4s	22	
+Dhāmnod	IN	1b	28	=dhamnod
+Dhāmpur	IN	13	30	=dhampur
+Dhāna	IN	1b	22	=dhana
+Dhānal	IN	w	20	=dhanal
+Dhanaula	IN	z	25	
+Dhanaura	IN	13	27	
+Dhanda	IN	z	13	
+Dhandhuka	IN	21	28	
+Dhanegaon	IN	w	22	
+Dhanera	IN	21	27	
+Dhankutā	NP	yx	30	=dhankuta
+Dhannābah	PS	2d	21	=dhannabah
+Dhanot	PK	z	24	
+Dhanpuri	IN	1b	29	
+Dhanwār	IN	3r	21	=dhanwar
+Dhār	IN	1b	33	=dhar
+Dhar Souk	MA	da	19	
+Dhahran	SA	9q	33	=dharaan
+Dharamjaigarh	IN	4s	24	
+Dharampur	IN	21	26	
+Dharampur	IN	3a	19	
+Dharampuri	IN	1b	24	
+Dharamsala	IN	bw	27	
+Dharamsala	IN	bw	27	=dharamshala
+Dharangaon	IN	w	28	
+Dharapur	IN	3x	21	
+Dharapuram	IN	4	31	
+Dhārchula	IN	ek	21	=dharchula
+Dhāri	IN	21	27	=dhari
+Dhāriwāl	IN	z	25	=dhariwal
+Dharmābād	IN	w	28	=dharmabad
+Dharmadam	IN	14	27	
+Dharmanagar	IN	hg	29	
+Dharmapuram	IN	4	25	
+Dharmapuri	IN	4	31	
+Dharmaragar	IN	hg	21	
+Dharmaram	IN	57	23	
+Dharmkot	IN	z	25	
+Dhārni	IN	1b	24	=dharni
+Dhāruhera	IN	5t	27	=dharuhera
+Dhārūr	IN	w	25	=dharur
+Dhasa	IN	21	24	
+Dhasa	IN	4f	16	
+Dhatau	IN	w	19	
+Dhaunkal	PK	z	25	
+Dhaurahra	IN	13	25	
+Dhekelia	GB		22	
+Dhekiajuli	IN	3x	26	
+Dhekorgorha	IN	3x	18	
+Dhemāji	IN	3x	23	=dhemaji
+Dhenkānāl	IN	41	31	=dhenkanal
+Dhërmi	AL	wf	14	=dhermi
+Dhesiān Kāhna	IN	z	17	=dhesian kahna
+Dhī as Sufāl	YE	1ti	29	=dhi as sufal
+Dhihdhoo	MV	2c0	20	
+Dhilwan	IN	z	21	
+Dhin	IN	z	20	
+Dhīnde	IN	6n	19	=dhinde
+Dhing	IN	3x	26	
+Dhobley	SO	1jb	19	
+Dhodra Mohār	IN	1b	20	=dhodra mohar
+Dhokímion	GR	9f	13	=dhokimion
+Dhola	IN	21	21	
+Dholka	IN	21	32	
+Dhone	IN	3d	31	
+Dhoraji	IN	21	32	
+Dhorīmanna	IN	2m	20	=dhorimanna
+Dhoro Naro	PK	72	25	
+Dhráfi	GR	6j	16	=dhrafi
+Dhrāngadhra	IN	21	32	=dhrangadhra
+Dhrol	IN	21	27	
+Dhromolaxia	CY	nx	20	
+Dhrosiá	GR	92	19	=dhrosia
+Dhubri	IN	3x	31	
+Dhuizon	FR	1d	12	
+Dhulagari	IN	4f	26	
+Dhuleta	IN	z	16	
+Dhuliān	IN	4f	32	=dhulian
+Dhulikhel	NP	sw	24	
+Dhupgāri	IN	4f	29	=dhupgari
+Dhūri	IN	z	30	=dhuri
+Dhuusamarreeb	SO	1dv	25	
+Dhuwaran	IN	21	23	
+Dhuy	BE	g	13	
+Diablo	US	6	12	
+Diabo	CI	2x	22	
+Diabugu	GM	oq	17	
+Diabugu Basilla	GM	oq	12	
+Diacohou-Sud	CI	1u	20	=diacohou sud
+Diadi	PH	43	24	
+Diafla	CI	1u	22	
+Diaguily	MR	14s	20	
+Diahouin	CI	10	16	
+Diai	CI	10	17	
+Diakhao	SN	10e	18	
+Dyakivtsi	UA	3s	12	=diakivtsi
+Diakohou	CI	2x	14	
+Diakoptó	GR	9f	19	=diakopto
+Diakovce	SK	7s	15	
+Dialakoro	CI	3b	21	
+Dialakorodji	ML	uc	31	
+Diale	CI	1u	12	
+Diamalabo	CI	fd	16	
+Diamankani	CI	2c	18	
+Diamante	AR	cp	26	
+Diamante	BR	42	20	
+Diamante	IT	2k	16	
+Diamante do Norte	BR	1v	19	
+Diamante do Sul	BR	1v	17	
+Diamante d’Oeste	BR	1v	18	=diamante doeste
+Diamantina	BR	f	30	
+Diamantina	PH	43	15	
+Diamantino	BR	6l	26	
+Diamarakro	CI	3h	20	
+Diamba	CI	3c	12	
+Diamniadio	SN	ws	29	
+Diamond	US	n	15	
+Diamond	VC	18u	14	
+Diamond Bar	US	6	30	
+Diamond Harbour	IN	4f	29	
+Diamond Harbour	NZ	en	14	
+Diamond Head / Kapahulu / Saint Louis Heights	US	4x	25	=diamond head kapahulu saint louis heights
+Diamond Head / Kapahulu / Saint Louis Heights	US	4x	25	=diamond head kapahulu st louis heights
+Diamond Ridge	US	bi	12	
+Diamond Springs	US	6	22	
+Diamondhead	US	4k	21	
+Dian-ay	PH	1h	17	=dian ay
+Diana Malari	SN	15w	16	
+Dianalund	DK	9v	17	
+Dianambroufla	CI	1u	20	
+Dianbu	CN	54	30	
+Diancun	CN	20	24	
+Diané	CI	10	12	=diane
+Dianfla	CI	1u	13	
+Diang	CM	qg	14	
+Dianga	CN	20	24	
+Diangbanasso	CI	2c	20	
+Diangobo	CI	31	23	
+Diangobo	CI	3h	20	
+Diangobo	CI	3h	14	
+Diangokokokro	CI	2i	12	
+Diangokro	CI	2i	12	
+Diangoménou	CI	2i	11	=diangomenou
+Diano Castello	IT	77	13	
+Diano Marina	IT	77	19	
+Dianópolis	BR	6y	26	=dianopolis
+Dianoufla	CI	1u	20	
+Dianra	CI	3b	28	
+Dianra-Village	CI	3b	24	=dianra village
+Dianshui	CN	i	25	
+Dianzi	CN	54	30	
+Dianzi	CN	20	18	
+Dianzi	CN	20	18	
+Diaoubé	SN	10o	27	=diaoube
+Diaoyucheng	CN	i	29	
+Diapaga	BF	128	25	
+Diapé	CI	31	21	=diape
+Diapleu	CI	10	14	
+Diarabana	CI	3b	22	
+Diaradougou	CI	2x	14	
+Diaraoula	CI	10	16	
+Diarratiédougou	CI	2c	12	=diarratiedougou
+Dias d'Ávila	BR	1o	31	=dias davila
+Diassa	CI	1u	22	
+Diasson	CI	31	20	
+Diatar	SN	nj	15	
+Diatokro	CI	3h	18	
+Diattakounda	SN	15w	18	
+Diavatá	GR	3o	23	=diavata
+Diavatós	GR	3o	12	=diavatos
+Diawala	CI	2c	27	
+Diawara	SN	vu	21	
+Diaz	PH	2y	18	
+Diaz	US	49	12	
+Dib Dibba	OM	1f4	19	
+Dibai	IN	13	28	
+Dībāj	IR	qp	19	=dibaj
+Dibao	CN	i	19	
+Dibate	ET	1me	26	
+Dibaya-Lubwe	CD	1ar	30	=dibaya lubwe
+Dibba Al-Fujairah	AE	1id	27	=dibba al fujairah
+Dibba Al-Hisn	AE	1id	27	=dibba al hisn
+Dibbesdorf	DE	j	13	
+D'Iberville	US	4k	23	=diberville
+Dibobli	CI	10	22	
+Diboké	CI	10	20	=diboke
+Diboll	US	9	19	
+Dibombari	CM	qg	19	
+Dibri-Assirikro	CI	2x	13	=dibri assirikro
+Dibrivsk	UA	e3	13	
+Dibulla	CO	vn	19	
+Dibuluan	PH	43	15	
+Diby	CI	3h	21	
+Dicabisagan	PH	43	17	
+Dicamay	PH	43	15	
+Dicayong	PH	6i	14	
+Dịch Vọng	VN	bm	27	=dich vong
+Dichiseni	RO	aq	15	
+Dickens Heath	GB	0	18	
+Dickeyville	US	1q	11	
+Dickinson	US	du	27	
+Dickinson	US	9	25	
+Dickleburgh	GB	0	11	
+Dickson	US	2z	24	
+Dickson	US	3k	12	
+Dickson City	US	5	19	
+Dicle	TR	ca	24	
+Dicle	TR	h4	15	
+Dicomano	IT	29	17	
+Dida	CI	2i	15	
+Dida-N'Glossou	CI	2i	11	=dida nglossou
+Didablé	CI	2i	15	=didable
+Didakouadiokro	CI	2i	15	
+Didam	NL	50	25	
+Didayaokro	CI	2i	14	
+Didcot	GB	0	27	
+Didderse	DE	j	12	
+Didenheim	FR	e	14	
+Didi Lilo	GE	sf	17	
+Didia	CI	32	17	
+Didiassa	CI	2i	14	
+Didiévi	CI	2i	22	=didievi
+Didizo	CI	32	19	
+Didoko	CI	32	22	
+Didouche Mourad	DZ	177	27	
+Didsbury	GB	0	24	
+Didsbury	CA	7b	18	
+Dīdwāna	IN	2m	30	=didwana
+Didy	MG	16m	28	
+Dídyma	GR	8g	11	=didyma
+Didymóteicho	GR	c4	21	=didymoteicho
+Die	FR	3	19	
+Diebach	DE	1	12	
+Dieblich	DE	q	15	
+Diebling	FR	e	14	
+Diébly	CI	10	18	=diebly
+Diébougou	BF	1qm	28	=diebougou
+Dieburg	DE	1z	24	
+Dieci	RO	8e	15	
+Dieciocho de Marzo	MX	1c	13	
+Dieciocho de Marzo	MX	1t	12	
+Dieciséis de Septiembre	MX	v	12	=dieciseis de septiembre
+Thionville	FR	e	29	=diedenhofen
+Diedorf	DE	1	22	
+Diédrou	CI	10	22	=diedrou
+Diegem	BE	d	19	
+Diego de Almagro	CL	16q	24	
+Diego Martin	TT	20i	30	
+Diégonéfla	CI	32	29	=diegonefla
+Diegten	CH	gs	13	
+Diéhiba	CI	10	24	=diehiba
+Diékabo	CI	3h	12	=diekabo
+Diékadiokro	CI	3h	15	=diekadiokro
+Diekholzen	DE	j	20	
+Diekirch	LU	17a	24	
+Diélé	CI	2c	15	=diele
+Dielheim	DE	8	21	
+Dielsdorf	CH	6p	19	
+Diéma	ML	17u	28	=diema
+Diembisédougou	CI	2x	16	=diembisedougou
+Diemen	NL	5n	26	
+Diemeringen	FR	e	14	
+Diémoz	FR	3	15	=diemoz
+Diempleu	CI	10	17	
+Diemtigen	CH	5z	14	
+Diễn Thành	VN	uj	27	=dien thanh
+Diendana-Sokoura	CI	2x	13	=diendana sokoura
+Diénédian	CI	3b	17	=dienedian
+Diénédoufla	CI	1u	15	=dienedoufla
+Dienfé	CI	3b	16	=dienfe
+Dienguesso	CI	2x	14	
+Dienheim	DE	q	14	
+Torony	HU	rv	13	=dienling
+Diéouzon	CI	10	20	=dieouzon
+Diepenbeek	BE	d	25	
+Diepenheim	NL	d2	14	
+Diepholz	DE	j	24	
+Diepoldsau	CH	br	19	
+Dieppe	FR	12	28	
+Dieppe	CA	5v	27	
+Dierdorf	DE	q	20	
+Dieren	NL	50	24	
+Diérissonkaha	CI	2c	12	=dierissonkaha
+Dierks	US	49	11	
+Diesen	FR	e	12	
+Dieskau	DE	2b	16	
+Diespeck	DE	1	17	
+Diesseits	AT	4l	12	
+Diessen	NL	40	16	
+Dießen am Ammersee	DE	1	22	=diessen am ammersee
+Diest	BE	d	26	
+Diéta	CI	10	12	=dieta
+Dietach	AT	4l	13	
+Dietachdorf	AT	4l	12	
+Dietenheim	DE	8	20	
+Dietenhofen	DE	1	19	
+Dietersburg	DE	1	16	
+Dietersdorf	AT	5r	15	
+Dietersheim	DE	1	15	
+Dieterskirchen	DE	1	11	
+Żnin	PL	8o	25	=dietfurt
+Dietfurt	DE	1	20	
+Diétiguisso	CI	3b	14	=dietiguisso
+Dietikon	CH	6p	26	
+Dietingen	DE	8	18	
+Dietlikon / Dietlikon (Dorf)	CH	6p	12	=dietlikon dietlikon dorf
+Dietmannsried	DE	1	21	
+Dietramszell	DE	1	19	
+Dietwiller	FR	e	12	
+Dietzenbach	DE	1z	28	
+Dieue-sur-Meuse	FR	e	13	=dieue sur meuse
+Dieulefit	FR	3	17	
+Dieulefit	FR	3	17	=dieulofet
+Dieulouard	FR	e	19	
+Dieuze	FR	e	18	
+Diever	NL	dz	15	
+Dieviessou	CI	2x	18	
+Diez	DE	q	22	
+Diez de Octubre	MX	73	13	
+Diezué	CI	3c	15	=diezue
+Differdange	LU	oe	19	
+Dīg	IN	2m	29	=dig
+Diga gaw	SO	1jm	15	
+Digah	AZ	wh	22	
+Digal	PH	5f	20	
+Digapahandi	IN	41	23	
+Digaru Gaon	IN	3x	19	
+Digba	CI	1u	13	
+Digbam	CI	1u	18	
+Digbapia I	CI	1u	17	
+Digbeugnoa	CI	32	13	
+Digbeuguhé	CI	1u	18	=digbeuguhe
+Digbohouo	CI	32	16	
+Digboi	IN	3x	26	
+Digboi Oil Town	IN	3x	23	
+Digby	CA	81	14	
+Digdig	PH	1n	17	
+Diges	FR	1j	11	
+Diggle	GB	0	14	
+Digha	IN	4f	17	
+Dighāwāni	IN	1b	20	=dighawani
+Digheli	IN	3x	19	
+Dighomi	GE	117	21	
+Dighton	US	1g	20	
+Dighwāra	IN	3a	28	=dighwara
+Digih Habar Es	ET	on	26	
+Digila	CI	3b	13	
+Digkilaan	PH	3v	18	
+Diglipur	IN	145	29	
+Dignac	FR	a	12	
+Dignago	CI	32	24	
+Vodnjan	HR	nc	17	=dignano
+Digne-les-Bains	FR	1m	26	=digne les bains
+Digoin	FR	1j	21	
+Digor	TR	qc	16	
+Digora	RU	n4	23	
+Digosville	FR	12	13	
+Digoualé	CI	10	11	=digouale
+Digras	IN	w	29	
+Diguvametta	IN	3d	19	
+Digvijaygram	IN	21	20	
+Dih	IN	13	20	
+Dihi	NP	17j	15	
+Dihi Kanejpur	BD	fr	11	
+Dihinébo	CI	3c	15	=dihinebo
+Dihintédouo	CI	3c	13	=dihintedouo
+Dihtiari	UA	d9	12	
+Diinsoor	SO	1s3	25	
+Dijkot	PK	z	33	
+Dikbıyık	TR	jx	12	=dikbiyik
+Dike	US	34	12	
+Dikhil	DJ	1i6	32	
+Dikili	TR	cu	25	
+Dikkebus	BE	d	13	
+Dikkelvenne	BE	d	15	
+Dikmen	TR	7h	11	
+Dikodougou	CI	2c	25	
+Dikodougou	CI	3b	12	
+Dikouéhipalényoa	CI	32	11	=dikouehipalenyoa
+Dīkshitpur	IN	13	15	=dikshitpur
+Diksmuide	BE	d	24	
+Dikson	RU	9p	12	
+Dikwa	NG	na	28	
+Dil Sher Brohi	PK	72	13	
+Dilan	PH	2y	18	
+Dílar	ES	y	13	=dilar
+Dilbeek	BE	d	29	
+Dilek	TR	uh	21	
+Dilermano de Aguiar	BR	18	16	
+Dílesi	GR	92	14	=dilesi
+Diléya	CI	1u	17	=dileya
+Dilijan	AM	kd	24	=dilidjan
+Dilijan	AM	kd	24	=dilidschan
+Dilijan	AM	kd	24	
+Diliman Primero	PH	1n	17	
+Dillingen an der Donau	DE	1	25	=dilinga
+Dilisk’a	GE	zd	15	=diliska
+Diliskelesi	TR	mw	22	
+Dilkon	US	4h	12	
+Dillenburg	DE	1z	26	
+Dilley	US	9	18	
+Dilling	SD	1ku	30	
+Dillingen	DE	dj	26	
+Dillingen an der Donau	DE	1	25	
+Dillingham	US	bi	15	
+Dillon	US	3i	21	
+Dillon	US	8x	19	
+Dillonvale	US	r	17	
+Dillsboro	US	2e	12	
+Dillsburg	US	5	16	
+Diloboua	CI	1u	14	
+Dilove	UA	2s	17	
+Dilsen	BE	d	20	
+Dilworth	US	2a	18	
+Dimăcheni	RO	7l	13	=dimacheni
+Dimako	CM	t4	21	
+Dimaluna	PH	3u	17	
+Dimandougou	CI	3c	17	
+Dimaro	IT	4v	12	
+Dimaro	IT	4v	12	=dimaro folgarida
+Dimaruguri	IN	3x	22	
+Dimasalang	PH	22	16	
+Dimata	CI	1u	12	
+Dimataling	PH	6i	18	
+Dimawso	MM	21x	19	
+Dimayon	PH	3u	16	
+Dimbaza	ZA	6t	27	
+Dimboola	AU	4w	13	
+Dimbulah	AU	4c	11	
+Dimitrov	AM	ao	12	
+Dimitrovgrad	BG	12e	28	
+Dimitrovgrad	BG	12e	28	=dimitrowgrad
+Dimmitt	US	9	19	
+Dimona	IL	9e	28	
+Dimondale	US	1k	12	
+Dimoulé	CI	33	13	=dimoule
+Dimovo	BG	16e	14	
+Dimtu	ET	nm	26	
+Dina Huapi	AR	he	19	
+Dinagat	PH	6m	16	
+Dinahican	PH	1w	20	
+Dinalupihan	PH	1n	31	
+Dinan	FR	s	23	
+Dinan Bashnoian Wala	PK	z	21	
+Dīnānagar	IN	z	26	=dinanagar
+Dinant	BE	g	23	
+Dinaodi	CI	3c	17	
+Dinapur Cantonment	IN	3a	27	
+Dinar	TR	go	29	
+Dīnārābād	IR	d1	15	=dinarabad
+Dinard	FR	s	23	
+Dinas Powys	GB	39	21	
+Dindéresso	CI	2c	13	=dinderesso
+Dindima	NG	nq	23	
+Dindori	IN	1b	26	
+Dinéault	FR	s	14	=dineault
+Dinga	PK	z	32	
+Dingalan	PH	1n	21	
+Dinganen	PH	5f	18	
+Dingbé	CI	2i	14	=dingbe
+Dingbi	CI	3c	13	
+Dingden	DE	1a	19	
+Dingé	FR	s	13	=dinge
+Dingelsdorf	DE	8	15	
+Dingelstädt	DE	2l	19	=dingelstadt
+Dinghaicun	CN	7c	21	
+Dingjia	CN	i	31	
+Dingle	GB	0	23	
+Dingle	PH	1h	20	
+Dingle	IE	a2	14	
+Dingleydale A	ZA	4m	17	
+Dingleydale B	ZA	4m	13	
+Dingli	MT	2an	21	
+Dingolfing	DE	1	25	
+Dingolshausen	DE	1	12	
+Dingouin	CI	10	16	
+Dingras	PH	2y	20	
+Dingshan	CN	96	21	
+Dingsheim	FR	e	12	
+Dingshi	CN	i	25	
+Dingtao	CN	54	30	
+Dingtoucun	CN	7c	15	
+Dingtuna	SE	q0	11	
+Dinguiraye	GN	10d	27	
+Dingwall	GB	16	19	
+Dingy-Saint-Clair	FR	3	11	=dingy saint clair
+Dingy-Saint-Clair	FR	3	11	=dingy st clair
+Định Công	VN	bm	32	=dinh cong
+Đinh Văn	VN	xe	24	=dinh van
+Digne-les-Bains	FR	1m	26	=dinha
+Dignac	FR	a	12	=dinhac
+Dīnhāta	IN	4f	29	=dinhata
+Dinkelsbühl	DE	1	23	=dinkelsbuhl
+Dinkelscherben	DE	1	20	
+Dinklage	DE	j	23	
+Dinnington	GB	0	25	
+Dinnington	GB	0	13	
+Dinsheim-sur-Bruche	FR	e	13	=dinsheim sur bruche
+Dinskaya	RU	3q	29	
+Dinslaken	DE	1a	31	
+Diinsoor	SO	1s3	25	=dinsoor
+Diinsoor	SO	1s3	25	=dinsor
+Dinteloord	NL	40	19	
+Dinuba	US	6	26	
+Dinxperlo	NL	50	21	
+Dio	CI	10	15	
+Diobahika	TZ	129	29	
+Diofior	SN	10e	23	
+Diogo	CI	2c	16	
+Diogo de Vasconcelos	BR	f	17	
+Diogountourou	MR	14s	20	
+Dioïla	ML	uc	27	=dioila
+Diok’nisi	GE	141	21	=dioknisi
+Diolala	CI	95	12	
+Dioman	CI	3b	11	
+Diomandougou	CI	3b	16	
+Díon	GR	3o	22	=dion
+Dion-le-Mont	BE	g	17	=dion le mont
+Dióni	GR	6j	15	=dioni
+Dionísio	BR	f	20	=dionisio
+Dionísio Cerqueira	BR	2n	24	=dionisio cerqueira
+Dionkro	CI	2i	14	
+Diónysos	GR	6j	19	=dionysos
+Diorama	BR	3j	14	
+Diorholé	CI	3b	19	=diorhole
+Dios Padre	MX	1s	14	
+Dios Padre	MX	7	11	
+Diósd	HU	6r	20	=diosd
+Diosig	RO	6q	21	
+Diósjenő	HU	k8	16	=diosjeno
+Dioșod	RO	bl	12	=diosod
+Dioşti	RO	6x	18	=diosti
+Diotouo	CI	10	13	
+Diou	FR	3	13	
+Dioulabougou-Boléko	CI	32	19	=dioulabougou boleko
+Dioulatiédougou	CI	95	14	=dioulatiedougou
+Diouloulou	SN	1cp	19	
+Dioundiou	NE	17d	21	
+Diourou	ML	xp	27	
+Diourouzon	CI	10	24	
+Dipalpur	PK	z	33	
+Dipayal	NP	1g7	32	
+Diphu	IN	3x	31	
+Diphupar 'A'	IN	oh	22	=diphupar a
+Dipignano	IT	2k	12	
+Diping	CN	96	23	
+Diplahan	PH	6i	17	
+Diplo	PK	72	23	
+Dipolo	PH	6i	16	
+Dipolog	PH	6i	33	
+Dipolog	PH	6i	33	=dipolog city
+Dippa Kunda	GM	11p	26	
+Dipperz	DE	1z	17	
+Dippoldiswalde	DE	1f	22	
+Dirac	FR	a	13	
+Dirāng	IN	kx	17	=dirang
+Dirba	IN	z	25	
+Dirce Reis	BR	u	13	
+Dirceu Arcoverde	BR	48	20	
+Diré	ML	1qw	28	=dire
+Diriá	NI	1nd	19	=diria
+Diriamba	NI	1de	29	
+Dirinon	FR	s	15	
+Diriomo	NI	1nd	23	
+Dirkiesdorp	ZA	4m	16	
+Dirkshorn	NL	5n	14	
+Dirksland	NL	6g	18	
+Dirlewang	DE	1	15	
+Dirmstein	DE	q	16	
+Dischingen	DE	8	18	
+Discovery Bay	HK	x1	25	
+Discovery Bay	US	6	23	
+Discovery Bay	JM	1fx	21	
+Discovery Harbor	US	4x	12	
+Discovery Park	HK	19b	25	
+Disentis	CH	ha	15	
+Diseröd	SE	6w	12	=diserod
+Dīshmūk	IR	vm	19	=dishmuk
+Dishnā	EG	zb	31	=dishna
+Disina	NG	nq	19	
+Disley	GB	0	16	
+Diso	IT	2u	12	
+Disod	PH	6i	15	
+Dison	BE	g	23	
+Dispur	IN	3x	26	
+Disraeli	CA	1p	15	
+Diss	GB	0	22	
+Dissay	FR	a	16	
+Dissen	DE	j	22	
+Distington	GB	0	13	
+Distracción	CO	vn	24	=distraccion
+Distré	FR	t	13	=distre
+Ashburton	NZ	en	26	=distretto di ashburton
+Beypazarı	TR	kv	29	=distretto di beypazari
+Bobonaro	TL	1zc	20	=distretto di bobonaro
+Bor	TR	1ju	29	=distretto di bor
+Bozkurt	TR	hp	19	=distretto di bozkurt
+Carterton	NZ	hv	22	=distretto di carterton
+Çubuk	TR	kv	32	=distretto di cubuk
+Dinar	TR	go	29	=distretto di dinar
+Edremit	TR	kj	30	=distretto di edremit
+Emirdağ	TR	go	26	=distretto di emirdag
+Gore	NZ	13q	23	=distretto di gore
+İdil	TR	h4	27	=distretto di idil
+Kawerau	NZ	mr	21	=distretto di kawerau
+Masterton	NZ	hv	27	=distretto di masterton
+Menemen	TR	cu	31	=distretto di menemen
+Montepuez	MZ	171	32	=distretto di montepuez
+Shiding	TW	xw	21	=distretto di shiding
+Soma	TR	lw	34	=distretto di soma
+Stratford	NZ	tt	20	=distretto di stratford
+Bozcaada	TR	m7	17	=distretto di tenedo
+Timaru	NZ	en	27	=distretto di timaru
+Ulus	TR	16u	20	=distretto di ulus
+Wairoa	NZ	12f	19	=distretto di wairoa
+Whakatane	NZ	mr	29	=distretto di whakatane
+Whanganui	NZ	qh	30	=distretto di whanganui
+Wufeng	TW	d4	31	=distretto di wufeng
+Wulai	TW	xw	20	=distretto di wulai
+Yenipazar	TR	a9	21	=distretto di yenipazar
+Yingge	TW	xw	32	=distretto di yingge
+District Heights	US	24	20	
+District of Taher	DZ	1nx	31	
+Adler	RU	3q	31	=distrito de adler
+Andapa	MG	1g1	28	=distrito de andapa
+Punākha	BT	24z	30	=distrito de punakha
+Skagway	US	bi	12	=distrito de skagway
+Distroff	FR	e	13	
+Ditang	CN	i	21	
+Ditchingham	GB	0	14	
+Ditchling	GB	0	13	
+Dițești	RO	5d	17	=ditesti
+Ditfurt	DE	2b	14	
+Ditrău	RO	al	20	=ditrau
+Ditroudra Béoué	CI	10	16	=ditroudra beoue
+Dittelbrunn	DE	1	21	
+Dittelsheim-Heßloch	DE	q	15	=dittelsheim hessloch
+Dittenheim	DE	1	14	
+Dittewal	PK	z	15	
+Dětmarovice	CZ	5x	18	=dittmannsdorf
+Ditzingen	DE	8	26	
+Diu	IN	t2	26	
+Diula	UA	2s	13	
+Divača	SI	2fw	16	=divaca
+Divača	SI	2fw	16	=divaccia
+Divalá	PA	dy	15	=divala
+Dīvān	IR	am	14	=divan
+Dīvāndarreh	IR	mx	29	=divandarreh
+Divenié	CG	1fa	19	=divenie
+Divernon	US	n	12	
+Dives-sur-Mer	FR	12	19	=dives sur mer
+Diveyevo	RU	84	20	
+Divičani	BA	5p	20	=divicani
+Divichibazar	AZ	2l1	30	
+Divignano	IT	15	13	
+Divina Pastora	BR	b6	18	
+Divinésia	BR	f	18	=divinesia
+Divino	BR	f	25	
+Divino das Laranjeiras	BR	f	18	
+Divino de São Lourenço	BR	au	19	=divino de sao lourenco
+Divinésia	BR	f	18	=divino de uba
+Divinolândia	BR	u	23	=divinolandia
+Divinolândia de Minas	BR	f	20	=divinolandia de minas
+Divinópolis do Tocantins	BR	6y	20	=divinopolis do tocantins
+Divion	FR	b	20	
+Divisa Alegre	BR	f	20	
+Divisa Nova	BR	f	19	
+División del Norte	MX	bk	17	=division del norte
+División del Norte	MX	1c	12	=division del norte
+Divisópolis	BR	f	22	=divisopolis
+Divisoria	PH	43	14	
+Divišov	CZ	3p	12	=divisov
+Divjakë	AL	14o	20	=divjake
+Divnogorsk	RU	9p	27	
+Divnomorskoye	RU	3q	19	
+Divnoye	RU	7i	24	
+Divonne-les-Bains	FR	3	20	=divonne les bains
+Divriği	TR	rp	24	=divrigi
+Diwākari	IN	2m	23	=diwakari
+Diwek	ID	b2	29	
+Divnogorsk	RU	9p	27	=diwnogorsk
+Dix Hills	US	c	27	
+Dixfield	US	3f	11	
+Dixiana	US	2r	26	
+Dixmont	US	3f	11	
+Dixmoor	US	n	17	
+Diksmuide	BE	d	24	=dixmude
+Dixon	US	6	25	
+Dixon	US	n	25	
+Dixon	US	27	13	
+Dixon Lane-Meadow Creek	US	6	16	=dixon lane meadow creek
+Diyadin	TR	j3	26	
+Diyarb Najm	EG	om	32	
+Diyodar	IN	21	24	
+Dīzaj	IR	ae	19	=dizaj
+Dīzaj Dīz	IR	ae	21	=dizaj diz
+Dīzaj-e ‘Olyā	IR	5c	16	=dizaj e olya
+Dīzaj Ḩoseyn Beyg	IR	5c	18	=dizaj hoseyn beyg
+Dīzaj Khalīl	IR	5c	16	=dizaj khalil
+Dīzajābād	IR	m4	18	=dizajabad
+Dizangué	CM	qg	25	=dizangue
+Dīzīcheh	IR	5u	25	=dizicheh
+Dizy	FR	e	14	
+Djagnadou	CI	33	17	
+Djagoboua	CI	32	12	
+Djahio	CI	33	16	
+Djakotomé	BJ	1ec	25	=djakotome
+Djalabango	GM	er	21	
+Djamaa	DZ	1t3	28	
+Djamandioké	CI	33	14	=djamandioke
+Djambala	CG	sn	28	
+Djanhankro	CI	2i	13	
+Dzhankoy	UA	30	30	=djankoi
+Djapadji	CI	33	29	
+Jaramānā	SY	ok	33	=djaramana
+Dyat’kovo	RU	dp	26	=djatkowo
+Djebel Abiod	TN	16x	20	
+Djebeniana	TN	tl	20	
+Djebibina	TN	1gs	21	
+Djebilet Rosfa	DZ	1cf	19	
+Djébonoua	CI	2x	18	=djebonoua
+Djédana	CI	2c	18	=djedana
+Djédjédigbeupa	CI	32	11	=djedjedigbeupa
+Djegbé	CI	2c	13	=djegbe
+Djégnéné	CI	2c	12	=djegnene
+Djéka	CI	33	14	=djeka
+Djékanou	CI	2i	19	=djekanou
+Djékouamékro	CI	32	17	=djekouamekro
+Djélébélé	CI	2c	14	=djelebele
+Djélisso	CI	2c	21	=djelisso
+Djemmal	TN	iv	30	
+Djenné	ML	1b9	29	=djenne
+Djénzoukro	CI	2i	15	=djenzoukro
+Jermuk	AM	uu	18	=djermouk
+Jermuk	AM	uu	18	=djermuk
+Djétéoa	CI	32	14	=djeteoa
+Djibo	BF	1kd	32	
+Djibrosso	CI	3b	19	
+Djidiouia	DZ	1bt	28	
+Djidja	BJ	1gt	26	
+Djidji	CI	32	19	
+Djidjikro	CI	31	19	
+Djidoubaye	CI	10	20	
+Djigbagui	CI	33	22	
+Djiguenni	MR	12h	21	
+Djihimbo	CI	33	12	
+Djiminikoffikro	CI	3h	17	
+Djimon	CI	32	16	
+Djimprédouo	CI	3c	17	=djimpredouo
+Djinbala	CI	2c	13	
+Djiro-Gnépahio	CI	33	18	=djiro gnepahio
+Djiroutou	CI	33	19	
+Djohong	CM	zs	19	
+Djougbosso	CI	31	12	
+Djoutou	CI	33	11	
+Djowol	MR	14q	21	
+Djoyézi	KM	1b7	15	=djoyezi
+Djugu	CD	1nu	29	
+Djurås	SE	iq	15	=djuras
+Djurö	SE	bb	13	=djuro
+Djursholm	SE	bb	22	
+Jvari	GE	uq	12	=djvari
+Dlouhá Loučka	CZ	7a	14	=dlouha loucka
+Dlouhá Třebová	CZ	bd	12	=dlouha trebova
+Długie	PL	3l	16	=dlugie
+Długołęka	PL	4j	16	=dlugoleka
+Długomiłowice	PL	9r	13	=dlugomilowice
+Długosiodło	PL	3t	14	=dlugosiodlo
+Dłutów	PL	8b	11	=dlutow
+Dmanisi	GE	sf	17	
+Dmitriyev	RU	i9	20	
+Dmitriyevka	RU	jz	20	
+Dmitriyevka	RU	8m	17	
+Dmitriyevskaya	RU	3q	17	
+Dmitriyevskoye	RU	7i	17	
+Dmitrov	RU	2v	31	
+Dmitrovsk	RU	mi	19	
+Dmitrovskiy Pogost	RU	2v	15	
+Dmitrov	RU	2v	31	=dmitrow
+Dmosin	PL	8b	13	
+Dmytrivka	UA	2p	18	
+Dmytrivka	UA	a0	18	
+Dmytrivka	UA	4q	17	
+Dmytrivka	UA	2p	16	
+Dmytrivka	UA	5h	13	
+Dmytrivka	UA	9i	13	
+Dmytrivka	UA	63	12	
+Dmytrivka	UA	2p	18	=dmytriwka
+Dmytrivka	UA	4q	17	=dmytriwka
+Dmytrivka	UA	2p	16	=dmytriwka
+Dneprovka	UA	30	14	
+Dneprovskaya	RU	3q	17	
+Dnestrovsc	MD	ru	22	
+Dnestrovsc	MD	ru	22	=dnestrowsk
+Dnipryany	UA	7n	18	=dnipriany
+Dniprorudne	UA	7x	25	=dniproroudne
+Dniprorudne	UA	7x	25	
+Dniprovka	UA	7x	17	
+Dniprovske	UA	7z	19	
+Dnipryany	UA	7n	18	
+Dnistrivka	UA	3s	12	
+Dno	RU	la	22	
+Dô	CI	3b	13	=do
+Do Asb	IR	m4	16	
+Do Boneh	IR	cs	17	
+Do Borjī	IR	5l	16	=do borji
+Do Kūhak	IR	5l	18	=do kuhak
+Do Shakhkharāţ	IR	5u	13	=do shakhkharat
+Đố Sơn	VN	1a8	30	=do son
+Doaba	PK	cc	21	
+Doagh	GB	7v	12	
+Doanca	RO	6a	13	
+Dob	SI	1ou	13	
+Doba	RO	9t	17	
+Dobadougou	CI	3b	12	
+Dobanovci	RS	67	21	
+Dobarce	MK	1lr	12	
+Dobârceni	RO	7l	17	=dobarceni
+Dobârlău	RO	es	16	=dobarlau
+Dobbaspet	IN	26	18	
+Dobbertin	DE	3n	12	
+Dobbiaco	IT	4v	15	
+Dobbs Ferry	US	c	23	
+Dobcross	GB	0	13	
+Dobczyce	PL	28	20	
+Dobdoban	PH	3z	15	
+Dobel	DE	8	15	
+Dobele	LV	1sw	25	
+Döbeln	DE	1f	26	=dobeln
+Doberlug-Kirchhain	DE	3y	22	=doberlug kirchhain
+Döbernitz	DE	1f	16	=dobernitz
+Doberschau	DE	1f	12	
+Doberschütz	DE	1f	18	=doberschutz
+Dobersdorf	DE	1x	12	
+Dobiegniew	PL	b5	17	
+Dobien	DE	2b	12	
+Dobieszowice	PL	2w	14	
+Doblas	AR	hz	14	
+Dobo	ID	159	30	
+Doboj	BA	9u	28	
+Doboka	IN	3x	23	
+Doboko	CI	33	13	
+Doboșeni	RO	es	13	=doboseni
+Doboua	CI	1u	14	
+Doboz	HU	h9	18	
+Dobra	RO	5s	18	
+Dobra	RO	bx	18	
+Dobrá	CZ	5x	17	=dobra
+Dobra	PL	28	16	
+Dobra	PL	99	15	
+Dobra	PL	4a	13	
+Dobra	RO	9t	12	
+Dobra	RO	90	11	
+Dobrá Voda u Českých Budějovic	CZ	8t	16	=dobra voda u ceskych budejovic
+Dobrada	BR	u	21	
+Dobřany	CZ	9s	19	=dobrany
+Dobratice	CZ	5x	11	
+Dobre	PL	8o	15	
+Dobre	UA	63	14	
+Dobre	PL	3t	13	
+Dobre	UA	b8	12	
+Dobre Miasto	PL	a8	22	
+Dobřejovice	CZ	3p	12	=dobrejovice
+Dobreni	RO	75	18	
+Dobreni	RO	6o	17	
+Dobreni	RO	93	15	
+Dobrépa	CI	32	12	=dobrepa
+Dobreşti	RO	6q	20	=dobresti
+Dobreşti	RO	6x	17	=dobresti
+Dobreşti	RO	66	15	=dobresti
+Dobreţu	RO	6a	14	=dobretu
+Dobri Dol	MK	1r9	18	
+Döbriach	AT	cg	12	=dobriach
+Dobrianka	UA	d9	17	
+Dobrianske	UA	2s	16	
+Dobrić	RS	67	13	=dobric
+Dobric	RO	ap	11	
+Dobrica	RS	4e	14	
+Dobřichovice	CZ	3p	17	=dobrichovice
+Dobridor	RO	6x	11	
+Dobrik	UA	2s	11	
+Dobrin	RO	bl	15	
+Dobrinje	BA	5p	18	
+Dobrinka	RU	l8	22	
+Dobříš	CZ	3p	21	=dobris
+Dobrița	RO	aj	12	=dobrita
+Dobřív	CZ	9s	12	=dobriv
+Dobrivliany	UA	71	11	
+Dobrianka	UA	d9	17	=dobrjanka
+Dobrljin	BA	9u	17	
+Dobrnja	BA	5p	14	
+Dobrodol	HR	rw	12	
+Dobrodzień	PL	9r	18	=dobrodzien
+Dobroeşti	RO	ch	20	=dobroesti
+Döbrököz	HU	k0	15	=dobrokoz
+Dobroměřice	CZ	9h	12	=dobromerice
+Dobromir	RO	a1	17	
+Dobromyl	UA	71	18	
+Dobroń	PL	8b	12	=dobron
+Dobronín	CZ	cl	14	=dobronin
+Dobrooleksandrivka	UA	2p	14	
+Dobropillya	UA	4q	28	=dobropillia
+Dobropillia	UA	4q	11	
+Dobropillia	UA	7n	11	
+Dobropillya	UA	4q	28	=dobropillja
+Dobropillya	UA	4q	28	
+Dobroslav	UA	2p	21	
+Dobrosloveni	RO	6a	18	
+Dobrošte	MK	198	17	=dobroste
+Dobroszyce	PL	4j	15	
+Dobrota	ME	1o4	19	
+Dobroteasa	RO	6a	16	
+Dobroteşti	RO	6o	20	=dobrotesti
+Dobrotești	RO	6x	14	=dobrotesti
+Dobrotinet	RO	6a	12	
+Dobrotu	RO	66	11	
+Dobrotvir	UA	71	20	
+Dobrotvir	UA	71	20	=dobrotwir
+Dobrovăţ	RO	5q	17	=dobrovat
+Dobrovelychkivka	UA	a0	20	
+Dobrovelychkivka	UA	a0	20	=dobrovelytchkivka
+Dobrovice	CZ	3p	16	
+Dobroye	RU	l8	19	
+Dobroye	UA	30	16	
+Dobrun’	RU	dp	18	=dobrun
+Dobrun	RO	6a	18	
+Dobrușa	RO	8y	13	=dobrusa
+Dobruševo	MK	1oo	15	=dobrusevo
+Dobrush	BY	l1	26	
+Dobrushino	UA	30	12	
+Dobruška	CZ	b3	20	=dobruska
+Dobryanka	RU	a3	28	
+Dobryatino	RU	dn	14	
+Dobrynivtsi	UA	3s	13	
+Dobrzany	PL	99	15	
+Dobrzeń Wielki	PL	9r	18	=dobrzen wielki
+Dobrzyca	PL	4a	17	
+Dobrzyń nad Wisłą	PL	8o	15	=dobrzyn nad wisla
+Dobrzyniewo Duże	PL	cd	12	=dobrzyniewo duze
+Dobšice	CZ	46	15	=dobsice
+Dobšiná	SK	fh	19	=dobsina
+Dobson	US	1i	14	
+Dobwalls	GB	0	13	
+Docelles	FR	e	11	
+Dochia	RO	75	16	
+Dock Junction	US	25	21	
+Doclin	RO	9z	15	
+Doctor Alberto Oviedo Mota	MX	91	21	
+Doctor Arroyo	MX	97	23	
+Doctor Belisario Domínguez (La Barra)	MX	v	11	=doctor belisario dominguez la barra
+Doctor Cecilio Báez	PY	yb	14	=doctor cecilio baez
+Doctor Domingo Chanona	MX	v	16	
+Doctor González	MX	97	16	=doctor gonzalez
+Doctor Juan Eulogio Estigarribia	PY	yb	28	
+Doctor Juan León Mallorquín	PY	11k	21	=doctor juan leon mallorquin
+Doctor Juan Manuel Frutos	PY	yb	18	
+Doctor Miguel Silva (San Guillermo)	MX	1c	11	=doctor miguel silva san guillermo
+Doctor Montes de Oca	MX	l	12	
+Doctor Mora	MX	19	20	
+Doctor Phillips	US	k	22	
+Doctor Rodulfo Figueroa (Tierra Blanca)	MX	v	15	=doctor rodulfo figueroa tierra blanca
+Doctor Samuel León Brindis	MX	v	12	=doctor samuel leon brindis
+Doda	IN	6n	26	
+Dodan	PH	43	16	
+Doddaballapura	IN	26	33	
+Doddington	GB	0	17	
+Dodeni	RO	75	15	
+Dodești	RO	8j	14	=dodesti
+Dodewaard	NL	50	18	
+Dodge Center	US	2a	16	
+Dodge City	US	4o	28	
+Dodgeville	US	1q	19	
+Dodianyoa	CI	32	17	
+Dodici Morelli	IT	1e	15	
+Dodokoi	CI	31	14	
+Dodola	ET	an	29	
+Dodóni	GR	fo	20	=dodone
+Dodong-ri	KR	qa	22	=dodong ri
+Dodóni	GR	fo	20	=dodoni
+Dodougnoa	CI	32	12	
+Dodson Branch	US	2z	11	
+Dodurga	TR	11u	15	
+Dodworth	GB	0	19	
+Doe Valley	US	3g	14	
+Dubna	RU	2v	31	=doebna
+Dukhovshchina	RU	iz	18	=doechovsjtsjina
+Dudinka	RU	9p	26	=doedinka
+Dudchany	UA	7n	15	=doedtsjany
+Doembang Nangbuat	TH	1xc	25	
+Doenrade	NL	62	12	
+Dupnitsa	BG	1at	28	=doepnitsa
+Doesburg	NL	50	23	
+Doesburg	NL	50	11	
+Doetinchem	NL	50	30	
+Doffing	US	9	19	
+Doftana	RO	5d	20	
+Dofteana	RO	65	23	
+Dogana	SM	269	20	
+Doğanca	TR	o5	14	=doganca
+Doğancı	TR	102	11	=doganci
+Doğanhisar	TR	l5	23	=doganhisar
+Doğankavak	TR	mq	15	=dogankavak
+Doğankent	TR	c8	19	=dogankent
+Doğankent	TR	ym	18	=dogankent
+Doğanköy	TR	o5	14	=dogankoy
+Doğanlı	TR	125	15	=doganli
+Doğanşar	TR	rp	18	=dogansar
+Doğanşehir	TR	uh	25	=dogansehir
+Doğansu	TR	j3	19	=dogansu
+Doğanyol	TR	uh	21	=doganyol
+Doğanyurt	TR	qd	14	=doganyurt
+Dogbo	BJ	1ec	33	
+Döge	HU	a4	15	=doge
+Dogern	DE	8	15	
+Doghs	AM	9y	13	
+Dogliani	IT	15	17	
+Dognecea	RO	9z	15	
+Dogneville	FR	e	13	
+Dogomet	GN	10d	27	
+Dogonbadan	IR	vm	33	
+Dogondoutchi	NE	17d	31	
+Dogozo	CI	32	18	
+Doğrular	TR	gi	14	=dogrular
+Dogtown	US	6	15	
+Doğubayazıt	TR	j3	33	=dogubayazit
+Doğubayazıt	TR	j3	33	=dogubeyazit
+Doha	IN	5t	21	
+Doha	IN	13	11	
+Dohār	BD	eu	29	=dohar
+Dohazāri	BD	ge	29	=dohazari
+Dohiriguékaha	CI	2c	15	=dohiriguekaha
+Döhlau	DE	1	18	=dohlau
+Dohma	DE	1f	15	
+Dohna	DE	1f	20	
+Dohňany	SK	a7	14	=dohnany
+Dohouba	CI	10	13	
+Dohoupleu	CI	10	12	
+Dohren	DE	j	12	
+Dohrighāt	IN	13	23	=dohrighat
+Doiceşti	RO	5s	19	=doicesti
+Dioïla	ML	uc	27	=doila
+Doima	CO	dk	16	
+Doingt	FR	b	13	
+Doïráni	GR	3o	11	=doirani
+Derrybeg	IE	jp	13	=doiri beaga
+Dois Córregos	BR	u	26	=dois corregos
+Dois Irmãos	BR	18	27	=dois irmaos
+Dois Irmãos das Missões	BR	18	15	=dois irmaos das missoes
+Dois Irmãos do Buriti	BR	aw	22	=dois irmaos do buriti
+Dois Irmãos do Tocantins	BR	6y	20	=dois irmaos do tocantins
+Dois Lajeados	BR	18	16	
+Dois Riachos	BR	8l	22	
+Dois Vizinhos	BR	1v	29	
+Doische	BE	g	16	
+Doiwāla	IN	ek	21	=doiwala
+Dojč	SK	8s	13	=dojc
+Dōjō	JP	av	19	=dojo
+Dok Kham Tai	TH	1fn	27	
+Doka	SD	1cv	25	
+Dokanou	CI	3c	13	
+Dokshytsy	BY	jf	21	=dokchytsy
+Doké	CI	10	20	=doke
+Dokka	NO	jh	17	
+Dokkum	NL	8a	24	
+Dokmoka	IN	3x	19	
+Dokolo	UG	k9	27	
+Dokpodon	CI	31	24	
+Dokshytsy	BY	jf	21	
+Doksy	CZ	dt	19	
+Doksy	CZ	3p	12	
+Dokuchayeve	UA	a0	12	
+Dokuchayevsk	UA	4q	26	
+Dokuchayevske	UA	79	20	
+Dokuchayevsk	UA	4q	26	=dokutschajewsk
+Dol-de-Bretagne	FR	s	19	=dol de bretagne
+Dol pri Hrastniku	SI	23f	13	
+Dola	IN	1b	22	
+Dolan Springs	US	4h	14	
+Dolany	CZ	7a	16	
+Doľany	SK	bn	11	=dolany
+Dolavón	AR	pn	16	=dolavon
+Dölbau	DE	2b	12	=dolbau
+Dolbeau-Mistassini	CA	1p	23	=dolbeau mistassini
+Dolceacqua	IT	77	13	
+Dolcinópolis	BR	u	15	=dolcinopolis
+Dole	FR	1j	27	
+Dolega District	PA	dy	13	
+Dolembreux	BE	g	13	
+Dolev	IL		13	
+Dolgellau	GB	39	16	
+Dolgeville	US	c	15	
+Dolgoderevenskoye	RU	ag	20	
+Dolgoprudnyy	RU	2v	31	=dolgoprudny
+Dolgoprudnyy	RU	2v	31	
+Dolgorukovo	RU	l8	19	
+Dolhasca	RO	5o	23	
+Dolheşti	RO	5q	17	=dolhesti
+Dolhești	RO	75	13	=dolhesti
+Dolheștii-Mari	RO	5o	14	=dolhestii mari
+Dolheștii Mici	RO	5o	12	=dolhestii mici
+Dołhobyczów	PL	6u	13	=dolhobyczow
+Dolianova	IT	37	21	
+Dolice	PL	99	14	
+Dolishniy Shepit	UA	3s	12	=dolichnii chepit
+Dolina	IT	53	14	
+Dolinka	KZ	jk	18	
+Dolinnoye	UA	30	13	
+Dolinsk	RU	ht	23	
+Dolishniy Shepit	UA	3s	12	
+Doljeşti	RO	75	22	=doljesti
+Doljo	PH	23	16	
+Dolla	CI	3b	13	
+Dollar	GB	16	16	
+Dollar Bay	US	1k	11	
+Dollar Corner	US	1y	11	
+Dollar Point	US	6	12	
+Dollard-Des Ormeaux	CA	1p	30	=dollard des ormeaux
+Dollbergen	DE	j	15	
+Dollern	DE	j	14	
+Dollerup	DE	1x	11	
+Döllnitz	DE	2b	13	=dollnitz
+Dollon	FR	t	12	
+Döllstädt	DE	2l	12	=dollstadt
+Dollyar-Dzhagir	AZ	13g	19	=dollyar dzhagir
+Dollymount	IE	51	19	
+Dolmativka	UA	7n	13	
+Dolna	MD	1x7	12	
+Dolna Banjica	MK	1e0	22	
+Dolna Banya	BG	kc	19	
+Dolná Breznica	SK	a7	11	=dolna breznica
+Dolná Krupá	SK	8s	15	=dolna krupa
+Dolna Mitropolia	BG	xm	17	
+Dolná Streda	SK	8s	13	=dolna streda
+Dolná Súča	SK	a7	16	=dolna suca
+Dolné Kočkovce	SK	a7	12	=dolne kockovce
+Dolné Obdokovce	SK	7s	12	=dolne obdokovce
+Dolné Orešany	SK	8s	13	=dolne oresany
+Dolné Vestenice	SK	a7	15	=dolne vestenice
+Dolneni	MK	1i8	27	
+Dolní Bečva	CZ	8k	14	=dolni becva
+Dolní Benešov	CZ	5x	18	=dolni benesov
+Dolní Beřkovice	CZ	3p	13	=dolni berkovice
+Dolní Bojanovice	CZ	46	16	=dolni bojanovice
+Dolní Bousov	CZ	3p	15	=dolni bousov
+Dolní Břežany	CZ	3p	18	=dolni brezany
+Dolní Bukovsko	CZ	8t	13	=dolni bukovsko
+Dolní Cerekev	CZ	cl	12	=dolni cerekev
+Dolní Čermná	CZ	bd	13	=dolni cermna
+Dolní Černilov	CZ	b3	15	=dolni cernilov
+Dolní Chabry	CZ	ee	17	=dolni chabry
+Dolni Chiflik	BG	wd	20	
+Dolni Dabnik	BG	xm	19	
+Dolní Dobrouč	CZ	bd	16	=dolni dobrouc
+Dolní Dunajovice	CZ	46	14	=dolni dunajovice
+Dolní Dvořiště	CZ	8t	12	=dolni dvoriste
+Dolní Kounice	CZ	46	15	=dolni kounice
+Dolní Lhota	CZ	5x	12	=dolni lhota
+Dolní Loućky	CZ	46	12	=dolni loucky
+Dolní Lutyně	CZ	5x	19	=dolni lutyne
+Dolní Němčí	CZ	8k	16	=dolni nemci
+Dolní Počernice	CZ	ee	7	=dolni pocernice
+Dolní Podluží	CZ	9h	12	=dolni podluzi
+Dolní Poustevna	CZ	9h	14	=dolni poustevna
+Dolní Roveň	CZ	bd	14	=dolni roven
+Dolní Rychnov	CZ	gc	12	=dolni rychnov
+Dolní Sloupnice	CZ	bd	14	=dolni sloupnice
+Dolní Studénky	CZ	7a	12	=dolni studenky
+Dolní Újezd	CZ	bd	14	=dolni ujezd
+Dolní Újezd	CZ	7a	12	=dolni ujezd
+Dolní Žandov	CZ	gc	12	=dolni zandov
+Dolní Životice	CZ	5x	12	=dolni zivotice
+Dolno Količani	MK	1ql	12	=dolno kolicani
+Dolno Orizari	MK	1d8	12	
+Dolno Palčište	MK	1sa	15	=dolno palciste
+Dolno Srpci	MK	1oo	13	
+Dolný Kubín	SK	ai	26	=dolny kubin
+Dolný Štál	SK	8s	14	=dolny stal
+Dolo	ET	qw	29	
+Dolo	IT	o	21	
+Dolo	PH	4p	18	
+Dologon	PH	3u	24	
+Dolomieu	FR	3	16	
+Doloplazy	CZ	7a	12	
+Dolores	AR	58	28	
+Dolores	UY	1c5	25	
+Dolores	GT	z6	23	
+Dolores	PH	3m	22	
+Dolores	PH	1w	21	
+Dolores	NI	1de	21	
+Dolores	ES	2t	20	
+Dolores	HN	k2	20	
+Dolores	PH	1n	18	
+Dolores	HN	te	18	
+Dolores	PH	bp	15	
+Dolores	PH	3m	15	
+Los Dolores	MX	1c	12	=dolores
+Dolores Cuadrilla de Enmedio	MX	4n	13	
+Dolores Hidalgo	MX	19	31	
+Dolores Hidalgo	MX	7	17	
+Dolores Hidalgo	MX	m	11	
+Dolores Jaltenango	MX	v	15	
+Dolores	ES	2t	20	=dolors
+Dölsach	AT	5b	11	=dolsach
+Dolsk	PL	4a	13	
+Dolton	US	n	26	
+Dolus-d'Oléron	FR	a	16	=dolus doleron
+Dolyna	UA	9o	26	
+Dolynyany	UA	3s	13	=dolyniany
+Dolynivka	UA	a0	11	
+Dolynska	UA	a0	26	
+Dolynske	UA	2p	18	
+Dolyns’ke	UA	2p	16	=dolynske
+Dolynyany	UA	3s	13	
+Dolzago	IT	2	15	
+Dolzhanskaya	RU	3q	20	
+Dolzhanskaya	RU	3q	20	=dolzjanskaja
+Dom Aquino	BR	6l	21	
+Dom Basílio	BR	1o	23	=dom basilio
+Dom Bosco	BR	f	17	
+Dom Cavati	BR	f	19	
+Dom Eliseu	BR	68	31	
+Dom Expedito Lopes	BR	48	20	
+Dom Feliciano	BR	18	24	
+Dom Inocêncio	BR	48	22	=dom inocencio
+Dom Joaquim	BR	f	19	
+Dom-le-Mesnil	FR	e	11	=dom le mesnil
+Dom Macedo Costa	BR	1o	18	
+Dom Pedrito	BR	18	28	
+Dom Pedro	BR	44	26	
+Dom Pedro de Alcântara	BR	18	15	=dom pedro de alcantara
+Dom Shahr	IR	am	14	
+Dom Silvério	BR	f	19	=dom silverio
+Dom Viçoso	BR	f	16	=dom vicoso
+Doma	NG	1ba	25	
+Domaa-Ahenkro	GH	19t	28	=domaa ahenkro
+Domagnano	SM	2as	20	
+Domagné	FR	s	14	=domagne
+Domalain	FR	s	13	
+Domalanoan	PH	2y	24	
+Domampot	PH	2y	19	
+Domamyslice	CZ	7a	11	
+Domancy	FR	3	14	
+Domănești	RO	9t	11	=domanesti
+Domangbeu	CI	1u	18	
+Domaniç	TR	ud	20	=domanic
+Domanín	CZ	46	11	=domanin
+Domanivka	UA	63	21	
+Domanivka	UA	63	21	=domaniwka
+Domantove	UA	9i	15	
+Domaradz	PL	3l	16	
+Domarin	FR	3	13	
+Domart-en-Ponthieu	FR	b	12	=domart en ponthieu
+Domaša	SK	7s	13	=domasa
+Domašinec	HR	l9	14	=domasinec
+Domaşnea	RO	9z	14	=domasnea
+Domaso	IT	2	13	
+Domaszék	HU	i7	18	=domaszek
+Domaszowice	PL	9r	11	
+Domaszowice	PL	ay	11	
+Domat	CH	ha	21	
+Domat	CH	ha	21	=domat ems
+Domažlice	CZ	9s	22	=domazlice
+Dombarovskiy	RU	f2	22	
+Dombås	NO	jh	12	=dombas
+Dombasle-sur-Meurthe	FR	e	22	=dombasle sur meurthe
+Dombe Grande	AO	sx	26	
+Dombegyház	HU	h9	15	=dombegyhaz
+Domburg	NL	dv	13	=dombourg
+Dombóvár	HU	k0	26	=dombovar
+Dombrád	HU	a4	18	=dombrad
+Dombresson	CH	n2	13	
+Dombühl	DE	1	13	=dombuhl
+Domburg	NL	dv	13	
+Domburg	NL	dv	13	=domburgo
+Domchānch	IN	3r	24	=domchanch
+Domdidier	CH	fp	15	
+Dome	GH	u5	30	
+Domecko	PL	9r	12	
+Domegge di Cadore	IT	o	15	
+Domeikava	LT	pr	19	
+Domène	FR	3	20	=domene
+Domérat	FR	3	22	=domerat
+Domersleben	DE	2b	12	
+Domessin	FR	3	13	
+Domfront	FR	12	18	
+Domgermain	FR	e	11	
+Domicella	IT	17	11	
+Domingo Arenas	MX	m	20	
+Domingos Martins	BR	au	28	
+Domingos Mourão	BR	48	18	=domingos mourao
+Dominion	CA	81	14	
+Domio	IT	53	14	
+Dömitz	DE	3n	15	=domitz
+Dommaranandyāla	IN	3d	21	=dommaranandyala
+Dommartin-lès-Remiremont	FR	e	14	=dommartin les remiremont
+Dommartin-lès-Toul	FR	e	14	=dommartin les toul
+Dommasandra	IN	26	23	
+Domme	FR	a	11	
+Dommelen	NL	40	12	
+Dommershausen	DE	q	12	
+Dommitzsch	DE	1f	17	
+Domna	RU	bv	20	
+Domnești	RO	ch	20	=domnesti
+Domneşti	RO	66	18	=domnesti
+Domnești-Târg	RO	8z	12	=domnesti targ
+Domnița	RO	5q	11	=domnita
+Domobly	CI	10	20	
+Domodedovo	RU	2v	30	
+Domodedovo	RU	2v	30	=domodedowo
+Domodossola	IT	15	25	
+Domokós	GR	92	13	=domokos
+Domoni	KM	h7	23	
+Domont	FR	p	24	
+Domony	HU	6r	14	
+Dömös	HU	h0	12	=domos
+Domoszló	HU	eg	14	=domoszlo
+Dompierre-sur-Besbre	FR	3	17	=dompierre sur besbre
+Dompierre-sur-Mer	FR	a	19	=dompierre sur mer
+Dompierre-sur-Veyle	FR	3	11	=dompierre sur veyle
+Dompierre-sur-Yon	FR	t	17	=dompierre sur yon
+Dompleu	CI	10	17	
+Dompu	ID	ux	31	
+Domrūstān	IR	nz	12	=domrustan
+Domselaar	AR	58	19	
+Dömsöd	HU	6r	20	=domsod
+Domsühl	DE	3n	12	=domsuhl
+Domus de Maria	IT	37	11	
+Domusnovas	IT	37	20	
+Domvraína	GR	92	12	=domvraina
+Domžale	SI	1ou	27	=domzale
+Don	FR	b	12	
+Don Antonio	MX	1s	25	
+Don Benito	ES	56	28	
+Don Carlos	PH	3u	32	
+Don Carlos	PH	3u	32	=don carlos de maramag
+Don Diego	MX	19	11	
+Don Francisco	MX	19	11	
+Don Juan	DO	15g	15	
+Don Pedro	PH	2y	16	
+Don Sak	TH	13t	24	
+Don Samuel	MX	bk	11	
+Don Torcuato	AR	58	31	
+Don Wun	MM	z0	21	
+Doña Ana	US	69	12	=dona ana
+Dona Emma	BR	2n	18	=dona ema
+Dona Emma	BR	2n	18	
+Dona Eugénia	ST	qo	17	=dona eugenia
+Dona Euzébia	BR	f	20	=dona euzebia
+Dona Francisca	BR	18	16	
+Dona Inês	BR	42	22	=dona ines
+Doña Mencía	ES	y	19	=dona mencia
+Doña Remedios Trinidad	PH	1n	17	=dona remedios trinidad
+Donabate	IE	51	21	
+Donaciano Ojeda	MX	1c	12	
+Donaghadee	GB	7v	21	
+Donaghcloney	GB	7v	14	
+Donaji	MX	11	15	
+Donakakaha	CI	2c	16	
+Donald	AU	4w	13	
+Donald	US	47	11	
+Donaldsonville	US	35	22	
+Donalsonville	US	25	17	
+Saint-Palais	FR	a	14	=donapaleu
+Donaueschingen	DE	8	26	
+Dunaföldvár	HU	k0	22	=donaufeldburg
+Donaustauf	DE	1	17	
+Donauwörth	DE	1	25	=donauworth
+Donceel	BE	g	16	
+Donchery	FR	e	15	
+Doncourt-lès-Conflans	FR	e	12	=doncourt les conflans
+Dondaicha	IN	w	29	
+Dondar Quşçu	AZ	1cg	17	=dondar quscu
+Dondi	IN	4s	21	
+Dondi	CI	32	17	
+Dondo	MZ	191	32	
+Dondo	AO	178	31	
+Dondo	AO	178	31	
+Dondon	HT	p9	19	
+Dondoni	CI	2i	11	
+Dondukovskaya	RU	o9	20	=dondukovskaia
+Dondukovskaya	RU	o9	20	=dondukovskaja
+Dondukovskaya	RU	o9	20	
+Dondukovskaya	RU	o9	20	=dondukowskaja
+Donduran	TR	a9	11	
+Donduşeni	MD	20j	26	=donduseni
+Donetsk	RU	86	30	=doneck
+Donegal	IE	jp	16	
+Donegal	IE	jp	16	=donegal town
+Donethat	LA	1da	14	
+Donets	UA	79	21	
+Donetsk	RU	86	30	
+Donetskyi	UA	6k	17	
+Donetsk	RU	86	30	=donezk
+Doneztebe-Santesteban	ES	c0	13	=doneztebe santesteban
+Dong Khilek	TH	pb	22	
+Đồng Lộc	VN	hb	20	=dong loc
+Đông Ngạc	VN	bm	32	=dong ngac
+Đông Phú	VN	gg	29	=dong phu
+Đông Sơn	VN	qv	11	=dong son
+Dong’an	CN	i	20	=dongan
+Dongara	AU	8d	13	
+Dongargaon	IN	4s	24	
+Dongargarh	IN	4s	28	
+Dongbo	CI	31	16	
+Dongcheng	CN	k3	30	
+Dongchongcun	CN	7c	15	
+Dongchuan	CN	ly	25	
+Dongdai	CN	7c	21	
+Dongditou	CN	7f	19	
+Dongdu	CN	54	31	
+Dongen	NL	40	26	
+Dong’erying	CN	7f	16	=dongerying
+Donges	FR	t	20	
+Dongfeng	CN	eo	31	
+Donggang	TW	d4	29	
+Donggongon	MY	jd	32	
+Donghe	CN	be	32	
+Donghe	CN	76	24	
+Donghol-Sigon	GN	1eg	26	=donghol sigon
+Donghu	CN	7c	17	
+Donghui	CN	76	24	
+Dongjia	CN	i	25	
+Dongjiang	CN	20	24	
+Dongjituo	CN	7f	13	
+Dongkan	CN	5w	31	
+Dongling	CN	7c	18	
+Dongmazar	CN	5j	23	
+Dongnigu	CN	7f	18	
+Dongning	CN	ac	31	
+Dongo	IT	2	17	
+Dongobesh	TZ	vt	25	
+Dongou	CG	1ek	22	
+Dongargarh	IN	4s	28	=dongragarh
+Dongshan	CN	20	22	
+Dongshan Dongzuxiang	CN	7e	13	
+Dongshi	TW	d4	24	
+Dongta	CN	k7	26	
+Dongtazhuang	CN	7f	13	
+Dongu	MX	7	16	
+Donguikro	CI	2i	11	
+Dongwenquan	CN	i	27	
+Dongxi	CN	i	30	
+Dongxi	CN	be	18	
+Dōngxī Zhèn	CN	i	22	=dongxi zhen
+Dongxia	CN	54	32	
+Dongyang	CN	i	29	
+Dongyuan	CN	7c	20	
+Dongzhaogezhuang	CN	7f	13	
+Donhio	CI	32	16	
+Donigala Fenugheddu	IT	37	12	
+Doñihue	CL	mh	21	=donihue
+Donimalai Township	IN	26	20	
+Donington	GB	0	16	
+Donington le Heath	GB	0	19	
+Doniphan	US	27	15	
+Donisthorpe	GB	0	14	
+Donja Bistra	HR	fe	13	
+Donja Dubica	BA	5p	17	
+Donja Dubrava	HR	l9	14	
+Donja Lomnica	HR	fe	13	
+Donja Mahala	BA	5p	19	
+Donja Međiđa	BA	5p	17	=donja medida
+Donja Stubica	HR	xa	16	
+Donje Ladanje	HR	pf	11	
+Donji Andrijevci	HR	nr	16	
+Donji Dobrić	RS	67	14	=donji dobric
+Donji Kraljevec	HR	l9	14	
+Donji Miholjac	HR	ii	20	
+Donji Milanovac	RS	67	15	
+Donji Proložac	HR	ck	13	=donji prolozac
+Donji Seget	HR	ck	16	
+Donji Stupnik	HR	fe	13	
+Donji Vakuf	BA	5p	21	
+Donji Vidovec	HR	l9	13	
+Donji Vinjani	HR	ck	14	
+Donji Žabar	BA	9u	13	=donji zabar
+Le Donjon	FR	3	12	=donjon
+Donk	NL	40	17	
+Donk	BE	d	14	
+Donkamokam	IN	3x	22	
+Donkerbroek	NL	8a	12	
+Donmatías	CO	7p	25	=donmatias
+Donna	US	9	24	
+Donnacona	CA	1p	20	
+Donnalucata	IT	1r	17	
+Donnas	IT	m5	15	
+Donnemarie-Dontilly	FR	p	16	=donnemarie dontilly
+Donnersdorf	DE	1	14	
+Donnerskirchen	AT	9m	14	
+Donnery	FR	1d	15	
+Donnici Inferiore	IT	2k	12	
+Donnington	GB	0	18	
+Donnybrook	IE	51	22	
+Donnybrook	AU	8d	16	
+Donora	US	5	18	
+Donoratico	IT	29	19	
+Donorì	IT	37	14	=donori
+Donovan Estates	US	4h	13	
+Donske	UA	4q	19	
+Donske	UA	30	14	
+Donskoye	RU	jj	17	=donskoe
+Donskoye	RU	jj	17	=donskoje
+Donskoy	RU	ef	28	
+Donskoy	RU	86	23	
+Donskoye	RU	7i	24	
+Donskoye	RU	jz	18	
+Donskoye	RU	l8	17	
+Donskoye	RU	jj	17	
+Donsö	SE	6w	13	=donso
+Donsohouo	CI	32	19	
+Donsol	PH	22	20	
+Donvagne	CI	3c	16	
+Donville-les-Bains	FR	12	17	=donville les bains
+Donzdorf	DE	8	22	
+Donzella	IT	o	12	
+Donzenac	FR	a	15	
+Donzère	FR	3	18	=donzera
+Donzère	FR	3	18	=donzere
+Donzy	FR	1j	13	
+Doolittle	US	9	16	
+Doomadgee	AU	4c	13	
+Dooms	US	2f	12	
+Doong	PH	23	15	
+Doonheide	NL	40	11	
+Doorn	NL	c2	22	
+Doornenburg	NL	50	14	
+Tournai	BE	g	31	=doornik
+Doornkop	ZA	4m	20	
+Doornspijk	NL	50	13	
+Doornsteeg	NL	50	19	
+Dooru Verinag	IN	6n	26	
+Doorwerth	NL	50	18	
+Doos	PH	3m	16	
+Dopiewo	PL	4a	16	
+Dopleu	CI	10	12	
+Doppl	AT	4l	16	
+Doptāla	IN	w	19	=doptala
+Dor Mărunt	RO	aq	21	=dor marunt
+Dora	US	2r	14	
+Dorado	PR	1sx	27	
+Dorāha	IN	z	26	=doraha
+Doral	US	k	32	
+Doraville	US	25	22	
+Dorbod	CN	ac	30	
+Dorcheh Pīāz	IR	5u	28	=dorcheh piaz
+Dorchester	US	1g	33	
+Dorchester	GB	0	26	
+Dorchester	CA	2g	22	
+Dordives	FR	1d	16	
+Dordrecht	ZA	6t	23	
+Dordunju Zobujug	AZ	1a4	13	
+Doren	AT	c7	11	
+Dörentrup	DE	1a	21	=dorentrup
+Dores de Campos	BR	f	22	
+Dores de Guanhães	BR	f	19	=dores de guanhaes
+Dores do Indaiá	BR	f	23	=dores do indaia
+Dores do Rio Preto	BR	au	20	
+Dores do Turvo	BR	f	19	
+Doresópolis	BR	f	13	=doresopolis
+Dorf	CH	6p	12	
+Dorf Mecklenburg	DE	3n	16	
+Tirolo	IT	4v	12	=dorf tirol
+Dorfchemnitz	DE	1f	14	
+Dorfen	DE	1	23	
+Dorfhain	DE	1f	12	
+Dorfprozelten	DE	1	14	
+Dorgali	IT	37	20	
+Dorgeli	RU	6c	19	
+Dorgoş	RO	8e	12	=dorgos
+Dori	BF	1kd	33	
+Doria	IT	2k	12	
+Dorifla	CI	1u	15	
+Doringbaai	ZA	6e	13	
+Dório	GR	8g	14	=dorio
+Dorking	GB	0	25	
+Dorlisheim	FR	e	15	
+Dormagen	DE	1a	31	
+Dormans	FR	e	17	
+Dormansland	GB	0	15	
+Dormelletto	IT	15	16	
+Dormentes	BR	52	25	
+Dormettingen	DE	8	11	
+Dormitz	DE	1	14	
+Dormont	US	5	21	
+Dorna-Arini	RO	5o	12	=dorna arini
+Dorna Cândrenilor	RO	5o	19	=dorna candrenilor
+Dornach	CH	gl	20	
+Dornach	DE	1	13	
+Dornach	DE	1	13	=dornach bei munchen
+Dornach	CH	gl	20	=dornach so
+Dornakal	IN	57	24	
+Dornapal	IN	4s	20	
+Dornava	SI	2fx	16	
+Dornbirn	AT	c7	30	
+Dorndorf	DE	2l	16	
+Dornes	FR	1j	12	
+Dorneşti	RO	5o	19	=dornesti
+Dorneyville	US	5	18	
+Dornhan	DE	8	20	
+Dornheim	DE	1z	19	
+Dorno	IT	2	18	
+Dornoch	GB	16	13	
+Dornstadt	DE	8	21	
+Dornstetten	DE	8	21	
+Dornum	DE	j	18	
+Dorobanți	RO	8e	15	=dorobanti
+Dorobanți	RO	7l	13	=dorobanti
+Dorobanţu	RO	aq	18	=dorobantu
+Dorobanţu	RO	d5	15	=dorobantu
+Dorobanțu	RO	a1	13	=dorobantu
+Dorobanțu	RO	aq	12	=dorobantu
+Dorobratovo	UA	2s	14	
+Doroshivka	UA	63	15	=dorochivka
+Doroshivtsi	UA	3s	13	=dorochivtsi
+Dorodioro	CI	3c	12	
+Dorog	HU	h0	23	
+Dorogino	RU	ed	17	
+Dorogobuzh	RU	iz	23	=dorogoboezj
+Dorogobuzh	RU	iz	23	=dorogobouj
+Dorogobuzh	RU	iz	23	=dorogobuz
+Dorogobuzh	RU	iz	23	
+Dorohoi	RO	7l	28	
+Dorokhovo	RU	2v	18	
+Dorolţ	RO	9t	18	=dorolt
+Dorongan Punta	PH	2y	19	
+Doropo	CI	3c	30	
+Dorosaki	JP	bf	16	
+Doroshivka	UA	63	15	
+Doroshivtsi	UA	3s	13	
+Doroslovo	RS	4e	15	
+Dorotea	SE	ic	14	
+Dorowa Mining Lease	ZW	12t	13	=dorowa
+Dorowa Mining Lease	ZW	12t	13	
+Dorp Antriol	BQ	1hj	17	
+Dorp Nikiboko	BQ	1hj	17	
+Dorp Rincon	BQ	1hj	14	
+Dorp Soto	CW		15	
+Dorp Tera Kora	BQ	1hj	12	
+Dörpen	DE	j	19	=dorpen
+Dorra	DJ	1qp	14	
+Dörrenbach	DE	q	11	=dorrenbach
+Dorridge	GB	0	21	
+Dorrigo	AU	2j	12	
+Dorsalanam	PH	3u	17	
+Dorst	NL	40	14	
+Dorsten	DE	1a	32	
+Dorstfeld	DE	1a	27	
+Dortan	FR	3	15	
+Dörtdivan	TR	102	18	=dortdivan
+Dörtyol	TR	ez	31	=dortyol
+Doruchów	PL	4a	15	=doruchow
+Dorūdgāh	IR	bj	16	=dorudgah
+Dorum	DE	j	17	
+Dorumali	TR	jy	12	
+Dorūneh	IR	7k	13	=doruneh
+Dorval	CA	1p	25	
+Dörverden	DE	j	22	=dorverden
+Dörzbach	DE	8	15	=dorzbach
+Dos Arroyos	AR	b9	16	
+Dos Arroyos	MX	1l	14	
+Dos Bocas	MX	l	11	
+Dos Ceibas	MX	3w	12	
+Dos de Abril	MX	45	13	
+Dos de Mayo	AR	b9	24	
+Dos Hermanas	PH	1h	22	
+Dos Hermanas	AR	b9	16	
+Dos Montes	MX	3w	14	
+Dos Palos	US	6	19	
+Dos Ríos	MX	l	19	=dos rios
+Dos Ríos	MX	7	18	=dos rios
+Dos Ríos	MX	l	12	=dos rios
+Dos Torres	ES	y	16	
+Dosanjh Kalān	IN	z	17	=dosanjh kalan
+Dosbarrios	ES	36	15	
+Doschatoye	RU	84	19	
+Doslidne	UA	7z	15	
+Dosolo	IT	2	13	
+Dospat	BG	112	17	
+Dosrius	ES	2q	19	
+Dossenheim	DE	8	23	
+Dossenheim-sur-Zinsel	FR	e	12	=dossenheim sur zinsel

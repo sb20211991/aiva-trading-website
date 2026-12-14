@@ -1,0 +1,4209 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Pozo Azul	AR	b9	17	
+Pozo-Cañada	ES	36	16	=pozo canada
+Pozo de Gamboa	MX	55	19	
+Pozo de Ibarra	MX	7d	17	
+Pozo de Jarillas	MX	55	12	
+Pozo del Molle	AR	5g	19	
+Pozo del Tigre	AR	q8	18	
+Pozo Dulce	MX	6d	12	
+Pozoblanco	ES	y	25	
+Pozohondo	ES	36	14	
+Pozořice	CZ	46	15	=pozorice
+Pozos	MX	19	16	
+Pozo de Gamboa	MX	55	19	=pozos de gamboa
+Spanish Wells	BS	2ln	17	=pozos espanoles
+Pozuelo de Alarcón	ES	70	32	=pozuelo de alarcon
+Pozuelo de Calatrava	ES	36	16	
+Pozuelos	MX	4u	11	
+Pozuelos	MX	1s	11	
+Pozza	IT	1e	16	
+Pozza di Fassa	IT	4v	13	
+Pozzaglio ed Uniti	IT	2	12	
+Pozzale-Case Nuove	IT	29	13	=pozzale case nuove
+Pozzallo	IT	1r	25	
+Pozzilli	IT	ft	14	
+Pozzo d'Adda	IT	2	16	=pozzo dadda
+Pozzolengo	IT	2	15	
+Pozzoleone	IT	o	12	
+Pozzolo Formigaro	IT	15	18	
+Pozzomaggiore	IT	37	16	
+Pozzonovo	IT	o	16	
+Pozzuoli	IT	17	32	
+Pozzuolo	IT	8p	11	
+Pozzuolo del Friuli	IT	53	13	
+Pozzuolo Martesana	IT	2	19	
+Zbraslav	CZ	ee	22	=praag zbraslav
+Prábis	GW	1s8	17	=prabis
+Prabuty	PL	6f	21	
+Prachantakham	TH	pb	32	
+Prachatice	CZ	8t	22	
+Prachatice	CZ	8t	22	=prachatitz
+Prachin Buri	TH	pb	32	
+Bibrka	UA	71	17	=prachnik
+Prachovice	CZ	bd	13	
+Pracht	DE	q	13	
+Prachuap Khiri Khan	TH	1ft	32	
+Pracinha	BR	u	16	
+Prackenbach	DE	1	16	
+Pracuúba	BR	rz	17	=pracuuba
+Prato Allo Stelvio	IT	4v	16	=prad am stilfserjoch
+Prades	FR	h	20	=prada
+Pradalunga	IT	2	18	
+Pradamano	IT	53	16	
+Prades-le-Lez	FR	h	19	=pradas de les
+Prade	SI	1cl	12	
+Pradejón	ES	j8	17	=pradejon
+Pradelle	IT	o	12	
+Pradera	CO	gn	30	
+Praderas de San Francisco	MX	97	12	
+Praderas del Potrero	MX	1s	11	
+Prades	FR	h	20	
+Prades-le-Lez	FR	h	19	=prades le lez
+Pradines	FR	h	17	
+Prado	BR	1o	28	
+Prado	CO	dk	22	
+Prado	PT	b0	18	
+Prado del Rey	ES	y	19	
+Prado Ferreira	BR	1v	17	
+Prado-Sevilla	CO	md	20	=prado sevilla
+Prado Siongco	PH	1n	17	
+Pradoluengo	ES	3e	13	
+Pradópolis	BR	u	25	=pradopolis
+Prados	BR	f	22	
+Prados de San Juan	MX	7	16	
+Prados del Rosario	MX	19	12	
+Prados San Francisco	MX	7	16	
+Palestrina	IT	2h	24	=praeneste
+Præstø	DK	9v	18	=praesto
+Praga Północ	PL	3t	33	=praga polnoc
+Pragal	PT	gk	21	
+Staré Město	CZ	ee	12	=prager altstadt
+Malá Strana	CZ	ee	12	=prager kleinseite
+Nové Město	CZ	ee	27	=prager neustadt
+Pragersko	SI	1v5	12	
+Pragoulin	FR	3	12	
+Prague	US	3k	15	
+Prahecq	FR	a	14	
+Praia a Mare	IT	2k	20	
+Praia Bebe	AO	sx	22	
+Armação	BR	2n	15	=praia da armacao
+Praia da Vitória	PT	f5	20	=praia da vitoria
+Praia do Ribatejo	PT	fu	14	
+Praia Grande	BR	2n	21	
+Praia Norte	BR	6y	22	
+Praiano	IT	17	15	
+Praid	RO	al	21	
+Prainha	BR	68	27	
+Prairie City	US	34	14	
+Prairie Creek	US	49	14	
+Prairie du Chien	US	1q	20	
+Prairie du Sac	US	1q	18	
+Prairie Grove	US	49	19	
+Prairie Grove	US	n	14	
+Prairie Heights	US	1y	18	
+Prairie Ridge	US	1y	23	
+Prairie View	US	9	20	
+Prairie Village	US	4o	26	
+Prairieville	US	35	27	
+Prăjeni	RO	7l	18	=prajeni
+Prăjești	RO	65	16	=prajesti
+Prajila	RO	8y	16	
+Prakhon Chai	TH	1hn	24	
+Prakovce	SK	fh	17	
+Prakro	CI	3h	13	
+Praktiseer	ZA	a6	27	
+Pralboino	IT	2	16	
+Pralungo	IT	15	14	
+Pramaggiore	IT	o	18	
+Pramaggiore Blessaglia	IT	o	16	
+Prámanta	GR	fo	12	=pramanta
+Prambachkirchen	AT	4l	12	
+Pran Buri	TH	1ft	30	
+Pranchita	BR	1v	19	
+Prangins	CH	b7	17	
+Pranoi	CI	2i	12	
+Prāntij	IN	21	26	=prantij
+Prao	VN	gg	19	
+Prapor	RO	6x	14	
+Praroman	CH	fp	12	
+Prarostino	IT	15	12	
+Prasadampadu	IN	3d	24	
+Praskoveya	RU	7i	23	
+Přáslavice	CZ	7a	13	=praslavice
+Praslin	LC	1f0	15	
+Praszka	PL	9r	21	
+Prat	FR	s	11	
+Prata	BR	f	27	
+Prata	BR	42	18	
+Prata Camportaccio	IT	2	16	
+Prata Centro	IT	2	12	
+Prata di Pordenone	IT	53	18	
+Prata di Principato Ultra	IT	17	15	
+Prata do Piauí	BR	48	16	=prata do piaui
+Pratânia	BR	u	19	=pratania
+Pratantico-Indicatore	IT	29	16	=pratantico indicatore
+Pratāp Singhwāla	IN	z	22	=pratap singhwala
+Pratāpgarh	IN	2m	29	=pratapgarh
+Pratāpgarh	IN	13	23	=pratapgarh
+Pratápolis	BR	f	21	=pratapolis
+Pratapsasan	IN	41	23	
+Pratau	DE	2b	14	
+Praticello	IT	1e	16	
+Pratinha	BR	f	17	
+Pratissolo	IT	1e	13	
+Prato	IT	1e	12	
+Prato Allo Stelvio	IT	4v	16	
+Prato Carnico	IT	53	11	
+Prato di Coppola	IT	2h	13	
+Prato Perillo	IT	17	17	
+Prato Sesia	IT	15	13	
+Pratola Peligna	IT	61	20	
+Pratola Serra	IT	17	15	
+Pratole	IT	17	16	
+Pratovecchio	IT	29	15	
+Prats de Molló	FR	h	12	=prats de mollo
+Pratt	US	4o	21	
+Pratteln	CH	gs	24	
+Prattville	US	2r	29	
+Pravda	RU	ht	15	
+Pravda	UA	30	13	
+Pravdinsk	RU	jj	19	
+Pravdinskiy	RU	2v	22	
+Pravenec	SK	a7	12	
+Pravets	BG	kc	18	
+Pravisdomini	IT	53	12	
+Pravohettinskiy	RU	ph	12	
+Pravokubanskiy	RU	k4	16	
+Pravokumskoye	RU	7i	19	
+Pravdinsk	RU	jj	19	=prawdinsk
+Prawdzinski	BY	9x	16	
+Praxedis de Guerrero	MX	11	13	
+Praxedis G. Guerrero	MX	7m	16	=praxedis g guerrero
+Praxédis Guerrero	MX	7m	17	=praxedis guerrero
+Pray	IT	15	13	
+Praya	ID	ux	28	
+Prayon	BE	g	19	
+Prayssac	FR	h	15	
+Praz-sur-Arly	FR	3	12	=praz sur arly
+Prčanj	ME	1o4	12	=prcanj
+Pré-en-Pail	FR	t	15	=pre en pail
+Preaek Khsay Kha	KH	1bp	22	
+Preaek Prasab	KH	rc	32	
+Preaek Saman	KH	rc	21	
+Preajba	RO	6x	11	
+Preara-Moraro-Levà Nord	IT	o	14	=preara moraro leva nord
+Préaux	FR	12	13	=preaux
+Prebbleton	NZ	en	19	
+Prebitz	DE	1	12	
+Prebold	SI	2j4	18	
+Precenicco	IT	53	12	
+Préchac	FR	a	11	=prechac
+Prechistoye	RU	j1	19	
+Précieux	FR	3	11	=precieux
+Précigné	FR	t	16	=precigne
+Précy-sur-Oise	FR	b	17	=precy sur oise
+Predappio	IT	1e	16	
+Predavac	HR	y7	12	
+Predazzo	IT	4v	18	
+Předboj	CZ	3p	13	=predboj
+Preddvor	SI	2gt	21	
+Predeal	RO	c3	20	
+Predeşti	RO	6x	18	=predesti
+Predivinsk	RU	9p	14	
+Předklášteří	CZ	46	13	=predklasteri
+Předměřice nad Labem	CZ	b3	13	=predmerice nad labem
+Predmier	SK	ai	12	
+Predore	IT	2	14	
+Predosa	IT	15	12	
+Preeceville	CA	cy	11	
+Preesall	GB	0	19	
+Preetz	DE	1x	24	
+Preetz	DE	3n	11	
+Préfailles	FR	t	12	=prefailles
+Nagqu	CN	oo	27	=prefettura di nagqu
+Preganziol	IT	o	20	
+Pregarten	AT	4l	16	
+Pregnana Milanese	IT	2	20	
+Pregrada	HR	xa	15	
+Pregradnaya	RU	k4	20	
+Pregradnoye	RU	7i	17	
+Preignac	FR	a	15	
+Preignan	FR	h	11	
+Preiļi	LV	24w	26	=preili
+Prejmer	RO	c3	22	
+Preko	HR	n8	13	
+Prelipca	RO	5o	12	
+Preljina	RS	67	14	
+Prellenkirchen	AT	2o	11	
+Prelog	HR	l9	19	
+Přelouč	CZ	bd	22	=prelouc
+Premana	IT	2	15	
+Premariacco	IT	53	14	
+Premenugo	IT	2	13	
+Prémery	FR	1j	15	=premery
+Prémesques	FR	b	14	=premesques
+Premià de Dalt	ES	2q	22	=premia de dalt
+Premià de Mar	ES	2q	27	=premia de mar
+Prémilhat	FR	3	15	=premilhat
+Premnitz	DE	3y	22	
+Premolo	IT	2	12	
+Premont	US	9	16	
+Premosello-Chiovenda	IT	15	12	=premosello chiovenda
+Přemyslovice	CZ	7a	12	=premyslovice
+Preignac	FR	a	15	=prenhac
+Prentiss	US	4k	12	
+Prenton	GB	0	24	
+Prenzlau	DE	3y	26	
+Preobrazheniye	RU	9k	22	
+Preobrazhenka	UA	7x	17	
+Preobrazhenka	UA	7n	14	
+Preobrazhenskaya	RU	em	19	
+Prepezzano	IT	17	11	
+Přerov	CZ	7a	29	=prerov
+Přerov nad Labem	CZ	3p	11	=prerov nad labem
+Presa Blanca	MX	19	14	
+Presa de Rayas	MX	4n	12	
+Presa del Rosario	MX	1c	12	
+Presas	MX	1s	20	
+Prescot	GB	0	29	
+Prescott	US	4h	30	
+Prescott	CA	2g	18	
+Prescott	US	1q	18	
+Prescott	US	49	17	
+Prescott Valley	US	4h	29	
+Préseau	FR	b	14	=preseau
+Preseglie	IT	2	13	
+Preserje pri Radomljah	SI	23m	13	
+Presezzo	IT	2	19	
+Presicce	IT	2u	19	
+Presidencia de la Plaza	AR	e6	24	=presidencia da praca
+Presidencia de la Plaza	AR	e6	24	
+Presidencia Roca	AR	e6	19	
+Presidencia Roque Sáenz Peña	AR	e6	33	=presidencia roque saenz pena
+President Quirino	PH	3v	18	
+President Roxas	PH	3v	22	
+President Roxas	PH	1h	20	
+Presidente Alves	BR	u	17	
+Presidente Bernardes	BR	u	24	
+Presidente Bernardes	BR	f	19	
+Presidente Castelo Branco	BR	1v	18	
+Presidente Castelo Branco	BR	2n	14	
+Presidente Dutra	BR	44	29	
+Presidente Dutra	BR	1o	24	
+Presidente Echeverría (Laja Tendida)	MX	v	16	=presidente echeverria laja tendida
+Presidente Epitácio	BR	u	29	=presidente epitacio
+Presidente Figueiredo	BR	bc	28	
+Presidente Franco	PY	11k	30	
+Presidente Getúlio	BR	2n	25	=presidente getulio
+Presidente Jânio Quadros	BR	1o	23	=presidente janio quadros
+Presidente Juárez	MX	dc	11	=presidente juarez
+Presidente Juscelino	BR	44	23	
+Presidente Kennedy	BR	au	24	
+Presidente Kennedy	BR	6y	16	
+Presidente Lucena	BR	18	16	
+Presidente Médici	BR	ex	25	=presidente medici
+Presidente Médici	BR	44	18	=presidente medici
+Presidente Nereu	BR	2n	15	
+Presidente Olegário	BR	f	25	=presidente olegario
+Presidente Sarney	BR	44	25	
+Alto Jequitibá	BR	f	21	=presidente soares
+Presidente Tancredo Neves	BR	1o	27	
+Presidente Vargas	BR	44	23	
+Presidente Venceslau	BR	u	28	
+Presidential Lakes Estates	US	x	15	
+Presidio	US	9	18	
+Presidio	MX	l	14	
+Presidio (Plan de Libres)	MX	l	15	=presidio plan de libres
+Veliki Preslav	BG	13j	22	=preslav
+Presles	BE	g	15	
+Presles-en-Brie	FR	p	14	=presles en brie
+Presque Isle	US	3f	22	
+Presquille	US	35	14	
+Pressana	IT	o	11	
+Pressath	DE	1	18	
+Pressbaum	AT	2o	20	
+Presseck	DE	1	15	
+Pressig	DE	1	18	
+Pressou	CI	3c	17	
+Prestatyn	GB	39	25	
+Prestbury	GB	0	17	
+Prestbury	US	n	14	
+Prestea	GH	er	28	
+Presteigne	GB	39	14	
+Prestestranda	NO	zk	13	
+Přeštice	CZ	9s	20	=prestice
+Preston	US	9j	20	
+Preston	CA	81	17	
+Preston	US	9	15	
+Preston	US	2a	13	
+Preston	US	34	11	
+Preston City	US	4z	19	
+Preston Heights	US	n	16	
+Prestonpans	GB	16	22	
+Prestonsburg	US	3g	18	
+Prestwich	GB	0	27	
+Prestwick	GB	16	24	
+Prettin	DE	2b	15	
+Pretty Bayou	US	k	17	
+Preturo	IT	61	14	
+Pretzfeld	DE	1	15	
+Pretzier	DE	2b	12	
+Pretzsch	DE	2b	14	
+Pretzschendorf	DE	1f	18	
+Preuilly-sur-Claise	FR	1d	12	=preuilly sur claise
+Preußisch Oldendorf	DE	1a	23	=preussisch oldendorf
+Preuteşti	RO	5o	23	=preutesti
+Prvačina	SI	1ld	12	=prevacina
+Prevalje	SI	2gu	22	
+Prevalle	IT	2	20	
+Préverenges	CH	b7	18	=preverenges
+Préveza	GR	fo	26	=prevesa
+Préveza	GR	fo	26	=preveza
+Prévost	CA	1p	22	=prevost
+Prey Veng	KH	1bp	32	
+Přezletice	CZ	3p	15	=prezletice
+PRI Chacón	MX	1s	17	=pri chacon
+Pryamobalka	UA	2p	11	=priamobalka
+Priamurskiy	RU	u7	17	
+Priargunsk	RU	bv	21	
+Priay	FR	3	12	
+Pribești	RO	8j	12	=pribesti
+Pribeta	SK	7s	16	
+Pribinić	BA	9u	17	=pribinic
+Pribislavec	HR	l9	17	
+Priboieni	RO	66	18	
+Priboiu	RO	5s	11	
+Priboj	BA	9u	18	
+Příbor	CZ	5x	21	=pribor
+Příbram	CZ	3p	28	=pribram
+Pribrezhnyy	RU	cx	23	
+Pribylina	SK	ai	12	
+Přibyslav	CZ	cl	18	=pribyslav
+Pricaz	RO	bx	12	
+Price	US	5i	22	
+Price Town	GB	39	15	
+Prices Fork	US	2f	11	
+Priceville	US	2r	17	
+Prichard	US	2r	26	
+Prichsenstadt	DE	1	17	
+Pridonskoy	RU	bh	25	
+Pridraga	HR	n8	12	
+Priego	ES	36	11	
+Priego de Córdoba	ES	y	26	=priego de cordoba
+Priekule	LV	1qg	18	
+Priekulė	LT	vl	14	=priekule
+Priekuļi	LV	1mq	19	=priekuli
+Priel	AT	cg	16	
+Prien	US	35	21	
+Prien am Chiemsee	DE	1	22	
+Prienai	LT	pr	22	
+Březno	CZ	9h	12	=priesen
+Priesendorf	DE	1	13	
+Prieska	ZA	hl	23	
+Priest River	US	9j	14	
+Priestewitz	DE	1f	17	
+Prieta	HN	ns	11	
+Prievidza	SK	a7	30	
+Prigen	ID	b2	26	
+Prignano sulla Secchia	IT	1e	17	
+Prigonrieux	FR	a	18	=prigond riu
+Prigonrieux	FR	a	18	
+Prigor	RO	9z	17	
+Prigoria	RO	aj	18	
+Prigorje Brdovečko	HR	fe	12	=prigorje brdovecko
+Prigorodka	RU	l8	16	
+Prigorodnoye	RU	b1	19	
+Prigorodnoye	KZ	jk	17	
+Prigorodnyy	RU	f2	17	
+Prigrevica	RS	4e	19	
+Priiskovyy	RU	bv	13	
+Prijedor	BA	9u	29	
+Příkazy	CZ	7a	12	=prikazy
+Prykolotne	UA	79	15	=prikolotne
+Prikro	CI	2i	22	
+Prikro-Ouellé	CI	2i	15	=prikro ouelle
+Prikubanskiy	RU	3q	17	
+Priladozhskiy	RU	7o	19	
+Prilep	XK	u4	15	
+Prilly	CH	b7	22	
+Primalkinskoye	RU	ea	19	
+Primaluna	IT	2	15	
+Primavera	BR	52	24	
+Primavera	BR	68	22	
+Primavera de Rondônia	BR	ex	16	=primavera de rondonia
+Přimda	CZ	9s	13	=primda
+Primeira Cruz	BR	44	24	
+Primeiro de Maio	BR	1v	23	
+Primer Cantón	MX	v	13	=primer canton
+Primera	US	9	18	
+Primera de Analco	MX	7	13	
+Primera Fracción de Crespo	MX	19	16	=primera fraccion de crespo
+Primero de Enero	CU	174	26	
+Primero de Mayo	MX	l	19	
+Primero de Mayo	MX	45	17	
+Primero de Mayo	MX	98	15	
+Primero de Mayo	MX	6d	15	
+Primero de Mayo	MX	80	13	
+Primero de Mayo	MX	m	13	
+Primero de Mayo (Chupaderos)	MX	1t	12	=primero de mayo chupaderos
+Primo Tapia	MX	91	19	
+Primorka	RU	86	17	
+Primorsk	RU	7o	20	
+Primorsk	RU	em	17	
+Primorsk	RU	jj	15	
+Primorsk	RU	9p	14	
+Primorskiy	RU	9k	12	
+Primorsko	BG	ob	18	
+Primorsko-Akhtarsk	RU	3q	29	=primorsko achtarsk
+Primorsko-Akhtarsk	RU	3q	29	=primorsko ajtarsk
+Primorsko-Akhtarsk	RU	3q	29	=primorsko akhtarsk
+P’rimorsk’oe	GE	fy	16	=primorskoe
+Primorskyi	UA	30	23	
+Primošten	HR	xr	13	=primosten
+Primrose Place	GB	0	25	
+Prince Albert	CA	cy	28	
+Prince Albert	ZA	6e	23	
+Prince Alfred Hamlet	ZA	6e	21	
+Prince Edward	CA	2g	26	
+Prince Edward	HK	hy	24	
+Prince Frederick	US	24	16	
+Prince George	CA	4d	32	
+Prince George	US	2f	15	
+Prince Rupert	CA	4d	24	
+Princes Lakes	US	2e	12	
+Princes Risborough	GB	0	21	
+Princes Town	TT	2j5	26	
+Princesa	BR	2n	16	
+Princesa Isabel	BR	42	26	
+Princess Anne	US	24	18	
+Princeton	US	k	29	
+Princeton	US	x	27	
+Princeton	US	2e	22	
+Princeton	US	n	22	
+Princeton	US	9	21	
+Princeton	US	3g	21	
+Princeton	US	60	21	
+Princeton	US	2a	18	
+Princeton	US	1g	17	
+Princeton	CA	4d	16	
+Princeton	US	27	13	
+Princeton	US	1i	12	
+Princeton	US	1q	12	
+Princeton Junction	US	x	15	
+Princeton Meadows	US	x	24	
+Princetown	GB	0	12	
+Princeville	CA	1p	19	
+Princeville	CA	81	19	
+Princeville	US	4x	15	
+Princeville	US	1i	14	
+Princeville	US	n	14	
+Principal	CV	1kn	12	
+Prineville	US	47	23	
+Pringy	FR	3	16	
+Pringy	FR	p	16	
+Prínos	GR	c4	12	=prinos
+Prinquiau	FR	t	15	
+Prinsenbeek	NL	40	22	
+Prinza	PH	1w	17	
+Prinza	PH	1w	16	
+Prinzersdorf	AT	2o	13	
+Priob’ye	RU	fg	21	=priobye
+Priocca	IT	15	13	
+Priol	IN	ar	21	
+Priolo Gargallo	IT	1r	23	
+Prior Lake	US	2a	26	
+Prior Velho	PT	74	20	
+Priozersk	KZ	jk	23	=priosersk
+Priozërsk	RU	7o	25	=priozersk
+Priozersk	KZ	jk	23	
+Priozersk	KZ	jk	23	=prioziorsk
+Priozyornoye	UA	30	16	
+Priponeşti	RO	9w	17	=priponesti
+Prisăcani	RO	5q	18	=prisacani
+Prisal	IN	6n	19	
+Prisdorf	DE	1x	15	
+Priseaca	RO	6a	15	
+Pryshyb	UA	7x	16	=prishib
+Prislonica	RS	67	14	
+Příšovice	CZ	dt	12	=prisovice
+Prissé	FR	1j	14	=prisse
+Pristen’	RU	i9	19	=pristen
+Pristol	RO	ax	15	
+Pritchard	CA	4d	13	
+Priti-Ahingro	CI	3c	13	=priti ahingro
+Pritomskiy	RU	bz	18	
+Prittitz	DE	2b	11	
+Prittriching	DE	1	15	
+Pritzwalk	DE	3y	23	
+Priula-Colfosco	IT	o	20	=priula colfosco
+Priupskiy	RU	ef	17	
+Privada del Álamo	MX	1s	12	=privada del alamo
+Privas	FR	3	23	
+Privateer	US	3i	15	
+Priverno	IT	2h	22	
+Privetnoye	UA	30	14	
+Privlaka	HR	kf	16	
+Privlaka	HR	n8	15	
+Privodino	RU	de	16	
+Privolzhsk	RU	gy	25	=privoljsk
+Privolzhsk	RU	gy	25	
+Privolzhskiy	RU	d3	28	
+Privolzhskiy	RU	my	18	
+Privolzhskoye	RU	d3	12	
+Privolzhsk	RU	gy	25	=privolzsk
+Privodino	RU	de	16	=priwodino
+Privolzhsk	RU	gy	25	=priwolschsk
+Prix-lès-Mézières	FR	e	13	=prix les mezieres
+Priyutnoye	RU	ua	19	
+Priyutovo	RU	8m	26	
+Priziac ( Priziac )	FR	s	12	=priziac
+Priziac ( Priziac )	FR	s	12	=priziac priziac
+Prizzi	IT	1r	18	
+Pryazha	RU	g8	18	=prjascha
+Prnjavor	BA	9u	21	
+Prnjavor	RS	67	19	
+Proástio	GR	ah	13	=proastio
+Probishtip	MK	24y	27	
+Proboštov	CZ	9h	16	=probostov
+Probota	RO	5q	18	
+Probota	RO	5o	14	
+Probsteierhagen	DE	1x	14	
+Probstzella	DE	2l	16	
+Probus	GB	0	14	
+Prochnookopskaya	RU	3q	19	
+Próchoma	GR	3o	14	=prochoma
+Prokhorovka	RU	gt	22	=prochorovka
+Prochowice	PL	4j	17	
+Procida	IT	17	22	
+Proctor	US	2a	16	
+Produleşti	RO	5s	18	=produlesti
+Proença-a-Nova	PT	106	19	=proenca a nova
+Profesor Carlos Hank González	MX	7	22	=profesor carlos hank gonzalez
+Profesor Roberto Barrios	MX	v	12	
+Profesor Salvador Mazza	AR	dd	26	
+Professor Jamil	BR	3j	17	
+Profítis Ilías	GR	d0	13	=profitis ilias
+Profítis Ilías	GR	3o	12	=profitis ilias
+Profondeville	BE	g	23	
+Progar	RS	67	13	
+Progetto Case Bazzano	IT	61	13	
+Progetto Case Coppito 3	IT	61	12	
+Progetto Case Sassa Nsi	IT	61	12	
+Progreso	MX	4t	29	
+Progreso	UY	k1	24	
+Progreso	MX	5m	24	
+Progreso	MX	91	23	
+Progreso	US	9	19	
+Progreso	PH	1w	16	
+Progreso	MX	1s	15	
+Progreso	PA	dy	15	
+Progreso	MX	4u	15	
+Progreso	MX	m	12	
+Progreso	MX	m	12	
+Progreso	MX	11	11	
+Progreso (Campo 47)	MX	6d	12	=progreso campo 47
+Progreso de Obregón	MX	1s	25	=progreso de alvaro obregon
+Progreso	MX	4t	29	=progreso de castro
+Progreso de Juárez	MX	m	14	=progreso de juarez
+Progreso de Obregón	MX	1s	25	=progreso de obregon
+Progreso de Zaragoza	MX	l	16	
+Progreso Industrial	MX	7	23	
+Progress	RU	gp	22	
+Progress	US	5	22	
+Progress Village	US	k	19	
+Progresso	IT	1e	23	
+Progresso	BR	18	19	
+Progresso	BZ	s5	13	
+Progresu	RO	aq	13	
+Prohn	DE	3n	14	
+Prohozești	RO	65	11	=prohozesti
+Project 6	PH	jn	23	
+Prokhladnyy	RU	ea	32	
+Prokhorovka	RU	gt	22	
+Prokópi	GR	92	11	=prokopi
+Prokudskoye	RU	ed	20	
+Priekulė	LT	vl	14	=prokuls
+Prokuplje	RS	67	28	
+Proleb	AT	5r	12	
+Proletar	TJ	ks	25	
+Proletariy	RU	jc	19	=proletari
+Proletariy	RU	jc	19	=proletarij
+Proletariy	RU	jc	19	
+Proletarsk	RU	86	26	
+Proletarskiy	RU	gt	21	
+Proletarskiy	RU	2v	18	
+Prolisky	UA	83	14	
+Prolisne	UA	79	17	
+Prollo	CI	33	12	
+Prómachoi	GR	3o	13	=promachoi
+Promyshlennaya	RU	bz	25	=promisjlennaja
+Promissão	BR	u	28	=promissao
+Promyshlennaya	RU	bz	25	=promyschlennaja
+Promyshlennaya	RU	bz	25	
+Promyshlennovskiy	RU	bz	20	
+Promyshlennyy	RU	fs	12	
+Promyshlennaya	RU	bz	25	=promyslennaja
+Pronsk	RU	gj	18	
+Pronstorf	DE	1x	14	
+Pronunciamiento	AR	cp	12	
+Prophetstown	US	n	14	
+Propriá	BR	b6	27	=propria
+Propriano	FR	f7	17	
+Proseč	CZ	bd	15	=prosec
+Prosecco-Contovello	IT	53	14	=prosecco
+Prosecco-Contovello	IT	53	14	=prosecco contovello
+Proserpine	AU	4c	17	
+Proshyan	AM	g9	20	
+Prosotsáni	GR	c4	18	=prosotsani
+Prospect	AU	7y	24	
+Prospect	US	4z	22	
+Prospect	KY		20	
+Prospect	US	3g	19	
+Prospect	US	5	12	
+Prospect	US	r	11	
+Prospect Heights	US	n	24	
+Prospect Park	KY		21	
+Prospect Park	US	5	20	
+Prospect Park	US	x	20	
+Prospect Park	US	x	19	
+Prosper	US	9	24	
+Prosperidad	PH	6m	34	
+Prosperidad	PH	1h	18	
+Prosperity	US	60	13	
+Prosperity	US	3i	12	
+Prosperous	IE	51	15	
+Prosperous Garden	HK	sr	18	
+Prosselsheim	DE	1	12	
+Prosser	US	1y	20	
+Prosyana	UA	7z	19	=prossiana
+Prostějov	CZ	7a	29	=prossnitz
+Prostějov	CZ	7a	29	=prostejov
+Prostki	PL	a8	15	
+Prostřední Bečva	CZ	8k	14	=prostredni becva
+Prosvet	RU	l6	16	
+Prosyana	UA	7z	19	
+Prószków	PL	9r	16	=proszkow
+Proszowice	PL	28	21	
+Protásio Alves	BR	18	14	=protasio alves
+Protección	HN	fm	15	=proteccion
+Prothrapur	IN	145	22	
+Próti	GR	3o	12	=proti
+Protivanov	CZ	7a	11	
+Protivín	CZ	8t	18	=protivin
+Proton City	MY	bg	23	
+Protopopivka	UA	a0	15	
+Protopopivka	UA	79	12	
+Prottes	AT	2o	13	
+Protvino	RU	2v	28	
+Protvino	RU	2v	28	=protwino
+Prötzel	DE	3y	12	=protzel
+Proukro	CI	2i	13	
+Proura	CI	3c	12	
+Prouvy	FR	b	15	
+Provadia	BG	wd	24	
+Provaglio d'Iseo	IT	2	19	=provaglio diseo
+Proven	BE	d	12	
+Provezze	IT	2	12	
+Providence	US	5i	20	
+Providence	US	3g	17	
+Providence	MU	12w	16	
+Providence	US	3g	16	
+Providence Village	US	9	18	
+Providencia	MX	6d	18	
+Providencia	CO	cv	17	
+Providencia	MX	19	12	
+Providencia de Nápoles	MX	19	13	=providencia de napoles
+Provideniya	RU	173	15	=providenia
+Provideniya	RU	173	15	=providenija
+Provideniya	RU	173	15	
+Provident Centre	HK	dr	19	
+Proville	FR	b	17	
+Provin	FR	b	17	
+Provincetown	US	1g	16	
+Macerata	IT	4r	28	=provincie macerata
+Provins	FR	p	23	
+Macerata	IT	4r	28	=provinz macerata
+Proviţa de Jos	RO	5d	16	=provita de jos
+Proviţa de Sus	RO	5d	16	=provita de sus
+Provodov-Šonov	CZ	b3	12	=provodov sonov
+Provost	CA	7b	15	
+Provideniya	RU	173	15	=prowidenija
+Proziblanfla	CI	1u	13	
+Prozor	BA	5p	22	
+Pršovce	MK	1qs	14	=prsovce
+Pruchna	PL	2w	15	
+Pruchnik	PL	3l	17	
+Prudente de Morais	BR	f	23	
+Prudentópolis	BR	1v	30	=prudentopolis
+Prudenville	US	1k	13	
+Prudhoe	GB	0	23	
+Prudhoe Bay	US	bi	15	
+Prudianka	UA	79	14	
+Prudnik	PL	9r	27	
+Prudovoye	UA	30	11	
+Prudy	RU	84	17	
+Prudy	UA	30	14	
+Prügy	HU	9c	16	=prugy
+Průhonice	CZ	3p	16	=pruhonice
+Pruillé-le-Chétif	FR	t	12	=pruille le chetif
+Prüm	DE	q	19	=prum
+Pruna	ES	y	16	
+Prundeni	RO	8y	19	
+Prundu	RO	93	19	
+Prundu	RO	6o	11	
+Prundu Bârgăului	RO	ap	19	=prundu bargaului
+Prunedale	US	6	25	
+Prunelli-di-Fiumorbo	FR	f7	16	=prunelli di fiumorbo
+Pruniers-en-Sologne	FR	1d	15	=pruniers en sologne
+Prunişor	RO	ax	16	=prunisor
+Prušánky	CZ	46	15	=prusanky
+Prusice	PL	4j	15	
+Prusinovice	CZ	8k	12	
+Pruské	SK	a7	15	=pruske
+Pruszcz	PL	8o	15	
+Pruszcz Gdański	PL	6f	27	=pruszcz gdanski
+Pruszków	PL	3t	31	=pruszkow
+Prutting	DE	1	15	
+Prutz	AT	5b	14	
+Pruzhany	BY	j6	26	
+Pružina	SK	a7	15	=pruzina
+Prvačina	SI	1ld	12	=prvacina
+Pryamitsyno	RU	i9	19	
+Pryamobalka	UA	2p	11	
+Pryazha	RU	g8	18	
+Pryazovske	UA	7x	21	
+Pryborzhavske	UA	2s	17	
+Prybuzhany	UA	63	14	=pryboujany
+Prybuzhzhya	UA	63	14	=pryboujjia
+Prybuzske	UA	63	13	=prybouzke
+Prybuzhany	UA	63	14	
+Prybuzhzhya	UA	63	14	
+Prybuzske	UA	63	13	
+Prychornomorske	UA	2p	17	
+Pryshyb	UA	7x	16	=prychyb
+Prydniprovske	UA	7z	15	
+Prydnipryanske	UA	5h	14	
+Pryyutivka	UA	a0	16	=pryioutivka
+Prykolotne	UA	79	15	
+Prylisne	UA	b8	16	
+Pryluky	UA	d9	31	
+Prylymanske	UA	2p	17	
+Prymiske	UA	7z	14	
+Prymorsk	UA	7x	24	
+Prymorske	UA	7x	17	
+Prymorske	UA	2p	14	
+Prymorske	UA	7n	13	
+Prymors’ke	UA	2p	13	=prymorske
+Prymorske	UA	4q	13	
+Pryor	US	3k	22	
+Pryor Creek	US	3k	22	
+Pryozerne	UA	2p	14	
+Prypruttya	UA	3s	15	=pryprouttia
+Prypruttya	UA	3s	15	
+Pryshyb	UA	7x	16	=pryschyb
+Pryshyb	UA	7x	16	
+Pryvillia	UA	6k	20	
+Pryvilne	UA	63	16	
+Pryvitne	UA	30	16	
+Pryvol’ny	BY	9x	14	=pryvolny
+Pryvoroky	UA	3s	12	
+Pryyutivka	UA	a0	16	
+Przasnysz	PL	3t	25	
+Przechlewo	PL	6f	16	
+Przecieszyn	PL	28	12	
+Przeciszów	PL	28	18	=przeciszow
+Przecław	PL	99	17	=przeclaw
+Przecław	PL	3l	13	=przeclaw
+Przedbórz	PL	8b	17	=przedborz
+Przedecz	PL	4a	14	
+Przedmieście Dubieckie	PL	3l	11	=przedmiescie dubieckie
+Przedmieście Oławskie	PL	4j	25	=przedmiescie olawskie
+Przedmieście Świdnickie	PL	4j	24	=przedmiescie swidnickie
+Przędzel	PL	3l	14	=przedzel
+Przeginia	PL	28	15	
+Przemęt	PL	4a	13	=przemet
+Przemków	PL	4j	20	=przemkow
+Przemyśl	PL	3l	32	=przemysl
+Przeworno	PL	4j	12	
+Przeworsk	PL	3l	25	
+Pržno	CZ	5x	11	=przno
+Przodkowo	PL	6f	12	
+Przybiernów	PL	99	14	=przybiernow
+Przyborów	PL	2w	14	=przyborow
+Przyborów	PL	28	14	=przyborow
+Przyborów	PL	b5	12	=przyborow
+Przybyszówka	PL	3l	14	=przybyszowka
+Przygodzice	PL	4a	16	
+Przymorze Małe	PL	6f	24	=przymorze male
+Przymorze Wielkie	PL	6f	26	
+Przyrów	PL	2w	12	=przyrow
+Przysietnica	PL	3l	18	
+Przystajń	PL	2w	15	=przystajn
+Przysucha	PL	3t	21	
+Przyszowice	PL	2w	17	
+Przytkowice	PL	28	15	
+Przytoczna	PL	b5	15	
+Przytoczno	PL	6u	11	
+Przywidz	PL	6f	13	
+Psachná	GR	92	19	=psachna
+Pesagot	PS	2d	14	=psagot
+Psáry	CZ	3p	18	=psary
+Psary	PL	2w	16	
+Psary	PL	28	13	
+Psary	PL	2w	12	
+Psary	PL	4j	11	
+Pskhu	GE	fy	13	=pschoe
+Pszów	PL	2w	24	=pschow
+Pskhu	GE	fy	13	=pschu
+Psebay	RU	3q	22	
+Psedakh	RU	oz	20	
+Psevdás	CY	nx	11	=psevdas
+Pshada	RU	3q	16	
+Pshatavan	AM	9y	15	
+Pshekhskaya	RU	3q	19	
+Psie Pole Zawidawie	PL	4j	27	
+Psimolofou	CY	ll	13	
+Pskhu	GE	fy	13	=psju
+Piskent	UZ	pe	28	=pskent
+Pskhu	GE	fy	13	
+Pstruží	CZ	5x	11	=pstruzi
+Psychikó	GR	6j	22	=psychiko
+Psygansu	RU	ea	20	
+Psyzh	RU	k4	20	
+Pszczew	PL	b5	14	
+Pszczółki	PL	6f	18	=pszczolki
+Pszczyna	PL	2w	27	
+Pszów	PL	2w	24	=pszow
+Pteleós	GR	ah	14	=pteleos
+Ptení	CZ	7a	11	=pteni
+Ptghni	AM	g9	14	
+Ptghunk	AM	9y	14	
+Ptolemaḯda	GR	lf	27	=ptolemaida
+Ptuj	SI	2n5	29	
+Pú Hồng	VN	123	17	=pu hong
+Pu Law Kone	MM	116	17	
+Pū‘ōhala Village	US	4x	18	=pu ohala village
+Puácuaro	MX	1c	14	=puacuaro
+Pualas	PH	3u	15	
+Pu’an	CN	be	29	=puan
+Puán	AR	58	20	=puan
+Pub - Dhaniram Pather	IN	3x	20	=pub dhaniram pather
+Pubal	KR	l0	31	
+Publier	FR	3	19	
+Pucara	PE	kw	18	
+Pucarani	BO	ep	19	
+Puchezh	RU	gy	22	=pucez
+Puch bei Hallein	AT	8c	18	
+Puchavičy	BY	9x	16	=puchavicy
+Puchberg am Schneeberg	AT	2o	16	
+Puchenau	AT	4l	16	
+Pucheng	CN	7c	31	
+Pucheni	RO	5s	16	
+Puchenii Mari	RO	5d	22	
+Puchenii Moșneni	RO	5d	13	=puchenii mosneni
+Püchersreuth	DE	1	13	=puchersreuth
+Puchezh	RU	gy	22	
+Puchheim	DE	1	25	
+Puchi	CN	20	24	
+Puchkirchen am Trattberg	AT	4l	11	
+Púchov	SK	a7	26	=puchov
+Puchuan	CN	76	27	
+Puchuncaví	CL	im	19	=puchuncavi
+Pucioasa	RO	5s	25	
+Pučišća	HR	ck	12	=pucisca
+Puck	PL	6f	24	
+Puckapunyal	AU	4w	12	
+Puckeridge	GB	0	17	
+Pucking	AT	4l	14	
+Pucklechurch	GB	0	15	
+Puçol	ES	2t	25	=pucol
+Pucón	CL	jg	27	=pucon
+Pucté	MX	dc	14	=pucte
+Pudasjärvi	FI	h3	20	=pudasjarvi
+Puddletown	GB	0	12	
+Pudem	RU	ke	15	
+Puderbach	DE	q	15	
+Puderiyūr	IN	4	19	=puderiyur
+Pudoc	PH	2y	16	
+Pudoc North	PH	2y	15	
+Pudozh	RU	g8	22	=pudosch
+Pudozh	RU	g8	22	=pudoz
+Pudozh	RU	g8	22	
+Pudsey	GB	0	26	
+Pudu	MY	is	24	
+Pudu	IN	26	23	
+Pudukkottai	IN	4	24	
+Pudunagaram	IN	14	25	
+Pudupalayam	IN	4	23	
+Pudupattanam	IN	4	26	
+Puduppatti	IN	4	23	
+Puduppatti	IN	4	21	
+Puduppatti	IN	4	21	
+Puduppatti	IN	4	21	
+Pudūr	IN	4	25	=pudur
+Pudur	IN	4	23	
+Pudūr	IN	4	23	=pudur
+Pudūr	IN	4	23	=pudur
+Pudūr	IN	4	21	=pudur
+Pudūr	IN	4	21	=pudur
+Pudusseri	IN	14	24	
+Pudussery West	IN	14	25	
+Puduvayal	IN	4	23	
+Puduvāyal	IN	4	22	=puduvayal
+Pueai Noi	TH	1e9	19	
+Puebla	MX	91	24	
+Puebla	MX	v	12	
+Puebla de Alcocer	ES	56	12	
+Puebla de Alfindén	ES	82	17	=puebla de alfinden
+Puebla de Don Rodrigo	ES	36	12	
+Puebla de Guzmán	ES	y	16	=puebla de guzman
+Puebla de la Calzada	ES	56	19	
+Puebla de Obando	ES	56	14	
+Puebla de Sanabria	ES	3e	13	
+Puebla de Sancho Pérez	ES	56	16	=puebla de sancho perez
+La Pobla de Vallbona	ES	2t	25	=puebla de vallbona
+La Pobla Llarga	ES	2t	18	=puebla larga
+Pueblillo	MX	l	15	
+Pueblito de Allende	MX	7m	13	
+Pueblito del Rio	PR	1o7	13	
+Arthur’s Town	BS	29m	16	=pueblo arthur
+Pueblo Benito García	MX	91	11	=pueblo benito garcia
+Pueblo Centenario	UY	19z	12	
+Clarence Town	BS	2ek	18	=pueblo clarence
+Kalibo	PH	1h	33	=pueblo de calivo
+Pueblo Nuevo	MX	73	25	=pueblo de cana
+George Town	BS	2b0	25	=pueblo george
+Pueblo Hidalgo	MX	1l	17	
+Pueblo Hidalgo	MX	1s	12	
+Pueblo Juárez (La Magdalena)	MX	ip	15	=pueblo juarez la magdalena
+La Resurrección	MX	m	22	=pueblo la resurreccion
+Pueblo Libertador	AR	fn	18	
+Pueblo Madero (El Playón)	MX	1l	11	=pueblo madero el playon
+Pueblo Mayo	MX	6d	16	
+Pueblo Nuevo	VE	u2	26	
+Pueblo Nuevo	MX	73	25	
+Pueblo Nuevo	PE	nv	23	
+Pueblo Nuevo	MX	v	23	
+Pueblo Nuevo	CO	m8	22	
+Pueblo Nuevo	PE	lv	19	
+Pueblo Nuevo	NI	1n3	19	
+Pueblo Nuevo	MX	7	18	
+Pueblo Nuevo	MX	7	18	
+Pueblo Nuevo	MX	19	18	
+Pueblo Nuevo	HN	e7	17	
+Pueblo Nuevo	GT	qt	17	
+Pueblo Nuevo	MX	45	14	
+Pueblo Nuevo	MX	45	13	
+Pueblo Nuevo	MX	7	12	
+Pueblo Nuevo	MX	97	12	
+Pueblo Nuevo	MX	1s	12	
+Pueblo Nuevo	MX	5m	12	
+Pueblo Nuevo	PA	1f9	11	
+Pueblo Nuevo	HN	k2	11	
+Pueblo Nuevo	MX	7	11	
+Pueblo Nuevo de las Raíces	MX	3w	14	=pueblo nuevo de las raices
+Pueblo Nuevo de Morelos	MX	5m	12	
+Pueblo Nuevo El Chivo	VE	o7	30	
+Pueblo Nuevo	MX	v	23	=pueblo nuevo solistahuacan
+Pueblo Nuevo Tlalmimilolpan	MX	7	14	
+Pueblo Nuevo Viñas	GT	w5	19	=pueblo nuevo vinas
+Pueblo Rico	CO	ti	25	
+San Jose Village	MP	2mh	28	=pueblo san jose
+Pueblo Sequeira	UY	1d0	12	
+Pueblo Viejo	DO	y3	18	
+Pueblo Viejo	MX	45	13	
+Pueblo Viejo	MX	1l	13	
+Pueblo Viejo	MX	11	13	
+Pueblo Viejo	MX	1l	12	
+Pueblo Viejo	MX	3w	11	
+Pueblo Viejo	MX	1c	11	
+Pueblo Viejo	PA	dy	11	
+Pueblo West	US	4g	27	
+Pueblo Yaqui	MX	6d	24	
+Pueblorrico	CO	7p	20	
+Pueblos Unidos	MX	45	15	
+Puebloviejo	CO	md	29	
+Puissalicon	FR	h	11	=pueg ericon
+Pechbonnieu	FR	h	17	=puegbonieu
+Puyloubier	FR	1m	13	=pueglobier
+Puegnago sul Garda	IT	2	16	
+Peynier	FR	1m	16	=puegnier
+Piolenc	FR	1m	18	=puegoulen
+Peypin	FR	1m	19	=puegpin
+Puisserguier	FR	h	16	=puegserguier
+Poey-de-Lescar	FR	a	13	=puei de lescar
+Piégut-Pluviers	FR	a	13	=pueiagut de perigord
+Puy-Guillaume	FR	3	16	=pueiguillaume
+Puelay	PH	2y	20	
+Puente de Camotlán	MX	1t	15	=puente de camotlan
+Puente de Domingo Flórez	ES	3e	14	=puente de domingo florez
+Puente de Génave	ES	y	14	=puente de genave
+Puente de Hierro	AR	hq	23	
+Puente de Ixtla	MX	5m	26	
+Puente de Piedra	MX	l	12	
+Puente-Genil	ES	y	27	=puente genil
+Puente Grande	MX	1t	19	
+Puente Jula	MX	l	15	
+Puente la Reina	ES	c0	16	
+Puente la Reina	ES	c0	16	=puente la reina gares
+Puente Nacional	CO	ey	24	
+Puente Nuevo	ES	4b	17	
+Puente Tocinos	ES	ad	23	
+Puente Viesgo	ES	f6	15	
+Puente Viru	PE	lv	21	
+Puentecillas	MX	19	16	
+Puentecillas	MX	7	14	
+Puentecillas (Tercera Manzana de Zirahuato)	MX	1c	11	=puentecillas tercera manzana de zirahuato
+Puerres	CO	cv	17	
+Puerta de Corral Quemado	AR	hn	12	
+Puerta de Mangos	MX	7d	14	
+Puerta de Palmillas	MX	4n	15	
+Puerta de San José	AR	hn	11	=puerta de san jose
+Puerta del Llano	MX	1t	12	
+Puerta del Monte	MX	19	12	
+Puertecito de la Virgen	MX	9a	14	
+Puerto Adolfo López Mateos	MX	ki	15	=puerto adolfo lopez mateos
+Puerto Alto	HN	e7	13	
+Puerto Ángel	MX	11	16	=puerto angel
+Puerto Armuelles	PA	dy	23	
+Puerto Asís	CO	za	28	=puerto asis
+Port Augusta	AU	7y	23	=puerto augusta
+Puerto Aventuras	MX	dc	20	
+Puerto Ayora	EC	1t7	23	
+Puerto Aysén	CL	1h9	26	=puerto aysen
+Puerto Bahía Negra	PY	1dc	15	=puerto bahia negra
+Puerto Baquerizo Moreno	EC	1t7	24	
+Puerto Bello	PH	3m	16	
+Puerto Bermejo	AR	e6	14	
+Puerto Berrío	CO	7p	31	=puerto berrio
+Puerto Bogotá	CO	8v	12	=puerto bogota
+Puerto Bolívar	EC	yj	21	=puerto bolivar
+Puerto Boyacá	CO	ak	28	=puerto boyaca
+Puerto Cabezas	NI	1jx	32	
+Puerto Caimito	PA	nh	18	
+Puerto Carreño	CO	1r7	30	=puerto carreno
+Puerto Castilla	HN	ns	12	
+Puerto Ceiba	MX	3w	16	
+Champerico	GT	15t	23	=puerto champerico
+Puerto Cisnes	CL	1h9	19	
+Puerto Colombia	CO	np	28	
+Puerto Concordia	CO	me	22	
+Puerto Cortés	CR	w1	17	=puerto cortes
+Puerto Cumarebo	VE	u2	29	
+Puerto de Aguirre	MX	4n	16	
+Puerto de Buenavista (Lázaro Cárdenas)	MX	1c	16	=puerto de buenavista lazaro cardenas
+Puerto de Carroza	MX	19	12	
+Puerto de Chiquihuite	MX	4n	11	
+Puerto de Nieto	MX	19	12	
+Puerto de Providencia	MX	4u	12	
+El Puerto de Santa María	ES	y	32	=puerto de santa maria
+Port de Sóller	ES	af	16	=puerto de soller
+Puerto del Rosario	ES	8f	28	
+Puerto Delicia	AR	b9	12	
+Puerto Deseado	AR	nk	25	
+Puerto El Triunfo	SV	11a	25	
+Puerto Escondido	MX	11	27	
+Puerto Escondido	PA	od	23	
+Puerto Escondido	CO	m8	17	
+Puerto Escondido (Tepeolulco Puerto Escondido)	MX	7	22	=puerto escondido tepeolulco puerto escondido
+Puerto Esmeralda	MX	l	17	
+Puerto Esperanza	AR	b9	25	
+Puerto Esperanza	CU	135	17	
+Puerto Francisco de Orellana	EC	24d	34	
+Puerto Gaitán	CO	me	21	=puerto gaitan
+Puerto Galera	PH	3z	17	
+Puerto Guzmán	CO	za	18	=puerto guzman
+Puerto Ibicuy	AR	cp	18	
+Puerto Lápice	ES	36	11	=puerto lapice
+Puerto Leguízamo	CO	za	26	=puerto leguizamo
+Puerto Lempira	HN	17l	23	
+Puerto Leoni	AR	b9	12	
+Puerto Libertad	AR	b9	20	
+Puerto Lleras	CO	me	19	
+Puerto López	CO	me	24	=puerto lopez
+Puerto Lumbreras	ES	ad	24	
+Puerto Madero	MX	v	22	
+Puerto Madryn	AR	pn	32	
+Puerto Magú	MX	7	17	=puerto magu
+Marsh Harbour	BS	29p	23	=puerto marsh
+Puerto Mayor Otaño	PY	p0	18	=puerto mayor otano
+Puerto Morazán	NI	14h	21	=puerto morazan
+Puerto Nariño	CO	1rs	15	=puerto narino
+Puerto Natales	CL	1q2	25	
+Puerto Padre	CU	1av	33	
+Puerto Pailas	BO	hf	16	
+Puerto Palomas de Villa	MX	7m	19	
+Puerto Parra	CO	ey	14	
+Puerto Peñasco	MX	6d	31	=puerto penasco
+Puerto Pilón	PA	od	21	=puerto pilon
+Puerto Pinares	AR	b9	16	
+Puerto Piray	AR	b9	21	
+Puerto Píritu	VE	s1	29	=puerto piritu
+Puerto Quijarro	BO	hf	22	
+Puerto Real	ES	y	29	
+Puerto Real	PR	1ho	20	
+Puerto Rico	CO	wo	29	
+Puerto Rico	AR	b9	26	
+Puerto Rico	ES	8f	22	
+Puerto Rondón	CO	1cy	18	=puerto rondon
+Puerto Rosario	PY	ze	19	
+Puerto Rosario de Laberinto	PE	1eo	17	
+Puerto Salgar	CO	8v	25	
+Bahía Tortugas	MX	ki	16	=puerto san bartolome
+Puerto San Carlos	MX	ki	19	
+Puerto San José	GT	yl	26	=puerto san jose
+Puerto San Julián	AR	nk	21	=puerto san julian
+Puerto Sandino	NI	vp	18	
+Puerto Santa	PE	wl	24	
+Puerto Santa Cruz	AR	nk	20	
+Puerto Santander	CO	jv	25	
+Puerto Serrano	ES	y	20	
+Puerto Suárez	BO	hf	23	=puerto suarez
+Puerto Tejada	CO	if	30	
+Puerto Tirol	AR	e6	23	
+Puerto Triunfo	CO	7p	26	
+Puerto Vallemí	PY	1i0	19	=puerto vallemi
+Puerto Varas	CL	p3	28	
+Puerto Vilelas	AR	e6	21	
+Puerto Villamil	EC	1t7	15	
+Puerto Villarroel	BO	ov	14	
+Puerto Wilches	CO	ey	29	
+Puerto Williams	CL	1q2	15	
+Puerto Yeruá	AR	cp	13	=puerto yerua
+Puerto Yuca	CO	me	19	
+Puertollano	ES	36	30	
+Pueu	PF	of	14	
+Pufeşti	RO	8z	19	=pufesti
+Pugachëv	RU	d3	29	=pugachev
+Pugalūr	IN	4	26	=pugalur
+Pugalūr Agrahāram	IN	4	19	=pugalur agraharam
+Pugchén Mumuntic	MX	v	11	=pugchen mumuntic
+Puget-sur-Argens	FR	1m	20	=puget sur argens
+Puget-Théniers	FR	1m	14	=puget theniers
+Puget-Ville	FR	1m	17	=puget ville
+Puginate	IT	2	12	
+Pugliano	IT	17	11	
+Pugmil	BR	6y	15	
+Pugnac	FR	a	14	
+Pugo	PH	2y	15	
+Puhechang	CN	i	13	
+Puhi	US	4x	16	
+Puhja	EE	1ga	11	
+Pui	RO	bx	19	
+Pui O	HK	x1	19	
+Puia-Villanova	IT	53	15	=puia villanova
+Puianello	IT	1e	13	
+Puichéric	FR	h	11	=puicheric
+Puidoux	CH	b7	15	
+Puieni	RO	93	12	
+Puieşti	RO	8j	19	=puiesti
+Puieștii de Jos	RO	78	13	=puiestii de jos
+Puiflijk	NL	50	11	
+Puig	ES	2t	21	
+Puigcerdà	ES	2q	21	=puigcerda
+Puigpunyent	ES	af	13	
+Puilboreau	FR	a	19	
+Puimayen	UY	1ej	12	
+Puiseaux	FR	1d	17	
+Puiseux-en-France	FR	p	16	=puiseux en france
+Puissalicon	FR	h	11	
+Puisserguier	FR	h	16	
+Spanish Wells	BS	2ln	17	=puits espagnols
+Pujal-Coy	MX	4u	17	=pujal coy
+Pujali	IN	4f	28	
+Pujaudran	FR	h	12	
+Pujaut	FR	h	17	
+Pujehun	SL	c1	21	
+Puji	CN	54	30	
+Puji	CN	be	14	
+Pujilí	EC	1i1	24	=pujili
+San Francisco Pujiltic	MX	v	20	=pujiltic
+Pujocucho	PE	161	18	
+Pujols	FR	a	18	
+Puyoô	FR	a	12	=pujou
+Pukë	AL	13i	21	=puka
+Pukalani	US	4x	21	
+Pukchin-rodongjagu	KP	z3	24	=pukchin rodongjagu
+Pukë	AL	13i	21	=puke
+Pukekohe East	NZ	co	26	
+Pukerua Bay	NZ	hv	14	
+Pukhivka	UA	83	14	
+Pukhrāyān	IN	13	26	=pukhrayan
+Pukiv	UA	9o	11	
+Pukkila	FI	6v	14	
+Pūkkōd	IN	14	22	=pukkod
+Pukou	CN	7e	14	
+Puksoozero	RU	de	15	=puksoosero
+Puksoozero	RU	de	15	
+Pūl	IR	64	16	=pul
+Pul-e ‘Alam	AF	1od	27	=pul e alam
+Pul Pehlad	IN	87	31	
+Pula	IT	37	19	
+Pulai	MY	8w	25	
+Pūlakkōd	IN	14	27	=pulakkod
+Pulāmbādi	IN	4	22	=pulambadi
+Pūlāmpatti	IN	4	22	=pulampatti
+Pulangbato	PH	1w	15	
+Pūlāngudi	IN	4	23	=pulangudi
+Pūlānkinar	IN	4	19	=pulankinar
+Pulaski	US	2f	22	
+Pulaski	US	2z	22	
+Pulaski	US	1q	17	
+Pulaski	US	c	15	
+Pulau Sebang	MY	it	23	
+Puławy	PL	6u	31	=pulawy
+Pulborough	GB	0	18	
+Pulce	IT	1e	13	
+Pulderbos	BE	d	16	
+Pulei	MM	x8	14	
+Pulgaon	IN	w	28	
+Pulgar	ES	36	13	
+Pulgon	KG	pk	17	
+Pulheim	DE	1a	30	
+Puli	TW	d4	32	
+Pulian	CN	i	22	
+Pulianas	ES	y	19	
+Pulivendla	IN	3d	31	
+Puliyankannu	IN	4	25	
+Puliyankudi	IN	4	31	
+Puliyoorsalai	IN	4	20	
+Puliyūr	IN	4	23	=puliyur
+Puliyūr	IN	4	23	=puliyur
+Pulkau	AT	2o	11	
+Pulkkila	FI	h3	13	
+Pullach im Isartal	DE	1	21	
+Pullambādi	IN	4	22	=pullambadi
+Pulle	BE	d	16	
+Pullenreuth	DE	1	14	
+Pullens Hope	ZA	4m	18	
+Pulligny	FR	e	12	
+Pullman	US	1y	28	
+Pullur	IN	14	23	
+Pully	CH	b7	24	
+Pulnoy	FR	e	19	
+Pulo	PH	1n	22	
+Pulo	PH	1n	16	
+Pulo	PH	1w	15	
+Pulong Gubat	PH	1n	18	
+Pulong Sampalok	PH	1n	15	
+Puloypuloy	PH	3v	19	
+Pulpí	ES	y	22	=pulpi
+Pulsano	IT	2u	22	
+Pulsnitz	DE	1f	20	
+Pułtusk	PL	3t	26	=pultusk
+Pulü	CN	i	26	=pulu
+Pulumer	TR	1ci	15	
+Pulung Santol	PH	1n	19	
+Pulungmasle	PH	1n	22	
+Pulupandan	PH	1h	27	
+Pūluvappatti	IN	4	23	=puluvappatti
+Pulversheim	FR	e	15	
+Pulwama	IN	6n	25	
+Pulyny	UA	do	20	
+Puma	TZ	tn	25	
+Pumenengo	IT	2	12	
+Pumphrey	US	24	19	
+Pumpkin Center	US	1i	15	
+Pumpkin Center	US	1i	15	
+Punaauia	PF	of	27	
+Pūnāhāna	IN	5t	26	=punahana
+Punahou	US	4x	19	
+Punākha	BT	24z	30	=punakha
+Punalu‘u	US	4x	12	=punalu u
+Punalūr	IN	14	29	=punalur
+Punang	PH	3z	15	
+Punao	PH	1h	20	
+Punat	HR	g4	15	
+Punata	BO	ov	24	
+Punaú	BR	5a	17	=punau
+Vila Punaú	BR	5a	13	=punau
+Punay	PH	5f	20	
+Puncan	PH	1n	18	
+Pūnch	IN	6n	27	=punch
+Puńców	PL	2w	13	=puncow
+Pundong	ID	wg	26	
+Pūndri	IN	5t	28	=pundri
+Pung-Pang	PH	4p	16	=pung pang
+Punganūru	IN	3d	30	=punganuru
+Pungeşti	RO	8j	18	=pungesti
+Punghina	RO	ax	18	
+Punitaqui	CL	v9	22	
+Punjai Puliyampatti	IN	4	25	
+Punkaharju	FI	qs	18	
+Punkalaidun	FI	ia	16	
+Punnayūr	IN	14	25	=punnayur
+Punolu	PH	3v	15	
+Puńsk	PL	cd	12	=punsk
+Punta	PH	6m	18	
+Punta	PH	3z	16	
+Punta	PH	1w	16	
+Punta Alta	AR	58	32	
+Punta Arena	MX	v	12	
+Punta de Bombón	PE	kw	20	=punta de bombon
+Punta de Mata	VE	1b8	32	
+Punta de Mujeres	ES	8f	11	
+Punta de Piedras	VE	15n	29	
+Punta Gorda	US	k	26	
+Punta Gorda	VE	o7	24	
+Punta Gorda	BZ	1l9	23	
+Punta Gorda Isles	US	k	25	
+Punta Marina	IT	1e	17	
+Punta de Mujeres	ES	8f	11	=punta mujeres
+Punta Ocote	HN	gb	13	
+Punta Peña	PA	wn	12	=punta pena
+Punta Piedra	HN	ns	12	
+Ponta Porã	BR	aw	33	=punta pora
+Punta Rassa	US	k	14	
+Punta Santiago	PR	1iq	19	
+Punta Silum	PH	3u	17	
+Punta Umbría	ES	y	24	=punta umbria
+Puntagorda	ES	8f	13	
+Puntallana	ES	8f	15	
+Puntarenas	CR	w1	32	
+Puntas de Valdéz	UY	1bz	13	=puntas de valdez
+Puntilla Aldama	MX	l	19	
+Puntledge	CA	4d	13	
+Punuare	HN	kq	14	
+Punxsutawney	US	5	19	
+Puolanka	FI	10i	15	
+Puos d'Alpago	IT	o	13	=puos dalpago
+Pupiales	CO	cv	25	
+Puplinge	CH	kk	15	
+Pupri	IN	3a	24	
+Pupukea	US	4x	19	
+Puqiakeqi	CN	5j	28	
+Puquio	PE	11o	22	
+Pura	PH	1n	20	
+Pura	CH	ej	11	
+Pura	CH	ej	11	=pura ti
+Purac	PH	1n	15	
+Puračić	BA	5p	17	=puracic
+Purāini	IN	3a	27	=puraini
+Puranattukara	IN	14	22	
+Purani	RO	6o	12	
+Pūranpur	IN	13	29	=puranpur
+Puravachcheri	IN	4	18	
+Purbach am Neusiedler See	AT	9m	16	
+Purbalingga	ID	a5	31	
+Purcăreni	RO	c3	13	=purcareni
+Purcăreni	RO	66	13	=purcareni
+Purcell	US	3k	21	
+Purcellville	US	2f	22	
+Purchase	US	c	18	
+Purchena	ES	y	13	
+Purda	PL	a8	12	
+Purdy	US	1y	13	
+Purdy	US	27	11	
+Purechucho	MX	1c	14	
+Purekh	RU	84	14	
+Purén	CL	jg	23	=puren
+Purépero de Echáiz	MX	1c	26	=pureparo de echaiz
+Purépero de Echáiz	MX	1c	26	=purepero de echaiz
+Pureza	BR	5a	22	
+Purfleet-on-Thames	GB	0	19	=purfleet on thames
+Manlio Fabio Altamirano	MX	l	20	=purga
+Pürgen	DE	1	17	=purgen
+Purgstall	AT	2o	16	
+Puri	AO	16b	21	
+Puricay	PH	3v	15	
+Purificación	CO	dk	28	=purificacion
+Purificación	MX	1t	18	=purificacion
+Purihasa	IN	3r	21	
+Purísima	MX	80	14	=purisima
+Purísima Concepción Mayorazgo	MX	7	16	=purisima concepcion mayorazgo
+Purísima de Arista	MX	4n	15	=purisima de arista
+Purísima de Bustos	MX	19	30	=purisima de bustos
+Purísima de Covarrubias	MX	19	12	=purisima de covarrubias
+Purísima de Cubos (La Purísima)	MX	4n	13	=purisima de cubos la purisima
+Purísima de la Concepción	CO	m8	25	=purisima de la concepcion
+Purísima del Progreso	MX	19	14	=purisima del progreso
+Puriton	GB	0	14	
+Purkersdorf	AT	2o	22	
+Purley	GB	0	31	
+Purmerend	NL	5n	32	
+Pūrna	IN	w	28	=purna
+Purne	IN	w	20	
+Puro	PH	22	19	
+Puro Pinget	PH	2y	18	
+Purpe	RU	ph	22	
+Purral	CR	lb	27	
+Purranque	CL	p3	25	
+Purshevo	RU	2v	14	
+Purton	GB	0	17	
+Puruagua	MX	19	16	
+Puruándiro	MX	1c	28	=puruandiro
+Puruarán	MX	1c	20	=puruaran
+Purulhá	GT	19r	20	=purulha
+Purullena	ES	y	15	
+Purushottampur	IN	41	24	
+Purvis	US	4k	16	
+Purwā	IN	13	26	=purwa
+Puryŏng-ŭp	KP	ne	30	=puryong up
+Pusa	MY	cj	24	
+Pusad	IN	w	31	
+Pusaur	IN	4s	18	
+Pușcași	RO	8j	15	=puscasi
+Puschendorf	DE	1	15	
+Pushkin	RU	ld	33	=puschkin
+Pushchino	RU	2v	25	=puschtschino
+Puschwitz	DE	1f	11	
+Pušćine	HR	l9	11	=puscine
+Pushchino	RU	2v	25	=puscino
+Pusey	FR	1j	12	
+Pushcha-Vodytsya	UA	152	17	=pushcha vodytsya
+Pushchino	RU	2v	25	
+Pushkar	IN	2m	26	
+Pushkin	RU	ld	33	
+Pushkino	AZ	28y	29	
+Pushkino	RU	d3	16	
+Pushkino	UA	30	11	
+Pushkinskiye Gory	RU	la	19	
+Pushun	CN	i	26	
+Pusiano	IT	2	12	
+Pusignan	FR	3	17	
+Pusing	MY	bg	20	
+Pushkinskiye Gory	RU	la	19	=puskinskie gory
+Püspökladány	HU	g2	25	=puspokladany
+Pussay	FR	p	14	
+Pusztavám	HU	ds	15	=pusstawam
+Pusta	RO	bl	12	
+Pustá Polom	CZ	5x	13	=pusta polom
+Pusté Úľany	SK	8s	14	=puste ulany
+Pustiana	RO	65	14	
+Pustiměř	CZ	46	14	=pustimer
+Pustomyty	UA	71	23	
+Pustoshka	RU	la	19	=pustoschka
+Pustoshka	RU	la	19	
+Pustoshka	RU	la	19	=pustoska
+Pustoviitove	UA	5h	12	
+Pustunich	MX	4t	15	
+Pushchino	RU	2v	25	=pusxino
+Puszczykowo	PL	4a	22	
+Pusztaföldvár	HU	h9	14	=pusztafoldvar
+Pusztahencse	HU	k0	11	
+Pusztaszabolcs	HU	ds	20	
+Pusztaszer	HU	i7	13	
+Pusztavám	HU	ds	15	=pusztavam
+Puta	AZ	ky	11	
+Putaendo	CL	im	24	
+Puttalam	LK	1pb	29	=putalao
+Putanges-Pont-Écrepin	FR	12	11	=putanges pont ecrepin
+Putao	MM	x4	22	
+Putaruru	NZ	i5	18	
+Putat	PH	23	17	
+Putatan	MY	jd	32	
+Putbus	DE	3n	18	
+Puteaux	FR	p	29	
+Putëvka	RU	dp	17	=putevka
+Puteyets	RU	fs	12	
+Puth	NL	62	14	
+Pūth Kalān	IN	87	33	=puth kalan
+Pūth Khurd	IN	87	22	=puth khurd
+Puthencruz	IN	14	26	
+Puthenvelikara	IN	14	28	
+Puthukkad	IN	14	23	
+Puthukkadai	IN	4	22	
+Puthuppally	IN	14	27	
+Puthuppariyāram	IN	14	27	=puthuppariyaram
+Puthūr	IN	14	25	=puthur
+Putiao	PH	22	15	
+Putignano	IT	2u	26	
+Putyla	UA	3s	18	=putila
+Putina	PE	lp	22	
+Putina	PE	lp	21	
+Putinci	RS	4e	16	
+Putineiu	RO	93	17	
+Putineiu	RO	6o	17	
+Puting Kahoy	PH	1w	18	
+Putinga	BR	18	17	
+Putingkahoy	PH	1w	16	
+Putla Villa de Guerrero	MX	11	23	
+Putlitz	DE	3y	16	
+Putlod	PH	1n	17	
+Putlunichuchut (Vista Hermosa)	MX	m	12	=putlunichuchut vista hermosa
+Putna	RO	5o	18	
+Putnam	US	4z	20	
+Putnam Lake	US	c	17	
+Putney	US	25	16	
+Putnok	HU	9c	22	
+Putol	PH	1w	19	
+Putra Heights	MY	9l	31	
+Putrajaya	MY	2j6	30	
+Putre	CL	1yo	17	
+Puchezh	RU	gy	22	=putschesch
+Puttalam	LK	1pb	29	
+Puttalam	IN	4	23	
+Puttankulam	IN	14	27	
+Puttantura	IN	4	19	
+Puttaparthi	IN	3d	21	
+Puttaparthi	IN	3d	21	=puttaparti
+Putte	BE	d	24	
+Putte	NL	40	17	
+Putten	NL	50	26	
+Püttlingen	DE	dj	26	=puttlingen
+Puttūr	IN	3d	30	=puttur
+Puttūr	IN	26	30	=puttur
+Puțuri	RO	6x	13	=puturi
+Puchezh	RU	gy	22	=putxej
+Putyatino	RU	gj	16	
+Putyla	UA	3s	18	
+Putyvl	UA	e4	25	
+Putzbrunn	DE	1	19	
+Puumala	FI	qs	16	
+Püünsi	EE	kl	12	=puunsi
+Puurs	BE	d	24	
+Pūvalūr	IN	4	21	=puvalur
+Pūvātūparamba	IN	14	27	=puvatuparamba
+Puvirnituq	CA	1p	15	
+Puxcatán	MX	3w	12	=puxcatan
+Puxinanã	BR	42	24	=puxinana
+Puxtla	MX	5m	13	
+Le Puy-en-Velay	FR	3	27	=puy en velay
+Puy-Guillaume	FR	3	16	=puy guillaume
+Puy-l'Évêque	FR	h	15	=puy leveque
+Puyallup	US	1y	29	
+Puygouzon	FR	h	16	
+Puylaurens	FR	h	16	
+Puyloubier	FR	1m	13	
+Puymoyen	FR	a	16	
+Puyo	EC	2io	30	
+Puyoô	FR	a	12	=puyoo
+Puzhakkal	IN	14	21	
+Puzhal	IN	4	28	
+Puzhathi	IN	14	28	
+Puzhaykovo	UA	2p	15	
+Puzi	CN	i	25	
+Puzi	CN	i	21	
+Puzi	CN	7e	13	
+Puçol	ES	2t	25	=puzol
+Pweto	CD	1e2	28	
+Pwllheli	GB	39	18	
+Pya Tha Taik	MM	38	19	
+Pyāla	IN	5t	18	=pyala
+Pyanhirou	CI	10	13	
+Pyaozerskiy	RU	g8	15	
+Pyapon	MM	sv	29	
+Pyatigorskiy	RU	7i	19	
+Pyatikhatka	UA	30	15	
+Pyatnitskoye	RU	gt	19	
+Pyatovskiy	RU	fq	16	
+Pyatryshki	BY	9x	14	
+Pyatykhatky	UA	7z	25	
+P'yatypill'ya	UA	4q	16	=pyatypillya
+Pyawbwe	MM	re	28	
+Pyawbwe Gyi	MM	38	19	
+Pyawbwe Lay	MM	38	18	
+Pychas	RU	ke	17	
+Pyeongchang	KR	u3	22	
+Pyhäjärvi	FI	nw	20	=pyhajarvi
+Pyhäjärvi	FI	h3	18	=pyhajarvi
+Pyhäjoki	FI	h3	16	=pyhajoki
+Pyhäntä	FI	h3	13	=pyhanta
+Pyhäranta	FI	f3	14	=pyharanta
+Pyhäselkä	FI	qk	20	=pyhaselka
+Pyhra	AT	2o	12	
+Pyhtää	FI	10p	19	=pyhtaa
+Pyin Ka Do	MM	38	12	
+Pyin Ma Pin	MM	38	24	
+Pyinmana	MM	1vg	33	
+Pyiterfolvo	UA	2s	14	
+Pýla	CY	nx	13	=pyla
+Pylaía	GR	3o	28	=pylaia
+Pyle	GB	39	24	
+Pylaía	GR	3o	28	=pylea
+Pylí	GR	i3	15	=pyli
+Pýli	GR	ah	14	=pyli
+Pýlos	GR	8g	15	=pylos
+Pylypets	UA	2s	11	
+Pymatuning Central	US	5	15	
+Pymble	AU	2j	23	
+Pyŏksŏng-ŭp	KP	qr	23	=pyoksong up
+Pyra	RU	84	14	
+Pyrbaum	DE	1	19	
+Pyrford	GB	0	19	
+Pyrgetós	GR	ah	13	=pyrgetos
+Pyrgetós	GR	ah	12	=pyrgetos
+Pyrgíon	GR	jb	11	=pyrgion
+Pýrgos	GR	9f	27	=pyrgos
+Pyrgos	CY	vq	13	
+Pýrgos	GR	d0	12	=pyrgos
+Pyryatyn	UA	5h	25	=pyriatyn
+Pyrizhna	UA	2p	12	=pyrijna
+Pyrizhna	UA	2p	12	
+Pyryatyn	UA	5h	25	
+Pyrzyce	PL	99	24	
+Pysarivka	UA	2p	13	
+Pyshma	RU	6h	22	=pyschma
+Pyšely	CZ	3p	15	=pysely
+Pyshchug	RU	lu	17	
+Pyshma	RU	6h	22	
+Pyskowice	PL	2w	25	
+Pysznica	PL	3l	16	
+Pyt-Yakh	RU	fg	29	=pyt yakh
+Pytalovo	RU	la	20	
+Pytalovo	RU	la	20	=pytalowo
+Pythagóreio	GR	jb	21	=pythagoreio
+Pythagóreio	GR	jb	21	=pythagorion
+Pyu	MM	tw	29	
+Pyzdry	PL	4a	17	
+Qabala	AZ	1pv	27	
+Qabalān	PS	2d	20	=qabalan
+Qabaqçöl	AZ	1yx	12	=qabaqcol
+Qabāţīyah	PS	2d	25	=qabatiyah
+Qabbāsīn	SY	rx	23	=qabbasin
+Qabilanbek	KZ	mm	20	
+Qabqa	CN	ly	29	
+Qabula	PK	z	30	
+Qacha’s Nek	LS	2j7	30	=qachas nek
+Qāderābād	IR	5l	24	=qaderabad
+Qadian	IN	z	26	
+Qadīmābād	IR	fl	13	=qadimabad
+Qā’emīyeh	IR	5l	27	=qaemiyeh
+Qā’en	IR	rr	30	=qaen
+Qafëmal	AL	13i	13	=qafemal
+Qaffīn	PS	2d	21	=qaffin
+Qafqafā	JO	17r	18	=qafqafa
+Qahā	EG	138	28	=qaha
+Qahderījān	IR	5u	27	=qahderijan
+Qahjāvarestān	IR	5u	22	=qahjavarestan
+Qahrīzjān	IR	5u	14	=qahrizjan
+Qahurt	CN	5j	16	
+Qaisumah	SA	9q	25	
+Qal‘ah-ye Shahr	AF	1c1	21	=qal ah ye shahr
+Qal‘at Şāliḩ	IQ	1uo	30	=qal at salih
+Qal‘eh Bīn	IR	8n	13	=qal eh bin
+Qal‘eh Jīq	IR	5c	14	=qal eh jiq
+Qal‘eh Now	IR	5l	13	=qal eh now
+Qal‘eh Now Khāleseh	IR	6s	19	=qal eh now khaleseh
+Qal‘eh Sheykh	IR	6s	16	=qal eh sheykh
+Qal‘eh-ye Ḩoseynīyeh	IR	m4	15	=qal eh ye hoseyniyeh
+Qal‘eh-ye Nāz̧er	IR	5u	12	=qal eh ye nazer
+Qal‘eh-ye Shīān	IR	qf	14	=qal eh ye shian
+Qala	AZ	ky	16	
+Qala	MT	2cq	14	
+Qala i Naw	AF	1yu	25	
+Qalaikhumb	TJ	1dz	14	
+Qalandiyā	PS	2d	12	=qalandiya
+Qalansīyah	YE	26g	18	=qalansiyah
+Qalansuwa	IL	7u	25	
+Qalaqayın	AZ	25k	21	=qalaqayin
+Qalāt	AF	2o3	27	=qalat
+Qalāt	IR	5l	18	=qalat
+Qalāt	IR	5l	18	=qalat
+Qalqas	PS	2d	12	
+Qalqīlyah	PS	2d	29	=qalqilyah
+Baker Lake	CA	um	14	=qamanituaq
+Kambar	PK	72	32	=qambar
+Qamdo	CN	oo	33	
+Qamīnis	LY	1hd	21	=qaminis
+Qamşar	IR	5u	17	=qamsar
+Qâna	LB	193	22	=qana
+Qanavāt	IR	1fu	23	=qanavat
+Qanawāt	SY	1c9	21	=qanawat
+Qandala	SO	16t	25	
+Qandax	AZ	1lq	13	
+Qandhār	IR	5c	13	=qandhar
+Qandūlah	LY	11i	21	=qandulah
+Qānqarmeh	IR	cq	15	=qanqarmeh
+Qaqortoq	GL	1u0	21	
+Qarabalyq	KZ	rb	22	
+Qaraçala	AZ	25s	18	=qaracala
+Qaraçuxur	AZ	ky	32	=qaracuxur
+Qārah	SY	ok	25	=qarah
+Qarah Bābā	IR	5c	16	=qarah baba
+Qarah Bāgh	AF	12g	24	=qarah bagh
+Qarah Chopoq	IR	5c	19	
+Qarah Moşallá	IR	sj	12	=qarah mosalla
+Qarah Qāshlī	IR	cq	16	=qarah qashli
+Qarah Ẕīā’ od Dīn	IR	ae	28	=qarah zia od din
+Qarājeh-ye Feyẕollāh	IR	5c	14	=qarajeh ye feyzollah
+Qaramanlı	AZ	27d	15	=qaramanli
+Qaraqash	CN	5j	31	
+Qarasu	CN	5j	31	
+Qarātlū	IR	5c	12	=qaratlu
+Qarāwat Banī Ḩasan	PS	2d	17	=qarawat bani hasan
+Qarāwat Banī Zayd	PS	2d	16	=qarawat bani zayd
+Qarāwul	AF	1ee	26	=qarawul
+Qaraxanlı	AZ	1cg	17	=qaraxanli
+Garayeri	AZ	1kj	20	=qarayeri
+Qarazhal	KZ	1ck	24	
+Qarchī Gak	AF	1d2	21	=qarchi gak
+Qareh Chāl	IR	5c	15	=qareh chal
+Qareh Kheẕer	IR	5c	14	=qareh khezer
+Qarek	CN	5j	27	
+Qarnābād	IR	cq	14	=qarnabad
+Qarne Shomeron	PS	2d	21	
+Qarqaraly	KZ	jk	21	
+Qarqīn	AF	1to	25	=qarqin
+Qarqūzah	LY	19p	25	=qarquzah
+Qarsaqbay	KZ	1ck	13	
+Qaryat al Bayyāḑah	LY	1gy	19	=qaryat al bayyadah
+Qaryat al Qī‘ān	LY	15i	17	=qaryat al qi an
+Qaryat Sulūq	LY	1hd	25	=qaryat suluq
+Qaryat ‘Umar al Mukhtār	LY	11i	21	=qaryat umar al mukhtar
+Qaryūt	PS	2d	15	=qaryut
+Qāsemābād-e Gorjī	IR	j4	14	=qasemabad e gorji
+Qāsemābād-e Kūchak	IR	j4	14	=qasemabad e kuchak
+Qāsemābād-e Soflá	IR	8n	16	=qasemabad e sofla
+Qashar	KZ	rb	22	
+Qasigiannguit	GL	251	11	
+Qasr Abu Hadi	LY	1xd	19	=qasr abou hadi
+Qasr Abu Hadi	LY	1xd	19	
+Qaşr al Farāfirah	EG	1jt	19	=qasr al farafirah
+Qaşr al Qarabūllī	LY	1gg	30	=qasr al qarabulli
+Qaşr-e Qand	IR	bu	28	=qasr e qand
+Qaşr-e Shīrīn	IR	qf	26	=qasr e shirin
+Qaşr Khiyār	LY	1gg	24	=qasr khiyar
+Qaşr Lībiyā	LY	11i	20	=qasr libiya
+Qaţanā	SY	ok	26	=qatana
+Qaţanah	PS	2d	20	=qatanah
+Katzrin	IL		20	=qatsrin
+Qax	AZ	1pw	27	
+Qax İngiloy	AZ	1pw	16	=qax ingiloy
+Qaxbaş	AZ	1pw	16	=qaxbas
+Qayah Bāshī	IR	5c	13	=qayah bashi
+Qayah Bāshī	IR	5c	13	=qayah bashi ye bozorg
+Qayroqqum	TJ	ks	30	
+Qazānchī	IR	qf	16	=qazanchi
+Gazakh	AZ	250	29	=qazax
+Qāẕī Jahān	IR	5c	17	=qazi jahan
+Qāẕīān Bālā Maḩalleh	IR	8n	16	=qazian bala mahalleh
+Qāzigund	IN	6n	22	=qazigund
+Qebchāq	IR	6s	15	=qebchaq
+Qedar	PS	2d	13	
+Qedumim	PS	2d	18	
+Qendër Skrapar	AL	ie	15	=qender skrapar
+Qereshnik	AL	ie	11	
+Caesarea	IL	g1	19	=qesarya
+Qeshlāq	IR	5l	11	=qeshlaq
+Qeshlāq Ākhūnd	IR	5c	18	=qeshlaq akhund
+Qeshlāq-e Charkhlū	IR	fl	12	=qeshlaq e charkhlu
+Qeshlāq-e Chelqā’ī	IR	5c	17	=qeshlaq e chelqai
+Qeshlāq-e Jītū	IR	6s	21	=qeshlaq e jitu
+Qeshlāq-e Malārd	IR	6s	19	=qeshlaq e malard
+Qeshlāq-e Pā’īn	IR	6s	20	=qeshlaq e pain
+Qeshm	IR	am	27	
+Qey‘araq	IR	5c	15	=qey araq
+Qia'erbage	CN	5j	23	=qiaerbage
+Qiagai	CN	20	17	
+Qīāmdasht	IR	6s	28	=qiamdasht
+Qiancheng	CN	7e	22	
+Qiandengyingcun	CN	54	18	
+Qianhai Bay Area	CN	4i	24	
+Qianhu	CN	20	25	
+Qianliu	CN	76	30	
+Qiantang	CN	i	31	
+Qiaogu	CN	7f	16	
+Qiaoguan	CN	54	32	
+Qiaojiang	CN	7e	17	
+Qiaotou	CN	20	26	
+Qiaotou	CN	20	23	
+Qiaotou	CN	i	21	
+Qiaotou Community	CN	4i	20	
+Qiaozi	CN	i	21	
+Qibah	SA	qz	23	
+Qibray	UZ	pe	27	
+Qibu	CN	7c	16	
+Qibyah	PS	2d	18	
+Qīdar	IR	m4	28	=qidar
+Qidron	IL	7u	13	
+Qidu	CN	7c	21	
+Qiemo	CN	5j	25	
+Qifţ	EG	zb	26	=qift
+Qigang	CN	4i	15	
+Qihama	CN	20	19	
+Qilian	CN	ly	26	
+Qillīn	EG	x5	30	=qillin
+Qilong	CN	i	20	
+Qilong	CN	4i	12	
+Qimeng	CN	96	12	
+Qina	CN	76	28	
+Qincheng	CN	l4	33	
+Qing’an	CN	5w	30	=qingan
+Qingfeng	CN	i	25	
+Qingfu	CN	be	30	
+Qinggang	CN	i	32	
+Qinggang	CN	ac	31	
+Qingguang	CN	7f	21	
+Qingjiang	CN	i	22	
+Qingjiangqiao	CN	7e	11	
+Qinglang	CN	96	16	
+Qinglian	CN	i	27	
+Qingliu	CN	i	22	
+Qinglong	CN	i	24	
+Qinglong	CN	i	22	
+Qinglong	CN	i	22	
+Qingnian	CN	i	26	
+Qingping	CN	i	26	
+Qingquan	CN	e1	32	
+Qingquan	CN	i	19	
+Qingshancun	CN	54	15	
+Qingshanquan	CN	5w	29	
+Qingsheng	CN	i	23	
+Qingshizui	CN	ly	27	
+Qingshui	CN	76	24	
+Qingshuping	CN	7e	31	
+Qingxi	CN	i	27	
+Qingxi	CN	7e	14	
+Qingxichang	CN	i	30	
+Qingyang	CN	54	31	
+Qingyang	CN	i	24	
+Qingyuan	CN	i	21	
+Qinnan	CN	5w	30	
+Qinting	CN	20	23	
+Qionghu	CN	7e	31	
+Qiongkulecun	CN	5j	19	
+Qiongshan	CN	k3	32	
+Qipan	CN	5w	31	
+Qīr	IR	5l	26	=qir
+Qīr Moāv	JO	1b1	26	=qir moav
+Qīrah	LY	1go	20	=qirah
+Qīrah	PS	2d	12	=qirah
+Garaaghajli	AZ	1kj	13	=qirmizi samux
+Qirnādah	LY	11i	18	=qirnadah
+Qiryat Ata	IL	g1	30	
+Qiryat Bialik	IL	g1	29	
+Qiryat Shmona	IL	6b	26	=qiryat chemona
+Qiryat ‘Eqron	IL	7u	22	=qiryat eqron
+Qiryat HaYovel	IL	l3	26	
+Qiryat Mal’akhi	IL	9e	26	=qiryat malaji
+Qiryat Mal’akhi	IL	9e	26	=qiryat malakhi
+Qiryat Motsqin	IL	g1	29	
+Qiryat Shmona	IL	6b	26	
+Qiryat Tiv‘on	IL	g1	25	=qiryat tiv on
+Qiryat Shmona	IL	6b	26	=qiryat xemona
+Qiryat Yam	IL	g1	29	
+Qiryat Ye‘arim	IL	l3	20	=qiryat ye arim
+Qisha	CN	f8	29	
+Qishan	CN	io	30	
+Qishan	CN	5w	30	
+Qishan	CN	20	24	
+Qitang	CN	i	26	
+Qiuji	CN	5w	32	
+Qiushan	CN	20	22	
+Qixing	CN	i	21	
+Qizilcha	UZ	1f8	17	
+Gizilhajili	AZ	1nb	21	=qizilhacili
+Qiziltepa	UZ	1f8	23	
+Qo‘rg‘ontepa	UZ	s0	28	=qo rg ontepa
+Gobu	AZ	wh	25	=qobu
+Gobustan	AZ	2j8	26	=qobustan
+Qobustan	AZ	ky	23	
+Qogham	KZ	mm	15	
+Qonce	ZA	6t	33	
+Qongkur	CN	5j	23	
+Qorasuv	UZ	s0	28	
+Qormi	MT	2j9	28	
+Qorof	ET	on	28	
+Qoroq	IR	64	22	
+Qoroq	IR	cq	20	
+Qorovulbozor	UZ	ya	22	
+Qorqī-ye Soflá	IR	7k	23	=qorqi ye sofla
+Qorqorī	IR	bu	12	=qorqori
+Qorūq	IR	8n	12	=qoruq
+Qorveh	IR	mx	33	
+Qorveh-ye Dargazīn	IR	d1	22	=qorveh ye dargazin
+Qoryooley	SO	1oe	31	
+Qo’shko’pir	UZ	1co	25	=qoshkopir
+Qoţbābād	IR	5l	21	=qotbabad
+Al Qunayţirah	SY	1px	32	=qouneitra
+Govlar	AZ	1cg	24	=qovlar
+Qquea	PE	gf	17	
+Qrendi	MT	2cr	20	
+Quaderni	IT	o	13	
+Quadra	BR	u	17	
+Quadrelle	IT	17	14	
+Quadrivio	IT	17	20	
+Quaëdypre	FR	b	12	=quaedypre
+Quail Creek	US	9	13	
+Quail Ridge	US	k	11	
+Quakenbrück	DE	j	23	=quakenbruck
+Quakertown	US	5	21	
+Qualiano	IT	17	26	
+Qualicum Beach	CA	4d	22	
+Quamila	MX	m	11	
+Quán Hành	VN	uj	20	=quan hanh
+Quán Hàu	VN	un	29	=quan hau
+Quanah	US	9	16	
+Quang Lộc	VN	hb	20	=quang loc
+Quang Minh	VN	bm	26	
+Quảng Nhâm	VN	qv	18	=quang nham
+Quảng Phú	VN	t3	28	=quang phu
+Quankou	CN	ly	25	
+Qu’ao	CN	20	16	=quao
+Quaraí	BR	18	26	=quarai
+Quarante	FR	h	13	
+Quarantoli	IT	1e	11	
+Quarata	IT	29	12	
+Quaregna	IT	15	12	
+Quaregnon	BE	g	25	
+Quargnento	IT	15	11	
+Quarnbek	DE	1x	14	
+Quarona	IT	15	17	
+Quarouble	FR	b	17	
+Quarrata	IT	29	22	
+Quarry Bay	HK	dr	23	
+Quarryville	US	5	16	
+Quarryville	CA	5v	11	
+Quart	IT	m5	16	
+Quart de Poblet	ES	2t	26	
+Quart d'Onyar	ES	2q	17	=quart donyar
+Quartel Geral	BR	f	17	
+Quartell	ES	2t	13	
+Quarten	CH	br	16	
+Quartesana	IT	1e	11	
+Quartiano	IT	2	13	
+Quartier d’Orléans	MF		17	=quartier dorleans
+Quartier Militaire	MU	12w	24	
+Quartier Morin	HT	p9	12	
+Quarto	IT	17	28	
+Quarto Centenário	BR	1v	18	=quarto centenario
+Quarto d'Altino	IT	o	19	=quarto daltino
+Quarto Inferiore	IT	1e	13	
+Quartu Sant'Elena	IT	37	31	=quartu santelena
+Quartucciu	IT	37	23	
+Quartz Hill	US	6	22	
+Quartzsite	US	4h	17	
+Quatá	BR	u	23	=quata
+Quatiguá	BR	1v	21	=quatigua
+Quatipuru	BR	68	24	
+Quatis	BR	7t	24	
+Quatre Bornes	MU	1fs	32	
+Quatre Cocos	MU	q6	19	
+Quatre Soeurs	MU	q6	17	
+Quatretonda	ES	2t	15	
+Quatro Barras	BR	1v	26	
+Quatro Irmãos	BR	18	13	=quatro irmaos
+Quatro Pontes	BR	1v	18	
+Quattordio	IT	15	12	
+Quattro Castella	IT	1e	16	
+Quattro Strade	IT	2	14	
+Quattro Strade	IT	29	12	
+Quattro Strade	IT	29	12	
+Quattromiglia	IT	2k	26	
+Quba	AZ	253	30	
+Qubadlı	AZ	2ja	24	=qubadli
+Qubo Saeed Khan	PK	72	33	
+Quchi	CN	i	23	
+Qūdejān	IR	5u	13	=qudejan
+Queanbeyan	AU	2j	20	
+Quebo	GW	1xk	20	
+Quebracho	UY	1bl	16	
+Quebrada	PR	1sh	12	
+Quebrada Bonita Adentro	PA	od	15	
+Quebrada de Arena	HN	ns	16	
+Quebrada Larga	HN	ma	12	
+Quebrada Seca	HN	e7	15	
+Quebradas	HN	gh	13	
+Quebradillas	PR	1w6	23	
+Quebrangulo	BR	8l	23	
+Quebrantadero	MX	5m	15	
+Québriac	FR	s	12	=quebriac
+Quetchehueca	MX	6d	16	=quechehueca
+Quecholac	MX	m	23	
+Quechulac	MX	m	14	
+Quechultenango	MX	1l	20	
+Quedas do Iguaçu	BR	1v	27	=quedas do iguacu
+Quédillac	FR	s	11	=quedillac
+Quedlinburg	DE	2b	26	=quedlimburgo
+Quedlinburg	DE	2b	26	=quedlinbourg
+Quedlinburg	DE	2b	26	
+Queen Anne	US	24	12	
+Queen City	US	9	13	
+Queen Creek	US	4h	28	
+Queen Victoria	MU	q6	16	
+Queenborough	GB	0	17	
+Queenland	US	24	14	
+Queen's Terrace	HK	yd	16	=queens terrace
+Queensbury	US	c	28	
+Queensbury	GB	0	21	
+Queenscliff	AU	4w	12	
+Queensdale	ZA	6t	25	
+Queensferry	GB	16	21	
+Queenstown	AU	fx	14	
+Queenswood Heights	CA	2g	23	
+Queidersbach	DE	q	16	
+Queijas	PT	74	21	
+Queimada Guincho	CV	1uy	12	
+Queimada Nova	BR	48	21	
+Queimadas	BR	42	29	
+Queimadas	BR	1o	26	
+Queiroz	BR	u	17	
+Queis	DE	2b	13	
+Quel	ES	j8	14	
+Quelaines-Saint-Gault	FR	t	14	=quelaines saint gault
+Quelaines-Saint-Gault	FR	t	14	=quelaines st gault
+Quelele	GW	1d7	27	
+Quelfes	PT	e8	25	
+Quellendorf	DE	2b	11	
+Quellón	CL	p3	26	=quellon
+Quelové	MX	11	11	=quelove
+Queluz	BR	u	22	
+Queluzito	BR	f	14	
+Quem-Quem	BR	f	14	=quem quem
+Quemado de Güines	CU	q1	24	=quemado de guines
+Quéménéven	FR	s	12	=quemeneven
+Quemper-Guézennec	FR	s	11	=quemper guezennec
+Quemú Quemú	AR	hz	19	=quemu quemu
+Quenast	BE	g	17	
+Quend	FR	b	12	
+Queniborough	GB	0	15	
+Quéntar	ES	y	11	=quentar
+Quepem	IN	ar	24	
+Quepos	CR	w1	22	
+Quer	ES	36	11	
+Quercianella	IT	29	11	
+Querecotillo	PE	ka	26	
+Querência	BR	6l	25	=querencia
+Querência do Norte	BR	1v	23	=querencia do norte
+Queréndaro	MX	1c	23	=querendaro
+Querendas	MX	1l	13	
+Querétaro	MX	v	15	=queretaro
+Querfurt	DE	2b	22	
+Quern	DE	1x	12	
+Quero	IT	o	14	
+Quero	ES	36	12	
+Querobabi	MX	6d	14	
+Queromarca	PE	gf	17	
+Querqueville	FR	12	19	
+Querrien	FR	s	14	
+Quesada	CR	oa	27	
+Quesada	ES	y	20	
+Quesada	GT	sc	16	
+Quesería	MX	ip	21	=queseria
+Quesnel	CA	4d	22	
+Quesnoy-sur-Deûle	FR	b	20	=quesnoy sur deule
+Quessoy	FR	s	17	
+Questa	US	69	14	
+Questelles	VC	w3	12	
+Questembert	FR	s	20	
+Quetame	CO	8v	14	
+Quetchehueca	MX	6d	16	
+Quetigny	FR	1j	22	
+Quettehou	FR	12	13	
+Quettreville-sur-Sienne	FR	12	12	=quettreville sur sienne
+Quetzalapa	MX	1l	13	
+Quetzalapa	MX	7	11	
+Queue-du-Bois	BE	g	15	=queue du bois
+Queula	IN	ar	20	
+Quevaucamps	BE	g	17	
+Quevauvillers	FR	b	11	
+Quevedos	BR	18	15	
+Quéven	FR	s	22	=queven
+Quévert	FR	s	17	=quevert
+Quévy-le-Petit	BE	g	21	=quevy le petit
+Quezailica	HN	k2	12	
+Quezalguaque	NI	vp	15	
+Quezaltepeque	SV	153	27	
+Quezaltepeque	GT	107	19	
+Quezon	PH	1n	25	
+Quezon	PH	1h	23	
+Quezon	PH	43	22	
+Quezon	PH	3z	21	
+Quezon	PH	1w	20	
+Quezon	PH	43	19	
+Quezon	PH	22	15	
+Qufu	CN	54	32	
+Qugaona	CN	20	23	
+Quiage	AO	lr	19	
+Quiamoloapan	MX	l	13	
+Santiago Quiavicuzas	MX	11	13	=quiavicusas
+Quibal	PH	43	15	
+Quibala	AO	ue	27	
+Quibaxe	AO	lr	21	
+Quiberon	FR	s	19	
+Quíbor	VE	181	31	=quibor
+Quicabo	AO	lr	22	
+Quickborn	DE	1x	25	
+Quicunzo	AO	lr	24	
+Quiers-sur-Bézonde	FR	1d	11	=quiers sur bezonde
+Quierschied	DE	dj	24	
+Quiévrain	BE	g	20	=quievrain
+Quiévrechain	FR	b	20	=quievrechain
+Quiévy	FR	b	14	=quievy
+Kiganjo	KE	131	18	=quiganjo
+Quiindy	PY	10w	19	
+Quijingue	BR	1o	27	
+Quijorna	ES	70	15	
+Quilá	MX	45	19	=quila
+Quilaco	CL	j5	17	
+Quilahuani	PE	161	17	
+Quilalí	NI	18m	24	=quilali
+Quilenda	AO	ue	24	
+Quillan	FR	h	17	=quilhan
+Quiliano	IT	77	16	
+Quiling	PH	2y	17	
+Quilino	AR	5g	18	
+Quillabamba	PE	gf	26	
+Quillan	FR	h	17	
+Quillebeuf-sur-Seine	FR	12	11	=quillebeuf sur seine
+Quilleco	CL	j5	14	
+Quillón	CL	td	25	=quillon
+Quillota	CL	im	32	
+Quilly	FR	t	11	
+Quilmaná	PE	jl	20	=quilmana
+Quilo-quilo	PH	1w	20	=quilo quilo
+Quilombo	BR	2n	22	
+Quimbaya	CO	zc	29	
+Quime	BO	ep	15	
+Quimiac	FR	t	14	
+Quimichis	MX	7d	17	
+Quimilí	AR	px	23	=quimili
+Quimistán	HN	fm	29	=quimistan
+Quimoh	IN	6n	23	
+Quimper	FR	s	32	
+Quimperlé	FR	s	23	=quimperle
+Quinabigan	PH	3z	16	
+Quinagaringan	PH	1h	15	
+Quinapundan	PH	3m	17	
+Quinarayan	PH	2y	15	
+Quincampoix	FR	12	16	
+Quinceo	MX	1c	16	
+Quincey	FR	1j	11	
+Quinchía	CO	ti	29	=quinchia
+Quincié-en-Beaujolais	FR	3	12	=quincie en beaujolais
+Quincieux	FR	3	16	
+Quincinetto	IT	15	11	
+Quinicuena	MX	11	11	=quincuana
+Quincy	US	1g	33	
+Quincy	US	n	30	
+Quincy	US	k	22	
+Quincy	US	1y	21	
+Quincy	US	6	15	
+Quincy	US	1k	13	
+Quincy-sous-Sénart	FR	p	21	=quincy sous senart
+Quincy-Voisins	FR	p	19	=quincy voisins
+Quindalup	AU	8d	12	
+Quindici	IT	17	14	
+Quinebaug	US	4z	12	
+Quingey	FR	1j	11	
+Quinhámel	GW	1s8	24	=quinhamel
+Quinicuena	MX	11	11	
+Quinipot	PH	6i	17	
+Quinlan	US	9	13	
+Quinnesec	US	1k	12	
+Quinns Rocks	AU	8d	21	
+Quinsac	FR	a	14	
+Quinssaines	FR	3	11	
+Quinta de Santo António	PT	gk	19	=quinta de santo antonio
+Quinta de Tilcoco	CL	mh	21	
+Quinta del Cedro	MX	91	19	
+Quinta do Anjo	PT	gk	22	
+Quinta Do Conde	PT	gk	26	
+Quinta do Gato	PT	c9	21	
+Quinta do Sol	BR	1v	19	
+Quintana	BR	u	20	
+Quintana de la Serena	ES	56	19	
+Quintana del Castillo	ES	3e	11	
+Quintana Roo	MX	v	12	
+Quintanar de la Orden	ES	36	23	
+Quintanar de la Sierra	ES	3e	14	
+Quintanar del Rey	ES	36	21	
+Quintanilla de Onésimo	ES	3e	12	=quintanilla de onesimo
+Quinte West	CA	2g	29	
+Quintenas	FR	3	12	
+El Quiteño	PA	dy	12	=quinteno
+Quintero	CL	im	26	
+Quintero	MX	98	13	
+Quintin	FR	s	16	
+Quintín Arauz	MX	3w	19	=quintin arau
+Quintín Arauz	MX	3w	19	=quintin arauz
+Quinto	ES	82	14	
+Quinto Barrio (Ejido Cahuacán)	MX	7	19	=quinto barrio ejido cahuacan
+Quinto di Treviso	IT	o	20	
+Quinto Vicentino	IT	o	14	
+Quinton	US	3k	11	
+Quinton Heights	CA	5v	13	
+Quintong	PH	2y	16	
+Quinzano d'Oglio	IT	2	20	=quinzano doglio
+Quinze de Novembro	BR	18	18	
+Quinze-Vingts	FR	p	27	=quinze vingts
+Chios	GR	jb	27	=quios
+Quípama	CO	ak	18	=quipama
+Quipapá	BR	52	25	=quipapa
+Quipile	CO	8v	15	
+Quipot	PH	1w	17	
+Quipot	PH	1h	16	
+Quipot	PH	1w	16	
+Quipungo	AO	14x	26	
+Quiriego	MX	6d	12	
+Quirihue	CL	td	22	
+Quirindi	AU	2j	17	
+Quirinópolis	BR	3j	26	=quirinopolis
+Quiroga	MX	1c	25	
+Quiroga	ES	4b	18	
+Quirós	AR	hn	12	=quiros
+Quiruvilca	PE	lv	22	
+Quisao	PH	1w	22	
+Quismondo	ES	36	13	
+Quispamsis	CA	5v	25	
+Quisqueya	DO	1fz	25	
+Quissac	FR	h	15	
+Quissamã	BR	7t	26	=quissama
+Quissecula	AO	ue	32	
+Quissico	MZ	12k	23	
+Quistello	IT	2	17	
+Quistinic	FR	s	12	
+Quitandinha	BR	1v	25	
+Quitang	PH	22	14	
+Quiterianópolis	BR	4y	25	=quiterianopolis
+Quitilipi	AR	e6	29	
+Quitman	US	25	18	
+Quitman	US	4k	16	
+Quitman	US	9	15	
+Quitupan	MX	1t	14	
+Quivicán	CU	yz	24	=quivican
+Quixabá	BR	52	20	=quixaba
+Quixaba	BR	42	14	
+Quixabeira	BR	1o	22	
+Quixadá	BR	4y	32	=quixada
+Quixelô	BR	4y	24	=quixelo
+Quixeramobim	BR	4y	32	
+Quixeré	BR	4y	26	=quixere
+Quixico	AO	lr	24	
+Qukou	CN	i	24	
+Qūlonjī	IR	ae	19	=qulonji
+Qulsary	KZ	v2	30	
+Qulukay	CN	5j	22	
+Qumaym	JO	mc	19	
+Qumbu	ZA	6t	19	
+Al Qunayţirah	SY	1px	32	=quneitra
+Qŭnghirot	UZ	10m	32	=qunghirot
+Qunli	CN	i	22	
+Quorn	AU	7y	12	
+Quorndon	GB	0	19	
+Qurayyāt	OM	1p0	31	=qurayyat
+Qūrchī Bāshī	IR	di	13	=qurchi bashi
+Qūrūjān	IR	5c	15	=qurijan
+Qūrūjān	IR	5c	15	=qurujan
+Qūrūq	IR	ae	13	=quruq
+Quruqsoy	TJ	ks	17	
+Qūş	EG	zb	32	=qus
+Qusar	AZ	255	28	
+Qushi	CN	76	29	
+Qushui	CN	i	22	
+Qūşīn	PS	2d	14	=qusin
+Qusmuryn	KZ	rb	21	
+Quşrah	PS	2d	18	=qusrah
+Quthing	LS	1w7	32	
+Quţūr	EG	17k	28	=qutur
+Quva	UZ	r5	30	
+Quvasoy	UZ	r5	34	
+Quwa	CN	20	18	
+Quwaysinā	EG	12x	31	=quwaysina
+Quwaysinā	EG	12x	31	=quweisna
+Quxu	CN	oo	29	
+Quỳnh Lôi	VN	bm	24	=quynh loi
+Guzanli	AZ	1y7	17	=quzanli
+Quzhang	CN	f8	23	
+R.S. Pora	IN	6n	24	=r s pora
+Ra-ngae	TH	1jr	25	=ra ngae
+Raab	AT	4l	13	
+Raaba	AT	5r	15	
+Eschershausen	DE	j	17	=raabestadt eschershausen
+Raahe	FI	h3	26	
+Rääkkylä	FI	qk	14	=raakkyla
+Raalte	NL	d2	25	
+Raam	NL	40	16	
+Raamsdonk	NL	40	14	
+Raamsdonksveer	NL	40	20	
+Ra'anana	IL	7u	32	=raanana
+Raasiku	EE	kl	19	
+Raaswater	ZA	hl	17	
+Rābā	PS	2d	16	=raba
+Raba Wyżna	PL	28	18	=raba wyzna
+Rabac	HR	nc	12	
+Rábade	ES	4b	13	=rabade
+Răbăgani	RO	6q	16	=rabagani
+Rabah	NG	13o	22	
+Ribérac	FR	a	18	=rabairac
+Rábapatona	HU	g0	15	=rabapatona
+Rabastens	FR	h	18	
+Rabastens-de-Bigorre	FR	h	13	=rabastens de bigorre
+Rabat	MT	2cy	23	
+Rabaul	PG	20p	21	
+Ar Rabbah	JO	10l	18	=rabba
+Ar Rabbah	JO	10l	18	=rabbat moab
+Rabbi Fonti	IT	4v	13	
+Rabča	SK	ai	19	=rabca
+Raben Steinfeld	DE	3n	12	
+Rabenau	DE	1z	19	
+Rabenau	DE	1f	18	
+Rabensburg	AT	2o	11	
+Rābigh	SA	vv	31	=rabigh
+Rabil	CV	1s9	13	
+Rabinal	GT	19r	25	
+Rąbino	PL	99	11	=rabino
+Rabka-Zdrój	PL	28	23	=rabka zdroj
+Rabkavi	IN	26	32	
+Rabkavi-Banhatti	IN	26	32	=rabkavi banhatti
+Rablà	IT	4v	13	=rabla
+Rablà	IT	4v	13	=rabland
+Rabo de Peixe	PT	f5	21	
+Rabocheostrovsk	RU	g8	16	
+Rābor	IR	cs	24	=rabor
+Rabotki	RU	84	15	
+Rābūd	PS	2d	15	=rabud
+Rabuor	KE	1ap	16	
+Rabūpura	IN	13	24	=rabupura
+Rabwah	PK	z	31	
+Răcăciuni	RO	65	22	=racaciuni
+Racale	IT	2u	22	
+Rácalmás	HU	ds	18	=racalmas
+Racalmuto	IT	1r	20	
+Răcari	RO	5s	21	=racari
+Răcarii de Sus	RO	6x	12	=racarii de sus
+Răcăşdia	RO	9z	16	=racasdia
+Răcăuți	RO	65	12	=racauti
+Racconigi	IT	15	22	
+Rače	SI	1v3	20	=race
+Race Course	JM	176	16	
+Raceland	US	35	22	
+Raceland	US	3g	15	
+Rạch Gốc	VN	s3	23	=rach goc
+Rachelu	RO	d5	11	
+Râches	FR	b	16	=raches
+Rachieri	RO	5d	12	
+Răchita	RO	7w	12	=rachita
+Răchiteni	RO	5q	15	=rachiteni
+Răchiţi	RO	7l	19	=rachiti
+Răchitoasa	RO	65	20	=rachitoasa
+Răchitova	RO	bx	14	=rachitova
+Rakhiv	UA	2s	25	=rachiw
+Rashkiv	UA	3s	12	=rachkiv
+Raciąż	PL	3t	18	=raciaz
+Raciążek	PL	8o	13	=raciazek
+Racibórz	PL	2w	31	=raciborz
+Račice-Pístovice	CZ	46	13	=racice pistovice
+Racine	US	1q	33	
+Racines	IT	4v	18	
+Racines - Ratschings	IT	4v	18	=racines ratschings
+Râciu	RO	7q	18	=raciu
+Raciu	RO	5s	14	
+Räckelwitz	DE	1f	12	=rackelwitz
+Ráckeresztúr	HU	ds	16	=rackeresztur
+Ráckeve	HU	6r	23	=rackeve
+Rackheath	GB	0	13	
+Rackwitz	DE	1f	16	
+Racławice	PL	28	13	=raclawice
+Racławice	PL	3l	12	=raclawice
+Racławice Śląskie	PL	9r	13	=raclawice slaskie
+Răcoasa	RO	8z	18	=racoasa
+Racoș	RO	c3	17	=racos
+Racour	BE	g	12	
+Racova	RO	65	18	
+Racoviţa	RO	7w	18	=racovita
+Racoviţa	RO	bt	17	=racovita
+Racoviţa	RO	8y	15	=racovita
+Racoviţa	RO	df	14	=racovita
+Racovița	RO	66	13	=racovita
+Racovița	RO	5s	12	=racovita
+Racoviţeni	RO	78	14	=racoviteni
+Racquinghem	FR	b	15	
+Racu	RO	al	13	
+Raczki	PL	cd	15	
+Rączna	PL	28	14	=raczna
+Rada Tilly	AR	pn	20	
+Rădăşeni	RO	5o	19	=radaseni
+Radaškovičy	BY	9x	20	=radaskovicy
+Radaur	IN	5t	24	
+Rădăuți	RO	5o	27	=radauti
+Rădăuți	RO	5o	27	=radautz
+Radbruch	DE	j	14	
+Radcha	UA	9o	16	
+Radchenko	RU	d6	14	
+Radcliff	US	3g	26	
+Radcliffe	GB	0	27	
+Radcliffe on Trent	GB	0	21	
+Raddestorf	DE	j	15	
+Raddusa	IT	1r	17	
+Radeberg	DE	1f	25	
+Radebeul	DE	1f	28	
+Radeburg	DE	1f	21	
+Radeče	SI	2gv	19	=radece
+Radegast	DE	2b	12	
+Rādekān	IR	fl	15	=radekan
+Radekhiv	UA	71	23	
+Radelfingen	CH	5z	12	
+Radenci	SI	2gw	19	
+Rădeni	RO	75	13	=radeni
+Rădeni	RO	7l	11	=radeni
+Radenka	RS	67	13	
+Radenković	RS	4e	11	=radenkovic
+Radens’k	UA	7n	18	=radensk
+Radenthein	AT	cg	14	
+Radès	TN	14a	31	=rades
+Rădești	RO	9w	14	=radesti
+Rădeşti	RO	90	14	=radesti
+Rădești	RO	66	12	=radesti
+Radevormwald	DE	1a	26	
+Radfeld	AT	5b	15	
+Radford	US	2f	26	
+Radgoszcz	PL	28	17	
+Radhakishorenagar	IN	hg	24	
+Rādhākishorepur	IN	hg	22	=radhakishorepur
+Rādhākund	IN	13	20	=radhakund
+Rādhanpur	IN	21	29	=radhanpur
+Radibor	DE	1f	17	
+Radishchevo	RU	h5	19	=radichtchevo
+Radim	CZ	3p	12	
+Radiměř	CZ	bd	12	=radimer
+Radinghem-en-Weppes	FR	b	11	=radinghem en weppes
+Radis	DE	2b	12	
+Radishchevo	RU	h5	19	=radischtschewo
+Radishani	MK	q9	22	
+Radishchevo	RU	h5	19	
+Radišići	BA	5p	18	=radisici
+Radisne	UA	2p	13	
+Radisnyy Sad	UA	63	14	=radisnyi sad
+Radisnyy Sad	UA	63	14	
+Raditsa-Krylovka	RU	dp	17	=raditsa krylovka
+Radium Hot Springs	CA	4d	12	
+Radium Springs	US	69	14	
+Radizel	SI	1ov	14	
+Radków	PL	4j	15	=radkow
+Radlett	GB	0	21	
+Radley	GB	0	14	
+Radlin	PL	2w	25	
+Radlje ob Dravi	SI	2gx	20	
+Radłów	PL	28	16	=radlow
+Radnevo	BG	us	24	
+Radnice	CZ	9s	14	
+Radnor	US	5	27	
+Radoboj	HR	xa	13	
+Radocza	PL	28	14	
+Rădoiești-Deal	RO	6o	11	=radoiesti deal
+Radojevo	RS	4e	14	
+Radoľa	SK	ai	13	=radola
+Radolfzell	DE	8	28	
+Radolfzell	DE	8	28	=radolfzell am bodensee
+Radolista	MK	195	16	
+Radomin	PL	8o	11	
+Radomir	BG	1fm	24	
+Radomir	RO	6x	12	
+Radomireşti	RO	6a	19	=radomiresti
+Radomlje	SI	1ou	13	
+Radomsko	PL	8b	29	
+Radomyshl	UA	do	25	
+Radomyšl	CZ	8t	12	=radomysl
+Radomyśl Wielki	PL	3l	16	=radomysl wielki
+Radon	FR	12	11	
+Radonice	CZ	9h	12	
+Radonice	CZ	3p	12	
+Radošovce	SK	8s	14	=radosovce
+Radostowice	PL	2w	13	
+Radoszyce	PL	ay	17	
+Radotín	CZ	ee	21	=radotin
+Radushne	UA	7z	17	=radouchne
+Raduzhny	RU	fg	29	=radoujny
+Radovan	RO	6x	12	
+Radovanu	RO	aq	20	
+Radovis	MK	1w8	30	
+Radovitskiy	RU	2v	14	
+Radovljica	SI	256	24	
+Radovnica	RS	67	11	
+Radowo Małe	PL	99	12	=radowo male
+Radslavice	CZ	7a	11	
+Radstadt	AT	8c	15	
+Radstock	GB	0	19	
+Radcha	UA	9o	16	=radtscha
+Radu Vodă	RO	aq	12	=radu voda
+Răducăneni	RO	5q	22	=raducaneni
+Rădulești	RO	b4	12	=radulesti
+Radumlya	RU	2v	15	
+Raduzhny	RU	fg	29	=raduschny
+Radushne	UA	7z	17	
+Raduzhny	RU	fg	29	
+Raduzhnyy	RU	dn	25	
+Raduzhnyy	RU	by	22	
+Raduzhnyy	RU	fs	22	
+Raduzhnyy	RU	2v	16	
+Raduzhny	RU	fg	29	=raduznyj
+Radvanice	CZ	b3	11	
+Radviliskis	LT	tm	24	
+Radwanice	PL	4j	15	
+Radwanice	PL	4j	15	
+Radymno	PL	3l	19	
+Radyr	GB	39	18	
+Radyvonivka	UA	7x	14	
+Radyvyliv	UA	e3	23	
+Radzanowo	PL	3t	12	
+Radziechowy	PL	2w	18	
+Radziejów	PL	8o	20	=radziejow
+Radziłów	PL	cd	13	=radzilow
+Radzionków	PL	2w	25	=radzionkow
+Radziszów	PL	28	16	=radziszow
+Radzymin	PL	3t	21	
+Radzyń Chełmiński	PL	8o	14	=radzyn chelminski
+Radzyń Podlaski	PL	6u	24	=radzyn podlaski
+Rae	EE	kl	13	
+Raedersheim	FR	e	12	
+Raeford	US	1i	20	
+Raeren	BE	g	22	
+Raesfeld	DE	1a	23	
+Raetihi	NZ	qh	12	
+Rafael Capo	PR	1io	14	
+Rafael Delgado	MX	l	23	
+Rafael Fernandes	BR	5a	19	
+Rafael Godeiro	BR	5a	16	
+Rafael Gonzalez	PR	1io	15	
+Rafael Hernandez	PR	1lt	13	
+Rafael J. García	MX	m	20	=rafael j garcia
+Rafael Jambeiro	BR	1o	25	
+Rafael Lucio	MX	l	19	
+Rafael Pascacio Gamboa	MX	v	12	
+Rafael Perazza	UY	1bz	12	
+Rafael Ramírez	MX	v	11	=rafael ramirez
+Rafael Yáñez Sosa (El Mezquite)	MX	55	15	=rafael yanez sosa el mezquite
+Rafaela	AR	bs	33	
+Rafaḩ	EG	1pa	30	=rafah
+Rafaila	RO	8j	15	
+Rafal	ES	2t	17	
+Rafalivka	UA	e3	17	
+Rafalivka	UA	e3	17	=rafaliwka
+Rafard	BR	u	21	
+Rāfāt	PS	2d	14	=rafat
+Rāfāt	PS	2d	14	=rafat
+Rafelcofer	ES	2t	13	
+Rafelguaraf	ES	2t	15	
+Raffa	IT	2	13	
+Raffadali	IT	1r	23	
+Raffelstetten	AT	4l	11	
+Raffingora	ZW	xg	14	
+Rafiganj	IN	3a	28	
+Rafína	GR	6j	23	=rafina
+Râfov	RO	5d	20	=rafov
+Rafrāf	TN	tx	22	=rafraf
+Rafter J Ranch	US	e5	11	
+Rafz	CH	6p	17	
+Ragalna	IT	1r	17	
+Ragan Norte	PH	43	18	
+Ragandang	PH	3v	15	
+Ragay	PH	22	21	
+Rajka	HU	g0	19	=ragendorf
+Rāghogarh	IN	1b	31	=raghogarh
+Raghudebbati	IN	4f	23	
+Raghunandanpur	IN	4f	21	
+Raghunathpur	IN	4f	26	
+Raghunāthpur	IN	3a	20	=raghunathpur
+Raghunāthpuram	IN	57	18	=raghunathpuram
+Raglan	NZ	i5	17	
+Raglan	GB	39	12	
+Raglan	AU	2j	12	
+Ragland	US	2r	13	
+Ragonvalia	CO	jv	18	
+Raguhn	DE	2b	17	
+Ragusa	IT	1r	33	
+Ragusa	IT	1r	33	=raguse
+Raha	ID	1qi	32	
+Rahā	IN	3x	22	=raha
+Rahachow	BY	l1	28	
+Rahad al Bardi	SD	1c8	26	
+Rahāl	IR	ae	11	=rahal
+Rahanal	IN	w	22	
+Rahat	IL	9e	25	
+Rahata	IN	w	26	
+Rahachow	BY	l1	28	=rahatchow
+Rāhatgarh	IN	1b	27	=rahatgarh
+Rahachow	BY	l1	28	=rahatschou
+Rāhdār	IR	bj	13	=rahdar
+Rahden	DE	1a	24	
+Rahelāpur	BD	fr	13	=rahelapur
+Raheny	IE	51	20	
+Raḩīmābād	IR	8n	22	=rahimabad
+Raḩīmābād	IR	cs	17	=rahimabad
+Raḩīmah	SA	9q	29	=rahimah
+Rahimatpur	IN	w	25	
+Rahm	DE	1a	20	
+Raḩmatābād	IR	cs	19	=rahmatabad
+Råholt	NO	hw	21	=raholt
+Rāhon	IN	z	24	=rahon
+Rahotu	NZ	tt	14	
+Rāhud	IN	4s	20	=rahud
+Rāhuri	IN	w	28	=rahuri
+Rahway	US	x	27	
+Rai	FR	12	14	
+Raia	IN	ar	22	
+Raiano	IT	61	16	
+Raighar	IN	4s	20	
+Raihorodok	UA	4q	17	
+Raikhenfeld	UA	7x	13	
+Rāikot	IN	z	27	=raikot
+Rail	IN	z	21	
+Raillencourt-Sainte-Olle	FR	b	15	=raillencourt sainte olle
+Raillencourt-Sainte-Olle	FR	b	15	=raillencourt ste olle
+Raimbeaucourt	FR	b	18	
+Rain	DE	1	21	
+Rain	DE	1	16	
+Rain	AT	cg	11	
+Rainbow	US	6	14	
+Rainbow Beach	AU	4c	13	
+Rainbow City	US	2r	22	
+Rainelle	US	60	13	
+Rainford	GB	0	20	
+Rainham	GB	0	23	
+Rainham	GB	0	20	
+Rainhill	GB	0	22	
+Rainier	US	1y	14	
+Rainier	US	47	14	
+Rainsville	US	2r	19	
+Rainworth	GB	0	21	
+Rāipur	BD	ge	31	=raipur
+Rāipur	IN	ek	27	=raipur
+Raipur	IN	2m	25	
+Raipur Domana	IN	6n	25	
+Rāipur Rāni	IN	5t	22	=raipur rani
+Raipur Rasulpur	IN	z	18	
+Rairangpur	IN	41	28	
+Rairiz de Veiga	ES	4b	14	
+Rais Hamidou	DZ	ry	27	
+Raisdorf	DE	1x	21	
+Raisen	IN	1b	29	
+Rāisinghnagar	IN	2m	27	=raisinghnagar
+Raisio	FI	f3	27	
+Raismes	FR	b	24	
+Raisting	DE	1	15	
+Raychikhinsk	RU	gp	26	=raitchikhinsk
+Raitenbuch	DE	1	12	
+Raychikhinsk	RU	gp	26	=raitschichinsk
+Raychikhinsk	RU	gp	26	=raitxikhinsk
+Rāīwāla Bara	IN	ek	19	=raiwala bara
+Raiwind	PK	z	27	
+Raj Pur Khurd	IN	87	23	
+Raja	SS	1xy	21	
+Raja Pur Khurd	IN	87	25	
+Rāja Ranapur	IN	41	22	=raja ranapur
+Rāja Sānsi	IN	z	24	=raja sansi
+Rājābhita	IN	3r	21	=rajabhita
+Rājākhera	IN	2m	28	=rajakhera
+Rajākheri	IN	1b	26	=rajakheri
+Rajakilpakkam	IN	4	28	
+Rajakylä	FI	6v	18	=rajakyla
+Rajal Norte	PH	1n	22	
+Rājaldesar	IN	2m	27	=rajaldesar
+Rajanpur	PK	z	31	
+Rajaori	IN	6n	27	
+Rajapolah	ID	cm	29	
+Rājāpur	IN	13	24	=rajapur
+Rājāpur	IN	w	22	=rajapur
+Rājāsingamangalam	IN	4	24	=rajasingamangalam
+Rajauli	IN	3a	27	
+Rājbirāj	NP	185	31	=rajbiraj
+Rajcë	AL	u0	21	=rajce
+Raychikhinsk	RU	gp	26	=rajcichinsk
+Rajcza	PL	2w	17	
+Rajec	SK	ai	19	
+Rájec-Jestřebí	CZ	46	17	=rajec jestrebi
+Rajecké Teplice	SK	ai	16	=rajecke teplice
+Ráječko	CZ	46	12	=rajecko
+Rajgamar	IN	4s	23	
+Rajgangpur	IN	41	30	
+Rājgarh	IN	2m	30	=rajgarh
+Rājgarh	IN	1b	27	=rajgarh
+Rājgarh	IN	2m	27	=rajgarh
+Rājgarh	IN	1b	25	=rajgarh
+Rājgarh	IN	bw	16	=rajgarh
+Rājgīr	IN	3a	29	=rajgir
+Rajgród	PL	cd	14	=rajgrod
+Rājgurunagar	IN	w	26	=rajgurunagar
+Rajhrad	CZ	46	18	
+Rajhradice	CZ	46	13	
+Rājim	IN	4s	24	=rajim
+Rajince	RS	67	14	=rajinca
+Rajince	RS	67	14	
+Rajka	HU	g0	19	
+Rājmahal	IN	3r	26	=rajmahal
+Rājnagar	IN	1b	24	=rajnagar
+Rajo Khanani	PK	72	21	
+Rajopatti urf Kota Bazar	IN	3a	24	
+Rājpīpla	IN	21	28	=rajpipla
+Rajpur	IN	1b	26	
+Rajpura	IN	z	33	
+Rājsamand	IN	2m	31	=rajsamand
+Rajsko	PL	28	13	
+Rājula	IN	21	28	=rajula
+Rājur	IN	w	23	=rajur
+Rājūra	IN	w	27	=rajura
+Rakaia	NZ	en	13	
+Rakamaz	HU	a4	19	
+Rakaw	BY	9x	20	
+Rake	GB	0	13	
+Rakek	SI	23c	15	
+Rakh Gadi Garh	IN	6n	21	
+Rakhabh Dev	IN	2m	22	
+Rakhine Chaung South	MM	38	14	
+Rakhiv	UA	2s	25	
+Rakhmanovo	RU	2v	16	
+Rakholi	IN	t2	21	
+Rakičan	SI	1lc	13	=rakican
+Rokiškis	LT	18q	24	=rakischki
+Rakitje	HR	fe	15	
+Rakitnoye	RU	gt	22	
+Rakitovo	BG	z5	22	
+Rakičan	SI	1lc	13	=rakitschan
+Rakiv Lis	UA	b8	16	
+Rakke	EE	yy	11	
+Rakkestad	NO	sk	18	
+Rakkiyapālaiyam	IN	4	25	=rakkiyapalaiyam
+Rákóczifalva	HU	g3	19	=rakoczifalva
+Rákócziújfalu	HU	g3	14	=rakocziujfalu
+Rakoniewice	PL	4a	17	
+Rakovník	CZ	3p	24	=rakonitz
+Rakosh	UA	2s	12	
+Rakoshyno	UA	2s	16	
+Rakoshyno	UA	2s	16	=rakoszyno
+Rakov Potok	HR	fe	11	
+Raková	SK	ai	19	=rakova
+Rakovník	CZ	3p	24	=rakovnik
+Rakovski	BG	so	24	
+Raków	PL	ay	12	=rakow
+Racoviţa	RO	7w	18	=rakowitza
+Rakszawa	PL	3l	20	
+Rakúsy	SK	ci	17	=rakusy
+Rakvere	EE	yy	28	
+Rakvice	CZ	46	15	
+Raldon	IT	o	17	
+Raleigh	US	4k	14	
+Raleigh Hills	US	47	19	
+Reillanne	FR	1m	13	=ralhana
+Ralingen	DE	q	14	
+Ralivka	UA	71	18	
+Ralja	RS	67	16	
+Ralls	US	9	14	
+Ralsko	CZ	dt	15	
+Ralston	US	7r	20	
+Rām Dās	IN	z	20	=ram das
+Rama	NI	15z	26	
+Rama	IL	6b	21	
+Ramabanta	LS	12v	14	
+Ramacca	IT	1r	22	
+Rāmachandrapuram	IN	3d	29	=ramachandrapuram
+Rāmachandrapuran	IN	57	24	=ramachandrapuran
+Rāmachettipālaiyam	IN	4	25	=ramachettipalaiyam
+Ramada	PT	74	25	
+Rāmagiri Udayagiri	IN	41	19	=ramagiri udayagiri
+Ramallah	PS	2d	29	=ramal lah
+Ramallah	PS	2d	29	=ramala
+Ramalde do Meio	PT	5y	20	
+Ramales de la Victoria	ES	f6	15	
+Rāmalingapuram	IN	4	18	=ramalingapuram
+Ramallah	PS	2d	29	
+Ramallo	AR	58	28	
+A Ramallosa	ES	4b	18	=ramallosa
+Rāmamangalam	IN	14	22	=ramamangalam
+Rāman	IN	z	26	=raman
+Rāmanapeta	IN	57	22	=ramanapeta
+Ramanathapuram	IN	4	31	
+Ramanathbati	IN	4f	13	
+Ramanattukara	IN	14	28	
+Ramanavichy	BY	iu	12	
+Ramanayyapeta	IN	3d	27	
+Rāmānuj Ganj	IN	4s	23	=ramanuj ganj
+Ramapuram	IN	4	30	
+Rāmāpuram	IN	3d	27	=ramapuram
+Rāmāpuram	IN	3d	20	=ramapuram
+Rāmāpuram	IN	3d	20	=ramapuram
+Ramarama	NZ	co	16	
+Ramat HaSharon	IL	w9	29	=ramat ha sharon
+Ramat HaSharon	IL	w9	29	=ramat ha xaron
+Ramat HaKovesh	IL	7u	12	
+Ramat HaSharon	IL	w9	29	=ramat hascharon
+Ramat HaSharon	IL	w9	29	
+Ramat HaShofet	IL	6b	11	
+Ramat HaSharon	IL	w9	29	=ramat hasjaron
+Ramat Yishay	IL	6b	21	=ramat yishai
+Ramat Yishay	IL	6b	21	
+Ramat Yoẖanan	IL	g1	11	=ramat yohanan
+Ramatuelle	FR	1m	15	=ramatuela
+Ramatuelle	FR	1m	15	
+Rāmban	IN	6n	21	=ramban
+Ramberg	DE	q	11	
+Rambervillers	FR	e	20	
+Rambha	IN	41	23	
+Rambin	DE	3n	11	
+Ramblewood	US	x	19	
+Ramblewood	US	24	13	
+Rambouillet	FR	p	27	
+Ramchāh	IR	am	16	=ramchah
+Rāmdāsdi	BD	ge	22	=ramdasdi
+Rāmdurg	IN	26	28	=ramdurg
+Ramelton	IE	jp	12	
+Ramenskoye	RU	2v	34	=ramenskoie
+Ramenskoye	RU	2v	34	=ramenskoje
+Ramenskoye	RU	2v	34	
+Ramerberg	DE	1	12	
+Rameshki	RU	d6	18	
+Râmești	RO	8y	11	=ramesti
+Rameswaram	IN	4	29	
+Rameswaram	IN	3d	25	
+Rāmganj	BD	ge	30	=ramganj
+Rāmganj Mandi	IN	2m	29	=ramganj mandi
+Rāmgarh	IN	3r	32	=ramgarh
+Rāmgarh	IN	2m	28	=ramgarh
+Rāmgarh	IN	2m	27	=ramgarh
+Rāmgarh	IN	3a	21	=ramgarh
+Rāmgarh	IN	1b	21	=ramgarh
+Rāmgarh	IN	6n	19	=ramgarh
+Rāmgarh	IN	6n	19	=ramgarh
+Rāmgarh	IN	5t	19	=ramgarh
+Ramgarh	IN	41	18	
+Rāmhormoz	IR	9d	33	=ramhormoz
+Rāmīān	IR	cq	24	=ramian
+Ramilândia	BR	1v	18	=ramilandia
+Ramillies	BE	g	19	
+Ramīn	IR	bu	17	=ramin
+Rāmīn	PS	2d	14	=ramin
+Ramiola	IT	1e	13	
+Ramírez	MX	98	17	=ramirez
+Ramiriquí	CO	ak	20	=ramiriqui
+Rāmjerd	IR	5l	15	=ramjerd
+Rāmjībanpur	IN	4f	25	=ramjibanpur
+Rāmjīn	IR	j4	14	=ramjin
+Ramkān	IR	am	18	=ramkan
+Rāmkola	IN	13	24	=ramkola
+Rāmkrishnapur	BD	fr	14	=ramkrishnapur
+Ramløse	DK	ab	13	=ramlose
+Rammelsbach	DE	q	14	
+Rammenau	DE	1f	13	
+Rammingen	DE	8	12	
+Rammūn	PS	2d	16	=rammun
+Ramna	RO	9z	15	
+Rāmnagar	IN	ek	30	=ramnagar
+Rāmnagar	IN	3a	30	=ramnagar
+Rāmnagar	IN	13	29	=ramnagar
+Rāmnagar	IN	13	23	=ramnagar
+Rāmnagar	IN	6n	21	=ramnagar
+Rāmnagar	IN	4f	19	=ramnagar
+Ramnagar	BD	eu	16	
+Ramnäs	SE	q0	12	=ramnas
+Ramnet	IR	64	15	
+Râmnicelu	RO	78	17	=ramnicelu
+Râmnicelu	RO	df	16	=ramnicelu
+Râmniceni	RO	8z	14	=ramniceni
+Râmnicu Sărat	RO	78	29	=ramnicu sarat
+Ramokgonami	BW	d8	17	
+Ramon	PH	43	28	
+Ramon’	RU	bh	21	=ramon
+Ramon	IT	o	11	
+Ramón Castilla	PE	vr	19	=ramon castilla
+Ramón Corona	MX	73	14	=ramon corona
+Ramón F. Balboa	MX	v	11	=ramon f balboa
+Ramon Magsaysay	PH	6i	19	
+Ramón Santana	DO	1fz	15	=ramon santana
+Ramona	US	6	25	
+Ramonchamp	FR	e	14	
+Ramonville-Saint-Agne	FR	h	23	=ramonvila e sent anhan
+Ramonville-Saint-Agne	FR	h	23	=ramonville saint agne
+Ramonville-Saint-Agne	FR	h	23	=ramonville st agne
+Ramos	PH	1n	24	
+Ramos	PR	1ue	14	
+Ramos Arizpe	MX	80	32	
+Ramos West	PH	43	16	
+Ramot Menashe	IL	6b	12	
+Ramotswa	BW	1c7	32	
+Ramotswa Station/Taung	BW	1c7	20	=ramotswa station taung
+Rampachodavaram	IN	3d	26	
+Rāmpur	IN	13	27	=rampur
+Rāmpur	IN	41	24	=rampur
+Rāmpur	IN	1b	23	=rampur
+Rāmpur	IN	1b	23	=rampur
+Rāmpur	IN	41	21	=rampur
+Rāmpur	IN	bw	20	=rampur
+Rampur	IN	4f	13	
+Rāmpur Chaudhri	IN	13	13	=rampur chaudhri
+Rampur Hat	IN	4f	30	
+Rāmpura	IN	z	29	=rampura
+Rāmpura	IN	1b	25	=rampura
+Rāmpura	IN	13	23	=rampura
+Rāmpura	IN	5t	20	=rampura
+Rampura Phul	IN	z	30	
+Rāmsar	IR	64	29	=ramsar
+Ramsau	DE	1	14	
+Ramsau	DE	1	14	
+Ramsau am Dachstein	AT	5r	16	
+Ramsau bei Berchtesgaden	DE	1	14	
+Ramsau im Zillertal	AT	5b	13	
+Ramsbottom	GB	0	25	
+Ramsbury	GB	0	13	
+Ramsdonk	BE	d	13	
+Ramsel	BE	d	18	
+Ramsen	DE	q	14	
+Ramsen	CH	zg	12	
+Ramseur	US	1i	14	
+Ramsey	US	2a	27	
+Ramsey	IM	2jd	25	
+Ramsey	US	x	24	
+Ramsey	GB	0	21	
+Ramsey	US	n	11	
+Ramsgate	GB	0	29	
+Rāmsheh	IR	5u	16	=ramsheh
+Rāmshīr	IR	9d	27	=ramshir
+Rāmsīn	IN	2m	21	=ramsin
+Ramsin	DE	2b	11	
+Ramstein-Miesenbach	DE	q	21	=ramstein
+Ramstein-Miesenbach	DE	q	21	=ramstein miesenbach
+Ramsthal	DE	1	12	
+Rāmtek	IN	w	26	=ramtek
+Ramtown	US	x	20	
+Ramu	KE	1es	28	
+Ramučiai	LT	pr	15	=ramuciai
+Ramuscello	IT	53	13	
+Ramygala	LT	18q	13	
+Ran	IN	21	21	
+Rānāghāt	IN	4f	31	=ranaghat
+Ranai Kota	ID	1kb	21	
+Ranam	KP	ne	28	
+Ranao	PH	2y	15	
+Rānāpur	IN	1b	23	=ranapur
+Ranau	MY	jd	25	
+Rānāvāv	IN	21	29	=ranavav
+Râncăciov	RO	5s	14	=rancaciov
+Rance	BE	g	14	
+Rancharia	BR	u	27	
+Ranchería de Pocitos	MX	5k	12	=rancheria de pocitos
+Rancheria Payau	PH	6i	20	
+Ranchettes	US	e5	19	
+Ranchicourt	FR	b	11	
+Ranchito	BZ	s5	13	
+Ranchito de Castro	MX	45	12	
+Rancho Alegre	BR	1v	17	
+Rancho Alegre	US	9	14	
+Rancho Alegre	MX	7	12	
+Rancho Alegre	MX	80	12	
+Rancho Alegre	MX	l	11	
+Rancho Alegre d'Oeste	BR	1v	16	=rancho alegre doeste
+Rancho Alegre [Fraccionamiento]	MX	1t	21	=rancho alegre fraccionamiento
+Rancho Bellavista [Fraccionamiento]	MX	4n	14	=rancho bellavista fraccionamiento
+Rancho Calaveras	US	6	18	
+Rancho Chico	MX	m	14	
+Rancho Cordova	US	6	31	
+Rancho de Guadalupe	MX	19	11	
+Rancho de las Lomas	MX	1l	12	
+Rancho del Padre	MX	l	12	
+Rancho Grande	HN	ih	13	
+Rancho Grande	MX	11	11	
+Rancho Mirage	US	6	25	
+Rancho Murieta	US	6	19	
+Rancho Nuevo	MX	4u	16	
+Rancho Nuevo	MX	55	13	
+Rancho Nuevo	MX	m	13	
+Rancho Nuevo	MX	3w	12	
+Rancho Nuevo	MX	l	12	
+Cantón Rancho Nuevo	MX	v	12	=rancho nuevo
+Rancho Nuevo	MX	l	11	
+Rancho Nuevo de la Cruz	MX	19	17	
+Rancho Nuevo de la Luz	MX	19	11	
+Rancho Nuevo de Morelos (De Guadalupe)	MX	55	13	=rancho nuevo de morelos de guadalupe
+Rancho Nuevo del Llanito	MX	19	11	
+Rancho Palos Verdes	US	6	29	
+Rancho Queimado	BR	2n	17	
+Rancho San Diego	US	6	26	
+Rancho Santa Fe	US	6	16	
+Rancho Santa Margarita	US	6	30	
+Rancho Tehama Reserve	US	6	13	
+Rancho Veloz	CU	q1	18	
+Rancho Verde	MX	91	16	
+Rancho Viejo	US	9	15	
+Rancho Viejo	MX	19	14	
+Rancho Viejo	MX	1c	13	
+Rancho Viejo	MX	1l	12	
+Rancho Viejo	MX	l	11	
+Rancho Viejo	MX	11	11	
+Rancho Viejo (Rancho Nuevo de la Democracia)	MX	1l	11	=rancho viejo rancho nuevo de la democracia
+Ranchos de Taos	US	69	15	
+Ranchpar	AM	ao	12	
+Ranchuelo	CU	q1	29	
+Rancul	AR	hz	17	
+Rand	US	60	13	
+Randa	DJ	1qp	14	
+Randallstown	US	24	28	
+Randalstown	GB	7v	19	
+Randan	FR	3	13	
+Randazzo	IT	1r	22	
+Randers	DK	8q	32	
+Randersacker	DE	1	17	
+Randgate	ZA	6z	14	
+Randleman	US	1i	18	
+Randogne	CH	cz	16	
+Randolph	US	1g	28	
+Randolph	US	x	27	
+Randolph	US	as	14	
+Randolph	US	3f	14	
+Randolph	US	1q	14	
+Randolph	US	c	12	
+Random Lake	US	1q	13	
+Randudongkal	ID	a5	27	
+Randvaal	ZA	e0	14	
+Randvere	EE	kl	14	
+Råneå	SE	ln	14	=ranea
+Ranelagh	AU	fx	12	
+Ranérou	SN	vu	16	=ranerou
+Rang-du-Fliers	FR	b	17	=rang du fliers
+Rangapahār	IN	3x	20	=rangapahar
+Rangāpāra	IN	3x	25	=rangapara
+Rangāpuram	IN	4	19	=rangapuram
+Rangat	IN	145	28	
+Rangdu	CN	i	23	
+Rangely	US	4g	15	
+Rangendingen	DE	8	19	
+Ranger	US	9	15	
+Ranggen	AT	5b	11	
+Rangia	IN	3x	27	
+Rangiora	NZ	en	25	
+Rangiriri	NZ	i5	14	
+Rangiro	RW	cf	25	
+Rangpo	IN	13m	22	
+Rangsdorf	DE	3y	22	
+Rāni	IN	2m	24	=rani
+Rāni Khera	IN	87	24	=rani khera
+Rānia	IN	5t	26	=rania
+Ranica	IT	2	19	
+Rānikhet	IN	ek	25	=ranikhet
+Ranilug	XK	1dy	18	
+Ranipur	PK	72	28	
+Rānīpur	IN	13	25	=ranipur
+Rānīpur	IN	1b	18	=ranipur
+Rānīr Bāzār	IN	hg	23	=ranir bazar
+Ranis	DE	2l	14	
+Rāniwāra	IN	2m	15	=raniwara
+Raniżów	PL	3l	15	=ranizow
+Ranjangaon S	IN	w	29	
+Rankin	US	5	15	
+Rankin Inlet	CA	um	16	
+Rankoshimachi	JP	59	19	
+Rankovce	MK	2je	22	
+Rankweil	AT	c7	23	
+Ranlo	US	1i	17	
+Rannebergen	SE	6w	18	
+Rannée	FR	s	12	=rannee
+Rannersdorf	AT	2o	16	
+Rannungen	DE	1	12	
+Rano	NG	10k	26	
+Ranohira	MG	1tj	20	
+Ranoli	IN	21	23	
+Ranón	ES	d7	14	=ranon
+Ranong	TH	2jf	30	
+Ranot	TH	1g4	26	
+Ranouinké	CI	33	14	=ranouinke
+Rānpur	IN	21	25	=ranpur
+Ranquitte	HT	p9	13	
+Ransang	PH	3z	17	
+Ransart	BE	g	21	
+Ransbach-Baumbach	DE	q	21	=ransbach baumbach
+Ranshofen	AT	4l	15	
+Ransiki	ID	1xw	25	
+Ranskill	GB	0	12	
+Ransom Canyon	US	9	12	
+Ransomville	US	c	13	
+Ranson	US	60	19	
+Ranst	BE	d	25	
+Ranstadt	DE	1z	19	
+Rantasalmi	FI	qs	17	
+Rantau	MY	k6	15	
+Rantau Panjang	MY	kn	15	
+Rantepao	ID	13p	30	
+Rantigny	FR	b	16	
+Rantīs	PS	2d	16	=rantis
+Rantoul	US	n	23	
+Rantrum	DE	1x	13	
+Rantsila	FI	h3	14	
+Ranua	FI	nw	17	
+Ranville	FR	12	14	
+Ranyah	SA	11g	29	
+Ranzan	JP	av	25	
+Rânzești	RO	8j	12	=ranzesti
+Renče	SI	2gy	14	=ranziano
+Raojān	BD	ge	27	=raojan
+Raon-aux-Bois	FR	e	11	=raon aux bois
+Raon-l'Étape	FR	e	20	=raon letape
+Raukhivka	UA	2p	16	=raoukhivka
+Raoul	US	25	15	
+Rapallo	IT	77	27	
+Răpănaşu	RO	ap	17	=rapanasu
+Rāpar	IN	21	27	=rapar
+Rapaura	NZ	1ew	12	
+Raphoe	IE	jp	12	
+Rapid City	US	ba	33	
+Rapid City	US	1k	12	
+Rapid Valley	US	ba	21	
+Rapids	US	c	13	
+Räpina	EE	24s	15	=rapina
+Rapino	IT	61	12	
+Rapla	EE	1k7	23	
+Rapolano Terme	IT	29	16	
+Rapolla	IT	8u	18	
+Rapoltu Mare	RO	bx	15	
+Raposa	BR	44	27	
+Raposa	BR	44	23	
+Raposos	BR	f	24	
+Rapotín	CZ	7a	17	=rapotin
+Rapperswil	CH	br	28	
+Rapperswil	CH	br	28	=rapperswil sg
+Ribeauvillé	FR	e	19	=rappoltsweiler
+Rapu-Rapu	PH	22	18	=rapu rapu
+Raqo	ET	on	26	
+Raqqefet	IL	6b	11	
+Ráquira	CO	ak	16	=raquira
+Raritan	US	x	21	
+Raron	CH	cz	15	=rarogne
+Raron	CH	cz	15	
+Raron	CH	cz	15	=rarona
+Rās	IN	2m	22	=ras
+Rās ‘Aţīyah	PS	2d	15	=ras atiyah
+Ras El Aïn	MA	gd	18	=ras el ain
+Râs el Aïoun	DZ	y5	28	=ras el aioun
+Râs el-Barr	EG	po	22	=ras el barr
+Ras el Ma	MA	da	26	
+Râs el Oued	DZ	1dd	29	=ras el oued
+Ras Gharib	EG	rn	29	
+Rās Karkar	PS	2d	13	=ras karkar
+Ras Kebdana	MA	ga	21	
+Ras Tanura	SA	9q	31	=ras tannura
+Ras Tanura	SA	9q	31	
+Rasa	MY	9l	13	
+Raša	HR	nc	13	=rasa
+Rasa	RO	aq	12	
+Rāsak	IR	bu	23	=rasak
+Răscăeți	RO	5s	16	=rascaeti
+Rascafría	ES	70	13	=rascafria
+Raschau	DE	1f	18	
+Rascón	MX	4u	15	=rascon
+Răscruci	RO	9g	13	=rascruci
+Rasdorf	DE	1z	14	
+Raseborg	FI	6v	27	
+Raseiniai	LT	pr	23	=raseinen
+Raseiniai	LT	pr	23	
+Rasesa	BW	1al	20	
+Râșești	RO	8j	14	=rasesti
+Razgrad	BG	1bs	31	=rasgrad
+Rashivka	UA	5h	14	
+Rashkiv	UA	3s	12	
+Rasht	TJ	th	23	
+Rasht Kolā	IR	64	16	=rasht kola
+Rași	RO	b4	12	=rasi
+Rasikpur	IN	3r	21	
+Răşinari	RO	bt	20	=rasinari
+Rasipuram	IN	4	30	
+Raškovice	CZ	5x	14	=raskovice
+Razlog	BG	r0	23	=raslog
+Răsmireşti	RO	6o	13	=rasmiresti
+Râşnov	RO	c3	25	=rasnov
+Paso Canoa	MX	11	12	=raso canoa
+Rasova	RO	a1	19	
+Raspenava	CZ	dt	16	
+Rasrā	IN	13	28	=rasra
+Rass el Djebel	TN	tx	27	
+Rasshevatskaya	RU	7i	19	
+Rassina	IT	29	14	
+Rasskazovo	RU	jz	29	=rasskasowo
+Rasskazovo	RU	jz	29	
+Raßnitz	DE	2b	11	=rassnitz
+Rassvet	RU	86	18	
+Rassvet	RU	9p	17	
+Rassvet	RU	3q	13	
+Rast	RO	6x	18	
+Rāstāb	IR	at	13	=rastab
+Rastatt	DE	8	29	
+Rastede	DE	j	25	
+Rastenberg	DE	2l	16	
+Kętrzyn	PL	a8	27	=rastenburg
+Rastignano-Carteria di Sesto	IT	1e	19	=rastignano carteria di sesto
+Răstoaca	RO	8z	16	=rastoaca
+Răstoliţa	RO	7q	16	=rastolita
+Rastow	DE	3n	13	
+Rastrick	GB	0	23	
+Răsuceni	RO	93	17	=rasuceni
+Rasūlābād	IN	13	21	=rasulabad
+Rasūlābād-e Soflá	IR	d1	14	=rasulabad e sofla
+Rasulnagar	PK	z	24	
+Rāsūn	JO	1cs	16	=rasun
+Rasun Anterselva - Rasen-Antholz	IT	4v	16	=rasun anterselva
+Rasun Anterselva - Rasen-Antholz	IT	4v	16	=rasun anterselva rasen antholz
+Raszczyce	PL	2w	11	
+Raszków	PL	4a	14	=raszkow
+Raszowa	PL	9r	11	
+Raszyn	PL	3t	20	
+Rat Burana	TH	ct	33	
+Rataje	CZ	8k	11	
+Ratangarh	IN	2m	31	
+Ratangarh	IN	1b	21	
+Ratannagar	IN	2m	23	
+Ratanpur	IN	4s	26	
+Ratby	GB	0	18	
+Ratchathewi	TH	ct	32	
+Ratekau	DE	1x	24	
+Răteşti	RO	66	18	=ratesti
+Rāth	IN	13	31	=rath
+Rath-Anhoven	DE	1a	13	=rath anhoven
+Rathangan	IE	51	15	
+Rathcoole	IE	51	17	
+Rathcormac	IE	a2	14	
+Rathdowney	IE	51	12	
+Rathdrum	US	9j	21	
+Rathdrum	IE	51	13	
+Rathenow	DE	3y	27	
+Rathfarnham	IE	51	25	
+Rathfriland	GB	7v	14	
+Rathgar	IE	51	21	
+Rathian	IN	6n	20	
+Rathkeale	IE	a2	13	
+Rathmannsdorf	DE	1f	12	
+Rathnew	IE	51	16	
+Ratho	GB	16	14	
+Ratho Station	GB	16	12	
+Ratholo	BW	d8	15	
+Rathwire	IE	51	12	
+Ratia	IN	5t	28	
+Racibórz	PL	2w	31	=ratibor
+Ratiboř	CZ	8k	14	=ratibor
+Ratingen	DE	1a	33	
+Ratíškovice	CZ	46	18	=ratiskovice
+Rativtsi	UA	2s	12	
+Ratkovo	RS	4e	17	
+Ratnagiri	IN	w	32	
+Ratnapura	LK	25j	33	
+Ratnāpuram	IN	57	16	=ratnapuram
+Ratne	UA	b8	23	
+Ratnu Chak	IN	6n	19	
+Ratoath	IE	51	22	
+Ratodero	PK	72	32	
+Raton	US	69	21	
+Ratowice	PL	4j	11	
+Racines	IT	4v	18	=ratschings
+Rattelsdorf	DE	1	18	
+Rattenberg	DE	1	14	
+Rattiszell	DE	1	13	
+Rättvik	SE	iq	20	=rattvik
+Rātu	IN	3r	26	=ratu
+Ratzeburg	DE	1x	23	=ratzebourg
+Ratzeburg	DE	1x	23	
+Ratzeburg	DE	1x	23	=ratzeburgo
+Râu Alb de Jos	RO	5s	12	=rau alb de jos
+Râu de Mori	RO	bx	18	=rau de mori
+Raub	MY	fb	29	
+Raubach	DE	q	14	
+Raubling	DE	1	23	
+Raubsville	US	5	11	
+Răuceşti	RO	75	22	=raucesti
+Rauch	AR	58	25	
+Rauco	CL	mz	22	
+Raudales Malpaso	MX	v	20	
+Roudnice nad Labem	CZ	9h	23	=raudnitz a d elbe
+Raudondvaris	LT	pr	18	
+Rauen	DE	3y	14	
+Rauenberg	DE	8	21	
+Raufoss	NO	jh	22	
+Raukhivka	UA	2p	16	
+Raul Soares	BR	f	26	
+Rauma	FI	mk	28	
+Raumati Beach	NZ	hv	19	
+Raunds	GB	0	21	
+Raunheim	DE	1z	23	
+Raunheim	DE	1z	23	=raunheim bei frankfurt
+Raupunga	NZ	12f	12	
+Rauris	AT	8c	12	
+Rauscedo-Domanins	IT	53	15	=rauscedo domanins
+Rauschenberg	DE	1z	18	
+Răuseni	RO	7l	17	=rauseni
+Rausu	JP	59	19	
+Rautalampi	FI	mg	16	
+Rautavaara	FI	mg	13	
+Rautheim	DE	j	17	
+Rāutkona	BD	eu	16	=rautkona
+Rauzan	FR	a	12	
+Rava-Ruska	UA	71	21	=rava ruska
+Raval	IN	21	25	
+Ravānsar	IR	qf	27	=ravansar
+Ravanusa	IT	1r	23	
+Ravapara	IN	21	23	
+Rāvar	IR	cs	30	=ravar
+Ravarino	IT	1e	18	
+Ravda	BG	ob	15	
+Ravello	IT	17	13	
+Ravels	BE	d	23	
+Raven	US	2f	15	
+Ravenna	IT	1e	33	=ravena
+Ravena	US	c	17	
+Ravenel	US	3i	16	
+Ravenel	FR	b	11	
+Ravenna	IT	1e	33	
+Ravenna	US	r	24	
+Ravenna	US	7r	13	
+Ravenna	US	1k	12	
+Ravenna	IT	1e	33	=ravenne
+Ravensburg	DE	8	30	=ravensbourg
+Ravensburg	DE	8	30	
+Ravensdale	US	1y	11	
+Ravenshead	GB	0	19	
+Ravenshoe	AU	4c	13	
+Ravenstein	NL	40	13	
+Ravenstone	GB	0	13	
+Ravenswood	US	60	17	
+Ravensworth	US	2f	15	
+Rāver	IN	w	27	=raver
+Ravesht-e Bozorg	IR	5c	15	=ravesht e bozorg
+Ravesht-e Kūchak	IR	5c	13	=ravesht e kuchak
+Ravesht-e Kūchak	IR	5c	13	=ravesht e kuchek
+Raviart	CI	2i	21	
+Ravières	FR	1j	11	=ravieres
+Ravina	IT	4v	16	
+Rävlanda	SE	6w	13	=ravlanda
+Ravna Gora	HR	g4	14	
+Ravne	SI	1v6	11	
+Ravne na Koroškem	SI	23o	24	=ravne na koroskem
+Ravni Topolovac	RS	4e	13	
+Ravnje	RS	4e	14	
+Ravno Selo	RS	4e	17	
+Rāvu	IN	1b	28	=ravu
+Rawa Mazowiecka	PL	8b	25	
+Rawad	TN	19m	33	
+Rāwah	IQ	16n	24	=rawah
+Rawai	TH	vz	23	
+Rawalakot	PK	q3	31	
+Rawālsar	IN	bw	14	=rawalsar
+Rawān	IN	4s	19	=rawan
+Rawannawi Village	KI	vc	11	
+Rāwatbhāta	IN	2m	28	=rawatbhata
+Rāwatsār	IN	2m	28	=rawatsar
+Rawcliffe	GB	0	13	
+Rawdon	CA	1p	19	
+Rawene	NZ	o1	12	
+Rawicz	PL	4a	27	
+Rawlins	US	e5	23	
+Rawls Springs	US	4k	12	
+Rawmarsh	GB	0	25	
+Raworth	AU	2j	14	
+Rawson	AR	pn	31	
+Rawsonville	ZA	6e	17	
+Rawtenstall	GB	0	26	
+Raxaul	IN	3a	30	
+Raxaul	IN	3a	30	=raxaul bazar
+Rāy	IN	3r	20	=ray
+Ray City	US	25	11	
+Rāya	IN	13	25	=raya
+Rāya	IN	z	24	=raya
+La Raya Zaragoza	MX	3w	13	=raya zaragoza
+Rayachoti	IN	3d	33	
+Rāyadrug	IN	3d	31	=rayadrug
+Rāyagada	IN	41	31	=rayagada
+Rāyagiri	IN	4	23	=rayagiri
+Raybag	IN	26	25	
+Raychikhinsk	RU	gp	26	
+Rāyen	IR	cs	22	=rayen
+Rayevskaya	RU	3q	21	
+Rayevskiy	RU	8m	25	
+Rayleigh	GB	0	28	
+Raymond	US	3f	18	
+Raymond	CA	7b	17	
+Raymond	US	5e	16	
+Raymond	US	1y	16	
+Raymond	US	4k	15	
+Raymondville	US	9	24	
+Raymore	US	27	25	
+Raymūn	JO	17r	20	=raymun
+Raymundo Enríquez	MX	v	16	=raymundo enriquez
+Rāynanda	BD	eu	12	=raynanda
+Rayne	US	35	21	
+Rayne	GB	0	14	
+Raynham	US	1g	23	
+Raynham Center	US	1g	18	
+Rayón	MX	4u	21	=rayon
+Rayón	MX	v	20	=rayon
+Rayón	MX	6d	14	=rayon
+Rayside-Balfour	CA	2g	24	=rayside balfour
+Rayske	UA	4q	11	
+Rayton	ZA	e0	19	
+Raytown	US	27	27	
+Rayville	US	35	18	
+Razac-sur-l'Isle	FR	a	15	=razac sur lisle
+Rāzām	IN	3d	29	=razam
+Rāzampeta	IN	3d	30	=razampeta
+Razan	IR	d1	25	
+Rāẕay Balochi	AF	1fc	14	=razay balochi
+Războieni	RO	5q	12	=razboieni
+Războieni-Cetate	RO	90	13	=razboieni cetate
+Razdolinsk	RU	9p	16	
+Razdol’noye	RU	9k	21	=razdolnoye
+Rozdory	UA	7z	14	=razdory
+Razès	FR	a	11	=razes
+Razgrad	BG	1bs	31	
+Rāzhān	IR	ae	17	=razhan
+Raẕī	IR	h8	13	=razi
+Raẕīābād-e Bālā	IR	6s	19	=raziabad e bala
+Rāzīāneh	IR	5l	11	=razianeh
+Razīnī	IR	d1	16	=razini
+Razkān	IR	6s	19	=razkan
+Razlog	BG	r0	23	
+Rāzole	IN	3d	24	=razole
+Ráztočno	SK	a7	12	=raztocno
+Răzvad	RO	5s	21	=razvad
+Răzvani	RO	aq	15	=razvani
+Razvanje	SI	1gl	12	
+Razvilka	RU	2v	21	
+Razzakov	KG	pk	29	
+Readfield	US	3f	15	
+Reading	US	5	33	
+Reading	US	1g	26	
+Reading	US	r	22	
+Reading	US	1k	11	
+Readville	US	1g	19	
+Reaksmei Sameakki	KH	1ai	18	
+Real	PT	b0	23	
+Real	PH	1w	22	
+Real	PH	2y	15	
+Real de Catorce	MX	4u	13	
+Real de Gandía	ES	2t	14	=real de gandia
+Real de Montroi	ES	2t	14	
+Real de Montroi	ES	2t	14	=real de montroy
+Real del Padre	AR	hq	18	
+Real del Sol	MX	97	20	
+Real del Valle (El Paraíso) [Fraccionamiento]	MX	1t	24	=real del valle el paraiso fraccionamiento
+Real Hacienda (Metrópolis)	MX	1c	18	=real hacienda metropolis
+San Ildefonso	ES	3e	19	=real sitio de san ildefonso
+Realejo Alto	ES	8f	28	
+Realeza	BR	1v	25	
+Realicó	AR	hz	22	=realico
+Réalmont	FR	h	16	=realmont
+Realmonte	IT	1r	17	
+Réalville	FR	h	13	=realville
+Ream	KH	1pu	22	
+Reamstown	US	5	17	
+Reana del Roiale	IT	53	18	
+Reana del Rojale	IT	53	18	
+Reano	IT	15	13	
+Riāsi	IN	6n	21	=reasi
+Rebais	FR	p	15	
+Rebe	PH	3u	18	
+Rebecq-Rognon	BE	g	22	=rebecq rognon
+Rebešovice	CZ	46	11	=rebesovice
+Rebola	GQ	1s7	21	
+Rebordões	PT	5y	17	=rebordoes
+Rebordosa	PT	5y	23	
+Rebouças	BR	1v	24	=reboucas
+Rebra	RO	ap	17	
+Rebréchien	FR	1d	12	=rebrechien
+Rebricea	RO	8j	18	
+Rebrikha	RU	7g	21	
+Rebrişoara	RO	ap	19	=rebrisoara
+Rebstein	CH	br	18	
+Rebun	JP	59	16	
+Reca	SK	bn	14	
+Recale	IT	17	21	
+Recanati	IT	4r	24	
+Reçani	MA	m9	25	=recani
+Řečany nad Labem	CZ	bd	12	=recany nad labem
+Recarei	PT	5y	19	
+Recaş	RO	7w	22	=recas
+Recas	ES	36	16	
+Recco	IT	77	22	
+Recea	RO	8i	20	
+Recea	RO	66	18	
+Recea	RO	c3	18	
+Recea	RO	ax	11	
+Recea Cristur	RO	9g	14	
+Reshafim	IL	6b	11	=rechafim
+Rechberghausen	DE	8	19	
+Rechenberg-Bienenmühle	DE	1f	15	=rechenberg bienenmuhle
+Reshetylivka	UA	5h	23	=rechetylivka
+Rechitsy	RU	2v	17	
+Rechka	UA	9o	14	
+Rechka-Vydrino	RU	dg	19	=rechka vydrino
+Rechlin	DE	3n	15	
+Rechnitz	AT	9m	16	
+Recht	BE	g	12	
+Rechtenbach	DE	1	11	
+Rechthalten	CH	fp	11	
+Rechtmehring	DE	1	14	
+Rechtsupweg	DE	j	15	
+Rechytsa	BY	l1	32	
+Reci	RO	es	16	
+Reckange	LU	15e	11	
+Recke	DE	1a	23	
+Reckange	LU	15e	11	=reckingen
+Řečkovice	CZ	46	23	=reckovice
+Recoaro Terme	IT	o	17	
+Recodo	PH	6i	29	
+Recodo	PH	22	15	
+Recogne	BE	g	14	
+Reconquista	AR	bs	34	
+Reconvilier	CH	5z	15	
+Recoveco	MX	45	13	
+Recquignies	FR	b	15	
+Recreo	AR	hn	25	=recreio
+Recreio	BR	f	22	
+Recreo	AR	hn	25	
+Recreo	AR	bs	23	
+Recsk	HU	eg	16	
+Rector	US	49	14	
+Recursolândia	BR	6y	17	=recursolandia
+Recz	PL	99	16	
+Red	IN	w	13	
+Red Bank	US	x	23	
+Red Bank	US	2z	23	
+Red Bank	US	3i	22	
+Red Bank Village	BZ	w8	15	
+Red Bay	US	2r	16	
+Red Bay Estate	KY		21	
+Red Bluff	US	6	25	
+Red Boiling Springs	US	2z	12	
+Red Bud	US	n	17	
+Red Chute	US	35	20	
+Red Cliffs	AU	4w	19	
+Red Corral	US	6	13	
+Red Head	CA	5v	13	
+Red Hill	US	3i	23	
+Red Hill	US	3i	23	
+Red Hill	AU	4c	19	
+Red Hill	US	5	15	
+Red Hook	US	c	14	
+Red Lake	CA	2g	18	
+Red Lake	US	2a	14	
+Red Lake	CA	2g	12	
+Red Lake Falls	US	2a	14	
+Red Lick	US	9	11	
+Red Lion	US	5	20	
+Red Lion	US	5	20	
+Red Lodge	US	8x	16	
+Red Oak	US	9	23	
+Red Oak	US	34	20	
+Red Oak	US	1i	17	
+Red Oaks Mill	US	c	17	
+Red Springs	US	1i	17	
+Red Wing	US	2a	25	
+Reda	PL	6f	25	
+Redan	US	25	28	
+Redang Panjang	MY	bg	15	
+Redange-sur-Attert	LU	2jg	16	=redange
+Redange-sur-Attert	LU	2jg	16	=redange sur attert
+Redavalle	IT	2	11	
+Redbourn	GB	0	19	
+Redby	US	2a	12	
+Redcar	GB	0	28	
+Redcliff	ZW	18c	29	
+Redcliff	CA	7b	19	
+Redcliffs	NZ	en	15	
+Reddersburg	ZA	aa	19	
+Redding	US	6	34	
+Redding	GB	16	15	
+Reddingmuirhead	GB	16	13	
+Reddipālaiyam	IN	4	27	=reddipalaiyam
+Redditch	GB	0	32	
+Reddivaripalle	IN	3d	15	
+Réde	HU	h0	13	=rede
+Redea	RO	6a	18	
+Redemption	VC	w3	14	
+Redenção	BR	68	32	=redencao
+Redenção	BR	4y	27	=redencao
+Nova Redenção	BR	1o	21	=redencao
+Redenção da Serra	BR	u	18	=redencao da serra
+Redenção do Gurguéia	BR	48	21	=redencao do gurgueia
+Rédené	FR	s	15	=redene
+Redentora	BR	18	22	
+Redessan	FR	h	16	
+Redfern	AU	2j	15	
+Redfield	US	ba	16	
+Redfield	US	49	13	
+Redford	US	1k	30	
+Redgranite	US	1q	15	
+Redhill	GB	0	30	
+Redhill	ZA	4m	26	
+Reding	AT	cg	16	
+Réding	FR	e	15	=reding
+Redange-sur-Attert	LU	2jg	16	=redingen
+Redington Beach	US	k	13	
+Redington Shores	US	k	15	
+Rediu	RO	5q	20	
+Rediu	RO	75	20	
+Rediu	RO	9w	18	
+Rediu	RO	5q	13	
+Rediu	RO	7l	12	
+Redkey	US	2e	12	
+Redkino	RU	d6	23	
+Redland	US	9	11	
+Redlands	US	6	31	
+Redlands	US	4g	21	
+Redlynch	AU	4c	22	
+Redlynch	GB	0	16	
+Redmond	US	1y	31	
+Redmond	US	47	27	
+Rednitzhembach	DE	1	20	
+Redon	FR	s	22	
+Redondela	ES	4b	27	
+Redondo	PT	17i	20	
+Redondo Beach	US	6	31	
+Redován	ES	2t	20	=redova
+Redován	ES	2t	20	=redovan
+Redruth	GB	0	29	
+Redstone Arsenal	US	2r	14	
+Reduto	BR	f	21	
+Redwater	US	9	11	
+Redway	US	6	12	
+Redwitz an der Rodach	DE	1	17	=redwitz
+Redwitz an der Rodach	DE	1	17	
+Redwood	US	9	18	
+Redwood	US	47	16	
+Redwood City	US	6	33	
+Redwood Falls	US	2a	20	
+Redwood Valley	US	6	14	
+Rędziny	PL	2w	18	=redziny
+Reed City	US	1k	16	
+Reed Creek	US	25	16	
+Reedham	GB	0	12	
+Reedley	US	6	26	
+Reedsburg	US	1q	22	
+Reedsport	US	47	18	
+Reedsville	US	1q	12	
+Reef Al Fujairah City	AE	1id	32	
+Reek	NL	40	13	
+Reengus	IN	2m	27	
+Reepham	GB	0	15	
+Reepham	GB	0	15	
+Rees	DE	1a	26	
+Rees	IN	w	21	
+Reese	US	1k	13	
+Reeßum	DE	j	14	=reessum
+Reet	BE	d	20	
+Reethapuram	IN	4	26	
+Reeuwijk	NL	6g	23	
+Refahiye	TR	17g	20	
+Refojos de Basto	PT	b0	19	
+Reform	US	2r	13	
+Reforma	MX	v	28	
+Reforma	MX	3w	15	
+Reforma	MX	v	12	
+Reforma de Pineda	MX	11	16	
+Reforma y Planada	MX	v	12	
+Reftele	SE	hk	12	
+Reftinskiy	RU	6h	25	
+Refugio	US	9	17	
+Regalbuto	IT	1r	20	
+Regba	IL	6b	11	
+Regen	DE	1	23	
+Regeneração	BR	48	25	=regeneracao
+Regensdorf	CH	6p	21	
+Regenstauf	DE	1	24	
+Regente Feijó	BR	u	25	=regente feijo
+Regesbostel	DE	j	11	
+Reggane	DZ	o8	28	
+Reggello	IT	29	17	
+Reggiolo	IT	1e	20	
+Reghaïa	DZ	ry	30	=reghaia
+Reghiu	RO	8z	17	
+Regidor	CO	dx	20	
+Régina	GF	t5	13	=regina
+Regina Beach	CA	cy	13	
+Régina	GF	t5	13	=regina kaw
+Reginópolis	BR	u	21	=reginopolis
+Regis-Breitingen	DE	1f	18	=regis breitingen
+Registro	BR	u	30	
+Regla	CU	yq	29	
+Regnitzlosau	DE	1	16	
+Régny	FR	3	13	=regny
+Regoledo	IT	2	18	
+Regolelli	IT	2h	12	
+Reguengos de Monsaraz	PT	17i	21	
+Reguiba	DZ	1ds	26	
+Réguiny	FR	s	14	=reguiny
+Réguisheim	FR	e	14	=reguisheim
+Regulice	PL	28	14	
+Régusse	FR	1m	12	=regussa
+Régusse	FR	1m	12	=regusse
+Rehambal	IN	6n	21	
+Rehau	DE	1	22	
+Rehburg-Loccum	DE	j	22	=rehburg loccum
+Rehden	DE	j	14	
+Rehe	DE	q	11	
+Rehetobel	CH	y2	14	
+Rehfelde	DE	3y	18	
+Rehli	IN	1b	27	
+Rehling	DE	1	15	
+Řehlovice	CZ	9h	13	=rehlovice
+Rehna	DE	3n	16	
+Rehnān	IR	5u	30	=rehnan
+Rehobeth	US	2r	13	
+Rehoboth	NA	12d	28	
+Rehoboth	US	1g	23	
+Rehoboth Beach	US	et	13	
+Réhon	FR	e	17	=rehon
+Rehti	IN	1b	23	
+Reichardtswerben	DE	2b	12	
+Reichartshausen	DE	8	14	
+Reichelsheim	DE	1z	22	
+Reichelsheim	DE	1z	20	
+Reichenau	DE	8	19	
+Rychnov nad Kněžnou	CZ	b3	23	=reichenau an der knieschna
+Reichenau an der Rax	AT	2o	12	
+Reichenbach/Vogtland	DE	1f	26	=reichenbach
+Reichenbach an der Fils	DE	8	21	=reichenbach
+Reichenbach	DE	1f	18	
+Reichenbach	DE	1	12	
+Reichenbach	DE	1	12	=reichenbach am regen
+Reichenbach an der Fils	DE	8	21	
+Dzierżoniów	PL	4j	28	=reichenbach im eulengebirge
+Reichenbach-Steegen	DE	q	13	=reichenbach steegen
+Reichenbach/Vogtland	DE	1f	26	=reichenbach vogtland
+Reichenberg	DE	1	18	
+Reichenburg	CH	lz	16	
+Reichenfels	AT	cg	11	
+Reichenschwand	DE	1	15	
+Złoty Stok	PL	4j	16	=reichenstein
+Reichenwalde	DE	3y	12	
+Reichersbeuern	DE	1	15	
+Reichertshausen	DE	1	19	
+Reichertsheim	DE	1	13	
+Reichertshofen	DE	1	20	
+Reichling	DE	1	13	
+Reichraming	AT	4l	11	
+Reichshoffen	FR	e	19	
+Zákupy	CZ	dt	16	=reichstadt
+Reichstett	FR	e	19	
+Reiden	CH	db	18	
+Reidland	US	3g	18	
+Reidsville	US	1i	24	
+Reidsville	US	25	17	
+Reiffton	US	5	18	
+Roiffieux	FR	3	16	=reifioc
+Ribnica	SI	2gz	21	=reifnitz
+Reigate	GB	0	26	
+Reignac	FR	a	12	
+Reignac-sur-Indre	FR	1d	12	=reignac sur indre
+Reignier-Ésery	FR	3	19	=reignier esery
+Reigoldswil	CH	gs	13	
+Reil	DE	q	12	
+Reilingen	DE	8	20	
+Reillanne	FR	1m	13	
+Rybí	CZ	5x	12	=reimlich
+Reimlingen	DE	1	12	
+Reina Mercedes	PH	43	20	
+Reinach	CH	gs	25	
+Reinach	CH	89	21	
+Reinach	CH	89	21	=reinach ag
+Reinbeck	US	34	13	
+Reinbek	DE	1x	26	
+Reinbek	DE	1x	26	=reinbek bei hamburg
+Reinberg	DE	3n	12	
+Reynès	FR	h	12	=reiners
+Reinfeld	DE	1x	21	
+Reinhardshausen	DE	1z	12	
+Reinhardtsgrimma	DE	1f	16	
+Reinheim	DE	1z	25	
+Reinholds	US	5	14	
+Reiningue	FR	e	14	
+Reino de Antula	GW	1d7	27	
+Reino de Bandim	GW	1d7	29	
+Voss	NO	el	20	=reino de voss
+Reinosa	ES	f6	22	
+Reinsberg	DE	1f	17	
+Reinsdorf	DE	1f	21	
+Reinsfeld	DE	q	15	
+Reinstorf	DE	j	12	
+Reinsvoll	NO	jh	11	
+Reis Magos	IN	ar	21	
+Reisbach	DE	1	21	
+Reischach	DE	1	16	
+Riscone	IT	4v	13	=reischach
+Reisenberg	AT	2o	14	
+Reisjärvi	FI	h3	15	=reisjarvi
+Reiskirchen	DE	1z	22	
+Reisterstown	US	24	27	
+Reit im Winkl	DE	1	16	
+Reitberg	AT	8c	12	
+Reiterndorf	AT	4l	15	
+Reith bei Kitzbühel	AT	5b	13	=reith bei kitzbuhel
+Reith bei Seefeld	AT	5b	13	
+Reith im Alpbachtal	AT	5b	15	
+Reitoca	HN	gh	11	
+Reitz	ZA	aa	26	
+Rejiche	TN	ug	23	
+Rejowiec	PL	6u	15	
+Rejowiec Fabryczny	PL	6u	18	
+Reka	HR	ra	12	
+Rekem	BE	d	18	
+Reken	DE	1a	19	
+Rekhasim	IL	g1	23	
+Rekkem	BE	d	19	
+Rekola	FI	6v	16	
+Rexpoëde	FR	b	13	=rekspoede
+Rekurti	IN	57	21	
+Relani	ZA	4m	14	
+Relau	MY	ew	25	
+Relegem	BE	d	13	
+Reliance Complex	IN	21	23	
+Religāra	IN	3r	21	=religara
+Rellingen	DE	1x	24	
+Relva	PT	f5	16	
+Relva	CV	1uy	11	
+Relvado	BR	18	14	
+Rém	HU	9b	12	=rem
+Remada	TN	1gc	20	
+Remagen	DE	q	24	
+Rémalard	FR	12	12	=remalard
+Remanso	BR	1o	29	
+Remanzacco	IT	53	17	
+Rembangan	ID	a5	29	
+Rembau	MY	k6	27	
+Rembertów	PL	3t	26	=rembertow
+Rembia	MY	it	20	
+Remchi	DZ	wb	28	
+Remedello	IT	2	16	
+Remedello di Sopra	IT	2	15	
+Remedios	CU	q1	29	
+Remedios	CO	7p	21	
+Remedios de Escalada de San Martín	AR	58	32	=remedios de escalada de san martin
+Rémelfing	FR	e	13	=remelfing
+Remeniv	UA	71	16	
+Remerton	US	25	12	
+Remetea	RO	al	21	
+Remetea	RO	7q	18	
+Remetea	RO	6q	17	
+Remetea Chioarului	RO	8i	17	
+Remetea Mare	RO	7w	18	
+Remeţi	RO	8i	17	=remeti
+Remetinec	HR	pf	12	
+Remich	LU	1k9	19	
+Remicourt	BE	g	19	
+Remígio	BR	42	25	=remigio
+Rémilly	FR	e	14	=remilly
+Reminderville	US	r	18	
+Remington	US	2e	12	
+Rémire-Montjoly	GF	t5	25	=remire montjoly
+Remiremont	FR	e	22	
+Remlingen	DE	j	14	
+Remlingen	DE	1	13	
+Remolino	CO	md	22	
+Remolinos	ES	82	12	
+Remoulins	FR	h	15	=remolins
+Remontnoye	RU	86	22	
+Remouillé	FR	t	13	=remouille
+Remoulins	FR	h	15	
+Remptendorf	DE	2l	18	
+Remse	DE	1f	14	
+Remseck am Neckar	DE	8	27	
+Remsen	US	34	13	
+Remsenburg-Speonk	US	c	16	=remsenburg speonk
+Remuera	NZ	co	27	
+Remuna	IN	41	28	
+Remuș	RO	93	14	=remus
+Remy	FR	b	14	
+Rena	NO	jh	16	
+Renage	FR	3	17	
+Renaico	CL	jg	20	
+Renaison	FR	3	16	
+Renascença	BR	1v	20	=renascenca
+Renate	IT	2	18	
+Renazé	FR	t	16	=renaze
+Renazzo	IT	1e	18	
+Renče	SI	2gy	14	=rence
+Renchen	DE	8	20	
+Rende	IT	2k	13	
+Rendeux	BE	g	15	
+Rendlesham	GB	0	16	
+Rendon	US	9	23	
+Rendsburg	DE	1x	27	=rendsbourg
+Rendsburg	DE	1x	27	
+Rendufe	PT	b0	12	
+Renedo	ES	f6	19	
+Renens	CH	b7	27	
+Renescure	FR	b	15	
+Renesse	NL	dv	11	
+Renfengzhuang	CN	7f	16	
+Renfrew	GB	16	26	
+Renfrew	CA	2g	21	
+Rengāli	IN	41	22	=rengali
+Rengāli	IN	41	20	=rengali
+Rengit	MY	8h	23	
+Rengo	CL	mh	28	
+Rengsdorf	DE	q	16	
+Rengte	IN	3x	22	
+Renhe	CN	76	26	
+Reni	UA	2p	26	
+Renigunta	IN	3d	27	
+Reninge	BE	d	11	
+Reningelst	BE	d	13	
+Reningelst	BE	d	13	=reninghelst
+Renko	FI	se	15	
+Renkum	NL	50	22	
+Renmark	AU	7y	18	
+Renmark West	AU	7y	12	
+Elek	HU	h9	19	=renndorf
+Rennerdale	US	5	12	
+Rennerod	DE	q	17	
+Rennertshofen	DE	1	19	
+Renningen	DE	8	25	
+Reno	US	9	17	
+Reno	US	9	16	
+Reno	US	r	12	
+Renon	IT	4v	20	
+Renovo	US	5	12	
+Renqiu	CN	hc	33	
+Rensha	CN	i	25	
+Reńska Wieś	PL	9r	14	=renska wies
+Rensselaer	US	c	22	
+Rensselaer	US	2e	21	
+Rensvik	NO	n0	15	
+Renswoude	NL	c2	17	
+Errenteria	ES	94	28	=renteria
+Renton	GB	16	15	
+Rentweinsdorf	DE	1	13	
+Renukūt	IN	13	31	=renukoot
+Renukūt	IN	13	31	=renukut
+Renville	US	2a	12	
+Renwāl	IN	2m	27	=renwal
+Renwez	FR	e	13	
+Renwick	NZ	1ew	15	
+Renxian	CN	i	26	
+Renyi	CN	i	28	
+Renzhao	CN	54	31	
+Réo	BF	v7	29	=reo
+Reocín	ES	f6	20	=reocin
+Reodhar	IN	2m	21	
+La Réole	FR	a	18	=reole
+Reoti	IN	13	26	
+Reutov	RU	2v	32	=reoutov
+Repalle	IN	3d	30	
+Repatriación	PY	yb	20	=repatriacion
+Répcelak	HU	rv	16	=repcelak
+Repedea	RO	8i	19	
+Repelón	CO	np	27	=repelon
+Repentigny	CA	1p	32	
+Repino	RU	ld	15	
+Řepiště	CZ	5x	14	=repiste
+Replonges	FR	3	16	
+Replot	FI	oj	15	
+Repnoye	RU	d3	16	
+Řeporyje	CZ	ee	18	=reporyje
+Reppel	BE	d	11	
+Rzepin	PL	b5	20	=reppen
+Reppenstedt	DE	j	20	
+Repton	GB	0	16	
+Republic	US	27	24	
+Republic	US	1y	12	
+Republic	US	5	11	
+Repušnica	HR	w6	13	=repusnica
+Repuzhyntsi	UA	3s	13	
+Řepy	CZ	ee	26	=repy
+Repynne	UA	2s	12	
+Reque	PE	nv	22	
+Requeil	FR	t	11	
+Requena	PE	vr	26	
+Requena	ES	2t	25	
+Requínoa	CL	mh	23	=requinoa
+Réquista	FR	h	15	=requista
+Réquista	FR	h	15	=requistar
+Reriutaba	BR	4y	25	
+Reşadiye	TR	go	11	=resadiye
+Resana	IT	o	16	
+Resarö	SE	bb	17	=resaro
+Rescaldina	IT	2	24	
+Reshafim	IL	6b	11	=reschafim
+Resen	MK	1q3	28	
+Resende	PT	m3	18	
+Resende Costa	BR	f	23	
+Reserva	BR	1v	27	
+Reserva do Cabaçal	BR	6l	14	=reserva do cabacal
+Reserva do Iguaçu	BR	1v	20	=reserva do iguacu
+Reserve	US	35	22	
+Reserve Mines	CA	81	15	
+Reservoir	US	1g	19	
+Rešetari	HR	nr	15	=resetari
+Reshetnikovo	RU	2v	17	=resetnikovo
+Reshafim	IL	6b	11	
+Reshetikha	RU	84	20	
+Reshetnikovo	RU	2v	17	
+Reshetylivka	UA	5h	23	
+Reshtaqūn	IR	fl	13	=reshtaqun
+Residence Bel-air	HK	9e	21	=residence bel air
+Résidence Cogneau-Larivot	GF		16	=residence cogneau larivot
+Residencia Moacir PU5BHV	BR	2n	22	
+Residencial Arboledas	MX	1s	11	
+Residencial las Olas	MX	l	13	
+Residencial Tajín	MX	l	12	=residencial tajin
+Resko	PL	99	18	
+Resolven	GB	39	14	
+Resplendor	BR	f	25	
+Ressaix	BE	g	18	
+Ressaquinha	BR	f	18	
+Ressegem	BE	d	12	
+Ressons-sur-Matz	FR	b	13	=ressons sur matz
+Restauración	DO	1i3	14	=restauracion
+Restigné	FR	1d	12	=restigne
+Restinclières	FR	h	13	=restinclieres
+Restinga	BR	u	20	
+Restinga Sêca	BR	18	24	=restinga seca
+Reston	US	2f	30	
+Restrepo	CO	me	26	
+Restrepo	CO	gn	23	
+Resubelpara	IN	rg	26	
+Resuttano	IT	1r	14	
+Reszel	PL	a8	19	
+Retamar	ES	y	18	
+Reteag	RO	ap	16	
+Retevoiești	RO	66	14	=retevoiesti
+Retford	GB	0	26	
+Retgendorf	DE	3n	12	
+Rethabiseng	ZA	e0	23	
+Rethel	FR	e	21	
+Rethem	DE	j	15	
+Rethem	DE	j	15	=rethem aller
+Rethen	DE	j	12	
+Retie	BE	d	21	
+Retiers	FR	s	17	
+Retinne	BE	g	18	
+Retiro	CO	7p	26	
+Retiro	CL	mz	19	
+Retirolândia	BR	1o	24	=retirolandia
+Retkovci	HR	kf	11	
+Retonfey	FR	e	13	
+Retorbido	IT	2	13	
+Retournac	FR	3	16	=retornac
+Retournac	FR	3	16	
+Retreat	ZA	6e	27	
+Rétság	HU	k8	16	=retsag
+Retschow	DE	3n	11	
+Rechytsa	BY	l1	32	=retschyza
+Rettenbach	DE	1	14	
+Rettenbach	DE	1	13	
+Rettenberg	DE	1	18	
+Rettifilo-Vannullo	IT	17	13	=rettifilo vannullo
+Rettikhovka	RU	9k	16	
+Retuerta de Bullaque	ES	36	11	
+Rety	FR	b	14	
+Retz	AT	2o	15	
+Retzstadt	DE	1	13	
+Reugny	FR	1d	13	
+Reuilly	FR	1d	14	
+Reuland	BE	g	13	
+Reuleuet	ID	y0	29	
+Reusel	NL	40	20	
+Reußen	DE	2b	11	=reussen
+Reut	DE	1	14	
+Reuth	DE	1	12	
+Reuth	DE	1f	11	
+Reutov	RU	2v	32	
+Reutov	RU	2v	32	=reutow
+Reutte	AT	5b	20	
+Reutte	AT	5b	20	=reutte in tirol
+Reuver	NL	62	20	
+Revadanda	IN	w	22	
+Revava	IL		16	
+Revda	RU	6h	31	
+Revda	RU	ij	22	
+Revel	FR	h	21	
+Revel	FR	3	12	
+Revelganj	IN	3a	29	
+Revello	IT	15	15	
+Revelstoke	CA	4d	21	
+Reventin-Vaugris	FR	3	14	=reventin vaugris
+Revere	US	1g	30	
+Revere	IT	2	15	
+Rèves	BE	g	14	=reves
+Révfülöp	HU	le	12	=revfulop
+Reviga	RO	b4	18	
+Revigliasco	IT	15	15	
+Revigny-sur-Ornain	FR	e	17	=revigny sur ornain
+Réville	FR	12	12	=reville
+Revin	FR	e	21	
+Revine	IT	o	12	
+Revivim	IL	9e	11	
+Revne	UA	83	13	
+Revne	UA	3s	11	
+Řevnice	CZ	3p	17	=revnice
+Řevničov	CZ	3p	13	=revnicov
+Revò	IT	4v	12	=revo
+Revolución Mexicana	MX	v	21	=revolucion mexicana
+Revúca	SK	fz	23	=revuca
+Revyakino	RU	ef	17	
+Revda	RU	6h	31	=rewda
+Rexburg	US	9j	28	
+Rexpoëde	FR	b	13	=rexpoede
+Rey Bouba	CM	130	23	
+Reyðarfjörður	IS	t4	12	=reydarfjordur
+Reyeh	IR	6s	13	
+Reyes	BO	11t	21	
+Los Reyes Acozac	MX	7	26	=reyes acozac
+Reyes Etla	MX	11	14	
+Reyes Mantecón	MX	11	18	=reyes mantecon
+Reyḩānābād	IR	6s	18	=reyhanabad
+Reyhanlı	TR	ez	31	=reyhanli
+Reykjanesbær	IS	1g6	25	=reykjanesbaer
+Reynella	AU	7y	18	
+Reynès	FR	h	12	=reynes
+Reynolds	US	25	11	
+Reynolds Heights	US	5	14	
+Reynoldsburg	US	r	28	
+Reynoldsville	US	5	16	
+Reyrieux	FR	3	18	
+Řež	CZ	3p	11	=rez
+Rezé	FR	t	29	=reze
+Rēzekne	LV	2jh	31	=rezekne
+Rezh	RU	6h	28	
+Rezina	MD	25a	26	
+Rezovac	HR	16f	12	
+Reẕvān	IR	am	19	=rezvan
+Reẕvānshahr	IR	8n	26	=rezvanshahr
+Reẕvānshahr	IR	n7	17	=rezvanshahr
+Reẕvānshahr	IR	5u	17	=rezvanshahr
+Rezveh	IR	5u	18	
+Rezzato	IT	2	23	
+Rhade	DE	1a	19	
+Rhade	DE	j	11	
+Rhar el Melah	TN	tx	22	
+Rhaunen	DE	q	15	
+Rhayader	GB	39	14	
+Rhäzüns	CH	ha	12	=rhazuns
+Rheda-Wiedenbrück	DE	1a	29	=rheda wiedenbruck
+Rhede	DE	1a	25	
+Rhede	DE	j	18	
+Rhede	DE	j	18	=rhede ems
+Rheden	NL	50	21	
+Rheden	DE	j	12	
+Rheems	US	5	13	
+Rheenendal	ZA	6e	18	
+Rheinau	DE	8	22	
+Rheinbach	DE	1a	27	
+Rheinberg	DE	1a	28	
+Rheinböllen	DE	q	18	=rheinbollen
+Rheinbreitbach	DE	q	18	
+Rheinbrohl	DE	q	18	
+Rheine	DE	1a	32	
+Rheineck	CH	br	17	
+Rheineck	CH	br	17	=rheineck sg
+Rheinfelden	DE	8	28	
+Rheinfelden	CH	89	23	
+Rheinfelden	CH	89	23	=rheinfelden aargau
+Rheinsberg	DE	3y	22	
+Rheinstetten	DE	8	25	
+Rheinzabern	DE	q	18	
+Rhenen	NL	c2	25	
+Rhennouch	TN	wy	27	
+Rhenok	IN	13m	19	
+Rhens	DE	q	16	
+Le Rheu	FR	s	20	=rheu
+Rheurdt	DE	1a	20	
+Rhinau	FR	e	15	
+Rhinebeck	US	c	16	
+Rhinelander	US	1q	22	
+Rhinow	DE	3y	14	
+Rhisnes	BE	g	14	
+Rhiwbina	GB	39	23	
+Rho	IT	2	29	
+Sint-Genesius-Rode	BE	d	25	=rhode saint genese
+Rhodhiss	US	1i	11	
+Rhodt unter Rietburg	DE	q	11	
+Rhome	US	9	13	
+Rhondda	GB	39	31	
+Rhoon	NL	6g	25	
+Rhoose	GB	39	20	
+Rhosllannerchrugog	GB	39	26	
+Rhosneigr	GB	39	11	
+Rhu	GB	16	14	
+Rhuddlan	GB	39	17	
+Rhumspringe	DE	j	14	
+Ammanford	GB	39	26	=rhydaman
+Rhyl	GB	39	27	
+Rhymney	GB	39	21	
+Rhythm Garden	HK	in	21	
+Ria-Sirach	FR	h	12	=ria
+Ria-Sirach	FR	h	12	=ria sirach

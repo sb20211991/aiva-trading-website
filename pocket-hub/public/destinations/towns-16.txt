@@ -1,0 +1,4462 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Leisure Village East	US	x	18	
+Leisure Village West-Pine Lake Park	US	x	17	=leisure village west pine lake park
+Leisure World	US	24	21	
+Leisuretowne	US	x	17	
+Leitchfield	US	3g	21	
+Leith-Hatfield	US	5	15	=leith hatfield
+Leithaprodersdorf	AT	9m	12	
+Litoměřice	CZ	9h	26	=leitmeritz
+Lectoure	FR	h	18	=leitora
+Leitring	AT	5r	16	
+Leitzkau	DE	2b	12	
+Leiva	CO	cv	22	
+Leivi	IT	77	15	
+Leivonmäki	FI	ls	12	=leivonmaki
+Leiwang	CN	20	23	
+Leiwen	DE	q	13	
+Leixlip	IE	51	24	
+Lejamaní	HN	ih	19	=lejamani
+Lejanías	CO	me	23	=lejanias
+Leioa	ES	94	27	=lejona
+Lejone	LS		15	
+Lejre	DK	9v	17	
+Lékana	CG	sn	19	=lekana
+Łękawica	PL	2w	15	=lekawica
+Leke	BE	d	12	
+Lekeitio	ES	94	20	
+Lekenik	HR	w6	15	
+Lékhaio	GR	8g	16	=lekhaio
+Łęki	PL	3l	11	=leki
+Łęki Dolne	PL	3l	13	=leki dolne
+Łęki Dukielskie	PL	3l	13	=leki dukielskie
+Łęki Górne	PL	3l	14	=leki gorne
+Lékikro	CI	2i	17	=lekikro
+Leknes	NO	lm	18	
+Łęknica	PL	b5	15	=leknica
+Lékoni	GA	yp	21	=lekoni
+Leksand	SE	iq	21	
+Leku	ET	1g2	28	
+Leland	US	1i	25	
+Leland	US	4k	18	
+Leland Grove	US	n	13	
+Lelanga	IN	4s	21	
+Leleasca	RO	6a	15	
+Léléblé	CI	31	20	=leleble
+Lelefiru	PG	1im	12	
+Lelekovice	CZ	46	14	
+Leleşti	RO	aj	15	=lelesti
+L'Eliana	ES	2t	25	=leliana
+Leliukhivka	UA	5h	13	
+Lelkowo	PL	a8	11	
+Lélouma	GN	1eg	20	=lelouma
+Lelów	PL	2w	15	=lelow
+Lelu	FM	1ty	14	
+Lely	US	k	17	
+Lely Resort	US	k	18	
+Lelydorp	SR	2no	29	
+Léma	CI	10	11	=lema
+Lemay	US	27	24	
+Lembach	FR	e	14	
+Lembach im Mühlkreis	AT	4l	12	=lembach im muhlkreis
+Lembar	ID	ux	22	
+Lembeek	BE	d	21	
+Lembeke	BE	d	17	
+Lembeni	TZ	x9	24	
+Lemberg	DE	q	18	
+Lemberg	FR	e	13	
+Lemberge	BE	d	20	
+Lembras	FR	a	12	
+Leme	BR	7t	23	
+Leme do Prado	BR	f	18	
+Lemery	PH	1h	17	
+Lemförde	DE	j	16	=lemforde
+Lemgo	DE	1a	29	
+Lemhaya	MA	da	20	
+Lemi	FI	py	16	
+Lemland	AX	zu	15	
+Lemmer	NL	8a	22	
+Lemmon	US	ba	12	
+Lemmon Valley	US	cw	19	
+Lemnia	RO	es	18	
+Lemon Grove	US	6	27	
+Lemont	US	n	24	
+Lemont	US	5	15	
+Lemoore	US	6	26	
+Lemoore Station	US	6	21	
+Lemos	ST	qo	12	
+Lemoyne	US	5	18	
+Lempäälä	FI	ia	26	=lempaala
+Lempdes	FR	3	21	
+Lempdes-sur-Allagnon	FR	3	13	=lempdes sur allagnon
+Lempster	US	5e	11	
+Lemsahl-Mellingstedt	DE	1nk	20	=lemsahl mellingstedt
+Lemsid	EH		12	
+Lemta	TN	iv	19	
+Lemu	FI	f3	14	
+Lemvig	DK	8q	22	
+Lemwerder	DE	j	20	
+Lena	US	n	16	
+Lena	NO	jh	13	
+Lenape Heights	US	5	12	
+Lenart v Slovenskih Goricah	SI	2g9	21	
+Lenartov	SK	ci	12	
+Lenauheim	RO	7w	20	
+Lenbe	HT	p9	28	
+Lenchwe Le Tau	BW	sg	19	
+Lencloître	FR	a	15	=lencloitre
+Lençóis	BR	1o	23	=lencois
+Lençóis Paulista	BR	u	31	=lencois paulista
+Leńcze	PL	28	13	=lencze
+Lendak	SK	ci	19	
+Lendava	SI	2ga	20	
+Lempdes	FR	3	21	=lende e marmilhac
+Lendékro	CI	2i	16	=lendekro
+Lendelede	BE	d	19	
+Lendinara	IT	o	21	
+Lenešice	CZ	9h	12	=lenesice
+Lenexa	US	4o	30	
+Lengbé Kouassiblékro	CI	2i	12	=lengbe kouassiblekro
+Lengdorf	DE	1	16	
+Lengede	DE	j	23	
+Lengefeld	DE	1f	19	
+Lengenfeld	DE	1f	21	
+Lengenfeld	AT	2o	13	
+Lengenwang	DE	1	13	
+Lenger	KZ	mm	27	
+Lengerich	DE	1a	26	
+Lengerich	DE	j	16	
+Lengfelden	AT	8c	13	
+Lenggeng	MY	k6	23	
+Lenggong	MY	bg	23	
+Lenggries	DE	1	22	
+Lengkuas	MY	8w	13	
+Lengnau	CH	5z	21	
+Lengnau	CH	5z	21	=lengnau be
+Lengnau	CH	5z	21	=lengnau bei biel
+Lengpui	IN	lk	17	
+Lengshui	CN	i	20	
+Lengshuiguan	CN	i	21	
+Lengshuitan	CN	7e	32	
+Lenguazaque	CO	8v	16	
+Lenguédougou	CI	3b	13	=lenguedougou
+Lenguézan	CI	2i	13	=lenguezan
+Lengyeltóti	HU	je	17	=lengyeltoti
+Lenham	GB	0	15	
+Lenhausen	DE	1a	12	
+Lenhovda	SE	pt	14	
+Lenina	RU	3q	19	
+Leninaul	RU	6c	21	
+Yedy-Kuyu	UA	30	22	=lenine
+Leningradskaya	RU	3q	29	
+Leninkent	RU	6c	24	
+Yedy-Kuyu	UA	30	22	=lenino
+Leninogorsk	RU	dm	31	
+Leninsk	RU	em	24	
+Leninsk	RU	ag	14	
+Leninskiy	RU	ef	22	
+Leninskiy	KZ	xl	21	
+Leninskiy	RU	ce	14	
+Leninskoye	RU	u7	20	
+Leninskoye	RU	by	19	
+Leninskoye	UA	30	14	
+Leninskoye	UA	30	13	
+Leninskoye	RU	7o	13	
+Lenk	CH	5z	15	
+Lenk	CH	5z	15	=lenk im simmental
+Lenkivtsi	UA	3s	15	
+Lennec	PH	1n	16	
+Lennestadt	DE	1a	27	
+Sint-Kwintens-Lennik	BE	d	19	=lennick saint quentin
+Lenningen	DE	8	21	
+Lenno	IT	2	14	
+Lennox	US	6	26	
+Lennox	US	ba	15	
+Lennox Head	AU	2j	20	
+Lennoxtown	GB	16	18	
+Leno	IT	2	22	
+Lenoir	US	1i	26	
+Lenoir City	US	2z	22	
+Lenola	IT	2h	16	
+Lenox	US	1g	13	
+Lenox	US	34	13	
+Lens	FR	b	28	
+Lens	BE	g	18	
+Lens	CH	cz	17	
+Lens-Saint-Remy	BE	g	12	=lens saint remy
+Lens-Saint-Remy	BE	g	12	=lens st remy
+Lens-sur-Geer	BE	g	15	=lens sur geer
+Lens	CH	cz	17	=lens vs
+Lensahn	DE	1x	19	
+Lensk	RU	ce	26	
+Lent	NL	50	22	
+Lent	FR	3	12	
+Lentate sul Seveso	IT	2	22	
+Lentekhi	GE	1py	12	
+Lentföhrden	DE	1x	15	=lentfohrden
+Lenti	HU	pi	22	
+Lentiai	IT	o	13	
+Lentigione-Sorbolo a Mane	IT	1e	15	=lentigione sorbolo a mane
+Lentigny	FR	3	13	
+Lentilly	FR	3	19	
+Lentini	IT	1r	26	
+L'Entregu/El Entrego	ES	d7	21	=lentregu el entrego
+Lentsweletau	BW	sg	20	
+Lentvaris	LT	qy	22	
+Lenughi	AM	9y	14	
+Lenvik	NO	13x	23	
+Lenwood	US	6	17	
+Lenyenye	ZA	a6	24	
+Lenzburg	CH	89	23	=lenzbourg
+Lenzburg	CH	89	23	
+Lenzen	DE	3y	16	
+Lenzerheide	CH	ha	16	
+Lenzie	GB	16	21	
+Lenzing	AT	4l	16	
+Lenzkirch	DE	8	19	
+Léo	BF	v7	31	=leo
+Leo-Cedarville	US	2e	17	=leo cedarville
+Leoben	AT	5r	21	
+Leobendorf	AT	2o	16	
+Leobersdorf	AT	2o	19	
+Leoberto Leal	BR	2n	17	
+Głubczyce	PL	9r	25	=leobschutz
+Léognan	FR	a	21	=leognan
+Leola	US	5	20	
+Léomidouo	CI	3c	19	=leomidouo
+Leominster	US	1g	29	
+Leominster	GB	0	22	
+Leon	PH	1h	19	
+Leon	US	34	15	
+Léon	FR	a	13	=leon
+León Guzmán	MX	73	17	=leon guzman
+Leon Postigo	PH	6i	17	
+Leona Valley	US	6	13	
+Leona Vicario	MX	dc	19	
+Leona Vicario	MX	4t	16	
+Leonard	US	9	14	
+Leonardo	US	x	16	
+Leonardtown	US	24	18	
+Leonardville	NA	1pf	13	
+Leonárisso	CY	su	13	=leonarisso
+Leonberg	DE	8	30	
+Leonberg	DE	1	11	
+Leondárion	GR	6j	20	=leondarion
+Leonding	AT	4l	18	
+Leone	AS	16g	18	
+Leone-Santa Elisabetta	IT	4v	11	=leone santa elisabetta
+Leones	AR	5g	22	
+Leones East	PH	2y	16	
+Leonessa	IT	2h	12	
+Leonforte	IT	1r	24	
+Leongatha	AU	4w	19	
+Leonia	US	x	22	
+Leonídio	GR	8g	16	=leonidio
+Leonidovo	RU	ht	12	
+Leonora	AU	8d	12	
+Leonstein	AT	4l	14	
+Lentini	IT	1r	26	=leontini
+Leonville	US	35	11	
+Leopoldina	BR	f	30	
+Leopoldo de Bulhões	BR	3j	21	=leopoldo de bulhoes
+Leopoldov	SK	8s	18	
+Leopoldsburg	BE	d	24	
+Leopoldsdorf	AT	2o	19	
+Leopoldsdorf	AT	2o	19	=leopoldsdorf bei wien
+Leopoldsdorf im Marchfelde	AT	2o	15	
+Leopoldshöhe	DE	1a	24	=leopoldshohe
+Leópolis	BR	1v	17	=leopolis
+Leorda	RO	7l	17	
+Leordeni	RO	66	21	
+Leordina	RO	8i	16	
+Leoti	US	4o	14	
+Leova	MD	2e9	28	
+Lepa	PH	2y	21	
+Lepaera	HN	nd	28	
+Lepai	MY	8w	17	
+Lepan	MX	4t	12	
+Náfpaktos	GR	9f	23	=lepanto
+Lepanto	PH	23	15	
+Lepanto	US	49	14	
+Lepaterique	HN	gh	15	
+Lepe	ES	y	27	
+Lepelstraat	NL	40	13	
+Lepenoú	GR	9f	15	=lepenou
+Lepetykha	UA	63	12	
+Lephalale	ZA	a6	26	
+L'Épiphanie	CA	1p	18	=lepiphanie
+Lepley	RU	ja	16	
+Lepoglava	HR	pf	18	
+Leporano	IT	2u	16	
+Leporano Marina	IT	2u	19	
+Leposaviq	XK	15f	26	
+Leppäkorpi	FI	6v	15	=leppakorpi
+Leppävirta	FI	mg	21	=leppavirta
+Lepsény	HU	ds	17	=lepseny
+Leptokaryá	GR	3o	17	=leptokarya
+Lepuix	FR	1j	12	
+Lekeitio	ES	94	20	=lequeitio
+Lequeitio	MX	80	14	
+Guadalupe	MX	19	13	=lequeitio
+Lékhaio	GR	8g	16	=lequeo
+Lékhaio	GR	8g	16	=lequeu
+Lequile	IT	2u	21	
+Lerala	BW	d8	20	
+Lercara Friddi	IT	1r	20	
+Lerdo	MX	73	33	
+Lerdo de Tejada	MX	l	26	
+Lere	NG	t7	33	
+Léré	TD	1un	28	=lere
+Lere	NG	nq	24	
+Léré	FR	1d	12	=lere
+Lereşti	RO	66	20	=leresti
+Lerici	IT	77	21	
+Lérida	CO	dk	26	=lerida
+Lerín	ES	c0	14	=lerin
+Lerma	MX	bk	21	
+Lerma	ES	3e	16	
+Lerma de Villada	MX	7	27	
+Lermontov	RU	7i	26	
+Lermontovka	RU	gz	18	
+Lermontovo	RU	fw	13	
+Lermontovo	RU	3q	11	
+Lermontov	RU	7i	26	=lermontow
+Lermoos	AT	5b	11	
+Lernagog	AM	9y	15	
+Lernahovit	AM	h1	11	
+Lernakert	AM	hu	13	
+Lernanist	AM	g9	16	
+Lernantsk	AM	h1	13	
+Lernapat	AM	h1	14	
+Lernavan	AM	h1	13	
+Lérouville	FR	e	13	=lerouville
+Lerum	SE	6w	28	
+Lervik	NO	sk	15	
+Lerwick	GB	16	21	
+Léry	FR	12	15	=lery
+Les Abrets	FR	3	16	
+Les Abricots	HT	12a	12	
+Les Abymes	GP	mv	30	
+Les Ageux	FR	b	12	
+Les Aix-d'Angillon	FR	1d	14	=les aix dangillon
+La Tour-du-Crieu	FR	h	15	=les alamands
+Les Allues	FR	3	14	
+Les Alluets-le-Roi	FR	p	12	=les alluets le roi
+Les Ancizes	FR	3	14	
+Les Ancizes	FR	3	14	=les ancizes comps
+Les Andelys	FR	12	22	
+Les Anglais	HT	xu	21	
+Les Angles	FR	h	21	
+Les Arcs	FR	1m	19	
+Les Artigues-de-Lussac	FR	a	11	=les artigues de lussac
+Les Attaques	FR	b	14	
+Les Authieux-sur-le-Port-Saint-Ouen	FR	12	12	=les authieux sur le port saint ouen
+Les Authieux-sur-le-Port-Saint-Ouen	FR	12	12	=les authieux sur le port st ouen
+Les Avanchets	CH	kk	19	
+Les Avenières	FR	3	18	=les avenieres
+Les Avirons	RE	lq	23	
+Les Bois	CH	r7	11	
+Les Bons	AD	1n0	12	
+les Borges del Camp	ES	2q	14	
+Les Brenets	CH	n2	12	
+Les Breuleux	CH	r7	12	
+Les Brouzils	FR	t	15	
+Les Cases d'Alcanar	ES	2q	13	=les cases dalcanar
+Les Cèdres	CA	1p	13	=les cedres
+Les Champs-Géraux	FR	s	11	=les champs geraux
+Les Chères	FR	3	12	=les cheres
+Les Clayes-sous-Bois	FR	p	25	=les clayes sous bois
+Les Clouzeaux	FR	t	15	
+Les Contamines-Montjoie	FR	3	12	=les contamines montjoie
+Les Coteaux	CA	1p	25	
+Koto	HT	xu	14	=les coteaux
+Les Côtes-d'Arey	FR	3	14	=les cotes darey
+Cuevas de Vinromá	ES	2t	14	=les coves de vinroma
+Les Deux Alpes	FR	3	13	
+Les Échelles	FR	3	12	=les echelles
+Les Églisottes-et-Chalaures	FR	a	14	=les eglisottes et chalaures
+Les Epesses	FR	t	15	
+les Escaldes	AD	2az	28	
+Les Escoumins	CA	1p	12	
+Les Essarts	FR	t	18	
+Les Essarts-le-Roi	FR	p	20	=les essarts le roi
+Les Fins	FR	1j	16	
+Les Forges	FR	e	15	
+Les Fourgs	FR	1j	11	
+Les Geneveys-sur-Coffrane	CH	n2	13	=les geneveys sur coffrane
+Les Gets	FR	3	12	
+Les Gonds	FR	a	14	
+Les Grandes-Ventes	FR	12	14	=les grandes ventes
+Les Hautes-Rivières	FR	e	14	=les hautes rivieres
+Les Herbiers	FR	t	24	
+Les Houches	FR	3	16	
+Les Irois	HT	12a	15	
+Les Landes-Genusson	FR	t	15	=les landes genusson
+Les Lilas	FR	p	26	
+Les Loges	FR	12	12	
+Les Loges-en-Josas	FR	p	13	=les loges en josas
+Les Loges-Marchis	FR	12	11	=les loges marchis
+Les Lucs-sur-Boulogne	FR	t	16	=les lucs sur boulogne
+Les Mages	FR	h	14	
+Les Magnils-Reigniers	FR	t	13	=les magnils reigniers
+Les Marches	FR	3	15	
+Les Martres-d'Artière	FR	3	14	=les martres dartiere
+Les Matelles	FR	h	13	
+Les Mathes	FR	a	13	
+Les Mées	FR	1m	16	=les mees
+Les Molières	FR	p	14	=les molieres
+Les Montils	FR	1d	13	
+Les Moutiers-en-Retz	FR	t	12	=les moutiers en retz
+Les Mureaux	FR	p	28	
+Les Noës-près-Troyes	FR	e	17	=les noes pres troyes
+Les Ormes	FR	a	13	
+Les Pavillons-sous-Bois	FR	p	25	=les pavillons sous bois
+Les Peintures	FR	a	12	
+Les Pennes-Mirabeau	FR	1m	25	=les pennes mirabeau
+Les Pieux	FR	12	17	
+les Planes d'Hostoles	ES	2q	14	=les planes dhostoles
+Les Ponts-de-Cé	FR	t	23	=les ponts de ce
+Les Ponts-de-Martel	CH	n2	12	=les ponts de martel
+Quinze-Vingts	FR	p	27	=les quinze vingts
+Les Riceys	FR	e	13	
+Les Roches-de-Condrieu	FR	3	14	=les roches de condrieu
+Les Rosiers-sur-Loire	FR	t	15	=les rosiers sur loire
+Les Rousses	FR	1j	16	
+Les Sables-d'Olonne	FR	t	24	=les sables dolonne
+Ses Salines	ES	af	18	=les salines
+Les Salles-du-Gardon	FR	h	16	=les salles du gardon
+Les Sorinières	FR	t	20	=les sorinieres
+Les Touches	FR	t	15	
+Les Trois-Bassins	RE	lq	20	=les trois bassins
+Les Trois-Îlets	MQ	p5	19	=les trois ilets
+Les Ulis	FR	p	27	
+Les Vans	FR	3	16	
+Lesa	IT	15	14	
+Lesaka	ES	c0	16	=lesaca
+Lesage	US	60	12	
+Lesaka	ES	c0	16	
+Lesbury	GB	0	11	
+l'Escala	ES	2q	22	=lescala
+L'Escale	FR	1m	12	=lescale
+L’Escalier	MU	yn	21	=lescalier
+Lescar	FR	a	22	
+L'Escarène	FR	1m	15	=lescarene
+Lesce	SI	256	16	
+El Escorial	ES	70	24	=lescurial
+L'Escale	FR	1m	12	=leseale
+Les̄gā’	IR	d1	14	=lesga
+Leshan	XK	z8	13	
+Leshukonskoye	RU	de	19	
+Lesichovo	BG	z5	12	
+Lesignano de'Bagni	IT	1e	17	=lesignano de bagni
+Lesignano de'Bagni	IT	1e	17	=lesignano debagni
+Lésigny	FR	p	21	=lesigny
+Lesina	IT	2u	20	
+Lézignan-Corbières	FR	h	22	=lesinhan de las corbieras
+Lézignan-la-Cèbe	FR	h	12	=lesinhan la ceba
+Lesko	PL	3l	20	
+Leskolovo	RU	7o	18	
+Leskovac	RS	67	34	
+Leskovec pri Krškem	SI	1xp	11	=leskovec pri krskem
+Leslie	ZA	4m	29	
+Leslie	GB	16	16	
+Leslie	US	1k	14	
+Lesmahagow	GB	16	18	
+Lesmo	IT	2	21	
+Leśna	PL	4j	18	=lesna
+Lešná	CZ	8k	15	=lesna
+Leśna	PL	2w	15	=lesna
+Lesneven	FR	s	20	
+Lešnica	RS	67	18	=lesnica
+Leśnica	PL	9r	16	=lesnica
+Leśnica	PL	28	12	=lesnica
+Lesnikovo	RU	l6	19	
+Lesnoy Gorodok	RU	2v	19	=lesnoj gorodok
+Lesnovka	UA	30	15	
+Lesnoy	RU	6h	30	
+Lesnoy	RU	6h	26	
+Lesnoy	RU	2v	21	
+Lesnoy	RU	gj	21	
+Lesnoy	RU	by	20	
+Lesnoy Gorodok	RU	2v	19	
+Lesnoye	RU	7g	14	
+Lesnoye	RU	d6	14	
+Lesnyye Polyany	RU	2v	17	
+Lesnyye Polyany	RU	by	14	
+Lesogorsk	RU	88	19	
+Lesogorskiy	RU	7o	17	
+Lesosibirsk	RU	9p	31	
+Lèsoumaso	CI	3b	17	=lesoumaso
+Lesozavodsk	RU	9k	29	
+Lesparre-Médoc	FR	a	19	=lesparra
+Lesparre-Médoc	FR	a	19	=lesparre medoc
+Lespezi	RO	5q	21	
+Lespezi	RO	65	15	
+Lespezi	RO	8z	12	
+Lespignan	FR	h	16	
+Lespinasse	FR	h	15	
+Lespignan	FR	h	16	=lespinhan
+Lesquin	FR	b	20	
+L'Esquirol	ES	2q	15	=lesquirol
+Lessay	FR	12	14	
+Lessebo	SE	pt	17	
+Lessines	BE	g	25	
+Lessiri	CI	33	23	
+Lesslie	US	3i	16	
+Lessolo	IT	15	13	
+Lessona	IT	15	13	
+Lesozavodsk	RU	9k	29	=lessosawodsk
+Lesosibirsk	RU	9p	31	=lessosibirsk
+Lesosibirsk	RU	9p	31	=lessossibirsk
+Lesozavodsk	RU	9k	29	=lessozavodsk
+Lestans	IT	53	11	
+l'Estartit	ES	2q	16	=lestartit
+Lestelle-Bétharram	FR	a	11	=lestela e betharram
+Lestelle-Bétharram	FR	a	11	=lestelle betharram
+Lester Prairie	US	2a	13	
+Leština	CZ	7a	12	=lestina
+Lestrem	FR	b	18	
+Leşu	RO	ap	17	=lesu
+Lesve	BE	g	15	
+Leszno	PL	4a	32	
+Leszno	PL	3t	17	
+Lesznowola	PL	3t	19	
+Let Khaik	MM	38	16	
+Let Pan Gwa	MM	38	17	
+L'Étang-la-Ville	FR	p	18	=letang la ville
+L'Étang-Salé	RE	lq	24	=letang sale
+Létavértes	HU	g2	20	=letavertes
+Letca	RO	bl	16	
+Letca Nouă	RO	93	13	=letca noua
+Letca Veche	RO	93	13	
+Leţcani	RO	5q	21	=letcani
+Letchworth Garden City	GB	0	28	
+Letea Veche	RO	65	20	
+Letenye	HU	pi	19	
+Leteri	IN	1b	24	
+Letham	GB	16	13	
+Lethem	GY	2n3	21	
+Leticia	CO	1rs	34	
+Letka	RU	fs	16	
+Letlhabile	ZA	e2	30	
+Letlhakane	BW	d8	28	
+Letlhakeng	BW	sg	21	
+Letňany	CZ	ee	18	=letnany
+Letnik	RU	86	16	
+Letnitsa	BG	183	17	
+Letnyaya Stavka	RU	7i	19	
+Letohrad	CZ	bd	20	
+Letojanni	IT	1r	16	
+Letonice	CZ	46	13	
+Letovice	CZ	46	20	
+Łętownia	PL	28	16	=letownia
+Łętownia	PL	3l	13	=letownia
+Letpandan	MM	tw	28	
+L'Étrat	FR	3	16	=letrat
+Letschin	DE	3y	19	
+Letsheng	BW	d8	16	
+Lettelingen	BE	g	20	
+Lettere	IT	17	19	
+Letterhoutem	BE	d	12	
+Letterkenny	IE	jp	26	
+Letterston	GB	39	12	
+Lettomanoppello	IT	61	16	
+Letur	ES	36	12	
+Lety	CZ	3p	14	
+Letychiv	UA	f9	23	
+Letychiv	UA	f9	23	=letytchiv
+Letzlingen	DE	2b	13	
+Leu	RO	6x	20	
+Léua	AO	18h	19	=leua
+Leubnitz	DE	1f	13	
+Evilard	CH	5z	15	=leubringen
+Evilard	CH	5z	15	=leubringen magglingen
+Leubsdorf	DE	1f	18	
+Leubsdorf	DE	q	14	
+Leuca	IT	2u	12	
+Leucate	FR	h	17	=leucata
+Leucate	FR	h	17	
+Leuchars	GB	16	15	
+Leuchtenberg	DE	1	12	
+Leudelange	LU	oe	14	
+Leudeville	FR	p	12	
+Leuk	CH	cz	18	
+Leuken	NL	62	17	
+Leukerbad	CH	cz	13	
+Leulumoega	WS	1ls	17	
+Leumnitz	DE	2l	12	
+Leun	DE	1z	20	
+Leuna	DE	2b	20	
+Leunen	NL	62	15	
+Léognan	FR	a	21	=leunhan
+Leupoldsgrün	DE	1	13	=leupoldsgrun
+Leura	AU	2j	18	
+Leusden	NL	c2	27	
+Leusden-Zuid	NL	c2	19	=leusden zuid
+Leut	BE	d	13	
+Leutasch	AT	5b	15	
+Leuteboro	PH	3z	17	
+Leutenbach	DE	8	22	
+Leutenbach	DE	1	14	
+Leutenberg	DE	2l	15	
+Leutersdorf	DE	1f	18	
+Leutershausen	DE	1	19	
+Leutesdorf	DE	q	14	
+Leuth	NL	50	13	
+Leutkirch	DE	8	26	
+Leutkirch	DE	8	26	=leutkirch im allgau
+Leuville-sur-Orge	FR	p	18	=leuville sur orge
+Leuwiliang	ID	cm	24	
+Leuze	BE	g	20	
+Leuze	BE	g	15	
+Leuzigen	CH	5z	12	
+Lev Tolstoy	RU	l8	21	
+Levada	IT	o	13	
+Livadeiá	GR	92	27	=levadia
+Levadki	UA	30	11	
+Leval	FR	b	15	
+Leval-Trahegnies	BE	g	20	=leval trahegnies
+Levallois-Perret	FR	p	31	=levallois perret
+Levanger	NO	m1	26	
+Levant	US	3f	15	
+Levanto	IT	77	18	
+Levashevo	RU	j1	12	
+Levashi	RU	6c	21	
+Levashovo	RU	ld	17	
+Levata	IT	2	17	
+Levate	IT	2	17	
+Levél	HU	g0	15	=level
+Level Green	US	5	18	
+Level Park-Oak Park	US	1k	17	=level park oak park
+Level Plains	US	2r	14	
+Levelek	HU	a4	16	
+Levelland	US	9	25	
+Leven	GB	16	21	
+Leven	GB	0	15	
+Levens	FR	1m	17	=levenc
+Levens	FR	1m	17	
+Levens	FR	1m	17	=levenzo
+Lever	PT	5y	16	
+Leverano	IT	2u	23	
+Leverett	US	1g	14	
+Leverstock Green	GB	0	22	
+Lèves	FR	1d	18	=leves
+Levet	FR	1d	12	
+Levice	SK	7s	28	
+Levico Terme	IT	4v	20	
+Levídion	GR	8g	11	=levidion
+Levier	FR	1j	15	
+Lévignac	FR	h	14	=levignac
+Levikha	RU	6h	17	
+Levin	NZ	qh	25	
+Lévis-Saint-Nom	FR	p	14	=levis saint nom
+Lévis-Saint-Nom	FR	p	14	=levis st nom
+Levittown	US	5	30	
+Levittown	US	c	30	
+Levittown	PR	199	27	
+Levoča	SK	ci	25	=levoca
+Levokumka	RU	7i	19	
+Levokumskoye	RU	7i	23	
+Levroux	FR	1d	16	
+Levski	BG	xm	23	
+Levuka	FJ	s6	25	
+Lewarde	FR	b	16	
+Lewe	MM	1vg	27	
+Lewes	GB	0	26	
+Lewes	US	et	16	
+Lewin Brzeski	PL	9r	20	
+Lewin Kłodzki	PL	4j	12	=lewin klodzki
+Lewis Center	US	r	23	
+Lewisburg	US	2z	24	
+Lewisburg	US	5	20	
+Lewisburg	US	60	19	
+Lewisburg	US	r	14	
+Lewisport	US	3g	14	
+Lewisporte	CA	c6	17	
+Lewiston	US	9j	29	
+Lewiston	US	3f	28	
+Lewiston	AU	7y	16	
+Lewiston	US	c	16	
+Lewiston	US	5i	14	
+Lewiston	US	2a	13	
+Lewiston	US	1k	13	
+Lewiston	US	6	12	
+Lewiston Orchards	US	9j	27	
+Lewistown	US	5	22	
+Lewistown	US	8x	20	
+Lewistown	US	n	16	
+Lewisville	US	1i	23	
+Lewisville	CA	5v	22	
+Lewisville	US	1y	14	
+Lewisville	US	49	13	
+Lewoleba	ID	tz	28	
+Lexeiba Un	MR	14q	23	
+Lexington	US	1g	27	
+Lexington	US	3i	26	
+Lexington	US	1i	26	
+Lexington	US	7r	23	
+Lexington	US	2z	22	
+Lexington	US	2f	21	
+Lexington	US	27	19	
+Lexington	US	r	18	
+Lexington	US	3k	15	
+Lexington	US	n	14	
+Lexington	US	2a	14	
+Lexington	US	4k	14	
+Lexington	US	9	12	
+Lexington	US	1k	12	
+Lexington Hills	US	6	15	
+Lexington Park	US	24	23	
+Lexiu	CN	20	22	
+Lexy	FR	e	16	
+Leyburn	GB	0	15	
+Leylān	IR	5c	20	=leylan
+Leyland	GB	0	28	
+Leyme	FR	h	11	
+Leymen	FR	e	11	
+Leyment	FR	3	11	
+Leysdown-on-Sea	GB	0	16	=leysdown on sea
+Leysin	CH	b7	16	
+Leyte	PH	3m	20	
+Leyton	GB	0	24	
+Leytron	CH	cz	15	
+Gabriel Leyva Solano	MX	45	27	=leyva solano
+Leżajsk	PL	3l	25	=lezajsk
+Lezama	ES	94	15	
+Lézan	FR	h	11	=lezan
+Lézardrieux	FR	s	14	=lezardrieux
+Lézat-sur-Lèze	FR	h	15	=lezat sur leze
+Lezay	FR	a	15	
+Lezennes	FR	b	17	
+Lezhë	AL	155	29	=lezha
+Lezhë	AL	155	29	=lezhe
+Lezhnevo	RU	gy	21	
+Lézignan-Corbières	FR	h	22	=lezignan corbieres
+Lézignan-la-Cèbe	FR	h	12	=lezignan la cebe
+Lézigneux	FR	3	12	=lezigneux
+Lezo	ES	94	19	
+Lézoudoukou	CI	32	15	=lezoudoukou
+Lezoux	FR	3	19	
+Lezuza	ES	36	14	
+Lezzeno	IT	2	14	
+L’govskiy	RU	i9	26	=lgovskiy
+L’govskoye	UA	30	13	=lgovskoye
+Lhanbryde	GB	16	14	
+L'Haÿ-les-Roses	FR	p	27	=lhay les roses
+Lhenice	CZ	8t	15	
+Lhenice	CZ	9h	15	
+Lherm	FR	h	16	
+Lhuentse	BT	22m	18	
+Huez	FR	3	14	=lhuez
+Lhünzhub	CN	oo	30	=lhunzhub
+Li On	IL	l3	11	
+Li Punti-San Giovanni	IT	37	22	=li punti san giovanni
+Liadjénoufla	CI	1u	18	=liadjenoufla
+Liagui	CI	33	17	
+Lian	PH	1w	21	
+Liancheng	CN	7c	31	
+Liancourt	FR	b	20	
+Liang	BN	1hg	24	
+Lianga	PH	6m	23	
+Liangcunchang	CN	96	13	
+Liangdang Chengguanzhen	CN	20	23	
+Lianghe	CN	20	18	
+Lianghekou	CN	20	23	
+Liangji	CN	5w	30	
+Liangping	CN	i	24	
+Liangshan	CN	20	23	
+Liangshui	CN	20	27	
+Liangxiang	CN	149	32	
+Liangyaping	CN	7e	12	
+Liangzeng	CN	i	21	
+Liangzhai	CN	5w	30	
+Lianhe	CN	i	23	
+Lianhecun	CN	7c	15	
+Lianhu	CN	i	24	
+Lianhua	CN	20	28	
+Lianokládhion	GR	92	11	=lianokladhion
+Lianovérgi	GR	3o	12	=lianovergi
+Lianwu	CN	20	23	
+Lianyuan	CN	7e	31	
+Lianzhou	CN	4i	33	
+Liaolan	CN	54	32	
+Liaozi	CN	i	21	
+Libacao	PH	1h	16	
+Libáň	CZ	b3	13	=liban
+Líbano	CO	dk	30	=libano
+Libas	PH	6m	17	
+Libas	PH	2y	17	
+Libas	PH	3z	15	
+Libas	PH	3v	15	
+Libas	PH	3m	14	
+Libāspur	IN	87	29	=libaspur
+Libato	PH	1w	17	
+Libby	US	8x	17	
+Libčice nad Vltavou	CZ	3p	17	=libcice nad vltavou
+Libeň	CZ	ee	20	=liben
+Libenge	CD	1x9	28	
+Libeř	CZ	3p	13	=liber
+Liberal	US	4o	26	
+Libération	FR	1m	21	=liberation
+Liberato Salzano	BR	18	18	
+Liberchies	BE	g	12	
+Libercourt	FR	b	21	
+Liberdade	BR	f	18	
+Liberia	CR	u6	33	
+Liberta	AG	1kg	15	
+Libertad	VE	11q	24	
+Libertad	UY	1bz	22	
+Libertad	PH	6m	19	
+Libertad	PH		19	
+Libertad	PH	3u	18	
+Libertad	PH	3m	18	
+Libertad	MX	3w	17	
+Libertad	PH	23	17	
+Libertad	MX	3w	17	
+Libertad	PH	1h	16	
+Libertad	PH	1h	15	
+Libertad	PH	3m	15	
+Libertad	PH	3u	15	
+Libertad	PH	3z	15	
+Libertad	PH	1h	14	
+Libertad	BZ	s5	13	
+Libertad	MX	3w	11	
+Libertad Álvaro Obregón	MX	m	11	=libertad alvaro obregon
+Libertad Melchor Ocampo	MX	v	12	
+Libertad Ventanas	MX	v	12	
+Libertador General San Martín	AR	qb	31	=libertador general san martin
+Liberte	HK	iw	20	
+Libertów	PL	28	14	=libertow
+Liberty	US	27	28	
+Liberty	US	9	23	
+Liberty	US	c	18	
+Liberty	US	3i	17	
+Liberty	US	1i	16	
+Liberty	PH	3v	16	
+Liberty	US	3g	16	
+Liberty	US	5	15	
+Liberty	PH	3m	15	
+Liberty	PH	3v	15	
+Liberty	US	2e	15	
+Liberty	US	5i	12	
+Liberty Center	US	r	12	
+Liberty City	US	9	15	
+Liberty Hill	US	9	13	
+Liberty Lake	US	1y	21	
+Libertyville	US	n	25	
+Liběšice	CZ	9h	13	=libesice
+Líbeznice	CZ	3p	17	=libeznice
+Libhošť	CZ	5x	14	=libhost
+Libiąż	PL	28	25	=libiaz
+Libice nad Cidlinou	CZ	3p	12	
+Libin	BE	g	18	
+Libina	CZ	7a	17	
+Libiš	CZ	3p	15	=libis
+Libhošť	CZ	5x	14	=libisch
+Libochovice	CZ	9h	17	
+Libode	ZA	6t	19	
+Libog	PH	22	23	
+Libohovë	AL	1a7	17	=libohove
+Liboli	CI	31	15	
+Libon	PH	22	31	
+Libona	PH	3u	19	
+Liboran	PH	3u	16	
+Liborina	CO	7p	22	
+Liborio Negron Torres	PR	1wa	12	
+Libourne	FR	a	26	=liborna
+Liboro	PH	22	20	
+Libotin	RO	8i	12	
+Libouchec	CZ	9h	14	
+Libourne	FR	a	26	
+Libramont	BE	g	18	
+Librazhd	AL	u0	27	
+Librazhd-Qendër	AL	u0	23	=librazhd qender
+Libre Unión	MX	4t	13	=libre union
+Libres	MX	m	25	
+Librilla	ES	ad	18	
+Libuganon	PH	4p	15	
+Libungan	PH	3v	19	
+Libuš	CZ	ee	19	=libus
+Libušín	CZ	3p	17	=libusin
+Licab	PH	1n	20	
+Licata	IT	1r	28	
+Lice	TR	ca	25	
+Licenciado Benito Juárez	MX	45	26	=licenciado benito juarez
+Licenciado Gustavo Díaz Ordaz	MX	91	13	=licenciado gustavo diaz ordaz
+Licenciado Gustavo Díaz Ordaz (18 de Marzo)	MX	bk	12	=licenciado gustavo diaz ordaz 18 de marzo
+Licey al Medio	DO	zf	20	
+Lich	DE	1z	23	
+Licha	CN	54	30	
+Līchāh	IR	8n	13	=lichah
+Lichang	CN	i	21	
+Licheng	CN	5w	31	
+Lichfield	GB	0	28	
+Lichk	AM	fv	19	
+Lichnov	CZ	5x	12	=lichnau
+Lichnov	CZ	5x	12	
+Lichnov	CZ	5x	11	
+Lichtaart	BE	d	20	
+Lichte	DE	2l	14	
+Lichtenau	DE	1a	23	
+Lichtenau	DE	8	19	
+Lichtenau	DE	1	17	
+Lichtenberg	DE	1f	16	
+Lichtenberg	DE	1f	14	
+Lichtenberg	DE	1	12	
+Lichtenburg	ZA	e2	31	
+Lichtenegg	AT	4l	20	
+Lichtenfels	DE	1	26	
+Lichtenfels	DE	1	26	=lichtenfels bayern
+Lichtenhain	DE	2l	12	
+Lichtensteig	CH	br	15	
+Lichtenstein	DE	1f	22	
+Lichtenstein	DE	1f	22	=lichtenstein callnberg
+Lichtentanne	DE	1f	20	
+Lichtenvoorde	NL	50	25	
+Grăniceri	RO	8e	16	=lichtenwald
+Lichtenwörth	AT	2o	16	=lichtenworth
+Lichtervelde	BE	d	21	
+Lichuan	CN	20	23	
+Lichuan Zhen	CN	20	25	
+Liciada	PH	1n	18	
+Licinella-Torre di Paestum	IT	17	16	=licinella torre di paestum
+Licínio de Almeida	BR	1o	23	=licinio de almeida
+Lički Osik	HR	1ax	13	=licki osik
+Licking	US	27	16	
+Licodia Eubea	IT	1r	16	
+Licques	FR	b	13	
+Licusati	IT	17	13	
+Lod	IL	7u	32	=lida
+Lidečko	CZ	8k	14	=lidecko
+Lidgetton	ZA	6z	19	
+Lidianópolis	BR	1v	18	=lidianopolis
+Lídice	PA	pa	18	=lidice
+Lidingö	SE	bb	30	=lidingo
+Lidköping	SE	6w	27	=lidkoping
+Lidlington	GB	0	12	
+Lido	IT	o	24	
+Lido	IT	8u	12	
+Lido Adriano	IT	1e	19	
+Lido Beach	US	c	16	
+Lido degli Estensi	IT	1e	13	
+Lido dei Pini	IT	2h	16	
+Lido di Castel Fusano	IT	2h	12	
+Lido di Fermo	IT	4r	17	
+Lido di Jesolo	IT	o	22	=lido di iesolo
+Lido di Jesolo	IT	o	22	
+Lido di Ostia	IT	2h	32	
+Lido di Pomposa-Lido degli Scacchi	IT	1e	12	=lido di pomposa lido degli scacchi
+Lido	IT	o	24	=lido di venezia
+Lido Tikok	IN	3x	19	
+Lido Town	IN	3x	23	
+Lidu	CN	i	32	
+Lidzava	GE	fy	13	
+Lidzbark	PL	a8	21	
+Lidzbark Warmiński	PL	a8	24	=lidzbark warminski
+Liebenau	DE	j	18	
+Liebenau	DE	1z	17	
+Liebenburg	DE	j	22	
+Liebenwalde	DE	3y	18	
+Lieberose	DE	3y	13	
+Liebling	RO	7w	18	
+Lieblos	DE	1z	17	
+Lieboch	AT	5r	17	
+Liebschwitz	DE	2l	12	
+Liebstadt	DE	1f	12	
+Liedekerke	BE	d	23	
+Liederbach	DE	1z	21	
+Lieksa	FI	qk	22	
+Lielvārde	LV	1k1	23	=lielvarde
+Liempde	NL	40	18	
+Liên Quan	VN	bm	22	=lien quan
+Liên Sơn	VN	t3	20	=lien son
+Liencres	ES	f6	17	
+Lienden	NL	50	17	
+Lienen	DE	1a	21	
+Lienz	AT	5b	23	
+Lièpvre	FR	e	14	=liepvre
+Lier	BE	d	28	
+Sint-Martens-Lierde	BE	d	14	=lierde saint martin
+Sint-Maria-Lierde	BE	d	20	=lierde sainte marie
+Liergues	FR	3	13	
+Lierna	IT	2	15	
+Lierneux	BE	g	17	
+Lierop	NL	40	13	
+Lier	BE	d	28	=lierre
+Liers	BE	g	14	
+Liesberg	CH	gs	12	
+Liesek	SK	ai	16	
+Lieser	DE	q	12	
+Lieshout	NL	40	17	
+Liesingtal	AT	5r	14	
+Lieskau	DE	2b	16	
+Liesse-Notre-Dame	FR	b	13	=liesse notre dame
+Liessel	NL	40	15	
+Ließem	DE	1a	13	=liessem
+Liestal	CH	gs	27	
+Lieşti	RO	9w	23	=liesti
+Liesveld	NL	6g	22	
+Lietava	SK	ai	14	
+Ledmozero	RU	g8	15	=lietmajarvi
+Lieto	FI	f3	25	
+Liétor	ES	36	13	=lietor
+Liễu Giai	VN	bm	25	=lieu giai
+Lieu-Saint-Amand	FR	b	12	=lieu saint amand
+Lieu-Saint-Amand	FR	b	12	=lieu st amand
+Lieupleu	CI	10	12	
+Lieuran-lès-Béziers	FR	h	11	=lieuran les beziers
+Lieurey	FR	12	12	
+Lieusaint	FR	p	20	
+Liévin	FR	b	28	=lievin
+Liezele	BE	d	14	
+Liezen	AT	5r	20	
+Liezēre	LV	1je	11	=liezere
+Lifau	TL	1vp	14	
+Lifau	TL	1vp	14	
+Liffol-le-Grand	FR	e	15	=liffol le grand
+Leifear	IE	jp	14	=lifford
+Liffré	FR	s	20	=liffre
+Lifton	GB	0	12	
+Liga	CI	1u	13	
+Ligaleu	CI	10	14	
+Ligang	CN	k7	26	
+Ligao	PH	22	22	
+Līgatne	LV	1mq	15	=ligatne
+Ligaya	PH	3z	21	
+Ligaya	PH	1n	19	
+Ligayan	PH	5f	15	
+Ligezhuang	CN	54	31	
+Light Street	US	5	11	
+Lighthouse Point	US	k	23	
+Lightning Ridge	AU	2j	16	
+Light Street	US	5	11	=lightstreet
+Lightwater	GB	0	20	
+Lignan-sur-Orb	FR	h	17	=lignan sur orb
+Lignano Sabbiadoro	IT	53	19	=lignano
+Lignano Sabbiadoro	IT	53	19	
+Ligné	FR	t	17	=ligne
+Lignières	FR	1d	13	=lignieres
+Ligny	BE	g	16	
+Ligny-en-Barrois	FR	e	19	=ligny en barrois
+Ligny-en-Cambrésis	FR	b	14	=ligny en cambresis
+Ligny-le-Châtel	FR	1j	12	=ligny le chatel
+Ligny-le-Ribault	FR	1d	12	=ligny le ribault
+Ligonier	US	2e	18	
+Ligonier	US	5	13	
+Ligornetto	CH	ej	13	
+Ligota	PL	2w	18	
+Ligourión	GR	8g	15	=ligourion
+Ligré	FR	1d	11	=ligre
+Ligrohouin	CI	32	15	
+Liguéguhé	CI	1u	13	=ligueguhe
+Ligueil	FR	1d	15	
+Ligugé	FR	a	16	=liguge
+Liguo	CN	54	30	
+Lihe	CN	i	26	
+Lihue	US	4x	21	
+Lihula	EE	133	14	
+Lihue	US	4x	21	=lihuʻe
+Lija	MT	2ec	21	
+Liješnica	BA	5p	17	=lijesnica
+Liji	CN	5w	29	
+Lijia	CN	i	24	
+Lijie	CN	20	19	
+Lijun	CN	k7	27	
+Līkak	IR	vm	26	=likak
+Likarstvenne	UA	30	12	
+Likavka	SK	ai	16	
+Likhoslavl’	RU	d6	23	=likhoslavl
+Likhovskoy	RU	86	23	
+Likhoy	RU	86	16	
+Likino-Dulevo	RU	2v	27	=likino douliovo
+Likino-Dulevo	RU	2v	27	=likino dulevo
+Likino-Dulevo	RU	2v	27	=likino duljowo
+Likisá	TL	22n	29	=likisa
+Liknes	NO	nn	16	
+Likoma	MW	k9	22	
+Lilbourn	US	27	12	
+Lilburn	US	25	23	
+L'Île-Bizard–Sainte-Geneviève	CA	1p	25	=lile bizard sainte genevieve
+L'Île-Bizard–Sainte-Geneviève	CA	1p	25	=lile bizard ste genevieve
+L'Île-Bouchard	FR	1d	14	=lile bouchard
+L'Île-d'Yeu	FR	t	19	=lile dyeu
+L'Île-Perrot	CA	1p	22	=lile perrot
+L'Île-Rousse	FR	f7	16	=lile rousse
+L'Île-Saint-Denis	FR	p	20	=lile saint denis
+L'Île-Saint-Denis	FR	p	20	=lile st denis
+Lilia	IN	21	22	
+Liliani	PK	z	23	
+Lilieci	RO	65	13	
+Lilienthal	DE	j	25	
+Liliești	RO	5d	15	=liliesti
+Lilio	PH	1w	24	
+Liliongan	PH	3v	16	
+Liliyo	CI	33	21	
+Liljendal	FI	6v	13	
+L'Isle-sur-la-Sorgue	FR	1m	25	=lilla de sorga
+Lilla Edet	SE	6w	18	
+Lille	BE	d	24	
+Lille Skensved	DK	9v	14	
+Lillebonne	FR	12	22	
+Lillehammer	NO	jh	31	
+Lillerød	DK	ab	25	=lillerod
+Lillers	FR	b	22	
+Lillesand	NO	nn	22	
+Lillestrøm	NO	hw	33	=lillestrom
+Lillian	US	2r	12	
+Lillington	US	1i	18	
+Lillo	ES	36	16	
+Lillois-Witterzée	BE	g	18	=lillois witterzee
+Lillooet	CA	4d	15	
+Lillydale	ZA	a6	20	
+Liloan	PH	23	30	
+Liloan	PH	3m	17	
+Liloan	PH	3m	17	
+Liloy	PH	6i	18	
+Lily Lake	US	n	11	
+Lim	VN	y4	23	
+Lim-oo	PH	3m	15	=lim oo
+Lima	US	r	29	
+Lima	AR	58	24	
+Lima	PY	ze	22	
+Lima	US	5	16	
+Lima	US	c	15	
+Līmā’	OM	1f4	14	=lima
+Lima Campos	BR	44	23	
+Lima Duarte	BR	f	25	
+Lima Pampa	PE	gf	17	
+Limache	CL	im	29	
+Līmāk	IR	64	12	=limak
+Limal	BE	g	22	
+Liman	RU	i6	21	
+Limana	IT	o	16	
+Limanancong	PH	3z	18	
+Limanowa	PL	28	24	
+Limanu	RO	a1	19	
+Limao	PH	4p	15	
+Limaong	PH	6i	17	
+Limas	FR	3	18	
+Limatola	IT	17	16	
+Limavady	GB	7v	24	
+Limay	PH	1n	32	
+Limay	FR	p	25	
+Limbaan	PH	3u	19	
+Limbach	SK	bn	15	
+Limbach	DE	1f	13	
+Limbach-Oberfrohna	DE	1f	26	=limbach oberfrohna
+Limbadi-Caroni	IT	2k	16	=limbadi
+Limbadi-Caroni	IT	2k	16	=limbadi caroni
+Limbalod	PH	3v	16	
+Limbang	MY	cj	28	
+Limbaži	LV	1o9	24	=limbazi
+Limbdi	IN	21	29	
+Limbi	KM	h7	11	
+Limbiate	IT	2	28	
+Limbo	PH	5f	19	
+Limbodi	IN	1b	22	
+Limbong	MY	8w	14	
+Limbourg	BE	g	19	
+Limbricht	NL	62	16	
+Limbuhan	PH	22	17	
+Limbourg	BE	g	19	=limburg
+Limburg an der Lahn	DE	1z	28	
+Limburgerhof	DE	q	22	
+Limburg an der Lahn	DE	1z	28	=limburgo del lahn
+Limburg an der Lahn	DE	1z	28	=limburgo sulla lahn
+Limbuš	SI	1gl	14	=limbus
+Limeil-Brévannes	FR	p	25	=limeil brevannes
+Limeira do Oeste	BR	f	21	
+Limekilns	GB	16	13	
+Limelette	BE	g	19	
+Limena	IT	o	19	
+Limenária	GR	c4	15	=limenaria
+Limín Khersonísou	GR	d0	16	=limenas hersonissou
+Limerick	US	5	25	
+Limerick	US	3f	15	
+Limerlé	BE	g	14	=limerle
+Limerzel	FR	s	12	
+Limestone	US	n	13	
+Limestone	US	3f	11	
+Limestone Creek	US	k	11	
+Limésy	FR	12	13	=limesy
+Limetz-Villez	FR	p	14	=limetz villez
+Limhamn	SE	7j	25	
+Limidi	IT	1e	16	
+Limido Comasco	IT	2	16	
+Limín Khersonísou	GR	d0	16	=limin khersonisou
+Limín Mesoyaías	GR	6j	22	=limin mesoyaias
+Limington	US	3f	17	
+Liminka	FI	h3	22	
+Limit	JM	176	15	
+Limite	IT	29	18	
+Līmkheda	IN	21	18	=limkheda
+Limla	IN	21	17	
+Limmared	SE	6w	13	
+Limmen	NL	5n	21	
+Limna	UA	71	12	
+Límni	GR	92	14	=limni
+Limnokhórion	GR	9f	12	=limnokhorion
+Limodra	IN	21	14	
+Limoeiro	BR	52	30	
+Limoeiro de Anadia	BR	8l	26	
+Limoeiro do Ajuru	BR	68	27	
+Limoeiro do Norte	BR	4y	31	
+Limoges	CA	2g	14	
+Limón	HN	ns	24	=limon
+Limon	PH	3z	15	
+Limon	PH	3m	15	
+Limon	US	4g	14	
+Limonade	HT	p9	17	
+Limonar	CU	rf	27	
+Limoncarro	PE	lv	17	
+Limoncito	BO	hf	17	
+Limone Piemonte	IT	15	11	
+Limones	MX	l	15	
+Limonest	FR	3	16	
+Limonlu	TR	c5	16	
+Limoux	FR	h	22	=limos
+Limot	PH	4p	15	
+Limours	FR	p	20	
+Limoux	FR	h	22	
+Limpapa	PH	6i	17	
+Limpeziș	RO	78	12	=limpezis
+Limpias	ES	f6	13	
+Limpio	PY	t0	33	
+Limpley Stoke	GB	0	11	
+Limulan	PH	3v	18	
+Limulunga	ZM	cf	22	
+Linabo	PH	3u	19	
+Linabuan	PH	1h	17	
+Linabuan Sur	PH	1h	16	
+Linamon	PH	3u	20	
+Linan	PH	3v	16	
+Linao	PH	3v	18	
+Linao	PH	4p	16	
+Linaon	PH	1h	17	
+Linards	FR	a	12	
+Linares	CL	mz	32	
+Linares	MX	97	31	
+Linares	ES	y	30	
+Linares	CO	cv	22	
+Linares de Riofrío	ES	3e	11	=linares de riofrio
+Linarolo	IT	2	14	
+Linars	FR	a	15	
+Linas	FR	p	20	
+Linate	IT	2	11	
+Linau	DE	1x	12	
+Linay	PH	6i	16	
+Lincent	BE	g	16	
+Lincoln	US	6	30	
+Lincoln	AR	58	29	
+Lincoln	US	fc	26	
+Lincoln	US	n	25	
+Lincoln	NZ	en	22	
+Lincoln	US	1g	21	
+Lincoln	US	2r	20	
+Lincoln	US	9j	17	
+Lincoln	US	du	17	
+Lincoln	US	3f	16	
+Lincoln	CA	5v	15	
+Lincoln	US	49	15	
+Lincoln	US	4o	13	
+Lincoln	US	as	12	
+Lincoln	US	27	12	
+Lincoln	US	5	11	
+Lincoln	US	8x	11	
+Lincoln Beach	US	47	14	
+Lincoln City	US	47	21	
+Lincoln Heights	US	ev	21	
+Lincoln Heights	US	r	17	
+Lincoln Heights	US	r	17	
+Lincoln Park	US	1k	28	
+Lincoln Park	US	x	22	
+Lincoln Park	US	4g	17	
+Lincoln Park	US	c	15	
+Lincoln Park	US	5	13	
+Lincoln Village	US	r	22	
+Lincolndale	US	c	13	
+Lincolnia	US	2f	26	
+Lincolnshire	US	n	20	
+Lincolnton	US	1i	23	
+Lincolnton	US	25	14	
+Lincolnville	US	3f	15	
+Lincolnville	US	3i	12	
+Lincolnwood	US	n	23	
+Lincroft	US	x	20	
+Lind	DK	8q	17	
+Linda	US	6	25	
+Linda	RU	84	19	
+Linda-a-Velha	PT	74	26	=linda a velha
+Lindale	US	9	19	
+Lindale	US	25	18	
+Lindås	NO	el	13	=lindas
+Lindau	DE	1	26	
+Lindau	DE	1x	13	
+Lindau	DE	2b	12	
+Lindavista	MX	l	16	
+Lindavista	MX	1s	15	
+Lindberg	DE	1	15	
+Linden	GY	2n2	33	
+Linden	US	x	29	
+Linden	BE	d	19	
+Linden	US	1k	17	
+Linden	US	4h	16	
+Linden	US	2r	15	
+Linden	US	9	15	
+Linden	US	6	14	
+Linden	CH	5z	12	
+Linden	DE	q	12	
+Linden	CH	5z	12	=linden be
+Lindenberg	DE	1	23	
+Lindenberg	DE	q	12	
+Lindenberg	DE	1	23	=lindenberg im allgau
+Lindenfels	DE	1z	19	
+Lindenheuvel	NL	62	21	
+Lindenhorst	DE	1a	20	
+Lindenhurst	US	c	27	
+Lindenhurst	US	n	24	
+Lindenwold	US	x	25	
+Lindesberg	SE	ng	23	
+Lindewitt	DE	1x	15	
+Lindholmen	SE	bb	12	
+Lindhorst	DE	j	18	
+Lindlar	DE	1a	26	
+Lindley	ZA	aa	24	
+Lindley	US	c	14	
+Lindö	SE	il	18	=lindo
+Lindoeste	BR	1v	19	
+Lindóia	BR	u	20	=lindoia
+Lindóia do Sul	BR	2n	18	=lindoia do sul
+Lindolfo Collor	BR	18	20	
+Lindome	SE	6w	22	
+Lindon	US	5i	22	
+Lindow	DE	3y	17	
+Lindsay	CA	2g	25	
+Lindsay	US	6	23	
+Lindsay	US	3k	16	
+Lindsay	US	9	11	
+Lindsborg	US	4o	17	
+Lindsdal	SE	jt	19	
+Lindstrom	US	2a	18	
+Lindwedel	DE	j	15	
+Lin’e	CN	i	22	=line
+Líně	CZ	9s	15	=line
+Linera	IT	1r	16	
+Lineville	US	2r	15	
+Linëvo	RU	ed	26	=linevo
+Linëvo	RU	em	19	=linevo
+Linfeng	CN	i	26	
+Linganore	US	24	21	
+Lingao	CN	k3	31	
+Lingasan	PH	6i	15	
+Lingating	PH	3u	17	
+Lingayen	PH	2y	30	
+Lingcheng	CN	5w	30	
+Lingdale	GB	0	13	
+Lingdong	CN	ac	32	
+Lingen	DE	j	30	
+Lingenau	AT	c7	13	
+Lingenfeld	DE	q	19	
+Lingfield	GB	0	18	
+Lingga	MY	cj	18	
+Linggi	MY	k6	12	
+Linghai	CN	eq	30	
+Linghe	CN	54	33	
+Linghem	SE	il	16	
+Lingig	PH	6m	20	
+Lingion	PH	3u	18	
+Lingjiao	CN	i	23	
+Linglestown	US	5	20	
+Lingoho	CI	95	13	
+Lingolsheim	FR	e	25	
+Lingoni	KM	h7	17	
+Lingouébo	CI	2x	13	=lingouebo
+Lingquan	CN	hx	25	
+Lingsugūr	IN	26	28	=lingsugur
+Linguaglossa	IT	1r	19	
+Linguékoro	CI	2c	16	=linguekoro
+Linguère	SN	182	25	=linguere
+Linguesso	CI	95	12	
+Linguizzetta	FR	f7	11	
+Lingwood	GB	0	16	
+Lingwu	CN	k7	30	
+Lingwu Nongchang	CN	k7	22	
+Lingxia	CN	4i	23	
+Lĩnh Nam	VN	bm	25	=linh nam
+Linha Nova	BR	18	13	
+Linhe	CN	k7	24	
+Linhó	PT	74	13	=linho
+Linhpa	MM	jo	13	
+Linhu	TW	7c	17	
+Linia	PL	6f	13	
+Linière	CA	1p	13	=liniere
+Liniewo	PL	6f	11	
+Linjiacun	CN	54	32	
+Linjiang	CN	i	31	
+Linjiang	CN	eo	31	
+Linjiang	CN	i	27	
+Linjiang	CN	20	21	
+Linjiang	CN	20	19	
+Linkebeek	BE	d	19	
+Linkenheim-Hochstetten	DE	8	23	=linkenheim hochstetten
+Linkhout	BE	d	14	
+Linkou	CN	ac	32	
+Linkou	CN	7e	15	
+Linkuva	LT	tm	14	
+Linlithgow	GB	16	23	
+Linmansangan	PH	2y	17	
+Linn	US	27	14	
+Linne	NL	62	17	
+Linnei	TW	d4	24	
+Linnich	DE	1a	24	
+Linntown	US	5	13	
+Lino Lakes	US	2a	26	
+Linoan	PH	4p	16	
+Linyola	ES	2q	16	=linola
+Linping	CN	hh	32	
+Linqiong	CN	be	30	
+Lins	BR	u	33	
+Linschoten	NL	c2	17	
+Linselles	FR	b	21	
+Linshi	CN	i	29	
+Linstead	JM	10y	25	
+Lint	BE	d	15	
+Lintan Chengguanzhen	CN	20	26	
+Lintangan	PH	6i	17	
+Lintgen	LU	15e	14	
+Linthal	CH	10f	11	
+Linthal	CH	10f	11	=linthal gl
+Linthicum	US	24	22	
+Linthwaite	GB	0	17	
+Lintig	DE	j	13	
+Lintingkou	CN	7f	17	
+Linton	US	2e	19	
+Linton	GB	0	18	
+Linton	US	du	12	
+Linton Hall	US	2f	28	
+Linton upon Ouse	GB	0	11	
+Lintong	CN	kb	32	
+Lintuvaara	FI	6v	22	
+Linwood	GB	16	21	
+Linwood	US	x	20	
+Linwood	US	5	17	
+Linxe	FR	a	12	
+Linxi	CN	hx	27	
+Linxi	CN	i	24	
+Linyanti	NA	1y4	11	
+Linyola	ES	2q	16	
+Linz am Rhein	DE	q	20	
+Lion-sur-Mer	FR	12	15	=lion sur mer
+Lionel Town	JM	176	19	
+Lioni	IT	17	19	
+Lions Bay	CA	4d	12	
+Lionville	US	5	20	
+Liopétri	CY	su	18	=liopetri
+Lyubashivka	UA	2p	23	=lioubachivka
+Lyubokhna	RU	dp	19	=lioubokhna
+Lyubymivka	UA	7n	19	=lioubymivka
+Liozno	BY	jf	21	
+Liozon	PH	1n	17	
+Lípa	CZ	cl	11	=lipa
+Lipa Piotrowska	PL	4j	18	
+Lipăneşti	RO	5d	20	=lipanesti
+Lipany	SK	ci	20	
+Lipara	CI	3b	11	
+Lipari	IT	1r	18	
+Lipay	PH	1n	16	
+Lipayran	PH	23	20	
+Lipce Reymontowskie	PL	8b	12	
+Lipci	ME		12	
+Liperi	FI	qk	23	
+Liphook	GB	0	20	
+Lipia	RO	ch	15	
+Lipia	RO	78	14	
+Lipiany	PL	99	18	
+Lipie	PL	2w	11	
+Lipik	HR	15r	15	
+Lipin Bor	RU	h6	17	
+Liping	CN	96	32	
+Liping	CN	20	22	
+Lipinki	PL	28	15	
+Lipinki Łużyckie	PL	b5	14	=lipinki luzyckie
+Lipka	PL	4a	15	
+Lipki	RU	ef	21	
+Lipkovo	MK	1ay	31	
+Lipljan	XK	15s	23	
+Lipnica	PL	3l	12	
+Lipnica	BA	5p	11	
+Lipnica Gornja	BA	5p	12	
+Lipnica Mała	PL	28	15	=lipnica mala
+Lipnica Wielka	PL	28	18	
+Lipnica Wielka	PL	28	14	
+Lipnički Šor	RS	67	15	=lipnicki sor
+Lipnik	PL	28	13	
+Lipník nad Bečvou	CZ	7a	21	=lipnik nad becvou
+Lipniţa	RO	a1	18	=lipnita
+Lipno	PL	8o	24	
+Lipno	PL	4a	12	
+Lipolist	RS	67	17	
+Lipomo	IT	2	19	
+Lipov	CZ	46	13	
+Lipova	RO	8e	23	
+Lipova	RO	65	17	
+Lipová-lázně	CZ	7a	14	=lipova lazne
+Lipovăţ	RO	8j	19	=lipovat
+Lipovci	SI	1v1	11	
+Lipovec	CZ	46	12	
+Lipovljani	HR	w6	15	
+Lipovtsy	RU	9k	20	
+Lipovu	RO	6x	17	
+Lipowa	PL	2w	18	
+Lipoyo	CI	33	13	
+Lippajärvi	FI	6v	18	=lippajarvi
+Lippelo	BE	d	12	
+Lippstadt	DE	1a	31	
+Lipscomb	US	2r	15	
+Lipsheim	FR	e	16	
+Lipsk	PL	cd	15	
+Lipsko	PL	3t	20	
+Liptál	CZ	8k	13	=liptal
+Liptovské Sliače	SK	ai	17	=liptovske sliace
+Liptovský Hrádok	SK	ai	20	=liptovsky hradok
+Liptovský Mikuláš	SK	ai	27	=liptovsky mikulas
+Lipuntahuaca	MX	m	13	
+Lipusz	PL	6f	14	
+Lipůvka	CZ	46	12	=lipuvka
+Likisá	TL	22n	29	=liquica
+Līqvān	IR	5c	19	=liqvan
+Lirang	CN	i	25	
+Liré	FR	t	15	=lire
+Liren	CN	i	20	
+Llíria	ES	2t	26	=liria
+Lisa	RO	6o	17	
+Lisa	RO	c3	14	
+Lisakovsk	KZ	rb	29	
+Lisanza	IT	2	11	
+Līsār	IR	8n	17	=lisar
+Lisbjerg	DK	8q	15	
+Lisbon	US	3f	22	
+Lisbon	US	4z	18	
+Lisbon	US	r	17	
+Lisbon	US	r	16	
+Lisbon	US	du	16	
+Lisbon	US	34	15	
+Lisbon Falls	US	3f	18	
+Lisburn	GB	7v	33	
+Liscate	IT	2	17	
+Lise	BA	5p	14	
+Liseleje	DK	ab	15	
+Líšeň	CZ	46	26	=lisen
+Lisewo	PL	8o	14	
+Lisewo Malborskie	PL	6f	12	
+Lishi	CN	i	31	
+Lishu	CN	eo	31	
+Lishu	CN	i	20	
+Lishui	CN	i	21	
+Lisia Góra	PL	28	16	=lisia gora
+Lisičani	MK	24r	12	=lisicani
+Lisieux	FR	12	26	
+Lisiy Nos	RU	ld	18	
+Liskeard	GB	0	22	
+Liski	RU	bh	30	
+Lisky	UA	2p	14	=liski
+Lisków	PL	4a	14	=liskow
+Lisky	UA	2p	14	
+Lislāmīn	SY	yr	11	=lislamin
+Lisle	US	n	26	
+L'Isle-sur-la-Sorgue	FR	1m	25	=lisle
+L'Isle-Adam	FR	p	23	=lisle adam
+L'Isle-d'Abeau	FR	3	23	=lisle dabeau
+L'Isle-en-Dodon	FR	h	14	=lisle en dodon
+L'Isle-Jourdain	FR	h	21	=lisle jourdain
+L'Isle-sur-la-Sorgue	FR	1m	25	=lisle sur la sorgue
+Lisle-sur-Tarn	FR	h	17	=lisle sur tarn
+L'Isle-Verte	CA	1p	12	=lisle verte
+L'Islet-sur-Mer	CA	1p	17	=lislet sur mer
+Lismore	AU	2j	18	
+Lismore	IE	a2	12	
+Lismore Heights	AU	2j	15	
+Lisnaskea	GB	7v	16	
+Lisne	UA	2p	12	
+Lisnyky	UA	83	13	
+Lišov	CZ	8t	18	=lisov
+Lisove	UA	a0	12	
+Lisovi Hrynivtsi	UA	f9	15	
+Liss	GB	0	20	
+Lysá nad Labem	CZ	3p	21	=lissa an der elbe
+Lisse	NL	6g	26	
+Lissendorf	DE	q	12	
+Lisserbroek	NL	5n	17	
+Lisses	FR	p	21	
+Lissewege	BE	d	21	
+Lissieu	FR	3	16	
+Lissolo	CI	2x	12	
+Lissone	IT	2	28	
+Lisove	UA	a0	12	=lissove
+List	DE	1x	16	
+List	DE	1x	16	=list auf sylt
+Lișteava	RO	6x	13	=listeava
+Listowel	CA	2g	21	
+Listowel	IE	a2	19	
+Listrac-Médoc	FR	a	14	=listrac medoc
+Listvyagi	RU	bz	18	
+Listvyanka	RU	88	14	
+Listvyanskiy	RU	ed	16	
+L'Île-Rousse	FR	f7	16	=lisula rossa
+Liszki	PL	28	14	
+Lit	IN	z	12	
+Lit	SE	x2	12	
+Lit-et-Mixe	FR	a	13	=lit e micse
+Lit-et-Mixe	FR	a	13	=lit et mixe
+Liţa	RO	6o	18	=lita
+Litayan	PH	5f	19	
+Litchfield	US	5e	21	
+Litchfield	US	2a	21	
+Litchfield	US	n	20	
+Litchfield	US	1k	12	
+Litchfield	US	4z	12	
+Litchfield Park	US	4h	19	
+Litein	KE	17v	23	
+Liteni	RO	5o	22	
+Liteni	RO	5o	19	
+Liteni	RO	5q	12	
+Litér	HU	le	14	=liter
+Lith	NL	40	16	
+Lithakiá	GR	l2	12	=lithakia
+Litherland	GB	0	26	
+Lithgow	AU	2j	19	
+Lithia Springs	US	25	24	
+Lithonia	US	25	14	
+Lithopolis	US	r	12	
+Lití	GR	3o	17	=liti
+Litija	SI	2gb	24	
+Lititz	US	5	22	
+Litky	UA	83	15	
+Litobli	CI	1u	18	
+Litóchoro	GR	3o	20	=litochoro
+Litóchoro	GR	3o	20	=litochoron
+Litoměřice	CZ	9h	26	=litomerice
+Litomyšl	CZ	bd	22	=litomysl
+Litovel	CZ	7a	22	
+Litovko	RU	gz	16	
+Litschau	AT	2o	13	
+Litta Parodi-Cascinagrossa	IT	15	14	=litta parodi cascinagrossa
+Littau	CH	db	24	
+Little Amwell	GB	0	16	
+Little Baguio	PH	3u	19	
+Little Bay	SX		19	
+Little Belize	BZ	s5	16	
+Little Bookham	GB	0	21	
+Little Canada	US	2a	22	
+Little Chalfont	GB	0	18	
+Little Chute	US	1q	22	
+Little Clacton	GB	0	18	
+Little Cottonwood Creek Valley	US	5i	21	
+Little Current	CA	2g	15	
+Little Dunmow	GB	0	15	
+Little Eaton	GB	0	14	
+Little Elm	US	9	28	
+Little Falls	US	x	22	
+Little Falls	US	2a	22	
+Little Falls	US	c	18	
+Little Ferry	US	x	22	
+Little Flock	US	49	16	
+Little Hallingbury	GB	0	12	
+Little Havana	US	k	30	
+Little Hulton	GB	0	23	
+Little Lever	GB	0	22	
+Little London	JM	140	19	
+Little Marlow	GB	0	13	
+Little Paxton	GB	0	17	
+Little River	US	3i	21	
+Little River-Academy	US	9	14	=little river academy
+Little Rock	US	2a	12	
+Little Rock Air Force Base	US	49	12	
+Little Round Lake	US	1q	11	
+Little Silver	US	x	19	
+Little Valley	US	c	12	
+Little Weighton	GB	0	11	
+Littleborough	GB	0	24	
+Littlebourne	GB	0	13	
+Littlefield	US	9	21	
+Littlehampton	GB	0	30	
+Littlehampton	AU	7y	14	
+Littleport	GB	0	21	
+Littlerock	US	6	13	
+Littlestown	US	5	18	
+Littlethorpe	GB	0	14	
+Littleton	US	4g	30	
+Littleton	US	5e	18	
+Littleton Common	US	1g	16	
+Litvínov	CZ	9h	26	=litvinov
+Litvínovice	CZ	8t	16	=litvinovice
+Lityn	UA	az	21	
+Litzelsdorf	AT	9m	12	
+Litzelstetten	DE	8	17	
+Litzendorf	DE	1	20	
+Liu’anzhuang	CN	7f	18	=liuanzhuang
+Liubao	CN	20	23	
+Liubar	UA	do	16	
+Liubcova	RO	9z	12	
+Liubech	UA	d9	14	
+Liubeshiv	UA	b8	20	
+Liubiaz	UA	b8	11	
+Liuboml	UA	b8	23	
+Liubomyrka	UA	2p	12	
+Liubotyn	UA	79	25	
+Liuduzhai	CN	7e	21	
+Liufeng	CN	20	28	
+Liuhe	CN	eo	31	
+Liuji	CN	5w	30	
+Liujiaping	CN	20	16	
+Liuku	CN	76	31	
+Liukuaizhuang	CN	7f	19	
+Liuli	TZ	13c	23	
+Liulin	CN	20	25	
+Liulin	CN	20	22	
+Liuping	CN	20	26	
+Liuquan	CN	5w	30	
+Liure	HN	ma	22	
+Livron-sur-Drôme	FR	3	21	=liuron
+Liushan	CN	54	28	
+Liushun	CN	20	21	
+Liuta	UA	2s	14	
+Liutang	CN	i	21	
+Liutenka	UA	5h	17	
+Liutenski Budyshcha	UA	5h	13	
+Liutizh	UA	83	15	
+Liutuan	CN	54	30	
+Liuwudiancun	CN	7c	16	
+Liuxiang	CN	20	19	
+Liuxiangdong	CN	4i	21	
+Liuxin	CN	5w	31	
+Liuyin	CN	i	25	
+Liuzikou	CN	7f	16	
+Livada	RO	9t	21	
+Livada	RO	8e	17	
+Livada de Bihor	RO	6q	12	
+Livadea	RO	5d	11	
+Livadeiá	GR	92	27	=livadeia
+Livádi	GR	ah	16	=livadi
+Livadeiá	GR	92	27	=livadia
+Livádia	CY	nx	19	=livadia
+Livadiya	RU	9k	23	
+Livadiya	UA	30	11	
+Livanátes	GR	92	15	=livanates
+Līvāni	LV	2ef	24	=livani
+Līvār-e Bālā	IR	5c	12	=livar e bala
+Livarot	FR	12	16	
+Live Oak	US	6	25	
+Live Oak	US	9	24	
+Live Oak	US	6	21	
+Live Oak	US	k	21	
+Lively	CA	2g	19	
+Livenka	RU	gt	18	
+Liverdun	FR	e	20	
+Liverdy-en-Brie	FR	p	12	=liverdy en brie
+Liveri	IT	17	13	
+Livermore	US	6	32	
+Livermore	US	3f	15	
+Livermore	US	3g	12	
+Livermore Falls	US	3f	13	
+Liverpool	AU	2j	28	
+Liverpool	CA	81	15	
+Liverpool	US	c	15	
+Liversedge	GB	0	25	
+Livet-et-Gavet	FR	3	13	=livet et gavet
+Livezeni	RO	7q	18	
+Livezeni	RO	66	13	
+Livezi	RO	8y	17	
+Livezile	RO	ap	19	
+Livezile	RO	ax	15	
+Livezile	RO	90	14	
+Livezile	RO	7w	13	
+Livigno	IT	2	18	
+Livinallongo del Col di Lana	IT	o	13	
+Livingston	GB	16	31	
+Livingston	US	x	27	
+Lívingston	GT	1it	26	=livingston
+Livingston	US	6	24	
+Livingston	US	8x	21	
+Livingston	US	9	20	
+Livingston	US	2z	19	
+Livingston	US	2r	18	
+Livingston	US	35	15	
+Livingston Manor	US	c	12	
+Livingstonia	MW	k9	19	
+Livinhac-le-Haut	FR	h	12	=livinhac le haut
+Livno	BA	5p	24	
+Livny	RU	mi	29	
+Livonia	US	1k	33	
+Livonia	US	35	13	
+Livonia	US	c	12	
+Livorno Ferraris	IT	15	18	
+Livraga	IT	2	15	
+Livramento	BR	42	20	
+Livramento de Nossa Senhora	BR	1o	29	
+Livramento do Brumado	BR	1o	25	
+Livré-sur-Changeon	FR	s	12	=livre sur changeon
+Livron-sur-Drôme	FR	3	21	=livron sur drome
+Livry-Gargan	FR	p	29	=livry gargan
+Livry-sur-Seine	FR	p	14	=livry sur seine
+Livyntsi	UA	3s	13	
+Liwá	OM	1ct	27	=liwa
+Liwale	TZ	157	26	
+Liwan	PH	bp	19	
+Liwonde	MW	tp	29	
+Lixhe	BE	g	13	
+Lixi	CN	i	26	
+Lixian	CN	20	30	
+Lixianghu	CN	i	19	
+Lixin	CN	20	24	
+Lixiqiao	CN	7e	14	
+Lixoúri	GR	l2	20	=lixouri
+Lizarda	BR	6y	16	
+Estella-Lizarra	ES	c0	24	=lizarra
+Lizhuangzi	CN	7f	13	
+Lizi	CN	i	21	
+Ližnjan	HR	nc	14	=liznjan
+Lizy-sur-Ourcq	FR	p	17	=lizy sur ourcq
+Lizzanello	IT	2u	20	
+Lizzano	IT	2u	22	
+Ljig	RS	67	16	
+Ljubečna	SI	1xo	11	=ljubecna
+Ljubešćica	HR	pf	13	=ljubescica
+Ljubin	MK	q9	12	
+Ljubinje	BA	9u	19	
+Ljubno ob Savinji	SI	2gc	15	
+Lyubokhna	RU	dp	19	=ljubochna
+Liuboml	UA	b8	23	=ljuboml
+Ljubovija	RS	67	16	
+Ljubuški	BA	5p	22	=ljubuski
+Ljukovo	RS	4e	12	
+Ljungby	SE	pt	25	
+Ljungbyhed	SE	7j	15	
+Ljungbyholm	SE	jt	14	
+Ljunghusen	SE	7j	15	
+Ljungsbro	SE	il	20	
+Ljungskile	SE	6w	17	
+Ljusdal	SE	li	21	
+Ljusne	SE	li	14	
+Ljutomer	SI	2eh	21	
+Llacao	EC	1ha	18	
+Llagostera	ES	2q	20	
+Llaillay	CL	im	26	
+Llallagua	BO	w0	27	
+Llamas de la Ribera	ES	3e	11	
+Presteigne	GB	39	14	=llanandras
+Llanberis	GB	39	14	
+Llanbradach	GB	39	17	
+Llançà	ES	2q	19	=llanca
+Llandeilo	GB	39	14	
+Llandovery	GB	39	14	
+Llandrindod Wells	GB	39	20	
+Llandudno	GB	39	24	
+Llandybie	GB	39	16	
+Llandysul	GB	39	13	
+Llanelli	GB	39	30	
+Llanera	ES	d7	24	
+Llanera	PH	1n	19	
+Llanera de Ranes	ES	2t	11	
+Llanerchymedd	GB	39	12	
+Llanes	ES	d7	23	
+Llanfair Caereinion	GB	39	11	
+Llanfairfechan	GB	39	17	
+Llanfairpwllgwyngyll	GB	39	16	=llanfairpwll gwyngyllgogerychwyrndrobwllllantysiliogogogoch
+Llanfairpwllgwyngyll	GB	39	16	
+Llanfairpwllgwyngyll	GB	39	16	=llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch
+Llanfyllin	GB	39	11	
+Llangefni	GB	39	20	
+Llangeler	GB	39	17	
+Llangollen	GB	39	17	
+Llangynidr	GB	39	11	
+Llanharan	GB	39	19	
+Llanharry	GB	39	16	
+Llanidloes	GB	39	16	
+Llanilar	GB	39	11	
+Llantwit Fardre	GB	39	18	=llanilltud faerdref
+Llano	US	9	18	
+Llano Bonito	PA	10h	22	
+Llano de Agua	MX	11	11	
+Llano de Enmedio	MX	l	12	
+LLano de La Cruz	NI	1ae	13	
+Llano de la Lima	MX	v	13	
+Llano de la Puerta	MX	1l	12	
+Llano de la Y	MX	7	15	
+Llano de las Flores (Barrio del Hueso)	MX	7	11	=llano de las flores barrio del hueso
+Llano de Piedra	PA	rd	11	
+Llano de Zacapexco	MX	7	14	
+Llano del Beal	ES	ad	12	
+Llano del Tigre	MX	7d	11	
+Llano Grande	US	9	16	
+Llano Grande	MX	73	14	
+Llano Grande	MX	45	13	
+Llano Grande	MX	l	13	
+Llano Grande	MX	1l	12	
+Llano Grande	MX	7	12	
+Llano Largo	MX	1s	15	
+Llano Largo	PA	rd	11	
+Llano Marín	PA	lh	14	=llano marin
+Llano Suchiapa	MX	11	15	
+Llanquihue	CL	p3	24	
+Llanrug	GB	39	14	
+Llanrwst	GB	39	17	
+Llansantffraid Glan Conwy	GB	39	14	
+Llantrisant	GB	39	24	
+Llantwit Fardre	GB	39	18	
+Llantwit Major	GB	39	24	
+Llandovery	GB	39	14	=llanymddyfri
+Llata	PE	14w	18	
+Llaurí	ES	2t	12	=llauri
+Llazicë	XK	z8	25	=llazice
+Llefià	ES	2q	29	=llefia
+Llera de Canales	MX	98	19	
+Llerena	ES	56	19	
+Llers	ES	2q	12	
+Lliçà d'Amunt	ES	2q	24	=llica damunt
+Llíria	ES	2t	26	=lliria
+Lliçà d'Amunt	ES	2q	24	=llissa de munt
+Llívia	ES	2q	13	=llivia
+Laudio / Llodio	ES	94	25	=llodio
+Llombai	ES	2t	16	
+Llombai	ES	2t	16	=llombay
+Llongasora	PE	kw	18	
+Lloqan	XK	u4	11	
+Lorca	ES	ad	33	=llorca
+Lloren	PH	2y	19	
+Llorente	PH	3m	21	
+Lloret de Vistalegre	ES	af	12	
+Lloró	CO	oc	17	=lloro
+Llosa de Ranes	ES	2t	17	
+Lloseta	ES	af	19	
+Lloyd Harbor	US	c	17	
+Lloydminster	CA	7b	28	
+Llubí	ES	af	14	=llubi
+Lucena del Cid	ES	2t	13	=llucena
+Llucmajor	ES	af	28	
+Lluidas Vale	JM	10y	17	
+Lluka e Eperme	XK	u4	13	
+Llupia	FR	h	14	
+Lluta	PE	kw	20	
+Llutxent	ES	2t	15	
+Lluveras	PR	1wa	14	
+Llwynypia	GB	39	15	
+LMS	RU	rh	19	
+Lniano	PL	8o	12	
+Lo	BE	d	12	
+Lo Arado	MX	1t	17	
+Le Beausset	FR	1m	21	=lo baucet
+Boucau	FR	a	21	=lo bocau
+Buis-les-Baronnies	FR	3	15	=lo bois
+Le Buisson-de-Cadouin	FR	a	15	=lo boisson
+Bourg-lès-Valence	FR	3	25	=lo borg
+Bourg-Argental	FR	3	16	=lo borg dargentau
+Bourg-Saint-Andéol	FR	3	21	=lo borg de sant andiou
+Bosdarros	FR	a	11	=lo bosc darros
+Le Bouscat	FR	a	26	=lo boscat
+Le Brusquet	FR	1m	11	=lo brusquet
+Le Cailar	FR	h	15	=lo cailar
+Le Cannet	FR	1m	29	=lo canet
+Le Cannet-des-Maures	FR	1m	18	=lo canet dau luc
+Carbon-Blanc	FR	a	20	=lo carbon blanc
+Le Cheylard	FR	3	17	=lo chailar
+Le Chambon-sur-Lignon	FR	3	16	=lo chambon
+Chambon-sur-Voueize	FR	a	11	=lo chambon de sent sarnin
+Cheval-Blanc	FR	1m	17	=lo chivau blanc
+Le Dorat	FR	a	15	=lo daurat
+Lo de Jesús (Campo Romero)	MX	45	11	=lo de jesus campo romero
+Lo de Juárez	MX	19	18	=lo de juarez
+Lo de Lamedo	MX	7d	12	
+Lo de Marcos	MX	7d	14	
+Le Fleix	FR	a	13	=lo fleis
+Le Grau-du-Roi	FR	h	20	=lo grau dau rei
+Le Lardin-Saint-Lazare	FR	a	14	=lo lardin e sent lazar
+Le Lavandou	FR	1m	19	=lo lavandor
+Le Luc	FR	1m	21	=lo luc
+Le Mayet-de-Montagne	FR	3	13	=lo maiet de montanha
+Le Malzieu-Ville	FR	h	11	=lo malasiu
+Martigues	FR	1m	29	=lo martegue
+Le Mas-d'Agenais	FR	a	13	=lo mas dagenes
+Le Monastier-sur-Gazeille	FR	3	14	=lo monestier
+Le Monêtier-les-Bains	FR	1m	11	=lo monestier de briancon
+Mont-de-Marsan	FR	a	29	=lo mont
+Mont-de-Lans	FR	3	12	=lo mont de lans
+Le Muy	FR	1m	21	=lo mueg
+Lo Pagán	ES	ad	16	=lo pagan
+Arpajon-sur-Cère	FR	3	19	=lo pajon dorlhac
+Paradou	FR	1m	12	=lo parador
+Bourg-de-Péage	FR	3	22	=lo peatge de pisancon
+Le Pizou	FR	a	12	=lo pison
+Plan-de-Cuques	FR	1m	23	=lo plan de cucas
+Le Plan-de-la-Tour	FR	1m	15	=lo plan de la tor
+Le Pouzin	FR	3	16	=lo polzin
+Pont-de-Salars	FR	h	13	=lo pont de salars
+Pont-en-Royans	FR	3	11	=lo pont de santa eulalia
+Pont-Saint-Esprit	FR	h	22	=lo pont de sent esperit
+Solliès-Pont	FR	1m	23	=lo pont de soliers
+Pont-du-Casse	FR	a	18	=lo pont del casso
+Port-Saint-Louis-du-Rhône	FR	1m	21	=lo port darle
+Port-de-Bouc	FR	1m	24	=lo port de boc
+Le Pradet	FR	1m	23	=lo pradet
+Le Puy-Sainte-Réparade	FR	1m	19	=lo pueg
+Le Puy-en-Velay	FR	3	27	=lo puei de velai
+Puget-Ville	FR	1m	17	=lo puget de cuer
+Puget-sur-Argens	FR	1m	20	=lo puget de frejus
+Puget-Théniers	FR	1m	14	=lo puget de tenier
+Le Revest-les-Eaux	FR	1m	17	=lo revest
+Le Rove	FR	1m	18	=lo rouve
+Le Teich	FR	a	19	=lo teish
+Le Teil	FR	3	21	=lo telh
+Le Tholonet	FR	1m	15	=lo tolonet
+Le Thor	FR	1m	20	=lo tor
+Le Thoronet	FR	1m	13	=lo toronet
+Le Val	FR	1m	17	=lo vau
+Le Verdon-sur-Mer	FR	a	12	=lo verdon de mar
+Vergt	FR	a	13	=lo vern de salon
+Vernègues	FR	1m	12	=lo vernegue
+Lunel-Viel	FR	h	17	=lo vielh lunel
+Villard-de-Lans	FR	3	18	=lo vilar de lans
+Villar-Saint-Pancrace	FR	1m	13	=lo vilar de sant pancraci
+Loacan	PH	bp	20	
+Loamneş	RO	bt	18	=loamnes
+Loanda	BR	1v	26	
+Loandjili	CG	1w2	26	
+Loanhead	GB	16	20	
+Loano	IT	77	22	
+Lobakuya	CI	33	25	
+Lobamba	SZ	1ip	18	
+Lobanovo	RU	a3	17	
+Lobanovo	UA	30	13	
+Lobão	PT	c9	20	=lobao
+Lobatera	VE	tr	25	
+Lobato	BR	1v	18	
+Lobatos	MX	55	12	
+Lobatse	BW	2ei	27	
+Löbau	DE	1f	25	=lobau
+Lobbach	DE	8	15	
+Lobbes	BE	g	19	
+Lobeda	DE	2l	26	
+Löbejün	DE	2b	15	=lobejun
+Lobería	AR	58	25	=loberia
+Löberitz	DE	2b	11	=loberitz
+Löberöd	SE	7j	12	=loberod
+Lobethal	AU	7y	15	
+Łobez	PL	99	22	=lobez
+Löbichau	DE	2l	12	=lobichau
+Louvie-Juzon	FR	a	11	=lobier jussan
+Lobios	ES	4b	15	
+Lobith	NL	50	16	
+Löbnitz	DE	1f	15	=lobnitz
+Lobnya	RU	2v	31	=lobnja
+Lobnya	RU	2v	31	
+Lobo	PH	1w	16	
+Lobo-Akoudzin	CI	31	18	=lobo akoudzin
+Lobo-Hopé	CI	31	16	=lobo hope
+Loboc	PH	23	24	
+Łobodno	PL	2w	14	=lobodno
+Lobogba	CI	33	23	
+Loboguéguia	CI	1u	15	=lobogueguia
+Lobón	ES	56	16	=lobon
+Lobong	PH	2y	17	
+Lobos	AR	58	29	
+Lovosice	CZ	9h	21	=lobositz
+Lobouayo	CI	33	16	
+Loboville	CI	33	24	
+Lobozoa	CI	33	20	
+Lobstädt	DE	1f	16	=lobstadt
+Löbtau	DE	1f	26	=lobtau
+Lobuche	NP	yx	21	
+Lobuni	ET	nm	17	
+Loburg	DE	2b	15	
+Loburn	NZ	en	15	
+Lobva	RU	6h	21	
+Łobżenica	PL	4a	17	=lobzenica
+Lộc Bình	VN	180	23	=loc binh
+Lộc Ninh	VN	10a	23	=loc ninh
+Locara	IT	o	13	
+Locarno	CH	ej	25	
+Locate di Triulzi	IT	2	22	
+Locate Varesino	IT	2	18	
+Lokavec	SI	23a	12	=locavizza di aidussina
+Lokavec	SI	23a	12	=loccaviz
+Loceri	IT	37	11	
+Loch Lomond	US	2f	17	
+Lochapada	IN	41	24	
+Locharbriggs	GB	16	20	
+Lochau	AT	c7	19	
+Lochau	DE	2b	12	
+Lochau	AT	c7	19	=lochau am bodensee
+Lochbuie	US	4g	19	
+Loché	MX	4t	12	=loche
+Lochearn	US	24	26	
+Lochem	NL	50	23	
+Loches	FR	1d	20	
+Löchgau	DE	8	19	=lochgau
+Lochgelly	GB	16	20	
+Lochgilphead	GB	16	16	
+Lochmaben	GB	16	15	
+Lochmoor Waterway Estates	US	k	18	
+Lochovice	CZ	3p	12	
+Łochów	PL	3t	20	=lochow
+Lochristi	BE	d	25	
+Lochsloy	US	1y	15	
+Loshchynivka	UA	2p	12	=lochtchynivka
+Lochwinnoch	GB	16	16	
+Lock Haven	US	5	23	
+Lockeford	US	6	17	
+Lockenhaus	AT	9m	11	
+Lockerbie	GB	16	18	
+Lockhart	US	9	24	
+Lockhart	US	k	23	
+Lockhart	AU	2j	11	
+Locking	GB	0	14	
+Lockland	US	r	17	
+Lockney	US	9	14	
+Löcknitz	DE	3n	16	=locknitz
+Lockport	US	n	26	
+Lockport	US	c	26	
+Lockport	US	35	15	
+Lockport Heights	US	35	12	
+Lockwood	US	8x	20	
+Lockyer	AU	8d	12	
+Locmariaquer	FR	s	13	
+Locmayan	PH	1h	14	
+Locminé	FR	s	18	=locmine
+Locmiquélic	FR	s	18	=locmiquelic
+Locoal-Mendon	FR	s	15	=locoal mendon
+Locon	FR	b	15	
+Locorotondo	IT	2u	21	
+Locquémeau	FR	s	12	=locquemeau
+Locquirec	FR	s	12	
+Locri	IT	2k	22	=locres epizefiris
+Locri	IT	2k	22	
+Loctudy	FR	s	17	
+Locust	US	1i	16	
+Locust Fork	US	2r	12	
+Locust Grove	US	25	19	
+Locust Grove	US	3k	13	
+Locust Valley	US	c	17	
+Lod	IL	7u	32	
+Löddeköpinge	SE	7j	20	=loddekopinge
+Loddin	DE	3n	11	
+Loddon	GB	0	17	
+Lodè	IT	37	14	=lode
+Lodeynoye Pole	RU	7o	26	=lodeinoje pole
+Lodelinsart	BE	g	21	
+Loděnice	CZ	3p	14	=lodenice
+Lodetto	IT	2	13	
+Lodève	FR	h	21	=lodeva
+Lodève	FR	h	21	=lodeve
+Lodeynoye Pole	RU	7o	26	
+Lodhīkheda	IN	1b	22	=lodhikheda
+Lodi	US	6	31	
+Lodi	IT	2	30	
+Lodi	US	x	26	
+Lodi	US	1q	16	
+Lodi	US	r	16	
+Lodi Vecchio	IT	2	20	
+Løding	NO	lm	16	=loding
+Lødingen	NO	lm	15	=lodingen
+Lodja	CD	1wq	33	
+Lodo Grande	MX	1l	11	
+Lodosa	ES	c0	18	
+Lödöse	SE	6w	13	=lodose
+Lodrino	IT	2	14	
+Lodrino	CH	ej	13	
+Lodrino	CH	ej	13	=lodrino ti
+Lodrone-Darzo	IT	4v	14	=lodrone darzo
+Łodygowice	PL	2w	20	=lodygowice
+Leuk	CH	cz	18	=loeche
+Leukerbad	CH	cz	13	=loeche les bains
+Loeches	ES	70	18	
+Luga	RU	7o	29	=loega
+Loei	TH	1oc	32	
+Loenen aan de Vecht	NL	c2	21	=loenen
+Loenen	NL	50	15	
+Loenen aan de Vecht	NL	c2	21	
+Loenhout	BE	d	18	
+Loerieheuwel	ZA	6t	17	
+Löf	DE	q	13	=lof
+Lofall	US	1y	15	
+Lofélé	CI	2c	17	=lofele
+Lofer	AT	8c	12	
+Loffenau	DE	8	16	
+Löffingen	DE	8	21	=loffingen
+Lófos	GR	3o	14	=lofos
+Lofthouse	GB	0	26	
+Loftus	GB	0	19	
+Log	RU	em	17	
+Log pri Brezovici	SI	22o	17	
+Loga	NE	17d	23	
+Logan	US	5i	31	
+Logan	US	r	21	
+Logan	US	60	14	
+Logan	US	34	14	
+Logan	GB	16	12	
+Logan Elm Village	US	r	12	
+Logan Lake	CA	4d	15	
+Logansport	US	2e	26	
+Logansport	US	35	13	
+Loganville	US	25	23	
+Loganville	US	5	12	
+Logatec	SI	2ej	25	
+Logīya	ET	11h	28	=logiya
+Lognes	FR	p	24	
+Logobia	CI	32	18	
+Logon	PH	23	17	
+Logonna-Daoulas	FR	s	13	=logonna daoulas
+Logoualé	CI	10	24	=logouale
+Logoualé	CI	10	12	=logouale
+Logouata	CI	32	17	
+Logovardi	MK	1d8	12	
+Logovskoye	RU	7g	13	
+Logoysk	BY	9x	25	
+Logradouro	BR	42	18	
+Lograto	IT	2	17	
+Logrosán	ES	56	15	=logrosan
+Løgstør	DK	ei	18	=logstor
+Løgstrup	DK	8q	14	=logstrup
+Løgten	DK	8q	21	=logten
+Løgumkloster	DK	85	17	=logumkloster
+Logy Bay-Middle Cove-Outer Cove	CA	c6	15	=logy bay middle cove outer cove
+Loha	IN	w	26	
+Lohaghāt	IN	ek	20	=lohaghat
+Lohāra	IN	w	26	=lohara
+Lohāra	IN	4s	20	=lohara
+Loharda	IN	1b	22	
+Lohārdagā	IN	3r	30	=lohardaga
+Lohāru	IN	5t	24	=loharu
+LOHAS Park	HK	1fw	30	
+Lohberg	DE	1	15	
+Lohe-Rickelshof	DE	1x	14	=lohe rickelshof
+Lohfelden	DE	1z	24	
+Lohiān	IN	z	22	=lohian
+Lohja	FI	6v	29	
+Lohmar	DE	1a	27	
+Lohmen	DE	1f	17	
+Löhnberg	DE	1z	18	=lohnberg
+Löhne	DE	1a	29	=lohne
+Lohne	DE	j	27	
+Lohne	DE	j	20	
+Lohne	DE	j	27	=lohne oldenburg
+Löhningen	CH	zg	12	=lohningen
+Lohogaon	IN	w	23	
+Lohou	CI	3b	17	
+Lohr am Main	DE	1	24	
+Lohra	DE	1z	19	
+Lohsa	DE	1f	18	
+Lohtaja	FI	14e	16	
+Loiano	IT	1e	15	
+Loiching	DE	1	17	
+Loikaw	MM	21x	29	
+Loimaa	FI	f3	24	
+Loipersbach im Burgenland	AT	9m	12	
+Loire-sur-Rhône	FR	3	15	=loire sur rhone
+Loiri Porto San Paolo	IT	37	15	
+Loiron	FR	t	12	
+Loisin	FR	3	12	
+Loisinga	IN	41	20	
+Loison-sous-Lens	FR	b	19	=loison sous lens
+Loitz	DE	3n	18	
+Loivre	FR	e	11	
+Loiyangalani	KE	1jh	19	
+Loíza	PR	1ua	22	=loiza
+Loja	ES	y	26	
+Lojane	MK	1ay	15	
+Løjt Kirkeby	DK	85	14	=lojt kirkeby
+Lok	RS	4e	13	
+Lok Fu	HK	in	24	
+Lok Fu Estate	HK	in	22	
+Lok Hin Terrace	HK	dr	18	
+Lok Man Sun Chuen	HK	hy	21	
+Lokachi	UA	b8	18	
+Lokachi	UA	b8	18	=lokaci
+Lokachi	UA	b8	18	=lokatchi
+Lokachi	UA	b8	18	=lokatschi
+Lokavec	SI	23a	12	
+Lokbatan	AZ	ky	27	
+Lokbonoun	CI	2x	22	
+Lokeren	BE	d	29	
+Loket	CZ	gc	16	
+Lokhovo	UA	2s	12	
+Lokhvytsya	UA	5h	23	=lokhvytsia
+Lokhvytsya	UA	5h	23	
+Lokichar	KE	1la	23	
+Lokichokio	KE	1la	23	
+Locquirec	FR	s	12	=lokireg
+Løkken	DK	ei	21	=lokken
+Loknya	RU	la	18	
+Lokolo	CI	3b	16	
+Lokomotivnyy	RU	ag	22	
+Lőkösháza	HU	h9	14	=lokoshaza
+Lokosovo	RU	fg	18	
+Lokossa	BJ	1ji	33	
+Lokossou	CI	10	19	
+Lokot’	RU	dp	23	=lokot
+Loksa	EE	kl	18	
+Lokve	RS	4e	17	
+Lokvine	BA	5p	18	
+Lokwabe	BW		13	
+Lola	GN	18n	29	
+Loleu	CI	10	12	
+Lolgorien	KE	1f7	20	
+Lollar	DE	1z	22	
+L'Olleria	ES	2t	21	=lolleria
+Lollianwala	PK	z	16	
+Lolo	US	8x	17	
+Lolobo	CI	fd	19	
+Lolobo	CI	2x	12	
+Lolodorf	CM	xt	26	
+Loloiasca	RO	5d	13	
+Lolol	CL	mh	15	
+Lolotique	SV	10z	16	
+Lom	BG	8x	26	
+Lom	CZ	9h	17	
+Fossbergom	NO	jh	16	=lom
+Lom Sak	TH	1fo	26	
+Loma	SL	f1	17	
+Loma	US	4g	12	
+Loma Alta	MX	7	18	
+Loma Alta	MX	m	12	
+Loma Alta	HN	fm	11	
+Loma Alta Taxhimay	MX	7	14	
+Loma Angosta	MX	l	11	
+Loma Blanca	MX	7m	15	
+Loma Bonita	MX	11	29	
+Loma Bonita	MX	5m	15	
+Loma Bonita	MX	7	15	
+Loma Bonita	MX	7	12	
+Loma Bonita	MX	v	11	
+Loma Bonita	MX	m	11	
+Loma Chapultepec	MX	11	11	
+Loma de Bácum	MX	6d	13	=loma de bacum
+Loma de Cabrera	DO	1i3	20	
+Loma de Gato	PH	1n	26	
+Loma de Guadalupe (La Biznaga)	MX	7	12	=loma de guadalupe la biznaga
+Loma de Guamúchil	MX	6d	12	=loma de guamuchil
+Loma de Juárez	MX	7	13	=loma de juarez
+Loma de la Esperanza	MX	19	13	
+Loma de los Carmona	MX	l	12	
+Loma de San Francisco	MX	7	12	
+Loma de San José	MX	7	15	=loma de san jose
+Loma de San Miguel	MX	7	13	
+Loma de Sogotegoyo	MX	l	12	
+Loma de Yerbabuena	MX	19	11	
+Loma de Zempoala	MX	19	14	
+Loma del Refugio	MX	6d	11	
+Loma del Río	MX	7	12	=loma del rio
+Alvarado	MX	l	27	=loma el rosario
+Loma Grande	MX	l	14	
+Loma la Paz	MX	97	19	
+Loma Larga	MX	7	18	
+Loma Larga (Barrio de Loma Larga)	MX	7	15	=loma larga barrio de loma larga
+Loma Linda	US	6	26	
+Loma Linda	MX	4n	15	
+Loma Pelada	MX	19	18	
+Loma Plata	PY	1dc	24	
+Loma Rica	US	6	15	
+Loma Tendida	MX	19	12	
+Lomābād	IR	6s	17	=lomabad
+Lomachyntsi	UA	3s	15	
+Lomagna	IT	2	18	
+Lomantán	MX	v	11	=lomantan
+Lomara	CI	2c	20	
+Lomas de Ahuatepec	MX	5m	11	
+Lomas de Altavista	MX	7	19	
+Lomas de Barrillas	MX	l	21	
+Lomas de Chapultepec	MX	1l	15	
+Lomas de la Maestranza	MX	1c	15	
+Lomas de Río Medio Cuatro	MX	l	16	=lomas de rio medio cuatro
+Lomas de Romero	MX	m	11	
+Lomas de San Agustín	MX	1t	23	=lomas de san agustin
+Lomas de San Juan	MX	1l	15	
+Lomas de San Martín	MX	97	12	=lomas de san martin
+Lomas de San Pablo	MX	7	12	
+Lomas de Santa Anita	MX	91	20	
+Lomas de Santa Cruz	MX	m	12	
+Lomas de Sargentillo	EC	nu	21	
+Lomas de Tepemecatl	MX	kp	13	
+Lomas de Tlatelolco	MX	91	11	
+Lomas de Vallejos	AR	fn	13	
+Lomas del Real	MX	98	12	
+Lomas del Sur	MX	1t	25	
+Lomas Verdes	MX	l	20	
+Lomachyntsi	UA	3s	15	=lomatchyntsi
+Łomazy	PL	6u	14	=lomazy
+Lomazzo	IT	2	21	
+Lombard	US	n	29	
+Lombardía	MX	1c	23	=lombardia
+Lombardore	IT	15	12	
+Lombardsijde	BE	d	12	
+Lombez	FR	h	13	=lombers
+Lombez	FR	h	13	
+Lombog	PH	23	15	
+Lomboy	PH	1n	17	
+Lombriasco	IT	15	11	
+Lombron	FR	t	14	
+Lomello	IT	2	14	
+Łomianki	PL	3t	24	=lomianki
+Lominchar	ES	36	13	
+Lomintsevskiy	RU	ef	18	
+Lomira	US	1q	15	
+Lomita	US	6	25	
+Lomitas	MX	3w	18	
+Lomitas	HN	gb	13	
+Lomm	NL	62	11	
+Lomma	SE	7j	24	
+Lommatzsch	DE	1f	20	
+Lomme	FR	b	27	
+Lommel	BE	d	28	
+Lommersweiler	BE	g	12	
+Lomnice	CZ	gc	12	
+Lomnice	CZ	46	12	
+Lomnice nad Lužnicí	CZ	8t	13	=lomnice nad luznici
+Lomnice nad Popelkou	CZ	dt	20	
+Lomnice	CZ	46	12	=lomnice u tisnova
+Lomnička	SK	ci	17	=lomnicka
+Lomo	CI	3c	13	
+Lomo de Arico	ES	8f	20	
+Amonkro	CI	2i	13	=lomokankro
+Lomonosov	RU	ld	29	
+Lomonosov	RU	ld	29	=lomonossov
+Lomonosov	RU	ld	29	=lomonossow
+Lomovka	RU	8m	17	
+Lompico	US	6	12	
+Lompoc	US	6	29	
+Lompret	FR	b	15	
+Łomża	PL	cd	31	=lomza
+Lonaconing	US	24	12	
+Lonand	IN	w	25	
+Lonar	IN	w	26	
+Lonate Ceppino	IT	2	18	
+Lonate Pozzolo	IT	2	22	
+Lonato	IT	2	21	
+Lonato	IT	2	21	=lonato del garda
+Lonavla	IN	w	30	
+Loncin	BE	g	16	
+Loncoche	CL	jg	26	
+Loncopué	AR	n3	19	=loncopue
+Londa	IN	26	20	
+Londa	IT	29	13	
+Londerzeel	BE	d	14	
+Londiani	KE	17v	18	
+Londinières	FR	12	12	=londinieres
+Londoko	RU	u7	12	
+Londolovit	PG	1vi	13	
+London	US	r	23	
+London	US	3g	22	
+London	US	6	14	
+London Village	KI	1oa	14	=london
+London	US	49	11	
+Hounslow	GB	0	31	=london borough of hounslow
+City of London	GB	0	21	=london city
+London Colney	GB	0	22	
+London Village	KI	1oa	14	
+Londonderry	US	5e	22	
+Londonderry	US	as	14	
+Londontowne	US	24	21	
+City of London	GB	0	21	=londra
+City of London	GB	0	21	=londres
+Londres	AR	hn	16	
+London	US	6	14	=londres
+Londuimbali	AO	12j	25	
+Lone Grove	US	3k	19	
+Lone Jack	US	27	12	
+Lone Oak	US	2z	12	
+Lone Pine	US	6	14	
+Lone Star	US	9	13	
+Lone Star	US	9	13	
+Lone Tree	US	4g	23	
+Lone Tree	US	34	13	
+Long	TH	1pq	24	
+Long Ashton	GB	0	19	
+Long Beach	US	c	28	
+Long Beach	US	4k	24	
+Long Beach	US	1i	19	
+Long Beach	US	24	14	
+Long Beach	US	1y	12	
+Long Beach	AU	2j	12	
+Long Beach	US	2e	12	
+Long Bedian	MY	cj	18	
+Long Bennington	GB	0	14	
+Long Branch	US	x	27	
+Long Buckby	GB	0	17	
+Long Clawson	GB	0	11	
+Long Cốc	VN	sm	16	=long coc
+Long Creek	US	n	12	
+Long Crendon	GB	0	15	
+Long Diền	VN	ir	25	=long dien
+Long Ditton	GB	0	20	
+Long Eaton	GB	0	29	
+Long Grove	US	n	21	
+Long Hill	US	4z	18	
+Long Itchington	GB	0	13	
+Long Lake	US	n	17	
+Long Lake	US	2a	14	
+Long Lama	MY	cj	19	
+Long Lawford	GB	0	16	
+Long Melford	GB	0	16	
+Long Mountain	MU	qm	21	
+Long Mỹ	VN	s4	32	=long my
+Long Neck	US	et	14	
+Long Prairie	US	2a	18	
+Long Stratton	GB	0	18	
+Long Sutton	GB	0	18	
+Long Thành	VN	10a	28	=long thanh
+Long Valley	US	x	14	
+Long Whatton	GB	0	12	
+Longages	FR	h	15	
+Longara	IT	1e	15	
+Longare	IT	o	16	
+Longarone	IT	o	15	
+Longastrino	IT	1e	12	
+Longaví	CL	mz	27	=longavi
+Longba	CN	20	19	
+Longboat Key	US	k	20	
+Longbranch	US	1y	17	
+Longchamp	FR	1j	12	
+Longchamps	BE	g	13	
+Longchang	CN	96	25	
+Longchaumois	FR	1j	12	
+Longcheng	CN	20	26	
+Longchi	CN	54	27	
+Longchi	CN	i	26	
+Longdendale	GB	0	21	
+Longding	IN	kx	18	
+Longdong	CN	20	22	
+Long’e	CN	96	25	=longe
+Lengnau	CH	5z	21	=longeau
+Longecourt-en-Plaine	FR	1j	12	=longecourt en plaine
+Longeville-en-Barrois	FR	e	12	=longeville en barrois
+Longeville-lès-Metz	FR	e	18	=longeville les metz
+Longeville-lès-Saint-Avold	FR	e	17	=longeville les saint avold
+Longeville-lès-Saint-Avold	FR	e	17	=longeville les st avold
+Longeville-sur-Mer	FR	t	15	=longeville sur mer
+Longfellow Community	US	2a	27	
+Longfeng	CN	e1	31	
+Longfeng	CN	i	28	
+Longfeng	CN	i	25	
+Longfeng	CN	20	22	
+Longfield	GB	0	24	
+Longford	IE	51	23	
+Longford	AU	fx	17	
+Longford	AU	4w	13	
+Longforgan	GB	16	12	
+Longfossé	FR	b	12	=longfosse
+Longgang	CN	i	32	
+Longgang	CN	54	31	
+Longgu	CN	5w	30	
+Longhe	CN	i	28	
+Longhe	CN	i	28	
+Longhope	GB	0	11	
+Longhoughton	GB	0	13	
+Longhua	CN	i	27	
+Longi	IT	1r	13	
+Longiano	IT	1e	12	
+Longido	TZ	v0	23	
+Longji	CN	i	22	
+Longjing	CN	i	25	
+Longjing	CN	4i	18	
+Longju	CN	i	28	
+Longjumeau	FR	p	25	
+Longkamp	DE	q	12	
+Longkong	CN	i	25	
+Longlac	CA	2g	12	
+Longlaville	FR	e	15	
+Longleng	IN	oh	22	
+Longlier	BE	g	13	
+Longlin	CN	20	25	
+Longlisuo	CN	96	15	
+Longmeadow	US	1g	24	
+Longmen	CN	i	25	
+Longmen	CN	7c	19	
+Longmont	US	4g	33	
+Longnan	CN	20	33	
+Longnes	FR	p	13	
+Longniddry	GB	16	15	
+Longny-au-Perche	FR	12	13	=longny au perche
+Longo	CI	2x	18	
+Longobucco	IT	2k	15	
+Longone al Segrino	IT	2	14	
+Longongara	CI	3c	16	
+Longoni	YT	1j2	18	
+Longonjo	AO	12j	33	
+Longos	PH	2y	16	
+Longowal	IN	z	26	
+Longperrier	FR	p	15	
+Longpont-sur-Orge	FR	p	20	=longpont sur orge
+Longpré-les-Corps-Saints	FR	b	13	=longpre les corps saints
+Longqiao	CN	i	28	
+Longqiao	CN	i	21	
+Longquan	CN	76	33	
+Longreach	AU	4c	17	
+Longridge	GB	0	21	
+Longsha	CN	i	27	
+Longsha	CN	i	22	
+Longshan	CN	76	31	
+Longshan	CN	20	28	
+Longshe	CN	i	25	
+Longsheng	CN	i	27	
+Longsheng	CN	i	20	
+Longshi	CN	i	30	
+Longshi	CN	i	22	
+Longstanton	GB	0	15	
+Longtai	CN	20	22	
+Longtan	CN	i	30	
+Longtan	CN	i	28	
+Longtan	CN	i	17	
+Longtan	CN	7e	16	
+Longtang	CN	i	19	
+Longtanzi	CN	i	23	
+Longtian	CN	i	20	
+Longton	GB	0	27	
+Longtou’an	CN	7e	16	=longtouan
+Longtown	GB	0	16	
+Longtown	US	3k	16	
+Longtown	GB	0	14	
+Longueau	FR	b	19	
+Longueil-Annel	FR	b	15	=longueil annel
+Longueil-Sainte-Marie	FR	b	13	=longueil sainte marie
+Longueil-Sainte-Marie	FR	b	13	=longueil ste marie
+Longuenesse	FR	b	24	
+Longueville	FR	p	14	
+Longuich	DE	q	12	
+Longuyon	FR	e	19	
+Longveaek	KH	10j	22	
+Longveaek	KH	10j	22	=longvek
+Longvic	FR	1j	22	
+Longview	US	9	33	
+Longview	US	1y	28	
+Longview	US	1i	19	
+Longview Heights	US	1y	17	
+Longvilly	BE	g	13	
+Longwa	MM	jo	20	
+Longwick	GB	0	12	
+Longwood	US	k	24	
+Longwood	IE	51	13	
+Longwy	FR	e	24	
+Longxi	CN	i	24	
+Longxi	CN	i	23	
+Longxing	CN	i	28	
+Longxing	CN	i	27	
+Longxing	CN	i	26	
+Longxing	CN	20	21	
+Loniéné	CI	2x	12	=loniene
+Lonigo	IT	o	23	
+Löningen	DE	j	23	=loningen
+Loniya	IN	1b	24	
+Lonneker	NL	d2	14	
+Lonnerstadt	DE	1	14	
+Lonneu	CI	10	16	
+Lonnig	DE	q	12	
+Lono	PH	1h	15	
+Lonoke	US	49	19	
+Lonoy	PH	1h	16	
+Lonquimay	CL	jg	17	
+Lonquimay	AR	hz	13	
+Lons	FR	a	24	
+Lons-le-Saunier	FR	1j	26	=lons le saunier
+Lönsboda	SE	7j	14	=lonsboda
+Lonsdale	US	2a	17	
+Lonsee	DE	8	18	
+Lontra	BR	f	21	
+Lontras	BR	2n	23	
+Lontzen	BE	g	19	
+Lonzo	CI	2c	17	
+Loo	EE	kl	15	
+Looberghe	FR	b	12	
+Looc	PH	3z	17	
+Looc	PH	1w	16	
+Looc	PH	3z	16	
+Looc	PH	3u	15	
+Looc	PH	3m	15	
+Looe	GB	0	19	
+Loogootee	US	2e	16	
+Lookan	PH	5f	16	
+Lookout Mountain	US	2z	14	
+Lookout Mountain	US	25	13	
+Loomis	US	6	20	
+Loon	PH	23	22	
+Loon op Zand	NL	40	26	
+Loon-Plage	FR	b	20	=loon plage
+Loonbeek	BE	d	12	
+Loos	FR	b	26	
+Loos-en-Gohelle	FR	b	20	=loos en gohelle
+Loosbroek	NL	40	12	
+Loosdorf	AT	2o	16	
+Loosdrecht	NL	5n	22	
+Borgloon	BE	d	22	=looz
+Lop	CN	5j	25	
+Lopadea Nouă	RO	90	13	=lopadea noua
+Lopandino	RU	dp	14	
+Lopar	HR	g4	12	
+Lopare	BA	9u	18	
+Lopătari	RO	78	19	=lopatari
+Lopatino	RU	2v	23	
+Lopatino	RU	fw	18	
+Lopatinskiy	RU	2v	24	
+Lopatyn	UA	71	17	
+Lope de Vega	PH	3m	15	
+Lopera	ES	y	18	
+Lopérec	FR	s	12	=loperec
+Loperhet	FR	s	17	
+Lopez	PH	1w	27	
+López	CO	if	17	=lopez
+Lopez Jaena	PH	1h	19	
+Lopez Jaena	PH	3v	19	
+Lopez Jaena	PH	3u	17	
+López Rayón	MX	98	14	=lopez rayon
+Lopezville	US	9	18	
+Loupian	FR	h	13	=lopian
+Lopik	NL	c2	24	
+Lopou	CI	31	22	
+Loppem	BE	d	19	
+Loppersum	NL	cr	15	
+Loppi	FI	se	21	
+Løpsmarka	NO	lm	15	=lopsmarka
+Lopukhiv	UA	2s	17	
+Łopuszka Wielka	PL	3l	13	=lopuszka wielka
+Łopuszna	PL	28	13	=lopuszna
+Łopuszno	PL	ay	12	=lopuszno
+Loqueb Este	PH	2y	20	
+San Francisco Logueche	MX	11	11	=loqueche
+Lora del Río	ES	y	25	=lora del rio
+Lorain	US	r	31	
+Loralai	PK	gr	29	
+Lorane	US	5	18	
+Lorca	ES	ad	33	
+Lorch	DE	8	23	
+Lourdes	FR	h	24	=lorda
+Lordegān	IR	at	30	=lordegan
+Lordelo	PT	5y	22	
+Lordelo	PT	b0	18	
+Lordelo do Ouro	PT	5y	26	
+Lord’s Bank	BZ	11s	19	=lords bank
+Lordsburg	US	69	16	
+Lordstown	US	r	17	
+Loreggia	IT	o	18	
+Loreggiola	IT	o	12	
+Lorena	BR	u	32	
+Lorena	US	9	14	
+Lorengau	PG	2ex	23	
+Lorenz Park	US	c	14	
+Lorenzo	US	9	12	
+Loreo	IT	o	15	
+Loreto	MX	55	27	
+Loreto	MX	ki	24	
+Loreto	BR	44	23	
+Loreto	IT	4r	20	
+Loreto	PH	6m	19	
+Loreto	PH	6m	19	
+Loreto	AR	fn	16	
+Loreto	MX	55	16	
+Loreto	AR	b9	12	
+Loreto Aprutino	IT	61	18	
+Loreto Stazione	IT	4r	12	
+Lorette	CA	fi	17	
+Lorette	FR	3	17	
+Loretto	US	2z	14	
+Loretto	US	5	13	
+Lorgues	FR	1m	21	=lorgas
+Lorgies	FR	b	12	
+Lorgues	FR	1m	21	
+Loria Bessica	IT	o	18	=loria
+Loria Bessica	IT	o	18	
+Lorica	CO	m8	30	
+Lorient	FR	s	30	
+Loriga	PT	12b	11	
+L'Orignal	CA	2g	13	=lorignal
+Loriguilla	ES	2t	12	
+Lőrinci	HU	eg	20	=lorinci
+Lorino	RU	173	13	
+Loriol-du-Comtat	FR	1m	14	=loriol du comtat
+Loriol-sur-Drôme	FR	3	19	=loriol sur drome
+Loris	US	3i	16	
+Lormaison	FR	b	13	
+Lourmarin	FR	1m	12	=lormarin
+Lormes	FR	1j	13	
+Lormi	IN	4s	24	
+Lormont	FR	a	26	
+Lorne	AU	4w	12	
+Loro Ciuffenna	IT	29	16	
+Loro Piceno	IT	4r	12	
+Lorolwana	BW	10u	15	
+Lorquí	ES	ad	20	=lorqui
+Lorquin	FR	e	12	
+Lörrach	DE	8	29	=lorrach
+Lorraine	CA	1p	22	
+Lorrez-le-Bocage-Préaux	FR	p	13	=lorrez le bocage preaux
+Lorris	FR	1d	16	
+Lorsch	DE	1z	23	
+Lorton	US	2f	25	
+Lorup	DE	j	16	
+Lorvão	PT	ho	18	=lorvao
+Lörzweiler	DE	q	15	=lorzweiler
+Los Achotes	MX	1l	12	
+Los Aguajes	MX	7d	11	
+Los Alamitos	US	6	23	
+Los Álamos	CL	j5	25	=los alamos
+Los Alamos	US	69	24	
+Los Alamos	US	6	14	
+Los Álamos	MX	80	12	=los alamos
+Los Alcázares	ES	ad	24	=los alcazares
+Alixan	FR	3	15	=los aleissans
+Los Algarrobos	PA	dy	18	
+Los Algarrobos	PA	uv	14	
+Los Algarrobos Arriba	PA	dy	17	
+Los Algodones	MX	91	19	
+Los Almendros	MX	1l	12	
+Los Altos	US	6	27	
+Los Altos	AR	hn	19	
+Los Altos	MX	l	18	
+Los Altos	MX	l	18	
+Los Altos Hills	US	6	21	
+Los Amates	GT	1it	17	
+Los Amores	AR	bs	11	
+Los Anastacios	PA	dy	11	
+Los Andes	CL	im	31	
+Los Ángeles	MX	45	18	=los angeles
+Los Angeles	PH	6m	18	
+Los Ángeles	MX	19	14	=los angeles
+Los Ángeles	MX	73	13	=los angeles
+Los Ángeles	MX	11	12	=los angeles
+Los Ángeles Tetela	MX	m	15	=los angeles tetela
+Los Antiguos	AR	nk	18	
+Los Aquijes	PE	s8	21	
+Los Arabos	CU	rf	24	
+Los Arana	MX	7	13	
+Los Arcos	MX	5m	19	
+Los Arcos	PH	6m	15	
+Los Arcos	ES	c0	12	
+Los Arcos	MX	19	12	
+Los Arquitos	MX	9a	12	
+Los Aztecas	MX	98	14	
+Los Azulitos	MX	1t	15	
+Los Bahuises	MX	6d	12	
+Balaruc-les-Bains	FR	h	20	=los banhs de balaruc
+Los Banos	US	6	28	
+Los Barreros	ES	ad	20	
+Los Barriales	AR	hq	20	
+Los Barriles	MX	ki	12	
+Los Barrios	ES	y	26	
+Los Belones	ES	ad	15	
+Los Benitos	MX	4n	12	
+Los Berros	AR	kr	19	
+Los Berros	MX	7	13	
+Los Blancos	AR	dd	13	
+Los Botados	DO	15g	18	
+Los Cafetales	MX	v	16	
+Los Cajones	MX	1c	11	
+Los Caminos	HN	e7	12	
+Los Caños	MX	9a	12	=los canos
+Los Cavazos	MX	98	15	
+Los Cedrales	PY	11k	16	
+Los Cedros	MX	1t	15	
+Los Cenotes	MX	3w	11	
+Los Cerrillos	UY	k1	15	
+Los Cerritos	MX	4n	15	
+Los Cerritos	MX	l	13	
+Los Charcos	MX	1c	13	
+Los Charrúas	AR	cp	17	=los charruas
+Los Chavez	US	69	19	
+Los Chiles	CR	oa	17	
+Los Cides	MX	1s	12	
+Los Cocos	AR	5g	11	
+Los Condes	MX	55	13	
+Los Cóndores	AR	5g	16	=los condores
+Los Conos	MX	9a	11	
+Los Conquistadores	AR	cp	12	
+Los Copeles	NI	14k	19	
+Los Corazones	MX	11	11	
+Los Córdobas	CO	m8	15	=los cordobas
+Los Corrales	ES	y	18	
+Los Corrales de Buelna	ES	f6	23	
+Los Corralitos	AR	hq	20	
+Los Cristales (Talican)	MX	m	13	=los cristales talican
+Los Cues	MX	4n	13	
+Los Desmontes	MX	19	11	
+Los Divorciados	MX	dc	12	
+Los Dolores	ES	ad	19	
+Los Dolores	MX	1c	12	
+Los Dolores (Las Quince Letras)	MX	19	14	=los dolores las quince letras
+Los Dos Caminos	VE	p7	30	
+Los Dulces Nombres	MX	19	12	
+Los Encinos	MX	m	12	
+Los Fierros	MX	19	13	
+Los Frentones	AR	e6	20	
+Los Fresnos	US	9	20	
+Los Gabatos	ES	ad	19	
+Los Galvanes	MX	19	12	=los galvan
+Los Galvanes	MX	19	12	
+Los Garcías	MX	m	12	=los garcias
+Los Gatos	US	6	27	
+Los Guajes	MX	1c	12	
+Los Guerra	MX	98	18	
+Los Helechos	AR	b9	17	
+Los Herreras	MX	97	14	
+Los Hidalgos	DO	z9	16	
+Los Hinojosos	ES	36	11	
+Los Hoyos	MX	6d	11	
+Los Hucuares	MX	1c	12	
+Los Hueros	ES	70	15	
+Los Ídolos	MX	l	12	=los idolos
+Los Indios	US	9	12	
+Los Juríes	AR	px	17	=los juries
+Los Lagos	CL	12p	22	
+Los Laureles	CL	jg	18	
+Los Laureles	MX	bk	15	
+Los Laureles	AR	bs	13	
+Los Limones	MX	1c	13	
+Los Lirios	MX	l	12	
+Los Liros	MX	1l	11	
+Los Llanitos	HN	r3	11	
+Los Llanos	DO	1fz	19	
+Los Llanos	PR	1mu	15	
+Los Llanos de Aridane	ES	8f	25	
+Los Lorenzos	MX	19	13	
+Los Lotes	PA	pa	12	
+Los Lunas	US	69	25	
+Les Mages	FR	h	14	=los mages
+Los Mancera	MX	19	12	
+Los Mangos	MX	l	16	
+Los Martínez	ES	ad	13	=los martinez
+Medranos	MX	19	13	=los medranos
+Los Menucos	AR	he	18	
+Los Mogotes	MX	1l	12	
+Los Molares	ES	y	16	
+Los Molinos	ES	70	18	
+Los Molinos	MX	l	17	
+Los Molinos	US	6	14	
+Los Montesinos	ES	2t	19	
+Los Muermos	CL	p3	21	
+Los Naranjos	MX	l	17	
+Los Naranjos	MX	v	15	
+Los Naranjos	HN	e7	13	
+Los Naranjos	MX	l	12	
+Los Naranjos Esquipulas	MX	11	12	
+Los Navalmorales	ES	36	16	
+Los Navalucillos	ES	36	16	
+Los Negros	BO	hf	16	
+Los Nicolases	MX	19	13	
+Los Nietos	ES	ad	13	
+Los Nogales	MX	1c	12	
+Los Ocotes	MX	19	14	
+Los Olivos	MX	1t	21	
+Los Olivos	US	6	12	
+Los Olivos	MX	1t	11	
+Los Olvera	MX	4n	17	
+Los Órganos de San Agustín	MX	1l	13	=los organos de san agustin
+Los Osos	US	6	24	
+Los Otates	MX	19	12	
+Los Otates	MX	7d	11	
+Los Palacios	CU	135	28	
+Los Palacios	MX	v	12	
+Los Palacios y Villafranca	ES	y	28	
+Los Palmitos	CO	o6	25	
+Los Parques	MX	97	14	
+Los Patios	CO	jv	31	
+Los Pescados	MX	l	13	
+Los Pilares	MX	5k	12	
+Los Pilares	MX	1c	12	
+Los Pinos	MX	l	12	
+Los Pinos	MX	v	11	
+Los Planes	HN	ep	12	
+Los Plátanos	MX	v	14	=los platanos
+Los Pocitos	MX	4n	15	
+Los Pocitos	MX	1t	11	
+Los Pollos	PA	lh	13	
+Los Polvorines	AR	58	30	
+Los Pozos	MX	v	13	
+Los Pozos	MX	45	11	
+Los Prietos	MX	19	17	
+Los Ramírez	MX	19	15	=los ramirez
+Los Ramírez	MX	55	15	=los ramirez
+Los Ramones	MX	97	13	
+Los Ranchos de Albuquerque	US	69	20	
+Los Realejos	ES	8f	28	
+Los Remedios	MX	1c	14	
+Los Remedios	MX	19	11	
+Los Reyes	MX	7	18	
+Los Reyes	MX	1s	18	
+Los Reyes Acaquilpan	MX	7	33	
+Los Reyes Acatlixhuayan	MX	7	11	
+Los Reyes Acozac	MX	7	26	
+Los Reyes de Juárez	MX	m	25	=los reyes de juarez
+Los Reyes de Salgado	MX	1c	29	
+Los Reyes Acaquilpan	MX	7	33	=los reyes la paz
+Los Reyes Quiahuixtlan	MX	5k	15	
+Los Reyes Tlanechicolpan	MX	m	14	
+Los Riegos	MX	v	14	
+Los Ríos	DO	19s	18	=los rios
+Los Robles	MX	l	16	
+Los Rodríguez	MX	19	16	=los rodriguez
+Los Rodríguez	MX	19	16	=los rodriguez
+Los Romeros	MX	1s	13	
+Los Roques	VE	2ak	13	
+Los Ruiseñores	MX	1t	21	=los ruisenores
+Los Sabinos	MX	1s	12	
+Los Santos	PA	rd	21	
+Los Santos	CO	ey	12	
+Los Santos de la Humosa	ES	70	13	
+Los Santos de Maimona	ES	56	21	
+Castelsarrasin	FR	h	23	=los sarrasins
+Los Sauces	CL	jg	20	
+Los Sauces	MX	1l	12	
+Los Sauces	MX	3w	11	
+Los Saucitos	MX	1l	13	
+Los Saucos	MX	7	13	
+Los Serranos	US	6	20	
+Los Silos	ES	8f	18	
+Los Surgentes	AR	5g	16	
+Los Tangos	HN	k2	13	
+Los Taxtes	MX	45	14	
+Los Telares	AR	px	15	
+Los Tepames	MX	ip	13	
+Los Tepetates	MX	1l	14	
+Los Tigres (San Marcos)	MX	l	17	=los tigres san marcos
+Los Toldos	AR	58	26	
+Los Toldos	AR	dd	11	
+Los Torrentes	MX	l	18	
+Los Tuzos	MX	1s	19	
+Los Valles	MX	91	16	
+Les Vans	FR	3	16	=los vans
+Los Varela	AR	hn	14	
+Los Villares	ES	y	19	
+Los Vilos	CL	v9	25	
+Los Yébenes	ES	36	20	=los yebenes
+Los Zacatones	MX	4u	19	
+Losal	IN	2m	27	
+Losar de la Vera	ES	56	16	
+Líšeň	CZ	46	26	=losch
+Loshchynivka	UA	2p	12	=loschynivka
+Losenstein	AT	4l	13	
+Loseto	IT	2u	18	
+Losevo	RU	bh	18	
+Loshchynivka	UA	2p	12	
+Losheim	DE	dj	24	
+Losheim	DE	dj	24	=losheim am see
+Loshnitsa	BY	9x	20	
+Łosice	PL	3t	20	=losice
+Losiná	CZ	9s	13	=losina
+Losingé	CI	95	13	=losinge
+Losino-Petrovskiy	RU	2v	26	=losino petrovskiy
+Losinyy	RU	6h	15	
+Łosiów	PL	9r	13	=losiow
+Losne	FR	1j	13	
+Løsning	DK	8q	23	=losning
+Losone	CH	ej	20	
+Lososina	RU	gz	16	
+Łososina Dolna	PL	28	17	=lososina dolna
+Lozova	UA	79	31	=losowa
+Lospalos	TL	1o8	29	
+Loss	ZA	6z	12	
+Lossan	CI	33	16	
+Loßburg	DE	8	20	=lossburg
+Losser	NL	d2	26	
+Lossiemouth	GB	16	20	
+Lößnitz	DE	1f	22	=lossnitz
+Lost Creek	US	9	18	
+Lost Hills	US	6	15	
+Lostau	DE	2b	14	
+Loštice	CZ	7a	16	=lostice
+Lostorf	CH	gl	17	
+Lostwithiel	GB	0	16	
+Losynivka	UA	d9	17	
+Lot	BE	d	18	
+Lota	CL	j5	29	
+Løten	NO	jh	17	=loten
+Lotenhulle	BE	d	16	
+Loţfābād	IR	7k	14	=lotfabad
+Lothair	ZA	4m	21	
+Lotialga	CI	2x	12	
+Lotlhakane	BW	10u	20	
+Lotofagā	WS	1m4	12	=lotofaga
+Lotoshino	RU	2v	19	
+Lotoshino	RU	2v	19	=lotosino
+Lotskyne	UA	63	13	
+Lotte	DE	1a	23	
+Lottstetten	DE	8	15	
+Lottum	NL	62	12	
+Giżycko	PL	a8	27	=lotzen
+Lotzorai	IT	37	14	
+Lotzwil	CH	5z	15	
+Loua	CI	32	21	
+Luang Namtha	LA	1ub	21	=louang namtha
+Louannec	FR	s	15	
+Louargat	FR	s	15	
+Loubert	FR	a	16	
+Lubny	UA	5h	30	=loubny
+Loubria	CI	1u	16	
+Loučeň	CZ	3p	13	=loucen
+Loučná nad Desnou	CZ	7a	14	=loucna nad desnou
+Loučovice	CZ	8t	14	=loucovice
+Loudaya	MA	fj	24	
+Loudéac	FR	s	22	=loudeac
+Loudima	CG	16y	25	
+Loudon	US	2z	20	
+Loudonville	US	r	16	
+Loudoun Valley Estates	US	2f	17	
+Loudun	FR	a	21	
+Loudwater	GB	0	18	
+Loué	FR	t	15	=loue
+Luga	RU	7o	29	=louga
+Louga I	CI	33	12	
+Lougang	CN	4i	19	
+Loughborough	GB	0	31	
+Loughlinstown	IE	51	17	
+Loughman	US	k	16	
+Loughrea	IE	gw	19	
+Loughton	GB	0	28	
+Louhans	FR	1j	20	
+Luhanske	UA	4q	16	=louhanske
+Louieville	ZA	4m	12	
+Louis Trichardt	ZA	a6	32	
+Louis Trichardt Airforce Base	ZA	a6	12	
+Louisa	US	3g	16	
+Louisa	US	2f	14	
+Louisbourg	CA	81	12	
+Louisburg	US	4o	18	
+Louisburg	US	1i	18	
+Louisdale	CA	81	14	
+Louiseville	CA	1p	19	
+Louisiana	US	27	17	
+Louisville	US	4g	25	
+Louisville	US	r	22	
+Louisville	US	4k	21	
+Louisville	US	2z	18	
+Louisville	US	25	16	
+Louisville	US	n	13	
+Louisville	US	7r	12	
+Luzhany	UA	3s	19	=loujany
+Lukanivka	UA	63	12	=loukanivka
+Lukavtsi	UA	3s	16	=loukavtsi
+Loukhi	RU	g8	19	
+Lukhovitsy	RU	2v	28	=loukhovitsy
+Lukino	RU	84	17	=loukino
+Loukísia	GR	92	12	=loukisia
+Loukoléla	CG	121	21	=loukolela
+Loukouayo	CI	1u	14	
+Loukouyakro	CI	2i	11	
+Lukovytsya	UA	3s	13	=loukovytsia
+Loulé	PT	e8	26	=loule
+Loulo	CI	2c	17	
+Loum	CM	qg	30	
+Louny	CZ	9h	25	
+Louoboua	CI	1u	18	
+Louogba	CI	33	18	
+Loup City	US	7r	12	
+La Loupe	FR	1d	18	=loupe
+Loupiac	FR	a	11	
+Loupian	FR	h	13	
+Louplande	FR	t	12	
+Loupoigne	BE	g	14	
+Laure-Minervois	FR	h	12	=loura
+Lourches	FR	b	17	
+Lourdes	FR	h	24	
+Lourdes	PH	1n	23	
+Lourdes	PH	22	17	
+Lourdes	PH	3u	17	
+Lourdes	PH	1n	15	
+Lourdes	BR	u	14	
+Lourdes	CO	jv	14	
+Lourdes	MX	4n	12	
+Loureira	PT	eh	11	
+Loures	PT	74	31	
+Louriçal	PT	eh	19	=lourical
+Lourinhã	PT	74	23	=lourinha
+Lourmarin	FR	1m	12	
+Loúros	GR	fo	18	=louros
+Lourosa	PT	c9	22	
+Loury	FR	1d	15	
+Lousã	PT	ho	23	=lousa
+Lousada	PT	5y	16	
+Lousame	ES	4b	17	
+Loushanguan	CN	96	32	
+Louterwater	ZA	6t	19	
+Loutété	CG	16y	27	=loutete
+Louth	GB	0	25	
+Lutuhyne	UA	6k	26	=loutouhyne
+Loutrá	GR	jb	12	=loutra
+Loutrá Aidhipsoú	GR	92	15	=loutra aidhipsou
+Loutrá Oraías Elénis	GR	8g	11	=loutra oraias elenis
+Loutráki	GR	8g	23	=loutraki
+Loutráki	GR	3o	12	=loutraki
+Loutró	GR	9f	11	=loutro
+Loutrópoli Thermís	GR	jb	16	=loutropoli thermis
+Loutrós	GR	3o	12	=loutros
+Louvain-la-Neuve	BE	g	27	=louvain la neuve
+Louveciennes	FR	p	21	
+Louveigné	BE	g	18	=louveigne
+Louveira	BR	u	30	
+Louverné	FR	t	16	=louverne
+Louvie-Juzon	FR	a	11	=louvie juzon
+Louviers	FR	12	25	
+Louvigné-de-Bais	FR	s	13	=louvigne de bais
+Louvigné-du-Désert	FR	s	18	=louvigne du desert
+Louvigny	FR	12	15	
+Louvres	FR	p	22	
+Louvroil	FR	b	21	
+Louwsburg	ZA	6z	19	
+Louzy	FR	a	12	
+Lovagny	FR	3	11	
+Lovasberény	HU	ds	16	=lovasbereny
+Lovćenac	RS	4e	16	=lovcenac
+Lovech	BG	183	31	
+Lovejoy	US	25	20	
+Longveaek	KH	10j	22	=lovek
+Loveland	US	4g	32	
+Loveland	US	r	23	
+Loveland Park	US	r	13	
+Lovell	US	e5	15	
+Lovell	US	3f	11	
+Lovelock	US	cw	15	
+Lovendegem	BE	d	22	
+Lovenjoel	BE	d	15	
+Lovere	IT	2	19	
+Loverval	BE	g	14	
+Loves Park	US	n	26	
+Lovech	BG	183	31	=lovetch
+Lovech	BG	183	31	=lovetsj
+Lovettsville	US	2f	14	
+Lövgärdet	SE	6w	20	=lovgardet
+Loviguié I	CI	31	21	=loviguie i
+Lovisa	FI	6v	24	=loviisa
+Lovina	ID	mo	22	
+Loving	US	69	13	
+Lovington	US	69	24	
+Lovington	US	n	11	
+Lovisa	FI	6v	24	
+Lovlinskaya	RU	3q	16	
+Lovosice	CZ	9h	21	
+Lovozero	RU	ij	16	
+Lovran	HR	g4	17	
+Lovrenc na Pohorju	SI	2gd	18	
+Lovrin	RO	7w	22	
+Lövstalöt	SE	jq	13	=lovstalot
+Low Ackworth	GB	0	13	
+Low Bradley	GB	0	12	
+Low Etherley	GB	0	14	
+Lowdham	GB	0	15	
+Lowell	US	2e	22	
+Lowell	US	49	21	
+Lowell	US	1k	18	
+Lowell	US	1i	17	
+Lowell	US	47	11	
+Lowellville	US	r	11	
+Löwenstein	DE	8	16	=lowenstein
+Lower Allen	US	5	20	
+Lower Allston	US	1g	20	
+Lower Brailes	GB	0	11	
+Lower Broadheath	GB	0	13	
+Lower Burrell	US	5	23	
+Lower Chittering	AU	8d	14	
+Lower Earley	GB	0	28	
+Lower Economy	CA	81	12	
+Lower Grand Lagoon	US	k	17	
+Lower Halstow	GB	0	12	
+Lower Kingswood	GB	0	14	
+Lower Lake	US	6	12	
+Lower Prince’s Quarter	SX		21	=lower princes quarter
+Lower Sackville	CA	81	30	
+Lower Valley	KY		22	
+Lower Wong Tai Sin Estate (I & II)	HK	in	27	=lower wong tai sin estate i ii
+Lowertown	CA	2g	23	
+Lowes Island	US	2f	22	
+Lowestoft	GB	0	31	
+Lowesville	US	1i	16	
+Lovech	BG	183	31	=lowetsch
+Łowicz	PL	8b	28	=lowicz
+Lown-e Sādāt	IR	mx	12	=lown e sadat
+Lowood	AU	4c	18	
+Lowry Crossing	US	9	14	
+Lowshān	IR	8n	23	=lowshan
+Lowville	US	c	18	
+Loxahatchee Groves	US	k	17	
+Loxley	US	2r	14	
+Loxstedt	DE	j	24	
+Loxton	AU	7y	19	
+Lakhyabad	IN	4f	28	=loyabad
+Loyada	DJ	1i7	13	
+Loyal	US	1q	12	
+Loyalhanna	US	5	17	
+Loyat	FR	s	13	
+Loyers	BE	g	13	
+Loyettes	FR	3	15	
+Loyev	BY	l1	21	
+Loyga	RU	de	13	
+Loyola	US	6	17	
+Loyola	PH	6m	16	
+Loza	RU	2v	16	
+Loza	UA	2s	12	
+Loza de Barrera	MX	19	11	
+Loza de los Padres	MX	19	16	
+Lozanne	FR	3	15	
+Lozen	BG	1c4	20	
+Lozhki	RU	2v	15	
+Lozianskyi	UA	2s	13	
+Lozinghem	FR	b	11	
+Lozivskyi	UA	6k	19	
+Lozna	RO	bl	13	
+Lozna	RO	7l	12	
+Loznica	RS	67	25	
+Loznitsa	BG	1bs	16	
+Lozno-Oleksandrivka	UA	6k	12	=lozno oleksandrivka
+Lozorno	SK	bn	17	
+Lozova	UA	79	31	
+Lozove	UA	30	14	
+Lozove	UA	f9	13	
+Lozovo	MK	2el	20	
+Lozuvatka	UA	7z	20	
+Lozuvatka	UA	7z	12	
+Lozza	IT	2	12	
+Lozzo Atestino	IT	o	14	
+Lozzo di Cadore	IT	o	13	
+Lqoliaa	MA	lc	33	
+Lu Bagnu	IT	37	13	
+Lu-uk	PH	5f	22	=lu uk
+Luabo	MZ	11d	20	
+Luanco	ES	d7	22	
+Luanda	KE	1lh	23	
+Luanda	KE	170	22	
+Luang Namtha	LA	1ub	21	
+Luangwa	ZM	uf	22	
+Luant	FR	1d	12	
+Luau	AO	18h	30	
+Luba	GQ	28z	25	
+Lubaczów	PL	3l	24	=lubaczow
+Lubāna	LV	1je	18	=lubahn
+Lubalo	AO	184	27	
+Lubań	PL	4j	26	=luban
+Lubāna	LV	1je	18	=lubana
+Lubang	PH	3z	19	
+Lubao	PH	1n	30	
+Lubao	CD	1ja	28	
+Lubartów	PL	6u	27	=lubartow
+Lubasz	PL	4a	16	
+Lubata	TZ	p8	25	
+Lubawa	PL	a8	22	
+Lubawka	PL	4j	20	
+Lübbecke	DE	1a	27	=lubbecke
+Lubbeek	BE	d	23	
+Lubin	DE	3y	24	=lubben
+Lubnjow	DE	3y	24	=lubbenau
+Lubnjow	DE	3y	24	=lubbenau spreewald
+Lubeck	US	60	12	
+Lubin	PL	4j	33	=luben
+Lubenec	CZ	9h	13	
+Lubenia	PL	3l	15	
+Lubersac	FR	a	15	=lubercac
+Lubero	CD	xi	29	
+Lubersac	FR	a	15	
+Lubiana	PL	6f	15	
+Ľubica	SK	ci	18	=lubica
+Lubichowo	PL	6f	15	
+Lubicz Dolny	PL	8o	16	
+Lubicz Górny	PL	8o	17	=lubicz gorny
+Lubień	PL	28	17	=lubien
+Lubień Kujawski	PL	8o	12	=lubien kujawski
+Ľubietová	SK	fz	12	=lubietova
+Lubiewo	PL	8o	11	
+Lubigan	PH	22	15	
+Lubin	PL	4j	33	
+Lubin	DE	3y	24	
+Lubina	SK	a7	13	
+Lublewo Gdańskie	PL	6f	11	=lublewo gdanskie
+Lubliniec	PL	2w	26	
+Lubmin	DE	3n	14	
+Lubny	UA	5h	30	=lubni
+Łubniany	PL	9r	13	=lubniany
+Łubnice	PL	8b	11	=lubnice
+Lubniewice	PL	b5	14	
+Lubnjow	DE	3y	24	
+Lubny	UA	5h	30	
+Lubok Antu	MY	cj	22	
+Lubok Buntar	MY	8w	15	
+Lubok China	MY	it	16	
+Lubombo	ZM	c1	22	
+Lubomia	PL	2w	17	
+Lubomierz	PL	28	14	
+Lubomierz	PL	4j	14	
+Lubomino	PL	a8	12	
+Luboń	PL	4a	27	=lubon
+Ľubotice	SK	ci	17	=lubotice
+Lübow	DE	3n	13	=lubow
+Lubowidz	PL	3t	14	
+Łubowo	PL	99	12	=lubowo
+Lubraniec	PL	8o	17	
+Lubrín	ES	y	13	=lubrin
+Lubsko	PL	b5	24	
+Lübstorf	DE	3n	13	=lubstorf
+Lubsza	PL	9r	13	
+Lübtheen	DE	3n	17	=lubtheen
+Lubu	CN	4i	33	
+Lubuagan	PH	bp	16	
+Lubwe	ZM	158	23	
+Luby	CZ	gc	15	
+Lubyanka	UA	83	14	
+Lubyany	RU	dm	14	
+Lubycza Królewska	PL	6u	14	=lubycza krolewska
+Lübz	DE	3n	20	=lubz
+Lucq-de-Béarn	FR	a	11	=luc
+Luc-la-Primaube	FR	h	19	=luc la primaube
+Luc-sur-Mer	FR	12	17	=luc sur mer
+Lucăceni	RO	9t	12	=lucaceni
+Lucala	AO	178	25	
+Lucama	US	1i	12	
+Lucan	IE	51	24	
+Lucan	CA	2g	15	
+Lučany nad Nisou	CZ	dt	13	=lucany nad nisou
+Lucap	PH	2y	19	
+Lucapon	PH	1n	19	
+Lucas	BR	6l	27	
+Lucas	US	9	20	
+Lucas do Rio Verde	BR	6l	33	
+Lucas González	AR	cp	18	=lucas gonzalez
+Lucas Valley-Marinwood	US	6	20	=lucas valley marinwood
+Lucasville	US	r	16	
+Luçay-le-Mâle	FR	1d	14	=lucay le male
+Lucaya	BS	211	29	
+Lucban	PH	1w	27	
+Lucban	PH	43	16	
+Lucca Sicula	IT	1r	14	
+Lucciana	FR	f7	17	
+Lucé	FR	1d	25	=luce
+Lucea	JM	1in	25	
+Luceau	FR	t	11	
+Lucedale	US	4k	17	
+Luchegorsk	RU	9k	26	=lucegorsk
+Lucélia	BR	u	25	=lucelia
+Lucena	ES	y	29	
+Lucena	BR	42	23	
+Lucena	PH	1h	16	
+Lucena del Cid	ES	2t	13	
+Lucena del Puerto	ES	y	17	
+Lucenay	FR	3	13	
+Lucenay-lès-Aix	FR	1j	11	=lucenay les aix
+Lučenec	SK	fz	27	=lucenec
+Luceni	ES	82	11	
+Lucens	CH	b7	15	
+Lucera	IT	2u	28	
+Lucéram	FR	1m	11	=luceram
+Lucerna	HN	te	20	
+Lucerne	US	6	17	
+Lucerne	US	6	16	
+Lucerne Valley	US	6	19	
+Lucero	PH	2y	16	
+Lucero	PH	1h	15	
+Luceville	CA	1p	12	
+Luchana	MX	80	16	
+Luché-Pringé	FR	t	13	=luche pringe
+Luchegorsk	RU	9k	26	
+Lucheng	CN	io	32	
+Llutxent	ES	2t	15	=luchente
+Luchenza	MW	tp	24	
+Luchingu	TZ	pu	26	
+Luchki	RU	9k	12	
+Bagnères-de-Luchon	FR	h	17	=luchon
+Lukhovitsy	RU	2v	28	=luchovicy
+Lüchow	DE	j	22	=luchow
+Lukhovitsy	RU	2v	28	=luchowizy
+Luchsingen	CH	10f	12	
+Luchyste	UA	30	12	
+Lucija	SI	1oy	20	=lucia
+Lucianópolis	BR	u	15	=lucianopolis
+Lucieni	RO	5s	21	
+Lucignano	IT	29	14	
+Lucija	SI	1oy	20	
+Lučina	CZ	5x	12	=lucina
+Lucinges	FR	3	12	
+Lucino	IT	2	15	
+Lucino-Rodano	IT	2	15	=lucino rodano
+Lucio Blanco (Los Gavilanes)	MX	19	12	=lucio blanco los gavilanes
+Luciu	RO	78	17	
+Luciu	RO	b4	13	
+Luck	US	1q	11	
+Lucka	DE	2l	18	
+Łucka	PL	6u	14	=lucka
+Luckau	DE	3y	22	
+Luckeesarai	IN	3a	33	
+Luckenwalde	DE	3y	26	
+Luckey	US	r	11	
+Luckhoff	ZA	aa	18	
+Lucknow	AU	4w	12	
+Lucknow	CA	2g	12	
+Lučko	HR	rw	16	=lucko
+Lúčky	SK	ai	13	=lucky
+Luco dei Marsi	IT	61	19	
+Luco Mugello	IT	29	13	
+Luçon	FR	t	22	=lucon
+Lucq-de-Béarn	FR	a	11	=lucq de bearn
+Lucrécia	BR	5a	17	=lucrecia
+Lucrezia	IT	4r	20	
+Lucsuhin	PH	1w	18	
+Lucugnano	IT	2u	14	
+Ludași	RO	65	11	=ludasi
+Ludbreg	HR	pf	18	
+Luddenden Foot	GB	0	15	
+Lüdenscheid	DE	1a	32	=ludenscheid
+Lüder	DE	j	12	=luder
+Lüderitz	NA	x7	24	=luderitz
+Lüderitz	DE	2b	12	=luderitz
+Lüdersdorf	DE	3n	18	=ludersdorf
+Lüdersfeld	DE	j	11	=ludersfeld
+Ludesch	AT	c7	17	
+Ludeşti	RO	5s	20	=ludesti
+Ludgeřovice	CZ	5x	19	=ludgerovice
+Ludgershall	GB	0	18	
+Lüdinghausen	DE	1a	26	=ludinghausen
+Ludington	US	1k	22	
+Ludlow	US	1g	26	
+Ludlow	GB	0	22	
+Ludlow	ZA	a6	19	
+Ludlow	US	3g	18	
+Ludon-Médoc	FR	a	17	=ludon medoc
+Ludowici	US	25	16	
+Ludres	FR	e	20	
+Ludriano	IT	2	12	
+Luduş	RO	7q	26	=ludus
+Ludvika	SE	iq	25	
+Ludweiler-Warndt	DE	dj	19	=ludweiler warndt
+Ludwigsburg	DE	8	32	=ludwigsbourg
+Ludwigsburg	DE	8	32	
+Ludwigsburg	DE	8	32	=ludwigsburgo
+Ludwikowice Kłodzkie	PL	4j	15	=ludwigsdorf
+Ludwigsfelde	DE	3y	26	
+Ludwigslust	DE	3n	23	
+Ladushkin	RU	jj	18	=ludwigsort
+Ludwigsstadt	DE	1	17	
+Ludwikowice Kłodzkie	PL	4j	15	=ludwikowice klodzkie
+Ludwin	PL	6u	19	
+Ludza	LV	1ud	25	
+Ludźmierz	PL	28	15	=ludzmierz
+Luebo	CD	1iz	33	
+Luéhouan	CI	1u	24	=luehouan
+Luénoufla	CI	1u	26	=luenoufla
+Lueta	RO	al	18	
+Lüeyang Chengguanzhen	CN	kb	31	=lueyang chengguanzhen
+Lüfeng	CN	i	28	=lufeng
+Lufilufi	WS	1m4	15	
+Lufkin	US	9	29	
+Luftenberg an der Donau	AT	4l	13	
+Luftkurort Arendsee	DE	2b	16	
+Lug	BA	9u	12	
+Luga	RU	7o	29	
+Lugagnano	IT	o	21	
+Lugagnano	IT	o	21	=lugagnano di sona
+Lugagnano Val d'Arda	IT	1e	16	=lugagnano val darda
+Lugait	PH	3u	21	
+Lugansk	KZ	xl	13	
+Luhanske	UA	4q	16	=luganske
+Luganskoye	UA	30	12	
+Luganville	VU	260	27	
+Lugaşu de Jos	RO	6q	17	=lugasu de jos
+Lugau	DE	1f	21	
+Lugavčina	RS	67	17	=lugavcina
+Lugbakro	CI	fd	15	
+Lügde	DE	1a	23	=lugde
+Lughignano	IT	o	12	
+Lugo	ES	4b	34	
+Lugo	IT	1e	26	
+Lugo	PH	23	15	
+Lugo di Vicenza	IT	o	15	
+Lugoba	TZ	rm	25	
+Lugoff	US	3i	21	
+Lugoj	RO	7w	30	
+Lugon-et-l'Île-du-Carnay	FR	a	11	=lugon et lile du carnay
+Lugones	ES	d7	24	
+Lugovaya	RU	2v	16	
+Lugovoy	KZ	tv	22	
+Lugovskoy	RU	6h	16	
+Lugrin	FR	3	15	
+Lugu	TW	d4	25	
+Lugugnana	IT	o	12	
+Lugui	PH	22	15	
+Lugulu	KE	170	29	
+Lugus	PH	5f	20	
+Lugwardine	GB	0	14	
+Luh	UA	2s	14	
+Luhačovice	CZ	8k	19	=luhacovice
+Luhanka	UA	a0	12	
+Luhanske	UA	4q	16	
+Luhavaya Slabada	BY	9x	12	
+Luhden	DE	j	12	
+Luhe	CN	20	26	
+Luhe-Wildenau	DE	1	17	=luhe wildenau
+Luhuan	MO	25o	28	
+Luhy	UA	2s	11	
+Luhyny	UA	do	19	
+Luica	RO	aq	16	
+Luingne	BE	g	18	
+Luino	IT	2	23	
+Luintra	ES	4b	12	
+Luís Antônio	BR	u	23	=luis antonio
+Luis Arcos Bergnes	CU	q1	15	
+Luís Correia	BR	48	27	=luis correia
+Luís Domingues	BR	44	20	=luis domingues
+Luis Espinoza	MX	v	14	
+Luis Espinoza	MX	v	11	
+Luis Gil Pérez	MX	3w	20	=luis gil perez
+Luís Gomes	BR	5a	22	=luis gomes
+Luis Llorens Torres	PR	1af	17	
+Luis M. Cintron	PR	20y	16	=luis m cintron
+Luis Moya	MX	55	20	
+Luis Rodríguez (El Vergel)	MX	91	15	=luis rodriguez el vergel
+Luisago	IT	2	16	
+Luisant	FR	1d	20	
+Ludwigsburg	DE	8	32	=luisburgo
+Luisburgo	BR	f	20	
+Luisenthal	DE	dj	13	
+Luisenthal	DE	2l	13	
+Luisiana	PH	1w	18	
+Luislândia	BR	f	20	=luislandia
+Luitré	FR	s	12	=luitre
+Luiz Alves	BR	2n	23	
+Luizi-Călugăra	RO	65	19	=luizi calugara
+Luiziana	BR	1v	20	
+Luiziânia	BR	u	18	=luiziania
+Luján	AR	58	34	=lujan
+Luján	AR	ur	14	=lujan
+Lujiao	CN	i	22	
+Lukhovitsy	RU	2v	28	=lujovitsy
+Luk Yeung	HK	19b	24	
+Luka	UA	5h	11	
+Luka-Meleshkivska	UA	az	17	=luka meleshkivska
+Luka nad Jihlavou	CZ	cl	17	
+Lukachukai	US	4h	14	
+Lukáčovce	SK	7s	12	=lukacovce
+Lukanivka	UA	63	12	
+Lukarišće	HR	fe	11	=lukarisce
+Lukashin	AM	9y	16	
+Lukatan	PH	4p	15	
+Lukavac	BA	5p	29	
+Lukavec	HR	fe	12	
+Lukavica	BA	5p	18	
+Lukavice	CZ	bd	12	
+Lukavtsi	UA	3s	16	
+Lukaya	UG	dq	28	
+Lukh	RU	gy	16	
+Lukhovitsy	RU	2v	28	=lukhovitsi
+Lukhovitsy	RU	2v	28	
+Lukhovka	RU	ja	21	
+Lukiantsi	UA	79	12	
+Lukićevo	RS	4e	15	=lukicevo
+Lukino	RU	84	17	
+Lukiv	UA	b8	16	
+Lukiv	UA	b8	16	
+Lukiv	UA	b8	16	=lukiw
+Luklukan	PH	22	18	
+Luknovo	RU	dn	16	
+Lukolela	CD	1n1	24	
+Lukov	CZ	8k	14	
+Lukovetskiy	RU	de	16	
+Lukovit	BG	183	22	
+Lukovo	UA	2s	13	
+Lukovo	MK	195	13	
+Lukovytsya	UA	3s	13	
+Łuków	PL	6u	27	=lukow
+Łukowa	PL	6u	16	=lukowa
+Łukowa	PL	28	12	=lukowa
+Łukowica	PL	28	15	=lukowica
+Lukoyanov	RU	84	23	
+Luksuhin	PH	1w	18	
+Lukula	CD	1wq	29	
+Lukuledi	TZ	pu	27	
+Lukulu	ZM	cf	25	
+Lukut	MY	k6	24	
+Lukwatini	ZA	4m	28	
+Lula	US	25	16	
+Lula	IT	37	13	
+Lūlamān	IR	8n	21	=lulaman
+Lüleburgaz	TR	151	34	=luleburgaz
+Lulindi	TZ	pu	21	
+Luling	US	35	23	
+Luling	US	9	19	
+Lulou	CN	5w	31	
+Lumaco	CL	jg	23	
+Lumamē	ET	dl	26	=lumame
+Lumangbayan	PH	3z	15	
+Lumangbayan	PH	3z	15	
+Lumapas	BN		21	
+Lūmār	IR	mb	16	=lumar
+Lumas	AL	ie	18	
+Lumatil	PH	3v	15	
+Lumazal	PH	3v	17	
+Lumbac	PH	5f	15	
+Lumbang	PH	1w	27	
+Lumbangan	PH	1w	20	
+Lumbarda	HR	vb	13	
+Lumbardhi	XK	u4	13	
+Lumbayan	PH	6i	15	
+Lumbayao	PH	3u	17	
+Lumber City	US	25	12	
+Lumberton	US	1i	27	
+Lumberton	US	x	23	
+Lumberton	US	9	23	
+Lumberton	US	4k	15	
+Lumbia	PH	3u	21	
+Lumbier	ES	c0	13	
+Lumbin	FR	3	14	
+Lumbog	PH	6i	15	
+Lumbrales	ES	3e	14	
+Lumbres	FR	b	18	
+Kipkelion	KE	17v	16	=lumbwa
+Lumby	CA	4d	14	
+Lumding Railway Colony	IN	3x	27	
+Lumellogno	IT	15	13	
+Lumes	FR	e	12	
+Lumezzane	IT	2	26	
+Lumiar	PT	74	29	
+Lumignano	IT	o	11	
+Lumigny-Nesles-Ormeaux	FR	p	13	=lumigny nesles ormeaux
+Lumijoki	FI	h3	14	
+Lumil	PH	1w	15	
+Lumina	RO	a1	21	
+Luminárias	BR	f	19	=luminarias
+Luming	CN	i	23	
+Luminiș	RO	75	16	=luminis
+Lumino	CH	ej	12	
+Lumio	FR	f7	11	
+Lummen	BE	d	24	
+Lumphat	KH	1k8	26	
+Lumpkin	US	25	12	
+Lumsden	CA	cy	14	
+Lumut	MY	bg	29	
+Lumuyon	PH	3v	17	
+Lun Pequeño	PH	3v	23	=lun pequeno
+Luna	PH	1h	23	
+Luna	PH	6m	21	
+Luna	PH	4p	18	
+Luna	PH	43	16	
+Luna	RO	9g	16	
+Luna	PH	22	15	
+Luna de Sus	RO	9g	14	
+Luna Pier	US	1k	13	
+Lunamatrona	IT	37	13	
+Lunano	IT	4r	12	
+Lunao	PH	3u	21	
+Lunardelli	BR	1v	19	
+Lunas	MY	8w	25	
+Lunas	PH	23	19	
+Lūnāvāda	IN	21	29	=lunavada
+Lunay	FR	1d	12	
+Lunca	RO	6o	21	
+Lunca	RO	7l	20	
+Lunca	RO	6q	17	
+Lunca	RO	7q	17	
+Lunca	RO	78	13	
+Lunca	RO	d5	13	
+Lunca	RO	5s	12	
+Lunca	RO	75	12	
+Lunca Banului	RO	8j	19	
+Lunca Bradului	RO	7q	16	
+Lunca Cernii de Jos	RO	bx	11	
+Lunca Cetățuii	RO	5q	17	=lunca cetatuii
+Lunca Corbului	RO	66	18	
+Lunca de Jos	RO	al	20	
+Lunca de Sus	RO	al	18	
+Lunca Ilvei	RO	ap	18	
+Lunca Jariștei	RO	78	12	=lunca jaristei
+Lunca la Tisa	RO	8i	11	
+Lunca Leșului	RO	ap	12	=lunca lesului
+Lunca Mureşului	RO	90	17	=lunca muresului
+Lunca Prahovei	RO	5d	11	
+Lunca Priporului	RO	78	13	
+Luncani	RO	9g	12	
+Luncarty	GB	16	13	
+Luncaviţa	RO	d5	21	=luncavita
+Luncaviţa	RO	9z	17	=luncavita
+Luncoiu de Jos	RO	bx	14	
+Luncșoara	RO	6q	12	=luncsoara
+Lund	SE	7j	33	
+Lundamo	NO	m1	11	
+Lundazi	ZM	9q	29	
+Lunde	NO	zk	13	
+Lunden	DE	1x	13	
+Břeclav	CZ	46	28	=lundenburg
+Lunderskov	DK	85	16	
+Lundin Links	GB	16	15	
+Lundu	MY	cj	27	
+Lüneburg	DE	j	31	=lunebourg
+Lüneburg	DE	j	31	=luneburg
+Lüneburg	DE	j	31	=luneburgo
+Lunec	PH	2y	15	
+Lunel	FR	h	27	
+Lunel-Viel	FR	h	17	=lunel viel
+Lünen	DE	1a	33	=lunen
+Lunen	PH	3v	15	
+Lunenburg	CA	81	15	
+Lunenburg	US	1g	14	
+Lunenburg	US	as	12	
+Luneray	FR	12	15	
+Lunery	FR	1d	13	
+Lunestedt	DE	j	15	
+Lunetta-Frassino	IT	2	18	=lunetta frassino
+Lunéville	FR	e	26	=luneville
+Lũng Cú	VN	xy	19	=lung cu
+Lung Poon Court	HK	in	20	
+Lunga	MD	ru	17	
+Lunga	RO	es	13	
+Lunga-Lunga	KE	xb	15	=lunga lunga
+Lungani	RO	5q	20	
+Lungaog	PH	4p	17	
+Lungavilla	IT	2	15	
+Lungern	CH	1bi	14	
+Lungeşti	RO	8y	18	=lungesti
+Lunglei	IN	lk	30	
+Lungog	PH	2y	15	
+Lungro	IT	2k	15	
+Lunguleţu	RO	5s	20	=lunguletu
+Lunino	RU	fw	21	
+Luninyets	BY	j6	27	
+L'Union	FR	h	23	=lunion
+Lünne	DE	j	14	=lunne
+Lunsar	SL	f1	26	
+Luntai	CN	5j	29	
+Luntal	PH	1w	16	
+Lunteren	NL	50	23	
+Lunz am See	AT	2o	14	
+Lunzenau	DE	1f	19	
+Luoba	CN	20	22	
+Luobei	CN	ac	29	
+Luobupo	CN	5j	14	
+Luobuqiongzi	CN	oo	29	
+Luocheng	CN	be	32	
+Luoda	CN	20	20	
+Luogosano	IT	17	12	
+Luogosanto	IT	37	12	
+Luohuang	CN	i	31	
+Luojing	CN	iy	30	
+Luojiu	CN	7e	15	
+Luoli	CN	96	23	
+Luolong	CN	be	29	
+Luomen	CN	20	32	
+Lương Bằng	VN	1ir	30	=luong bang
+Lương Bằng	VN	sm	14	=luong bang
+Luoping	CN	i	26	
+Luopioinen	FI	ia	15	
+Luoqi	CN	i	28	
+Luoqiaocun	CN	7c	11	
+Luorong	CN	f8	31	
+Luotang	CN	20	27	
+Luotian	CN	i	27	
+Luoyang	CN	7c	31	
+Luoyu	CN	20	27	
+Luoyun	CN	i	24	
+Lupac	RO	9z	17	
+Lupane	ZW	1b4	19	
+Lupao	PH	1n	22	
+Lupareve	UA	63	12	
+Lupburg	DE	1	15	
+Lupeni	RO	bx	27	
+Lupeni	RO	al	19	
+Lupércio	BR	u	18	=lupercio
+Luperón	DO	z9	18	=luperon
+Luphisi	ZA	4m	17	
+Lupi	PH	22	15	
+Lupi Viejo	PH	22	15	
+Lupión	ES	y	11	=lupion
+Lupionópolis	BR	1v	19	=lupionopolis
+Lupiro	TZ	p8	23	
+Lupo	PH	1h	15	
+Lupon	PH	4p	31	
+Luppolovo	RU	7o	13	
+Lupşa	RO	90	18	=lupsa
+Lupşanu	RO	aq	18	=lupsanu
+Luputa	CD	1ja	30	
+Luqa	MT	2em	24	
+Luque	AR	5g	20	
+Luque	ES	y	17	
+Luquembo	AO	10q	31	
+Luquillo	PR	1ue	25	
+Lurago d'Erba	IT	2	19	=lurago derba
+Lurago Marinone	IT	2	15	
+Lurah Bilut	MY	fb	18	
+Lurano	IT	2	15	
+Luras	IT	37	15	
+Lurate Caccivio	IT	2	22	
+Luray	US	2f	20	
+Luray	FR	1d	12	
+Lurcy-Lévis	FR	3	15	=lurcy levis
+Lure	FR	1j	22	
+Luro	TL	1o8	16	
+Lürschau	DE	1x	11	=lurschau
+Luruaco	CO	np	27	
+Lurugan	PH	3u	21	
+Luz-Saint-Sauveur	FR	h	11	=lus e sent sauvaire
+Lusacan	PH	1w	24	
+Lusaghbyur	AM	h1	12	
+Lusagyugh	AM	9y	11	
+Lusaka West	ZM	uf	26	
+Lusakunk	AM	fv	12	
+Lusambo	CD	1wq	34	
+Lusanger	FR	t	11	
+Lusarat	AM	ao	16	
+Lusby	US	24	14	
+Lusciano	IT	17	24	
+Luzech	FR	h	14	=luseg
+Luson - Luesen	IT	4v	13	=lusen
+Luserna	IT	15	11	
+Luserna	IT	15	11	=luserna san giovanni
+Lushan	CN	96	26	
+Lushar	CN	ly	31	
+Lūshkān	IR	fl	16	=lushkan
+Lushnjë	AL	14o	32	=lushnja
+Lushnjë	AL	14o	32	=lushnje
+Lushoto	TZ	ts	28	
+Lüshun	CN	eq	32	=lushun
+Lüshun	CN	eq	32	=lushunkou
+Lusia	IT	o	14	
+Lusignan	FR	a	16	
+Lusigny	FR	3	13	
+Lusigny-sur-Barse	FR	e	13	=lusigny sur barse
+Lusikisiki	ZA	6t	21	
+Lusk	IE	51	21	
+Lusk	US	e5	14	
+Luso	PT	c9	16	
+Luson - Luesen	IT	4v	13	=luson
+Luson - Luesen	IT	4v	13	=luson luesen
+Lusong	PH	2y	15	
+Lussac	FR	a	13	
+Lussac-les-Châteaux	FR	a	16	=lussac les chateaux
+Mali Lošinj	HR	g4	20	=lussinpiccolo
+Lustadt	DE	q	17	
+Lustenau	AT	c7	26	
+Luštěnice	CZ	3p	15	=lustenice
+Luster	NO	el	19	
+Lustin	BE	g	15	
+Lustosa	PT	5y	18	
+Luszowice	PL	28	14	
+Lut-od	PH	23	15	=lut od
+Lutang	CN	i	20	
+Lutayan	PH	3v	23	
+Lutcher	US	35	17	
+Lutécia	BR	u	16	=lutecia
+Luterbach	CH	gl	17	
+Lutes Mountain	CA	5v	24	
+Lütgendortmund	DE	1a	26	=lutgendortmund
+Luther	US	3k	13	
+Luthern	CH	db	13	
+Eisleben Lutherstadt	DE	2b	26	=lutherstadt eisleben
+Wittenberg	DE	2b	27	=lutherstadt wittenberg
+Lutherville	US	24	20	
+Lutherville-Timonium	US	24	24	=lutherville timonium
+Lutín	CZ	7a	16	=lutin
+Lütisburg	CH	br	13	=lutisburg
+Lütisburg	CH	br	13	=lutisburg dorf
+Lutjebroek	NL	5n	15	
+Lütjenburg	DE	1x	19	=lutjenburg
+Lütjensee	DE	1x	16	=lutjensee
+Lutkun	RU	6c	17	
+Lutomiersk	PL	8b	13	
+Lutoryż	PL	3l	13	=lutoryz
+Lutovynivka	UA	5h	14	
+Lutrano	IT	o	11	
+Lutry	CH	b7	21	
+Luchegorsk	RU	9k	26	=lutschegorsk
+Luttelgeest	NL	q7	15	
+Lutter am Barenberge	DE	j	15	
+Lutterbach	FR	e	20	
+Lutterworth	GB	0	22	
+Luttre	BE	g	17	
+Luttrell	US	2z	11	
+Lutuhyne	UA	6k	26	=lutugine
+Lutuhyne	UA	6k	26	
+Lututów	PL	8b	13	=lututow
+Lutz	US	k	25	
+Lützelbach	DE	1z	21	=lutzelbach
+Lützelflüh	CH	5z	18	=lutzelfluh
+Lützelflüh	CH	5z	18	=lutzelfluh goldbach
+Lutzelhouse	FR	e	13	
+Lützen	DE	2b	17	=lutzen
+Lutzerath	DE	q	13	
+Lützow	DE	3n	13	=lutzow
+Lutzville	ZA	6e	20	
+Luuk Datan	PH	5f	16	
+Luumäki	FI	py	18	=luumaki
+Luuq	SO	1ii	28	
+Luverne	US	2a	19	
+Luverne	US	2r	17	
+Luvia	FI	mk	17	
+Luvinate	IT	2	12	
+Luwangsangbam	IN	i0	17	
+Luwero	UG	dq	31	
+Luwingu	ZM	f1	27	
+Luwuk	ID	1hs	30	
+Luxemburg	US	1q	15	
+Luxeuil-les-Bains	FR	1j	22	=luxeuil les bains
+Luxia	CN	7c	17	
+Luxora	US	49	11	
+Luyando	PR	1y9	17	
+Luyang	CN	7e	16	
+Luyksgestel	NL	40	15	
+Luynes	FR	1d	19	
+Luz	BR	f	25	
+Luz	PT	e8	17	
+Luz-Saint-Sauveur	FR	h	11	=luz saint sauveur
+Luz-Saint-Sauveur	FR	h	11	=luz st sauveur
+Luza	RU	by	23	
+Luzarches	FR	p	18	
+Luže	CZ	bd	16	=luze
+Lužec nad Vltavou	CZ	3p	13	=luzec nad vltavou
+Luzech	FR	h	14	
+Luzein	CH	ha	12	
+Luzerna	BR	2n	19	
+Luzerne	US	5	16	
+Luzerne	US	5	16	
+Luzhany	UA	3s	19	
+Lužianky	SK	7s	17	=luzianky
+Lužice	CZ	46	16	=luzice
+Luzilândia	BR	48	26	=luzilandia
+Luzinay	FR	3	15	
+Luzino	RU	hr	22	
+Luzino	PL	6f	20	
+Luzinópolis	BR	6y	16	=luzinopolis
+Luzmela	ES	f6	14	
+Łużna	PL	28	17	=luzna
+Lužná	CZ	3p	14	=luzna
+Luzon	PH	4p	17	
+Luzy	FR	1j	15	
+Luzzano	IT	17	12	
+Luzzara	IT	1e	18	
+Luzzi	IT	2k	15	
+Lvea	KH	13l	16	
+Lvea Leu	KH	vj	20	
+Lvea Sa	KH	17t	14	
+Lvove	UA	7n	15	
+L’vovskiy	RU	2v	23	=lvovskiy
+Lwakyomba	UG	cn	25	
+Lwamondo	ZA	a6	13	
+Lwengo	UG	dq	25	
+Lwówek	PL	4a	16	=lwowek
+Lwówek Śląski	PL	4j	22	=lwowek slaski
+Lý Sơn	VN	18s	27	=ly son
+Lyakhovichi	BY	j6	23	
+Lyalichi	RU	9k	12	
+Lyambir’	RU	ja	21	=lyambir
+Lyamino	RU	a3	19	
+Lyangasovo	RU	by	23	
+Lyantonde	UG	dq	25	
+Lyantor	RU	fg	28	
+Lyashchivka	UA	9i	12	
+Lyaskelya	RU	g8	17	
+Lyaskovets	BG	we	21	
+Lyasny	BY	9x	24	
+Lyaud	FR	3	12	
+Lychen	DE	3y	18	
+Ełk	PL	a8	31	=lyck
+Lycksele	SE	ic	22	
+Lydbrook	GB	0	14	
+Lydd	GB	0	17	
+Lydenburg	ZA	4m	30	
+Lydiard Millicent	GB	0	11	
+Lydney	GB	0	21	
+Lyefjell	NO	jw	15	
+Lyepyel’	BY	jf	25	=lyepyel
+Lyeskawka	BY	9x	13	
+Lyford	US	9	16	
+Lýkeio	GR	c4	11	=lykeio
+Lykens	US	5	14	
+Lykhivka	UA	7z	14	
+Lykóvrysi	GR	6j	22	=lykovrysi
+Lyman	UA	4q	26	
+Lyman	UA	79	18	
+Lyman	US	3i	17	
+Lyman	US	e5	14	
+Lyman	UA	2p	13	
+Lyman	US	4k	12	
+Lymanivka	UA	79	20	
+Lymanivka	UA	79	20	=lymaniwka
+Lymanka	UA	2p	23	
+Lymanske	UA	2p	20	
+Lymans’ke	UA	2p	17	=lymanske
+Lymany	UA	63	15	
+Lyme	US	5e	14	
+Lyme Regis	GB	0	18	
+Lyminge	GB	0	14	
+Lymington	GB	0	24	
+Lymm	GB	0	23	
+Lýmpia	CY	ll	15	=lympia
+Lympne	GB	0	14	
+Lympstone	GB	0	14	
+Lynbrook	US	c	25	
+Lynchburg	US	2f	33	
+Lynchburg	US	2z	21	
+Lynchburg	US	4k	17	
+Lynchburg	US	4k	15	
+Lynchburg	US	r	13	
+Lyncourt	US	c	18	
+Lyndeborough	US	5e	14	
+Lynden	US	1y	23	
+Lyndhurst	US	x	25	
+Lyndhurst	US	r	24	
+Lyndhurst	GB	0	15	
+Lyndhurst	US	2f	13	
+Lyndoch	AU	7y	14	
+Lyndon	US	3g	23	
+Lyndon	US	as	19	
+Lyndon	US	4o	12	
+Lyndonville	US	as	12	
+Lyneham	GB	0	19	
+Lynemouth	GB	0	14	
+Lyngdal	NO	nn	18	
+Lynge	DK	ab	18	
+Lynn	US	1g	33	
+Lynn	US	2e	11	
+Lynn Haven	US	k	25	
+Lynnfield	US	1g	23	
+Lynnwood	US	1y	28	
+Lynnwood-Pricedale	US	5	14	=lynnwood pricedale
+Lynton	GB	0	12	
+Lyntupy	BY	jf	13	
+Lynwood	US	6	31	
+Lynwood	US	n	22	
+Lynwood	US	n	21	
+Lyons	US	n	22	
+Lyons	US	25	19	
+Lyons	US	4o	18	
+Lyons	US	c	18	
+Lyons	US	4g	15	
+Lyons	US	47	12	
+Lypcha	UA	2s	17	
+Lypetska Poliana	UA	2s	16	
+Lypetske	UA	2p	17	
+Lypnyazhka	UA	a0	18	
+Lypova Dolyna	UA	e4	20	
+Lypovets	UA	az	22	
+Lypovets	UA	2s	13	
+Lyptsi	UA	79	18	
+Lypyny	UA	b8	18	
+Lyrkeía	GR	8g	13	=lyrkeia
+Lys-lez-Lannoy	FR	b	24	=lys lez lannoy
+Lysa Hora	UA	63	18	
+Lysá nad Labem	CZ	3p	21	=lysa nad labem
+Lysá pod Makytou	SK	a7	16	=lysa pod makytou
+Lysaker	NO	hw	17	
+Łyse	PL	3t	15	=lyse
+Lysekil	SE	6w	22	
+Lysets	UA	9o	16	
+Lysice	CZ	46	14	
+Lyski	PL	2w	14	
+Lyskovo	RU	84	26	
+Lyskovo	RU	84	26	=lyskowo
+Lysogorskaya	RU	7i	22	
+Łysomice	PL	8o	11	=lysomice
+Lysovychi	UA	71	12	
+Lyss	CH	5z	22	
+Lysa Hora	UA	63	18	=lyssa hora
+Lyssach	CH	5z	13	
+Lysets	UA	9o	16	=lyssets
+Lysyanka	UA	9i	22	=lyssianka
+Lysogorskaya	RU	7i	22	=lyssogorskaja
+Lystrup	DK	8q	22	
+Lystrup	DK	8q	22	
+Lys’va	RU	a3	31	=lysva
+Lysyanka	UA	9i	22	
+Lysychansk	UA	6k	33	
+Lysyche	UA	4q	13	
+Lysychovo	UA	2s	16	
+Lysyye Gory	RU	d3	21	
+Łyszkowice	PL	8b	11	=lyszkowice
+Lytchett Matravers	GB	0	17	
+Lytham St Annes	GB	0	29	=lytham saint annes
+Lytham St Annes	GB	0	29	
+Lythrodóntas	CY	ll	16	=lythrodontas
+Lytkarino	RU	2v	30	
+Lytle	US	9	16	
+Lytovezh	UA	b8	13	
+Lyttelton	NZ	en	17	
+Lytvynenkove	UA	30	13	
+Lyuban’	BY	9x	24	=lyuban
+Lyuban’	RU	7o	18	=lyuban
+Lyubashivka	UA	2p	23	
+Lyubim	RU	j1	20	
+Lyubimets	BG	12e	21	
+Lyubinskiy	RU	hr	22	
+Lyubokhna	RU	dp	19	
+Lyubokhyny	UA	b8	14	
+Lyubovsho	RU	dp	13	
+Lyubuchany	RU	2v	17	
+Lyubymivka	UA	6k	21	
+Lyubymivka	UA	7n	19	
+Lyubytino	RU	jc	17	
+Lyudinovo	RU	fq	29	
+Ma‘agan Mikha’el	IL	g1	14	=ma agan mikhael
+Ma‘ale Adummim	PS	2d	28	=ma ale adummim
+Ma‘ale Efrayim	PS	2d	12	=ma ale efrayim
+Ma‘ale Mikhmas	PS	2d	13	=ma ale mikhmas
+Ma‘arratmişrīn	SY	yr	28	=ma arratmisrin
+Ma Au	MM	38	17	
+Mà Cooi	VN	gg	15	=ma cooi
+Ma‘galim	IL	9e	14	=ma galim
+Ma Gyi Kan	MM	38	17	
+Mā‘ili	US	4x	22	=ma ili
+Ma‘lūlā	SY	ok	19	=ma lula
+Ma‘mūlān	IR	nz	21	=ma mulan
+Ma Ngay Su	MM	38	17	
+Ma Se Zeik	MM	38	19	
+Ma‘şūmīyeh	IR	di	14	=ma sumiyeh
+Ma Tau Kok	HK	hy	24	
+Ma Tau Wai	HK	hy	25	
+Ma Tau Wai Estate	HK	hy	19	
+Ma Wan	HK	x1	24	
+Ma Wun	MM	38	13	
+Ma Wun	MM	38	11	
+Ma Yan	MM	38	14	
+Ma Yan Chaung	MM	38	17	
+Maafushi	MV	1iv	16	
+Maagnas	PH	22	17	
+Maagoula	TN	16x	21	
+Ma’ai	CN	20	22	=maai
+Maai Mahiu	KE	qj	26	
+Maale Iron	IL	6b	24	
+maalot Tarshīhā	IL	6b	26	=maalot tarshiha
+Maamba	ZM	c1	26	
+Maan	IN	w	21	
+Maan	PH	3v	17	
+Mány	HU	ds	15	=maan
+Ma’an	CN	7e	13	=maan
+Maanas	PH	3u	17	
+Maaninka	FI	mg	17	
+Ma’anshan	CN	4i	24	=maanshan
+Maao	PH	1h	27	
+Maapi	BW	d8	12	
+Maardu	EE	kl	25	
+Maarheeze	NL	40	18	
+Maarn	NL	c2	18	
+Maarssen	NL	c2	29	
+Maartensdijk	NL	c2	19	
+Maasbommel	NL	50	12	
+Maasbracht	NL	62	19	
+Maasbree	NL	62	19	
+Maasdijk	NL	6g	19	
+Maaseik	BE	d	26	
+Maasim	PH	3v	19	
+Maasim	PH	1n	17	
+Maasin	PH	3m	25	
+Maasin	PH	1h	17	
+Maaskantje	NL	40	13	
+Maasland	NL	6g	18	
+Maasmechelen	BE	d	28	
+Maassluis	NL	6g	28	
+Maâtkas	DZ	pz	27	=maatkas
+Maatmeur	TN	iv	25	
+Maayon	PH	1h	19	
+Maayong Tubig	PH	23	19	
+Maba	ID	15l	24	
+Mababanaba	PH	1n	17	
+Mabahin	PH	6m	15	
+Mabai	CN	76	31	
+Mabama	TZ	zj	24	
+Mabamba	TZ	17w	24	
+Mabanda	BI	1ui	19	
+Mabank	US	9	17	
+Mabanza	RW	cf	23	
+Mabare	UG	cn	25	
+Mabaruma	GY	28n	24	
+Mabasa	PH	43	15	
+Mabashi	JP	bo	20	
+Mabay	PH	3v	17	
+Mabayo	PH	1n	16	
+Mabbu‘im	IL	9e	12	=mabbu im
+Mabéhiri	CI	33	26	=mabehiri
+Mabharule	ZA	4m	15	
+Mabianena	CI	3h	11	
+Mabilang	PH	1n	15	
+Mabilao	PH	2y	15	
+Mabilbila Sur	PH	2y	15	
+Mabilog	PH	1n	16	
+Mabinay	PH	23	19	
+Mabini	PH	1n	21	
+Mabini	PH	1h	20	
+Mabini	PH	23	20	
+Mabini	PH	43	18	
+Mabini	PH	2y	16	
+Mabini	PH	1w	16	
+Mabini	PH	3v	16	
+Mabini	PH	3m	15	
+Mabitac	PH	1w	23	
+Mabiton	PH	22	15	
+Mablethorpe	GB	0	23	
+Mableton	US	25	28	
+Mably	FR	3	21	
+Maboguhé	CI	1u	16	=maboguhe
+Maboke	ZA	4m	23	
+Mabombo	CG	16y	14	
+Mabote	LS	1md	28	
+Mabou	CA	81	12	
+Mabouo	CI	32	19	
+Mabscott	US	60	13	
+Mabton	US	1y	15	
+Mabua	PH	6m	14	
+Mabubas	AO	lr	25	
+Mabuhay	PH	6i	16	
+Mabuhay	PH	4p	15	
+Mabuli	BW		13	
+Mabunga	PH	1w	16	
+Mabusag	PH	2y	15	
+Mabuttal East	PH	43	15	
+Macaas	PH	23	16	
+Macabuboni	PH	2y	15	
+Macabugos	PH	22	15	
+Macachín	AR	hz	20	=macachin
+Macael	ES	y	20	
+Macaíba	BR	5a	32	=macaiba
+Macajuba	BR	1o	22	
+Macalamcam A	PH	1w	16	
+Macalaya	PH	22	17	
+Macalelon	PH	1w	20	
+Macalong	PH	2y	19	
+Macalva Norte	PH	2y	16	
+Maçambara	BR	18	18	=macambara
+Macambira	BR	b6	20	
+Macamic	CA	1p	16	
+Macandrew Bay	NZ	lo	13	
+Macaparana	BR	52	26	
+Macapsing	PH	1n	15	
+Macapule	MX	45	11	
+Macará	EC	1em	23	=macara
+Macaracas	PA	rd	16	
+Macarani	BR	1o	26	
+Macario J. Gómez [Colonia]	MX	9a	15	=macario j gomez colonia
+Macarlar	TR	kj	13	
+Macarse	PH	1n	15	
+MacArthur	PH	3m	16	
+MacArthur	US	60	13	
+Macas	EC	1ot	30	
+Macastre	ES	2t	12	
+Macatbong	PH	1n	16	
+Macatuba	BR	u	24	
+Macau	BR	5a	28	
+Macau	FR	a	17	
+Macaubal	BR	u	21	
+Macaúbas	BR	1o	30	=macaubas
+Macayug	PH	2y	15	
+Maccacari	IT	o	13	
+Maccagno	IT	2	14	
+Maccarese	IT	2h	12	
+Macchia	IT	17	14	
+Macclenny	US	k	21	
+Macclesfield	GB	0	30	
+Macclesfield	AU	7y	12	
+Maccoli-Perrillo	IT	17	11	=maccoli perrillo
+Macduff	GB	16	18	
+Macea	RO	8e	21	
+Maceda	ES	4b	17	
+Macedo de Cavaleiros	PT	y9	21	
+Macedon	AU	4w	14	
+Macedon	US	c	13	
+Macedonia	US	r	23	
+Macedônia	BR	u	18	=macedonia
+Macedonio Alonso	MX	l	14	
+Maceira	PT	eh	22	
+Maceirinha	PT	eh	11	
+Macenta	GN	18n	32	
+Maceo	CO	7p	17	
+Macerata	IT	4r	28	
+Macerata Campania	IT	17	22	
+Macerata Feltria	IT	4r	13	
+Macere	IT	2h	13	
+Măceşu de Jos	RO	6x	14	=macesu de jos
+Măceşu de Sus	RO	6x	15	=macesu de sus
+Mach	PK	gr	29	
+Machacalis	BR	f	20	
+Machacamarca	BO	1bj	14	
+Machachi	EC	1fr	27	
+Machadinho	BR	18	19	
+Machadinho d'Oeste	BR	ex	29	=machadinho doeste
+Machado	BR	f	28	
+Machadodorp	ZA	4m	22	
+Machados	BR	52	23	
+Machagai	AR	e6	28	
+Māchai	IN	26	25	=machai
+Machalí	CL	mh	29	=machali
+Māchalpur	IN	1b	22	=machalpur
+Machaneng	BW	d8	15	
+Machap	MY	it	19	
+Machara	GE	fy	16	
+Maché	FR	t	12	=mache
+Machecoul	FR	t	20	
+Macheke	ZW	1b3	17	
+Machelen	BE	d	23	
+Machelen-aan-de-Leie	BE	d	18	=machelen aan de leie
+Machen	GB	39	15	
+Mácher	ES	8f	11	=macher
+Macheren	FR	e	16	
+Macherio	IT	2	20	
+Mācherla	IN	3d	30	=macherla
+Machern	DE	1f	20	
+Machesney Park	US	n	26	
+Machetá	CO	8v	15	=macheta
+Machetla	MX	1s	11	
+Māchhīwāra	IN	z	26	=machhiwara
+Machhlīshahr	IN	13	26	=machhlishahr
+Machias	US	3f	13	
+Machias	US	1y	12	
+Machiasport	US	3f	12	
+Machico	PT	j9	23	
+Machina	NG	uy	24	
+Machinda	GQ	1el	16	
+Machinga	MW	tp	14	
+Machipanda	MZ	1et	24	
+Mashivka	UA	5h	18	=machivka
+Machiya	JP	8r	27	
+Macho de Agua	MX	1c	13	
+Machov	CZ	b3	11	
+Machukhy	UA	5h	17	
+Machulince	SK	7s	11	
+Machulishchy	BY	9x	22	
+Machupicchu	PE	gf	18	
+Machynlleth	GB	39	15	
+Macia	MZ	14p	28	
+Maciá	AR	cp	19	=macia
+Massiac	FR	3	14	=maciac
+Macieira	BR	2n	14	
+Macieira da Maia	PT	5y	15	
+Macieira de Cambra	PT	c9	19	
+Macieira de Rates	PT	b0	15	
+Maciejowice	PL	3t	14	
+Marsillargues	FR	h	20	=macilhargues
+Măcin	RO	d5	23	=macin
+Macín Chico	MX	11	12	=macin chico
+Macine-Borgo Loreto	IT	4r	14	=macine borgo loreto
+Mack	US	r	23	
+Maçka	TR	rt	24	=macka
+Mackay	AU	4c	33	
+Mackenbach	DE	q	15	
+Mackenzie	CA	4d	17	
+Mackinaw	US	n	14	
+Mackinnon Road	KE	xb	18	
+Macklin	CA	cy	12	
+Mačkovec	HR	l9	12	=mackovec
+Macksville	AU	2j	16	
+Maclas	FR	3	12	
+Maclean	AU	2j	16	
+Maclear	ZA	6t	23	
+Maclodio	IT	2	13	
+Maclovio Herrera	MX	98	13	
+Maclovio Herrera (Colonia Aviación)	MX	91	12	=maclovio herrera colonia aviacion
+Maclovio Rojas	MX	91	20	
+Macmerry	GB	16	12	
+Maco	PH	4p	32	
+Mecoacán	MX	3w	15	=macoacan
+Macomb	US	n	26	
+Macomer	IT	37	22	
+Macomia	MZ	171	26	
+Macon	US	25	34	
+Mâcon	FR	1j	29	=macon
+Macon	US	27	20	
+Macon	US	4k	17	
+Macon	US	n	12	
+Mâcot-la-Plagne	FR	3	14	=macot la plagne
+Macotera	ES	3e	13	
+Macouria	GF	t5	21	
+MacPherson	SG		27	
+Macrohon	PH	3m	16	
+Macroom	IE	a2	17	
+Mactún	MX	3w	11	=mactun
+Massawa	ER	246	30	=macua
+Macuba	RW	cf	28	
+Macuco	BR	7t	19	
+Macuelizo	HN	fm	28	
+Macuilxóchitl de Artigas Carranza	MX	11	16	=macuilxochitl de artigas carranza

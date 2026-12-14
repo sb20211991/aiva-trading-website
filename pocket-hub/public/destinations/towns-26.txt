@@ -1,0 +1,3063 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+San Juan Colorado	MX	11	20	=san juan colbrado
+San Juan Colón	MX	m	12	=san juan colon
+San Juan Colorado	MX	11	20	
+San Juan Cosalá	MX	1t	20	=san juan cosala
+San Juan Cote Ejido	MX	7	12	
+San Juan Cotzal	GT	pv	23	
+San Juan Cotzocón	MX	11	17	=san juan cotzocon
+San Juan Coxtocan	MX	7	14	
+San Juan Cuauhtémoc	MX	m	14	=san juan cuauhtemoc
+San Juan Cuautla	MX	m	12	
+San Juan Daxthi	MX	7	11	
+San Juan de Abajo	MX	7d	22	
+San Juan de Abajo	MX	19	18	
+Sant Joan d'Alacant	ES	2t	26	=san juan de alicante
+San Juan de Arama	CO	me	17	
+San Juan de Aznalfarache	ES	y	25	
+San Juan de Betulia	CO	o6	23	
+Colón	VE	tr	32	=san juan de colon
+San Juan de Dios	CR	lb	24	
+San Juan de Dios (Naranjas de Dios)	MX	1l	13	=san juan de dios naranjas de dios
+San Juan de Flores	HN	gh	24	
+San Juan de Guadalupe	MX	73	15	
+San Juan de la Arena	ES	d7	13	
+San Juan de la Rambla	ES	8f	19	
+San Juan de la Vaquería	MX	80	11	=san juan de la vaqueria
+San Juan de la Vega	MX	19	22	
+San Juan de la Virgen	PE	1gh	13	
+San Juan de las Huertas	MX	7	23	
+San Juan de las Manzanas	MX	7	17	
+San Juan de Limay	NI	1n3	20	
+San Juan de los Arcos	MX	1t	13	
+San Juan de los Cués	MX	11	14	=san juan de los cues
+San Juan de los Jarros	MX	7	15	
+San Juan de los Lagos	MX	1t	31	
+San Juan De Los Platanos	MX	1c	14	
+San Juan de los Plátanos	MX	1c	12	=san juan de los platanos
+San Juan de los Reyes (Luis Valenzuela)	MX	l	13	=san juan de los reyes luis valenzuela
+Saint-Jean-de-Luz	FR	a	24	=san juan de luz
+San Juan	PE	s8	23	=san juan de marcona
+San Juan de Moró	ES	2t	14	=san juan de moro
+San Juan de Opoa	HN	k2	22	
+San Juan de Oriente	NI	15a	16	
+San Juan de Otates	MX	19	16	
+San Juan de Planes	HN	k2	11	
+San Juan de Río Coco	NI	186	18	=san juan de rio coco
+San Juan de Sabinas	MX	80	14	
+San Juan de Urabá	CO	7p	26	=san juan de uraba
+San Juan de Viña	MX	1c	11	=san juan de vina
+San Juan del Cesar	CO	vn	30	
+San Juan del Estado	MX	11	16	
+San Juan del Llanito	MX	19	17	
+San Juan del Paraná	PY	p0	13	=san juan del parana
+San Juan del Puerto	ES	y	20	
+San Juan del Rio del Centauro del Norte	MX	73	17	=san juan del rio
+San Juan del Río	MX	11	12	=san juan del rio
+San Juan del Río	MX	11	12	=san juan del rio
+San Juan del Rio del Centauro del Norte	MX	73	17	
+San Juan del Sur	NI	13a	22	
+San Juan del Surutú	BO	hf	17	=san juan del surutu
+San Juan Diuxi	MX	11	13	
+San Juan Epatlán	MX	m	16	=san juan epatlan
+San Juan Ermita	GT	107	14	
+San Juan Evangelista	MX	l	19	
+Zacapala	MX	m	12	=san juan evangelista zacapala
+San Juan Grande	MX	19	11	
+San Juan Guarita	HN	nd	16	
+San Juan Guelavía	MX	11	17	=san juan guelavia
+San Juan Guichicovi	MX	11	18	
+San Juan Huactzinco	MX	5k	21	
+San Juan Hueyapan	MX	1s	12	
+San Juan Huiluco	MX	m	12	
+San Juan Ixcaquixtla	MX	m	19	
+San Juan Ixcoy	GT	lt	16	
+San Juan Ixtayopan	MX	kp	26	
+San Juan Jalpa Centro	MX	7	16	
+San Juan Jaltepec	MX	11	12	
+San Juan Jaripeo	MX	19	12	
+San Juan Jicayán	MX	11	14	=san juan jicayan
+San Juan Juquila Mixes	MX	11	13	=san juan juquila
+San Juan Juquila Mixes	MX	11	13	
+San Juan la Isla	MX	7	15	
+San Juan La Laguna	GT	rq	19	
+San Juan Lagunas	MX	11	13	=san juan la laguna
+San Juan Lachao	MX	11	12	
+San Juan Lachigalla	MX	11	12	
+San Juan Lagunas	MX	11	13	
+San Juan Mazatlán	MX	11	14	=san juan mazatlan
+San Juan Metaltepec	MX	11	12	
+San Juan Nepomuceno	CO	dx	29	
+San Juan Nepomuceno	PY	19u	21	
+San Juan Opico	SV	153	20	
+San Juan Pan de Arriba	MX	19	16	
+San Juan Pancoac	MX	m	13	
+San Juan Pueblo	HN	pj	19	
+San Juan Pueblo Nuevo	MX	7	15	
+San Juan Quetzalcoapan	MX	5k	12	
+San Juan Quiahue	MX	11	15	
+San Juan Quiotepec	MX	11	13	
+San Juan Raboso	MX	m	17	
+San Juan Sautla	MX	11	12	
+San Juan Seco de Valencia	MX	l	12	
+San Juan Solís	MX	1s	14	=san juan solis
+San Juan Tabaá	MX	11	13	=san juan tabaa
+San Juan Tahitic	MX	m	16	
+San Juan Teacalco	MX	7	16	
+San Juan Tecomatlán	MX	1t	14	=san juan tecomatlan
+San Juan Tecuaco	GT	w5	16	
+San Juan Tehuixtitlán	MX	7	20	=san juan tehuixtitlan
+San Juan Teitipac	MX	11	16	
+San Juan Tejaluca	MX	m	11	
+San Juan Tepa	MX	1s	20	
+San Juan Tepecoculco	MX	7	17	
+San Juan Tepulco	MX	m	21	
+San Juan Tetla	MX	m	17	
+San Juan Texcalpan	MX	5m	12	
+San Juan Tezompa	MX	7	23	
+San Juan Tezongo	MX	m	12	
+San Juan Tilapa	MX	7	21	
+San Juan Tilcuautla	MX	1s	16	
+San Juan Tizahuapan	MX	1s	13	
+San Juan Tlacotompa (Tlacotompa)	MX	7	12	=san juan tlacotompa tlacotompa
+San Juan Tomasquillo Herradura	MX	7	12	
+San Juan Totolapan	MX	7	13	
+San Juan Totolcintla	MX	1l	15	
+San Juan Tuxco	MX	m	20	
+San Juan Tuxtepec	MX	7	18	
+San Juan Volador	MX	l	14	
+San Juan Xiutetelco	MX	m	22	
+San Juan Xochiaca	MX	7	17	
+San Juan Xoconusco	MX	7	16	
+San Juan Tezompa	MX	7	23	=san juan y san pedro tezompa
+San Juan Yautepec	MX	7	18	
+San Juan Zapotitlán	MX	11	11	=san juan zapotitlan
+San Juan Zitlaltepec	MX	7	25	
+San Juanico Sector Uno	MX	7	11	
+San Juanito	MX	7m	22	
+San Juanito de Escobedo	MX	1t	20	
+San Juanito Itzícuaro	MX	1c	14	=san juanito itzicuaro
+San Julián	MX	1t	24	=san julian
+San Julian	BO	hf	21	
+San Julian	PH	3m	16	
+San Julián	MX	l	13	=san julian
+San Julio	MX	73	11	
+San Justo	AR	bs	27	
+San Justo de la Vega	ES	3e	14	
+San Kamphaeng	TH	ye	29	
+San Kauk	MM	38	13	
+San Kin Gyi	MM	38	13	
+San Lazaro	BZ	vy	12	
+San Lazzaro	IT	1e	26	
+San Lazzaro	IT	1e	26	=san lazzaro di savena
+San Leandro	US	6	33	
+San Leon	US	9	19	
+San Leonardo	PH	1n	31	
+San Leonardo de Yagüe	ES	3e	15	=san leonardo de yague
+San Leonardo in Passiria	IT	4v	13	
+San Leoncio Jamaya	MX	l	11	
+San Leone Mosè	IT	1r	23	=san leone mose
+San Leucio del Sannio-Cavuoti	IT	17	13	=san leucio del sannio
+San Leucio del Sannio-Cavuoti	IT	17	13	=san leucio del sannio cavuoti
+San Liberale	IT	o	15	
+San Lorenzo	AR	fn	29	
+San Lorenzo	AR	dd	27	
+San Lorenzo	US	6	26	
+San Lorenzo	HN	wc	26	
+San Lorenzo	PR	25u	26	
+San Lorenzo	CO	cv	25	
+Almecatla	MX	m	23	=san lorenzo
+San Lorenzo	PE	vr	22	
+San Lorenzo	NI	1d9	22	
+San Lorenzo	VE	115	21	
+San Lorenzo	MX	1c	18	
+San Lorenzo	GT	qt	16	
+San Lorenzo	PH	1n	15	
+San Lorenzo	PH	2y	15	
+San Lorenzo	MX	11	15	
+San Lorenzo	MX	1c	13	
+San Lorenzo	MX	80	13	
+San Lorenzo	MX	11	12	
+San Lorenzo	MX	19	12	
+San Lorenzo	MX	m	11	
+San Lorenzo	MX	1l	11	
+San Lorenzo	IT	17	11	
+San Lorenzo	PA	dy	11	
+San Lorenzo Achiotepec	MX	1s	14	
+San Lorenzo al Mare	IT	77	12	
+San Lorenzo Albarradas	MX	11	14	
+San Lorenzo Axocomanitla	MX	5k	19	
+San Lorenzo Cacaotepec	MX	11	21	
+San Lorenzo Chiautzingo	MX	m	22	
+San Lorenzo Cuauhtenco	MX	7	17	
+San Lorenzo de El Escorial	ES	70	25	
+San Lorenzo de Esmeraldas	EC	1du	25	
+San Lorenzo de la Parrilla	ES	36	12	
+San Lorenzo del Vallo	IT	2k	15	
+San Lorenzo di Rovetta	IT	2	13	
+San Lorenzo di Sebato	IT	4v	12	
+San Lorenzo Huehuetitlán	MX	7	15	=san lorenzo huehuetitlan
+San Lorenzo in Campo	IT	4r	15	
+San Lorenzo in Dorsino	IT	4v	11	
+San Lorenzo Isontino	IT	53	13	
+San Lorenzo Itzícuaro	MX	1c	12	=san lorenzo itzicuaro
+San Lorenzo Joya de Rodríguez	MX	m	13	=san lorenzo joya de rodriguez
+San Lorenzo Maggiore	IT	17	14	
+San Lorenzo Malacota	MX	7	17	
+San Lorenzo Nenamicoyan	MX	7	14	
+San Lorenzo Nuovo	IT	2h	14	
+San Lorenzo Oyamel	MX	7	19	
+San Lorenzo Queréndaro	MX	1c	15	=san lorenzo querendaro
+San Lorenzo Sayula	MX	1s	15	
+San Lorenzo Sóltepec	MX	5k	11	=san lorenzo soltepec
+San Lorenzo Tenochtitlán	MX	l	11	=san lorenzo tenochtitlan
+San Lorenzo Tlacotepec	MX	7	21	
+San Lorenzo Tlacoyucan	MX	kp	17	
+San Lorenzo Tlalmimilolpan	MX	7	19	
+San Lorenzo Tlalmimilolpan	MX	7	16	
+San Lorenzo Tlaxipehuala	MX	m	14	
+San Lorenzo Toxico	MX	7	17	
+San Lorenzo Vista Hermosa	MX	11	12	=san lorenzo villahermosa
+San Lorenzo Vista Hermosa	MX	11	12	
+San Lorenzo Xaltelulco	MX	5k	11	
+San Luca	IT	2k	17	
+San Lucas	MX	v	18	
+San Lucas	MX	1c	17	
+San Lucas	PH	22	15	
+San Lucas	MX	7	13	
+San Lucas	MX	19	13	
+San Lucas	HN	ma	12	
+San Lucas	MX	7	11	
+San Lucas Amalinalco	MX	7	17	
+San Lucas Atzala	MX	m	15	
+San Lucas Camotlán	MX	11	16	=san lucas camotlan
+San Lucas del Pulque	MX	7	13	
+San Lucas el Grande	MX	m	21	
+San Lucas el Viejo	MX	m	13	
+San Lucas Evangelista	MX	1t	15	
+San Lucas Huarirapeo (La Mesa de San Lucas)	MX	1c	12	=san lucas huarirapeo la mesa de san lucas
+San Lucas Huitzilhuacán	MX	7	15	=san lucas huitzilhuacan
+San Lucas Ocotepec	MX	7	16	
+San Lucas Ojitlán	MX	11	20	=san lucas ojitlan
+San Lucas Pío	MX	1c	16	=san lucas pio
+San Lucas ( Pueblo Nuevo de Colan)	PE	ka	22	=san lucas pueblo nuevo de colan
+San Lucas Quiaviní	MX	11	15	=san lucas quiavini
+San Lucas Sacatepéquez	GT	tj	26	=san lucas sacatepequez
+San Lucas Tecopilco	MX	5k	17	
+San Lucas Texcaltitlán	MX	7	13	=san lucas texcaltitlan
+San Lucas Tlacochcalco	MX	5k	15	
+San Lucas Tolimán	GT	rq	24	=san lucas toliman
+San Lucas Totolmaloya	MX	7	17	
+San Lucido	IT	2k	18	
+San Luis	CU	1kl	32	
+San Luis	PH	1n	28	
+San Luis	US	4h	27	
+San Luis	HN	fm	26	
+San Luis	MX	91	21	
+San Luis	MX	91	21	
+San Luis	GT	z6	21	
+San Luis	CU	135	21	
+San Luis	PH	6m	20	
+Sant Lluís	ES	af	20	=san luis
+San Luis	PH	3u	20	
+San Luis	CO	dk	19	
+San Luis	PH	4p	15	
+San Luis	PH	43	15	
+San Luis	HN	ih	14	
+San Luis Acatlán	MX	1l	22	=san luis acatlan
+San Luis Ajajalpan	MX	m	15	
+San Luis Anáhuac (Toriles)	MX	7	13	=san luis anahuac toriles
+San Luis Apizaquito	MX	5k	20	
+San Luis Ayucan	MX	7	17	
+San Luis Boro	MX	7	13	
+San Luis Coyotzingo	MX	m	14	
+Cubarral	CO	me	15	=san luis de cubarral
+San Luis de Gaceno	CO	ak	17	
+San Luis de la Loma	MX	1l	19	
+San Luis de la Paz	MX	19	31	
+San Luis de Letras	MX	9a	11	
+San Luis de Lozada	MX	7d	12	
+San Luis de Palenque	CO	ty	15	
+San Luis de Planes	HN	fm	12	
+San Luis de Sincé	CO	o6	28	=san luis de since
+San Luis del Agua Caliente	MX	1t	11	
+San Luis del Cordero	MX	73	14	
+San Luis del Palmar	AR	fn	25	
+San Luis Jilotepeque	GT	1e6	27	
+San Luis Obispo	US	6	30	
+San Luis San Pedro	MX	1l	18	
+San Luis Soyatlán	MX	1t	17	=san luis soyatlan
+San Luis Taxhimay	MX	7	15	
+San Luis Tecuautitlán	MX	7	19	=san luis tecuautitlan
+San Luis Tecuautitlán	MX	7	19	=san luis tecuhautitlan
+San Luis Tehuiloyocan	MX	m	19	
+San Luqueño	MX	v	11	=san luqueno
+San Mango d'Aquino	IT	2k	13	=san mango daquino
+San Mango Piemonte	IT	17	14	
+San Manuel	PH	43	22	
+San Manuel	HN	e7	20	
+San Manuel	PH	1n	20	
+San Manuel	US	4h	17	
+San Manuel	MX	3w	12	
+San Manuel Chaparrón	GT	1e6	17	=san manuel chaparron
+San Manuel de Colohete	HN	nd	24	
+San Marcelino	PH	1n	25	
+San Marcellino	IT	17	23	
+San Marcello	IT	4r	12	
+San Marcello Pistoiese	IT	29	13	
+San Marcial Ozolotepec	MX	11	11	
+San Marco	IT	17	12	
+San Marco Argentano	IT	2k	15	
+San Marco d'Alunzio	IT	1r	14	=san marco dalunzio
+San Marco dei Cavoti	IT	17	14	
+San Marco Evangelista	IT	17	20	
+San Marco in Lamis	IT	2u	23	
+San Marco la Catola	IT	2u	11	
+San Marcos	US	6	33	
+San Marcos	GT	mj	33	
+San Marcos	CO	o6	32	
+San Marcos	US	9	32	
+San Marcos	SV	tk	30	
+San Marcos	NI	1de	27	
+San Marcos	MX	1l	24	
+San Marcos	MX	1s	23	
+San Marcos	HN	te	19	
+San Marcos	CR	lb	19	
+San Marcos	HN	fm	18	
+San Marcos	MX	1t	18	
+San Marcos	MX	1t	17	
+San Marcos	MX	55	16	
+Acteopan	MX	m	16	=san marcos
+San Marcos Guaquilpan	MX	5k	14	=san marcos
+San Marcos	MX	1t	12	
+San Marcos	MX	80	12	
+San Marcos	MX	1l	11	
+San Marcos Arteaga	MX	11	12	
+San Marcos Atesquilapan	MX	l	13	
+San Marcos Contla	MX	5k	17	
+San Marcos de Colón	HN	r3	21	=san marcos de colon
+San Marcos de la Cruz	MX	7	12	
+San Marcos de la Loma	MX	7	17	
+San Marcos de León	MX	l	20	=san marcos de leon
+San Marcos Eloxochitlán	MX	m	12	=san marcos eloxochitlan
+San Marcos Guaquilpan	MX	5k	14	
+San Marcos Huixtoco	MX	7	23	
+San Marcos La Laguna	GT	rq	17	
+San Marcos Nepantla	MX	7	18	
+San Marcos Sierra	AR	5g	17	
+San Marcos Tecomaxusco	MX	7	11	
+San Marcos Tlacoyalco	MX	m	22	
+San Marcos Tlazalpan	MX	7	15	
+San Marcos Yachihuacaltepec	MX	7	19	
+San Marcos Zacatepec	MX	11	11	
+San Mariano	PH	4p	25	
+San Mariano	PH	43	23	
+San Mariano	PH	1n	19	
+San Mariano	PH	3z	18	
+San Marino	US	6	23	
+San Marino	IT	1e	13	
+San Martín	AR	hq	33	=san martin
+San Martín	SV	1i2	29	=san martin
+San Martín	CO	me	27	=san martin
+San Martín	CO	mt	26	=san martin
+San Martin	US	6	20	
+San Martin	PH	3u	17	
+Tlacotepec de Mejía	MX	l	16	=san martin
+San Martín	MX	1c	15	=san martin
+San Martín	MX	m	13	=san martin
+San Martín	MX	4n	13	=san martin
+San Martin	MX	55	12	
+San Martín	MX	1l	12	=san martin
+San Martín Ojo de Agua	MX	m	11	=san martin
+San Martín Ahuatepec	MX	7	13	=san martin ahuatepec
+San Martín Azcatepec	MX	7	28	=san martin azcatepec
+San Martín Cachihuapan	MX	7	15	=san martin cachihuapan
+San Martín Caltenco	MX	m	19	=san martin caltenco
+San Martín Chalchicuautla	MX	4u	17	=san martin chalchicuautla
+San Martín Coapaxtongo	MX	7	16	=san martin coapaxtongo
+San Martín Cuautlalpan	MX	7	26	=san martin cuautlalpan
+San Martín de Bolaños	MX	1t	16	=san martin de bolanos
+San Martín de Elines	ES	f6	12	=san martin de elines
+San Martín Hidalgo	MX	1t	21	=san martin de hidalgo
+San Martín de la Vega	ES	70	25	=san martin de la vega
+San Martín de las Pirámides	MX	7	24	=san martin de las piramides
+San Martín de los Andes	AR	n3	26	=san martin de los andes
+San Martín de Pangoa	PE	lj	24	=san martin de pangoa
+San Martín de Valdeiglesias	ES	70	20	=san martin de valdeiglesias
+San Martín de Zula	MX	1t	15	=san martin de zula
+San Martín Ejido	MX	7	14	=san martin ejido
+San Martín Esperilla	MX	m	12	=san martin esperilla
+San Martín Florida	MX	4n	11	=san martin florida
+San Martín Hidalgo	MX	1t	21	=san martin hidalgo
+San Martín Itunyoso	MX	11	12	=san martin itunyoso
+San Martín Jilotepeque	GT	t1	23	=san martin jilotepeque
+San Martín Lachila	MX	11	11	=san martin lachila
+San Martín Mazateopan	MX	m	11	=san martin mazateopan
+San Martín Obispo (San Martín San Pedro)	MX	7	13	=san martin obispo san martin san pedro
+San Martín Ojo de Agua	MX	m	11	=san martin ojo de agua
+Otzoloapan	MX	7	15	=san martin otzoloapan
+San Martín Pachivia (Pachivia)	MX	1l	12	=san martin pachivia pachivia
+San Martín Sacatepéquez	GT	ni	18	=san martin sacatepequez
+San Martín Tequesquipan (Tequesquipan)	MX	7	11	=san martin tequesquipan tequesquipan
+San Martín Tilcajete	MX	11	15	=san martin tilcajete
+San Martín Tlamapa	MX	m	13	=san martin tlamapa
+San Martín Tlapala	MX	m	13	=san martin tlapala
+San Martín Toltepec	MX	7	16	=san martin toltepec
+San Martín Totolán	MX	1c	13	=san martin totolan
+San Martín Toxpalan	MX	11	15	=san martin toxpalan
+San Martín Tuchicuitlapilco	MX	7	14	=san martin tuchicuitlapilco
+San Martín Zapotitlán	GT	15t	19	=san martin zapotitlan
+San Martino	IT	1e	15	
+San Martino	IT	2k	14	
+San Martino	IT	o	13	
+San Martino al Cimino	IT	2h	15	
+San Martino al Tagliamento	IT	53	12	
+San Martino Bassa	IT	61	18	
+San Martino Buon Albergo	IT	o	23	
+San Martino Dall'Argine	IT	2	13	=san martino dallargine
+San Martino dei Mulini	IT	1e	12	
+San Martino della Battaglia	IT	2	14	
+San-Martino-di-Lota	FR	f7	16	=san martino di lota
+San Martino di Lupari	IT	o	22	
+San Martino di Venezze	IT	o	16	
+San Martino in Argine	IT	1e	12	
+San Martino in Campo	IT	8p	16	
+San Martino in Freddana-Monsagrati	IT	29	12	=san martino in freddana monsagrati
+San Martino in Passiria	IT	4v	14	
+San Martino in Pensilis	IT	ft	18	
+San Martino in Rio	IT	1e	20	
+San Martino in Strada	IT	2	17	
+San Martino in Trignano	IT	8p	13	
+Saint-Martin-Vésubie	FR	1m	12	=san martino lantosca
+San Martino Siccomario	IT	2	18	
+San Martino Valle Caudina	IT	17	16	
+San Marzano di San Giuseppe	IT	2u	21	
+San Marzano sul Sarno	IT	17	22	
+San Mateo	VE	146	31	
+San Mateo	PH	43	24	
+San Mateo	VE	s1	24	
+San Mateo	GT	ni	20	
+San Mateo	PH	1n	19	
+San Mateo	MX	1s	15	
+San Mateo	PH	43	15	
+San Mateo	MX	7	14	
+San Mateo	CO	ak	14	
+San Mateo Almomoloa	MX	7	14	
+San Mateo Almomoloa	MX	7	14	=san mateo almomoloha
+San Mateo Atarasquillo	MX	7	19	
+San Mateo Atenco	MX	7	32	
+San Mateo Ayecac	MX	5k	17	
+San Mateo Capulhuac	MX	7	16	
+San Mateo Capultitlán	MX	m	15	=san mateo capultitlan
+San Mateo Coapexco	MX	7	16	
+San Mateo de Gállego	ES	82	15	=san mateo de gallego
+San Mateo del Mar	MX	11	19	
+San Mateo el Viejo	MX	7	13	
+San Mateo Huitzilzingo	MX	7	24	
+San Mateo Ixtacalco	MX	7	19	
+San Mateo Ixtatán	GT	lt	24	=san mateo ixtatan
+San Mateo Ixtlahuaca	MX	7	15	
+San Mateo Mexicaltzingo	MX	7	23	
+San Mateo Mozoquilpan	MX	7	18	
+San Mateo Nejápam	MX	11	12	=san mateo nejapam
+San Mateo Otzacatipan	MX	7	26	
+San Mateo Ozolco	MX	m	16	
+San Mateo Parra	MX	m	15	
+San Mateo Soltepec	MX	m	13	
+San Pablo Tecalco	MX	7	19	=san mateo tecalco
+San Mateo Tecalco	MX	7	16	
+San Mateo Texcalyacac	MX	7	19	
+San Mateo Texcalyacac	MX	7	18	
+San Mateo Tezoquipan Miraflores	MX	7	22	
+San Mateo Tlalchichilpan	MX	7	18	
+San Mateo Xoloc	MX	7	21	
+San Mateo Yoloxochitlán	MX	11	17	=san mateo yoloxochitlan
+San Matías	BO	hf	20	=san matias
+San Matías	HN	ma	12	=san matias
+San Matías Atzala	MX	m	15	=san matias atzala
+San Matías Cuijingo	MX	7	20	=san matias cuijingo
+San Matías Tepetomatitlán	MX	5k	15	=san matias tepetomatitlan
+San Matias Tlalancaleca	MX	m	23	
+Saint-Maurice	CH	cz	18	=san mauricio
+San Maurizio	IT	15	21	
+San Maurizio	IT	15	11	
+San Maurizio	IT	15	21	=san maurizio canavese
+San Maurizio D'Opaglio	IT	15	16	=san maurizio dopaglio
+San Mauro	IT	29	16	
+San Mauro a Mare	IT	1e	12	
+San Mauro Castelverde	IT	1r	13	
+San Mauro Forte	IT	8u	13	
+San Mauro Marchesato	IT	2k	15	
+San Mauro Pascoli	IT	1e	21	
+San Mauro Torinese	IT	15	25	
+San Michele	IT	4v	20	
+San Michele	IT	4r	12	
+San Michele al Tagliamento	IT	o	17	
+San Michele All'Adige	IT	4v	16	=san michele alladige
+San Michele dei Mucchietti	IT	1e	13	
+San Michele di Ganzaria	IT	1r	17	
+San Michele di Piave	IT	o	12	
+San Michele di Serino	IT	17	12	
+San Michele Mondovì	IT	15	12	=san michele mondovi
+San Michele Salentino	IT	2u	19	
+San Michele Tiorre	IT	1e	14	
+San Miguel	PH	1n	31	
+San Miguel	PE	lp	31	
+San Miguel	CR	lb	27	
+San Miguel	PH	1n	25	
+San Miguel	EC	1i1	22	
+San Miguel	PE	11o	22	
+San Miguel	AR	fn	22	
+San Miguel	PH	1h	21	
+San Miguel	PH	3u	19	
+San Miguel	PH	1h	18	
+San Miguel	PH	3v	18	
+San Miguel	PH	1h	17	
+San Miguel	PH	3m	17	
+San Miguel	PH	22	16	
+San Miguel	PH	1w	16	
+San Miguel	PH	6m	16	
+San Miguel	PH	3z	16	
+San Miguel	PH	4p	16	
+San Miguel del Valle	MX	11	16	=san miguel
+San Miguel	PH	23	16	
+San Miguel	MX	7	16	
+San Miguel	PH	6i	16	
+San Miguel	PH	1w	16	
+San Miguel	PH	23	15	
+San Miguel	PH	23	15	
+San Miguel	US	6	15	
+San Miguel	PH	1h	15	
+San Miguel	PH	1h	15	
+San Miguel	MX	7	13	
+Tecuanipa	MX	m	13	=san miguel
+San Miguel	MX	v	13	
+San Miguel	MX	80	12	
+San Miguel	PY	18e	12	
+San Miguel	US	69	12	
+San Miguel el Grande	MX	11	11	=san miguel
+Abejones	MX	11	11	=san miguel abejones
+San Miguel Acatán	GT	lt	17	=san miguel acatan
+San Miguel Agua Bendita	MX	7	15	
+San Miguel Aguacomulican	MX	m	11	
+San Miguel Ahuehuetitlán	MX	11	15	=san miguel ahuehuetitlan
+San Miguel Ajusco	MX	kp	27	
+San Miguel Almaya	MX	7	19	
+San Miguel Almoloyán	MX	7	17	=san miguel almoloyan
+San Miguel Aloápam	MX	11	14	=san miguel aloapam
+San Miguel Amazcala	MX	4n	12	
+San Miguel Ameyalco	MX	7	19	
+San Miguel Analco	MX	m	13	
+San Miguel Atepoxco	MX	7	12	
+San Miguel Atlamajac	MX	7	15	
+San Miguel Atlapulco	MX	m	13	
+San Miguel Axoxuca	MX	1l	13	
+San Miguel Balderas	MX	7	19	
+San Miguel Canoa	MX	m	24	
+San Miguel Cerezo (El Cerezo)	MX	1s	14	=san miguel cerezo el cerezo
+San Miguel Chicaj	GT	19r	25	
+San Miguel Chimalapa	MX	11	13	
+San Miguel Coatlán	MX	11	15	=san miguel coatlan
+San Miguel Coatlinchán	MX	7	26	=san miguel coatlinchan
+La Piedad	MX	4n	18	=san miguel colorado
+San Miguel Contla	MX	5k	19	
+San Miguel Cuyutlán	MX	1t	21	=san miguel cuyutlan
+San Miguel De Abona	ES	8f	24	
+San Miguel de Bolívar	EC	dx	23	=san miguel de bolivar
+San Miguel de Cauri	PE	14w	19	
+San Miguel de Cruces	MX	73	14	
+San Miguel de la Paz	MX	1t	16	
+San Miguel de la Victoria	MX	7	17	
+San Miguel de las Palmas	MX	1l	12	
+San Miguel de Meruelo	ES	f6	13	
+San Miguel	EC	1i1	22	=san miguel de salcedo
+San Miguel de Salinas	ES	2t	20	
+San Miguel del Arenal	MX	19	12	
+San Miguel del Centro	MX	7	14	
+San Miguel del Milagro	MX	5k	12	
+San Miguel del Monte	AR	58	27	
+San Miguel del Progreso	MX	m	15	
+San Miguel del Valle	MX	11	16	
+San Miguel Dueñas	GT	tj	22	=san miguel duenas
+San Miguel el Alto	MX	1t	27	
+San Miguel el Grande	MX	1l	12	
+San Miguel el Grande	MX	11	11	
+Eloxochitlán	MX	m	14	=san miguel eloxochitlan
+San Miguel Eménguaro	MX	19	13	=san miguel emenguaro
+San Miguel Enyege	MX	7	15	
+San Miguel Epejan	MX	1c	12	
+San Miguel Espejo	MX	m	15	
+San Miguel Figueroa	MX	11	12	
+San Miguel Hila	MX	7	18	
+San Miguel Ixtahuacán	GT	mj	18	=san miguel ixtahuacan
+San Miguel Ixtapan	MX	7	12	
+San Miguel Jaltocan	MX	7	17	
+San Miguel la Sardina	MX	v	11	
+San Miguel Laderas	MX	7	11	
+San Miguel Mecatepec	MX	l	15	
+San Miguel Mimiapan	MX	7	19	
+San Miguel Mimiapan	MX	7	19	=san miguel mimlapan
+San Miguel Monteverde	MX	11	14	
+San Miguel Ocotenco	MX	m	14	
+San Miguel Octopan	MX	19	23	
+San Miguel Oxtotilpan	MX	7	12	
+San Miguel Panán	GT	qt	15	=san miguel panan
+San Miguel Panixtlahuaca	MX	11	19	
+San Miguel Papaxtla	MX	m	13	
+San Miguel Peras	MX	11	12	
+San Miguel Quetzaltepec	MX	11	17	
+San Miguel Sigüilá	GT	ni	22	=san miguel siguila
+San Miguel Suchixtepec	MX	11	14	
+San Miguel Tecomatlán	MX	7	17	=san miguel tecomatlan
+San Miguel Tecpan	MX	7	13	
+San Miguel Tecuiciapan	MX	1l	13	
+San Miguel Tecuitlapa	MX	m	13	
+San Miguel Tenango	MX	m	12	
+San Miguel Tenextatiloyan	MX	m	18	
+San Miguel Tenochtitlán	MX	7	19	=san miguel tenochtitlan
+San Miguel Tetepelcingo	MX	11	14	
+San Miguel Tianguistenco	MX	m	17	
+San Miguel Tianguizolco	MX	m	15	
+San Miguel Tilquiápam	MX	11	17	=san miguel tilquiapam
+San Miguel Tlacamama	MX	11	15	
+San Miguel Tlacotepec	MX	11	13	
+San Miguel Tlaixpan	MX	7	20	
+San Miguel Tlalpoalán	MX	l	15	=san miguel tlalpoalan
+San Miguel Tlamahuco	MX	5k	11	
+San Miguel Topilejo	MX	kp	28	
+San Miguel Totocuitlapilco	MX	7	21	
+San Miguel Totolapan	MX	1l	19	
+San Miguel Totoltepec	MX	7	19	
+San Miguel Vindho	MX	1s	21	
+Xaltepec	MX	m	21	=san miguel xaltepec
+San Miguel Xochitecatitla	MX	5k	15	
+San Miguel Xooltepec	MX	7	13	
+San Miguel Xoxtla	MX	m	23	
+San Miguel Yuxtepec	MX	7	13	
+San Miguel Zapotitlán	MX	45	20	=san miguel zapotitlan
+San Miguel Zapotitlán	MX	1t	15	=san miguel zapotitlan
+San Miguel Zinacantepec	MX	7	31	
+San Miguel Zoapan	MX	m	11	
+San Miguelito	NI	1q7	19	
+San Miguelito	MX	4n	16	
+San Miguelito	MX	1l	11	
+San Miniato	IT	29	25	
+San Miniato Basso	IT	29	27	
+San Narciso	PH	1n	28	
+San Narciso	PH	1w	23	
+San Narciso	BZ	s5	16	
+San Nicandro Garganico	IT	2u	24	
+San Niccolò di Celle	IT	8p	11	=san niccolo di celle
+San Nico	IT	2k	11	
+San Nicola	IT	37	13	
+San Nicola Arcella	IT	2k	12	
+San Nicola da Crissa	IT	2k	11	
+San Nicola la Strada	IT	17	26	
+San-Nicolao	FR	f7	13	=san nicolao
+San Nicolas	PH	2y	28	
+San Nicolas	AW		24	
+San Nicolas	PH	1n	22	
+San Nicolás	ES	8f	21	=san nicolas
+San Nicolás	MX	4n	19	=san nicolas
+San Nicolás	HN	fm	17	=san nicolas
+San Nicolás	MX	1l	17	=san nicolas
+San Nicolas	PH	1n	16	
+San Nicolás	CL	td	16	=san nicolas
+San Nicolas	PH	1h	15	
+San Nicolas	PH	1h	15	
+San Nicolas	PH	1w	15	
+San Nicolás	HN	k2	15	=san nicolas
+San Nicolas	PH	1n	15	
+San Nicolás	MX	7	13	=san nicolas
+San Nicolás	MX	1s	12	=san nicolas
+San Nicolás	HN	kq	12	=san nicolas
+San Nicolás	MX	4u	11	=san nicolas
+San Nicolás Amealco	MX	7	11	=san nicolas amealco
+San Nicolas Buenos Aires	MX	m	17	
+San Nicolás de Bari	CU	yz	24	=san nicolas de bari
+San Nicolás de Ibarra	MX	1t	13	=san nicolas de ibarra
+San Nicolas	PH	2y	28	=san nicolas de ilocos
+San Nicolás de la Condesa	MX	19	11	=san nicolas de la condesa
+San Nicolás de la Torre	MX	4n	11	=san nicolas de la torre
+San Nicolás de los Agustinos	MX	19	20	=san nicolas de los agustinos
+San Nicolás de los Ranchos	MX	m	20	=san nicolas de los ranchos
+San Nicolás del Cármen	MX	19	13	=san nicolas del carmen
+San Nicolás el Chico	MX	1s	12	=san nicolas el chico
+San Nicolás el Oro	MX	7	13	=san nicolas el oro
+San Nicolás Galeana	MX	5m	22	=san nicolas galeana
+San Nicolás Guadalupe	MX	7	19	=san nicolas guadalupe
+San Nicolás Obispo	MX	1c	16	=san nicolas obispo
+Oxtotipac	MX	7	16	=san nicolas oxtotipac
+San Nicolás Parangueo	MX	19	13	=san nicolas parangueo
+San Nicolás Peralta	MX	7	18	=san nicolas peralta
+San Nicolás Quialana	MX	11	11	=san nicolas quialana
+San Nicolás Quialana	MX	11	11	=san nicolas quielac
+San Nicolás Solís	MX	7	11	=san nicolas solis
+San Nicolás Tecomatlán	MX	1s	15	=san nicolas tecomatlan
+San Nicolás Temascatío	MX	19	14	=san nicolas temascatio
+Tetelco	MX	kp	18	=san nicolas tetelco
+San Nicolás Tlazala	MX	7	18	=san nicolas tlazala
+San Nicolás Tolentino	MX	7	20	=san nicolas tolentino
+San Nicolás Tolentino	MX	m	16	=san nicolas tolentino
+San Nicolás Tolentino	MX	7	13	=san nicolas tolentino
+San Nicolás Zecalacoayan	MX	m	16	=san nicolas zecalacoayan
+San Nicolás Zoyapetlayoca	MX	m	17	=san nicolas zoyapetlayoca
+San Nicolò a Trebbia	IT	1e	21	=san nicolo
+San Nicolò	IT	2	16	=san nicolo
+San Nicolò	IT	2k	11	=san nicolo
+San Nicolò a Tordino	IT	61	19	=san nicolo a tordino
+San Nicolò a Trebbia	IT	1e	21	=san nicolo a trebbia
+San Nicolò d'Arcidano	IT	37	16	=san nicolo darcidano
+San Nicolò	IT	2k	11	=san nicolo di ricadi
+San Onofre	CO	o6	29	
+San Pa Tong	TH	ye	26	
+San Pablito	MX	m	17	
+San Pablo	CO	dx	28	
+San Pablo	US	6	27	
+San Pablo	CR	1a9	26	
+San Pablo	GT	mj	24	
+San Pablo	PH	1h	21	
+San Pablo	CO	cv	20	
+San Pablo	CL	p3	19	
+San Pablo	PE	gf	17	
+San Pablo	PH	6i	17	
+San Pablo	MX	55	13	
+San Pablo	BZ	vy	12	
+San Pablo Ahuatempa	MX	m	14	
+San Pablo Anicano	MX	m	14	
+San Pablo Atlazalpan	MX	7	23	
+San Pablo Atotonilco	MX	7	12	
+San Pablo Atzompa	MX	1l	12	
+San Pablo Autopan	MX	7	28	
+San Pablo de Borbur	CO	ak	20	
+San Pablo de las Tunas	MX	m	16	
+San Pablo de los Gallos	MX	7	13	
+San Pablo de los Remedios	MX	7	13	
+San Pablo de Pillao	PE	14w	12	
+San Pablo de Tiquina	BO	ep	17	
+San Pablo el Grande	MX	1s	11	
+San Pablo Etla	MX	11	17	
+San Pablo Guilá	MX	11	18	=san pablo guila
+San Pablo Huacano	MX	v	13	
+San Pablo Huantepec	MX	7	17	
+San Pablo Huitzo	MX	11	20	
+San Pablo Huixtepec	MX	11	22	
+San Pablo Ixayoc	MX	7	16	
+San Pablo Ixquitlán	MX	7	14	=san pablo ixquitlan
+San Pablo Jocopilas	GT	qt	26	
+San Pablo La Laguna	GT	rq	21	
+San Pablo Oztotepec	MX	kp	24	
+San Pablo Pejo	MX	19	12	
+San Pablo Pixtún	MX	bk	13	=san pablo pixtun
+San Pablo Tacachico	SV	153	16	
+San Pablo Tecalco	MX	7	19	
+San Pablo Tejalpa	MX	7	14	
+San Pablo Tolimán	MX	4n	17	=san pablo toliman
+San Pablo Viejo Abajo	PA	dy	20	
+San Pablo Villa de Mitla	MX	11	22	
+San Pablo Yaganiza	MX	11	12	
+San Pancrazio	IT	1e	14	
+San Pancrazio Salentino	IT	2u	22	
+San Paolo	IT	2u	27	
+San Paolo	IT	2	17	
+San Paolo	IT	4v	13	
+San Paolo Bel Sito	IT	17	17	
+San Paolo d'Argon	IT	2	18	=san paolo dargon
+San Paolo di Civitate	IT	2u	19	
+San Pascual	PH	1w	29	
+San Pascual	PH	22	20	
+San Pascual	PH	23	17	
+San Pascual	PH	1n	15	
+San Patricio	MX	1t	21	
+San Patricio	PH	1n	17	
+San Patricio	PY	18e	13	
+San Pedro	MX	80	31	
+San Pedro	AR	58	30	
+San Pedro	MX	80	29	
+San Pedro	CR	lb	28	
+San Pedro	AR	b9	27	
+San Pedro	BZ	11s	25	
+San Pedro	CO	o6	24	
+San Pedro	CO	7p	22	
+San Pedro	CO	gn	19	
+San Pedro	PH	1h	19	
+San Pedro	BO	ep	19	
+Jantetelco	MX	5m	19	=san pedro
+San Pedro	PH	4p	18	
+San Pedro	PH	3m	17	
+San Pedro	PH	43	16	
+San Pedro	BO	hf	16	
+San Pedro	PH	3z	16	
+San Pedro	PH	22	15	
+San Pedro	BZ	1l9	13	
+San Pedro	ES	36	12	
+San Pedro	MX	4n	12	
+San Pedro Abajo	MX	7	19	
+San Pedro Alcántara	ES	y	28	=san pedro alcantara
+San Pedro Amuzgos	MX	11	19	
+San Pedro Apartado	PH	2y	17	
+San Pedro Apatlaco	MX	5m	23	
+San Pedro Apóstol	MX	11	14	=san pedro apostol
+San Pedro Arriba	MX	7	20	
+San Pedro Arriba 3ra. Sección	MX	7	14	=san pedro arriba 3ra seccion
+San Pedro Atlapulco	MX	7	18	
+San Pedro Atmatla	MX	m	14	
+San Pedro Atocpan	MX	kp	21	
+San Pedro Atoyac	MX	11	16	
+San Pedro Ayampuc	GT	s7	31	
+San Pedro Benito Juárez	MX	m	16	=san pedro benito juarez
+San Pedro Buenavista	MX	v	21	
+San Pedro Cacahuatepec	MX	1l	12	
+San Pedro Cahro	MX	1c	24	
+San Pedro Cajonos	MX	11	13	
+San Pedro Carchá	GT	uz	25	=san pedro carcha
+San Pedro Chiautzingo	MX	7	16	
+San Pedro Chimay	MX	4t	12	
+San Pedro Cholula	MX	7	21	
+San Pedro	BZ	1l9	13	=san pedro columbia
+San Pedro Comitancillo	MX	11	19	
+San Pedro Coyutla	MX	l	12	
+San Pedro Cuayuca	MX	m	12	
+San Pedro Cuayuca	MX	m	12	=san pedro cuayuca de andrade
+San Pedro Cuitlapan	MX	1l	12	
+San Pedro de Atacama	CL	16p	22	
+San Pedro de Cajas	PE	lj	19	
+San Pedro de Coche	VE	15n	21	
+San Pedro de Copán	HN	k2	31	=san pedro de copan
+San Pedro de Guasayán	AR	px	15	=san pedro de guasayan
+San Pedro de Ibarra	MX	19	12	
+San Pedro de Jujuy	AR	qb	31	
+San Pedro de la Cueva	MX	6d	12	
+San Pedro de la Hortaliza (Ejido Almoloyán)	MX	7	15	=san pedro de la hortaliza ejido almoloyan
+San Pedro	MX	80	31	=san pedro de las colonias
+San Pedro de Lloc	PE	lv	24	
+San Pedro de los Baños	MX	7	23	=san pedro de los banos
+San Pedro de los Metates	MX	7	14	
+San Pedro de los Naranjos	MX	19	18	
+San Pedro de los Sauces	MX	1c	14	
+San Pedro de Muiños	ES	4b	14	=san pedro de muinos
+Sant Pere de Ribes	ES	2q	27	=san pedro de ribas
+San Pedro	BO	ep	19	=san pedro de tiquina
+San Pedro de Tutule	HN	ep	20	
+San Pedro de Urabá	CO	7p	28	=san pedro de uraba
+San Pedro de Ycuamandyyú	PY	ze	27	=san pedro de ycuamandyyu
+San Pedro del Paraná	PY	p0	19	=san pedro del parana
+San Pedro del Pinatar	ES	ad	26	
+San Pedro del Rincón	MX	7	12	=san pedro del rincon
+San Pedro del Rosal	MX	7	18	
+San Pedro Denxhi Centro	MX	7	12	
+San Pedro Ecatepec	MX	5k	12	
+San Pedro el Alto	MX	7	18	
+San Pedro el Alto	MX	7	15	
+San Pedro Guasave	MX	45	13	
+San Pedro Huamelula	MX	11	16	
+San Pedro Huaquilpan	MX	1s	18	
+San Pedro Huilotepec	MX	11	16	
+San Pedro Huitzapula Norte (Huitzapula Norte)	MX	1l	12	=san pedro huitzapula norte huitzapula norte
+San Pedro Huitzizilapan	MX	7	16	
+San Pedro Itzicán	MX	1t	19	=san pedro itzican
+San Pedro Itztla	MX	m	11	
+San Pedro Ixcatlán	MX	11	17	=san pedro ixcatlan
+San Pedro Ixtlahuaca	MX	11	16	
+San Pedro Jácuaro	MX	1c	14	=san pedro jacuaro
+San Pedro Jicayán	MX	11	19	=san pedro jicayan
+San Pédro Jocopilas	GT	pv	12	=san pedro jocopilas
+San Pedro Juchaltengo	MX	11	13	
+San Pedro la Joya	MX	m	14	
+San Pedro La Laguna	GT	rq	22	
+San Pedro Lagunillas	MX	7d	18	
+San Pedro las Playas	MX	1l	18	
+San Pedro Limón	MX	7	16	=san pedro limon
+San Pedro Los Baños	MX	7	23	=san pedro los banos
+Madera	MX	7m	25	=san pedro madera
+San Pedro Mártir	MX	11	13	=san pedro martin
+San Pedro Mártir	MX	4n	23	=san pedro martir
+San Pedro Mártir	MX	l	19	=san pedro martir
+San Pedro Mártir	MX	11	13	=san pedro martir
+San Pedro Masahuat	SV	ep	16	
+San Pedro Matamoros	MX	m	12	
+San Pedro Mixtepec Distrito Veintiséis	MX	11	18	=san pedro mixtepec distrito veintiseis
+San Pedro Muñoztla	MX	5k	17	=san pedro munoztla
+San Pedro Necta	GT	lt	18	
+San Pedro Nexapa	MX	7	18	
+San Pedro Nichtalucum	MX	v	14	
+San Pedro Nuevo	MX	6d	13	
+San Pedro Ocotepec	MX	11	12	
+San Pedro One	PH	1w	18	
+San Pedro Ozumacín	MX	11	14	=san pedro ozumacin
+San Pedro Petlacotla	MX	m	13	
+Ciudad Manuel Doblado	MX	19	25	=san pedro piedra gorda
+San Pedro Piedra Gorda	MX	55	22	
+San Pedro Pinula	GT	1e6	18	
+San Pedro Pochutla	MX	11	24	
+San Pedro Quiatoni	MX	11	17	
+San Pedro Nuevo	MX	6d	13	=san pedro rio mayo
+San Pedro Sacatepéquez	GT	mj	30	=san pedro sacatepequez
+San Pedro Sacatepéquez	GT	s7	25	=san pedro sacatepequez
+San Pedro Sochiápam	MX	11	15	=san pedro sochiapam
+San Pedro Sochiápam	MX	11	15	=san pedro sochiapan
+San Pedro Tapanatepec	MX	11	21	
+San Pedro Tarímbaro	MX	1c	12	=san pedro tarimbaro
+San Pedro Taviche	MX	11	12	
+San Pedro Tejalpa	MX	7	14	
+San Pedro Temamatla	MX	m	12	
+San Pedro Tenango	MX	19	17	
+San Pedro Tenango el Nuevo	MX	19	16	
+San Pedro Tenayac	MX	7	14	
+San Pedro Tepetitlán	MX	7	16	=san pedro tepetitlan
+San Pedro Tesistán	MX	1t	12	=san pedro tesistan
+San Pedro Tetitlán	MX	m	12	=san pedro tetitlan
+San Pedro Tlachichilco	MX	1s	14	
+San Pedro Tlacotepec	MX	5k	17	
+San Pedro Tlaltizapan	MX	7	23	
+San Pedro Tlanixco	MX	7	19	
+San Pedro Tlaolantongo	MX	m	11	
+San Pedro Tlapacoyan	MX	l	11	
+San Pedro Tlaquilpan	MX	1s	15	
+San Pedro Totolápam	MX	11	13	=san pedro totolapam
+San Pedro Totoltepec	MX	7	26	
+San Pedro Tulixtlahuaca	MX	11	14	
+San Pedro Tultepec	MX	7	23	
+San Pedro Xalcaltzinco	MX	5k	14	
+San Pedro Xalpa	MX	7	18	
+San Pedro Xochiteotla	MX	5k	15	
+San Pedro y San Pablo Ayutla	MX	11	16	
+San Pedro Yancuitlalpan	MX	m	16	
+San Pedro Zacachimalpa	MX	m	17	
+San Pedro Zacapa	HN	fm	22	
+San Pedro Zictepec	MX	7	19	
+San Pelayo	CO	m8	20	
+San Pellegrino Terme	IT	2	17	
+San Pier d'Isonzo	IT	53	13	=san pier disonzo
+San Pier Niceto	IT	1r	14	
+San Pierino	IT	29	14	
+San Piero a Sieve	IT	29	16	
+San Piero in Bagno	IT	1e	17	
+San Piero Patti	IT	1r	14	
+San Pietro	IT	17	16	
+San Pietro	IT	o	16	
+San Pietro a Maida	IT	2k	18	
+San Pietro al Natisone	IT	53	13	
+San Pietro al Tanagro	IT	17	12	
+San Pietro Apostolo	IT	2k	13	
+San Pietro Belvedere	IT	29	13	
+San Pietro Capofiume	IT	1e	14	
+San Pietro Clarenza	IT	1r	20	
+Supetar	HR	ck	18	=san pietro di brazza
+San Pietro di Feletto	IT	o	19	
+San Pietro di Morubio	IT	o	12	
+San Pietro in Cariano	IT	o	20	
+San Pietro in Casale	IT	1e	21	
+San Pietro in Gu	IT	o	16	
+San Pietro in Guarano	IT	2k	12	
+San Pietro in Lama	IT	2u	17	
+San Pietro In Vincoli	IT	1e	13	
+San Pietro in Volta	IT	o	12	
+San Pietro Mussolino	IT	o	11	
+San Pietro Val Lemina	IT	15	12	
+San Pietro Vernotico	IT	2u	23	
+San Pietro Viminario	IT	o	12	
+San Po Kong	HK	in	25	
+Sant Pol de Mar	ES	2q	19	=san pol de mar
+San Policarpio	PH	3m	19	
+San Policarpo	PH	3m	17	
+San Polo	IT	1e	17	
+San Polo	IT	1e	12	
+San Polo dei Cavalieri	IT	2h	14	
+San Polo d'Enza	IT	1e	18	=san polo denza
+San Polo di Piave	IT	o	16	
+San Possidonio	IT	1e	16	
+San Potito Sannitico	IT	17	12	
+San Potito Ultra	IT	17	11	
+San Prisco	IT	17	23	
+San Prospero	IT	1e	16	
+San Prospero	IT	1e	11	
+San Quintín	MX	91	18	=san quintin
+San Quintín	MX	v	14	=san quintin
+San Quirico	IT	o	12	
+Sant Quirze del Vallès	ES	2q	25	=san quirico de tarrasa
+San Quirico d'Orcia	IT	29	15	=san quirico dorcia
+San Quirino	IT	53	15	
+San Rafael	US	6	31	
+San Rafael	VE	o7	30	
+San Rafael	CR	lb	26	
+San Rafael	MX	7	26	
+San Rafael	CO	7p	24	
+San Rafael	CR	1a9	21	
+San Rafael	CL	mz	21	
+San Rafael	MX	l	21	
+San Rafael	PH	22	17	
+San Rafael	PH	1w	17	
+San Rafael	CR	oa	17	
+San Rafael	PH	1h	17	
+San Rafael	PH	22	16	
+San Rafael	PH	1n	16	
+San Rafael	PH	22	16	
+San Rafael	MX	97	15	
+San Rafael	MX	7m	15	
+San Rafael	PH	4p	15	
+San Rafael	MX	4n	14	
+San Rafael	MX	45	12	
+San Rafael	MX	1l	12	
+San Rafael	MX	4t	12	
+San Rafael Abajo	CR	lb	27	
+San Rafael Arriba	CR	lb	24	
+San Rafael Calería	MX	l	15	=san rafael caleria
+San Rafael de Onoto	VE	15q	26	
+San Rafael del Norte	NI	1ae	20	
+San Rafael del Sur	NI	12s	28	
+San Rafael del Yuma	DO	1j5	19	
+San Rafael Ixtapalucan	MX	m	18	
+San Rafael La Independencia	GT	lt	12	
+San Rafael Las Flores	GT	w5	17	
+San Rafael Oriente	SV	10z	25	
+San Rafael Petzal	GT	lt	14	
+San Rafael Pie de la Cuesta	GT	mj	19	
+San Rafael Río Seco	MX	l	13	=san rafael rio seco
+San Rafael Tecario	MX	1c	11	
+San Rafael Tenanyecac	MX	5k	16	
+San Rafael Tepatlaxco	MX	5k	14	
+San Rafael Tlanalapan	MX	m	24	
+San Rafael Zaragoza	MX	5m	12	
+San Raffaele Cimena	IT	15	16	
+San Raimundo	GT	s7	22	
+San Ramon	US	6	32	
+San Ramón	PE	lj	24	=san ramon
+San Ramón	CR	oa	22	=san ramon
+San Ramón	UY	k1	20	=san ramon
+San Ramón	BO	11t	18	=san ramon
+San Ramon	PH	bp	18	
+San Ramon	PH	22	17	
+San Ramón	NI	18b	17	=san ramon
+San Ramon	PH	22	15	
+San Ramón de la Nueva Orán	AR	dd	32	=san ramon de la nueva oran
+San Raymundo Jalpan	MX	11	15	=san raymundo jalpam
+San Raymundo Jalpan	MX	11	15	
+San Remigio	PH	23	17	
+San Remigio	PH	4p	15	
+San Remo	AU	4w	12	
+San Ricardo	PH	1n	15	
+San Rocco	IT	29	18	
+San Rocco	IT	15	12	
+San Rocco al Porto	IT	2	16	
+San Román	ES	4b	14	=san roman
+San Roman Village	BZ	w8	15	
+San Romano	IT	29	12	
+San Romano in Garfagnana	IT	29	13	
+San Roque	ES	y	27	
+San Roque	AR	hq	22	
+San Roque	CO	7p	20	
+San Roque	MX	19	19	
+San Roque	PH	1n	19	
+San Roque	PH	22	18	
+San Roque	PH	3m	16	
+San Roque	PH	23	16	
+San Roque	PH	22	15	
+San Roque	PH	1n	15	
+San Roque	PH	23	15	
+San Roque	MX	11	13	
+San Roque	MX	7	12	
+San Roque Dau First	PH	1n	22	
+San Roque de Montes	MX	19	14	
+San Roque de Torres	MX	19	13	
+San Saba	US	9	17	
+San Salvador	AR	cp	24	
+Atoyatempan	MX	m	21	=san salvador
+San Salvador	PH	1h	16	
+San Salvador	MX	1s	12	
+San Salvador Atenco	MX	7	25	
+San Salvador Cuauhtenco	MX	kp	24	
+San Salvador El Seco	MX	m	25	
+San Salvador el Verde	MX	m	17	
+San Salvador (Naranjillo)	MX	m	15	=san salvador naranjillo
+San Salvador Tizatlalli	MX	7	31	
+San Salvador Torrecillas	MX	19	13	
+San Salvatore	IT	77	18	
+San Salvatore Monferrato	IT	15	17	
+San Salvatore Telesino	IT	17	15	
+San Salvo	IT	61	25	
+San Salvo Marina	IT	61	14	
+San Sebastián	GT	15t	28	=san sebastian
+San Sebastián	PR	25w	27	=san sebastian
+San Sebastián	HN	nd	22	=san sebastian
+San Sebastián	SV	1wn	21	=san sebastian
+San Sebastián	MX	7	19	=san sebastian
+San Sebastián	MX	m	18	=san sebastian
+San Sebastian	PH	2y	16	
+San Sebastián	MX	1c	15	=san sebastian
+San Sebastian	PH	22	15	
+San Sebastian	PH	3m	14	
+San Sebastián	MX	7	14	=san sebastian
+San Sebastián	MX	7	14	=san sebastian
+San Sebastián	HN	ih	13	=san sebastian
+San Sebastián	MX	l	12	=san sebastian
+San Sebastián Abasolo	MX	11	14	=san sebastian abasolo
+San Sebastián Alcomunga	MX	m	14	=san sebastian alcomunga
+San Sebastián Buenos Aires	MX	7	16	=san sebastian buenos aires
+San Sebastián Coatlán	MX	11	13	=san sebastian coatlan
+San Sebastián de Aparicio	MX	m	20	=san sebastian de aparicio
+San Sebastián de la Gomera	ES	8f	21	=san sebastian de la gomera
+San Sebastián de las Barrancas Sur	MX	4n	12	=san sebastian de las barrancas
+San Sebastián de las Barrancas Sur	MX	4n	12	=san sebastian de las barrancas sur
+San Sebastián de los Reyes	ES	70	32	=san sebastian de los reyes
+San Sebastián de Mariquita	CO	dk	29	=san sebastian de mariquita
+San Sebastián del Salitre	MX	19	14	=san sebastian de salitre
+San Sebastián de Yalí	NI	1ae	19	=san sebastian de yali
+San Sebastián del Monte	MX	11	13	=san sebastian del monte
+San Sebastián del Salitre	MX	19	14	=san sebastian del salitre
+San Sebastián Etla	MX	11	14	=san sebastian etla
+San Sebastián [Fraccionamiento]	MX	9a	14	=san sebastian fraccionamiento
+San Sebastián Huehuetenango	GT	lt	13	=san sebastian huehuetenango
+San Sebastián Nicananduta	MX	11	13	=san sebastian nicanandula
+San Sebastián Nicananduta	MX	11	13	=san sebastian nicananduta
+San Sebastián Río Hondo	MX	11	11	=san sebastian rio hondo
+Saint-Sébastien-sur-Loire	FR	t	27	=san sebastian sobre loira
+San Sebastián Teitipac	MX	11	15	=san sebastian teitipac
+San Sebastián Tenochtitlán	MX	1s	15	=san sebastian tenochtitlan
+San Sebastián Teteles	MX	m	15	=san sebastian teteles
+San Sebastián Tutla	MX	11	18	=san sebastian tutla
+San Sebastián Xolalpa	MX	7	19	=san sebastian xolalpa
+San Sebastiano	IT	2	26	
+San Sebastiano al Vesuvio	IT	17	22	
+San Sebastián	PR	25w	27	=san sebastiao
+San Secondo	IT	8p	12	
+San Secondo di Pinerolo	IT	15	13	
+San Secondo Parmense	IT	1e	18	
+San Severino Marche	IT	4r	21	
+San Severo	IT	2u	30	
+San Simeón Xipetzingo	MX	5k	16	=san simeon xipetzingo
+San Simon	PH	1n	27	
+Yehualtepec	MX	m	21	=san simon
+San Simón	MX	m	19	=san simon
+San Simón	VE	tr	16	=san simon
+San Simón	MX	3w	12	=san simon
+San Simón Almolongas	MX	11	13	=san simon almolongas
+San Simón Atzitzintla	MX	m	17	=san simon atzitzintla
+San Simón de Guerrero	MX	7	12	=san simon de guerrero
+San Simón de la Laguna	MX	7	19	=san simon de la laguna
+San Simón el Alto	MX	7	16	=san simon el alto
+San Simón Tlatlahuquitepec	MX	5k	16	=san simon tlatlahuquitepec
+San Simonito	MX	7	14	
+San Siro	IT	2	14	
+San Sosti	IT	2k	12	
+San Sperate	IT	37	20	
+San Stino di Livenza	IT	o	20	
+San Tadeo	MX	9a	13	
+San Tammaro	IT	17	19	
+San Tan Valley	US	4h	32	
+San Teodoro	PH	3z	19	
+San Teodoro	IT	37	14	
+San Teodoro	IT	1r	13	
+San Terenziano	IT	8p	12	
+San Terenzo	IT	77	12	
+San Timoteo	VE	o7	33	
+San Tin	HK	xz	25	
+San Tin	HK	ol	24	
+San Tommaso Tre Archi	IT	4r	14	
+San Valentino	IT	53	17	
+San Valentino in Abruzzo Citeriore	IT	61	11	
+San Valentino Torio	IT	17	22	
+San Venanzio	IT	1e	13	
+San Vendemiano	IT	o	21	
+San Vendemiano-Fossamerlo	IT	o	20	=san vendemiano fossamerlo
+San Vero Milis	IT	37	14	
+San Vicent del Raspeig	ES	2t	30	
+San Vicente	AR	58	33	
+San Vicente	SV	1wn	33	
+San Vicente	AR	b9	28	
+San Vicente	CR	lb	28	
+San Vicente	AR	b9	27	
+San Vicente	CO	7p	26	
+San Vicente	PH	1n	24	
+San Vicente	MX	7d	24	
+San Vicente	PH	1n	20	
+San Vicente	PH	1n	20	
+San Vicente	MX	7d	18	
+San Vicente	PH	3z	18	
+San Vicente	PH	22	18	
+San Vicente	MX	91	18	
+San Vicente	PH	22	18	
+San Vicente	PH	22	17	
+San Vicente	PH	43	17	
+San Vicente	PH	3v	17	
+San Vicente	PH	1w	16	
+San Vicente	PH	22	16	
+San Vicente	PH	22	16	
+San Vicente	PH	3m	15	
+San Vicente	PH	22	15	
+San Vicente	PH	3u	15	
+San Vicente	PH	3m	15	
+San Vicente	PH	22	14	
+San Vicente	MX	1l	14	
+San Vicente	MX	19	13	
+San Vicente	MX	1t	11	
+San Vicente	MX	1t	11	
+San Vicente Boquerón	MX	m	16	=san vicente boqueron
+San Vicente (Calpulalpan Tercera Manzana)	MX	7	12	=san vicente calpulalpan tercera manzana
+San Vicente Centenario	HN	fm	17	
+San Vicente Chimalhuacán	MX	7	16	=san vicente chimalhuacan
+San Vicente Coatlán	MX	11	18	=san vicente coatlan
+San Vicente Coyotepec	MX	m	12	
+San Vicente de Cañete	PE	jl	26	=san vicente de canete
+Sant Vicenç de Castellet	ES	2q	21	=san vicente de castellet
+San Vicente de Chucurí	CO	ey	24	=san vicente de chucuri
+San Vicente de Flores	MX	19	11	
+San Vicente de Juárez	MX	5m	13	=san vicente de juarez
+San Vicente de la Barquera	ES	f6	18	
+San Vicente	MX	1t	11	=san vicente de la labor vieja
+San Vicente de la Sonsierra	ES	j8	12	
+Sant Vicenç de Montalt	ES	2q	20	=san vicente de mont alt
+San Vicente de Moravia	CR	lb	28	
+San Vicente de Tagua Tagua	CL	mh	29	
+San Vicent del Raspeig	ES	2t	30	=san vicente del raspeig
+San Vicente el Alto	MX	4n	13	
+San Vicente Ferrer	MX	4n	15	
+San Vicente la Mesilla	MX	v	16	
+San Vicente Lachixío	MX	11	13	=san vicente lachixio
+Santa María Lachixío	MX	11	11	=san vicente lachixlo
+San Vicente Pacaya	GT	yl	21	
+San Vicente Palapa	MX	1l	12	
+San Vicente Piñas	MX	11	11	=san vicente pinas
+San Vicente Tancuayalab	MX	4u	21	
+San Vicente Zoyatlán	MX	1l	14	=san vicente zoyatlan
+San Victor	BZ	s5	11	
+San Víctor Arriba	DO	17h	19	=san victor arriba
+San Vigilio	IT	2	17	
+San Vigilio	IT	4v	13	
+San Vincente	PH	1n	16	
+San Vincenzo	IT	29	20	
+San Vincenzo	IT	1e	14	
+San Vitaliano	IT	17	20	
+San Vito	CR	w1	18	
+San Vito	IT	37	17	
+San Vito	IT	o	13	
+San Vito	IT	o	13	
+San Vito	IT	1e	11	
+San Vito	IT	o	11	
+San Vito al Mantico	IT	o	13	
+San Vito al Tagliamento	IT	53	23	
+San Vito al Torre	IT	53	11	
+San Vito-Cerreto	IT	29	12	=san vito cerreto
+San Vito Chietino	IT	61	14	
+San Vito dei Normanni	IT	2u	25	
+San Vito	IT	o	13	=san vito di cadore
+San Vito di Leguzzano	IT	o	17	
+San Vito Lo Capo	IT	1r	16	
+San Vito Romano	IT	2h	17	
+San Vito Sullo Ionio	IT	2k	13	
+San Vittore	IT	2	13	
+San Vittore Olona	IT	2	21	
+Saint-Yrieix-sur-Charente	FR	a	20	=san yrieix sobre charenta
+San Ysidro	US	69	15	
+San Zeno	IT	o	11	
+San Zeno di Montagna	IT	o	12	
+San Zeno Naviglio	IT	2	18	
+San Zeno-San Giuseppe	IT	o	22	=san zeno san giuseppe
+San Zenón	CO	md	21	=san zenon
+San Zenone al Lambro	IT	2	17	
+San Zenone degli Ezzelini	IT	o	20	
+Saña	PE	nv	29	=sana
+Sanaba	CI	95	13	
+Sanābis	BH	1oj	20	=sanabis
+Sanad	RS	4e	13	
+Sanagōchi	JP	ml	14	=sanagochi
+Sanahcat	MX	4t	13	
+Sanalona	MX	45	11	
+Sanana	ID	15l	28	
+Sānand	IN	21	33	=sanand
+Sânandrei	RO	7w	20	=sanandrei
+Sananduva	BR	18	24	
+Sananférédougou	CI	95	11	=sananferedougou
+Sanankoro	CI	3b	17	
+Sananwélé	CI	2c	13	=sananwele
+Sanarate	GT	17f	25	
+Sanare	VE	181	29	
+Sanarica	IT	2u	12	
+Sanary-sur-Mer	FR	1m	25	=sanary sur mer
+Qubadlı	AZ	2ja	24	=sanasar
+Sanaswadi	IN	w	23	
+Santa Lucía	MX	7	17	=sanata lucia
+Sanatoga	US	5	21	
+Sanaur	IN	z	26	
+Sanāwad	IN	1b	28	=sanawad
+Sanba	CN	i	22	
+Sanborn	US	c	13	
+Sanborn	US	34	13	
+Sanbornton	US	5e	16	
+Sanbornville	US	5e	11	
+Sancang	CN	20	23	
+Sancé	FR	1j	14	=sance
+Sâncel	RO	90	17	=sancel
+Sancerre	FR	1d	14	
+Sancey-le-Grand	FR	1j	11	=sancey le grand
+Sancha	CN	20	15	
+Sanchaba	GM	er	26	
+Sanchahe	CN	96	14	
+Sanchakou	CN	7f	16	
+Sanchazi	CN	eo	31	
+Sánchez	DO	1wi	23	=sanchez
+Sánchez	MX	4u	11	=sanchez
+Sanchez-Mira	PH	43	27	=sanchez mira
+Sānchi	IN	1b	21	=sanchi
+Sānchor	IN	2m	28	=sanchor
+Sanchuan	CN	76	30	
+Sanchursk	RU	by	19	
+Sanclerlândia	BR	3j	21	=sanclerlandia
+Sancoale	IN	ar	26	
+Sancoins	FR	1d	17	
+Sâncrai	RO	al	11	=sancrai
+Sâncrai	RO	90	11	=sancrai
+Sâncrăieni	RO	al	21	=sancraieni
+Sâncraiu	RO	9g	15	=sancraiu
+Sâncraiu de Mureş	RO	7q	21	=sancraiu de mures
+Sanctorum	MX	m	27	
+Sanctórum	MX	5k	19	=sanctorum
+Sanctuary Point	AU	2j	20	
+Sand	DE	1	17	
+Sand	NO	jw	13	
+Sand	FR	e	12	
+Sand Bluff	KY		18	
+Sand Hill	US	5	15	
+Sand Hill	BZ	11s	15	
+Campo Tures	IT	4v	14	=sand in taufers
+Sand Lake	US	1k	13	
+Sand Point	US	bi	12	
+Sand Springs	US	3k	25	
+Ṣandala	IL	6b	13	=sandala
+Sandalfoot Cove	US	k	24	
+Sandane	NO	el	16	
+Sandanski	BG	r0	27	
+Sandaohezi	CN	5j	31	
+Sandaoling Lutiankuang Wuqi Nongchang	CN	5j	27	
+Sandared	SE	6w	16	
+Sandarne	SE	li	13	
+Sandata	RU	86	18	
+Žandov	CZ	dt	14	=sandau
+Sandau	DE	2b	11	
+Sandayong Sur	PH	23	17	
+Sandbach	GB	0	25	
+Sandbank	GB	16	13	
+Sandberg	DE	1	16	
+Sanddrif	ZA	6t	18	
+Sande	DE	j	22	
+Sande	PT	b0	21	
+Sande	NO	sq	14	
+Sandefjord	NO	sq	32	
+Sandégué	CI	3c	17	=sandegue
+Sandékou	CI	2x	13	=sandekou
+Sandersdorf	DE	2b	20	
+Sandersleben	DE	2b	15	
+Sanderstead	GB	0	23	
+Sandersville	US	25	20	
+Sandesneben	DE	1x	13	
+Sandford	GB	0	15	
+Sandford	AU	fx	14	
+Sandgerði	IS	1g6	13	=sandgerdi
+Sandhausen	DE	8	24	
+Sand Hill	BZ	11s	15	=sandhill
+Sandhurst	GB	0	25	
+Sāndi	IN	13	26	=sandi
+Sandia	PE	lp	17	
+Sandia Heights	US	69	17	
+Sandia Knolls	US	69	12	
+Sandiat Centro	PH	43	19	
+Sandigliano	IT	15	13	
+Sandıklı	TR	go	30	=sandikli
+Sandıklı	TR	a9	17	=sandikli
+Sandīla	IN	13	30	=sandila
+Sandillon	FR	1d	17	
+Sandim	PT	5y	20	
+Sandnes	NO	jw	33	
+Sandnessjøen	NO	lm	20	=sandnessjoen
+Sandolândia	BR	6y	17	=sandolandia
+Sandolot	PH	23	17	
+Sandomierz	PL	ay	27	
+Sândominic	RO	al	21	=sandominic
+Sandoná	CO	cv	23	=sandona
+Sandonokaha	CI	2c	12	
+Sándorfalva	HU	i7	21	=sandorfalva
+Sandougou	CI	2i	12	
+Sandougou Soba	CI	10	15	
+Sandoval	US	n	12	
+Sandovalina	BR	u	17	
+Sandovo	RU	d6	17	
+Sandown	GB	0	25	
+Sandown	US	5e	19	
+Sandpoint	US	9j	22	
+Sandrà	IT	o	15	=sandra
+Sandrégué	CI	2c	14	=sandregue
+Sandridge	GB	0	13	
+Sandrigo	IT	o	20	
+Sands Point	US	c	16	
+Sandsli	NO	el	11	
+Sandstedt	DE	j	14	
+Sandston	US	2f	21	
+Sandstone	US	2a	16	
+Sandsund	FI	oj	14	
+Sandu	CN	k3	32	
+Sănduleni	RO	65	19	=sanduleni
+Sănduleşti	RO	9g	15	=sandulesti
+Sandūr	IN	26	28	=sandur
+Sandusky	US	r	27	
+Sandusky	US	1k	17	
+Sandviken	SE	li	27	
+Sandweiler	LU	p4	15	
+Sandwich	US	n	21	
+Sandwich	GB	0	19	
+Sandwich	US	1g	16	
+Sandwich	US	5e	13	
+Sandwick	GB	16	12	
+Sandwīp	BD	ge	30	=sandwip
+Sandy	US	5i	32	
+Sandy	GB	0	23	
+Sandy	US	47	22	
+Sandy	US	5	13	
+Sandy Bay	JM	1in	18	
+Sandy Bay	HN	1d5	11	
+Sandy Beach	AU	2j	15	
+Sandy Ground	MF		17	
+Sandy Hill	CA	2g	23	
+Sandy Point Town	KN	2jw	20	
+Sandy Valley	US	cw	14	
+Sandyford	IE	51	26	
+Sandymount	IE	51	21	
+Sandys Parish	BM	2ko	21	
+Sane	MM	w2	19	
+Sané-Gazé	CI	32	19	=sane gaze
+Sanégourifla	CI	1u	20	=sanegourifla
+Sānehwāl	IN	z	26	=sanehwal
+Sanem	LU	oe	15	
+Sanfins	PT	c9	14	
+Sanford	US	k	31	
+Sanford	US	1i	28	
+Sanford	US	3f	26	
+Sanfrè	IT	15	15	=sanfre
+Sanfront	IT	15	12	
+Sang-e Chārak	AF	1c1	24	=sang e charak
+Sang-e Tajan	IR	64	15	=sang e tajan
+Sang Tarāshān	IR	64	14	=sang tarashan
+Sằng Uỷ	VN	11x	14	=sang uy
+Sanga	MZ	1bb	18	
+Sanga-Sanga	PH	5f	19	=sanga sanga
+Sangabilé	CI	3c	12	=sangabile
+Sangāchīn	IR	8n	15	=sangachin
+Sangalhos	PT	c9	18	
+Sangali	PH	6i	24	
+Sangalkam	SN	ws	23	
+Sangam	IN	6n	14	
+Sangamner	IN	w	31	
+Sangān	IR	7k	23	=sangan
+Sangana	CI	3b	11	
+Sangano	IT	15	17	
+Sangão	BR	2n	23	=sangao
+Sangar	IR	8n	23	
+Sangar	RU	ce	18	
+Sangarébougou	ML	uc	29	=sangarebougou
+Sangāreddi	IN	57	32	=sangareddi
+Sangarédi	GN	v5	30	=sangaredi
+Sangaree	US	3i	21	
+Sangariā	IN	2m	28	=sangaria
+Sāngaria	IN	2m	26	=sangaria
+Sangat	PH	23	18	
+Sangat Kalān	IN	z	16	=sangat kalan
+Sangatte	FR	b	18	
+Sangau ?E?	IN	lk	12	=sangau e
+Sangay	PH	3v	17	
+Sangba	CN	20	17	
+Sanxenxo	ES	4b	25	=sangenjo
+Sângeorgiu de Mureş	RO	7q	22	=sangeorgiu de mures
+Sângeorgiu de Pădure	RO	7q	19	=sangeorgiu de padure
+Sângeorz-Băi	RO	ap	22	=sangeorz bai
+Sanger	US	6	26	
+Sanger	US	9	21	
+Sânger	RO	7q	13	=sanger
+Sangerhausen	DE	2b	26	
+Sângeru	RO	5d	20	=sangeru
+Sangerville	US	3f	12	
+Sanghan	PH	6m	15	
+Sanghar	PK	72	32	
+Sangiano	IT	2	13	
+Sangīn	AF	1e4	24	=sangin
+Sangkae	KH	1bo	14	
+Sangkae Pir	KH	1bo	14	
+Sangkapura	ID	b2	30	
+Sangke	CN	20	20	
+Sangkhla Buri	TH	yu	23	
+Sangkhom	TH	1jv	18	
+Sangmélima	CM	xt	32	=sangmelima
+Sangmeshwār	IN	w	22	=sangmeshwar
+Sangmu	CN	96	11	
+Sangod	IN	2m	26	
+Sāngola	IN	w	28	=sangola
+Sangolquí	EC	1fr	19	=sangolqui
+Sangonera la Verde	ES	ad	22	
+Sangouiné	CI	10	22	=sangouine
+Sangowāl	IN	z	16	=sangowal
+Sangramnagar	IN	w	20	
+Sangrāmpur	IN	3r	20	=sangrampur
+Sangre Grande	TT	2kp	28	
+Sangrobo	CI	2x	12	
+Sangrūr	IN	z	32	=sangrur
+Sangsŏng-ni	KP	zi	22	=sangsong ni
+Sanguéhi	CI	3c	14	=sanguehi
+Sanguem	IN	ar	20	
+Sangüesa/Zangoza	ES	c0	19	=sanguesa
+Sangüesa/Zangoza	ES	c0	19	=sanguesa zangoza
+Sanguéya	GN	v5	21	=sangueya
+Sanguinari	CI	3c	12	
+Sanguinet	FR	a	15	
+Sanguinetto	IT	o	17	
+Sanguita	CI	3c	13	
+Sangvi	IN	1b	19	
+Sangyoung	MM	38	32	
+Sangzhe	CN	i	27	
+Sangzi	CN	7f	18	
+Sanhala	CI	2c	17	
+Sanhara	CI	2c	13	
+Sanharó	BR	52	25	=sanharo
+Sanhe	CN	i	25	
+Sanhe	CN	20	23	
+Sanhe	CN	i	23	
+Sanheba	CN	20	19	
+Sanhirou	CI	10	13	
+Saignon	FR	1m	11	=sanhon
+Sanhoukro	CI	3h	21	
+Sanhouti	CI	2x	12	
+Sanhui	CN	i	30	
+Sanhuikou	CN	i	23	
+Sanibel	US	k	20	
+Sanica	BA	5p	19	
+Sanikiluaq	CA	um	11	
+Notre-Dame-de-Sanilhac	FR	a	16	=sanilhac
+Sâniob	RO	6q	14	=saniob
+Sanislău	RO	9t	20	=sanislau
+Sanivārapupeta	IN	3d	21	=sanivarapupeta
+Sanivārsante	IN	26	18	=sanivarsante
+Sanjali	IN	21	19	
+Sanjan	IN	21	24	
+Sanjeli	IN	21	21	
+Sanji	KR	14z	21	
+Sanjian	CN	i	22	
+Sanjiang	CN	i	29	
+Sanjianzai	CN	4i	26	
+Sanjiao	CN	i	29	
+Sanjiao	CN	i	28	
+Sanjiaocheng	CN	ly	23	
+Sanjō	JP	h2	34	=sanjo
+San Juan de las Huertas	MX	7	23	=sanjuan
+Sanjūkyūsen	JP	59	15	=sanjukyusen
+Sanjwal	PK	z	22	
+Sanka	PL	28	12	
+Sankadiokro	CI	3h	23	
+Sankagiri	IN	4	27	
+Sankanan	PH	3u	16	
+Sankaramanallur	IN	4	22	
+Sankarankovil	IN	4	30	
+Sankarapatti	IN	4	27	
+Sankaraperi	IN	4	25	
+Sankarnagar	IN	4	20	
+Sankasho	JP	mf	17	
+Sankelmark	DE	1x	12	
+Sankeshu	CN	96	29	
+Sankeshwar	IN	26	28	
+Sankheda	IN	21	23	
+Sankhvāst	IR	sj	14	=sankhvast
+Sankhwāli	IN	2m	16	=sankhwali
+Sānkrāil	IN	4f	27	=sankrail
+Sankt Aegyd am Neuwalde	AT	2o	14	
+Sankt Andrä	AT	cg	12	=sankt andra
+Sankt Andrä am Zicksee	AT	9m	13	=sankt andra am zicksee
+Sankt Andrä vor dem Hagenthale	AT	2o	14	=sankt andra vor dem hagenthale
+Sankt Andreasberg	DE	j	14	
+Sankt Antoni	CH	fp	14	
+Sankt Augustin	DE	1a	30	
+Šentjernej	SI	2h4	17	=sankt bartlma
+Sankt Blasien	DE	8	18	
+Sankt Egidien	DE	1f	17	
+Sankt Englmar	DE	1	13	
+Sankt Florian	AT	4l	17	
+Sankt Gallenkappel	CH	br	14	
+Sankt Gallenkirch	AT	c7	13	
+Sankt Gangloff	DE	2l	12	
+Ják	HU	rv	15	=sankt georgen
+Sankt Georgen am Ybbsfelde	AT	2o	12	
+Sankt Georgen an der Gusen	AT	4l	17	
+Sankt Georgen bei Salzburg	AT	8c	16	
+Sankt Georgen im Attergau	AT	4l	16	
+Sankt Gilgen	AT	8c	12	
+Sankt Goar	DE	q	16	
+Sankt Goarshausen	DE	q	13	
+Szentgotthárd	HU	rv	21	=sankt gotthard
+Saint-Imier	CH	5z	19	=sankt immer
+Sankt Ingbert	DE	dj	28	
+Pilisszentiván	HU	6r	18	=sankt iwan
+Sankt Jakob-Breitenau	AT	5r	12	=sankt jakob breitenau
+Sankt Johann	DE	8	19	
+Sankt Johann im Pongau	AT	8c	18	
+Sankt Johann in Tirol	AT	5b	22	
+Sankt Julian	DE	q	12	
+Sankt Katharinen	DE	q	17	
+Sankt Kathrein am Offenegg	AT	5r	11	
+Sankt Kilian	DE	2l	17	
+Sankt Lambrecht	AT	5r	12	
+Sankt Leon-Rot	DE	8	23	=sankt leon rot
+Sankt Leonhard	AT	cg	14	
+Sankt Leonhard	AT	8c	11	
+Sankt Leonhard am Forst	AT	2o	13	
+Sankt Leonhard am Wonneberg	DE	1	13	
+San Leonardo in Passiria	IT	4v	13	=sankt leonhard in passeier
+Lenart v Slovenskih Goricah	SI	2g9	21	=sankt leonhard in windischbuheln
+Sankt Lorenz	AT	4l	13	
+San Lorenzo di Sebato	IT	4v	12	=sankt lorenzen
+Sankt Lorenzen im Mürztal	AT	5r	15	=sankt lorenzen im murztal
+Sankt Marein im Mürztal	AT	5r	13	=sankt marein im murztal
+Sankt Margarethen	DE	1x	11	
+Sankt Margarethen an der Raab	AT	5r	12	
+Sankt Margarethen im Burgenland	AT	9m	16	
+Sankt Märgen	DE	8	14	=sankt margen
+Sankt Margrethen	CH	br	19	
+Sankt Marien	AT	4l	13	
+Šmartno pri Litiji	SI	2h9	17	=sankt martin
+Sankt Martin	DE	q	14	
+St. Martin of Tennengebirge	AT	8c	11	=sankt martin am tennengebirge
+Sankt Martin am Ybbsfelde	AT	2o	11	
+Sankt Martin im Mühlkreis	AT	4l	12	=sankt martin im muhlkreis
+San Martino in Passiria	IT	4v	14	=sankt martin in passeier
+Pannonhalma	HU	g0	19	=sankt martinsberg
+San Michele	IT	4v	20	=sankt michael
+Sankt Michael im Lungau	AT	8c	14	
+Sankt Michaelisdonn	DE	1x	17	
+Sankt Niklaus	CH	cz	15	
+Ostojićevo	RS	4e	17	=sankt nikolaus an der theiss
+Sankt Oswald bei Freistadt	AT	4l	13	
+Sankt Pantaleon	AT	2o	14	
+Sankt Paul im Lavanttal	AT	cg	17	
+Sankt Peter	DE	8	15	
+Sankt Peter-Freienstein	AT	5r	11	=sankt peter freienstein
+Sankt Peter in der Au Markt	AT	2o	14	
+Sankt Peter-Ording	DE	1x	18	=sankt peter ording
+Sankt Peterzell	CH	br	12	
+Sankt Pölten	AT	2o	30	=sankt polten
+Sankt Ruprecht an der Raab	AT	5r	12	
+Sankt Sebastian	DE	q	15	
+Sankt Stefan	AT	cg	14	
+Sankt Stefan	AT	cg	14	=sankt stefan im lavanttal
+Sankt Stefan im Rosental	AT	5r	18	
+Sankt Stefan ob Leoben	AT	5r	11	
+Sankt Stephan	CH	5z	12	
+Sankt Ulrich am Pillersee	AT	5b	14	
+Sankt Ulrich bei Steyr	AT	4l	13	
+Sankt Valentin	AT	2o	22	
+Sankt Veit an der Glan	AT	cg	23	
+Sankt Veit im Pongau	AT	8c	17	
+San Vigilio	IT	4v	13	=sankt vigil
+Saint-Vith	BE	g	22	=sankt vith
+Sankt Wendel	DE	dj	27	
+Sankt Wolfgang	DE	1	18	
+Sankt Wolfgang im Salzkammergut	AT	4l	16	
+Jánossomorja	HU	g0	20	=sanktjohann
+Sankwia	GM	sh	14	
+Sanlibo	PH	2y	16	
+Sanlo	CI	3c	14	
+Sanlúcar de Barrameda	ES	y	31	=sanlucar de barrameda
+Sanlúcar la Mayor	ES	y	23	=sanlucar la mayor
+Sanluri	IT	37	21	
+Sânmărghita	RO	9g	11	=sanmarghita
+Sânmartin	RO	al	19	=sanmartin
+Sânmartin	RO	6q	17	=sanmartin
+Sânmartin	RO	8e	14	=sanmartin
+Sânmărtin	RO	9g	14	=sanmartin
+Sanmiao	CN	i	28	
+Sânmihaiu Almaşului	RO	bl	15	=sanmihaiu almasului
+Sânmihaiu Român	RO	7w	19	=sanmihaiu roman
+Sanmu	JP	bo	31	
+Sann	PK	72	21	
+Sannat	MT	2kq	17	
+Sannazzaro de' Burgondi	IT	2	19	=sannazzaro de burgondi
+Sannerville	FR	12	13	
+Sannicandro di Bari	IT	2u	22	
+Sânnicoară	RO	9g	12	=sannicoara
+Sannicola	IT	2u	19	
+Sânnicolau Mare	RO	7w	24	=sannicolau mare
+Sânnicolau Român	RO	6q	12	=sannicolau roman
+Sannieshof	ZA	e2	23	
+Sanniki	PL	3t	14	
+Sannikovo	RU	7g	16	
+Sanniquellie	LR	1fb	29	
+Sannīryā	PS	2d	16	=sannirya
+Sannohe	JP	gq	22	
+Sannois	FR	p	27	
+Sanogobra-Mafélé	CI	95	12	=sanogobra mafele
+Sanok	PL	3l	30	
+Šanov	CZ	46	12	=sanov
+Sanpara	IN	3x	18	
+Sânpaul	RO	7q	19	=sanpaul
+Sânpaul	RO	9g	16	=sanpaul
+Sânpetru	RO	c3	25	=sanpetru
+Sânpetru de Câmpie	RO	7q	12	=sanpetru de campie
+Sânpetru German	RO	8e	14	=sanpetru german
+Sânpetru Mare	RO	7w	20	=sanpetru mare
+Sanqaçal	AZ	ky	18	=sanqacal
+Sanqu	CN	i	27	
+Sanquan	CN	i	24	
+Sanquelim	IN	ar	23	
+Sanquhar	GB	16	14	
+Sānrha	IN	3a	23	=sanrha
+Sānri	IN	3r	20	=sanri
+Sans Souci	US	3i	21	
+Sansac-de-Marmiesse	FR	3	12	=sansac de marmiesse
+Mango	TG	1kp	28	=sansanne mango
+Sansare	GT	17f	18	
+Sansari	IN	w	19	
+Sansarpur	IN	z	18	
+Sansepolcro	IT	29	23	
+Sansha	CN	k3	13	
+Sansheng	CN	i	25	
+Sansikhara	IN	3r	18	
+Sânsimion	RO	al	18	=sansimion
+Sanski Most	BA	5p	23	
+Sansom Park	US	9	19	
+Șanț	RO	ap	17	=sant
+Sant Adrià de Besòs	ES	2q	28	=sant adria de besos
+Saint-Affrique	FR	h	21	=sant africa
+Sant'Agostino	IT	1e	16	=sant agostino
+Saint-Agrève	FR	3	16	=sant agreve
+Sant Agustí	ES	af	24	=sant agusti
+Saint-Andiol	FR	1m	16	=sant andiou
+Sant Andreu de la Barca	ES	2q	27	
+Sant Andreu de Llavaneres	ES	2q	22	
+Sant Andreu de Sureda	FR	h	16	
+Saint-Aunès	FR	h	17	=sant aunes
+Saint-Benoît-de-Carmaux	FR	h	15	=sant benesech de carmauc
+Sant Boi de Llobregat	ES	2q	32	
+Saint-Bonnet-en-Champsaur	FR	1m	13	=sant bonet
+Saint-Bonnet-le-Château	FR	3	13	=sant bonet dau chastel
+Saint-Cannat	FR	1m	19	=sant canat
+Sant Carles de la Ràpita	ES	2q	24	=sant carles de la rapita
+Sant Carles de Peralta	ES	af	17	
+Sant Celoni	ES	2q	24	
+Saint-Cyr-sur-Mer	FR	1m	23	=sant ceri de mar
+Saint-Cézaire-sur-Siagne	FR	1m	17	=sant cesari de sianha
+Saint-Clément-de-Rivière	FR	h	19	=sant clamenc
+Sant Cristòfol de les Fonts	ES	2q	21	=sant cristofol de les fonts
+Sant Cugat del Vallès	ES	2q	32	=sant cugat
+Sant Cugat del Vallès	ES	2q	32	=sant cugat del valles
+Saint-Herblain	FR	t	29	=sant ervlan
+Saint-Étienne-du-Grès	FR	1m	15	=sant esteve de tarascon
+Saint-Étienne-de-Tinée	FR	1m	12	=sant esteve de tinea
+Saint-Estève	FR	h	22	=sant esteve del monestir
+Sant Esteve d'en Bas	ES	2q	13	=sant esteve den bas
+Mazet-Saint-Voy	FR	3	11	=sant evosi de bonas
+Saint-Féliu-d'Avall	FR	h	15	=sant feliu davall
+Sant Feliu de Guíxols	ES	2q	26	=sant feliu de guixols
+Sant Feliu de Llobregat	ES	2q	29	
+Sant Francesc de Formentera	ES	af	16	
+Sanfront	IT	15	12	=sant front
+Saint-Genest-Malifaux	FR	3	16	=sant geneis de malifaus
+Saint-Genès-Champanelle	FR	3	16	=sant genest de champanela
+Saint-Génis-des-Fontaines	FR	h	16	=sant genis de fontanes
+Saint-Germain-des-Fossés	FR	3	17	=sant german daus fossats
+Saint-Geniès-des-Mourgues	FR	h	14	=sant ginieis de las morgas
+Saint-Gérand-le-Puy	FR	3	11	=sant girand
+Saint-Hippolyte	FR	h	14	=sant hipolit de la salanca
+Sant Joan d'Alacant	ES	2t	26	=sant joan dalacant
+Saint-Jean-Cap-Ferrat	FR	1m	15	=sant joan de cap ferrat
+Sant Joan de Labritja	ES	af	19	
+Sant Joan de les Abadesses	ES	2q	17	
+Sant Joan de Mediona	ES	2q	14	
+San Juan de Moró	ES	2t	14	=sant joan de moro
+St. Jean-Pla-de-Corts	FR	h	14	=sant joan de pages
+Saint-Jean-Pied-de-Port	FR	a	14	=sant joan de peu de port
+Saint-Jean-en-Royans	FR	3	16	=sant joan de roians
+Saint-Jean-de-Védas	FR	h	22	=sant joan de vedats
+Sant Joan de Vilatorrada	ES	2q	22	
+Sant Joan Despí	ES	2q	28	=sant joan despi
+Sant Joan les Fonts	ES	2q	16	
+Saint-Jean-de-Luz	FR	a	24	=sant joan lohitzune
+Sant Jordi	ES	af	15	
+Sant Josep de sa Talaia	ES	af	15	
+Sant Julià de Cerdanyola	ES	2q	12	=sant julia de cerdanyola
+Sant Julià de Lòria	AD	261	25	=sant julia de loria
+Saint-Julien-Molin-Molette	FR	3	12	=sant julian de moleta
+Saint-Julien-Chapteuil	FR	3	14	=sant julian e chaptuelh
+Saint-Just	FR	h	16	=sant just
+Sant Just Desvern	ES	2q	24	
+Saint-Laurent-en-Royans	FR	3	12	=sant laurenc de roians
+Saint-Laurent-du-Var	FR	1m	27	=sant laurenc de var
+Sant Llorenç de Cerdans	FR	h	12	=sant llorenc de cerdans
+Saint-Laurent-de-la-Salanque	FR	h	21	=sant llorenc de la salanca
+Sant Lluís	ES	af	20	=sant lluis
+Saint-Maximin-la-Sainte-Baume	FR	1m	24	=sant maissimin
+Saint-Malo	FR	s	30	=sant malou
+Saint-Mandrier-sur-Mer	FR	1m	20	=sant mandrier
+Saint-Marc-Jaumegarde	FR	1m	12	=sant marc dais
+Saint-Marcellin-en-Forez	FR	3	17	=sant marcelin dau pont
+Saint-Marcel-lès-Annonay	FR	3	12	=sant marceu danonai
+Sant Martí Sarroca	ES	2q	16	=sant marti sarroca
+Saint-Martin-de-Queyrières	FR	1m	11	=sant martin de cairiera
+Saint-Martin-de-Crau	FR	1m	23	=sant martin de crau
+Saint-Martin-Vésubie	FR	1m	12	=sant martin de lantosca
+Saint-Mathieu-de-Tréviers	FR	h	18	=sant matiu
+Saint-Maurice-en-Gourgois	FR	3	12	=sant maurise de gorgos
+San Miguel de Salinas	ES	2t	20	=sant miquel de salines
+Saint-Michel-l'Observatoire	FR	1m	12	=sant miqueu de lobservatori
+Saint-Mitre-les-Remparts	FR	1m	19	=sant mitre
+Sanary-sur-Mer	FR	1m	25	=sant nari
+Saint-Nazaire	FR	h	16	=sant nazari
+Saint-Pargoire	FR	h	13	=sant pargoli
+Saint-Paul-de-Vence	FR	1m	16	=sant pau
+Saint-Paul-de-Fenouillet	FR	h	14	=sant pau de fenollet
+Saint-Pal-de-Mons	FR	3	14	=sant paul de monc
+Saint-Paul-Trois-Châteaux	FR	3	21	=sant paul de tricastin
+Sant Pere de Ribes	ES	2q	27	
+Sant Pere de Riudebitlles	ES	2q	15	
+Sant Pol de Mar	ES	2q	19	
+Saint-Pourçain-sur-Sioule	FR	3	19	=sant porcanh de siula
+Sant Quirze del Vallès	ES	2q	25	=sant quirze del valles
+Saint-Rémy-en-Rollat	FR	3	13	=sant remai
+Saint-Rémy-sur-Durolle	FR	3	14	=sant remic dau montelh
+Saint-Rémy-de-Provence	FR	1m	22	=sant romieg
+Sant Sadurní d'Anoia	ES	2q	23	=sant sadurni danoia
+Sant Salvador de Guardiola	ES	2q	16	
+Saint-Sauveur-en-Rue	FR	3	12	=sant sauvador jos rua
+Saint-Savournin	FR	1m	16	=sant savornin
+Saint-Saturnin-lès-Apt	FR	1m	15	=sant savornin date
+Saint-Saturnin-lès-Avignon	FR	1m	18	=sant savornin davinhon
+Saint-Céré	FR	h	17	=sant seren
+Pragoulin	FR	3	12	=sant silvestre
+Saint-Sulpice-la-Pointe	FR	h	20	=sant somplesi
+Saint-Yorre	FR	3	16	=sant tiorre
+Sant Vicenç de Castellet	ES	2q	21	=sant vicenc de castellet
+Sant Vicenç de Montalt	ES	2q	20	=sant vicenc de montalt
+Sant Vicenç dels Horts	ES	2q	27	=sant vicenc dels horts
+San Vicent del Raspeig	ES	2t	30	=sant vicent del raspeig
+Saint-Victoret	FR	1m	20	=sant vitoret
+Santa	CI	10	20	
+Santa	CI	3b	17	
+Santa	PH	2y	15	
+Santa Adelaida	MX	98	14	
+Santa Adélia	BR	u	24	=santa adelia
+Santa Albertina	BR	u	20	
+Santa Amalia	ES	56	18	
+Santa Amélia	BR	1v	17	=santa amelia
+Santa Ana	PH	1n	29	
+Santa Ana	VE	tr	29	
+Santa Ana	PE	gf	26	
+Santa Ana	VE	15n	26	
+Santa Ana	CO	md	25	
+Santa Ana	MX	6d	24	
+Santa Ana	GT	z6	23	
+Santa Ana	CR	lb	21	
+Santa Ana	AR	b9	21	
+Santa Ana	PH	43	20	
+Santa Ana	PH	3u	19	
+Santa Ana	HN	pj	17	
+Santa Ana	MX	7m	16	
+Santa Ana	PH	6m	15	
+Santa Ana	MX	11	15	
+Santa Ana	AR	cp	14	
+Santa Ana	MX	19	14	
+Santa Ana	MX	7	13	
+Santa Ana	MX	11	12	
+Santa Ana	MX	1c	12	
+Santa Ana	MX	19	12	
+Santa Ana	MX	55	11	
+Santa Ana	HN	gh	11	
+Santa Ana Acozautla	MX	m	14	
+Santa Ana Ahuehuepan	MX	1s	16	
+Santa Ana Amatlán	MX	1c	18	=santa ana amatlan
+Santa Ana Arriba	PA	rd	11	
+Santa Ana Atzcapotzaltongo	MX	1s	13	
+Santa Ana Atzcapotzaltongo	MX	1s	13	=santa ana azcapotzaltongo
+Santa Ana Batha	MX	1s	13	
+Santa Ana Chapitiro	MX	1c	11	
+Santa Ana Chiautempan	MX	5k	30	
+Santa Ana Coapan	MX	m	13	
+Santa Ana Coatepec	MX	m	12	
+Santa Ana de Allende	MX	1s	13	
+Santa Ana de Guerrero (El Cascabel)	MX	1c	12	=santa ana de guerrero el cascabel
+Santa Ana de Vuelta Larga	EC	vs	23	
+Santa Ana de Yacuma	BO	11t	23	
+Santa Ana de Yusguare	HN	r3	14	
+Santa Ana del Pilar	MX	80	12	
+Santa Ana	VE	tr	29	=santa ana del tachira
+Santa Ana del Valle	MX	11	15	
+Santa Ana Hueytlalpan	MX	1s	19	
+Santa Ana Huista	GT	lt	15	
+Santa Ana Ixtlahuaca (Santa Ana Ixtlahuacingo)	MX	7	18	=santa ana ixtlahuaca santa ana ixtlahuacingo
+Santa Ana Ixtlahuatzingo (Santa Ana)	MX	7	20	=santa ana ixtlahuatzingo santa ana
+Santa Ana Jilotzingo	MX	7	20	
+Santa Ana la Ladera	MX	7	17	
+Santa Ana Maya	MX	1c	21	
+Santa Ana Mayorazgo	MX	7	17	
+Santa Ana Necoxtla	MX	m	11	
+Santa Ana Nextlalpan	MX	7	25	
+Santa Ana Nichi Ejido	MX	7	12	
+Santa Ana Nopalucan	MX	5k	21	
+Santa Ana Pacueco	MX	19	22	
+Santa Ana Tlachihualpa	MX	7	19	=santa ana tlachiahualpa
+Santa Ana Tlachihualpa	MX	7	19	
+Santa Ana Tlacotenco	MX	kp	22	
+Santa Ana Tlapacoyan	MX	11	12	
+Santa Ana Tzacuala	MX	1s	18	
+Santa Ana Xalmimilulco	MX	m	24	
+Santa Ana Zegache	MX	11	17	
+Santa Ana Zicatecoyan	MX	7	13	
+Santa Ana Zirosto	MX	1c	13	
+Santa Angel	PH	1h	15	
+Santa Anita	MX	1t	25	
+Santa Anita	MX	19	13	
+Santa Anita	MX	1l	13	
+Santa Anita	MX	19	13	
+Santa Anita	MX	91	12	
+Santa Anita	AR	cp	12	
+Santa Anita Huiloac	MX	5k	20	
+Santa Anna	US	9	11	
+Santa Apolonia	GT	t1	16	
+Santa Apolonia	MX	98	12	
+Santa Apolonia Teacalco	MX	5k	19	
+Santa Barbara	US	6	34	
+Santa Bárbara	VE	11q	30	=santa barbara
+Santa Bárbara	HN	fm	28	=santa barbara
+Santa Bárbara	BR	f	27	=santa barbara
+Santa Bárbara	BR	1o	26	=santa barbara
+Santa Bárbara	GT	qt	26	=santa barbara
+Santa Barbara	PH	2y	24	
+Santa Bárbara	CO	7p	24	=santa barbara
+Engenheiro Caldas	BR	f	23	=santa barbara
+Santa Bárbara	CL	j5	23	=santa barbara
+Santa Bárbara	MX	7m	22	=santa barbara
+Santa Barbara	PH	1h	21	
+Santa Bárbara do Leste	BR	f	21	=santa barbara
+Santa Barbara	PH	1n	20	
+Santa Bárbara de Goiás	BR	3j	20	=santa barbara
+Santa Barbara	PR	1hq	19	
+Santa Bárbara	ES	2q	17	=santa barbara
+Santa Bárbara	BO	w0	15	=santa barbara
+Santa Bárbara	MX	19	14	=santa barbara
+Santa Bárbara	MX	1s	14	=santa barbara
+Santa Bárbara	PT	f5	12	=santa barbara
+Santa Bárbara	MX	1l	12	=santa barbara
+Santa Bárbara	MX	19	11	=santa barbara
+Santa Bárbara de Goiás	BR	3j	20	=santa barbara de goias
+Santa Bárbara de la Cueva	MX	4n	14	=santa barbara de la cueva
+Santa Bárbara de Nexe	PT	e8	18	=santa barbara de nexe
+Santa Bárbara do Leste	BR	f	21	=santa barbara do leste
+Santa Bárbara do Monte Verde	BR	f	16	=santa barbara do monte verde
+Santa Bárbara do Pará	BR	68	26	=santa barbara do para
+Santa Bárbara do Sul	BR	18	21	=santa barbara do sul
+Santa Bárbara do Tugúrio	BR	f	18	=santa barbara do tugurio
+Santa Bernardina	UY	19z	11	
+Santa Branca	BR	u	24	
+Santa Brígida	ES	8f	25	=santa brigida
+Santa Brígida	BR	1o	24	=santa brigida
+Santa Brigida	PH	3z	15	
+Santa Carmem	BR	6l	19	
+Santa Casilda	MX	1c	12	
+Santa Catalina	PH	23	27	
+Santa Catalina	CO	dx	25	
+Santa Catalina	PH	1w	15	
+Santa Catalina	MX	l	13	
+Santa Catalina	UY	1c5	11	
+Santa Catalina - Dique Lujan	AR	58	13	=santa catalina dique lujan
+Santa Catalina Norte	PH	1w	19	
+Santa Catalina Sur	PH	1w	20	
+Santa Catarina Yecahuizotl	MX	kp	22	=santa catarina
+Santa Catarina	MX	7	19	
+Santa Catarina	MX	5m	18	
+Santa Catarina	MX	7	14	
+Santa Catarina	MX	1l	14	
+Santa Catarina	MX	19	14	
+Santa Catarina	MX	19	14	
+Santa Catarina	MX	4n	13	
+Santa Catarina	MX	4u	13	
+Santa Catarina	MX	1s	12	
+Santa Catarina	MX	1c	11	
+Santa Catarina Ayometla	MX	5k	21	
+Santa Catarina Ayotzingo	MX	7	22	
+Santa Catarina Barahona	GT	tj	18	
+Cuapiaxtla de Madero	MX	m	21	=santa catarina cuapiaxtla
+Santa Catarina Cuixtla	MX	11	14	
+Santa Catarina da Serra	PT	eh	18	
+Santa Catarina de Tepehuanes	MX	73	19	
+Santa Catarina del Monte	MX	7	19	
+Santa Catarina Ixtahuacán	GT	rq	25	=santa catarina ixtaguacan
+Santa Catarina Ixtahuacán	GT	rq	25	=santa catarina ixtahuacan
+Santa Catarina Juquila	MX	11	20	
+Santa Catarina Loxicha	MX	11	17	
+Santa Catarina Mechoacán	MX	11	19	=santa catarina mechoacan
+Santa Catarina Minas	MX	11	15	
+Santa Catarina Mita	GT	sc	23	
+Santa Catarina Otzolotepec	MX	m	12	
+Santa Catarina Palopó	GT	rq	17	=santa catarina palopo
+Santa Catarina Pinula	GT	s7	33	
+Santa Catarina Quiané	MX	11	15	=santa catarina quiane
+Santa Catarina Roatina	MX	11	14	
+Santa Catarina Villanueva	MX	m	15	
+Santa Catarina Yecahuizotl	MX	kp	22	
+Santa Caterina dello Ionio Marina	IT	2k	12	
+Santa Caterina D'este	IT	o	15	=santa caterina deste
+Santa Caterina Villarmosa	IT	1r	19	
+Santa Cecília	BR	2n	24	=santa cecilia
+Santa Cecília	BR	42	21	=santa cecilia
+Santa Cecilia	PH	1w	18	
+Santa Cecília do Pavão	BR	1v	17	=santa cecilia do pavao
+Santa Cecília do Sul	BR	18	13	=santa cecilia do sul
+Santa Cecilia Jalieza	MX	11	11	
+Santa Cecilia Tepetitlán	MX	m	15	=santa cecilia tepetitlan
+Sainte-Cécile-les-Vignes	FR	1m	15	=santa celha dei vinhas
+Santa Clara	AO	ue	27	
+Santa Clara	PT	ho	22	
+Santa Clara	US	5i	20	
+Santa Clara	AR	qb	20	
+Santa Clara	PH	1w	18	
+Santa Clara	PH	5f	18	
+Santa Clara	MX	73	18	
+Santa Clara	MX	1c	16	
+Santa Clara	US	69	13	
+Santa Clara	MX	1s	13	
+Santa Clara	PA	nh	13	
+Santa Clara	PA	dy	12	
+Santa Clara	PR	1rl	12	
+Santa Clara Pueblo	US	69	11	=santa clara
+Santa Clara de Juárez	MX	7	17	=santa clara de juarez
+Santa Clara de Olimar	UY	1qy	15	
+Santa Clara de Valladares	MX	1c	20	
+Santa Clara del Cobre	MX	1c	25	
+Santa Clara del Mar	AR	58	24	
+Santa Clara del Tule	MX	1c	12	
+Santa Clara do Sul	BR	18	20	
+Santa Clara d'Oeste	BR	u	16	=santa clara doeste
+Santa Clara Huitziltepec	MX	m	17	
+Santa Clara La Laguna	GT	rq	20	
+Santa Clara Ocoyucan	MX	m	18	
+Santa Clara Pueblo	US	69	11	
+Santa Claus	US	2e	15	
+Santa Coloma	AD	1yk	17	
+Santa Coloma de Cervelló	ES	2q	20	=santa coloma de cervello
+Santa Coloma de Farners	ES	2q	23	
+Santa Coloma de Farners	ES	2q	23	=santa coloma de farnes
+Santa Comba	ES	4b	22	
+Santa Comba Dão	PT	m3	24	=santa comba dao
+Santa Corinna	IT	2	11	
+Santa Cristina	IT	2	14	
+Santa Cristina	IT	o	12	
+Santa Cristina d'Aro	ES	2q	19	=santa cristina daro
+Santa Cristina d'Aro	ES	2q	19	=santa cristina de aro
+Santa Cristina de la Polvorosa	ES	3e	12	
+Santa Cristina Valgardena	IT	4v	13	
+Santa Croce	IT	53	12	
+Santa Croce Camerina	IT	1r	21	
+Santa Croce di Magliano	IT	ft	18	
+Santa Croce Scuole	IT	1e	11	
+Santa Croce sull'Arno	IT	29	23	=santa croce sullarno
+Santa Cruz	US	6	32	
+Santa Cruz	PH	1n	31	
+Santa Cruz	BR	5a	28	
+Santa Cruz	CL	mh	28	
+Santa Cruz	PH	1n	24	
+Santa Cruz	AW		24	
+Santa Cruz	CR	u6	23	
+Santa Cruz	PH	3z	22	
+Santa Cruz	PH	3z	22	
+Santa Cruz	CV	nk	22	
+Santa Cruz	JM	13r	21	
+Santa Cruz	HN	17p	20	
+Santa Cruz	PT	j9	20	
+Santa Cruz	BR	42	20	
+Santa Cruz	PH	23	18	
+Santa Cruz	PH	23	18	
+Santa Cruz	MX	4n	18	
+Santa Cruz	PT	tu	17	
+Santa Cruz	PH	1n	17	
+Santa Cruz	BZ	w8	16	
+Santa Cruz	PH	1h	16	
+Santa Cruz	PH	2y	16	
+Santa Cruz	PH	1w	16	
+Santa Cruz	PH	1w	16	
+Santa Cruz	ES	ad	15	
+Santa Cruz	PH	23	15	
+Santa Cruz	MX	7	15	
+Santa Cruz	PH	43	15	
+Santa Cruz	PH	22	14	
+Santa Cruz	MX	7	14	
+Santa Cruz	MX	1s	14	
+Benito Juárez	MX	l	14	=santa cruz
+Santa Cruz	HN	ma	13	
+Santa Cruz	MX	7d	12	
+Santa Cruz	MX	1l	12	
+Santa Cruz	HN	r3	12	
+Santa Cruz	MX	bk	12	
+Santa Cruz	MX	6d	12	
+Santa Cruz	MX	1l	11	
+Santa Cruz de Juárez	MX	11	11	=santa cruz
+Santa Cruz Acapa	MX	m	14	
+Santa Cruz Acatepec	MX	11	13	
+Santa Cruz Ajajalpan	MX	m	12	
+Santa Cruz Amilpas	MX	11	22	
+Santa Cruz Aquiahuac	MX	5k	17	
+Santa Cruz Atizapán	MX	7	22	=santa cruz atizapan
+Santa Cruz Ayotuzco	MX	7	19	
+Santa Cruz Balanyá	GT	t1	22	=santa cruz balanya
+Santa Cruz Bombatevi	MX	7	16	
+Santa Cruz Cabrália	BR	1o	28	=santa cruz cabralia
+Santa Cruz Cuauhtenco	MX	7	21	
+Santa Cruz Cuautomatitla	MX	m	13	
+Santa Cruz da Baixa Verde	BR	52	23	
+Santa Cruz da Conceição	BR	u	18	=santa cruz da conceicao
+Santa Cruz da Esperança	BR	u	15	=santa cruz da esperanca
+Santa Cruz da Graciosa	PT	f5	14	
+Santa Cruz da Vitória	BR	1o	18	=santa cruz da vitoria
+Santa Cruz das Flores	PT	f5	14	
+Santa Cruz das Palmeiras	BR	u	27	
+Santa Cruz de Bárcenas	MX	1t	13	=santa cruz de barcenas
+Santa Cruz de Bezana	ES	f6	23	
+Santa Cruz de El Seibo	DO	1t4	30	
+Santa Cruz de Goiás	BR	3j	16	=santa cruz de goias
+Santa Cruz de Juárez	MX	11	11	=santa cruz de juarez
+Juventino Rosas	MX	19	30	=santa cruz de juventino rosas
+Santa Cruz de la Loma (Tepetates)	MX	1t	12	=santa cruz de la loma tepetates
+Santa Cruz de la Palma	ES	8f	24	
+Santa Cruz de la Soledad	MX	1t	14	
+Santa Cruz de la Zarza	ES	36	18	
+Santa Cruz de las Flores	MX	1t	23	
+Santa Cruz de las Flores	MX	1t	13	
+Santa Cruz de los Taques	VE	u2	27	
+Santa Cruz de Mara	VE	o7	31	
+Santa Cruz de Minas	BR	f	21	
+Santa Cruz de Monte Castelo	BR	1v	21	
+Santa Cruz de Mora	VE	vw	27	
+Santa Cruz de Mudela	ES	36	19	
+Santa Cruz de Rosales	MX	7m	20	
+Santa Cruz de Salinas	BR	f	18	
+Santa Cruz De Succhabamba	PE	14d	18	
+Santa Cruz de Yojoa	HN	e7	33	
+Santa Cruz del Astillero	MX	1t	15	
+Santa Cruz del Islote	CO	dx	12	
+Santa Cruz del Monte	MX	7	20	
+Santa Cruz del Norte	CU	yz	26	
+Santa Cruz del Retamar	ES	36	15	
+Santa Cruz del Sur	CU	104	29	
+Santa Cruz del Valle	MX	1t	24	
+Santa Cruz do Arari	BR	68	21	
+Santa Cruz do Bispo	PT	5y	20	
+Santa Cruz do Escalvado	BR	f	18	
+Santa Cruz do Piauí	BR	48	19	=santa cruz do piaui
+Santa Cruz do Rio Pardo	BR	u	29	
+Santa Cruz Do Xingu	BR	6l	16	
+Santa Cruz dos Milagres	BR	48	17	
+Santa Cruz el Grande	MX	1t	16	
+Santa Cruz el Porvenir	MX	5k	12	
+Santa Cruz Escandón	MX	4n	12	=santa cruz escandon
+Santa Cruz Ex-Hacienda	MX	bk	12	=santa cruz ex hacienda
+Santa Cruz Huitziltepec	MX	m	13	
+Santa Cruz Huitzizilapan	MX	7	13	
+Santa Cruz La Laguna	GT	rq	14	
+Santa Cruz Lachixolana	MX	11	12	
+Santa Cruz Luján	MX	73	13	=santa cruz lujan
+Santa Cruz Mextepec	MX	7	14	
+Santa Cruz Mixtepec	MX	11	13	
+Santa Cruz Muluá	GT	15t	17	=santa cruz mulua
+Santa Cruz Naranjo	GT	w5	21	
+Santa Cruz Otlatla	MX	m	12	
+Santa Cruz Ozolotepec	MX	11	11	
+Santa Cruz Ozolotepec	MX	11	11	=santa cruz ozoltepec
+Santa Cruz Papalutla	MX	11	15	
+Santa Cruz Pocitos	MX	5k	12	
+Santa Cruz Pueblo	MX	bk	14	
+Santa Cruz Pueblo Nuevo	MX	7	13	
+Santa Cruz Pueblo Nuevo (Pueblo Nuevo)	MX	7	13	=santa cruz pueblo nuevo pueblo nuevo
+Santa Cruz Quilehtla	MX	5k	19	
+Santa Cruz Tacache de Mina	MX	11	15	
+Tepenixtlahuaca	MX	11	15	=santa cruz tepenixtlahuaca
+Santa Cruz Tetela	MX	5k	16	
+Santa Cruz Texmalaquilla	MX	m	12	
+Santa Cruz Tlaxcala	MX	5k	20	
+Santa Cruz Verapaz	GT	uz	20	
+Santa Cruz Xaltetela	MX	m	13	
+Santa Cruz Xitla	MX	11	18	
+Santa Cruz Xoxocotlán	MX	11	31	=santa cruz xoxocotlan
+Santa Cruz Yucucani	MX	1l	12	
+Santa Domenica	IT	2k	13	
+Santa Domenica	IT	2k	13	=santa domenica di ricadi
+Santa Domenica Vittoria	IT	1r	11	
+Santa Efigênia de Minas	BR	f	18	=santa efigenia
+Santa Efigênia de Minas	BR	f	18	=santa efigenia de minas
+Santa Elena	EC	262	33	
+Santa Elena	AR	cp	25	
+Santa Elena	PH	22	24	
+Santa Elena	BZ	ou	21	
+Santa Elena	SV	11a	19	
+Santa Elena	MX	4t	17	
+Santa Elena	MX	1c	14	
+Santa Elena	MX	55	14	
+Santa Elena	MX	55	13	
+Santa Elena	MX	v	13	
+Santa Elena	HN	e7	12	
+Santa Elena	PY	wr	12	
+Santa Elena de Jamuz	ES	3e	12	
+Santa Elena de Uairén	VE	dx	28	=santa elena de uairen
+Santa Elena Paliseca	MX	1s	15	
+Santa Elisabetta	IT	1r	15	
+Santa Ernestina	BR	u	20	
+Santa Eufemia	AR	5g	15	
+Santa Eufemia	ES	y	11	
+Santa Eufemia Lamezia	IT	2k	17	
+Santa Eugènia	ES	af	13	=santa eugenia
+Santa Eugènia de Berga	ES	2q	14	=santa eugenia de berga
+Santa Eulalia	MX	7m	21	
+Santa Eulalia	GT	lt	20	
+Santa Eulalia	ES	82	12	
+Santa Eulalia	ES	d7	11	
+Santa Eulàlia de Ronçana	ES	2q	19	=santa eulalia de roncana
+Santa Eulària des Riu	ES	af	27	=santa eulalia del rio
+Santa Eulària des Riu	ES	af	27	=santa eularia del riu
+Santa Eulària des Riu	ES	af	27	=santa eularia des riu
+Santa Familia	BZ	ou	16	
+Santa Fe	US	9	23	
+Santa Fé	BR	1v	23	=santa fe
+Santa Fe	PH	3u	17	
+Santa Fe	PH	3m	16	
+Santa Fe	MX	1t	16	
+Santa Fe	MX	91	16	
+Santa Fe	PH	23	15	
+Santa Fe	PH	3z	15	
+Santa Fe	PH	1n	15	
+Santa Fe	PH	3m	15	
+Santa Fe	MX	80	14	
+Santa Fé	PA	1dn	13	=santa fe
+Santa Fe de Antioquia	CO	7p	27	
+Santa Fé de Goiás	BR	3j	19	=santa fe de goias
+La Sauceda	MX	19	17	=santa fe de guadalupe
+Santa Fe de la Laguna	MX	1c	19	
+Santa Fe de la Purísima	MX	19	11	=santa fe de la purisima
+Santa Fé de Minas	BR	f	17	=santa fe de minas
+Santa Fe del Río	MX	1c	12	=santa fe del rio
+Santa Fé do Araguaia	BR	6y	21	=santa fe do araguaia
+Santa Fé do Sul	BR	u	28	=santa fe do sul
+Santa Fe Springs	US	6	25	
+Santa Fe Tepetlapa	MX	1l	13	
+Santa Fe y la Mar	MX	11	12	
+Santa Filomena	BR	52	23	
+Santa Filomena	BR	48	20	
+Santa Filomena	PH	23	16	
+Santa Filomena	CV	1km	13	
+Santa Filomena do Maranhão	BR	44	20	=santa filomena do maranhao
+Santa Fiora	IT	29	12	
+Santa Fiora	IT	29	11	
+Santa Flavia	IT	1r	22	
+Sainte-Florine	FR	3	17	=santa florina
+Santa Genoveva de Docordó	CO	oc	14	=santa genoveva de docordo
+Santa Gertrudes	BR	u	26	
+Santa Gertrudis	MX	7	19	
+Santa Gertrudis	MX	11	16	
+Santa Gertrudis Miramar	MX	11	12	
+Santa Giuletta	IT	2	12	
+Santa Giusta	IT	37	18	
+Santa Giustina	IT	o	18	
+Santa Giustina	IT	1e	14	
+Santa Giustina in Colle	IT	o	18	
+Santa Helena	BR	44	29	
+Santa Helena	BR	1v	27	
+Santa Helena	BR	42	19	
+Saint Helena	US	6	19	=santa helena
+Santa Helena	BR	2n	15	
+Santa Helena de Goiás	BR	3j	28	=santa helena de goias
+Santa Helena de Minas	BR	f	20	
+Santa Ignacia	PH	1n	23	
+Santa Inês	BR	44	32	=santa ines
+Santa Inês	BR	1o	22	=santa ines
+Santa Inês	BR	42	17	=santa ines
+Santa Inês	BR	1v	14	=santa ines
+Santa Inés Varela la Luz	MX	m	11	=santa ines
+Santa Inés Varela la Luz	MX	m	11	=santa ines varela la luz
+Santa Ines West	PH	1n	19	
+Santa Iria da Azóia	PT	74	25	=santa iria da azoia
+Santa Isabel	BR	u	30	
+Santa Isabel	MX	91	27	
+Santa Isabel	PR	1g0	24	
+Santa Isabel	CO	dk	20	
+Santa Isabel	CO	1wl	20	
+Santa Isabel	BR	3j	17	
+Santa Isabel	AR	hz	16	
+Santa Isabel	MX	7m	14	
+Santa Isabel	MX	7d	12	
+Santa Isabel	MX	l	12	
+Santa Isabel Chalma	MX	7	15	
+Santa Isabel Cholula	MX	m	14	
+Santa Isabel do Ivaí	BR	1v	21	=santa isabel do ivai
+Santa Isabel do Pará	BR	68	31	=santa isabel do para
+Santa Isabel do Rio Negro	BR	bc	27	
+Santa Isabel [Fraccionamiento]	MX	9a	11	=santa isabel fraccionamiento
+Santa Isabel Ixtapan	MX	7	18	
+Santa Isabel Xiloxoxtla	MX	5k	19	
+Santa Izabel do Oeste	BR	1v	24	
+Santa Josefa	PH	6m	18	
+Santa Juana	CL	j5	23	
+Santa Juana	MX	1c	14	
+Santa Juana Centro	MX	7	15	
+Santa Juana Primera Sección	MX	7	14	=santa juana primera seccion
+Santa Juliana	BR	f	24	
+Santa Juliana	PH	1n	16	
+Santa Justina	PH	22	19	
+Santa Justina Ecatepec	MX	5k	18	
+Santa Leopoldina	BR	au	23	
+Santa Lucía	AR	kr	32	=santa lucia
+Santa Lucía	ES	8f	31	=santa lucia
+Santa Lucía	CO	np	25	=santa lucia
+Santa Lucía	AR	fn	25	=santa lucia
+Santa Lucía	UY	k1	24	=santa lucia
+Santa Lucía	EC	nu	23	=santa lucia
+Santa Lucia	PH	1n	21	
+Santa Lúcia	BR	u	20	=santa lucia
+Santa Lucia	IT	2h	20	
+Santa Lucía	PE	lp	18	=santa lucia
+Santa Lucia	PH	1w	18	
+Santa Lucia	PH	1n	18	
+Santa Lucia	IT	29	18	
+Santa Lúcia	BR	1v	17	=santa lucia
+Santa Lucía	MX	7	17	=santa lucia
+Santa Lucia	PH	1n	16	
+Santa Lucia	PH	2y	16	
+Santa Lucía	HN	gh	15	=santa lucia
+Santa Lucía	NI	1d9	15	=santa lucia
+Santa Lucía Teotepec	MX	11	14	=santa lucia
+Santa Lucía	MX	7	13	=santa lucia
+Santa Lucía	MX	11	13	=santa lucia
+Santa Lucía	HN	te	12	=santa lucia
+Santa Lucía Cosamaloapan	MX	m	13	=santa lucia cosamaloapan
+Santa Lucía	ES	8f	31	=santa lucia de tirajana
+Santa Lucia del Mela	IT	1r	18	
+Santa-Lucia-di-Moriani	FR	f7	11	=santa lucia di moriani
+Santa Lucia di Piave	IT	o	21	
+Santa Lucia di Serino	IT	17	13	
+Santa Lucia La Reforma	GT	19a	14	
+Santa Lucía Milpas Altas	GT	tj	24	=santa lucia milpas altas
+Santa Lucía Ocotlán	MX	11	18	=santa lucia ocotlan
+Santa Lucía Potrerillo	MX	l	13	=santa lucia potrerillo
+Santa Lucía Teotepec	MX	11	14	=santa lucia teotepec
+Santa Lucía Utatlán	GT	rq	13	=santa lucia utatlan
+Santa Luz	BR	48	19	
+Santa Luzia	BR	44	30	
+Santa Luzia	BR	44	26	
+Santa Luzia	BR	42	24	
+Santa Luzia	BR	1o	23	
+Santa Luzia	BR	5a	20	
+Santa Luzia	PT	j9	19	
+Santa Luzia	PT	e8	13	
+Santa Luzia do Itanhy	BR	b6	23	
+Santa Luzia do Norte	BR	8l	20	
+Santa Luzia do Pará	BR	68	25	=santa luzia do para
+Santa Luzia do Paruá	BR	44	26	=santa luzia do parua
+Santa Luzia d'Oeste	BR	ex	21	=santa luzia doeste
+Santa Magdalena	PH	22	18	
+Santa Mare	RO	7l	12	
+Santa Margalida	ES	af	23	
+Santa Margarida	BR	f	24	
+Santa Margarida da Coutada	PT	fu	14	
+Santa Margarida do Sul	BR	18	16	
+Santa Margalida	ES	af	23	=santa margarita
+Santa Margarita	PH	3m	19	
+Santa Margarita	US	6	12	
+Santa Margherita	IT	2	19	
+Santa Margherita d'Adige	IT	o	13	=santa margherita dadige
+Santa Margherita di Belice	IT	1r	20	
+Santa Margherita Ligure	IT	77	21	
+Santa Maria	PH	2y	27	
+Santa María	AR	hn	25	=santa maria
+Santa Maria	PH	4p	24	
+Santa María	PE	jl	24	=santa maria
+Santa María	CL	im	21	=santa maria
+Santa María la Alta	MX	m	20	=santa maria
+Santa Maria	PH	1w	20	
+Santa Maria	BR	5a	19	
+Santa María Tlahuitoltepec	MX	11	18	=santa maria
+Santa Maria	IT	17	17	
+Santa Maria	PH	1n	17	
+Santa Maria	PH	43	17	
+Santa Maria	PH	2y	17	
+Jaloxtoc	MX	5m	17	=santa maria
+Santa Maria	PH	3z	16	
+Santa María	CO	i8	16	=santa maria
+Santa Maria	PH	43	16	
+Santa María	CO	ak	16	=santa maria
+Santa Maria	PH	6m	15	
+Santa Maria	PH	1n	15	
+Santa Maria	PH	1n	15	
+Santa Maria	PH	6m	15	
+Santa María	MX	1l	15	=santa maria
+Santa María	PY	18e	15	=santa maria
+Santa María	PA	10h	14	=santa maria
+Santa María	AR	b9	13	=santa maria
+Santa María	AR	dd	13	=santa maria
+Santa María	MX	11	13	=santa maria
+Santa María	MX	v	12	=santa maria
+Santa María	MX	7	12	=santa maria
+Santa Maria a Monte	IT	29	20	
+Santa Maria A Vico	IT	17	24	
+Santa María Acatepec	MX	11	12	=santa maria acatepec
+Santa María Actipac	MX	7	17	=santa maria actipac
+Santa María Acú	MX	4t	13	=santa maria acu
+Santa María Ajoloapan	MX	7	25	=santa maria ajoloapan
+Santa María Ajoloapan	MX	7	22	=santa maria ajoloapan
+Santa María Alotepec	MX	11	11	=santa maria alotepec
+Santa María Amajac	MX	1s	13	=santa maria amajac
+Santa María Amajac	MX	1s	13	=santa maria amajac
+Santa María Amealco	MX	1s	14	=santa maria amealco
+Santa María Apaxco	MX	7	17	=santa maria apaxco
+Santa Maria Apparente	IT	4r	16	
+Santa María Aranzazú (Santa María)	MX	7	16	=santa maria aranzazu santa maria
+Santa María Asunción	MX	1s	16	=santa maria asuncion
+Santa María Atarasquillo	MX	7	24	=santa maria atarasquillo
+Santa María Atexcac	MX	m	16	=santa maria atexcac
+Santa María Atlihuetzian	MX	5k	16	=santa maria atlihuetzian
+Santa María Atzompa	MX	11	26	=santa maria atzompa
+Santa María Batha	MX	1s	14	=santa maria batha
+Santa María Begoña	MX	4n	14	=santa maria begona
+Santa María Camotlán	MX	11	14	=santa maria camotlan
+Santa María Canchesdá	MX	7	14	=santa maria canchesda
+Santa Maria Capua Vetere	IT	17	28	
+Santa Maria Centro	CV	1fy	14	
+Santa María Chicometepec	MX	11	13	=santa maria chicometepec
+Santa María Chilapa de Díaz	MX	11	13	=santa maria chilapa de diaz
+Santa María Chimalapa	MX	11	15	=santa maria chimalapa
+Santa María Chimalhuacán	MX	7	31	=santa maria chimalhuacan
+Santa María Chiquimula	GT	19a	21	=santa maria chiquimula
+Santa María Citendeje	MX	7	20	=santa maria citendeje
+Santa Maria Coatepec	MX	m	19	
+Santa Maria Codifiume	IT	1e	14	
+Santa Maria Coghinas	IT	37	12	
+Santa María Colotepec	MX	11	14	=santa maria colotepec
+Santa María Cortijo	MX	11	12	=santa maria cortijo
+Santa María Cuevas	MX	7	17	=santa maria cuevas
+Santa Maria da Boa Vista	BR	52	29	
+Santa Maria da Serra	BR	u	19	
+Santa Maria da Vitória	BR	1o	29	=santa maria da vitoria
+Santa Maria das Barreiras	BR	68	26	
+Santa Maria de Avioso	PT	5y	19	
+Santa María de Cayón	ES	f6	20	=santa maria de cayon
+L'Esquirol	ES	2q	15	=santa maria de corco
+Santa María de Enmedio	MX	1t	11	=santa maria de enmedio
+Santa María	PY	18e	15	=santa maria de fe
+Santa María de Guadalupe	MX	7	18	=santa maria de guadalupe
+Santa María de Guaymas	MX	6d	13	=santa maria de guaymas
+Santa Maria	PH	2y	17	=santa maria de ilocos
+Santa Maria de Itabira	BR	f	22	
+Santa María de Jesús	GT	tj	27	=santa maria de jesus
+Santa Maria de Jetibá	BR	au	29	=santa maria de jetiba
+Santa María de la Paz	MX	55	14	=santa maria de la paz
+Santa María de la Paz	MX	9a	11	=santa maria de la paz
+Santa Maria di Leuca	IT	2u	12	=santa maria de leuca
+Santa María de los Ángeles	MX	1c	14	=santa maria de los angeles
+Santa María de los Ángeles	MX	55	12	=santa maria de los angeles
+Santa María de los Baños	MX	4n	14	=santa maria de los banos
+Santa Maria de Palautordera	ES	2q	21	
+Santa Maria degli Angeli	IT	8p	21	
+Santa María del Buaraje	MX	6d	11	=santa maria del buaraje
+Santa Maria del Camí	ES	af	20	=santa maria del cami
+Santa Maria del Cedro	IT	2k	13	
+Santa María del Llano	MX	7	18	=santa maria del llano
+Santa María del Monte	MX	7	18	=santa maria del monte
+Santa María del Monte	MX	m	16	=santa maria del monte
+Santa María del Oro	MX	73	19	=santa maria del oro
+Santa María del Oro	MX	7d	19	=santa maria del oro
+El Palmar	MX	4n	16	=santa maria del palmar
+Santa María del Páramo	ES	3e	16	=santa maria del paramo
+Santa María del Real	HN	kq	22	=santa maria del real
+Santa María del Refugio	MX	19	16	=santa maria del refugio
+Santa María del Río	MX	4u	24	=santa maria del rio
+Santa María del Tule	MX	11	22	=santa maria del tule
+Santa María del Valle	MX	1t	18	=santa maria del valle
+Santa Maria della Versa	IT	2	13	
+Santa Maria di Leuca	IT	2u	12	
+Santa Maria di Licodia	IT	1r	20	
+Santa-Maria-di-Lota	FR	f7	14	=santa maria di lota
+Santa Maria di Non	IT	o	15	
+Santa Maria di Sala	IT	o	15	
+Santa Maria do Cambucá	BR	52	24	=santa maria do cambuca
+Santa Maria do Herval	BR	18	20	
+Santa Maria do Oeste	BR	1v	22	
+Santa Maria do Pará	BR	68	26	=santa maria do para
+Santa Maria do Salto	BR	f	18	
+Santa Maria do Suaçuí	BR	f	23	=santa maria do suacui
+Santa Maria do Tocantins	BR	6y	16	
+Santa Maria d'Oló	ES	2q	11	=santa maria dolo
+Olivais	PT	74	28	=santa maria dos olivais
+Santa María Endare	MX	7	14	=santa maria endare
+Santa María Guadalupe Tecola	MX	m	13	=santa maria guadalupe tecola
+Santa María Guenagati	MX	11	13	=santa maria guenagati
+Santa Maria Hoè	IT	2	14	=santa maria hoe
+Santa María Huatulco	MX	11	22	=santa maria huatulco
+Santa María Huazolotitlán	MX	11	19	=santa maria huazolotitlan
+Santa María Huecatitla	MX	7	17	=santa maria huecatitla
+Santa María Huexoculco	MX	7	23	=santa maria huexoculco
+Santa María Huiramangaro (San Juan Tumbio)	MX	1c	16	=santa maria huiramangaro san juan tumbio
+Santa María Ilucan	MX	1s	17	=santa maria ilucan
+Santa Maria Imbaro	IT	61	12	
+Santa María Ixhuatán	GT	w5	18	=santa maria ixhuatan
+Santa María Ixtiyucán	MX	m	20	=santa maria ixtiyucan
+Santa María Ixtulco	MX	5k	19	=santa maria ixtulco
+Santa María Jacatepec	MX	11	12	=santa maria jacatepec
+Santa María Jajalpa	MX	7	20	=santa maria jajalpa
+Santa María Jalapa del Marqués	MX	11	22	=santa maria jalapa del marques
+Santa María Jicaltepec	MX	11	14	=santa maria jicaltepec
+Santa María la Alta	MX	m	20	=santa maria la alta
+Santa María la Asunción	MX	7	18	=santa maria la asuncion
+Santa María la Asunción	MX	11	14	=santa maria la asuncion
+Santa María la Calera	MX	1s	13	=santa maria la calera
+Santa Maria La Carità	IT	17	23	=santa maria la carita
+Santa Maria la Fossa	IT	17	15	
+Santa Maria la Longa	IT	53	12	
+Santa María la Real de Nieva	ES	3e	12	=santa maria la real de nieva
+Santa Maria la Stella	IT	1r	18	
+Santa María Lachixío	MX	11	11	=santa maria lachixio
+Santa María Macua	MX	1s	15	=santa maria macua
+Santa Maria Madalena	BR	7t	22	
+Santa Maria Maddalena	IT	o	21	
+Santa María Magdalena	MX	4n	22	=santa maria magdalena
+Santa María Magdalena	MX	1s	15	=santa maria magdalena
+Santa María Magdalena Cahuacán	MX	7	19	=santa maria magdalena cahuacan
+Santa María Magdalena Ocotitlán	MX	7	20	=santa maria magdalena ocotitlan
+Santa Maria Maggiore	IT	15	12	
+Santa Maria Maior	PT	j9	23	
+Santa María Malacatepec	MX	m	17	=santa maria malacatepec
+Santa María Mazatla	MX	7	17	=santa maria mazatla
+Santa María Mixtequilla	MX	11	18	=santa maria mixtequilla
+Santa María Nativitas	MX	7	20	=santa maria nativitas
+Santa María Nativitas	MX	1s	16	=santa maria nativitas
+Santa María Nativitas	MX	7	14	=santa maria nativitas
+Santa María Nativitas	MX	7	13	=santa maria nativitas
+Santa Maria Navarrese	IT	37	13	
+Santa María Nenetzintla	MX	m	18	=santa maria nenetzintla
+Santa María Nepopualco	MX	m	17	=santa maria nepopualco
+Santa Maria Nuova	IT	4r	17	
+Santa Maria Nuova	IT	1e	15	
+Santa María Palapa	MX	7	14	=santa maria palapa
+Santa María Pápalo	MX	11	13	=santa maria papalo
+Santa María Petapa	MX	11	15	=santa maria petapa
+Santa María Pipioltepec (Pipioltepec)	MX	7	14	=santa maria pipioltepec pipioltepec
+Santa María Puxmetacán	MX	11	13	=santa maria puxmetacan
+Santa María Quelites	MX	1s	15	=santa maria quelites
+Santa María Rayón	MX	7	22	=santa maria rayon
+Santa María Tatetla	MX	l	14	=santa maria tatetla
+Santa María Tecuanulco	MX	7	16	=santa maria tecuanulco
+Santa María Tepantlali	MX	11	12	=santa maria tepantlali
+Santa María Texcatitlán	MX	11	12	=santa maria texcatitlan
+Santa María Texmelucan	MX	m	17	=santa maria texmelucan
+Santa María Tiltepec	MX	11	15	=santa maria tiltepec
+Santa María Tlahuitoltepec	MX	11	18	=santa maria tlahuitoltepec
+Santa María Tlalmimilolpan	MX	7	16	=santa maria tlalmimilolpan
+Santa María Tonameca	MX	11	15	=santa maria tonameca
+Santa María Tonanitla	MX	7	21	=santa maria tonanitla
+Santa María Transpontina	MX	1t	13	=santa maria transpontina
+Santa María Tulantongo	MX	7	24	=santa maria tulantongo
+Santa María Velato	MX	11	12	=santa maria velato
+Santa María Visitación	GT	rq	14	=santa maria visitacion
+Santa María Xadani	MX	11	22	=santa maria xadani
+Santa María Xadani	MX	11	11	=santa maria xadani
+Santa María Xigui	MX	1s	11	=santa maria xigui
+Santa María Xonacatepec	MX	m	23	=santa maria xonacatepec
+Santa María Yucunicoco	MX	11	13	=santa maria yucunicoco
+Santa María Zacatepec	MX	m	23	=santa maria zacatepec
+Santa María Zapotitlán	MX	11	11	=santa maria zapotitlan
+Santa María Zolotepec	MX	7	22	=santa maria zolotepec
+Santa María Zoquitlán	MX	11	14	=santa maria zoquitlan
+Santa Mariana	BR	1v	23	
+Santa Marina del Rey	ES	3e	15	
+Santa Marinella	IT	2h	24	
+Santa Marta	ES	56	18	
+Santa Marta	PA	dy	14	
+Santa Marta de Ortigueira	ES	4b	21	
+Santa Marta de Tormes	ES	3e	24	
+Santa Martha	MX	4u	15	
+Santa Martha	MX	7	15	
+Santa Martha	MX	7	13	
+Santa Martha Chichihualtepec	MX	11	13	
+Santa Martha Hidalgo	MX	m	13	
+Santa Matilde	MX	4n	13	
+Sainte-Maxime	FR	1m	23	=santa maxima
+Santa Mercedes	BR	u	16	
+Santa Monica	US	6	33	
+Santa Monica	PH	1n	19	
+Santa Monica	BR	2n	19	
+Santa Mônica	BR	1v	17	=santa monica
+Santa Mónica	MX	7	16	=santa monica
+Santa Monica	PH	1h	16	
+Santa Monica	PH	6m	15	
+Santa Mónica	MX	1s	13	=santa monica
+Santa Mónica	MX	1s	12	=santa monica
+Santa Mónica	MX	55	11	=santa monica
+Santa Monica-Cella	IT	1e	14	=santa monica cella
+Santa Ninfa	IT	1r	19	
+Santa Nino	PH	23	15	
+Santa Olalla	ES	36	16	
+Santa Oliva	ES	2q	16	
+Santa Pau	ES	2q	13	
+Santa Paula	US	6	27	
+Santa Paz	PH	3m	14	
+Santa Perpètua de Mogoda	ES	2q	26	=santa perpetua de mogoda
+Santa Perpètua de Mogoda	ES	2q	26	=santa perpetua de moguda
+Santa Pola	ES	2t	28	
+Santa Praxedes	PH	43	18	
+Santa Quitéria	BR	4y	29	=santa quiteria
+Santa Quitéria do Maranhão	BR	44	27	=santa quiteria do maranhao
+Santa Rita	VE	o7	29	
+Santa Rita	BR	44	28	
+Nova Santa Rita	BR	18	27	=santa rita
+Santa Rita	HN	gb	26	
+Santa Rita	BR	44	23	
+Santa Rita	HN	gb	23	
+Santa Rita	PY	11k	23	
+Santa Rita de Minas	BR	f	20	=santa rita
+Santa Rita	PH	1n	19	
+Santa Rita	PH	3m	18	
+Santa Rita	PH	1n	17	
+Santa Rita	MX	1t	16	
+Santa Rita	BO	hf	15	
+Santa Rita	AR	b9	15	
+Santa Rita	HN	fm	13	
+Santa Rita	MX	m	13	
+Santa Rita	MX	v	13	
+Santa Rita	MX	55	12	
+Santa Rita	MX	4u	12	
+Santa Rita	MX	55	11	
+Santa Rita	MX	l	11	
+Santa Rita Arriba	PA	od	14	
+Santa Rita, Copan	HN	k2	16	=santa rita copan
+Santa Rita de Caldas	BR	f	21	
+Santa Rita de Cássia	BR	1o	27	=santa rita de cassia
+Santa Rita de Ibitipoca	BR	f	17	
+Santa Rita de Jacutinga	BR	f	18	
+Santa Rita de Minas	BR	f	20	
+Santa Rita de Siguas	PE	kw	18	
+Santa Rita do Araguaia	BR	3j	19	
+Santa Rita do Itueto	BR	f	19	
+Santa Rita do Novo Destino	BR	3j	16	
+Santa Rita do Passa Quatro	BR	u	26	
+Ritápolis	BR	f	19	=santa rita do rio abaixo
+Santa Rita do Sapucaí	BR	f	29	=santa rita do sapucai
+Santa Rita do Trivelato	BR	6l	17	
+Santa Rita d'Oeste	BR	u	16	=santa rita doeste
+Santa Rita Tlahuapan	MX	m	22	
+Santa Rita Village	GU	263	25	
+Santa Rosa	BR	18	32	
+Santa Rosa	EC	yj	29	
+Santa Rosa	CO	dx	26	
+Santa Rosa	PE	lj	25	
+Santa Rosa	AR	dd	25	
+Santa Rosa	PH	1n	23	
+Santa Rosa	PE	nv	22	
+Santa Rosa	MX	97	22	
+Santa Rosa	AR	fn	21	
+Santa Rosa	PY	18e	20	
+Santa Rosa	CW		19	
+Santa Rosa	PE	11o	18	
+Santa Rosa	PH	1n	18	
+Santa Rosa	PH	1w	17	
+Santa Rosa	UY	k1	17	
+Santa Rosa	MX	m	17	
+Santa Rosa	US	69	17	
+Santa Rosa	US	9	16	
+Santa Rosa	MX	19	16	
+Santa Rosa	PH	1w	16	
+Santa Rosa	MX	11	15	
+Santa Rosa	MX	l	14	
+Santa Rosa	MX	19	13	
+Santa Rosa	MX	1t	12	
+Santa Rosa Abata	MX	l	12	
+Santa Rosa Beach	US	k	28	
+Santa Rosa Caxtlahuaca	MX	11	11	
+Santa Rosa da Serra	BR	f	17	
+Santa Rosa de Aguán	HN	ns	19	=santa rosa de aguan
+Santa Rosa de Cabal	CO	ti	31	
+Santa Rosa de Calamuchita	AR	5g	22	
+Santa Rosa de Calchines	AR	bs	19	
+Santa Rosa de Copán	HN	k2	31	=santa rosa de copan
+Santa Rosa de Goiás	BR	3j	16	=santa rosa de goias
+Santa Rosa de Lima	SV	17z	23	
+Santa Rosa de Lima	GT	w5	21	
+Santa Rosa de Lima	BR	b6	18	
+Santa Rosa	MX	11	15	=santa rosa de lima
+Santa Rosa de Lima	MX	11	15	
+Santa Rosa de Lima	BR	2n	15	
+Santa Rosa de Lima	MX	4n	14	
+Santa Rosa de Lima	MX	7	13	
+Santa Rosa de Lima	MX	19	11	
+Santa Rosa de Osos	CO	7p	29	
+Santa Rosa de Río Primero	AR	5g	21	=santa rosa de rio primero
+Santa Rosa de Rivas	MX	19	12	
+Santa Rosa de Sacco	PE	lj	23	
+Santa Rosa de Tastil	AR	dd	14	
+Santa Rosa de Viterbo	BR	u	26	
+Santa Rosa de Viterbo	CO	ak	24	
+Santa Rosa de Yacuma	BO	11t	18	
+Santa Rosa del Conlara	AR	ur	19	
+Santa Rosa del Peñón	NI	vp	17	=santa rosa del penon
+Santa Rosa del Sara	BO	hf	19	
+Santa Rosa del Sur	CO	dx	22	
+Santa Rosa do Piauí	BR	48	18	=santa rosa do piaui
+Santa Rosa do Sul	BR	2n	22	
+Santa Rosa do Tocantins	BR	6y	18	
+Santa Rosa (El Huizache)	MX	9a	11	=santa rosa el huizache
+Santa Rosa Jáuregui	MX	4n	25	=santa rosa jauregui
+Santa Rosa Loma Larga	MX	l	14	
+Santa Rosa	MX	19	16	=santa rosa los angeles
+Santa Rosa	PY	18e	20	=santa rosa misiones
+Santa Rosa (Santa Bárbara)	MX	1c	17	=santa rosa santa barbara
+Santa Rosa Segundo	MX	dc	11	
+Santa Rosa Sur	PH	22	15	
+Santa Rosa Treinta	MX	5m	24	
+Santa Rosa Village	BZ	w8	14	
+Santa Rosa Xajay	MX	4n	17	
+Santa Rosalía	MX	ki	24	=santa rosalia
+Santa Rosalía	MX	3w	19	=santa rosalia
+Santa Rosalia	CO	1r7	12	
+Santa Rosalía	MX	1t	12	=santa rosalia
+Santa Rosalía de Camargo	MX	7m	30	=santa rosalia de camargo
+Santa Rufina	IT	2h	16	
+Santa Salete	BR	u	13	
+Santa Severina	IT	2k	14	
+Sainte-Sigolène	FR	3	19	=santa sigolena
+Santa Sylvina	AR	e6	23	=santa silvina
+Santa Sofia	IT	1e	16	
+Santa Sofía	CO	ak	12	=santa sofia
+Santa Sofia d'Epiro	IT	2k	12	=santa sofia depiro
+Santa Susanna	ES	2q	16	=santa susana
+Santa Susanna	ES	2q	16	
+Santa Sylvina	AR	e6	23	
+Santa Tecla-Castelpagano	IT	17	13	=santa tecla castelpagano
+Santa Teresa	MX	7	28	
+Santa Teresa	BR	7t	28	
+Santa Teresa	BR	au	26	
+Terezópolis de Goias	BR	3j	21	=santa teresa
+Santa Teresa	MX	19	20	
+Santa Teresa	US	69	18	
+Santa Teresa	MX	1s	18	
+Santa Teresa	IT	61	18	
+Santa Teresa	PH	1h	18	
+Santa Teresa	PH	3z	17	
+Santa Teresa	US	69	16	
+Santa Teresa	MX	1l	16	
+Santa Teresa	UY	108	16	
+Santa Teresa	MX	19	14	
+Santa Teresa	MX	7d	13	
+Santa Teresa	MX	1l	13	
+Santa Teresa	MX	1t	12	
+Santa Teresa	MX	l	12	
+Santa Teresa di Riva	IT	1r	21	
+Santa Teresa First	PH	1n	19	
+Santa Teresa Gallura	IT	37	17	
+Santa Teresinha	BR	42	18	
+Santa Teresita	AR	58	24	
+Santa Teresita	PH	1w	16	
+Santa Teresita	PH	43	16	
+Santa Teresita	PH	22	15	
+Santa Teresita de Don Diego	MX	19	13	
+Santa Tereza	BR	18	13	
+Santa Tereza de Goiás	BR	3j	17	=santa tereza de goias
+Santa Tereza do Oeste	BR	1v	23	
+Santa Tereza do Tocantins	BR	6y	15	
+Santa Terezinha	BR	1o	22	
+Santa Terezinha	BR	52	22	
+Santa Terezinha	BR	2n	21	
+Santa Terezinha	BR	6l	21	
+Santa Terezinha de Itaipu	BR	1v	26	
+Santa Terezinha do Progresso	BR	2n	16	
+Sainte-Tulle	FR	1m	17	=santa tullia
+Santa Úrsula	ES	8f	24	=santa ursula
+Santa Úrsula	MX	1s	12	=santa ursula
+Santa Uxía de Ribeira	ES	4b	27	=santa uxia de ribeira
+Santa Venera	MT	2kf	25	
+Santa Venerina	IT	1r	19	
+Santa Venetia	US	6	18	
+Santa Victoria	AR	dd	13	
+Santa Victoria Este	AR	dd	16	
+Santa Vitória	BR	f	26	=santa vitoria
+Santa Victoria	AR	dd	13	=santa vitoria
+Santa Vitória do Palmar	BR	18	27	=santa vitoria do palmar
+Santa Vittoria	IT	1e	14	
+Santa Vittoria d'Alba	IT	15	15	=santa vittoria dalba
+Santa Ynez	US	6	18	
+Santacara	ES	c0	11	
+Santacruz	CO	cv	15	
+Santadi	IT	37	14	
+Santaella	ES	y	20	
+Santafé	ES	y	24	=santafe
+Sant'Agata Bolognese	IT	1e	19	=santagata bolognese
+Sant'Agata de'Goti	IT	17	23	=santagata de goti
+Sant'Agata de'Goti	IT	17	23	=santagata degoti
+Sant'Agata di Esaro	IT	2k	12	=santagata di esaro
+Sant'Agata di Militello	IT	1r	22	=santagata di militello
+Sant'Agata di Puglia	IT	2u	14	=santagata di puglia
+Sant'Agata Li Battiati	IT	1r	22	=santagata li battiati
+Sant'Agata Martesana	IT	2	14	=santagata martesana
+Sant'Agata sui Due Golfi	IT	17	16	=santagata sui due golfi
+Sant'Agata sul Santerno	IT	1e	15	=santagata sul santerno
+Sant'Agnello	IT	17	21	=santagnello
+Sant'Agostino	IT	1e	16	=santagostino
+Sāntala	BD	fr	15	=santala
+Sant'Albano Stura	IT	15	13	=santalbano stura
+Sant'Alberto	IT	1e	15	=santalberto
+Sant'Alberto	IT	o	13	=santalberto
+Sant'Albino	IT	29	12	=santalbino
+Sant'Alessio Siculo	IT	1r	12	=santalessio siculo
+Sant'Alfio	IT	1r	13	=santalfio
+Santaluz	BR	1o	28	
+Santa María del Monte	MX	7	18	=santamaria
+Sant'Ambrogio di Torino	IT	15	18	=santambrogio di torino
+Sant'Ambrogio di Valpolicella	IT	o	22	=santambrogio di valpolicella
+Santana	BR	1o	26	
+Sântana	RO	8e	24	=santana
+Santana	BR	1o	23	
+Santana	PT	j9	21	
+Santana	CO	ak	16	
+Santana 2da. Sección B (La Palma)	MX	3w	14	=santana 2da seccion b la palma
+Santana da Boa Vista	BR	18	20	
+Santana da Ponte Pensa	BR	u	13	
+Santana da Vargem	BR	f	20	
+Santana de Cataguases	BR	f	17	
+Santana de Mangueira	BR	42	19	
+Santana de Pirapama	BR	f	20	
+Santana do Acaraú	BR	4y	28	=santana do acarau
+Santana do Araguaia	BR	68	28	
+Santana do Cariri	BR	4y	25	
+Santana do Deserto	BR	f	17	
+Santana do Garambéu	BR	f	15	=santana do garambeu
+Santana do Ipanema	BR	8l	29	
+Santana do Itararé	BR	1v	19	=santana do itarare
+Santana do Jacaré	BR	f	18	=santana do jacare
+Sant'Ana do Livramento	BR	18	32	=santana do livramento
+Santana do Manhuaçu	BR	f	21	=santana do manhuacu
+Santana do Maranhão	BR	44	22	=santana do maranhao
+Santana do Matos	BR	5a	23	
+Santana do Mundaú	BR	8l	23	=santana do mundau
+Santana do Paraíso	BR	f	29	=santana do paraiso
+Santana do Piauí	BR	48	18	=santana do piaui
+Santana do Riacho	BR	f	19	
+Santana do São Francisco	BR	b6	21	=santana do sao francisco
+Santana do Seridó	BR	5a	16	=santana do serido
+Santana dos Garrotes	BR	42	20	
+Santana dos Montes	BR	f	17	
+Sant'Anastasia	IT	17	25	=santanastasia
+Santander de Quilichao	CO	if	34	
+Santander Jiménez	MX	98	20	=santander jimenez
+Santander Poblacion	PH	23	15	
+Santandrà	IT	o	11	=santandra
+Sant'Andrea	IT	1e	12	=santandrea
+Sant'Andrea	IT	o	12	=santandrea
+Sant'Andrea di Conza	IT	17	13	=santandrea di conza
+Sant'Andrea Frius	IT	37	14	=santandrea frius
+Sant'Andrea in Casale	IT	1e	15	=santandrea in casale
+Sant'Andrea Ionio Marina	IT	2k	11	=santandrea ionio marina
+Sant'Andrea-Pizzone-Ciamprisco	IT	17	17	=santandrea pizzone ciamprisco
+Sântandrei	RO	6q	19	=santandrei
+Sant'Angelo	IT	o	13	=santangelo
+Sant'Angelo	IT	17	12	=santangelo
+Sant'Angelo dei Lombardi	IT	17	15	=santangelo dei lombardi
+Sant'Angelo di Brolo	IT	1r	13	=santangelo di brolo
+Sant'Angelo di Piove di Sacco	IT	o	20	=santangelo di piove di sacco
+Sant'Angelo in Formis	IT	17	16	=santangelo in formis
+Sant'Angelo in Vado	IT	4r	17	=santangelo in vado
+Sant'Angelo in Villa-Giglio	IT	2h	14	=santangelo in villa giglio
+Sant'Angelo Lodigiano	IT	2	23	=santangelo lodigiano
+Sant'Angelo Muxaro	IT	1r	12	=santangelo muxaro
+Sant'Angelo Romano	IT	2h	14	=santangelo romano
+Santangpu	CN	7e	29	
+Sant'Anna	IT	o	16	=santanna
+Sant'Anna Arresi	IT	37	13	=santanna arresi
+Santanópolis	BR	1o	21	=santanopolis
+Sant'Antimo	IT	17	28	=santantimo
+Sant'Antioco	IT	37	22	=santantioco
+Sant'Antonino di Susa	IT	15	18	=santantonino di susa
+Sant'Antonio	IT	2	23	=santantonio
+Sant'Antonio	IT	17	18	=santantonio
+Sant'Antonio	IT	2	13	=santantonio
+Sant'Antonio	IT	1e	12	=santantonio
+Sant'Antonio	IT	15	12	=santantonio
+Sant'Antonio	IT	2	11	=santantonio
+Sant'Antonio Abate	IT	17	25	=santantonio abate
+Sant'Antonio di Gallura	IT	37	12	=santantonio di gallura
+Santanyí	ES	af	23	=santanyi
+Sant'Apollinare	IT	o	13	=santapollinare
+Santaquin	US	5i	22	
+Santarcangelo	IT	1e	22	
+Sant'Arcangelo	IT	8u	15	=santarcangelo
+Santarcangelo	IT	1e	22	=santarcangelo di romagna
+Santarém	PT	fu	31	=santarem
+Santarém Novo	BR	68	20	=santarem novo
+Sant'Arpino	IT	17	23	=santarpino
+Sant'Arsenio	IT	17	16	=santarsenio
+Santău	RO	9t	17	=santau
+Santec	FR	s	15	
+Santee	US	6	30	
+Sant'Egidio alla Vibrata	IT	61	21	=santegidio alla vibrata
+Sant'Egidio del Monte Albino	IT	17	21	=santegidio del monte albino
+Sant'Elena	IT	o	13	=santelena
+Sant'Elia	IT	2k	12	=santelia
+Sant'Elia a Pianisi	IT	ft	13	=santelia a pianisi
+Sant'Elia Fiumerapido	IT	2h	18	=santelia fiumerapido
+Sant'Elpidio a Mare	IT	4r	19	=santelpidio a mare
+Santena	IT	15	22	
+Santeny	FR	p	17	
+Santeramo in Colle	IT	2u	26	
+Santerno	IT	1e	11	
+Santes	FR	b	19	
+Doneztebe-Santesteban	ES	c0	13	=santesteban
+Sant'Eufemia d'Aspromonte	IT	2k	17	=santeufemia daspromonte
+Sant'Eufemia della Fonte	IT	2	17	=santeufemia della fonte
+Santhià	IT	15	21	=santhia
+Santiago	PE	gf	31	
+Santiago	BR	18	30	
+Santiago	MX	97	29	
+Santiago	PE	s8	22	
+Santiago	CR	lb	21	
+Santiago	CO	za	21	
+Santiago	PH	1n	20	
+Santiago	PH	1w	19	
+Santiago	PH	4p	16	
+Santiago	PH	23	15	
+Santiago	PY	18e	15	
+Santiago	CR	oa	15	
+Santiago	PH	1h	14	
+Santiago	MX	l	14	
+Santiago	MX	m	13	
+Santiago	MX	55	13	
+Santiago	CO	jv	12	
+Santiago	MX	l	11	
+Santiago	MX	9a	11	
+Santiago Acatlán	MX	m	21	=santiago acatlan
+Santiago Acayutlán	MX	1s	13	=santiago acayutlan
+Santiago Acozac	MX	m	16	
+Santiago Acutzilapan	MX	7	19	
+Santiago Alseseca	MX	m	21	
+Santiago Amoltepec	MX	11	12	
+Santiago Analco	MX	7	17	
+Santiago Apóstol	MX	11	18	=santiago apostol
+Santiago Astata	MX	11	16	
+Santiago Atitlán	GT	rq	28	=santiago atitlan
+Atlatongo	MX	7	19	=santiago atlatongo
+Santiago Atzitzihuacán	MX	m	11	=santiago atzitzihuacan
+Santiago Ayuquililla	MX	11	14	
+Santiago Azajo	MX	1c	13	
+Santiago Bayacora	MX	73	12	
+Santiago Capitiro	MX	19	16	
+Santiago Casandeje	MX	7	19	
+Santiago Centro	MX	4u	11	
+Santiago Chilixtlahuaca	MX	11	11	
+Santiago Chimalpa (Chimalpa)	MX	7	17	=santiago chimalpa chimalpa
+Santiago Chimaltenango	GT	lt	17	
+Santiago Choápam	MX	11	11	=santiago choapam
+Santiago Coachochitlán	MX	7	17	=santiago coachochitlan
+Santiago Coltzingo	MX	m	16	
+Santiago Cuauhtenco	MX	7	13	
+Santiago Cuaula	MX	5k	16	
+Santiago Cuauhtenco	MX	7	13	=santiago cuautenco
+Villa Santiago Cuautlalpan	MX	7	23	=santiago cuautlalpan
+Santiago Cuautlalpan	MX	7	22	
+Santiago Cuixtla	MX	11	12	
+Santiago de Anaya	MX	1s	15	
+Santiago de Baney	GQ	1s7	15	
+Santiago de Cao	PE	lv	26	
+Santiago de Chuco	PE	lv	20	
+Santiago de Cotagaita	BO	w0	14	
+Santiago de Cuenda	MX	19	20	
+Santiago de la Peña	MX	l	21	=santiago de la pena
+Santiago de la Ribera	ES	ad	21	
+Santiago de las Vegas	CU	yq	28	
+Santiago de María	SV	11a	24	=santiago de maria
+Santiago de Pochotitán	MX	7d	13	=santiago de pochotitan
+Santiago de Puringla	HN	ep	15	
+Santiago de Tolú	CO	o6	28	=santiago de tolu
+Santiago de Veraguas	PA	uv	33	
+Santiago del Monte	MX	7	14	
+Santiago del Teide	ES	8f	23	
+Santiago do Cacém	PT	gk	22	=santiago do cacem
+Santiago do Sul	BR	2n	13	
+Santiago el Pinar	MX	v	12	
+Santiago Etla	MX	11	18	
+Santiago Huajolotitlán	MX	11	15	=santiago huajolotitlan
+Santiago Huaxolotipac	MX	11	11	
+Santiago Huitlapaltepec	MX	7	14	
+Santiago Ixcuintepec	MX	11	12	
+Santiago Ixcuintla	MX	7d	26	
+Santiago Ixtaltepec	MX	11	12	
+Santiago Ixtayutla	MX	11	14	
+Santiago Jaltepec	MX	1s	14	
+Santiago Jamiltepec	MX	11	23	
+Santiago Jicayán	MX	11	11	=santiago jicayan
+Santiago Jocotepec	MX	11	14	
+Santiago Juxtlahuaca	MX	11	22	
+Santiago Lachiguiri	MX	11	13	
+Santiago Laollaga	MX	11	15	
+Santiago Llano Grande	MX	11	14	
+Santiago Malacatepec	MX	11	12	
+Santiago Mamalhuazuca	MX	7	14	
+Santiago Maravatío	MX	19	18	=santiago maravatio
+Santiago Matatlán	MX	11	18	=santiago matatlan
+Santiago Mexquititlán Barrio 4to.	MX	4n	12	=santiago mexquititlan barrio 4to
+Santiago Michac	MX	5k	17	
+Santiago Momoxpan	MX	m	25	
+Santiago Nonualco	SV	ep	22	
+Santiago Oxtempan	MX	7	14	
+Santiago Oxthoc	MX	7	12	
+Santiago Oxtotitlán	MX	7	17	=santiago oxtotitlan
+Santiago Papasquiaro	MX	73	27	
+Santiago Pérez	CO	dk	16	=santiago perez
+Santiago Pojcol	MX	v	11	
+Santiago Puriatzícuaro	MX	1c	17	=santiago puriatzicuaro
+Santiago Quiavicuzas	MX	11	13	
+Santiago Sacatepéquez	GT	tj	28	=santiago sacatepequez
+Santiago Suchilquitongo	MX	11	21	
+Santiago Tamazola	MX	11	15	
+Santiago Tangamandapio	MX	1c	23	
+Santiago Tapextla	MX	11	13	
+Santiago Tejocotillos	MX	7	15	
+Santiago Temple	AR	5g	15	
+Santiago Tenango	MX	m	19	
+Santiago Tenango	MX	m	19	=santiago tenango de reyes
+Santiago Tepatlaxco	MX	7	17	
+Tepepa	MX	1s	19	=santiago tepepa
+Santiago Tepeticpac	MX	5k	13	
+Santiago Tepetitlán	MX	7	13	=santiago tepetitlan
+Santiago Tapextla	MX	11	13	=santiago tepextla
+Santiago Tepeyahualco	MX	1s	16	
+Santiago Tepopula	MX	7	15	
+Santiago Tetepec	MX	11	13	=santiago tetepac
+Santiago Tetepec	MX	11	13	
+Santiago Teyahualco	MX	7	30	
+Santiago Tezontlale	MX	1s	18	
+Santiago Tianguistenco de Galeana	MX	7	24	=santiago tianguistenco
+Santiago Tianguistenco de Galeana	MX	7	24	
+Santiago Tílapa	MX	7	22	=santiago tilapa
+Santiago Tilapa	MX	1l	11	
+Tingambato	MX	1c	22	=santiago tingambato
+Santiago Tlacochcalco	MX	5k	11	
+Santiago Tlacotepec	MX	7	24	
+Santiago Tlaltepoxco	MX	1s	15	
+Santiago Tlapacoya	MX	1s	17	
+Santiago Tlapacoya	MX	1s	17	=santiago tlapacoyan
+Santiago Tlapanaloya	MX	1s	14	
+Santiago Tlautla	MX	1s	15	
+Santiago Tolman	MX	7	18	
+Santiago Tulantepec	MX	1s	25	
+Santiago Tulantepec	MX	1s	25	=santiago tulantepec de lugo guerrero
+Santiago Tuxtla	MX	l	25	
+Santiago Undameo	MX	1c	13	
+Santiago Vázquez	UY	1uw	13	=santiago vazquez
+Xalitzintla	MX	m	15	=santiago xalitzintla
+Santiago Suchilquitongo	MX	11	21	=santiago xuchilquitongo
+Santiago Yaitepec	MX	11	18	
+Santiago Yancuictlalpan	MX	m	11	
+Santiago Yancuitlalpan	MX	7	22	
+Santiago Yeche	MX	7	15	
+Yogana	MX	11	13	=santiago yogana
+Santiago Yolomécatl	MX	11	15	=santiago yolomecatl
+Santiago Yosondúa	MX	11	12	=santiago yosondua
+Santiago Zacualuca	MX	7	15	
+Santiago Zula	MX	7	15	
+Santiaguillo	MX	55	13	
+Santiaguito	MX	1t	12	
+Santiaguito (Santiaguito de Velázquez)	MX	1t	12	=santiaguito santiaguito de velazquez
+Santiaguito Tlalcilalcalli	MX	7	21	
+Santibáñez de la Peña	ES	3e	12	=santibanez de la pena

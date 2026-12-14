@@ -1,0 +1,4321 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Shamiram	AM	hm	12	
+Shamkhal	RU	6c	21	
+Shamkhal-Termen	RU	6c	19	=shamkhal termen
+Shamkhir	AZ	13g	33	
+Shamkhir	AZ	13g	33	=shamkhor
+Shāmli	IN	13	34	=shamli
+Shamokin	US	5	20	
+Shamokin Dam	US	5	14	
+Shamrayeve	UA	a0	13	
+Shamrock	US	9	14	
+Shamrock	US	9	14	
+Shamsābād	IN	13	27	=shamsabad
+Shamsābād	IN	13	26	=shamsabad
+Shamsābād	IN	1b	23	=shamsabad
+Shamsābād	IR	9d	22	=shamsabad
+Shamsābād	IR	at	16	=shamsabad
+Shamsābād	IR	bu	14	=shamsabad
+Shamsābād	IR	cs	12	=shamsabad
+Shamsābād-e Borzū	IR	5l	12	=shamsabad e borzu
+Shamshabad	IN	57	28	
+Shamshi	IN	bw	21	
+Shamsī	IR	n7	12	=shamsi
+Shamva	ZW	18a	22	
+Shan Chaung	MM	38	24	
+Shan Te Gyi Upper	MM	38	17	
+Shancheng	CN	54	32	
+Shandan	CN	20	26	
+Shandon	US	6	12	
+Shandryholove	UA	4q	11	
+Shanga	NG	r9	22	
+Shangaly	RU	de	15	
+Shangan	CN	i	19	
+Shangani	ZW	18c	17	
+Shangcang	CN	7f	12	
+Shangchong	CN	96	26	
+Shangde	CN	20	22	
+Shanghe	CN	i	25	
+Shanghuang	CN	i	26	
+Shangi	RW	cf	27	
+Shangkou	CN	54	31	
+Shanglin	TW	7c	13	
+Shangmei	CN	7e	32	
+Shangpa	CN	76	27	
+Shangping	CN	20	19	
+Shangqi Village	TW	7c	16	
+Shangsi	CN	f8	31	
+Shangus	IN	6n	21	
+Shangwei Yuanxin	CN	4i	18	
+Shangxing	CN	4i	20	
+Shangyun	CN	76	29	
+Shanhecun	CN	ac	30	
+Shani	NG	na	25	
+Shanji	CN	5w	30	
+Shankar	IN	z	19	
+Shankargarh	IN	13	24	
+Shankill	IE	51	24	
+Shankill	IE	51	24	=shankill castle
+Shanklin	GB	0	21	
+Shankou	CN	f8	31	
+Shankrampet	IN	57	20	
+Shanling	CN	i	20	
+Shanmen	CN	20	22	
+Shanmen	CN	7e	16	
+Shannon	IE	a2	22	
+Shannon	CA	1p	19	
+Shannon	US	25	14	
+Shannon	US	4k	14	
+Shannon	US	25	13	
+Shannon	NZ	qh	13	
+Shannon Hills	US	49	17	
+Shannon	IE	a2	22	=shannon town
+Shannondale	US	60	17	
+Shanor-Northvue	US	5	19	=shanor northvue
+Shanting	CN	54	32	
+Shanto	ET	nm	24	
+Shantobe	KZ	n9	19	
+Shanwa	TZ	111	27	
+Shanwang	CN	54	31	
+Shanwangping	CN	i	20	
+Shanxia	CN	7c	16	
+Shanyang	CN	7c	20	
+Shaodian	CN	5w	28	
+Shaowa	CN	20	14	
+Shaoyu	CN	20	25	
+Shaoyun	CN	i	25	
+Shaozhuang	CN	54	31	
+Shap	GB	0	12	
+Shap Pat Heung	HK	xz	32	
+Shaping	CN	i	27	
+Shapleigh	US	3f	15	
+Shapu	CN	4i	17	
+Shāpūr Jān	IR	5l	22	=shapur jan
+Segev Shalom	IL	9e	22	=shaqib al salam
+Shaqlāwah	IQ	yk	29	=shaqlawah
+Shaqqā	SY	1c9	19	=shaqqa
+Shaqra	SA	o4	28	
+Shar	KZ	ss	22	
+Sharabīān	IR	5c	19	=sharabian
+Sharāfat	IR	9d	23	=sharafat
+Sharafkhāneh	IR	5c	18	=sharafkhaneh
+Sharakpur	IN	z	13	
+Sharalday	RU	dg	13	
+Sharan	RU	8m	19	
+Sharan	AF	1vx	19	
+Sharanga	RU	84	20	
+Sharbot Lake	CA	2g	13	
+Shardara	KZ	mm	26	
+Sharga	MN	1hm	17	
+Sharhorod	UA	az	21	
+Sharifabad	PK	z	30	
+Sharīfābād	IR	fl	25	=sharifabad
+Sharīfābād	IR	6s	21	=sharifabad
+Sharïngol	MN	1wt	22	=sharingol
+Sharivka	UA	79	13	
+Shark River Hills	US	x	17	
+Sharkan	RU	ke	20	
+Sharkovshchina	BY	jf	21	
+Sharlston	GB	0	18	
+Sharlyk	RU	f2	21	
+Sharnbrook	GB	0	14	
+Sharon	US	5	23	
+Sharon	US	1g	19	
+Sharon	US	1q	13	
+Sharon	US	4k	13	
+Sharon	AU	4c	12	
+Sharon Hill	US	5	19	
+Sharonville	US	r	24	
+Sharovechka	UA	f9	15	
+Sharpes	US	k	17	
+Sharpness	GB	0	11	
+Sharpsburg	US	5	17	
+Sharpsburg	US	1i	14	
+Sharpsville	US	5	18	
+Sharqpur Sharif	PK	z	28	
+Sharur City	AZ	ui	22	=sharur
+Sharur City	AZ	ui	22	
+Shar’ya	RU	lu	27	=sharya
+Sharypovo	RU	9p	29	
+Shashe Mooke	BW	d8	19	
+Shasta	US	6	14	
+Shasta Lake	US	6	22	
+Shata	ZA	4m	16	
+Shatale	ZA	4m	22	
+Shatalovo	RU	iz	18	
+Shaţḩah	SY	x0	21	=shathah
+Shatian	CN	f8	24	
+Shatin	AM	uu	14	
+Shatki	RU	84	21	
+Shatou Residential	CN	4i	23	
+Shatoy	RU	b1	14	
+Shatrovo	RU	l6	20	
+Shatsk	UA	b8	20	
+Shatsk	RU	gj	19	
+Shattuck	US	3k	13	
+Shatura	RU	2v	27	
+Shaturtorf	RU	2v	17	
+Shau Kei Wan	HK	dr	23	
+Shaumiani	GE	sf	16	
+Shaunavon	CA	cy	13	
+Shave Tsiyyon	IL	6b	12	
+Shavertown	US	5	14	
+Shaw	US	ev	25	
+Shaw	US	4k	14	
+Shaw	GB	0	11	
+Shawan	CN	20	26	
+Shawano	US	1q	23	
+Shawbury	GB	0	15	
+Shawei	CN	4i	28	
+Shawinigan	CA	1p	28	
+Shawnee	US	4o	31	
+Shawnee	US	3k	28	
+Shawnee Hills	US	r	15	
+Shawnee Land	US	2f	14	
+Shawnee Land	US	2f	14	=shawneeland
+Shawneetown	US	n	13	
+Shawnigan Lake	CA	4d	18	
+Shawsville	US	2f	12	
+Shawville	CA	1p	12	
+Shayan	KZ	mm	22	
+Shaydon	TJ	ks	24	
+Shaykh Miskīn	SY	r4	27	=shaykh miskin
+Shayu	CN	i	22	
+Shāzand	IR	di	27	=shazand
+Shazi	CN	i	23	
+Shazikou	CN	54	18	
+Shazui	CN	4i	19	
+Shchaslyve	UA	83	20	
+Shchaslyve	UA	63	11	
+Shchaslyvtseve	UA	7n	13	
+Shchastya	UA	6k	23	
+Shchebetovka	UA	30	17	
+Shcheglovo	RU	7o	16	
+Shchëkino	RU	ef	31	=shchekino
+Shchelkun	RU	6h	16	
+Shcherbani	UA	63	14	
+Shcherbani	UA	5h	14	
+Shcherbanka	UA	2p	13	
+Shcherbinka	RU	rh	27	
+Shcherbynivka	UA	4q	17	
+Shchigry	RU	i9	25	
+Shcholkine	UA	30	22	
+Shchuchinsk	KZ	n9	30	
+Shchuch’ye	RU	l6	21	=shchuchye
+Shchuchyn	BY	js	25	
+Shchyrets	UA	71	19	
+Shebalino	RU	ot	19	
+Shebekino	RU	gt	29	
+Sheberta	RU	88	13	
+Sheboygan	US	1q	31	
+Sheboygan Falls	US	1q	21	
+Shebunino	RU	ht	12	
+Shebutyntsi	UA	3s	13	
+Shediac	CA	5v	21	
+Shediac Bridge-Shediac River	CA	5v	12	=shediac bridge shediac river
+Shedok	RU	3q	16	
+Sheepmoor	ZA	4m	17	
+Sheerness	GB	0	23	
+Sheerwater	GB	0	17	
+Shefar‘am	IL	6b	29	=shefar am
+Shefayim	IL	7u	12	
+Sheffield	US	2r	22	
+Sheffield	US	r	18	
+Sheffield	US	1g	17	
+Sheffield	AU	fx	13	
+Sheffield	US	34	12	
+Sheffield	US	5	12	
+Sheffield Lake	US	r	22	
+Shefford	GB	0	21	
+Shegaon	IN	w	31	
+Shehera	IN	21	25	
+Shehyni	UA	71	11	
+Sheikhpura	IN	3a	31	
+Shek Kip Mei	HK	iw	25	
+Shek Kip Mei Estate	HK	iw	26	
+Shek Lei	HK	1j4	28	
+Shek O	HK	9e	25	
+Shek Pai Wan Estate	HK	9e	24	
+Shek Wai Kok	HK	19b	23	
+Shekhpura	IN	3a	22	
+Shekou	CN	4i	25	
+Sheksna	RU	h6	26	
+Shelabolikha	RU	7g	18	
+Shelādiz	IQ	wt	30	=sheladiz
+Shelar	IN	w	24	
+Shelbina	US	27	13	
+Shelburn	US	2e	12	
+Shelburne	CA	2g	21	
+Shelburne	US	1g	15	
+Shelburne	CA	81	12	
+Shelburne Falls	US	1g	14	
+Shelby	US	1k	32	
+Shelby	US	1i	26	
+Shelby	US	r	22	
+Shelby	US	8x	18	
+Shelby	US	4k	15	
+Shelby	US	1k	14	
+Shelby	US	2r	11	
+Shelbyville	US	2z	27	
+Shelbyville	US	2e	26	
+Shelbyville	US	3g	25	
+Shelbyville	US	n	19	
+Sheldon	US	34	19	
+Sheldon	US	9	14	
+Sheldon	US	n	11	
+Shelekhov	RU	88	29	=shelejov
+Shelek	KZ	wk	27	
+Shelekhov	RU	88	29	
+Sheliuhy	UA	7x	12	
+Shelkovichnoye	UA	30	12	
+Shelkovskaya	RU	b1	22	
+Shell Cove	AU	2j	19	
+Shell Knob	US	27	13	
+Shell Lake	US	1q	13	
+Shell Point	US	3i	16	
+Shell Point	US	3i	15	
+Shell Rock	US	34	12	
+Shell Valley	US	du	12	
+Shella	IN	rg	30	
+Shellbrook	CA	cy	12	
+Shelley	GB	0	19	
+Shelley	US	9j	18	
+Shellharbour	AU	2j	17	
+Shelopugino	RU	bv	17	
+Shelter Island	US	c	12	
+Shelter Island Heights	US	c	11	
+Shelton	US	4z	29	
+Shelton	US	1y	23	
+Shelton	US	7r	11	
+Sheltozero	RU	g8	11	
+Shelū Gerd	IR	7k	12	=shelu gerd
+Shelui	TZ	tn	26	
+Shemëtovo	RU	2v	18	=shemetovo
+Shemokmedi	GE	17o	12	
+Shemonaikha	KZ	ow	25	
+Shemordan	RU	dm	19	
+Shemursha	RU	lg	17	
+Shemysheyka	RU	fw	20	
+Shenandoah	US	35	25	
+Shenandoah	US	34	19	
+Shenandoah	US	5	19	
+Shenandoah	US	9	16	
+Shenandoah	US	2f	15	
+Shenandoah Farms	US	2f	16	
+Shenandoah Heights	US	5	12	
+Shenavan	AM	hm	14	
+Shenavan	AM	9y	14	
+Shencang	CN	20	21	
+Shendābād	IR	5c	21	=shendabad
+Shendi	SD	1fv	31	
+Shendi	ET		26	
+Shendurjana	IN	w	26	
+Shenfield	GB	0	19	
+Shëngjin	AL	155	20	=shengjin
+Shengli	CN	i	21	
+Shenik	AM	9y	12	
+Shenjiamen	CN	hh	33	
+Shenkottai	IN	4	27	
+Shenkursk	RU	de	19	
+Shenley	GB	0	18	
+Shenliu	CN	7e	30	
+Sheno	ET	an	26	
+Shenorock	US	c	14	
+Shenqar	IR	fl	14	
+Shenstone	GB	0	15	
+Shentala	RU	cx	20	
+Shentong	CN	i	20	
+Shenzhen	TW	d4	20	
+Shenzhen	CN	4i	19	
+Shenzhen Bay Park	CN		11	
+Shenzhen City Centre	CN	4i	31	
+Shenzhenwan	CN		25	
+Sheoganj	IN	2m	27	
+Sheohar	IN	3a	27	
+Sheopur	IN	1b	31	
+Shepetivka	UA	f9	30	
+Shepherd	US	9	15	
+Shepherd	US	1k	13	
+Shepherds Bush	GB	0	29	
+Shepherdstown	US	60	14	
+Shepherdsville	US	3g	24	
+Shepherdswell	GB	0	13	
+Shepley	GB	0	19	
+Shepparton	AU	4w	28	
+Shepperton	GB	0	22	
+Shepshed	GB	0	23	
+Shepsi	RU	3q	16	
+Shepton Mallet	GB	0	22	
+Sheptytskyi	UA	71	31	
+Sheragada	IN	41	20	
+Sheragul	RU	88	15	
+Sheraro	ET	qw	28	
+Sherbakul’	RU	hr	20	=sherbakul
+Shirbīn	EG	po	32	=sherbin
+Sherborn	US	1g	18	
+Sherborne	GB	0	22	
+Sherborne St John	GB	0	12	=sherborne saint john
+Sherborne St John	GB	0	12	
+Sherburn	GB	0	16	
+Sherburn	US	2a	11	
+Sherburn Hill	GB	0	12	
+Sherburn in Elmet	GB	0	20	
+Sherburne	US	c	12	
+Sheregesh	RU	bz	22	
+Sheremet’yevskiy	RU	2v	20	=sheremetyevskiy
+Shergarh	IN	13	24	
+Sherghāti	IN	3a	29	=sherghati
+Sheridan	US	e5	26	
+Sheridan	US	47	20	
+Sheridan	US	4g	20	
+Sheridan	US	49	20	
+Sheridan	US	2e	16	
+Sheridan	US	n	16	
+Sheridan	US	6	12	
+Sheriff Hutton	GB	0	11	
+Sheringham	GB	0	21	
+Sherkaly	RU	fg	12	
+Sherkot	IN	13	30	
+Sherlovaya Gora	RU	bv	22	
+Sherman	US	9	30	
+Sherman	US	n	18	
+Sherman	US	4z	17	
+Sherpur	IN	z	12	
+Sherpura	IN	21	19	
+Sherrelwood	US	4g	25	
+Sherrill	US	c	16	
+Sherrills Ford	US	1i	11	
+Shershentsi	UA	2p	13	
+Sherston	GB	0	13	
+Shertallai	IN	14	29	
+Sherwood	US	49	27	
+Sherwood	US	47	25	
+Sherwood	US	r	17	
+Sherwood	US	1q	16	
+Sherwood Content	JM	1ch	13	
+Sherwood Manor	US	4z	19	
+Sherwood Park	CA	7b	31	
+Sherwood Shores	US	9	12	
+Shesh Bahreh-ye Bālā	IR	at	13	=shesh bahreh ye bala
+Sheshatshiu	CA	c6	11	
+Sheshory	UA	9o	14	
+Sheshtamad	IR	7k	16	
+Sheshu	CN	20	18	
+Shestakovo	RU	88	11	
+Shetan	CN	i	28	
+Shetou	TW	d4	28	
+Shetpe	KZ	xf	23	
+Sheung Shui	HK	1vl	25	
+Shevchenko	UA	4q	13	
+Shevchenkove	UA	79	21	
+Shevchenkove	UA	2p	19	
+Shevchenkove	UA	63	16	
+Shevchenkove	UA	9i	16	
+Shevchenkove	UA	63	12	
+Shevington	GB	0	19	
+Shevīr	IR	m4	14	=shevir
+Shevlyakovo	RU	2v	13	
+Sheybān	IR	9d	28	=sheyban
+Sheykh Shabān	IR	at	16	=sheykh shaban
+Sheynovo	BG	us	13	
+Shhriston	TJ	th	18	
+Shi Yomi	IN	kx	23	
+Shi’an	CN	i	22	=shian
+Shianda	KE	1ag	21	
+Sh'īarīah	SD	20r	30	=shiariah
+Shība	JP	mf	15	=shiba
+Shibām	YE	1jn	20	=shibam
+Shibao	CN	20	26	
+Shibata	JP	h2	34	
+Shibayama	JP	gq	22	
+Shibayama	JP	bo	20	
+Shibecha	JP	59	20	
+Shibetsu	JP	59	26	
+Shibetsu	JP	59	26	
+Shibganj	BD	tg	28	
+Shibīn al Qanāţir	EG	138	32	=shibin al qanatir
+Shibli	IL	6b	18	
+Shibli–Umm al-Ghanam	IL	6b	20	=shibli umm al ghanam
+Shibukawa	JP	hj	33	
+Shibushi	JP	ec	28	
+Shibuzi	CN	54	30	
+Shichijō	JP	ml	23	=shichijo
+Shichinohe	JP	gq	24	
+Shichuan	CN	i	29	
+Shidi	CN	i	24	
+Shiding	TW	xw	21	
+Shido	JP	sd	29	
+Shidui	CN	54	28	
+Shieldhill	GB	16	15	
+Shields	US	1k	20	
+Shifang	CN	20	22	
+Shifnal	GB	0	20	
+Shigang	CN	i	26	
+Xigazê	CN	oo	33	=shigatse
+Shiggaon	IN	26	27	
+Shigony	RU	cx	19	
+Shigu	CN	76	26	
+Shiguai	CN	hx	31	
+Shihao	CN	i	29	
+Shihoro	JP	59	19	
+Shihui	CN	i	24	
+Shiida	JP	cb	23	
+Shijak	AL	yi	24	
+Shiji	CN	5w	29	
+Shijia	CN	i	22	
+Shijia	CN	i	20	
+Shijialiang	CN	i	21	
+Shijiang	CN	7e	22	
+Shijiao	CN	i	29	
+Shijiba	CN	20	24	
+Shijing	CN	7c	18	
+Shijōnawate	JP	fk	31	=shijonawate
+Shikabe	JP	59	18	
+Shikama	JP	i1	20	
+Shikang	CN	f8	31	
+Shikaoi	JP	59	19	
+Shikaripura	IN	26	28	
+Shikārpūr	IN	13	28	=shikarpur
+Shikhany	RU	d3	20	
+Shikhazany	RU	lg	16	
+Shiki	JP	av	33	
+Shikinejima	JP	8r	15	
+Shikitsu	JP	ik	13	
+Shikohābād	IN	13	33	=shikohabad
+Shikokuchūō	JP	nt	33	=shikokuchuo
+Shikotan	RU	ht	15	
+Shilaoren Shequ	CN	54	17	
+Shilbottle	GB	0	14	
+Shil’da	RU	f2	15	=shilda
+Shildon	GB	0	22	
+Shili	CN	20	28	
+Shilian	CN	i	19	
+Shilin	CN	76	30	
+Shilin	CN	i	22	
+Shiliu	CN	i	21	
+Shilka	RU	bv	24	
+Shillingstone	GB	0	12	
+Shillington	US	5	19	
+Shillington	GB	0	13	
+Shilo	CA	fi	13	
+Shiloh	US	n	23	
+Shiloh	US	r	23	
+Shiloh	US	5	23	
+Shiloh	US	5	23	
+Shilong	CN	i	25	
+Shilongba	CN	76	25	
+Shilovo	RU	gj	24	
+Shima	CN	i	31	
+Shima	CN	7c	31	
+Shima	JP	ju	30	
+Shima	CN	i	26	
+Shimabara	JP	oi	30	
+Shimada	JP	g5	34	
+Shimada	JP	fa	28	
+Shimanovsk	RU	gp	26	
+Shimen	CN	i	28	
+Shimen	TW	xw	23	
+Shimen	CN	20	22	
+Shimen	CN	20	20	
+Shimizu	JP	59	22	
+Shimizu	JP	j0	16	
+Shimo-furano	JP	59	27	=shimo furano
+Shimo-ichigi	JP	ju	21	=shimo ichigi
+Shimo-tsuma	JP	e9	30	=shimo tsuma
+Shimobuchi	JP	ik	24	
+Shimoda	JP	k5	28	
+Shimoda	JP	g5	27	
+Shimodate	JP	e9	31	
+Shimogamo	JP	lx	22	
+Shimogotō	JP	gq	15	=shimogoto
+Shimoichi	JP	ik	19	
+Shimoigusa	JP	8r	25	
+Shimojō	JP	bf	17	=shimojo
+Shimokawauchi	JP	dh	14	
+Shimokizukuri	JP	gq	25	
+Shimomatsumoto	JP	dh	19	
+Shimonakatsukawa	JP	dh	12	
+Shimoni	KE	xb	15	
+Shimonita	JP	hj	20	
+Shimo’ochiai	JP	8r	24	=shimoochiai
+Shimorskoye	RU	84	18	
+Shimoseki	JP	h2	19	
+Shimosuwa	JP	bf	25	
+Shimotsuke	JP	kt	32	
+Shimoyuge	JP	lx	18	
+Shimshit	IL	6b	15	
+Shimsk	RU	jc	17	
+Shimukappu	JP	59	12	
+Shimura	JP	8r	23	
+Shināş	OM	1ct	29	=shinas
+Shīnḏanḏ	AF	12g	28	=shindand
+Shinden	JP	av	29	
+Shindisi	GE	117	14	
+Shiner	US	9	15	
+Shingle Springs	US	6	18	
+Shinglehouse	US	5	11	
+Shingletown	US	6	15	
+Shingli Bala	PK	cc	18	
+Shingū	JP	cb	28	=shingu
+Shingū	JP	kg	28	=shingu
+Shin’ichi	JP	km	26	=shinichi
+Shin’imazato	JP	fk	22	=shinimazato
+Shinjō	JP	j0	30	=shinjo
+Shinkafi	NG	zq	23	
+Shinkoyasu	JP	f0	21	
+Shinmachi	JP	bo	21	
+Shinnecock Hills	US	c	15	
+Shinnston	US	60	15	
+Shinpokh	PK	cc	12	
+Shinshicho	ET	wq	28	
+Shinshimokawa	JP	59	17	
+Shinshiro	JP	dw	30	
+Shintoku	JP	59	20	
+Shintomi	JP	mf	24	
+Shinuhayr	AM	tq	16	
+Shiogama	JP	i1	31	
+Shioiri	JP	sd	25	
+Shiojiri	JP	bf	32	
+Shiozawa	JP	h2	25	
+Ship Bottom	US	x	12	
+Shipan	CN	i	15	
+Shipdham	GB	0	14	
+Shipham	GB	0	11	
+Shipitsyno	RU	de	17	
+Shipka	BG	us	13	
+Shipley	GB	0	27	
+Shipol	XK	15f	18	
+Shippagan	CA	5v	16	
+Shippensburg	US	5	19	
+Shiprock	US	69	21	
+Shipston on Stour	GB	0	19	
+Shipton under Wychwood	GB	0	16	
+Shipunovo	RU	7g	23	
+Shipyard	BZ	vy	18	
+Shiqian	CN	96	22	
+Shiqiang	CN	i	20	
+Shiqiao	CN	20	27	
+Shiqiao	CN	i	21	
+Shiqiaozi	CN	54	30	
+Shiquan	CN	kb	30	
+Shīr Kolā	IR	64	12	=shir kola
+Shīr Maḩalleh	IR	64	14	=shir mahalleh
+Shira	RU	ps	22	
+Shiraguppi	IN	w	26	
+Shirahama	JP	kg	26	
+Shirahama	JP	hd	18	
+Shirahamachō-usazakiminami	JP	ff	26	=shirahamacho usazakiminami
+Shirak	AM	hu	11	
+Shirakamut	AM	h1	15	
+Shirakawa	JP	dh	32	
+Shīrāmīn	IR	5c	17	=shiramin
+Shiranuka	JP	59	21	
+Shiraoi	JP	59	25	
+Shiraoka	JP	av	31	
+Shirasawa	JP	gq	12	
+Shirati	TZ	ta	25	
+Shiravāgilu	IN	14	21	=shiravagilu
+Shīrāz	IR	5c	14	=shiraz
+Shirbīn	EG	po	32	=shirbin
+Shirdi	IN	w	28	
+Shirebrook	GB	0	22	
+Shiremanstown	US	5	13	
+Shiremoor	GB	0	19	
+Shirgaon	IN	w	20	
+Shirhatti	IN	26	25	
+Shiringushi	RU	ja	15	
+Shiriya	IN	14	19	
+Shirland	GB	0	17	
+Shirley	US	c	27	
+Shirley	GB	0	24	
+Shirley	US	1g	13	
+Shirochanka	RU	3q	19	
+Shiroi	JP	bo	32	
+Shiroishi	JP	i1	29	
+Shirokaya Rechka	RU	6h	12	
+Shyroke	UA	7z	23	=shiroke
+Shirokiy	RU	gp	13	
+Shyrokolanivka	UA	63	14	=shirokolanivka
+Shirokovskiy	RU	a3	14	
+Shirokoye	UA	30	13	
+Shiromoto	JP	ec	20	
+Shirone	JP	h2	29	
+Shirpur	IN	w	32	
+Shīrūd	IR	64	23	=shirud
+Shirud	IN	w	21	
+Shīrvān	IR	sj	33	=shirvan
+Shīrvāneh	IR	mx	15	=shirvaneh
+Shīrvāneh Deh	IR	5c	13	=shirvaneh deh
+Shirwal	IN	w	23	
+Shīshavān	IR	5c	17	=shishavan
+Shīshgarh	IN	13	26	=shishgarh
+Shishkin Les	RU	rh	18	
+Shisō	JP	ff	29	=shiso
+Shisui	JP	bo	25	
+Shitāb Diāra	IN	3a	23	=shitab diara
+Shitan	CN	i	25	
+Shitan	CN	i	23	
+Shitanjing	CN	k7	32	
+Shitara	JP	dw	18	
+Shitkino	RU	88	15	
+Shitlu	IN	6n	16	
+Shituo	CN	i	27	
+Shivaji Nagar	IN	w	24	
+Shivani Pisa	IN	w	14	
+Shivatkar	IN	w	23	
+Shīveh	IR	m4	13	=shiveh
+Shively	US	3g	24	
+Shivnandanpur	IN	4s	20	
+Shivpur Charcha	IN	4s	26	
+Shivrājpur	IN	21	20	=shivrajpur
+Shiwan	CN	4i	32	
+Shiwan	CN	f8	29	
+Shiwan	CN	i	24	
+Shixi	CN	i	22	
+Shixia	CN	20	22	
+Shixing	CN	4i	31	
+Shiyan	CN	i	30	
+Shiye	CN	i	22	
+Shiyeli	KZ	xd	27	
+Shiyu	CN	i	24	
+Shizhai	CN	5w	31	
+Shizhi	CN	i	27	
+Shizi	CN	20	19	
+Shizilu	CN	54	32	
+Shizukuishi	JP	ji	24	
+Shizunai-furukawachō	JP	59	26	=shizunai furukawacho
+Shkilne	UA	30	15	
+Shklo	UA	71	20	
+Shklov	BY	iu	25	
+Shkotovo	RU	9k	19	
+Shkurinskaya	RU	3q	19	
+Shlissel’burg	RU	7o	23	=shlisselburg
+Shlomi	IL	6b	20	
+Shnogh	AM	h1	16	
+Sho‘rchi	UZ	1qn	26	=sho rchi
+Sho‘rsuv	UZ	r5	15	=sho rsuv
+Shoal Creek	US	2r	13	
+Shoalhaven Heads	AU	2j	16	
+Shōbara	JP	km	29	=shobara
+Shōbu	JP	av	26	=shobu
+Shōbudahama	JP	i1	25	=shobudahama
+Shoctic	MX	v	14	
+Shoemakersville	US	5	13	
+Shofirkon Shahri	UZ	ya	28	
+Shoham	IL	7u	25	
+Shohimardon	UZ	r5	19	
+Shojā‘	IR	5c	15	=shoja
+Shokan	US	c	12	
+Shokat as-Sufi	PS	mu	24	=shokat as sufi
+shokhaibٍ	SA	o4	13	=shokhaib
+Sholakkorgan	KZ	mm	22	
+Sholavandan	IN	4	26	
+Sholinganallur	IN	4	28	
+Sholinghur	IN	4	27	
+Sholokhove	UA	7z	16	
+Sholokhovskiy	RU	86	22	
+Shōlūr	IN	4	22	=sholur
+Shom	UA	2s	11	
+Shonai	JP	j0	26	
+Shonē	ET	wq	29	=shone
+Shonguy	RU	ij	12	
+Shooli Bazar	PK	gr	15	
+Shopian	IN	6n	24	
+Shorabad	AZ	1re	15	
+Shōranūr	IN	14	29	=shoranur
+Shorapani	GE	s9	12	
+Shorāpur	IN	26	30	=shorapur
+Shoreacres	US	9	13	
+Shoreham-by-Sea	GB	0	25	=shoreham by sea
+Shoreline	US	1y	30	
+Shoresh	IL	l3	12	
+Shoreview	US	2a	27	
+Shorewood	US	n	24	
+Shorewood	US	1q	23	
+Shorewood	US	2a	21	
+Shorewood Forest	US	2e	16	
+Shorewood Hills	US	1q	14	
+Shorewood-Tower Hills-Harbert	US	1k	12	=shorewood tower hills harbert
+Shorkot	PK	cc	31	
+Short Hills	US	x	23	
+Short Pump	US	2f	26	
+Shortandy	KZ	n9	20	
+Shortlands	GB	0	22	
+Shortsville	US	c	13	
+Shorūdān	IR	5u	16	=shorudan
+Shosanbetsu	JP	59	12	
+Shoshone	US	9j	14	
+Shoshong	BW	d8	21	
+Shostka	UA	e4	33	
+Shotley Gate	GB	0	13	
+Shotor Khār	IR	6s	19	=shotor khar
+Shotorak	IR	7k	17	
+Shotts	GB	16	21	
+Shouqiao	CN	i	20	
+Shoushan	CN	7c	13	
+Shouson Hill	HK	9e	14	
+Shouxian	CN	5w	32	
+Shovgenovskiy	RU	o9	18	
+Shovot	UZ	1co	27	
+Show Low	US	4h	22	
+Shōwa	JP	ku	26	=showa
+Showţ	IR	ae	27	=showt
+Shōyama	JP	qx	18	=shoyama
+Shpola	UA	9i	25	
+Shpykiv	UA	az	16	
+Shramkivka	UA	9i	16	
+Shreve	US	r	13	
+Shrewsbury	GB	0	33	
+Shrewsbury	US	1g	28	
+Shrewsbury	US	27	20	
+Shrewsbury	US	x	18	
+Shrewsbury	US	5	17	
+Shrewsbury	US	x	17	
+Shrewton	GB	0	14	
+Shrīgonda	IN	w	27	=shrigonda
+Sringeri	IN	26	18	=shringeri
+Shrirampur	IN	w	32	
+Shrīrangapattana	IN	26	26	=shrirangapattana
+Shrivardhan	IN	w	24	
+Shrivenham	GB	0	18	
+Shrub Oak	US	c	14	
+Shtime	XK	1ic	29	
+Shtip	MK	2l5	34	
+Shtormovoye	UA	30	12	
+Shtulim	IL	9e	15	
+Shturmove	UA	xq	13	
+Shtykovo	RU	9k	12	
+Shu	KZ	tv	29	
+Shu‘fāţ	PS	2d	28	=shu fat
+Shuangcha	CN	20	19	
+Shuangfeng	CN	i	28	
+Shuangfengqiao	CN	i	31	
+Shuangfu	CN	i	29	
+Shuanggang	CN	7f	18	
+Shuanggou	CN	5w	29	
+Shuanghe	CN	i	30	
+Shuanghe	CN	i	22	
+Shuanghe	CN	i	21	
+Shuanghekou	CN	i	28	
+Shuanghekou	CN	i	23	
+Shuanghuai	CN	i	29	
+Shuangjiang	CN	i	28	
+Shuangjiang	CN	96	24	
+Shuangjiang	CN	7e	21	
+Shuangjinhui	CN	4i	23	
+Shuangliao	CN	eo	33	
+Shuanglong	CN	be	29	
+Shuanglong	CN	i	27	
+Shuanglong	CN	i	25	
+Shuanglong	CN	i	17	
+Shuanglongchang	CN	i	23	
+Shuanglu	CN	i	27	
+Shuanglu	CN	i	24	
+Shuangquan	CN	i	21	
+Shuangshan	CN	i	21	
+Shuangshi	CN	i	26	
+Shuangshu	CN	7f	15	
+Shuangtang	CN	5w	27	
+Shuangxi	CN	7c	18	
+Shuangxi	CN	7e	11	
+Shuangyang	CN	eo	31	
+Shuangyang	CN	i	15	
+Shuangzhucun	CN	7c	17	
+Shubarköl	KZ	jk	12	=shubarkol
+Shubarkuduk	KZ	wj	23	
+Shubarshi	KZ	wj	21	
+Shubenka	RU	7g	12	
+Shubrākhīt	EG	q5	29	=shubrakhit
+Shubranets	UA	3s	14	
+Shudayag	RU	fs	17	
+Shuen Wan	HK	197	26	
+Shūfah	PS	2d	15	=shufah
+Shuganu	IN	i0	19	
+Shugurovo	RU	dm	15	
+Shui Chuen O	HK	ol	25	
+Shuiche	CN	7e	17	
+Shuidatian	CN	7e	11	
+Shuijiang	CN	i	30	
+Shuikou	CN	4i	31	
+Shuikou	CN	96	27	
+Shuikou	CN	i	19	
+Shuikou	CN	7c	17	
+Shuishi	CN	i	22	
+Shuitian	CN	i	20	
+Shuitu	CN	i	29	
+Shuiyang	CN	20	23	
+Shujālpur	IN	1b	30	=shujalpur
+Shūkat aş Şūfī	PS	mu	22	=shukat as sufi
+Shukugō	JP	oi	24	=shukugo
+Shulan	CN	eo	32	
+Shul’gin Log	RU	7g	11	=shulgin log
+Shullsburg	US	1q	12	
+Shumanay	UZ	10m	24	
+Shumerlya	RU	lg	28	
+Shumeyka	RU	d3	13	
+Shūmīā	IR	64	11	=shumia
+Shumikha	RU	l6	25	
+Shumikhinskiy	RU	a3	15	
+Shumilino	BY	jf	20	
+Shumsk	UA	eb	20	
+Shumskiy	RU	88	16	
+Shumyachi	RU	iz	18	
+Shun’ga	RU	g8	13	=shunga
+Shunhe	CN	5w	29	
+Shunhua	CN	96	17	
+Shuniah Township	CA	2g	17	
+Shunzhou	CN	76	28	
+Shupenzë	AL	122	19	=shupenze
+Shuqbā	PS	2d	18	=shuqba
+Shūr Daraq	IR	5c	11	=shur daraq
+Shūrak-e Malekī	IR	7k	12	=shurak e maleki
+Shūrash	IQ	13s	27	=shurash
+Shurdington	GB	0	14	
+Shūrekī	IR	bj	13	=shureki
+Shuren	CN	i	26	
+Shūrīn	IR	d1	18	=shurin
+Zhurivka	UA	83	20	=shuriwka
+Shŭrob	TJ	ks	16	=shurob
+Shurugwi	ZW	18c	26	
+Shūsh	IR	9d	33	=shush
+Shusha	AZ	2l6	29	
+Shushary	RU	ld	24	
+Shushenskoye	RU	9p	25	
+Shushicë	AL	u0	21	=shushice
+Shutesbury	US	1g	14	
+Shuvakish	RU	6h	11	
+Shuya	RU	gy	31	
+Shuya	RU	g8	17	
+Shuyskoye	RU	h6	15	
+Shuyūkh al ‘Arrūb	PS	2d	13	=shuyukh al arrub
+Shuzenji	JP	g5	24	
+Shvartsevskiy	RU	ef	19	
+Shwe Hlay Chaung Pa	MM	38	13	
+Shwe Hle Gyaung	MM	38	18	
+Shwe Kokko	MM	x8	22	
+Shwe Lin Ban	MM	38	27	
+Shwe Pyauk	MM	38	20	
+Shwebo	MM	jo	32	
+Shwegu	MM	x4	30	
+Shwegyin	MM	tw	26	
+Shwenatha	MM	38	29	
+Shyāmnagar	BD	fr	14	=shyamnagar
+Shybalyn	UA	eb	12	
+Shylivtsi	UA	3s	16	
+Shyngyrlau	KZ	uw	20	
+Shyorongi	RW	f1	29	
+Shypyntsi	UA	3s	16	
+Shyrivtsi	UA	3s	14	
+Shyroke	UA	7z	23	
+Shyroke	UA	2s	15	
+Shyroke	UA	2p	13	
+Shyroke	UA	7n	12	
+Shyroke	UA	7x	12	
+Shyroke	UA	7x	11	
+Shyroke	UA	4q	11	
+Shyrokolanivka	UA	63	14	
+Shyrokyi Luh	UA	2s	14	
+Shyrokyne	UA	4q	12	
+Shyryayeve	UA	2p	21	
+Shyshaky	UA	5h	18	
+Shyshkivtsi	UA	3s	13	
+Shyshkivtsi	UA	3s	13	
+Si Bun Rueang	TH	1p7	24	
+Si Chiang Mai	TH	1jv	25	
+Si In	MM	x4	15	
+Si Kunda	GM	sh	12	
+Si Ma Cai	VN	vo	20	
+Si Mahosot	TH	pb	26	
+Si Pa Phìn	VN	123	20	=si pa phin
+Si Sa Ket	TH	1wx	33	
+Si Sa Ket	TH	1wx	33	=si saket
+Si Satchanalai	TH	1g8	28	
+Siakago	KE	1t5	18	=siacago
+Siachoque	CO	ak	14	
+Siaga	CI	3c	11	
+Sīah Bāz	IR	ae	14	=siah baz
+Siahé	CI	33	15	=siahe
+Sīāhkal	IR	8n	26	=siahkal
+Siakago	KE	1t5	18	
+Siakakro	CI	3h	21	
+Sialgudri	IN	3r	19	
+Siampaho	CI	33	11	
+Siano	IT	17	22	
+Siano	IT	2k	16	
+Sianów	PL	99	20	=sianow
+Sitten	CH	cz	32	=siao
+Siari	PH	6i	17	
+Sīāsak	IR	7k	18	=siasak
+Siasi	PH	5f	23	
+Siāt	IN	2m	23	=siat
+Siata	CI	32	14	
+Siátista	GR	lf	19	=siatista
+Siaton	PH	23	21	
+Siavonga	ZM	c1	27	
+Siay	PH	6i	15	
+Siaya	KE	190	32	
+Siayan	PH	6i	19	
+Sibabli	CI	10	18	
+Sibacá	MX	v	12	=sibaca
+Sibagat	PH	6m	19	
+Sibaguan	PH	1h	15	
+Sibay	RU	8m	31	=sibai
+Sibalom	PH	1h	20	
+Sibanicú	CU	104	25	=sibanicu
+Sibaniljá Pocolum	MX	v	13	=sibanilja pocolum
+Sibari	IT	2k	14	
+Sibassor	SN	12l	21	
+Sibaté	CO	8v	27	=sibate
+Sibay	RU	8m	31	
+Sibbe	NL	62	11	
+Sibbesse	DE	j	16	
+Sibbhult	SE	7j	13	
+Sibbo	FI	6v	26	
+Sibi	PK	gr	32	
+Sibi	ML	uc	27	
+Sibilia	GT	ni	13	
+Sibinal	GT	mj	14	
+Sibinj	HR	nr	16	
+Sibirikaha	CI	2c	12	
+Sibiril	FR	s	12	
+Sibirinakaha	CI	2c	11	
+Sibirskiy	RU	7g	23	
+Sibirtsevo	RU	9k	20	
+Sibiti	CG	1u8	32	
+Sible Hedingham	GB	0	17	
+Sibley	US	34	17	
+Sibley	US	35	12	
+Sibolga	ID	i2	33	
+Sibonga	PH	23	30	
+Şibot	RO	90	16	=sibot
+Sibraguhé	CI	1u	11	=sibraguhe
+Sibret	BE	g	13	
+Sibřina	CZ	3p	11	=sibrina
+Sibsāgar	IN	3x	31	=sibsagar
+Sibsey	GB	0	13	
+Sibu Jaya	MY	cj	28	
+Sibucao	PH	1h	16	
+Sibuco	PH	6i	17	
+Sibul	PH	1n	21	
+Sibul	PH	1n	15	
+Sibulan	PH	23	27	
+Sibulan	PH	4p	22	
+Sibulan	PH	1w	17	
+Sibulao	PH	6i	16	
+Sibundoy	CO	za	22	
+Siburan	MY	cj	27	
+Sibut	CF	21y	32	
+Sibutao	PH	6i	17	
+Sic	RO	9g	17	
+Sicamous	CA	4d	14	
+Sicaya	PE	lj	20	
+Sicheviţa	RO	9z	17	=sichevita
+Sicignano degli Alburni	IT	17	12	
+Sikyón	GR	8g	12	=sicion
+Sickenhausen	DE	8	14	
+Šički Brod	BA	5p	12	=sicki brod
+Sicklerville	US	x	29	
+Sickte	DE	j	19	
+Șiclău	RO	8e	12	=siclau
+Siclong	PH	1n	16	
+Sico Uno	PH	1w	18	
+Sicuani	PE	gf	28	
+Sicuicho	MX	1c	14	
+Şicula	RO	8e	19	=sicula
+Siculeni	RO	al	21	
+Siculiana	IT	1r	18	
+Sikyón	GR	8g	12	=sicyone
+Sidareja	ID	a5	27	
+Sidcup	GB	0	22	
+Siddāpur	IN	26	24	=siddapur
+Siddeburen	NL	cr	16	
+Siddhapur	IN	21	31	
+Siddharthanagar	NP	1b0	31	
+Siddipet	IN	57	32	
+Siderno	IT	2k	24	
+Siderópolis	BR	2n	24	=sideropolis
+Sierre	CH	cz	25	=siders
+Şidfā	EG	zx	27	=sidfa
+Sidhaulī	IN	13	26	=sidhauli
+Sidhi	IN	1b	30	
+Sidhpura	IN	13	24	
+Sidi Abdelli	DZ	wb	26	
+Sidi Abid	TN	tl	28	
+Sidi ’Addi	MA	da	18	=sidi addi
+Sidi Ahmed	MA	fj	21	
+Sidi Aïssa	DZ	1en	31	=sidi aissa
+Sidi Akkacha	DZ	14j	27	
+Sidi Ali Ben Hamdouche	MA	gd	22	
+Sidi Allal El Bahraoui	MA	hs	25	
+Sidi Allal Tazi	MA	hs	19	
+Sidi Alouane	TN	ug	21	
+Sidi Amar	DZ	1h5	29	
+Sidi Ameur	TN	iv	21	
+Sidi Amor Bou Hajela	TN	yt	21	
+Sidi Amrane	DZ	1t3	27	
+Sīdī aş Şayd	LY	1gg	22	=sidi as sayd
+Sīdī Barānī	EG	15b	28	=sidi barani
+Sidi Ben Adda	DZ	19j	23	
+Sidi Ben Nour	TN	iv	18	
+Sidi Bennour	MA	gd	31	
+Sidi Bibi	MA	lc	20	
+Sīdī Bin Zīnah	LY	1h3	27	=sidi bin zinah
+Sidi Bou Ali	TN	to	22	
+Sidi Bou Lanouar	MA	gu	24	
+Sidi Bou Othmane	MA	fj	22	
+Sidi Bou Rouis	TN	13n	17	
+Sidi Bou Said	TN	13y	19	
+Sidi Bouzid	TN	13k	33	
+Sidi Bouzid	MA	gd	20	
+Sidi ech Chahmi	DZ	z2	28	
+Sidi el Hani	TN	to	16	
+Sīdī Ghāzī	EG	x5	27	=sidi ghazi
+Sidi Ifni	MA	lc	26	
+Sidi Jaber	MA	gu	19	
+Sidi Kacem	MA	hs	32	
+Sidi Khaled	DZ	24j	29	
+Sidi Lmokhtar	MA	fj	24	
+Sidi Mérouane	DZ	18d	26	=sidi merouane
+Sidi Moussa	DZ	ry	27	
+Sidi Okba	DZ	1hh	27	
+Sidi Rahal	MA	gd	26	
+Sidi Rahhal	MA	fj	22	
+Sīdī Sālim	EG	x5	29	=sidi salim
+Sidi Senoussi سيدي سنوسي	DZ	wb	21	=sidi senoussi سیدی سنوسی
+Sidi Slimane Echcharaa	MA	ga	28	
+Sidi Smai’il	MA	gd	20	=sidi smaiil
+Sidi Tabet	TN	19m	23	
+Sidi Taibi	MA	hs	30	
+Sidi Yahia El Gharb	MA	hs	29	
+Sidi Yahya Zaer	MA	hs	22	
+Sidi Zouine	MA	fj	24	
+Sidikalang	ID	i2	31	
+Sidirókastro	GR	3o	19	=sidirokastro
+Sidqābād	AF	21s	25	=sidkabad
+Sidlaghatta	IN	26	30	
+Sidlamafa	ZA	4m	18	
+Sidmouth	GB	0	23	
+Sidney	US	r	27	
+Sidney	CA	4d	23	
+Sidney	US	7r	21	
+Sidney	US	8x	21	
+Sidney	US	c	17	
+Sidney	US	3f	17	
+Sidney	US	n	12	
+Sidney	US	34	12	
+Sidqābād	AF	21s	25	=sidqabad
+Sidrolândia	BR	aw	29	=sidrolandia
+Sidsar	IN	21	23	
+Sidvokodvo	SZ	1eu	14	
+Sidzina	PL	28	17	
+Sidzina	PL	9r	11	
+Siebeldingen	DE	q	11	
+Siéblo Oula	CI	10	17	=sieblo oula
+Siébly	CI	10	16	=siebly
+Siebnen	CH	lz	20	
+Siechnice	PL	4j	18	
+Sieci	IT	29	17	
+Siedenburg	DE	j	12	
+Siedlce	PL	3t	32	
+Siedlec	PL	4a	12	
+Siedleczka	PL	3l	12	
+Siedlinghausen	DE	1a	14	
+Siedliska	PL	28	15	
+Siedliska	PL	3l	14	
+Siedlisko	PL	b5	14	
+Siedove	UA	4q	16	
+Siefersheim	DE	q	12	
+Siegburg	DE	1a	29	
+Siegelsbach	DE	8	13	
+Siegenburg	DE	1	17	
+Siegendorf im Burgenland	AT	9m	16	=siegendorf
+Siegendorf im Burgenland	AT	9m	16	
+Sieggraben	AT	9m	12	
+Sieghartskirchen	AT	2o	14	
+Siégouékou	CI	32	15	=siegouekou
+Siegsdorf	DE	1	21	
+Six-Fours-les-Plages	FR	1m	28	=sieisforns de mar
+Siek	DE	1x	14	
+Siekierczyn	PL	4j	14	
+Siékro	CI	31	15	=siekro
+Sielenbach	DE	1	13	
+Siem Reab	KH	13l	19	
+Siemianowice Śląskie	PL	2w	33	=siemianowice slaskie
+Siemiatycze	PL	cd	24	
+Siemiechów	PL	28	14	=siemiechow
+Siemkowice	PL	8b	11	
+Siempre Viva	PH	43	18	
+Siempurgo	CI	2c	18	
+Siénandi	CI	3c	13	=sienandi
+Sieniawa	PL	3l	15	
+Sieniawa	PL	28	14	
+Sieniawa	PL	b5	11	
+Sieniawa	PL	3l	11	
+Sieniawa Żarska	PL	b5	11	=sieniawa zarska
+Sienna Plantation	US	9	24	
+Siennica	PL	3t	16	
+Siennica Różana	PL	6u	11	=siennica rozana
+Sienré	CI	2c	11	=sienre
+Siepraw	PL	28	18	
+Sieradz	PL	8b	30	
+Sieradza	PL	28	12	
+Sieraków	PL	4a	20	=sierakow
+Sieraków Śląski	PL	2w	14	=sierakow slaski
+Sierakowice	PL	6f	20	
+Sierck-les-Bains	FR	e	14	=sierck les bains
+Sierentz	FR	e	15	
+Sierksdorf	DE	1x	13	
+Sierndorf	AT	2o	13	
+Sierning	AT	4l	18	
+Sieroszewice	PL	4a	11	
+Sierpc	PL	3t	26	
+Sierra Bullones	PH	23	16	
+Sierra Colorada	AR	he	15	
+Sierra de Agua	MX	l	14	
+Sierra de Agua	MX	l	12	
+Sierra de Fuentes	ES	56	14	
+Sierra de Guadalupe	MX	7	14	
+Sierra de la Ventana	AR	58	14	
+Sierra de Yeguas	ES	y	17	
+Sierra-Engarcerán	ES	2t	11	=sierra engarceran
+Sierra Gorda	CL	16p	11	
+Sierra Grande	AR	he	20	
+Sierra Madre	US	6	23	
+Sierra Papacal	MX	4t	11	
+Sierra View	US	5	19	
+Sierra Vista	US	4h	29	
+Sierra Vista Southeast	US	4h	24	
+Sierre	CH	cz	25	
+Siersdorf	DE	1a	16	
+Siershahn	DE	q	16	
+Siersleben	DE	2b	13	
+Siesta Acres	US	9	14	
+Siesta Key	US	k	20	
+Siesta Shores	US	9	13	
+Siete Aguas	ES	2t	12	
+Sietesz	PL	3l	14	
+Siétinfla	CI	1u	22	=sietinfla
+Şieu	RO	ap	17	=sieu
+Șieu	RO	8i	17	=sieu
+Şieu-Măgheruş	RO	ap	18	=sieu magherus
+Şieu-Odorhei	RO	ap	16	=sieu odorhei
+Şieuţ	RO	ap	17	=sieut
+Sievershütten	DE	1x	12	=sievershutten
+Sieverstedt	DE	1x	13	
+Sievi	FI	h3	18	
+Siewierz	PL	2w	19	
+Siezenheim	AT	8c	16	
+Sifié	CI	3b	18	=sifie
+Sifoe	GM	er	20	
+Sifra	ET	11h	26	
+Sig	DZ	1ex	31	
+Sigaboy	PH	4p	21	
+Siğacık	TR	cu	18	=sigacik
+Sigaozhuang	CN	7f	12	
+Sigatoka	FJ	er	25	
+Sigay	PH	2y	15	
+Sigayevo	RU	ke	19	
+Sigean	FR	h	18	
+Sigefredo Pacheco	BR	48	22	
+Sigetec	HR	ra	11	
+Siggelkow	DE	3n	11	
+Siġġiewi	MT	2cz	25	=siggiewi
+Sighetu Marmaţiei	RO	8i	30	=sighetu marmatiei
+Sighișoara	RO	7q	29	=sighisoara
+Sighnaghi	GE	vh	13	
+Sigillo	IT	8p	15	
+Sigiriya	LK	r2	11	
+Sigless	AT	9m	12	
+Sigli	ID	y0	26	
+Siglufjörður	IS	1jy	12	=siglufjordur
+Sigma	PH	1h	17	
+Sigmaringen	DE	8	24	=sigmaringa
+Sigmaringen	DE	8	24	
+Sigmaringendorf	DE	8	17	
+Sigmarszell	DE	1	16	
+Signa	IT	29	23	
+Sighnaghi	GE	vh	13	=signagi
+Signal Hill	US	6	15	
+Signal Mountain	US	2z	21	
+Signau	CH	5z	16	
+Signes	FR	1m	15	
+Sinj	HR	ck	23	=signo
+Signy-le-Petit	FR	e	12	=signy le petit
+Sigolsheim	FR	e	11	
+Sigourney	US	34	15	
+Sigriswil	CH	5z	18	
+Sigtuna	SE	bb	23	
+Sigüenza	ES	36	19	=siguenza
+Siguinon	PH	3m	15	
+Siguirini	GN	yv	14	
+Sigulda	LV	26b	28	
+Sihāsa	IN	1b	19	=sihasa
+Sihlea	RO	8z	20	
+Sihochac	MX	bk	16	
+Sihor	IN	21	30	
+Sihorā	IN	1b	29	=sihora
+Sihu	CN	5w	29	
+Sihuapan	MX	l	17	
+Siikainen	FI	mk	12	
+Siikajoki	FI	h3	12	
+Siilinjärvi	FI	mg	26	=siilinjarvi
+Sigean	FR	h	18	=sijan
+Siján	AR	hn	12	=sijan
+Sijhua	IN	3r	18	
+Sijsele	BE	d	19	
+Sijua	IN	3r	27	
+Sijung	KP	14g	29	
+Sijunjung	ID	19h	27	
+Sik	MY	8w	28	
+Sika Kouménakro	CI	2i	11	=sika koumenakro
+Sikandarābād	IN	13	32	=sikandarabad
+Sikandarpur	IN	13	26	
+Sikandarpur	IN	5t	21	
+Sikandra	IN	13	23	
+Sikandra Rao	IN	13	29	
+Sikandarābād	IN	13	32	=sikandrabad
+Sikensi	CI	31	22	
+Sikeston	US	27	24	
+Sikhera	IN	13	19	
+Sikhong Sekmai	IN	i0	21	
+Sikirevci	HR	nr	14	
+Sikka	IN	21	27	
+Sikkarayapuram	IN	4	22	
+Siklós	HU	mp	23	=siklos
+Sikolo	CI	2c	18	
+Sikonge	TZ	zj	27	
+Sikyón	GR	8g	12	=sikyon
+Sil-li	KP	zi	25	=sil li
+Silab	PH	23	17	
+Silacayoápam	MX	11	16	=silacayoapam
+Silacayoápam	MX	11	16	=silacayoapan
+Silae	PH	3u	15	
+Silago	PH	3m	15	
+Silaimān	IN	4	20	=silaiman
+Silakoro	CI	3b	15	
+Šilalė	LT	1l5	19	=silale
+Silandro	IT	4v	18	
+Silanga	PH	3m	15	
+Silanus	IT	37	15	
+Silao	IN	3a	27	
+Silao de la Victoria	MX	19	33	
+Silapathar	IN	3x	27	
+Sīlappādi	IN	4	25	=silappadi
+Sīlat al Ḩārithīyah	PS	2d	22	=silat al harithiyah
+Sīlat az̧ Z̧ahr	PS	2d	20	=silat az zahr
+Silberstedt	DE	1x	15	
+Silca	HN	kq	12	
+Silchar Part-X	IN	3x	20	=silchar part x
+Şile	TR	9n	26	=sile
+Silea	IT	o	20	
+Sileby	GB	0	20	
+Silenen	CH	16c	15	
+Siler City	US	1i	21	
+Silets	UA	71	17	
+Siletz	US	47	12	
+Silewāra	IN	w	20	=silewara
+Šilheřovice	CZ	5x	13	=silherovice
+Silì	IT	37	15	=sili
+Siliana	TN	13n	31	
+Silikatnyy	RU	h5	17	
+Șilindru	RO	6q	11	=silindru
+Siliqua	IT	37	17	
+Siliştea	RO	6o	19	=silistea
+Siliștea	RO	75	15	=silistea
+Siliştea	RO	df	15	=silistea
+Siliştea	RO	a1	14	=silistea
+Siliştea Crucii	RO	6x	15	=silistea crucii
+Siliștea Gumești	RO	6o	17	=silistea gumesti
+Siliștea Snagovului	RO	ch	15	=silistea snagovului
+Silistra	BG	1c2	31	
+Silistra	BG	1c2	31	=silistria
+Silius	IT	37	12	
+Silivri	TR	9n	31	
+Siljansnäs	SE	iq	12	=siljansnas
+Silk Grass	BZ	w8	16	
+Silkeborg	DK	8q	31	
+Silkstone	GB	0	14	
+Silla	ES	2t	25	
+Sillamäe	EE	14y	24	=sillamae
+Sillans	FR	3	13	
+Sillanwali	PK	z	30	
+Sillawit	PH	43	16	
+Sillé-le-Guillaume	FR	t	16	=sille le guillaume
+Silleda	ES	4b	22	
+Sillenstede	DE	j	15	
+Sillery	FR	e	14	
+Sillian	AT	5b	13	
+Sillingy	FR	3	17	
+Sillod	IN	w	30	
+Sillon	PH	23	18	
+Silloth	GB	0	16	
+Silly	BE	g	21	
+Silly-le-Long	FR	b	12	=silly le long
+Silo Number 1	PG	1im	12	
+Siloah	JM	13r	16	
+Siloam Springs	US	49	24	
+Silongin	PH	1w	16	
+Silos	CO	jv	13	
+Sils	ES	2q	17	
+Silsbee	US	9	20	
+Silsden	GB	0	21	
+Silsoe	GB	0	14	
+Silt	US	4g	16	
+Siltamäki	FI	6v	21	=siltamaki
+Siltara	IN	4s	22	
+Siltepec	MX	v	18	
+Siltse	UA	2s	16	
+Siluko	NG	14n	21	
+Silute	LT	vl	24	
+Silva	MX	19	11	
+Silva Escura	PT	5y	21	
+Silva Jardim	BR	7t	26	
+Silvalde	PT	c9	20	
+Silvan	TR	ca	32	
+Sīlvānā	IR	ae	13	=silvana
+Silvāni	IN	1b	25	=silvani
+Silvânia	BR	3j	26	=silvania
+Silvania	CO	8v	26	
+Silvano d'Orba	IT	15	13	=silvano dorba
+Silvanópolis	BR	6y	19	=silvanopolis
+Silveira	PT	74	20	
+Silveira Martins	BR	18	14	
+Silveirânia	BR	f	15	=silveirania
+Silveiras	BR	u	20	
+Silver Bay	US	2a	14	
+Silver City	US	69	23	
+Silver Creek	US	c	15	
+Silver End	GB	0	17	
+Silver Firs	US	1y	26	
+Silver Grove	US	3g	12	
+Suitland-Silver Hill	US	24	28	=silver hill
+Silver Hill	US	24	20	
+Silver Lake	US	1i	19	
+Silver Lake	US	r	15	
+Silver Lake	US	1q	15	
+Silver Lake	US	1q	15	
+Silver Lake	US	k	14	
+Silver Lake	US	4o	13	
+Silver Lakes	US	6	19	
+Silver Ridge	US	x	12	
+Silver Spring	US	24	31	
+Silver Springs	US	k	22	
+Silver Springs	US	cw	19	
+Silver Springs Shores	US	k	20	
+Silver Summit	US	5i	17	
+Silverdale	US	1y	25	
+Silverdale	AU	2j	17	
+Silverdale	NZ	co	15	
+Silverdale	GB	0	12	
+Silverstone	GB	0	14	
+Silverstream	NZ	hv	17	
+Silverthorne	US	4g	18	
+Silverton	US	47	22	
+Silverton	US	r	18	
+Silverton	GB	0	13	
+Silves	PT	e8	23	
+Silves	BR	bc	22	
+Silvi	IT	61	23	
+Silvia	CO	if	22	
+Silvianópolis	BR	f	20	=silvianopolis
+Silvino Lobos	PH	3m	16	
+Silvis	US	n	21	
+Silvolde	NL	50	19	
+Silwād	PS	2d	20	=silwad
+Silway 7	PH	3v	21	
+Silz	AT	5b	15	
+Sim	RU	ag	24	
+Zima	RU	88	28	=sima
+Sima	KM	h7	21	
+Simacota	CO	ey	16	
+Simala	PH	23	16	
+Simaluguri	IN	3x	21	
+Simancas	ES	3e	18	
+Şimand	RO	8e	19	=simand
+Simandre	FR	1j	12	
+Simandres	FR	3	12	
+Šimanovci	RS	4e	15	=simanovci
+Shimanovsk	RU	gp	26	=simanovsk
+Símantra	GR	3o	15	=simantra
+Simanu Sur	PH	43	16	
+Simão Dias	BR	b6	29	=simao dias
+Simão Pereira	BR	f	16	=simao pereira
+Simaria	IN	1b	24	
+Simat de la Valldigna	ES	2t	17	
+Simat de la Valldigna	ES	2t	17	=simat de valldigna
+Simav	TR	ud	29	
+Simaxis	IT	37	14	
+Simba	KE	u9	15	
+Simbach	DE	1	17	
+Simbach am Inn	DE	1	22	
+Simbahan	PH	5f	19	
+Simbakoro	SL	9q	15	
+Simcoe	CA	2g	24	
+Simdega	IN	3r	29	
+Simeychyne	UA	6k	15	=simeikine
+Simeyiz	UA	30	16	=simeiz
+Simeyiz	UA	30	16	=simejis
+Simeychyne	UA	6k	15	=simejkyne
+Simen	CN	20	27	
+Simenqian	CN	7e	19	
+Simeonovgrad	BG	12e	21	
+Simeprodeso (Colectivo Nuevo)	MX	97	16	=simeprodeso colectivo nuevo
+Simer	UA	2s	14	
+Simeria	RO	bx	25	
+Simeychyne	UA	6k	15	
+Simeyiz	UA	30	16	
+Simga	IN	4s	24	
+Şimian	RO	ax	23	=simian
+Şimian	RO	6q	19	=simian
+Simiane-Collongue	FR	1m	19	=simiane collongue
+Simianshan	CN	i	19	
+Simijaca	CO	8v	19	
+Simojovel de Allende	MX	v	23	=simijovel
+Simimbaan	PH	43	16	
+Simin Han	BA	5p	15	
+Sīmīn Shahr	IR	cq	25	=simin shahr
+Siminicea	RO	5o	17	
+Siminoc	RO	a1	11	
+Șimișna	RO	bl	12	=simisna
+Simití	CO	dx	25	=simiti
+Simitli	BG	r0	20	
+Şimleu Silvaniei	RO	bl	25	=simleu silvaniei
+Simmelsdorf	DE	1	17	
+Simmerath	DE	1a	19	
+Simmern	DE	q	21	
+Simmern	DE	q	13	
+Simmern	DE	q	21	=simmern hunsruck
+Simmersfeld	DE	8	15	
+Simmershausen	DE	1z	15	
+Simmertal	DE	q	14	
+Simmesport	US	35	15	
+Simmozheim	DE	8	16	
+Simnas	LT	zv	14	
+Simnas	LT	zv	14	=simnen
+Şimnicu de Sus	RO	6x	19	=simnicu de sus
+Simo	FI	nw	16	
+Simoca	AR	xx	22	
+Simod	PH	4p	19	
+Simões	BR	48	24	=simoes
+Simojovel de Allende	MX	v	23	
+Simolândia	BR	3j	19	=simolandia
+Șimon	RO	c3	12	=simon
+Simón Sarlat	MX	3w	16	=simon sarlat
+Simonésia	BR	f	25	=simonesia
+Simoneşti	RO	al	18	=simonesti
+Simonkylä	FI	6v	21	=simonkyla
+Simon's Town	ZA	6e	20	=simons town
+Simonton Lake	US	2e	18	
+Simontornya	HU	k0	18	
+Simpang	ID	1ad	28	
+Simpang	MY	bg	19	
+Simpang Empat	MY	bg	30	
+Simpang Empat	MY	ew	22	
+Simpang Empat	MY	8w	22	
+Simpang Pertang	MY	k6	14	
+Simpang Renggam	MY	8h	30	
+Simpelveld	NL	62	15	
+Simplício Mendes	BR	48	23	=simplicio mendes
+Simpson	US	5	12	
+Rabaul	PG	20p	21	=simpson hafen
+Simpsonville	US	3i	25	
+Simpsonville	US	3g	16	
+Simrishamn	SE	7j	21	
+Simsbury Center	US	4z	19	
+Simuay	PH	5f	18	
+Simunjan	MY	cj	26	
+Simunul	PH	5f	18	
+Sīn	IR	5u	19	=sin
+Sin-le-Noble	FR	b	25	=sin le noble
+Sin Thay	MM	jo	16	
+Sinaai	BE	d	20	
+Sinabang	ID	y0	25	
+Sinacaban	PH	3u	15	
+Sinagra	IT	1r	14	
+Sinahua	MX	1l	12	
+Sinahuisa	MX	6d	11	
+Sinahuisa	MX	6d	11	=sinahuiza
+Sinaia	RO	5d	24	
+Sinait	PH	2y	16	
+Sinait	PH	1n	15	
+Sinajana Village	GU	2l8	20	
+Sinala	PH	1w	16	
+Sinaloa	MX	v	11	
+Sinaloa de Leyva	MX	45	20	
+Sinalunga	IT	29	20	
+Sinamar	PH	43	20	
+Sinan	KR	r6	30	
+Sinanche	MX	4t	15	
+Sinanju	KP	zi	24	
+Sinanköy	TR	ca	14	=sinankoy
+Sinanpaşa	TR	go	21	=sinanpasa
+Sinapan	MX	l	12	
+Sinarcas	ES	2t	12	
+Sinarcas	ES	2t	12	=sinarques
+Sinarubai	BN	m6	15	
+Sinawilan	PH	4p	18	
+Sīnāwin	LY	15i	18	=sinawin
+Sinayawan	PH	4p	19	
+Sinazongwe	ZM	c1	24	
+Șinca Nouă	RO	c3	14	=sinca noua
+Şinca Veche	RO	c3	18	=sinca veche
+Şincai	RO	7q	14	=sincai
+Sinceny	FR	b	15	
+Sinchu Alagi	GM	er	25	
+Sinchu Balla	GM	pm	21	
+Sinchu Sorry	GM	er	21	
+Sincik	TR	j2	20	
+Sinda	ZM	9q	25	
+Sindal	DK	ei	16	
+Sindala	CI	2c	18	
+Sindangan	PH	6i	19	
+Sindelfingen	DE	8	31	
+Sindelsdorf	DE	1	11	
+Sindéré-Sokoro	CI	2x	12	=sindere sokoro
+Sindgi	IN	26	28	
+Sindhnūr	IN	26	32	=sindhnur
+Sindi	IN	w	26	
+Sindi	IN	w	23	
+Sindi	EE	133	19	
+Sindia	IT	37	14	
+Sindihui	MX	11	14	
+Sındırgı	TR	kj	23	=sindirgi
+Sinjār	IQ	18k	29	=sindjar
+Sindkhed Raja	IN	w	24	
+Sindo	KP	z3	23	
+Sindo	KE	14v	22	
+Sindon	PH	43	15	
+Sindor	RU	fs	16	
+Síndos	GR	3o	22	=sindos
+Sindou	BF	1mk	21	
+Șindrilari	RO	8z	12	=sindrilari
+Sinjār	IQ	18k	29	=sindschar
+Sinduria	IN	3r	19	
+Sinegorsk	RU	ht	15	
+Sinegorskiy	RU	86	20	
+Sinegor'ye	RU	si	16	=sinegorye
+Sinématiali	CI	2c	23	=sinematiali
+Sinendé	BJ	14c	28	=sinende
+Sines	PT	gk	24	
+Sineşti	RO	5q	19	=sinesti
+Sineşti	RO	8y	17	=sinesti
+Sineşti	RO	b4	16	=sinesti
+Sinești	RO	6a	11	=sinesti
+Sineu	ES	af	16	
+Sinfin	GB	0	24	
+Sing Buri	TH	1wz	29	
+Singac	US	x	17	
+Singair	BD	eu	20	
+Singampunari	IN	4	25	
+Singampunari	IN	4	25	=singampuneri
+Singānallūr	IN	4	27	=singanallur
+Singani	KM	g6	15	
+Singānuram	IN	57	25	=singanuram
+Singaparna	ID	cm	31	
+Singapay	RU	fg	16	
+Singapperumālkovil	IN	4	23	=singapperumalkovil
+Singāpur	IN	57	26	=singapur
+Malaba	KE	170	24	=singapur
+Singarāyakonda	IN	3d	25	=singarayakonda
+Singārbīl	BD	ge	23	=singarbil
+Singarva	IN	21	23	
+Sing Buri	TH	1wz	29	=singburi
+Singen	DE	8	29	
+Sîngera	MD	14i	20	=singera
+Sîngerei	MD	1x0	28	=singerei
+Singhāna	IN	2m	23	=singhana
+Singhesar Asthan	IN	3a	19	
+Singhofen	DE	q	14	
+Singkil	ID	y0	30	
+Singleton	AU	2j	19	
+Singleton Heights	AU	2j	18	
+Singo	CI	2c	16	
+Singojuruh	ID	b2	27	
+Singoli	IN	1b	22	
+Singouiné	CI	10	16	=singouine
+Singrobo	CI	31	17	
+Singtam	IN	13m	20	
+Singuilucan	MX	1s	19	
+Singur	IN	4f	25	
+Singureni	RO	93	18	
+Sinhyeon	KR	ve	32	
+Sini	IN	3r	20	
+Sinigo	IT	4v	16	
+Sinikosson	CI	3h	13	
+Sinilian First	PH	1n	19	
+Sinimbu	BR	18	21	
+Siniscola	IT	37	21	
+Sinisian	PH	1w	17	
+Sinitsyno	UA	30	12	
+Sinj	HR	ck	23	
+Sinjai	ID	13p	30	
+Sinjār	IQ	18k	29	=sinjar
+Yssingeaux	FR	3	20	=sinjau
+Sinjë	AL	ie	17	=sinje
+Sinjil	PS	2d	19	
+Sinkaha	CI	2x	16	
+Sinkassé	TG	1kp	27	=sinkasse
+Sinkat	SD	rn	28	
+Sinking Spring	US	5	18	
+Sinmak	KP	1be	25	
+Sinn	DE	1z	20	
+Sinnai	IT	37	24	
+Sinnamary	GF	t5	17	
+Sinnar	IN	w	31	
+Sinnersdorf	DE	1a	19	
+Sinngu	MM	38	26	
+Sinodskoye	RU	d3	15	
+Sinolon	PH	3v	16	
+Sinonoc	PH	3u	16	
+Sinop	TR	1c3	32	
+Sinop	TR	1c3	32	=sinope
+Sinopoli	IT	2k	14	
+Sinor	IN	21	23	
+Sinošević	RS	67	12	=sinosevic
+Sinpon	MM	38	16	
+Sins	CH	89	17	
+Sinsang-ni	KP	113	24	=sinsang ni
+Sinsheim	DE	8	28	
+Berchem-Sainte-Agathe	BE	r1	26	=sint agatha berchem
+Sint-Agatha-Rode	BE	d	13	=sint agatha rode
+Sint-Amands	BE	d	21	=sint amands
+Sint-Amandsberg	BE	d	28	=sint amandsberg
+Sint-Andries	BE	d	25	=sint andries
+Sint Annaparochie	NL	8a	18	
+Sint Anthonis	NL	40	17	
+Sint-Antonius	BE	d	19	=sint antonius
+Sint-Baafs-Vijve	BE	d	15	=sint baafs vijve
+Sint-Denijs	BE	d	15	=sint denijs
+Sint-Denijs-Westrem	BE	d	20	=sint denijs westrem
+Sint-Eloois-Vijve	BE	d	18	=sint eloois vijve
+Sint-Eloois-Winkel	BE	d	18	=sint eloois winkel
+Sint-Genesius-Rode	BE	d	25	=sint genesius rode
+Saint-Gilles	BE	r1	30	=sint gillis
+Sint-Gillis-bij-Dendermonde	BE	d	23	=sint gillis bij dendermonde
+Saint-Gilles	BE	r1	30	=sint gillis obbrussel
+Sint-Gillis-Waas	BE	d	25	=sint gillis waas
+Sint-Huibrechts-Lille	BE	d	17	=sint huibrechts lille
+Sint Jacobiparochie	NL	8a	13	
+Sint-Jan	BE	d	11	=sint jan
+Sint-Jan-in-Eremo	BE	d	12	=sint jan in eremo
+Molenbeek-Saint-Jean	BE	r1	33	=sint jans molenbeek
+Sintjohannesga	NL	8a	12	=sint jansgea
+Saint-Jans-Cappel	FR	b	13	=sint janskappel
+Sint Jansklooster	NL	d2	12	
+Sint-Job-in-'t-Goor	BE	d	21	=sint job in t goor
+Sint Joost	NL	62	12	
+Saint-Josse-ten-Noode	BE	r1	27	=sint joost ten node
+Sint-Joris	BE	d	15	=sint joris
+Sint-Joris	BE	d	14	=sint joris
+Sint-Joris-Weert	BE	d	14	=sint joris weert
+Sint-Joris-Winge	BE	d	16	=sint joris winge
+Sint-Katelijne-Waver	BE	d	25	=sint katelijne waver
+Sint-Katelijne-Waver	BE	d	25	=sint kathelijne waver
+Sint-Katherina-Lombeek	BE	d	20	=sint katherina lombeek
+Sint-Kruis	BE	d	24	=sint kruis
+Sint-Kwintens-Lennik	BE	d	19	=sint kwintens lennik
+Sint-Lambrechts-Herk	BE	d	18	=sint lambrechts herk
+Woluwe-Saint-Lambert	BE	r1	30	=sint lambrechts woluwe
+Sint-Laureins	BE	d	20	=sint laureins
+Sint Laurens	NL	dv	11	
+Sint-Lenaarts	BE	d	20	=sint lenaarts
+Sint-Lievens-Esse	BE	d	14	=sint lievens esse
+Sint-Lievens-Houtem	BE	d	22	=sint lievens houtem
+Sint Maarten	NL	5n	14	
+Sint-Maria-Horebeke	BE	d	13	=sint maria horebeke
+Sint-Maria-Lierde	BE	d	20	=sint maria lierde
+Sint-Maria-Oudenhove	BE	d	15	=sint maria oudenhove
+Sint-Martens	BE	d	13	=sint martens
+Sint-Martens-Bodegem	BE	d	16	=sint martens bodegem
+Sint-Martens-Latem	BE	d	21	=sint martens latem
+Sint-Martens-Leerne	BE	d	11	=sint martens leerne
+Sint-Martens-Lennik	BE	d	21	=sint martens lennik
+Sint-Martens-Lierde	BE	d	14	=sint martens lierde
+Sint Michiel Liber	CW		19	
+Sint-Michiels	BE	d	23	=sint michiels
+Sint-Michielsgestel	NL	40	16	=sint michielsgestel
+Sint Nicolaasga	NL	8a	17	
+Sint-Niklaas	BE	d	31	=sint niklaas
+Sint Odiliënberg	NL	62	16	=sint odilienberg
+Sint-Oedenrode	NL	40	25	=sint oedenrode
+Saint-Omer	FR	b	25	=sint omaars
+Sint Pancras	NL	5n	19	
+Sint-Pauwels	BE	d	18	=sint pauwels
+Sint Philipsland	NL	dv	15	
+Sint-Pieters-Kapelle	BE	d	13	=sint pieters kapelle
+Sint-Pieters-Leeuw	BE	d	27	=sint pieters leeuw
+Sint-Pieters-Rode	BE	d	12	=sint pieters rode
+Sint-Pieters-Voeren	BE	d	18	=sint pieters voeren
+Sint-Stevens-Woluwe	BE	d	22	=sint stevens woluwe
+Sint-Truiden	BE	d	28	=sint truiden
+Sint-Ulriks-Kapelle	BE	d	14	=sint ulriks kapelle
+Sint Willebrord	NL	40	21	
+Bergues	FR	b	18	=sint winoksbergen
+Sintang	ID	19g	33	
+Sintansin	KR	209	24	
+Sintea Mare	RO	8e	18	
+Şintereag	RO	ap	18	=sintereag
+Sintești	RO	ch	15	=sintesti
+Şinteu	RO	6q	13	=sinteu
+Sintiou Bamambé	SN	vu	24	=sintiou bamambe
+Sintjohannesga	NL	8a	12	
+Sintok	MY	8w	23	
+Sinton	US	9	20	
+Sinuapa	HN	te	22	
+Sinubong	PH	6m	17	
+Sinubong	PH	6i	15	
+Sinuknipan	PH	22	15	
+Sinwŏn-ŭp	KP	qr	32	=sinwon up
+Sinyavino	RU	7o	17	
+Sinyavskoye	RU	86	17	
+Sinyéale	CI	3c	16	=sinyeale
+Sinzheim	DE	8	22	
+Sinzig	DE	q	25	
+Sinzing	DE	1	20	
+Sióagárd	HU	k0	12	=sioagard
+Sioba	CI	10	14	
+Siocon	PH	6i	30	
+Siófok	HU	je	27	=siofok
+Sioguí Abajo	PA	dy	16	=siogui abajo
+Sioguí Arriba	PA	dy	12	=siogui arriba
+Sitten	CH	cz	32	=sion
+Sion-les-Mines	FR	t	13	=sion les mines
+Sion Mills	GB	7v	15	
+Sionfan	CI	2c	11	
+Sionogan	PH	5f	16	
+Sioux Center	US	34	21	
+Sioux City	US	34	33	
+Sioux Lookout	CA	2g	19	
+Sioux Lookout	CA	2g	16	
+Sipalay	PH	1h	32	
+Siparia	TT	2lb	25	
+Sipe Sipe	BO	ov	29	
+Shipitsyno	RU	de	17	=sipicyno
+Sipilou	CI	10	21	
+Sipitang	MY	jd	29	
+Šipkovica	MK	198	21	=sipkovica
+Sipocot	PH	22	23	
+Sibbo	FI	6v	26	=sipoo
+Şipote	RO	5q	20	=sipote
+Șipotu	RO	5d	15	=sipotu
+Šipovo	BA	9u	23	=sipovo
+Sippersfeld	DE	q	12	
+Sipplingen	DE	8	15	
+Siqueira Campos	BR	1v	26	
+Siqueros	MX	45	11	
+Siquijor	PH	23	22	
+Siquirres	CR	156	25	
+Sir Muttra	IN	2m	25	
+Sīra	IN	26	30	=sira
+Sirač	HR	y7	13	=sirac
+Siraha	NP	185	26	
+Sirakoro Méguétana	ML	uc	26	=sirakoro meguetana
+Sirālkoppa	IN	26	24	=siralkoppa
+Şiran	TR	17n	25	=siran
+Sirana	CI	95	13	
+Siraodi	CI	3c	12	
+Sirāppalli	IN	4	23	=sirappalli
+Sirari	TZ	ta	26	
+Siraspur	IN	87	27	
+Sirasso	CI	2c	23	
+Sirāthu	IN	13	23	=sirathu
+Sirault	BE	g	17	
+Siraway	PH	6i	18	
+Sirdaryo	UZ	1x1	27	
+Sīrē	ET	an	26	=sire
+Siréba	CI	95	13	=sireba
+Sirédéni	CI	95	12	=siredeni
+Siret	RO	5o	23	
+Sireţel	RO	5q	19	=siretel
+Sireuil	FR	a	12	
+Sirgittī	IN	4s	25	=sirgitti
+Sirgora	IN	1b	21	
+Sirhind	IN	z	31	
+Şiria	RO	8e	22	=siria
+Sirib	PH	4p	19	
+Siribala Coro	ML	xp	26	
+Sirignano	IT	17	16	
+Sirihio	CI	3b	17	
+Siriki-Bango	CI	3c	16	=siriki bango
+Şirineasa	RO	8y	17	=sirineasa
+Sirinhaém	BR	52	30	=sirinhaem
+Siriri	BR	b6	21	
+Sīrīs	PS	2d	19	=siris
+Sirisia	KE	16z	15	
+Sirius	RU	3q	24	
+Sirka	IN	3r	25	
+Sīrkān	IR	bu	15	=sirkan
+Sīrkāzhi	IN	4	28	=sirkazhi
+Sirmaur	IN	1b	23	
+Şirna	RO	5d	20	=sirna
+Sirnach	CH	gm	20	
+Sirohi	IN	2m	29	
+Sirok	HU	eg	14	
+Široki Brijeg	BA	5p	23	=siroki brijeg
+Sirolo	IT	4r	15	
+Sironchā	IN	w	21	=sironcha
+Sirone	IT	2	15	
+Sironj	IN	1b	30	
+Sironko	UG	jr	26	
+Sirpur	IN	57	22	
+Sirs al Layyānah	EG	12x	32	=sirs al layyanah
+Sirsā	IN	13	23	=sirsa
+Sirsāganj	IN	13	27	=sirsaganj
+Sirsi	IN	26	31	
+Sirsi	IN	13	26	
+Sirsia	IN	3r	20	
+Sirsilla	IN	57	33	
+Sirtori	IT	2	14	
+Siruela	ES	56	15	
+Sirugamani	IN	4	22	
+Siruguppa	IN	26	30	
+Sirukalathur	IN	4	20	
+Sirukkāveripākkam	IN	4	21	=sirukkaveripakkam
+Sirumugai	IN	4	25	
+Sirūr	IN	w	28	=sirur
+Şirvan	TR	o5	20	=sirvan
+Širvintos	LT	qy	22	=sirvintos
+Sīs	IR	5c	20	=sis
+Sis	AM	ao	12	
+Sisa	PE	pc	22	
+Sisak	HR	w6	31	
+Si Sa Ket	TH	1wx	33	=sisaket
+Sīsakht	IR	vm	22	=sisakht
+Sisal	MX	4t	14	
+Sisal	MX	4t	14	=sisal puerto
+Šišan	HR	nc	11	=sisan
+Sisante	ES	36	14	
+Sisauli	IN	5t	26	
+Sisauli	IN	13	24	
+Sisavan	AM	ao	15	
+Sisco	FR	f7	12	
+Sisco Heights	US	1y	16	
+Șisești	RO	8i	14	=sisesti
+Sishilichengzi	CN	5j	21	
+Sísion	GR	d0	11	=sisi
+Sisian	AM	tq	23	
+Sisimiut	GL	252	23	
+Sísion	GR	d0	11	=sision
+Sisophon	KH	1hf	30	=sisofon
+Sisoguichi	MX	7m	11	
+Sison	PH	2y	22	
+Sison	PH	6m	17	
+Sisophon	KH	1hf	30	
+Sissa	IT	1e	14	
+Sissach	CH	gs	20	
+Sissaggué	CI	2c	17	=sissaggue
+Sissédougou	CI	2c	18	=sissedougou
+Sisseton	US	ba	16	
+Sísion	GR	d0	11	=sissi
+Sisian	AM	tq	23	=sissian
+Sissinghurst	GB	0	11	
+Sissonne	FR	b	15	
+Sissonville	US	60	18	
+Sista-Palkino	RU	7o	14	=sista palkino
+Sisteron	FR	1m	21	
+Sisters	US	47	15	
+Sistersville	US	60	12	
+Sistiana-Visogliano	IT	53	16	=sistiana
+Sistiana-Visogliano	IT	53	16	=sistiana visogliano
+Sistrans	AT	5b	15	
+Siswā Bāzār	IN	13	25	=siswa bazar
+Sita Buzăului	RO	es	19	=sita buzaului
+Sita Road	PK	72	27	
+Sitagroí	GR	c4	17	=sitagroi
+Sitai	CN	20	19	
+Sitalá	MX	v	14	=sitala
+Sītāmarhi	IN	3a	31	=sitamarhi
+Sītāmau	IN	1b	24	=sitamau
+Sitampiky	MG	1hi	26	
+Sitangkai	PH	5f	25	
+Sitapur	IN	4s	22	
+Sitārganj	IN	ek	26	=sitarganj
+Šitbořice	CZ	46	15	=sitborice
+Sitia	GR	d0	21	=siteia
+Siteki	SZ	1az	24	
+Sithurajapuram	IN	4	24	
+Sitia	GR	d0	21	
+Sitilpech	MX	4t	14	
+Sítio dAbadia	BR	3j	16	=sitio dabadia
+Sítio do Mato	BR	1o	23	=sitio do mato
+Sítio do Quinto	BR	1o	22	=sitio do quinto
+Sitio Ejido	MX	7	16	
+Sítio Novo	BR	44	25	=sitio novo
+Sítio Novo	BR	5a	18	=sitio novo
+Sítio Novo do Tocantins	BR	6y	23	=sitio novo do tocantins
+Sitiolo	CI	2x	12	
+Sitionuevo	CO	md	29	
+Sitka	US	bi	22	
+Sitniki	RU	84	12	
+Sitou	CN	54	30	
+Sitovo	BG	1c2	13	
+Sitpach	MX	4t	13	
+Sitpin	MM	38	15	
+Sitrah	BH	1oj	31	
+Sitriyya	IL	7u	11	
+Sittard	NL	62	30	
+Sitten	CH	cz	32	
+Sittensen	DE	j	19	
+Sittingbourne	GB	0	30	
+Sitzendorf	DE	2l	11	
+Siu Chik Sha	HK	1fw	20	
+Siu Hei	HK	168	23	
+Siu Lek Yuen	HK	ol	30	
+Siu Sai Wan Estate	HK	dr	25	
+Siukh	RU	6c	17	
+Siuliban	IN	3r	26	
+Si’umu	WS	19c	12	=siumu
+Siuna	NI	1jx	25	
+Siuntio	FI	6v	20	
+Siurgus Donigala	IT	37	14	
+Siuri	IN	4f	31	
+Siurte	UA	2s	14	
+Siusega	WS	19c	16	
+Siusi	IT	4v	13	
+Siusi	IT	4v	13	=siusi allo sciliar
+Siva	RU	a3	18	
+Sivac	RS	4e	20	
+Sivaganga	IN	4	29	
+Sivagiri	IN	4	26	
+Sivagiri	IN	4	24	
+Sivagirippatti	IN	4	25	
+Sivaki	RU	gp	15	
+Sivakovka	RU	9k	13	
+El Sibal	MX	v	13	=sival
+Sivandipuram	IN	4	24	
+Sivar	IN	w	20	
+Sivaslı	TR	119	22	=sivasli
+Siversk	UA	4q	22	
+Siverskiy	RU	7o	23	
+Siverskodonetsk	UA	6k	33	
+Sivice	CZ	46	11	
+El Siviral	MX	6d	11	=siviral
+Șivița	RO	9w	16	=sivita
+Siviya	BW	1bf	12	
+Sivni	IN	w	24	
+Sivrice	TR	wv	20	
+Sivrice	TR	bq	13	
+Sivrihisar	TR	127	23	
+Sivry	BE	g	13	
+Sivunipalli	IN	57	20	
+Sīwah	EG	15b	26	=siwa
+Sīwah	EG	15b	26	=siwah
+Siwāna	IN	2m	26	=siwana
+Siwāni	IN	5t	25	=siwani
+Siwei	CN	hc	25	
+Six Bells	GB	39	18	
+Six Cross Roads	BB	1sn	11	
+Six-Fours-les-Plages	FR	1m	28	=six fours les plages
+Six Mile	CA	4d	11	
+Six Shooter Canyon	US	4h	11	
+Sixaola	CR	156	14	
+Sixmile Run	US	x	17	
+Sixmilebridge	IE	a2	16	
+Sixt-sur-Aff	FR	s	15	=sixt sur aff
+Sixteen Mile Stand	US	r	16	
+Siyabuswa	ZA	4m	29	
+Sīyah Banū’īyeh	IR	cs	14	=siyah banuiyeh
+Sīyāhū	IR	am	11	=siyahu
+Siyalédouo	CI	3c	18	=siyaledouo
+Siyazan	AZ	26d	31	
+Siyeke	CN	5j	26	
+Sizanane	ZA	4m	13	
+Siziano	IT	2	19	
+Sizovka	UA	30	14	
+Sizun	FR	s	14	
+Sizyy Bugor	RU	i6	13	
+Sizzano	IT	15	12	
+Shadrinsk	RU	l6	32	=sjadrinsk
+Shali	RU	b1	27	=sjali
+Shatin	AM	uu	14	=sjatin
+Shenkursk	RU	de	19	=sjenkoersk
+Sheregesh	RU	bz	22	=sjeregesj
+Shevchenkove	UA	2p	19	=sjevtsjenkove
+Siverskodonetsk	UA	6k	33	=sjewjerodonezk
+Skhidnytsia	UA	71	15	=sjidnytsia
+Shipitsyno	RU	de	17	=sjipitsino
+Sjöbo	SE	7j	22	=sjobo
+Shumerlya	RU	lg	28	=sjoemerlja
+Shumikha	RU	l6	25	=sjoemicha
+Shushenskoye	RU	9p	25	=sjoesjenskoe
+Sjøholt	NO	n0	14	=sjoholt
+Sjömarken	SE	6w	16	=sjomarken
+Shorapani	GE	s9	12	=sjorapani
+Shchyrets	UA	71	19	=sjtsjyrets
+Sjuntorp	SE	6w	15	
+Škabrnje	HR	n8	13	=skabrnje
+Skadovsk	UA	7n	26	
+Skadovsk	UA	7n	26	=skadowsk
+Skælskør	DK	9v	20	=skaelskor
+Skaerbaek	DK	85	16	
+Skævinge	DK	ab	16	=skaevinge
+Skagen	DK	ei	20	
+Skagway	US	bi	12	
+Skaidiškės	LT	qy	18	=skaidiskes
+Skała	PL	28	17	=skala
+Skála Oropoú	GR	6j	13	=skala oropou
+Skala-Podilska	UA	eb	18	=skala podilska
+Skalánion	GR	d0	11	=skalanion
+Skalat	UA	eb	17	
+Skalbmierz	PL	ay	12	
+Skålevik	NO	nn	16	=skalevik
+Skalica	SK	8s	25	
+Skalice u České Lípy	CZ	dt	13	=skalice u ceske lipy
+Skalistoye	UA	30	16	
+Skalité	SK	ai	19	=skalite
+Skalka nad Váhom	SK	a7	12	=skalka nad vahom
+Skalmierzyce	PL	4a	14	
+Skalná	CZ	gc	14	=skalna
+Skals	DK	8q	14	
+Skanderborg	DK	8q	24	
+Skaneateles	US	c	15	
+Skanes	TN	iv	31	
+Skänninge	SE	il	17	=skanninge
+Skänninge	SE	bb	17	=skanninge
+Skanör med Falsterbo	SE	7j	20	=skanor falsterbo
+Skanör med Falsterbo	SE	7j	20	=skanor med falsterbo
+Skara	SE	6w	24	
+Skarbimierz Osiedle	PL	9r	14	
+Skärblacka	SE	il	18	=skarblacka
+Skarbøvik	NO	n0	18	=skarbovik
+Skåre	SE	mn	19	=skare
+Skåre	SE	7j	19	=skare
+Skärhamn	SE	6w	18	=skarhamn
+Skarmagkás	GR	6j	12	=skarmagkas
+Skarnes	NO	jh	16	
+Skarszewy	PL	6f	20	
+Skårup	DK	85	14	=skarup
+Skaryszew	PL	3t	18	
+Skarżysko-Kamienna	PL	ay	31	=skarzysko kamienna
+Skarżysko Kościelne	PL	ay	16	=skarzysko koscielne
+Skattkärr	SE	mn	14	=skattkarr
+Skaun	NO	m1	13	
+Skawica	PL	28	16	
+Skawina	PL	28	26	
+Skawinki	PL	28	13	
+Scharnegoutum	NL	8a	13	=skearnegoutum
+Skegness	GB	0	26	
+Skegrie	SE	7j	12	
+Skeldon	GY	1i9	19	
+Skelivka	UA	71	11	
+Skelivka	UA	71	11	=skeliwka
+Skelky	UA	7x	15	
+Skellefteå	SE	ic	29	=skelleftea
+Skelleftehamn	SE	ic	16	
+Skellingthorpe	GB	0	17	
+Skelmanthorpe	GB	0	18	
+Skelmersdale	GB	0	28	
+Skelmorlie	GB	16	14	
+Skelton	GB	0	20	
+Skelton	GB	0	20	
+Skelton	GB	0	13	
+Skennars Head	AU	2j	12	
+Skępe	PL	8o	17	=skepe
+Skepplanda	SE	6w	14	
+Skerries	IE	51	22	
+Skhidnytsia	UA	71	15	
+Skhira	TN	tl	23	
+Skhirate	MA	hs	31	
+Skhodnya	RU	2v	25	
+Skhour Rehamna	MA	fj	19	
+Ski	NO	hw	24	
+Skiatook	US	3k	21	
+Skibbereen	IE	a2	16	
+Skibby	DK	ab	17	
+Skidaway Island	US	25	21	
+Skidby	GB	0	12	
+Skidel’	BY	js	22	=skidel
+Skidway Lake	US	1k	17	
+Skierbieszów	PL	6u	12	=skierbieszow
+Skierniewice	PL	8b	31	
+Skillingaryd	SE	hk	18	
+Skinningrove	GB	0	13	
+Skinnskatteberg	SE	q0	16	
+Skippack	US	5	17	
+Skippers Corner	US	1i	16	
+Skipton	GB	0	24	
+Skivarp	SE	7j	12	
+Skive	DK	8q	26	
+Skjeberg	NO	sk	14	
+Skjern	DK	8q	20	
+Skjervøy	NO	13x	16	=skjervoy
+Sknyliv	UA	71	12	
+Skoczów	PL	2w	24	=skoczow
+Skodje	NO	n0	16	
+Skodsborg	DK	ab	12	
+Skødstrup	DK	8q	22	=skodstrup
+Škofja Loka	SI	26e	27	=skofja loka
+Škofljica	SI	23s	19	=skofljica
+Skoger	NO	v6	12	
+Skoghall	SE	mn	24	
+Skogn	NO	m1	14	
+Skogstorp	SE	n5	15	
+Skoki	PL	4a	18	
+Skokie	US	n	31	
+Skokovi	BA	5p	17	
+Skole	UA	71	21	
+Skolkovo	RU	2v	13	
+Sköllersta	SE	ng	11	=skollersta
+Skołyszyn	PL	3l	13	=skolyszyn
+Skomielna Czarna	PL	28	13	
+Skomlin	PL	8b	13	
+Skoonplaas	ZA	4m	16	
+Skopin	RU	gj	26	
+Skopin	RU	gj	26	=skopine
+Skoppum	NO	sq	14	
+Skórcz	PL	6f	17	=skorcz
+Skorodnoye	RU	gt	17	
+Skorodystyk	UA	9i	12	
+Skorogoszcz	PL	9r	12	
+Skorokhodove	UA	5h	17	
+Skoropuskovskiy	RU	2v	19	
+Skoroszyce	PL	9r	13	
+Skørping	DK	ei	16	=skorping
+Skosarivka	UA	2p	11	
+Skosarivka	UA	2p	11	=skossarivka
+Skotarske	UA	2s	13	
+Skotoússa	GR	3o	17	=skotoussa
+Skotterud	NO	jh	13	
+Skottsund	SE	m2	11	
+Skoura	MA	m9	18	
+Skoura	MA	da	15	
+Skoútari	GR	3o	18	=skoutari
+Skovby	DK	8q	15	
+Skövde	SE	6w	29	=skovde
+Skovlunde	DK	ab	24	
+Skovorodino	RU	gp	22	
+Skowhegan	US	3f	21	
+Skovorodino	RU	gp	22	=skoworodino
+Skrbeň	CZ	7a	12	=skrben
+Skrea	SE	j7	14	
+Skreia	NO	jh	11	
+Skřipov	CZ	5x	11	=skripov
+Skrīveri	LV	1cr	19	=skriveri
+Škrljevo	HR	g4	12	=skrljevo
+Skrunda	LV	22c	18	
+Skrwilno	PL	8o	13	
+Skrzydlna	PL	28	11	
+Skrzyszów	PL	28	17	=skrzyszow
+Skrzyszów	PL	2w	17	=skrzyszow
+Skuhrov nad Bělou	CZ	b3	11	=skuchrow an der alba
+Skudeneshavn	NO	jw	17	
+Skuhrov nad Bělou	CZ	b3	11	=skuhrov nad belou
+Skui	NO	hw	17	
+Skulsk	PL	4a	13	
+Skultorp	SE	6w	17	
+Skultuna	SE	q0	17	
+Skuodas	LT	vl	20	
+Skurup	SE	7j	22	
+Skuteč	CZ	bd	19	=skutec
+Skuteč	CZ	bd	19	=skutsch
+Skutskär	SE	jq	21	=skutskar
+Škvorec	CZ	3p	15	=skvorec
+Skvortsovo	UA	30	15	
+Skvyra	UA	83	26	
+Skwierzyna	PL	b5	22	
+Skvyra	UA	83	26	=skwyra
+Sky Lake	US	k	20	
+Sky Tower	HK	hy	19	
+Sky Valley	US	6	15	
+Skýdra	GR	3o	18	=skydra
+Skyline Acres	US	r	14	
+Skyline-Ganipa	US	69	12	=skyline ganipa
+Skyline View	US	5	18	
+Skýros	GR	92	14	=skyros
+Slabada	BY	9x	14	
+Sládkovičovo	SK	8s	19	=sladkovicovo
+Sladkovo	RU	ib	17	
+Sladna	BA	5p	18	
+Slagelse	DK	9v	29	
+Slamannan	GB	16	12	
+Slantsy	RU	7o	28	=slancy
+Slane	IE	51	13	
+Slangerup	DK	ab	20	
+Slangrivier	ZA	6e	17	
+Slănic	RO	5d	21	=slanic
+Slănic	RO	66	12	=slanic
+Slănic-Moldova	RO	65	20	=slanic moldova
+Slantsy	RU	7o	28	
+Slaný	CZ	3p	25	=slany
+Slantsy	RU	7o	28	=slanzy
+Šlapanice	CZ	46	20	=slapanice
+Slashchevskaya	RU	em	14	
+Zlazne	UA	e3	13	=slasne
+Slater	US	27	14	
+Slater	US	34	13	
+Slater-Marietta	US	3i	15	=slater marietta
+Slatina	CZ	46	22	
+Slatina	HR	16f	22	
+Slatina	RO	5o	20	
+Slatina-Timiş	RO	9z	17	=slatina timis
+Slatiňany	CZ	bd	18	=slatinany
+Slatyne	UA	79	20	=slatine
+Slatington	US	5	18	
+Slatinice	CZ	7a	13	
+Slatino	MK	1qs	17	
+Slătioara	RO	6a	16	=slatioara
+Slaton	US	9	20	
+Zlatopil	UA	79	28	=slatopil
+Slatyne	UA	79	20	
+Slaughterville	US	3k	18	
+Slawharad	BY	iu	22	=slauharad
+Slava Rusă	RO	d5	13	=slava rusa
+Slave Lake	CA	7b	20	
+Slăveni	RO	6a	13	=slaveni
+Slavgorod	RU	7g	28	
+Slavgorodskoye	RU	7g	17	
+Slavhorod	UA	7z	15	
+Slavičín	CZ	8k	20	=slavicin
+Slavkov	CZ	5x	15	
+Slavkov u Brna	CZ	46	20	
+Slavniy	RU	ef	14	
+Slavutych	UA	83	26	=slavoetytsj
+Slavonice	CZ	8t	16	
+Slavonski Brod	HR	nr	33	
+Slavonski Kobaš	HR	nr	11	=slavonski kobas
+Slavuta	UA	f9	29	=slavouta
+Slavutych	UA	83	26	=slavoutytch
+Slavsk	RU	jj	20	
+Slavske	UA	71	17	
+Slavske	UA	71	17	=slavsko
+Slavuta	UA	f9	29	
+Slavutych	UA	83	26	=slavutyc
+Slavutych	UA	83	26	
+Slavyanka	RU	9k	22	
+Slavyanovo	BG	xm	18	
+Slavyansk-na-Kubani	RU	3q	32	=slavyansk na kubani
+Slavyanskoye	UA	30	12	
+Sława	PL	b5	18	=slawa
+Sławatycze	PL	6u	16	=slawatycze
+Slavgorod	RU	7g	28	=slawgorod
+Slawharad	BY	iu	22	
+Slavhorod	UA	7z	15	=slawhorod
+Slawi	ID	a5	32	
+Sławków	PL	2w	20	=slawkow
+Sławno	PL	99	24	=slawno
+Sławoborze	PL	99	14	=slawoborze
+Slavske	UA	71	17	=slawske
+Slavuta	UA	f9	29	=slawuta
+Slavutych	UA	83	26	=slawutytsch
+Slayton	US	2a	15	
+Sl’ažany	SK	7s	14	=slazany
+Sleaford	GB	0	25	
+Sleen	NL	dz	15	
+Sleepy Eye	US	2a	17	
+Sleepy Hollow	US	c	22	
+Sleepy Hollow	US	n	17	
+Sleepy Hollow	US	6	15	
+Sleepy Hollow	US	e5	12	
+Sleeuwijk	NL	40	19	
+Sleidinge	BE	d	21	
+Sleights	GB	0	14	
+Sleman	ID	wg	31	
+Ślemień	PL	2w	14	=slemien
+Slepče	MK	1sv	11	=slepce
+Ślesin	PL	4a	17	=slesin
+Ślesin	PL	8o	13	=slesin
+Sliač	SK	fz	18	=sliac
+Slidell	US	35	27	
+Sliedrecht	NL	6g	26	
+Sligo	IE	gw	26	
+Slim River	MY	bg	20	
+Slimnic	RO	bt	18	
+Slinfold	GB	0	12	
+Slinger	US	1q	19	
+Slins	BE	g	12	
+Slippery Rock	US	5	17	
+Slivileşti	RO	aj	18	=slivilesti
+Slivnitsa	BG	kc	22	
+Slivo Pole	BG	18t	18	
+Śliwice	PL	8o	18	=sliwice
+Sloan	US	c	17	
+Sloatsburg	US	c	16	
+Slobidka	UA	2p	15	
+Sloboda	UA	9i	22	
+Sloboda	UA	e4	16	
+Sloboda	UA	3s	13	
+Sloboda-Komarivtsi	UA	3s	12	=sloboda komarivtsi
+Slobodnica	HR	nr	12	
+Slobodskoy	RU	by	28	
+Slobozhanske	UA	79	24	=slobojanske
+Slobozhanske	UA	7z	23	=slobojanske
+Slobozhanske	UA	79	24	=sloboschanske
+Slobozhanske	UA	79	24	
+Slobozhanske	UA	7z	23	
+Slobozhanske	UA	79	16	
+Slobozhanske	UA	79	12	
+Slobozhanske	UA	79	12	
+Slobozia	RO	b4	33	
+Slobozia	MD	ru	24	
+Slobozia	RO	66	20	
+Slobozia	RO	93	17	
+Slobozia	RO	75	16	
+Slobozia	RO	65	14	
+Slobozia	RO	5q	13	
+Slobozia	RO	5q	12	
+Slobozia Bradului	RO	8z	20	
+Slobozia-Câmpineanca	RO	8z	16	=slobozia campineanca
+Slobozia-Ciorăşti	RO	8z	15	=slobozia ciorasti
+Slobozia Conachi	RO	9w	17	
+Slobozia-Mândra	RO	6o	19	=slobozia mandra
+Slobozia Moara	RO	5s	16	
+Slochteren	NL	cr	14	
+Slocomb	US	2r	14	
+Slutsk	BY	9x	31	=sloetsk
+Słomniki	PL	28	18	=slomniki
+Slon	RO	5d	15	
+Slonim	BY	js	31	
+Słońsk	PL	b5	16	=slonsk
+Slootdorp	NL	5n	15	
+Słopnice	PL	28	18	=slopnice
+Słotowa	PL	3l	11	=slotowa
+Slottsbron	SE	mn	11	
+Sloupnice	CZ	bd	14	
+Slout	UA	e4	12	
+Slutsk	BY	9x	31	=sloutsk
+Slovechne	UA	do	14	
+Slovenj Gradec	SI	1r3	24	
+Slovenska Bistrica	SI	1v5	25	
+Slovenská Ľupča	SK	fz	17	=slovenska lupca
+Slovenská Ves	SK	ci	14	=slovenska ves
+Slovenske Konjice	SI	2h7	23	=slovenske konice
+Slovenske Konjice	SI	2h7	23	
+Slovenské Nové Mesto	SK	fh	11	=slovenske nove mesto
+Slovenski Javornik	SI	1ow	14	
+Slovenský Grob	SK	bn	20	=slovensky grob
+Slovyanka	UA	7z	15	
+Slov`yanoserbsk	UA	6k	21	=slovyanoserbsk
+Slovechne	UA	do	14	=slowetschne
+Słubice	PL	b5	26	=slubice
+Słubice	PL	3t	15	=slubice
+Slutsk	BY	9x	31	=sluck
+Sluderno	IT	4v	13	
+Sluis	NL	dv	14	
+Sluiskil	NL	dv	15	
+Šluknov	CZ	9h	19	=sluknov
+Slunj	HR	12m	14	
+Słupca	PL	4a	25	=slupca
+Słupia pod Kępnem	PL	4a	13	=slupia pod kepnem
+Słupiec	PL	28	12	=slupiec
+Słupno	PL	3t	13	=slupno
+Słupsk	PL	6f	34	=slupsk
+Slušovice	CZ	8k	16	=slusovice
+Slutsk	BY	9x	31	
+Slutsk	BY	9x	31	=sluzk
+Slyudyanka	RU	88	25	
+Smach Mean Chey	KH	1eb	28	
+Smackover	US	49	14	
+Smala	DZ	1bt	18	
+Smålandsstenar	SE	hk	18	=smalandsstenar
+Schmalkalden	DE	2l	25	=smalcalda
+Smaliavičy	BY	9x	27	=smaliavicy
+Schmalkalden	DE	2l	25	=smalkalda
+Smalley	GB	0	15	
+Smara	MA	1o5	29	
+Šmarca	SI	1ox	13	=smarca
+Smârdan	RO	9w	19	=smardan
+Smârdan	RO	6x	13	=smardan
+Smârdan	RO	d5	12	=smardan
+Smârdioasa	RO	6o	17	=smardioasa
+Smarhoń	BY	js	29	=smarhon
+Šmarje pri Jelšah	SI	2h8	18	=smarje pri jelsah
+Šmarje–Sap	SI	23e	13	=smarje sap
+Šmartno pri Litiji	SI	2h9	17	=smartno pri litiji
+Šmartno pri Slovenj Gradcu	SI	1r3	12	=smartno pri slovenj gradcu
+Smarves	FR	a	15	
+Smečno	CZ	3p	14	=smecno
+Smedby	SE	jt	17	
+Smedby	SE	iq	17	
+Smederevo	RS	67	32	
+Smederevska Palanka	RS	67	27	
+Smedjebacken	SE	iq	20	
+Smeeni	RO	78	21	
+Smęgorzów	PL	28	12	=smegorzow
+Zmeinogorsk	RU	7g	23	=smeinogorsk
+Smethport	US	5	14	
+Smethwick	GB	0	30	
+Smetlede	BE	d	12	
+Smętowo Graniczne	PL	6f	16	=smetowo graniczne
+Smíchov	CZ	ee	28	=smichov
+Smidary	CZ	b3	13	
+Smidovich	RU	u7	19	=smidovic
+Smidovich	RU	u7	19	
+Smidovich	RU	u7	19	=smidovitsj
+Smidovich	RU	u7	19	=smidowitsch
+Śmigiel	PL	4a	19	=smigiel
+Smila	UA	9i	32	
+Smilavičy	BY	9x	19	=smilavicy
+Smile	UA	e4	13	
+Smile	UA	6k	11	
+Śmiłowo	PL	4a	12	=smilowo
+Smiltene	LV	2ld	23	
+Smimou	MA	fj	17	
+Smiřice	CZ	b3	16	=smirice
+Smirna	RO	b4	12	
+Smirnovo	KZ	xh	19	
+Smirnykh	RU	ht	20	=smirnych
+Smirnykh	RU	ht	20	
+Smith	US	cw	11	
+Smith Center	US	4o	14	
+Smith Mills	US	1g	18	
+Smith Valley	US	cw	13	
+Smithers	CA	4d	19	
+Smithfield	US	fc	26	
+Smithfield	US	1i	24	
+Smithfield	US	5i	22	
+Smithfield	US	2f	21	
+Smithfield	ZA	aa	19	
+Smiths Station	US	2r	19	=smiths
+Smiths Falls	CA	2g	21	
+Smiths Lake	AU	2j	12	
+Smith's Parish	BM	2le	19	=smiths parish
+Smiths Station	US	2r	19	
+Smithsburg	US	24	16	
+Smithton	AU	fx	17	
+Smithton	US	n	17	
+Smithton	GB	16	15	
+Smithtown	US	c	27	
+Smithville	US	27	22	
+Smithville	US	x	20	
+Smithville	US	2z	19	
+Smithville	US	9	18	
+Smithville	US	r	12	
+Smithville-Sanders	US	2e	17	=smithville sanders
+Smižany	SK	fh	22	=smizany
+Smögen	SE	6w	12	=smogen
+Smoke Rise	US	2r	14	
+Smokey Point	US	1y	13	
+Smoky Lake	CA	7b	11	
+Smolec	PL	4j	16	
+Smolenice	SK	8s	17	
+Smolenka	RU	bv	16	
+Smolenshchina	RU	88	15	
+Smolenskaya	RU	3q	21	
+Smolenskoye	RU	7g	22	
+Smolyaninovo	RU	9k	19	=smolianinovo
+Smoline	UA	a0	22	
+Smolino	RU	84	15	
+Smolyan	BG	112	31	=smoljan
+Smolyaninovo	RU	9k	19	=smoljaninowo
+Smolyan	BG	112	31	
+Smolyaninovo	RU	9k	19	
+Smooth Rock Falls	CA	2g	12	
+Smørumnedre	DK	ab	22	=smorumnedre
+Smotrych	UA	f9	14	
+Smotrych	UA	f9	12	
+Smotrych	UA	f9	14	=smotrytch
+Smržice	CZ	7a	13	=smrzice
+Smržovka	CZ	dt	17	=smrzovka
+Smulţi	RO	9w	14	=smulti
+Smyadovo	BG	13j	18	
+Smygehamn	SE	7j	12	
+Smyha	UA	e3	16	
+Smyrna	US	25	30	
+Smyrna	US	2z	29	
+Smyrna	US	et	23	
+Smyrnove	UA	7x	12	
+Smyshlyayevka	RU	cx	19	
+Smythes Creek	AU	4w	13	
+Smythesdale	AU	4w	11	
+Snaaskerke	BE	d	12	
+Snagov	RO	ch	21	
+Snaith	GB	0	17	
+Znamensk	RU	i6	28	=snamensk
+Znamyanka	UA	a0	27	=snamjanka
+Snaresbrook	GB	0	23	
+Sneads	US	k	14	
+Sneads Ferry	US	1i	16	
+Sneedville	US	2z	13	
+Sneek	NL	8a	28	
+Snegiri	RU	2v	17	
+Snejbjerg	DK	8q	17	
+Snezhinsk	RU	ag	30	=snejinsk
+Snezhnogorsk	RU	ij	23	=snejnogorsk
+Snellegem	BE	d	13	
+Snells Beach	NZ	co	17	
+Snellville	US	25	25	
+Snezhinsk	RU	ag	30	=sneschinsk
+Snezhnogorsk	RU	ij	23	=sneschnogorsk
+Snettisham	GB	0	16	
+Snezhinsk	RU	ag	30	
+Snezhnogorsk	RU	ij	23	
+Snezhnogorsk	RU	9p	12	
+Snezhinsk	RU	ag	30	=snezinsk
+Snezhinsk	RU	ag	30	=snezjinsk
+Snežnica	SK	ai	11	=sneznica
+Snezhnogorsk	RU	ij	23	=sneznogorsk
+Śniadowo	PL	cd	13	=sniadowo
+Snyachiv	UA	3s	14	=sniatchiv
+Sniatyn	UA	9o	23	
+Snihurivka	UA	63	24	=snihourivka
+Snihurivka	UA	63	24	
+Snina	SK	ci	27	
+Snizhne	UA	4q	30	=snischne
+Sneek	NL	8a	28	=snits
+Snizhne	UA	4q	30	
+Snodland	GB	0	22	
+Snoghøj	DK	85	16	=snoghoj
+Snohomish	US	1y	22	
+Snoqualmie	US	1y	23	
+Snovsk	UA	d9	23	
+Snow	BY	9x	16	
+Snow Hill	US	24	16	
+Snow Hill	US	1i	14	
+Snow Lake	CA	fi	11	
+Snowflake	US	4h	19	
+Snowmass Village	US	4g	16	
+Snug	AU	fx	12	
+Snuol	KH	rc	24	
+Snyachiv	UA	3s	14	
+Snyder	US	9	24	
+Snyder	US	3k	12	
+Snyderville	US	5i	19	
+Le Bar-sur-Loup	FR	1m	16	=so barn
+So Kwun Wat	HK	168	24	
+So Kwun Wat Tsuen	HK	168	19	
+So Uk	HK	iw	25	
+So Uk Estate	HK	iw	25	
+Soalala	MG	1hi	24	
+Soalkuchi	IN	3x	24	
+Soanierana Ivongo	MG	144	29	
+Soanindrariny	MG	1cm	26	
+Soanpeta	IN	57	20	
+Soap Lake	US	1y	13	
+Soapleu	CI	10	14	
+Şoarş	RO	c3	15	=soars
+Soatá	CO	ak	23	=soata
+Soave	IT	o	19	
+Soave	IT	2	13	
+Soavinandriana	MG	1nt	29	
+Soba	NG	t7	24	
+Soba	CI	3b	16	
+Soba	CI	10	15	
+Sobatyn	UA	2s	11	
+Sobédoufla	CI	1u	16	=sobedoufla
+Sober	ES	4b	16	
+Soběslav	CZ	8t	21	=sobeslav
+Sōbetsu	JP	59	16	=sobetsu
+Sobhodero	PK	72	24	
+Sobinka	RU	dn	25	
+Soblahov	SK	a7	15	
+Sobolew	PL	3t	15	
+Sobolivka	UA	az	17	
+Sobolo	CI	2x	11	
+Soborne	UA	2p	17	
+Sobotín	CZ	7a	12	=sobotin
+Sobotište	SK	8s	13	=sobotiste
+Sobótka	PL	4j	20	=sobotka
+Sobotka	CZ	b3	15	
+Sobradelo	ES	4b	14	
+Sobradinho	BR	kz	31	
+Sobradinho	BR	1o	26	
+Sobradinho	BR	1o	25	
+Sobradinho	BR	18	24	
+Sobradinho II	BR	kz	32	
+Sobrado	BR	1o	23	
+Sobrado	BR	42	21	
+Sobrado	PT	5y	20	
+Sobrado	ES	4b	15	
+Sobral de Monte Agraço	PT	74	18	=sobral de monte agraco
+Sobrália	BR	f	19	=sobralia
+Sobralinho	PT	74	18	
+Sobrance	SK	fh	20	
+Sobreda	PT	gk	23	
+Sobreira	PT	tu	18	
+Sobreposta	PT	b0	12	
+Sobue	JP	dw	26	
+Sóc Sơn	VN	bm	33	=soc son
+Soca	UY	k1	14	
+Socastee	US	3i	25	
+Socavón (El Carmen)	MX	4u	13	=socavon el carmen
+Soccavo	IT	17	29	
+Soccher-Paiane-Casan-Arsie	IT	o	13	=soccher paiane casan arsie
+Socetu	RO	6o	11	
+Socha Viejo	CO	ak	17	
+Sochaczew	PL	3t	29	
+Sochaux	FR	1j	18	
+Sochiapa	MX	l	12	
+Sochocin	PL	3t	14	
+Sochós	GR	3o	18	=sochos
+Söchtenau	DE	1	16	=sochtenau
+Soci	IT	29	17	
+Soci	RO	5q	13	
+Social Circle	US	25	18	
+Sociedad	SV	1f1	14	
+Society Hill	US	x	17	
+Socodor	RO	8e	16	
+Socol	RO	9z	16	
+Socoltenango	MX	v	20	
+Socond	RO	9t	16	
+Soconusco	MX	l	20	
+Soconusco	MX	v	15	
+Socopó	VE	11q	32	=socopo
+Socorro	BR	u	30	
+Socorro	US	9	28	
+Socorro	CO	ey	28	
+Socorro	PH	6m	22	
+Socorro	US	69	22	
+Socorro	PH	3z	19	
+Socorro do Piauí	BR	48	18	=socorro do piaui
+Socorro Mission Number 1 Colonia	US	9	27	
+Socotá	CO	ak	16	=socota
+Socovos	ES	36	14	
+Socuéllamos	ES	36	23	=socuellamos
+Socx	FR	b	11	
+Soda Bay	US	6	11	
+Soda Springs	US	9j	17	
+Sodankylä	FI	nw	21	=sodankyla
+Soddy-Daisy	US	2z	23	=soddy daisy
+Sodegaura	JP	bo	32	
+Södel	DE	1z	15	=sodel
+Söderfors	SE	jq	14	=soderfors
+Söderfors	SE	ic	13	=soderfors
+Söderhamn	SE	li	24	=soderhamn
+Söderköping	SE	il	22	=soderkoping
+Soderstorf	DE	j	13	
+Södertälje	SE	bb	32	=sodertalje
+Sodesucre Village	CI	2c	22	
+Sodhri	PK	z	24	=sodhra
+Sodhri	PK	z	24	
+Södra Sandby	SE	7j	20	=sodra sandby
+Södra Sandby	SE	jt	20	=sodra sandby
+Södra Sunderbyn	SE	ln	16	=sodra sunderbyn
+Södra Vi	SE	jt	12	=sodra vi
+Sodus	US	c	14	
+Soe	ID	tz	29	
+Soeda	JP	cb	22	
+Suksun	RU	a3	21	=soeksoen
+Soeng Sang	TH	vx	25	
+Soerendonk	NL	40	13	
+Susuman	RU	si	21	=soesoeman
+Soest	DE	1a	29	
+Soest	NL	c2	29	
+Soestdijk	NL	c2	18	
+Soesterberg	NL	c2	21	
+Suzdal’	RU	dn	23	=soezdal
+Suzun	RU	ed	24	=soezoen
+Sofibouafla	CI	1u	12	
+Sofifi	ID	15l	31	
+Sofiyivka	UA	7z	21	=sofiivka
+Sofiivka	UA	30	17	
+Sofiivka	UA	63	12	
+Sofiyivka	UA	63	12	=sofiivka
+Sofiivska Borschahivka	UA	83	27	
+Sofiyivka	UA	7z	21	=sofijewka
+Sofikón	GR	8g	13	=sofikon
+Sofiyivka	UA	4q	23	
+Sofiyivka	UA	7z	21	
+Sofiyivka	UA	63	12	
+Sofiyivka	UA	7x	12	
+Sofiyivska Borschagivka	UA	83	20	
+Sofo-Birnin-Gwari	NG	t7	26	=sofo birnin gwari
+Sofrino	RU	2v	24	
+Şofronea	RO	8e	16	=sofronea
+Søften	DK	8q	17	=soften
+Sogām	IN	6n	22	=sogam
+Sögel	DE	j	20	=sogel
+Şoghād	IR	5l	23	=soghad
+Sogliano Cavour	IT	2u	17	
+Sogndal	NO	el	18	
+Søgne	NO	nn	21	=sogne
+Sogo	CI	2c	12	
+Sogod	PH	3m	21	
+Sogod	PH	23	16	
+Sogod	PH	22	16	
+Sogod	PH	3z	15	
+Segorbe	ES	2t	21	=sogorb
+Soğucak	TR	a9	18	=sogucak
+Söğütlü	TR	w4	22	=sogutlu
+Sohāgi	IN	1b	22	=sohagi
+Sohāgpur	IN	1b	26	=sohagpur
+Soham	GB	0	22	
+Sohāna	IN	z	22	=sohana
+Sohatu	RO	aq	18	
+Sohbatpur	PK	gr	21	
+Sohela	IN	41	20	
+Sohland	DE	1f	21	
+Sohland am Rotstein	DE	1f	13	
+Söhlde	DE	j	21	=sohlde
+Sohna	IN	5t	28	
+Sohoa	YT	203	13	
+Sohodol	RO	90	15	
+Sohodol	RO	c3	14	
+Sohodol	RO	aj	12	
+Żory	PL	2w	32	=sohrau
+Sohren	DE	q	17	
+Chéraute	FR	a	12	=sohuta
+Soiano	IT	2	13	
+Soignies	BE	g	26	
+Soignolles-en-Brie	FR	p	15	=soignolles en brie
+Şoimari	RO	5d	17	=soimari
+Şoimi	RO	6q	17	=soimi
+Şoimuş	RO	bx	18	=soimus
+Soinaste	EE	1ga	13	
+Soings-en-Sologne	FR	1d	12	=soings en sologne
+Soini	FI	n6	14	
+Issoire	FR	3	24	=soire
+Soissons	FR	b	27	
+Soisy-sous-Montmorency	FR	p	25	=soisy sous montmorency
+Soisy-sur-École	FR	p	13	=soisy sur ecole
+Soisy-sur-Seine	FR	p	21	=soisy sur seine
+Sōja	JP	lx	32	=soja
+Sojās	IR	m4	20	=sojas
+Sojat	IN	2m	29	
+Sojītra	IN	21	25	=sojitra
+Sok Kwu Wan	HK	x1	19	
+Sokal	UA	71	26	
+Sokala-Djélisso	CI	2x	12	=sokala djelisso
+Sokala-Sobara	CI	2x	17	=sokala sobara
+Sokaraja	ID	a5	31	
+Sokcho	KR	u3	33	
+Söke	TR	a9	31	=soke
+Sokilnyky	UA	71	22	
+Soko	ID	b2	26	
+Soko	CI	3c	21	
+Soko	CI	3b	17	
+Sokokro	CI	2i	14	
+Sokol	RU	h6	29	
+Sokol	RU	dg	20	
+Sokol	RU	si	18	
+Sokol	RU	ht	17	
+Sokol	RU	a3	13	
+Sokolac	BA	9u	21	
+Sokolce	SK	7s	12	
+Sokolinoye	UA	30	12	
+Sokolivka	UA	9o	15	
+Sokółka	PL	cd	25	=sokolka
+Sokolnice	CZ	46	14	
+Sokolniki	PL	3l	14	
+Sokolniki	PL	8b	12	
+Sokolníky	SK	7s	11	=sokolniky
+Sokolo	ML	xp	18	
+Sokolo	CI	2c	12	
+Sokolohirsk	UA	6k	28	
+Sokolov	CZ	gc	26	
+Sokolova Balka	UA	5h	11	
+Sokolovica	RS	67	11	
+Sokolovo	RU	7g	17	
+Sokolovo Brdo	RS	67	12	
+Sokolovo-Kundryuchenskiy	RU	86	22	=sokolovo kundryuchenskiy
+Sokolovskoye	RU	3q	16	
+Sokolovyy	RU	d3	20	
+Sokołów Małopolski	PL	3l	18	=sokolow malopolski
+Sokołów Podlaski	PL	3t	26	=sokolow podlaski
+Sokol’skoye	RU	84	20	=sokolskoye
+Sokoły	PL	cd	13	=sokoly
+Sokone	SN	10e	24	
+Sokoni	TZ	1lp	27	
+Sokoro	CI	95	16	
+Sokoro	CI	2c	15	
+Sokorodougou	CI	95	13	
+Sokorogo	CI	2x	13	
+Sokouraba	CI	95	13	
+Sokourala	CI	10	13	
+Sokourala	CI	3b	13	
+Sokourani	CI	2c	16	
+Sokozoa	CI	33	16	
+Sokrogbo	CI	31	15	
+Sokur	RU	ed	19	
+Sokyryany	UA	3s	22	=sokyriany
+Sokyrnytsia	UA	2s	18	
+Sokyrnytsia	UA	2s	18	=sokyrnyzja
+Sokyryany	UA	3s	22	
+Sól	PL	2w	12	=sol
+Sol’-Iletsk	RU	f2	27	=sol iletsk
+Sol Posto	PT	c9	21	
+Sola	NO	jw	28	
+Sola	VU	2ml	16	
+Sola-Boni-Broukro	CI	2x	11	=sola boni broukro
+Soulac-sur-Mer	FR	a	16	=solac
+Solagna	IT	o	13	
+Solaize	FR	3	15	
+Solak	AM	g9	14	
+Solaklı	TR	c8	17	=solakli
+Solakut	IN	6n	18	
+Solalpan 1ra. Sección	MX	7	14	=solalpan 1ra seccion
+Solan	IN	bw	29	
+Solana	PH	43	31	
+Solana	PH	3u	16	
+Solana Beach	US	6	23	
+Solana de los Barros	ES	56	16	
+Solanas	IT	37	11	
+Solânea	BR	42	25	=solanea
+Solano	PH	43	28	
+Solano	CO	wo	23	
+Solap	IN	4f	24	
+Solara	IT	1e	12	
+Solarino	IT	1r	20	
+Solaro	IT	2	23	
+Solaro	IT	2	23	
+Solarolo	IT	2	17	
+Solarolo	IT	1e	16	
+Solarussa	IT	37	15	
+Solbiate	IT	2	13	
+Solbiate Arno	IT	2	16	
+Solbiate Olona	IT	2	19	
+Solbjerg	DK	8q	19	
+Solca	RO	5o	19	
+Şoldăneşti	MD	2lf	24	=soldanesti
+Şoldanu	RO	aq	18	=soldanu
+Soldato-Aleksandrovskoye	RU	7i	22	=soldato aleksandrovskoye
+Soldatskaya	RU	ea	18	
+Sölde	DE	1a	19	=solde
+Sölden	DE	8	12	=solden
+Sölderholz	DE	1a	19	=solderholz
+Soldotna	US	bi	18	
+Solec Kujawski	PL	8o	24	
+Solec Nad Wisłą	PL	3t	13	=solec nad wisla
+Soledad	VE	s1	28	
+Soledad	US	6	26	
+Soledad	PH	1n	18	
+Soledad Atzompa	MX	l	18	
+Soledad de Doblado	MX	l	24	
+Soledad Morelos	MX	m	14	
+Soledad Nueva	MX	19	12	
+La Soledad Salinas	MX	11	16	=soledad salinas
+Soledade	BR	18	27	
+Soledade	BR	42	24	
+Soledade de Minas	BR	f	19	
+Soledar	UA	4q	22	
+Soleh Bon	IR	6s	13	
+Soleminis	IT	37	14	
+Şölen	TR	ca	13	=solen
+Solignac	FR	a	13	=solenhac
+Solenzo	BF	11w	27	
+Solero	IT	15	13	
+Solers	FR	p	12	
+Solesino	IT	o	20	
+Solesmes	FR	b	19	
+Solesmes	FR	t	12	
+Soleşti	RO	8j	18	=solesti
+Soleto	IT	2u	19	
+Solothurn	CH	gl	28	=soletta
+Solothurn	CH	gl	28	=soleura
+Solothurn	CH	gl	28	=soleure
+Soleuvre	LU	oe	20	
+Solferino	IT	2	14	
+Solginskiy	RU	de	14	
+Solgne	FR	e	11	
+Solhan	TR	v4	25	
+Solidão	BR	52	19	=solidao
+Soliera	IT	1e	21	
+Solliès-Ville	FR	1m	15	=soliers
+Soliers	FR	12	14	
+Soligalich	RU	lu	20	=soligalic
+Soligalich	RU	lu	20	
+Soligalich	RU	lu	20	=soligalitch
+Soligalich	RU	lu	20	=soligalitsch
+Soligalich	RU	lu	20	=soligalitx
+Solignac	FR	a	13	
+Solignac-sur-Loire	FR	3	11	=solignac sur loire
+Solignano Nuovo	IT	1e	13	
+Soligorsk	BY	9x	34	
+Solim	IN	ar	22	
+Solima	MX	80	13	
+Soliman	TN	n1	29	
+Solin	HR	ck	26	
+Solina	BA	5p	18	
+Solís de Mataojo	UY	1ej	16	=solis de mataojo
+Soliyaga	CI	2c	12	
+Solkan	SI	1ld	17	
+Söll	AT	5b	17	=soll
+Sollana	ES	2t	18	
+Sollebrunn	SE	6w	13	
+Sollefteå	SE	m2	22	=solleftea
+Sollenau	AT	2o	19	
+Søllested	DK	9v	12	=sollested
+Solliès-Pont	FR	1m	23	=sollies pont
+Solliès-Toucas	FR	1m	18	=sollies toucas
+Solliès-Ville	FR	1m	15	=sollies ville
+Solnice	CZ	b3	15	=sollnitz
+Sollstedt	DE	2l	16	
+Solms	DE	1z	23	
+Solna	SE	bb	32	
+Solnechniy	RU	fg	22	
+Solnechnodol’sk	RU	7i	23	=solnechnodolsk
+Solnechnogorsk	RU	2v	30	
+Solnechnoye	RU	6c	18	
+Solnechnoye	RU	ld	13	
+Solnechnoye	UA	30	11	
+Solnechnyy	RU	gz	24	
+Solnechnyy	RU	gz	24	
+Solnechnyy	RU	ce	12	
+Solnechnogorsk	RU	2v	30	=solnecnogorsk
+Solnechnogorsk	RU	2v	30	=solnetchnogorsk
+Solnechnogorsk	RU	2v	30	=solnetschnogorsk
+Solnechnogorsk	RU	2v	30	=solnetsjnogorsk
+Solnhofen	DE	1	14	
+Solnice	CZ	b3	15	
+Solntsevo	RU	i9	18	
+Solo	PH	1w	16	
+Solochyn	UA	2s	12	
+Solofra	IT	17	23	
+Solognougou	CI	2c	12	
+Solok	ID	19h	33	
+Solokaha	CI	2c	12	
+Sololá	GT	rq	33	=solola
+Sololo	KE		21	
+Soloma	GT	lt	31	
+Solomenskoye	RU	7i	16	
+Solomon	US	4o	11	
+Solomon Linda	ZA	6z	14	
+Solomonovo	UA	2s	13	
+Solomonovo	UA	2s	13	=solomonowo
+Solomons	US	24	15	
+Solomontown	AU	7y	13	
+Solon	US	r	26	
+Solon	US	34	15	
+Solone	UA	7z	22	
+Solone	UA	2s	12	
+Soloneshnoye	RU	7g	18	
+Soloneț	RO	5o	13	=solonet
+Soloni	CI	2c	16	
+Solonka	UA	71	17	
+Solonópole	BR	4y	25	=solonopole
+Solonţ	RO	65	18	=solont
+Solontsi	UA	7n	11	
+Solonytsia	UA	5h	11	
+Solonytsivka	UA	79	23	
+Solopaca	IT	17	16	
+Solórzano	ES	f6	11	=solorzano
+Solosancho	ES	3e	11	
+Sološnica	SK	bn	13	=solosnica
+Solosolo	WS	1m4	14	
+Solosuchiapa	MX	v	15	
+Zolotarivka	UA	4q	12	=solotariwka
+Solotcha	RU	gj	15	
+Solothurn	CH	gl	28	
+Zolotnyky	UA	eb	14	=solotnyky
+Zolotonosha	UA	9i	28	=solotonoscha
+Zolochiv	UA	71	27	=solotschiw
+Zolochiv	UA	79	22	=solotschiw
+Solotvyn	UA	9o	17	
+Solotvyno	UA	2s	21	
+Solovăstru	RO	7q	17	=solovastru
+Solovjevsk	RU	gp	16	
+Sölöz	TR	gv	14	=soloz
+Solre-le-Château	FR	b	14	=solre le chateau
+Solre-sur-Sambre	BE	g	16	=solre sur sambre
+Solrød	DK	9v	15	=solrod
+Solsona	ES	2q	21	
+Solsona	PH	2y	17	
+Solsumba	IN	21	25	
+Solt	HU	9b	20	
+Solţān Aḩmad	IR	ae	12	=soltan ahmad
+Solţānābād	IR	5l	21	=soltanabad
+Solţānābād	IR	7k	14	=soltanabad
+Şoldăneşti	MD	2lf	24	=soltanesti
+Soltanivka	UA	2p	12	
+Solţānīyeh	IR	m4	21	=soltaniyeh
+Soltau	DE	j	26	
+Soltendieck	DE	j	11	
+Soltepec	MX	m	20	
+Solto Collina	IT	2	11	
+Solton	RU	7g	16	
+Sol’tsy	RU	jc	22	=soltsy
+Soltszentimre	HU	9b	12	
+Soltvadkert	HU	9b	21	
+Soluno-Dmitriyevskoye	RU	7i	17	=soluno dmitriyevskoye
+Solvang	US	6	19	
+Solvay	US	c	20	
+Sölvesborg	SE	s2	22	=solvesborg
+Sol’vychegodsk	RU	de	15	=solvychegodsk
+Soly	BY	js	14	
+Solyanka	RU	i6	17	
+Solymár	HU	6r	22	=solymar
+Solza	IT	2	14	
+Soma	TR	lw	34	
+Sōma	JP	dh	29	=soma
+Soma	GM	sh	24	
+Somaglia	IT	2	16	
+Somain	FR	b	23	
+Somāmpālaiyam	IN	4	24	=somampalaiyam
+Somanda	TZ	111	28	
+Somandepalle	IN	3d	25	
+Sombor	RS	4e	31	
+Sombreffe	BE	g	21	
+Sombrerete	MX	55	27	
+Sombrio	BR	2n	27	
+Şomcuta Mare	RO	8i	22	=somcuta mare
+Sommières	FR	h	18	=someire
+Soménassé	CI	3c	12	=somenasse
+Somerdale	US	x	19	
+Someren	NL	40	22	
+Someren-Eind	NL	40	16	=someren eind
+Somero	FI	f3	21	
+Somers	US	1q	22	
+Somers	US	4z	14	
+Somers	US	8x	11	
+Somers Point	US	x	22	
+Somerset	US	x	26	
+Somerset	US	1g	25	
+Somerset	US	3g	24	
+Somerset	US	5	21	
+Somerset	AU	fx	17	
+Somerset	US	6	17	
+Somerset	US	1q	16	
+Somerset	US	9	14	
+Somerset	US	r	13	
+Somerset	US	24	12	
+Somerset East	ZA	6t	26	
+Somerset	US	3g	24	=somerset kentucky
+Somerset	US	1g	25	=somerset massachusetts
+Somerset	US	x	26	=somerset new jersey
+Somersham	GB	0	17	
+Somersworth	US	5e	23	
+Somerton	US	4h	24	
+Somerton	GB	0	18	
+Sõmeru	EE	yy	13	=someru
+Somerville	US	1g	32	
+Somerville	US	x	24	
+Somerville	US	2z	17	
+Somerville	US	9	13	
+Someş-Odorhei	RO	bl	17	=somes odorhei
+Sōmēshvara	IN	26	26	=someshvara
+Someshwar	IN	26	26	
+Somié	CM	zs	14	=somie
+Somita	GM	er	15	
+Somma Lombardo	IT	2	24	
+Somma Vesuviana	IT	17	28	
+Sommacampagna	IT	o	20	
+Sommariva del Bosco	IT	15	19	
+Sommariva Perno	IT	15	16	
+Sommatino	IT	1r	20	
+Somme-Leuze	BE	g	18	=somme leuze
+Sommerach	DE	1	13	
+Sömmerda	DE	2l	26	=sommerda
+Sommerein	AT	2o	14	
+Sommerhausen	DE	1	13	
+Sommerkahl	DE	1	12	
+Sommersdorf	DE	2b	11	
+Sommières	FR	h	18	=sommieres
+Somogyvár	HU	je	14	=somogyvar
+Somokoro	CI	3b	17	
+Soumoulou	FR	a	11	=somolon
+Somonauk	US	n	14	
+Somondoco	CO	ak	12	
+Somone	SN	qu	19	
+Somonino	PL	6f	15	
+Somoskőújfalu	HU	k8	15	=somoskoujfalu
+Somotillo	NI	14h	25	
+Somoto	NI	186	29	
+Somova	RO	d5	19	
+Somovo	RU	bh	24	
+Somozas	ES	4b	13	
+Sompeta	IN	3d	25	
+Sompolno	PL	4a	17	
+Somușca	RO	65	13	=somusca
+Somvārpet	IN	26	20	=somvarpet
+Somzée	BE	g	13	=somzee
+Son	NL	40	19	
+Son Ferrer	ES	af	20	
+Sơn Lộc	VN	hb	20	=son loc
+Son Rapinya	ES	af	25	
+Son Sardina	ES	af	14	
+Son Servera	ES	af	23	
+Sơn Thủy	VN	qv	15	=son thuy
+Sơn Trà	VN	gg	33	=son tra
+Soná	PA	uv	22	=sona
+Şona	RO	90	19	=sona
+Sona	IT	o	18	
+Sonaco	GW	1ie	16	
+Sonaguera	HN	ns	30	
+Sonāmukhi	IN	4f	27	=sonamukhi
+Sonāmura	IN	hg	23	=sonamura
+Sonāri	IN	3x	25	=sonari
+Sŏnbong	KP	1q0	28	=sonbong
+Sonchamp	FR	p	13	
+Soncino	IT	2	19	
+Sondalo	IT	2	16	
+Sønder Bjert	DK	85	15	=sonder bjert
+Sønderborg	DK	85	28	=sonderborg
+Sønderborg	DK	85	28	=sonderburg
+Sondershausen	DE	2l	26	
+Søndersø	DK	85	17	=sonderso
+Sondheim vor der Rhön	DE	1	11	=sondheim vor der rhon
+Sondrio	IT	2	26	
+Sondu	KE	17v	20	
+Sonechny	BY	9x	12	
+Sonegaon	IN	w	23	
+Sonegaon	IN	w	22	
+Soneja	ES	2t	12	=soneixa
+Soneja	ES	2t	12	
+Sonepur	IN	3a	28	
+Sonepur	IN	41	25	
+Song	MY	cj	22	
+Sông Cầu	VN	t3	34	=song cau
+Sông Kôn	VN	gg	15	=song kon
+Song Lộc	VN	hb	17	=song loc
+Songadh	IN	21	27	
+Songan	CI	3h	23	
+Songassou	CI	2i	15	
+Songbai	CN	e1	27	
+Songculan	PH	23	17	
+Songeons	FR	b	12	
+Songgai	CN	i	24	
+Songgang	CN	4i	26	
+Songhwa	KP	qr	29	
+Songjianghe	CN	eo	31	
+Songkan	CN	96	18	
+Songling	CN	5w	32	
+Songlingcun	CN	hc	30	
+Songlou	CN	5w	32	
+Sŏngnae-ri	KP	ne	23	=songnae ri
+Songnong	CN	i	19	
+Songo	AO	16b	27	
+Songo	MZ	1l6	27	
+Songon	CI	hi	24	
+Songori	CI	3c	14	
+Songping	CN	20	19	
+Songshu	CN	20	23	
+Songwa	TZ	15y	26	
+Songwŏn	KP	14g	28	=songwon
+Songwŏn-ŭp	KP	14g	28	=songwon up
+Songyang	CN	g7	31	
+Soni	TZ	ts	23	
+Sonina	PL	3l	16	
+Sonkach	IN	1b	24	
+Sonkajärvi	FI	mg	17	=sonkajarvi
+Sonkovo	RU	d6	18	
+Sonnay	FR	3	11	
+Sonnaz	FR	3	12	
+Sonneberg	DE	2l	26	
+Sonneborn	DE	2l	12	
+Sonnefeld	DE	1	19	
+Sonnen	DE	1	13	
+Sonnenberg	DE	1z	21	
+Sonnewalde	DE	3y	17	
+Sonnhalde	CH	6p	14	
+Sonning	GB	0	13	
+Sonning Common	GB	0	19	
+Sonnino	IT	2h	17	
+Sonobe	JP	pw	25	
+Sonogishukugō	JP	oi	21	=sonogishukugo
+Sonoma	US	6	22	
+Sononzo	CI	3b	21	
+Sonora	BR	aw	24	
+Sonora	US	6	20	
+Sonora	US	9	17	
+Sonora	MX	l	12	
+Sonoyta	MX	6d	24	
+Sonpet	IN	w	24	
+Sonepur	IN	41	25	=sonpur
+Sonqor	IR	qf	30	
+Sonqorābād	IR	j4	14	=sonqorabad
+Sonquil	PH	2y	15	
+Sonsbeck	DE	1a	19	
+Sonseca	ES	36	23	
+Sonsón	CO	7p	29	=sonson
+Sonta	RS	4e	20	
+Sontecomapan	MX	l	15	
+Sontheim	DE	1	15	
+Sontheim an der Brenz	DE	8	19	
+Sonthofen	DE	1	26	
+Sontra	DE	1z	21	
+Sonyachna Dolyna	UA	30	13	
+Sonyachnohirske	UA	30	12	
+Sonyachnyi	UA	xq	14	
+Sonzacate	SV	192	24	
+Sonzay	FR	1d	12	
+Sonzoriso	CI	2c	13	
+Soo	JP	ec	29	
+Sook Kalan	PK	z	25	
+Sooke	CA	4d	24	
+Soolakkarai	IN	4	19	
+Sooretama	BR	au	27	
+Soorts	FR	a	17	
+Soorts	FR	a	17	=soorts hossegor
+Sooss	AT	2o	11	
+Sopachiv	UA	e3	11	
+Sopela	ES	94	23	
+Soperton	US	25	17	
+Sophia	US	60	12	
+Sophia Antipolis	FR	1m	22	
+Sopište	MK	2lg	26	=sopiste
+Soplaviento	CO	dx	22	
+Sopleu	CI	10	14	
+Sopó	CO	8v	22	=sopo
+Soponya	HU	ds	14	
+Šoporňa	SK	8s	18	=soporna
+Soporu de Câmpie	RO	9g	12	=soporu de campie
+Sopot	PL	6f	28	
+Sopotnia Wielka	PL	2w	13	
+Sopotnica	MK	1sv	15	
+Şopotu Nou	RO	9z	14	=sopotu nou
+Soprabolzano	IT	4v	11	
+Sopron	HU	g0	31	
+Sopuerta	ES	94	15	
+Sopur	IN	6n	31	
+Soquel	US	6	22	
+Sora	IT	2h	26	
+Sorab	IN	26	23	
+Sorada	IN	41	24	
+Soragna	IT	1e	17	
+Söråker	SE	m2	15	=soraker
+Sorala	IN	41	21	
+Soran	IQ	yk	34	
+Sorata	BO	ep	15	
+Żary	PL	b5	29	=sorau
+Sorbara	IT	1e	17	
+Sorbas	ES	y	16	
+Sorbhog	IN	3x	21	
+Sorbiers	FR	3	21	
+Sorbolo	IT	1e	20	
+Sordevolo	IT	15	12	
+Sordio	IT	2	16	
+Sorède	FR	h	16	=sorede
+Sorel-Tracy	CA	1p	29	=sorel
+Sorel-Moussel	FR	1d	13	=sorel moussel
+Sorel-Tracy	CA	1p	29	=sorel tracy
+Sorengo	CH	ej	13	
+Soresina	IT	2	21	
+Sorèze	FR	h	15	=soreze
+Sörforsa	SE	li	13	=sorforsa
+Şorgala	TM	f4	18	=sorgala
+Sörgenloch	DE	q	12	=sorgenloch
+Sorges	FR	a	12	
+Sorgono	IT	37	13	
+Sorgues	FR	1m	25	
+Sorgun	TR	zp	32	
+Sori	KE	1b6	20	
+Sori	IT	77	16	
+Soria	ES	3e	30	
+Soriano Calabro	IT	2k	15	
+Soriano nel Cimino	IT	2h	19	
+Soribadougou	CI	31	18	
+Sorifuro	CI	3b	11	
+Sorigny	FR	1d	15	
+Sorihuela del Guadalimar	ES	y	12	
+Sorisole	IT	2	21	
+Soritor	PE	pc	22	
+Zorya	UA	2p	19	=sorja
+Sorges	FR	a	12	=sorjas
+Sorkhāb	IR	j4	16	=sorkhab
+Sorkheh	IR	qp	23	
+Sorkhrūd-e Gharbī	IR	64	20	=sorkhrud e gharbi
+Sornay	FR	1j	14	
+Soro	IN	41	28	
+Sorø	DK	9v	25	=soro
+Soroa	CU	wm	20	
+Sorobango	CI	3c	18	
+Sorobono	CI	2c	11	
+Soroca	MD	2lh	31	
+Sorochinsk	RU	f2	27	
+Sorodi	CI	2c	14	
+Sorokino	RU	7g	20	
+Sorokyne	UA	6k	31	
+Soron	IN	13	27	
+Soroní	GR	i3	12	=soroni
+Soroti	UG	jr	32	
+Sorotona	CI	3b	14	
+Sorrento	HK	sr	19	
+Sorrento	US	35	13	
+Sorrento	CA	4d	12	
+Sorsele	SE	ic	13	
+Sorsk	RU	ps	23	
+Sorso	IT	37	23	
+Sört	MN	1hm	19	=sort
+Sort	ES	2q	15	
+Sortavala	RU	g8	25	
+Sortavala	RU	g8	25	=sortawala
+Sortino	IT	1r	21	
+Sortland	NO	lm	23	
+Sortová	PA	dy	14	=sortova
+Soorts	FR	a	17	=sorts e ossagor
+Sørumsand	NO	hw	20	=sorumsand
+Sörup	DE	1x	18	=sorup
+Sørvágur	FO	26y	12	=sorvagur
+Sourzac	FR	a	11	=sorzac
+Sōsa	JP	bo	29	=sosa
+Sosa	MX	m	17	
+Sosa	DE	1f	15	
+Sosándra	GR	3o	11	=sosandra
+Sösdala	SE	7j	14	=sosdala
+Sosenskiy	RU	fq	23	
+Soses	ES	2q	13	
+Soshychne	UA	b8	14	
+Zoziv	UA	az	14	=sosiw
+Soskovo	RU	mi	15	
+Sóskút	HU	6r	16	=soskut
+Sośnica	PL	3l	13	=sosnica
+Sośnicowice	PL	2w	14	=sosnicowice
+Sośnie	PL	4a	12	=sosnie
+Sosnytsia	UA	d9	22	=sosnitsia
+Sosnivka	UA	71	22	
+Sosnivka	UA	5h	11	
+Sosnogorsk	RU	fs	27	
+Sosnove	UA	e3	14	
+Sosnovka	RU	by	23	
+Sosnovka	RU	jz	22	
+Sosnovka	KG	11z	19	
+Sosnovka	RU	ja	17	
+Sosnovka	RU	bz	15	
+Sosnovo	RU	7o	19	
+Sosnovo-Ozërskoye	RU	dg	19	=sosnovo ozerskoye
+Sosnovoborsk	RU	9p	28	
+Sosnovoborsk	RU	fw	20	
+Sosnovskoye	RU	84	21	
+Sosnovyy Bor	RU	7o	31	
+Sosnove	UA	e3	14	=sosnowe
+Sosnowice	PL	28	11	
+Sosnovka	RU	by	23	=sosnowka
+Sosnówka	PL	4j	12	=sosnowka
+Sosnovoborsk	RU	9p	28	=sosnowoborsk
+Sosnovyy Bor	RU	7o	31	=sosnowy bor
+Sosnytsia	UA	d9	22	
+Sosnytsia	UA	d9	22	=sosnyzja
+Sospel	FR	1m	16	
+Sospel	FR	1m	16	=sospello
+Sospiro	IT	2	16	
+Sossano	IT	o	16	
+Sossêgo	BR	42	17	=sossego
+Šoštanj	SI	1v6	20	=sostanj
+Soustons	FR	a	20	=soston
+Sos’va	RU	6h	22	=sosva
+Sos’va	RU	6h	22	=soswa
+Sotaquirá	CO	ak	13	=sotaquira
+Soteapan	MX	l	20	
+Sotelo	MX	19	13	
+Sotik	KE	1sb	18	
+Sotillo de la Adrada	ES	3e	18	
+Sotíra	CY	vq	18	=sotira
+Sotkamo	FI	10i	22	
+Sotnikovo	RU	dg	18	
+Sotnikovskoye	RU	7i	19	
+Soto de la Vega	ES	3e	14	
+Soto de Viñuelas	ES	70	14	=soto de vinuelas
+Soto del Barco	ES	d7	18	
+Soto del Real	ES	70	21	
+Soto la Marina	MX	98	23	
+Sotomayor	CO	cv	22	
+Sotouboua	TG	1mo	26	
+Şotrile	RO	5d	18	=sotrile
+Sottevast	FR	12	12	
+Sotteville-lès-Rouen	FR	12	27	=sotteville les rouen
+Sotto il Monte Giovanni XXIII	IT	2	17	
+Sottoselva	IT	53	11	
+Sottrum	DE	j	20	
+Sotuta	MX	4t	20	
+Souafé Kan	CI	2x	11	=souafe kan
+Souakpé	CI	10	12	=souakpe
+Soual	FR	h	15	
+Souampleu	CI	10	15	
+Souanké	CG	1kk	19	=souanke
+Souapleu	CI	10	14	
+Souassi	TN	ug	19	
+Souatiesso	CI	3b	12	
+Soubalo Mbouba	SN	nj	19	
+Soubise	FR	a	16	
+Soucelles	FR	t	15	
+Souchez	FR	b	15	
+Soucht	FR	e	12	
+Soucieu-en-Jarrest	FR	3	17	=soucieu en jarrest
+Soucy	FR	1j	13	
+Soúda	GR	d0	20	=souda
+Soudan	FR	t	15	
+Souderton	US	5	20	
+Sudzha	RU	i9	20	=soudja
+Sudogda	RU	dn	23	=soudogda
+Souébli	CI	10	14	=souebli
+Soues	FR	h	17	
+Souesmes	FR	1d	12	
+Souffelweyersheim	FR	e	20	
+Soufflenheim	FR	e	18	
+Souflí	GR	c4	18	=soufli
+Soufrière	DM	25q	17	=soufriere
+Sougné-Remouchamps	BE	g	18	=sougne remouchamps
+Sougueur	DZ	1cf	31	
+Souillac	MU	13f	22	
+Souillac	FR	h	18	
+Souk El Arba Des Aït Baha	MA	lc	20	=souk el arba des ait baha
+Souk El Arbaa	MA	hs	32	
+Souk et Tnine Jorf el Mellah	MA	hs	27	
+Souk Lahad	TN	1e8	23	
+Sukhinichi	RU	fq	24	=soukhinitchi
+Sukhoverkhiv	UA	3s	14	=soukhoverkhiv
+Sukhyi Yelanets	UA	63	11	=soukhyi yelanets
+Soukka	FI	6v	21	
+Soukou-Obou	CI	31	16	=soukou obou
+Soukourala	CI	3b	11	
+Soukourougban	CI	3b	19	
+Soukoussoukou	CI	3h	15	
+Soula	CI	3b	13	
+Soulac-sur-Mer	FR	a	16	=soulac sur mer
+Soulaines-sur-Aubance	FR	t	12	=soulaines sur aubance
+Soulaire	FR	t	12	
+Souleman	CI	3c	16	
+Soulgé-sur-Ouette	FR	t	11	=soulge sur ouette
+Souligné-sous-Ballon	FR	t	11	=souligne sous ballon
+Soullans	FR	t	17	
+Soulsbyville	US	6	15	
+Soultz-Haut-Rhin	FR	e	20	=soultz haut rhin
+Soultz-sous-Forêts	FR	e	16	=soultz sous forets
+Soultzeren	FR	e	12	
+Soultzmatt	FR	e	15	
+Soum	SN	10e	19	
+Souma	DZ	sy	29	
+Soumagne	BE	g	24	
+Soumahorodougou	CI	33	18	
+Soumoulou	FR	a	11	
+Sound Beach	US	c	21	
+Soungasa	CI	3b	17	
+Soungbonon-Bambarasso	CI	2x	14	=soungbonon bambarasso
+Sunzha	RU	oz	31	=sounja
+Sounoukana	CI	3b	12	
+Souppes-sur-Loing	FR	p	20	=souppes sur loing
+Souprosse	FR	a	12	
+Souq al Had	MA	da	16	
+Souq Al Had Bradya	MA	gu	22	
+Souq at Tlata des Loulad	MA	gd	20	
+Souq Khmis Aït Yadine	MA	hs	21	=souq khmis ait yadine
+Souq Larb’a al Gharb	MA	hs	29	=souq larba al gharb
+Souq Sebt Oulad Nemma	MA	gu	31	
+Sour el Ghozlane	DZ	1hl	29	
+Sour Lake	US	9	14	
+Souraïde	FR	a	12	=souraide
+Sources Chaudes	HT	12a	19	
+Sourcieux-les-Mines	FR	3	14	=sourcieux les mines
+Sourdeval	FR	12	16	
+Sourdun	FR	p	13	
+Soure	BR	68	26	
+Soure	PT	ho	22	
+Souris	CA	fi	14	
+Souris	CA	136	11	
+Sourkoudougou	CI	2x	12	
+Sourotí	GR	3o	13	=souroti
+Surovikino	RU	em	25	=sourovikino
+Soúrpi	GR	ah	15	=sourpi
+Sours	FR	1d	14	
+Surskoye	RU	h5	21	=sourskoie
+Sourzac	FR	a	11	
+Sousa	BR	42	31	
+Soussans	FR	a	13	
+Susuman	RU	si	21	=soussouman
+Soustons	FR	a	20	
+Sucheveny	UA	3s	13	=soutcheveny
+South Alamo	US	9	17	
+South Amboy	US	x	21	
+South Amherst	US	1g	19	
+South Amherst	US	r	13	
+South Apopka	US	k	19	
+South Ashburnham	US	1g	11	
+South Baltimore	US	24	17	
+South Barre	US	as	12	
+South Barrington	US	n	18	
+South Bay	US	k	19	
+South Beach	US	k	17	
+South Belmar	US	x	14	
+South Beloit	US	n	21	
+South Bend	US	1y	14	
+South Benfleet	GB	0	30	
+South Berwick	US	3f	21	
+South Bloomfield	US	r	14	
+South Blooming Grove	US	c	17	
+South Boston	US	2f	21	
+South Bound Brook	US	x	19	
+South Bowenfels	AU	2j	14	
+South Bradenton	US	k	26	
+South Brent	GB	0	15	
+South Brooksville	US	k	18	
+South Browning	US	8x	14	
+South Burlington	US	as	25	
+South Canal	US	r	11	
+South Carthage	US	2z	12	
+South Cave	GB	0	17	
+South Cerney	GB	0	16	
+South Chailey	GB	0	11	
+South Charleston	US	60	23	
+South Charleston	US	r	13	
+South Chicago Heights	US	n	18	
+South Cleveland	US	2z	20	
+South Coatesville	US	5	13	
+South Collingham	GB	0	16	
+South Congaree	US	3i	15	
+South Connellsville	US	5	14	
+South Corning	US	c	12	
+South Coventry	US	4z	13	
+South Croydon	GB	0	30	
+South Daytona	US	k	23	
+South Deerfield	US	1g	14	
+South Dennis	US	1g	17	
+South Dos Palos	US	6	13	
+South Duxbury	US	1g	17	
+South El Monte	US	6	26	
+South Elgin	US	n	26	
+South Eliot	US	3f	17	
+South Elmsall	GB	0	25	
+South End	NI	15z	22	
+South Euclid	US	r	26	
+South Fallsburg	US	c	16	
+South Farmingdale	US	c	24	
+South Floral Park	US	c	14	
+South Fulton	US	2z	15	
+South Gastonia	US	1i	19	
+South Gate	US	6	33	
+South Gate	US	24	27	
+South Gate Ridge	US	k	19	
+South Glens Falls	US	c	17	
+South Grafton	AU	2j	20	
+South Greeley	US	e5	18	
+South Greensburg	US	5	14	
+South Gull Lake	US	1k	12	
+South Hackensack	US	x	16	
+South Hackensack	US	x	16	=south hackensack township
+South Hadley	US	1g	25	
+South Harefield	GB	0	14	
+South Harting	GB	0	11	
+South Haven	US	2e	19	
+South Haven	US	1k	18	
+South Hayling	GB	0	24	
+South Hempstead	US	c	17	
+South Henderson	US	1i	12	
+South Hetton	GB	0	15	
+South Highpoint	US	k	19	
+South Hill	US	1y	30	
+South Hill	US	c	20	
+South Hill	US	2f	18	
+South Holland	US	n	26	
+South Hooksett	US	5e	19	
+South Horizons	HK	9e	27	
+South Horizons (Estate)	HK	9e	27	=south horizons estate
+South Houston	US	9	25	
+South Huntington	US	c	22	
+South Huron	CA	2g	22	
+South Hutchinson	US	4o	15	
+South Jacksonville	US	n	17	
+South Jordan	US	5i	31	
+South Kannanur	IN	4	23	
+South Kensington	US	24	21	
+South Kinangop	KE	15o	18	
+South Kingstown	US	fc	27	
+South Lake Tahoe	US	6	26	
+South Lancaster	US	1g	14	
+South Laurel	US	24	27	
+South Lebanon	US	r	18	
+South Lebanon	US	47	11	
+South Lismore	AU	2j	14	
+South Littleton	GB	0	13	
+South Lockport	US	c	21	
+South Lyon	US	1k	23	
+South Miami	US	k	23	
+South Miami Heights	US	k	28	
+South Milford	GB	0	14	
+South Milwaukee	US	1q	26	
+South Molton	GB	0	19	
+South Monroe	US	1k	20	
+South Nutfield	GB	0	14	
+South Nyack	US	c	17	
+South Ockendon	GB	0	26	
+South Ogden	US	5i	25	
+South Old Bridge	US	x	26	
+South Orange	US	x	25	
+South Oroville	US	6	19	
+South Padre Island	US	9	16	
+South Palm Beach	US	k	13	
+South Paris	US	3f	15	
+South Park	US	e5	14	
+South Park Township	US	5	23	
+South Pasadena	US	6	27	
+South Pasadena	US	k	19	
+South Patrick Shores	US	k	19	
+South Peabody	US	1g	30	
+South Pekin	US	n	12	
+South Pender Harbour	CA	4d	12	
+South Petherton	GB	0	16	
+South Pittsburg	US	2z	16	
+South Plainfield	US	x	26	
+South Point	US	r	18	
+South Point	US	9	13	
+South Portland	US	3f	26	
+South Portland Gardens	US	3f	26	
+South Pottstown	US	5	15	
+South Riding	US	2f	26	
+South River	US	x	24	
+South River	CA	2g	12	
+South Rockwood	US	1k	13	
+South Rosemary	US	1i	16	
+South Roxana	US	n	14	
+South Russell	US	r	17	
+South Saint Paul	US	2a	25	
+South Salt Lake	US	5i	26	
+South San Francisco	US	6	31	
+South San Gabriel	US	6	21	
+South San Jose Hills	US	6	25	
+South Sanford	US	3f	18	
+South Sarasota	US	k	19	
+South Shields	GB	0	33	
+South Shore	US	3g	11	
+South Sioux City	US	7r	23	
+South Saint Paul	US	2a	25	=south st paul
+South Suffolk	US	2f	32	
+South Sumter	US	3i	15	
+South Taft	US	6	15	
+South Temple	US	5	13	
+South Thomaston	US	3f	13	
+South Toms River	US	x	17	
+South Tucson	US	4h	19	
+South Uniontown	US	5	12	
+South Upi	PH	5f	23	
+South Vacherie	US	35	17	
+South Valley	US	69	29	
+South Valley Stream	US	c	20	
+South Venice	US	k	24	
+South Vineland	US	x	30	
+South Wave Court	HK	9e	16	
+South Waverly	US	5	11	
+South Weber	US	5i	20	
+South Wenatchee	US	1y	13	
+South West Rocks	AU	2j	19	
+South Whitley	US	2e	14	
+South Whittier	US	6	30	
+South Willard	US	5i	13	
+South Williamsport	US	5	20	
+South Windham	US	4z	13	
+South Windham	US	3f	13	
+South Windsor	US	4z	26	
+South Wingfield	GB	0	11	
+South Witham	GB	0	13	
+South Woodstock	US	4z	12	
+South Yarmouth	US	1g	22	
+South Yuba City	US	6	24	
+South Zanesville	US	r	14	
+Southall	GB	0	32	
+Southam	GB	0	20	
+Southampton	US	1g	19	
+Southampton	US	c	17	
+Southampton Parish	BM	2lk	20	
+Southaven	US	4k	30	
+Southborough	US	1g	22	
+Southbridge	US	1g	25	
+Southbridge	NZ	en	11	
+Southbroom	ZA	6z	14	
+Southbury	US	4z	25	
+Southchase	US	k	24	
+Southchurch Village	GB	0	14	
+Southeast Arcadia	US	k	20	
+Southern Gateway	US	2f	16	
+Southern Pines	US	1i	23	
+Southern Shops	US	3i	17	
+Southern Shores	US	1i	16	
+Southern Victoria	CA	5v	15	
+Southern View	US	n	13	
+Southery	GB	0	12	
+Southfield	US	1k	32	
+Southfield	JM	13r	16	
+Southgate	US	1k	27	
+Southgate	GB	0	24	
+Southgate	US	k	20	
+Southgate	US	3g	17	
+Southgate	GB	39	14	
+Southington	US	4z	29	
+Southlake	US	9	27	
+Southmayd	US	9	11	
+Southminster	GB	0	18	
+Southmont	US	5	15	
+Southmont	US	1i	13	
+Southold	US	c	19	
+Southowram	GB	0	14	
+Southport	GB	0	34	
+Southport	US	c	20	
+Southport	US	1i	17	
+Southport	US	2e	14	
+Southport	US	4z	13	
+Southside	US	2r	21	
+Southside	US	49	15	
+Southwater	GB	0	21	
+Southwell	GB	0	20	
+Southwest Greensburg	US	5	15	
+Southwest Ranches	US	k	21	
+Southwest Waterfront	US	ev	24	
+Southwick	US	1g	22	
+Southwick	GB	0	14	
+Southwold	GB	0	17	
+Southwood Acres	US	4z	21	
+Southworth	US	1y	15	
+Souto	PT	c9	19	
+Souto da Carpalhosa	PT	eh	18	
+Souto Soares	BR	1o	25	
+Sutysky	UA	az	20	=soutysky
+Souvigny	FR	3	14	
+Souvret	BE	g	18	
+Souwaha	CI	2c	13	
+Souza Gare	CM	qg	26	
+Souzas	BR	u	25	
+Suzdal’	RU	dn	23	=souzdal
+Souzga	RU	ot	12	
+Suzun	RU	ed	24	=souzoun
+Søvang	DK	ab	14	=sovang
+Şovarna	RO	ax	14	=sovarna
+Sovata	RO	7q	24	
+Soverato Marina	IT	2k	20	=soverato
+Soverato Marina	IT	2k	20	
+Soverato Superiore	IT	2k	13	
+Sovere	IT	2	19	
+Soveria Mannelli	IT	2k	15	
+Soveria Simeri	IT	2k	13	
+Sovet	TJ	ko	22	
+Sovetabad	AZ	1p3	18	
+Sovetsk	RU	jj	30	
+Sovetsk	RU	by	25	
+Sovetsk	RU	ef	21	
+Sovetskaya	RU	3q	22	
+Sovetskaya	RU	7i	21	
+Sovetskaya	RU	86	15	
+Sovetskaya Gavan’	RU	gz	27	=sovetskaya gavan
+Sovetskiy	RU	fg	26	
+Sovetskiy	RU	my	22	
+Sovetskiy	RU	7o	20	
+Sovetskiy	RU	fs	15	
+Sovetskoye	KG	sb	23	
+Sovetskoye	RU	7g	19	
+Sovetskoye	RU	6c	18	
+Sovetskoye	RU	d3	17	
+Sovetskoye	RU	6c	12	
+Sovicille	IT	29	11	
+Sovico	IT	2	21	
+Sovizzo	IT	o	17	
+Sovetsk	RU	jj	30	=sovjetsk
+Sovkhoznoye	UA	30	12	
+Sovkhoznoye	UA	30	11	
+Sovkhoznyy	RU	3q	18	
+Sovkhoznyy	RU	6h	17	
+Sovkhoznyy	RU	6h	16	
+Sovramonte	IT	o	14	
+Sowa	BW	2lm	16	
+Sowerby Bridge	GB	0	22	
+Sovetsk	RU	jj	30	=sowetsk
+Sovetsk	RU	by	25	=sowetsk
+Şowme‘eh Sarā	IR	8n	30	=sowme eh sara
+Sowo	CI	2c	15	
+Soy	BE	g	13	
+Soyāgaon	IN	w	28	=soyagaon
+Soyakrou	CI	3c	12	
+Soyaló	MX	v	19	=soyalo
+Soyata	MX	l	12	
+Soyataco	MX	3w	18	
+Soyatitán	MX	v	18	=soyatitan
+Soyatkalan	IN	1b	24	
+Soyatlán de Afuera	MX	1t	13	=soyatlan de afuera
+Soyatlán del Oro	MX	1t	15	=soyatlan del oro
+Soyaux	FR	a	23	
+Soye	BE	g	12	
+Soyen	DE	1	16	
+Soygaon	IN	w	26	
+Soymy	UA	2s	11	
+Soyons	FR	3	14	
+Soyugbulag	AZ	1gu	11	
+Soyung	PH	43	19	
+Sozimskiy	RU	by	14	
+Spa	BE	g	22	
+Spaarndam	NL	5n	17	
+Spaarndam	NL	5n	17	=spaarndam oost
+Spabrücken	DE	q	12	=spabrucken
+Spackenkill	US	c	18	
+Spadafora	IT	1r	18	
+Spaichingen	DE	8	23	
+Spakenburg	NL	c2	10	
+Spalbeek	BE	d	15	
+Spalding	GB	0	27	
+Spálené Poříčí	CZ	9s	16	=spalene porici
+Spallumcheen	CA	4d	19	
+Spalt	DE	1	19	
+Spanaway	US	1y	27	
+Spanbroek	NL	5n	19	
+Spandaryan	AM	hu	13	
+Spangenberg	DE	1z	20	
+Spangler	US	5	14	
+Spaniard's Bay	CA	c6	16	=spaniards bay
+Spanish Wells	BS	2ln	17	=spanische brunnen
+Spanish Fork	US	5i	28	
+Spanish Fort	US	2r	21	
+Spanish Fort	US	2r	21	=spanish ft
+Spanish Lake	US	27	25	
+Spanish Lookout	BZ	ou	16	
+Spanish Springs	US	cw	24	
+Spanish Town	VG		17	
+Spanish Wells	BS	2ln	17	
+Spannberg	AT	2o	11	
+Spanţov	RO	aq	19	=spantov
+Spaoh	MY	cj	22	
+Sparanise	IT	17	20	
+Spardorf	DE	1	14	
+Sparkill	US	c	13	
+Sparks	US	cw	33	
+Sparks	US	9	18	
+Sparks	US	9	18	
+Sparks	US	25	14	
+Sparks	US	25	14	
+Sparneck	DE	1	14	
+Sparrow Bush	US	c	15	
+Sparta	US	x	25	
+Sparta	GR	8g	25	
+Sparta	US	1q	23	
+Sparta	US	2z	20	
+Sparta	US	n	18	
+Sparta	US	1k	18	
+Sparta	US	1i	15	
+Sparta	US	27	14	
+Sparta	US	25	13	
+Sparta'	IT	1r	12	=sparta
+Spartak	UA	4q	14	
+Spartanburg	US	3i	29	
+Sparta	GR	8g	25	=sparte
+Spartimento	IT	17	12	
+Sparwood	CA	4d	18	
+Spas	UA	9o	16	
+Spas-Demensk	RU	fq	19	=spas demensk
+Spas-Klepiki	RU	gj	20	=spas klepiki
+Spas-Zaulok	RU	2v	13	=spas zaulok
+Spaske	UA	7z	16	
+Spassk	RU	fw	20	
+Spassk	RU	bz	13	
+Spassk-Dal’niy	RU	9k	29	=spassk dalniy
+Spassk-Ryazanskiy	RU	gj	21	=spassk ryazanskiy
+Spasskoye	RU	9k	20	
+Spasskoye	RU	84	18	
+Spasskoye-Lutovinovo	RU	mi	13	=spasskoye lutovinovo
+Spáta	GR	6j	22	=spata
+Spătărei	RO	6o	12	=spatarei
+Spatenhof	AT	5r	11	
+Spaubeek	NL	62	17	
+Spay	FR	t	15	
+Spay	DE	q	14	
+Spean Thma	KH	z7	17	
+Spearfish	US	ba	23	
+Spearman	US	9	18	
+Specchia	IT	2u	18	
+Spechbach	DE	8	14	
+Speedway	US	2e	23	
+Speedwell	US	2z	18	
+Speers	US	5	12	
+Speicher	CH	y2	18	
+Speicher	DE	q	16	
+Speicher	CH	y2	18	=speicher ar
+Speichersdorf	DE	1	20	
+Speinshart	DE	1	12	
+Speke	GB	0	26	
+Spekholzerheide	NL	62	17	
+Speldhurst	GB	0	13	
+Spelle	DE	j	21	
+Spello	IT	8p	18	
+Spencer	US	34	24	
+Spencer	US	1g	19	
+Spencer	US	3k	18	
+Spencer	US	1i	17	
+Spencer	US	2e	16	
+Spencer	US	60	16	
+Spencer	US	1q	14	
+Spencer	US	2z	14	
+Spencerport	US	c	17	
+Spencerville	US	r	15	
+Spencerville	US	24	13	
+Spencerville	US	69	12	
+Spenge	DE	1a	24	
+Spennymoor	GB	0	25	
+Spentrup	DK	8q	15	
+Spéracèdes	FR	1m	11	=speracedes
+Spercheiáda	GR	92	16	=spercheiada
+Sperchógeia	GR	8g	11	=sperchogeia
+Sperenberg	DE	3y	15	
+Spergau	DE	2b	11	
+Speriețeni	RO	5s	14	=sperieteni
+Éperlecques	FR	b	16	=sperleke
+Sperlonga	IT	2h	16	
+Spermezeu	RO	ap	17	
+Sperone	IT	17	17	
+Sperry	US	3k	12	
+Spetalen	NO	jh	14	
+Spétses	GR	6j	18	=spetses
+Speyer	DE	q	30	
+Spézet	FR	s	14	=spezet
+Spezzano Albanese	IT	2k	20	
+Spezzano della Sila	IT	2k	17	
+Spezzano Piccolo	IT	2k	14	
+Liuli	TZ	13c	23	=sphinxhafen
+Spianate	IT	29	11	
+Spiazzo	IT	4v	12	
+Spicchio-Sovigliana	IT	29	21	=spicchio sovigliana
+Spicer	US	2a	12	
+Spicheren	FR	e	17	
+Spiegelau	DE	1	18	
+Spiegelberg	DE	8	15	
+Spielberg bei Knittelfeld	AT	5r	18	
+Spierdijk	NL	5n	13	
+Spiere	BE	d	11	
+Spiesen-Elversberg	DE	dj	24	=spiesen elversberg
+Spiesheim	DE	q	11	
+Spiez	CH	5z	23	
+Spijk	NL	cr	12	
+Spijkenisse	NL	6g	32	
+Spilamberto	IT	1e	21	
+Spilimbergo	IT	53	23	=spilimberc
+Spilimbergo	IT	53	23	
+Spilinga	IT	2k	12	
+Spillern	AT	2o	15	
+Spilsby	GB	0	17	
+Spinaceto	IT	2h	26	
+Spinadesco	IT	2	13	
+Spinazzola	IT	2u	20	
+Spindale	US	1i	18	
+Špindlerův Mlýn	CZ	b3	11	=spindlermuhle
+Špindlerův Mlýn	CZ	b3	11	=spindleruv mlyn
+Spinea-Orgnano	IT	o	26	=spinea
+Spinea-Orgnano	IT	o	26	=spinea orgnano
+Spinetta Marengo	IT	15	20	
+Spinimbecco	IT	o	12	
+Spinnerstown	US	5	14	
+Spino d'Adda	IT	2	20	=spino dadda
+Spinoso	IT	8u	13	
+Spinuş	RO	6q	13	=spinus
+Speyer	DE	q	30	=spira
+Spirano	IT	2	19	
+Speyer	DE	q	30	=spire
+Spiridonovka	RU	cx	18	
+Spirit Lake	US	34	20	
+Spirit Lake	US	9j	15	
+Spirit River	CA	7b	12	
+Spiro	US	3k	15	
+Spirovo	RU	d6	20	
+Spiru Haret	RO	df	13	
+Špišić-Bukovica	HR	16f	13	=spisic bukovica
+Spišská Belá	SK	ci	20	=spisska bela
+Spišská Nová Ves	SK	fh	29	=spisska nova ves
+Spišská Stará Ves	SK	ci	15	=spisska stara ves
+Spišské Podhradie	SK	ci	17	=spisske podhradie
+Spišské Vlachy	SK	fh	17	=spisske vlachy
+Spišský Štiavnik	SK	ci	16	=spissky stiavnik
+Spitak	AM	h1	23	
+Spital am Pyhrn	AT	4l	13	
+Spitsevka	RU	7i	17	
+Spittal an der Drau	AT	cg	23	
+Spitz	AT	2o	12	
+Spitz	AT	2o	12	=spitz an der donau
+Spixworth	GB	0	17	
+Splendora	US	9	13	
+Spodnja Idrija	SI	23g	13	
+Spodnje Hoče	SI	1ov	19	=spodnje hoce
+Spodnje Škofije	SI	1cl	13	=spodnje skofije
+Spodnji Duplek	SI	23d	18	
+Spofforth	GB	0	12	
+Spokane Valley	US	1y	33	
+Spokoynaya	RU	3q	19	
+Spoleto	IT	8p	25	=spolete
+Spoleto	IT	8p	25	
+Spoltore	IT	61	17	
+Spongano	IT	2u	17	
+Spooner	US	1q	16	
+Spormaggiore	IT	4v	12	
+Spornitz	DE	3n	13	
+Sports Square	CN	4i	19	
+Spotorno	IT	77	17	
+Spotswood	US	x	21	
+Spotsylvania Courthouse	US	2f	18	=spotsylvania court house
+Spotsylvania Courthouse	US	2f	18	
+Spotts	KY		21	
+Spraitbach	DE	8	17	
+Sprakensehl	DE	j	12	
+Sprâncenata	RO	6a	14	=sprancenata
+Spratton	GB	0	12	
+Spreckelsville	US	4x	20	
+Spreenhagen	DE	3y	17	
+Spreitenbach	CH	89	23	
+Sprendlingen	DE	q	18	
+Spresiano	IT	o	22	
+Spreydon	NZ	en	22	
+Spreyton	AU	fx	13	
+Sprimont	BE	g	23	
+Spring	US	9	30	
+Şpring	RO	90	16	=spring
+Spring Arbor	US	1k	16	
+Spring City	US	5	17	
+Spring City	US	2z	14	
+Spring City	US	5i	11	
+Spring Creek	US	cw	23	
+Spring Glen	US	5i	12	
+Spring Green	US	1q	13	
+Spring Grove	US	n	19	
+Spring Grove	US	5	15	
+Spring Grove	US	2a	12	
+Spring Hill	US	k	33	
+Spring Hill	US	2z	28	
+Spring Hill	US	4o	20	
+Spring Hope	US	1i	12	
+Spring House	US	5	17	
+Spring Lake	US	1i	23	
+Spring Lake	US	x	16	
+Spring Lake	US	1k	15	
+Spring Lake Heights	US	x	18	
+Spring Lake	US	1k	15	=spring lake michigan
+Spring Lake	US	x	16	=spring lake new jersey
+Spring Lake	US	1i	23	=spring lake north carolina
+Spring Lake Park	US	2a	20	
+Spring Mount	US	5	15	
+Spring Mount	US	5	15	=spring mt
+Spring Park	US	2a	14	
+Spring Ridge	US	24	19	
+Spring Ridge	US	5	11	
+Spring Valley	US	c	28	
+Spring Valley	US	6	27	
+Spring Valley	US	n	19	
+Spring Valley	US	2a	15	
+Spring Valley	US	1q	12	
+Spring Valley	US	4h	12	
+Spring Valley Lake	US	6	21	
+Springbok	ZA	hl	23	
+Springboro	US	r	25	
+Springbrook	CA	7b	13	
+Springdale	US	49	32	
+Springdale	US	x	24	
+Springdale	US	r	23	
+Springdale	US	5	17	
+Springdale	US	24	16	
+Springdale	US	3i	16	
+Springdale	US	3i	16	
+Springdale	CA	c6	14	
+Springe	DE	j	27	
+Springerville	US	4h	14	
+Springfield	US	r	32	
+Springfield	US	47	31	
+Springfield	US	2f	27	
+Springfield	US	5	26	
+Springfield	US	2z	25	
+Springfield	US	x	24	
+Springfield	US	k	22	
+Springfield	US	1k	19	
+Springfield	US	as	18	
+Springfield	US	3g	17	
+Springfield	US	25	17	
+Springfield	US	2a	14	
+Springfield	US	ba	14	
+Springfield	US	4g	14	
+Springfield	US	7r	13	
+Springfield	US	c	12	
+Springfield	US	5e	11	
+Springfield Lake	CA	81	13	
+Springfontein	ZA	aa	18	
+Springhill	US	35	19	
+Springhill	CA	81	16	
+Springs	US	c	20	
+Springs	ZA	e0	16	
+Springside	GB	16	12	
+Springsure	AU	4c	12	
+Springtown	US	9	16	
+Springvale	US	3f	17	
+Springville	US	5i	28	
+Springville	US	c	18	
+Springville	US	2r	18	
+Springville	US	2f	13	
+Springville	US	34	12	
+Sproatley	GB	0	12	
+Sprockhövel	DE	1a	27	=sprockhovel
+Spruce Grove	CA	7b	28	
+Spruce Pine	US	1i	15	
+Sprundel	NL	40	17	
+Spry	US	5	19	
+Spryfield	CA	81	22	
+Spur	US	9	12	
+Spurgeon	US	2z	18	
+Spuž	ME	20c	12	=spuz
+Spy	BE	g	18	
+Spycker	FR	b	12	
+Spydeberg	NO	sk	18	
+Spytihněv	CZ	8k	14	=spytihnev
+Spytkowice	PL	28	17	
+Spytkowice	PL	28	17	
+Squamish	CA	4d	26	
+Squillace	IT	2k	13	
+Squillace Lido	IT	2k	12	
+Squinzano	IT	2u	24	
+Sračinec	HR	pf	18	=sracinec
+Srae Chan	KH	10j	17	
+Sragen	ID	a5	32	
+Shramkivka	UA	9i	16	=sramkivka
+Sran-Bélakro	CI	2x	21	=sran belakro
+Sran-Bondossou	CI	2x	17	=sran bondossou
+Srandakan	ID	wg	27	
+Sranmessou	CI	2x	15	
+Srāvana Belgola	IN	26	20	=sravana belgola
+Srazra	CI	1u	18	
+Srbac	BA	9u	22	
+Srbica	XK	15f	20	
+Srbica	MK	1an	13	
+Srbinovo	MK	1e0	17	
+Srebrenica	BA	9u	17	
+Srebrenik	BA	5p	20	
+Sredets	BG	ob	22	
+Srednebelaya	RU	gp	20	
+Srednekolymsk	RU	ce	17	=srednekolimsk
+Srednekolymsk	RU	ce	17	
+Sredneuralsk	RU	6h	25	=sredneoeralsk
+Sredneuralsk	RU	6h	25	=sredneouralsk
+Sredneuralsk	RU	6h	25	
+Sredniy	RU	88	19	
+Sredniy Ikorets	RU	bh	17	
+Srednyaya Akhtuba	RU	em	24	=srednjaja achtoeba
+Srednyaya Akhtuba	RU	em	24	=srednjaja achtuba
+Sredno Konjari	MK	24q	11	
+Srednyaya Akhtuba	RU	em	24	
+Srednyaya Yelyuzan’	RU	fw	21	=srednyaya yelyuzan
+Sreekaryam	IN	14	26	
+Śrem	PL	4a	28	=srem
+Sremčica	RS	67	26	=sremcica
+Sremska Kamenica	RS	4e	24	
+Sremska Mitrovica	RS	4e	30	
+Sremski Karlovci	RS	4e	21	
+Sretensk	RU	bv	21	
+Sri Aman	MY	cj	29	
+Sri Dūngargarh	IN	2m	30	=sri dungargarh
+Sri Mādhopur	IN	2m	27	=sri madhopur
+Sri Petaling	MY	is	30	
+Sribne	UA	d9	18	
+Srîfa	LB	193	18	=srifa
+Srīgobindpur	IN	z	21	=srigobindpur
+Srikalahasti	IN	3d	32	
+Srīkandamangalam	IN	14	26	=srikandamangalam
+Srimangal	BD	160	26	
+Srīmushnam	IN	4	24	=srimushnam
+Srīnagar	IN	ek	25	=srinagar
+Sringeri	IN	26	18	
+Srīnivāspur	IN	26	27	=srinivaspur
+Srinjine	HR	ck	12	
+Srīperumbūdūr	IN	4	26	=sriperumbudur
+Srīrāmnagar	IN	57	25	=sriramnagar
+Sriramnagar	IN	3d	25	
+Srirāmpur	IN	4f	25	=srirampur
+Srirampura	IN	26	23	
+Srīrāmpuram	IN	4	22	=srirampuram
+Srīsailain	IN	3d	26	=srisailain
+Srisailam Project RFC Township	IN	3d	26	
+Srivaikuntam	IN	4	24	
+Srīvardhan	IN	w	24	=srivardhan
+Srivilliputhur	IN	4	32	
+Środa Śląska	PL	4j	22	=sroda slaska
+Środa Wielkopolska	PL	4a	27	=sroda wielkopolska
+Śródmieście	PL	3t	33	=srodmiescie
+Sroki	HR	g4	14	
+Srokowo	PL	a8	13	
+Srono	ID	b2	28	
+Srostki	RU	7g	16	
+Srpska Crnja	RS	4e	19	
+Srpski Itebej	RS	4e	17	
+Srubec	CZ	8t	16	
+Srvanampatti	IN	4	28	
+SS2	MY	is	26	
+St. Adolphe	CA	fi	12	=st adolphe
+Saint-Adolphe-d'Howard	CA	1p	17	=st adolphe dhoward
+Saint-Affrique	FR	h	21	=st affrique
+Saint-Agapit	CA	1p	18	=st agapit
+Saint-Agathon	FR	s	14	=st agathon
+Saint-Agnant	FR	a	15	=st agnant
+Saint-Agnant-de-Versillat	FR	a	11	=st agnant de versillat
+Saint Agnes	GB	0	16	=st agnes
+Saint-Agrève	FR	3	16	=st agreve
+Saint-Aignan	FR	1d	17	=st aignan
+Saint-Aigulin	FR	a	15	=st aigulin
+Saint-Alban	FR	h	19	=st alban
+Saint-Alban	FR	s	13	=st alban
+Saint-Alban-de-Roche	FR	3	14	=st alban de roche
+Saint-Alban-Leysse	FR	3	19	=st alban leysse
+Saint-Alban-sur-Limagnole	FR	h	13	=st alban sur limagnole
+St Albans	GB	0	32	
+St Albans	AU	4w	28	
+Saint Albans	US	60	22	=st albans
+Saint Albans	US	as	21	=st albans
+Saint Albans	US	3f	14	=st albans
+St. Alban's	CA	c6	12	=st albans
+St. Albert	CA	7b	30	=st albert
+Saint-Alexandre	CA	1p	12	=st alexandre
+Saint-Alexandre	CA	1p	11	=st alexandre
+Saint-Alexandre	FR	h	11	=st alexandre
+Saint-Amable	CA	1p	22	=st amable
+Saint-Amand	FR	12	14	=st amand
+Saint-Amand	BE	g	11	=st amand
+Saint-Amand-en-Puisaye	FR	1j	13	=st amand en puisaye
+Saint-Amand-les-Eaux	FR	b	25	=st amand les eaux
+Saint-Amand-Longpré	FR	1d	11	=st amand longpre
+Saint-Amand-Montrond	FR	1d	23	=st amand montrond
+Saint-Amand-sur-Sèvre	FR	a	12	=st amand sur sevre
+Saint-Amans-Soult	FR	h	14	=st amans soult
+Saint-Amans-Valtoret	FR	h	11	=st amans valtoret
+Saint-Amant-de-Boixe	FR	a	12	=st amant de boixe
+Saint-Amant-Tallende	FR	3	14	=st amant tallende
+Saint-Amarin	FR	e	15	=st amarin
+Saint-Ambroise	CA	1p	13	=st ambroise
+Saint-Ambroise	CA	1p	13	=st ambroise
+Saint-Ambroix	FR	h	17	=st ambroix
+Saint-Amé	FR	e	14	=st ame
+Saint-Amour	FR	1j	15	=st amour
+Saint-Andéol-le-Château	FR	3	13	=st andeol le chateau
+Saint-Andiol	FR	1m	16	=st andiol
+Sankt Andrä am Zicksee	AT	9m	13	=st andra am zicksee
+Saint-André	RE	lq	30	=st andre
+St-André	CA	5v	14	=st andre
+Saint-André-Avellin	CA	1p	17	=st andre avellin
+Saint-André-de-Corcy	FR	3	17	=st andre de corcy
+Saint-André-de-la-Marche	FR	t	16	=st andre de la marche
+Saint-André-de-la-Roche	FR	1m	18	=st andre de la roche
+Saint-André-de-Sangonis	FR	h	18	=st andre de sangonis
+Saint-André-de-Seignanx	FR	a	13	=st andre de seignanx
+Saint-André-des-Eaux	FR	t	17	=st andre des eaux
+Saint-André-le-Gaz	FR	3	15	=st andre le gaz
+Saint-André-le-Puy	FR	3	12	=st andre le puy
+Saint-André-les-Vergers	FR	e	23	=st andre les vergers
+Saint-André-lez-Lille	FR	b	22	=st andre lez lille
+Saint-André-sur-Orne	FR	12	13	=st andre sur orne
+Saint-André-sur-Vieux-Jonc	FR	3	11	=st andre sur vieux jonc
+Saint-André-Treize-Voies	FR	t	11	=st andre treize voies
+Sankt Andreasberg	DE	j	14	=st andreasberg
+Saint Andrews	US	3i	26	=st andrews
+Saint Andrews	GB	16	25	=st andrews
+Saint Andrews	CA	5v	14	=st andrews
+Saint Ann	US	27	23	=st ann
+Saint Anne	US	n	12	=st anne
+Saint Ann’s Bay	JM	1fx	27	=st anns bay
+Saint-Anselme	CA	5v	20	=st anselme
+Saint-Anselme	CA	1p	15	=st anselme
+Saint Ansgar	US	34	11	=st ansgar
+Saint Anthony	US	2a	21	=st anthony
+Saint Anthony	US	9j	18	=st anthony
+St. Anthony	CA	c6	14	=st anthony
+Saint-Antoine	CA	5v	12	=st antoine
+Saint-Antoine-de-Breuilh	FR	a	14	=st antoine de breuilh
+Saint-Antoine-de-Tilly	CA	1p	13	=st antoine de tilly
+Saint-Antoine-du-Rocher	FR	1d	12	=st antoine du rocher
+Saint-Antoine-l'Abbaye	FR	3	11	=st antoine labbaye
+Sankt Antoni	CH	fp	14	=st antoni fr
+Saint-Apollinaire	CA	1p	21	=st apollinaire
+Saint-Apollinaire	FR	1j	19	=st apollinaire
+Saint-Armel	FR	s	14	=st armel
+Saint-Arnoult	FR	12	12	=st arnoult
+Saint-Arnoult-en-Yvelines	FR	p	19	=st arnoult en yvelines
+Saint Asaph	GB	39	17	=st asaph
+Saint-Astier	FR	a	19	=st astier
+Saint-Aubert	FR	b	13	=st aubert
+Saint Aubin	MU	13f	13	=st aubin
+Saint-Aubin	FR	1j	13	=st aubin
+Saint-Aubin-d'Arquenay	FR	12	12	=st aubin darquenay
+Saint-Aubin-de-Médoc	FR	a	19	=st aubin de medoc
+Saint-Aubin-des-Bois	FR	1d	11	=st aubin des bois
+Saint-Aubin-des-Châteaux	FR	t	13	=st aubin des chateaux
+Saint-Aubin-des-Ormeaux	FR	t	12	=st aubin des ormeaux
+Saint-Aubin-du-Cormier	FR	s	17	=st aubin du cormier
+Saint-Aubin-en-Bray	FR	b	12	=st aubin en bray
+Saint-Aubin-le-Cloud	FR	a	14	=st aubin le cloud
+Saint-Aubin-lès-Elbeuf	FR	12	21	=st aubin les elbeuf
+Saint-Aubin-Routot	FR	12	12	=st aubin routot
+Saint-Aubin-Sauges	CH	n2	15	=st aubin sauges
+Saint-Aubin-sur-Gaillon	FR	12	13	=st aubin sur gaillon
+Saint-Aubin-sur-Mer	FR	12	14	=st aubin sur mer
+Saint-Aubin-sur-Scie	FR	12	12	=st aubin sur scie
+Saint Augusta	US	2a	17	=st augusta
+Saint Augusta	US	2a	17	=st augusta
+Sankt Augustin	DE	1a	30	=st augustin
+Saint-Augustin	CA	1p	18	=st augustin
+Saint-Augustin	FR	p	13	=st augustin
+Saint-Augustin-de-Desmaures	CA	1p	25	=st augustin de desmaures
+Saint Augustine	US	k	24	=st augustine
+Saint Augustine Beach	US	k	20	=st augustine beach
+Saint Augustine Shores	US	k	21	=st augustine shores
+Saint Augustine South	US	k	19	=st augustine south
+Saint-Aulaye	FR	a	13	=st aulaye

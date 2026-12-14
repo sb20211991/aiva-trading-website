@@ -1,0 +1,4495 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Guangshun	CN	i	30	
+Guangtong	CN	76	29	
+Guangxing	CN	i	23	
+Guanhães	BR	f	28	=guanhaes
+Guanhu	CN	5w	33	
+Guánica	PR	1tb	26	=guanica
+Guanlong	CN	4i	26	
+Guanmian	CN	i	20	
+Guano	EC	1sm	23	
+Guanqing	CN	i	21	
+Guanshan	CN	5w	30	
+Guanshan	TW	d4	21	
+Guansheng	CN	i	23	
+Guanting	CN	20	22	
+Guantou	CN	7c	19	
+Guanyang	CN	i	24	
+Guanyin	CN	be	31	
+Guanzate	IT	2	19	
+Guanzhou	CN	i	20	
+Guanzhuang	CN	54	30	
+Guanzhuang	CN	i	27	
+Guapé	BR	f	24	=guape
+Guapí	CO	if	25	=guapi
+Guapiaçu	BR	u	26	=guapiacu
+Guapiara	BR	u	25	
+Guápiles	CR	156	25	=guapiles
+Guapimirim	BR	7t	30	
+Guapirama	BR	1v	18	
+Guapó	BR	3j	24	=guapo
+Guaporé	BR	18	26	=guapore
+Guaporema	BR	1v	15	
+Guaquitepec	MX	v	16	
+Guar Chempedak	MY	8w	24	
+Guará	BR	u	25	=guara
+Guarabira	BR	42	30	
+Guaraçaí	BR	u	21	=guaracai
+Guaraci	BR	u	22	
+Guaraci	BR	1v	18	
+Guaraciaba	BR	2n	22	
+Guaraciaba	BR	f	22	
+Guaraciaba do Norte	BR	4y	29	
+Guaraciama	BR	f	19	
+Guaraí	BR	6y	27	=guarai
+Guaraíta	BR	3j	15	=guaraita
+Guarambaré	PY	t0	22	=guarambare
+Guaramiranga	BR	4y	19	
+Guaramirim	BR	2n	29	
+Guaranda	EC	dx	30	
+Guaranésia	BR	f	25	=guaranesia
+Guarani	BR	f	21	
+Guaraní	AR	b9	18	=guarani
+Guarani das Missões	BR	18	21	=guarani das missoes
+Guarani de Goiás	BR	3j	18	=guarani de goias
+Guarani d'Oeste	BR	u	14	=guarani doeste
+Guaraniaçu	BR	1v	23	=guaraniacu
+Guarantã	BR	u	20	=guaranta
+Guarantã do Norte	BR	6l	27	=guaranta do norte
+Guaraqueçaba	BR	1v	21	=guaraquecaba
+Guarará	BR	f	16	=guarara
+Guararapes	BR	u	27	
+Guararé	PA	rd	18	=guarare
+Guararema	BR	u	28	
+Guaratinga	BR	1o	25	
+Guaratuba	BR	1v	28	
+Guarbecque	FR	b	12	
+Guarcino	IT	2h	12	
+Guarda	PT	12b	33	
+Guarda-Mor	BR	f	20	=guarda mor
+Guardamar del Segura	ES	2t	24	=guardamar de la safor
+Guardamar del Segura	ES	2t	24	
+Guardamiglio	IT	2	15	
+Guardavalle	IT	2k	14	
+Guardavalle Marina	IT	2k	15	
+Guardea	IT	8p	12	
+Guardia Sanframondi	IT	17	18	
+Guardiagrele	IT	61	18	
+Guardialfiera	IT	ft	12	
+Sant Salvador de Guardiola	ES	2q	16	=guardiola
+Guardo	ES	3e	21	
+Guareí	BR	u	24	=guarei
+Guareña	ES	56	20	=guarena
+Guariba	BR	u	28	
+Guaribas	BR	48	18	
+Guarinos	BR	3j	15	
+Guarita	HN	nd	21	
+Guarizama	HN	kq	12	
+Guarne	CO	7p	25	
+Guaro	ES	y	14	
+Guarromán	ES	y	16	=guarroman
+Guarumal	PA	dy	13	
+Guasave	MX	45	32	
+Guasavito	MX	45	14	
+Guasca	CO	8v	18	
+Guasdualito	VE	1h6	32	
+Guasila	IT	37	16	
+Guásimas (De Belem)	MX	6d	14	=guasimas de belem
+Guasipati	VE	dx	28	
+Guastalla	IT	1e	23	
+Guastatoya	GT	17f	30	
+Guasticce	IT	29	12	
+Guatacalca	MX	3w	17	
+Guatajiagua	SV	1f1	19	
+Guatacalca	MX	3w	17	=guatalca
+Guatambú	BR	2n	21	=guatambu
+Guatapanal	DO	16d	13	
+Guatapará	BR	u	21	=guatapara
+Guatapé	CO	7p	19	=guatape
+Guataquí	CO	8v	13	=guataqui
+Guatavita	CO	8v	15	
+Guateque	CO	ak	21	
+Guática	CO	ti	19	=guatica
+Guatimapé	MX	73	11	=guatimape
+Guatimozín	AR	5g	15	=guatimozin
+Guatraché	AR	hz	20	=guatrache
+Guaxupé	BR	f	30	=guaxupe
+Guayabal	CO	dk	20	
+Guayabal	PR	1af	15	
+Guayabal	DO	1ab	13	
+Guayabal de Síquima	CO	8v	12	=guayabal de siquima
+Guayabetal	CO	8v	15	
+Guayabo Dulce	DO	1nl	17	
+Guayacanes	DO	1fz	28	
+Guayalejo	MX	l	16	
+Guayama	PR	1nf	30	
+Guayameo	MX	1l	13	
+Guayanilla	PR	1tc	23	
+Guayape	HN	kq	23	
+Guayaramerín	BO	11t	28	=guayaramerin
+Guayatá	CO	ak	17	=guayata
+Guaymango	SV	16k	13	
+Guaymate	DO	22h	20	
+Guaymitas	MX	6d	12	
+Guayos	CU	110	24	
+Guaytalpa	MX	3w	15	
+Guazacapán	GT	w5	26	=guazacapan
+Guazapa	SV	tk	22	
+Guazzino	IT	29	11	
+Guba	PH	23	15	
+Gubaan	PH	6i	19	
+Gubakha	RU	a3	27	=gubacha
+Gubadag	TM	109	25	
+Gubakha	RU	a3	27	=gubaja
+Gubakha	RU	a3	27	
+Gubat	PH	22	31	
+Gubbi	IN	26	25	
+Gubbio	IT	8p	24	
+Gubden	RU	6c	21	
+Guben	DE	3y	26	
+Gubin	PL	b5	24	=guben
+Gubin	PL	b5	24	
+Gubkin	RU	gt	32	
+Gubkinskiy	RU	ph	25	
+Gubskaya	RU	3q	17	
+Guchang	CN	i	25	
+Gucheng	CN	54	31	
+Gucheng	CN	20	22	
+Gucheng Chengguanzhen	CN	e1	32	
+Gückingen	DE	q	11	=guckingen
+Güçlükonak	TR	h4	19	=guclukonak
+Gücünkaya	TR	st	12	=gucunkaya
+Gudalur	IN	4	30	
+Gudalur	IN	4	29	
+Gudauta	GE	fy	21	=gudaoeta
+Gudāri	IN	41	20	=gudari
+Gudauri	GE	12y	22	
+Gudauta	GE	fy	21	
+Gudensberg	DE	1z	22	
+Guder	ET	an	27	
+Guderhandviertel	DE	j	12	
+Gudermes	RU	b1	29	
+Guderup	DK	85	15	
+Gudibanda	IN	26	22	
+Gudiyatham	IN	4	33	
+Gudja	MT	2ci	21	
+Gudlavalleru	IN	3d	22	
+Gudo Visconti	IT	2	13	
+Gudong	CN	76	29	
+Gudow	DE	1x	13	
+Güdül	TR	kv	20	=gudul
+Gūdūr	IN	3d	32	=gudur
+Gūdūr	IN	26	23	=gudur
+Gūdūr	IN	57	19	=gudur
+Gudurica	RS	4e	13	
+Gūduvāncheri	IN	4	29	=guduvancheri
+Guebwiller	FR	e	23	
+Guécélard	FR	t	16	=guecelard
+Gueckedou	GN	18n	33	
+Guédé	SN	nj	19	=guede
+Gedera	IL	7u	27	=guedera
+Guédiboua	CI	1u	14	=guediboua
+Guedjigbeu I	CI	1u	13	
+Guégon	FR	s	16	=guegon
+Guéhiébli	CI	10	20	=guehiebli
+Guéhou	CI	32	15	=guehou
+Guéhouyé	CI	10	12	=guehouye
+Guéidepleu	CI	10	15	=gueidepleu
+Gueifães	PT	5y	23	=gueifaes
+Güéjar-Sierra	ES	y	16	=guejar sierra
+Guékpé	CI	10	13	=guekpe
+Geldern	DE	1a	28	=gueldre
+Geldern	DE	1a	28	=gueldres
+Guelendeng	TD	1ol	26	
+Gelendzhik	RU	3q	30	=guelendjik
+Gueltat Zemmour	MA	1o5	20	
+Guemar	DZ	1ds	30	
+Guémar	FR	e	13	=guemar
+Guémené-Penfao	FR	t	19	=guemene penfao
+Guémené-sur-Scorff	FR	s	12	=guemene sur scorff
+Guéménédou	CI	32	17	=guemenedou
+Güémez	MX	98	15	=guemez
+Guémou	CI	2c	13	=guemou
+Guénange	FR	e	21	=guenange
+Güeñes	ES	94	20	=guenes
+Guengat	FR	s	13	
+Guénin	FR	s	12	=guenin
+Guenndé	CI	3c	14	=guennde
+Guenrouet	FR	t	16	
+Guenzou	CI	95	12	
+Guéoul	SN	182	21	=gueoul
+Guéoulé	CI	10	19	=gueoule
+Guépaouo	CI	32	27	=guepaouo
+Güepsa	CO	ey	16	=guepsa
+Guer	FR	s	20	
+Gueral	PT	b0	16	
+Guérande	FR	t	24	=guerande
+Guerara	DZ	1n9	30	
+Guérard	FR	p	15	=guerard
+La Guerche-de-Bretagne	FR	s	18	=guerche de bretagne
+Guercif	MA	da	33	
+Guéréda	TD	1xu	20	=guereda
+Guéreins	FR	3	12	=guereins
+Guéret	FR	a	25	=gueret
+Guériafla	CI	1u	17	=gueriafla
+Guérigny	FR	1j	15	=guerigny
+Guérin-Kouka	TG	1aj	22	=guerin kouka
+Guerlesquin	FR	s	13	
+Guermantes	FR	p	13	
+Guern	FR	s	13	
+Guerneville	US	6	18	
+Guernsey	US	e5	12	
+Guerou	MR	19n	27	
+Guerrero Negro	MX	ki	23	
+Guerville	FR	p	14	
+Gueset	PH	1n	14	
+Guesnain	FR	b	19	
+Guéssabo	CI	1u	25	=guessabo
+Guéssiguié Un	CI	31	20	=guessiguie un
+Guessihio	CI	32	18	
+Güssing	AT	9m	17	=guessing
+Getaria	ES	94	15	=guetaria
+Guéthary	FR	a	13	=guethary
+Guétuzon II	CI	1u	18	=guetuzon ii
+Gueugnon	FR	1j	21	
+Gueux	FR	e	13	
+Güevéjar	ES	y	14	=guevejar
+Gevgelija	MK	215	29	=guevgueliya
+Guewenheim	FR	e	12	
+Guéya	CI	10	18	=gueya
+Gueydan	US	35	13	
+Guéyédé	CI	10	12	=gueyede
+Guéyéguhé	CI	1u	13	=gueyeguhe
+Guéyo	CI	33	24	=gueyo
+Guézanénoufla	CI	1u	13	=guezanenoufla
+Guézem	CI	32	15	=guezem
+Gueznaia	MA	i4	27	
+Guézon	CI	10	25	=guezon
+Guézon	CI	10	25	=guezon
+Guézon-Gbéan	CI	10	14	=guezon gbean
+Guézon-Tahouaké	CI	10	23	=guezon tahouake
+Gufeng	CN	7c	22	
+Gūg Tappeh	IR	ae	15	=gug tappeh
+Gūgān	IR	5c	23	=gugan
+Gugark	AM	h1	19	
+Gūged	IR	5u	20	=guged
+Gugeşti	RO	8z	21	=gugesti
+Gugești	RO	8j	12	=gugesti
+Gugging	AT	2o	12	
+Guggisberg	CH	5z	13	
+Güglingen	DE	8	20	=guglingen
+Guglionesi	IT	ft	19	
+Guhāgar	IN	w	17	=guhagar
+Guhāla	IN	2m	20	=guhala
+Gūharān	IR	am	12	=guharan
+Góra	PL	4j	23	=guhrau
+Guhua	CN	i	20	
+Guia	ES	8f	24	
+Guia	PT	e8	18	
+Guía de Isora	ES	8f	25	=guia de isora
+Guia Lopes da Laguna	BR	aw	22	
+Guiaguien	CI	10	11	
+Giaginskaya	RU	o9	24	=guiaguinskaia
+Giaginskaya	RU	o9	24	=guiaguinskaya
+Guiamapleu	CI	10	16	
+Guianlé	CI	10	14	=guianle
+Guiapleu	CI	10	12	
+Guibéroua	CI	32	26	=guiberoua
+Guibobli	CI	10	13	
+Guibodangan	PH	23	15	
+Guibouo	CI	1u	14	
+Güicán	CO	ak	16	=guican
+Guichainville	FR	12	15	
+Guichen	FR	s	20	
+Guichón	UY	1bl	19	=guichon
+Guiclan	FR	s	15	
+Guidan Roumdji	NE	12u	27	
+Guiddam	PH	43	16	
+Guidel-Plage	FR	s	22	=guidel plage
+Guider	CM	130	32	
+Guidiguis	CM	ww	26	
+Guidizzolo	IT	2	18	
+Guidomandri Marina	IT	1r	14	
+Guidonia	IT	2h	26	
+Guidonia Montecelio	IT	2h	32	
+Guidoval	BR	f	20	
+Guiellé	CI	10	11	=guielle
+Guiembé	CI	2c	20	=guiembe
+Guienzoukro	CI	2x	12	
+Guifões	PT	5y	22	=guifoes
+Guiglia	IT	1e	13	
+Guiglo	CI	10	32	
+Guignen	FR	s	16	
+Guignes	FR	p	16	
+Guignicourt	FR	b	15	
+Guigoven	BE	d	11	
+Güigüe	VE	105	33	=guigue
+Guiguia	CI	32	15	
+Guiguidou	CI	32	16	
+Guihing Proper	PH	4p	23	
+Guihulñgan	PH	23	26	=guihulngan
+Guijalo	PH	22	16	
+Guijo de Galisteo	ES	56	13	
+Guijuelo	ES	3e	19	
+Guilden Sutton	GB	0	13	
+Guildford	GB	0	31	
+Guilers	FR	s	21	
+Guilford	US	4z	26	
+Guilford	US	5	15	
+Guilford	US	24	14	
+Guilford	US	4z	26	=guilford center
+Guilford Center	US	4z	16	
+Guilford Siding	US	5	14	
+Guilherand-Granges	FR	3	23	=guilherand granges
+Guillestre	FR	1m	15	=guilhestra
+Guiling	PH	2y	16	
+Guiljungan	PH	1h	24	
+Guillac	FR	s	12	
+Guillena	ES	y	23	
+Guillermo Prieto	MX	l	12	
+Guillermo Zúñiga	MX	98	20	=guillermo zuniga
+Guillestre	FR	1m	15	
+Guilliers	FR	s	13	
+Guilmaro	BJ	11n	20	
+Guilsfield	GB	39	12	
+Guilvinec	FR	s	17	
+Güimar	ES	8f	25	=guimar
+Guimarães	PT	b0	30	=guimaraes
+Guimarães	BR	44	23	=guimaraes
+Guimarânia	BR	f	21	=guimarania
+Guimba	PH	1n	28	
+Guimbal	PH	1h	20	
+Guimbo	CI	2i	15	
+Guimbo Ndolikro	CI	2i	14	
+Guiméyo	CI	33	18	=guimeyo
+Gimry	RU	6c	17	=guimry
+Düdingen	CH	fp	20	=guin
+Guin	US	2r	15	
+Guin Houyé	CI	10	16	=guin houye
+Guinabsan	PH	6m	18	
+Guinacotan	PH	22	16	
+Guinayangan, Fourth District of Quezon	PH	1w	16	=guinayangan fourth district of quezon
+Guindapunan	PH	3m	15	
+Guindarohan	PH	23	16	
+Guindulman	PH	23	18	
+Guinea Grass	BZ	vy	17	
+Güines	CU	yz	32	=guines
+Guînes	FR	b	19	=guines
+Guingamp	FR	s	22	
+Guingleu	CI	10	13	
+Guinglo	CI	10	17	
+Guinglo-Gbéan	CI	10	14	=guinglo gbean
+Guinglo-Ville	CI	10	12	=guinglo ville
+Guinguerini	CI	2c	14	
+Guinguinéo	SN	12l	25	=guinguineo
+Guiniculalay	PH	6i	15	
+Guinisiliban	PH	3u	14	
+Guinkin	CI	10	21	
+Guinlo	PH	3z	17	
+Guinoaliuan	PH	1h	15	
+Güinope	HN	ma	21	=guinope
+Guinsadan	PH	bp	18	
+Guinsang-an	PH	3v	17	=guinsang an
+Guintéguéla	CI	3b	19	=guinteguela
+Guinticgan	PH	1h	21	
+Guintubhan	PH	1h	15	
+Guinzano	IT	2	12	
+Guiong	PH	5f	15	
+Guipavas	FR	s	24	
+Guipel	FR	s	13	
+Guiping	CN	f8	31	
+Guipos	PH	6i	18	
+Guipry	FR	s	17	
+Güira de Melena	CU	wm	32	=guira de melena
+Guirang	PH	3m	15	
+Guiratinga	BR	6l	22	
+Guiré	CI	33	13	=guire
+Guiren	CN	5w	30	
+Güiria	VE	115	30	=guiria
+Guiricema	BR	f	21	
+Guirim	IN	ar	20	
+Guisa	CU	yo	26	
+Guise	FR	b	20	=guisa
+Guisande	PT	b0	11	
+Guisborough	GB	0	25	
+Guiscard	FR	b	14	
+Guiscriff	FR	s	15	
+Guise	FR	b	20	
+Guiseley	GB	0	26	
+Guiset East	PH	2y	26	
+Guisguis	PH	1w	19	
+Guisguis	PH	1n	16	
+Guisijan	PH	1h	15	
+Guissona	ES	2q	21	=guisona
+Guissény	FR	s	14	=guisseny
+Guisser	MA	gd	16	
+Guissona	ES	2q	21	
+Guitiriz	ES	4b	20	
+Guîtres	FR	a	13	=guitres
+Guitrozon	CI	10	22	
+Guitry	CI	32	24	
+Guiuan	PH	3m	22	
+Guiwanon	PH	23	15	
+Guixé	MX	11	11	=guixe
+Guizreu	CI	10	16	
+Gūjān	IR	at	20	=gujan
+Gujan-Mestras	FR	a	25	=gujan e mestras
+Gujan-Mestras	FR	a	25	=gujan mestras
+Gujar Khan	PK	z	31	
+Gujba	NG	uy	23	
+Gujō	JP	gx	30	=gujo
+Gūk Tappeh	IR	h8	12	=guk tappeh
+Gūkjeh	IR	cq	13	=gukjeh
+Gukovo	RU	86	31	
+Gulābpura	IN	2m	27	=gulabpura
+Gulāothi	IN	13	29	=gulaothi
+Gulariyā	NP	1b0	30	=gulariya
+Gulbene	LV	2bx	24	
+Gul’cha	KG	18o	25	=gulcha
+Gulebage	CN	5j	26	
+Güleçler	TR	o5	11	=gulecler
+Guledagudda	IN	26	28	
+Gulf Breeze	US	k	20	
+Gulf Gate Estates	US	k	22	
+Gulf Hills	US	4k	20	
+Gulf Park Estates	US	4k	19	
+Gulf Shores	US	2r	23	
+Gulfport	US	4k	31	
+Gulfport	US	k	23	
+Gulgam	IN	6n	24	
+Gulgong	AU	2j	15	
+Gulia	RO	5o	14	
+Gulia	RO	5s	11	
+Gulian	CN	ac	13	
+Gulivoire Park	US	2e	16	
+Gul’kevichi	RU	3q	28	=gulkevichi
+Gullane	GB	16	16	
+Gullbrandstorp	SE	j7	13	
+Gullegem	BE	d	21	
+Gullhaug	NO	sq	16	
+Gullspång	SE	6w	13	=gullspang
+Güllü	TR	119	14	=gullu
+Güllübahçe	TR	a9	12	=gullubahce
+Gulma	NG	r9	20	
+Gulmaç	TM	id	14	=gulmac
+Gulmarg	IN	6n	14	
+Gulmarrad	AU	2j	13	
+Gülnar	TR	c5	24	=gulnar
+Gulod	PH	1w	19	
+Gulod	PH	1w	16	
+Gulong	CN	i	20	
+Gulou	CN	i	25	
+Gulpen	NL	62	17	
+Gulpilhares	PT	5y	22	
+Gülpınar	TR	m7	12	=gulpinar
+Gulripshi	GE	fy	18	
+Gülşehir	TR	18j	23	=gulsehir
+Gültepe	TR	7h	15	=gultepe
+Gulu	CN	i	26	
+Gulu	CN	i	25	
+Gŭlŭbovo	BG	us	21	=gulubovo
+Gülveren	TR	bq	15	=gulveren
+Gulyantsi	BG	xm	18	
+Gülyazı	TR	h4	17	=gulyazi
+Gülzow	DE	1x	12	=gulzow
+Gumaca	PH	1w	26	
+Gumalang	PH	4p	18	
+Gumare	BW	nf	23	
+Gumaus	PH	22	15	
+Gusev	RU	jj	28	=gumbinnen
+Gumböle	FI	6v	12	=gumbole
+Gumbrechtshoffen	FR	e	12	
+Gumdag	TM	id	27	
+Gumel	NG	u8	30	
+Gumia	IN	3r	30	
+Gumian	PH	1w	17	
+Gumlā	IN	3r	30	=gumla
+Gumlog	US	25	15	
+Gummersbach	DE	1a	30	
+Gummi	NG	zq	29	
+Gummidipundi	IN	4	25	
+Gumpoldskirchen	AT	2o	18	
+Gumrak	RU	em	19	
+Gumtāli	IN	z	12	=gumtali
+Gumtow	DE	3y	18	
+Gümüşgöze	TR	ez	18	=gumusgoze
+Gümüşhacıköy	TR	11l	25	=gumushacikoy
+Gümüşhane	TR	17n	33	=gumushane
+Gümüşkaya	TR	j2	14	=gumuskaya
+Gun Barrel City	US	9	20	
+Gun Bay	KY		20	
+Gunbarrel	US	4g	22	
+Gundagai	AU	2j	14	
+Gundardehi	IN	4s	21	
+Gundaroo	AU	2j	12	
+Gundelen	RU	ea	20	
+Gundelfingen	DE	8	23	
+Gundelfingen	DE	1	21	
+Gundelsheim	DE	8	21	
+Gundelsheim	DE	1	17	
+Gundersheim	DE	q	13	
+Gundershoffen	FR	e	17	
+Gündeş	TR	10g	12	=gundes
+Gundinci	HR	nr	14	
+Gundlupēt	IN	26	27	=gundlupet
+Gündoğan	TR	kj	12	=gundogan
+Gündoğmuş	TR	7h	20	=gundogmus
+Gundorovskiy	RU	86	19	
+Gundremmingen	DE	1	13	
+Gundsømagle	DK	9v	16	=gundsomagle
+Güneren	TR	jy	17	=guneren
+Güneri	TR	c8	14	=guneri
+Güneşli	TR	st	13	=gunesli
+Güney	TR	pl	11	=guney
+Güneysu	TR	1bu	21	=guneysu
+Gunghasa	IN	3r	20	
+Gunglo Zia	CI	10	20	
+Güngürge	TR	gi	18	=gungurge
+Gunib	RU	6c	16	
+Günindi	TR	qc	12	=gunindi
+Gunja	HR	kf	17	
+Gunjur	GM	er	26	
+Gunjur	GM	uk	12	
+Gunjur Kuta	GM	oq	13	
+Gunnaur	IN	13	26	
+Gunnebo	SE	jt	11	
+Gunnedah	AU	2j	22	
+Gunness	GB	0	15	
+Gunningsville	CA	5v	22	
+Gunnislake	GB	0	18	
+Gunnison	US	4g	21	
+Gunnison	US	5i	17	
+Gunong	MY	8w	22	
+Gunpuram	IN	57	19	
+Günselsdorf	AT	2o	14	=gunselsdorf
+Gunskirchen	AT	4l	17	
+Gunter	US	9	13	
+Gunter	US	9	13	
+Guntersblum	DE	q	17	
+Güntersleben	DE	1	18	=guntersleben
+Guntersville	US	2r	22	
+Günthersdorf	DE	2b	12	=gunthersdorf
+Günthersleben-Wechmar	DE	2l	16	=gunthersleben wechmar
+Guntown	US	4k	16	
+Guntramsdorf	AT	2o	22	
+Guntupalle	IN	3d	23	
+Guntur	IN	57	23	
+Günzburg	DE	1	25	=guntzbourg
+Gunung Kendil	ID	a5	12	
+Gununo	ET	nm	32	
+Gunupur	IN	41	27	
+Günyazı	TR	ez	15	=gunyazi
+Günyazı	TR	10g	13	=gunyazi
+Gunyo Poniente (San José Gunyo)	MX	7	15	=gunyo poniente san jose gunyo
+Günyurdu	TR	c5	15	=gunyurdu
+Günzach	DE	1	13	=gunzach
+Günzburg	DE	1	25	=gunzburg
+Günzburg	DE	1	25	=gunzburgo
+Gunzenhausen	DE	1	24	
+Gunzgen	CH	gl	13	
+Gunzwil	CH	db	14	
+Guochuan	CN	20	24	
+Guocun	CN	i	26	
+Guofu	CN	i	28	
+Guohe	CN	20	23	
+Guojia	CN	20	28	
+Guojia	CN	i	27	
+Guōlèmùdé	CN	ly	28	=guolemude
+Guoliang	CN	i	23	
+Guoye	CN	20	22	
+Guozhen	CN	kb	32	
+Gupi	CN	5w	30	
+Gupitan	PH	4p	21	
+Gupo	CN	20	21	
+Gura Bîcului	MD	1m0	17	=gura bicului
+Gura Caliţei	RO	8z	17	=gura calitei
+Gura Căluiu	RO	6a	11	=gura caluiu
+Gura Foii	RO	5s	16	
+Gura Humorului	RO	5o	25	
+Gura Ialomiței	RO	b4	14	=gura ialomitei
+Gura Ocniței	RO	5s	17	=gura ocnitei
+Gura Padinii	RO	6a	14	
+Gura Putnei	RO	5o	12	
+Gura Râului	RO	bt	18	=gura raului
+Gura Suhașului	RO	8y	14	=gura suhasului
+Gura Şuţii	RO	5s	20	=gura sutii
+Gura Teghii	RO	78	18	
+Gura Vadului	RO	5d	16	
+Gura Văii	RO	65	20	=gura vaii
+Gura Văii	RO	ax	13	=gura vaii
+Gura Viţioarei	RO	5d	21	=gura vitioarei
+Gura Vulcanei	RO	5s	12	
+Gūrāb Zarmīkh	IR	8n	19	=gurab zarmikh
+Gūrābjīr-e Şaḩrā	IR	8n	13	=gurabjir e sahra
+Gurabo	PR	218	25	
+Gurahonţ	RO	8e	19	=gurahont
+Guraidhoo	MV	1qt	14	
+Guraidhoo	MV	1iv	14	
+Gūrak Sādāt	IR	bj	11	=gurak sadat
+Guran	RU	88	13	
+Gurb	ES	2q	15	
+Gurba	RO	8e	12	
+Gūrband	IR	am	16	=gurband
+Gurbăneşti	RO	aq	14	=gurbanesti
+Gurbediu	RO	6q	12	
+Gurbetē	ET	dl	27	=gurbete
+Gurbuki	RU	6c	18	
+Gürbulak	TR	j3	14	=gurbulak
+Gürbüz	TR	ca	19	=gurbuz
+Gurdaspur	IN	z	32	
+Gurdon	US	49	15	
+Gürgentepe	TR	tf	26	=gurgentepe
+Gurghiu	RO	7q	21	
+Gurgurnica	MK	1mh	12	
+Gurgy	FR	1j	14	
+Gurh	IN	1b	24	
+Gurinhatã	BR	f	19	=gurinhata
+Gurinhém	BR	42	24	=gurinhem
+Gurjaani	GE	vh	21	
+Gurjão	BR	42	17	=gurjao
+Gur’yevsk	RU	jj	24	=gurjewsk
+Gurkovo	BG	us	16	
+Gurlan	UZ	1co	30	
+Gurmatkāl	IN	26	25	=gurmatkal
+Gurnee	US	n	27	
+Güroymak	TR	101	28	=guroymak
+Gürpınar	TR	9n	27	=gurpinar
+Gurrea de Gállego	ES	82	14	=gurrea de gallego
+Gursahāiganj	IN	13	29	=gursahaiganj
+Gursarāi	IN	13	26	=gursarai
+Gürsu	TR	gv	27	=gursu
+Guru Har Sahāi	IN	z	25	=guru har sahai
+Guruieni	RO	6o	12	
+Gurun	MY	8w	24	
+Gürün	TR	rp	24	=gurun
+Gurupá	BR	68	28	=gurupa
+Gurupi	BR	6y	32	
+Gurur	IN	4s	17	
+Guruvāyūr	IN	14	26	=guruvayur
+Guruyan	PH	22	16	
+Gur’yevsk	RU	bz	26	=guryevsk
+Gur’yevsk	RU	jj	24	=guryevsk
+Gūrzang	IR	am	16	=gurzang
+Gus’-Khrustal’nyy	RU	dn	31	=gus khrustalnyy
+Gus’-Zheleznyy	RU	gj	15	=gus zheleznyy
+Gusenburg	DE	q	12	
+Gusev	RU	jj	28	
+Gusevskiy	RU	dn	17	
+Gushikawa	JP	hd	31	
+Gushu	CN	io	31	
+Gushu	CN	4i	23	
+Gusinje	ME	2by	17	
+Gusinoozyorsk	RU	dg	26	
+Gusinoye Ozero	RU	dg	17	
+Guskhara	IN	4f	28	
+Guşoeni	RO	8y	15	=gusoeni
+Gusong	CN	be	32	
+Guspini	IT	37	23	
+Gussago	IT	2	24	
+Güssing	AT	9m	17	=gussing
+Gussola	IT	2	16	
+Gustav Adolf	SE	7j	12	
+Gustavo Díaz Ordaz	MX	45	12	=gustavo diaz ordaz
+Gustavsberg	SE	bb	26	
+Güsten	DE	2b	18	=gusten
+Güster	DE	1x	12	=guster
+Gusterath	DE	q	14	
+Gustine	US	6	19	
+Güstrow	DE	3n	27	=gustrow
+Gusum	SE	il	12	
+Gutach	DE	8	15	
+Gutach im Breisgau	DE	8	18	
+Gutad	PH	1n	16	
+Gutao	CN	ro	29	
+Gutau	AT	4l	11	
+Gütenbach	DE	8	12	=gutenbach
+Gutenberg	DE	2b	12	
+Gutenberg	DE	q	11	
+Ravne na Koroškem	SI	23o	24	=gutenstein in karnten
+Gutenstetten	DE	1	13	
+Gutenzell-Hürbel	DE	8	14	=gutenzell hurbel
+Gütersloh	DE	1a	33	=gutersloh
+Guthrie	US	3k	24	
+Guthrie	US	3g	13	
+Guthrie Center	US	34	14	
+Huty	UA	79	14	=guti
+Gutiérrez Zamora	MX	l	23	=gutierrez zamora
+Gutiérrez Zamora	MX	l	14	=gutierrez zamora
+Gutiérrez Zamora	MX	l	11	=gutierrez zamora
+Gutin	ET	an	27	
+Gutlong Gaon	IN	3x	22	
+Kolárovo	SK	7s	22	=gutta
+Guttau	DE	1f	14	
+Guttecoven	NL	62	12	
+Guttenberg	US	x	23	
+Guttenberg	US	34	14	
+Zăbrani	RO	8e	19	=guttenbrunn
+Güttingen	CH	gm	12	=guttingen
+Dobre Miasto	PL	a8	22	=guttstadt
+Gützkow	DE	3n	16	=gutzkow
+Güveçli	TR	v4	12	=guvecli
+Güvercinlik	TR	jm	13	=guvercinlik
+Guwlymaýak	TM	id	14	=guwlymayak
+Guxhagen	DE	1z	19	
+Guxi	CN	i	28	
+Guxian	CN	54	29	
+Guyam Malaki	PH	1w	16	
+Guyancourt	FR	p	28	
+Guye	CN	hc	29	
+Guymon	US	3k	24	
+Gūyom	IR	5l	20	=guyom
+’Aïn Benian	DZ	ry	27	=guyoville
+Guyra	AU	2j	14	
+Guyton	US	25	14	
+Guzanli	AZ	1y7	17	
+Guzdak	AZ	wh	17	
+Güzelçamlı	TR	a9	21	=guzelcamli
+Güzelsu	TR	101	14	=guzelsu
+Güzelsu	TR	j2	11	=guzelsu
+Güzelyalı	TR	m7	13	=guzelyali
+Güzelyurt	TR	st	18	=guzelyurt
+Guzhan	CN	20	18	
+Guzolândia	BR	u	18	=guzolandia
+Guzów	PL	3t	11	=guzow
+Gvardeysk	RU	jj	24	
+Gvardinița	RO	ax	14	=gvardinita
+Gwa	MM	w2	31	
+Gwadabawa	NG	13o	26	
+Gwadar	PK	gr	32	
+Gwana	CI	3b	13	
+Gwanda	ZW	1ey	31	
+Gwandu	NG	r9	23	
+Gwangju	KR	l0	32	
+Gwaram	NG	u8	25	
+Gwaram	NG	nq	20	
+Gwarzo	NG	10k	25	
+Gwasoro	NG	xc	20	
+Gway Tauk Aing	MM	38	19	
+Gweedore	IE	jp	18	
+Gwékoro	CI	3b	13	=gwekoro
+Gwembe	ZM	c1	14	
+Vannes	FR	s	31	=gwened
+Gweta	BW	d8	19	
+Gwinn	US	1k	14	
+Gwio Kura	NG	uy	20	
+Gwoza	NG	na	25	
+Gwoźnica Górna	PL	3l	13	=gwoznica gorna
+Gwynn Oak	US	24	29	
+Gy	FR	1j	11	
+Gyál	HU	6r	27	=gyal
+Gyalshing	IN	13m	19	
+Gyaung Waing Gyi	MM	38	15	
+Gyenesdiás	HU	pi	16	=gyenesdias
+Gyhum	DE	j	15	
+Gympie	AU	4c	26	
+Gyōda	JP	av	33	=gyoda
+Gyomaendrőd	HU	h9	25	=gyomaendrod
+Gyömrő	HU	6r	24	=gyomro
+Gyöngyös	HU	eg	29	=gyongyos
+Gyöngyöshalász	HU	eg	16	=gyongyoshalasz
+Gyöngyöspata	HU	eg	16	=gyongyospata
+Gyöngyössolymos	HU	eg	16	=gyongyossolymos
+Gyöngyöstarján	HU	eg	15	=gyongyostarjan
+Gyönk	HU	k0	15	=gyonk
+Győrszemere	HU	g0	16	=gyorszemere
+Győrújbarát	HU	g0	18	=gyorujbarat
+Gyovren	BG	112	11	
+Gypsum	US	4g	20	
+Gýtheio	GR	8g	18	=gytheio
+Gytsjerk	NL	8a	15	
+Gyula	HU	h9	29	
+Gyulagarak	AM	h1	13	
+Gyulaháza	HU	a4	14	=gyulahaza
+Gyundyukoru	TR	bq	13	
+Gyzylarbat	TM	id	30	
+Gyzylbaýyr	TM	id	17	=gyzylbayyr
+Gyzylgaýa	TM	ny	18	=gyzylgaya
+Gyzylymam	TM	id	13	
+Gzhel’	RU	2v	20	=gzhel
+Gżira	MT	2cj	27	=gzira
+Għajnsielem	MT	2bg	20	
+Għarb	MT	2dw	16	
+Għaxaq	MT	2c4	23	
+H. Rivera Colon	PR	1l8	15	=h rivera colon
+H Street NE	US	ev	26	
+Ha	BT	2bz	17	
+Hà Đông	VN	bm	31	=ha dong
+Hạ Hiệu	VN	wa	16	=ha hieu
+Ha-Mavhunga	ZA	a6	15	=ha mavhunga
+Ha Tsuen	HK	xz	26	
+Haabneeme	EE	kl	20	
+Haacht	BE	d	14	
+Haaften	NL	50	15	
+Haag	AT	4l	19	
+Haag	AT	2o	16	
+Haag	AT	2o	11	
+Haag am Hausruck	AT	4l	12	
+Haag an der Amper	DE	1	16	
+Haag in Oberbayern	DE	1	20	
+Haag (Rheintal)	CH	br	12	=haag rheintal
+Haaksbergen	NL	d2	26	
+Haalderen	NL	50	14	
+Haali Kolie Nzikro	CI	2i	12	
+Haaltert	BE	d	25	
+Haamstede	NL	dv	14	
+Haan	DE	1a	27	
+Haanrade	NL	62	14	
+Haapajärvi	FI	h3	20	=haapajarvi
+Haapavesi	FI	h3	20	
+Haapiti	PF	of	18	
+Haapsalu	EE	1u2	26	
+Haar	DE	1	25	
+Haar	DE	1	25	=haar bei munchen
+Haarbach	DE	1	16	
+Haarby	DK	85	15	
+Haaren	NL	40	17	
+Haarle	NL	d2	11	
+Haarlem	ZA	6e	16	
+Haarsteeg	NL	40	15	
+Haasdonk	BE	d	18	
+Haasrode	BE	d	16	
+Haastrecht	NL	6g	18	
+Ha'ateiho	TO	sp	16	=haateiho
+Habach	DE	1	12	
+Habach	AT	8c	11	
+Habanero 1ra. Sección (Venustiano Carranza)	MX	3w	13	=habanero 1ra seccion venustiano carranza
+Habartov	CZ	gc	19	
+Habas	FR	a	13	
+Habaswein	KE	1gp	30	
+Habay-la-Neuve	BE	g	17	=habay la neuve
+Habay-la-Vieille	BE	g	21	=habay la vieille
+Habboûch	LB	1jo	33	=habbouch
+Bystrzyca Kłodzka	PL	4j	22	=habelschwerdt
+Hăbeni	RO	5s	13	=habeni
+Habhab	IQ	17b	26	
+Ḩabībābād	IR	5u	22	=habibabad
+Habibfaki	TR	jx	12	
+Habibpur	IN	3a	23	
+Habiganj	BD	160	32	
+Habirbāri	BD	tb	31	=habirbari
+Ḩablah	PS	2d	20	=hablah
+Habo	SE	hk	22	
+Haboro	JP	59	21	
+Habry	CZ	cl	12	
+Habsheim	FR	e	18	
+Ḩabūnā	SA	1f5	23	=habuna
+Hacarí	CO	jv	23	=hacari
+Haccourt	BE	g	17	
+Hachenburg	DE	q	19	
+Hacheney	DE	1a	13	
+Hachijō	JP	8r	21	=hachijo
+Hachimantai	JP	ji	27	
+Hachirougata	JP	kh	19	
+Hachīrūd	IR	64	22	=hachirud
+Haji Zeynalabdin	AZ	1xb	27	=haci zeynalabdin
+Hacıbektaş	TR	18j	21	=hacibektas
+Hacienda	PH	2y	15	
+Hacienda Arriba	MX	19	13	
+Hacienda Blanca	MX	11	21	
+Hacienda de Cabañas	MX	1l	14	=hacienda de cabanas
+Hacienda de la Bolsa	MX	19	12	
+Hacienda de Márquez	MX	19	15	=hacienda de marquez
+Hacienda Heights	US	6	30	
+Hacienda Huancane	PE	lp	21	
+Hacienda la Cruz [Fraccionamiento]	MX	4n	15	=hacienda la cruz fraccionamiento
+Hacienda los Fresnos	MX	1t	18	
+Hacienda Nueva	MX	55	17	
+Hacienda Pucala	PE	nv	20	
+Hacienda Refugio	PH	1h	15	
+Hacienda San Marcos [Fraccionamiento]	MX	9a	19	=hacienda san marcos fraccionamiento
+Hacienda San Pedro	MX	97	17	
+Hacienda Santa Fe	MX	1t	32	
+Hacienda Santa Rosa	PH	1h	17	
+Hacienda Sotavento	MX	l	13	
+Hacienda Tecate	MX	91	14	
+Hacienda Vieja del Castillo (Castillo Viejo)	MX	1t	14	=hacienda vieja del castillo castillo viejo
+Hacıhalilarpaç	TR	c5	11	=hacihalilarpac
+Hacıhüseynli	AZ	253	14	=hacihuseynli
+Hacıköy	TR	10c	11	=hacikoy
+Hacılar	TR	vk	27	=hacilar
+Hacılar	TR	11f	12	=hacilar
+Hacılar	TR	v4	11	=hacilar
+Hacımehmetli	TR	7h	15	=hacimehmetli
+Hacıpaşa	TR	ez	17	=hacipasa
+Hacıqabul	AZ	21b	30	=haciqabul
+Hacıveliler	TR	7h	15	=haciveliler
+Hackberry	US	35	12	
+Hackberry	US	9	11	
+Hackenheim	DE	q	14	
+Hackensack	US	x	30	
+Hackettstown	US	x	22	
+Hackleburg	US	2r	13	
+Hackleton	GB	0	13	
+Haczów	PL	3l	17	=haczow
+Had Abdallah Rhiat	MA	fj	14	
+Had Beni Chiker	MA	ga	19	
+Had Bouhssoussen	MA	gu	17	
+Had Hrara	MA	fj	13	
+Had Kourt	MA	hs	21	
+Had Oulad Zbair	MA	da	20	
+Had Soualem	MA	gd	29	
+Hadagalli	IN	26	27	
+Hadali	PK	z	30	
+Hadamar	DE	1z	23	
+Hadapu Zhen	CN	20	27	
+Haddenham	GB	0	18	
+Haddenham	GB	0	16	
+Haddington	GB	16	23	
+Haddon	AU	4w	12	
+Haddon Heights	US	x	21	
+Haddonfield	US	x	23	
+Hadera	IL	g1	33	
+Hadero	ET	wq	29	
+Hadersdorf am Kamp	AT	2o	13	
+Haderslev	DK	85	27	
+Hadgāon	IN	w	27	=hadgaon
+Hadgood	IN	21	24	
+Hadyach	UA	5h	27	=hadiatch
+Hadiāya	IN	z	23	=hadiaya
+Hadibu	YE	26g	22	
+Hadim	TR	l5	26	
+Hādīshahr	IR	5c	28	=hadishahr
+Ḩadīthah	IQ	16n	28	=hadithah
+Hadyach	UA	5h	27	=hadjatsch
+Hadjout	DZ	1l7	28	
+Hadleigh	GB	0	25	
+Hadleigh	GB	0	21	
+Hadley	GB	0	24	
+Hadley	US	1g	19	
+Hadley	US	c	11	
+Hadley Wood	GB	0	26	
+Hadlikon	CH	6p	12	
+Hadlow	GB	0	16	
+Hadmersleben	DE	2b	14	
+Hadol	FR	e	15	
+Hadong	KR	ve	30	
+Hadspen	AU	fx	15	
+Hadsten	DK	8q	21	
+Hadston	GB	0	17	
+Hadsund	DK	ei	19	
+Hadyach	UA	5h	27	
+Hadzhidimitrovo	BG	us	13	
+Hadzhidimovo	BG	r0	17	
+Hadžići	BA	5p	20	=hadzici
+Haedo	AR	58	28	
+Haelen	NL	62	22	
+Haenam	KR	r6	26	
+Ha’ergai Dadui	CN	ly	23	=haergai dadui
+Hafenlohr	DE	1	14	
+Hafezpur	IN	4f	14	
+Haffouz	TN	yt	21	
+Hafik	TR	rp	18	
+Hāflong	IN	3x	29	=haflong
+Hafnarfjörður	IS	ab	27	=hafnarfjordur
+Hafshejān	IR	at	26	=hafshejan
+Haft Cheshmeh	IR	mb	17	
+Haft Jūy	IR	6s	16	=haft juy
+Haftkel	IR	9d	25	
+Haftoni	AZ	22l	14	
+Haftshūyeh	IR	5u	12	=haftshuyeh
+Haftvān	IR	ae	21	=haftvan
+Hagaman	US	c	12	
+Hagåtña Village	GU	21c	11	=hagatna village
+Hagavik	NO	el	12	
+Hagdan	PH	23	16	
+Hage	DE	j	19	
+Hagelstadt	DE	1	14	
+Hagen	DE	j	23	
+Hagen	LU	sz	13	
+Hagen	DE	j	23	=hagen am teutoburger wald
+Hagen im Bremischen	DE	j	18	
+Haguenau	FR	e	28	=hagenau
+Hagenbach	DE	q	19	
+Hagenbach	DE	8	13	
+Hagenberg im Mühlkreis	AT	4l	13	=hagenberg im muhlkreis
+Hagenbrunn	AT	2o	14	
+Hagenbüchach	DE	1	12	=hagenbuchach
+Hagenburg	DE	j	18	
+Hägendorf	CH	gl	18	=hagendorf
+Hagenow	DE	3n	23	
+Hagenthal-le-Bas	FR	e	11	=hagenthal le bas
+Hāgere Hiywet	ET	an	33	=hagere hiywet
+Hagere Maryam	ET	an	30	
+Hāgere Selam	ET	1g2	19	=hagere selam
+Hagerman	US	69	12	
+Hagerstown	US	24	30	
+Hagerstown	US	2e	14	
+Hagestein	NL	c2	13	
+Hagetmau	FR	a	18	
+Hagfors	SE	mn	20	
+Häggenschwil	CH	br	12	=haggenschwil
+Hägglingen	CH	89	15	=hagglingen
+Haghartsin	AM	kd	17	
+Hăghiac	RO	65	13	=haghiac
+Hăghig	RO	es	16	=haghig
+Haghtanak	AM	kd	12	
+Hagi	JP	or	30	
+Hagley	GB	0	19	
+Hagnau	DE	8	12	
+Hagnaya	PH	23	17	
+Hagondange	FR	e	22	
+Hagonoy	PH	4p	21	
+H̱agor	IL	7u	12	=hagor
+Haguenau	FR	e	28	
+Haguimit	PH	1h	18	
+Hahira	US	25	16	
+Hahn	DE	1z	16	
+Hahnbach	DE	1	19	
+Hahndorf	AU	7y	16	
+Hahnheim	DE	q	13	
+Hähnichen	DE	1f	13	=hahnichen
+Hahnstätten	DE	q	16	=hahnstatten
+Hahnville	US	35	18	
+Haibach	DE	1	21	
+Haibara-akanedai	JP	ik	25	=haibara akanedai
+Haid	AT	4l	21	
+Haid	AT	4l	21	=haid bei ansfelden
+Nový Bor	CZ	dt	23	=haida
+Haiden	AT	4l	13	
+Haidershofen	AT	2o	17	
+Haidmühle	DE	1	13	=haidmuhle
+Haidong Zhen	CN	76	26	
+Haïdra	TN	10n	17	=haidra
+Haiger	DE	1z	25	
+Haigerloch	DE	8	22	
+Haigerseelbach	DE	1z	12	
+Haihua Park (Southwest gate)	CN	4i	11	=haihua park southwest gate
+Haiku-Pauwela	US	4x	22	=haiku pauwela
+Haikuotiankong	CN	4i	15	
+Hailākāndi	IN	3x	28	=hailakandi
+Hailey	US	9j	22	
+Haileybury	CA	2g	17	
+Hailianting	CN	4i	19	
+Haillicourt	FR	b	19	
+Haillot	BE	g	13	
+Hailsham	GB	0	26	
+Haimhausen	DE	1	18	
+Haiming	DE	1	15	
+Haiming	AT	5b	15	
+Hain-Gründau	DE	1z	14	=hain grundau
+Haina	DE	1z	17	
+Haina	DE	2l	11	
+Hainburg an der Donau	AT	2o	20	
+Hejnice	CZ	dt	16	=haindorf
+Haine-Saint-Paul	BE	g	20	=haine saint paul
+Haine-Saint-Pierre	BE	g	21	=haine saint pierre
+Haine-Saint-Paul	BE	g	20	=haine st paul
+Haine-Saint-Pierre	BE	g	21	=haine st pierre
+Haines	US	bi	14	
+Haines City	US	k	26	
+Hainesville	US	n	17	
+Hainewalde	DE	1f	14	
+Hainfeld	AT	2o	14	
+Haing Ku	MM	38	22	
+Hainichen	DE	1f	22	
+Haining	CN	hh	31	
+Hainsfarth	DE	1	13	
+Haïré Lao	SN	nj	22	=haire lao
+Haisnes	FR	b	18	
+Haysyn	UA	az	28	=haissyn
+Haitang	CN	i	26	
+Haiterbach	DE	8	19	
+Haitou	CN	k3	28	
+Hayvoron	UA	a0	25	=haivoron
+Haiyang	CN	io	30	
+Haiyang	CN	eq	19	
+Haiyang	CN	i	19	
+Haizhou	CN	5w	30	
+Haj Kaddour	MA	da	20	
+Háj u Duchcova	CZ	9h	12	=haj u duchcova
+Háj ve Slezsku	CZ	5x	17	=haj ve slezsku
+Hājan	IN	6n	23	=hajan
+Hajangoua	YT	1i5	15	
+Hajarmachi	IN	w	22	
+Hajós	HU	9b	17	=hajasch
+Hajdúbagos	HU	g2	14	=hajdubagos
+Hajdúböszörmény	HU	g2	29	=hajduboszormeny
+Hajdučica	RS	4e	13	=hajducica
+Hajdúdorog	HU	g2	22	=hajdudorog
+Hajdúhadház	HU	g2	24	=hajduhadhaz
+Hajdúnánás	HU	g2	26	=hajdunanas
+Hajdúsámson	HU	g2	22	=hajdusamson
+Hajdúszoboszló	HU	g2	27	=hajduszoboszlo
+Hajdúszovát	HU	g2	17	=hajduszovat
+Hajeb el Aïoun	TN	yt	22	=hajeb el aioun
+Haji Shah	PK	z	25	
+Haji Zeynalabdin	AZ	1xb	27	
+Hajiawa	IQ	13s	32	
+Hājīganj	BD	ge	29	=hajiganj
+Hajimalik	AZ	1t9	17	
+Hajīn	SY	1dp	27	=hajin
+Hājipur	IN	z	20	=hajipur
+Hajira	PK	q3	27	
+Hajira INA	IN	21	19	
+Ḩajjah	YE	2c2	33	=hajja
+Ḩajjah	YE	2c2	33	=hajjah
+Ḩajjah	PS	2d	15	=hajjah
+Ḩājjī Behzād	IR	ae	13	=hajji behzad
+Ḩājjī Khādemī	IR	am	16	=hajji khademi
+Ḩājjī Qūshān	IR	cq	18	=hajji qushan
+Ḩājjī Yār	IR	7k	12	=hajji yar
+Ḩājjīābād	IR	am	27	=hajjiabad
+Ḩājjīābād	IR	5l	27	=hajjiabad
+Ḩājjīābād	IR	5u	17	=hajjiabad
+Ḩājjīābād	IR	5l	14	=hajjiabad
+Ḩājjīābād	IR	5l	12	=hajjiabad
+Ḩājjīlār	IR	ae	13	=hajjilar
+Hajmáskér	HU	le	16	=hajmasker
+Hajnówka	PL	cd	26	=hajnowka
+Hājo	IN	3x	24	=hajo
+Hajoho	KM	h7	15	
+Hajós	HU	9b	17	=hajos
+Hájske	SK	7s	12	=hajske
+Haysyn	UA	az	28	=hajssyn
+Hayvoron	UA	a0	25	=hajvoron
+Hayvoron	UA	a0	25	=hajworon
+Hakali	FI	py	15	
+Ḩakamā	JO	mc	20	=hakama
+Hakendover	BE	d	13	
+Hakha	MM	1hw	30	
+Hakkila	FI	6v	12	
+Hakone	JP	f0	23	
+Hakonegasaki	JP	8r	28	
+Hakuba	JP	bf	22	
+Hakui	JP	pq	27	
+Hakunila	FI	6v	23	
+Hakuninmaa	FI	6v	16	
+Hakurōmachi	JP	gq	24	=hakuromachi
+Hal Gharghur	MT	2c3	20	
+Hala	PK	72	31	
+Halabja	IQ	2c5	30	=halabdscha
+Halabja	IQ	2c5	30	
+Halaç	TM	ny	25	=halac
+Halachó	MX	4t	23	=halacho
+Hala'ib	EG	rn	27	=halaib
+Halânga	RO	ax	12	=halanga
+Halanzy	BE	g	17	
+Halapitan	PH	3u	22	
+Hălărești	RO	8j	11	=halaresti
+Halászi	HU	g0	17	=halasen
+Halászi	HU	g0	17	=halaszi
+Halásztelek	HU	6r	20	=halasztelek
+Hălăuceşti	RO	5q	20	=halaucesti
+Hālawa	US	4x	24	=halawa
+Hālawa Heights	US	4x	23	=halawa heights
+Ḩalāwah	JO	1cs	19	=halawah
+Halayhay	PH	1w	22	
+Halayhayin	PH	1w	17	
+Halba	LB	27r	22	
+Halbe	DE	3y	15	
+Halbemond	DE	j	11	
+Halberstadt	DE	2b	29	
+Halblech	DE	1	17	
+Meziměstí	CZ	b3	16	=halbstadt
+Halbturn	AT	9m	14	
+Hălchiu	RO	c3	21	=halchiu
+Hałcnów	PL	2w	21	=halcnow
+Haldaur	IN	13	25	
+Halden	NO	sk	27	
+Haldensleben I	DE	2b	25	=haldensleben
+Haldensleben I	DE	2b	25	
+Haldenwang	DE	1	17	
+Haldenwang	DE	1	14	
+Haldībāri	IN	4f	24	=haldibari
+Hale	GB	0	24	
+Hale	GB	0	14	
+Hale Barns	GB	0	22	
+Hale Center	US	9	15	
+Hale Dharmapuri	IN	4	19	
+Hale‘iwa	US	4x	18	=hale iwa
+Haledon	US	x	21	
+Halefoğlu	TR	qc	15	=halefoglu
+Halen	BE	d	21	
+Halenkov	CZ	8k	15	
+Halenkovice	CZ	8k	14	
+Hales Corners	US	1q	21	
+Halesite	US	c	15	
+Halesowen	GB	0	31	
+Halesworth	GB	0	19	
+Halluin	FR	b	25	=halewijn
+Halewood	GB	0	25	
+Haleyville	US	2r	18	
+Half Berebi	CI	33	11	
+Half Moon	US	1i	21	
+Half Moon Bay	US	6	23	
+Half Moon Bay	KY		20	
+Half Tree Hollow	SH	2k1	11	
+Half Way Ground	KY		12	
+Half Way Pond	KY		20	
+Half Way Tree	JM	w3	29	
+Ḩalfāyā	SY	x0	26	=halfaya
+Halfeli	TR	oy	21	
+Halfeti	TR	jy	18	
+Halfing	DE	1	16	
+Halfmoon Bay	CA	4d	16	
+Halfway	US	24	22	
+Halfway House	US	5	16	
+Halfweg	NL	5n	16	
+Halfweg	NL	5n	15	
+Le Haillan	FR	a	21	=halhan
+Halhgol	MN	20o	17	
+Ḩalḩūl	PS	2d	26	=halhul
+Ḩālī Ākhūnd	IR	cq	15	=hali akhund
+Haliburton Village	CA	2g	12	
+Halıcılar	TR	pl	13	=halicilar
+Halıdere	TR	mw	16	=halidere
+Halifax	GB	0	33	
+Halifax	US	1g	21	
+Halifax	US	2f	13	
+Haligue	PH	1w	16	
+Haliimaile	US	4x	11	
+Halikko	FI	f3	22	
+Halinów	PL	3t	17	=halinow
+Halych	UA	9o	21	=halitsch
+Haliyal	IN	26	26	
+Haljala	EE	yy	13	
+Häljarp	SE	7j	16	=haljarp
+Halkapınar	TR	l5	16	=halkapinar
+Halkirk	GB	16	11	
+Hall bei Admont	AT	5r	14	
+Hall in Tirol	AT	5b	23	=hall en tyrol
+Hall in Tirol	AT	5b	23	
+Hall Park	US	3k	11	
+Hallaar	BE	d	17	
+Hällabrottet	SE	ng	14	=hallabrottet
+Hallam	US	5	16	
+H̱allamish	PS	2d	13	=hallamish
+Hallandale Beach	US	k	29	=hallandale
+Hallandale Beach	US	k	29	
+Hallanikro	CI	1u	19	
+Hallau	CH	zg	14	
+Hallbergmoos	DE	1	21	
+Hällbybrunn	SE	n5	17	=hallbybrunn
+Halle	BE	d	28	
+Halle	DE	1a	26	
+Halle	BE	d	20	
+Halle	DE	j	14	
+Halle-Booienhoven	BE	d	14	=halle booienhoven
+Hällefors	SE	ng	19	=hallefors
+Hälleforsnäs	SE	n5	13	=halleforsnas
+Hallein	AT	8c	20	
+Hallenberg	DE	1a	18	
+Hallencourt	FR	b	13	
+Hallennes-lez-Haubourdin	FR	b	17	=hallennes lez haubourdin
+Hallerndorf	DE	1	18	
+Hallettsville	US	9	17	
+Hällevik	SE	s2	13	=hallevik
+Hallglen	GB	16	17	
+Hallines	FR	b	13	
+Halling	GB	0	14	
+Hallow	GB	0	12	
+Hallowell	US	3f	15	
+Halls	US	2z	15	
+Halls Creek	AU	8d	14	
+Hallsberg	SE	ng	22	
+Hallstadt	DE	1	21	
+Hallstahammar	SE	q0	23	
+Hallstavik	SE	bb	18	
+Hallstead	US	5	12	
+Hallsville	US	9	18	
+Hallsville	US	27	13	
+Halluin	FR	b	25	
+Hallum	NL	8a	15	
+Hallwang	AT	8c	12	
+Hălmăgel	RO	8e	14	=halmagel
+Hălmagiu	RO	8e	18	=halmagiu
+Halmaj	HU	9c	14	
+Halmăşd	RO	bl	17	=halmasd
+Halmeu	RO	9t	21	
+Halog West	PH	2y	15	
+Hālol	IN	21	31	=halol
+Halor	IR	am	19	
+Halpah’ī	IR	bj	13	=halpahi
+Hals	DK	ei	15	
+Halsbrücke	DE	1f	17	=halsbrucke
+Halsenbach	DE	q	12	
+Hal’shany	BY	js	19	=halshany
+Halstead	GB	0	23	
+Halstead	US	4o	15	
+Halstenbek	DE	1x	24	
+Halsteren	NL	40	22	
+Halswell	NZ	en	23	
+Haltern am See	DE	1a	28	
+Haltern am See	DE	1a	28	=haltern in westfalen
+Haltinne	BE	g	11	
+Haltom City	US	9	29	
+Halton	GB	0	15	
+Halton	GB	0	14	
+Halton Hills	CA	2g	31	
+Haltwhistle	GB	0	17	
+Haludbani	IN	3r	26	
+Haludpukhur	IN	3r	22	
+Halvad	IN	21	28	
+Halver	DE	1a	25	
+Halwan	AE	13h	25	
+Halwāra	IN	z	22	=halwara
+Halych	UA	9o	21	=halyc
+Halych	UA	9o	21	
+Halych	UA	9o	21	=halytch
+Halych	UA	9o	21	=halytsj
+Halytske	UA	71	14	
+Halytsynove	UA	63	15	
+Halže	CZ	9s	11	=halze
+Ham	FR	b	19	
+Ham Lake	US	2a	24	
+Hàm Ninh	VN	no	28	=ham ninh
+Ham-sous-Varsberg	FR	e	16	=ham sous varsberg
+Ham-sur-Heure	BE	g	19	=ham sur heure
+Ham-sur-Sambre	BE	g	17	=ham sur sambre
+Hamada	JP	qq	31	
+Hamadānak	IR	6s	23	=hamadanak
+Hamadet el Kebalou	TN	iv	18	
+Hamaikawa	JP	kh	18	
+Hamakita	JP	g5	32	
+H̱amam	IL	6b	13	=hamam
+Hamanaka-sakuraminami	JP	59	19	=hamanaka sakuraminami
+Hamanoichi	JP	ec	29	
+Hamanose	JP	kg	20	
+Hamar	NO	jh	31	
+Hamasaka	JP	ff	23	
+Hamatonbetsu	JP	59	17	
+Hambach	FR	e	16	
+Hambanathi	ZA	6z	13	
+Hambantota	LK	c1	25	
+Hamberge	DE	1x	12	
+Hambergen	DE	j	19	
+Hamble-le-Rice	GB	0	18	=hamble le rice
+Hambleton	GB	0	14	
+Hambrücken	DE	8	19	=hambrucken
+Hambühren	DE	j	22	=hambuhren
+Hamburg	US	c	22	
+Hamburg	US	5	18	
+Hamburg	US	49	17	
+Hamburg	US	x	16	
+Hamburg	ZA	6t	13	
+Hamburg	US	34	11	
+Hambye	FR	12	12	
+Hamcearca	RO	d5	14	
+Hamden	US	4z	31	
+Hamdibey	TR	m7	13	
+Hamdorf	DE	1x	12	
+Hämeenkoski	FI	xk	15	=hameenkoski
+Hämeenkylä	FI	6v	21	=hameenkyla
+Hämeenkyrö	FI	ia	22	=hameenkyro
+Hameln	DE	j	30	=hamelen
+Hameln	DE	j	30	=hamelin
+Hameln	DE	j	30	
+Hames-Boucres	FR	b	12	=hames boucres
+Hämevaara	FI	6v	14	=hamevaara
+Hamgīn	IR	5u	12	=hamgin
+Ḥamīdiyeh	IR	9d	26	=hamidiyeh
+Hamilton	US	r	32	
+Hamilton	GB	16	31	
+Hamilton	AU	4w	22	
+Hamilton	US	2r	21	
+Hamilton	US	8x	19	
+Hamilton	US	c	18	
+Hamilton	US	9	17	
+Hamilton	US	n	16	
+Hamilton	US	27	14	
+Hamilton	US	2e	13	
+Hamilton	US	25	13	
+Hamilton City	US	6	14	
+Hamilton Parish	BM	2c6	19	
+Mercerville-Hamilton Square	US	x	27	=hamilton square
+Hamilton Square	US	x	23	
+Hamilton Worcester	US	1g	21	
+Hamina	FI	10p	25	
+Hamipré	BE	g	12	=hamipre
+Hamīrgarh	IN	2m	23	=hamirgarh
+Hamīrpur	IN	13	28	=hamirpur
+Hamīrpur	IN	bw	25	=hamirpur
+Hamitabat	TR	151	11	
+Hamjago	YT	1v0	14	
+Hamlet	US	1i	20	
+Hamlin	US	c	19	
+Hamlin	US	9	14	
+Hamlin	US	60	13	
+Hamm (Sieg)	DE	q	17	=hamm sieg
+Hamma Bouziane	DZ	177	32	
+Hammah	DE	j	16	
+Hammam Bou Hadjar	DZ	19j	27	
+Hammam el Rhezez	TN	n1	22	
+Hammam-Lif	TN	14a	29	=hammam lif
+Hammam Righa	DZ	16l	21	
+Hammam Sousse	TN	to	29	
+Hammamet	DZ	1gd	27	
+Hammar	SE	7j	17	
+Hammarkullen	SE	6w	21	
+Hammarland	AX	zu	14	
+Hammarstrand	SE	x2	13	
+Hamme	BE	d	26	
+Hamme-Mille	BE	g	16	=hamme mille
+Hammel	DK	8q	21	
+Hammelburg	DE	1	23	
+Hammerbrücke	DE	1f	13	=hammerbrucke
+Hammerdal	SE	x2	11	
+Hammerfest	NO	wx	24	
+Hammersbach	DE	1z	18	
+Hammerum	DK	8q	16	
+Hamminkeln	DE	1a	27	
+Hammond	US	2e	32	
+Hammond	US	35	25	
+Hammond	US	1q	14	
+Hammonds Plains	CA	81	20	
+Ibirama	BR	2n	25	=hammonia
+Hammonton	US	x	24	
+Hammoor	DE	1x	12	
+Hamoir	BE	g	17	
+Hamois	BE	g	20	
+Hamont	BE	d	21	
+Hamoraon	PH	22	16	
+Hamoud	MR	19n	13	
+Hamouro	YT	1m9	11	
+Hampden	US	24	21	
+Hampden	US	1g	19	
+Hampden	US	3f	18	
+Hampden Sydney	US	2f	13	
+Hampi	IN	26	22	
+Hampolol	MX	bk	12	
+Hampshire	US	n	20	
+Hampstead	US	5e	21	
+Hampstead	CA	1p	20	
+Hampstead	US	24	20	
+Hampstead	US	1i	18	
+Hampton	GB	0	25	
+Hampton	US	5e	22	
+Hampton	US	25	21	
+Hampton	US	24	19	
+Hampton	US	34	19	
+Hampton	CA	5v	18	
+Hampton	US	3i	17	
+Hampton	US	n	14	
+Hampton	US	49	13	
+Hampton	US	x	12	
+Hampton Bays	US	c	23	
+Hampton Beach	US	5e	15	
+Hampton Falls	US	5e	14	
+Hampton in Arden	GB	0	14	
+Hampton Manor	US	c	15	
+Hampton Wick	GB	0	22	
+Hāmre	IN	6n	14	=hamre
+Hamren	IN	3x	21	
+Hamry nad Sázavou	CZ	cl	13	=hamry nad sazavou
+Hamtic	PH	1h	19	
+Hamtramck	US	1k	26	
+Hamuliakovo	SK	bn	16	
+Hamur	TR	j3	17	
+Hamura	JP	8r	31	
+Hamurana	NZ	mr	12	
+Hamza	UZ	r5	23	
+Hamzabey	TR	gv	11	
+Han Chey	KH	rc	20	
+Han Chey	KH	vj	19	
+Han Pijesak	BA	9u	19	
+Han-sur-Lesse	BE	g	11	=han sur lesse
+Hana	CI	33	19	
+Hana	US	4x	12	
+Hanahan	US	3i	25	
+Han’airike	CN	5j	29	=hanairike
+Hanak	TR	1cz	20	
+Hanamā‘ulu	US	4x	17	=hanama ulu
+Hanamaki	JP	ji	34	
+Hanapēpē	US	4x	16	=hanapepe
+Hanapēpē Heights	US	4x	16	=hanapepe heights
+Hanaskog	SE	7j	13	
+Hanau am Main	DE	1z	32	=hanau
+Hanau am Main	DE	1z	32	
+Hanawa	JP	kh	28	
+Hanawa	JP	dh	21	
+Hanban	CN	20	19	
+Hanbin	CN	5j	22	
+Hanceville	CA	4d	22	
+Hanceville	US	2r	17	
+Hanches	FR	1d	16	
+Hanchuan	CN	e1	32	
+Hancock	US	1k	18	
+Hancock	US	3f	15	
+Hancock	US	24	13	
+Handcross	GB	0	11	
+Handel	NL	40	12	
+Handeloh	DE	j	15	
+Handen	SE	bb	24	
+Handewitt	DE	1x	20	
+Handiā	IN	13	25	=handia
+Handlová	SK	a7	24	=handlova
+Handorf	DE	j	14	
+Handrabury	UA	2p	15	
+Handréma	YT	1hc	14	=handrema
+Handwāra	IN	6n	23	=handwara
+Handzame	BE	d	16	
+Handzlówka	PL	3l	13	=handzlowka
+Haneffe	BE	g	11	
+Hanerau-Hademarschen	DE	1x	16	=hanerau hademarschen
+Hăneşti	RO	7l	16	=hanesti
+Hanford	US	6	31	
+Hang Dong	TH	ye	26	
+Hang Hau	HK	1fw	28	
+Hàng Trạm	VN	sm	24	=hang tram
+Hanga Roa	CL	im	22	
+Hāngal	IN	26	27	=hangal
+Hangard	DE	dj	14	
+Hangenbieten	FR	e	13	
+Hangha	SL	9q	19	
+Hangony	HU	9c	13	
+Hangou	CN	7f	15	
+Hangu	PK	cc	29	
+Hangu	RO	75	19	
+Hanhofen	DE	q	15	
+Hani	TR	ca	23	
+Hani i Elezit	XK	1ic	23	
+Hänigsen	DE	j	20	=hanigsen
+Hanımçiftliği	TR	uh	23	=hanimciftligi
+Haninge	SE	bb	32	
+Hanjiashu	CN	7f	21	
+Hanjiayuan	CN	ac	19	
+Hank	NL	40	18	
+Hankasalmi	FI	ls	18	
+Hankensbüttel	DE	j	18	=hankensbuttel
+Hankey	ZA	6t	24	
+Hanko	FI	6v	22	
+Hanköy	TR	jy	15	=hankoy
+Hanley Hills	US	27	15	
+Hanlin	CN	20	22	
+Hanmer Springs	NZ	en	12	
+Hannoversch Münden	DE	j	26	=hann munden
+Ḩannā	IR	5u	19	=hanna
+Hanna	CA	7b	16	
+Hanna City	US	n	12	
+Hannahs Mill	US	25	17	
+Hannan	JP	fk	31	
+Hannawa Falls	US	c	11	
+Hannibal	US	27	25	
+Hannié	CI	33	22	=hannie
+Hannivka	UA	a0	13	
+Hannō	JP	av	33	=hanno
+Hannoversch Münden	DE	j	26	=hannoversch munden
+Hannut	BE	g	24	
+Hanönü	TR	qd	16	=hanonu
+Hanover	US	24	28	
+Hanover	US	1g	25	
+Hanover	US	5	24	
+Hanover	US	x	23	
+Hanover	US	5e	21	
+Hanover	CA	2g	21	
+Hanover	US	2e	17	
+Hanover	US	2a	17	
+Hanover	ZA	6t	13	
+Hanover	US	r	12	
+Hanover Park	US	n	28	
+Hanret	BE	g	11	
+Corupá	BR	2n	24	=hansa
+Hansbeke	BE	d	15	
+Hansen	US	9j	12	
+Osterburg	DE	2b	20	=hansestadt osterburg
+Hansestadt Salzwedel	DE	2b	26	
+Seehausen	DE	2b	18	=hansestadt seehausen
+Hansestadt Stade	DE	j	29	
+Hānsi	IN	5t	32	=hansi
+Hańsk	PL	6u	11	=hansk
+Hanslope	GB	0	14	
+Hanson	US	1g	22	
+Hansot	IN	21	23	
+Hānspura	IN	3a	21	=hanspura
+Hanstedt	DE	j	18	
+Hanstedt Eins	DE	j	11	
+Hanstholm	DK	ei	15	
+Hansville	US	1y	16	
+Hănțești	RO	5o	17	=hantesti
+Hanting	CN	54	33	
+Hantsavichy	BY	j6	24	
+Hantsavichy	BY	j6	24	=hantsavitchy
+Hantsindzi	KM	g6	14	
+Hantsport	CA	81	12	
+Hanu Conachi	RO	9w	15	
+Hanumana	IN	1b	24	
+Hanumantanpatti	IN	4	22	
+Hanūr	IN	26	22	=hanur
+Hanušovce nad Topľou	SK	ci	17	=hanusovce nad toplou
+Hanušovice	CZ	7a	16	=hanusovice
+Hanvec	FR	s	14	
+Hanwang	CN	5w	29	
+Hanwang	CN	20	27	
+Hanwell	CA	5v	19	
+Hanwella Ihala	LK	cf	26	
+Hanwood	AU	2j	12	
+Hanworth	GB	0	26	
+Hanychi	UA	2s	19	
+Hanyin Chengguanzhen	CN	kb	31	
+Hanyū	JP	av	31	=hanyu
+Hanyuan	CN	kb	30	
+Hanyuan	CN	20	28	
+Hanyuan	CN	20	23	
+Hanzā	IR	cs	13	=hanza
+Hantsavichy	BY	j6	24	=hanzawitschy
+Hanzinelle	BE	g	11	
+Haojiaqiao	CN	k7	28	
+Haokou	CN	i	19	
+Haolin	CN	20	22	
+Haomen	CN	ly	28	
+Haong Samnam	KH	1ai	19	
+Haoti	CN	20	20	
+Haouza	EH		15	
+Hapao	PH	bp	15	
+Haparanda	SE	ln	21	
+Hapert	NL	40	19	
+Hapeville	US	25	20	
+Happurg	DE	1	17	
+Happy Camp	US	6	12	
+Happy Harbour	CN	4i	20	
+Happy Valley	US	47	25	
+Happy Valley	HK	1ra	23	
+Happy Valley	AU	7y	23	
+Happy Valley-Goose Bay	CA	c6	21	=happy valley goose bay
+Haps	NL	40	15	
+Haapsalu	EE	1u2	26	=hapsal
+Hapton	GB	0	14	
+Haputale	LK	19d	18	
+Haq	IR	ae	11	
+Ḩaql	SA	1gx	26	=haql
+Haqqulobod	UZ	z1	27	
+Har Adar	IL	l3	17	
+Har Gillo	PS	2d	13	
+Har Gillo	PS	2d	13	=har gilo
+Har Gillo	PS	2d	13	=har guilo
+Hara	JP	ml	23	
+Hara	JP	bf	18	
+Hara-machida	JP	f0	24	=hara machida
+Harahan	US	35	22	
+Harai	JP	cb	20	
+Haraiya	IN	13	21	
+Haralahalli	IN	26	18	
+Haralāpura	IN	26	18	=haralapura
+Haram	NO	n0	22	
+Haramachi	JP	nt	25	
+Harapainen	FI	py	11	
+Harappa	PK	z	26	
+Harare Western Suburbs	ZW	xg	24	
+Ḩarastā	SY	ok	28	=harasta
+Harātom	IR	5u	12	=haratom
+Hărău	RO	bx	16	=harau
+Haraze	TD	1wg	21	
+Hortobágy	HU	g2	14	=harbachtal
+Harbatpur	IN	ek	22	
+Harbel	LR	22z	28	
+Harbison Canyon	US	6	17	
+Harbke	DE	2b	14	
+Harbonnières	FR	b	12	=harbonnieres
+Harboøre	DK	8q	14	=harboore
+Harbor	US	47	15	
+Harbor Beach	US	1k	13	
+Harbor Bluffs	US	k	16	
+Harbor Hills	US	r	13	
+Harbor Isle	US	c	12	
+Harbor Springs	US	1k	12	
+Harbour Breton	CA	c6	14	
+Harbour Grace	CA	c6	16	
+Harbour Green	HK	sr	17	
+Harbour Heights	US	k	16	
+Harbour Main-Chapel's Cove-Lakeview	CA	c6	11	=harbour main chapels cove lakeview
+Harbour Place	HK	hy	20	
+HarbourFront	SG		17	
+Harbu	ET	dl	26	
+Harburg	DE	1	19	
+Harburg	DE	1	19	=harburgo
+Harbury	GB	0	15	
+Harbutowice	PL	28	13	
+Harchegān	IR	at	14	=harchegan
+Harchies	BE	g	14	
+Hard	AT	c7	23	
+Harda	IN	1b	32	
+Hardeeville	US	3i	19	
+Hardegsen	DE	j	21	
+Hardenberg	NL	d2	30	
+Ciężkowice	PL	28	15	=hardenberg
+Harderwijk	NL	50	29	
+Hardheim	DE	8	21	
+Hardi	IN	3a	25	
+Hardin	US	8x	18	
+Harding	ZA	6z	23	
+Hardinghen	FR	b	11	
+Hardingstone	GB	0	21	
+Hardinsburg	US	3g	16	
+Hardricourt	FR	p	14	
+Hardt	DE	8	16	
+Harduāganj	IN	13	23	=harduaganj
+Harduf	IL	6b	11	
+Harduli	IN	1b	21	
+Hardwick	US	25	18	
+Hardwick	US	1g	16	
+Hardwick	US	x	13	
+Hardwick	US	as	12	
+Hardwick Village	GB	0	14	
+Harefield	GB	0	20	
+Hareid	NO	n0	18	
+Harēkala	IN	26	20	=harekala
+Harelbeke	BE	d	27	
+Harembo	KM	h7	14	
+Haren	DE	j	26	
+Haren	NL	cr	22	
+Haren	DE	j	26	=haren ems
+Harewood	CA	4d	21	
+Harewood	NZ	en	13	
+Harfleur	FR	12	21	
+Hargarten-aux-Mines	FR	e	12	=hargarten aux mines
+Hargesheim	DE	q	16	
+Haría	ES	8f	19	=haria
+Hariāna	IN	z	21	=hariana
+Harich	AM	hu	12	
+Harichovce	SK	fh	14	
+Harihar	IN	26	32	
+Hariharpur	IN	3r	20	
+Hārij	IN	21	25	=harij
+Harina	IN	3r	18	
+Harina Pashdal Bar	IN	4f	13	
+Harinārāyanpur	IN	4f	13	=harinarayanpur
+Haringhāta	IN	4f	22	=haringhata
+Hario	JP	bf	18	
+Haripād	IN	14	24	=haripad
+Haripur	PK	cc	31	
+Haripur	IN	4f	21	
+Ḩarir	IQ	yk	28	=harir
+Ḩāris	PS	2d	16	=haris
+H̱arish	IL	g1	21	=harish
+Harjavalta	FI	mk	20	
+Harji	IN	2m	23	
+Harka	HU	g0	13	
+Harkány	HU	mp	17	=harkan
+Harkány	HU	mp	17	=harkany
+Harka	HU	g0	13	=harkau
+Harkema	NL	8a	18	
+Harker Heights	US	9	27	
+Harkers Island	US	1i	12	
+Harkstede	NL	cr	15	
+Harkushyntsi	UA	5h	13	
+Harlan	US	34	20	
+Harlan	US	3g	14	
+Harlan	US	2e	13	
+Harland	AT	2o	13	
+Hârlău	RO	5q	24	=harlau
+Harlech	GB	39	14	
+Harleigh	US	5	11	
+Harlem	US	25	16	
+Harlem	US	k	16	
+Harlem Heights	US	k	14	
+Harlesden	GB	0	25	
+Harleston	GB	0	18	
+Harlev	DK	8q	18	
+Hårlev	DK	9v	16	=harlev
+Harleysville	US	5	22	
+Harlingen	US	9	31	
+Harlingen	NL	8a	24	
+Harlington	GB	0	15	
+Harlow	GB	0	33	
+Harly	FR	b	14	
+Hărman	RO	c3	19	=harman
+Hărmăneasa	RO	5q	16	=harmaneasa
+Hărmăneștii Vechi	RO	5q	12	=harmanestii vechi
+Harmanli	BG	12e	25	
+Harmelen	NL	c2	21	
+Harmonia	BR	18	19	
+Harmony Garden	HK	dr	20	
+Harnai	PK	gr	24	
+Harnai	IN	w	20	
+Harnes	FR	b	23	
+Harnoli	PK	z	24	
+Härnösand	SE	m2	30	=harnosand
+Haro	ES	j8	23	
+Haro	MX	bk	11	
+Harpālpur	IN	1b	25	=harpalpur
+Harpanahalli	IN	26	29	
+Harpenden	GB	0	27	
+Harper	LR	232	32	
+Harper	US	4o	13	
+Harper	US	9	12	
+Harper Woods	US	1k	24	
+Harpersville	US	2r	13	
+Harplinge	SE	j7	13	
+Harpole	GB	0	12	
+Harpstedt	DE	j	18	
+Harpstedt	DE	j	18	=harpstedt flecken
+Harpswell Center	US	3f	19	
+Harqalah	TN	to	21	
+Harrachov	CZ	dt	13	
+Harrah	US	3k	19	
+Harrai	IN	1b	22	
+Harran	TR	jy	24	
+Harrietsham	GB	0	13	
+Harriman	US	2z	20	
+Harriman	US	c	15	
+Harringay	GB	0	24	
+Harrington	US	et	17	
+Harrington	AU	2j	16	
+Harrington Park	US	x	19	
+Harris	US	2a	12	
+Harris Hill	US	c	19	
+Harrisburg	US	1i	24	
+Harrisburg	US	n	22	
+Harrisburg	US	ba	19	
+Harrisburg	US	47	17	
+Harrisburg	US	49	16	
+Harrisburg	US	n	22	=harrisburg illinois
+Harrislee	DE	1x	23	
+Harrismith	ZA	aa	28	
+Harrison	US	c	27	
+Harrison	US	x	24	
+Harrison	US	49	24	
+Harrison	US	r	22	
+Harrison	US	2z	21	
+Harrison	US	1q	20	
+Harrison	US	1k	16	
+Harrison	US	3f	15	
+Harrison	PH	3z	15	
+Harrison Hot Springs	CA	4d	14	
+Harrisonburg	US	2f	31	
+Harrisonville	US	27	23	
+Harriston	CA	2g	14	
+Harristown	US	n	12	
+Harrisville	US	5i	20	
+Harrisville	CA	5v	18	
+Harrisville	US	60	15	
+Harrisville	US	fc	13	
+Harrisville	US	5e	12	
+Harrodsburg	US	3g	22	
+Harrogate	GB	0	32	
+Harrogate	US	2z	18	
+Harrogate	US	2z	18	=harrogate shawanee
+Harrold	GB	0	14	
+Harrow on the Hill	GB	0	22	=harrow
+Harrow	CA	2g	15	
+Harrow on the Hill	GB	0	22	
+Harrow Weald	GB	0	24	
+Harsány	HU	9c	14	=harsany
+Harsdorf	DE	1	11	
+Harsefeld	DE	j	23	
+Hârşeni	RO	c3	16	=harseni
+Hârseşti	RO	66	17	=harsesti
+Harsewinkel	DE	1a	26	
+Harsīn	IR	qf	31	=harsin
+Harskamp	NL	50	17	
+Harsleben	DE	2b	15	
+Hârşova	RO	a1	23	=harsova
+Harstad	NO	13x	27	
+Harston	GB	0	14	
+Harsum	DE	j	23	
+Hart	AT	4l	19	
+Hart	US	1k	16	
+Hart	AT	2o	12	
+Hart	US	9	11	
+Hart bei Graz	AT	5r	19	
+Harta	HU	9b	17	
+Hărțăgani	RO	bx	11	=hartagani
+Hartagyugh	AM	h1	12	
+Harta	HU	9b	17	=hartau
+Hartavan	AM	hm	11	
+Hartbeesfontein	ZA	e2	26	
+Hartbeespoort	ZA	e2	27	
+Hartbeestfontein-A	ZA	e2	27	=hartbeestfontein a
+Hartberg	AT	5r	18	
+Hartenholm	DE	1x	14	
+Hartenstein	DE	1f	19	
+Hartenstein	DE	1	13	
+Hartford	US	1q	24	
+Hartford	US	as	22	
+Hartford	US	3g	17	
+Hartford	US	ba	16	
+Hartford	US	2r	16	
+Hartford	US	1k	16	
+Hartford	US	c	15	
+Hartford	US	n	13	
+Hartford	US	3f	11	
+Hartford City	US	2e	21	
+Hartha	DE	1f	20	
+Harthausen	DE	q	16	
+Hartheim	DE	8	18	
+Hartheim	AT	4l	12	
+Harthill	GB	16	17	
+Harthill	GB	0	13	
+Hârtieşti	RO	66	20	=hartiesti
+Hartington	US	7r	14	
+Hartīshēk	ET	on	26	=hartishek
+Hartkirchen	AT	4l	12	
+Hartland	US	1q	22	
+Hartlebury	GB	0	13	
+Hartlepool	GB	0	33	
+Hartley	GB	0	24	
+Hartley	US	6	15	
+Hartley	US	34	13	
+Hartley Wintney	GB	0	18	
+Hartmannsdorf	DE	1f	18	
+Hartmannsdorf	AT	5r	13	
+Hartmannsdorf	DE	1f	13	
+Hârtoape	RO	5q	12	=hartoape
+Hartola	FI	xk	15	
+Hârtop	RO	5o	15	=hartop
+Hartsdale	US	c	19	
+Hartselle	US	2r	24	
+Hartshill	GB	0	23	
+Hartshorne	US	3k	14	
+Hartstown	IE	51	19	
+Hartsville	US	3i	21	
+Hartsville	US	2z	16	
+Hartville	US	r	16	
+Hartwell	US	25	19	
+Hartwell	GB	0	14	
+Hārūnī	IR	at	17	=haruni
+Harūr	IN	4	26	=harur
+Haruru	NZ	o1	12	
+Harvard	US	n	22	
+Harvard	US	1g	20	
+Harvest	US	2r	19	
+Harvey	US	n	26	
+Harvey	US	35	25	
+Harvey	AU	8d	17	
+Harvey	US	du	14	
+Harvey	US	1k	13	
+Harveys Lake	US	5	16	
+Harvington	GB	0	13	
+Harwell	GB	0	14	
+Harwich	GB	0	25	
+Harwich	US	1g	23	
+Harwich Center	US	1g	14	
+Harwich Port	US	1g	13	
+Harwood Heights	US	n	21	
+Harxheim	DE	q	14	
+Harzé	BE	g	14	=harze
+Harzgerode	DE	2b	18	
+Hasaki	JP	bo	29	
+Vynohradne	UA	2p	15	=hasan batar
+Ḩasan Rūd	IR	8n	13	=hasan rud
+Ḩasanābād	IR	6s	29	=hasanabad
+Ḩasanābād-e Vosţá	IR	5u	13	=hasanabad e vosta
+Hasanbey	TR	kj	13	
+Hasanbeyli	TR	1pg	21	
+Hasancalı	TR	1ao	13	=hasancali
+Hasanhan	TR	oy	15	
+Hasankeyf	TR	mq	18	
+Hasanpur	IN	13	30	
+Hasanpur	IN	5t	23	
+Hasbergen	DE	j	22	
+Hasbrouck Heights	US	x	23	
+Hasel	DE	8	12	
+Haselau	DE	1x	12	
+Haselbach	AT	4l	16	
+Haselbach	DE	1	13	
+Krasnoznamensk	RU	jj	18	=haselberg
+Haseldorf	DE	1x	14	
+Haselünne	DE	j	23	=haselunne
+Hasenkamp	AR	cp	18	
+Hashatjīn	IR	h8	19	=hashatjin
+Hāshemābād	IR	5u	11	=hashemabad
+Hashima	JP	gx	32	
+Hashimoto	JP	kg	32	
+Hashimpur	BD	fr	17	
+Ḩāshīyeh Rūd	IR	ae	13	=hashiyeh rud
+Hashmonaim	IL	21p	16	
+Hashtgerd	IR	j4	31	
+Hashtpar	IR	8n	30	
+Hashtrūd	IR	5c	26	=hashtrud
+Hāsimāra	IN	4f	29	=hasimara
+Hasir	IN	3r	23	
+Haskell	US	x	19	
+Haskell	US	49	18	
+Haskell	US	9	18	
+Haskell	US	3k	14	
+Haskins	US	r	12	
+Haslach	DE	8	20	
+Haslach an der Mühl	AT	4l	14	=haslach an der muhl
+Haslach im Kinzigtal	DE	8	20	
+Hasle	CH	db	14	
+Hasle	DK	ab	13	
+Hasle	CH	db	14	=hasle lu
+Haslemere	GB	0	25	
+Haslet	US	9	14	
+Haslett	US	1k	25	
+Haslev	DK	9v	24	
+Haslingden	GB	0	24	
+Haslingfield	GB	0	13	
+Hasloch	DE	1	13	
+Hasloh	DE	1x	17	
+Hasnon	FR	b	17	
+Hasparren	FR	a	20	
+Haspra	UA	30	22	
+Haspres	FR	b	16	
+Hassa	TR	ez	23	
+Haßbergen	DE	j	13	=hassbergen
+Hassel	DE	j	14	
+Hasselager	DK	8q	21	
+Hasseldieksdamm	DE	1x	15	
+Hasselfelde	DE	2b	16	
+Hasselt	BE	d	32	
+Hasselt	NL	d2	20	
+Hassendorf	DE	j	12	
+Haßfurt	DE	1	23	=hassfurt
+Hassi Bahbah	DZ	124	32	
+Hassi Chegar	MR	14s	20	
+Hassi Messaoud	DZ	1pj	29	
+Haßleben	DE	2l	11	=hassleben
+Hässleholm	SE	7j	26	=hassleholm
+Hasslö	SE	s2	13	=hasslo
+Haßloch	DE	q	25	=hassloch
+Haßmersheim	DE	8	19	=hassmersheim
+Hassocks	GB	0	20	
+Hasson Heights	US	5	12	
+Haste	DE	j	16	
+Hastière-Lavaux	BE	g	19	=hastiere lavaux
+Hastināpur	IN	13	26	=hastinapur
+Hastings	GB	0	33	
+Hastings	NZ	12f	32	
+Hastings	US	7r	27	
+Hastings	US	2a	27	
+Hastings	US	1k	21	
+Hastings	SL	1rc	19	
+Hastings	BB	1sn	13	
+Hastings	US	5	12	
+Hastings-on-Hudson	US	c	21	=hastings on hudson
+Hästveda	SE	7j	14	=hastveda
+Hasuda	JP	av	32	
+Haswell	GB	0	12	
+Hasyurt	TR	7h	19	
+Hāt	IN	5t	21	=hat
+Hat	UA	2s	16	
+Hať	CZ	5x	15	=hat
+Hāt Piplia	IN	1b	25	=hat piplia
+Hāt Saraiyā	IN	3a	20	=hat saraiya
+Hātā	IN	13	23	=hata
+Hatalia	BD	q4	17	
+Hatava	BY	9x	21	
+Hatboro	US	5	21	
+Hatch	US	69	13	
+Hatch End	GB	0	22	
+Hatchō-muta	JP	cb	24	=hatcho muta
+Hatchōbori	JP	8r	17	=hatchobori
+Haţeg	RO	bx	23	=hateg
+Hatfield	GB	0	29	
+Hatfield	US	5	17	
+Hatfield	US	1g	12	
+Hatfield Heath	GB	0	14	
+Hatfield Peverel	GB	0	18	
+Hatherleigh	GB	0	13	
+Hathern	GB	0	14	
+Hathersage	GB	0	14	
+Hathwa	IN	3a	20	
+Hatillo	PR	1io	23	
+Hatillo de Loba	CO	dx	18	
+Hatillo Palma	DO	18f	17	
+Ḩātim	JO	mc	19	=hatim
+Hatipler	TR	7h	17	
+Hatne	UA	83	23	
+Hato Candal	PR	1kc	15	
+Hato Mayor del Rey	DO	1nl	32	
+Hato Montaña	PA	nh	12	=hato montana
+Hātod	IN	1b	22	=hatod
+Hatogaya-honchō	JP	av	30	=hatogaya honcho
+Hatonuevo	CO	vn	26	
+Hatoudo	TL	1yc	22	
+Hatoyama	JP	av	23	
+Hatsik	AM	9y	15	
+H̱atsor HaGlilit	IL	6b	22	=hatsor haglilit
+Hatsudai	JP	8r	21	
+Hatta	IN	1b	28	
+Ḩattā	AE	10b	24	=hatta
+Hattane	MA	gu	23	
+Hattem	NL	50	23	
+Hattemerbroek	NL	50	11	
+Hatten	DE	j	23	
+Hatten	FR	e	14	
+Hattenhofen	DE	8	16	
+Hattenhofen	DE	1	13	
+Hattersheim	DE	1z	26	
+Hattert	DE	q	14	
+Hatti	IN	26	24	
+Hattiān Bāla	PK	q3	23	=hattian bala
+Hattiesburg	US	4k	30	
+Hattieville	BZ	11s	15	
+Hattīn	IN	5t	24	=hattin
+Hatting	DK	8q	15	
+Hatting	AT	5b	12	
+Hattingen	DE	1a	30	
+Hatton	LK	r2	24	
+Hatton	GB	0	14	
+Hatton Vale	AU	4c	13	
+Hattorf	DE	j	18	
+Hattstedt	DE	1x	15	
+Hatundere	TR	cu	17	
+Hatvan	HU	eg	26	
+Hatwāns	IN	1b	23	=hatwans
+Hatzenbühl	DE	q	16	=hatzenbuhl
+Jimbolia	RO	7w	23	=hatzfeld
+Hatzfeld	DE	1z	16	
+H̱atsor HaGlilit	IL	6b	22	=hatzor haglilit
+Hau-ri	KP	ne	23	=hau ri
+Hau‘ula	US	4x	18	=hau ula
+Haubourdin	FR	b	24	
+Haubstadt	US	2e	13	
+Haucourt	FR	e	16	
+Hauenstein	DE	q	18	
+Hauge i Dalane	NO	jw	16	
+Haugesund	NO	jw	30	
+Haughley	GB	0	12	
+Haughton	US	35	17	
+Hauho	FI	se	17	
+Hauingen	DE	8	17	
+Haukilahti	FI	6v	19	
+Haukilahti	FI	6v	19	=haukilahti westend
+Haukipudas	FI	h3	25	
+Haukivuori	FI	qs	15	
+Hauknes	NO	lm	15	
+Haulchin	FR	b	15	
+Haulchin	BE	g	12	
+Haulerwijk	NL	8a	16	
+Haulerwijk	NL	8a	16	=haulerwyk
+Haumoana	NZ	12f	12	
+Haundorf	DE	1	16	
+Haunsheim	DE	1	13	
+Hauppauge	US	c	26	
+Hauptstuhl	DE	q	12	
+Haus im Ennstal	AT	5r	15	
+Hausach	DE	8	19	
+Hausen	DE	1	17	
+Hausen	CH	89	16	
+Hausen	DE	8	15	
+Hausen	DE	1	14	
+Hausen	DE	1	14	
+Hausen	DE	q	14	
+Hausen	CH	89	16	=hausen ag
+Hausen am Albis / Hausen (Dorf)	CH	6p	17	=hausen am albis
+Hausen am Albis / Hausen (Dorf)	CH	6p	17	=hausen am albis hausen dorf
+Häusern	DE	8	12	=hausern
+Hauset	BE	g	14	
+Hausham	DE	1	21	
+Hausjärvi	FI	se	21	=hausjarvi
+Hausleiten	AT	2o	13	
+Hausmannstätten	AT	5r	16	=hausmannstatten
+Hausmening	AT	2o	14	
+Haussy	FR	b	14	
+Hauswalde	DE	1f	17	
+Haut-Madawaska	CA	5v	17	=haut madawaska
+Hautcharage	LU	sz	14	
+Haute-Goulaine	FR	t	19	=haute goulaine
+Haute-Rivoire	FR	3	12	=haute rivoire
+Hautefort	FR	a	12	
+Hauterive	CA	1p	23	
+Hauterive	FR	3	11	
+Hauterives	FR	3	13	
+Hautes-Terres	CA	5v	20	=hautes terres
+Hauteville-lès-Dijon	FR	1j	12	=hauteville les dijon
+Hauteville-Lompnes	FR	3	18	=hauteville lompnes
+Hautmont	FR	b	24	
+Hautot-sur-Mer	FR	12	15	=hautot sur mer
+Hautrage	BE	g	16	
+Hauville	FR	12	12	
+Hauzenberg	DE	1	23	
+Hauʻula-Punaluʻu	US	4x	17	=hauʻula punaluʻu
+Havaleas	AL	ie	12	
+Havana	US	n	17	
+Havana	US	k	14	
+Havant	GB	0	29	
+Havârna	RO	7l	20	=havarna
+Havdrup	DK	9v	18	
+Havelange	BE	g	18	
+Havelberg	DE	2b	20	
+Havelian	PK	cc	28	
+Havelock	US	1i	25	
+Havelock North	NZ	12f	24	
+Havelte	NL	dz	16	
+Haveluloto	TO	sp	17	
+Haveluy	FR	b	16	
+Haven	US	4o	12	
+Haverdal	SE	j7	13	
+Haverfordwest	GB	39	25	
+Haverhill	US	1g	31	
+Haverhill	GB	0	27	
+Haverhill	US	5e	18	
+Haverhill	US	k	14	
+Hāveri	IN	26	31	=haveri
+Haverigg	GB	0	14	
+Haverlah	DE	j	14	
+Haverskerque	FR	b	13	=haverskerke
+Haverskerque	FR	b	13	
+Haverstraw	US	c	23	
+Havertown	US	5	30	
+Haviland	US	c	17	
+Havinnes	BE	g	12	
+Ḩavīq	IR	8n	18	=haviq
+Havířov	CZ	5x	32	=havirov
+Havixbeck	DE	1a	23	
+Havlíčkův Brod	CZ	cl	26	=havlickuv brod
+Havran	TR	kj	23	
+Havre	US	8x	23	
+Havré	BE	g	20	=havre
+Havre de Grace	US	24	23	
+Havre-Saint-Pierre	CA	1p	17	=havre saint pierre
+Havre-Saint-Pierre	CA	1p	17	=havre st pierre
+Havrylivka	UA	7x	11	
+Havsa	TR	10c	22	
+Havukoski	FI	6v	21	
+Havutlu	TR	c8	18	
+Havza	TR	jx	27	
+Haw River	US	1i	15	
+Hawaiian Acres	US	4x	16	
+Hawaiian Beaches	US	4x	18	
+Hawaiian Gardens	US	6	24	
+Hawaiian Ocean View	US	4x	18	
+Hawaiian Paradise Park	US	4x	23	
+Hawangen	DE	1	12	
+Hawarden	GB	39	26	
+Hawarden	US	34	15	
+Hawe Ben Alean	IQ	13d	13	
+Hawera	NZ	tt	22	
+Hawesville	US	3g	12	
+Hāwī	US	4x	11	=hawi
+Hawick	GB	16	23	
+Hawkesbury	CA	2g	22	
+Hawkhurst	GB	0	18	
+Hawkinge	GB	0	21	
+Hawkins	US	9	12	
+Hawkinsville	US	25	20	
+Hawks Nest	AU	2j	12	
+Hawley	US	2a	15	
+Hawley	US	5	12	
+Haworth	GB	0	20	
+Haworth	US	x	17	
+Ḩawsh ‘Īsá	EG	q5	32	=hawsh isa
+Ḥawṭah Banī Tamīm	SA	o4	27	=hawtah bani tamim
+Hawthorn Woods	US	n	21	
+Hawthorne	US	6	32	
+Hawthorne	US	x	25	
+Hawthorne	US	c	18	
+Hawthorne	US	cw	18	
+Hawthorne	US	k	13	
+Hawthorne	US	k	13	
+Haxby	GB	0	23	
+Haxey	GB	0	15	
+Hay	AU	2j	16	
+Hay Point	AU	4c	12	
+Hay River	CA	1bh	17	
+Hayakawa	JP	f0	12	
+Hayakawa	JP	ku	11	
+Hayama	JP	f0	28	
+Hayang	KR	qa	27	
+Hayange	FR	e	24	
+Hayanist	AM	ao	15	
+Hayashima	JP	lx	23	
+Hayashino	JP	lx	27	
+Haybes	FR	e	15	
+Hayden	US	9j	24	
+Hayden	US	4g	14	
+Hayden	US	2r	12	
+Haydock	GB	0	25	
+Haydon Bridge	GB	0	13	
+La Haye-Pesnel	FR	12	13	=haye pesnel
+Hayes	GB	0	33	
+Hayes	GB	0	24	
+Hayes	JM	176	22	
+Hayes Subdivision	CA	81	12	
+Hayesville	US	47	25	
+Hayfield	US	2f	18	
+Hayfield	GB	0	14	
+Hayfield	US	2a	12	
+Hayfork	US	6	15	
+Hayingen	DE	8	15	
+Hāyk’	ET	dl	27	=hayk
+Haykashen	AM	9y	13	
+Haykavan	AM	9y	13	
+Haykavan	AM	hu	12	
+Hayle	GB	0	21	
+Hayling Island	GB	0	25	
+Haymā’	OM	27y	16	=hayma
+Haymana	TR	kv	24	
+Haymarket	US	2f	14	
+Haynesville	US	35	15	
+Hayrabolu	TR	13v	26	
+Hayrat	TR	rt	22	
+Hayredin	BG	13z	16	
+Hays	US	4o	27	
+Hays	US	1i	14	
+Haysville	US	4o	23	
+Haysyn	UA	az	28	
+Haytagh	AM	9y	15	
+Hayti	US	27	16	
+Hayuliang	IN	kx	14	
+Hayvoron	UA	a0	25	
+Hayward	US	1q	16	
+Haywards Heath	GB	0	28	
+Haz-Zebbug	MT	2cb	26	=haz zebbug
+Hazar	TM	id	24	
+Hazard	US	3g	20	
+Hazardville	US	4z	18	
+Hazas de Cesto	ES	f6	12	
+Hazebrouck	FR	b	26	=hazebroek
+Hazebrouck	FR	b	26	
+Hazel Crest	US	n	24	
+Hazel Dell	US	1y	25	
+Hazel Green	US	2r	17	
+Hazel Green	US	1q	12	
+Hazel Grove	GB	0	25	
+Hazel Park	US	1k	24	
+Hazelbrook	AU	2j	19	
+Hazelmere	ZA	6z	22	
+Hazelwood	US	27	27	
+Hazelwood	US	1i	13	
+Hazen	US	du	15	
+Hazen	US	49	13	
+Hażlach	PL	2w	15	=hazlach
+Hazlehurst	US	25	19	
+Hazlehurst	US	4k	19	
+Hazlerigg	GB	0	11	
+Hazleton	US	5	26	
+Hažlín	SK	ci	11	=hazlin
+Hazlov	CZ	gc	13	
+HaZor‘im	IL	6b	11	=hazor im
+Hazorasp	UZ	1co	25	
+Hasparren	FR	a	20	=hazparne
+Hazratishoh	UZ	z1	19	
+Hazro City	PK	z	27	=hazro
+Hazro	TR	ca	21	
+Hazro City	PK	z	27	
+Hazyview	ZA	4m	19	
+Haʻikū	US	4x	21	=haʻiku
+He‘eia	US	4x	19	=he eia
+Heacham	GB	0	18	
+Head of Muir	GB	16	14	
+Head of the Harbor	US	c	13	
+Head of Westport	US	1g	24	
+Headcorn	GB	0	15	
+Headingley	CA	fi	17	
+Headland	US	2r	18	
+Headlands	ZW	12t	14	
+Headstone	GB	0	24	
+Heage	GB	0	16	
+Healdsburg	US	6	23	
+Healdton	US	3k	16	
+Healesville	AU	4w	21	
+Healing	GB	0	16	
+Healthy Gardens	HK	dr	15	
+Healthy Village	HK	dr	19	
+Healy	AU	4c	14	
+Healy	US	bi	11	
+Heanor	GB	0	26	
+Hearne	US	9	18	
+Hearst	CA	2g	18	
+Heath	US	r	22	
+Heath	US	9	21	
+Heath and Reach	GB	0	12	
+Heathcote	US	x	19	
+Heathcote	AU	4w	16	
+Heathcote Valley	NZ	en	15	
+Heathfield	GB	0	11	
+Heathridge	AU	8d	20	
+Heathrow	US	k	19	
+Heavener	US	3k	17	
+Heba	CN	20	28	
+Hebao	CN	i	27	
+Hebbagodi	IN	26	28	
+Hebbronville	US	9	19	
+Hebburn	GB	0	26	
+Hebden Bridge	GB	0	18	
+Hebeitun	CN	7f	18	
+Heber City	US	5i	22	=heber
+Heber	US	6	18	
+Heber City	US	5i	22	
+Heber-Overgaard	US	4h	16	=heber overgaard
+Heber Springs	US	49	21	
+Heber City	US	5i	22	=heber utah
+Hebertsfelden	DE	1	17	
+Hebertshausen	DE	1	19	
+Hebian	CN	i	25	
+Hebira	TN	ug	17	
+Hebron	US	4z	22	
+Hebron	US	3g	20	
+Hebron	US	2e	17	
+Hebron	US	r	15	
+Hebron	US	7r	14	
+Hebron	US	5	12	
+Hebron	US	n	12	
+Hebron	US	3f	11	
+Hebron	US	24	11	
+Hebron Estates	US	3g	12	
+Heby	SE	jq	17	
+Hecelchakán	MX	bk	23	=hecelchakan
+Hecha	UA	2s	11	
+Hechingen	DE	8	25	
+Hechtel	BE	d	20	
+Hechthausen	DE	j	17	
+Heci	RO	5q	15	
+Heckington	GB	0	17	
+Hecklingen	DE	2b	18	
+Heckmondwike	GB	0	25	
+Hector	US	2a	11	
+Héctor Caballero	MX	97	19	=hector caballero
+Hectorspruit	ZA	4m	17	
+Heda	JP	g5	17	
+Hedaru	TZ	x9	26	
+Heddesheim	DE	8	23	
+Heddon Greta	AU	2j	14	
+Heddon on the Wall	GB	0	12	
+Hede	CN	5w	32	
+Hédé-Bazouges	FR	s	14	=hede bazouges
+Hedehusene	DK	ab	25	
+Hedel	NL	50	18	
+Hedemora	SE	iq	22	
+Hedensted	DK	8q	30	
+Hedersleben	DE	2b	14	
+Hedersleben	DE	2b	11	
+Hédervár	HU	g0	12	=hedervar
+Hedesunda	SE	li	11	
+Hedge End	GB	0	25	
+Hedingen	CH	6p	16	
+Hőgyész	HU	k0	16	=hedjess
+Hedon	GB	0	22	
+Heede	DE	j	15	
+Heeg	NL	8a	14	
+Heek	DE	1a	21	
+Heel	NL	62	18	
+Heelsum	NL	50	17	
+Heemsen	DE	j	13	
+Heemskerk	NL	5n	30	
+Heemstede	NL	5n	26	
+Heerde	NL	50	21	
+Heere	DE	j	12	
+Heerenveen	NL	8a	29	
+Heerewaarden	NL	50	11	
+Heerhugowaard	NL	5n	29	
+Heerjansdam	NL	6g	17	
+Heerle	NL	40	12	
+Heerlen	NL	62	33	
+Heers	BE	d	20	
+Heesch	NL	40	23	
+Heeslingen	DE	j	18	
+Heeßen	DE	j	13	=heessen
+Heestert	BE	d	16	
+Heeswijk-Dinther	NL	40	21	=heeswijk dinther
+Heeze	NL	40	23	
+Hefeng	CN	i	22	
+Heffen	BE	d	15	
+Heflin	US	2r	18	
+Hegelsom	NL	62	12	
+Hegeng	CN	i	28	
+Hégenheim	FR	e	16	=hegenheim
+Heggadadevankote	IN	26	24	
+Hegou	CN	5w	29	
+Heguan	CN	54	32	
+Hegyeshalom	HU	g0	17	
+Hegykő	HU	g0	13	=hegyko
+Héhalom	HU	k8	11	=hehalom
+Hehlen	DE	j	15	
+Heho	MM	ix	33	
+Hehua	CN	76	26	
+Heidberg	DE	j	21	
+Heide	DE	1x	25	
+Heide	NL	62	11	
+Heideck	DE	1	19	
+Heidelberg	ZA	e0	32	
+Heidelberg	ZA	6e	22	
+Heidelberg	US	9	14	
+Heidelberg	US	5	12	
+Heidelberg	CA	2g	11	
+Heiden	DE	1a	21	
+Heiden	CH	y2	18	
+Heiden	CH	y2	18	=heiden ar
+Heidenau	DE	1f	24	
+Heidenau	DE	j	15	
+Heidenheim an der Brenz	DE	8	30	=heidenheim
+Heidenheim	DE	1	16	
+Heidenheim an der Brenz	DE	8	30	
+Heidenreichstein	AT	2o	16	
+Czersk	PL	6f	22	=heiderode
+Heidesheim	DE	q	20	
+Heideviertel	DE	j	19	
+Heidgraben	DE	1x	15	
+Heidstock	DE	dj	18	
+Heigenbrücken	DE	1	15	=heigenbrucken
+Heighington	GB	0	20	
+Heighington	GB	0	13	
+Heijen	NL	62	13	
+Heijplaat	NL	6g	12	
+Heikendorf	DE	1x	21	
+Heikinlaakso	FI	6v	16	
+Heilangkou	CN	7f	12	
+Heilbad Heiligenstadt	DE	2l	25	
+Heilbron	ZA	aa	28	
+Mamonovo	RU	jj	20	=heiligenbeil
+Heiligenberg	DE	8	16	
+Heiligenblut	AT	cg	11	
+Heiligeneich	AT	2o	11	
+Heiligengrabe	DE	3y	18	
+Heiligenhafen	DE	1x	22	
+Heiligenhaus	DE	1a	27	
+Heiligenkreuz am Waasen	AT	5r	13	
+Heiligenrode	DE	1z	18	
+Heiligenroth	DE	q	13	
+Heiligenstadt	DE	1	17	
+Heiligenstedten	DE	1x	14	
+Heiligerlee	NL	cr	12	
+Heiligkreuzsteinach	DE	8	17	
+Heillecourt	FR	e	20	
+Heiloo	NL	5n	27	
+Lidzbark Warmiński	PL	a8	24	=heilsberg
+Heilsbronn	DE	1	22	
+Heimbach	DE	1a	18	
+Heimberg	CH	5z	19	
+Heimbuchenthal	DE	1	15	
+Heimenkirch	DE	1	17	
+Heimertingen	DE	1	14	
+Heimiswil	CH	5z	13	
+Heimsbrunn	FR	e	12	
+Heimschuh	AT	5r	11	
+Heimsheim	DE	8	19	
+Heinade	DE	j	11	
+Heinävesi	FI	qk	16	=heinavesi
+Heinbockel	DE	j	13	
+Heingang	IN	i0	20	
+Heiningen	DE	8	19	
+Heino	NL	d2	20	
+Heinola	FI	xk	25	
+Slavsk	RU	jj	20	=heinrichswalde
+Heinsberg	DE	1a	29	
+Heinsch	BE	g	19	
+Heinsen	DE	j	11	
+Heirok	IN	i0	16	
+Heisdorf	LU	p4	13	
+Heishan	CN	eq	31	
+Heishan	CN	i	21	
+Heishui	CN	i	25	
+Heist	BE	d	23	
+Heist	DE	1x	16	
+Heist	BE	d	23	=heist aan zee
+Heist-op-den-Berg	BE	d	28	=heist op den berg
+Heistenbach	DE	q	12	
+Heisterbacherrott	DE	1a	14	
+Heitai	CN	ac	23	
+Heitenried	CH	fp	11	
+Heitersheim	DE	8	19	
+Heitoraí	BR	3j	17	=heitorai
+Heiwadai	JP	8r	24	
+Heixi	CN	i	24	
+Hejiabao	CN	20	19	
+Hejing	CN	5j	29	
+Hejnice	CZ	dt	16	
+Hejőbába	HU	9c	14	=hejobaba
+Hekelgem	BE	d	19	
+Hekimhan	TR	uh	25	
+Hekinan	JP	dw	32	
+Hekou	CN	5w	29	
+Hekou	CN	76	29	
+Heksenberg	NL	62	15	
+Hel	PL	6f	18	
+Helao Nafidi	NA	1pe	26	
+Helbra	DE	2b	18	
+Helchteren	BE	d	27	
+Helden	NL	62	19	
+Heldergem	BE	d	14	
+Heldrungen	DE	2l	15	
+Helegiu	RO	65	21	
+Helemano	US	4x	15	
+Helena	US	8x	32	
+Helena	US	2r	25	
+Helena	US	49	20	
+Helena	US	25	16	
+Helena	US	3k	13	
+Helena	US	4k	12	
+Helena Number One	GY	1su	13	
+Helena Valley Northeast	US	8x	16	
+Helena Valley Northwest	US	8x	17	
+Helena Valley Southeast	US	8x	21	
+Helena Valley West Central	US	8x	21	
+Helena-West Helena	US	49	23	=helena west helena
+Helena West Side	US	8x	13	
+Helensburgh	GB	16	23	
+Helensville	NZ	co	17	
+Hélesmes	FR	b	14	=helesmes
+Helfaut	FR	b	14	
+Helferskirchen	DE	q	12	
+Helgoland	DE	1x	12	
+Heli Mandi	IN	5t	26	
+Heliconia	CO	7p	15	
+Helidon	AU	4c	11	
+Helin	CN	i	25	
+Helio García Alfaro	MX	l	13	=helio garcia alfaro
+Heliodora	BR	f	20	
+Héliopolis	DZ	1ng	29	=heliopolis
+Heliópolis	BR	1o	23	=heliopolis
+Hell	KY		14	
+Hell	NO	m1	14	
+Hell-Ville	MG	179	30	=hell ville
+Hellaby	GB	0	11	
+Hellebæk	DK	ab	19	=hellebaek
+Hellebecq	BE	g	11	
+Hellenhahn-Schellenberg	DE	q	12	=hellenhahn schellenberg
+Hellenthal	DE	1a	21	
+Hellertown	US	5	19	
+Hellevoetsluis	NL	6g	26	
+Hellifield	GB	0	13	
+Hellín	ES	36	27	=hellin
+Hellmonsödt	AT	4l	13	=hellmonsodt
+Hellwege	DE	j	11	
+Helmbrechts	DE	1	22	
+Helmetta	US	x	15	
+Helmiaziv	UA	9i	18	
+Helmond	NL	40	32	
+Helmsange	LU	p4	16	
+Helmsange	LU	p4	16	=helmsingen
+Helmsley	GB	0	13	
+Helmstadt	DE	1	16	
+Helmstadt-Bargen	DE	8	17	=helmstadt bargen
+Helmstedt	DE	j	26	
+Helong	CN	eo	32	
+Helotes	US	9	21	
+Helper	US	5i	15	
+Helpsen	DE	j	14	
+Helsa	DE	1z	19	
+Helsby	GB	0	19	
+Helsinge	DK	ab	22	
+Helsingør	DK	ab	29	=helsingor
+Helston	GB	0	23	
+Heltersberg	DE	q	15	
+Helvécia	HU	9b	18	=helvecia
+Helvoirt	NL	40	17	
+Hem	FR	b	25	
+Hem	NL	5n	13	
+Hemau	DE	1	21	
+Hemby Bridge	US	1i	13	
+Hemdingen	DE	1x	14	
+H̱emed	IL	7u	12	=hemed
+Hemeiuș	RO	65	13	=hemeius
+Hemel Hempstead	GB	0	33	
+Hemer	DE	1a	28	
+Hemet	US	6	32	
+Hemhofen	DE	1	19	
+Hemiksem	BE	d	22	
+Hemingbrough	GB	0	15	
+Hemingford Grey	GB	0	17	
+Hemlock	US	1k	13	
+Hemlock Farms	US	5	17	
+Hemmatābād	IR	7k	13	=hemmatabad
+Hemmatābād	IR	7k	12	=hemmatabad
+Hemmesta	SE	bb	18	
+Hemmingen	DE	j	25	
+Hemmingen	DE	8	21	
+Hemmingstedt	DE	1x	16	
+Hemmoor	DE	j	21	
+Hemnesberget	NO	lm	12	
+Hemphill	US	9	13	
+Hempstead	US	c	30	
+Hempstead	US	9	21	
+Hemsbach	DE	8	23	
+Hemsbünde	DE	j	12	=hemsbunde
+Hemsby	GB	0	19	
+Hemse	SE	1nc	13	
+Hemsedal	NO	v6	14	
+Hemslingen	DE	j	13	
+Hemsworth	GB	0	22	
+Hemyock	GB	0	13	
+Henagar	US	2r	15	
+Henån	SE	6w	16	=henan
+Hénanbihen	FR	s	12	=henanbihen
+Hencha	TN	tl	21	
+Hendaye	FR	a	24	=hendaia
+Hendala	LK	cf	30	
+Hendaye	FR	a	24	=hendaya
+Hendaye	FR	a	24	
+Hendek	TR	w4	29	
+Hendekköy	TR	ca	11	=hendekkoy
+Henderson	US	3g	28	
+Henderson	US	1i	25	
+Henderson	US	9	24	
+Henderson	AR	58	23	
+Henderson	US	2z	21	
+Henderson	US	35	14	
+Henderson	US	25	13	
+Hendersonville	US	2z	30	
+Hendersonville	US	1i	25	
+Hendījān	IR	9d	28	=hendijan
+Hendrik-Ido-Ambacht	NL	6g	26	=hendrik ido ambacht
+Hendrina	ZA	4m	27	
+Hendron	US	3g	18	
+Hendrop	MY	kn	12	
+Hendū Kolā	IR	64	13	=hendu kola
+Hendūdar	IR	di	14	=hendudar
+Hendungen	DE	1	11	
+Henfenfeld	DE	1	14	
+Henfield	GB	0	18	
+Heng Fa Chuen	HK	dr	25	
+Hengbanqiao	CN	7e	13	
+Hengbei	CN	4i	32	
+Hengchun	TW	d4	27	
+Hengelo	NL	d2	33	
+Hengelo	NL	50	18	
+Hengersberg	DE	1	21	
+Hengevelde	NL	d2	13	
+Henggart	CH	6p	13	
+Henghe	CN	i	23	
+Hengoed	GB	39	19	
+Hengshan	CN	i	22	
+Henichesk	UA	7n	26	
+Hénin-Beaumont	FR	b	26	=henin beaumont
+Henichesk	UA	7n	26	=henitchesk
+Ustronie Morskie	PL	99	15	=henkenhagen
+Henley in Arden	GB	0	16	
+Henley-on-Thames	GB	0	23	=henley on thames
+Henlow	GB	0	23	
+Hennaya	DZ	wb	27	
+Hennchir Ksar Rhaleb	TN	n1	18	
+Henndorf am Wallersee	AT	8c	19	
+Hennebont	FR	s	24	
+Hennef (Sieg)	DE	1a	29	=hennef sieg
+Hennenman	ZA	aa	26	
+Hennersdorf	AT	2o	13	
+Hennessey	US	3k	15	
+Hennigsdorf	DE	3y	27	
+Henniker	US	5e	14	
+Hennstedt	DE	1x	14	
+Hennuyères	BE	g	17	=hennuyeres
+Hennweiler	DE	q	12	
+Hénon	FR	s	14	=henon
+Hénouville	FR	12	12	=henouville
+Henri-Chapelle	BE	g	16	=henri chapelle
+Henrichemont	FR	1d	14	
+Henrietta	US	c	29	
+Henrietta	US	9	17	
+Henry	US	n	15	
+Henry Fork	US	2f	12	
+Henryetta	US	3k	19	
+Henryków	PL	4j	17	=henrykow
+Henryville	US	2e	14	
+Henryville	CA	1p	13	
+Hensall	CA	2g	12	
+Hensbroek	NL	5n	14	
+Hensies	BE	g	20	
+Henstridge	GB	0	13	
+Henties Bay	NA	126	19	
+Henty	AU	2j	12	
+Henvic	FR	s	12	
+Heorhiivka	UA	6k	20	
+Hephzibah	US	25	18	
+Heping	CN	4i	19	
+Hepingjie	CN	eo	31	
+Heppen	BE	d	19	
+Heppenbach	BE	g	12	
+Heppenheim an der Bergstrasse	DE	1z	26	
+Heppenheim an der Bergstrasse	DE	1z	26	=heppenheim bergstrasse
+Heppignies	BE	g	12	
+Heppner	US	47	13	
+Hepstedt	DE	j	11	
+Heqian	CN	i	25	
+Heqiao	CN	5w	28	
+Heqing	CN	k3	25	
+Herald	US	6	12	
+Herald Harbor	US	24	16	
+Herálec	CZ	cl	12	=heralec
+Herálec	CZ	cl	11	=heralec
+Herăști	RO	93	16	=herasti
+Herāt	IR	n7	24	=herat
+Herbault	FR	1d	12	
+Herbertingen	DE	8	19	
+Kokopo	PG	20p	31	=herbertshohe
+Herbeumont	BE	g	13	
+Herbeys	FR	3	12	
+Herbignac	FR	t	18	
+Herbitzheim	FR	e	14	
+Herblay-sur-Seine	FR	p	26	=herblay sur seine
+Herbolzheim	DE	8	22	
+Herborn	DE	1z	25	
+Herbrechtingen	DE	8	23	
+Herbsleben	DE	2l	16	
+Herbstein	DE	1z	19	
+Herby	PL	2w	15	
+Hercegszántó	HU	9b	15	=hercegszanto
+Herchies	BE	g	15	
+Herk-de-Stad	BE	d	23	=herck la ville
+Herculândia	BR	u	22	=herculandia
+Herculaneum	US	27	18	
+Hercules	US	6	26	
+Hércules	MX	80	18	=hercules
+Herculian	RO	es	11	
+Herdecke	DE	1a	26	
+Herderen	BE	d	13	
+Herdersem	BE	d	15	
+Herdorf	DE	q	20	
+Herdwangen-Schönach	DE	8	17	=herdwangen schonach
+Hérébo	CI	3c	15	=herebo
+Hereclean	RO	bl	18	
+Heréd	HU	eg	14	=hered
+Heredia	CR	1a9	30	
+Hereford	GB	0	32	
+Hereford	US	9	25	
+Hérémence	CH	cz	12	=heremence
+Herencia	ES	36	21	
+Herend	HU	le	17	
+Herent	BE	d	25	
+Herentals	BE	d	27	
+Herenthout	BE	d	18	
+Hérépian	FR	h	13	=herepian
+Heretaunga	NZ	hv	15	
+Heretsried	DE	1	11	
+Herfelingen	BE	d	12	
+Herford	DE	1a	31	
+Herforst	DE	q	11	
+Hergenrath	BE	g	16	
+Hergensweiler	DE	1	14	
+Hergisdorf	DE	2b	14	
+Hergiswil	CH	15k	19	
+Hergiswil	CH	15k	19	=hergiswil nw
+Harqalah	TN	to	21	=hergla
+Hergnies	FR	b	18	
+Heriberto Valdez Romero (El Guayabo)	MX	45	14	=heriberto valdez romero el guayabo
+Héric	FR	t	18	=heric
+Héricourt	FR	1j	22	=hericourt
+Héricy	FR	p	16	=hericy
+Hérimoncourt	FR	1j	18	=herimoncourt
+Hérin	FR	b	18	=herin
+Heringen	DE	1z	20	
+Heringen	DE	2l	15	
+Heringsdorf	DE	1x	11	
+Herington	US	4o	15	
+Herink	CZ	3p	12	
+Hérinnes	BE	g	14	=herinnes
+Herīs	IR	5c	23	=heris
+Herisau	CH	y2	28	
+Heritage Creek	US	3g	11	
+Heritage Hills	US	c	18	
+Heritage Lake	US	2e	16	
+Heritage Lake	US	n	13	
+Heritage Pines	US	k	15	
+Heritage Pointe	CA	7b	14	
+Heritage Village	US	4z	17	
+Herk-de-Stad	BE	d	23	=herk de stad
+Herkenbosch	NL	62	18	
+Herkimer	US	c	22	
+Herla	RO	5o	12	
+Herleshausen	DE	1z	17	
+Herlies	FR	b	14	
+Herlitzka	AR	fn	12	
+Hermagor	AT	cg	14	
+Hermalle-sous-Argenteau	BE	g	16	=hermalle sous argenteau
+Hermalle-sous-Huy	BE	g	13	=hermalle sous huy
+Hermanivka	UA	83	11	
+Hermann	US	27	16	
+Hermannsburg	DE	j	21	
+Heřmanova Huť	CZ	9s	14	=hermannshutte
+Heřmanův Městec	CZ	bd	19	=hermannstadtel
+Hermanos Cedillo	MX	l	12	
+Heřmanova Huť	CZ	9s	14	=hermanova hut
+Hermansverk	NO	el	19	
+Hermantown	US	2a	22	
+Hermanus	ZA	6e	30	
+Heřmanův Městec	CZ	bd	19	=hermanuv mestec
+Hermanville-sur-Mer	FR	12	16	=hermanville sur mer
+Hermaringen	DE	8	15	
+Hermée	BE	g	18	=hermee
+Hermenegildo Galeana	MX	v	12	
+Hermenegildo Galeana	MX	v	11	
+Hermenegildo Galeana	MX	m	11	
+Hermenegildo Galeana 2da. Sección	MX	3w	14	=hermenegildo galeana 2da seccion
+Hermenegildo J. Aldana	MX	l	15	=hermenegildo j aldana
+Hermersberg	DE	q	14	
+Hermes	FR	b	15	
+Hermeskeil	DE	q	19	
+Hermies	FR	b	12	
+Hermigua	ES	8f	15	
+Hermiston	US	47	25	
+Hermiswil	CH	5z	16	
+Hermit Park	AU	4c	17	
+Hermitage	US	2z	28	
+Hermitage	US	5	24	
+Hermitage	GB	0	15	
+Hermon	US	3f	19	
+Hermonville	FR	e	12	
+Hermosa	PH	1n	28	
+Hermosa Beach	US	6	25	
+Hermoso Campo	AR	e6	22	
+Hermsdorf	DE	2l	21	
+Hermsdorf	DE	2b	13	
+Hermsdorf	DE	1f	11	
+Hernád	HU	6r	17	=hernad
+Hernádkak	HU	9c	13	=hernadkak
+Hernádnémeti	HU	9c	17	=hernadnemeti
+Hernández	MX	4u	16	=hernandez
+Hernández	AR	cp	14	=hernandez
+Hernando	US	4k	25	
+Hernando	AR	5g	22	
+Hernando	US	k	22	
+Hernando Beach	US	k	15	
+Hernani	ES	94	25	
+Hernani	PH	3m	15	
+Herndon	US	2f	26	
+Herne	BE	d	20	
+Herne Bay	GB	0	26	
+Herning	DK	8q	31	
+Héroes de Chapultepec	MX	v	12	=heroes de chapultepec
+Héroes de Chapultepec (Rodeo de San Antonio)	MX	1c	13	=heroes de chapultepec rodeo de san antonio
+Heroica Caborca	MX	6d	32	
+Heroica Ciudad de Ejutla de Crespo	MX	11	23	
+Heroica Ciudad de Juchitán de Zaragoza	MX	11	33	=heroica ciudad de juchitan de zaragoza
+Heroica Ciudad de Tlaxiaco	MX	11	26	
+Ures municipality	MX	6d	18	=heroica ciudad de ures
+Heroica Villa de San Blas Atempa	MX	11	24	
+Heróica Zitácuaro	MX	1c	33	=heroica zitacuaro
+Herolds Bay	ZA	6e	12	
+Heroldsbach	DE	1	19	
+Heroldsberg	DE	1	21	
+Héron	BE	g	18	=heron
+Heron Bay	CA	5v	19	
+Héroumbili	KM	g6	13	=heroumbili
+Hérouville-Saint-Clair	FR	12	26	=herouville saint clair
+Hérouville-Saint-Clair	FR	12	26	=herouville st clair
+Hérouvillette	FR	12	12	=herouvillette
+Hérouxville	CA	1p	12	=herouxville
+Heroyske	UA	30	14	
+Herpen	NL	40	15	
+Herradura	AR	q8	15	
+Herrán	CO	jv	14	=herran
+Herre	NO	zk	12	
+Herrenberg	DE	8	28	
+Herend	HU	le	17	=herrendorf
+Herrera	ES	y	20	
+Herrera	PH	22	15	
+Herrera	AR	cp	13	
+Herrera de Pisuerga	ES	3e	15	
+Herrera del Duque	ES	56	17	
+Herrestad	SE	il	15	
+Herricks	US	c	18	
+Herrieden	DE	1	21	
+Herriman	US	5i	27	
+Herrin	US	n	23	
+Herring Cove	CA	81	16	
+Herrischried	DE	8	16	
+Herrliberg	CH	6p	19	
+Herrlisheim	FR	e	18	
+Herrlisheim-près-Colmar	FR	e	13	=herrlisheim pres colmar
+Herrljunga	SE	6w	19	
+Herrngiersdorf	DE	1	11	
+Herrnhut	DE	1f	16	
+Herrsching am Ammersee	DE	1	22	
+Herry	FR	1d	11	
+Hersbruck	DE	1	23	
+Herschdorf	DE	2l	11	
+Herscheid	DE	1a	21	
+Herscher	US	n	13	
+Herschweiler-Pettersheim	DE	q	12	=herschweiler pettersheim
+Herseaux	BE	g	22	
+Herselt	BE	d	23	
+Herserange	FR	e	18	
+Hershey	US	5	24	
+Hersilia	AR	bs	16	
+Hersin-Coupigny	FR	b	20	=hersin coupigny
+Herstal	BE	g	28	
+Herstmonceux	GB	0	12	
+Herten	DE	1a	31	
+Herten	NL	62	17	
+Hertford	GB	0	28	
+Hertford	US	1i	16	
+Hertník	SK	ci	11	=hertnik
+Hertsa	UA	3s	15	
+Hertsberge	BE	d	14	
+Herzliya	IL	w9	33	=hertseliyya
+Hertzogville	ZA	aa	23	
+Hērūr	IN	26	18	=herur
+H̱erut	IL	7u	12	=herut
+Herval	BR	18	20	
+Herval dOeste	BR	2n	26	
+Hervás	ES	56	17	=hervas
+Herve	BE	g	24	
+Herveiras	BR	18	15	
+Herveo	CO	dk	22	
+Hervey Bay	AU	4c	30	
+Herwijnen	NL	50	15	
+Herxheim am Berg	DE	q	22	
+Héry	FR	1j	14	=hery
+Herzberg	DE	3y	22	
+Herzberg am Harz	DE	j	23	
+Herzberg	DE	3y	22	=herzberg elster
+Herzeele	FR	b	12	
+Herzele	BE	d	24	
+Herzhorn	DE	1x	11	
+Herzlake	DE	j	18	
+Herzliya	IL	w9	33	=herzlia
+Herzliya	IL	w9	33	
+Herzogenaurach	DE	1	26	
+Herzogenbuchsee	CH	5z	19	
+Herzogenburg	AT	2o	16	
+Herzogenrath	DE	1a	29	
+Hēsabettu	IN	14	19	=hesabettu
+Ḩesāmābād	IR	d1	14	=hesamabad
+Ḩeşār Kharvān	IR	fl	18	=hesar kharvan
+Hesdin	FR	b	16	
+Hesel	DE	j	18	
+Heshan	CN	54	27	
+Heshun	CN	i	23	
+Heshun	CN	76	20	
+Hésingue	FR	e	15	=hesingue
+Hesla	IN	3r	20	
+Heslā	IN	3r	18	=hesla
+Hespe	DE	j	15	
+Hesperange	LU	p4	14	
+Hesperia	US	6	33	
+Heßdorf	DE	1	17	=hessdorf
+Heßheim	DE	q	16	=hessheim
+Hessigheim	DE	8	15	
+Hessisch Lichtenau	DE	1z	23	
+Hessisch Oldendorf	DE	j	25	
+Hesston	US	4o	17	
+Heston	GB	0	28	
+Hestra	SE	hk	12	
+Hestra	SE	hk	12	
+Heswall	GB	0	27	
+Het Oostrik	NL	d2	15	
+Hetang	CN	7c	17	
+Heteren	NL	50	18	
+Hethersett	GB	0	19	
+Hetin	RS	4e	12	
+Hetit	IQ	wt	16	
+Hetlingen	DE	1x	12	
+Hetoudian	CN	54	28	
+Hettange-Grande	FR	e	20	=hettange grande
+Hettenleidelheim	DE	q	16	
+Hettenshausen	DE	1	14	
+Hosszúhetény	HU	mp	17	=hetting
+Hettingen	DE	8	14	
+Hettinger	US	du	13	
+Hettlingen	CH	6p	15	
+Hetton-Le-Hole	GB	0	24	=hetton le hole
+Hettstadt	DE	1	17	
+Hettstedt	DE	2b	24	
+Hetu	CN	i	19	
+Hetzendorf	AT	5r	11	
+Hetzerath	DE	q	14	
+Hetzles	DE	1	12	
+Heubach	DE	8	22	
+Heuchelheim	DE	1z	21	
+Heuchelheim bei Frankenthal	DE	q	12	
+Heuchlingen	DE	8	14	
+Heudeber	DE	2b	12	
+Heudreville-sur-Eure	FR	12	11	=heudreville sur eure
+Heuerßen	DE	j	11	=heuerssen
+Heugas	FR	a	12	
+Heule	BE	d	23	
+Heumen	NL	50	11	
+Heunghae	KR	qa	28	
+Heure-le-Romain	BE	g	15	=heure le romain
+Heuringhem	FR	b	12	
+Heusden	BE	d	27	
+Heusden	BE	d	21	
+Heusden	NL	40	13	
+Heusden	NL	40	12	
+Heusenstamm	DE	1z	25	
+Heustreu	DE	1	12	
+Heusweiler	DE	dj	25	
+Heusy	BE	g	24	
+Hever	BE	d	20	
+Heverlee	BE	d	26	
+Heves	HU	eg	24	
+Hévié	BJ	zy	23	=hevie
+Hévillers	BE	g	15	=hevillers
+Hévíz	HU	pi	18	=heviz
+Hévízgyörk	HU	6r	16	=hevizgyork
+Hevlín	CZ	46	12	=hevlin
+Heves	HU	eg	24	=hewesch
+Hewitt	US	9	24	
+Hewlett	US	c	20	
+Hewlett Harbor	US	c	12	
+Hexham	GB	0	23	
+Hexi	CN	i	20	
+Hexiangqiao	CN	7e	18	
+Hexing	CN	i	25	
+Ḩey	IR	m4	12	=hey
+Heyan	CN	i	25	
+Heybeliada	TR	9n	18	
+Heyburn	US	9j	17	
+Heydarabad	AZ	ui	16	
+Silute	LT	vl	24	=heydekrug
+Heyerode	DE	2l	15	
+Heyersum	DE	j	11	
+Heyfield	AU	4w	14	
+Heyi	CN	4i	19	
+Heyou	CN	i	23	
+Heyrieux	FR	3	18	
+Heysham	GB	0	25	
+Heythuysen	NL	62	20	
+Heyu	CN	i	17	
+Heywood	AU	4w	13	
+Heyworth	US	n	16	
+Hezui	CN	i	20	
+Hezuo	CN	20	30	
+Hialeah Gardens	US	k	26	
+Hiawatha	US	34	20	
+Hiawatha	US	4o	17	
+Hibaiyo	PH	23	19	
+Hibaldstow	GB	0	14	
+Hibarigaoka	JP	8r	21	
+Hibberdene	ZA	6z	15	
+Hibbing	US	2a	24	
+Hīchān	IR	bu	16	=hichan
+Hickam Field	US	4x	20	
+Hickman	US	3g	16	
+Hickman	US	7r	14	
+Hickmann	AR	dd	11	
+Hickory	US	1i	29	
+Hickory Creek	US	9	18	
+Hickory Creek	US	9	16	
+Hickory Hills	US	n	24	
+Hickory Hills	US	4k	16	
+Hickory Withe	US	2z	16	
+Hicks Bay	NZ	1na	13	
+Hicksville	US	c	29	
+Hicksville	US	r	17	
+Hico	US	9	12	
+Hida	JP	gx	27	
+Hida	RO	bl	17	
+Hīdaj	IR	m4	24	=hidaj
+Hidaka	JP	av	31	
+Hidaka	JP	k5	19	
+Hidalgo	MX	97	25	
+Hidalgo	US	9	24	
+Hidalgo	MX	98	19	
+Hidalgo	MX	98	19	
+Hidalgo	MX	80	18	
+Hidalgo	MX	80	16	
+Miguel Hidalgo	MX	v	15	=hidalgo
+Hidalgo	MX	55	15	
+Colonia Hidalgo	MX	73	14	=hidalgo
+Hidalgo	MX	80	14	
+Hidalgo	MX	v	13	
+Hidalgo	MX	v	12	
+Pueblo Hidalgo	MX	1s	12	=hidalgo
+Hidalgo Amajac	MX	l	12	
+Hidalgo Joshil	MX	v	15	
+Hidalgotitlán	MX	l	19	=hidalgotitlan
+Hidas	HU	mp	15	
+Hidas	HU	mp	15	=hidasch
+Hidden Hills	US	6	14	
+Hidden Meadows	US	6	17	
+Hidden Spring	US	9j	15	
+Hidden Valley	US	2e	19	
+Hidden Valley Lake	US	6	19	
+Hiddenhausen	DE	1a	25	
+Hiddensee	DE	3n	11	
+Hide-A-Way Lake	US	4k	14	=hide a way lake
+Hideaway	US	9	16	
+Hıdırbey	TR	ez	27	=hidirbey
+Hıdırbeyli	TR	a9	14	=hidirbeyli
+Hıdırlı	TR	c8	18	=hidirli
+Hidişelu de Sus	RO	6q	17	=hidiselu de sus
+Hidrolândia	BR	3j	26	=hidrolandia
+Hidrolândia	BR	4y	25	=hidrolandia
+Hidrolina	BR	3j	17	
+Hīdūj	IR	bu	13	=hiduj
+Hiekkaharju	FI	6v	19	
+Hienghène	NC	ul	16	=hienghene
+Hiệp Đức	VN	gg	25	=hiep duc
+Pamukkale	TR	hp	22	=hierapolis
+Pamukkale	TR	hp	22	=hierapolis de frigia
+Pamukkale	TR	hp	22	=hierapolis pamukkale
+Hierden	NL	50	17	
+Hières-sur-Amby	FR	3	11	=hieres sur amby
+Pamukkale	TR	hp	22	=hieropolis
+Hiersac	FR	a	11	
+Hiezu	JP	qx	17	
+Higashi-Matsuyama	JP	av	34	=higashi matsuyama
+Higashi-nihombashi	JP	8r	19	=higashi nihombashi
+Higashiyamato	JP	8r	33	=higashi yamato
+Higashiagatsuma	JP	hj	23	
+Higashiando	JP	ik	20	
+Higashichichibu	JP	av	16	
+Higashidate	JP	dh	19	
+Higashiemi	JP	bo	20	
+HIgashifushimi	JP	8r	19	
+Higashigō	JP	pw	26	=higashigo
+Higashikagawa	JP	sd	28	
+Higashikagura	JP	59	22	
+Higashikanagawa	JP	f0	17	
+Higashikawa	JP	59	21	
+Higashimatsushima	JP	i1	30	
+Higashimorichō	JP	59	24	=higashimoricho
+Higashinaka	JP	kg	20	
+Higashine	JP	j0	30	
+Higashinozoe	JP	ff	28	
+Higashiyamato	JP	8r	33	
+Higganum	US	4z	14	
+Higginsville	US	27	18	
+High Bentham	GB	0	13	
+High Blantyre	GB	16	24	
+High Bridge	US	x	17	
+High Etherley	GB	0	15	
+High Halden	GB	0	12	
+High Halstow	GB	0	13	
+High Legh	GB	0	12	
+High Level	CA	7b	16	
+High Ongar	GB	0	12	
+High Peak	GB	0	33	
+High Point	US	k	17	
+High Prairie	CA	7b	16	
+High Ridge	US	27	18	
+High River	CA	7b	24	
+High Rock	BS	2av	21	
+High Rock	KY		19	
+High Rock Estates	KY		19	
+High Springs	US	k	19	
+High Valleyfield	GB	16	15	
+Higham Ferrers	GB	0	20	
+Highbridge	GB	0	18	
+Highbury	GB	0	27	
+Highcoems	GB	0	15	
+Highfield-Cascade	US	24	12	=highfield cascade
+Highgate	GB	0	22	
+Highgrove	US	6	18	
+Highland	US	6	30	
+Highland	US	2e	26	
+Highland	US	5i	25	
+Highland	US	n	22	
+Highland	US	c	19	
+Highland	US	1g	19	
+Highland	US	2e	18	
+Highland	US	1y	17	
+Highland	US	49	11	
+Highland	US	24	11	
+Highland	US	4o	11	
+Highland Acres	US	et	17	
+Highland Beach	US	k	17	
+Highland City	US	k	22	
+Highland Falls	US	c	17	
+Highland Heights	US	r	21	
+Highland Heights	US	3g	20	
+Highland Lake	US	x	19	
+Highland Lakes	US	2r	18	
+Highland Mills	US	c	18	
+Highland Park	US	n	27	
+Highland Park	US	x	24	
+Highland Park	US	1k	22	
+Highland Park	US	5	13	
+Highland Springs	US	2f	24	
+Highland Village	US	9	24	
+Highlands	US	9	21	
+Highlands	US	x	19	
+Highlands-Baywood Park	US	6	18	=highlands baywood park
+Highlands Ranch	US	4g	33	
+Highlandtown	US	24	16	
+Highley	GB	0	16	
+Highpoint	US	r	13	
+Highspire	US	5	15	
+Hightown	GB	0	14	
+Hightstown	US	x	19	
+Highview	US	3g	24	
+Highways	IN	4	19	
+Highwood	US	n	19	
+Highworth	GB	0	21	
+Higinio Olivo	MX	4u	12	
+Higuera Blanca	MX	7d	12	
+Higuera de Arjona	ES	y	14	
+Higuera de la Serena	ES	56	12	
+Higuera de los Vega	MX	45	12	
+Higuera de Vargas	ES	56	15	
+Higuera de Zaragoza	MX	45	22	
+Higuera la Real	ES	56	15	
+Higueras	MX	97	14	
+Higueras de Abuya	MX	45	13	
+Las Higueras de los Natoches	MX	45	13	=higueras de los natoches
+Las Higuerillas	MX	98	15	=higuerillas
+Higuerillas	MX	4n	13	
+Higuerón	MX	5m	18	=higueron
+Higuerote	VE	p7	30	
+Higueruela	ES	36	12	
+Hihyā	EG	om	32	=hihya
+Híjar	ES	82	14	=hijar
+Hiji	JP	rj	27	
+Hiju, Maco	PH	4p	16	=hiju maco
+Hijuelas	CL	im	22	
+Hikari	JP	or	31	
+Hikawa	JP	8r	18	
+Hikawadai	JP	8r	23	
+Hikiji	JP	rj	21	
+Hikiso	JP	ik	28	
+Hikurangi	NZ	o1	14	
+Hilal	TR	h4	16	
+Hiland Park	US	k	11	
+Hilantagaan	PH	23	17	
+Hilario Ascasubi	AR	58	18	
+Hilbersdorf	DE	1f	13	
+Hilbert	US	1q	11	
+Hilchenbach	DE	1a	24	
+Hildale	US	5i	16	
+Hildburghausen	DE	2l	23	
+Hildebran	US	1i	14	
+Hildegarde	CA	5v	19	
+Hilden	DE	1a	30	
+Hilders	DE	1z	19	
+Hildisrieden	CH	db	14	
+Hildrizhausen	DE	8	17	
+Hilgen - Dünweg	DE	1a	19	=hilgen dunweg
+Hilgermissen	DE	j	15	
+Hilgert	DE	q	13	
+Hilgertshausen-Tandern	DE	1	17	=hilgertshausen tandern
+Hilişeu-Horia	RO	7l	18	=hiliseu horia
+Hill	US	5e	11	
+Hill Air Force Base	US	5i	17	
+Hill City	US	4o	14	
+Hill 'n Dale	US	k	14	=hill n dale
+Hill Top	AU	2j	16	
+Hill Town	IN	i0	15	
+Hillandale	US	24	20	
+Hillcrest	US	ev	22	
+Hillcrest	US	c	21	
+Hillcrest	US	n	12	
+Hillcrest Heights	US	24	24	
+Hilldale	US	5	12	
+Hille	DE	1a	24	
+Hillegem	BE	d	17	
+Hillegom	NL	6g	25	
+Hiller	US	5	12	
+Hillerød	DK	ab	32	=hillerod
+Hillerse	DE	j	16	
+Hillerstorp	SE	hk	14	
+Hillesheim	DE	q	17	
+Hilliard	US	r	28	
+Hilliard	US	k	16	
+Hillingdon	GB	0	23	
+Hillion	FR	s	18	
+Hillsboro	US	9	22	
+Hillsboro	US	r	21	
+Hillsboro	US	n	20	
+Hillsboro	US	27	17	
+Hillsboro	US	4o	16	
+Hillsboro	US	du	14	
+Hillsboro	US	1q	13	
+Hillsboro	US	4k	12	
+Hillsboro Beach	US	k	14	
+Hillsborough	US	x	28	
+Hillsborough	US	6	23	
+Hillsborough	US	1i	21	
+Hillsborough	US	7r	20	
+Hillsborough	GB	7v	17	
+Hillsborough	GD	29j	15	
+Hillsborough	US	5e	14	
+Hillsborough	CA	5v	12	
+Hillscheid	DE	q	16	
+Hillsdale	US	x	22	
+Hillsdale	US	1k	22	
+Hillsdale	US	27	13	
+Hillshaven	ZA	e0	16	
+Hillside	US	x	26	
+Hillside	US	n	21	
+Hillside	GB	16	12	
+Hillside Lake	US	c	11	
+Hillsmere Shores	US	24	16	
+Hillston	AU	2j	13	
+Hillsville	US	2f	17	
+Hilltop Lakes	US	9	11	
+Hillview	US	3g	21	
+Hilmar-Irwin	US	6	19	=hilmar irwin
+Hilo	US	4x	30	
+Hilongos	PH	3m	21	
+Hilotongan	PH	23	16	
+Hilpoltstein	DE	1	23	
+Hilsa	IN	3a	30	
+Hilsenheim	FR	e	15	
+Hiltenfingen	DE	1	13	
+Hilter	DE	j	22	
+Hilterfingen	CH	5z	17	
+Hilton	US	c	19	
+Hilton	ZA	6z	14	
+Hilton	GB	0	11	
+Hilton Head	US	3i	28	
+Hilton Head Island	US	3i	29	
+Hiltpoltstein	DE	1	13	
+Hilvan	TR	jy	26	
+Hilvarenbeek	NL	40	21	
+Hilversum	NL	5n	32	
+Hilzingen	DE	8	21	
+Hima	UG	cn	24	
+Himaao	PH	22	17	
+Himanka	FI	h3	16	
+Himatnagar	IN	21	33	
+Himaya	PH	1h	17	
+Himberg	AT	2o	19	
+Himbergen	DE	j	14	
+Himensulan	PH	23	15	
+Himeville	ZA	6z	14	
+Himi	JP	op	30	
+Himimachi	JP	op	30	
+Himmelkron	DE	1	17	
+Himmelpforten	DE	j	19	
+Himmelreich	AT	8c	12	
+Himmelried	CH	gl	11	
+Himmelstadt	DE	1	14	
+Himmetli	TR	c8	11	
+Himora	ER	1n7	29	
+Hinakallu	IN	26	26	
+Hinapalanan	PH	3u	16	
+Hinatuan	PH	6m	29	
+Hînceşti	MD	1tg	29	=hincesti
+Hinche	HT	ig	29	=hincha
+Hinche	HT	ig	29	
+Hinchley Wood	GB	0	17	
+Hinckley	GB	0	30	
+Hinckley	US	n	14	
+Hinckley	US	2a	14	
+Hinda	CG	1tz	17	
+Hindalgi	IN	26	24	
+Hindang	PH	3m	18	
+Hindarkh	AZ	1rk	22	
+Hindås	SE	6w	16	=hindas
+Hindelbank	CH	5z	14	
+Hindhead	GB	0	20	
+Hindisheim	FR	e	13	
+Hindley	GB	0	26	
+Hindmarsh Island	AU	7y	12	
+Hindoria	IN	1b	24	
+Hindustan Paper Corporation Ltd. Township	IN	3x	16	=hindustan paper corporation ltd township
+Hines	US	47	13	
+Hinesburg	US	as	18	
+Hinesville	US	25	29	
+Hing Man Estate	HK	dr	20	
+Hing Tung Estate	HK	dr	20	
+Hing Wah Estate (I & II)	HK	dr	24	=hing wah estate i ii
+Hingatungan	PH	3m	14	
+Hingene	BE	d	19	
+Hinges	FR	b	15	
+Hingham	US	1g	19	
+Hingham	GB	0	15	
+Hingoli	IN	w	32	
+Hingorja	PK	72	26	
+Hinigaran	PH	1h	29	
+Hınıs	TR	ox	29	=hinis
+Hinjawadi	IN	w	23	
+Hinjilicut	IN	41	26	
+Hinlayagan Ilaud	PH	23	16	
+Hinna	NG	vd	21	
+H̱innanit	PS	2d	12	=hinnanit
+Hinnerup	DK	8q	22	
+Hinnerup	DK	8q	21	
+Hino	JP	pd	26	
+Hinojos	ES	y	18	
+Hinojosa del Duque	ES	y	21	
+Hinokage	JP	mf	17	
+Hinova	RO	ax	17	
+Hinsdale	US	n	25	
+Hinsdale	US	1g	14	
+Hinsdale	US	5e	13	
+Hinte	DE	j	20	
+Hinterberg	AT	5r	11	
+Hinterbrühl	AT	2o	17	=hinterbruhl
+Hinterglemm	AT	8c	11	
+Hinterleiten	AT	2o	12	
+Hinterschmiding	DE	1	16	
+Hinterweidenthal	DE	q	14	
+Hinterzarten	DE	8	16	
+Hinton	CA	7b	22	
+Hinton	GB	0	17	
+Hinton	GB	0	17	
+Hinton	US	3k	17	
+Hinton	US	60	16	
+Hintonburg	CA	2g	21	
+Hinundayan	PH	3m	16	
+Hinvi	BJ	zy	17	
+Hinwil	CH	6p	24	
+Hinx	FR	a	12	
+Hipadpad	PH	3m	17	
+Hipasngo	PH	3m	15	
+Hipólito Bouchard	AR	5g	14	=hipolito bouchard
+Hipólito Yrigoyen	AR	dd	23	=hipolito yrigoyen
+Hipólito Yrigoyen	AR	b9	13	=hipolito yrigoyen
+Hipona	PH	1h	15	
+Hippach	AT	5b	13	
+Hippolytushoef	NL	5n	19	
+Hipstedt	DE	j	12	
+Ḩīq	IR	h8	12	=hiq
+Hirado	JP	oi	28	
+Hiragi	JP	sd	27	
+Hirakawa	JP	gq	28	
+Hīrākud	IN	41	27	=hirakud
+Hiram	US	25	17	
+Hiram	US	3f	13	
+Hiram	US	r	12	
+Hiramandalam	IN	3d	20	
+Hirānagar	IN	6n	22	=hiranagar
+Hiranai	JP	gq	22	
+Hirao	JP	or	23	
+Hirao	JP	bf	23	
+Hirāpur	IN	1b	20	=hirapur
+Hīrāpur Hamesha	IN	w	20	=hirapur hamesha
+Hirara	JP	hd	28	
+Hiratachō	JP	qq	27	=hiratacho
+Hirdepur	IN	1b	21	
+Hiré	CI	32	29	=hire
+Hirekerūr	IN	26	25	=hirekerur
+Hirel	FR	s	12	
+Saint-Pierre-d'Irube	FR	a	19	=hiriburu
+Hiriyūr	IN	26	30	=hiriyur
+Hırkatolu	TR	st	12	=hirkatolu
+Hirm	AT	9m	11	
+Hirmi	IN	4s	19	
+Hīrna	ET	an	26	=hirna
+Hirne	UA	4q	13	
+Hirnyk	UA	4q	22	
+Hirnyk	UA	71	16	
+Hirnytske	UA	4q	12	
+Hirobaba	JP	hj	24	
+Hirokawa	JP	cb	25	
+Hiromi	JP	k5	18	
+Hiroo	JP	59	20	
+Hirrlingen	DE	8	16	
+Hirschaid	DE	1	23	
+Hirschau	DE	1	20	
+Hirschbach	DE	1	12	
+Hirschberg	DE	2l	15	
+Hirschberg an der Bergstraße	DE	8	22	=hirschberg an der bergstrasse
+Hirschegg	AT	c7	12	
+Hirschfeld	DE	3y	13	
+Hirschfeld	DE	1f	12	
+Hirschfelde	DE	1f	18	
+Hirschhorn	DE	1z	17	
+Hirsingue	FR	e	15	
+Hirsivka	UA	7x	12	
+Hirske	UA	6k	22	
+Hirson	FR	b	23	
+Hirtenberg	AT	2o	16	
+Hirtshals	DK	ei	19	
+Hirtzbach	FR	e	12	
+Hirtzfelden	FR	e	11	
+Hirvensalmi	FI	qs	14	
+Hirwaun	GB	39	20	
+Hirzenhain	DE	1z	16	
+Hisar	TR	mq	15	
+Hisarya	BG	so	21	
+Hisor	TJ	th	27	
+Hispania	CO	7p	16	
+H̱ispin	IL	6b	14	=hispin
+Histon	GB	0	21	
+Vecrīga	LV	1q5	15	=historisch centrum van riga
+Hisua	IN	3a	28	
+Hīt	IQ	16n	29	=hit
+Hita	JP	rj	32	
+Hitachi-ota	JP	e9	31	=hitachi ota
+Hitachiomiya	JP	e9	30	
+Hitchcock	US	9	21	
+Hitchin	GB	0	28	
+Hithadhoo	MV	267	22	
+Hitiaa	PF		14	
+Hitokawame	JP	gq	26	
+Hitoto	JP	pq	24	
+Hitoyoshi	JP	fa	29	
+Hittarp	SE	7j	18	
+Hittarp	SE	7j	17	
+Hittisau	AT	c7	14	
+Hitzacker	DE	j	19	
+Hitzendorf	AT	5r	12	
+Hitzhusen	DE	1x	12	
+Hitzkirch	CH	db	15	
+Hīv	IR	j4	21	=hiv
+Hiwasaura	JP	ml	20	
+Hizan	TR	101	25	
+Ḩizmā	PS	2d	19	=hizma
+Hizume	JP	ji	28	
+Hjallerup	DK	ei	18	
+Hjärnarp	SE	7j	11	=hjarnarp
+Hjärup	SE	7j	18	=hjarup
+Hjelset	NO	n0	11	
+Hjo	SE	6w	21	
+Hjordkær	DK	85	13	=hjordkaer
+Hjørring	DK	ei	27	=hjorring
+Hjortshøj	DK	8q	17	=hjortshoj
+Hjuvik	SE	6w	17	
+Hlabisa	ZA	6z	16	
+Hladkivka	UA	7n	16	
+Hladkivshchyna	UA	9i	11	
+Hlalanathi	ZA	6z	12	
+Hlanganani	ZA	4m	26	
+Hlăpești	RO	75	11	=hlapesti
+Hlathikhulu	SZ	1kq	16	
+Hlathikhulu	SZ	1kq	16	=hlatikulu
+Hlavani	UA	2p	15	
+Hlavekisa	ZA	4m	15	
+Hlaw Kar	MM	38	24	
+Hlavani	UA	2p	15	=hlawani
+Hle Seik	MM	38	15	
+Hlebine	HR	ra	12	
+Hlegu	MM	38	28	
+Hlengesha	ZA	4m	18	
+Hlevakha	UA	83	21	
+Hlinsko	CZ	bd	22	
+Hlinsko	CZ	bd	22	=hlinsko v cechach
+Hlipiceni	RO	7l	18	
+Hlobane	ZA	6z	18	
+Hlobyne	UA	5h	23	
+Hlodosy	UA	a0	16	
+Hlukhiv	UA	e4	29	=hloechiv
+Hlohlolwane	ZA	aa	26	
+Hlohovec	SK	8s	26	
+Hlohovec	CZ	46	12	
+Hlotse	LS	1j7	33	
+Hloubětín	CZ	ee	24	=hloubetin
+Hlukhiv	UA	e4	29	=hloukhiv
+Hlukhivtsi	UA	az	17	=hloukhivtsi
+Hlubočky	CZ	7a	18	=hlubocky
+Hluboká nad Vltavou	CZ	8t	19	=hluboka nad vltavou
+Hlukhiv	UA	e4	29	=hluchiw
+Hlučín	CZ	5x	23	=hlucin
+Hluhluwe	ZA	6z	18	
+Hlukhiv	UA	e4	29	=hlujiv
+Hluk	CZ	8k	18	
+Hlukhiv	UA	e4	29	
+Hlukhivtsi	UA	az	17	
+Hlusha	BY	iu	13	
+Hlušovice	CZ	7a	11	=hlusovice
+Hluti	SZ	1kq	20	
+Hluvukani	ZA	a6	22	
+Hlybochytsya	UA	do	16	
+Hlyboka	UA	3s	23	
+Hlybokaye	BY	jf	26	
+Hlyboke	UA	2p	12	
+Hlybokyi Potik	UA	2s	19	
+Hlynne	UA	e3	17	
+Hlyns'k	UA	71	14	=hlynsk
+Hlynsk	UA	a0	13	
+Hlynyany	UA	71	17	
+Hlynytsya	UA	3s	13	=hlynytsia
+Hlynytsya	UA	3s	13	
+Hman Pin	MM	jo	16	
+Hmaw Bi	MM	z0	27	
+Hmaw Daw	MM	38	15	
+HMT Pinjore	IN	5t	17	
+Hnaberd	AM	hm	15	
+Hnahthial	IN	lk	20	
+Hněvošice	CZ	5x	11	=hnevosice
+Hněvotín	CZ	7a	14	=hnevotin
+Hnget Aw San	MM	38	13	
+Hnget Gyi Daung	MM	38	12	
+Hnget Pyaw San	MM	38	14	
+Hnget Yawng	MM	ix	14	
+Hnidyn	UA	83	19	
+Hnivan	UA	az	23	
+Hnizdychiv	UA	71	18	
+Hnizdychne	UA	eb	12	
+Hnojník	CZ	5x	13	=hnojnik
+Hnúšťa	SK	fz	20	=hnusta
+Ho-Ho-Kus	US	x	18	=ho ho kus
+Ho Man Tin	HK	hy	25	
+Ho Man Tin Estate	HK	hy	23	
+Ho‘olehua	US	4x	13	=ho olehua
+Hồ Xá	VN	un	24	=ho xa
+Hòa Hợp	VN	hb	17	=hoa hop
+Hoachanas	NA	12d	16	
+Hoàn Lão	VN	un	30	=hoan lao
+Hoang Cau	VN	bm	25	
+Hoàng Liệt	VN	bm	30	=hoang liet
+Hoàng Sa	VN	gg	14	=hoang sa
+Hoani	KM	1b7	12	
+Hoback	US	e5	12	
+Hobaramachi	JP	dh	26	
+Hobart	US	2e	27	
+Hobart	US	1q	21	
+Hobart	US	1y	20	
+Hobart	US	3k	18	
+Hobbs	US	69	28	
+Hobe Sound	US	k	23	
+Hobhouse	ZA	aa	18	
+Hobo	CO	i8	19	
+Hobo	PH	22	17	
+Hoboken	US	x	30	
+Hoboken	BE	d	28	
+Hobro	DK	ei	24	
+Hobscheid	LU	sz	11	
+Hobyo	SO	1jm	24	
+Hocaba	MX	4t	18	
+Hocalar	TR	go	17	
+Spodnje Hoče	SI	1ov	19	=hoce slivnica
+Hoceni	RO	8j	18	
+Höchberg	DE	1	22	=hochberg
+Hochdonn	DE	1x	12	
+Hochdorf	CH	db	22	
+Hochdorf	DE	8	18	
+Hochdorf	DE	8	14	
+Hochdorf-Assenheim	DE	q	16	=hochdorf assenheim
+Höchenschwand	DE	8	15	=hochenschwand
+Hochfelden	FR	e	16	
+Hochfelden	CH	6p	13	
+Hochfilzen	AT	5b	12	
+Höchheim	DE	1	12	=hochheim
+Hochheim am Main	DE	1z	25	
+Hochkirch	DE	1f	15	
+Hochspeyer	DE	q	19	
+Höchst	AT	c7	21	=hochst
+Höchst im Odenwald	DE	1z	22	=hochst im odenwald
+Höchstadt an der Aisch	DE	1	24	=hochstadt
+Hochstadt	DE	q	15	
+Hochstadt am Main	DE	1	14	
+Höchstadt an der Aisch	DE	1	24	=hochstadt an der aisch
+Höchstädt an der Donau	DE	1	20	=hochstadt an der donau
+Höchstädt im Fichtelgebirge	DE	1	12	=hochstadt im fichtelgebirge
+Vysoká pri Morave	SK	bn	15	=hochstadten
+Hochstatt	FR	e	14	
+Hochstetten-Dhaun	DE	q	13	=hochstetten dhaun
+Hoshcha	UA	e3	20	=hochtcha
+Hochtregist	AT	5r	12	
+Hukvaldy	CZ	5x	14	=hochwald
+Hochwald	CH	gl	12	
+Hoçisht	AL	1aq	18	=hocisht
+Hociungi	RO	75	12	
+Höckendorf	DE	1f	16	=hockendorf
+Hockenheim	DE	8	25	
+Hockessin	US	et	23	
+Hockinson	US	1y	18	
+Hockley Heath	GB	0	13	
+Hockwold cum Wilton	GB	0	12	
+Hoctun	MX	4t	18	
+Hod HaSharon	IL	7u	31	=hod hascharon
+Hod HaSharon	IL	7u	31	
+Hod HaSharon	IL	7u	31	=hod hasjaron
+Hoda	IN	21	15	
+Hodac	RO	7q	20	
+Hodal	IN	5t	30	
+Hodász	HU	a4	17	=hodasz
+Hōdatsushimizu	JP	pq	23	=hodatsushimizu
+Hoddesdon	GB	0	28	
+Hodeige	BE	g	11	
+Hodějice	CZ	46	12	=hodejice
+Hodenhagen	DE	j	17	
+Hodgdon	US	3f	12	
+Hodgenville	US	3g	18	
+Hodgkins	US	n	14	
+Hodkovice nad Mohelkou	CZ	dt	16	
+Hódmezővásárhely	HU	i7	29	=hodmezovasarhely
+Hodod	RO	9t	17	
+Hodoni	RO	7w	11	
+Hodonice	CZ	46	13	
+Hodonín	CZ	46	26	=hodonin
+Hodora	RO	5q	13	
+Hodoşa	RO	7q	14	=hodosa
+Hodoșa	RO	al	13	=hodosa
+Hodošan	HR	l9	11	=hodosan
+Hodslavice	CZ	5x	14	
+Hodyliv	UA	3s	12	
+Hodynivka	UA	3s	12	
+Hoedspruit	ZA	a6	17	
+Hoegaarden	BE	d	17	
+Huy	BE	g	25	=hoei
+Hoeilaart	BE	d	22	
+Hoek van Holland	NL	6g	22	
+Hoeleden	BE	d	14	
+Hoemul-li	KP	ne	23	=hoemul li
+Hœnheim	FR	e	22	=hoenheim
+Hoensbroek	NL	62	26	
+Hoepertingen	BE	d	15	
+Hœrdt	FR	e	18	=hoerdt
+Hoeryŏng	KP	ne	30	=hoeryong
+Hoeselt	BE	d	22	
+Hoevelaken	NL	50	22	
+Hoeven	NL	40	19	
+Hoeven	NL	40	14	
+Hoevenen	BE	d	21	
+Hoeyang	KP	1iw	26	
+Hof	DE	1	30	
+Hof	AT	8c	12	
+Hof	DE	q	12	
+Hof	AT	4l	12	
+Höf	AT	5r	11	=hof
+Hof am Leithaberge	AT	2o	13	
+Hof bei Salzburg	AT	8c	17	
+Hofbieber	DE	1z	20	
+Höfen	AT	5b	12	=hofen
+Höfen an der Enz	DE	8	14	=hofen an der enz
+Hoffenheim	DE	8	17	
+Hoffman Estates	US	n	30	
+Hofgeismar	DE	1z	24	
+Hofheim am Taunus	DE	1z	28	
+Hofheim in Unterfranken	DE	1	19	
+Hofkirchen	DE	1	17	
+Hofkirchen im Traunkreis	AT	4l	12	
+Höflein	AT	2o	12	=hoflein
+Hofmeyr	ZA	6t	18	
+Höfn	IS	t4	14	=hofn
+Hōfoa	TO	sp	13	=hofoa
+Hofors	SE	li	21	
+Hofstade	BE	d	20	
+Hofstade	BE	d	19	
+Hofstetten	DE	1	14	
+Hofstetten	DE	8	13	
+Hofstetten	AT	2o	12	
+Hofstetten	CH	6p	12	
+Hofterup	SE	7j	17	
+Höganäs	SE	7j	25	=hoganas
+Hogansville	US	25	16	
+Hoghilag	RO	bt	16	
+Hoghiz	RO	c3	20	
+Hognoul	BE	g	12	
+Hogsback	ZA	6t	12	
+Högsby	SE	jt	15	=hogsby
+Hőgyész	HU	k0	16	=hogyesz
+Hohberg	DE	8	21	
+Hohburg	DE	1f	16	
+Höheinöd	DE	q	12	=hoheinod
+Höheischweiler	DE	q	11	=hoheischweiler
+Hohen Neuendorf	DE	3y	26	
+Hohenaspe	DE	1x	15	
+Hohenau	PY	p0	20	
+Hohenau	DE	1	17	
+Hohenau an der March	AT	2o	16	
+Hohenberg an der Eger	DE	1	13	
+Hohenbocka	DE	3y	12	
+Hohenbrunn	DE	1	21	
+Hohenburg	DE	1	13	
+Hohendodeleben	DE	2b	14	
+Hoheneich	AT	2o	11	
+Vrchlabí	CZ	b3	23	=hohenelbe
+Hohenems	AT	c7	24	
+Hohenfelde	DE	1x	11	
+Hohenfels	DE	1	15	
+Hohenfurch	DE	1	13	
+Vyšší Brod	CZ	8t	16	=hohenfurth
+Hohenhameln	DE	j	22	
+Hohenkammer	DE	1	15	
+Höhenkirchen-Siegertsbrunn	DE	1	22	=hohenkirchen siegertsbrunn
+Hohenleipisch	DE	3y	15	
+Hohenleuben	DE	2l	14	
+Hohenlinden	DE	1	16	
+Hohenlockstedt	DE	1x	20	
+Hohenmölsen	DE	2b	22	=hohenmolsen
+Hohenpeißenberg	DE	1	18	=hohenpeissenberg
+Hohenpolding	DE	1	13	
+Hohenrain	CH	db	15	
+Olsztynek	PL	a8	21	=hohenstein
+Hohenstein-Ernstthal	DE	1f	24	=hohenstein ernstthal
+Hohentengen	DE	8	18	
+Hohentengen	DE	8	17	
+Hohenthann	DE	1	17	
+Hohenthurm	DE	2b	15	
+Hohenwald	US	2z	18	
+Hohenwarsleben	DE	2b	13	
+Hohenwarth	DE	1	15	
+Hohenwarthe	DE	2b	13	
+Hohenweiler	AT	c7	12	
+Hohenwestedt	DE	1x	19	
+Höhn	DE	q	17	=hohn
+Hohn	DE	1x	15	
+Hohndorf	DE	1f	18	
+Hohnhorst	DE	j	15	
+Höhnstedt	DE	2b	13	=hohnstedt
+Hohnstein	DE	1f	17	
+Hohoe	GH	19f	33	
+Hoholeve	UA	5h	15	
+Hoholiv	UA	83	18	
+Höhr-Grenzhausen	DE	q	22	=hohr grenzhausen
+Hoi Fu Court	HK	sr	22	
+Hoi Lai Estate	HK	iw	24	
+Hoi Lok Court	HK	iw	20	
+Hoi Tat Estate	HK	iw	17	
+Hoi Ying Estate	HK	iw	17	
+Höingen	DE	1z	14	=hoingen
+Hoisdorf	DE	1x	17	
+Hoisington	US	4o	16	
+Hojagala	TM	id	14	
+Hojāi	IN	3x	29	=hojai
+Hojambaz	TM	ny	23	
+Hojancha	CR	u6	14	
+Højby	DK	85	18	=hojby
+Højby	DK	9v	14	=hojby
+Højer	DK	85	11	=hojer
+Hojeýpil	TM	ny	11	=hojeypil
+Hōji	JP	ml	13	=hoji
+Hōjō	JP	nt	27	=hojo
+Hok Yuen	HK	hy	25	
+Hökåsen	SE	q0	16	=hokasen
+Hokendauqua	US	5	17	
+Hokes Bluff	US	2r	18	
+Hokitika	NZ	1lj	17	
+Ḩokmābād	IR	7k	17	=hokmabad
+Hokmali	AZ	wh	25	
+Hokmali	AZ	wh	25	=hokməli
+Hököpinge	SE	7j	12	=hokopinge
+Hokota	JP	e9	30	
+Hokuryū	JP	59	14	=hokuryu
+Hokuto	JP	ku	30	
+Hokuto	JP	59	30	
+Hola	KE	1l1	30	
+Hola Prystan	UA	7n	24	
+Holalkere	IN	26	24	
+Holambra	BR	u	24	
+Holasice	CZ	46	13	
+Holasovice	CZ	5x	12	
+Holbæk	DK	9v	28	=holbaek
+Holbav	RO	c3	14	
+Holbeach	GB	0	21	
+Holbeck	GB	0	19	
+Holboca	RO	5q	24	
+Holborn	GB	0	23	
+Holbrook	US	c	27	
+Holbrook	US	1g	22	
+Holbrook	US	4h	20	
+Holbrook	AU	2j	14	
+Holbrook	GB	0	11	
+Holcá	MX	4t	14	=holca
+Holcomb	US	4o	15	
+Holcomb	US	c	12	
+Holden	US	1g	25	
+Holden	US	3f	16	
+Holden	US	27	15	
+Holden Heights	US	k	17	
+Holdenville	US	3k	20	
+Holderness	US	5e	14	
+Holdorf	DE	j	20	
+Holdrege	US	7r	20	
+Holeby	DK	9v	12	
+Holenarasipura	IN	26	27	
+Holešov	CZ	8k	23	=holesov
+Holešovice	CZ	ee	28	=holesovice
+Holetown	BB	2k2	16	
+Holgate	US	r	11	
+Holhol	DJ	1h2	17	
+Holiatyn	UA	2s	12	
+Holíč	SK	8s	22	=holic
+Holice	CZ	bd	20	
+Holice	SK	8s	15	
+Holiday	US	k	26	
+Holiday City-Berkeley	US	x	23	=holiday city berkeley
+Holiday City South	US	x	17	
+Holiday Heights	US	x	15	
+Holiday Island	US	49	15	
+Holiday Lakes	US	9	12	
+Holiday Shores	US	n	16	
+Holiday Valley	US	r	13	
+Hollabrunn	AT	2o	20	
+Holladay	US	5i	27	
+Hollain	BE	g	12	
+Holland	US	1k	28	
+Holland	US	r	14	
+Holland	US	1g	13	
+Holland	US	c	12	
+Holland	US	9	12	
+Hollandale	US	4k	15	
+Hollandsche Rading	NL	c2	12	
+Hollandscheveld	NL	dz	18	
+Holle	DE	j	21	
+Holleben	DE	2b	14	
+Hollenbach	DE	1	15	
+Hollenstedt	DE	j	16	
+Holler	DE	q	12	
+Holley	US	c	14	
+Holley	US	k	13	
+Hollfeld	DE	1	19	
+Holliday	US	9	14	
+Hollidaysburg	US	5	20	
+Hollingstedt	DE	1x	11	
+Hollins	US	2f	24	
+Hollinwood	GB	0	23	
+Hollis	US	5e	21	
+Hollis	US	3k	15	
+Hollis Center	US	3f	18	
+Hollister	US	6	29	
+Hollister	US	27	18	
+Holliston	US	1g	24	
+Hollogne-aux-Pierres	BE	g	24	=hollogne aux pierres
+Hollola	FI	xk	26	
+Holloman Air Force Base	US	69	16	
+Hollstadt	DE	1	14	
+Hollum	NL	8a	12	
+Höllviken	SE	7j	24	=hollviken
+Holly	US	1k	20	
+Holly Hill	US	k	23	
+Holly Hill	US	3i	12	
+Holly Lake Ranch	US	9	16	
+Holly Ridge	US	1i	15	
+Holly Springs	US	1i	27	
+Holly Springs	US	25	22	
+Holly Springs	US	4k	22	
+Holly Springs	US	4k	21	
+Hollymead	US	2f	21	
+Hollywood	US	3i	19	
+Holm	DE	1x	16	
+Holma	NG	zt	22	
+Holma	UA	2p	13	
+Holmen	US	1q	22	
+Holmes Beach	US	k	18	
+Holmes Chapel	GB	0	19	
+Holmestrand	NO	sq	21	
+Holmesville	AU	2j	12	
+Holmfirth	GB	0	14	
+Holmivskyi	UA	4q	20	
+Kholmskiy	RU	3q	25	=holmskaja
+Holmsund	SE	ic	20	
+Holmwood	GB	0	11	
+Holnon	FR	b	12	
+Hölö	SE	bb	13	=holo
+Hölö	SE	bb	12	=holo
+Holoby	UA	b8	18	
+Holod	RO	6q	18	
+Holoubkov	CZ	9s	13	
+Holovanivsk	UA	a0	20	
+Holovkivka	UA	a0	15	
+Holovne	UA	b8	16	
+Holovyne	UA	do	14	
+Holovkivka	UA	a0	15	=holowkiwka
+Holovyne	UA	do	14	=holowyne
+Holsbeek	BE	d	22	
+Holstebro	DK	8q	29	
+Holsted	DK	85	16	
+Hölstein	CH	gs	15	=holstein
+Holstein	US	34	13	
+Holsworthy	GB	0	16	
+Holt	US	1k	26	
+Holt	GB	0	17	
+Holt	US	2r	17	
+Holt	GB	0	14	
+Holt	RO	65	12	
+Holtgast	DE	j	14	
+Holthausen	DE	1a	13	
+Holtland	DE	j	15	
+Holton	US	4o	18	
+Holton le Clay	GB	0	17	
+Holts Summit	US	27	17	
+Holtsee	DE	1x	12	
+Holtsville	US	c	25	
+Holtum	NL	62	12	
+Holtville	US	6	20	
+Holtville	US	2r	18	
+Holtzheim	FR	e	16	
+Holtzwihr	FR	e	12	
+Hōlualoa	US	4x	21	=holualoa
+Holubice	CZ	3p	15	
+Holubivka	UA	6k	27	
+Holubivka	UA	6k	13	
+Holubyne	UA	2s	16	
+Holving	FR	e	11	
+Holwert	NL	8a	13	
+Holyhead	GB	39	23	
+Holyoke	US	1g	29	
+Holyoke	US	4g	16	
+Holyrood	CA	c6	15	
+Holýšov	CZ	9s	18	=holysov
+Holytown	GB	16	19	
+Holytsya	UA	2p	13	=holytsia
+Holytsya	UA	2p	13	
+Holywell	GB	0	22	
+Holywell	GB	39	20	
+Holywell Green	GB	0	17	
+Holywood	GB	7v	23	
+Holzappel	DE	q	11	
+Holzdorf	DE	2b	12	
+Holzen	DE	1a	21	
+Holzgerlingen	DE	8	23	
+Holzgünz	DE	1	12	=holzgunz
+Holzhausen	DE	1a	15	
+Holzhausen an der Haide	DE	q	12	
+Holzheim	DE	1	17	
+Holzheim	DE	1	14	
+Holzkirchen	DE	1	24	
+Holzmaden	DE	8	15	
+Holzminden	DE	j	26	
+Holzweißig	DE	2b	17	=holzweissig
+Holzwickede	DE	1a	25	
+Hom	CN	5j	15	
+Homa Bay	KE	14v	33	
+Homagama	LK	cf	28	
+Homai	NZ	co	24	
+Homalin	MM	jo	13	
+Hombeek	BE	d	18	
+Homberg	DE	1z	24	
+Homberg	DE	1z	21	
+Homberg	DE	1z	24	=homberg efze
+Homberg	DE	1z	21	=homberg ohm
+Hombleux	FR	b	11	
+Homblières	FR	b	13	=homblieres
+Hombourg	BE	g	14	
+Hombourg-Haut	FR	e	22	=hombourg haut
+Hombrechtikon	CH	6p	22	
+Homburg	DE	dj	29	
+Homburg	CH	gm	13	
+Homburg	CH	gm	13	=homburg tg
+Homburg	CH	gm	13	=homburgo
+Home	US	1y	13	
+Home Garden	US	6	14	
+Home Gardens	US	6	23	
+Home Hill	AU	4c	16	
+Homeacre-Lyndora	US	5	20	=homeacre lyndora
+Homécourt	FR	e	20	=homecourt
+Homedale	US	9j	15	
+Homeland	US	6	20	
+Homeland	US	24	17	
+Homeland Park	US	3i	20	
+Humenné	SK	ci	28	=homenau
+Homer	US	bi	19	
+Homer	US	c	17	
+Homer	US	35	17	
+Homer	US	1k	13	
+Homer	US	25	13	
+Homer	US	n	12	
+Homer City	US	5	13	
+Homer Glen	US	n	26	
+Homerville	US	25	16	
+Homestead	US	k	32	
+Homestead	US	5	16	
+Homestead Meadows North	US	9	19	
+Homestead Meadows South	US	9	20	
+Hometown	US	n	18	
+Hometown	US	5	12	
+Homewood	US	2r	27	
+Homewood	US	n	25	
+Hominy	US	3k	17	
+Hommelvik	NO	m1	20	
+Hommersåk	NO	jw	19	=hommersak
+Homnābād	IN	26	29	=homnabad
+Homocea	RO	8z	23	
+Homoíne	MZ	12k	21	=homoine
+Homokmégy	HU	9b	13	=homokmegy
+Homorâciu	RO	5d	14	=homoraciu
+Homorod	RO	c3	16	
+Homorodu de Jos	RO	9t	14	
+Homosassa	US	k	16	
+Homosassa Springs	US	k	24	
+Homun	MX	4t	20	
+Homyen	LA	1da	12	
+Honaker	US	2f	13	
+Honalo	US	4x	15	
+Honaunau-Napoopoo	US	4x	16	=honaunau napoopoo
+Honaz	TR	hp	22	
+Honcharivske	UA	d9	17	
+Honchō	JP	59	27	=honcho
+Honchō	JP	59	19	=honcho
+Honchō	JP	59	19	=honcho
+Honchō	JP	59	18	=honcho
+Honda	CO	dk	28	
+Hondagua	PH	1w	18	
+Hondarribia	ES	94	24	
+Hondelage	DE	j	17	
+Hondo	US	9	23	
+Hondo Valle	DO	1a0	17	
+Hondomachi-hondo	JP	fa	29	=hondomachi hondo
+Hondón de las Nieves	ES	2t	15	=hondon de las nieves
+Hondón de los Frailes	ES	2t	11	=hondon de los frailes
+Hondschoote	FR	b	17	
+Hondschoote	FR	b	17	=hondschote
+Hone	IT	m5	12	
+Honea Path	US	3i	17	
+Hønefoss	NO	v6	24	=honefoss
+Honeoye Falls	US	c	16	
+Honesdale	US	5	19	
+Honey	MX	m	13	
+Honey Brook	US	5	14	
+Honey Grove	US	9	13	
+Honeybourne	GB	0	13	
+Honeyville	US	5i	13	
+Honfleur	FR	12	21	
+Høng	DK	9v	18	=hong
+Hồng Bắc	VN	qv	13	=hong bac
+Hồng Hạ	VN	qv	12	=hong ha
+Hồng Kim	VN	qv	13	=hong kim
+Hồng Lĩnh	VN	hb	28	=hong linh
+Hong Lok Yuen	HK	197	25	
+Hồng Thái	VN	qv	11	=hong thai
+Hồng Thượng	VN	qv	13	=hong thuong
+Hồng Vân	VN	qv	15	=hong van
+Hong’an	CN	i	25	=hongan
+Hongbao	CN	20	26	
+Hongch’ŏn	KR	u3	32	=hongchon
+Hongchuan	CN	20	22	
+Hongchun	CN	i	19	
+Hongfa Centre	CN	4i	22	
+Hongguang Qidui	CN	k7	25	
+Honghe	CN	54	32	
+Honghe	CN	20	23	
+Honghu	CN	i	27	
+Honglu	CN	i	26	
+Hongō	JP	bo	24	=hongo
+Hongō	JP	pp	21	=hongo
+Hongō	JP	dw	16	=hongo
+Hongor	MN	1st	20	
+Hongor	MN	1mz	15	
+Hongqiao	CN	7e	30	
+Hongqiao	CN	76	25	
+Muang Hôngsa	LA	1lm	20	=hongsa
+Hongtang	CN	7c	11	
+Hongtianxin	CN	4i	19	
+Hongtu	CN	i	24	
+Hongū	JP	kg	17	=hongu
+Hongwŏn	KP	113	31	=hongwon
+Hongyang	CN	7c	14	
+Hongzhou	CN	96	26	
+Hönigsberg	AT	5r	14	=honigsberg
+Honiton	GB	0	23	
+Honjō	JP	av	33	=honjo
+Honjō	JP	mf	25	=honjo
+Honkajoki	FI	mk	13	
+Honmachi	JP	59	23	
+Honmura	JP	sd	16	
+Honnāli	IN	26	25	=honnali
+Honnavar	IN	26	25	
+Honningsvåg	NO	wx	16	=honningsvag
+Hönö	SE	6w	19	=hono
+Honoka‘a	US	4x	15	=honoka a
+Honoka‘a	US	4x	15	=honokaa
+Honório Serpa	BR	1v	19	=honorio serpa
+Honrubia	ES	36	13	
+Honselersdijk	NL	6g	21	
+Hoo	GB	0	19	
+Hood River	US	47	22	
+Hoogblokland	NL	6g	11	
+Hooge Mierde	NL	40	12	
+Hooge Zwaluwe	NL	40	12	
+Hoogeloon	NL	40	14	
+Hoogerheide	NL	40	19	
+Hoogeveen	NL	dz	28	
+Hoogezand	NL	cr	26	
+Hoogkarspel	NL	5n	21	
+Hoogkerk	NL	cr	23	
+Hoogland	NL	c2	22	
+Hooglede	BE	d	22	
+Hoogmade	NL	6g	13	
+Hoogstede	DE	j	16	
+Hoogstraten	BE	d	25	
+Hoogvliet	NL	6g	28	
+Hoogwoud	NL	5n	17	
+Hoymille	FR	b	17	=hooimille
+Hook	GB	0	25	
+Hook	GB	0	21	
+Hook Norton	GB	0	14	
+Hooker	US	3k	14	
+Hooks	US	9	16	
+Hooksett	US	5e	18	
+Hool	MX	bk	12	
+Hoole	GB	0	12	
+Hooper	US	5i	21	
+Hooper Bay	US	bi	12	
+Hoopers Creek	US	1i	11	
+Hoopeston	US	n	19	
+Hoopstad	ZA	aa	25	
+Höör	SE	7j	24	=hoor
+Hoorn	NL	5n	31	
+Hoosick Falls	US	c	17	
+Hoover	US	2r	32	
+Hooverson Heights	US	60	16	
+Hopa	TR	11m	26	
+Hopatcong	US	x	24	
+Hopatcong Hills	US	x	24	
+Hope	US	49	23	
+Hope	CA	4d	20	
+Hope	GB	39	18	
+Hope	US	2e	15	
+Hope	US	3f	12	
+Hope Bay	JM	1k6	13	
+Hope Creek	BZ	w8	12	
+Hope Mills	US	1i	24	
+Hope Vale	AU	4c	11	
+Hope Valley	US	fc	13	
+Hope Valley	GB	0	11	
+Hopedale	US	1g	17	
+Hopefield	ZA	6e	21	
+Hopel	NL	62	15	
+Hopelchén	MX	bk	21	=hopelchen
+Hopeman	GB	16	14	
+Hopewell	US	2f	27	
+Hopewell	ZA	6z	23	
+Hopewell	US	x	14	
+Hopewell	US	2z	14	
+Hopferau	DE	1	11	
+Hopfgarten im Brixental	AT	5b	19	
+Höpfingen	DE	8	17	=hopfingen
+Hopin	MM	x4	26	
+Hôpital-Camfrout	FR	s	14	=hopital camfrout
+Hopkins	US	2a	25	
+Hopkins	US	3i	16	
+Hopkins	BZ	w8	14	
+Hopkinsville	US	3g	29	
+Hopkinton	US	fc	21	
+Hopkinton	US	5e	19	
+Hopkinton	US	1g	15	
+Hoppstädten-Weiersbach	DE	q	16	=hoppstadten weiersbach
+Hopton	GB	0	16	
+Hopwood	US	5	15	
+Hoquiam	US	1y	21	
+Khor	RU	gz	23	=hor
+Hora	UA	83	17	
+Horace	US	du	15	
+Horacio Zeballos Gamez	PE	kw	21	
+Horad Zhodzina	BY	9x	32	
+Horadiz	AZ	1a4	21	
+Horam	GB	0	15	
+Horana South	LK	cf	21	
+Horasan	TR	ox	26	
+Horatio	US	49	11	
+Horawala Junction	LK	cf	21	
+Horažďovice	CZ	9s	19	=horazdovice
+Horb	UA	2s	13	
+Horb am Neckar	DE	8	27	
+Horben	DE	8	11	
+Horbourg-Wihr	FR	e	19	=horbourg wihr
+Horbova	UA	3s	16	
+Hörbranz	AT	c7	20	=horbranz
+Horbury	GB	0	22	
+Hörby	SE	7j	22	=horby
+Horcajo de Santiago	ES	36	17	
+Horcasitas	MX	1l	14	
+Horche	ES	36	14	
+Hordain	FR	b	12	
+Hörden	DE	j	12	=horden
+Hörden	DE	j	12	=horden am harz
+Hördt	DE	q	15	=hordt
+Horenka	UA	83	19	
+Horezu	RO	8y	21	
+Horgau	DE	1	15	
+Horgen	CH	6p	27	
+Horgenzell	DE	8	18	
+Hörgertshausen	DE	1	14	=horgertshausen
+Horgeşti	RO	65	19	=horgesti
+Horgues	FR	h	11	
+Horhausen	DE	q	14	
+Höri	CH	6p	11	=hori
+Horia	RO	75	18	
+Horia	RO	8e	15	
+Horia	RO	d5	14	
+Horia	RO	a1	13	
+Hořice	CZ	b3	21	=horice
+Hořice	CZ	b3	21	=horice v podkrkonosi
+Horishni Sherivtsi	UA	3s	16	=horichni cherivtsi
+Horishni Plavni	UA	5h	31	=horichni plavni
+Horicon	US	1q	17	
+Horikoshi	JP	sd	24	
+Horinchovo	UA	2s	16	
+Horion-Hozémont	BE	g	14	=horion hozemont
+Horishni Plavni	UA	5h	31	=horischni plawni
+Horishni Plavni	UA	5h	31	
+Horishni Sherivtsi	UA	3s	16	
+Horitschon	AT	9m	13	
+Horiult	MN	1z7	17	
+Horizon City	US	9	25	
+Horizon Hills	MY	8h	25	
+Horizon West	US	k	24	
+Horizonte	BR	4y	31	
+Horizontina	BR	18	25	
+Horjul	SI	2g2	16	
+Horka	DE	1f	14	
+Horka nad Moravou	CZ	7a	16	
+Horki	BY	iu	28	
+Horleşti	RO	5q	17	=horlesti
+Horley	GB	0	26	
+Hormersdorf	DE	1f	13	
+Hormiguero	MX	80	14	
+Hormigueros	PR	2cf	27	
+Hormoz	IR	am	19	
+Horn	AT	2o	19	
+Horn	CH	gm	15	
+Horn Lake	US	4k	27	
+Horn	CH	gm	15	=horn tg
+Horná Kráľová	SK	7s	14	=horna kralova
+Horná Poruba	SK	a7	17	=horna poruba
+Horná Potôň	SK	8s	15	=horna poton
+Horná Súča	SK	a7	17	=horna suca
+Hornachos	ES	56	17	
+Hornachuelos	ES	y	18	
+Hornaing	FR	b	16	
+Hornbach	DE	q	14	
+Hornbæk	DK	ab	17	=hornbaek
+Hornberg	DE	8	18	
+Hornburg	DE	j	16	
+Hornby	NZ	en	21	
+Hornby Island	CA	4d	11	
+Horncastle	GB	0	20	
+Horndal	SE	iq	12	
+Horndon on the Hill	GB	0	13	
+Horné Orešany	SK	8s	14	=horne oresany
+Horné Saliby	SK	8s	17	=horne saliby
+Horné Srnie	SK	a7	16	=horne srnie
+Horneburg	DE	j	19	
+Hörnefors	SE	ic	15	=hornefors
+Hornell	US	c	21	
+Hornepayne	CA	2g	11	
+Hornhausen	DE	2b	14	
+Horní Bečva	CZ	8k	15	=horni becva
+Horní Benešov	CZ	5x	15	=horni benesov
+Horní Bludovice	CZ	5x	16	=horni bludovice
+Horní Branná	CZ	dt	14	=horni branna
+Horní Bříza	CZ	9s	18	=horni briza
+Horní Cerekev	CZ	cl	14	=horni cerekev
+Horní Čermná	CZ	bd	11	=horni cermna
+Horní Jelení	CZ	bd	14	=horni jeleni
+Horní Jiřetín	CZ	9h	14	=horni jiretin
+Horní Lideč	CZ	8k	12	=horni lidec
+Horní Město	CZ	5x	11	=horni mesto
+Horní Moštěnice	CZ	7a	13	=horni mostenice
+Horní Planá	CZ	8t	14	=horni plana
+Horní Počaply	CZ	3p	12	=horni pocaply
+Horní Slavkov	CZ	gc	19	=horni slavkov
+Horní Sloupnice	CZ	bd	14	=horni sloupnice
+Horní Stropnice	CZ	8t	13	=horni stropnice
+Horní Suchá	CZ	5x	18	=horni sucha
+Horní Těrlicko	CZ	5x	18	=horni terlicko
+Hørning	DK	8q	21	=horning
+Hørning	DK	8q	21	=horning
+Horning	GB	0	11	
+Hornitos	MX	l	12	
+Hornostayivka	UA	7n	21	=hornostaivka
+Hornostaypil	UA	83	11	=hornostajpil
+Hornostayivka	UA	7n	21	
+Hornostaypil	UA	83	11	
+Hornówek	PL	3t	11	=hornowek
+Hornoy-le-Bourg	FR	b	13	=hornoy le bourg
+Hornsby	AU	2j	26	
+Hornsby Bend	US	9	20	
+Hornsea	GB	0	21	
+Hornsey	GB	0	23	
+Hörnsheim	DE	1z	16	=hornsheim
+Hornslet	DK	8q	20	
+Hornstein	AT	9m	16	
+Hornstorf	DE	3n	12	
+Hornsyld	DK	8q	13	
+Hornu	BE	g	21	
+Horný Bar	SK	8s	12	=horny bar
+Horný Vadičov	SK	ai	14	=horny vadicov
+Horoatu Crasnei	RO	bl	17	
+Horoshivtsi	UA	3s	11	=horochivtsi
+Horodenka	UA	9o	23	
+Horodkivka	UA	az	19	
+Horodło	PL	6u	12	=horodlo
+Horodnia	UA	d9	24	
+Horodnic de Jos	RO	5o	15	
+Horodnic de Sus	RO	5o	20	
+Horodniceni	RO	5o	18	
+Horodnye	UA	2p	19	=horodnie
+Horodnye	UA	2p	19	=horodnje
+Horodnye	UA	2p	19	
+Horodnytsia	UA	do	19	
+Horodnytsia	UA	do	19	=horodnyzja
+Horodok	UA	f9	25	
+Horodok	UA	71	25	
+Horodok	UA	do	16	
+Horodok	UA	e3	16	
+Horodok	UA	b8	11	
+Horodyshche	UA	9i	24	=horodychtche
+Horodyshche	UA	9i	24	
+Horodyshche	UA	e3	17	
+Horodyshche	UA	6k	15	
+Horodyshche	UA	6k	14	
+Horokanai	JP	59	13	
+Horokhiv	UA	b8	22	
+Horokhivske	UA	63	11	
+Horom	AM	hu	15	
+Horoměřice	CZ	3p	19	=horomerice
+Horomui	JP	59	21	
+Horonda	UA	2s	18	
+Horonobe	JP	59	15	
+Horoshivtsi	UA	3s	11	
+Horoshova	UA	eb	14	
+Horoušany	CZ	3p	15	=horousany
+Hořovice	CZ	3p	21	=horovice
+Horqueta	PY	1i0	22	
+Ḩorr	IR	9d	22	=horr
+Horrabridge	GB	0	17	
+Horred	SE	6w	12	
+Horrues	BE	g	15	
+Hörsching	AT	4l	15	=horsching
+Hořovice	CZ	3p	21	=horschowitz
+Horse Cave	US	3g	15	
+Horse Pasture	US	2f	15	
+Horse Shoe	US	1i	15	
+Horseheads	US	c	20	
+Horseheads North	US	c	16	
+Hörselgau	DE	2l	12	=horselgau
+Horsens	DK	8q	32	
+Horseshoe Bay	US	9	17	
+Horseshoe Bend	US	49	15	
+Horsford	GB	0	18	
+Horsforth	GB	0	25	
+Horsham	GB	0	30	
+Horsham	AU	4w	25	
+Horsham	US	5	24	
+Horshchyk	UA	do	15	

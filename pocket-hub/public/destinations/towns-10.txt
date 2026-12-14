@@ -1,0 +1,4300 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Gandai	IN	4s	23	
+Gandakha	PK	gr	32	
+Qandala	SO	16t	25	=gandala
+Gandara	PH	3m	18	
+Gander	CA	c6	23	
+Ganderbal	IN	6n	27	
+Ganderkesee	DE	j	27	
+Gandesa	ES	2q	16	
+Gandevi	IN	21	24	
+Gandhigram	IN	hg	24	
+Gandhinagar	IN	w	23	
+Gandhinagar	IN	4	22	
+Gandhīsāgar Colony	IN	1b	20	=gandhisagar colony
+Gandho	MX	1s	15	
+Gandi	NG	13o	24	
+Gandia	ES	2t	32	
+Gandiaye	SN	12l	25	
+Gandia	ES	2t	32	=gandie
+Gandié	CI	10	11	=gandie
+Gandino	IT	2	19	
+Gandipuram	IN	4	20	
+Gandomān	IR	at	20	=gandoman
+Gandomīneh	IR	nz	13	=gandomineh
+Gandorhun	SL	c1	23	
+Gandorhun	SL	c1	23	
+Gandra	PT	5y	20	
+Gandra	PT	b0	12	
+Gandrange	FR	e	15	
+Gandrup	DK	ei	13	
+Gandu	BR	1o	28	
+Gandy	US	k	14	
+Gandzak	AM	fv	17	
+Gandzakar	AM	kd	17	
+Găneasa	RO	ch	19	=ganeasa
+Găneasa	RO	6a	19	=ganeasa
+Ganei Modi'in	PS	2d	15	=ganei modiin
+Ganei Tikva	IL	7u	26	
+Ganeshpur	IN	w	22	
+Găneşti	RO	7q	18	=ganesti
+Gănești	RO	9w	11	=ganesti
+Ganfeng	CN	i	19	
+Gang	PH	5f	17	
+Gang Mills	US	c	18	
+Gangadharpur	IN	4f	21	
+Gangaikondān	IN	4	22	=gangaikondan
+Gangaikondān	IN	4	20	=gangaikondan
+Gangākher	IN	w	30	=gangakher
+Gangāpur	IN	w	27	=gangapur
+Gangāpur	IN	2m	25	=gangapur
+Gangārāmpur	IN	4f	31	=gangarampur
+Gangavalli	IN	4	23	
+Gangbapleu	CI	10	20	
+Gangdong	CN	7e	13	
+Gangelt	DE	1a	23	
+Ganges	CA	4d	20	
+Ganges	FR	h	18	
+Gånghester	SE	6w	15	=ganghester
+Ganghwa-gun	KR	1tk	26	=ganghwa gun
+Gangi	IT	1r	20	
+Gângiova	RO	6x	17	=gangiova
+Gangjia	CN	i	25	
+Gangkofen	DE	1	20	
+Gangloffsömmern	DE	2l	12	=gangloffsommern
+Gangoh	IN	13	31	
+Gangolli	IN	26	24	
+Gangoro	CI	2i	12	
+Gangsha	CN	4i	21	
+Gangshang	CN	5w	30	
+Gangtou	CN	5w	29	
+Ganguvāda	IN	3d	14	=ganguvada
+Ganguvārpatti	IN	4	23	=ganguvarpatti
+Ganguwa	IN	5t	27	
+Gangxia	CN	4i	27	
+Gành Hào	VN	s3	27	=ganh hao
+Ganhiba	CI	10	13	
+Ganj Dundwāra	IN	13	29	=ganj dundwara
+Ganj Murādābād	IN	13	22	=ganj muradabad
+Ganjām	IN	41	23	=ganjam
+Ganjia	CN	20	21	
+Ganjiangtou	CN	20	20	
+Ganki Un	MR	14q	23	
+Gankoro	CI	3c	14	
+Ganlé	CI	10	14	=ganle
+Ganløse	DK	ab	16	=ganlose
+Gaňňaly	TM	f4	17	=gannaly
+Gannan	CN	ac	30	
+Gannaput	ZA	hl	13	
+Gannat	FR	3	20	
+Gannavaram	IN	3d	25	
+Ganné	CI	10	14	=ganne
+Ganning	CN	i	27	
+Ganoufla	CI	1u	16	
+Gánovce	SK	ci	13	=ganovce
+Ganquan	CN	20	22	
+Gansbaai	ZA	6e	24	
+Gansé	CI	3c	15	=ganse
+Gänserndorf	AT	2o	23	=ganserndorf
+Ganshoren	BE	r1	26	
+Ganshui	CN	i	31	
+Gansing	PH	3v	19	
+Ganta	LR	1fb	31	
+Ganta	LR	1fb	24	
+Gantang	CN	7e	32	
+Gantang	CN	7e	26	
+Gantang	CN	7c	16	
+Gantang	CN	7c	16	
+Ganterschwil	CH	br	12	
+Gantiadi	GE	fy	19	
+Gantofta	SE	7j	12	
+Gantt	US	3i	24	
+Ganvié	BJ	zy	25	=ganvie
+Ganwé	CI	3b	13	=ganwe
+Ganxi	CN	i	23	
+Ganyangan	PH	6i	15	
+Ganye	NG	zt	25	
+Ganzda	MX	7	15	
+Gao	BF	v7	27	
+Gao’an	CN	i	30	=gaoan
+Gaofeng	CN	i	25	
+Gaofeng	CN	i	25	
+Gaogou	CN	5w	30	
+Gaogu	CN	i	24	
+Gaoguan	CN	i	20	
+Gaojia	CN	i	29	
+Gaojingzhuang	CN	7f	12	
+Gaolé-Graba	CI	10	13	=gaole graba
+Gaoliang	CN	i	30	
+Gaoliu	CN	54	31	
+Gaoliu	CN	5w	30	
+Gaolou	CN	20	25	
+Gaolou	CN	i	20	
+Gaona	AR	dd	15	
+Gaonan	CN	i	19	
+Gaoniang	CN	96	15	
+Gaoping	CN	i	23	
+Gaoqiao	CN	i	26	
+Gaoqiao	CN	20	20	
+Gaoqiao	CN	7e	13	
+Gaosheng	CN	i	24	
+Gweedore	IE	jp	18	=gaoth dobhair
+Gaotian	CN	i	23	
+Gaoua	BF	1qm	29	
+Gaoual	GN	v5	22	
+Gaougnagbolilié	CI	32	11	=gaougnagbolilie
+Gaoulou	CI	33	24	
+Gaouroubré	CI	33	20	=gaouroubre
+Gaoussoukro	CI	3h	19	
+Gaowu	CN	96	12	
+Gaoxin	CN	4i	22	
+Gaoya	CI	10	12	
+Gaoyan	CN	i	23	
+Gaoyi	CN	7e	11	
+Gaoyou	CN	5w	33	
+Gaozeng	CN	96	13	
+Gaozhuang	CN	7f	16	
+Gaozuo	CN	5w	29	
+Gap	FR	1m	30	
+Gap	US	5	14	
+Gaphatshwe	BW	sg	13	
+Gappal	PH	43	15	
+Gapyeong	KR	l0	30	
+Gar	CN	oo	27	
+Gara	HU	9b	16	
+Gara Hitrino	BG	13j	12	
+Garaaghajli	AZ	1kj	13	
+Garāb	IR	nz	17	=garab
+Garabogaz	TM	id	21	
+Garacharma	IN	145	24	
+Garachico	ES	8f	20	
+Garachico	ES	8f	20	
+Garachiné	PA	1dn	12	=garachine
+Garadag	SO	1wo	22	
+Garadepe	TM	id	22	
+Garafía	ES	8f	14	=garafia
+Gărăgău	RO	6o	11	=garagau
+Garagoa	CO	ak	23	
+Garagum	TM	f4	13	
+Guéret	FR	a	25	=garait
+Garaköl	TM	p6	15	=garakol
+Garal	IN	3x	18	
+Garancières	FR	p	15	=garancieres
+Garango	BF	14f	29	
+Garango	CI	1u	21	
+Garapan	MP	1kh	16	
+Gararu	BR	b6	23	
+Garaşsyzlyk	TM		21	=garassyzlyk
+Garat	FR	a	13	
+Garautha	IN	13	22	
+Garawol	GM	oq	22	
+Garayeri	AZ	1kj	20	
+Garba Tula	KE	1ns	25	
+Garbagna Novarese	IT	15	12	
+Garbagnate	IT	2	12	
+Garbagnate Milanese	IT	2	27	
+Garbagnate Monastero	IT	2	15	
+Garbahaarrey	SO	1ii	27	
+Garbatka-Letnisko	PL	3t	17	=garbatka letnisko
+Gârbești	RO	5q	15	=garbesti
+Garbolovo	RU	7o	17	
+Gârbou	RO	bl	16	=garbou
+Gârbova	RO	90	15	=garbova
+Gârbovi	RO	b4	19	=garbovi
+Garbów	PL	6u	14	=garbow
+Garbsen	DE	j	31	
+Garça	BR	u	29	=garca
+Garça de Cima	CV	1q4	12	=garca de cima
+Gârceni	RO	8j	16	=garceni
+Garches	FR	p	25	
+Garching	DE	1	25	
+Garching an der Alz	DE	1	21	
+Garching	DE	1	25	=garching bei munchen
+Garchitorena	PH	22	19	
+Garchizy	FR	1j	17	
+García	MX	97	34	=garcia
+Garcia Hernandez	PH	23	16	
+Gârcina	RO	75	16	=garcina
+Gârcov	RO	6a	17	=garcov
+Garcz	PL	6f	14	
+Gârda de Sus	RO	90	15	=garda de sus
+Garðabær	IS	ab	23	=gardabaer
+Gardabani	GE	sf	24	
+Gardanne	FR	1m	26	=gardana
+Gârdani	RO	8i	14	=gardani
+Gardanne	FR	1m	26	
+Gardeja	PL	6f	15	
+Gardelegen	DE	2b	23	
+Garden Acres	US	6	22	
+Garden City	US	4o	28	
+Garden City	US	1k	27	
+Garden City	US	c	26	
+Garden City	US	9j	23	
+Garden City	US	3i	22	
+Garden City	US	25	21	
+Garden City	US	27	13	
+Garden City Park	US	c	21	
+Garden City South	US	c	18	
+Garden Home-Whitford	US	47	20	=garden home whitford
+Garden Island	AU	8d	13	
+Garden Ridge	US	9	17	
+Garden View	US	5	15	
+Gardena	US	6	31	
+Gardendale	US	2r	24	
+Gardendale	US	9	13	
+Gardendale	US	9	12	
+Gardere	US	35	22	
+Garderen	NL	50	12	
+Gardiner	US	3f	19	
+Garding	DE	1x	16	
+Gardinovci	RS	4e	13	
+Gardner	US	4o	26	
+Gardner	US	1g	25	
+Gardner	US	n	13	
+Gardnertown	US	c	18	
+Gardnerville	US	cw	19	
+Gardnerville Ranchos	US	cw	23	
+Gardonne	FR	a	13	=gardona
+Gardone Riviera	IT	2	14	
+Gardone Val Trompia	IT	2	22	
+Gardonne	FR	a	13	
+Gárdony	HU	ds	21	=gardony
+Gardouch	FR	h	12	
+Gårdsten	SE	6w	21	=gardsten
+Garður	IS	1g6	13	=gardur
+Gare	FR	p	32	
+Garelochhead	GB	16	15	
+Garennes-sur-Eure	FR	12	14	=garennes sur eure
+Garéoult	FR	1m	19	=gareoult
+Garešnica	HR	y7	18	=garesnica
+Garessio	IT	15	16	
+Garéoult	FR	1m	19	=gareud
+Garfield	US	x	28	
+Garfield	AU	4w	14	
+Garfield	US	9	14	
+Garfield Heights	US	r	27	
+Garforth	GB	0	24	
+Gargaliánoi	GR	8g	20	=gargalianoi
+Gargallo	IT	15	14	
+Garganta la Olla	ES	56	12	
+Gargantillo	MX	1t	11	
+Gargar	AM	h1	13	
+Gargas	FR	1m	16	
+Gargazzone	IT	4v	13	=gargazon
+Gargazzone	IT	4v	13	
+Gargenville	FR	p	20	
+Garges-lès-Gonesse	FR	p	29	=garges les gonesse
+Gargeswari	IN	26	19	
+Gargnano	IT	2	15	
+Gargrave	GB	0	14	
+Gargūr	IR	bj	11	=gargur
+Gargždai	LT	vl	24	=gargzdai
+Garh Maharaja	PK	z	27	
+Garha Brahman	IN	1b	11	
+Garhākota	IN	1b	28	=garhakota
+Garhchiroli	IN	w	30	
+Garhdiwāla	IN	z	21	=garhdiwala
+Garhi	IN	1b	23	
+Garhi	IN	2m	19	
+Garhi Dupatta	PK	q3	21	
+Garhi Harsāru	IN	5t	21	=garhi harsaru
+Garhi Māhān Singh	IN	z	12	=garhi mahan singh
+Garhi Pūkhta	IN	13	23	=garhi pukhta
+Garhiyasin	PK	72	24	
+Garhmuktesar	IN	13	28	
+Garhshankar	IN	z	25	
+Garhwa	IN	3r	29	
+Gari	RU	6h	16	
+Gariāband	IN	4s	23	=gariaband
+Gariadhar	IN	21	28	
+Gharyan	LY	ys	32	=garian
+Gharyan	LY	ys	32	=gariao
+Garibaldi	BR	18	28	
+Garidech	FR	h	11	
+Garidech	FR	h	11	=garideit
+Gariep Dam	ZA	aa	14	
+Gariep Dam	ZA	aa	14	=gariep damm
+Garimellapadu	IN	57	20	
+Garino	IT	15	17	
+Garipçe	TR	go	12	=garipce
+Garko	NG	vd	26	
+Gârla-Mare	RO	ax	19	=garla mare
+Garland	US	5i	15	
+Garland	US	3f	11	
+Garlasco	IT	2	21	
+Garlate	IT	2	16	
+Gârleni	RO	65	14	=garleni
+Gârlenii de Sus	RO	65	14	=garlenii de sus
+Garliava	LT	pr	22	
+Gârliciu	RO	a1	15	=garliciu
+Garlin	FR	a	12	
+Garlstorf	DE	j	11	
+Garm Darreh	IR	at	12	
+Garmdarreh	IR	j4	26	
+Garmen	BG	r0	14	
+Garmisch-Partenkirchen	DE	1	27	=garmisch partenkirchen
+Garmsār	IR	qp	31	=garmsar
+Garnay	FR	1d	11	
+Garner	US	1i	27	
+Garner	US	34	17	
+Garnet	US	6	21	
+Garnett	US	4o	18	
+Garni	AM	g9	21	
+Gârnic	RO	9z	14	=garnic
+Gardeja	PL	6f	15	=garnsee
+Garoafa	RO	8z	19	
+Garobo	CI	1u	17	
+Garons	FR	h	18	
+Garopaba	BR	2n	26	
+Garot	IN	1b	24	
+Garoua	CM	130	32	
+Garoua Boulaï	CM	t4	29	=garoua boulai
+Garphyttan	SE	ng	13	
+Garrā	IN	1b	19	=garra
+Garrafão do Norte	BR	68	27	=garrafao do norte
+Garrafe de Torío	ES	3e	11	=garrafe de torio
+Garrel	DE	j	23	
+Garretson	US	ba	12	
+Garrett	US	2e	20	
+Garrett	US	1y	13	
+Garrett Park	US	24	11	
+Garrettsville	US	r	15	
+Garrison	US	24	21	
+Garrison	US	du	13	
+Garrochales	PR	1mb	12	
+Garrovillas	ES	56	14	
+Garrucha	ES	y	20	
+Garruchos	BR	18	16	
+Garruchos	AR	fn	12	
+Gars	DE	1	17	
+Gars am Kamp	AT	2o	14	
+Garsen	KE	1l1	20	
+Garsington	GB	0	12	
+Gärsnäs	SE	7j	11	=garsnas
+Garstang	GB	0	22	
+Garstedt	DE	j	13	
+Garsten	AT	4l	15	
+Garston	GB	0	26	
+Garston	GB	0	20	
+Garswood	GB	0	20	
+Gartcosh	GB	16	15	
+Gartenstadt	DE	1x	19	
+Gartow	DE	j	13	
+Gärtringen	DE	8	23	=gartringen
+Gartz	DE	3y	15	
+Garū	IR	7k	14	=garu
+Garuhapé	AR	b9	21	=garuhape
+Garūk	IR	am	18	=garuk
+Garupá	AR	b9	27	=garupa
+Garuva	BR	2n	25	
+Garvagh	GB	7v	13	
+Garvăn	RO	d5	13	=garvan
+Garwolin	PL	3t	25	
+Garwood	US	x	18	
+Gary	US	2e	32	
+Gharyan	LY	ys	32	=garyan
+Garyp	NL	8a	13	
+Garyville	US	35	16	
+Garz	DE	3n	14	
+Garzón	CO	i8	28	=garzon
+Gas City	US	2e	20	
+Gasan	PH	3z	15	
+Gąsawa	PL	8o	13	=gasawa
+Gasca	MX	19	14	
+Gaschurn	AT	c7	11	
+GaSekhaolelo	ZA	a6	19	
+Gasht	IR	8n	14	
+Gazi	KE	xb	19	=gasi
+Gasny	FR	12	16	
+Gąsocin	PL	3t	12	=gasocin
+Gaspar	BR	2n	32	
+Gaspar Hernández	DO	17h	20	=gaspar hernandez
+Gasparillo	TT	1dm	22	
+Gaspé	CA	1p	24	=gaspe
+Gasperina	IT	2k	14	
+Gaspoltshofen	AT	4l	12	
+Gasport	US	c	12	
+Haspra	UA	30	22	=gaspra
+Gasselte	NL	dz	13	
+Gasselternijveen	NL	dz	14	
+Gassin	FR	1m	16	
+Gassino Torinese	IT	15	21	
+Gassol	NG	13u	24	
+Gassville	US	49	15	
+Gastão Vidigal	BR	u	17	=gastao vidigal
+Gastello	RU	ht	11	
+Gaston	US	3i	13	
+Gaston	US	1i	11	
+Gastonia	US	1i	33	
+Gastonville	US	5	16	
+Gastoúni	GR	9f	21	=gastouni
+Gasuba	ET	nm	27	
+Gasville-Oisème	FR	1d	12	=gasville oiseme
+Gaszowice	PL	2w	16	
+Kiryat Gat	IL	9e	31	=gat
+Gata	ES	56	14	
+Gata de Gorgos	ES	2t	19	
+Gatāb	IR	64	21	=gatab
+Gătaia	RO	7w	22	=gataia
+Gataivai	WS	2ih	12	
+Gatak	ID	a5	30	
+Gatbo	PH	22	15	
+Gatchina	RU	7o	33	
+Gatchina	RU	7o	33	=gatcina
+Gate City	US	2f	15	
+Gateacre	GB	0	19	
+Gatersleben	DE	2b	16	
+Gates Mills	US	r	15	
+Gates-North Gates	US	c	24	=gates north gates
+Gateshead	GB	0	33	
+Gatesville	US	9	25	
+Gateway	US	k	21	
+Gateway	US	bi	19	
+Gatika	ES	94	13	=gatica
+Gattières	FR	1m	17	=gatieras
+Gatifla	CI	1u	14	
+Gatika	ES	94	13	
+Gatlinburg	US	2z	18	
+Gannat	FR	3	20	=gatnac
+Gato Colorado	AR	bs	13	
+Gatouo I	CI	10	14	
+Gatchina	RU	7o	33	=gatsjina
+Gattaran	PH	43	17	
+Gattendorf	AT	9m	12	
+Gattendorf	DE	1	12	
+Gatteo-Sant'Angelo	IT	1e	19	=gatteo
+Gatteo a Mare	IT	1e	14	
+Gatteo a Mare	IT	1e	14	=gatteo mare
+Gatteo-Sant'Angelo	IT	1e	19	=gatteo santangelo
+Gattico	IT	15	16	
+Gattières	FR	1m	17	=gattieres
+Gattikon	CH	6p	15	
+Gattinara	IT	15	21	
+Gatton	AU	4c	20	
+Gatchina	RU	7o	33	=gattschina
+Gatumba	BI	1mi	25	
+Gatún	PA	od	13	=gatun
+Gatuncillo	PA	od	18	
+Gatundu	KE	ub	21	
+Gau-Algesheim	DE	q	20	=gau algesheim
+Gau-Bickelheim	DE	q	15	=gau bickelheim
+Gau-Bischofsheim	DE	q	14	=gau bischofsheim
+Gau-Odernheim	DE	q	17	=gau odernheim
+Gaúcha do Norte	BR	6l	22	=gaucha do norte
+Gauchy	FR	b	19	
+Gaucín	ES	y	14	=gaucin
+Găujani	RO	93	17	=gaujani
+Gaukönigshofen	DE	1	15	=gaukonigshofen
+Gaupne	NO	el	13	
+Gaur	NP	185	27	
+Gaurain-Ramecroix	BE	g	17	=gaurain ramecroix
+Gaurama	BR	18	19	
+Gaurela	IN	4s	25	
+Gauriaguet	FR	a	11	
+Gauribidanur	IN	26	28	
+Gauripur	IN	3x	26	
+Gaurnadi	BD	q4	29	
+Gautampura	IN	1b	24	
+Gautier	US	4k	25	
+Gauting	DE	1	25	
+Gāv Khāneh	IR	di	17	=gav khaneh
+Gavà	ES	2q	29	=gava
+Gavaloú	GR	9f	11	=gavalou
+Găvănești	RO	78	12	=gavanesti
+Gavar	AM	fv	29	
+Gavaravaram	IN	3d	22	
+Gavarda	ES	2t	12	
+Gavardo-Sopraponte	IT	2	21	=gavardo
+Gavardo-Sopraponte	IT	2	21	=gavardo sopraponte
+Gavarno Rinnovata	IT	2	12	
+Gavarno-Tribulina	IT	2	14	=gavarno tribulina
+Gabarret	FR	a	13	=gavarret
+Gavere	BE	d	23	
+Gavi	IT	15	15	
+Gavia de Rionda	MX	19	13	
+Gavião	PT	rl	19	=gaviao
+Gavião	BR	1o	18	=gaviao
+Gavião Peixoto	BR	u	18	=gaviao peixoto
+Gaviotas Sur (El Cedral)	MX	3w	13	=gaviotas sur el cedral
+Gavirate	IT	2	22	
+Gāvmīshābād	IR	9d	19	=gavmishabad
+Gāvmīshābād-e Sharqī	IR	9d	16	=gavmishabad e sharqi
+Gavoi	IT	37	16	
+Gavojdia	RO	7w	17	
+Gavray	FR	12	13	
+Gavrilov Posad	RU	gy	20	
+Gavrilov-Yam	RU	j1	25	=gavrilov yam
+Gavrilovka Vtoraya	RU	jz	16	
+Gawān	IN	13	21	=gawan
+Gawanē	ET	11h	23	=gawane
+Gaweinstal	AT	2o	13	
+Gäwers	TM	f4	17	=gawers
+Gawler	AU	7y	26	
+Gaworzyce	PL	4j	13	
+Gay	RU	f2	29	
+Gay	AM	9y	17	
+Gaya	NE	17d	32	
+Gaya	NG	10k	27	
+Gayaman	PH	2y	17	
+Gayduk	RU	3q	20	
+Gayéri	BF	128	25	=gayeri
+Gayle	JM	18v	17	
+Gaylord	US	1k	18	
+Gaylord	US	2a	16	
+Gayndah	AU	4c	14	
+Gayny	RU	a3	18	
+Gaz-e Borkhar	IR	5u	26	=gaz e borkhar
+Gaz-e Gharbī	IR	cq	14	=gaz e gharbi
+Gazahio	CI	32	19	
+Gazakh	AZ	250	29	
+Gazaoua	NE	12u	25	
+Găzărie	RO	65	11	=gazarie
+Gazaville	CI	32	13	
+Gazéhio	CI	1u	17	=gazehio
+Gazeran	FR	p	12	
+Gázi	GR	d0	23	=gazi
+Gazi	KE	xb	19	
+Gazi	TR	c8	12	
+Gazibouo	CI	1u	18	
+Gaziler	TR	7h	17	
+Gazimurskiy Zavod	RU	bv	15	
+Gazipaşa	TR	7h	26	=gazipasa
+Gazli	UZ	ya	21	
+Gazojak	TM	ny	26	
+Gazoldo degli Ippoliti	IT	2	16	
+Gazzada Schianno	IT	2	18	
+Gazzaniga	IT	2	17	
+Gazzo	IT	o	12	
+Gazzolo-Volpino	IT	o	13	=gazzolo volpino
+Gbabam	CI	33	25	
+Gbablasso	CI	10	18	
+Gbabo	CI	1u	22	
+Gbadjié	CI	32	14	=gbadjie
+Gbadrou	CI	10	12	
+Gbalagoua	CI	1u	12	
+Gbalébouo	CI	33	20	=gbalebouo
+Gbaléguhé	CI	33	13	=gbaleguhe
+Gbalekro	CI	31	14	
+Gbaleu	CI	10	13	
+Gbaléville	CI	33	17	=gbaleville
+Gbaléyo	CI	33	15	=gbaleyo
+Gbalo	CI	2c	14	
+Gbalo	CI	3b	11	
+Gbambalanyougokaha	CI	2c	15	
+Gbambélédougou	CI	2x	13	=gbambeledougou
+Gbamga	CI	2c	12	
+Gbampleu	CI	10	11	
+Gban Houyé	CI	10	14	=gban houye
+Gbangbégouiné	CI	10	16	=gbangbegouine
+Gbangbégouiné	CI	10	12	=gbangbegouine
+Gbangbossou	CI	2i	18	
+Gbango	CI	3c	12	
+Gbanhan Ngatakro	CI	2i	11	
+Gbanhan Yaokro	CI	2i	15	
+Gbanleu	CI	10	16	
+Gbanvyélou	CI	3b	14	=gbanvyelou
+Gbapleu	CI	10	27	
+Gbapolkaha	CI	2c	12	
+Gbarou	CI	33	12	
+Gbata	CI	10	12	
+Gbatina	CI	33	17	
+Gbatongouen	CI	10	13	
+Gbatosso	CI	3b	16	
+Gbawe	GH	u5	32	
+Gbazoa	CI	33	18	
+Gbédéguéla	CI	3b	14	=gbedeguela
+Gbédjénou	CI	31	16	=gbedjenou
+Gbéhigbly	CI	1u	20	=gbehigbly
+Gbelany	SK	ai	13	
+Gbelce	SK	7s	14	
+Gbéléban	CI	95	16	=gbeleban
+Gbélibli	CI	1u	14	=gbelibli
+Gbèlo	CI	3b	13	=gbelo
+Gbely	SK	8s	19	
+Gbémazo	CI	3b	14	=gbemazo
+Gbéné	CI	10	11	=gbene
+Gbérékoro-Noumousso	CI	2x	12	=gberekoro noumousso
+Gberia Fotombu	SL	f1	16	
+Gbéssé	CI	31	15	=gbesse
+Gbéta	CI	10	12	=gbeta
+Gbétitapéa	CI	1u	12	=gbetitapea
+Gbétogo	CI	3b	23	=gbetogo
+Gbétontigouiné	CI	10	12	=gbetontigouine
+Gbeugréhoa	CI	32	19	=gbeugrehoa
+Gbewebu	SL	c1	18	
+Gbeya	CI	95	21	
+Gbézio	CI	10	12	=gbezio
+Gbigbikou	CI	32	14	
+Gbihana	CI	3b	13	
+Gbily	CI	33	19	
+Gbimanan	CI	3b	19	
+Gbinzo	CI	2c	17	
+Gbisso	CI	33	16	
+Gblaleu	CI	10	14	
+Gblépleu	CI	10	15	=gblepleu
+Gblétia	CI	33	23	=gbletia
+Gbliglo	CI	33	23	
+Gblonlé	CI	10	12	=gblonle
+Gbobléko	CI	32	11	=gbobleko
+Gbodonon	CI	2c	15	
+Gbogbo	CI	33	15	
+Gboguhé	CI	1u	18	=gboguhe
+Gbokora	CI	1u	13	
+Gbolouville	CI	31	24	
+Gboly	CI	2x	12	
+Gbombélo I	CI	10	18	=gbombelo i
+Gboménéda	CI	32	11	=gbomeneda
+Gbominaso	CI	3b	17	
+Gbon	CI	2c	23	
+Gbon Houyé	CI	10	12	=gbon houye
+Gbondougou	CI	2c	16	
+Gbonkaha	CI	95	19	
+Gbonné	CI	10	18	=gbonne
+Gbonniellé	CI	3b	12	=gbonnielle
+Gbonou	CI	2i	16	
+Gbouagleu	CI	10	14	
+Gbougbo	CI	31	16	
+Gbouiso	CI	95	11	
+Gbrakro	CI	2i	18	
+Gdov	RU	la	19	
+Gdów	PL	28	18	=gdow
+Gdyel	DZ	z2	28	
+Geaca	RO	9g	15	
+Geamăna	RO	66	12	=geamana
+Gearhart	US	47	13	
+Geary	US	3k	12	
+Géaso	CI	3b	16	=geaso
+Gebeit	SD	rn	22	
+Gebenstorf	CH	89	18	
+Gebesee	DE	2l	15	
+Gebhardshain	DE	q	14	
+Gebiley	SO	1ll	32	
+Gebog	ID	a5	29	
+Gebre Guracha	ET	an	29	
+Gebsattel	DE	1	14	
+Guebwiller	FR	e	23	=gebweiler
+Geča	SK	fh	14	=geca
+Gecheng	CN	i	28	
+Gechingen	DE	8	18	
+Geçitli	TR	c8	15	=gecitli
+Gedangan	ID	b2	32	
+Gedangsa	MY	9l	20	
+Geddington	GB	0	13	
+Gedeb	ET	on	26	
+Gedera	IL	7u	27	
+Gedern	DE	1z	21	
+Gedik	TR	7h	13	
+Gedinne	BE	g	18	
+Gediz	TR	ud	28	
+Gedling	GB	0	20	
+Gedney Hill	GB	0	11	
+Gēdo	ET	an	26	=gedo
+Gedved	DK	8q	15	
+Gedzhukh	RU	6c	20	
+Geel	BE	d	28	
+Geer	BE	g	16	
+Geertruidenberg	NL	40	26	
+Geest-Gérompont-Petit-Rosière	BE	g	13	=geest gerompont petit rosiere
+Geeste	DE	j	23	
+Geesthacht	DE	1x	27	
+Geetbets	BE	d	19	
+Geeveston	AU	fx	12	
+Gefell	DE	2l	15	
+Geffen	NL	40	17	
+Gefrees	DE	1	19	
+Géfyra	GR	3o	16	=gefyra
+Géfyra	GR	8g	12	=gefyra
+Gegë	AL	ie	13	=gege
+Gégény	HU	a4	15	=gegeny
+Geghakert	AM	9y	16	
+Geghamasar	AM	fv	11	
+Geghamavan	AM	fv	14	
+Geghanist	AM	ao	17	
+Geghanist	AM	hu	12	
+Gegharkunik	AM	fv	14	
+Geghashen	AM	g9	18	
+Geghhovit	AM	fv	20	
+Gehrde	DE	j	15	
+Gehrden	DE	j	24	
+Gehrden	DE	j	24	=gehrden bei hannover
+Gehren	DE	2l	17	
+Geidam	NG	uy	30	
+Geiersthal	DE	1	15	
+Geilenkirchen	DE	1a	27	
+Geilo	NO	v6	15	
+Geinsheim	DE	1z	18	
+Geiro	TZ	p8	29	
+Geisa	DE	2l	17	
+Geiselbach	DE	1	15	
+Geiselhöring	DE	1	20	=geiselhoring
+Geiselwind	DE	1	15	
+Geisenfeld	DE	1	22	
+Geisenhausen	DE	1	20	
+Geisenheim	DE	1z	23	
+Geising	DE	1f	17	
+Geisingen	DE	8	20	
+Geisleden	DE	2l	12	
+Geislingen	DE	8	20	
+Geislingen an der Steige	DE	8	27	
+Geismar	DE	2l	12	
+Geispolsheim	FR	e	21	
+Geistown	US	5	15	
+Chevremont	NL	62	16	=geitberg
+Geitelde	DE	j	12	
+Geithain	DE	1f	20	
+Gekhi	RU	b1	22	
+Gela	IT	1r	32	
+Gelan	CN	i	30	
+Gelang Patah	MY	8h	31	
+Gelbensande	DE	3n	14	
+Gelbressée	BE	g	11	=gelbressee
+Jodoigne	BE	g	23	=geldenaken
+Geldermalsen	NL	50	27	
+Geldern	DE	1a	28	
+Geldersheim	DE	1	16	
+Geldrop	NL	40	27	
+Geleen	NL	62	28	
+Gelemso	ET	an	28	
+Gelenau	DE	1f	19	
+Gelendost	TR	vf	21	
+Gelendzhik	RU	3q	30	=gelendschik
+Gelendzhik	RU	3q	30	
+Gelendzhik	RU	3q	30	=gelendzik
+Geylegphug	BT	266	22	=gelephu
+Geleyerd	IR	64	12	
+Gelgaudiškis	LT	189	14	=gelgaudiskis
+Geli	RU	6c	16	
+Gelibolu	TR	m7	27	
+Gelida	ES	2q	19	
+Gelinden	BE	d	13	
+Gelinkaya	TR	bq	20	
+Gjellerup	DK	8q	23	=gellerup
+Gelles	FR	3	11	
+Gelligaer	GB	39	25	
+Gellik	BE	d	16	
+Gello	IT	29	14	
+Gelnhausen	DE	1z	26	
+Gelnica	SK	fh	20	
+Gelorup	AU	8d	15	
+Gelos	FR	a	17	
+Geldern	DE	1a	28	=gelre
+Gelrode	BE	d	14	
+Jelsa	HR	ck	15	=gelsa
+Gelsa	ES	82	12	
+Gelsted	DK	85	13	
+Geltendorf	DE	1	19	
+Gelterkinden	CH	gs	19	
+Gelting	DE	1x	14	
+Gelu	RO	7w	13	
+Gelung Pepuyu	MY	bg	15	
+Geluveld	BE	d	13	
+Geluwe	BE	d	20	
+Gelves	ES	y	21	
+Gemas	MY	k6	27	
+Gémenos	FR	1m	19	=gemas
+Gembloux	BE	g	26	=gembloers
+Gembloux	BE	g	26	
+Gembu	NG	13u	25	
+Gemeinde Friedland	DE	j	22	
+Gemencheh	MY	k6	23	
+Gemenea Brătulești	RO	5s	12	=gemenea bratulesti
+Gemenele	RO	df	15	
+Gemeni	RO	ax	13	
+Gémenos	FR	1m	19	=gemenos
+Gemerek	TR	rp	26	
+Gemerská Hôrka	SK	fh	12	=gemerska horka
+Gemerská Poloma	SK	fh	14	=gemerska poloma
+Gemert	NL	40	24	
+Gemini	IT	2u	14	
+Geminiano	BR	48	19	
+Gemla	SE	pt	13	
+Gemlik	TR	gv	32	
+Gemmenich	BE	g	16	
+Gemmingen	DE	8	19	
+Gemmrigheim	DE	8	18	
+Gemona	IT	53	23	
+Gemonde	NL	40	13	
+Gemonio	IT	2	16	
+Gémozac	FR	a	15	=gemozac
+Gemsbokspruit	ZA	4m	21	
+Gemunde	PT	5y	19	
+Gemünden	DE	q	12	=gemunden
+Gemünden am Main	DE	1	23	=gemunden am main
+Gemünden an der Wohra	DE	1z	18	=gemunden an der wohra
+Genadendal	ZA	6e	20	
+Genappe	BE	g	24	
+Genaro Codina	MX	55	14	
+Genaro Estrada	MX	45	17	
+Genarp	SE	7j	16	
+Genas	FR	3	23	
+Genay	FR	3	18	
+Genazzano	IT	2h	18	
+Genç	TR	v4	27	=genc
+Gencsapáti	HU	rv	16	=gencsapati
+Genderen	NL	40	14	
+Genderkingen	DE	1	12	
+Gendringen	NL	50	17	
+Gendt	NL	50	19	
+Genech	FR	b	16	
+Génelard	FR	1j	13	=genelard
+Genemuiden	NL	d2	22	
+Générac	FR	h	17	=generac
+General Acha	AR	hz	25	
+General Alatriste (San Joaquín)	MX	l	11	=general alatriste san joaquin
+General Alvear	AR	hq	29	
+General Alvear	AR	58	23	
+General Alvear	AR	b9	13	
+General Andrés Figueroa	MX	1t	15	=general andres figueroa
+General Ángel Flores (La Palma)	MX	45	22	=general angel flores la palma
+General Artigas	PY	p0	18	
+General Baldissera	AR	5g	15	
+General Belgrano	AR	58	26	
+General Bravo	MX	97	19	
+General Cabrera	AR	5g	22	
+General Calixto Contreras	MX	73	15	
+General Câmara	BR	18	21	=general camara
+General Campos	AR	cp	16	
+General Carneiro	BR	1v	23	
+General Carneiro	BR	6l	20	
+General Cepeda	MX	80	19	
+General Conesa	AR	he	21	
+General Conesa	AR	58	16	
+General Daniel Cerri	AR	58	21	
+General Elizardo Aquino	PY	ze	16	
+General Emilio Aguinaldo	PH	1w	26	
+General Enrique Estrada	MX	55	18	
+General Enrique Godoy	AR	he	17	
+General Enrique Martínez	UY	15u	13	=general enrique martinez
+General Eugenio A. Garay	PY	1dc	15	=general eugenio a garay
+General Felipe Ángeles (Los Ángeles)	MX	1s	17	=general felipe angeles los angeles
+General Fernández Oro	AR	he	24	=general fernandez oro
+General Francisco Villa	MX	1c	12	
+General Galarza	AR	cp	18	
+General Güemes	AR	dd	29	=general guemes
+General Guido	AR	58	14	
+General Higinio Morínigo	PY	19u	13	=general higinio morinigo
+General Ignacio Zaragoza	MX	9a	13	
+General José de San Martín	AR	e6	29	=general jose de san martin
+General José Eduvigis Díaz	PY	1vh	12	=general jose eduvigis diaz
+General José María Delgado	PY	p0	13	=general jose maria delgado
+Poblado C-11 José María Morelos y Pavón	MX	3w	15	=general jose maria morelos y pavon
+General Juan José Baz (San José del Corral)	MX	l	12	=general juan jose baz san jose del corral
+General Juan José Ríos	MX	55	12	=general juan jose rios
+General Juan Madariaga	AR	58	27	
+General La Madrid	AR	58	23	
+General Lauro G. Caloca (El Rascón)	MX	55	12	=general lauro g caloca el rascon
+General Lavalle	AR	58	16	
+General Lázaro Cárdenas	MX	4n	18	=general lazaro cardenas
+General Lázaro Cárdenas	MX	73	14	=general lazaro cardenas
+General Lázaro Cárdenas (El Colorado)	MX	4n	18	=general lazaro cardenas el colorado
+General Levalle	AR	5g	19	
+General Luis Felipe Domínguez Suárez	MX	3w	11	=general luis felipe dominguez suarez
+General Luna	PH	1w	22	
+General Luna	PH	1n	16	
+General MacArthur	PH	3m	18	
+General Mamerto Natividad	PH	1n	25	
+General Manuel J. Campos	AR	hz	11	=general manuel j campos
+General Maynard	BR	b6	16	
+General Miguel Alemán	MX	l	24	=general miguel aleman
+General Mosconi	AR	dd	25	
+General Mosconi	AR	q8	13	
+General Nakar	PH	1w	17	
+General Pacheco	AR	58	29	
+General Pánfilo Natera	MX	55	19	=general panfilo natera
+General Pascual Fentes	MX	11	11	
+General Pedro María Anaya	MX	1s	13	=general pedro maria anaya
+General Pedro María Anaya	MX	1s	13	=general pedro maria apaya
+General Pico	AR	hz	32	
+General Pinedo	AR	e6	25	
+General Pizarro	AR	dd	18	
+General Ramírez	AR	cp	21	=general ramirez
+General Roca	AR	he	32	
+General Roca	AR	5g	16	
+General Salgado	BR	u	22	
+General Salipada K. Pendatun	PH	5f	27	=general salipada k pendatun
+General Sampaio	BR	4y	20	
+General San Martín	AR	hz	16	=general san martin
+General Simón Bolívar	MX	73	13	=general simon bolivar
+Ciudad General Terán	MX	97	21	=general teran
+General Tinio	PH	1n	28	
+General Toshevo	BG	19y	22	=general tochevo
+General Toshevo	BG	19y	22	
+General Treviño	MX	97	12	=general trevino
+General Trias	PH	1w	33	
+General Vedia	AR	e6	17	
+Playas	EC	nu	27	=general villamil
+General Villegas	AR	58	27	
+General Zaragoza	MX	97	15	
+General Zuazua	MX	97	23	
+Generalenbuurt	NL	40	19	
+Genesee	US	4g	17	
+Geneseo	US	c	22	
+Geneseo	US	n	20	
+Geneston	FR	t	15	
+Genet	ET	an	30	
+Geneva	US	n	27	
+Geneva	US	c	23	
+Geneva	US	r	20	
+Geneva	US	r	20	
+Geneva	US	2r	19	
+Geneva	US	k	16	
+Geneva	US	7r	16	
+Geneva	US	1y	15	
+Geneva	US	2e	12	
+Geneva	US	2e	12	
+Geneva-on-the-Lake	US	r	12	=geneva on the lake
+Gengenbach	DE	8	23	
+Gyöngyös	HU	eg	29	=gengess
+Gengqing	CN	be	32	
+Genhe	CN	hx	32	
+Genillé	FR	1d	13	=genille
+Genio Civile	IT	2h	18	
+Génissac	FR	a	13	=genissac
+Genisséa	GR	c4	14	=genissea
+Génissieux	FR	3	14	=genissieux
+Genivolta	IT	2	11	
+Genk	BE	d	31	
+Genlis	FR	1j	19	
+Genly	BE	g	11	
+Gennadi	GR	i3	12	
+Gennep	NL	62	24	
+Gennes	FR	t	15	
+Gennevilliers	FR	p	29	
+Genoa	US	n	19	
+Genoa	US	r	15	
+Genoa	US	r	15	
+Genoa City	US	1q	16	
+Genoenhuis	NL	40	17	
+Genola	IT	15	15	
+Genola	US	5i	13	
+Genolier	CH	b7	13	
+Génova	CO	zc	20	=genova
+Génova	GT	ni	18	=genova
+Génova	CO	cv	13	=genova
+Genovés	ES	2t	16	=genoves
+Gensac-la-Pallue	FR	a	13	=gensac la pallue
+Gensingen	DE	q	17	
+Gentbrugge	BE	d	24	
+Genteng	ID	b2	32	
+Genthin	DE	2b	23	
+Gentil	BR	18	14	
+Gentilly	FR	p	24	
+Gentilly	CA	1p	13	
+Gentio do Ouro	BR	1o	23	
+Gentry	US	49	17	
+Genval	BE	g	21	
+Genzano di Lucania	IT	8u	19	
+Genzano di Roma	IT	2h	25	
+Geoagiu	RO	bx	20	
+George	US	34	11	
+George Enescu	RO	7l	18	
+George Town	BS	2b0	25	
+George Town	AU	fx	18	
+George West	US	9	17	
+Georgenberg	AT	8c	14	
+Georgenberg	DE	1	13	
+Georgensgmünd	DE	1	20	=georgensgmund
+Georgenthal	DE	2l	21	
+Georgetown	US	9	32	
+Georgetown	CA	2g	29	
+Georgetown	US	3g	29	
+Georgetown	US	25	23	
+Georgetown	US	3i	23	
+Georgetown	SH	28b	23	
+Georgetown	US	et	21	
+Georgetown	US	r	19	
+Georgetown	US	2e	18	
+Georgetown	US	2e	18	
+Georgetown	US	n	17	
+Georgetown	US	n	17	
+Georgetown	US	2e	17	
+Georgetown	VC	1dj	17	
+Georgetown	US	6	15	
+Georgetown	US	4z	14	
+Georgetown	US	5	13	
+Georgetown	US	4g	12	
+Georgetown	US	5	11	
+Georgia Avenue / Walter Reed	US	ev	21	=georgia avenue walter reed
+Georgiana	US	2r	13	
+Georgiyevka	RU	cx	17	
+Georgiyevsk	RU	7i	31	
+Georgiyevskaya	RU	7i	19	
+Georgiyevskoye	RU	lu	16	
+Georgsdorf	DE	j	12	
+Georgsmarienhütte	DE	j	27	=georgsmarienhutte
+Geovillas Laureles del Campanario	MX	1t	14	
+Gepiu	RO	6q	12	
+Ger	FR	a	14	
+Geraardsbergen	BE	d	27	
+Geraberg	DE	2l	16	
+Gerabronn	DE	8	18	
+Gerace	IT	2k	11	
+Gerach	DE	1	11	
+Geraci Siculo	IT	1r	14	
+Gerakaroú	GR	3o	11	=gerakarou
+Gérakas	GR	6j	27	=gerakas
+Geráki	GR	8g	12	=geraki
+Gerald	US	27	12	
+Geraldine	NZ	en	15	
+Geraldton	AU	8d	29	
+Geraldton	CA	2g	14	
+Gerali	TR	hp	12	
+Gerano	IT	2h	11	
+Gérardmer	FR	e	22	=gerardmer
+Jarash	JO	17r	31	=gerasa
+Gerasdorf bei Wien	AT	2o	22	
+Gerāsh	IR	5l	29	=gerash
+Gerber	US	6	11	
+Gerbéviller	FR	e	13	=gerbeviller
+Gerbido	IT	15	15	
+Gerbole	IT	15	19	
+Gerbole-Zucche	IT	15	16	=gerbole zucche
+Gerbrunn	DE	1	20	
+Gerbstedt	DE	2b	16	
+Gercebahşiş	TR	c5	12	=gercebahsis
+Gercüş	TR	mq	22	=gercus
+Gerdau	DE	j	13	
+Zheleznodorozhnyy	RU	jj	16	=gerdauen
+Gerde	FR	h	12	
+Gerdevān	IR	ae	12	=gerdevan
+Gerdibi	TR	c8	12	
+Gerdū	IR	am	14	=gerdu
+Gerede	TR	102	28	
+Gerena	ES	y	19	
+Gerenkova	TR	a9	14	
+Gerenzago	IT	2	12	
+Gerenzano	IT	2	22	
+Gereshk	AF	1e4	30	
+Geretsried	DE	1	26	
+Gereykhanovskoye	RU	6c	17	
+Gerga	RU	6c	17	
+Gérgal	ES	y	11	=gergal
+Gergebil’	RU	6c	19	=gergebil
+Gergei	IT	37	12	
+Gerger	TR	j2	17	
+Gérgeri	GR	d0	12	=gergeri
+Gergy	FR	1j	15	
+Gerhardshofen	DE	1	15	
+Géri	CY	ll	22	=geri
+Gerī Dowjī	IR	cq	16	=geri dowji
+Jericho	PS	2d	29	=gerico
+Gerik	MY	bg	27	
+Gerimari Chapori	IN	3x	22	
+Gerindote	ES	36	15	
+Gering	US	7r	22	
+Geringswalde	DE	1f	19	
+Geriş	TR	16u	12	=geris
+Gerisek	MY	8h	28	
+Gerlachov	SK	ci	11	
+Gerlafingen	CH	gl	19	
+Gerlingen	DE	8	25	
+Germania	AR	58	13	
+Germantown	US	24	32	
+Germantown	US	2z	29	
+Germantown	US	1q	25	
+Germantown	US	r	19	
+Germantown	US	n	12	
+Germantown Hills	US	n	17	
+Germasógeia	CY	vq	25	=germasogeia
+Germenchik	RU	ea	18	
+Germenchuk	RU	b1	22	
+Germencik	TR	a9	24	
+Germering	DE	1	29	
+Germersheim	DE	q	26	
+Germī	IR	h8	28	=germi
+Germignaga	IT	2	17	
+Gernika-Lumo	ES	94	24	=gernika lumo
+Gernrode	DE	2b	18	
+Gernrode	DE	2l	13	
+Gernrode	DE	2b	18	=gernrode am harz
+Gernsbach	DE	8	24	
+Gernsheim	DE	1z	22	
+Gero	JP	gx	29	
+Geroldsgrün	DE	1	17	=geroldsgrun
+Geroldshausen	DE	1	12	
+Geroldswil	CH	6p	17	
+Gerolfingen	DE	1	11	
+Gerolsbach	DE	1	17	
+Gerolsheim	DE	q	13	
+Gerolstein	DE	q	21	
+Gerolzhofen	DE	1	20	
+Geromina	IT	2	14	
+Gerona	PH	1n	29	
+Geronimo	US	3k	12	
+Geronimo	US	9	11	
+Geroskipou	CY	z4	21	
+Gerpegezh	RU	ea	12	
+Gerrards Cross	GB	0	25	
+Gersau	CH	lz	14	
+Gersdorf	DE	1f	18	
+Gersdorf	DE	1f	12	
+Gersfeld	DE	1z	20	
+Gersheim	DE	dj	20	
+Gersten	DE	j	12	
+Gerstetten	DE	8	23	
+Gerstheim	FR	e	16	
+Gersthofen	DE	1	25	
+Gerstungen	DE	2l	17	
+Gerswalde	DE	3y	14	
+Gervais	US	47	16	
+Gerwen	NL	40	14	
+Gerwisch	DE	2b	16	
+Gerzat	FR	3	22	=gerzac
+Gerzat	FR	3	22	
+Gerze	TR	1c3	24	
+Gerzeh	IR	am	12	
+Gerzel’-Aul	RU	b1	17	=gerzel aul
+Gerzen	DE	1	14	
+Gescher	DE	1a	25	
+Geschwenda	DE	2l	15	
+Gesees	DE	1	12	
+Geseke	DE	1a	25	
+Gesher HaZiv	IL	6b	13	
+Geslau	DE	1	13	
+Geso Bondoso	CI	3b	11	
+Gespunsart	FR	e	12	
+Gessate	IT	2	21	
+Gessertshausen	DE	1	18	
+Gessopalena	IT	61	11	
+Gesté	FR	t	15	=geste
+Gestel	FR	s	15	
+Gestratz	DE	1	12	
+Gesturi	IT	37	12	
+Gesualdo	IT	17	14	
+Gesves	BE	g	20	
+Gesztely	HU	9c	16	
+Jetafe	PH	23	28	=getafe
+Getahovit	AM	kd	15	
+Getap	AM	uu	15	
+Getapnya	AM	ao	13	
+Getaria	ES	94	15	
+Guéthary	FR	a	13	=getaria
+Getashen	AM	9y	15	
+Getazat	AM	ao	15	
+Gétigné	FR	t	17	=getigne
+Getinge	SE	j7	14	
+Gettorf	DE	1x	20	
+Gettysburg	US	5	22	
+Gettysburg	US	ba	13	
+Getulina	BR	u	22	
+Getulio	PH	1h	14	
+Getúlio Vargas	BR	18	24	=getulio vargas
+Getxo	ES	94	32	
+Geudertheim	FR	e	15	
+Geuensee	CH	db	15	
+Geusa	DE	2b	13	
+Geva Binyamin	PS	2d	19	
+Geva‘ Karmel	IL	g1	12	=geva karmel
+Gevaş	TR	zn	24	=gevas
+Gevelsberg	DE	1a	28	
+Gévezé	FR	s	17	=geveze
+Gevgelija	MK	215	29	
+Gevninge	DK	9v	13	
+Gevrai	IN	w	28	
+Gevrey-Chambertin	FR	1j	17	=gevrey chambertin
+Gex	FR	3	22	
+Geyen	DE	1a	15	
+Geyer	DE	1f	18	
+Geyikli	TR	m7	16	
+Geylegphug	BT	266	22	
+Geysdorp	ZA	e2	13	
+Geytepe	AZ	21n	23	
+Geyve	TR	w4	26	
+Gèzra	CI	1u	12	=gezra
+Gfangen	AT	9m	19	
+Gföhl	AT	2o	15	=gfohl
+Ghadames	LY	15i	23	
+Ghajar	IL	6b	16	=ghadschar
+Ghafsaï	MA	da	20	=ghafsai
+Ghagga	IN	z	22	
+Ghāghrā	IN	3r	21	=ghaghra
+Ghajar	IL	6b	16	
+Ghana Town	GM	er	13	
+Ghanaula	IN	z	19	
+Ghanaur	IN	z	20	
+Ghanpur	IN	57	23	
+Ghansor	IN	1b	20	
+Ghantapada	IN	41	24	
+Ghanteshvar	IN	21	19	
+Ghanzi	BW	1n8	29	
+Gharaunda	IN	5t	28	
+Gharavŭtí	TJ	ko	21	=gharavuti
+Ghardimaou	TN	17q	25	
+Gharghoda	IN	4s	22	
+Gharo	PK	72	25	
+Gharonda Neemka Bangar	IN	87	28	
+Gharqābād	IR	di	19	=gharqabad
+Gharroli	IN	87	33	
+Gharyan	LY	ys	32	
+Ghaşam	SY	r4	17	=ghasam
+Ghat	LY	1t8	28	
+Ghātāl	IN	4f	30	=ghatal
+Ghatal Mahaniawas	IN	5t	20	
+Ghātampur	IN	13	29	=ghatampur
+Ghātanji	IN	w	26	=ghatanji
+Ghatkesar	IN	57	25	
+Ghātsīla	IN	3r	29	=ghatsila
+Ghaura	IN	1b	23	
+Ghauspur	PK	72	27	
+Ghayl Bā Wazīr	YE	1jn	27	=ghayl ba wazir
+Ghazaouet	DZ	wb	27	
+Ghazieh	LB	193	30	
+Ghāzīpur	IN	3a	23	=ghazipur
+Ghazieh	LB	193	30	=ghaziyeh
+Gheaba	RO	5d	16	
+Gheboaia	RO	5s	15	
+Gheboieni	RO	5s	13	
+Ghedi	IT	2	24	
+Ghegbessou	CI	2i	12	
+Gheja	RO	7q	13	
+Ghelari	RO	bx	14	
+Geldern	DE	1a	28	=gheldria
+Gelemso	ET	an	28	=ghelemso
+Ghelinţa	RO	es	19	=ghelinta
+Ghemme	IT	15	17	
+Gheora	IN	87	20	
+Gheorghe Doja	RO	7q	16	
+Gheorghe Doja	RO	b4	16	
+Gheorghe Doja	RO	65	11	
+Gheorghe Lazăr	RO	b4	16	=gheorghe lazar
+Gheorgheni	RO	al	26	
+Gheorghieni	RO	9g	12	
+Gherăeşti	RO	75	21	=gheraesti
+Gherăseni	RO	78	18	=gheraseni
+Ghergheasa	RO	78	17	
+Ghergheşti	RO	8j	17	=gherghesti
+Gherghiţa	RO	5d	19	=gherghita
+Gherla	RO	9g	27	
+Ghermănești	RO	8j	15	=ghermanesti
+Ghermănești	RO	ch	14	=ghermanesti
+Gherța Mare	RO	9t	13	=gherta mare
+Gherţa Mică	RO	9t	18	=gherta mica
+Gherteniș	RO	9z	12	=ghertenis
+Gheyzānīyeh	IR	9d	16	=gheyzaniyeh
+Ghiaie	IT	2	13	
+Ghiare-Madonna	IT	15	12	=ghiare madonna
+Ghidfalău	RO	es	17	=ghidfalau
+Ghidigeni	RO	9w	21	
+Ghiffa	IT	15	15	
+Ghighișeni	RO	6q	11	=ghighiseni
+Ghilad	RO	7w	15	
+Ghilarza	IT	37	18	
+Ghimbav	RO	c3	20	
+Ghimeș	RO	65	12	=ghimes
+Ghimeş-Făget	RO	65	20	=ghimes faget
+Ghimpați	RO	93	17	=ghimpati
+Ghimpați	RO	6a	11	=ghimpati
+Ghimpețeni	RO	6a	13	=ghimpeteni
+Ghindăoani	RO	75	16	=ghindaoani
+Ghindăreşti	RO	a1	17	=ghindaresti
+Ghindari	RO	7q	20	
+Ghindeni	RO	6x	15	
+Ghindești	MD	1t6	15	=ghindesti
+Ghinești	RO	5s	11	=ghinesti
+Ghinnir	ET	an	28	
+Ghioca	RO	6a	17	
+Ghiorac	RO	6q	14	
+Ghioroc	RO	8e	19	
+Ghioroiu	RO	8y	16	
+Ghioșești	RO	5d	17	=ghiosesti
+Ghirdoveni	RO	5s	18	
+Ghiroda	RO	7w	20	
+Ghiror	IN	13	24	
+Ghisalba	IT	2	19	
+Ghisonaccia	FR	f7	17	
+Ghitorni	IN	87	24	
+Ghizdăvești	RO	6x	12	=ghizdavesti
+Ghizela	RO	7w	13	
+Ghlin	BE	g	21	
+Gho Brāhmanān de	IN	6n	18	=gho brahmanan de
+Ghoga	IN	3a	17	
+Ghogaon	IN	1b	22	
+Ghogardīha	IN	3a	25	=ghogardiha
+Ghogha	IN	21	23	
+Ghoh	IN	z	20	
+Gholson	US	9	11	
+Ghomanhasan	IN	6n	18	
+Ghomrassen	TN	1gc	22	
+Ghona	BD	fr	12	
+Ghorabandha	IN	3r	25	
+Ghoradongri	IN	1b	22	
+Ghorāwal	IN	13	21	=ghorawal
+Ghormach	AF	1yu	28	
+Ghosī	IN	13	29	=ghosi
+Ghoti Budrukh	IN	w	26	
+Ghoy	BE	g	11	
+Ghraiba	TN	tl	17	
+Ghubaysh	SD	1cn	26	
+Ghugus	IN	w	28	
+Ghukasavan	AM	ao	15	
+Ghulewadi	IN	w	26	
+Ghumārwīn	IN	bw	21	=ghumarwin
+Ghyvelde	FR	b	16	
+Gia Hanh	VN	hb	19	
+Giacalone	IT	1r	12	
+Giacciano con Baruchella	IT	o	15	
+Giaginskaya	RU	o9	24	=giaginskaja
+Giaginskaya	RU	o9	24	
+Giammoro	IT	1r	15	
+Giảng Võ	VN	bm	32	=giang vo
+Gianico	IT	2	15	
+Giannitsá	GR	3o	27	=giannitsa
+Giánnouli	GR	ah	23	=giannouli
+Giano dell'Umbria	IT	8p	17	=giano dellumbria
+Giáo Liêm	VN	un	16	=giao liem
+Giardina Gallotti	IT	1r	11	
+Giardinello	IT	1r	14	
+Giardini-Naxos	IT	1r	20	=giardini naxos
+Giarmata	RO	7w	20	
+Giarmata-Vii	RO	7w	13	=giarmata vii
+Giarratana	IT	1r	16	
+Giarre	IT	1r	26	
+Giavenale	IT	o	11	
+Giaveno	IT	15	23	
+Giavera del Montello	IT	o	17	
+Giawang	PH	23	16	
+Giba	IT	37	13	
+Gibara	CU	14u	28	
+Gibato	PH	1h	15	
+Gibbon	US	7r	14	
+Gibbons	CA	7b	16	
+Gibbsboro	US	x	15	
+Gibbstown	US	x	17	
+Nuova Gibellina	IT	1r	18	=gibellina
+Gibeon	NA	12d	16	
+Giberville	FR	12	18	
+Gibgos	PH	22	15	
+Gibong	PH	1h	20	
+Gibraleón	ES	y	23	=gibraleon
+Gibraltar	US	1k	18	
+Gibson	US	49	17	
+Gibson City	US	n	17	
+Gibsonburg	US	r	15	
+Gibsonia	US	k	18	
+Gibsonia	US	5	16	
+Gibsons	CA	4d	20	
+Gibsonton	US	k	24	
+Gibsonville	US	1i	20	
+Gīdam	IN	4s	21	=gidam
+Giddalūr	IN	3d	28	=giddalur
+Giddarbāha	IN	z	29	=giddarbaha
+Giddings	US	9	20	
+Gideon	US	27	11	
+Gidi	IN	3r	23	
+Gidle	PL	8b	13	
+Gīdolē	ET	nm	28	=gidole
+Gidrotorf	RU	84	21	
+Gidy	FR	1d	13	
+Giebelstadt	DE	1	18	
+Gieboldehausen	DE	j	18	
+Giebułtów	PL	28	11	=giebultow
+Giedlarowa	PL	3l	18	
+Giehun	SL	9q	17	
+Giehun	SL	9q	16	
+Giekau	DE	1x	12	
+Gielniów	PL	3t	11	=gielniow
+Gielow	DE	3n	13	
+Gien	FR	1d	24	
+Giengen an der Brenz	DE	8	25	
+Giera	RO	7w	13	
+Gierałtowice	PL	2w	17	=gieraltowice
+Gierałtowice	PL	28	12	=gieraltowice
+Gières	FR	3	20	=gieres
+Gierle	BE	d	18	
+Gierłoż	PL	a8	27	=gierloz
+Giersleben	DE	2b	12	
+Giesbeek	NL	50	16	
+Giesen	DE	j	22	
+Gießen	DE	1z	33	=giessen
+Giessen	NL	40	13	
+Giessenburg	NL	6g	18	
+Giessendam	NL	6g	19	
+Gießhübl	AT	2o	15	=giesshubl
+Gieten	NL	dz	19	
+Giethoorn	NL	d2	15	
+Gietrzwałd	PL	a8	11	=gietrzwald
+Gièvres	FR	1d	15	=gievres
+Gif-sur-Yvette	FR	p	26	=gif sur yvette
+Giffers	CH	fp	13	
+Giffnock	GB	16	24	
+Giffone	IT	2k	14	
+Giffoni Valle Piana	IT	17	22	
+Gifford	US	k	22	
+Gifford	US	n	11	
+Gifhorn	DE	j	29	
+Gig Harbor	US	1y	21	
+Gigant	RU	86	22	
+Gigante	CO	i8	28	
+Gigaquit	PH	6m	16	
+Gigean	FR	h	18	
+Gighera	RO	6x	18	
+Isola del Giglio	IT	29	13	=giglio
+Gigmoto	PH	22	17	
+Gignac	FR	h	19	
+Gignac-la-Nerthe	FR	1m	22	=gignac la nerthe
+Gihombo	RW	cf	27	
+G’ijduvon Shahri	UZ	ya	30	=gijduvon shahri
+Ghyvelde	FR	b	16	=gijvelde
+Gijzegem	BE	d	17	
+Gikongoro	RW	c1	27	
+Gil	IN	z	27	
+Gil Bispo	CV	2n	12	
+Gila Bend	US	4h	14	
+Gīlāndeh	IR	8n	18	=gilandeh
+Gilat	IL	9e	13	
+Gilău	RO	9g	22	=gilau
+Gilazi	AZ	1re	17	
+Gilberdyke	GB	0	17	
+Gilbert	US	2a	14	
+Gilbert	US	34	12	
+Gilbert Creek	US	60	11	
+Gilberto Camacho	MX	m	13	
+Gilberts	US	n	21	
+Gilbertsville	US	5	19	
+Gilbués	BR	48	23	=gilbues
+Gilching	DE	1	24	
+Gilcrest	US	4g	11	
+Gildardo Magaña (Los Ángeles)	MX	1c	13	=gildardo magana los angeles
+Giléiri	CI	32	12	=gileiri
+Gilena	ES	y	17	
+Gilet	ES	2t	15	
+Gilette	FR	1m	12	
+Gilfach Goch	GB	39	15	
+Gilford	US	5e	21	
+Gilford	GB	7v	13	
+Gilgandra	AU	2j	16	
+Gilgil	KE	qj	31	
+Gilgilçay	AZ	26d	12	=gilgilcay
+Gili Air	ID	ux	14	
+Gili Trawangan	ID	ux	13	
+Gilita	MX	80	12	
+Gill	US	1g	13	
+Gillam	CA	fi	11	
+Gilleleje	DK	ab	20	
+Gillenfeld	DE	q	13	
+Gillespie	US	n	17	
+Gillett	US	1q	12	
+Gillette	US	e5	29	
+Gilley	FR	1j	12	
+Gillingham	GB	0	21	
+Gillonnay	FR	3	11	
+Gilly	BE	g	25	
+Gilly-sur-Isère	FR	3	16	=gilly sur isere
+Gilman	US	n	14	
+Gilmanton	US	5e	17	
+Gilmer	US	9	20	
+Gilon	IL	6b	11	
+Gīlovā	IR	8n	14	=gilova
+Gilowice	PL	2w	18	
+Gilowice	PL	2w	12	
+Gilroy	US	6	30	
+Gilsdorf	LU	17a	12	
+Gilserberg	DE	1z	17	
+Gilten	DE	j	12	
+Gilwern	GB	39	15	
+Gilze	NL	40	20	
+Gimampang	PH	3u	15	
+Gimbi	ET	an	31	
+Gīmbīcho	ET	wq	26	=gimbicho
+Gimbsheim	DE	q	16	
+Gimel	CH	b7	13	
+Gimel	CH	b7	13	=gimel vd
+Gimigliano	IT	2k	15	
+Gimja Bēt Maryam	ET	dl	26	=gimja bet maryam
+Gimli	CA	fi	15	
+Gimo	SE	jq	16	
+Gimont	FR	h	16	
+Gimry	RU	6c	17	
+Gimzo	IL	7u	12	
+Gin Gin	AU	4c	12	
+Ginabuyan	PH	3m	15	
+Ginasservis	FR	1m	11	=ginacervias
+Ginan	JP	gx	27	
+Ginasservis	FR	1m	11	
+Ginatilan	PH	23	16	
+Gīnch’ī	ET	an	28	=ginchi
+Ginebra	CO	gn	21	
+Gines	ES	y	23	
+Gines-Patay	PH	1h	15	=gines patay
+Ginestas	FR	h	12	
+Ginestra Fiorentina	IT	29	13	
+Gingee	IN	4	27	
+Gingelom	BE	d	21	
+Gingen an der Fils	DE	8	18	
+Gingee	IN	4	27	=gingi
+Gingst	DE	3n	13	
+Gignac-la-Nerthe	FR	1m	22	=ginhac
+Ginja Bet	ET	dl	26	
+Ginosa	IT	2u	24	
+Ginoza	JP	hd	19	
+Ginsheim-Gustavsburg	DE	1z	24	=ginsheim gustavsburg
+Gio Linh	VN	un	21	
+Gioia dei Marsi	IT	61	15	
+Gioia del Colle	IT	2u	26	
+Gioia Tauro	IT	2k	25	
+Gioiosa Ionica	IT	2k	19	
+Gioiosa Marea	IT	1r	17	
+Gion	JP	km	31	
+Giorgilorio	IT	2u	17	
+Gioseni	RO	65	17	
+Giove	IT	8p	12	
+Giovenzano	IT	2	12	
+Giovi-Ponte alla Chiassa	IT	29	14	=giovi ponte alla chiassa
+Giovinazzo	IT	2u	25	
+Giovo	IT	4v	15	
+Gipf-Oberfrick	CH	89	16	=gipf oberfrick
+Giporlos	PH	3m	19	
+Giraldo	CO	7p	14	
+Giraltovce	SK	ci	18	
+Girard	US	r	22	
+Girard	US	4o	17	
+Girard	US	5	16	
+Girard	US	n	14	
+Girardi-Bellavista-Terrazze	IT	2h	13	=girardi bellavista terrazze
+Girardville	US	5	13	
+Girau do Ponciano	BR	8l	28	
+Giraumont	FR	e	12	
+Girdwood	US	bi	15	
+Girey	RU	3q	20	
+Giri	CI	10	12	
+Girifalco	IT	2k	19	
+Giriftu	KE	1gp	21	
+Girișu de Criș	RO	6q	14	=girisu de cris
+Cornaiano	IT	4v	13	=girlan
+Krynychky	UA	7z	19	=girnycke
+Giroc	RO	7w	19	
+Girod	DE	q	12	
+Giromagny	FR	1j	17	
+Gironde-sur-Dropt	FR	a	12	=gironde sur dropt
+Gironella	ES	2q	19	
+Gironico al Piano	IT	2	14	=gironico
+Gironico al Piano	IT	2	14	
+Giroussens	FR	h	11	
+Girov	RO	75	22	
+Girton	GB	0	17	
+Giruá	BR	18	24	=girua
+Girvan	GB	16	20	
+Girvas	RU	g8	13	
+Gisborne	NZ	1na	32	
+Gisborne	AU	4w	21	
+Gislaved	SE	hk	23	
+Gisors	FR	12	23	
+Gissi	IT	61	14	
+Gistel	BE	d	22	
+Gistrup	DK	ei	17	
+Giswil	CH	1bi	17	
+Gitagum	PH	3u	16	
+Gitarama	RW	c1	33	
+Giteranyi	BI	23w	17	
+Gitesi	RW	cf	26	
+Gitgit	ID	mo	17	
+Githiga A	KE	ub	19	
+Githunguri	KE	ub	31	
+Githunguri	KE	t9	31	
+Gits	BE	d	18	
+Gittelde	DE	j	15	
+Giubega	RO	6x	19	
+Giubiasco	CH	ej	21	
+Giudecca	IT	o	20	
+Giuggianello	IT	2u	12	
+Giugliano in Campania	IT	17	32	
+Giuleşti	RO	8i	18	=giulesti
+Giuliana	IT	1r	14	
+Giulianello	IT	2h	15	
+Giulianova	IT	61	25	
+Giulvăz	RO	7w	17	=giulvaz
+Giurdignano	IT	2u	14	
+Giurgeni	RO	b4	14	
+Giurgiţa	RO	6x	18	=giurgita
+Giurgiuleşti	MD	1sg	16	=giurgiulesti
+Giurtelecu Șimleului	RO	bl	12	=giurtelecu simleului
+Giussago	IT	2	13	
+Giussano	IT	2	27	
+Giuvărăşti	RO	6a	17	=giuvarasti
+Giv‘at Avni	IL	6b	14	=giv at avni
+Giv‘at Brenner	IL	7u	16	=giv at brenner
+Giv‘at Ela	IL	6b	14	=giv at ela
+Giv‘at H̱ayyim Iẖud	IL	7u	12	=giv at hayyim ihud
+Giv‘at H̱ayyim Me’uẖad	IL	7u	11	=giv at hayyim meuhad
+Giv‘at Ye‘arim	IL	l3	13	=giv at ye arim
+Giv‘ati	IL	9e	11	=giv ati
+Giv'at Shmuel	IL	w9	27	=givat shmuel
+Givat Zeev	PS	2d	23	
+Givatayim	IL	w9	31	
+Give	DK	85	19	
+Givenchy-en-Gohelle	FR	b	15	=givenchy en gohelle
+Givet	FR	e	21	
+Gīvī	IR	h8	21	=givi
+Givisiez	CH	fp	16	
+Givoletto	IT	15	17	
+Giv'on HaHadasha	IL		11	=givon hahadasha
+Givors	FR	3	25	
+Giv'ot Bar	IL	9e	12	=givot bar
+Givrag	AZ	ui	21	
+Givrand	FR	t	13	
+Givry	FR	1j	17	
+Givry	BE	g	13	
+Giyani	ZA	a6	29	
+Gizel’	RU	n4	20	=gizel
+Gizilhajili	AZ	1nb	21	
+Gizo	SB	cf	24	
+Giżycko	PL	a8	27	=gizycko
+Gizzeria	IT	2k	13	
+Gjadër, Dajc	AL	155	14	=gjader dajc
+Gjellerup	DK	8q	23	
+Gjellerup	DK	8q	17	
+Gjern	DK	8q	13	
+Gjinkar	AL	1a7	17	
+Gjinoc	XK	z8	13	
+Gjirokastër	AL	1a7	30	=gjirokaster
+Gjirokastër	AL	1a7	30	=gjirokastra
+Gjoa Haven	CA	um	12	
+Gjøvik	NO	jh	26	=gjovik
+Glabbeek	BE	d	19	
+Glace Bay	CA	81	25	
+La Glacerie	FR	12	19	=glacerie
+Glacis	SC	2bi	18	
+Glad	PH	3v	19	
+Gladbeck	DE	1a	32	
+Glade Spring	US	2f	13	
+Gladenbach	DE	1z	23	
+Gladeview	US	k	23	
+Gladewater	US	9	20	
+Gladstone	AU	4c	30	
+Gladstone	US	27	27	
+Gladstone	US	47	23	
+Gladstone	US	1k	19	
+Gladstone	US	x	15	
+Gladstone Central	AU	4c	14	
+Gladwin	US	1k	17	
+Gladzor	AM	uu	15	
+Glafirovka	RU	3q	14	
+Glain	BE	g	16	
+Glamang	PH	3v	18	
+Glamoč	BA	5p	18	=glamoc
+Glamsbjerg	DK	85	17	
+Glan	PH	3v	26	
+Glan-Münchweiler	DE	q	12	=glan munchweiler
+Glan Peidu	PH	3v	17	
+Glanamman	GB	39	18	
+Gland	CH	b7	22	
+Gland	CH	b7	22	=gland vd
+Glandorf	DE	j	20	
+Glandorf	US	r	11	
+Glandwr	GB	39	13	
+Glanegg	AT	8c	15	
+Glanerbrug	NL	d2	25	
+Glangoualé	CI	10	13	=glangouale
+Glanié	CI	10	20	=glanie
+Glanleu	CI	10	15	
+Glanmire	IE	a2	21	
+Glaou	CI	10	18	
+Glapwell	GB	0	15	
+Glareu	CI	10	12	
+Glarus	CH	10f	27	=glaris
+Glarus	CH	10f	27	=glarona
+Glarus	CH	10f	27	
+Glasco	US	c	15	
+Glasenbach	AT	8c	13	
+Glasford	US	n	11	
+Glasgow	US	3g	25	
+Glasgow	US	et	24	
+Glasgow	US	8x	18	
+Glasgow	US	2f	12	
+Glasgow	US	27	11	
+Glasgow Village	US	27	19	
+Glashütte	DE	1f	18	=glashutte
+Glashütten	DE	1z	19	=glashutten
+Glashütten	DE	1	13	=glashutten
+Glasnevin	IE	51	17	
+Glassboro	US	x	25	
+Glassmanor	US	24	25	
+Glassport	US	5	18	
+Glastonbury	US	4z	28	
+Glastonbury	GB	0	21	
+Glastonbury Center	US	4z	21	
+Glattbach	DE	1	17	
+Glatten	DE	8	15	
+Glattfelden	CH	6p	16	
+Glaubitz	DE	1f	14	
+Glauburg	DE	1z	16	
+Glauchau	DE	1f	26	
+Glaucilândia	BR	f	16	=glaucilandia
+Glaudina	ZA	e2	16	
+Glăvăneşti	RO	65	18	=glavanesti
+Glavice	HR	ck	17	
+Glăvile	RO	8y	12	=glavile
+Glavina Donja	HR	ck	13	
+Glavinitsa	BG	1c2	15	
+Glazebury	GB	0	11	
+Glazoué	BJ	19x	25	=glazoue
+Glazovka	UA	30	11	
+Glazunovka	RU	mi	20	
+Gldani	GE	117	17	
+Gleason	US	2z	13	
+Glebychevo	RU	7o	17	
+Gleed	US	1y	16	
+Gleichamberg	DE	2l	16	
+Gleinstätten	AT	5r	11	=gleinstatten
+Gleisdorf	AT	5r	20	
+Gleixhe	BE	g	11	
+Gleizé	FR	3	21	=gleize
+Glemsford	GB	0	17	
+Glen Allen	US	2f	24	
+Glen Alpine	US	1i	13	
+Glen Avon	US	6	25	
+Glen Burnie	US	24	31	
+Glen Cairn	CA	2g	23	
+Glen Cairn	CA	5v	21	
+Glen Carbon	US	n	23	
+Glen Cove	US	c	27	
+Glendale	US	60	13	=glen dale
+Glen Ellyn	US	n	27	
+Glen Gardner	US	x	13	
+Glen Head	US	c	18	
+Glen Innes	AU	2j	20	
+Glen Lyon	US	5	14	
+Glen Mill	ZA	6z	15	
+Glen Parva	GB	0	25	
+Glen Raven	US	1i	16	
+Glen Ridge	US	x	21	
+Glen Rock	US	x	23	
+Glen Rock	US	5	14	
+Glen Rose	US	9	17	
+Glenarden	US	24	20	
+Glenariff	GB	7v	12	
+Glenavy	GB	7v	11	
+Glenboig	GB	16	16	
+Glenbrook	AU	2j	19	
+Glencoe	ZA	6z	26	
+Glencoe	US	n	21	
+Glencoe	US	2a	20	
+Glencoe	US	2r	19	
+Glencoe	US	k	16	
+Glencoe	CA	2g	15	
+Glendale	US	1q	23	
+Glendale	ZW	18a	22	
+Glendale	US	27	20	
+Glendale	US	r	15	
+Glendale	US	r	15	
+Glendale	US	4k	13	
+Glendale	US	60	13	
+Glendale	US	4g	11	
+Glendale Heights	US	n	28	
+Glendive	US	8x	20	
+Glendora	US	6	30	
+Glendora	US	x	18	
+Gleneagle	US	4g	20	
+Gleneagle	AU	4c	14	
+Glenfield	GB	0	23	
+Glengarry	AU	4w	11	
+Glenharvie	ZA	e0	23	
+Glenmarie Estate	MY	9l	20	
+Glenmavis	GB	16	15	
+Glenmont	US	24	23	
+Glenmoor	US	r	14	
+Glenmora	US	35	12	
+Glenmore	ZA	4m	20	
+Glenmore	ZA	6t	13	
+Glenmore	US	1q	12	
+Glenn Dale	US	24	23	
+Glenn Heights	US	9	23	
+Glenns Ferry	US	9j	12	
+Glennville	US	25	19	
+Gleno	TL	20w	21	
+Glenolden	US	5	20	
+Glenpool	US	3k	23	
+Glenrock	US	e5	16	
+Glenrothes	GB	16	29	
+Glens Falls	US	c	24	
+Glens Falls North	US	c	21	
+Glenshaw	US	5	21	
+Glenside	US	5	21	
+Glenvar Heights	US	k	25	
+Glenview	US	n	29	
+Glenville	US	c	27	
+Glenville	US	r	26	
+Glenville	US	4z	15	
+Glenville	US	60	14	
+Glenwood	US	n	21	
+Glenwood	US	34	20	
+Glenwood	US	2a	17	
+Glenwood	US	49	15	
+Glenwood City	US	1q	12	
+Glenwood Landing	US	c	17	
+Glenwood Springs	US	4g	23	
+Glépleu	CI	10	16	=glepleu
+Glessen	DE	1a	19	
+Gliaca	IT	1r	12	
+Glicério	BR	u	18	=glicerio
+Glidden	US	34	12	
+Glide	US	47	14	
+Glienicke	DE	3y	22	
+Gligbeuadji	CI	33	28	
+Glimåkra	SE	7j	13	=glimakra
+Glimboca	RO	9z	15	
+Glimmen	NL	cr	11	
+Glina	RO	ch	21	
+Glina	HR	w6	19	
+Glinde	DE	1x	24	
+Glindenberg	DE	2b	12	
+Glinishchevo	RU	dp	18	
+Glinka	RU	iz	14	
+Glinojeck	PL	3t	16	
+Glinton	GB	0	14	
+Gliouieu	CI	10	11	
+Gllogjan	XK	u4	14	
+Glo Djekro	CI	2i	15	
+Globe	US	4h	22	
+Glod	RO	5s	12	
+Glodeanu-Sărat	RO	78	19	=glodeanu sarat
+Glodeanu-Siliştea	RO	78	19	=glodeanu silistea
+Glodeni	MD	2bj	26	
+Glodeni	RO	5s	19	
+Glodeni	RO	7q	18	
+Glodenii Gândului	RO	5q	15	=glodenii gandului
+Gloggnitz	AT	2o	18	
+Głogoczów	PL	28	16	=glogoczow
+Glogova	RO	aj	15	
+Glogovac	XK	15s	31	
+Głogów	PL	4j	31	=glogovia
+Głogów	PL	4j	31	=glogow
+Głogów Małopolski	PL	3l	19	=glogow malopolski
+Głogówek	PL	9r	19	=glogowek
+Gloleu	CI	10	20	
+Gloleu	CI	10	12	
+Glomel	FR	s	13	
+Glomfjord	NO	lm	11	
+Glommen	SE	j7	11	
+Glonn	DE	1	18	
+Glons	BE	g	16	
+Glopaoudi	CI	10	16	
+Gloplou	CI	10	21	
+Glória	BR	1o	24	=gloria
+Gloria	PH	3z	20	
+Glória do Goitá	BR	52	27	=gloria do goita
+Glória d’Oeste	BR	6l	16	=gloria doeste
+Glorie	IT	1e	12	
+Glorinha	BR	18	21	
+Gložan	RS	4e	15	=gloschein
+Glossop	GB	0	25	
+Glostrup	DK	ab	27	
+Glöthe	DE	2b	11	=glothe
+Glotovka	RU	h5	16	
+Glött	DE	1	12	=glott
+Gloubli	CI	10	19	
+Gloucester	US	1g	27	
+Gloucester	AU	2j	16	
+Gloucester City	US	x	23	
+Gloucester Courthouse	US	2f	16	
+Gloucester Point	US	2f	22	
+Glouster	US	r	14	
+Glovelier	CH	r7	12	
+Glover Park	US	ev	21	
+Gloversville	US	c	24	
+Glovertown	CA	c6	14	
+Gloverville	US	3i	16	
+Główczyce	PL	6f	14	=glowczyce
+Glowe	DE	3n	11	
+Głowno	PL	8b	24	=glowno
+Gložan	RS	4e	15	=glozan
+Głubczyce	PL	9r	25	=glubczyce
+Glubokiy	RU	86	23	
+Glubokiy	RU	3q	17	
+Glubokoye	KZ	ow	23	
+Głuchołazy	PL	9r	24	=glucholazy
+Głuchów	PL	3l	13	=gluchow
+Głuchów	PL	8b	11	=gluchow
+Glücksburg	DE	1x	20	=glucksburg
+Glückstadt	DE	1x	23	=gluckstadt
+Glugor	MY	ew	25	
+Glumslöv	SE	7j	15	=glumslov
+Glumsø	DK	9v	15	=glumso
+Glusburn	GB	0	21	
+Glušci	RS	67	15	=glusci
+Glushkovo	RU	i9	19	
+Glusk	BY	iu	22	
+Głuszyca	PL	4j	20	=gluszyca
+Głuszyca Górna	PL	4j	12	=gluszyca gorna
+Glyadyanskoye	RU	l6	18	
+Glyfáda	GR	6j	32	=glyfada
+Glyn-neath	GB	39	19	=glyn neath
+Glyncorrwg	GB	39	11	
+Glyndon	US	2a	13	
+Krasnopol	PL	cd	12	=gmina krasnopol
+Gmünd	AT	2o	18	=gmund
+Gmünd	AT	cg	15	=gmund
+Gmund am Tegernsee	DE	1	20	
+Gmünd	AT	cg	15	=gmund in karnten
+Gmunden	AT	4l	23	
+Gnadenhutten	US	r	12	
+Gnagbodougnoa	CI	32	19	
+Gnagboya	CI	33	22	
+Gnago	CI	33	25	
+Gnahouahué	CI	32	16	=gnahouahue
+Gnakoragui	CI	33	15	
+Gnalégribouo	CI	32	15	=gnalegribouo
+Gnama	CI	32	19	
+Gnamagnoa	CI	32	15	
+Gnambouasso	CI	32	11	
+Gnandi-Boménéda	CI	32	15	=gnandi bomeneda
+Gnankan-Gnankanso	CI	31	14	=gnankan gnankanso
+Gnanké	CI	33	20	=gnanke
+Gnanmangui	CI	33	17	
+Gnansohmun	CI	hi	12	
+Gnanzombly	CI	31	14	
+Gnarp	SE	li	12	
+Gnarrenburg	DE	j	22	
+Gnato	CI	33	23	
+Gnatroa	CI	32	26	
+Gnéhiri	CI	32	13	=gnehiri
+Gnénaholoké	CI	33	12	=gnenaholoke
+Gnépasso	CI	33	24	=gnepasso
+Gnesta	SE	n5	20	
+Gniazdów	PL	2w	12	=gniazdow
+Gniebing	AT	5r	11	
+Gniechowice	PL	4j	14	
+Gniew	PL	6f	20	
+Gniewino	PL	6f	14	
+Gniewkowo	PL	8o	20	
+Gnieżdżewo	PL	6f	12	=gniezdzewo
+Gniezno	PL	4a	32	
+Gniguédougou	CI	32	12	=gniguedougou
+Gninglé	CI	10	15	=gningle
+Gninlnafolokaha	CI	2x	12	
+Gnipi	CI	33	21	
+Gnititoigui	CI	33	22	
+Gnoahé	CI	10	14	=gnoahe
+Gnoien	DE	3n	17	
+Gnojnica	BA	5p	18	
+Gnojnik	PL	28	15	
+Gnosall	GB	0	17	
+Gnosjö	SE	hk	19	=gnosjo
+Gnouboyo	CI	33	23	
+Gnutz	DE	1x	12	
+Gò Công	VN	yh	33	=go cong
+Goa	PH	22	26	
+Goa Velha	IN	ar	19	
+Goa Velha	IN	ar	19	=goa vieja
+Goafla	CI	1u	12	
+Goālpāra	IN	3x	30	=goalpara
+Goalpota	IN	4f	13	
+Goascorán	HN	wc	24	=goascoran
+Goaso	GH	1lu	30	
+Goazra	CI	1u	19	
+Goba	ET	an	31	
+Gobabis	NA	1pf	30	
+Gobārdānga	IN	4f	29	=gobardanga
+Gobernador Costa	AR	pn	15	
+Gobernador Cruz	MX	3w	13	
+Gobernador Gálvez	AR	bs	32	=gobernador galvez
+Gobernador Gregores	AR	nk	20	
+Gobernador Juan E. Martínez	AR	fn	17	=gobernador juan e martinez
+Gobernador López	AR	b9	15	=gobernador lopez
+Gobernador Mansilla	AR	cp	15	
+Gobernador Roca	AR	b9	20	
+Gobernador Virasora	AR	fn	27	
+Gobernador Virasora	AR	fn	27	=gobernador virasoro
+Gobernadores	MX	3w	13	
+Gobéry	CI	32	16	=gobery
+Gobēsa	ET	an	26	=gobesa
+Gobia	CI	32	16	
+Gobichettipalayam	IN	4	31	
+Gobindapur	IN	3x	23	
+Gobindapur	IN	4f	23	
+Gobindgarh	IN	z	32	
+Gobindpur	IN	3r	27	
+Gobindpur	IN	3r	23	
+Gobindpur	IN	13	15	
+Gobō	JP	kg	27	=gobo
+Gobojango	BW	d8	14	
+Goboué	CI	32	13	=goboue
+Gobowen	GB	0	17	
+Gobroko	CI	33	20	
+Gobu	AZ	wh	25	
+Gobustan	AZ	2j8	26	
+Göçbeyli	TR	cu	13	=gocbeyli
+Göçbeyli	TR	9n	13	=gocbeyli
+Göçe	TR	9n	12	=goce
+Göcek	TR	jm	18	=gocek
+Göçerli	TR	go	11	=gocerli
+Goch	DE	1a	28	
+Gochas	NA	12d	13	
+Gochsheim	DE	1	20	
+Gockhausen	CH	6p	13	
+Gocoton	PH	3v	16	
+Goczałkowice Zdrój	PL	2w	20	=goczalkowice zdroj
+Göd	HU	6r	24	=god
+Göda	DE	1f	17	=goda
+Goda	CI	1u	13	
+Godalming	GB	0	26	
+Godārbīl	BD	ge	19	=godarbil
+Godaria	IN	4f	14	
+Godarville	BE	g	15	
+Godby	AX	zu	13	
+Godda	IN	3r	30	
+Goddard	US	24	20	
+Goddard	US	4o	18	
+Goddelau	DE	1z	20	
+Gode	ET	on	31	
+Godean	ID	wg	31	
+Godech	BG	kc	20	
+Godefroy	CA	1p	13	
+Godega	IT	o	17	
+Godega	IT	o	17	=godega di santurbano
+Gödekli	TR	oy	14	=godekli
+Godélilié	CI	32	21	=godelilie
+Godella	ES	2t	23	
+Godelleta	ES	2t	16	
+Godeni	RO	66	18	
+Goderich	CA	2g	21	
+Goderville	FR	12	15	
+Godesso	CI	31	17	
+Godech	BG	kc	20	=godetch
+Godewaersvelde	FR	b	14	=godewaarsvelde
+Godewaersvelde	FR	b	14	
+Godfrey	US	n	25	
+Godiasco Salice Terme	IT	2	11	=godiasco
+Godiasco Salice Terme	IT	2	11	
+Godide	ZA	4m	20	
+Godim	PT	tu	19	
+Godim	PT	5y	18	
+Godineşti	RO	aj	16	=godinesti
+Godinne	BE	g	15	
+Godiputamatiapara	IN	41	20	
+Godley	US	9	11	
+Godmanchester	GB	0	20	
+Gōdo	JP	gx	25	=godo
+Godo	IT	1e	13	
+Godoberi	RU	6c	16	
+Godofredo Viana	BR	44	22	
+Godoli	IN	w	26	
+Gödöllő	HU	6r	29	=godollo
+Godou	CI	32	16	
+Godoua	CI	1u	19	
+Godów	PL	2w	14	=godow
+Godown	TH	ct	19	
+Godoy Moreira	BR	1v	16	
+Godrano	IT	1r	12	
+Godshill	GB	0	13	
+Godstone	GB	0	15	
+Godveerdegem	BE	d	12	
+Godziszka	PL	2w	15	
+Godziszów	PL	6u	15	=godziszow
+Gubakha	RU	a3	27	=goebacha
+Goedereede	NL	6g	23	
+Gudermes	RU	b1	29	=goedermes
+Goedverwag	ZA	6e	15	
+Goeferdinge	BE	d	16	
+Goleta	US	6	27	=goelette
+Goénié	CI	10	13	=goenie
+Gœrsdorf	FR	e	11	=goersdorf
+Goes	NL	dv	28	
+Gusev	RU	jj	28	=goesev
+Goești	RO	5q	12	=goesti
+Goétifla	CI	1u	12	=goetifla
+Goetsenhoven	BE	d	13	
+Goetzenbruck	FR	e	14	
+Gœulzin	FR	b	12	=goeulzin
+Göyçay	AZ	2bn	33	=goeycay
+Goézra	CI	1u	14	=goezra
+Gofabo	CI	fd	13	
+Goffstown	US	5e	17	
+Göfis	AT	c7	17	=gofis
+Gofitskoye	RU	7i	19	
+Gogāpur	IN	1b	21	=gogapur
+Gogaran	AM	h1	12	
+Gögerendag	TM	id	13	=gogerendag
+Göggingen	DE	8	15	=goggingen
+Goght	AM	g9	15	
+Gogipeth	IN	26	21	
+Gogné	CI	32	15	=gogne
+Gogo	CI	3c	12	
+Gogobro	CI	32	19	
+Gogoguhé	CI	1u	15	=gogoguhe
+Gogoko	CI	32	12	
+Gogolin	PL	9r	20	
+Gogoşari	RO	93	16	=gogosari
+Gogoşu	RO	ax	20	=gogosu
+Gogoşu	RO	6x	12	=gogosu
+Gogounou	BJ	1cx	24	
+Gogri Jamālpur	IN	3a	28	=gogri jamalpur
+Gogrial	SS	1xv	29	
+Gogūnda	IN	2m	21	=gogunda
+Goh	CI	33	23	
+Gohad	IN	1b	30	
+Gohāna	IN	5t	31	=gohana
+Gohānd	IN	13	20	=gohand
+Gohifla	CI	1u	17	
+Gohitafla	CI	1u	23	
+Gohizra	CI	1u	11	
+Göhl	DE	1x	12	=gohl
+Gohondo	CI	3c	15	
+Gohor	RO	9w	18	
+Gohouo	CI	10	26	
+Gohouo-Zarabaon	CI	10	20	=gohouo zarabaon
+Gohouo-Zibiao	CI	10	12	=gohouo zibiao
+Gohpur	IN	3x	23	
+Gohyakkoku	JP	op	26	
+Gôi	VN	1fd	21	=goi
+Goiabeira	BR	f	16	
+Goiana	BR	52	32	
+Goianá	BR	f	18	=goiana
+Goianápolis	BR	3j	23	=goianapolis
+Goiandira	BR	3j	19	
+Goianésia	BR	3j	32	=goianesia
+Goianésia do Pará	BR	68	29	=goianesia do para
+Goianinha	BR	5a	27	
+Goianira	BR	3j	29	
+Goianorte	BR	6y	19	
+Goiás	BR	3j	26	=goias
+Goiatins	BR	6y	23	
+Goiatuba	BR	3j	28	
+Goicea	RO	6x	19	
+Goiești	RO	6x	13	=goiesti
+Goincourt	FR	b	12	
+Goioerê	BR	1v	27	=goioere
+Goioxim	BR	1v	20	
+Goirle	NL	40	26	
+Góis	PT	ho	16	=gois
+Goito	IT	2	19	
+Gójar	ES	y	19	=gojar
+Gojō	JP	ik	29	=gojo
+Gojōnome	JP	kh	22	=gojonome
+Gokak	IN	26	32	
+Gokak Falls	IN	26	21	
+Gokarna	IN	26	27	
+Gokavaram	IN	3d	24	
+Gökbudak	TR	o5	11	=gokbudak
+Gökçäge	TM	109	21	=gokcage
+Gökçe	TR	bq	18	=gokce
+Gökçeada	TR	m7	22	=gokceada
+Gökçealan	TR	cu	11	=gokcealan
+Gökçeali	TR	9n	14	=gokceali
+Gökçebağ	TR	o5	16	=gokcebag
+Gökçebağ	TR	pl	12	=gokcebag
+Gökçebey	TR	11f	23	=gokcebey
+Gökçek	TR	go	13	=gokcek
+Gökçekoru	TR	o5	11	=gokcekoru
+Gökçeler	TR	c8	12	=gokceler
+Gökçen	TR	cu	15	=gokcen
+Gökçeören	TR	7h	13	=gokceoren
+Gökdepe	TM	f4	28	=gokdepe
+Gökdepe	TM	f4	22	=gokdepe
+Gökdepe	TM	p6	20	=gokdepe
+Gökdere	TR	7h	14	=gokdere
+Gökköy	TR	kj	13	=gokkoy
+Gökler	TR	ud	14	=gokler
+Gökpınar	TR	7h	12	=gokpinar
+Gokra	CI	1u	16	
+Göksun	TR	vg	29	=goksun
+Göksüncük	TR	gi	15	=goksuncuk
+Göktaş	TR	bq	12	=goktas
+Gokul	IN	13	18	
+Gokul Shirgaon	IN	w	21	
+Gokunda	IN	w	23	
+Gokwe	ZW	18c	28	
+Gol	NO	v6	16	
+Gol ‘Abbās	IR	6s	13	=gol abbas
+Gol Chīnī	IR	64	11	=gol chini
+Gol Gol	AU	2j	14	
+Gol Soleymānābād	IR	ae	17	=gol soleymanabad
+Gol Tappeh	IR	d1	15	
+Gol Tappeh Kabīr	IR	6s	22	=gol tappeh kabir
+Gola Bāzār	IN	13	22	=gola bazar
+Gola Gokarannāth	IN	13	30	=gola gokarannath
+Golāghāt	IN	3x	29	=golaghat
+Golaghatia Basti	IN	3x	22	
+Golăiești	RO	5q	15	=golaiesti
+Golakganj	IN	3x	21	
+Gołańcz	PL	4a	17	=golancz
+Golasecca	IT	2	15	
+Golbāf	IR	cs	22	=golbaf
+Golbahār	IR	7k	28	=golbahar
+Gölbaşı	TR	j2	28	=golbasi
+Golbey	FR	e	21	
+Golborne	GB	0	26	
+Golcowa	PL	3l	15	
+Gölcük	TR	mw	31	=golcuk
+Golčův Jeníkov	CZ	cl	16	=golcuv jenikov
+Golczewo	PL	99	16	
+Gold Bar	US	1y	15	
+Gold Beach	US	47	16	
+Gold Camp	US	4h	22	
+Gold Canyon	US	4h	22	
+Gold Hill	US	47	12	
+Gold Key Lake	US	5	14	
+Gold River	US	6	21	
+Gold River	CA	4d	12	
+Goldach	CH	br	22	
+Goldach	CH	br	22	=goldach sg
+Gołdap	PL	a8	24	=goldap
+Goldasht	IR	5u	26	
+Goldau	CH	lz	19	
+Goldbach	DE	1	22	
+Goldbach	DE	2l	14	
+Goldbeck	DE	2b	12	
+Goldberg	DE	3n	17	
+Golden	US	4g	26	
+Golden	CA	4d	18	
+Golden	CA	2g	12	
+Golden Beach	US	24	17	
+Golden Gate	US	k	26	
+Golden Glades	US	k	28	
+Golden Grove	JM	18w	16	
+Golden Grove	US	3i	15	
+Golden Hills	US	6	21	
+Golden Meadow	US	35	14	
+Golden Shores	US	4h	14	
+Golden Triangle	US	ev	25	
+Golden Triangle	US	x	18	
+Golden Valley	US	2a	26	
+Golden Valley	US	4h	21	
+Golden Valley	US	cw	13	
+Goldendale	US	1y	18	
+Goldenrod	US	k	23	
+Goldens Bridge	US	c	13	
+Goldenstedt	DE	j	22	
+Golders Green	GB	0	25	
+Kuldīga	LV	22c	26	=goldingen
+Goldingen	CH	br	11	
+Goldkronach	DE	1	17	
+Goldsboro	US	1i	29	
+Goldsby	US	3k	15	
+Zlatni Pyasatsi	BG	wd	22	=goldstrand
+Goldthwaite	US	9	15	
+Göle	TR	1cz	24	=gole
+Golé	CI	10	13	=gole
+Golegã	PT	fu	18	=golega
+Golem	AL	14o	20	
+Golema Rečica	MK	198	16	=golema recica
+Goleniów	PL	99	27	=goleniow
+Goléré	SN	nj	20	=golere
+Golestānak	IR	j4	14	=golestanak
+Goleşti	RO	8z	18	=golesti
+Golești	RO	66	11	=golesti
+Goleszów	PL	2w	18	=goleszow
+Goleta	US	6	27	
+La Goulette	TN	13y	29	=goletta
+Golf Manor	US	r	17	
+Golfito	CR	w1	21	
+Golfo Aranci	IT	37	14	
+Golfo Aranci	IT	37	14	
+Golfo de Santa Clara	MX	6d	18	
+Gölgelikonak	TR	o5	19	=golgelikonak
+Gölhisar	TR	pl	24	=golhisar
+Goli-Kpangbassou	CI	2x	14	=goli kpangbassou
+Goli-Maya	CI	2x	14	=goli maya
+Goli-Nzikro	CI	2i	11	=goli nzikro
+Goliad	US	9	15	
+Goliahio	CI	1u	18	
+Golianovo	SK	7s	14	
+G’oliblar Qishlog’i	UZ	17s	24	=goliblar qishlogi
+Golitsyno	RU	2v	24	=golicyno
+Golikro	CI	2x	16	
+Golikro	CI	1u	14	
+Golina	PL	4a	18	
+Golina	PL	4a	14	
+Golipla	CI	3b	15	
+Golyshmanovo	RU	ib	23	=golisjmanovo
+Golitsyno	RU	2v	24	
+Golitsyno	RU	2v	24	=golizyno
+Golkhera	IN	1b	19	
+Gołkowice	PL	2w	17	=golkowice
+Gölköy	TR	102	16	=golkoy
+Göllersdorf	AT	2o	13	=gollersdorf
+Göllheim	DE	q	17	=gollheim
+Golling an der Salzach	AT	8c	14	
+Gelnica	SK	fh	20	=gollnitz
+Göllüce	TR	gv	11	=golluce
+Golmakān	IR	7k	21	=golmakan
+Gölmarmara	TR	lw	24	=golmarmara
+Golmayo	ES	3e	12	
+Golmbach	DE	j	11	
+Golmés	ES	2q	13	=golmes
+Golnik	SI	1gk	11	
+Gologanu	RO	8z	18	
+Gölormanı	TR	125	14	=golormani
+Gölova	TR	rp	20	=golova
+Golovchino	RU	gt	19	
+Golovino	RU	dn	16	
+Golpāyegān	IR	5u	31	=golpayegan
+Gölpazarı	TR	11u	22	=golpazari
+Gols	AT	9m	17	
+Golsār	IR	6s	24	=golsar
+Golshahr	IR	5u	22	
+Golspie	GB	16	13	
+Golßen	DE	3y	16	=golssen
+Göltepesi	TR	v4	11	=goltepesi
+Golub-Dobrzyń	PL	8o	23	=golub dobrzyn
+Golubac	RS	67	13	
+Golubinci	RS	4e	18	
+Golubinka	UA	30	13	
+Golubitskaya	RU	3q	18	
+Golubovci	ME	2o5	17	
+Gołuchów	PL	4a	14	=goluchow
+Golwayn	ET	on	25	=goluin
+Golungo Alto	AO	178	25	
+Golwayn	ET	on	25	
+Golyshmanovo	RU	ib	23	=golychmanovo
+Golynki	RU	iz	17	
+Golyshmanovo	RU	ib	23	=golyschmanowo
+Golyshmanovo	RU	ib	23	
+Golzār	IR	6s	19	=golzar
+Golzow	DE	3y	13	
+Goma	PH	4p	18	
+Gomadingen	DE	8	15	
+Gomaringen	DE	8	21	
+Gomba	HU	6r	16	
+Gombe	AO	lr	25	
+Gombe	UG	dq	25	
+Gömbe	TR	7h	12	=gombe
+Gombi	NG	zt	26	
+Gombong	ID	a5	30	
+Gomboussougou	BF	1mp	24	
+Gömeç	TR	kj	19	=gomec
+Goménébéri	CI	33	23	=gomeneberi
+Igoumenítsa	GR	fo	23	=gomenizza
+Gometz-la-Ville	FR	p	11	=gometz la ville
+Gometz-le-Châtel	FR	p	14	=gometz le chatel
+Gómez	PA	dy	12	=gomez
+Gómez Plata	CO	7p	22	=gomez plata
+Gómez Poniente	MX	m	13	=gomez poniente
+Gómfoi	GR	ah	18	=gomfoi
+Gomīshān	IR	cq	26	=gomishan
+Gommegnies	FR	b	14	
+Gommern	DE	2b	20	
+Gommersheim	DE	q	12	
+Gommiswald	CH	br	16	
+Gomoh	IN	3r	27	
+Gomon	CI	31	23	
+Gomunice	PL	8b	14	
+Gona	CI	3b	12	
+Gonābād	IR	7k	30	=gonabad
+Gonars	IT	53	18	
+Gonaté	CI	1u	26	=gonate
+Gonazofla	CI	1u	14	
+Gon’ba	RU	7g	14	=gonba
+Gonbad-e Vāz	IR	7k	11	=gonbad e vaz
+Gonbadān	IR	d1	12	=gonbadan
+Gonbadlī	IR	7k	14	=gonbadli
+Gönc	HU	9c	16	=gonc
+Gonçalves	BR	f	18	=goncalves
+Goncelin	FR	3	15	
+Gond Pīpri	IN	w	21	=gond pipri
+Gond-Pontouvre	FR	a	20	=gond pontouvre
+Gondecourt	FR	b	18	
+Gondelsheim	DE	8	17	
+Gonderange	LU	1e1	14	
+Gonderange	LU	1e1	14	=gonderingen
+Gondershausen	DE	q	12	
+Gondia	CI	3c	16	
+Gondizalves	PT	b0	22	
+Gondola	MZ	1et	29	
+Gondomar	PT	5y	28	
+Gondomar	ES	4b	24	
+Gondrecourt-le-Château	FR	e	13	=gondrecourt le chateau
+Gondreville	FR	e	15	
+Gondrin	FR	h	11	
+Gönen	TR	kj	30	=gonen
+Gönen	TR	vf	25	=gonen
+Gonesse	FR	p	27	
+Gonfaron	FR	1m	17	
+Gongba	CN	20	19	
+Gongchangling	CN	eq	31	
+Gongdanglegi Kulon	ID	b2	26	
+Gongguan	CN	f8	33	
+Gongju	KR	v8	31	
+Gongmen	CN	20	26	
+Gongogi	BR	1o	19	
+Gongoni	KE	12n	22	
+Gongouiné I	CI	10	15	=gongouine i
+Gongping	CN	i	28	
+Gongqingcheng	CN	l4	29	
+Gongtan	CN	i	25	
+Gongyi	CN	g7	30	
+Goniądz	PL	cd	14	=goniadz
+Goniāna Mandi	IN	z	24	=goniana mandi
+Gonié-Tahouaké	CI	10	21	=gonie tahouake
+Gonikoppal	IN	26	21	
+Goniri	NG	uy	23	
+Gonjān	IR	cs	13	=gonjan
+Gonnehem	FR	b	15	
+Gonnesa	IT	37	18	
+Gonneville-la-Mallet	FR	12	12	=gonneville la mallet
+Gönnheim	DE	q	13	=gonnheim
+Gónnoi	GR	ah	15	=gonnoi
+Gonnosfanadiga	IT	37	20	
+Gonoula	CI	1u	11	
+Gontaud-de-Nogaret	FR	a	13	=gontaud de nogaret
+Gontaud-de-Nogaret	FR	a	13	=gontaut e sent peir de nogaret
+Gonten	CH	1ru	13	
+Gontenschwil	CH	89	14	
+Gontepleu	CI	10	13	
+Gonubie	ZA	6t	26	
+Gonzaga	IT	2	21	
+Gonzaga	PH	43	20	
+Gonzaga	BR	f	19	
+Gonzales	US	35	22	
+Gonzales	US	9	22	
+Gonzales	US	6	21	
+Gonzales Ortega	MX	55	18	
+González	MX	98	24	=gonzalez
+Gonzalez	US	k	23	
+González	CO	mt	20	=gonzalez
+González Ortega	MX	m	14	=gonzalez ortega
+Gonzalo	DO	15g	14	
+Gooburrum	AU	4c	13	
+Good Hope	US	6	22	
+Good Hope	BW	10u	19	
+Good Hope	US	2r	15	
+Goodhue	US	2a	12	
+Gooding	US	9j	18	
+Goodings Grove	US	n	25	
+Goodland	US	4o	19	
+Goodland	US	2e	11	
+Goodlands	MU	qn	26	
+Goodlettsville	US	2z	25	
+Goodman	US	4k	12	
+Goodman	US	27	12	
+Goodmayes	GB	0	23	
+Goodrich	US	1k	14	
+Goodview	US	2a	18	
+Goodwater	US	2r	12	
+Goodwell	US	3k	12	
+Goodwick	GB	39	14	
+Goodyear	US	4h	32	
+Gooik	BE	d	21	
+Goole	GB	0	26	
+Goolwa	AU	7y	15	
+Goolwa Beach	AU	7y	14	
+Goondiwindi	AU	4c	20	
+Goonellabah	AU	2j	23	
+Goor	NL	d2	23	
+Goose Creek	US	3i	29	
+Goosnargh	GB	0	13	
+Goostrey	GB	0	14	
+Gooty	IN	3d	30	
+Gooua	CI	1u	17	
+Gopālasamudram	IN	4	22	=gopalasamudram
+Gopālganj	IN	3a	31	=gopalganj
+Gopālganj	BD	eu	30	=gopalganj
+Gopālpur	IN	41	20	=gopalpur
+Gopālpur	IN	4f	20	=gopalpur
+Gopālur	IN	57	17	=gopalur
+Gopāmau	IN	13	23	=gopamau
+Gopavaram	IN	3d	26	
+Gopeng	MY	bg	12	
+Gopināthpur	IN	3r	19	=gopinathpur
+Goply	CI	32	13	
+Gopoupleu	CI	10	15	
+Göppingen	DE	8	30	=goppingen
+Gor	ES	y	11	
+Góra	PL	4j	23	=gora
+Gora	NG	qe	19	
+Góra	PL	2w	15	=gora
+Góra Kalwaria	PL	3t	22	=gora kalwaria
+Goradil	AZ	wh	14	
+Goragorskiy	RU	b1	18	
+Gorah Salathian	IN	6n	18	
+Gorahun	SL	9q	18	
+Gorai	IN	w	27	
+Goraj	AL	ie	14	
+Goraj	PL	6u	11	
+Gorakhpur	IN	5t	23	
+Goranboy	AZ	1nb	26	
+Gorantla	IN	3d	26	
+Goranu	RO	8y	16	
+Goravan	AM	ao	16	
+Gorāya	IN	z	24	=goraya
+Gorayacowl	SO	1h8	16	
+Goražde	BA	5p	26	=gorazde
+Górażdże	PL	9r	11	=gorazdze
+Gorban	RO	5q	17	
+Gorbăneşti	RO	7l	18	=gorbanesti
+Gorbatov	RU	84	14	
+Gorbatovka	RU	84	17	
+Gorbatov	RU	84	14	=gorbatow
+Gorbea	CL	jg	24	
+Görbeháza	HU	g2	16	=gorbehaza
+Gorbio	FR	1m	12	
+Gorbitz	DE	1f	26	
+Gorbunki	RU	7o	21	
+Gorinchem	NL	6g	28	=gorcum
+Gorcy	FR	e	15	
+Gordes	FR	1m	15	=gorda
+Gördes	TR	lw	24	=gordes
+Gordes	FR	1m	15	
+Gordeyevka	RU	dp	16	
+Gørding	DK	85	14	=gording
+Gordo	US	2r	13	
+Gordola	CH	ej	18	
+Gordon	US	25	14	
+Gordon	US	7r	13	
+Gordon	AU	4w	12	
+Gordon Heights	US	c	18	
+Gordon Town	JM	w3	11	
+Gordona	IT	2	13	
+Gordonsville	US	2f	13	
+Gordonsville	US	2z	12	
+Goré	TD	1j9	27	=gore
+Gore	NZ	13q	23	
+Gorē	ET	an	23	=gore
+Gore	IN	3r	13	
+Gorebridge	GB	16	20	
+Goregaon	IN	w	20	
+Gorenja Vas	SI	2fz	16	=goreinawas
+Goréké	CI	33	12	=goreke
+Görele	TR	ym	28	=gorele
+Goreloye	RU	jz	18	
+Goreni	RO	7q	11	
+Gorenice	PL	28	12	
+Gorenja Vas	SI	2fz	16	
+Goreville	US	n	11	
+Gorey	IE	51	22	
+Gorgāb	IR	5u	22	=gorgab
+Gorganu	RO	66	11	
+Gorges	FR	t	16	
+Gorgier	CH	n2	14	
+Gorgo al Monticano	IT	o	18	
+Gorgo della Chiesa	IT	o	13	
+Gorgoglione	IT	8u	11	
+Gorgonzola	IT	2	25	
+Gorgoram	NG	uy	23	
+Gorgota	RO	5d	20	
+Gorgota	RO	5s	12	
+Gorham	US	3f	20	
+Gorham	US	5e	13	
+Gori	GE	18z	33	
+Gorica	BA	5p	12	
+Goričan	HR	l9	16	=gorican
+Goričani	ME	1pr	12	=goricani
+Gorin	RU	gz	17	
+Gorinchem	NL	6g	28	
+Goring	GB	0	18	
+Goring-by-Sea	GB	0	11	=goring by sea
+Goris	AM	tq	25	
+Görisried	DE	1	12	=gorisried
+Goritsy	RU	h6	12	
+Gorizia	IT	53	29	
+Gorjī Maḩalleh	IR	64	20	=gorji mahalleh
+Gorjī-ye 'Olyā	IR	7k	15	=gorji ye olya
+Gorjī-ye Soflá	IR	7k	24	=gorji ye sofla
+Gorjīābād	IR	64	15	=gorjiabad
+Górki	PL	3l	14	=gorki
+Gorki-Leninskiye	RU	2v	14	=gorki leninskiye
+Gorki Vtoryye	RU	2v	16	
+Górki Wielkie	PL	2w	17	=gorki wielkie
+Gorla Maggiore	IT	2	19	
+Gorla Minore	IT	2	21	
+Gorlago	IT	2	19	
+Gorle	IT	2	20	
+Gorleston-on-Sea	GB	0	19	=gorleston on sea
+Gørlev	DK	9v	15	=gorlev
+Gorlice	PL	28	27	
+Gorliczyna	PL	3l	14	
+Görlitz	DE	1f	30	=gorlitz
+Elexalde	ES	94	19	=gorliz
+Gorman	US	9	11	
+Gorman	US	1i	11	
+Gormi	IN	1b	26	
+Görmin	DE	3n	11	=gormin
+Gorna Malina	BG	kc	13	
+Gorna Oryahovitsa	BG	we	28	
+Gornate Olona	IT	2	13	
+Gornau	DE	1f	17	
+Gorneşti	RO	7q	20	=gornesti
+Gornet	RO	5d	17	
+Gornet-Cricov	RO	5d	17	=gornet cricov
+Gornja Bistra	HR	fe	13	
+Gornja Breza	BA	5p	17	
+Gornja Bukovica	RS	67	13	
+Gornja Koprivna	BA	5p	18	
+Gornja Radgona	SI	2g0	20	
+Gornja Tuzla	BA	5p	16	
+Gornja Vrba	HR	nr	14	
+Gornje Moštre	BA	5p	18	=gornje mostre
+Gornje Vratno	HR	pf	12	
+Gornje Živinice	BA	5p	18	=gornje zivinice
+Gornji Breg	RS	4e	15	
+Gornji Grad	SI	2g1	15	
+Gornji Kneginec	HR	pf	13	
+Gornji Milanovac	RS	67	26	
+Gornji Smrtići	BA	9u	13	=gornji smrtici
+Gornji Stupnik	HR	fe	15	
+Gornji Vakuf	BA	5p	20	
+Gornji Vinjani	HR	ck	12	
+Górno	PL	3l	14	=gorno
+Gorno	IT	2	14	
+Górno	PL	ay	13	=gorno
+Gorno Orizari	MK	1xs	14	
+Gornopravdinsk	RU	fg	19	
+Gornorechenskiy	RU	9k	17	
+Gornozavodsk	RU	a3	23	=gornosawodsk
+Gornostayevka	UA	30	15	
+Gornoye Loo	RU	3q	16	
+Gornozavodsk	RU	a3	23	
+Gornozavodsk	RU	ht	19	
+Gornsdorf	DE	1f	15	
+Gornyak	RU	7g	24	
+Gornyatskiy	RU	86	22	
+Gornyi	RU	bv	21	
+Gornyy	RU	ed	22	
+Gornyy	RU	d3	20	
+Gornyy	RU	86	16	
+Gornyy	RU	gz	13	
+Gornyy Balykley	RU	em	16	
+Gornyy Shchit	RU	6h	18	
+Gornyye Klyuchi	RU	9k	19	
+Goro	IT	1e	16	
+Gorobinci	MK	26j	11	
+Gorokhovets	RU	dn	24	=gorochovec
+Gorokhovets	RU	dn	24	=gorochovets
+Gorod Shebekino	RU	gt	30	
+gorod Solnetchnogorsk	RU	2v	31	
+Gorodets	RU	84	28	=gorodec
+Gorodets	RU	84	28	
+Gorodeya	BY	9x	17	
+Gorodets	RU	84	28	=gorodez
+Gorodi	CI	1u	18	
+Gorodishche	RU	em	25	
+Gorodishche	RU	fw	21	
+Gorodishche	BY	j6	16	
+Gorodnya	RU	d6	19	
+Horodok	UA	71	25	=gorodok
+Gorodok	BY	jf	24	
+Gorodok	RU	9p	15	
+Gorodoviki	RU	ua	22	
+Gorodovikovsk	RU	ua	22	
+Gorodovikovsk	RU	ua	22	=gorodowikowsk
+Görogly	TM	109	27	=gorogly
+Gorokhovets	RU	dn	24	=gorojovets
+Goroka	PG	20s	29	
+Gorokhovets	RU	dn	24	
+Gorom-Gorom	BF	1kd	23	=gorom gorom
+Gorongosa	MZ	191	26	
+Gorongui	CI	3c	12	
+Goronyo	NG	13o	23	
+Górowo Iławeckie	PL	a8	19	=gorowo ilaweckie
+Gorrakunta	IN	57	23	
+Gorredijk	NL	8a	20	
+Gorron	FR	t	16	
+Görsbach	DE	2l	12	=gorsbach
+Gorseinon	GB	39	25	
+Gorshechnoye	RU	i9	20	
+Gorshkovo	RU	2v	15	
+Gorskaya	RU	ld	17	
+Gorssel	NL	50	17	
+Gort	IE	gw	16	
+Görükle	TR	gv	28	=gorukle
+Goruna	RO	5d	12	
+Goruni	RO	5q	12	
+Gorūr	IN	26	20	=gorur
+Görwihl	DE	8	18	=gorwihl
+Goryachevodskiy	RU	7i	28	
+Goryachiy Klyuch	RU	3q	27	
+Gorizia	IT	53	29	=gorz
+Gorzano	IT	1e	13	
+Gorze	FR	e	13	
+Görzig	DE	2b	12	=gorzig
+Görzke	DE	3y	13	=gorzke
+Gorzkowice	PL	8b	17	
+Górzno	PL	8o	12	=gorzno
+Gorzów Śląski	PL	9r	15	=gorzow slaski
+Górzyca	PL	b5	13	=gorzyca
+Gorzyce	PL	3l	21	
+Gorzyce	PL	2w	15	
+Gorzyce	PL	3l	12	
+Gorzyce Wielkie	PL	4a	14	
+Gorzyczki	PL	2w	15	
+Goradil	AZ	wh	14	=gorədil
+Gosau	AT	4l	14	
+Gosberton	GB	0	14	
+Gościcino	PL	6f	19	=goscicino
+Gościno	PL	99	16	=goscino
+Gose	JP	ik	28	
+Goseck	DE	2b	12	
+Gosen	JP	h2	31	
+Goseong	KR	ve	27	
+Gosfield	GB	0	12	
+Gosforth	GB	0	26	
+Gosh	AM	kd	12	
+Goshāinganj	IN	13	23	=goshainganj
+Goshāīnganj	IN	13	22	=goshainganj
+Goshaingaon	IN	3x	24	
+Gosheim	DE	8	17	
+Goshen	US	2e	29	
+Goshen	US	r	23	
+Goshen	US	c	20	
+Goshen	US	6	16	
+Goshen	US	49	13	
+Goshen	US	2e	29	=goshen indiana
+Goshogawara	JP	gq	31	
+Gosht	IR	bu	19	
+Goslar	DE	j	29	
+Goșmani	RO	75	12	=gosmani
+Gosnay	FR	b	12	
+Gosné	FR	s	13	=gosne
+Gosnell	US	49	16	
+Gospić	HR	1ax	24	=gospic
+Gosport	GB	0	32	
+Gossas Village	SN	10e	24	
+Gossau	CH	br	25	
+Gossau	CH	6p	18	
+Gossau	CH	br	25	=gossau sg
+Gossau	CH	6p	18	=gossau zh
+Gosséa	CI	1u	12	=gossea
+Gosselies	BE	g	22	
+Gössendorf	AT	5r	15	=gossendorf
+Gössenheim	DE	1	12	=gossenheim
+Colle Isarco	IT	4v	11	=gossensass
+Gossersweiler-Stein	DE	q	13	=gossersweiler stein
+Gößnitz	DE	2l	18	=gossnitz
+Gossolengo	IT	1e	17	
+Gossops Green	GB	0	20	
+Gößweinstein	DE	1	18	=gossweinstein
+Goßwitz	DE	2l	13	=gosswitz
+Gostagayevskaya	RU	3q	21	
+Gostavăţu	RO	6a	18	=gostavatu
+Gostilitsy	RU	7o	17	=gostilitsi
+Gostilitsy	RU	7o	17	
+Gostilitsy	RU	7o	17	=gostilizy
+Gostinari	RO	93	14	
+Goştinari-Văcăreşti	RO	93	16	=gostinari vacaresti
+Gostinu	RO	93	16	
+Gostovići	BA	5p	19	=gostovici
+Gostycyn	PL	8o	14	
+Gostyń	PL	4a	25	=gostyn
+Gostyń	PL	2w	17	=gostyn
+Gostynin	PL	3t	26	
+Got	IN	13	20	
+Gotha	DE	2l	29	=gota
+Göta	SE	6w	11	=gota
+Gotamara	IN	41	21	
+Gotan	IN	2m	25	
+Gotegaon	IN	1b	27	
+Gotemba	JP	g5	33	
+Götene	SE	6w	20	=gotene
+Goth Faridabad	PK	72	19	
+Goth Garelo	PK	72	20	
+Goth Phulji	PK	72	21	
+Goth Radhan	PK	72	24	
+Goth Shams Pir	PK	72	19	
+Gotha	DE	2l	29	
+Gotha	US	k	14	
+Gotham	GB	0	13	
+Gothara	IN	2m	25	
+Gothenburg	US	7r	17	
+Gothèye	NE	ut	22	=gotheye
+Gotō	JP	oi	29	=goto
+Gotongouiné	CI	10	20	=gotongouine
+Gotovlje	SI	1oz	12	
+Gotse Delchev	BG	r0	25	
+Gotse Delchev	BG	r0	25	=gotse deltchev
+Gotse Delchev	BG	r0	25	=gotse deltsjev
+Gōtsuchō	JP	qq	27	=gotsucho
+Göttelsberg	AT	5r	12	=gottelsberg
+Gottenheim	DE	8	15	
+Gotteszell	DE	1	12	
+Gottfrieding	DE	1	15	
+Gottignies	BE	g	15	
+Gottlob	RO	7w	15	
+Gottmadingen	DE	8	22	
+Gottolengo	IT	2	18	
+Kočevje	SI	2g7	25	=gottschee
+Gotvand	IR	9d	26	
+Götzendorf an der Leitha	AT	2o	13	=gotzendorf an der leitha
+Götzens	AT	5b	18	=gotzens
+Götzis	AT	c7	23	=gotzis
+Gouabafla	CI	1u	19	
+Gouabo	CI	31	16	
+Gouabouo II	CI	33	15	
+Gouagonoplé	CI	10	12	=gouagonople
+Gouaix	FR	p	13	
+Gouakatouo	CI	10	13	
+Gouané	CI	10	14	=gouane
+Gouarec	FR	s	11	
+Gubakha	RU	a3	27	=goubakha
+Goubellat	TN	16x	18	
+Goubétto	DJ	1h2	13	=goubetto
+Gubkin	RU	gt	32	=goubkine
+Goult	FR	1m	13	=goud
+Gouda	NL	6g	31	
+Gouda	ZA	6e	18	
+Gudauri	GE	12y	22	=goudaouri
+Gudauta	GE	fy	21	=goudaouta
+Goudargues	FR	h	11	
+Goudelin	FR	s	13	
+Gouderak	NL	6g	16	
+Gudermes	RU	b1	29	=goudermes
+Goudhurst	GB	0	12	
+Goudi	CI	32	23	
+Goudiry	SN	1cb	20	
+Goudomp	SN	15w	25	
+Goudouko	CI	32	21	
+Goudoumaria	NE	1dq	20	
+Goudswaard	NL	6g	13	
+Gouéda	CI	32	19	=goueda
+Gouédié	CI	10	14	=gouedie
+Gouégolé	CI	10	13	=gouegole
+Gouégouiné	CI	10	11	=gouegouine
+Gouéguéni	CI	95	12	=gouegueni
+Gouékangouiné	CI	10	18	=gouekangouine
+Gouélégui Béoué	CI	10	17	=gouelegui beoue
+Gouéleu	CI	10	13	=goueleu
+Gouéma	CI	3b	15	=gouema
+Gouénoufla	CI	1u	16	=gouenoufla
+Gouesnach	FR	s	15	
+Gouesnou	FR	s	20	
+Gouessesso	CI	10	11	
+Gouétifla	CI	1u	16	=gouetifla
+Gouétilé	CI	10	18	=gouetile
+Gouétimba	CI	10	13	=gouetimba
+Goueupouta	CI	10	15	
+Gouézec	FR	s	11	=gouezec
+Gouézépleu	CI	10	11	=gouezepleu
+Gougnies	BE	g	11	
+Gouimpleu I	CI	10	12	
+Gouiné	CI	10	16	=gouine
+Goulaleu	CI	10	15	
+Goulaonfla	CI	1u	15	
+Goulburn	AU	2j	26	
+Goulding	US	k	18	
+Goulds	US	k	23	
+Goulds	CA	c6	18	
+Gouldsboro	US	3f	14	
+Gouléako Dioula	CI	10	12	=gouleako dioula
+Goulia	CI	95	18	
+Goulikao	CI	32	20	
+Goulmima	MA	m9	25	
+Goulouré	BF	v7	20	=gouloure
+Goult	FR	1m	13	
+Gouménissa	GR	3o	19	=goumenissa
+Gouméré	CI	3c	20	=goumere
+Goundam	ML	1qw	26	
+Goundi	TD	1jg	22	
+Gounga	CI	1u	15	
+Gounou Gaya	TD	1ol	27	
+Gourané	CI	10	22	=gourane
+Gourbeyre	GP	mv	21	
+Gourcy	BF	p9	30	
+Gourdan-Polignan	FR	h	14	=gourdan polignan
+Gourdon	FR	h	19	
+Gouré	NE	11e	27	=goure
+Gouriela	CI	1u	19	
+Gourin	FR	s	19	
+Gouriniani	CI	1u	20	
+Gournay-en-Bray	FR	12	20	=gournay en bray
+Gournay-sur-Marne	FR	p	20	=gournay sur marne
+Goúrnes	GR	d0	13	=gournes
+Gourock	GB	16	22	
+Gourrama	MA	m9	20	
+Goussainville	FR	p	27	
+Gusev	RU	jj	28	=goussev
+Goutou	CN	7f	18	
+Goutro	CI	10	11	
+Goutroux	BE	g	16	
+Goutum	NL	8a	16	
+Gouveia	BR	f	23	
+Gouvelândia	BR	3j	18	=gouvelandia
+Gouvernes	FR	p	12	
+Gouverneur	US	c	17	
+Gouvieux	FR	b	22	
+Gouville-sur-Mer	FR	12	14	=gouville sur mer
+Gouvy	BE	g	18	
+Gouwsluis	NL	6g	13	
+Gouy-lez-Piéton	BE	g	17	=gouy lez pieton
+Gouy-sous-Bellonne	FR	b	12	=gouy sous bellonne
+Gouyave	GD	1bx	21	
+Gouzanfla	CI	1u	12	
+Gouzeaucourt	FR	b	12	
+Gouzon	FR	a	13	
+Govardhan	IN	13	25	
+Govāreshk	IR	7k	11	=govareshk
+Goven	FR	s	17	
+Governador Archer	BR	44	22	
+Governador Celso Ramos	BR	2n	25	
+Governador Dix-Sept Rosado	BR	5a	23	=governador dix sept rosado
+Governador Edison Lobão	BR	44	25	=governador edison lobao
+Governador Eugênio Barros	BR	44	24	=governador eugenio barros
+Governador Jorge Teixeira	BR	ex	21	
+Governador Lindenberg	BR	au	22	
+Governador Luiz Rocha	BR	44	20	
+Governador Mangabeira	BR	1o	25	
+Governador Newton Bello	BR	44	22	
+Governador Nunes Freire	BR	44	26	
+Govilon	GB	39	13	
+Govindapuram	IN	3d	16	
+Govindgarh	IN	2m	23	
+Govindgarh	IN	1b	22	
+Govindpur	IN	4s	18	
+Govlar	AZ	1cg	24	
+Gowanda	US	c	16	
+Gowarczów	PL	ay	13	=gowarczow
+Gower	US	27	13	
+Gowharān	IR	ae	15	=gowharan
+Gowravān	IR	5c	12	=gowravan
+Gowrie Junction	AU	4c	14	
+Goxhill	GB	0	15	
+Goy-Chu	RU	b1	19	=goy chu
+Goya	AR	fn	32	
+Goya	CI	10	28	
+Goyali	IN	2m	19	
+Göyçay	AZ	2bn	33	=goycay
+Goyerkāta	IN	4f	31	=goyerkata
+Goygol	AZ	1t9	29	
+Göynücek	TR	11l	17	=goynucek
+Göynük	TR	7h	21	=goynuk
+Göynük	TR	102	20	=goynuk
+Goyty	RU	b1	23	
+Geytepe	AZ	21n	23	=goytəpə
+Goz Béïda	TD	1ph	13	=goz beida
+Gozdnica	PL	b5	17	
+Gozdowo	PL	3t	13	
+Gotse Delchev	BG	r0	25	=goze deltschew
+Gozée	BE	g	18	=gozee
+Gozi	CI	1u	13	
+Goziogouiné I	CI	10	14	=goziogouine i
+Gözler	TR	hp	15	=gozler
+Gözlükuyu	TR	st	12	=gozlukuyu
+Gozon	CI	10	18	
+Gözpınar	TR	o5	17	=gozpinar
+Gözyeri	TR	1ix	21	=gozyeri
+Gozzano	IT	15	18	
+Gra Liyiá	GR	d0	13	=gra liyia
+Graaff Reinet	ZA	6t	31	
+Graafwater	ZA	6e	16	
+Grabăț	RO	7w	14	=grabat
+Grabazouo	CI	33	13	
+Grabels	FR	h	20	
+Graben	DE	1	17	
+Graben-Neudorf	DE	8	23	=graben neudorf
+Grabenstätt	DE	1	18	=grabenstatt
+Grabenstetten	DE	8	13	
+Grabill	US	2e	12	
+Grabiszyn-Grabiszynek	PL	4j	23	=grabiszyn grabiszynek
+Grabo	CI	33	23	
+Gråbo	SE	6w	20	=grabo
+Grabouw	ZA	6e	28	
+Grabovac	RS	67	16	
+Grabovci	HR	ck	13	
+Grabovci	RS	4e	13	
+Grabovica Donja	BA	5p	11	
+Grabovo	RU	fw	20	
+Grabow	DE	3n	20	
+Grabów	PL	8b	12	=grabow
+Grabów nad Prosną	PL	4a	14	=grabow nad prosna
+Grabowhöfe	DE	3n	11	=grabowhofe
+Grabownica Starzeńska	PL	3l	16	=grabownica starzenska
+Grabowo Kościerskie	PL	6f	12	=grabowo koscierskie
+Grabs	CH	br	20	
+Grabsleben	DE	2l	11	
+Graça	PT	74	24	=graca
+Graça	BR	4y	24	=graca
+Gračac	HR	n8	15	=gracac
+Gračanica	BA	5p	24	=gracanica
+Gračanica	BA	5p	17	=gracanica
+Graçay	FR	1d	13	=gracay
+Grâce-Berleur	BE	g	22	=grace berleur
+Gracemere	AU	4c	23	
+Grâces	FR	s	15	=graces
+Graceville	US	k	15	
+Grächen	CH	cz	12	=grachen
+Gracho Cardoso	BR	b6	19	
+Gracht	NL	62	14	
+Graciano Sánchez	MX	98	18	=graciano sanchez
+Gracias	HN	nd	25	
+Gradačac	BA	5p	24	=gradacac
+Gradara	IT	4r	13	
+Gradec	MK	1r9	17	
+Gradec	MK	1r8	12	
+Gradefes	ES	3e	12	
+Gradići	HR	fe	14	=gradici
+Gradignan	FR	a	26	
+Grădinari	RO	93	18	=gradinari
+Grădinari	RO	6a	16	=gradinari
+Grădinari	RO	9z	16	=gradinari
+Gradignan	FR	a	26	=gradinhan
+Gradisca d'Isonzo	IT	53	20	=gradisca disonzo
+Gradiška	BA	9u	24	=gradiska
+Gradište	HR	kf	16	=gradiste
+Grădiştea	RO	aq	20	=gradistea
+Grădiştea	RO	8y	17	=gradistea
+Grădiştea	RO	ch	17	=gradistea
+Grădiştea	RO	df	17	=gradistea
+Grădiștea	RO	93	13	=gradistea
+Gradiștea	RO	5d	11	=gradistea
+Grado	ES	d7	22	
+Grado	IT	53	20	
+Gradoli	IT	2h	12	
+Gradsko	MK	2bo	21	
+Græsted	DK	ab	17	=graested
+Gräfelfing	DE	1	23	=grafelfing
+Grafenau	DE	1	21	
+Grafenau	DE	8	20	
+Gräfenberg	DE	1	18	=grafenberg
+Gräfendorf	DE	1	13	=grafendorf
+Grafendorf bei Hartberg	AT	5r	11	
+Grafengehaig	DE	1	11	
+Gräfenhain	DE	2l	13	=grafenhain
+Gräfenhainichen	DE	2b	23	=grafenhainichen
+Gräfenhausen	DE	1z	20	=grafenhausen
+Grafenrheinfeld	DE	1	17	
+Gräfenroda	DE	2l	17	=grafenroda
+Grafenwald	DE	1a	19	
+Grafenwiesen	DE	1	13	
+Grafenwöhr	DE	1	20	=grafenwohr
+Grafenwörth	AT	2o	12	=grafenworth
+Graffignana	IT	2	15	
+Grafhorst	DE	j	11	
+Grafhorst	NL	d2	11	
+Grafing bei München	DE	1	24	=grafing bei munchen
+Grafing bei München	DE	1	24	=grafing bij munchen
+Grafrath	DE	1	17	
+Grafton	AU	2j	25	
+Grafton	US	1g	24	
+Grafton	US	1q	23	
+Grafton	US	r	20	
+Grafton	US	60	20	
+Grafton	US	du	19	
+Grafton	US	5e	12	
+Gragnague	FR	h	13	
+Gragnano	IT	17	27	
+Gragnano Trebbiense	IT	1e	15	
+Graham	US	1y	26	
+Graham	US	1i	25	
+Graham	US	9	22	
+Grahamstown	ZA	6t	33	
+Grahipla Bragbrusso	CI	3b	11	
+Graigieburn	ZA	4m	13	
+Graiguenamanagh	IE	51	13	
+Graikochóri	GR	fo	12	=graikochori
+Grain	GB	0	13	
+Grain Valley	US	27	23	
+Grainau	DE	1	17	
+Grainet	DE	1	15	
+Grainville-la-Teinturière	FR	12	11	=grainville la teinturiere
+Grainville-sur-Odon	FR	12	11	=grainville sur odon
+Grayvoron	RU	gt	21	=graiworon
+Grajales	MX	m	23	
+Grajaú	BR	44	31	=grajau
+Grăjdana	RO	78	11	=grajdana
+Grajduri	RO	5q	18	
+Grajewo	PL	cd	27	
+Grakhovo	RU	ke	17	
+Gralla	AT	5r	15	
+Gram	DK	85	15	
+Gramada	BG	16e	15	
+Gramado	BR	18	29	
+Gramado dos Loureiros	BR	18	14	
+Gramado Xavier	BR	18	17	
+Gramalote	CO	jv	18	
+Gramastetten	AT	4l	13	
+Gramat	FR	h	17	
+Gramatneusiedl	AT	2o	17	
+Grambach	AT	5r	14	
+Grambling	US	35	19	
+Grambois	FR	1m	12	=gramboes
+Grambois	FR	1m	12	
+Gramercy	US	35	17	
+Gramessabo	CI	3h	16	
+Grămeşti	RO	5o	17	=gramesti
+Gramkow	DE	3n	12	
+Grammatikó	GR	6j	13	=grammatiko
+Grammene	BE	d	11	
+Grammenítsa	GR	fo	12	=grammenitsa
+Grammichele	IT	1r	23	
+Gramoteino	RU	bz	24	
+Gramsh	AL	u0	24	
+Gramzow	DE	3y	15	
+Esztergom	HU	h0	28	=gran
+Granada	CO	me	32	
+Nueva Granada	CO	md	26	=granada
+Granada	CO	7p	23	
+Granada	PH	1h	15	
+Granada	MX	80	12	
+Granada	CO	8v	11	
+Granadas	MX	55	12	
+Granadero Baigorria	AR	bs	28	
+Granadilla de Abona	ES	8f	29	
+Granadillas (La Colonia)	MX	1t	12	=granadillas la colonia
+Granados	MX	6d	13	
+Granarolo dell'Emilia e Viadagola	IT	1e	19	=granarolo dellemilia e viadagola
+Granbury	US	9	23	
+Granby	CA	1p	31	
+Granby	US	27	15	
+Granby	US	4g	14	
+Granby	US	1g	12	
+Grand	CI	10	17	
+Grand Alépé	CI	31	20	=grand alepe
+Grand Bank	CA	c6	18	
+Grand-Bassam	CI	3h	33	=grand bassam
+Grand Bay	US	2r	17	
+Grand Bay-Westfield	CA	5v	19	=grand bay westfield
+Grand Bayou Mobile Home Park	US	35	24	
+Grand Bend	CA	2g	16	
+Grand Berebi	CI	33	23	
+Groot-Bijgaarden	BE	d	21	=grand bigard
+Grand Blanc	US	1k	21	
+Grand Bois	MU	13f	21	
+Grand-Bouctouche	CA	5v	15	=grand bouctouche
+Grand-Bourg	GP	mv	19	=grand bourg
+Grand Canyon Village	US	4h	13	
+Grand-Case	MF		20	=grand case
+Grand Centre	CA	7b	20	
+Grand-Champ	FR	s	18	=grand champ
+Grand-Charmont	FR	1j	19	=grand charmont
+Grand Coulee	US	1y	11	
+Grand-Couronne	FR	12	22	=grand couronne
+Grand-Déboua	CI	32	16	=grand deboua
+Grand Djourou	CI	33	11	
+Grand Falls	CA	5v	19	
+Grand Falls-Windsor	CA	c6	24	=grand falls windsor
+Grand Forks	US	du	31	
+Grand Forks	CA	4d	18	
+Grand Forks Air Force Base	US	du	15	
+Grand-Fort-Philippe	FR	b	20	=grand fort philippe
+Grand-Fougeray	FR	s	15	=grand fougeray
+Grand-Fort-Philippe	FR	b	20	=grand ft philippe
+Grand Gaube	MU	qn	21	
+Grangwav	HT	rk	30	=grand goave
+Grand Gosier	HT	196	25	
+Grand-Hallet	BE	g	13	=grand hallet
+Grand-Halleux	BE	g	12	=grand halleux
+Grand Haven	US	1k	23	
+Grand Island	US	7r	31	
+Grand Island	US	c	26	
+Grand Isle	US	35	13	
+Grand-Jacques	CI	31	17	=grand jacques
+Grand Junction	US	4g	32	
+Grand-Lahou	CI	31	28	=grand lahou
+Grand Lake	CA	5v	19	
+Grand Ledge	US	1k	21	
+Grand-Leez	BE	g	15	=grand leez
+Grand Manan	CA	5v	16	
+Grand Marais	US	2a	13	
+Grand Meadow	US	2a	12	
+Grand Morié	CI	31	21	=grand morie
+Grand Motcho	CI	31	16	
+Grand Mound	US	1y	16	
+Grand Point	US	35	15	
+Grand-Popo	BJ	1ji	22	=grand popo
+Le Grand-Pressigny	FR	1d	11	=grand pressigny
+Grand Promenade	HK	dr	18	
+Le Grand-Quevilly	FR	12	27	=grand quevilly
+Grand Rapids	US	2a	24	
+Grand-Rechain	BE	g	13	=grand rechain
+Grand-Reng	BE	g	13	=grand reng
+Grand Ronde	US	47	13	
+Grand Roy	GD	1bx	15	
+Grand Sable	MU	yn	15	
+Grand Saline	US	9	16	
+Grand-Santi	GF	t5	22	=grand santi
+Grand Falls	CA	5v	19	=grand sault
+Grand Terrace	US	6	23	
+Grand View Garden	HK	in	20	
+Grand Waterfront	HK	hy	18	
+Grand Yapo	CI	31	19	
+Grand-Zattry	CI	33	27	=grand zattry
+Grand-Zia	CI	32	18	=grand zia
+Grand'Anse	SC	2bq	18	=grandanse
+Grand'Anse	SC	2bp	18	=grandanse
+Grandas de Salime	ES	d7	12	
+Grandate	IT	2	16	
+Grandcamp-Maisy	FR	12	14	=grandcamp maisy
+Grande Cache	CA	7b	17	
+Dehalak’ Kebīr	ER	246	15	=grande dahlac
+Grande-Digue	CA	5v	15	=grande digue
+Grande Prairie	CA	7b	31	
+Grande-Riviere	CA	1p	17	=grande riviere
+Grande Rivière	LC	1ik	12	=grande riviere
+Grande Rivière du Nord	HT	p9	21	=grande riviere du nord
+Grande Rivière Noire	MU	11v	15	=grande riviere noire
+Grande Rivière Sud Est	MU	q6	15	=grande riviere sud est
+Grande Saline	HT	zw	14	
+Grande-Synthe	FR	b	26	=grande synthe
+Grandes Rios	BR	1v	19	
+Grandfontaine	FR	1j	13	
+Grandfresnoy	FR	b	13	
+Grandhan	BE	g	13	
+Grândola	PT	gk	23	=grandola
+Grandola ed Uniti	IT	2	12	
+Grandris	FR	3	11	
+Grandson	CH	b7	16	
+Grandview	US	27	26	
+Grandview	US	1y	23	
+Grandview	US	9	13	
+Grandview	US	r	13	
+Grandview	US	n	13	
+Grandview Heights	US	r	21	
+Grandview Plaza	US	4o	13	
+Grandvillars	FR	1j	16	
+Grandville	US	1k	24	
+Grandvilliers	FR	b	16	
+Grandwood Park	US	n	19	
+Grandyle Village	US	c	18	
+Grane	FR	3	14	
+Grañén	ES	82	14	=granen
+Graneros	CL	mh	26	
+Graneros	AR	xx	20	
+Grange	AU	7y	19	
+Grange Hill	JM	140	22	
+Grange Hill	GB	0	21	
+Grange-over-Sands	GB	0	18	=grange over sands
+Grangemouth	GB	16	24	
+Granger	US	2e	27	
+Granger	US	1y	17	
+Granger	US	9	13	
+Granger	US	34	13	
+Grenchen	CH	gl	24	=granges
+Granges-sur-Vologne	FR	e	15	=granges sur vologne
+Grängesberg	SE	iq	15	=grangesberg
+Grangeville	US	9j	17	
+Grangwav	HT	rk	30	
+Granica	PL	3t	11	
+Grăniceri	RO	8e	16	=graniceri
+Grăniceşti	RO	5o	20	=granicesti
+Gränichen	CH	89	20	=granichen
+Granite	US	3k	14	
+Granite	US	5i	14	
+Granite Bay	US	6	25	
+Granite City	US	n	27	
+Granite Falls	US	1i	18	
+Granite Falls	US	1y	17	
+Granite Falls	US	2a	17	
+Granite Falls	US	1y	16	
+Granite Hills	US	6	16	
+Granite Quarry	US	1i	16	
+Granite Shoals	US	9	19	
+Graniteville	US	3i	16	
+Graniti	IT	1r	13	
+Granito	BR	52	20	
+Granitogorsk	KZ	tv	14	
+Granja	BR	4y	30	
+Granja	PT	5y	11	
+Granja de Rocamora	ES	2t	15	
+Granja de Torrehermosa	ES	56	15	
+Granjas Ampliación Santa Rosa	MX	7	19	=granjas ampliacion santa rosa
+Granjeiro	BR	4y	19	
+Granjenal	MX	4u	13	
+Gränna	SE	hk	16	=granna
+Granollers	ES	2q	31	
+Granowo	PL	4a	14	
+Granozzo con Monticello	IT	15	12	
+Grans	FR	1m	18	
+Granschütz	DE	2b	12	=granschutz
+Gransee	DE	3y	20	
+Grant	US	2a	18	
+Grant	US	7r	13	
+Grant Park	US	n	12	
+Grant-Valkaria	US	k	18	=grant valkaria
+Grantham	GB	0	29	
+Grantham	US	5e	15	
+Grantley	US	5	17	
+Grantola	IT	2	12	
+Grantorto	IT	o	17	
+Grantown on Spey	GB	16	15	
+Grants	US	69	23	
+Grants Pass	US	47	29	
+Grantsburg	US	1q	12	
+Grantsville	US	5i	22	
+Grantville	US	25	17	
+Granvilla	IT	53	12	
+Granville	FR	12	24	
+Granville	US	r	19	
+Granville	US	60	15	
+Granville	US	c	15	
+Granville	US	1g	13	
+Granville	US	n	12	
+Granville South	US	r	13	
+Granze	IT	o	13	
+Grao de Murviedro	ES	2t	31	
+Grão Mogol	BR	f	24	=grao mogol
+Grão-Pará	BR	2n	20	=grao para
+Grape Creek	US	9	16	
+Grapeland	US	9	13	
+Grapevine	US	9	30	
+Grappenhall	GB	0	22	
+Grarem	DZ	18d	27	
+Grasberg	DE	j	21	
+Grasbrunn	DE	1	19	
+Grashoek	NL	62	12	
+Graskop	ZA	4m	18	
+Grasleben	DE	j	16	
+Kraslice	CZ	gc	20	=graslitz
+Grasonville	US	24	17	
+Grass Lake	US	1k	12	
+Grass Valley	US	6	23	
+Grasse	FR	1m	29	=grassa
+Grassano	IT	8u	19	
+Grassau	DE	1	20	
+Grasse	FR	1m	29	
+Grassington	GB	0	14	
+Grassobbio	IT	2	19	
+Gråsten	DK	85	18	=grasten
+Grästorp	SE	6w	17	=grastorp
+Gratacasolo	IT	2	14	
+Gratentour	FR	h	17	=gratentorn
+Gratentour	FR	h	17	
+Gratia	RO	6o	17	
+Gratkorn	AT	5r	20	
+Graton	US	6	14	
+Grattersdorf	DE	1	13	
+Gratwein	AT	5r	17	
+Hradec nad Moravicí	CZ	5x	19	=gratz
+Grudziądz	PL	8o	33	=graudenz
+Graulhet	FR	h	23	
+Graus	ES	82	17	
+Gravatá	BR	52	33	=gravata
+Gravatal	BR	2n	23	
+Gravdal	NO	lm	13	
+Grave	NL	40	23	
+Gravedona-San Gregorio	IT	2	17	=gravedona
+Gravedona-San Gregorio	IT	2	17	=gravedona san gregorio
+Gravel Ridge	US	49	16	
+Gravelbourg	CA	cy	11	
+Gravelines	FR	b	23	=gravelinas
+Gravelines	FR	b	23	
+Gravellona	IT	2	15	
+Gravellona Toce	IT	15	20	
+Gravelotte	ZA	a6	12	
+Grez-Doiceau	BE	g	23	=graven
+s-Gravendeel	NL	6g	21	=gravendeel
+Gravenhurst	CA	2g	23	
+Grävenwiesbach	DE	1z	19	=gravenwiesbach
+Gravesano	CH	ej	11	
+Gravesend	GB	0	30	
+Graveson	FR	1m	17	
+Gravette	US	49	17	
+Graviá	GR	92	14	=gravia
+Gravigny	FR	12	18	
+Gravina di Catania	IT	1r	27	
+Gravina in Puglia	IT	2u	29	
+Gray	FR	1j	21	
+Gray	US	35	19	
+Gray	US	25	18	
+Gray	US	2z	12	
+Gray-la-Ville	FR	1j	12	=gray la ville
+Gray Summit	US	27	16	
+Grayling	US	1k	15	
+Graymoor-Devondale	US	3g	16	=graymoor devondale
+Grays	GB	0	33	
+Grayshott	GB	0	15	
+Grayslake	US	n	26	
+Grayson	US	3g	19	
+Grayson	US	25	16	
+Grayson Valley	US	2r	19	
+Graysville	US	2r	15	
+Graysville	US	2z	13	
+Grayville	US	n	13	
+Grayvoron	RU	gt	21	
+Grazalema	ES	y	15	
+Grazhdanka	RU	9k	13	
+Grazhdanskoye	RU	7i	16	
+Grazra	CI	1u	12	
+Grazzanise	IT	17	19	
+Grčec	MK	q9	12	=grcec
+Greaca	RO	93	17	
+Greasby	GB	0	22	
+Gréasque	FR	1m	17	=greasque
+Great Amwell	GB	0	11	
+Great Ayton	GB	0	18	
+Great Bardfield	GB	0	12	
+Great Barford	GB	0	14	
+Great Barrington	US	1g	20	
+Great Barton	GB	0	13	
+Great Bedwyn	GB	0	12	
+Great Bend	US	4o	25	
+Great Bentley	GB	0	13	
+Great Bookham	GB	0	23	
+Great Chesterford	GB	0	13	
+Great Corby	GB	0	15	
+Great Dunmow	GB	0	21	
+Great Eccleston	GB	0	13	
+Great Falls	US	8x	32	
+Great Falls	US	2f	24	
+Great Falls	US	3i	14	
+Great Glen	GB	0	16	
+Great Gonerby	GB	0	19	
+Great Gransden	GB	0	12	
+Great Hanwood	GB	0	11	
+Great Harwood	GB	0	23	
+Great Haywood	GB	0	14	
+Great Horkesley	GB	0	15	
+Great Horwood	GB	0	11	
+Great Houghton	GB	0	15	
+Great Leighs	GB	0	16	
+Great Malvern	GB	0	28	
+Great Marton	GB	0	13	
+Great Missenden	GB	0	20	
+Great Neck	US	c	22	
+Great Neck Estates	US	c	16	
+Great Neck Gardens	US	c	12	
+Great Neck Plaza	US	c	20	
+Great Paxton	GB	0	11	
+Great River	US	c	13	
+Great Sankey	GB	0	29	
+Great Torrington	GB	0	19	
+Great Wakering	GB	0	19	
+Great Waldingfield	GB	0	12	
+Great Wyrley	GB	0	25	
+Great Yarmouth	GB	0	31	
+Great Yeldham	GB	0	14	
+Greater Lakeburn	CA	5v	13	
+Greater Napanee	CA	2g	24	
+Greater Northdale	US	k	26	
+Sun City Center	US	k	25	=greater sun center
+Greater Upper Marlboro	US	24	25	
+Greatwood	US	9	23	
+Grebănu	RO	78	16	=grebanu
+Grebbestad	SE	6w	14	
+Grebenau	DE	1z	16	
+Grebenhain	DE	1z	19	
+Grebenişu de Câmpie	RO	7q	14	=grebenisu de campie
+Grebenskaya	RU	b1	19	
+Grebenstein	DE	1z	20	
+Grébié	CI	32	12	=grebie
+Grebin	DE	1x	11	
+Greblești	RO	8y	12	=greblesti
+Grebnevo	RU	2v	12	
+Grebo	SE	il	11	
+Grębocice	PL	4j	13	=grebocice
+Grébouo	CI	33	22	=grebouo
+Grębów	PL	3l	16	=grebow
+Greceanca	RO	78	12	
+Greceşti	RO	6x	15	=grecesti
+Grecheskoye	RU	7i	11	
+Greci	RO	d5	20	
+Greci	RO	ax	14	
+Greci	RO	5s	12	
+Greci	RO	6a	12	
+Greci	RO	6a	11	
+Greece	US	c	24	=grecia
+Greda	HR	ck	11	
+Greding	DE	1	20	
+Gredstedbro	DK	85	11	
+Greece	US	c	24	
+Greektown	CA	4d	19	
+Greely	CA	2g	22	
+Green	US	r	27	
+Green	US	47	21	
+Green Acres	US	6	14	
+Green Acres	CA	81	12	
+Green Cove Springs	US	k	21	
+Green Forest	US	49	16	
+Green Harbor-Cedar Crest	US	1g	16	=green harbor cedar crest
+Green Haven	US	24	25	
+Green Hill	US	2z	20	
+Green Island	US	c	16	
+Green Knoll	US	x	20	
+Green Level	US	1i	15	
+Green Level	US	1i	15	
+Green Meadows	US	r	15	
+Green Model Town	BD	eu	22	
+Green Oaks	US	n	17	
+Green Park	US	27	16	
+Green River	US	e5	24	
+Green Rock	US	n	16	
+Green Springs	US	r	12	
+Green Tree	US	5	19	
+Green Valley	US	4h	26	
+Green Valley	US	24	23	
+Green Valley	US	6	13	
+Green Valley	US	6	11	
+Green Valley Farms	US	9	12	
+Greenacres	US	6	19	
+Greenacres City	US	k	28	
+Greenback	US	2z	11	
+Greenbelt	US	24	26	
+Greenbriar	US	2f	21	
+Greenbriar	US	k	15	
+Greenbrier	US	2z	20	
+Greenbrier	US	49	19	
+Greenburgh	US	c	32	
+Greenbush	US	3f	13	
+Greencastle	US	2e	23	
+Greencastle	US	5	18	
+Greendale	US	1q	24	
+Greendale	US	2e	18	
+Greendale	CA	5v	14	
+Greene	US	c	13	
+Greene	US	34	12	
+Greene Village	US	3f	18	
+Greeneville	US	2z	25	
+Greenfield	US	1q	28	
+Greenfield	US	2e	27	
+Greenfield	US	1g	25	
+Greenfield	US	6	25	
+Greenfield	US	r	18	
+Greenfield	US	6	18	
+Greenfield	US	2a	16	
+Greenfield	GB	39	15	
+Greenfield	US	2z	15	
+Greenfield	US	34	15	
+Greenfield	GB	0	14	
+Greenfield	US	5e	14	
+Greenfield	US	27	13	
+Greenfield	US	n	11	
+Greenfield Park	CA	1p	24	
+Greenfields	US	5	12	
+Greenford	GB	0	28	
+Greenhill	GB	0	22	
+Greenhills	US	r	17	
+Greenhithe	GB	0	20	
+Greenisland	GB	7v	19	
+Greenland	US	5e	17	
+Greenland	US	49	13	
+Greenlawn	US	c	24	
+Greenmount	AU	8d	16	
+Greenock	GB	16	30	
+Greenock	US	5	15	
+Greenock	AU	7y	11	
+Greenport	US	c	15	
+Greenport West	US	c	15	
+Greensboro	US	25	18	
+Greensboro	US	2r	16	
+Greensboro	US	24	14	
+Greensburg	US	5	25	
+Greensburg	US	2e	24	
+Greensburg	US	r	17	
+Greensburg	US	3g	16	
+Greenstone	CA	2g	18	
+Greentown	US	r	17	
+Greentown	US	2e	15	
+Greentree	US	x	23	
+Greenup	US	n	13	
+Greenup	US	3g	13	
+Greenvale	US	c	11	
+Greenville	US	1i	34	
+Greenville	US	3i	32	
+Greenville	US	4k	29	
+Greenville	LR	2l9	29	
+Greenville	US	9	28	
+Greenville	US	r	24	
+Greenville	US	2r	22	
+Greenville	US	fc	21	
+Greenville	US	1k	21	
+Greenville	US	n	21	
+Greenville	US	c	20	
+Greenville	US	5	19	
+Greenville	US	3g	19	
+Greenville	US	et	15	
+Greenville	US	3f	12	
+Greenville	US	6	12	
+Greenville	US	5e	11	
+Greenwell Point	AU	2j	12	
+Greenwich	US	4z	23	
+Greenwich	US	c	14	
+Greenwich	US	r	13	
+Greenwood	US	2e	30	
+Greenwood	US	3i	27	
+Greenwood	US	4k	25	
+Greenwood	US	49	22	
+Greenwood	US	27	19	
+Greenwood	CA	81	19	
+Greenwood	US	35	17	
+Greenwood	US	35	15	
+Greenwood	US	5	15	
+Greenwood	US	et	11	
+Greenwood	US	1q	11	
+Greenwood Lake	US	c	16	
+Greenwood Terrace	HK	dr	20	
+Greenwood Village	US	4g	24	
+Greer	US	3i	27	
+Greerton	NZ	mr	18	
+Greetsiel	DE	j	12	
+Greffern	DE	8	14	
+Grefrath	DE	1a	24	
+Grégbeu	CI	1u	21	=gregbeu
+Gregoria Pérez de Denis	AR	bs	13	=gregoria perez de denis
+Villa Gregorio García	MX	73	13	=gregorio garcia
+Gregorio Méndez	MX	3w	15	=gregorio mendez
+Gregorio Méndez	MX	3w	11	=gregorio mendez
+Gregory	US	9	14	
+Gregory	US	ba	12	
+Gréguibré	CI	33	18	=greguibre
+Greifenberg	DE	1	14	
+Greifenburg	AT	cg	11	
+Greifensee	CH	6p	19	
+Greifenstein	DE	1z	21	
+Universitäts- und Hansestadt Greifswald	DE	3n	30	=greifswald
+Greiggs	VC	1dj	13	
+Gréikro	CI	10	19	=greikro
+Greilickville	US	1k	13	
+Greiling	DE	1	13	
+Greimerath	DE	q	11	
+Grein	AT	4l	14	
+Greiz	DE	2l	26	
+Gréléon	CI	33	18	=greleon
+Grellingen	CH	gs	14	
+Grembergen	BE	d	20	
+Gremberghoven	DE	1a	16	
+Gremda	TN	tl	29	
+Gremersdorf	DE	1x	13	
+Gremsdorf	DE	1	13	
+Gremyachevo	RU	84	19	
+Gremyachinsk	RU	a3	23	
+Grenaa	DK	8q	25	=grena
+Grenaa	DK	8q	25	
+Grenada	US	4k	24	
+Grenade	FR	h	20	
+Grenade-sur-l'Adour	FR	a	15	=grenade sur ladour
+Grenay	FR	b	20	
+Grenay	FR	3	12	
+Grenchen	CH	gl	24	
+Grendelbruch	FR	e	12	
+Grenfell	AU	2j	15	
+Grenville	GD	w3	19	
+Grenzach-Wyhlen	DE	8	24	=grenzach wyhlen
+Greoni	RO	9z	11	
+Gréoux-les-Bains	FR	1m	14	=greoux les bains
+Greppin	DE	2b	16	
+Gresford	GB	39	19	
+Gresham Park	US	25	21	
+Gresik	ID	b2	33	
+Gressan	IT	m5	16	
+Gressier	HT	rk	27	
+Gresswiller	FR	e	13	
+Gresten	AT	2o	14	
+Grésy-sur-Aix	FR	3	17	=gresy sur aix
+Grésy-sur-Isère	FR	3	12	=gresy sur isere
+Gretna	US	35	26	
+Gretna	US	7r	19	
+Gretna	GB	16	16	
+Gretna	US	k	13	
+Gretna	US	2f	12	
+Grettstadt	DE	1	18	
+Gretz-Armainvilliers	FR	p	21	=gretz armainvilliers
+Gréoux-les-Bains	FR	1m	14	=greus
+Greußen	DE	2l	18	=greussen
+Greußenheim	DE	1	13	=greussenheim
+Greve	DK	9v	30	
+Greve in Chianti	IT	29	17	
+Gravelines	FR	b	23	=grevelingen
+Greven	DE	1a	28	
+Grevená	GR	lf	23	=grevena
+Grevenbicht	NL	62	15	
+Grevenbroich	DE	1a	31	
+Grevenmacher	LU	1e1	23	
+Greverud	NO	hw	18	
+Grevesmühlen	DE	3n	22	=grevesmuhlen
+Greyabbey	GB	7v	11	
+Greybull	US	e5	14	
+Greylands	ZA	6z	16	
+Greymouth	NZ	1lj	26	
+Greystones	IE	51	26	
+Greyton	ZA	6e	17	
+Greytown	ZA	6z	26	
+Greytown	NZ	hv	16	
+Grez-Doiceau	BE	g	23	=grez doiceau
+Grez-Neuville	FR	t	13	=grez neuville
+Grez-sur-Loing	FR	p	12	=grez sur loing
+Grézieu-la-Varenne	FR	3	18	=grezieu la varenne
+Grezzago	IT	2	16	
+Grezzana	IT	o	18	
+Gréasque	FR	1m	17	=griasca
+Gribanovskiy	RU	bh	25	
+Gribouo	CI	33	20	
+Griboyedov	AM	9y	15	
+Gricignano di Aversa	IT	17	22	
+Gridley	US	6	20	
+Gridley	US	n	13	
+Grié II	CI	10	14	=grie ii
+Grièges	FR	3	14	=grieges
+Gries	FR	e	16	
+Gries	AT	cg	12	
+Gries	DE	q	11	
+Gries am Brenner	AT	5b	12	
+Griesheim	DE	1z	26	
+Griesheim-près-Molsheim	FR	e	14	=griesheim pres molsheim
+Griesheim-sur-Souffel	FR	e	12	=griesheim sur souffel
+Grieskirchen	AT	4l	19	
+Griesstätt	DE	1	15	=griesstatt
+Griffin	US	25	27	
+Griffith	AU	2j	25	
+Griffith	US	2e	24	
+Grifton	US	1i	16	
+Griggsville	US	n	12	
+Grignan	FR	3	13	
+Grignano	IT	2	14	
+Grignano Polesine	IT	o	16	
+Grignasco	IT	15	18	
+Grignols	FR	a	12	
+Grignon	FR	3	14	
+Grigny	FR	p	26	
+Grigny-sur-Rhône	FR	3	21	=grigny sur rhone
+Hryhoriopol	MD	ru	22	=grigoriopol
+Grigoropolisskaya	RU	7i	22	
+Grijó	PT	5y	22	=grijo
+Grijota	ES	3e	11	
+Grijpskerk	NL	cr	15	
+Grijpskerke	NL	dv	11	
+Grill	US	5	13	
+Grillby	SE	jq	11	
+Grillon	FR	1m	14	
+Grimaldi	IT	2k	13	
+Grimari	CF	1pi	24	
+Grimaud	FR	1m	18	
+Grimbergen	BE	d	28	
+Grimes	US	34	22	
+Grimethorpe	GB	0	18	
+Grimisuat	CH	cz	15	
+Grimma	DE	1f	27	
+Grimmen	DE	3n	22	
+Grimsby	GB	0	33	
+Grimsby	CA	2g	27	
+Grimshaw	CA	7b	15	
+Grimsley	US	2z	12	
+Grimstad	NO	nn	27	
+Grimston	GB	0	15	
+Grimston	GB	0	14	
+Grindavík	IS	1g6	16	=grindavik
+Grindrod	CA	4d	13	
+Grindsted	DK	85	23	
+Grindu	RO	b4	16	
+Grindu	RO	d5	14	
+Grignan	FR	3	13	=grinhan
+Grinnell	US	34	22	
+Griñón	ES	70	21	=grinon
+Grins	AT	5b	13	
+Grinţieş	RO	75	17	=grinties
+Grinzane Cavour	IT	15	14	
+Grinzens	AT	5b	13	
+Gripazo	CI	33	16	
+Grishino	UA	30	14	
+Grishkovka	RU	7g	13	
+Grisignano di Zocco	IT	o	16	
+Grisolia	IT	2k	12	
+Grisolia	IT	2k	12	=grisolia lido
+Grisolles	FR	h	16	
+Grissom Air Force Base	US	2e	19	
+Griston	GB	0	13	
+Grisy-Suisnes	FR	p	15	=grisy suisnes
+Gritsovskiy	RU	ef	20	
+Grivegnée	BE	g	26	=grivegnee
+Grivenskaya	RU	3q	19	
+Griviţa	RO	b4	21	=grivita
+Griviţa	RO	8j	20	=grivita
+Griviţa	RO	9w	18	=grivita
+Grizáno	GR	ah	12	=grizano
+Grizzana Morandi	IT	1e	17	
+Grljevac	HR	ck	13	
+Grnčari	MK	1q3	12	=grncari
+Gro	CI	32	12	
+Groaíras	BR	4y	22	=groairas
+Groanfla	CI	1u	14	
+Grobako	CI	32	17	
+Grobbendonk	BE	d	22	
+Gröbenzell	DE	1	25	=grobenzell
+Gröbers	DE	2b	15	=grobers
+Grobia Souané	CI	32	18	=grobia souane
+Grobiakoko	CI	32	17	
+Grobiņa	LV	1qg	21	=grobina
+Groblersdal	ZA	4m	20	
+Gröbming	AT	5r	16	=grobming
+Groby	GB	0	20	
+Gröbzig	DE	2b	16	=grobzig
+Gródek	PL	8o	12	=grodek
+Gröden	DE	3y	13	=groden
+Grödig	AT	8c	17	=grodig
+Grodków	PL	9r	21	=grodkow
+Grodziec	PL	4a	13	
+Grodziec	PL	2w	12	
+Grodzisk Mazowiecki	PL	3t	28	
+Grodzisk Wielkopolski	PL	4a	24	
+Grodzisko Dolne	PL	3l	14	
+Grodzisko Górne	PL	3l	15	=grodzisko gorne
+Groenekan	NL	c2	13	
+Groenlo	NL	50	22	
+Groenpunt	ZA	e0	18	
+Groesbeck	US	r	20	
+Groesbeck	US	9	19	
+Groesbeek	NL	50	25	
+Groessen	NL	50	14	
+Groet	NL	5n	13	
+Groffliers	FR	b	13	
+Grogouya	CI	32	14	
+Grogro	CI	2i	12	
+Groguida	CI	31	19	
+Groissiat	FR	3	11	
+Groisy	FR	3	17	
+Groitzsch	DE	1f	21	
+Groix	FR	s	15	
+Grojdibodu	RO	6a	18	
+Grójec	PL	3t	24	=grojec
+Grojec	PL	28	16	
+Grojec	PL	28	12	
+Grolley	CH	fp	13	
+Grolsheim	DE	q	11	
+Gromadka	PL	4j	15	
+Grombalia	TN	n1	27	
+Gromiljak	BA	5p	20	
+Grömitz	DE	1x	21	=gromitz
+Gromlongo	IT	2	13	
+Gromnik	PL	28	17	
+Gron	FR	1j	12	
+Gronant	GB	39	12	
+Gronau	DE	1a	30	
+Gronau	DE	j	19	
+Grône	CH	cz	14	=grone
+Grong	NO	m1	12	
+Groningen	SR	1qd	21	=groninga
+Groningen	SR	1qd	21	
+Gröningen	DE	2b	18	=groningen
+Gronowo Elbląskie	PL	a8	13	=gronowo elblaskie
+Gronowo Górne	PL	a8	12	=gronowo gorne
+Gronsveld	NL	62	15	
+Grönwohld	DE	1x	12	=gronwohld
+Groombridge	GB	0	12	
+Groot-Ammers	NL	6g	17	=groot ammers
+Groot Aub	NA	222	17	
+Groot-Bijgaarden	BE	d	21	=groot bijgaarden
+Groot-Brakrivier	ZA	6e	25	=groot brakrivier
+Groot-Marico	ZA	e2	18	=groot marico
+Grande-Synthe	FR	b	26	=groot sinten
+Grootdrink	ZA	hl	17	
+Grootebroek	NL	5n	22	
+Grootegast	NL	cr	17	
+Grootfontein	NA	15p	26	
+Grootvlei	ZA	4m	20	
+Gropa e Erenikut	XK		18	
+Gropello Cairoli	IT	2	18	
+Gropeni	RO	df	18	
+Gropniţa	RO	5q	18	=gropnita
+Gropșani	RO	6a	11	=gropsani
+Gros Cailloux	MU	11v	17	
+Gros Morne	HT	zw	20	
+Gros-Réderching	FR	e	12	=gros rederching
+Grosbliederstroff	FR	e	17	
+Grosbreuil	FR	t	12	
+Groşi	RO	8i	16	=grosi
+Groși	RO	6q	11	=grosi
+Groșii Țibleșului	RO	8i	16	=grosii tiblesului
+Grosio	IT	2	18	
+Groslay	FR	p	21	
+Grosotto	IT	2	13	
+Groß Ammensleben	DE	2b	13	=gross ammensleben
+Groß-Bieberau	DE	1z	18	=gross bieberau
+Groß Börnecke	DE	2b	14	=gross bornecke
+Groß Düben	DE	1f	12	=gross duben
+Groß-Engersdorf	AT	2o	13	=gross engersdorf
+Groß-Enzersdorf	AT	2o	20	=gross enzersdorf
+Groß-Gerau	DE	1z	26	=gross gerau
+Groß-Gerungs	AT	2o	12	=gross gerungs
+Groß Grönau	DE	1x	17	=gross gronau
+Groß Ippener	DE	j	12	=gross ippener
+Carei	RO	9t	26	=gross karol
+Groß Kiesow	DE	3n	13	=gross kiesow
+Groß Köris	DE	3y	15	=gross koris
+Groß Kreutz	DE	3y	21	=gross kreutz
+Groß Kreutz	DE	3y	21	=gross kreutz havel
+Groß Kummerfeld	DE	1x	14	=gross kummerfeld
+Groß Laasch	DE	3n	11	=gross laasch
+Groß Lindow	DE	3y	14	=gross lindow
+Groß Miltzow	DE	3n	12	=gross miltzow
+Groß Munzel	DE	j	12	=gross munzel
+Groß Nemerow	DE	3n	12	=gross nemerow
+Groß Oesingen	DE	j	14	=gross oesingen
+Groß Pankow	DE	3y	18	=gross pankow
+Groß Quenstedt	DE	2b	11	=gross quenstedt
+Groß Rheide	DE	1x	11	=gross rheide
+Groß Rodensleben	DE	2b	11	=gross rodensleben
+Groß-Rohrheim	DE	1z	17	=gross rohrheim
+Groß Rosenburg	DE	2b	14	=gross rosenburg
+Groß Santersleben	DE	2b	12	=gross santersleben
+Groß-Schweinbarth	AT	2o	12	=gross schweinbarth
+Židlochovice	CZ	46	17	=gross seelowitz
+Groß-Siegharts	AT	2o	14	=gross siegharts
+Řehlovice	CZ	9h	13	=gross tschochau
+Groß Twülpstedt	DE	j	16	=gross twulpstedt
+Groß-Umstadt	DE	1z	26	=gross umstadt
+Groß Wittensee	DE	1x	11	=gross wittensee
+Groß Wokern	DE	3n	12	=gross wokern
+Groß-Zimmern	DE	1z	24	=gross zimmern
+Nagycenk	HU	g0	14	=gross zinkendorf
+Grossacker/Opfikon	CH	6p	11	=grossacker opfikon
+Grossaffoltern	CH	5z	16	
+Großaitingen	DE	1	18	=grossaitingen
+Großalmerode	DE	1z	21	=grossalmerode
+Grossarl	AT	8c	17	
+Großbardau	DE	1f	14	=grossbardau
+Großbardorf	DE	1	11	=grossbardorf
+Großbartloff	DE	2l	11	=grossbartloff
+Großbeeren	DE	3y	20	=grossbeeren
+Großbettlingen	DE	8	18	=grossbettlingen
+Grosbliederstroff	FR	e	17	=grossblittersdorf
+Großbodungen	DE	2l	13	=grossbodungen
+Großbodungen	DE	2l	13	=grossbodungen am ohmberg
+Großbothen	DE	1f	17	=grossbothen
+Großbottwar	DE	8	21	=grossbottwar
+Großbreitenbach	DE	2l	16	=grossbreitenbach
+Großdorf	AT	c7	12	=grossdorf
+Großdubrau	DE	1f	18	=grossdubrau
+Grosse Ile	US	1k	23	
+Grosse Pointe	US	1k	19	
+Grosse Pointe Farms	US	1k	22	
+Grosse Pointe Park	US	1k	23	
+Grosse Pointe Shores	US	1k	16	
+Grosse Pointe Woods	US	1k	24	
+Großebersdorf	AT	2o	11	=grossebersdorf
+Großeibstadt	DE	1	12	=grosseibstadt
+Grosselfingen	DE	8	15	
+Großenaspe	DE	1x	16	=grossenaspe
+Grossenbrode	DE	1x	15	
+Großenehrich	DE	2l	15	=grossenehrich
+Großengottern	DE	2l	15	=grossengottern
+Großenhain	DE	1f	25	=grossenhain
+Großenkneten	DE	j	24	=grossenkneten
+Großenlüder	DE	1z	21	=grossenluder
+Großensee	DE	1x	13	=grossensee
+Großenseebach	DE	1	15	=grossenseebach
+Großenstein	DE	2l	13	=grossenstein
+Großenwiehe	DE	1x	16	=grossenwiehe
+Großerlach	DE	8	16	=grosserlach
+Grosseto	IT	29	32	
+Grosseto-Prugna	FR	f7	16	=grosseto prugna
+Grossgmain	AT	8c	16	
+Großgoltern	DE	j	12	=grossgoltern
+Großhabersdorf	DE	1	18	=grosshabersdorf
+Großhansdorf	DE	1x	22	=grosshansdorf
+Großharthau	DE	1f	17	=grossharthau
+Großhartmannsdorf	DE	1f	16	=grosshartmannsdorf
+Großheirath	DE	1	16	=grossheirath
+Großhennersdorf	DE	1f	13	=grosshennersdorf
+Großheubach	DE	1	19	=grossheubach
+Grosshöflein	AT	9m	14	=grosshoflein
+Großholbach	DE	q	11	=grossholbach
+Großkarlbach	DE	q	12	=grosskarlbach
+Großkarolinenfeld	DE	1	20	=grosskarolinenfeld
+Großkayna	DE	2b	11	=grosskayna
+Großkmehlen	DE	3y	12	=grosskmehlen
+Großkorbetha	DE	2b	15	=grosskorbetha
+Nagykovácsi	HU	6r	13	=grosskowatsch
+Großkrotzenburg	DE	1z	20	=grosskrotzenburg
+Großkugel	DE	2b	15	=grosskugel
+Großlangheim	DE	1	13	=grosslangheim
+Großlehna	DE	1f	15	=grosslehna
+Großlittgen	DE	q	11	=grosslittgen
+Großlobming	AT	5r	12	=grosslobming
+Veľká Lomnica	SK	ci	19	=grosslomnitz
+Großmaischeid	DE	q	15	=grossmaischeid
+Nagymányok	HU	k0	15	=grossmanok
+Velké Meziříčí	CZ	cl	23	=grossmeseritsch
+Michalovce	SK	fh	29	=grossmichel
+Großnaundorf	DE	1f	11	=grossnaundorf
+Großniedesheim	DE	q	13	=grossniedesheim
+Großolbersdorf	DE	1f	17	=grossolbersdorf
+Großörner	DE	2b	15	=grossorner
+Grossos	BR	5a	22	
+Großostheim	DE	1	24	=grossostheim
+Grosspetersdorf	AT	9m	17	
+Großpösna	DE	1f	19	=grossposna
+Großpostwitz	DE	1f	16	=grosspostwitz
+Großpostwitz	DE	1f	16	=grosspostwitz oberlausitz
+Grossraming	AT	4l	11	
+Großräschen	DE	3y	23	=grossraschen
+Großrinderfeld	DE	8	18	=grossrinderfeld
+Großröhrsdorf	DE	1f	21	=grossrohrsdorf
+Großrosseln	DE	dj	22	=grossrosseln
+Großrückerswalde	DE	1f	18	=grossruckerswalde
+Großrudestedt	DE	2l	15	=grossrudestedt
+Salonta	RO	6q	26	=grosssalontha
+Cincu	RO	c3	15	=grossschenk
+Großschirma	DE	1f	20	=grossschirma
+Großschönau	DE	1f	20	=grossschonau
+Großschweidnitz	DE	1f	13	=grossschweidnitz
+Großsolt	DE	1x	14	=grosssolt
+Grosssulz	AT	5r	12	
+Großthiemig	DE	3y	12	=grossthiemig
+Törökbálint	HU	6r	23	=grossturwall
+Velké Losiny	CZ	7a	16	=grossullersdorf
+Großwallstadt	DE	1	18	=grosswallstadt
+Grosswangen	CH	db	16	
+Großweikersdorf	AT	2o	14	=grossweikersdorf
+Großweil	DE	1	13	=grossweil
+Großweitzschen	DE	1f	17	=grossweitzschen
+Großwoltersdorf	DE	3y	11	=grosswoltersdorf
+Grosuplje	SI	23e	24	
+Grote-Brogel	BE	d	16	=grote brogel
+Grote-Spouwen	BE	d	13	=grote spouwen
+Grotenberge	BE	d	14	
+Groton	US	4z	22	
+Groton	US	c	15	
+Groton	US	ba	13	
+Groton	US	1g	12	
+Grottaferrata	IT	2h	25	
+Grottaglie	IT	2u	27	
+Grottaminarda	IT	17	19	
+Grottammare	IT	4r	24	
+Grottazzolina	IT	4r	16	
+Grotte	IT	1r	19	
+Grotte di Castro	IT	2h	15	
+Grotte Santo Stefano	IT	2h	16	
+Grottoes	US	2f	16	
+Grottole	IT	8u	15	
+Grou	NL	8a	20	
+Grou	NL	8a	20	=grouw
+Grove	GB	0	21	
+Grove	US	3k	20	
+Grove City	US	r	29	
+Grove City	US	5	21	
+Grove City	US	k	14	
+Grove Hall	US	1g	19	
+Grove Hill	US	2r	14	
+Groveland	US	k	23	
+Groveland	US	1g	20	
+Groveport	US	r	19	
+Grover Beach	US	6	23	
+Groves	US	9	24	
+Grovesend	GB	39	12	
+Groveton	US	2f	24	
+Groveton	US	5e	12	
+Groveton	US	9	12	
+Grovetown	US	25	23	
+Groveville	US	x	16	
+Grozăvești	RO	5s	14	=grozavesti
+Grozeşti	RO	ax	16	=grozesti
+Grozeşti	RO	5q	15	=grozesti
+Grua	NO	hw	13	
+Gruaro	IT	o	16	
+Gruaro-Bagnara	IT	o	13	=gruaro bagnara
+Grub	DE	1	16	
+Grubbenvorst	NL	62	19	
+Grube	DE	1x	11	
+Grubišno Polje	HR	y7	17	=grubisno polje
+Gruchet-le-Valasse	FR	12	16	=gruchet le valasse
+Grude	BA	5p	18	
+Grudki	PL	cd	19	
+Grudusk	PL	3t	13	
+Grudziądz	PL	8o	33	=grudziadz
+Gruetli-Laager	US	2z	14	=gruetli laager
+Gruffy	FR	3	12	
+Grugliasco	IT	15	28	
+Gruia	RO	ax	17	
+Gruibingen	DE	8	15	
+Gruissan	FR	h	17	
+Gruiten	DE	1a	19	
+Gruitrode	BE	d	17	
+Gruiu	RO	ch	21	
+Grumăzeşti	RO	75	20	=grumazesti
+Grumello Cremonese	IT	2	13	
+Grumello del Monte	IT	2	20	
+Grumento Nova	IT	8u	12	
+Grumo Appula	IT	2u	23	
+Grumo Nevano	IT	17	25	
+Grumolo delle Abbadesse	IT	o	15	
+Grumolo Pedemonte	IT	o	11	
+Grums	SE	mn	20	
+Grünau im Almtal	AT	4l	14	=grunau im almtal
+Grünbach	DE	1f	14	=grunbach
+Grünbach am Schneeberg	AT	2o	13	=grunbach am schneeberg
+Grünberg	DE	1z	24	=grunberg
+Grünburg	AT	4l	17	=grunburg
+Grundbacka	FI	6v	16	
+Grundisburgh	GB	0	13	
+Grundy Center	US	34	17	
+Grünenbach	DE	1	12	=grunenbach
+Grünendeich	DE	j	14	=grunendeich
+Grünhain	DE	1f	16	=grunhain
+Grünhainichen	DE	1f	13	=grunhainichen
+Grünheide	DE	3y	21	=grunheide
+Grunji	RO	78	16	
+Grünkraut	DE	8	16	=grunkraut
+Grünsfeld	DE	8	17	=grunsfeld
+Grünstadt	DE	q	24	=grunstadt
+Grunthal	CA	fi	13	
+Grunuovo-Campomaggiore San Luca	IT	2h	18	=grunuovo campomaggiore san luca
+Grünwald	DE	1	22	=grunwald
+Grupiara	BR	f	13	
+Grüsch	CH	ha	12	=grusch
+Grushevskaya	RU	86	18	
+Gruson	FR	b	12	
+Gruissan	FR	h	17	=grussan
+Gruszów Wielki	PL	28	12	=gruszow wielki
+Grüt	CH	6p	13	=grut
+Grüt	CH	6p	13	=grut gossau zh
+Gruta	PL	8o	13	
+Gruver	US	9	12	
+Gruyères	CH	fp	13	=gruyeres
+Gryazi	RU	l8	29	
+Gryaznovskoye	RU	6h	13	
+Gryazovets	RU	h6	24	
+Grybów	PL	28	20	=grybow
+Grycksbo	SE	iq	14	
+Gryfice	PL	99	25	
+Gryfino	PL	99	26	
+Gryfów Śląski	PL	4j	20	=gryfow slaski
+Grygov	CZ	7a	13	
+Gryon	CH	b7	12	
+Grzechynia	PL	28	15	
+Grzegorzew	PL	4a	13	
+Grzegórzki	PL	28	27	=grzegorzki
+Grzęska	PL	3l	14	=grzeska
+Grzmiąca	PL	99	12	=grzmiaca
+Grzybowa Góra	PL	ay	11	=grzybowa gora
+Grzybowo	PL	99	12	
+Gschwandt	AT	4l	14	
+Gschwend	DE	8	19	
+GSFC Complex INA	IN	21	15	
+Valle di Casies - Gsies	IT	4v	15	=gsieser tal
+Gstaad	CH	5z	22	
+Gstadt am Chiemsee	DE	1	12	
+Gua	IN	3r	23	
+Gua Musang	MY	kn	25	
+Guabiju	BR	18	13	
+Guabiruba	BR	2n	26	
+Guabito	PA	wn	14	
+Guabo	EC	yj	27	
+Guaca	CO	ey	14	
+Guacamaya	HN	fm	12	
+Guacarí	CO	gn	26	=guacari
+Guachetá	CO	8v	19	=guacheta
+Guachinango	MX	1t	15	
+Guachipas	AR	dd	17	
+Guachochi	MX	7m	25	
+Guachucal	CO	cv	19	
+Guácimo	CR	156	20	=guacimo
+Guaçuí	BR	au	27	=guacui
+Guadacorte	ES	y	12	
+Guadahortuna	ES	y	14	
+Guadalajara	ES	36	34	
+Guadalcázar	MX	4u	13	=guadalcazar
+Guadalcázar	ES	y	12	=guadalcazar
+Guadalix de la Sierra	ES	70	20	
+Guadalupe	CR	lb	27	
+Guadalupe	PE	lv	26	
+Guadalupe	CO	i8	25	
+Guadalupe	PH	23	23	
+Guadalupe	PH	1h	22	
+Guadalupe	US	6	21	
+Guadalupe	PA	nh	20	
+Guadalupe	US	4h	20	
+Guadalupe	PH	23	18	
+Guadalupe	MX	l	17	
+Guadalupe	PH	6m	17	
+Guadalupe	MX	7m	17	
+Guadalupe	PH	23	16	
+Guadalupe	CO	ey	16	
+Guadalupe	ES	56	15	
+Guadalupe	CO	7p	15	
+Guadalupe	MX	v	13	
+Guadalupe	MX	19	13	
+El Porvenir	MX	91	13	=guadalupe
+Guadalupe	MX	97	12	
+Guadalupe Hidalgo	MX	11	12	=guadalupe
+Guadalupe Buenavista	MX	7	11	
+Guadalupe Cachi	MX	7	17	
+Guadalupe Calderón	MX	m	11	=guadalupe calderon
+Guadalupe Coté	MX	7	13	=guadalupe cote
+Guadalupe de Atlas	MX	9a	15	
+Guadalupe de Lerma	MX	1t	12	
+Guadalupe de Paso Blanco	MX	19	11	
+Guadalupe de Rivera	MX	19	13	
+Guadalupe de Támbula	MX	19	11	=guadalupe de tambula
+Guadalupe del Monte	MX	19	11	
+Guadalupe Enríquez	MX	m	14	=guadalupe enriquez
+Guadalupe Etla	MX	11	14	
+Guadalupe Grijalva	MX	v	11	
+Guadalupe Hidalgo	MX	5k	12	
+Guadalupe Hidalgo	MX	11	12	
+Guadalupe Libertad	MX	m	13	
+Guadalupe Minerva	MX	1s	14	
+Guadalupe Morelos	MX	m	11	
+Guadalupe Santa Ana	MX	m	15	
+Guadalupe Sarabia	MX	m	13	
+Guadalupe Septién	MX	4n	16	=guadalupe septien
+Guadalupe Texcalac	MX	5k	12	
+Guadalupe Tlachco	MX	5k	17	
+Guadalupe Totoltepec	MX	7	14	
+Guadalupe Victoria	MX	73	25	
+Guadalupe Victoria	MX	m	22	
+Guadalupe Victoria	MX	l	20	
+Guadalupe Victoria	MX	7d	16	
+Guadalupe Victoria	MX	l	15	
+Guadalupe Victoria	MX	45	15	
+Guadalupe Victoria	MX	1l	15	
+Guadalupe Victoria	MX	98	15	
+Guadalupe Victoria	MX	1s	15	
+Guadalupe Victoria	MX	v	14	
+Guadalupe Victoria	MX	v	14	
+Guadalupe Victoria	MX	v	13	
+Guadalupe Victoria	MX	m	13	
+Guadalupe Victoria	MX	7m	13	
+Guadalupe Victoria	MX	v	12	
+Guadalupe Victoria	MX	4u	12	
+Guadalupe Victoria	MX	11	12	
+Guadalupe Victoria	MX	m	11	
+Guadalupe Victoria	MX	1t	11	
+Guadalupe Victoria	MX	7m	11	
+Guadalupe Victoria	MX	l	11	
+Guadalupe y Calvo	MX	7m	20	
+Guadalupe Zaragoza	MX	m	16	
+Guadamur	ES	36	14	
+Guadarrama	ES	70	24	
+Guadassuar	ES	2t	19	
+Guadassuar	ES	2t	19	=guadasuar
+Guadix	ES	y	25	
+Guaduas	CO	8v	30	
+Guagnano	IT	2u	19	
+Guagua	PH	1n	22	
+Guaíba	BR	18	33	=guaiba
+Guaiçara	BR	u	23	=guaicara
+Guaimaca	HN	gh	23	
+Guáimaro	CU	104	30	=guaimaro
+Guaimbê	BR	u	19	=guaimbe
+Guaimitas	HN	gb	15	
+Engenheiro Coelho	BR	u	25	=guaiquica
+Guaíra	BR	u	29	=guaira
+Guaíra	BR	1v	28	=guaira
+Guairaçá	BR	1v	20	=guairaca
+Guaitarilla	CO	cv	21	
+Guaiúba	BR	4y	27	=guaiuba
+Guajará	BR	bc	25	=guajara
+Guajará	BR	bc	22	=guajara
+Guajará Mirim	BR	ex	29	=guajara mirim
+Guajayvi	PY	ze	15	
+Guajeru	BR	1o	21	
+Guajiquiro	HN	ep	24	
+Gualán	GT	16i	25	=guala
+Gualaca	PA	dy	18	
+Gualaceo	EC	1ha	25	
+Gualaco	HN	kq	26	
+Gualán	GT	16i	25	=gualan
+Gualaquiza	EC	1ot	18	
+Gualchos	ES	y	15	
+Gualcince	HN	nd	23	
+Gualdo Tadino	IT	8p	22	
+Gualeguay	AR	cp	29	
+Gualeguaychú	AR	cp	33	=gualeguaychu
+Gualjoco	HN	fm	13	
+Gualmatán	CO	cv	16	=gualmatan
+Gualtar	PT	b0	20	
+Gualtieri	IT	1e	17	
+Gualtieri Sicaminò	IT	1r	13	=gualtieri sicamino
+Guama	VE	11c	27	
+Guamal	CO	md	27	
+Guamal	CO	me	25	
+Guamaré	BR	5a	24	=guamare
+Guaminí	AR	58	17	=guamini
+Guamiranga	BR	1v	21	
+Guamo	CO	dk	28	
+Guamúchil	MX	45	31	=guamuchil
+Guanabo	CU	yq	19	
+Guanaceví	MX	73	17	=guanacevi
+Guanagazapa	GT	yl	17	
+Guanaja	HN	1d5	19	
+Guanajay	CU	wm	27	
+Guanajuatillo	MX	55	11	
+Guanambi	BR	1o	32	
+Guananico	DO	z9	16	
+Guanarito	VE	15q	29	
+Guanba	CN	i	26	
+Guándaro	MX	1c	12	=guandaro
+Guandu	CN	i	29	
+Guandu	CN	i	26	
+Guandu	CN	96	14	
+Guane	CU	135	24	
+Guangcun	CN	k3	27	
+Guanglu	CN		23	
+Guangpu	CN	i	25	

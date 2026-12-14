@@ -1,0 +1,3763 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Riace Marina	IT	2k	12	
+Riachão	BR	44	25	=riachao
+Riachão	BR	42	16	=riachao
+Riachão das Neves	BR	1o	26	=riachao das neves
+Riachão do Bacamarte	BR	42	18	=riachao do bacamarte
+Riachão do Dantas	BR	b6	25	=riachao do dantas
+Riachão do Jacuípe	BR	1o	28	=riachao do jacuipe
+Riachão do Poço	BR	42	18	=riachao do poco
+Riachinho	BR	f	20	
+Riachinho	BR	6y	18	
+Riacho da Cruz	BR	5a	16	
+Riacho das Almas	BR	52	26	
+Riacho de Santana	BR	1o	28	
+Riacho de Santana	BR	5a	18	
+Riacho de Santo Antônio	BR	42	14	=riacho de santo antonio
+Riacho dos Cavalos	BR	42	21	
+Riacho dos Machados	BR	f	21	
+Riacho Frio	BR	48	18	
+Riacho Fundo	BR	kz	29	
+Santana do Riacho	BR	f	19	=riacho fundo
+Riacho Fundo	BR	kz	29	=riacho fundo i
+Riacho He-He	AR	q8	17	=riacho he he
+Riachos	PT	fu	19	
+Riachuelo	BR	b6	21	
+Riachuelo	BR	5a	21	
+Riachuelo	AR	fn	17	
+Riaillé	FR	t	14	=riaille
+Ryazhsk	RU	gj	26	=riajsk
+Riale	IT	1e	16	
+Rialma	BR	3j	23	
+Riom	FR	3	25	=riam
+Rianápolis	BR	3j	18	=rianapolis
+Riano	IT	2h	20	
+Riañu	ES	d7	19	=riano
+Rians	FR	1m	18	
+Rians	FR	1d	11	
+Riantec	FR	s	19	
+Riañu	ES	d7	19	=rianu
+Rianxo	ES	4b	23	
+Riardo	IT	17	14	
+Riāsi	IN	6n	21	=riasi
+Riaske	UA	5h	12	
+Riaz	CH	fp	14	
+Riaza	ES	3e	14	
+Ryazanskaya	RU	3q	19	=riazanskaya
+Ryazhsk	RU	gj	26	=riazhsk
+Rib	IN	21	13	
+Rib Mountain	US	1q	19	
+Riba de Ave	PT	b0	17	
+Ribarroja del Turia	ES	2t	26	=riba roja de turia
+Ribadavia	ES	4b	19	
+Ribadeo	ES	4b	22	
+Ribadesella	ES	d7	19	
+Ribadumia	ES	4b	19	
+Ribaforada	ES	c0	17	
+Ribamar Fiquene	BR	44	21	
+Ribari	RS	67	15	
+Ribarroja del Turia	ES	2t	26	=ribarroja
+Ribarroja del Turia	ES	2t	26	
+Ribas do Rio Pardo	BR	aw	26	
+Ribat Al Khayr	MA	da	25	
+Ribáuè	MZ	tc	27	=ribaue
+Ribaute-les-Tavernes	FR	h	12	=ribaute les tavernes
+Ribbesbüttel	DE	j	15	=ribbesbuttel
+Ribe	DK	85	21	
+Ribeauvillé	FR	e	19	=ribeauville
+Ribeira	ES	4b	27	
+Ribeira	BR	u	16	
+Ribeira Afonso	ST	qo	12	
+Ribeira Brava	PT	j9	20	
+Ribeira Brava	CV	2jj	20	
+Ribeira da Barca	CV	2n	14	
+Ribeira da Prata	CV	1qr	11	
+Ribeira de Frades	PT	ho	24	
+Ribeira de Pena	PT	tu	20	
+Ribeira do Amparo	BR	1o	24	
+Ribeira do Piauí	BR	48	18	=ribeira do piaui
+Ribeira do Pombal	BR	1o	30	
+Ribeira Grande	CV	1q4	20	
+Ribeira Grande	PT	f5	19	
+Ribeira Grande	PT	f5	18	
+Ribeira Seca	PT	f5	16	
+Ribeira Seca	PT	f5	11	
+Ribeira Seca	PT	f5	11	
+Ribeirão	BR	52	29	=ribeirao
+Ribeirão	PT	b0	21	=ribeirao
+Ribeirão Bonito	BR	u	22	=ribeirao bonito
+Ribeirão Branco	BR	u	25	=ribeirao branco
+Ribeirão Cascalheira	BR	6l	22	=ribeirao cascalheira
+Ribeirão Chiqueiro	CV	265	11	=ribeirao chiqueiro
+Ribeirão Claro	BR	1v	22	=ribeirao claro
+Ribeirão Corrente	BR	u	18	=ribeirao corrente
+Ribeirão da Ilha	BR	2n	26	=ribeirao da ilha
+Ribeirão do Largo	BR	1o	22	=ribeirao do largo
+Ribeirão do Pinhal	BR	1v	23	=ribeirao do pinhal
+Ribeirão do Sul	BR	u	18	=ribeirao do sul
+Ribeirão dos Índios	BR	u	14	=ribeirao dos indios
+Ribeirão Grande	BR	u	21	=ribeirao grande
+Ribeirao Manuel	CV	2n	11	
+Ribeirão Vermelho	BR	f	18	=ribeirao vermelho
+Ribeirãozinho	BR	6l	16	=ribeiraozinho
+Ribeirinha	PT	f5	16	
+Ribeiro Gonçalves	BR	48	20	=ribeiro goncalves
+Ribeirópolis	BR	b6	25	=ribeiropolis
+Ribemont	FR	b	15	
+Ribera	IT	1r	25	
+Ribera del Fresno	ES	56	17	
+Ribérac	FR	a	18	=riberac
+Riberalta	BO	11t	33	
+Ribes de Freser	ES	2q	14	
+Ribesalbes	ES	2t	12	
+Rivesaltes	FR	h	21	=ribesaltes
+Ribiţa	RO	bx	14	=ribita
+Ribnica	SI	2gz	21	
+Rîbniţa	MD	ru	30	=ribnita
+Ribnitz-Damgarten	DE	3n	24	=ribnitz damgarten
+Ribolla	IT	29	15	
+Riboque	ST	qo	18	
+Riboque Santana	ST	qo	11	
+Říčany	CZ	3p	25	=ricany
+Říčany	CZ	46	15	=ricany
+Ricardo	US	9	11	
+Ricardo Flores Magón	MX	v	17	=ricardo flores magon
+Ricardo Flores Magón	MX	l	15	=ricardo flores magon
+Ricardo Flores Magón	MX	45	14	=ricardo flores magon
+Ricardo Flores Magón	MX	98	13	=ricardo flores magon
+Ricardo Flores Magón	MX	m	13	=ricardo flores magon
+Ricardo Flores Magón	MX	73	13	=ricardo flores magon
+Ricardo Palma	PE	jl	19	
+Ricaurte	CO	8v	23	
+Ricaurte	CO	cv	17	
+Ricca	IT	15	12	
+Riccall	GB	0	15	
+Riccia	IT	ft	17	
+Riccò	IT	1e	13	=ricco
+Riccò del Golfo	IT	77	11	=ricco del golfo
+Riccò del Golfo	IT	77	11	=ricco del golfo di spezia
+Rice	US	2a	12	
+Rice Lake	US	1q	21	
+Ricengo	IT	2	11	
+Rich	MA	m9	27	
+Rich Hill	US	27	12	
+Richard-Toll	SN	nj	32	=richard toll
+Richardménil	FR	e	16	=richardmenil
+Richboro	US	5	20	
+Richebourg	FR	b	15	
+Richebourg-l'Avoué	FR	b	15	=richebourg lavoue
+Richelieu	MU	11v	22	
+Richelieu	CA	1p	19	
+Richelieu	FR	1d	15	
+Richelle	BE	g	13	
+Richemont	FR	e	14	
+Richfield	US	2a	28	
+Richfield	US	1q	23	
+Richfield	US	5i	22	
+Richfield	US	r	17	
+Richfield Springs	US	c	12	
+Richford	US	as	12	
+Richgrove	US	6	16	
+Richha	IN	13	25	
+Richibucto	CA	5v	13	=richibouctou
+Richibucto	CA	5v	13	
+Richky	UA	e4	15	
+Richky	UA	71	12	
+Richland	US	1y	30	
+Richland	US	4k	20	
+Richland	US	c	19	
+Richland	US	27	14	
+Richland	US	5	13	
+Richland	US	25	13	
+Richland Center	US	1q	20	
+Richland Hills	US	9	21	
+Richlands	US	2f	19	
+Richlands	US	1i	14	
+Richlandtown	US	5	12	
+Richmond	US	2e	29	
+Richmond	US	3g	29	
+Richmond	NZ	1gb	29	
+Richmond	ZA	6z	28	
+Richmond	GB	0	26	
+Richmond	US	9	24	
+Richmond	GB	0	21	
+Richmond	US	27	20	
+Richmond	US	1k	19	
+Richmond	AU	2j	19	
+Richmond	CA	2g	18	
+Richmond	US	1q	17	
+Richmond	CA	1p	17	
+Richmond	US	5i	16	
+Richmond	JM	18v	14	
+Richmond	US	n	14	
+Richmond	US	3f	14	
+Richmond	US	1g	13	
+Richmond	US	n	13	
+Richmond	AU	fx	13	
+Richmond	US	2a	13	
+Richmond	US	5e	12	
+Richmond Heights	US	r	22	
+Richmond Heights	US	k	21	
+Richmond Heights	US	27	21	
+Richmond Hill	US	25	23	
+Richmond West	US	k	28	
+Richnava	SK	fh	17	
+Rishton	UZ	r5	29	=richtan
+Richtenberg	DE	3n	13	
+Richterswil	CH	6p	22	
+Richton	US	4k	11	
+Richton Park	US	n	24	
+Richville	US	r	17	
+Richwiller	FR	e	17	
+Richwood	US	9	17	
+Richwood	US	35	17	
+Richwood	US	x	17	
+Richwood	US	r	15	
+Richwood	US	60	14	
+Ricigliano	IT	17	12	
+Rickenbach	DE	8	17	
+Rickenbach bei Wil	CH	gm	16	=rickenbach b wil
+Rickenbach bei Wil	CH	gm	16	
+Rickert	DE	1x	11	
+Rickinghall	GB	0	14	
+Rickling	DE	1x	17	
+Rickmansworth	GB	0	26	
+Ricla	ES	82	16	
+Ricote	ES	ad	13	
+Ricse	HU	9c	14	
+Rid	IN	2m	16	
+Ridala	EE	1u2	17	
+Ridder	KZ	ow	30	
+Ridderkerk	NL	6g	29	
+Riddes	CH	cz	15	
+Riddle	US	47	12	
+Ridge	US	c	23	
+Ridge Manor	US	k	18	
+Ridge Wood Heights	US	k	18	
+Ridgecrest	US	6	27	
+Ridgecrest	US	k	15	
+Ridgefield	US	x	23	
+Ridgefield	US	4z	21	
+Ridgefield	US	1y	20	
+Ridgefield Park	US	x	23	
+Ridgeland	US	4k	26	
+Ridgeland	US	3i	19	
+Ridgely	US	2z	14	
+Ridgely	US	24	13	
+Ridgemark	US	6	16	
+Ridgetop	US	2z	14	
+Ridgetown	CA	2g	16	
+Ridgeville	US	3i	14	
+Ridgeway	US	bi	14	
+Ridgewood	US	x	26	
+Ridgway	US	5	18	
+Riđica	RS	4e	17	=ridica
+Ridkivtsi	UA	3s	18	
+Ridley Park	US	5	20	
+Riebeek-Kasteel	ZA	6e	19	=riebeek kasteel
+Riebeek West	ZA	6e	19	
+Riec-sur-Belon	FR	s	18	=riec sur belon
+Ried	DE	1	16	
+Ried	IT	4v	13	
+Ried im Innkreis	AT	4l	23	
+Ried im Oberinntal	AT	5b	12	
+Ried im Traunkreis	AT	4l	12	
+Ried im Zillertal	AT	5b	12	
+Ried in der Riedmark	AT	4l	12	
+Riede	DE	j	16	
+Rieden	DE	1	16	
+Rieden	DE	q	12	
+Rieden	DE	1	12	
+Rieden an der Kötz	DE	1	17	=rieden an der kotz
+Riedenberg	DE	8	20	
+Riedenberg	DE	1	11	
+Riedenburg	DE	1	19	
+Rieder	DE	2b	14	
+Riederich	DE	8	18	
+Riedering	DE	1	19	
+Riedholz	CH	gl	13	
+Riedholz	CH	gl	13	=riedholz so
+Riedisheim	FR	e	23	
+Riedlingen	DE	8	22	
+Riedlingsdorf	AT	9m	13	
+Riedstadt	DE	1z	26	
+Riefensberg	AT	c7	11	
+Riegel	DE	8	17	
+Riegelsberg	DE	dj	24	
+Riegsee	DE	1	12	
+Riehen	CH	1ry	25	
+Rielasingen-Worblingen	DE	8	23	=rielasingen worblingen
+Riemst	BE	d	24	
+Rieneck	DE	1	15	
+Rieni	RO	6q	17	
+Riepsdorf	DE	1x	11	
+Riez	FR	1m	14	=ries
+Riesa	DE	1f	27	
+Rieschweiler-Mühlbach	DE	q	15	=rieschweiler muhlbach
+Riese Pio X	IT	o	17	
+Rieseby	DE	1x	15	
+Riesel	US	9	11	
+Riesi	IT	1r	23	
+Rieste	DE	j	17	
+Riestedt	DE	2b	13	
+Rietavas	LT	1ce	18	
+Rietberg	DE	1a	27	
+Rietbron	ZA	6t	13	
+Rietheim-Weilheim	DE	8	16	=rietheim weilheim
+Riethnordhausen	DE	2l	12	
+Riethoven	NL	40	15	
+Rieti	IT	2h	30	
+Rietkuil	ZA	4m	18	
+Rietschen	DE	1f	16	
+Rietvlei	ZA	6t	16	
+Rietz	AT	5b	15	
+Rietz Neuendorf	DE	3y	18	
+Rieulay	FR	b	13	
+Rieumes	FR	h	16	
+Rieupeyroux	FR	h	14	
+Rieux	FR	s	16	
+Rieux	FR	b	13	
+Rieux-en-Cambrésis	FR	b	13	=rieux en cambresis
+Rieux-Minervois	FR	h	15	=rieux minervois
+Rieux-Volvestre	FR	h	15	=rieux volvestre
+Riez	FR	1m	14	
+Riezlern	AT	c7	14	
+Rifaina	BR	u	18	
+Rifle	US	4g	22	
+Rifu	JP	i1	28	
+Rigaud	CA	1p	17	
+Rigby	US	9j	19	
+Riggisberg	CH	5z	14	
+Riggs Park	US	ev	22	
+Rignac	FR	h	14	
+Rignano Flaminio	IT	2h	20	
+Rignano Garganico	IT	2u	14	
+Rignano sull'Arno	IT	29	17	=rignano sullarno
+Riẖaniya	IL	6b	12	=rihaniya
+Riihimäki	FI	se	27	=riihimaki
+Riisipere	EE	kl	11	
+Rijau	NG	o0	25	
+Rijen	NL	40	24	
+Rijkevorsel	BE	d	22	
+Rijkhoven	BE	d	12	
+Rijmenam	BE	d	19	
+Rijnsaterwoude	NL	6g	12	
+Rijnsburg	NL	6g	21	
+Rijokri	IN	87	25	
+Rijpwetering	NL	6g	13	
+Rijsbergen	NL	40	18	
+Rijsenhout	NL	5n	18	
+Rijsoord	NL	6g	16	
+Rijssen	NL	d2	27	
+Rijswijk	NL	6g	29	
+Rijswijk	NL	40	14	
+Rikitea	PF	26r	11	
+Rykove	UA	7n	17	=rikove
+Rikubetsu	JP	59	15	
+Rikuzen-Takata	JP	ji	25	=rikuzen takata
+Rila	BG	1at	16	
+Riley Park	CA	4d	26	
+Rilhac-Rancon	FR	a	17	=rilhac rancon
+Rilievo	IT	1r	16	
+Rillaar	BE	d	19	
+Rillieux-la-Pape	FR	3	27	=rillieux la pape
+Rillington	GB	0	12	
+Rilly-la-Montagne	FR	e	11	=rilly la montagne
+Rimavská Sobota	SK	fz	27	=rimavska sobota
+Rimbach	DE	1z	21	
+Rimbach	DE	1	14	
+Rimbey	CA	7b	16	
+Rimbo	SE	bb	19	
+Rimetea	RO	90	13	
+Rimforsa	SE	il	15	
+Rimóc	HU	k8	14	=rimoc
+Rimogne	FR	e	13	
+Rimouski	CA	1p	29	
+Rimpar	DE	1	21	
+Rimpeso	PH	5f	17	
+Rimschweiler	DE	q	14	
+Rimsting	DE	1	17	
+Rimus	PH	2y	20	
+Rincão	BR	u	22	=rincao
+Rincón	PR	25c	17	=rincao
+Rincão	CV	2n	12	=rincao
+Rinchnach	DE	1	17	
+Rincon	US	25	22	
+Rincón	DO	1au	19	=rincon
+Rincón	PR	25c	17	=rincon
+Rincón Chamula	MX	v	19	=rincon chamula
+Rincón de Aguirre	MX	7	11	=rincon de aguirre
+Rincón de Barrabás	MX	l	11	=rincon de barrabas
+Rincón de Buena Vista	MX	l	11	=rincon de buena vista
+Rincón del Cano	MX	19	12	=rincon de cano
+Rincón de Cedeños (Rincón de Dolores)	MX	1c	13	=rincon de cedenos rincon de dolores
+Rincón de Centeno	MX	19	15	=rincon de centeno
+Rincón de Curungueo	MX	1c	12	=rincon de curungueo
+Rincón de Guadalupe	MX	7	11	=rincon de guadalupe
+Rincón de Guayabitos	MX	7d	14	=rincon de guayabitos
+Rincón de Jaimes	MX	7	14	=rincon de jaimes
+Rincón de la Victoria	ES	y	28	=rincon de la victoria
+Rincón de López	MX	ip	16	=rincon de lopez
+Rincón de los Pirules	MX	7	11	=rincon de los pirules
+Rincón de los Reyes	MX	m	11	=rincon de los reyes
+Rincón de Nicolás Romero (Cedros Tercera Manzana)	MX	1c	20	=rincon de nicolas romero cedros tercera manzana
+Rincón de Parangueo	MX	19	15	=rincon de parangueo
+Rincón de Romos	MX	9a	28	=rincon de romos
+Rincón de Soto	ES	j8	17	=rincon de soto
+Rincón de Tamayo	MX	19	22	=rincon de tamayo
+Rincón del Cano	MX	19	12	=rincon del cano
+Rincón de Centeno	MX	19	15	=rincon del centeno
+Rincón del Porvenir	MX	4u	12	=rincon del porvenir
+Rincón Moreno	MX	11	11	=rincon moreno
+Arroyo Leyes	AR	bs	18	=rincon norte
+Rincón Verde	MX	7	12	=rincon verde
+Rinconada	MX	l	21	
+Rinconada	MX	4u	13	
+Rinconada de Los Andes	CL	im	21	
+Rinconada de los Ángeles	MX	1s	16	=rinconada de los angeles
+Rinconada la Loma [Fraccionamiento]	MX	1t	15	=rinconada la loma fraccionamiento
+Rinconadas de San Francisco	MX	1s	11	
+Rinconadas del Bosque	MX	19	11	
+Rinconadas del Venado I	MX	1s	11	
+Rincones de la Hacienda	MX	1s	16	
+Rind	AM	uu	13	
+Rindge	US	5e	20	
+Rindö	SE	bb	11	=rindo
+Ringe	DK	85	21	
+Ringelai	DE	1	15	
+Ringgenberg	CH	5z	15	
+Ringgenberg	CH	5z	15	=ringgenberg be
+Ringgold	US	25	18	
+Ringgold	US	35	13	
+Ringim	NG	u8	25	
+Ringkøbing	DK	8q	23	=ringkobing
+Ringleben	DE	2l	11	
+Ringlet	MY	fb	21	
+Ringling	US	3k	11	
+Ringmer	GB	0	17	
+Ringsheim	DE	8	15	
+Ringstead	GB	0	13	
+Ringsted	DK	9v	27	
+Ringwood	GB	0	24	
+Ringwood	US	x	23	
+Rinkabyholm	SE	jt	13	
+Rinkeby	SE	bb	25	
+Rinn	AT	5b	14	
+Rinnatya	IL	7u	12	
+Rinópolis	BR	u	22	=rinopolis
+Rinteln	DE	j	26	
+Rinxent	FR	b	16	
+Río	GR	9f	24	=rio
+Rio	US	1q	11	
+Río Abajo	HN	gh	14	=rio abajo
+Rio Acima	BR	f	22	
+Rio Azul	BR	1v	24	
+Rio Bananal	BR	au	25	
+Río Blanco	MX	l	30	=rio blanco
+Río Blanco	NI	18b	26	=rio blanco
+Río Blanco	MX	v	13	=rio blanco
+Río Blanco	PR	1jp	13	=rio blanco
+Río Blanquito	HN	e7	15	=rio blanquito
+Rio Bom	BR	1v	17	
+Rio Bonito	BR	7t	30	
+Río Bonito	HN	ih	11	=rio bonito
+Rio Bonito do Iguaçu	BR	1v	24	=rio bonito do iguacu
+Río Branco	UY	1df	24	=rio branco
+Rio Branco	BR	6l	18	
+Rio Branco do Ivaí	BR	1v	17	=rio branco do ivai
+Rio Branco do Sul	BR	1v	28	
+Río Bravo	GT	qt	21	=rio bravo
+Rio Bravo	US	9	19	
+Río Bravo	MX	80	12	=rio bravo
+Rio Brilhante	BR	aw	28	
+Río Bueno	CL	12p	27	=rio bueno
+Río Campo	GQ	1el	11	=rio campo
+Río Cañas Abajo	PR	1af	12	=rio canas abajo
+Rio Casca	BR	f	23	
+Río Cauto	CU	yo	27	=rio cauto
+Río Chancalá	MX	v	15	=rio chancala
+Río Chico	VE	p7	27	=rio chico
+Río Chiquito	MX	11	14	=rio chiquito
+Río Chiquito	HN	e7	13	=rio chiquito
+Rio Claro	TT	2f6	32	
+Rio Claro	BR	7t	25	
+Río Colorado	AR	he	25	=rio colorado
+Rio Communities	US	69	18	
+Rio Crespo	BR	ex	17	
+Rio da Conceição	BR	6y	14	=rio da conceicao
+Rio das Antas	BR	2n	20	
+Rio das Flores	BR	7t	22	
+Rio das Pedras	BR	u	27	
+Rio de Contas	BR	1o	23	
+Río de Jesús	PA	uv	12	=rio de jesus
+Rio de la Soledad	MX	1s	13	
+Rio de Loba	PT	m3	22	
+Río de Medina	MX	55	15	=rio de medina
+Rio de Mouro	PT	74	30	
+Río de Oro	CO	mt	25	=rio de oro
+Río de Teapa	MX	3w	27	=rio de teapa
+Rio Del Mar	US	6	22	
+Rio Dell	US	6	17	
+Rio di Pusteria	IT	4v	12	
+Rio do Antônio	BR	1o	24	=rio do antonio
+Rio do Campo	BR	2n	20	
+Rio do Fogo	BR	5a	22	
+Rio do Oeste	BR	2n	21	
+Rio do Pires	BR	1o	23	
+Rio do Prado	BR	f	18	
+Rio do Sul	BR	2n	31	
+Rio Doce	BR	f	15	
+Rio dos Bois	BR	6y	16	
+Rio dos Cedros	BR	2n	22	
+Rio dos Índios	BR	18	16	=rio dos indios
+Río Duque	PA	od	13	=rio duque
+Rio Espera	BR	f	19	
+Río Esteban	HN	ns	12	=rio esteban
+Río Florido	MX	55	18	=rio florido
+Rio Formoso	BR	52	26	
+Rio Fortuna	BR	2n	19	
+Río Frío de Juárez	MX	7	19	=rio frio de juarez
+Río Grande	AR	1xi	31	=rio grande
+Río Grande	MX	55	29	=rio grande
+Río Grande	PR	1kc	27	=rio grande
+Río Grande	DO	z9	25	=rio grande
+Río Grande	MX	11	23	=rio grande
+Río Grande	PE	s8	18	=rio grande
+Rio Grande	US	x	16	
+Río Grande	MX	1c	14	=rio grande
+Río Grande	PA	lh	11	=rio grande
+Rio Grande City	US	9	25	
+Rio Grande da Serra	BR	u	29	
+Rio Grande do Piauí	BR	48	19	=rio grande do piaui
+Río Guayabal de Yateras	CU	1il	27	=rio guayabal de yateras
+Río Hato	PA	lh	19	=rio hato
+Río Hondo	GT	16i	21	=rio hondo
+Rio Hondo	US	9	15	
+San Sebastián Río Hondo	MX	11	11	=rio hondo
+Río Jordán	MX	v	12	=rio jordan
+Río Lagartos	MX	4t	15	=rio lagartos
+Río Laja	MX	19	15	=rio laja
+Río Lajas	PR	1sx	15	=rio lajas
+Rio Largo	BR	8l	33	
+Río Limpio	DO	1a0	13	=rio limpio
+Rio Linda	US	6	24	
+Río Lindo	HN	e7	17	=rio lindo
+Rio Maior	PT	fu	24	
+Rio Manso	BR	f	19	
+Rio Maria	BR	68	25	
+Rio Marina	IT	29	12	
+Rio Mau	PT	5y	16	
+Rio Mau	PT	5y	13	
+Río Mayo	AR	pn	16	=rio mayo
+Rio Meão	PT	c9	18	=rio meao
+Río Medio [Granja]	MX	l	16	=rio medio granja
+Rio Negrinho	BR	2n	29	
+Rio Negro	BR	1v	28	
+Rio Negro	BR	aw	19	
+Río Negro	CL	p3	17	=rio negro
+Rio Novo	BR	f	21	
+Rio Novo do Sul	BR	au	22	
+Río Pachiñe	MX	11	12	=rio pachine
+Rio Paranaíba	BR	f	24	=rio paranaiba
+Rio Pardo	BR	18	28	
+Rio Pardo de Minas	BR	f	27	
+Río Pico	AR	pn	13	=rio pico
+Río Piedras	AR	dd	14	=rio piedras
+Rio Piracicaba	BR	f	24	
+Rio Pomba	BR	f	25	
+Rio Preto	BR	f	19	
+Rio Preto da Eva	BR	bc	28	
+Río Primero	AR	5g	23	=rio primero
+Rio Quente	BR	3j	17	
+Rio Rancho	US	69	32	
+Rio Real	BR	1o	29	
+Rio Rico	US	4h	25	
+Río Rita	PA	od	12	=rio rita
+Rio Rufino	BR	2n	15	
+Rio Saliceto	IT	1e	19	
+Rio Salso-Case Bernardi	IT	4r	13	=rio salso case bernardi
+Río San Juan	DO	1ev	21	=rio san juan
+Río Seco 2da. Sección (Santiaguito)	MX	3w	12	=rio seco 2da seccion santiaguito
+Río Seco Puente de Doria	MX	1s	12	=rio seco puente de doria
+Río Seco Puente de Doria	MX	1s	12	=rio seco y puente de doria
+Río Segundo	AR	5g	26	=rio segundo
+Río Segundo	CR	oa	22	=rio segundo
+Río Sereno	PA	dy	13	=rio sereno
+Rio Sono	BR	6y	18	
+Rio Tavares	BR	2n	16	
+Río Tercero	AR	5g	30	=rio tercero
+Rio Tinto	PT	5y	30	
+Rio Tinto	BR	42	26	
+Rio Tuba	PH	3z	21	
+Río Turbio	AR	nk	20	=rio turbio
+Rio Verde	US	4h	14	
+Río Verde	MX	97	12	=rio verde
+Río Verde Arriba	DO	1au	17	=rio verde arriba
+Rio Verde de Mato Grosso	BR	aw	25	
+Rio Vermelho	BR	f	23	
+Río Viejo	CO	dx	22	=rio viejo
+Río Viejo Primera Sección	MX	3w	20	=rio viejo
+Río Viejo Primera Sección	MX	3w	20	=rio viejo primera seccion
+Rio Vista	US	6	21	
+Zambezi	ZM	xj	27	=rio zambeze
+Rioblanco	CO	dk	26	
+Riofrío	CO	gn	23	=riofrio
+Ríofrío de Aliste	ES	3e	11	=riofrio de aliste
+Ríogordo	ES	y	16	=riogordo
+Rioja	PE	pc	26	
+Rioja	ES	y	12	
+Riol	DE	q	12	
+Riola	ES	2t	14	
+Riola Sardo	IT	37	14	
+Riolândia	BR	u	22	=riolandia
+Riolo Terme	IT	1e	18	
+Ríolobos	ES	56	12	=riolobos
+Riom	FR	3	25	
+Riom-ès-Montagnes	FR	3	16	=riom de las montanhas
+Riom-ès-Montagnes	FR	3	16	=riom es montagnes
+Riomaggiore	IT	77	11	
+Rion-des-Landes	FR	a	15	=rion des landes
+Rionero in Vulture	IT	8u	23	
+Rions	FR	a	13	
+Riópar	ES	36	13	=riopar
+Riorges	FR	3	22	
+Riós	ES	4b	14	=rios
+Riosucio	CO	nb	26	
+Riosucio	CO	oc	21	
+Riotord	FR	3	12	
+Ríotorto	ES	4b	14	=riotorto
+Rioverde	MX	4u	31	
+Rioz	FR	1j	13	
+Riozinho	BR	18	18	
+Riozzo	IT	2	15	
+Ripa-Pozzi-Querceta-Ponterosso	IT	29	22	=ripa pozzi querceta ponterosso
+Ripa Teatina	IT	61	14	
+Ripacandida	IT	8u	13	
+Ripalimosani	IT	ft	14	
+Ripalta Arpina	IT	2	11	
+Ripalta Nuova	IT	2	14	=ripalta cremasca
+Ripalta Nuova	IT	2	14	
+Ripanj	RS	67	22	
+Ripatransone	IT	4r	14	
+Ripe	IT	4r	12	
+Ripi	IT	2h	14	
+Ripiceni	RO	7l	16	
+Ripky	UA	d9	21	=ripki
+Ripky	UA	d9	21	
+Ripley	GB	0	26	
+Ripley	US	2z	22	
+Ripley	US	4k	20	
+Ripley	US	60	18	
+Ripley	US	r	14	
+Ripley	GB	0	12	
+Ripoll	ES	2q	22	
+Ripollet	ES	2q	28	
+Ripon	GB	0	24	
+Ripon	US	6	24	
+Ripon	US	1q	21	
+Ripon	CA	1p	14	
+Riposto	IT	1r	23	
+Ripponden	GB	0	18	
+Riquewihr	FR	e	12	
+Riqueza	BR	2n	18	
+Rironi	KE	ub	19	
+Ris-Orangis	FR	p	26	=ris orangis
+Risalpur Cantonment	PK	cc	28	
+Risāmā	IN	w	20	=risama
+Risan	ME	1o4	15	
+Risan	ME	1o4	15	=risano
+Risaralda	CO	nb	20	
+Risca	GB	39	25	
+Rîşcani	MD	2jk	27	=riscani
+Riscle	FR	h	14	
+Riscone	IT	4v	13	
+Riseley	GB	0	12	
+Rishton	UZ	r5	29	=rishdan
+Rishīkesh	IN	ek	31	=rishikesh
+Rishiri Town	JP	59	16	
+Rishpon	IL	7u	13	
+Rishton	UZ	r5	29	
+Rishton	GB	0	20	
+Rising Sun	US	24	16	
+Rising Sun	US	2e	16	
+Rising Sun-Lebanon	US	et	17	=rising sun lebanon
+Rišňovce	SK	7s	14	=risnovce
+Risod	IN	w	28	
+Rison	US	49	13	
+Risør	NO	nn	19	=risor
+Rissing	PH	2y	15	
+Ristiina	FI	qs	19	
+Ristijärvi	FI	10i	12	=ristijarvi
+Ristinummi	FI	oj	13	
+Risum-Lindholm	DE	1x	17	=risum lindholm
+Ritápolis	BR	f	19	=ritapolis
+Ritchie	ZA	hl	22	
+Riti	NG	13u	20	
+Řitka	CZ	3p	12	=ritka
+Ritopek	RS	67	16	
+Renon	IT	4v	20	=ritten
+Ritterhude	DE	j	24	
+Rittersdorf	DE	q	12	
+Rittersgrün	DE	1f	14	=rittersgrun
+Rittman	US	r	20	
+Rittō	JP	pd	32	=ritto
+Ritzville	US	1y	14	
+Riudecols	ES	2q	11	
+Riudellots de la Selva	ES	2q	14	
+Riudoms	ES	2q	19	
+Rieumes	FR	h	16	=riumas
+Rieux-Volvestre	FR	h	15	=rius
+Riva	US	24	18	
+Riva	IT	15	13	
+Riva Ligure	IT	77	15	
+Riva Presso Chieri	IT	15	17	
+Riva San Vitale	CH	ej	15	
+Rivadavia	AR	hq	29	
+Rivalta Bormida	IT	15	12	
+Rivalta di Torino	IT	15	22	
+Rivanazzano	IT	2	18	
+Rivanazzano	IT	2	18	=rivanazzano terme
+Rivara	IT	15	15	
+Rivarolo Canavese	IT	15	22	
+Rivarolo del Re	IT	2	12	
+Rivarolo del Re	IT	2	12	=rivarolo del re ed uniti
+Rivarolo Mantovano	IT	2	14	
+Rivas	NI	13a	31	
+Rivas-Vaciamadrid	ES	70	31	=rivas vaciamadrid
+Rive-de-Gier	FR	3	24	=rive de gier
+Rivedoux-Plage	FR	a	14	=rivedoux plage
+River Atuwara	NG	o2	24	
+River Bend	US	1i	16	
+River Cess	LR	2jl	21	
+River Edge	US	x	23	
+River Falls	US	1q	24	
+River Forest	US	n	23	
+River Gbeh	LR	25d	21	
+River Grove	US	n	22	
+River Heads	AU	4c	13	
+River Heights	US	5i	14	
+River Hills	US	1q	13	
+River John	CA	81	15	
+River Oaks	US	9	21	
+River Park	US	k	19	
+River Ridge	US	35	23	
+River Road	US	1i	18	
+River Rouge	US	1k	21	
+River Springs	CA	4d	15	
+River Vale	US	x	22	
+River Valley	SG		22	
+River View Park	US	5	17	
+Rivera	CO	i8	27	
+Riverbank	US	6	26	
+Riverbend	US	1y	15	
+Riverdale	US	25	24	
+Riverdale	US	n	23	
+Riverdale	US	5i	21	
+Riverdale	US	x	18	
+Riverdale	US	6	16	
+Riverdale Park	US	24	20	
+Riverdale Park	US	6	12	
+Rivergaro	IT	1e	17	
+Riverhead	US	c	24	
+Riverhead	NZ	co	17	
+Rivers	CA	fi	12	
+Riversdale	ZA	6e	25	
+Riversdale	JM	10y	18	
+Riverside	US	r	26	
+Riverside	US	n	21	
+Riverside	US	4z	21	
+Riverside	US	24	20	
+Riverside	US	24	20	
+Riverside	US	27	16	
+Riverside	US	27	16	
+Riverside	US	c	16	
+Riverside	US	2r	15	
+Riverside	US	5	14	
+Riverside	US	34	11	
+Riversul	BR	u	19	
+Riverton	US	5i	29	
+Riverton	US	e5	22	
+Riverton	US	1y	20	
+Riverton	US	n	17	
+Riverton	US	x	16	
+Riverton	NZ	13q	13	
+Riverview	US	k	31	
+Riverview	CA	5v	25	
+Riverview	US	1k	23	
+Riverview	US	27	16	
+Riverview	US	27	16	
+Riverview	US	et	15	
+Riverwoods	US	n	17	
+Rivery	FR	b	17	
+Rives	FR	3	20	
+Rivesaltes	FR	h	21	
+Riviera	CH	ej	18	
+Riviera Beach	US	k	28	
+Riviera Beach	US	24	23	
+Rivière	FR	b	12	=riviere
+Rivière	FR	a	11	=riviere
+Riviere-Bleue	CA	1p	12	=riviere bleue
+Rivière des Anguilles	MU	13f	22	=riviere des anguilles
+Rivière-du-Loup	CA	1p	25	=riviere du loup
+Rivière-du-Nord	CA	5v	17	=riviere du nord
+Rivière du Poste	MU	13f	15	=riviere du poste
+Rivière du Rempart	MU	qn	26	=riviere du rempart
+Peace River	CA	7b	20	=riviere la paix
+Rivière-Pilote	MQ	p5	23	=riviere pilote
+Rivière-Rouge	CA	1p	18	=riviere rouge
+Rivière	FR	a	11	=riviere saas et gourby
+Rivières	FR	a	14	=rivieres
+Riviersonderend	ZA	6e	20	
+Rivignano	IT	53	17	
+Rivne	UA	a0	19	
+Rivne	UA	2p	13	
+Rivoli	IT	15	30	
+Rivolta d'Adda	IT	2	20	=rivolta dadda
+Rivoni	ZA	4m	13	
+Rivotorto	IT	8p	13	
+Rixensart	BE	g	26	
+Rixheim	FR	e	23	
+Riyāḑ al Khabrā’	SA	qz	26	=riyad al khabra
+Rīz	IR	bj	17	=riz
+Rizal	PH	1n	27	
+Rizal	PH	22	21	
+Rizal	PH	1w	19	
+Rizal	PH	3m	17	
+Rizal	PH	1h	17	
+Rizal	PH	1w	16	
+Rizal	PH	6m	16	
+Rizal	PH	43	16	
+Rizal	PH	1w	16	
+Rizal	PH	22	16	
+Rizal	PH	6m	16	
+Rizal	PH	1h	15	
+Rizal	PH	1h	15	
+Rizhuang	CN	54	29	
+Rizó	GR	3o	11	=rizo
+Rizo de Oro	MX	v	13	
+Rizokárpaso	CY	su	19	=rizokarpaso
+Rizómata	GR	3o	12	=rizomata
+Rizómylos	GR	ah	13	=rizomylos
+Rizos de la Joya (Rizos del Saucillo)	MX	19	16	=rizos de la joya rizos del saucillo
+Rizziconi	IT	2k	18	
+Ryazhsk	RU	gj	26	=rjaschsk
+Rzhavyntsi	UA	3s	16	=rjavyntsi
+Ryazanskaya	RU	3q	19	=rjazanskaja
+Ryazhsk	RU	gj	26	=rjazsk
+Rzhev	RU	d6	31	=rjev
+Rjukan	NO	zk	18	
+R'kiz	MR	13w	22	=rkiz
+Ro	IT	1e	13	
+Roa	ES	3e	15	
+Roa	CI	3h	13	
+Roade	GB	0	15	
+Santa Catarina Roatina	MX	11	14	=roalina
+Roaming Shores	US	r	13	
+Roan Mountain	US	2z	12	
+Roana	IT	o	11	
+Roanne	FR	3	29	
+Roanoke	US	9	21	
+Roanoke	US	2r	20	
+Roanoke	US	n	14	
+Roanoke	US	2e	14	
+Roanoke Rapids	US	1i	24	
+Roaring Creek	BZ	ou	15	
+Roaring Spring	US	5	15	
+Roasio	IT	15	15	
+Roata de Jos	RO	93	21	
+Roata Rossi	IT	15	11	
+Robâa Ouled Yahia	TN	13n	19	=robaa ouled yahia
+Roubaix	FR	b	33	=robaais
+Röbäck	SE	ic	15	=roback
+Roban	MY	cj	20	
+Robassomero	IT	15	15	
+Robbah	DZ	1ds	27	
+Robbiate	IT	2	20	
+Robbins	US	n	19	
+Robbins	US	1i	12	
+Robbinsdale	US	2a	24	
+Robbinsville	US	x	16	
+Robbio	IT	2	20	
+Robe	AU	7y	11	
+Robeasca	RO	78	13	
+Robecchetto Con Induno	IT	2	18	
+Robecco d'Oglio	IT	2	15	=robecco doglio
+Robecco sul Naviglio	IT	2	18	
+Robecq	FR	b	12	
+Robegano	IT	o	16	
+Robecq	FR	b	12	=robeke
+Röbel	DE	3n	19	=robel
+Robersonville	US	1i	13	
+Robert Lee	US	9	12	
+Robert-Porte	CI	33	18	=robert porte
+Roberts	US	1q	13	
+Roberts Creek	CA	4d	14	
+Robertsbridge	GB	0	14	
+Robertsdale	US	2r	19	
+Robertsfors	SE	ic	15	
+Robertsganj	IN	13	28	
+Robertson	ZA	6e	28	
+Robertson	AU	2j	14	
+Robertsport	LR	2bs	23	
+Robertsville	US	x	23	
+Robertville	BE	g	16	
+Roberval	CA	1p	22	
+Robesonia	US	5	14	
+Robilante	IT	15	14	
+Robins	US	34	17	
+Robins Air Force Base	US	25	12	
+Robinson	US	9	23	
+Robinson	US	n	22	
+Robinvale	AU	4w	16	
+Robinwood	US	24	20	
+Robinwood	US	24	19	
+Robion	FR	1m	18	
+Robit	ET	dl	29	
+Robīt	ET	dl	25	=robit
+Roblada Grande	MX	v	14	
+Robledo de Chavela	ES	70	17	
+Roblin	CA	fi	13	
+Röblingen am See	DE	2b	16	=roblingen am see
+Robonkon	PH	6i	15	
+Roboré	BO	hf	22	=robore
+Robstown	US	9	23	
+High Rock	BS	2av	21	=roca alta
+Roca Sales	BR	18	22	
+Roquebillière	FR	1m	13	=rocabilhiera
+Roquebrune-sur-Argens	FR	1m	23	=rocabruna
+Roquebrune-Cap-Martin	FR	1m	23	=rocabruna
+Roquecourbe	FR	h	15	=rocacorba
+Rocafort	ES	2t	20	
+Rochefort-du-Gard	FR	h	20	=rocafort de gardon
+Roquefort-la-Bédoule	FR	1m	19	=rocafort e la bedola
+Rocafuerte	EC	vs	22	
+Roquevaire	FR	1m	21	=rocavaira
+Rocbaron	FR	1m	17	
+Rocca di Capri Leone	IT	1r	18	
+Rocca di Mezzo	IT	61	11	
+Rocca di Neto	IT	2k	18	
+Rocca di Papa	IT	2h	24	
+Rocca Imperiale Marina	IT	2k	14	
+Rocca Priora	IT	2h	22	
+Rocca San Casciano	IT	1e	13	
+Roccabernarda	IT	2k	17	
+Roccabianca	IT	1e	12	
+Roquebrune-Cap-Martin	FR	1m	23	=roccabruna
+Roccabruna	IT	15	13	
+Roccadaspide	IT	17	16	
+Roccaforzata	IT	2u	14	
+Roccafranca	IT	2	17	
+Roccagorga	IT	2h	15	
+Roccalumera	IT	1r	17	
+Roccamena	IT	1r	13	
+Roccamonfina	IT	17	15	
+Roccanova	IT	8u	12	
+Roccapalumba	IT	1r	15	
+Roccapiemonte	IT	17	20	
+Roccarainola	IT	17	20	
+Roccaraso	IT	61	12	
+Roccasecca	IT	2h	13	
+Roccasecca Stazione	IT	2h	16	
+Roccastrada	IT	29	15	
+Roccavione	IT	15	15	
+Roccavivi	IT	61	11	
+Roccella Ionica	IT	2k	20	
+Roccelletta	IT	2k	14	
+Rocchetta a Volturno	IT	ft	11	
+Rocchetta Sant'Antonio	IT	2u	14	=rocchetta santantonio
+Rocha	UY	15u	31	
+High Rock	BS	2av	21	=rocha alta
+Rochemaure	FR	3	14	=rochamaura
+Rochdale	GB	0	34	
+Roche	GB	0	15	
+Roche	FR	3	13	
+Roche-à-Bateau	HT	xu	13	=roche a bateau
+Roche Caïman	SC	2jm	17	=roche caiman
+Roche-la-Molière	FR	3	22	=roche la moliere
+Roche-lez-Beaupré	FR	1j	14	=roche lez beaupre
+La Roche-Maurice	FR	s	14	=roche maurice
+Roche Terre	MU	qn	17	
+Rochechouart	FR	a	17	
+Rochecorbon	FR	1d	16	
+Rochedo	BR	aw	19	
+Rochedo de Minas	BR	f	15	
+Rochefort	FR	a	27	
+Rochefort	BE	g	23	
+Rochefort-du-Gard	FR	h	20	=rochefort du gard
+Rochefort-sur-Loire	FR	t	15	=rochefort sur loire
+Rochegda	RU	de	15	
+Rochegude	FR	3	12	
+Rochelle	US	n	22	
+Rochelle	US	25	12	
+Rochelle Park	US	x	19	
+Rochemaure	FR	3	14	
+High Rock	BS	2av	21	=rocher haut
+Rocherath	BE	g	12	
+Roches Noire	MU	qn	19	
+Roches-Prémarie-Andillé	FR	a	13	=roches premarie andille
+Rocheservière	FR	t	15	=rocheserviere
+Rochester	GB	0	28	
+Rochester	US	5e	27	
+Rochester	US	1k	23	
+Rochester	US	2e	21	
+Rochester	US	1g	18	
+Rochester	US	n	17	
+Rochester	US	1q	17	
+Rochester	US	5	17	
+Rochester	AU	4w	16	
+Rochester	US	1y	15	
+Rochester Hills	US	1k	32	
+Rochetaillée-sur-Saône	FR	3	12	=rochetaillee sur saone
+Rochford	GB	0	24	
+Rochfortbridge	IE	51	13	
+Röchling-Höhe	DE	dj	18	=rochling hohe
+Rochlitz	DE	1f	20	
+Rochor	SG		23	
+Rocinha	BR	7t	26	
+Rociu	RO	66	17	
+Rock	GB	0	12	
+Rock Creek	US	2a	13	
+Rock Creek	US	2r	13	
+Rock Falls	US	n	22	
+Rock Hall	US	24	12	
+Rock Hill	US	3i	31	
+Rock Hill	US	27	18	
+Rock Hill	US	c	14	
+Rock Island	US	n	29	
+Rock Island	US	k	16	
+Rock Port	US	27	13	
+Rock Rapids	US	34	17	
+Rock Springs	US	e5	26	
+Rock Valley	US	34	17	
+Rockanje	NL	6g	12	
+Rockaway	US	x	20	
+Rockaway Beach	US	47	12	
+Rockcliffe Park	CA	2g	14	
+Rockcreek	US	47	22	
+Rockdale	US	9	19	
+Rockdale	US	n	14	
+Rockenberg	DE	1z	18	
+Rockenhausen	DE	q	19	
+Rockfish	US	1i	17	
+Rockford	US	1k	20	
+Rockford	US	2a	18	
+Rockford	US	r	11	
+Rockford	US	r	11	
+Rockhampton	AU	4c	32	
+Rockingham	AU	8d	25	
+Rockingham	US	1i	23	
+Rockingham	US	as	19	
+Rockland	US	1g	25	
+Rockland	US	3f	21	
+Rockledge	US	k	26	
+Rockledge	US	5	15	
+Rocklin	US	6	31	
+Rockmart	US	25	18	
+Rockport	US	9	23	
+Rockport	US	1g	19	
+Rockport	US	3f	17	
+Rockport	US	2e	16	
+Rockport	US	2e	15	
+Rocksprings	US	9	13	
+Rockton	US	n	21	
+Rockville	US	24	32	
+Rockville	US	4z	21	
+Rockville	US	2e	16	
+Rockville	US	2a	15	
+Rockville Centre	US	c	26	
+Rockwall	US	9	30	
+Rockwell	US	49	17	
+Rockwell	US	1i	15	
+Rockwell	US	34	11	
+Rockwell City	US	34	16	
+Rockwood	US	2z	19	
+Rockwood	CA	2g	18	
+Rockwood	US	1k	17	
+Rocky Ford	US	4g	17	
+Rocky Mount	US	1i	30	
+Rocky Mount	US	2f	19	
+Rocky Mountain House	CA	7b	20	
+Rocky Mount	US	1i	30	=rocky mt
+Rocky Mount	US	2f	19	=rocky mt
+Rocky Point	US	c	24	
+Rocky Point	JM	176	16	
+Rocky Point	US	1i	13	
+Rocky Point	US	1y	13	
+Rocky River	US	r	25	
+Rocky Top	US	2z	14	
+Roclenge-sur-Geer	BE	g	12	=roclenge sur geer
+Rocourt	BE	g	20	
+Rocquencourt	FR	p	17	
+Rocroi	FR	e	15	
+Roczyny	PL	28	17	
+Roda de Barà	ES	2q	18	=roda de bara
+Roda de Barà	ES	2q	18	=roda de bera
+Rodakove	UA	6k	20	
+Rodalben	DE	q	21	
+Rodange	LU	oe	21	
+Lucino-Rodano	IT	2	15	=rodano
+Rodas	CU	175	26	
+Rodatychi	UA	71	14	
+Rødby	DK	9v	14	=rodby
+Rødbyhavn	DK	9v	13	=rodbyhavn
+Roddi	IT	15	12	
+Rødding	DK	85	16	=rodding
+Rode	GB	0	11	
+Rode Heath	GB	0	14	
+Rodeano	IT	53	12	
+Rödeby	SE	s2	17	=rodeby
+Rodeo	AR	kr	19	=rodeio
+Rodeio Bonito	BR	18	20	
+Rodeiro	BR	f	21	
+Rodeiro	ES	4b	17	
+Rødekro	DK	85	20	=rodekro
+Rodelas	BR	1o	22	
+Rödelsee	DE	1	13	=rodelsee
+Roden	NL	dz	20	
+Roden	DE	1	11	
+Rodenbach	DE	1z	23	
+Rodenbach	DE	q	17	
+Rodenberg	DE	j	20	
+Rodengo	IT	4v	12	=rodeneck
+Rodengo	IT	4v	12	
+Rodengo - Rodeneck	IT	4v	12	=rodengo rodeneck
+Rodengo-Saiano	IT	2	21	=rodengo saiano
+Rodenkirchen	DE	j	18	
+Rödental	DE	1	24	=rodental
+Rodeo	US	6	21	
+Rodeo	MX	73	19	
+Rodeo	AR	kr	19	
+Rodeo del Medio	AR	hq	25	
+Rodero	IT	2	11	
+Rodersdorf	CH	gl	12	
+Rödersheim-Gronau	DE	q	16	=rodersheim gronau
+Rodez	FR	h	28	=rodes
+Rodewisch	DE	1f	21	
+Rodez	FR	h	28	
+Rodgau	DE	1z	29	
+Rodhítsa	GR	92	17	=rodhitsa
+Rodi	KE	14v	21	
+Rodì	IT	1r	13	=rodi
+Rodi Garganico	IT	2u	16	
+Rodigo	IT	2	13	
+Rodilhan	FR	h	16	
+Roding	DE	1	23	
+Rödinghausen	DE	1a	22	=rodinghausen
+Rodino	RU	7g	22	
+Rodionovo-Nesvetaiskoye	RU	86	20	=rodionovo nesvetaiskoye
+Rodionovo-Nesvetayskaya	RU	86	21	=rodionovo nesvetayskaya
+Rodleben	DE	2b	13	
+Rodna	RO	ap	21	
+Rodney Village	US	et	13	
+Rodniki	RU	gy	27	
+Rodniki	RU	2v	17	
+Rodnikovo	UA	30	17	
+Rodnikovskaya	RU	3q	21	
+Rodnykivka	UA	a0	14	
+Rodoč	BA	5p	19	=rodoc
+Rododáfni	GR	9f	16	=rododafni
+Rodolfo Fernandes	BR	5a	18	
+Rodolfo Sánchez Taboada	MX	91	26	=rodolfo sanchez taboada
+Rodolívos	GR	3o	14	=rodolivos
+Rodópoli	GR	6j	15	=rodopoli
+Rodotópi	GR	fo	12	=rodotopi
+Rødovre	DK	ab	30	=rodovre
+Rodrigo	MX	4u	12	
+Rodrigo M. Quevedo	MX	7m	12	=rodrigo m quevedo
+Rodrigues Alves	BR	os	24	
+Rodríguez	UY	1bz	16	=rodriguez
+Rodríguez Peña	AR	hq	14	=rodriguez pena
+Rodríguez Tejeda	MX	l	13	=rodriguez tejeda
+Rodulfo Figueroa	MX	v	15	
+Rødvig	DK	9v	14	=rodvig
+Rodynske	UA	4q	22	
+Roè	IT	2	18	=roe
+Roè Volciano	IT	2	18	=roe volciano
+Roebling	US	x	17	
+Roebuck	US	3i	15	
+Roebuck	AU	8d	12	
+Roeland Park	US	4o	20	
+Roelofarendsveen	NL	6g	16	
+Roermond	NL	62	29	
+Roesbrugge-Haringe	BE	d	11	=roesbrugge haringe
+Roeschwoog	FR	e	15	
+Roeselare	BE	d	30	
+Ruskeala	RU	g8	16	=roeskeala
+Roessleville	US	c	22	
+Roeşti	RO	8y	16	=roesti
+Roetgen	DE	1a	21	
+Rœulx	FR	b	17	=roeulx
+Rœux	FR	b	13	=roeux
+Roézé-sur-Sarthe	FR	t	16	=roeze sur sarthe
+Röfingen	DE	1	12	=rofingen
+Rouffignac-Saint-Cernin-de-Reilhac	FR	a	13	=rofinhac e sent sarnin de relhac
+Rofrano	IT	17	13	
+Rogachëvo	RU	2v	17	=rogachevo
+Rogalinek	PL	4a	13	
+Rogaška Slatina	SI	2h0	23	=rogaska slatina
+Rogatec	SI	2h1	17	
+Rogatica	BA	9u	20	
+Rogätz	DE	2b	15	=rogatz
+Rogeno	IT	2	16	
+Rogers	US	49	31	
+Rogers	US	2a	23	
+Rogers	US	9	12	
+Rogers City	US	1k	17	
+Rogersville	US	2z	19	
+Rogersville	US	27	17	
+Rogersville	US	2r	12	
+Rogersville	CA	5v	12	
+Rogerville	FR	12	12	
+Roggenburg	DE	1	16	
+Roggendorf	DE	3n	11	
+Roggentin	DE	3n	15	
+Roggiano Gravina	IT	2k	19	
+Roggione	IT	2	12	
+Roggwil	CH	5z	17	
+Roggwil	CH	gm	15	
+Roggwil	CH	5z	17	=roggwil be
+Roggwil	CH	gm	15	=roggwil tg
+Roghudi	IT	2k	11	
+Roghun	TJ	th	21	
+Rogiet	GB	39	14	
+Rogliano	IT	2k	18	
+Rognac	FR	1m	23	
+Rognan	NO	lm	17	
+Rognedino	RU	dp	17	
+Rognel Heights	US	24	13	
+Rognes	FR	1m	18	
+Rogno	IT	2	17	
+Rognonas	FR	1m	17	
+Rogongon	PH	3v	19	
+Rogoredo-Valaperta-Rimoldo	IT	2	18	=rogoredo valaperta rimoldo
+Rogova	RO	ax	14	
+Rogovatoye	RU	gt	16	
+Rogovskaya	RU	3q	21	
+Rogów	PL	2w	16	=rogow
+Rogów	PL	8b	13	=rogow
+Rogów	PL	ay	12	=rogow
+Rogowo	PL	8o	15	
+Rogoz	RO	8i	13	
+Rogoza	SI	1ov	13	
+Rogoźnik	PL	2w	16	=rogoznik
+Rogoźno	PL	4a	22	=rogozno
+Rogóźno	PL	3l	12	=rogozno
+Rogóźno	PL	6u	12	=rogozno
+Rogue River	US	47	15	
+Roha	IN	w	32	
+Roha	IN	21	21	
+Rohan	UA	79	17	
+Rohan	FR	s	13	
+Rohatec	CZ	46	17	
+Rohatyn	UA	9o	22	
+Rohia	TN	10n	18	
+Rogatec	SI	2h1	17	=rohitsch
+Rohnert Park	US	6	29	
+Rohovce	SK	8s	12	
+Rohožník	SK	bn	17	=rohoznik
+Rohr	DE	8	21	
+Rohr	DE	1	17	
+Rohr	DE	1	17	
+Rohr	CH	gl	16	
+Rohr	DE	2l	11	
+Rohr im Kremstal	AT	4l	12	
+Rohr	CH	gl	16	=rohr so
+Rohrbach	DE	1	20	
+Rohrbach	DE	1	19	
+Rohrbach	DE	q	14	
+Rohrbach	CH	5z	13	
+Rohrbach an der Gölsen	AT	2o	12	=rohrbach an der golsen
+Rohrbach	CH	5z	13	=rohrbach be
+Rohrbach bei Mattersburg	AT	9m	16	
+Rohrbach in Oberösterreich	AT	4l	15	=rohrbach in oberosterreich
+Rohrbach-lès-Bitche	FR	e	15	=rohrbach les bitche
+Rohrdorf	DE	1	19	
+Rohrdorf	DE	8	14	
+Rohrendorf bei Krems	AT	2o	15	
+Rohrenfels	DE	1	13	
+Rohri	PK	72	33	
+Röhrmoos	DE	1	20	=rohrmoos
+Röhrnbach	DE	1	18	=rohrnbach
+Rohrsen	DE	j	11	
+Rohru	IN	bw	21	
+Roi Et	TH	1bv	33	
+Royat	FR	3	19	=roiac
+Roiffieux	FR	3	16	
+Roigheim	DE	8	13	
+Roylyanka	UA	2p	14	=roilianka
+Roing	IN	kx	23	
+Roisel	FR	b	14	
+Roisin	BE	g	12	
+Roissy-en-Brie	FR	p	26	=roissy en brie
+Roissy-en-France	FR	p	16	=roissy en france
+Roitham	AT	4l	11	
+Royítika	GR	9f	12	=roitika
+Roitzsch	DE	2b	16	
+Rosh Pinna	IL	6b	16	=roix pina
+Roja	LV	1ca	18	
+Rojales	ES	2t	25	
+Rojales	ES	2t	25	=rojals
+Rojas	AR	58	27	
+Rojas de Cuauhtémoc	MX	11	12	=rojas de cuauhtemoc
+Rojhan	PK	z	24	
+Rojiște	RO	6x	15	=rojiste
+Rozhniativ	UA	9o	18	=rojniativ
+Roka Kandal	KH	rc	19	
+Roka Khnaor	KH	1cd	21	
+Rokiciny	PL	28	13	
+Rokiciny-Kolonia	PL	8b	12	=rokiciny kolonia
+Rokietnica	PL	3l	15	
+Rokietnica	PL	4a	14	
+Rokiškis	LT	18q	24	=rokiskis
+Rokitno Szlacheckie	PL	2w	11	
+Roknābād	IR	n7	15	=roknabad
+Roknäs	SE	ln	12	=roknas
+Rokosovo	UA	2s	18	
+Rokovci	HR	kf	14	
+Roksem	BE	d	13	
+Roksolany	UA	2p	13	
+Rokuchō	JP	8r	20	=rokucho
+Rokugō	JP	kh	25	=rokugo
+Rokupr	SL	f1	23	
+Rokycany	CZ	9s	24	
+Rokytne	UA	e3	21	
+Rokytne	UA	3s	15	
+Rokytne	UA	5h	12	
+Rokytnice	CZ	7a	13	
+Rokytnice nad Jizerou	CZ	dt	15	
+Rokytnice v Orlických Horách	CZ	b3	15	=rokytnice v orlickych horach
+Rolador	BR	18	15	
+Rolampont	FR	e	13	
+Roland	US	3k	17	
+Roland	US	34	12	
+Rolândia	BR	1v	32	=rolandia
+Rolante	BR	18	26	
+Roldán	AR	bs	23	=roldan
+Roldanillo	CO	gn	28	
+Rolde	NL	dz	17	
+Rolesville	US	1i	20	
+Rolfs	SE	ln	11	
+Rolim de Moura	BR	ex	30	
+Rolim de Moura do Guaporé	BR	ex	28	=rolim de moura do guapore
+Rolla	US	27	26	
+Rolla	US	du	13	
+Röllbach	DE	1	14	=rollbach
+Baloži	LV	1ts	20	=rollbusch
+Rolle	CH	b7	18	
+Rolle	CH	b7	18	=rolle vd
+Rollegem	BE	d	16	
+Rollegem-Kapelle	BE	d	12	=rollegem kapelle
+Rolleston	NZ	en	28	
+Rolleville	FR	12	12	
+Rolling Fork	US	4k	15	
+Rolling Hills	US	6	14	
+Rolling Hills Estates	US	6	21	
+Rolling Meadows	US	n	26	
+Lamadelaine	LU	oe	17	=rollingen
+Rollingen	LU	15e	15	
+Rollingwood	US	6	16	
+Rollingwood	US	9	13	
+Rollinsford	US	5e	16	
+Rolo	IT	1e	17	
+Roluos	KH	z7	17	
+Rome	US	c	28	=roma
+Roma	LS	12v	24	
+Roma	US	9	22	
+Roma	AU	4c	20	
+Roma	RO	7l	18	
+Roma-Los Saenz	US	9	22	=roma los saenz
+Romagnano	IT	4v	13	
+Romagnano Sesia	IT	15	17	
+Romagnat	FR	3	21	
+Romagné	FR	s	14	=romagne
+Romagnieu	FR	3	12	
+Romagny	FR	12	11	
+Romaine	AU	fx	13	
+Romainville	FR	p	26	
+Roman	RO	75	32	
+Roman	BG	13z	17	
+Roman Forest	US	9	14	
+Romanèche-Thorins	FR	1j	14	=romaneche thorins
+Romanel-sur-Lausanne	CH	b7	16	=romanel sur lausanne
+Romanengo	IT	2	16	
+Românești	RO	5s	18	=romanesti
+Românești	RO	5d	14	=romanesti
+Românești	RO	7l	14	=romanesti
+Romagnat	FR	3	21	=romanhac
+Români	RO	75	19	=romani
+Români	RO	8y	12	=romani
+Romaniv	UA	do	22	
+Romankivtsi	UA	3s	19	
+Romano Banco	IT	2	27	
+Romano Canavese	IT	15	16	
+Romano d'Ezzelino	IT	o	23	=romano dezzelino
+Romano di Lombardia	IT	2	25	
+Romanovci	MK	22d	15	
+Romanovka	RU	d3	21	
+Romanovka	RU	7o	19	
+Romanovka	RU	9k	15	
+Romanovo	RU	7g	20	
+Romanovskaya	RU	86	21	
+Romans d'Isonzo	IT	53	16	=romans disonzo
+Romans-sur-Isère	FR	3	28	=romans sur isere
+Romanshorn	CH	gm	21	
+Romanswiller	FR	e	12	
+Romanu	RO	df	15	
+Romaria	BR	f	17	
+Romashki	RU	7o	12	
+Romashkino	UA	30	13	
+Roumazières-Loubert	FR	a	15	=romasieras e loberc
+Rombas	FR	e	22	
+Rombergpark-Lücklemberg	DE	1a	19	=rombergpark lucklemberg
+Rombiolo	IT	2k	15	
+Romblon	PH	3z	24	
+Rombo	KE	u9	17	
+Rome	US	25	29	
+Rome	US	c	28	
+Rome	US	1q	16	
+Rome	US	n	14	
+Rome	US	3f	11	
+Rome City	US	2e	13	
+Romelândia	BR	2n	19	=romelandia
+Romenay	FR	1j	13	
+Romentino	IT	15	19	
+Romeo	US	1k	17	
+Romeoville	US	n	29	
+Romeral	CL	mz	21	
+Romerillo	MX	v	12	
+Romero de Guzmán	MX	1c	12	=romero de guzman
+Romero de Torres	MX	1c	12	
+Römerswil	CH	db	14	=romerswil
+Rometta Marea	IT	1r	19	
+Romford	GB	0	33	
+Romhány	HU	k8	15	=romhany
+Römhild	DE	2l	14	=romhild
+Romillé	FR	s	16	=romille
+Romilly-sur-Andelle	FR	12	16	=romilly sur andelle
+Romilly-sur-Seine	FR	e	24	=romilly sur seine
+Rominimbang	PH	5f	15	
+Romita	MX	19	27	
+Romitan Shahri	UZ	ya	24	
+Romito Magra	IT	77	15	
+Romme	SE	iq	14	
+Rommerskirchen	DE	1a	19	
+Romney	US	60	15	
+Romney Marsh	GB	0	15	
+Romny	UA	e4	29	
+Romny	RU	gp	17	
+Romodan	UA	5h	16	
+Romodanovo	RU	ja	22	
+Romont	CH	fp	19	
+Romont	CH	fp	19	=romont fr
+Romorantin-Lanthenay	FR	1d	25	=romorantin
+Romorantin-Lanthenay	FR	1d	25	=romorantin lanthenay
+Romos	RO	bx	17	
+Rompin	MY	k6	29	
+Romrod	DE	1z	16	
+Romsée	BE	g	18	=romsee
+Romsey	GB	0	25	
+Romsey	AU	4w	18	
+Romsley	GB	0	12	
+Romuli	RO	ap	15	
+Romulus	US	1k	26	
+Ron	IN	26	26	
+Ron Phibun	TH	15h	28	
+Rona de Jos	RO	8i	16	
+Rona de Sus	RO	8i	19	
+Ronago	IT	2	12	
+Ronan	US	8x	14	
+Roncà	IT	o	12	=ronca
+Roncade	IT	o	20	
+Roncadelle	IT	2	21	
+Roncador	BR	1v	23	
+Roncanova	IT	o	14	
+Roncaro	IT	2	12	
+Roncegno	IT	4v	12	
+Roncello	IT	2	17	
+Roncesvalles	CO	dk	21	
+Ronceverte	US	60	14	
+Ronchamp	FR	1j	16	
+Roncherolles-sur-le-Vivier	FR	12	11	=roncherolles sur le vivier
+Ronchi dei Legionari	IT	53	23	
+Ronchi di Campanile	IT	o	11	
+Ronchin	FR	b	25	
+Ronchis	IT	53	13	
+Ronciglione	IT	2h	20	
+Ronco	IT	2	13	
+Ronco	IT	2	12	
+Ronco All'Adige	IT	o	17	=ronco alladige
+Ronco Biellese	IT	15	12	
+Ronco Briantino	IT	2	17	
+Ronco Scrivia	IT	77	16	
+Roncocesi	IT	1e	13	
+Roncoferraro	IT	2	16	
+Roncofreddo	IT	1e	16	
+Roncofreddo-Santa Paola	IT	1e	12	=roncofreddo santa paola
+Roncone	IT	4v	12	
+Roncq	FR	b	23	
+Ronda	ES	y	28	
+Ronda Alta	BR	18	22	
+Rønde	DK	8q	18	=ronde
+Rondebosch	ZA	6e	24	
+Rondinha	BR	18	19	
+Rondissone	IT	15	13	
+Rondolândia	BR	6l	17	=rondolandia
+Rondon	BR	1v	22	
+Rondon do Pará	BR	68	30	=rondon do para
+Ronfe	PT	b0	19	
+Rong Kwang	TH	1pq	24	
+Rongai	KE	qj	27	
+Rong’an	CN	7c	19	=rongan
+Rongjiang	CN	76	28	
+Ronglong	CN	i	28	
+Rongo	KE	1b6	25	
+Rongxi	CN	i	25	
+Rongy	BE	g	12	
+Rognac	FR	1m	23	=ronhac
+Rognonas	FR	1m	17	=ronhonac
+Roncq	FR	b	23	=ronk
+Ronkonkoma	US	c	25	
+Rönnäng	SE	6w	13	=ronnang
+Rønne	DK	ab	25	=ronne
+Ronneburg	DE	2l	19	
+Ronneby	SE	s2	24	
+Rønnede	DK	9v	16	=ronnede
+Ronnenberg	DE	j	26	
+Ronov nad Doubravou	CZ	bd	13	
+Ronquières	BE	g	13	=ronquieres
+Ronsberg	DE	1	13	
+Ronse	BE	d	26	
+Ronshausen	DE	1z	15	
+Ronta	IT	29	12	
+Roodhouse	US	n	14	
+Roodt-sur-Syre	LU	1e1	14	=roodt sur syre
+Roodt-sur-Syre	LU	1e1	14	=roodt syre
+Rooiberg	ZA	a6	16	
+Rooiboklaagte A	ZA	4m	14	
+Rooiboklaagte B	ZA	4m	17	
+Roosbeek	BE	d	14	
+Roosendaal	NL	40	32	
+Roosevelt	US	c	24	
+Roosevelt	US	5i	20	
+Roosevelt Gardens	US	k	15	
+Roosevelt Park	US	1k	17	
+Roossenekal	ZA	4m	16	
+Roost-Warendin	FR	b	19	=roost warendin
+Roosteren	NL	62	12	
+Root	CH	db	17	
+Ropa	PL	28	18	
+Ropar	IN	z	30	
+Ropcha	UA	3s	17	
+Ropczyce	PL	3l	25	
+Ropice	CZ	5x	14	
+Roppen	AT	5b	14	
+Roque	MX	19	18	
+Roque Gonzales	BR	18	20	
+Roque Pérez	AR	58	24	=roque perez
+Roquebillière	FR	1m	13	=roquebilliere
+Roquebrune-Cap-Martin	FR	1m	23	=roquebrune cap martin
+Roquebrune-sur-Argens	FR	1m	23	=roquebrune sur argens
+Roquecourbe	FR	h	15	
+Roquefort	FR	a	14	
+Roquefort	FR	a	12	
+Roquefort-la-Bédoule	FR	1m	19	=roquefort la bedoule
+Roquemaure	FR	h	19	
+Roques	FR	h	19	
+Roquettes	FR	h	17	=roquetas
+Roquetoire	FR	b	13	
+Roquettes	FR	h	17	
+Roquevaire	FR	1m	21	
+Rorainópolis	BR	up	28	=rorainopolis
+Rorbas	CH	6p	14	
+Rorbas	CH	6p	14	=rorbas freienstein
+Roreto	IT	15	14	
+Røros	NO	m1	20	=roros
+Rorschach	CH	br	21	
+Rørvik	NO	m1	17	=rorvik
+Rosa	IT	53	23	
+Rosà	IT	o	23	=rosa
+Rosa Blanca	MX	7d	16	
+Rosa Sanchez	PR	1gr	12	
+Rosa Zarate	EC	1du	29	
+Rosairinho	PT	gk	15	
+Rosal de la Frontera	ES	y	14	
+Rosalejo	ES	56	13	
+Rosales	PH	2y	31	
+Villa Unión	MX	80	20	=rosales
+Rosales	MX	6d	12	
+Rosales	PH	2y	31	=rosales de pangasinan
+Rosamond	US	6	25	
+Rosamorada	MX	7d	18	
+Rosana	BR	u	25	
+Rosário	BR	44	29	=rosario
+Rosario	UY	108	22	
+Rosario	PH	1w	19	
+Rosario	MX	6d	16	
+Rosario	PH	1h	15	
+Rosario	IT	2k	12	
+Rosário da Limeira	BR	f	18	=rosario da limeira
+Rosario de la Frontera	AR	dd	28	
+Rosario de Lerma	AR	dd	28	
+Rosario de Mora	SV	tk	19	
+Rosario	MX	6d	16	=rosario de tesopaco
+Rosario del Tala	AR	cp	25	
+Rosário do Catete	BR	b6	22	=rosario do catete
+Rosário do Ivaí	BR	1v	19	=rosario do ivai
+Rosário do Sul	BR	18	29	=rosario do sul
+Rosário Oeste	BR	6l	24	=rosario oeste
+Rosarno	IT	2k	23	
+Rosaryville	US	24	22	
+Roses	ES	2q	25	=rosas
+Rosas	CO	if	23	
+Rosate	IT	2	19	
+Rosbach vor der Höhe	DE	1z	23	=rosbach vor der hohe
+Roșcani	RO	5o	12	=roscani
+Roscanvel	FR	s	11	
+Rosh Pinna	IL	6b	16	=rosch pina
+Rosche	DE	j	15	
+Röschenz	CH	gs	14	=roschenz
+Roschinskiy	RU	cx	22	
+Rozhniv	UA	9o	19	=roschniw
+Rozhniativ	UA	9o	18	=roschnjatiw
+Rosciano	IT	4r	13	
+Roscoe	US	n	22	
+Roscoe	US	9	12	
+Roscoff	FR	s	17	
+Roscommon	IE	gw	21	
+Roscommon	US	1k	12	
+Roscrea	IE	a2	19	
+Rozdil	UA	71	16	=rosdil
+Rosdorf	DE	j	23	
+Rose	IT	2k	12	
+Rose Belle	MU	yn	27	
+Rose Hall	GY	1i9	21	
+Rose Hall	GY	1i9	18	
+Rose Hill	US	2f	25	
+Rose Hill	US	4o	18	
+Rose Hill	US	1i	13	
+Rose Lodge	US	47	14	
+Roseau	US	2a	17	
+Rosebank	ZA	6e	22	
+Roseboro	US	1i	12	
+Rosebud	US	ba	13	
+Rosebud	US	9	13	
+Roseburg	US	47	27	
+Roseburg North	US	47	19	
+Rosedale	US	24	25	
+Rosedale	US	6	24	
+Rosedale	US	1y	18	
+Rosedale	NZ	co	18	
+Rosedale	US	4k	14	
+Rosedale	AU	4w	13	
+Rosegaferro	IT	o	12	
+Rosehearty	GB	16	12	
+Roseira	BR	u	22	
+Roseland	US	x	19	
+Roseland	US	k	13	
+Roseland	US	35	12	
+Roselawn	US	2e	18	
+Roselies	BE	g	15	
+Roselle	US	n	26	
+Roselle	US	x	26	
+Bagno Roselle	IT	29	14	=roselle
+Roselle Park	US	x	23	
+Rosselló	ES	2q	17	=rosello
+Roussillon	FR	1m	12	=rosellon
+Rosema	ST	qo	16	
+Rosemead	US	6	30	
+Rosemère	CA	1p	24	=rosemere
+Rosemont	US	6	26	
+Rosemont	US	n	18	
+Rosemount	US	2a	26	
+Rosemount	US	r	15	
+Rožňava	SK	fh	26	=rosenau
+Râşnov	RO	c3	25	=rosenau
+Rosenau	FR	e	14	
+Rosenau am Sonntagberg	AT	2o	12	
+Rosenberg	US	9	28	
+Shchyrets	UA	71	19	=rosenberg
+Rosenberg	DE	8	16	
+Roosendaal	NL	40	32	=rosendael
+Rosendal	ZA	aa	19	
+Rosendale	US	1q	11	
+Rosendale Village	US	c	12	
+Rosenfeld	DE	8	20	
+Rosenhayn	US	x	11	
+Rosenheim	DE	1	31	
+Rosenow	DE	3n	12	
+Rosental an der Kainach	AT	5r	13	
+Rosenthal	DE	2l	17	
+Rosenthal	DE	1z	15	
+Ružindol	SK	8s	14	=rosenthal
+Rožna Dolina	SI	1v4	12	=rosenthal
+Rosenthal Heights	AU	4c	15	
+Rosepine	US	35	13	
+Rosera	IN	3a	27	
+Rosera	IN	1b	20	
+Rosersberg	SE	bb	14	
+Roses	ES	2q	25	
+Roseţi	RO	aq	20	=roseti
+Roseto	US	5	13	
+Roseto degli Abruzzi	IT	61	24	
+Roseto Valfortore	IT	2u	12	
+Rosetown	CA	cy	15	
+Roseville	US	1k	29	
+Roseville	US	2a	28	
+Roseville	US	r	14	
+Rosewell	GB	16	14	
+Rosewood Heights	US	n	18	
+Rosh Ha‘Ayin	IL	7u	31	=rosh ha ayin
+Rosh Pinna	IL	6b	16	=rosh pina
+Rosh Pinah	NA	x7	20	
+Rosh Pinna	IL	6b	16	
+Rosh Ẕurim	PS	2d	12	=rosh tzurim
+Rosh Ẕurim	PS	2d	12	=rosh zurim
+Roshal’	RU	2v	26	=roshal
+Roshanpura	IN	87	30	
+Rosharon	US	9	12	
+Roshchino	RU	7o	22	
+Roshchino	RU	ag	19	
+Rosheim	FR	e	19	
+Roshni-Chu	RU	b1	18	=roshni chu
+Roshnik Qender	AL	ie	15	
+Roshtkhvār	IR	7k	22	=roshtkhvar
+Roşia	RO	bt	19	=rosia
+Roşia	RO	6q	17	=rosia
+Rosia	IT	29	16	
+Roşia de Amaradia	RO	aj	17	=rosia de amaradia
+Roşia de Secaş	RO	90	14	=rosia de secas
+Roșia Montană	RO	90	14	=rosia montana
+Rosice	CZ	46	20	
+Rosice	CZ	bd	12	
+Rosice	CZ	46	20	=rosice u brna
+Rosiclare	US	n	11	
+Rosières	BE	g	15	=rosieres
+Rosières	FR	3	13	=rosieres
+Rosières	FR	3	11	=rosieres
+Rosières-aux-Salines	FR	e	16	=rosieres aux salines
+Rosières-en-Santerre	FR	b	16	=rosieres en santerre
+Rosières-près-Troyes	FR	e	16	=rosieres pres troyes
+Roşieşti	RO	8j	18	=rosiesti
+Rosignano Solvay-Castiglioncello	IT	29	25	=rosignano
+Rosignano Marittimo	IT	29	27	
+Rosignano Solvay-Castiglioncello	IT	29	25	=rosignano solvay
+Rosignano Solvay-Castiglioncello	IT	29	25	=rosignano solvay castiglioncello
+Rosignol	GY	22s	19	
+Roşiile	RO	8y	17	=rosiile
+Rosina	SK	ai	17	
+Roşiori	RO	df	17	=rosiori
+Roşiori	RO	65	16	=rosiori
+Roșiori	RO	b4	16	=rosiori
+Roșiori	RO	6q	13	=rosiori
+Roșiori	RO	7l	12	=rosiori
+Roșiori	RO	ax	12	=rosiori
+Roșiorii de Vede	RO	6o	28	=rosiorii de vede
+Rosishka	UA	2s	12	
+Rosita South	US	9	16	=rosita
+Rosita North	US	9	17	
+Rosita South	US	9	16	
+Rositz	DE	2l	17	
+Roskilde	DK	9v	31	
+Roskovec	AL	14o	20	
+Roskow	DE	3y	12	
+Röslau	DE	1	15	=roslau
+Roslavl’	RU	iz	30	=roslavl
+Roslin	GB	16	13	
+Roslindale	US	1g	27	
+Roslyakovo	RU	ij	21	
+Roslyn	US	c	16	
+Roslyn Estates	US	c	12	
+Roslyn Harbor	US	c	11	
+Roslyn Heights	US	c	20	
+Rosneath	GB	16	12	
+Rosny-sous-Bois	FR	p	29	=rosny sous bois
+Rosny-sur-Seine	FR	p	19	=rosny sur seine
+Rosolina	IT	o	19	
+Rosolini	IT	1r	25	
+Rosoman	MK	2jn	22	
+Rososh	UA	2s	15	
+Rososhany	UA	3s	15	
+Rospez	FR	s	13	
+Rosporden	FR	s	20	
+Rösrath	DE	1a	27	=rosrath
+Ross’	BY	js	20	=ross
+Ross	US	r	17	
+Ross	US	6	15	
+Ross-Bétio	SN	nj	23	=ross betio
+Ross Creek	AU	4w	12	
+Ross on Wye	GB	0	22	
+Rossano	IT	2k	19	
+Rossano Stazione	IT	2k	26	
+Rossano Veneto	IT	o	21	
+Rossau	DE	1f	18	
+Rossbach	DE	1	16	
+Roßdorf	DE	1z	23	=rossdorf
+Rosselange	FR	e	17	
+Rosselló	ES	2q	17	=rossello
+Rossendale	GB	0	31	
+Rossett	GB	39	15	
+Rossford	US	r	20	
+Roßhaupten	DE	1	15	=rosshaupten
+Rossiglione	IT	77	15	
+Roussillon	FR	1m	12	=rossiglione
+Roussillon	FR	1m	12	=rossilhao
+Roßla	DE	2b	15	=rossla
+Rossland	CA	4d	18	
+Rosslare	IE	51	13	
+Roßleben	DE	2l	20	=rossleben
+Rosslyn	US	2f	22	
+Rossmoor	US	6	22	
+Rossmoor	US	24	21	
+Rossmoor	US	x	16	
+Rossmoyne	US	r	15	
+Rosso	MR	13w	28	
+Rosso	SN	nj	22	
+Rososhany	UA	3s	15	=rossochany
+Rossony	BY	jf	20	
+Rossosh’	RU	bh	32	=rossosh
+Rossosh’	RU	bh	31	=rossosh
+Roßtal	DE	1	22	=rosstal
+Rossum	NL	50	15	
+Rossum	NL	d2	12	
+Rossville	US	24	24	
+Rossville	US	25	18	
+Rossville	US	2e	13	
+Rossville	US	n	12	
+Rossville	US	4o	12	
+Roßwein	DE	1f	21	=rosswein
+Rosta	IT	15	18	
+Rostam Kolā	IR	64	23	=rostam kola
+Rostamābād	IR	8n	24	=rostamabad
+Rostamābād	IR	at	11	=rostamabad
+Rosthern	CA	cy	13	
+Rosto de Cão	PT	f5	21	=rosto de cao
+Rostusa	MK	2f4	26	=rostoucha
+Rostov Veliky	RU	j1	27	=rostov
+Rostov Veliky	RU	j1	27	=rostov veliki
+Rostov Veliky	RU	j1	27	=rostov velikij
+Rostov Veliky	RU	j1	27	
+Rostovka	RU	hr	19	
+Rostov Veliky	RU	j1	27	=rostow
+Rostrenen	FR	s	18	
+Campbelltown	AU	7y	21	=rostrevor
+Rostrevor	GB	7v	15	
+Rostusa	MK	2f4	26	
+Roșu	RO	ch	16	=rosu
+Rosult	FR	b	14	
+Rosvik	SE	ln	14	
+Roswell	US	25	33	
+Roswell	US	69	31	
+Rosyth	GB	16	23	
+Röszke	HU	i7	17	=roszke
+Rot	DE	8	18	
+Rot am See	DE	8	19	
+Rota	ES	y	27	
+Rota Greca	IT	2k	12	
+Rotan	US	9	13	
+Rotava	CZ	gc	16	
+Roteglia	IT	1e	17	
+Roteiro	BR	8l	20	
+Rotello	IT	ft	11	
+Rotem	BE	d	17	
+Rotenburg an der Fulda	DE	1z	23	=rotemburgo do fulda
+Rotenburg	DE	j	26	
+Rotenburg an der Fulda	DE	1z	23	
+Rotenburg	DE	j	26	=rotenburg an der wumme
+Rötgesbüttel	DE	j	15	=rotgesbuttel
+Rotglá y Corbera	ES	2t	12	=rotgla i corbera
+Rotglá y Corbera	ES	2t	12	=rotgla y corbera
+Roth	DE	1	26	
+Roth	DE	q	13	
+Rötha	DE	1f	18	=rotha
+Rothau	FR	e	13	
+Rothbury	GB	0	15	
+Rothe	LS	12v	19	
+Rothem	NL	62	13	
+Röthenbach	DE	1	14	=rothenbach
+Röthenbach	DE	1	14	=rothenbach allgau
+Röthenbach an der Pegnitz	DE	1	23	=rothenbach an der pegnitz
+Rothenberg	DE	1z	15	
+Rothenbergen	DE	1z	18	
+Rothenbuch	DE	1	14	
+Rothenburg	DE	1f	19	
+Rothenburg ob der Tauber	DE	1	23	
+Rothenfels	DE	1	11	
+Rothenstein	DE	2l	13	
+Rothenthurm	CH	lz	15	
+Rotherfield Peppard	GB	0	13	
+Rothes	GB	16	12	
+Rothesay	CA	5v	23	
+Rothesay	GB	16	18	
+Rotheux-Rimière	BE	g	16	=rotheux rimiere
+Rothienorman	GB	16	11	
+Röthis	AT	c7	14	=rothis
+Červený Kostelec	CZ	b3	21	=rothkosteletz
+Röthlein	DE	1	19	=rothlein
+Rothley	GB	0	17	
+Rothrist	CH	89	21	
+Rothschild	US	1q	19	
+Rothsville	US	5	16	
+Rothwell	GB	0	21	
+Rothwesten	DE	1z	14	
+Rotifunk	SL	c1	19	
+Rotkreuz	CH	16j	22	
+Rotmanka	PL	6f	14	
+Rotnes	NO	hw	19	
+Rotonda	PH	3v	16	
+Rotonda	IT	8u	14	
+Rotonda West	US	k	21	
+Rotondella	IT	8u	13	
+Rotondi	IT	17	16	
+Rótova	ES	2t	12	=rotova
+Rots	FR	12	13	
+Rotselaar	BE	d	24	
+Rott	DE	1	17	
+Rotta	IT	2	12	
+Rottach-Egern	DE	1	19	=rottach egern
+Rottanova	IT	o	11	
+Rottevalle	NL	8a	12	=rottefalle
+Rottenacker	DE	8	15	
+Röttenbach	DE	1	18	=rottenbach
+Röttenbach	DE	1	16	=rottenbach
+Rottenbach	DE	2l	14	
+Rottenbuch	DE	1	14	
+Rottenburg	DE	8	29	
+Rottenburg an der Laaber	DE	1	21	
+Rottendorf	DE	1	19	
+Rottenmann	AT	5r	15	
+Rotterdam	US	c	25	
+Rottevalle	NL	8a	12	
+Röttgen	DE	1a	19	=rottgen
+Rotthalmünster	DE	1	19	=rotthalmunster
+Rottingdean	GB	0	26	
+Röttingen	DE	1	13	=rottingen
+Rottleberode	DE	2b	13	
+Rottne	SE	pt	15	
+Rottofreno	IT	1e	14	
+Rottweil	DE	8	26	
+Rotunda	RO	6a	18	
+Rotunda	RO	5o	14	
+Rotunda	RO	75	13	
+Rötz	DE	1	17	=rotz
+Rouached	DZ	18d	29	
+Rouans	FR	t	15	
+Roubaix	FR	b	33	
+Rouchovany	CZ	cl	12	
+Khalīlābād	IR	8n	22	=roudbar
+Roudnice nad Labem	CZ	9h	23	
+Rudnytsya	UA	az	12	=roudnytsia
+Rouffach	FR	e	18	
+Rouffiac-Tolosan	FR	h	13	=rouffiac tolosan
+Rouffignac-Saint-Cernin-de-Reilhac	FR	a	13	=rouffignac saint cernin de reilhac
+Rouffignac-Saint-Cernin-de-Reilhac	FR	a	13	=rouffignac st cernin de reilhac
+Rougé	FR	t	15	=rouge
+River Rouge	US	1k	21	=rouge river
+Rouge Terre	MU	qm	22	
+Rougemont	CA	1p	13	
+Rougemont	FR	1j	12	
+Rougemont-le-Château	FR	1j	12	=rougemont le chateau
+Rougiers	FR	1m	12	
+Rouhia	TN	13n	18	
+Rouhling	FR	e	14	
+Rouillac	FR	a	14	
+Rouillé	FR	a	16	=rouille
+Rouillon	FR	t	15	
+Rouissat	DZ	1pj	32	
+Roujan	FR	h	13	
+Rukshyn	UA	3s	17	=roukchyn
+Roulans	FR	1j	11	
+Roeselare	BE	d	30	=roulers
+Roullet-Saint-Estèphe	FR	a	17	=roullet saint estephe
+Roullet-Saint-Estèphe	FR	a	17	=roullet st estephe
+Roumare	FR	12	12	
+Rumat al-Hayb	IL	6b	14	=roumat al hayyib
+Roumazières-Loubert	FR	a	15	=roumazieres loubert
+Round Lake	US	n	25	
+Round Lake Beach	US	n	27	
+Round Lake Heights	US	n	16	
+Round Lake Park	US	n	21	
+Roundup	US	8x	15	
+Roura	GF	t5	15	
+Rouses Point	US	c	15	
+Rousies	FR	b	18	
+Rousínov	CZ	46	20	=rousinov
+Roussay	FR	t	11	
+Rousset	FR	1m	18	
+Roussillon	FR	3	21	
+Roussillon	FR	1m	12	
+Rousson	FR	h	17	
+Routot	FR	12	12	
+Rouvreux	BE	g	14	
+Rouvroy	FR	b	22	
+Rouvroy	BE	g	14	
+Roux	BE	g	21	
+Rouxmesnil-Bouteilles	FR	12	14	=rouxmesnil bouteilles
+Rouxville	ZA	aa	21	
+Rouyn-Noranda	CA	1p	26	=rouyn noranda
+Ruza	RU	2v	23	=rouza
+Rouziers-de-Touraine	FR	1d	11	=rouziers de touraine
+Rovagnate	IT	2	14	
+Rovantsi	UA	b8	12	
+Rovato	IT	2	23	
+Roveleto	IT	1e	18	
+Rovellasca	IT	2	21	
+Rovello Porro	IT	2	20	
+Roven’ki	RU	gt	23	=rovenki
+Rovenky	UA	6k	29	
+Rovensko pod Troskami	CZ	dt	13	
+Roverbella	IT	2	17	
+Roverchiara	IT	o	13	
+Roverè della Luna	IT	4v	13	=rovere della luna
+Roveredo in Piano	IT	53	19	
+Rovereto	IT	4v	28	
+Rovereto	IT	1e	17	
+Rövershagen	DE	3n	15	=rovershagen
+Rovetta	IT	2	15	
+Roviano	IT	2h	13	
+Roviés	GR	92	12	=rovies
+Rovigo	IT	o	31	
+Rovinari	RO	aj	24	
+Rovine	RO	b4	12	
+Rovinjsko Selo	HR	nc	12	
+Rovinka	SK	bn	20	
+Rovira	CO	dk	26	
+Rovišće	HR	y7	12	=rovisce
+Rovito	IT	2k	15	
+Rovnoye	RU	d3	19	
+Rovnoye	UA	30	13	
+Rowde	GB	0	12	
+Rovenky	UA	6k	29	=rowenky
+Rowhedge	GB	0	13	
+Rowland	US	1i	11	
+Rowland Heights	US	6	30	
+Rowlands Gill	GB	0	20	
+Rowledge	GB	0	13	
+Rowlett	US	9	31	
+Rowley	US	1g	13	
+Rowley Regis	GB	0	11	
+Roxana	CR	156	15	
+Roxana	US	n	13	
+Roxas	PH	43	24	
+Roxas	PH	3z	24	
+Roxas	PH	3z	24	
+Roxboro	US	1i	22	
+Roxboro	CA	1p	20	
+Roxborough Park	US	4g	22	
+Roxbury	US	1q	14	
+Roxbury Crossing	US	1g	24	
+Roxby Downs	AU	7y	18	
+Roxheim	DE	q	15	
+Roxton Pond	CA	1p	18	
+Roy	US	5i	28	
+Royal City	US	1y	15	
+Royal Kunia	US	4x	24	
+Royal Leamington Spa	GB	0	30	
+Royal Oak	US	1k	30	
+Royal Palm Beach	US	k	28	
+Royal Palm Estates	US	k	16	
+Royal Peninsula	HK	hy	18	
+Royal Pines	US	1i	18	
+Royal Tunbridge Wells	GB	0	31	
+Royal Wootton Bassett	GB	0	23	
+Royalston	US	1g	12	
+Royalton	US	2a	12	
+Royalton	US	n	12	
+Royalton	US	5	11	
+Royan	FR	a	25	
+Royat	FR	3	19	
+Roybon	FR	3	12	
+Roydon	GB	0	13	
+Roye	FR	b	20	
+Roye	FR	1j	12	
+Royersford	US	5	18	
+Royítika	GR	9f	12	=royitika
+Røyken	NO	hw	16	=royken
+Röykkä	FI	6v	13	=roykka
+Roylyanka	UA	2p	14	
+Royse City	US	9	23	
+Royston	GB	0	24	
+Royston	GB	0	22	
+Royston	US	25	16	
+Royston	CA	4d	13	
+Royton	GB	0	26	
+Roz-Landrieux	FR	s	12	=roz landrieux
+Roz-sur-Couesnon	FR	s	11	=roz sur couesnon
+Roza	RU	ag	24	
+Rožaje	ME	25g	26	=rozaje
+Różan	PL	3t	16	=rozan
+Rozavlea	RO	8i	21	
+Rozay-en-Brie	FR	p	16	=rozay en brie
+Rozbórz	PL	3l	14	=rozborz
+Rožďalovice	CZ	3p	13	=rozdalovice
+Rozdil	UA	71	16	
+Rozdilna	UA	2p	26	
+Rozdolne	UA	30	22	
+Rozdolne	UA	7n	12	
+Rozdolne	UA	30	11	
+Rozdory	UA	7z	14	
+Rozdrażew	PL	4a	14	=rozdrazew
+Rozdrojovice	CZ	46	11	
+Rozenburg	NL	6g	23	
+Rozendaal	NL	50	13	
+Rozérieulles	FR	e	12	=rozerieulles
+Rozhdestveno	RU	cx	19	
+Rozhdestveno	RU	2v	16	
+Rozhdestveno	RU	7o	14	
+Rozhdestvenskiy	RU	ef	20	
+Rozhniativ	UA	9o	18	
+Rozhniv	UA	9o	19	
+Rozhyshche	UA	b8	24	
+Rozier-en-Donzy	FR	3	12	=rozier en donzy
+Rozivka	UA	7x	17	
+Rozivka	UA	2s	12	
+Rozivka	UA	2p	11	
+Rozkishna	UA	83	16	
+Rozkishne	UA	6k	20	
+Rozkvit	UA	2p	11	
+Rožmitál pod Třemšínem	CZ	3p	18	=rozmital pod tremsinem
+Rožna Dolina	SI	1v4	12	=rozna dolina
+Rožňava	SK	fh	26	=roznava
+Roznov	RO	75	22	
+Rožnov pod Radhoštěm	CZ	8k	25	=roznov pod radhostem
+Rozogi	PL	a8	13	
+Rozoy-sur-Serre	FR	b	11	=rozoy sur serre
+Rozprza	PL	8b	13	
+Rózsaszentmárton	HU	eg	14	=rozsaszentmarton
+Rozsishky	UA	9i	12	
+Rozsoshentsi	UA	5h	22	
+Rozsypne	UA	4q	19	
+Roztoka	UA	2s	12	
+Roztoky	CZ	3p	22	
+Roztoky	UA	2s	16	
+Roztoky	UA	3s	13	
+Roztoky	CZ	3p	11	
+Roztoky	CZ	3p	22	=roztoky u prahy
+Rozumivka	UA	7x	14	
+Rozvadiv	UA	71	16	
+Rozwadza	PL	9r	11	
+Rozzano	IT	2	29	
+Rrashbull	AL	yi	25	
+Rrëshen	AL	155	21	=rreshen
+Rrogozhinë	AL	zm	20	=rrogozhine
+Rzhev	RU	d6	31	=rschew
+Rtishchevo	RU	d3	29	=rtichtchevo
+Rtishchevo	RU	d3	29	=rtiscevo
+Rtishchevo	RU	d3	29	
+Rtishchevo	RU	d3	29	=rtisxevo
+Rtyně v Podkrkonoší	CZ	b3	16	=rtyne v podkrkonosi
+Ruabon	GB	39	16	
+Ruacana	NA	1ef	17	
+Ruaha	TZ	p8	26	
+Ruakaka	NZ	o1	16	
+Ruangwa	TZ	157	25	
+Ruardean	GB	0	14	
+Ruaudin	FR	t	16	
+Rubaare	UG	cn	24	
+Rubanda	UG	cn	27	
+Rubanivka	UA	7n	18	
+Rubano	IT	o	17	
+Rubbestadneset	NO	el	12	
+Rübeland	DE	2b	12	=rubeland
+Rubelita	BR	f	19	
+Rubelles	FR	p	14	
+Rubeši	HR	g4	14	=rubesi
+Rubí	ES	2q	31	=rubi
+Rubiácea	BR	u	16	=rubiacea
+Rubiana	IT	15	14	
+Rubiataba	BR	3j	25	
+Rubidoux	US	6	28	
+Rubiera	IT	1e	23	
+Rubigen	CH	5z	15	
+Rubik	AL	155	15	
+Rubim	BR	f	22	
+Rubinéia	BR	u	17	=rubineia
+Rubino	CI	31	25	
+Rubio	VE	tr	34	
+Rubirizi	UG	cn	23	
+Rubizhne	UA	6k	30	=rubischne
+Rubizhne	UA	6k	30	
+Rubla	RO	78	12	
+Rucăr	RO	66	21	=rucar
+Rucăreni	RO	8z	12	=rucareni
+Ruchyi	UA	30	11	
+Ruciane-Nida	PL	a8	18	=ruciane nida
+Rückersdorf	DE	1	18	=ruckersdorf
+Rückersdorf	DE	3y	14	=ruckersdorf
+Ruckersville	US	2f	12	
+Rucphen	NL	40	17	
+Rūd Bardeh	IR	8n	12	=rud bardeh
+Rūd Pīsh	IR	8n	15	=rud pish
+Ruda	IT	53	13	
+Ruda-Huta	PL	6u	11	=ruda huta
+Ruda nad Moravou	CZ	7a	15	
+Rudabánya	HU	9c	16	=rudabanya
+Rūdak	IR	fl	12	=rudak
+Rudamina	LT	qy	17	
+Rūdān	IR	am	29	=rudan
+Rūdarpur	IN	13	27	=rudarpur
+Rudawa	PL	28	14	
+Rūdbāl	IR	5l	12	=rudbal
+Rūdbār	AF	1fc	22	=rudbar
+Rūdboneh	IR	8n	17	=rudboneh
+Ruddervoorde	BE	d	19	
+Ruddington	GB	0	20	
+Rude	HR	fe	11	
+Rūdehen	IR	6s	27	=rudehen
+Rudelzhausen	DE	1	16	
+Rudeni	RO	ch	12	
+Rudenkivka	UA	5h	15	
+Ruderatshofen	DE	1	14	
+Rudersberg	DE	8	23	
+Rudersdorf	AT	9m	14	
+Rüderswil	CH	5z	15	=ruderswil
+Ruderting	DE	1	16	
+Rüdesheim	DE	q	15	=rudesheim
+Rüdesheim am Rhein	DE	1z	22	=rudesheim am rhein
+Rüdesheim	DE	q	15	=rudesheim an der nahe
+Rudgwick	GB	0	14	
+Rudiano	IT	2	19	
+Rudina	SK	ai	14	
+Rudinská	SK	ai	11	=rudinska
+Rūdiškės	LT	qy	15	=rudiskes
+Rudka	PL	cd	13	
+Rudkøbing	DK	85	19	=rudkobing
+Rudky	UA	71	19	
+Rudná	CZ	3p	19	=rudna
+Rudna	PL	4j	13	
+Rudna Mała	PL	3l	11	=rudna mala
+Rudna Wielka	PL	3l	12	
+Rudňany	SK	fh	19	=rudnany
+Rudnaya Pristan’	RU	9k	15	=rudnaya pristan
+Rudne	UA	71	21	
+Rudnichnyy	RU	by	19	
+Rudnichnyy	RU	bz	18	
+Rudnichnyy	RU	6h	18	
+Rudnik	PL	28	16	
+Rudník	CZ	b3	14	=rudnik
+Rudnik	RS	67	12	
+Rudnik nad Sanem	PL	3l	20	
+Rudník	CZ	b3	14	=rudnik v krkonosich
+Rudniki	PL	2w	14	
+Rudniki	PL	2w	12	
+Rüdnitz	DE	3y	14	=rudnitz
+Rudnogorsk	RU	88	18	
+Rudnya	RU	iz	22	
+Rudnya	RU	em	21	
+Rudnytsya	UA	az	12	
+Rudnyy	RU	9k	16	
+Rudo	BA	9u	15	
+Rudolfov	CZ	8t	15	
+Rudolfstetten	CH	89	17	
+Novo Mesto	SI	2n4	30	=rudolfswerth
+Rudolstadt	DE	2l	26	
+Rudozem	BG	112	18	
+Rudraprayāg	IN	ek	16	=rudraprayag
+Rudrāvati	IN	4	20	=rudravati
+Ruds-Vedby	DK	9v	13	=ruds vedby
+Rūdsar	IR	8n	30	=rudsar
+Rudy	PL	2w	16	
+Rudziczka	PL	2w	12	
+Rudziniec	PL	2w	13	
+Rudzyensk	BY	9x	16	
+Rue	FR	b	17	
+Rue	CH	fp	11	
+Rue	CH	fp	11	=rue fr
+Rueda	ES	3e	13	
+Rüeggisberg	CH	5z	14	=rueggisberg
+Rueil-Malmaison	FR	p	32	=rueil malmaison
+Ruelisheim	FR	e	16	
+Ruelle-sur-Touvre	FR	a	21	=ruelle sur touvre
+Ruen	BG	ob	15	
+Ruesga	ES	3e	12	
+Rufā‘a	SD	11j	27	=rufa a
+Ruffano	IT	2u	22	
+Ruffec	FR	a	18	
+Ruffey-lès-Echirey	FR	1j	12	=ruffey les echirey
+Ruffiac	FR	s	13	
+Rufford	GB	0	13	
+Rufina	IT	29	19	
+Rufino	AR	bs	25	
+Rufling	AT	4l	12	
+Rugășești	RO	9g	11	=rugasesti
+Rugby	GB	0	32	
+Rugby	US	du	17	
+Rugeley	GB	0	27	
+Rugendorf	DE	1	11	
+Darłowo	PL	99	23	=rugenwalde
+Ruggell	LI	2jo	19	
+Rugineşti	RO	8z	19	=ruginesti
+Ruginoasa	RO	5q	21	
+Ruginoasa	RO	75	15	
+Rügland	DE	1	12	=rugland
+Rugles	FR	12	16	
+Rūḩābād	IR	cs	19	=ruhabad
+Ruhango	RW	c1	26	
+Rühen	DE	j	18	=ruhen
+Ruhla	DE	2l	20	
+Ruhland	DE	3y	18	
+Ruhmannsfelden	DE	1	15	
+Ruhpolding	DE	1	20	
+Ruhstorf	DE	1	20	
+Ruhuha	RW	9q	19	
+Ruhwinkel	DE	1x	11	
+Rui Vaz	CV	1pt	11	
+Ruidian	CN	76	27	
+Riudoms	ES	2q	19	=ruidoms
+Ruidoso	US	69	21	
+Ruidoso Downs	US	69	16	
+Ruien	BE	d	16	
+Ruillé-sur-Loir	FR	t	12	=ruille sur loir
+Palenque	MX	v	30	=ruinas de palenque
+Ruinen	NL	dz	16	
+Ruinerwold	NL	dz	15	
+Ruisbroek	BE	d	20	
+Ruisbroek	BE	d	19	
+Ruiselede	BE	d	19	
+Ruislip	GB	0	27	
+Renescure	FR	b	15	=ruisscheure
+Ruitz	FR	b	13	
+Ruiz	MX	7d	25	
+Ruiz de Montoya	AR	b9	17	
+Rūjayb	PS	2d	17	=rujayb
+Rujewa	TZ	qi	29	
+Rūjiena	LV	1r4	20	=rujiena
+Rukban	JO	1ep	32	
+Rukshyn	UA	3s	17	
+Rukungiri	UG	cn	29	
+Rulani	ZA	4m	15	
+Rulenge	TZ	r8	26	
+Ruleville	US	4k	16	
+Rulles	BE	g	15	
+Rullstorf	DE	j	14	
+Rully	FR	1j	13	
+Rülzheim	DE	q	21	=rulzheim
+Rum	AT	5b	22	
+Rum Point	KY		11	
+Ruma	RS	4e	28	
+Ruma	NG	qe	21	
+Rumāḩ	SA	o4	26	=rumah
+Romans-sur-Isère	FR	3	28	=rumans
+Rumat al-Hayb	IL	6b	14	=rumat al hayb
+Rumat al-Hayb	IL	6b	14	=rumat al heib
+Rumbek	SS	22j	32	
+Rumbeke	BE	d	24	
+Rumbek	SS	22j	32	=rumbik
+Rumboci	BA	5p	17	
+Rumburk	CZ	9h	22	=rumburg
+Rumburk	CZ	9h	22	
+Rumchek	KH	vj	17	
+Rumegies	FR	b	13	
+Rumelifeneri	TR	9n	18	
+Rumenka	RS	4e	18	
+Rumersheim-le-Haut	FR	e	11	=rumersheim le haut
+Rumes	BE	g	19	
+Rumford	US	3f	18	
+Rumia	PL	6f	29	
+Rumillies	BE	g	16	
+Rumilly	FR	3	23	
+Rumilly-en-Cambrésis	FR	b	13	=rumilly en cambresis
+Ruminghem	FR	b	12	
+Rümlang	CH	6p	19	=rumlang
+Rummāna	IL	6b	12	=rummana
+Rummanah	PS	2d	17	
+Rümmelsheim	DE	q	13	=rummelsheim
+Rummen	BE	d	15	
+Rümmingen	DE	8	13	=rummingen
+Rumney	US	5e	13	
+Rumoi	JP	59	28	
+La Rumorosa	MX	91	14	=rumorosa
+Rümpel	DE	1x	12	=rumpel
+Rumphi	MW	k9	27	
+Rumska	RS	67	12	
+Rumson	US	x	20	
+Rumst	BE	d	24	
+Rumuruti	KE	1ei	27	
+Rumyantsevo	RU	2v	21	
+Rūn	IN	2m	22	=run
+Runan	CN	g7	31	
+Runanga	NZ	1lj	12	
+Runaway Bay	US	9	13	
+Runcorn	GB	0	31	
+Runcu	RO	aj	20	
+Runcu	RO	5s	19	
+Runcu	RO	8y	13	
+Runcu Salvei	RO	ap	14	
+Runding	DE	1	15	
+Rung	KH	1cd	22	
+Runge	US	9	11	
+Rungis	FR	p	19	
+Rūnīz	IR	5l	19	=runiz
+Rūnīz-e Soflá	IR	5l	14	=runiz e sofla
+Runka	NG	qe	23	
+Runkel	DE	1z	22	
+Runnemede	US	x	21	
+Running Springs	US	6	19	
+Runović	HR	ck	15	=runovic
+Runsong	CN	96	12	
+Runxi	CN	i	22	
+Runyenjes	KE	1t5	19	
+Ruokolahti	FI	py	18	
+Ruoms	FR	3	15	
+Ruoqiang	CN	5j	22	
+Ruoshui	CN	7e	12	
+Ruoti	IT	8u	13	
+Ruotsinpyhtää	FI	6v	16	=ruotsinpyhtaa
+Ruovesi	FI	ia	18	
+Rupa	IN	kx	17	
+Rupahi Town	IN	3x	21	
+Rupea	RO	c3	20	
+Rupelmonde	BE	d	16	
+Rupelmonde	BE	d	16	=rupelmundo
+Rupert	US	9j	20	
+Rupiabathan	IN	3x	19	
+Rupite	BG	r0	11	
+Ruppach-Goldhausen	DE	q	12	=ruppach goldhausen
+Rupperswil	CH	89	18	
+Ruppertsberg	DE	q	13	
+Ruppertshofen	DE	8	14	
+Ruppertsweiler	DE	q	13	
+Ruppichteroth	DE	1a	22	
+Ruprechtshofen	AT	2o	11	
+Rupt-sur-Moselle	FR	e	17	=rupt sur moselle
+Rura	IN	13	24	
+Rural Hall	US	1i	16	
+Rural Hill	US	2z	14	
+Rural Retreat	US	2f	13	
+Rurange-lès-Thionville	FR	e	13	=rurange les thionville
+Roermond	NL	62	29	=ruremonde
+Rurka Kalān	IN	z	21	=rurka kalan
+Rūrka Khurd	IN	z	17	=rurka khurd
+Rurki	IN	z	22	
+Rurópolis	BR	68	30	=ruropolis
+Rurrenabaque	BO	11t	23	=rurre
+Rurrenabaque	BO	11t	23	
+Rus	ES	y	17	
+Rus	RO	bl	17	
+Rusagonis	CA	5v	18	
+Rusagonis	CA	5v	18	=rusagonis waasis
+Rusăneşti	RO	6a	20	=rusanesti
+Rušanj	RS	67	18	=rusanj
+Rusape	ZW	12t	28	
+Rusca	RO	9z	13	
+Rusca Montană	RO	9z	15	=rusca montana
+Rüschegg	CH	5z	14	=ruschegg
+Rüschlikon	CH	6p	18	=ruschlikon
+Ruščica	HR	nr	11	=ruscica
+Ruscova	RO	8i	20	
+Ruše	SI	23p	22	=ruse
+Ruseni	RO	75	17	
+Rusera	IN	3a	27	
+Ruşeţu	RO	78	19	=rusetu
+Rush	US	c	17	
+Rush City	US	2a	16	
+Rush Springs	US	3k	12	
+Rushden	GB	0	28	
+Rushford	US	2a	14	
+Rushmere	US	2f	11	
+Rūshnāvand	IR	7k	17	=rushnavand
+Rŭshon	TJ	1dz	19	=rushon
+Rushville	US	2e	21	
+Rushville	US	n	17	
+Rushworth	AU	4w	12	
+Rusiec	PL	8b	13	
+Ruşii Munţi	RO	7q	16	=rusii munti
+Rusinovo	MK	1s6	15	
+Rusk	US	9	20	
+Ruska Lozova	UA	79	19	
+Ruska Mokra	UA	2s	13	
+Ruska Poliana	UA	9i	21	
+Ruske Pole	UA	2s	20	
+Ruskeala	RU	g8	16	
+Ruskeasanta	FI	6v	18	
+Ruski Komarivtsi	UA	2s	13	
+Ruski Krstur	RS	4e	18	
+Ruskin	US	k	25	
+Ruskington	GB	0	19	
+Rusko	FI	f3	20	
+Rusko Selo	RS	4e	17	
+Ruskoivanivka	UA	2p	13	
+Rusnė	LT	vl	15	=rusne
+Rusocice	PL	28	12	
+Rusnė	LT	vl	15	=russ
+Russ	FR	e	12	
+Moldoviţa	RO	5o	20	=russ moldawitza
+Russange	FR	e	11	
+Russas	BR	4y	32	
+Russell	CA	2g	20	
+Russell	US	4o	19	
+Russell	US	3g	17	
+Russell	US	5	13	
+Russell	US	25	12	
+Russell Springs	US	3g	15	
+Russells Point	US	r	12	
+Russellton	US	5	13	
+Russellville	US	49	28	
+Russellville	US	2r	23	
+Russellville	US	3g	21	
+Rüsselsheim am Main	DE	1z	31	=russelsheim am main
+Russi	IT	1e	20	
+Russiaville	US	2e	11	
+Russikon	CH	6p	15	
+Banyliv	UA	3s	17	=russisch banilla
+Russkaya Polyana	RU	hr	20	
+Russkinskiye	RU	fg	14	
+Russkiy	RU	9k	19	
+Russkiy Aktash	RU	dm	18	
+Russkiy Kameshkir	RU	fw	19	
+Russkiy Kukmor	RU	my	14	
+Russko-Vysotskoye	RU	7o	18	=russko vysotskoye
+Rust	DE	8	17	
+Rust	AT	9m	15	
+Rustam	PK	72	22	
+Rustāq	AF	1l0	27	=rustaq
+Rustburg	US	2f	14	
+Rusthall	GB	0	19	
+Rustington	GB	0	23	
+Ruston	US	35	27	
+Rusutsu	JP	59	14	
+Ruswil	CH	db	20	
+Rutana	BI	2jq	26	
+Rute	ES	y	22	
+Ruteng	ID	tz	30	
+Rutesheim	DE	8	22	
+Rüthen	DE	1a	23	=ruthen
+Rutherford	US	x	25	
+Rutherford	US	5	18	
+Rutherford	US	2z	11	
+Rutherford College	US	1i	12	
+Rutherfordton	US	1i	19	
+Rutherglen	GB	16	27	
+Rutherglen	AU	4w	15	
+Rüthi	CH	br	14	=ruthi
+Ruthin	GB	39	20	
+Rüti	CH	6p	22	=ruti
+Rüti	CH	6p	22	=ruti zh
+Rutigliano	IT	2u	25	
+Rütihof	CH	89	15	=rutihof
+Rutki-Kossaki	PL	cd	12	=rutki kossaki
+Rutland	US	as	25	
+Rutland	US	1g	15	
+Rutland	US	1q	14	
+Rutledge	US	2z	13	
+Rutoma	UG	cn	32	
+Rutshuru	CD	xi	32	
+Rutten	NL	q7	13	
+Rutul	RU	6c	18	
+Ruukki	FI	h3	18	
+Ruurlo	NL	50	20	
+Ruvo di Puglia	IT	2u	26	
+Ruwa	ZW	1b3	33	
+Ar Ruways	AE	wi	26	=ruwais
+Ruwaished	JO	1ep	22	
+Ṟuwandiz	IQ	yk	27	=ruwandiz
+Ruy	FR	3	18	
+Ruy Barbosa	BR	1o	27	
+Ruy Barbosa	BR	5a	17	
+Rūyān	IR	64	21	=ruyan
+Rūyān	IR	qp	17	=ruyan
+Ruyigi	BI	2jr	26	
+Ruisbroek	BE	d	19	=ruysbroeck
+Ruyton-XI-Towns	GB	0	11	=ruyton xi towns
+Ruza	RU	2v	23	
+Ruzayevka	RU	ja	30	
+Ruzhany	BY	j6	16	
+Ruzhintsi	BG	16e	13	
+Ruzhyn	UA	do	20	
+Ružindol	SK	8s	14	=ruzindol
+Ružomberok	SK	ai	28	=ruzomberok
+Ruzsa	HU	i7	16	
+Ruzyně	CZ	ee	21	=ruzyne
+Rwamagana	RW	9q	33	
+Rwamwanja Refugee Camp	UG	cn	30	
+Rwiimi	UG	cn	25	
+Ry	DK	8q	20	
+Ryabovo	RU	7o	17	
+Ryazanskaya	RU	3q	19	
+Ryazhsk	RU	gj	26	
+Rybach'e	UA	30	13	=rybache
+Rybakivka	UA	63	13	
+Rybarzowice	PL	2w	17	
+Rybí	CZ	5x	12	=rybi
+Rybie	PL	3t	18	
+Rybitví	CZ	bd	13	=rybitvi
+Rybnaya Sloboda	RU	dm	20	=rybnaja sloboda
+Rybnaya Sloboda	RU	dm	20	
+Rybne	UA	9o	12	
+Rybno	PL	a8	15	
+Rybnoye	RU	gj	25	
+Rybnoye	RU	2v	14	
+Rycerka Dolna	PL	2w	13	
+Rycerka Górna	PL	2w	13	=rycerka gorna
+Rychnov nad Kněžnou	CZ	b3	23	=rychnov nad kneznou
+Rychnov u Jablonce nad Nisou	CZ	dt	16	
+Rychtal	PL	4a	12	
+Rychvald	CZ	5x	21	
+Rychwał	PL	4a	15	=rychwal
+Ryczów	PL	28	16	=ryczow
+Ryczywół	PL	4a	14	=ryczywol
+Ryczywół	PL	3t	12	=ryczywol
+Ryd	SE	pt	13	
+Ryd	SE	il	13	
+Rydaholm	SE	hk	13	
+Rydal	US	25	18	
+Ryde	GB	0	26	
+Rydebäck	SE	7j	19	=rydeback
+Rydsgård	SE	7j	13	=rydsgard
+Rydułtowy	PL	2w	26	=rydultowy
+Rydzyna	PL	4a	16	
+Rye	US	c	24	
+Rye	GB	0	22	
+Rye	US	5e	19	
+Rye Brook	US	c	22	
+Rygge	NO	sk	17	
+Ryggebyen	NO	sk	15	
+Ryglice	PL	28	16	
+Ryhall	GB	0	13	
+Ryhill	GB	0	19	
+Ryhope	GB	0	24	
+Ryjewo	PL	6f	16	
+Rykhtychi	UA	71	17	
+Ryki	PL	6u	23	
+Rykove	UA	7n	17	
+Rykove	UA	7n	17	=rykowe
+Ryland Heights	US	3g	11	
+Ryl’sk	RU	i9	25	=rylsk
+Rymań	PL	99	11	=ryman
+Rymanów	PL	3l	17	=rymanow
+Rýmařov	CZ	5x	21	=rymarov
+Rymättylä	FI	f3	14	=rymattyla
+Ryn	PL	a8	16	
+Rynhach	UA	3s	12	
+Rynhach	UA	3s	12	=rynhatch
+Ryōgoku	JP	bo	30	=ryogoku
+Ryomgård	DK	8q	16	=ryomgard
+Ryonggang-ŭp	KP	23y	23	=ryonggang up
+Ryōtsu-minato	JP	h2	24	=ryotsu minato
+Rypefjord	NO	wx	14	
+Rypin	PL	8o	25	
+Ryslinge	DK	85	14	
+Ryton	GB	0	24	
+Ryton on Dunsmore	GB	0	14	
+Rytro	PL	28	17	
+Rytwiany	PL	ay	14	
+Ryūgasaki	JP	e9	33	=ryugasaki
+Ryūmaichō	JP	hj	21	=ryumaicho
+Ryūō	JP	ku	29	=ryuo
+Ryūō	JP	pd	23	=ryuo
+Ryzdvyanyy	RU	7i	21	
+Rząska	PL	28	15	=rzaska
+Rząśnik	PL	3t	13	=rzasnik
+Rzeczenica	PL	6f	13	
+Rzeczyca	PL	8b	13	
+Rzeczyca	PL	6u	13	
+Rzekuń	PL	3t	14	=rzekun
+Rzepedź	PL	3l	13	=rzepedz
+Rzepiennik Strzyżewski	PL	28	12	=rzepiennik strzyzewski
+Rzepin	PL	b5	20	
+Rzeszotary	PL	28	16	
+Rzhev	RU	d6	31	=rzev
+Rzezawa	PL	28	15	
+Rzgów	PL	8b	17	=rzgow
+Rzhaksa	RU	jz	19	
+Rzhanitsa	RU	dp	19	
+Rzhavki	RU	2v	18	
+Rzhavyntsi	UA	3s	16	
+Rzhev	RU	d6	31	
+Rzhyshchiv	UA	83	21	
+Rzhev	RU	d6	31	=rzjev
+Rzozów	PL	28	13	=rzozow
+Rzyki	PL	28	16	
+`s-Graveland	NL	5n	13	=s graveland
+Braine-le-Comte	BE	g	25	=s gravenbrakel
+s-Gravendeel	NL	6g	21	=s gravendeel
+'s Gravenmoer	NL	40	15	=s gravenmoer
+'s-Gravenvoeren	BE	d	13	=s gravenvoeren
+'s-Gravenwezel	BE	d	20	=s gravenwezel
+'s-Gravenzande	NL	6g	25	=s gravenzande
+'s-Heerenberg	NL	50	18	=s heerenberg
+S.P. in Palazzi	IT	29	16	=s p in palazzi
+S. Rayavaram	IN	3d	20	=s rayavaram
+Sa‘ādat Shahr	IR	5l	26	=sa adat shahr
+Sa Bagan	MM	38	14	
+La Colle-sur-Loup	FR	1m	20	=sa cola
+Sa‘dābād	IR	bj	21	=sa dabad
+Sa‘īdābād	IR	6s	24	=sa idabad
+Sa‘īdābād	IR	6s	20	=sa idabad
+Sa‘īdābād	IR	ae	17	=sa idabad
+Sa‘īr	PS	2d	25	=sa ir
+Sa Kaeo	TH	1w9	31	
+Sa Kaeo	TH	1w9	31	=sa kaew
+Sa Khan Gyi	MM	38	15	
+Sa Pa	VN	vo	22	
+Sà Phìn	VN	xy	15	=sa phin
+sa Pobla	ES	af	23	
+Sa Rài	VN	yh	22	=sa rai
+Tourrette-Levens	FR	1m	18	=sa torreta
+Saa	CM	ig	19	
+Saaban	PH	3z	15	
+Saacow	SO	1on	21	
+Saâcy-sur-Marne	FR	p	14	=saacy sur marne
+Saalfelden am Steinernen Meer	AT	8c	24	=saafelden
+Saaguikro	CI	2i	13	
+Saal	DE	1	19	
+Saal	DE	3n	13	
+Saal an der Saale	DE	1	13	=saal a d saale
+Saal an der Saale	DE	1	13	
+Saalbach	AT	8c	14	
+Saalbach	AT	8c	14	=saalbach hinterglemm
+Saalfeld	DE	2l	27	
+Saalfeld	DE	2l	27	=saalfeld saale
+Saalfelden am Steinernen Meer	AT	8c	24	
+Saanen	CH	5z	20	
+Saanichton	CA	4d	13	
+Saara	DE	2l	17	
+Sarrebourg	FR	e	24	=saarburg
+Saarburg	DE	q	20	
+Saarenkylä	FI	nw	21	=saarenkyla
+Saarenkylä	FI	py	12	=saarenkyla
+Sarreguemines	FR	e	26	=saargemund
+Saarhölzbach	DE	dj	14	=saarholzbach
+Saarijärvi	FI	ls	21	=saarijarvi
+Saarlouis	DE	dj	28	
+Sarre-Union	FR	e	17	=saarunion
+Saarwellingen	DE	dj	23	
+Saas-Fee	CH	cz	13	=saas fee
+Saas-Grund	CH	cz	12	=saas grund
+Saatlı	AZ	25i	29	=saatli
+Saavedra	CL	jg	23	
+Saavedra	PH	23	15	
+Saaxo	SO	1jm	27	
+Žatec	CZ	9h	25	=saaz
+Sabá	HN	ns	28	=saba
+Saba	GM	uk	14	
+Saba Saba	KE	18i	15	
+Sabaa Aiyoun	MA	da	27	
+Šabac	RS	67	31	=sabac
+Sabae	JP	pp	32	
+Sabak Bernam	MY	9l	21	
+Sabalgarh	IN	1b	29	
+Saban	MX	dc	15	
+Sabana	PR	1lf	14	
+Sabana Buey	DO	1fl	15	
+Sabana de la Mar	DO	1nl	24	
+Sabana de Mendoza	VE	167	29	
+Sabana de Parra	VE	11c	27	
+Sabana de Torres	CO	ey	28	
+Sabana del Puerto	DO	1or	12	
+Sabana Eneas	PR	25t	14	
+Sabana Grande	PR	1wa	25	
+Sabana Grande de Boyá	DO	15g	24	=sabana grande de boya
+Sabana Grande de Palenque	DO	15v	19	
+Sabana Hoyos	PR	1h7	14	
+Sabana Iglesia	DO	zf	19	
+Sabana Seca	PR	199	20	
+Sabana Yegua	DO	y3	22	
+Sabanagrande	CO	np	28	
+Sabanagrande	HN	gh	26	
+Sabanalarga	CO	7p	16	
+Sabanalarga	CO	ty	14	
+Sabanas de Xalostoc	MX	l	11	
+Sabancuy	MX	bk	20	
+Sabaneta	VE	11q	30	
+Sabaneta	MX	l	12	
+Sabang	ID	y0	29	
+Sabang	PH	1n	19	
+Sabang	PH	22	19	
+Sabang	PH	3m	17	
+Sabang	PH	1w	17	
+Sabang	PH	3z	17	
+Sabang	PH	1w	15	
+Sabang	PH	22	15	
+Sabang Indan	PH	22	16	
+Sabanilla	CR	lb	23	
+Sabanilla	MX	v	17	
+Sabanilla	CR	oa	11	
+Sabanillas	MX	1l	14	
+Sabanitas	PA	od	24	
+Şabanözü	TR	yc	22	=sabanozu
+Săbăoani	RO	75	23	=sabaoani
+Săbăreni	RO	93	17	=sabareni
+Sabasa	RO	75	15	
+Sabasţīyah	PS	2d	16	=sabastiyah
+Sabāthu	IN	bw	20	=sabathu
+Sabathu Cantonment	IN	bw	17	
+Sabattus	US	3f	18	
+Sabaudia	IT	2h	25	
+Sabáudia	BR	1v	21	=sabaudia
+Sabaur	IN	3a	23	
+Şabbāshahr	IR	6s	30	=sabbashahr
+Sabbio Chiese	IT	2	17	
+Sabbionara	IT	4v	13	
+Orebić	HR	vb	15	=sabbioncello
+Sabbioneta	IT	2	13	
+Sabden	GB	0	13	
+Záběhlice	CZ	ee	28	=sabechlitz
+Sabero	ES	3e	13	
+Sabetha	US	4o	16	
+Şabḩā	JO	1ep	19	=sabha
+Sabi	GM	oq	21	
+Sabi-Sand Game Reserve	ZA	4m	12	=sabi sand game reserve
+Sabidos	MX	dc	12	
+Sabie	ZA	4m	25	
+Sabile	LV	1ca	13	
+Sabina	US	r	15	
+Sabinal	US	9	14	
+Sabinalito	MX	v	14	
+Sabiñánigo	ES	82	22	=sabinanigo
+Sabinas	MX	80	31	
+Sabino	BR	u	19	
+Sabinópolis	BR	f	24	=sabinopolis
+Sabinov	SK	ci	24	
+Sabiote	ES	y	18	
+Sabir	AZ	1wj	18	
+Sabirabad	AZ	25k	31	
+Sabivka	UA	6k	12	
+Sablan	PH	bp	15	
+Sablayan	PH	3z	33	
+Sablé-sur-Sarthe	FR	t	24	=sable sobre sarthe
+Sablé-sur-Sarthe	FR	t	24	=sable sur sarthe
+Sablet	FR	1m	13	
+Sablet	FR	1m	13	=sablet pres louveze
+Sablig	PH	2y	15	
+Sablonceaux	FR	a	11	
+Sablons	FR	3	14	
+Sablons	FR	a	12	
+Sabnova	RU	6c	17	
+Shabo	UA	2p	20	=sabo
+Sabo	IN	1b	18	
+Sabodougou	CI	3b	15	
+Saboeiro	BR	4y	24	
+Zabolotiv	UA	9o	18	=sabolotiw
+Sabou	BF	v7	24	
+Saboukba	CI	3c	12	
+Saboyá	CO	ak	14	=saboya
+Sabran	FR	h	14	
+Şabrātah	LY	19p	32	=sabratah
+Sabréguhé	CI	1u	18	=sabreguhe
+Sabres	FR	a	13	
+Sabro	DK	8q	17	
+Sabroom	IN	hg	20	
+Sabrosa	PT	tu	21	
+Sabtang	PH	43	14	
+Sabunçu	AZ	ky	26	=sabuncu
+Sac City	US	34	16	
+Săcădat	RO	6q	15	=sacadat
+Săcălaz	RO	7w	21	=sacalaz
+Sacalum	MX	4t	17	
+Sacanta	AR	5g	16	
+Sacapulas	GT	pv	24	
+Săcăşeni	RO	9t	13	=sacaseni
+Sacaton	US	4h	16	
+Sacavém	PT	74	25	=sacavem
+Sacca	IT	2	12	
+Saccolongo	IT	o	17	
+Sacedón	ES	36	13	=sacedon
+Săcel	RO	8i	18	=sacel
+Săcel	RO	al	13	=sacel
+Săcele	RO	c3	28	=sacele
+Săcele	RO	a1	16	=sacele
+Săcelu	RO	aj	15	=sacelu
+Săceni	RO	6o	14	=saceni
+Zakharivka	UA	2p	20	=sachariwka
+Sachayoj	AR	px	16	
+Saché	FR	1d	11	=sache
+Sáchica	CO	ak	15	=sachica
+Sachīn	IN	21	27	=sachin
+Sachin INA	IN	21	16	
+Sachkhere	GE	s9	19	
+Sachkovichi	RU	dp	11	
+Sakhnīn	IL	6b	28	=sachnin
+Sakhnovshchyna	UA	79	21	=sachnowschtschyna
+Sachse	US	9	26	
+Sachseln	CH	1bi	18	
+Sachsen bei Ansbach	DE	1	17	
+Sachsenburg	AT	cg	11	
+Sachsenhagen	DE	j	15	
+Sachsenhausen	DE	1z	14	
+Sachsenheim	DE	8	25	
+Sachsenkam	DE	1	12	
+Sacile	IT	53	24	
+Shatsk	RU	gj	19	=sack
+Sackets Harbor	US	c	13	
+Sackville	CA	5v	16	
+Saclamantón	MX	v	12	=saclamanton
+Saclas	FR	p	14	
+Saclay	FR	p	16	
+Saclepea	LR	1fb	26	
+Saco	US	3f	25	
+Saco dos Limoes	BR	2n	24	
+Sacoșu Mare	RO	7w	12	=sacosu mare
+Sacoşu Turcesc	RO	7w	17	=sacosu turcesc
+Sacramento	BR	f	27	
+Sacramento	MX	80	16	
+Sacré-Coeur	CA	1p	14	=sacre coeur
+Sacriston	GB	0	20	
+Sacrofano	IT	2h	16	
+Sacu	RO	9z	14	
+Săcueni	RO	6q	21	=sacueni
+Săcueni	RO	5s	14	=sacueni
+Sacy-le-Grand	FR	b	13	=sacy le grand
+Sączów	PL	2w	13	=saczow
+Sad	IN	1b	17	
+Sad	UA	e4	15	
+Sada	YT	25l	26	
+Sada	ES	4b	24	
+Sádaba	ES	82	14	=sadaba
+Sadābād	IN	13	28	=sadabad
+Sadabe	MG	q2	25	
+Sadakhlo	GE	sf	21	=sadachlo
+Sadakhlo	GE	sf	21	=sadajlo
+Sadakhlo	GE	sf	21	
+Sadalgi	IN	26	26	
+Sadamitsu	JP	ml	21	
+Sadao	TH	1g4	30	
+Sadasivpet	IN	57	29	
+Sādāt	IN	13	23	=sadat
+Sādatpur Gujran	IN	87	33	=sadatpur gujran
+Saddat al Hindīyah	IQ	19q	28	=saddat al hindiyah
+Saddle Brook	US	x	23	
+Saddle River	US	x	17	
+Saddlebrooke	US	4h	23	
+Saddleworth	GB	0	26	
+Sade	NG	nq	21	
+Sādhaura	IN	5t	24	=sadhaura
+Sadikyüzi	CN	5j	19	=sadikyuzi
+Sadina	RO	93	13	
+Sadirac	FR	a	17	
+Sadjoavato	MG	179	21	
+Sadki	PL	8o	14	
+Sadky	UA	5h	16	
+Sadlers	KN	2k4	12	
+Sadlinki	PL	6f	14	
+Sado	JP	h2	31	
+Sado	JP	j0	18	
+Zadonsk	RU	l8	22	=sadonsk
+Sadov	CZ	gc	12	
+Sadova	RO	6x	22	
+Sadova	RO	5o	16	
+Sadove	UA	2p	11	
+Sadovo	BG	so	16	
+Sadovoye	RU	ua	20	
+Sadovoye	RU	bh	19	
+Sadovoye	UA	30	16	
+Sadovyy	RU	ed	15	
+Sadove	UA	2p	11	=sadowe
+Sadowne	PL	3t	12	
+Sādpalli	IN	57	28	=sadpalli
+Şadrābād	IR	n7	13	=sadrabad
+Sādri	IN	2m	27	=sadri
+Shadrinsk	RU	l6	32	=sadrinsk
+Sadsadan	PH	bp	16	
+Sadsalan	PH	3v	15	
+Sadzhavka	UA	9o	17	=sadschawka
+Sadská	CZ	3p	17	=sadska
+Sadu	RO	bt	16	
+Sadulshahar	IN	2m	26	
+Sadzhavka	UA	9o	17	
+Sæby	DK	ei	22	=saeby
+Saedinenie	BG	so	20	
+Saeffelen	DE	1a	11	
+Saelele	RO	6o	16	
+Saerbeck	DE	1a	20	
+Șaeș	RO	7q	12	=saes
+Sætre	NO	hw	16	=saetre
+Sæveland	NO	jw	21	=saeveland
+Safa-Manois	CI	33	13	=safa manois
+Safed	IL	6b	28	=safad
+Ṣafādasht	IR	6s	28	=safadasht
+Safakulevo	RU	l6	18	
+Safāpūr	IN	6n	22	=safapur
+Şafāshahr	IR	5l	28	=safashahr
+Safed	IL	6b	28	
+Safenwil	CH	89	17	
+Safety Harbor	US	k	25	
+Şaffā	PS	2d	18	=saffa
+Saffig	DE	q	15	
+Säffle	SE	mn	23	=saffle
+Safford	US	4h	23	
+Saffré	FR	t	16	=saffre
+Saffron Walden	GB	0	24	
+Safi	JO	10l	24	
+Safi	MT	2ju	19	
+Şafīābād	IR	9d	22	=safiabad
+Safyany	UA	2p	16	=safiany
+Safidon	IN	5t	28	
+Safim	GW	1s8	17	
+Safīpur	IN	13	26	=safipur
+Şāfītā	SY	1l4	28	=safita
+Safyany	UA	2p	16	=safjany
+Safodougou	CI	3b	14	
+Safolo	CI	2x	12	
+Safonovo	RU	iz	30	
+Safonovo	RU	ij	18	
+Safonovo	RU	iz	30	=safonowo
+Safotu	WS	213	16	
+Safranbolu	TR	1ix	29	
+Şafwá	SA	9q	29	=safwa
+Şafwān	IQ	16v	26	=safwan
+Safyany	UA	2p	16	
+Şag	RO	7w	19	=sag
+Sag Harbor	US	c	15	
+Saga	CN	oo	17	
+Sagacad	PH	6i	14	
+Sagada	PH	bp	16	
+Sagae	JP	j0	30	
+Sagalee	IN	kx	12	
+Sagalo	ML	17u	24	
+Sagamore	US	1g	17	
+Żagań	PL	b5	27	=sagan
+Sagan-Nur	RU	dg	18	=sagan nur
+Sagana	KE	17y	23	
+Sagana	PH	1n	15	
+Sagana	PH	3z	15	
+Sagang	PH	1h	21	
+Sāgar	IN	26	30	=sagar
+Sagara	JP	g5	27	
+Sagard	DE	3n	16	
+Sagarejo	GE	vh	23	
+S'Agaró	ES	2q	12	=sagaro
+Sagasa	PH	1h	18	
+Sagasa	PH	5f	17	
+Sagauli	IN	3a	28	
+Sagay	PH	1h	31	
+Sagay	PH	3u	17	
+Sagay	PH	1h	31	=sagay city
+Sāgbāra	IN	21	18	=sagbara
+Sagbayan	PH	23	19	
+Sagboya	CI	33	22	
+Sağdıç	TR	j3	11	=sagdic
+Săgeata	RO	78	20	=sageata
+Saggart	IE	51	16	
+Saggez Ābād	IR	fl	19	=saggez abad
+Sāghravan	IR	7k	18	=saghravan
+Saginaw	US	1k	31	
+Saginaw	US	9	26	
+Saginaw Township North	US	1k	26	
+Sağırın	TR	7h	13	=sagirin
+Sagliano Micca	IT	15	13	
+Sağlıklı	TR	c5	12	=saglikli
+Sagna	RO	75	22	
+Sagnay	PH	22	17	
+Sagné	MR	14q	21	=sagne
+Sago	CI	33	22	
+Sagunto	ES	2t	31	=sagonte
+Sagopshi	RU	oz	23	
+Sagoura-Dougoula	CI	3b	12	=sagoura dougoula
+Sagpon	PH	22	20	
+Sagrada	PH	22	16	
+Sagrada Familia	CL	mz	25	
+Sagrada Família	BR	18	15	=sagrada familia
+Sagrada Familia	PH	22	15	
+Sagrado	IT	53	12	
+Sagres	BR	u	15	
+Sagres	PT	e8	14	
+Şagu	RO	8e	18	=sagu
+Sagua de Tánamo	CU	14u	26	=sagua de tanamo
+Sagua la Grande	CU	q1	32	
+Sagud-Bahley	PH	2y	17	=sagud bahley
+Saguday	PH	43	21	
+Saguing	PH	3v	19	
+Saguipleu	CI	10	14	
+Sagunto	ES	2t	31	=sagunt
+Sagunto	ES	2t	31	
+Sagunto	PH	2y	15	
+Sagunto	ES	2t	31	=saguntum
+Sagurē	ET	an	26	=sagure
+Sagurong	PH	22	15	
+Sagvåg	NO	el	17	=sagvag
+Sāgwāra	IN	2m	27	=sagwara
+Sagy	FR	p	12	
+Sagy	FR	1j	12	
+Sagzī	IR	5u	19	=sagzi
+Sāha	IN	5t	21	=saha
+Saḩāb	JO	143	30	=sahab
+Sahabo	CI	fd	16	
+Sahagún	CO	m8	31	=sahagun
+Sahagún	ES	3e	15	=sahagun
+Sahalahti	FI	ia	15	
+Saḩam al Kaffārāt	JO	mc	20	=saham al kaffarat
+Sahand	IR	5c	32	
+Sāhāpur	IN	4f	21	=sahapur
+Saḩar	YE	25x	28	=sahar
+Saharna	MD	25a	15	
+Sahaspur	IN	13	26	
+Sahaswān	IN	13	31	=sahaswan
+Sahatavy	MG	144	22	
+Săhăteni	RO	78	18	=sahateni
+Sahavato	MG	1r6	27	
+Sahāwar	IN	13	26	=sahawar
+Sahaydak	UA	5h	11	
+Shahbuz	AZ	ui	19	=sahbuz
+Sahcaba	MX	4t	14	
+San Antonio Sahcabchén	MX	bk	14	=sahcabchen
+Şāḩeb	IR	mx	16	=saheb
+Sahhouman	CI	3h	15	
+Sāhibābād Daulotpur	IN	87	30	=sahibabad daulotpur
+Sāhibganj	IN	3r	33	=sahibganj
+Sāhibganj	IN	3a	26	=sahibganj
+Şahinbey	TR	gi	15	=sahinbey
+Sahispur	IN	4f	15	
+Sahline	TN	iv	26	
+Sahlkamp	DE	j	24	
+Şahman	TM	id	13	=sahman
+Şaḩnāyā	SY	ok	27	=sahnaya
+Şaḩneh	IR	qf	29	=sahneh
+Sahnidih	IN	3r	20	
+Sahoua	CI	33	26	
+Sahoua	CI	31	14	
+Sahuaral	MX	6d	16	
+Sahuaral de Otero	MX	6d	11	
+Sahuaripa	MX	6d	19	
+Sahuarita	US	4h	27	
+Sahuayo de Morelos	MX	1c	31	
+Sāhur	IN	w	18	=sahur
+Sahurs	FR	12	12	
+Sahuyé	CI	31	20	=sahuye
+Zahvizdia	UA	9o	17	=sahwisdja
+Šahy	SK	7s	20	=sahy
+Sai	JP	gq	14	
+Sai Buri	TH	1pl	25	
+Sai Kung	HK	1fw	32	
+Sai Wan	HK	yd	24	
+Sai Wan Ho	HK	dr	25	
+Sai Ying Pun	HK	yd	23	
+Sayat	FR	3	15	=saiac
+Saidabad	IN	87	22	
+Saidāpur	IN	26	19	=saidapur
+Zaidín	ES	82	14	=saidi
+Saidia	MA	ga	22	
+Saidpur	IN	13	26	
+Saidpur	PK	1tl	24	
+Saidpur	IN	13	24	
+Saidpura	IN	3a	21	
+Saignelégier	CH	r7	15	=saignelegier
+Saignon	FR	1m	11	
+Saiha	IN	lk	26	
+Saij	IN	21	24	
+Saijō	JP	km	18	=saijo
+Saikai	JP	oi	28	
+Saiki	JP	rj	32	
+Saikū	JP	ju	26	=saiku
+Saikubo	JP	hj	21	
+Sail-sous-Couzan	FR	3	11	=sail sous couzan
+Sailāna	IN	1b	23	=sailana
+Sailauf	DE	1	17	
+Saillon	CH	cz	13	
+Sailly-Flibeaucourt	FR	b	11	=sailly flibeaucourt
+Sailly-Labourse	FR	b	14	=sailly labourse
+Sailly-lez-Lannoy	FR	b	14	=sailly lez lannoy
+Sailly-sur-la-Lys	FR	b	18	=sailly sur la lys
+Saimbeyli	TR	c8	20	
+Sain Alto	MX	55	20	
+Saín Bajo	MX	55	11	=sain bajo
+Sain-Bel	FR	3	14	=sain bel
+Saing Di Kone	MM	38	13	
+Sainghin-en-Mélantois	FR	b	16	=sainghin en melantois
+Sainghin-en-Weppes	FR	b	19	=sainghin en weppes
+Sains-du-Nord	FR	b	16	=sains du nord
+Sains-en-Amiénois	FR	b	12	=sains en amienois
+Sains-en-Gohelle	FR	b	20	=sains en gohelle
+Saynshand	MN	1mz	29	=sainshand
+Zainsk	RU	dm	29	=sainsk
+St. Adolphe	CA	fi	12	=saint adolphe
+Saint-Adolphe-d'Howard	CA	1p	17	=saint adolphe dhoward
+Saint-Affrique	FR	h	21	=saint affrique
+Saint-Agapit	CA	1p	18	=saint agapit
+Saint-Agathon	FR	s	14	=saint agathon
+Saint-Agnant	FR	a	15	=saint agnant
+Saint-Agnant-de-Versillat	FR	a	11	=saint agnant de versillat
+Saint Agnes	GB	0	16	
+Saint-Agrève	FR	3	16	=saint agreve
+Saint-Aignan	FR	1d	17	=saint aignan
+Saint-Aigulin	FR	a	15	=saint aigulin
+Saint-Alban	FR	h	19	=saint alban
+Saint-Alban	FR	s	13	=saint alban
+Saint-Alban-de-Roche	FR	3	14	=saint alban de roche
+Saint-Alban-Leysse	FR	3	19	=saint alban leysse
+Saint-Alban-sur-Limagnole	FR	h	13	=saint alban sur limagnole
+St Albans	GB	0	32	=saint albans
+St Albans	AU	4w	28	=saint albans
+Saint Albans	US	60	22	
+Saint Albans	US	as	21	
+Saint Albans	US	3f	14	
+St. Alban's	CA	c6	12	=saint albans
+St. Albert	CA	7b	30	=saint albert
+Saint-Alexandre	CA	1p	12	=saint alexandre
+Saint-Alexandre	CA	1p	11	=saint alexandre
+Saint-Alexandre	FR	h	11	=saint alexandre
+Saint-Amable	CA	1p	22	=saint amable
+Saint-Amand	FR	12	14	=saint amand
+Saint-Amand	BE	g	11	=saint amand
+Saint-Amand-en-Puisaye	FR	1j	13	=saint amand en puisaye
+Saint-Amand-les-Eaux	FR	b	25	=saint amand les eaux
+Saint-Amand-Longpré	FR	1d	11	=saint amand longpre
+Saint-Amand-Montrond	FR	1d	23	=saint amand montrond
+Saint-Amand-sur-Sèvre	FR	a	12	=saint amand sur sevre
+Saint-Amans-Soult	FR	h	14	=saint amans soult
+Saint-Amans-Valtoret	FR	h	11	=saint amans valtoret
+Saint-Amant-de-Boixe	FR	a	12	=saint amant de boixe
+Saint-Amant-Tallende	FR	3	14	=saint amant tallende
+Saint-Amarin	FR	e	15	=saint amarin
+Saint-Ambroise	CA	1p	13	=saint ambroise
+Saint-Ambroise	CA	1p	13	=saint ambroise
+Saint-Ambroix	FR	h	17	=saint ambroix
+Saint-Amé	FR	e	14	=saint ame
+Saint-Amour	FR	1j	15	=saint amour
+Saint-Andéol-le-Château	FR	3	13	=saint andeol le chateau
+Saint-Andiol	FR	1m	16	=saint andiol
+Saint-André	RE	lq	30	=saint andre
+Sant Andreu de Sureda	FR	h	16	=saint andre
+St-André	CA	5v	14	=saint andre
+Saint-André-Avellin	CA	1p	17	=saint andre avellin
+Saint-André-de-Corcy	FR	3	17	=saint andre de corcy
+Saint-André-de-la-Marche	FR	t	16	=saint andre de la marche
+Saint-André-de-la-Roche	FR	1m	18	=saint andre de la roche
+Saint-André-de-Sangonis	FR	h	18	=saint andre de sangonis
+Saint-André-de-Seignanx	FR	a	13	=saint andre de seignanx
+Saint-André-des-Eaux	FR	t	17	=saint andre des eaux
+Saint-André-le-Gaz	FR	3	15	=saint andre le gaz
+Saint-André-le-Puy	FR	3	12	=saint andre le puy
+Saint-André-les-Vergers	FR	e	23	=saint andre les vergers
+Saint-André-lez-Lille	FR	b	22	=saint andre lez lille
+Saint-André-sur-Orne	FR	12	13	=saint andre sur orne
+Saint-André-sur-Vieux-Jonc	FR	3	11	=saint andre sur vieux jonc
+Saint-André-Treize-Voies	FR	t	11	=saint andre treize voies
+Sankt Andreasberg	DE	j	14	=saint andreasberg
+Saint Andrews	US	3i	26	
+Saint Andrews	GB	16	25	
+Saint Andrews	CA	5v	14	
+Saint Ann	US	27	23	
+Saint Anne	US	n	12	
+Saint Ann’s Bay	JM	1fx	27	=saint anns bay
+Saint-Anselme	CA	5v	20	=saint anselme
+Saint-Anselme	CA	1p	15	=saint anselme
+Saint Ansgar	US	34	11	
+Saint Anthony	US	2a	21	
+Saint Anthony	US	9j	18	
+St. Anthony	CA	c6	14	=saint anthony
+Sankt Antoni	CH	fp	14	=saint antoine
+Saint-Antoine	CA	5v	12	=saint antoine
+Saint-Antoine-de-Breuilh	FR	a	14	=saint antoine de breuilh
+Saint-Antoine-de-Tilly	CA	1p	13	=saint antoine de tilly
+Saint-Antoine-du-Rocher	FR	1d	12	=saint antoine du rocher
+Saint-Antoine-l'Abbaye	FR	3	11	=saint antoine labbaye
+Saint-Apollinaire	CA	1p	21	=saint apollinaire
+Saint-Apollinaire	FR	1j	19	=saint apollinaire
+Saint-Armel	FR	s	14	=saint armel
+Saint-Arnoult	FR	12	12	=saint arnoult
+Saint-Arnoult-en-Yvelines	FR	p	19	=saint arnoult en yvelines
+Saint Asaph	GB	39	17	
+Saint-Astier	FR	a	19	=saint astier
+Saint-Aubert	FR	b	13	=saint aubert
+Saint Aubin	MU	13f	13	
+Saint-Aubin	FR	1j	13	=saint aubin
+Saint-Aubin-d'Arquenay	FR	12	12	=saint aubin darquenay
+Saint-Aubin-de-Médoc	FR	a	19	=saint aubin de medoc
+Saint-Aubin-des-Bois	FR	1d	11	=saint aubin des bois
+Saint-Aubin-des-Châteaux	FR	t	13	=saint aubin des chateaux
+Saint-Aubin-des-Ormeaux	FR	t	12	=saint aubin des ormeaux
+Saint-Aubin-du-Cormier	FR	s	17	=saint aubin du cormier
+Saint-Aubin-en-Bray	FR	b	12	=saint aubin en bray
+Saint-Aubin-le-Cloud	FR	a	14	=saint aubin le cloud
+Saint-Aubin-lès-Elbeuf	FR	12	21	=saint aubin les elbeuf
+Saint-Aubin-Routot	FR	12	12	=saint aubin routot
+Saint-Aubin-Sauges	CH	n2	15	=saint aubin sauges
+Saint-Aubin-sur-Gaillon	FR	12	13	=saint aubin sur gaillon
+Saint-Aubin-sur-Mer	FR	12	14	=saint aubin sur mer
+Saint-Aubin-sur-Scie	FR	12	12	=saint aubin sur scie
+Saint Augusta	US	2a	17	
+Saint Augusta	US	2a	17	
+Saint-Augustin	CA	1p	18	=saint augustin
+Saint-Augustin	FR	p	13	=saint augustin
+Saint-Augustin-de-Desmaures	CA	1p	25	=saint augustin de desmaures
+Saint Augustine	US	k	24	
+Saint Augustine Beach	US	k	20	
+Saint Augustine Shores	US	k	21	
+Saint Augustine South	US	k	19	
+Saint-Aulaye	FR	a	13	=saint aulaye
+Saint-Aunès	FR	h	17	=saint aunes
+Saint-Aupre	FR	3	11	=saint aupre
+St Austell	GB	0	26	=saint austell
+Saint-Avé	FR	s	21	=saint ave
+Saint-Avertin	FR	1d	24	=saint avertin
+Saint-Avold	FR	e	25	=saint avold
+Saint-Ay	FR	1d	16	=saint ay
+Saint-Baldoph	FR	3	16	=saint baldoph
+Saint-Barnabé	FR	s	13	=saint barnabe
+Saint-Barnabé-Sud	CA	1p	13	=saint barnabe sud
+Saint-Barthélemy-de-Vals	FR	3	14	=saint barthelemy de vals
+Saint-Basile-le-Grand	CA	1p	24	=saint basile le grand
+Saint-Baudelle	FR	t	11	=saint baudelle
+Saint-Bauzille-de-Putois	FR	h	12	=saint bauzille de putois
+Saint-Beauzire	FR	3	15	=saint beauzire
+Saint Bees	GB	0	13	
+Saint-Benin-d'Azy	FR	1j	12	=saint benin dazy
+Saint-Benoît	RE	lq	28	=saint benoit
+Saint-Benoît	FR	a	21	=saint benoit
+Saint-Benoît-de-Carmaux	FR	h	15	=saint benoit de carmaux
+Saint-Benoît-sur-Loire	FR	1d	14	=saint benoit sur loire
+Saint-Berain-sous-Sanvignes	FR	1j	11	=saint berain sous sanvignes
+Saint Bernard	US	r	18	
+Saint-Béron	FR	3	12	=saint beron
+Saint-Berthevin	FR	t	20	=saint berthevin
+Saint-Blaise	CH	n2	16	=saint blaise
+Saint-Blaise	CH	n2	16	=saint blaise ne
+Saint Blazey	GB	0	20	
+Saint-Bon-Tarentaise	FR	3	14	=saint bon tarentaise
+Saint Bonaventure	US	c	14	
+Saint-Boniface	CA	1p	11	=saint boniface
+Saint Bonifacius	US	2a	15	
+Saint-Bonnet-de-Mure	FR	3	19	=saint bonnet de mure
+Saint-Bonnet-en-Champsaur	FR	1m	13	=saint bonnet en champsaur
+Saint-Bonnet-le-Château	FR	3	13	=saint bonnet le chateau
+Saint-Bonnet-les-Oules	FR	3	12	=saint bonnet les oules
+Saint-Bonnet-près-Riom	FR	3	13	=saint bonnet pres riom
+Saint Boswells	GB	16	13	
+Saint-Branchs	FR	1d	15	=saint branchs
+Saint-Brandan	FR	s	15	=saint brandan
+Saint-Brès	FR	h	16	=saint bres
+Saint-Brevin-les-Pins	FR	t	22	=saint brevin les pins
+Saint-Briac-sur-Mer	FR	s	14	=saint briac sur mer
+Saint-Brice	FR	a	11	=saint brice
+Saint-Brice-Courcelles	FR	e	17	=saint brice courcelles
+Saint-Brice-en-Coglès	FR	s	16	=saint brice en cogles
+Saint-Brice-sous-Forêt	FR	p	23	=saint brice sous foret
+Saint-Brice-sur-Vienne	FR	a	13	=saint brice sur vienne
+Saint-Brieuc	FR	s	31	=saint brieuc
+Saint-Bris-le-Vineux	FR	1j	11	=saint bris le vineux
+Saint-Brisson-sur-Loire	FR	1d	11	=saint brisson sur loire
+Saint-Broladre	FR	s	11	=saint broladre
+Saint-Bruno	CA	1p	16	=saint bruno
+Saint-Bruno-de-Guigues	CA	1p	11	=saint bruno de guigues
+Saint-Bruno-de-Montarville	CA	1p	26	=saint bruno de montarville
+Saint-Calais	FR	t	18	=saint calais
+Saint-Cannat	FR	1m	19	=saint cannat
+Saint-Canut	CA	1p	22	=saint canut
+Saint-Caprais-de-Bordeaux	FR	a	16	=saint caprais de bordeaux
+Saint-Caradec	FR	s	12	=saint caradec
+Saint-Carreuc	FR	s	12	=saint carreuc
+Saint-Cassien	FR	3	11	=saint cassien
+Saint-Cast-le-Guildo	FR	s	17	=saint cast le guildo
+Saint Catherine	EG	1kt	18	
+Saint-Céré	FR	h	17	=saint cere
+Saint-Cergue	CH	b7	14	=saint cergue
+Saint-Cergues	FR	3	16	=saint cergues
+Saint-Cernin	FR	3	12	=saint cernin
+Saint-Césaire	CA	1p	20	=saint cesaire
+Saint-Cézaire-sur-Siagne	FR	1m	17	=saint cezaire sur siagne
+Saint-Chaffrey	FR	1m	14	=saint chaffrey
+Saint-Chamas	FR	1m	20	=saint chamas
+Saint-Chamond	FR	3	28	=saint chamond
+Saint-Chaptes	FR	h	12	=saint chaptes
+Saint Charles	US	27	32	
+Saint Charles	US	24	28	
+St. Charles	US	24	28	=saint charles
+St. Charles	US	n	28	=saint charles
+Saint Charles	US	2a	17	
+Saint Charles	US	1k	14	
+Saint-Charles	CA	1p	13	=saint charles
+Saint-Charles-Borromée	CA	1p	24	=saint charles borromee
+Saint-Chef	FR	3	17	=saint chef
+Saint-Chély-d'Apcher	FR	h	18	=saint chely dapcher
+Saint-Chéron	FR	p	18	=saint cheron
+Saint-Chinian	FR	h	14	=saint chinian
+Saint-Christo-en-Jarez	FR	3	13	=saint christo en jarez
+Saint-Christol	FR	h	12	=saint christol
+Saint-Christol-les-Alès	FR	h	20	=saint christol les ales
+Saint-Christoly-de-Blaye	FR	a	14	=saint christoly de blaye
+Saint-Christophe	IT	m5	16	=saint christophe
+Saint-Christophe-du-Bois	FR	t	16	=saint christophe du bois
+Saint-Christophe-du-Ligneron	FR	t	14	=saint christophe du ligneron
+Saint-Christophe-sur-le-Nais	FR	1d	11	=saint christophe sur le nais
+Saint-Christophe-Vallon	FR	h	11	=saint christophe vallon
+Saint-Ciers-d'Abzac	FR	a	12	=saint ciers dabzac
+Saint-Ciers-sur-Gironde	FR	a	17	=saint ciers sur gironde
+Saint Clair	US	1k	19	
+Saint Clair	US	27	18	
+Saint Clair	US	5	16	
+Saint Clair	NZ	lo	15	
+Saint-Clair-de-la-Tour	FR	3	16	=saint clair de la tour
+Saint-Clair-du-Rhône	FR	3	17	=saint clair du rhone
+Saint Clair Shores	US	1k	31	
+Saint Clairsville	US	r	20	
+Saint-Claud	FR	a	11	=saint claud
+Saint-Claude	FR	1j	23	=saint claude
+Saint-Claude	GP	mv	22	=saint claude
+Saint-Claude-de-Diray	FR	1d	13	=saint claude de diray
+Saint Clears	GB	39	13	
+Saint-Clément	FR	1j	16	=saint clement
+Saint-Clément	FR	a	11	=saint clement
+Saint-Clément-de-la-Place	FR	t	13	=saint clement de la place
+Saint-Clément-de-Rivière	FR	h	19	=saint clement de riviere
+Saint-Clément-des-Levées	FR	t	11	=saint clement des levees
+St. Clements	CA	2g	12	=saint clements
+Saint Cloud	US	2a	32	
+Saint Cloud	US	k	28	
+Saint-Cloud	FR	p	27	=saint cloud
+Saint Columb Major	GB	0	17	
+Saint-Côme--Linière	CA	1p	15	=saint come liniere
+Saint-Constant	CA	1p	27	=saint constant
+Saint-Contest	FR	12	15	=saint contest
+Saint-Cosme-en-Vairais	FR	t	14	=saint cosme en vairais
+Saint-Coulomb	FR	s	15	=saint coulomb
+Saint-Crépin-Ibouvillers	FR	b	11	=saint crepin ibouvillers
+Saint-Crespin-sur-Moine	FR	t	13	=saint crespin sur moine
+Saint Croix Falls	US	1q	15	
+Saint-Cyprien	FR	3	15	=saint cyprien
+Saint-Cyprien	FR	a	13	=saint cyprien
+Saint-Cyprien-Plage	FR	h	22	=saint cyprien plage
+Saint-Cyr	FR	3	12	=saint cyr
+Saint-Cyr-en-Bourg	FR	t	12	=saint cyr en bourg
+Saint-Cyr-en-Val	FR	1d	17	=saint cyr en val
+Saint-Cyr-l'École	FR	p	24	=saint cyr lecole
+Saint-Cyr-sous-Dourdan	FR	p	11	=saint cyr sous dourdan
+Saint-Cyr-sur-le-Rhône	FR	3	12	=saint cyr sur le rhone
+Saint-Cyr-sur-Loire	FR	1d	25	=saint cyr sur loire
+Saint-Cyr-sur-Menthon	FR	3	13	=saint cyr sur menthon
+Saint-Cyr-sur-Mer	FR	1m	23	=saint cyr sur mer
+Saint-Cyr-sur-Morin	FR	p	14	=saint cyr sur morin
+Saint-Cyrille-de-Wendover	CA	1p	12	=saint cyrille de wendover
+Saint Cyrus	GB	16	11	
+Saint-Damase	CA	1p	12	=saint damase
+Saint David	US	4h	14	
+Saint David’s	GD	1wc	16	=saint davids
+Saint Davids	GB	39	14	
+Saint-Denis	FR	p	33	=saint denis
+Saint-Denis	BE	g	13	=saint denis
+Saint-Denis	BE	g	12	=saint denis
+Saint-Denis-de-Cabanne	FR	3	12	=saint denis de cabanne
+Saint-Denis-de-Gastines	FR	t	14	=saint denis de gastines
+Saint-Denis-de-Pile	FR	a	18	=saint denis de pile
+Saint-Denis-d'Oléron	FR	a	12	=saint denis doleron
+Saint-Denis-en-Bugey	FR	3	15	=saint denis en bugey
+Saint-Denis-en-Val	FR	1d	21	=saint denis en val
+Saint-Denis-la-Chevasse	FR	t	14	=saint denis la chevasse
+Saint-Denis-lès-Bourg	FR	3	19	=saint denis les bourg
+Saint-Denis-les-Ponts	FR	1d	13	=saint denis les ponts
+Saint-Denis-sur-Richelieu	CA	1p	11	=saint denis sur richelieu
+Saint-Denis-sur-Sarthon	FR	12	11	=saint denis sur sarthon
+Sint-Denijs-Westrem	BE	d	20	=saint denis westrem
+Saint Dennis	US	3g	22	
+Saint Dennis	GB	0	15	
+Saint-Désir	FR	12	14	=saint desir
+Saint-Didier	FR	1m	14	=saint didier
+Saint-Didier	FR	s	13	=saint didier
+Saint-Didier-de-Formans	FR	3	14	=saint didier de formans
+Saint-Didier-de-la-Tour	FR	3	13	=saint didier de la tour
+Saint-Didier-en-Velay	FR	3	16	=saint didier en velay
+Saint-Didier-sous-Riverie	FR	3	12	=saint didier sous riverie
+Saint-Didier-sur-Chalaronne	FR	3	15	=saint didier sur chalaronne
+Saint-Dié-des-Vosges	FR	e	26	=saint die des vosges
+Saint-Dizier	FR	e	28	=saint dizier
+Saint-Dolay	FR	s	15	=saint dolay
+Saint-Domineuc	FR	s	13	=saint domineuc
+Saint-Donan	FR	s	13	=saint donan
+Saint-Donat-de-Montcalm	CA	1p	12	=saint donat de montcalm
+Saint-Doulchard	FR	1d	22	=saint doulchard
+Saint-Drézéry	FR	h	14	=saint drezery
+Saint-Dyé-sur-Loire	FR	1d	11	=saint dye sur loire
+Saint-Édouard	CA	1p	13	=saint edouard
+Saint-Égrève	FR	3	24	=saint egreve
+Saint-Élie-de-Caxton	CA	1p	14	=saint elie de caxton
+Saint Elmo	US	n	13	
+Saint-Éloi	FR	1j	14	=saint eloi
+Saint-Éloy-de-Gy	FR	1d	13	=saint eloy de gy
+Saint-Éloy-les-Mines	FR	3	18	=saint eloy les mines
+Saint-Elzéar	CA	1p	11	=saint elzear
+Saint-Émilion	FR	a	16	=saint emilion
+Saint-Épain	FR	1d	13	=saint epain
+Saint-Éphrem-de-Beauce	CA	1p	13	=saint ephrem de beauce
+Saint-Erblon	FR	s	15	=saint erblon
+Saint-Erme-Outre-et-Ramecourt	FR	b	14	=saint erme outre et ramecourt
+Saint-Esprit	MQ	p5	21	=saint esprit
+Saint-Esprit	CA	1p	14	=saint esprit
+Saint-Estèphe	FR	a	14	=saint estephe
+Saint-Estève	FR	h	22	=saint esteve
+Saint-Étienne-au-Mont	FR	b	19	=saint etienne au mont
+Saint-Étienne-de-Baïgorry	FR	a	13	=saint etienne de baigorry
+Saint-Étienne-de-Chigny	FR	1d	13	=saint etienne de chigny
+Saint-Étienne-de-Crossey	FR	3	16	=saint etienne de crossey
+Saint-Etienne-de-Cuines	FR	3	12	=saint etienne de cuines
+Saint-Étienne-de-Fontbellon	FR	3	15	=saint etienne de fontbellon
+Saint-Étienne-de-Mer-Morte	FR	t	11	=saint etienne de mer morte
+Saint-Étienne-de-Montluc	FR	t	20	=saint etienne de montluc
+Saint-Étienne-de-Saint-Geoirs	FR	3	15	=saint etienne de saint geoirs
+Saint-Étienne-de-Saint-Geoirs	FR	3	15	=saint etienne de st geoirs
+Saint-Étienne-de-Tinée	FR	1m	12	=saint etienne de tinee
+Saint-Etienne-de-Tulmont	FR	h	16	=saint etienne de tulmont
+Saint-Étienne-des-Oullières	FR	3	14	=saint etienne des oullieres
+Saint-Étienne-du-Bois	FR	3	15	=saint etienne du bois
+Saint-Étienne-du-Bois	FR	t	13	=saint etienne du bois
+Saint-Étienne-du-Grès	FR	1m	15	=saint etienne du gres
+Saint-Étienne-du-Rouvray	FR	12	27	=saint etienne du rouvray
+Saint-Étienne-en-Coglès	FR	s	13	=saint etienne en cogles
+Saint-Étienne-lès-Remiremont	FR	e	18	=saint etienne les remiremont
+Saint-Étienne-sur-Chalaronne	FR	3	12	=saint etienne sur chalaronne
+Saint-Eusèbe	FR	1j	11	=saint eusebe
+Saint-Eustache	CA	1p	29	=saint eustache
+Saint-Eustache-la-Forêt	FR	12	12	=saint eustache la foret
+Saint-Évarzec	FR	s	16	=saint evarzec
+Saint-Fargeau	FR	1j	13	=saint fargeau
+Saint-Fargeau-Ponthierry	FR	p	23	=saint fargeau ponthierry
+Saint-Félicien	CA	1p	22	=saint felicien
+Saint-Félicien	FR	3	12	=saint felicien
+Saint-Féliu-d'Avall	FR	h	15	=saint feliu davall
+Saint-Félix	FR	3	14	=saint felix
+Saint-Félix-de-Valois	CA	1p	20	=saint felix de valois
+Saint-Félix-Lauragais	FR	h	13	=saint felix lauragais
+Saint-Fiacre-sur-Maine	FR	t	11	=saint fiacre sur maine
+Saint-Florent	FR	f7	13	=saint florent
+Saint-Florent-des-Bois	FR	t	16	=saint florent des bois
+Saint-Florent-le-Vieil	FR	t	16	=saint florent le vieil
+Saint-Florent-sur-Auzonnet	FR	h	12	=saint florent sur auzonnet
+Saint-Florent-sur-Cher	FR	1d	20	=saint florent sur cher
+Saint-Florentin	FR	1j	20	=saint florentin
+Saint-Flour	FR	3	21	=saint flour
+Saint-Folquin	FR	b	15	=saint folquin
+Saint-Fons	FR	3	24	=saint fons
+Saint-Forgeux	FR	3	13	=saint forgeux
+Saint-Fort	FR	t	13	=saint fort
+Sainte-Foy-l'Argentière	FR	3	12	=saint foy largentiere
+Saint Francis	US	1q	22	
+Saint Francis	US	2a	20	
+Saint Francis	US	4o	13	
+Saint Francisville	US	35	15	
+Saint-François	FR	3	23	=saint francois
+Saint-François	GP	mv	23	=saint francois
+Saint-Fort	FR	t	13	=saint ft
+Saint-Fulgence	CA	1p	14	=saint fulgence
+Saint-Fulgent	FR	t	17	=saint fulgent
+Saint Gabriel	US	35	20	
+Saint-Gabriel	CA	1p	16	=saint gabriel
+Saint-Galmier	FR	3	19	=saint galmier
+Saint-Gatien-des-Bois	FR	12	12	=saint gatien des bois
+Saint-Gaudens	FR	h	23	=saint gaudens
+Saint-Gaultier	FR	1d	14	=saint gaultier
+Saint-Gédéon	CA	1p	14	=saint gedeon
+Saint-Gelais	FR	a	13	=saint gelais
+Saint-Gély-du-Fesc	FR	h	21	=saint gely du fesc
+Saint-Gence	FR	a	13	=saint gence
+Saint-Genès-Champanelle	FR	3	16	=saint genes champanelle
+Saint-Genest-Lerpt	FR	3	19	=saint genest lerpt
+Saint-Genest-Malifaux	FR	3	16	=saint genest malifaux
+Saint-Gengoux-le-National	FR	1j	11	=saint gengoux le national
+Saint-Geniès-Bellevue	FR	h	14	=saint genies bellevue
+Saint-Geniès-de-Comolas	FR	h	14	=saint genies de comolas
+Saint-Geniès-de-Fontedit	FR	h	12	=saint genies de fontedit
+Saint-Geniès-de-Malgoirès	FR	h	14	=saint genies de malgoires
+Saint-Geniès-des-Mourgues	FR	h	14	=saint genies des mourgues
+Saint-Geniez-d'Olt	FR	h	14	=saint geniez dolt
+Saint-Genis-de-Saintonge	FR	a	11	=saint genis de saintonge
+Saint-Génis-des-Fontaines	FR	h	16	=saint genis des fontaines
+Saint-Genis-Laval	FR	3	26	=saint genis laval
+Saint-Genis-les-Ollières	FR	3	19	=saint genis les ollieres
+Saint-Genis-Pouilly	FR	3	21	=saint genis pouilly
+Saint-Genix-sur-Guiers	FR	3	14	=saint genix sur guiers
+Saint-Geoire-en-Valdaine	FR	3	15	=saint geoire en valdaine
+Saint George	US	5i	31	
+St. George	CA	2g	17	=saint george
+Saint George	US	k	16	
+Saint George	US	3f	16	
+Saint George	US	3i	16	
+Saint George	BM	2jx	14	
+St. George	CA	5v	13	=saint george
+Saint George	US	27	12	
+St. George Parish	AG	18u	21	=saint george parish
+St. Georgen im Schwarzwald	DE	8	23	=saint georgen im schwarzwald
+Saint-Georges	CA	1p	27	=saint georges
+Saint-Georges	GF	t5	16	=saint georges
+Saint George	BM	2jx	14	=saint georges
+St. George's	CA	c6	12	=saint georges
+St. Georges Basin	AU	2j	16	=saint georges basin
+Saint-Georges-Buttavent	FR	t	13	=saint georges buttavent
+Saint-Georges-de-Commiers	FR	3	14	=saint georges de commiers
+Saint-Georges-de-Didonne	FR	a	19	=saint georges de didonne
+Saint-Georges	GF	t5	16	=saint georges de loyapock
+Saint-Georges-de-Luzençon	FR	h	12	=saint georges de luzencon
+Saint-Georges-de-Mons	FR	3	15	=saint georges de mons
+Saint-Georges-de-Montaigu	FR	t	17	=saint georges de montaigu
+Saint-Georges-de-Pointindoux	FR	t	12	=saint georges de pointindoux
+Saint-Georges-de-Reintembault	FR	s	14	=saint georges de reintembault
+Saint-Georges-de-Reneins	FR	3	18	=saint georges de reneins
+Saint-Georges-des-Coteaux	FR	a	15	=saint georges des coteaux
+Saint-Georges-des-Groseillers	FR	12	17	=saint georges des groseillers
+Saint-Georges-du-Bois	FR	t	14	=saint georges du bois
+Saint-Georges-du-Bois	FR	a	13	=saint georges du bois
+Saint-Georges-Haute-Ville	FR	3	12	=saint georges haute ville
+Saint-Georges-lès-Baillargeaux	FR	a	17	=saint georges les baillargeaux
+Saint-Georges-les-Bains	FR	3	14	=saint georges les bains
+St George's Parish	BM	2k0	19	=saint georges parish
+Saint-Georges-sur-Allier	FR	3	11	=saint georges sur allier
+Saint-Georges-sur-Baulche	FR	1j	17	=saint georges sur baulche
+Saint-Georges-sur-Cher	FR	1d	15	=saint georges sur cher
+Saint-Georges-sur-Eure	FR	1d	15	=saint georges sur eure
+Saint-Georges-sur-Loire	FR	t	17	=saint georges sur loire
+Saint-Georges-sur-Meuse	BE	g	20	=saint georges sur meuse
+Saint-Geours-de-Maremne	FR	a	14	=saint geours de maremne
+Saint-Gérand-le-Puy	FR	3	11	=saint gerand le puy
+Saint-Gérard	BE	g	16	=saint gerard
+Saint-Géréon	FR	t	16	=saint gereon
+Saint-Germain	FR	e	15	=saint germain
+Saint-Germain	FR	1j	12	=saint germain
+Saint-Germain-de-Grantham	CA	1p	17	=saint germain de grantham
+Saint-Germain-de-la-Grange	FR	p	14	=saint germain de la grange
+Saint-Germain-de-Lusignan	FR	a	12	=saint germain de lusignan
+Saint-Germain-de-Marencennes	FR	a	12	=saint germain de marencennes
+Saint-Germain-de-Prinçay	FR	t	13	=saint germain de princay
+Saint-Germain-des-Fossés	FR	3	17	=saint germain des fosses
+Saint-Germain-des-Prés	FR	1d	14	=saint germain des pres
+Saint-Germain-des-Prés	FR	t	12	=saint germain des pres
+Saint-Germain-du-Bois	FR	1j	14	=saint germain du bois
+Saint-Germain-du-Corbéis	FR	12	18	=saint germain du corbeis
+Saint-Germain-du-Plain	FR	1j	14	=saint germain du plain
+Saint-Germain-du-Puch	FR	a	15	=saint germain du puch
+Saint-Germain-du-Puy	FR	1d	19	=saint germain du puy
+Saint-Germain-en-Coglès	FR	s	14	=saint germain en cogles
+Saint-Germain-en-Laye	FR	p	29	=saint germain en laye
+Saint-Germain-la-Blanche-Herbe	FR	12	15	=saint germain la blanche herbe
+Saint-Germain-Laprade	FR	3	17	=saint germain laprade
+Saint-Germain-Laval	FR	p	16	=saint germain laval
+Saint-Germain-Laval	FR	3	13	=saint germain laval
+Saint-Germain-Lembron	FR	3	14	=saint germain lembron
+Saint-Germain-lès-Arpajon	FR	p	21	=saint germain les arpajon
+Saint-Germain-les-Belles	FR	a	12	=saint germain les belles
+Saint-Germain-lès-Corbeil	FR	p	21	=saint germain les corbeil
+Saint-Germain-Lespinasse	FR	3	12	=saint germain lespinasse
+Saint-Germain-Nuelles	FR	3	12	=saint germain nuelles
+Saint-Germain-sur-Avre	FR	12	12	=saint germain sur avre
+Saint-Germain-sur-Moine	FR	t	16	=saint germain sur moine
+Saint-Germain-sur-Morin	FR	p	16	=saint germain sur morin
+Saint-Germain-Village	FR	12	13	=saint germain village
+Saint-Germer-de-Fly	FR	b	14	=saint germer de fly
+Saint-Gervais	FR	t	14	=saint gervais
+Saint-Gervais	FR	a	12	=saint gervais
+Saint-Gervais-d'Auvergne	FR	3	13	=saint gervais dauvergne
+Saint-Gervais-en-Belin	FR	t	14	=saint gervais en belin
+Saint-Gervais-la-Forêt	FR	1d	17	=saint gervais la foret
+Saint-Gervais-les-Bains	FR	3	19	=saint gervais les bains
+Saint-Gervais-les-Trois-Clochers	FR	a	12	=saint gervais les trois clochers
+Saint-Gervasy	FR	h	13	=saint gervasy
+Saint-Ghislain	BE	g	26	=saint ghislain
+Saint-Gildas-de-Rhuys	FR	s	13	=saint gildas de rhuys
+Saint-Gildas-des-Bois	FR	t	17	=saint gildas des bois
+Saint-Gilles	BE	r1	30	=saint gilles
+Saint-Gilles	FR	h	23	=saint gilles
+Saint-Gilles	FR	s	17	=saint gilles
+Saint-Gilles-Croix-de-Vie	FR	t	20	=saint gilles croix de vie
+Saint-Gilles	BE	r1	30	=saint gilles sint gillis
+Sint-Gillis-Waas	BE	d	25	=saint gilles waes
+Saint-Girons	FR	h	20	=saint girons
+Saint-Gobain	FR	b	15	=saint gobain
+Saint-Gonnery	FR	s	11	=saint gonnery
+Saint-Gratien	FR	p	25	=saint gratien
+Saint-Grégoire	FR	s	21	=saint gregoire
+Saint-Héand	FR	3	17	=saint heand
+Saint Hedwig	US	9	15	
+Saint Helen	US	1k	16	
+Saint-Hélen	FR	s	11	=saint helen
+Saint Helena	US	6	19	
+St Helena	AU	4w	16	=saint helena
+Saint Helena Bay	ZA	6e	24	
+Saint Helens	US	47	24	
+St Helens	AU	fx	14	=saint helens
+St. Helens	GB	0	12	=saint helens
+Saint-Henri	CA	1p	19	=saint henri
+Saint Henry	US	r	15	
+Saint-Herblain	FR	t	29	=saint herblain
+Saint-Herblon	FR	t	14	=saint herblon
+Saint-Hilaire	FR	3	14	=saint hilaire
+Saint-Hilaire	FR	a	13	=saint hilaire
+Saint-Hilaire-de-Brethmas	FR	h	18	=saint hilaire de brethmas
+Saint-Hilaire-de-Chaléons	FR	t	14	=saint hilaire de chaleons
+Saint-Hilaire-de-Clisson	FR	t	14	=saint hilaire de clisson
+Saint-Hilaire-de-la-Côte	FR	3	12	=saint hilaire de la cote
+Saint-Hilaire-de-Loulay	FR	t	17	=saint hilaire de loulay
+Saint-Hilaire-de-Riez	FR	t	22	=saint hilaire de riez
+Saint-Hilaire de Talmont	FR	t	19	=saint hilaire de talmont
+Saint-Hilaire-de-Villefranche	FR	a	12	=saint hilaire de villefranche
+Saint-Hilaire-des-Loges	FR	t	14	=saint hilaire des loges
+Saint-Hilaire-du-Harcouët	FR	12	19	=saint hilaire du harcouet
+Saint-Hilaire-du-Rosier	FR	3	14	=saint hilaire du rosier
+Saint-Hilaire-la-Palud	FR	a	13	=saint hilaire la palud
+Saint-Hilaire-lez-Cambrai	FR	b	13	=saint hilaire lez cambrai
+Saint-Hilaire-Petitville	FR	12	13	=saint hilaire petitville
+Saint-Hilaire-Saint-Mesmin	FR	1d	16	=saint hilaire saint mesmin
+Saint-Hilaire-Saint-Mesmin	FR	1d	16	=saint hilaire st mesmin
+Saint-Hippolyte	CA	1p	21	=saint hippolyte
+Saint-Hippolyte	FR	h	14	=saint hippolyte
+Saint-Hippolyte	FR	a	12	=saint hippolyte
+Saint-Hippolyte	FR	e	11	=saint hippolyte
+Saint-Hippolyte	FR	1j	11	=saint hippolyte
+Saint-Hippolyte-du-Fort	FR	h	17	=saint hippolyte du fort
+Saint-Hippolyte-du-Fort	FR	h	17	=saint hippolyte du ft
+Saint-Honoré	CA	1p	20	=saint honore
+Saint-Hubert	BE	g	19	=saint hubert
+Saint Hubert	MU	yn	18	
+Saint-Hyacinthe	CA	1p	30	=saint hyacinthe
+Saint Ignace	US	1k	16	
+Saint-Ignace-de-Loyola	CA	1p	14	=saint ignace de loyola
+Saint-Imier	CH	5z	19	=saint imier
+Saint-Isidore	CA	1p	12	=saint isidore
+Saint-Ismier	FR	3	20	=saint ismier
+Saint Ives	GB	0	24	
+St Ives	GB	0	19	=saint ives
+Saint Jacob	US	n	11	
+St. Jacobs	CA	2g	14	=saint jacobs
+Saint-Jacques-de-la-Lande	FR	s	21	=saint jacques de la lande
+Saint-Jacques-le-Mineur	CA	1p	13	=saint jacques le mineur
+Saint-Jacques-sur-Darnétal	FR	12	15	=saint jacques sur darnetal
+Saint-Jacut-les-Pins	FR	s	13	=saint jacut les pins
+Saint James	US	c	23	
+Saint James	KY		21	
+Saint James	US	2a	19	
+Saint James	US	27	18	
+Saint James	US	1i	17	
+Saint-James	FR	12	16	=saint james
+Saint James	US	24	16	
+Saint-James	MF		14	=saint james
+Saint James City	US	k	17	
+Saint-Jans-Cappel	FR	b	13	=saint jans cappel
+Saint John	CA	5v	31	=saint jean
+Saint-Jean	FR	h	22	=saint jean
+Saint John	JE	2lp	16	=saint jean
+Saint-Jean	FR	t	13	=saint jean
+Saint-Jean-Baptiste	CA	1p	14	=saint jean baptiste
+Saint-Jean-Bonnefonds	FR	3	20	=saint jean bonnefonds
+Saint-Jean-Brévelay	FR	s	16	=saint jean brevelay
+Saint-Jean-Cap-Ferrat	FR	1m	15	=saint jean cap ferrat
+Saint-Jean-d'Angély	FR	a	20	=saint jean dangely
+Saint-Jean-d'Aulps	FR	3	12	=saint jean daulps
+Saint-Jean-de-Boiseau	FR	t	19	=saint jean de boiseau
+Saint-Jean-de-Bournay	FR	3	18	=saint jean de bournay
+Saint-Jean-de-Braye	FR	1d	25	=saint jean de braye
+Saint-Jean-de-Fos	FR	h	12	=saint jean de fos
+Saint-Jean-de-Gonville	FR	3	12	=saint jean de gonville
+Saint-Jean-de-la-Ruelle	FR	1d	25	=saint jean de la ruelle
+Saint-Jean-de-Liversay	FR	a	14	=saint jean de liversay
+Saint-Jean-de-Losne	FR	1j	12	=saint jean de losne
+Saint-Jean-de-Luz	FR	a	24	=saint jean de luz
+Saint-Jean-de-Matha	CA	1p	19	=saint jean de matha
+Saint-Jean-de-Maurienne	FR	3	22	=saint jean de maurienne
+Saint-Jean-de-Moirans	FR	3	16	=saint jean de moirans
+Saint-Jean-de-Monts	FR	t	21	=saint jean de monts
+Saint-Jean-de-Muzols	FR	3	15	=saint jean de muzols
+Saint-Jean-de-Niost	FR	3	12	=saint jean de niost
+Saint-Jean-de-Sauves	FR	a	13	=saint jean de sauves
+Saint-Jean-de-Sixt	FR	3	11	=saint jean de sixt
+Saint-Jean-de-Soudain	FR	3	11	=saint jean de soudain
+Saint-Jean-de-Thouars	FR	a	13	=saint jean de thouars
+Saint-Jean-de-Védas	FR	h	22	=saint jean de vedas
+Saint-Jean-des-Baisants	FR	12	11	=saint jean des baisants
+Saint-Jean-des-Champs	FR	12	12	=saint jean des champs
+Saint-Jean-des-Mauvrets	FR	t	13	=saint jean des mauvrets
+Saint-Jean-d'Illac	FR	a	20	=saint jean dillac
+Saint-Jean-du-Cardonnay	FR	12	12	=saint jean du cardonnay
+Saint-Jean-du-Falga	FR	h	15	=saint jean du falga
+Saint-Jean-du-Gard	FR	h	16	=saint jean du gard
+Saint-Jean-en-Royans	FR	3	16	=saint jean en royans
+Saint-Jean-la-Poterie	FR	s	13	=saint jean la poterie
+Saint-Jean-le-Blanc	FR	1d	22	=saint jean le blanc
+Saint-Jean-le-Vieux	FR	3	13	=saint jean le vieux
+Saint-Jean-les-Deux-Jumeaux	FR	p	12	=saint jean les deux jumeaux
+Saint-Jean-Pied-de-Port	FR	a	14	=saint jean pied de port

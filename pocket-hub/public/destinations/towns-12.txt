@@ -1,0 +1,4417 @@
+AIVA-DESTINATIONS	1	2026-12-14	GeoNames (CC BY 4.0) via i18n-cities 1.3.0 and cities-with-1000 1.0.4 · i18n-iso-countries 7.14.0 (MIT) · Aiva holiday areas
+#places
+Hørsholm	DK	ab	30	=horsholm
+Horsmonden	GB	0	13	
+Horšovský Týn	CZ	9s	19	=horsovsky tyn
+Horssen	NL	50	11	
+Horst	NL	62	23	
+Horst	DE	1x	19	
+Horsted Keynes	GB	0	12	
+Horstedt	DE	j	13	
+Hörstel	DE	1a	25	=horstel
+Horstmar	DE	1a	20	
+Horsunlu	TR	a9	15	
+Hort	HU	eg	17	
+Horta	PT	f5	20	
+Hortelã de Baixo	CV	1fy	13	=hortela de baixo
+Horten	NO	sq	28	
+Hörtendorf	AT	cg	15	=hortendorf
+Hortlax	SE	ln	12	
+Hortobágy	HU	g2	14	=hortobagy
+Horton	US	2r	18	
+Horton	US	4o	14	
+Horton	GB	0	11	
+Horton Kirby	GB	0	12	
+Hortonville	US	1q	16	
+Høruphav	DK	85	16	=horuphav
+Horvati	HR	rw	13	
+Horvati	HR	rw	13	
+Hørve	DK	9v	15	=horve
+Horw	CH	db	23	
+Horwich	GB	0	25	
+Horyniec-Zdrój	PL	3l	16	=horyniec zdroj
+Hōryūji	JP	ik	27	=horyuji
+Hosadurga	IN	26	27	
+Hoskote	IN	26	30	=hosakote
+Hosakote	IN	26	23	
+Hosanagara	IN	26	19	
+Hosangadi	IN	26	16	
+Hösbach	DE	1	23	=hosbach
+Hoshcha	UA	e3	20	=hoscha
+Hoschton	US	25	13	
+Hoshcha	UA	e3	20	=hoschtscha
+Hosadurga	IN	26	27	=hosdurga
+H̱osen	IL	6b	12	=hosen
+Hosenfeld	DE	1z	19	
+Ḩoseynābād	IR	sj	16	=hoseynabad
+Ḩoseynābād	IR	5c	15	=hoseynabad
+Ḩoseynābād	IR	5u	14	=hoseynabad
+Ḩoseynābād	IR	bu	12	=hoseynabad
+Ḩoseynābād-e Qorqī	IR	7k	23	=hoseynabad e qorqi
+Hosha‘ya	IL	6b	14	=hosha ya
+Hoşhaber	TR	oy	16	=hoshaber
+Hōshakuji	JP	kt	27	=hoshakuji
+Hoshcha	UA	e3	20	
+Hoskote	IN	26	30	
+Höslwang	DE	1	12	=hoslwang
+Hospital de Órbigo	ES	3e	11	=hospital de orbigo
+Hosszúhetény	HU	mp	17	=hosszuheteny
+Hosszúpályi	HU	g2	19	=hosszupalyi
+Hošťálková	CZ	8k	15	=hostalkova
+Hostalric	ES	2q	17	
+Hostedde	DE	1a	15	
+Hostěradice	CZ	46	13	=hosteradice
+Hostie	SK	7s	12	
+Hostinné	CZ	b3	18	=hostinne
+Hostivice	CZ	3p	22	
+Hošťka	CZ	9h	13	=hostka
+Hostomel	UA	83	25	
+Hostomice	CZ	3p	13	
+Hostomice	CZ	9h	12	
+Hostos	DO	17e	14	
+Hostotipaquillo	MX	1t	18	
+Hostouň	CZ	3p	13	=hostoun
+Hostouň	CZ	9s	12	=hostoun
+Hostyntseve	UA	71	11	
+Hot	AL	13i	13	
+Hot Springs	US	49	29	
+Hot Springs	US	ba	18	
+Hot Springs Village	US	49	23	
+Hotaka	JP	bf	28	
+Hotar	RO	6q	11	
+Hotarele	RO	93	22	
+Hötensleben	DE	2b	15	=hotensleben
+Hotinja Vas	SI	1ov	12	
+Hotolisht	AL	u0	19	
+Hotonj	BA	5p	18	
+Hotsk	BY	9x	11	
+Höttingen	DE	1	12	=hottingen
+Hotton	BE	g	19	
+Hodslavice	CZ	5x	14	=hotzendorf
+Houaïlou	NC	ul	18	=houailou
+Houay Nga Na Song	LA	1k2	12	
+Houba	CN	i	25	
+Hubynykha	UA	7z	19	=houbynykha
+Houck	US	4h	11	
+Houdain	FR	b	21	
+Houdan	FR	p	16	
+Houdemont	FR	e	15	
+Houdeng-Aimeries	BE	g	21	=houdeng aimeries
+Houdeng-Goegnies	BE	g	24	=houdeng goegnies
+Ban Houayxay	LA	1da	27	=houei sai
+Houffalize	BE	g	18	
+Hough	US	r	24	
+Houghton	US	1k	22	
+Houghton	US	c	14	
+Houghton	GB	0	13	
+Houghton Conquest	GB	0	12	
+Houghton Lake	US	1k	17	
+Houghton-Le-Spring	GB	0	28	=houghton le spring
+Houghton on the Hill	GB	0	13	
+Houhai	CN	4i	24	
+Houilles	FR	p	27	
+Houlbec-Cocherel	FR	12	13	=houlbec cocherel
+Houlgate	FR	12	14	
+Hulyaypole	UA	7x	24	=houliaipole
+Houlton	US	3f	20	
+Houma	US	35	29	
+Houma	TO	sp	14	
+Houmakpin	CI	3c	11	
+Houndé	BF	1nn	33	=hounde
+Hounslow	GB	0	31	
+Houping	CN	i	22	
+Houping	CN	i	19	
+Houping	CN	i	18	
+Houplin-Ancoisne	FR	b	17	=houplin ancoisne
+Houplines	FR	b	21	
+Houppeville	FR	12	15	
+Houqiao	CN	76	27	
+Huryivka	UA	63	12	=hourivka
+Hourtin	FR	a	17	
+Housatonic	US	1g	11	
+Houserville	US	5	14	
+Houshan	CN	i	24	
+Housse	BE	g	13	
+Houssen	FR	e	13	
+Husiatyn	UA	eb	21	=houssiatyn
+Houston	GB	16	20	
+Houston	US	4k	17	
+Houston	CA	4d	16	
+Houston	US	27	16	
+Houston	US	bi	15	
+Houston	US	5	12	
+Hout-Blerick	NL	62	16	=hout blerick
+Houtain-l'Évêque	BE	g	13	=houtain leveque
+Houtain-Saint-Siméon	BE	g	14	=houtain saint simeon
+Houtain-Saint-Siméon	BE	g	14	=houtain st simeon
+Houten	NL	c2	12	
+Houthalen	BE	d	27	
+Houthem	NL	62	13	
+Houthem	BE	g	12	
+Houthulst	BE	d	21	
+Houtvenne	BE	d	15	
+Huty	UA	79	14	=houty
+Houwaart	BE	d	13	
+Houxi	CN	i	22	
+Houxiang	CN	7f	14	
+Houyet	BE	g	18	
+Houyu	CN	7c	19	
+Houzhen	CN	54	33	
+Hov	NO	jh	15	
+Hova	SE	6w	13	
+Hove	GB	0	32	
+Hove	BE	d	21	
+Hövelhof	DE	1a	24	=hovelhof
+Hoves	BE	g	13	
+Hoveton	GB	0	16	
+Hoveyzeh	IR	9d	26	
+Hovězí	CZ	8k	15	=hovezi
+Höviksnäs	SE	6w	14	=hoviksnas
+Hovmantorp	SE	pt	16	
+Hovorany	CZ	46	15	
+Hovorčovice	CZ	3p	16	=hovorcovice
+Hövsan	AZ	ky	28	=hovsan
+Hovsta	SE	ng	16	
+Hovtamej	AM	9y	11	
+Hovtashat	AM	ao	18	
+Hovtashen	AM	ao	12	
+How Wood	GB	0	17	
+Howald	LU	p4	19	
+Howard	US	1q	25	
+Howard	AU	4c	12	
+Howard	PA	pa	12	
+Howard City	US	1k	14	
+Howard Lake	US	2a	14	
+Howard Park	US	24	19	
+Howards Grove	US	1q	17	
+Howden	GB	0	18	
+Howe	US	9	16	
+Howell	US	1k	23	
+Howey-in-the-Hills	US	k	11	=howey in the hills
+Howick	ZA	6z	28	
+Howick	NZ	co	23	
+Howie Centre	CA	81	11	
+Howland	US	3f	11	
+Howland Center	US	r	20	
+Howli	IN	3x	25	
+Howlong	AU	2j	16	
+Howraghat	IN	3x	19	
+Hövsan	AZ	ky	28	=howsan
+Howth	IE	51	21	
+Howwood	GB	16	13	
+Hoxie	US	49	16	
+Hoxie	US	4o	13	
+Höxter	DE	1a	28	=hoxter
+Hoxtolgay	CN	5j	26	
+Hoya	DE	j	18	
+Hoya de Cintora (La Hoya de Arriba)	MX	19	11	=hoya de cintora la hoya de arriba
+Høyanger	NO	el	15	=hoyanger
+Hoyerswerda	DE	1f	27	
+Hoylake	GB	0	19	
+Hoyland Nether	GB	0	24	
+Hoym	DE	2b	16	
+Hoymille	FR	b	17	
+Hoyo de Manzanares	ES	70	20	
+Hoyt Lakes	US	2a	14	
+Hoyvík	FO	1qk	18	=hoyvik
+Hozat	TR	1ci	22	
+Hozhuly	UA	5h	18	
+Hpa Yar Gyi	MM	38	20	
+Hpa Yar Gyi Su	MM	38	20	
+Hpākān	MM	x4	31	=hpakan
+Hpe Kha Me	MM	38	15	
+Hrabove	UA	2p	12	
+Hrabyně	CZ	5x	12	=hrabyne
+Hradec nad Moravicí	CZ	5x	19	=hradec nad moravici
+Hradec nad Svitavou	CZ	bd	13	
+Hrádek	CZ	9s	16	=hradek
+Hrádek	CZ	5x	14	=hradek
+Hrádek	CZ	9s	12	=hradek
+Hrádek nad Nisou	CZ	dt	21	=hradek nad nisou
+Hradenytsi	UA	2p	18	
+Hradištko	CZ	3p	12	=hradistko
+Hradyzk	UA	5h	20	=hradysk
+Hradyzk	UA	5h	20	
+Hrajel	LB	18g	21	
+Hranice	CZ	7a	25	
+Hranice	CZ	gc	14	
+Hranice	CZ	7a	25	=hranice na morave
+Hraniv	UA	az	15	
+Hranovnica	SK	ci	17	
+Hrašće Turopoljsko	HR	rw	12	=hrasce turopoljsko
+Hrašćica	HR	pf	12	=hrascica
+Hrazdan	AM	g9	34	=hrasdan
+Hrastje	SI	23q	11	
+Hrastnik	SI	23f	23	=hrastnigg
+Hrastnik	SI	23f	23	
+Hrazdan	AM	g9	34	
+Hrdějovice	CZ	8t	13	=hrdejovice
+Hřebeč	CZ	3p	15	=hrebec
+Hrebenyky	UA	2p	11	
+Hrebinka	UA	5h	23	
+Hreblia	UA	2s	12	
+Hrechane	UA	7z	11	
+Hreyhove	UA	63	13	=hreihove
+Hreljin	HR	g4	15	
+Hremiach	UA	d9	13	
+Hresivskyi	UA	30	22	
+Hreyhove	UA	63	13	
+Hriňová	SK	fz	20	=hrinova
+Hrnčiarovce nad Parnou	SK	8s	15	=hrnciarovce nad parnou
+Hrob	CZ	9h	14	
+Hrochoť	SK	fz	13	=hrochot
+Hrochův Týnec	CZ	bd	14	=hrochowteinitz
+Hrochův Týnec	CZ	bd	14	=hrochuv tynec
+Hrodivka	UA	4q	15	
+Hromivka	UA	7n	14	
+Hromnice	CZ	9s	12	
+Hromy	UA	9i	12	
+Hronov	CZ	b3	20	
+Hrotovice	CZ	cl	14	
+Hrushivka	UA	3s	12	=hrouchivka
+Hrushivka	UA	63	12	=hrouchivka
+Hroznětín	CZ	gc	15	=hroznetin
+Hroznová Lhota	CZ	46	12	=hroznova lhota
+Hrozyntsi	UA	3s	15	
+Hrtkovci	RS	4e	16	
+Hrubá Borša	SK	bn	14	=hruba borsa
+Hrubieszów	PL	6u	25	=hrubieszow
+Hrubna	UA	3s	14	
+Hrubý Šúr	SK	bn	12	=hruby sur
+Hrudky	UA	b8	14	
+Hrun	UA	e4	15	
+Hrunyky	UA	2s	13	
+Hrushivka	UA	7z	18	
+Hrushivka	UA	30	15	
+Hrushivka	UA	3s	12	
+Hrushivka	UA	63	12	
+Hrushovo	UA	2s	21	
+Hrušica	SI	1ow	14	=hrusica
+Hrušky	CZ	46	13	=hrusky
+Hrušovany nad Jevišovkou	CZ	46	17	=hrusovany nad jevisovkou
+Hrušovany u Brna	CZ	46	17	=hrusovany u brna
+Hruštín	SK	ai	16	=hrustin
+Hruzko-Zorianske	UA	4q	12	=hruzko zorianske
+Hrvace	HR	ck	14	
+Hrvatini	SI	1cl	12	
+Hrvatska Kostajnica	HR	w6	14	
+Hrvatski Leskovac	HR	rw	16	
+Hryshkivtsi	UA	do	18	=hrychkivtsi
+Hryhoriopol	MD	ru	22	
+Hryhorivka	UA	7n	14	
+Hryhorivka	UA	7x	12	
+Hryhorivka	UA	7x	12	
+Hrymailiv	UA	eb	14	
+Hrymailiv	UA	eb	14	=hrymajliw
+Hryshkivtsi	UA	do	18	=hryschkiwzi
+Hryshkivtsi	UA	do	18	
+Hryshyne	UA	4q	15	
+Hrytsiv	UA	f9	17	
+Hsenwi	MM	ix	22	
+Hsipaw	MM	ix	26	
+Hsu Ka Lat	MM	38	11	
+Hsupwo	MM	ix	15	
+Hta Min Ma Sar	MM	116	14	
+Htan Ta Pin	MM	38	12	
+Htantabin	MM	38	22	
+Htaw Lower	MM	38	15	
+Htaw Tho	MM	38	18	
+Htein Hnit Pin	MM	38	19	
+Hti Pha	MM	38	13	
+Htu Gyi	MM	38	15	
+Hua Sai	TH	15h	24	
+Huacapa y Amestoy	MX	3w	15	
+Huachichil	MX	80	13	
+Huachinantla	MX	m	13	
+Huachuca City	US	4h	14	
+Huafla	CI	1u	20	
+Huafu	CN	4i	15	
+Huahuaxtla	MX	m	15	
+Huai Khot	TH	1le	21	
+Huai Khwang	TH	ct	33	
+Huai Mek	TH	1ah	24	
+Huai Yot	TH	1xl	25	
+Huai’an Shequ	CN	7c	12	=huaian shequ
+Huaicheng	CN	4i	32	
+Huaidian	CN	g7	32	
+Huaiyang	CN	hc	32	
+Huaiyuan Chengguanzhen	CN	io	31	
+Huajicori	MX	7d	16	
+Huajimic	MX	7d	11	
+Huajing	CN	iy	31	
+Huajintepec	MX	11	16	
+Huajintlán	MX	5m	14	=huajintlan
+Huajoyuca	MX	m	14	
+Ciudad de Huajuapan de León	MX	11	31	=huajuapam
+Huajúmbaro	MX	1c	14	=huajumbaro
+Huajúmbaro	MX	1c	12	=huajumbaro
+Hualahuises	MX	97	20	
+Hualañe	CL	mz	19	=hualane
+Hualcaltzinco	MX	5k	16	
+Hualfín	AR	hn	11	=hualfin
+Hualien City	TW	d4	34	
+Hualin	CN	20	24	
+Hualmay	PE	jl	27	
+Hualong	CN	54	30	
+Hualpén	CL	j5	32	=hualpen
+Hualqui	CL	j5	26	
+Hualula	MX	1s	11	
+Huamachuco	PE	lv	26	
+Huamancaca Chico	PE	lj	18	
+Huamantla	MX	5k	31	
+Huamuchapa	MX	1l	16	
+Huamúchil	MX	11	14	=huamuchil
+Huamuxtitlán	MX	1l	21	=huamuxtitlan
+Huanan	CN	ac	31	
+Huancabamba	PE	ka	21	
+Hacienda Huancane	PE	lp	21	=huancane
+Huancané	PE	lp	21	=huancane
+Huancavelica	PE	1th	34	
+Huanchaquito Alto	PE	lv	20	
+Huanchillas	AR	5g	11	
+Huáncito	MX	1c	17	=huancito
+Huancullani	PE	lp	15	
+Huandacareo	MX	1c	21	
+Huangala	PE	ka	17	
+Huangbai	CN	i	22	
+Huangcaotuo	CN	7f	17	
+Huangchen	CN	20	22	
+Huangchuan	CN	g7	31	
+Huangdi	CN	5j	28	
+Huanggang	CN	4i	19	
+Huanghe	CN	i	17	
+Huanghua	CN	54	31	
+Huangji	CN	5w	29	
+Huangjia	CN	i	23	
+Huangjinjing	CN	7e	14	
+Huanglong	CN	7e	14	
+Huanglou	CN	54	32	
+Huangmaoyuan	CN	7e	14	
+Huangmei	CN	e1	32	
+Huangmen	CN	20	23	
+Huangnihe	CN	eo	30	
+Huangpi	CN	e1	30	
+Huangping	CN	20	21	
+Huangpu	CN	4i	19	
+Huangqiao	CN	7e	16	
+Huangsha	CN	i	24	
+Huangshan	CN	76	25	
+Huangshui	CN	i	23	
+Huangtian	CN	4i	21	
+Huangtian	CN	7c	16	
+Huangtukuang	CN	7e	14	
+Huanguitío	MX	1c	11	=huanguitio
+Huangxi	CN	i	22	
+Huangxikou	CN	7e	14	
+Huangyangtan	CN	k7	18	
+Huangying	CN	i	21	
+Huangzhu	CN	20	22	
+Huangzhuang	CN	7f	16	
+Huangzhuang	CN	7f	16	
+Huangzhuang	CN	7f	16	
+Huanímaro	MX	19	20	=huanimaro
+Huaniqueo de Morales	MX	1c	17	
+Huankou	CN	5w	32	
+Huanta	PE	11o	25	
+Huantuo	CN	7f	20	
+Huanuni	BO	1bj	24	
+Huanusco	MX	55	15	
+Huapacal 1ra. Sección	MX	3w	12	=huapacal 1ra seccion
+Huapacal 2da. Sección (Punta Brava)	MX	3w	14	=huapacal 2da seccion punta brava
+Huapacal 1ra. Sección	MX	3w	12	=huapacal primera seccion
+Huapinol	MX	3w	19	
+Huaqiao	CN	7e	15	
+Huaqingbei	CN	4i	16	
+Huaqiu	CN	96	12	
+Huaquechula	MX	m	17	
+Huaquillas	EC	yj	29	
+San Pedro Huaquilpan	MX	1s	18	=huaquilpan
+Huara	CL	1cc	16	
+Huaral	PE	jl	31	
+Huarancante	PE	kw	18	
+Huari	PE	wl	18	
+Huarichancara	PE	kw	18	
+Huarina	BO	ep	13	
+Huarmey	PE	wl	24	
+Huarte	ES	c0	17	
+Huasahuasi	PE	lj	19	
+Huáscato	MX	1t	13	=huascato
+Huasco	CL	16q	21	
+Huashan	CN	5w	31	
+Huatabampo	MX	6d	28	
+Huatai	CN	i	19	
+Huatajata	BO	ep	17	
+Huatasani	PE	lp	13	
+Huatecalco	MX	5m	17	
+Huatian	CN	i	20	
+Huatugou	CN	ly	27	
+Santa María Huatulco	MX	11	22	=huatulco
+Huatusco	MX	l	28	
+Huauchinango	MX	m	31	
+Huaura	PE	jl	25	
+Huautepec	MX	11	14	
+Huautla	MX	1s	17	
+Huautla de Jiménez	MX	m	22	=huautla de jimenez
+Huaxcaleca	MX	m	15	
+Huaxing	CN	i	22	
+Huaxtla	MX	1t	14	
+Huay Max	MX	dc	13	
+Huay-Pix	MX	dc	13	=huay pix
+Huayacanes	MX	l	12	
+Huayacocotla	MX	l	20	
+Huayan	CN	i	20	
+Barrio de San Miguel	MX	5m	20	=huayapan
+Huayna Alcalde	PE	gf	18	
+Huayuan	CN	l4	32	
+Huayuan	CN	7e	13	
+Huayucachi	PE	lj	19	
+Huazantlán del Río	MX	11	13	=huazantlan del rio
+Huazhou	CN	4i	33	
+Huazulco	MX	5m	17	
+Huazuntlán	MX	l	16	=huazuntlan
+Hubbard	US	r	21	
+Hubbard	US	47	17	
+Hubbard	US	9	13	
+Hubbard Lake	US	1k	11	
+Hubbardston	US	1g	18	
+Huber Heights	US	r	28	
+Huber Ridge	US	r	18	
+Hubley	CA	81	11	
+Huby	PL	4j	25	
+Hubynykha	UA	7z	19	=hubynycha
+Hubynykha	UA	7z	19	
+Hucheng	CN	i	26	
+Huchuan	CN	20	24	
+Hückelhoven	DE	1a	29	=huckelhoven
+Hückeswagen	DE	1a	24	=huckeswagen
+Hucknall	GB	0	27	
+Huddinge	SE	bb	34	
+Xuddur	SO	1m8	27	=huddur
+Hude	DE	j	24	
+Hüde	DE	j	11	=hude
+Hude	DE	j	24	=hude oldenburg
+Hudeşti	RO	7l	21	=hudesti
+Hudiksvall	SE	li	25	
+Hudiyuzi	CN	5j	25	
+Hudkeshwar Buzurg	IN	w	26	
+Hudlice	CZ	3p	12	
+Hudson	US	r	26	
+Hudson	US	1g	24	
+Hudson	US	1q	24	
+Hudson	US	k	23	
+Hudson	US	5e	21	
+Hudson	US	c	21	
+Hudson	CA	1p	19	
+Hudson	US	9	19	
+Hudson	US	9	18	
+Hudson	US	1i	17	
+Hudson	US	34	15	
+Hudson	US	1k	15	
+Hudson	US	n	14	
+Hudson	US	4g	13	
+Hudson	US	3f	13	
+Hudson	US	5	13	
+Hudson Bay	CA	cy	13	
+Hudson Bend	US	9	16	
+Hudson Falls	US	c	20	
+Hudson Lake	US	2e	12	
+Hudson Oaks	US	9	15	
+Hudsonville	US	1k	21	
+Huecahuasco	MX	5m	14	
+Huedin	RO	9g	23	
+Huehuetán	MX	v	22	=huehuetan
+Huehuetán	MX	1l	14	=huehuetan
+Huehuetán Estación FFCC	MX	v	20	=huehuetan estacion ffcc
+Huehuetla	MX	1s	17	
+Huehuetla	MX	m	15	
+Huehuetlan el Chico	MX	m	19	
+Huehuetoca	MX	7	23	
+Huejonapan	MX	m	14	
+Huejotitán	MX	1t	12	=huejotitan
+Huejotzingo	MX	m	28	
+Huejúcar	MX	1t	18	=huejucar
+Huejuquilla el Alto	MX	1t	20	
+Huejutla de Reyes	MX	1s	29	
+Huelgoat	FR	s	14	
+Huelma	ES	y	20	
+Huelo	US	4x	15	
+Huemetla	MX	7	12	
+Huéneja	ES	y	12	=hueneja
+Huepaco	MX	45	13	
+Huepalcalco (San Miguel)	MX	5m	11	=huepalcalco san miguel
+Huepetuhe	PE	1eo	18	
+Huepil	CL	j5	22	
+Huércal de Almería	ES	y	24	=huercal de almeria
+Huercal-Overa	ES	y	25	=huercal overa
+Huerta de Valdecarábanos	ES	36	14	=huerta de valdecarabanos
+Huerta del Rey	ES	3e	12	
+Huerta Grande	AR	5g	19	
+Huesa	ES	y	15	
+Huesca	ES	82	31	
+Huéscar	ES	y	21	=huescar
+Huetamo de Núñez	MX	1c	27	=huetamo de nunez
+Huete	ES	36	14	
+Huétor Santillán	ES	y	14	=huetor santillan
+Huétor-Tájar	ES	y	22	=huetor tajar
+Huétor Vega	ES	y	23	=huetor vega
+Huévar del Aljarafe	ES	y	17	=huevar del aljarafe
+Huexotitla	MX	l	11	
+Hueyapa	MX	1s	13	
+Hueyapán	MX	m	20	=hueyapan
+Hueyapan de Ocampo	MX	l	17	
+Hueycantenango	MX	1l	15	
+Hueyitlalpan	MX	1l	13	
+Hueyotlipan	MX	m	20	
+Hueyotlipan	MX	5k	20	
+Hueypoxtla	MX	7	19	
+Hueytamalco	MX	m	20	
+Hueytepec	MX	l	15	
+Hueytlalpan	MX	m	14	
+Hueytown	US	2r	24	
+Huez	FR	3	14	
+Hufeng	CN	i	27	
+Hüffelsheim	DE	q	12	=huffelsheim
+Hüffenhardt	DE	8	14	=huffenhardt
+Hüfingen	DE	8	21	=hufingen
+Hügelsheim	DE	8	18	=hugelsheim
+Hugenote	ZA	6e	12	
+Hugh Town	GB	0	11	
+Hughenden	AU	4c	12	
+Hughes	US	49	12	
+Hughes Springs	US	9	14	
+Hughestown	US	5	13	
+Hughesville	US	24	15	
+Hughesville	US	5	15	
+Hughson	US	6	21	
+Huglfing	DE	1	15	
+Hugo	US	2a	24	
+Hugo	US	3k	20	
+Hugo Napoleão	BR	48	17	=hugo napoleao
+Hugoton	US	4o	19	
+Huguley	US	2r	15	
+Huguo	CN	be	30	
+Huhi	MX	4t	18	
+Hui	IN	5t	13	
+Huichapan	MX	1s	22	
+Huicheng	CN	io	32	
+Huichihuayan	MX	4u	14	
+Huicungo	PE	pc	20	
+Huijbergen	NL	40	13	
+Huilacapixtla	MX	m	13	
+Huilango	MX	7	25	
+Huillapima	AR	hn	16	
+Huiloapan	MX	5k	16	
+Huiloapan de Cuauhtémoc	MX	l	18	=huiloapan de cuauhtemoc
+Huilong	CN	5w	32	
+Huilong	CN	i	28	
+Huilong	CN	i	23	
+Huimanguillo	MX	3w	28	
+Huimilpan	MX	4n	13	
+Huimin	CN	i	26	
+Huimin	CN	76	25	
+Huinan	CN	eo	31	
+Huinca Renancó	AR	5g	21	=huinca renanco
+Huiqu	CN	54	31	
+Huiramba	MX	1c	17	
+Huis ter Heide	NL	c2	12	
+Huise	BE	d	14	
+Huisheim	DE	1	13	
+Huismes	FR	1d	13	
+Huisseau-sur-Cosson	FR	1d	14	=huisseau sur cosson
+Huisseau-sur-Mauves	FR	1d	14	=huisseau sur mauves
+Huissen	NL	50	25	
+Huissignies	BE	g	12	
+Huitán	GT	ni	23	=huitan
+Huitchila	MX	5m	14	
+Huité	GT	16i	17	=huite
+Huitel	MX	1s	19	
+Huitepec	MX	1s	13	
+Huitiupán	MX	v	17	=huitiupan
+Huitrón	MX	73	13	=huitron
+Huittinen	FI	mk	22	
+Huitzatarito	MX	19	14	
+Huitzila	MX	1s	19	
+Huitzila	MX	l	12	
+Huitzilac	MX	5m	19	
+Huitzilac	MX	m	12	
+Huitzilan	MX	m	18	
+Huitzililla	MX	5m	15	
+Huitziltepec	MX	1l	18	
+San Mateo Huitzilzingo	MX	7	24	=huitzilzingo
+Huitzitzilingo	MX	1s	17	
+Huitzmaloc	MX	m	13	
+Huitzoltepec	MX	7	11	
+Huixcolotla	MX	m	24	
+Huixcolotla	MX	l	12	
+Huixian Chengguanzhen	CN	20	29	
+El Huixmí	MX	1s	16	=huixmi
+Huixquilucan de Degollado	MX	7	23	=huixquilucan
+Huixquilucan de Degollado	MX	7	23	
+Huixtán	MX	v	15	=huixtan
+Huixtepec	MX	1l	17	
+Huixtla	MX	v	29	
+Huizachal	MX	v	13	
+Huizen	NL	5n	29	
+Huizingen	BE	d	17	
+Hujra Shah Muqim	PK	z	32	
+Hukay	PH	1w	15	
+Hukeri	IN	26	26	
+Hŭkkyo-ri	KP	1be	26	=hukkyo ri
+Huklyvyi	UA	2s	15	
+Huklyvyi	UA	2s	15	=huklyvyj
+Huklyvyi	UA	2s	15	=huklywyj
+Ḩukūmatī Azrah	AF	1od	24	=hukumati azrah
+Ḩukūmatī Dahanah-ye Ghōrī	AF	1m7	18	=hukumati dahanah ye ghori
+Hukumpeta	IN	3d	25	
+Hukuntsi	BW	1j0	19	
+Hukvaldy	CZ	5x	14	
+Hülben	DE	8	16	=hulben
+Hulbuk	TJ	ko	27	
+H̱ulda	IL	7u	12	=hulda
+Huldenberg	BE	d	22	
+Hulha Negra	BR	18	20	
+Hulhumale	MV	1iv	19	
+Hulikal	IN	4	23	
+Hulín	CZ	8k	20	=hulin
+Huliyār	IN	26	24	=huliyar
+Hulyaypole	UA	7x	24	=huljajpole
+Hull	US	1g	22	
+Hull	US	34	15	
+Hüllhorst	DE	1a	24	=hullhorst
+Hulluch	FR	b	16	
+Hulsberg	NL	62	17	
+Hülsede	DE	j	11	=hulsede
+Hulshout	BE	d	17	
+Hulst	NL	dv	13	
+Hulste	BE	d	17	
+Hultsfred	SE	jt	20	
+Hulu Langat	MY	9l	30	
+Hulu Yam Lama	MY	9l	25	
+Hulubeşti	RO	5s	18	=hulubesti
+Hulubești	RO	93	14	=hulubesti
+Hulyaypole	UA	7x	24	
+Hulyaypole	UA	7z	12	
+Humacao	PR	1iq	29	
+Humahuaca	AR	qb	24	
+Humaitá	BR	bc	30	=humaita
+Humaitá	BR	18	18	=humaita
+Humanes	ES	36	12	
+Humanes de Madrid	ES	70	25	
+Humansdorp	ZA	6t	28	
+Humansville	US	27	11	
+Humbe	AO	1mv	28	
+Humbeek	BE	d	18	
+Humber Arm South	CA	c6	13	
+Humberston	GB	0	21	
+Humberstone	GB	0	25	
+Humberto de Campos	BR	44	27	
+Humble	US	9	24	
+Humboldt	US	2z	21	
+Humboldt	CA	cy	19	
+Humboldt	US	34	18	
+Humboldt	US	4o	14	
+Humboldt Hill	US	6	17	
+Humele	RO	66	11	
+Humenné	SK	ci	28	=humenne
+Humilladero	ES	y	16	
+Humlebæk	DK	ab	21	=humlebaek
+Hummelo	NL	50	11	
+Hummels Wharf	US	5	12	
+Lewin Kłodzki	PL	4j	12	=hummelstadt
+Hummelstown	US	5	18	
+Humniska	PL	3l	18	
+Humoreni	RO	5o	11	
+Humphrey	CA	5v	21	
+Humphreys Mills	CA	5v	18	
+Humpolec	CZ	cl	23	
+Humppila	FI	se	15	
+Humulani	ZA	4m	16	
+Humuya	HN	ih	12	
+Hūn	LY	1lw	30	=hun
+Hunasamaranahalli	IN	26	23	
+Hunchun	CN	eo	32	
+Huncote	GB	0	14	
+Huncovce	SK	ci	17	
+Hunderdorf	DE	1	17	
+Hundeshagen	DE	2l	12	
+Hundested	DK	ab	21	
+Hunding	DE	1	12	
+Hundling	FR	e	13	
+Hundsangen	DE	q	15	
+Hundzukani	ZA	a6	16	
+Hünenberg	CH	16j	22	=hunenberg
+Hünenberg	CH	16j	22	=hunenberg zg
+Hünfeld	DE	1z	24	=hunfeld
+Hung Hom	HK	hy	24	
+Hung Hom Estate	HK	hy	20	
+Hưng Mỹ	VN	s3	28	=hung my
+Hung Shui Kiu	HK	xz	23	
+Hungduan	PH	bp	21	
+Hungen	DE	1z	18	
+Hungerford	GB	0	19	
+Hungund	IN	26	26	
+Hunia	RO	6x	14	
+Huningue	FR	e	20	
+Hunkuyi	NG	t7	22	
+Hunmanby	GB	0	16	
+Hunnebostrand	SE	6w	14	
+Hunnerberg	NL	50	17	
+Hunstanton	GB	0	22	
+Hunsūr	IN	26	30	=hunsur
+Hunt Valley	US	24	26	
+Hunter	US	r	15	
+Hunter	US	2z	14	
+Hunter	US	2z	14	
+Hunters Creek	US	k	24	
+Huntersville	US	1i	30	
+Huntertown	US	2e	19	
+Hunting Ridge	US	24	12	
+Huntingburg	US	2e	20	
+Huntingdon	GB	0	26	
+Huntingdon	US	5	21	
+Huntingdon	US	2z	19	
+Huntingdon	CA	1p	16	
+Huntington	US	60	31	
+Huntington	US	2e	26	
+Huntington	US	c	25	
+Huntington	US	2f	23	
+Huntington	US	9	15	
+Huntington	US	5i	14	
+Huntington Bay	US	c	13	
+Huntington Park	US	6	31	
+Huntington Station	US	c	28	
+Huntington Woods	US	1k	20	
+Huntingtown	US	24	16	
+Huntingtown Town Center	US	24	17	
+Huntley	US	n	27	
+Huntley	GB	0	11	
+Huntly	NZ	i5	21	
+Huntly	GB	16	18	
+Huntly	AU	4w	15	
+Huntspill	GB	0	12	
+Huntsville	US	9	30	
+Huntsville	CA	2g	25	
+Huntsville	US	49	16	
+Huntsville	US	27	14	
+Huntsville	US	2z	13	
+Hunucmá	MX	4t	27	=hunucma
+Hunuku	MX	4t	16	
+Hunwick	GB	0	12	
+Hünxe	DE	1a	24	=hunxe
+Huogezhuang	CN	7f	13	
+Huolu	CN	i	27	
+Huomachong	CN	7e	14	
+Hương Khê	VN	hb	23	=huong khe
+Hương Thủy	VN	qv	33	=huong thuy
+Hương Trà	VN	qv	32	=huong tra
+Huonville	AU	fx	16	
+Huoqiu Chengguanzhen	CN	io	31	
+Huoshilafu	CN	5j	25	
+Huotong	CN	7c	21	
+Huozhuangzi	CN	7f	15	
+Hupalivka	UA	7z	12	
+Hupari	IN	w	27	
+Huppaye	BE	g	11	
+Ḩūr	IR	h8	17	=hur
+H̱ura	IL	9e	26	=hura
+Hurbanovo	SK	7s	21	
+Hurdegaryp	NL	8a	18	
+Hūreh	IR	at	15	=hureh
+Hurezani	RO	aj	15	
+Ḥurfeish	IL	6b	20	=hurfeish
+Huriel	FR	3	15	
+Hurigny	FR	1j	13	
+Hurjuieni	RO	5o	11	
+Hurlach	DE	1	13	
+Hurley	US	c	17	
+Hurley	US	1q	14	
+Hurley	US	4k	13	
+Hurley	US	69	12	
+Hurlingham	AR	58	32	
+Hurlock	US	24	15	
+Hurmantgökje	TM	f4	22	=hurmantgokje
+Huron	US	ba	24	
+Huron	US	r	20	
+Huron	US	6	20	
+Huron East	CA	2g	22	
+Hurricane	US	5i	24	
+Hurricane	US	60	20	
+Hurst	US	9	29	
+Hurst	GB	0	12	
+Hurstbourne	US	3g	18	
+Hurstbourne Acres	US	3g	14	
+Hurstpierpoint	GB	0	23	
+Hurt	US	2f	12	
+Hürth	DE	1a	30	=hurth
+Hurup	DK	ei	16	
+Hürup	DE	1x	12	=hurup
+Huruta	ET	an	27	
+Huryivka	UA	63	12	
+Hurzuf	UA	30	21	
+Husainābād	IN	3r	27	=husainabad
+Husainpur	IN	z	24	
+Ḩūsān	PS	2d	19	=husan
+Husarivka	UA	79	12	
+Husarka	UA	7x	12	
+Husasău de Tinca	RO	6q	16	=husasau de tinca
+Norðurþing	IS	1jy	17	=husavik
+Husbands Bosworth	GB	0	11	
+Hūshak	IR	bu	17	=hushak
+Hushakert	AM	9y	11	
+Hushitai	CN	eq	31	
+Huşi	RO	8j	28	=husi
+Husiatyn	UA	eb	21	
+Husiatyn	UA	eb	12	
+Husinec	CZ	3p	13	
+Husinec	CZ	8t	12	
+Husken	NL	62	13	
+Huskvarna	SE	hk	26	
+Huslenky	CZ	8k	15	
+Husnicioara	RO	ax	15	
+Husów	PL	3l	14	=husow
+Husseren-Wesserling	FR	e	11	=husseren wesserling
+Hussigny-Godbrange	FR	e	16	=hussigny godbrange
+Husiatyn	UA	eb	21	=hussjatyn
+Hustisford	US	1q	11	
+Hustopeče	CZ	46	20	=hustopece
+Hustopeče Nad Bečvou	CZ	7a	14	=hustopece nad becvou
+Husum	DE	1x	26	
+Husum	DE	j	15	
+Husum	SE	m2	13	
+Hut	UA	2s	12	
+Huta	UA	b8	14	
+Huta	UA	9o	12	
+Huta Certeze	RO	9t	12	
+Hutag	MN	1hm	19	
+Hutagalli	IN	26	25	
+Hūtak	IR	cs	17	=hutak
+Hutan Melintang	MY	bg	27	
+Hutang	CN	5w	30	
+Hutchins	US	9	19	
+Hutchinson	US	4o	30	
+Hutchinson	US	2a	24	
+Hutchinson Island South	US	k	19	
+Hutisko-Solanec	CZ	8k	14	=hutisko solanec
+Hutland	KY		22	
+Hütschenhausen	DE	q	18	=hutschenhausen
+Hutten	AT	2o	13	
+Huttenheim	FR	e	15	
+Hüttenrode	DE	2b	12	=huttenrode
+Hutthurm	DE	1	20	
+Hüttisheim	DE	8	13	=huttisheim
+Hüttlingen	DE	8	19	=huttlingen
+Hutto	US	9	26	
+Huttwil	CH	5z	18	
+Hüttwilen	CH	gm	13	=huttwilen
+Huty	UA	79	14	
+Huwara	PS	2d	19	
+Huwei	CN	i	25	
+Ḩuwwārah	PS	2d	19	=huwwarah
+Huwara	PS	2d	19	=huwwarah
+Huxley	US	34	17	
+Huy	BE	g	25	
+Huyanghe	CN	5j	27	
+Hūyeh	IR	5u	16	=huyeh
+Huyền Tụng	VN	1a8	19	=huyen tung
+Huyton	GB	0	30	
+Hüyük	TR	l5	24	=huyuk
+Huzhai	CN	5w	28	
+Huziyivka	UA	6k	14	
+Hvardiyske	UA	30	23	=hvardiiske
+Hvardiyske	UA	30	23	=hvardijske
+Hvardiyske	UA	30	23	
+Hveragerði	IS	xt	16	=hveragerdi
+Hvide Sande	DK	8q	16	
+Hvidovre	DK	ab	31	
+Hviezdoslavov	SK	8s	18	
+Hvittingfoss	NO	v6	11	
+Hvizd	UA	9o	17	
+Hvizdets	UA	9o	14	=hvizdec
+Hvizdets	UA	9o	14	
+Hvizdivtsi	UA	3s	14	
+Hvolsvöllur	IS	xt	11	=hvolsvollur
+Hvozdavka Druha	UA	2p	11	=hvozdavka drouha
+Hvozdavka Druha	UA	2p	11	
+Hvozdná	CZ	8k	11	=hvozdna
+Hwacheon	KR	u3	27	
+Hwadae	KP	ne	31	
+Hwange	ZW	1b4	29	
+Hwangju-ŭp	KP	1be	28	=hwangju up
+Hwasŏng	KP	ne	33	=hwasong
+Hwasun	KR	r6	32	
+Hwawŏn	KR	208	31	=hwawon
+Hvizdets	UA	9o	14	=hwisdez
+Hyannis	US	1g	24	
+Hyannis	US	1g	24	=hyannis port
+Hyattsville	US	24	25	
+Hybe	SK	ai	13	
+Hybla Valley	US	2f	24	
+Hyde	GB	0	28	
+Hyde	US	5	13	
+Hyde Heath	GB	0	11	
+Hyde Park	US	1g	28	
+Hyde Park	US	5i	18	
+Hyde Park	US	5	15	
+Hyde Park	US	c	14	
+Hyde Park	AU	4c	13	
+Hydesville	US	6	12	
+Hyeranyony	BY	js	13	
+Hyères	FR	1m	30	=hyeres
+Hyesan-dong	KP	1ln	33	=hyesan dong
+Hylkje	NO	el	15	
+Hyllinge	SE	7j	15	
+Hyltebruk	SE	j7	19	
+Hyon	BE	g	18	
+Hyosha	CD	xi	32	
+Hypoluxo	US	k	16	
+Hyriavi Iskivtsi	UA	5h	11	
+Hyrum	US	5i	21	
+Hyrynsalmi	FI	10i	14	
+Hýskov	CZ	3p	14	=hyskov
+Hythe	GB	0	25	
+Hythe	GB	0	24	
+Hyūga	JP	mf	32	=hyuga
+Hyvinge	FI	6v	29	
+Hyvinge	FI	6v	29	=hyvinkaa
+Hyżne	PL	3l	18	=hyzne
+I‘billīn	IL	6b	23	=i billin
+I. C. Brătianu	RO	d5	13	=i c bratianu
+I. L. Caragiale	RO	5s	17	=i l caragiale
+I-n-Gall	NE	142	22	=i n gall
+I-n-Ouagar	NE	xv	18	=i n ouagar
+I-n-Tillit	ML	1dw	26	=i n tillit
+I‘zāz	SY	rx	32	=i zaz
+Iablaniţa	RO	9z	17	=iablanita
+Iacanga	BR	u	22	
+Yashkino	RU	bz	24	=iachkino
+Iaciara	BR	3j	24	
+Iacobeni	RO	5o	18	
+Iacobeni	RO	bt	17	
+Iacobeni	RO	7l	11	
+Iacri	BR	u	20	
+Iaçu	BR	1o	26	=iacu
+Iadăra	RO	8i	11	=iadara
+Yala	KE	190	17	=iala
+Ialibu	PG	26h	20	
+Ialmicco	IT	53	12	
+Ialoveni	MD	21h	28	
+Yalta	UA	4q	19	=ialta
+Iana	RO	8j	19	
+Ianca	RO	df	24	
+Ianca	RO	6a	19	
+Iancu Jianu	RO	6a	19	
+Ianoșda	RO	6q	11	=ianosda
+Iapa	RO	8i	13	
+Iapala	MZ	tc	25	
+Iapu	BR	f	23	
+Iara	RO	9g	19	
+Iaras	BR	u	21	
+Iargara	MD	1sj	19	
+Yasynuvata	UA	4q	29	=iasinovataia
+Iaslovăț	RO	5o	18	=iaslovat
+Íasmos	GR	c4	16	=iasmos
+Iati	BR	52	25	
+Yátova	ES	2t	14	=iatova
+Yavas	RU	ja	21	=iavas
+Iāwar	IN	1b	21	=iawar
+Iazu	RO	5s	15	
+Iazu	RO	b4	12	
+Iazu Nou	RO	5q	12	
+Iazurile	RO	d5	12	
+Iba	PH	1n	27	
+Iba	PH	1n	18	
+Ibaan	PH	1w	22	
+Ibabang Tayuman	PH	1w	19	
+Ibach	CH	lz	17	
+Ibaiti	BR	1v	28	
+Ibajay	PH	1h	16	
+Iballë	AL	13i	12	=iballe
+Ibăneşti	RO	7l	19	=ibanesti
+Ibăneşti	RO	7q	18	=ibanesti
+Ibara	JP	lx	30	
+Ibarac	ME	25g	16	
+Ibarama	BR	18	17	
+Ibaretama	BR	4y	23	
+Ibarra	PH	3m	16	
+Ibarra	MX	1c	14	
+Ibarreta	AR	q8	21	
+Ibarrilla	MX	19	14	
+Ibaté	BR	u	28	=ibate
+Ibateguara	BR	8l	24	
+Ibatiba	BR	au	26	
+Ibbenbueren	DE	1a	30	
+Ibbenbueren	DE	1a	30	=ibbenburen
+Ibeas de Juarros	ES	3e	12	
+Ibema	BR	1v	20	
+Ibenga	ZM	yg	24	
+Iberia	PE	1eo	18	
+Ibertioga	BR	f	19	
+Ibeto	NG	o0	24	
+Ibi	NG	13u	27	
+Ibi	ES	2t	26	
+Ibi	JP	gx	25	
+Ibiá	BR	f	26	=ibia
+Ibiaçá	BR	18	18	=ibiaca
+Ibiaí	BR	f	20	=ibiai
+Ibiam	BR	2n	14	
+Ibiapina	BR	4y	26	
+Ibiara	BR	42	19	
+Ibiassucê	BR	1o	22	=ibiassuce
+Ibicaraí	BR	1o	26	=ibicarai
+Ibicaré	BR	2n	17	=ibicare
+Ibicoara	BR	1o	25	
+Ibicuí	BR	1o	24	=ibicui
+Ibicuitinga	BR	4y	23	
+Ibimirim	BR	52	27	
+Ibipeba	BR	1o	25	
+Ibipitanga	BR	1o	24	
+Ibiporã	BR	1v	30	=ibipora
+Ibiquera	BR	1o	17	
+Ibirá	BR	u	23	=ibira
+Ibiracatu	BR	f	19	
+Ibiraci	BR	f	22	
+Ibiraçu	BR	au	23	=ibiracu
+Ibiraiaras	BR	18	20	
+Ibirajuba	BR	52	21	
+Ibirama	BR	2n	25	
+Ibirapitanga	BR	1o	26	
+Ibirapuã	BR	1o	21	=ibirapua
+Ibirapuitã	BR	18	17	=ibirapuita
+Ibirarema	BR	u	20	
+Ibirataia	BR	1o	24	
+Ibirubá	BR	18	26	=ibiruba
+Ibisikululwa	ZA	6z	17	
+Ibitiara	BR	1o	24	
+Ibitinga	BR	u	31	
+Ibitirama	BR	au	22	
+Ibititá	BR	1o	25	=ibitita
+Ibitiúra de Minas	BR	f	17	=ibitiura
+Ibitiúra de Minas	BR	f	17	=ibitiura de minas
+Ibituruna	BR	f	16	
+Ibiúna	BR	u	33	=ibiuna
+Ibnat	ET	dl	27	
+Ibo	MZ	171	19	
+Iboguhé	CI	1u	20	=iboguhe
+Ibos	FR	h	16	
+Ybbs an der Donau	AT	2o	18	=ibosa do danubio
+Ibotirama	BR	1o	27	
+Iboundji	GA	1a1	15	
+Ibrā’	OM	1vn	30	=ibra
+İbradı	TR	7h	22	=ibradi
+Ibrāhīmpatan	IN	57	23	=ibrahimpatan
+Ibrāhīmpatnam	IN	3d	27	=ibrahimpatnam
+Ibrāhīmpur	IN	87	22	=ibrahimpur
+Ibrány	HU	a4	21	=ibrany
+Ibresi	RU	lg	22	
+Ibresi	RU	lg	22	=ibressi
+Ibrianu	RO	5s	11	
+Ibros	ES	y	16	
+Ibshawāy	EG	1a2	32	=ibshaway
+Ibstock	GB	0	19	
+Ibṭīn	IL	g1	16	=ibtin
+Ibung	PH	43	18	
+Ibusuki	JP	ec	30	
+‘Ibwayn	PS	2d	16	=ibwayn
+Icaño	AR	hn	17	=icano
+Icapuí	BR	4y	26	=icapui
+Içara	BR	2n	30	=icara
+Icaraí de Minas	BR	f	22	=icarai
+Icaraí de Minas	BR	f	22	=icarai de minas
+Icaraíma	BR	1v	21	=icaraima
+Icard	US	1i	16	
+Icatu	BR	44	27	
+Icchannūr	IN	14	29	=icchannur
+Icém	BR	u	21	=icem
+Īch	IR	m4	15	=ich
+Ich Hau	VN	hb	21	
+Ichán	MX	1c	17	=ichan
+Ichchāpuram	IN	3d	28	=ichchapuram
+Ichchhapor	IN	21	23	
+Ichenhausen	DE	1	21	
+Ichenheim	DE	8	16	
+Icheu	NG	t8	24	
+Ichhāli	BD	fr	14	=ichhali
+Ichhanagari	IN	4f	18	
+Ichhapur	IN	4f	16	
+Ichhāwar	IN	1b	24	=ichhawar
+Ichiba	JP	bf	20	
+Ichiba	JP	bf	11	
+Ichigaya-honmurachō	JP	8r	16	=ichigaya honmuracho
+Ichikai	JP	kt	23	
+Ichikawadaimon	JP	ku	24	
+Ichikikushikino	JP	ec	28	
+Ishim	RU	ib	31	=ichim
+Ichinohe	JP	ji	23	
+Ichinomiya	JP	bo	23	
+Ichki	UA	30	23	
+Ichnia	UA	d9	23	
+Ichon	PH	3m	17	
+Ichora	IN	57	23	
+Ichtegem	BE	d	23	
+Ichu	BR	1o	20	
+Ickenham	GB	0	23	
+Icking	DE	1	17	
+Iclănzel	RO	7q	16	=iclanzel
+Iclod	RO	9g	19	
+İçmeler	TR	9n	12	=icmeler
+Icó	BR	4y	31	=ico
+Icoana	RO	6a	16	
+Icoana	RO	93	11	
+Icod de los Vinos	ES	8f	26	
+Iconha	BR	au	23	
+Icononzo	CO	dk	23	
+İçören	TR	bq	13	=icoren
+Icușeni	RO	7l	13	=icuseni
+Icuseşti	RO	75	19	=icusesti
+Icxotitla	MX	m	13	
+Ida Grove	US	34	16	
+Idabel	US	3k	21	
+Idaga Hamus	ET	qw	26	
+Idah	NG	t8	32	
+Īdahlū	IR	d1	13	=idahlu
+Idaho Falls	US	9j	31	
+Idaho Springs	US	4g	14	
+Idaiseval	IN	4	16	
+Idaiyarpālaiyam	IN	4	32	=idaiyarpalaiyam
+Idalou	US	9	15	
+Idangansālai	IN	4	28	=idangansalai
+Idanre	NG	132	32	
+Idappadi	IN	4	30	
+Idar	IN	21	29	
+Idar-Oberstein	DE	q	27	=idar oberstein
+Iddergem	BE	d	16	
+Edd	ER	26i	23	=iddi
+Ide	JP	l7	21	
+Ide	JP	dh	17	
+Ideciu de Jos	RO	7q	15	
+Idegem	BE	d	14	
+Idestrup	DK	9v	11	
+Idhnā	PS	2d	25	=idhna
+Idiazabal	ES	94	15	
+Idiazabal	AR	5g	13	
+Idigarai	IN	4	21	
+İdil	TR	h4	27	=idil
+Idio	PH	1h	15	
+Idiofa	CD	1ar	32	
+Idiroko	NG	o2	21	
+Ijevan	AM	kd	29	=idjevan
+Idlewood	US	24	15	
+Idmine	MA	lc	18	
+Idogaya-kamimachi	JP	f0	16	=idogaya kamimachi
+Iđoš	RS	4e	15	=idos
+Idrī	LY	1go	22	=idri
+Spodnja Idrija	SI	23g	13	=idria di sotto
+Idritsa	RU	la	20	=idrica
+Idrija	SI	23g	24	
+Idrinskoye	RU	9p	19	
+Idritsa	RU	la	20	
+Idro	IT	2	14	
+Idron	FR	a	17	
+Ijevan	AM	kd	29	=idschewan
+Idstein	DE	1z	27	
+Idtig	PH	5f	18	
+Idukki	IN	14	23	
+Iduvāy	IN	4	21	=iduvay
+Idvor	RS	4e	13	
+Idyllwild	US	6	17	
+Idyllwild-Pine Cove	US	6	17	=idyllwild pine cove
+Idylwood	US	2f	25	
+Ie	JP	hd	18	
+Iecava	LV	1s2	22	
+Iecea Mare	RO	7w	16	
+Iecea Mică	RO	7w	12	=iecea mica
+Yecla	ES	ad	28	=iecla
+Iedera de Jos	RO	5s	19	
+Iedera de Sus	RO	5s	12	
+Yefremov	RU	ef	29	=iefremov
+Yeysk	RU	3q	33	=ieisk
+Ielmo Marinho	BR	5a	23	
+Yemanzhelinsk	RU	ag	27	=iemanjelinsk
+Yemilchyne	UA	do	21	=iemiltchyne
+Iepê	BR	u	21	=iepe
+Ieper	BE	d	28	
+Iepureşti	RO	93	15	=iepuresti
+Ierápetra	GR	d0	23	=ierapetra
+Hyères	FR	1m	30	=ieras
+Yershov	RU	d3	26	=ierchov
+Ierissós	GR	3o	17	=ierissos
+Iernut	RO	7q	23	
+Yershov	RU	d3	26	=ierxov
+Jesi	IT	4r	28	=iesi
+Iesolo	IT	o	21	
+Esik	KZ	wk	28	=iessik
+Ieud	RO	8i	19	
+Iezeru	RO	aq	12	
+Ifaki	NG	wu	22	
+Ifanadiana	MG	1r6	24	
+Ifatsy	MG	1a3	24	
+Iferouâne	NE	142	17	=iferouane
+Iffeldorf	DE	1	16	
+Iffendic	FR	s	17	
+Iffezheim	DE	8	19	
+Ifo	NG	o2	33	
+Ifon	NG	132	22	
+Ifou	CI	3c	12	
+Ifrane	MA	da	32	
+Ifrane	MA	gu	23	
+Ifs	FR	12	22	
+Ifta	DE	2l	12	
+Ig	SI	2g3	19	
+Iga	JP	ju	33	
+Igabi	NG	t7	21	
+Igaci	BR	8l	26	
+Igalo	ME	1te	17	
+Igalo	ME	1te	17	=igalo herceg novi
+Igan	MY	cj	16	
+Igang	PH	1h	17	
+Iganga	UG	jr	32	
+Igangan	NG	sl	28	
+Igaporã	BR	1o	24	=igapora
+Igaraçu do Tietê	BR	u	26	=igaracu do tiete
+Igaracy	BR	42	19	
+Igarapava	BR	u	27	
+Igarapé	BR	f	29	=igarape
+Igarapé-Açu	BR	68	28	=igarape acu
+Igarapé do Meio	BR	44	24	=igarape do meio
+Igarapé Grande	BR	44	22	=igarape grande
+Igarapé Miri	BR	68	31	=igarape miri
+Igaratá	BR	u	22	=igarata
+Igaratinga	BR	f	22	
+Igarka	RU	9p	21	
+Igarra	NG	14n	25	
+Igatpuri	IN	w	28	
+Igbara-Odo	NG	wu	32	=igbara odo
+Igbessa	NG	o2	19	
+Igbeti	NG	sl	27	
+Igbo-Ora	NG	sl	34	=igbo ora
+Igbo-Ukwu	NG	y1	32	=igbo ukwu
+Igbon	PH	1h	15	
+Igbor	NG	y6	25	
+Igcocolo	PH	1h	15	
+Īgder-e Pā’īn	IR	cq	16	=igder e pain
+İğdir	TR	qd	13	=igdir
+İğdir	TR	c5	12	=igdir
+Igede-Ekiti	NG	wu	33	=igede ekiti
+Igel	DE	q	14	
+Igensdorf	DE	1	18	
+Igersheim	DE	8	19	
+Igești	RO	8z	12	=igesti
+Iggensbach	DE	1	15	
+Iggesund	SE	li	17	
+Iggingen	DE	8	15	
+Ighiel	RO	90	11	
+Ighișu Nou	RO	bt	12	=ighisu nou
+Ighiu	RO	90	21	
+Ighram	DZ	11r	24	
+Ighram	MA	lc	18	
+Ighram Laalam	MA	gu	22	
+Igis	CH	ha	20	
+Iglās	IN	13	24	=iglas
+Iglesia	AR	kr	13	
+Iglesias	IT	37	26	
+Iglino	RU	8m	24	
+Igloolik	CA	um	14	
+Igloolik	CA	um	14	=igloulik
+Igls	AT	5b	15	
+Igloolik	CA	um	14	=iglulik
+Igmaya-an	PH	1h	17	=igmaya an
+Ignace	CA	2g	12	
+Ignacio Allende	MX	3w	17	
+Ignacio Allende	MX	73	16	
+Ignacio Allende	MX	7	15	
+Ignacio Allende	MX	v	13	
+Ignacio Allende (Concepción)	MX	m	12	=ignacio allende concepcion
+Ignacio Bastida (Santa Catarina Tlayca)	MX	5m	12	=ignacio bastida santa catarina tlayca
+Ignacio de la Llave	MX	l	19	
+Ignacio Gutiérrez Gómez	MX	3w	12	=ignacio gutierrez
+Ignacio Gutiérrez Gómez	MX	3w	12	=ignacio gutierrez gomez
+Ignacio López Rayón	MX	v	13	=ignacio lopez rayon
+Ignacio Manuel Altamirano	MX	m	13	
+Ignacio Pérez	MX	4n	14	=ignacio perez
+Ignacio Ramírez	MX	73	15	=ignacio ramirez
+Ignacio Ramírez	MX	v	14	=ignacio ramirez
+Ignacio Zaragoza	MX	5k	20	
+Ignacio Zaragoza	MX	7m	18	
+Ignacio Zaragoza	MX	v	15	
+Ignacio Zaragoza	MX	1s	15	
+Ignacio Zaragoza	MX	l	15	
+Ignacio Zaragoza	MX	3w	15	
+Ignacio Zaragoza	MX	dc	15	
+Ignacio Zaragoza	MX	5k	13	
+Ignacio Zaragoza	MX	55	13	
+Ignacio Zaragoza	MX	11	12	
+Ignacio Zaragoza	MX	v	12	
+Ignacio Zaragoza	MX	v	12	
+Ignacio Zaragoza	MX	55	12	
+Ignacio Zaragoza	MX	v	12	
+Ignacio Zaragoza	MX	v	11	
+Ignacio Zaragoza	MX	73	11	
+Ignacio Zaragoza	MX	m	11	
+Ignacio Zaragoza 1ra. Sección	MX	3w	11	=ignacio zaragoza 1ra seccion
+Ignacio Zaragoza (El Morro)	MX	v	13	=ignacio zaragoza el morro
+Ignalina	LT	1gm	20	
+Ignatovka	RU	h5	16	
+Igney	FR	e	11	
+Ignit	PH	4p	17	
+Igny	FR	p	22	
+Igoiu	RO	8y	12	
+Igon	FR	a	11	
+Igoumenítsa	GR	fo	23	=igoumenitsa
+Igoville	FR	12	13	
+Igpit	PH	3u	19	
+Igra	RU	ke	27	
+Igrapiúna	BR	1o	23	=igrapiuna
+Igreja	CV	1uy	18	
+Igreja Nova	BR	8l	26	
+Igrejinha	BR	18	28	
+Igrim	RU	fg	22	
+Igriș	RO	7w	12	=igris
+Igstadt	DE	1z	15	
+Iguaba Grande	BR	7t	27	
+Iguaí	BR	1o	27	=iguai
+Igualada	ES	2q	28	
+Igualapa	MX	1l	17	
+Igualeja	ES	y	11	
+Iguape	BR	u	27	
+Iguaraci	BR	52	22	
+Iguaraçu	BR	1v	19	=iguaracu
+Iguatama	BR	f	20	
+Iguatemi	BR	aw	24	
+Iguatu	BR	4y	33	
+Iguatu	BR	1v	15	
+Igüeña	ES	3e	13	=iguena
+Igugunu	TZ	tn	26	
+Iguig	PH	43	17	
+Iguila	CI	3c	12	
+Igoumenítsa	GR	fo	23	=igumenitsa
+Igunga	TZ	zj	29	
+Igurubi	TZ	zj	22	
+Igurusi	TZ	qi	26	
+Igusa	JP	av	25	
+Iharan̈a	MG	1g1	26	=iharana
+Iheya	JP	hd	12	
+Ihiala	NG	y1	33	
+Ihľany	SK	ci	13	=ihlany
+Ihlienworth	DE	j	14	
+Ihnāsīyah	EG	14b	31	=ihnasiyah
+Ihnāsyā al Madīnah	EG	14b	31	=ihnasya al madinah
+Iho	NG	1aa	22	
+Ihosy	MG	1tj	33	
+Ihringen	DE	8	19	
+Ihringshausen	DE	1z	20	
+Ihrlerstein	DE	1	18	
+İhsangazi	TR	qd	17	=ihsangazi
+İhsaniye	TR	mw	22	=ihsaniye
+İhsaniye	TR	go	20	=ihsaniye
+İhsaniye	TR	9n	14	=ihsaniye
+Ihtiman	BG	kc	24	
+Ihuatzio	MX	1c	17	
+Ii	FI	h3	22	
+Iidabashi	JP	8r	16	
+Iijima	JP	pp	25	
+Iijima	JP	bf	22	
+Iisaku	EE	14y	14	
+Iisalmi	FI	mg	25	
+Iitomi	JP	ku	22	
+Iitti	FI	xk	20	
+Iiyama	JP	bf	26	
+Iizakamachi	JP	dh	20	
+Īj	IR	5l	20	=ij
+Ijaci	BR	f	20	
+Ījajī	ET	an	23	=ijaji
+Ijara	KE	1ih	23	
+Ijebu-Ife	NG	o2	19	=ijebu ife
+Ijebu-Jesa	NG	ql	31	=ijebu jesa
+Ijevan	AM	kd	29	
+Ijiegwu maa clan	NG	120	20	
+IJlst	NL	8a	17	
+IJmuiden	NL	5n	28	
+Ijoko	NG	o2	24	
+IJsselmuiden	NL	d2	23	
+IJsselstein	NL	c2	28	
+Ijuí	BR	18	32	=ijui
+Ijūin	JP	ec	26	=ijuin
+IJzendijke	NL	dv	14	
+Ikaalinen	FI	ia	20	
+Ikalamavony	MG	1gj	24	
+Cambridge Bay	CA	um	14	=ikaluktutiak
+Ikang	NG	120	23	
+Zangilan	AZ	27f	25	=ikari
+Ikaruga	JP	ff	28	
+Ikast	DK	8q	25	
+Ikatagoshi	JP	nt	21	
+Ikauna	IN	13	24	
+Ikeda	JP	bf	22	
+Ikeda	JP	59	20	
+Ikeda	JP	pp	16	
+Ikedachō	JP	ml	26	=ikedacho
+Ikegawa	JP	k5	19	
+Ikem	NG	u1	21	
+Ikeno	JP	gx	26	
+Ikey	RU	88	13	
+Ikgomotseng	ZA	aa	17	
+Iki	JP	oi	28	
+Iki Burul	RU	ua	17	
+İkiköprü	TR	mq	18	=ikikopru
+Ikinji Zobujug	AZ	1a4	14	
+Ikinu	KE	ub	15	
+İkizce	TR	tf	23	=ikizce
+İkizce	TR	gi	12	=ikizce
+Iklad	HU	6r	15	
+Iklehra	IN	1b	21	
+Ikom	NG	120	32	
+Ikon-Khalk	RU	k4	18	=ikon khalk
+Ikongo	MG	1a3	28	
+Ikoni	KM	g6	19	
+Ikovka	RU	l6	19	
+Ikryanoye	RU	i6	22	
+Iksha	RU	2v	17	=iksa
+Iksāl	IL	6b	24	=iksal
+Iksha	RU	2v	17	
+Iksha	RU	2v	17	=iksja
+Ikšķile	LV	1k1	25	=ikskile
+Iktābah	PS	2d	14	=iktaba
+Iktābah	PS	2d	14	=iktabah
+Ikungi	TZ	tn	25	
+Ikutora	JP	59	15	
+Ikwiriri	TZ	rm	29	
+Il	KE	u9	21	
+Le Bardo	TN	13y	31	=il bardo
+Il Romito	IT	29	12	
+Ilabaya	PE	161	22	
+Ilaiyankudi	IN	4	26	
+Ilām	NP	yx	25	=ilam
+Ilama	HN	fm	14	
+Ilampillai	IN	4	23	
+Yilan	TW	d4	34	=ilan
+Ilandža	RS	4e	15	=ilandza
+Ilangay	PH	4p	17	
+Ilanji	IN	4	22	
+Ilanskiy	RU	9p	24	
+Ilanz	CH	ha	15	
+Ilanz	CH	ha	15	=ilanz glion
+Ilare	NG	132	21	
+Ilaro	NG	o2	30	
+Ilaskhan-Yurt	RU	b1	18	=ilaskhan yurt
+Ilava	SK	a7	20	
+Ilave	PE	lp	26	
+Iława	PL	a8	28	=ilawa
+Ilaya	PH	3v	17	
+Ilaya	PH	6i	16	
+Ilba	RO	8i	13	
+Ilberstedt	DE	2b	12	
+Ilbesheim	DE	q	12	
+Ilbono	IT	37	14	
+Ilchester	US	24	26	
+Ilchester	GB	0	15	
+Ilderton	CA	2g	15	
+Bainbridge Island	US	1y	26	=ile de bainbridge
+Hilton Head Island	US	3i	29	=ile de hilton head
+Île-de-Lamèque	CA	5v	19	=ile de lameque
+Murano	IT	o	18	=ile de murano
+Ile des Chênes	CA	fi	13	=ile des chenes
+Thursday Island	AU	4c	16	=ile thursday
+Ileana	RO	aq	18	
+Ileanda	RO	bl	16	
+Ilek	RU	f2	22	
+Ilembo	TZ	qi	16	
+Ilembula	TZ	1bc	25	
+Iles	CO	cv	15	
+Ileza	RU	de	13	
+Ilfeld	DE	2l	16	
+Ilfracombe	GB	0	22	
+Ilgaz	TR	yc	24	
+Ilgın	TR	l5	28	=ilgin
+Ilha Comprida	BR	u	23	
+Ilha das Flores	BR	b6	21	
+Ilha de Itamaracá	BR	52	26	=ilha de itamaraca
+Ilha Grande	BR	48	22	
+Ilha Solteira	BR	u	27	
+Thursday Island	AU	4c	16	=ilha thursday
+Ilhabela	BR	u	29	
+Ílhavo	PT	c9	26	=ilhavo
+Ilhota	BR	2n	25	
+Ili‘ili	AS	16g	16	=ili ili
+Ilia	RO	bx	19	
+Iliatenco	MX	1l	15	
+İliç	TR	17g	20	=ilic
+Ilıca	TR	ox	23	=ilica
+Il’ich	RU	3q	14	=ilich
+Ilichanka	UA	2p	12	
+Il’ichevo	RU	9p	15	=ilichevo
+Il’ichëvo	RU	7o	13	=ilichevo
+Ilići	BA	5p	17	=ilici
+Ilicínea	BR	f	23	=ilicinea
+Ilıdağ	TR	a9	13	=ilidag
+Ilidža	BA	5p	31	=ilidja
+Ilidža	BA	5p	31	=ilidza
+Ilieni	RO	es	15	
+Ilihan	PH	1w	17	
+Ilihan	PH	23	17	
+Ilijaš	BA	5p	19	=ilijas
+Ilinden	MK	1nr	28	
+Ilinge	ZA	6t	23	
+Il’inka	RU	i6	20	=ilinka
+Il’inka	RU	dg	18	=ilinka
+Il’inskiy	RU	2v	21	=ilinskiy
+Il’inskiy Pogost	RU	2v	18	=ilinskiy pogost
+Il’insko-Podomskoye	RU	de	16	=ilinsko podomskoye
+Il’inskoye	RU	2v	18	=ilinskoye
+Il’inskoye	RU	d6	13	=ilinskoye
+Il’inskoye-Khovanskoye	RU	gy	17	=ilinskoye khovanskoye
+Ilioilio	PH	2y	15	
+Iliokentima	GR	c4	13	
+Ílion	GR	6j	32	=ilion
+Ilion	US	c	21	
+Ilioúpoli	GR	6j	32	=ilioupoli
+Ilir	RU	88	12	
+Ilirska Bistrica	SI	2g4	22	
+Ilișești	RO	5o	16	=ilisesti
+Ilitha	ZA	6t	22	
+Iĺja	BY	9x	14	=ilja
+Il’ka	RU	dg	15	=ilka
+Ilkal	IN	26	31	
+Olkusz	PL	28	29	=ilkenau
+Ilkeston	GB	0	29	
+Īlkhchī	IR	5c	24	=ilkhchi
+Ilkley	GB	0	24	
+Ille-sur-Têt	FR	h	19	=illa
+Illa de Arousa	ES	4b	19	
+Illange	FR	e	15	
+Illapel	CL	v9	27	
+‘Illār	PS	2d	20	=illar
+Illas	ES	d7	11	
+Illasi	IT	o	16	
+Illasit	KE	u9	18	
+Illats	FR	a	12	
+Ille-sur-Têt	FR	h	19	=ille sur tet
+Illéla	NE	xv	28	=illela
+Illela	NG	13o	26	
+Illerrieden	DE	8	17	
+Illertissen	DE	1	24	
+Illescas	ES	36	26	
+Illescas	MX	4u	14	
+Illfurth	FR	e	14	
+Illies	FR	b	12	
+Illingen	DE	dj	25	
+Illingen	DE	8	20	
+Illinivka	UA	4q	12	
+Illinka	UA	2p	12	
+Illinka	UA	30	12	
+Illintsi	UA	az	24	
+Illizi	DZ	2cs	27	
+Illkirch-Graffenstaden	FR	e	27	=illkirch graffenstaden
+Illmensee	DE	8	14	
+Illmitz	AT	9m	15	
+Illnau	CH	6p	16	
+Illora	ES	y	22	
+Illschwang	DE	1	15	
+Illueca	ES	82	17	
+Illushi	NG	14n	21	
+Illzach	FR	e	24	
+Ilmajoki	FI	n6	23	
+Ilmenau	DE	2l	28	
+Ilminster	GB	0	19	
+Ilmmünster	DE	1	15	=ilmmunster
+Ilnytsia	UA	2s	22	
+Ilo	PE	1jj	30	
+Ilog	PH	1h	20	
+Ilogbo	NG	o2	18	
+Ilok	HR	kf	18	
+Ilola	FI	6v	19	
+Ilomantsi	FI	qk	18	
+Ilongero	TZ	tn	25	
+Iloni	YT	1i5	16	
+Ilopango	SV	tk	28	
+Ilópolis	BR	18	18	=ilopolis
+Ilovays’k	UA	4q	24	=ilovaysk
+Ilovica	MK	1mg	14	
+Iloviţa	RO	ax	14	=ilovita
+Ilovka	RU	gt	17	
+Ilovlya	RU	em	23	=ilovlja
+Ilovlya	RU	em	23	
+Iłowa	PL	b5	17	=ilowa
+Ilovlya	RU	em	23	=ilowlja
+Iłowo -Osada	PL	a8	16	=ilowo osada
+Ilpendam	NL	5n	14	
+Ilpoinen	FI	f3	16	
+Ilsede	DE	j	23	
+Ilsenburg	DE	2b	20	
+Ilsfeld	DE	8	21	
+Ilshofen	DE	8	20	
+Il’skiy	RU	3q	26	=ilskiy
+Iluka	AU	8d	19	
+Iluka	AU	2j	14	
+Ilūkste	LV	28g	18	=ilukste
+Ilula	TZ	1ac	27	
+Ilulissat	GL	1rv	22	
+Iluppūr	IN	4	24	=iluppur
+‘Ilūṭ	IL	6b	21	=ilut
+Ilva Mare	RO	ap	17	
+Ilva Mică	RO	ap	18	=ilva mica
+Ilvesheim	DE	8	21	
+İlyaslı	TR	119	14	=ilyasli
+Ilychyovo	UA	30	14	
+Ilyinogorsk	RU	84	20	
+Ilz	AT	5r	12	
+Iłża	PL	3t	19	=ilza
+Im. Telmana Posyolok	RU	2v	17	=im telmana posyolok
+Imabetsu	JP	gq	15	
+Imaculada	BR	42	23	
+Imagane	JP	59	19	
+Imai	JP	ik	12	
+Imaichi	JP	kt	31	
+Imām Şāḩib	AF	1ee	23	=imam sahib
+İmamoğlu	TR	c8	29	=imamoglu
+Imanshahr	IR	5u	24	
+Imara Daima Estate	KE	1va	30	
+Imarichō-kō	JP	pw	30	=imaricho ko
+Imaruí	BR	2n	23	=imarui
+Imatra	FI	py	26	
+Imbang	PH	1h	14	
+Imbatug	PH	3u	15	
+Imbaú	BR	1v	24	=imbau
+Imbé	BR	18	27	=imbe
+Imbé de Minas	BR	f	20	=imbe
+Imbé de Minas	BR	f	20	=imbe de minas
+Imbersago	IT	2	15	
+Imbert	DO	z9	21	
+Imbery	PR	1mb	16	
+Imbituba	BR	2n	30	
+Imbituva	BR	1v	28	
+Imbuia	BR	2n	20	
+Imeko	NG	o2	22	
+Imeľ	SK	7s	14	=imel
+Imelda	PH	3u	19	
+Imelda	PH	22	17	
+Imeni Babushkina	RU	h6	18	
+Imeni Karla Libknekhta	RU	i9	21	
+Imeni M. I. Kalinina	RU	84	14	=imeni m i kalinina
+Imeni Morozova	RU	7o	22	
+Imeni Poliny Osipenko	RU	gz	15	
+Imeni Stepana Razina	RU	84	15	
+Imeni Sverdlova	RU	7o	22	
+Imeni Tsyurupy	RU	2v	18	
+Imeni Vladimira Il’icha Lenina	RU	h5	16	=imeni vladimira ilicha lenina
+Imeni Vorovskogo	RU	2v	19	
+Imeni Vorovskogo	RU	dn	15	
+Imeni Zhelyabova	RU	h6	12	
+Imer	IT	4v	12	
+Imerimandroso	MG	16m	24	
+Imerintsiatosika	MG	1nt	32	
+Imġarr	MT	22f	21	=imgarr
+Imi-n-Tanout	MA	fj	26	=imi n tanout
+Imielin	PL	2w	21	
+Imigrante	BR	18	16	
+Imishli	AZ	21i	32	
+Imizu	JP	op	34	
+Imlay City	US	1k	17	
+Imlili	MA	20a	15	
+‘Immanu‘el	PS	2d	17	=immanu el
+Immātīn	PS	2d	15	=immatin
+Immelborn	DE	2l	14	
+Immendingen	DE	8	20	
+Immenhausen	DE	1z	21	
+Immenreuth	DE	1	14	
+Immenstaad am Bodensee	DE	8	20	
+Immenstadt im Allgäu	DE	1	24	=immenstadt im allgau
+Immingham	GB	0	22	
+Immokalee	US	k	26	
+Imola	IT	1e	31	
+Imota	NG	p2	19	
+Imotski	HR	ck	19	
+Imouzzer des Marmoucha	MA	da	18	
+Imouzzer Kandar	MA	da	26	
+Impalutao	PH	3u	15	
+Impasugong	PH	3u	30	
+Impe	BE	d	13	
+Imper	RO	al	16	
+Imperia	IT	77	30	
+Imperial	PE	jl	28	
+Imperial	US	6	25	
+Imperial	US	27	18	
+Imperial	US	5	15	
+Imperial	US	7r	15	
+Imperial Beach	US	6	27	
+Impfondo	CG	1ek	34	
+Imphy	FR	1j	17	
+Impruneta	IT	29	18	
+İmrahor	TR	9n	23	=imrahor
+İmrahor	TR	7h	13	=imrahor
+İmranlı	TR	rp	21	=imranli
+Imrīsh	PS	2d	13	=imrish
+Imsbach	DE	q	11	
+Imsida	MT	2dz	28	
+Imsil	KR	x3	27	
+Imst	AT	5b	22	
+Imstychovo	UA	2s	16	
+Imtarfa	MT	2fk	20	
+Imués	CO	cv	15	=imues
+Imuris	MX	6d	20	
+Imzouren	MA	i4	29	
+In Buri	TH	1wz	22	
+In Ga Lone	MM	38	17	
+In Guezzam	DZ	2ct	20	
+In Gyin Thay Taw	MM	re	12	
+In Salah	DZ	2cu	28	
+In Zghmir	DZ	o8	18	
+Ina	JP	bf	32	
+Ina	US	n	15	
+Inabaan Sur	PH	2y	16	
+Inabanga	PH	23	30	
+Inabe	JP	ju	30	
+Inácio Martins	BR	1v	22	=inacio martins
+Inaciolândia	BR	3j	20	=inaciolandia
+Inada	JP	e9	30	
+Inagauan	PH	3z	13	
+Inagbéhio	CI	32	14	=inagbehio
+Inagi	JP	8r	34	
+Inahiri	CI	33	19	
+Inajá	BR	52	27	=inaja
+Inajá	BR	1v	15	=inaja
+‘Inak	SA	9q	25	=inak
+Inakadate	JP	gq	21	
+Inam Maniyachi	IN	4	25	
+Inami	JP	ff	27	
+Inami	JP	kg	21	
+Inanam	MY	jd	17	
+Inanda	ZA	6z	22	
+Inangatan	PH	3m	17	
+İnanöz	TR	ca	11	=inanoz
+Inapatan	PH	22	16	
+Inarajan Village	GU	2cw	20	
+Inárcs	HU	6r	18	=inarcs
+Inari	FI	nw	20	
+Inaruwa	NP	yx	31	
+Inarzo	IT	2	11	
+Inashiki	JP	e9	30	
+Inatori	JP	g5	23	
+Inawashiro	JP	dh	24	
+Inawayan	PH	4p	19	
+Inayagan	PH	23	20	
+Inayauan	PH	1h	22	
+Inba	JP	bo	24	
+Inbawhkon	MM	ix	23	
+Inbié	CI	3c	12	=inbie
+Inca	ES	af	27	
+Ince-in-Makerfield	GB	0	23	=ince in makerfield
+İncehıdır	TR	ca	13	=incehidir
+İncek	TR	kv	19	=incek
+Incekum	TR	7h	17	
+İncesu	TR	st	13	=incesu
+İncesu	TR	jx	12	=incesu
+İncesu	TR	gi	11	=incesu
+Inchenhofen	DE	1	15	
+Incheville	FR	12	13	
+Inchinnan	GB	16	14	
+Inchture	GB	16	12	
+İncirliova	TR	a9	26	=incirliova
+Incisa in Val d'Arno	IT	29	18	=incisa in val darno
+Incisa Scapaccino	IT	15	14	
+Incline Village	US	cw	21	
+Inconfidentes	BR	f	20	
+Incourt	BE	g	18	
+Inčukalns	LV	26b	18	=incukalns
+Inda Chhoi	IN	5t	20	
+Indabaguna	ET	qw	26	
+Indaiabira	BR	f	20	
+Indaial	BR	2n	31	
+Indang	PH	1w	31	
+Indaparapeo	MX	1c	21	
+Indāpur	IN	w	27	=indapur
+Indāpur	IN	w	26	=indapur
+Indargarh	IN	1b	26	
+Indargarh	IN	2m	21	
+Indaw	MM	jo	22	
+Inden	DE	1a	21	
+Indented Head	AU	4w	11	
+Independence	US	3g	27	
+Independence	US	47	22	
+Independence	US	4o	22	
+Independence	US	34	21	
+Independence	US	r	20	
+Independence	US	2a	17	
+Independence	US	35	14	
+Independence	US	1q	12	
+Independence and Mango Creek	BZ	w8	19	
+Independência	BR	4y	26	=independencia
+Independencia	MX	5m	20	
+Independência	BR	18	20	=independencia
+Independencia	PE	jl	18	
+Independencia	MX	v	14	
+Independencia	PY	17m	13	
+Independencia	MX	7m	11	
+Independent Hill	US	2f	21	
+Independenţa	RO	9w	19	=independenta
+Independenţa	RO	aq	18	=independenta
+Independenţa	RO	a1	17	=independenta
+Inderbor	KZ	v2	23	
+Indergarh	IN	13	25	
+Inderka	RU	fw	18	
+Indi	IN	26	28	
+India Hook	US	3i	17	
+Indialantic	US	k	16	
+Indian Creek	BZ	vy	11	
+Indian Harbour Beach	US	k	21	
+Indian Head	US	24	17	
+Indian Head	CA	cy	13	
+Indian Head Park	US	n	17	
+Indian Heights	US	2e	16	
+Indian Hills	US	cw	19	
+Indian Hills	US	3g	16	
+Indian Hills	US	9	16	
+Indian Hills	US	4g	12	
+Indian Hills Cherokee Section	US	3g	11	
+Indian Mountain Lake	US	5	18	
+Indian River	US	1k	14	
+Indian River Estates	US	k	20	
+Indian River Shores	US	k	18	
+Indian Rocks Beach	US	k	18	
+Indian Shores	US	k	13	
+Indian Springs	US	25	15	
+Indian Springs	US	25	15	
+Indian Springs Village	US	2r	15	
+Indian Trail	US	1i	28	
+Indian Wells	US	6	19	
+Indiana	US	5	25	
+Indiana	BR	u	19	
+Indianola	US	34	25	
+Indianola	US	4k	23	
+Indianola	US	1y	17	
+Indianópolis	BR	f	20	=indianopolis
+Indianópolis	BR	1v	18	=indianopolis
+Indiantown	US	k	20	
+Indiantown	CA	5v	16	
+Indiaporã	BR	u	18	=indiapora
+Indiara	BR	3j	25	
+Indiaroba	BR	b6	25	
+Indiavaí	BR	6l	15	=indiavai
+Inđija	RS	4e	26	=indija
+Indio	US	6	32	
+Indios	PR	1tc	14	
+Indipur	IN	41	18	
+Indpur	IN	bw	18	
+Indralaya	ID	194	30	
+Indre	FR	t	17	
+Indre Arna	NO	el	20	
+Indri	IN	5t	25	
+Indulang	PH	3u	17	
+Induno Olona	IT	2	22	
+Indura	BY	js	13	
+Indurkani	BD	q4	12	
+Industry	US	5	14	
+Industry	US	5	14	
+Indwe	ZA	6t	22	
+Ineangan	PH	43	17	
+İnebolu	TR	qd	23	=inebolu
+Inékar	ML	1ur	21	=inekar
+Ineu	RO	8e	23	
+Ineu	RO	6q	19	
+Ineu	RO	al	14	
+Inez	US	9	15	
+Infanta	PH	1w	19	
+Infanta	PH	2y	16	
+Infantes	ES	36	19	
+Infiernillo (Morelos de Infiernillo)	MX	1c	15	=infiernillo morelos de infiernillo
+Infiesto	ES	d7	14	
+Ingá	BR	42	25	=inga
+Ingå	FI	6v	19	=inga
+Ingabu	MM	sv	25	
+Ingaí	BR	f	16	=ingai
+Ingalls	US	2e	15	
+Ingalls Park	US	n	17	
+Ingabu	MM	sv	25	=ingapu
+Ingared	SE	6w	14	
+Ingatestone	GB	0	19	
+Ingaung	MM	ix	15	
+Ingazeira	BR	52	19	
+Ingelfingen	DE	8	19	
+Ingelheim am Rhein	DE	q	26	
+Ingelmunster	BE	d	22	
+Ingelstad	SE	pt	14	
+Ingen	NL	50	11	
+Ingenbohl	CH	lz	21	
+Ingeniero Giagnoni	AR	hq	12	
+Ingeniero Guillermo N. Juárez	AR	q8	23	=ingeniero guillermo n juarez
+Ingeniero Jacobacci	AR	he	21	
+Ingeniero Luiggi	AR	hz	18	
+Ingeniero Luis A. Huergo	AR	he	20	=ingeniero luis a huergo
+Ingeniero Pablo Nogués	AR	58	28	=ingeniero pablo nogues
+Ingenio	ES	8f	27	
+Ingenio	PR	199	19	
+Coronel Marcelino Maridueña	EC	nu	20	=ingenio san carlos
+Ingersheim	FR	e	18	
+Ingersleben	DE	2l	11	
+Ingersoll	CA	2g	24	
+Ingham	AU	4c	18	
+Ingiri	GE	uq	18	
+Ingleby Greenhow	GB	0	24	
+Ingleside	US	9	22	
+Ingleton	GB	0	14	
+Ingleton	GB	0	13	
+Inglewood	NZ	tt	18	
+Inglewood-Finn Hill	US	1y	26	=inglewood finn hill
+Inglis	US	k	12	
+Ingoldingen	DE	8	16	
+Ingoldmells	GB	0	18	
+Ingonish	CA	81	16	
+Ingooigem	BE	d	15	
+Ingoré	GW	19v	22	=ingore
+Ingram	US	5	17	
+Ingram	US	9	14	
+Ingrandes	FR	t	13	
+Ingrave	GB	0	14	
+Ingré	FR	1d	21	=ingre
+Inguiniel	FR	s	14	
+Ingwavuma	ZA	6z	13	
+Ingwiller	FR	e	18	=ingweiler
+Ingwiller	FR	e	18	
+Ingyi	MM	jo	13	
+Inhacorá	BR	18	14	=inhacora
+Inhambupe	BR	1o	29	
+Inhaminga	MZ	191	23	
+Inhangapi	BR	68	23	
+Inhapi	BR	8l	25	
+Inhapim	BR	f	26	
+Inharrime	MZ	12k	22	
+Inhassoro	MZ	12k	23	
+Inhaúma	BR	f	20	=inhauma
+İnhisar	TR	11u	17	=inhisar
+Inhulka	UA	63	14	=inhoulka
+Inhulets	UA	7z	31	
+Inhulka	UA	63	14	
+Inhuma	BR	48	24	
+Inhumas	BR	3j	30	
+Inicbulan	PH	1w	16	
+Iniesta	ES	36	18	
+Inimutaba	BR	f	21	
+Inírida	CO	2bv	24	=inirida
+Inishcrone	IE	gw	12	
+Initao	PH	3u	22	
+Injambakkam	IN	4	26	
+Injibara	ET	dl	29	
+Inkberrow	GB	0	13	
+Inkerman	UA	xq	22	
+Inkerman	US	5	14	
+Inkhil	SY	r4	27	
+Inkster	US	1k	26	
+İnli	TR	go	13	=inli
+İnlice	TR	j2	14	=inlice
+Inman	US	3i	15	
+Inman	US	4o	12	
+Inman Mills	US	3i	11	
+Inn Taing	MM	38	22	
+Innbygda	NO	jh	16	
+Innenheim	FR	e	11	
+Notranje Gorice	SI	1v2	14	=innergoritz
+Innerleithen	GB	16	16	
+Innernzell	DE	1	14	
+Innes Park	AU	4c	15	
+San Candido	IT	4v	15	=innichen
+Inning am Ammersee	DE	1	18	
+Inning am Holz	DE	1	13	
+Innisfail	CA	7b	21	
+Innisfail	AU	4c	12	
+Innisfail Estate	AU	4c	12	
+Innisfil	CA	2g	29	
+Inniswold	US	35	20	
+Innoshima	JP	km	27	
+Ino	JP	k5	26	
+Inobulan	PH	3u	15	
+Inocência	BR	aw	21	=inocencia
+Inokura	JP	cb	24	
+Inola	US	3k	14	
+İnönü	TR	1ak	19	=inonu
+Inopacan	PH	3m	26	
+Inotești	RO	5d	15	=inotesti
+Inowrocław	PL	8o	32	=inowroclaw
+Inozemtsevo	RU	7i	27	
+Inriville	AR	5g	17	
+Ins	CH	5z	16	
+Ins	CH	5z	16	=ins be
+Inza	RU	h5	25	=insa
+Insaca	MZ	1bb	20	
+Insar	RU	ja	21	
+Insch	GB	16	15	
+Inzhavino	RU	jz	22	=inschawino
+Szigetújfalu	HU	6r	15	=inselneudorf
+Insēno	ET	wq	27	=inseno
+Insheim	DE	q	15	
+Insingen	DE	1	12	
+Insiza	ZW	1ey	16	
+Insjön	SE	ic	15	=insjon
+Insjön	SE	iq	15	=insjon
+Ińsko	PL	99	14	=insko
+Inskoy	RU	bz	23	=inskoi
+Inskoy	RU	bz	23	=inskoj
+Inskoy	RU	bz	23	
+Insrom	ID	18r	17	
+Chernyakhovsk	RU	jj	30	=insterburg
+Institut	AZ	1kj	14	
+Însurăţei	RO	df	22	=insuratei
+Inta	RU	fs	28	
+Intampilan	PH	1h	15	
+Intendente Alvear	AR	hz	22	
+Intercourse	US	5	12	
+Interlachen	US	k	12	
+Interlaken	US	6	21	
+International Falls	US	2a	21	
+Intibucá	HN	17p	24	=intibuca
+Intich’o	ET	qw	26	=inticho
+Intipucá	SV	17z	17	=intipuca
+Întorsura	RO	6x	15	=intorsura
+Întorsura Buzăului	RO	es	23	=intorsura buzaului
+Introbio	IT	2	14	
+Inúbia Paulista	BR	u	17	=inubia paulista
+Inukjuak	CA	1p	14	
+Inuvik	CA	1bh	17	
+Inuyama	JP	dw	33	
+Inver Grove Heights	US	2a	28	
+Inverbervie	GB	16	15	
+Inverell	AU	2j	23	
+Invergordon	GB	16	18	
+Invergowrie	GB	16	14	
+Inverigo	IT	2	21	
+Inverkeithing	GB	16	19	
+Inverkip	GB	16	16	
+Inverleigh	AU	4w	13	
+Inverloch	AU	4w	19	
+Invermere	CA	4d	17	
+Inverness	US	n	21	
+Inverness	US	k	21	
+Inverness	US	2r	13	
+Inverness	US	4g	13	
+Inverness	US	6	12	
+Inverness	CA	81	12	
+Inverness Highlands North	US	k	15	
+Inverness Highlands South	US	k	20	
+Inverno e Monteleone	IT	2	11	
+Inveruno	IT	2	21	
+Inverurie	GB	16	24	
+Invorio	IT	15	17	
+Inwałd	PL	28	17	=inwald
+Inwil	CH	db	15	
+Inwood	US	c	22	
+Inwood	US	k	20	
+Inwood	US	60	16	
+Inya	RU	7g	15	
+Inya	RU	ot	14	
+Inyati	ZW	1b4	21	
+Inyokern	US	6	11	
+Inyonga	TZ	1o1	23	
+Inza	RU	h5	25	
+Inzá	CO	if	17	=inza
+Inzago	IT	2	21	
+Inzari	PK	cc	22	
+Inzhavino	RU	jz	22	=inzavino
+Inzell	DE	1	18	
+Inzer	RU	8m	18	
+Inzersdorf im Kremstal	AT	4l	12	
+Inzhavino	RU	jz	22	
+Inzigkofen	DE	8	16	
+Inzing	AT	5b	17	
+Inzlingen	DE	8	16	
+Iogach	RU	ot	12	
+Iojib	RO	9t	11	
+Iola	US	4o	20	
+Iola	US	1q	12	
+Iomerê	BR	2n	16	=iomere
+Ion Corvin	RO	a1	16	
+Ion Creangă	RO	75	16	=ion creanga
+Ion Roată	RO	b4	18	=ion roata
+Iona	US	k	24	
+Iona	US	9j	14	
+Ionășeni	RO	7l	12	=ionaseni
+Ione	US	6	20	
+Ioneşti	RO	8y	19	=ionesti
+Ioneşti	RO	aj	16	=ionesti
+Ionești	RO	5s	14	=ionesti
+Ionia	US	1k	24	
+Íos	GR	i3	14	=ios
+Iota	US	35	13	
+Yubileyny	RU	2v	28	=ioubileiny
+Yuzhno-Kurilsk	RU	ht	21	=ioujno kourilsk
+Yuzhno-Sukhokumsk	RU	6c	22	=ioujno soukhokoumsk
+Iowa	US	35	17	
+Iowa City	US	34	33	
+Iowa Colony	US	9	12	
+Iowa Falls	US	34	19	
+Iowa Park	US	9	20	
+Ip	RO	bl	18	
+Ipaba	BR	f	25	
+Ipala	GT	107	20	
+Ipalapa	MX	11	14	
+Ipameri	BR	3j	27	
+Ipanema	BR	7t	28	
+Ipanema	BR	f	25	
+Ipanguaçu	BR	5a	24	=ipanguacu
+Ipaporanga	BR	4y	23	
+Ipatele	RO	5q	16	
+Ipatovo	RU	7i	27	
+Ipatovo	RU	7i	27	=ipatowo
+Ipaumirim	BR	4y	23	
+Ipaussu	BR	u	24	
+Ipê	BR	18	19	=ipe
+Ipecaetá	BR	1o	24	=ipecaeta
+Iperó	BR	u	28	=ipero
+Iperu	NG	o2	24	
+Ipeúna	BR	u	20	=ipeuna
+Iphofen	DE	1	18	
+Ipiaçu	BR	f	17	=ipiacu
+Ipiales	CO	cv	33	
+Ipiaú	BR	1o	29	=ipiau
+Ipiguá	BR	u	20	=ipigua
+Ipil	PH	6i	26	
+Ipil	PH	3m	17	
+Ipil	PH	6m	17	
+Ipil	PH	3z	15	
+Ipilan	PH	3z	19	
+Ipinda	TZ	qi	25	
+Ipirá	BR	1o	31	=ipira
+Ipira	BR	2n	18	
+Ipiranga	BR	1v	24	
+Ipiranga de Goiás	BR	3j	16	=ipiranga de goias
+Ipiranga do Norte	BR	6l	21	
+Ipiranga do Piauí	BR	48	22	=ipiranga do piaui
+Ipiranga do Sul	BR	18	14	
+Ipixuna	BR	bc	27	
+Ipixuna do Pará	BR	68	31	=ipixuna do para
+Ipnari	GE	fy	19	
+Menglembu	MY	bg	16	=ipoh
+Iporá	BR	3j	28	=ipora
+Iporã	BR	1v	24	=ipora
+Iporanga	BR	u	18	
+Ipoteşti	RO	5o	19	=ipotesti
+Ipotești	RO	6a	14	=ipotesti
+Ipoti	NG	wu	32	
+Ipouagui	CI	33	22	
+Ippesheim	DE	1	12	
+Ipplepen	GB	0	15	
+Ippy	CF	1pi	27	
+İpsala	TR	10c	22	=ipsala
+Ipsheim	DE	1	15	
+Ipswich	US	1g	18	
+Ipswich	AU	4c	16	
+Ipu	BR	4y	29	
+Ipuã	BR	u	24	=ipua
+Ipuaçu	BR	2n	21	=ipuacu
+Ipubi	BR	52	27	
+Ipueira	BR	5a	14	
+Ipueiras	BR	4y	28	
+Ipueiras	BR	48	25	
+Ipueiras	BR	6y	13	
+Ipuiúna	BR	f	22	=ipuiuna
+Ipumirim	BR	2n	21	
+Ipupiara	BR	1o	22	
+Iqaluit	CA	um	25	
+Iquinuapa	MX	3w	16	
+Íquira	CO	i8	23	=iquira
+Daliyat al Karmel	IL	g1	26	=ir ha karmel
+Daliyat al Karmel	IL	g1	26	=ir hakarmel
+Victoria	MT	4w	24	=ir rabat
+Ira	CI	31	19	
+Ira	US	c	15	
+Iraan	US	9	12	
+Irabin de Baixo	TL	273	15	
+Iracema	BR	4y	24	
+Iracema	BR	up	22	
+Iracema do Oeste	BR	1v	15	
+Iracemápolis	BR	u	26	=iracemapolis
+Iraceminha	BR	2n	18	
+Iracoubo	GF	t5	13	
+Iradan	KG	pk	27	
+Iraga	PH	43	18	
+Irahuan	PH	3z	18	
+Iraí	BR	18	21	=irai
+Iraí de Minas	BR	f	20	=irai de minas
+Īraj	IR	sj	13	=iraj
+Irajuba	BR	1o	20	
+Irákleia	GR	3o	17	=irakleia
+Irákleio	GR	6j	30	=irakleio
+Iráklion	GR	3o	12	=irakleio
+Irákleia	GR	3o	17	=iraklia
+Iráklion	GR	3o	12	=iraklion
+Iralaya	HN	17l	13	
+Iramaia	BR	1o	21	
+Iramallūr	IN	14	28	=iramallur
+Irámuco	MX	19	20	=iramuco
+Īrānābād	IR	h8	14	=iranabad
+Iranduba	BR	bc	30	
+Irani	BR	2n	22	
+Irapeo	MX	1c	14	
+Irapuã	BR	u	20	=irapua
+Irapuru	BR	u	20	
+Iraquara	BR	1o	26	
+Irará	BR	1o	27	=irara
+Iraray	PH	3z	16	
+Irasan	PH	6i	15	
+Irassuénou	CI	2x	11	=irassuenou
+Iratéké	CI	33	17	=irateke
+Irati	BR	1v	30	
+Irati	BR	2n	14	
+Iratoşu	RO	8e	16	=iratosu
+Iratzio	MX	1c	11	
+Irauçuba	BR	4y	26	=iraucuba
+Iraya	PH	22	16	
+Irbā	IN	3r	19	=irba
+Irbeyskoye	RU	9p	18	
+‘Irbīn	SY	ok	29	=irbin
+Irbit	RU	6h	29	
+Irshava	UA	2s	23	=irchava
+Irchenrieth	DE	1	12	
+Irchester	GB	0	18	
+Irchonwelz	BE	g	12	
+Irchwitz	DE	2l	15	
+Irecê	BR	1o	32	=irece
+Iregszemcse	HU	k0	16	
+Irești	RO	8z	11	=iresti
+Iretama	BR	1v	22	
+Irgakly	RU	7i	18	
+Yirga ‘Alem	ET	1g2	32	=irgalem
+Irganay	RU	6c	15	
+Irgoli	IT	37	15	
+Irho La	CI	hi	16	
+Irianikro	CI	2i	12	
+Iriba	TD	1xu	29	
+Iribafla	CI	1u	15	
+Iriéfla	CI	1u	18	=iriefla
+Irig	RS	4e	19	
+Irigny	FR	3	21	
+Irikkūr	IN	14	24	=irikkur
+Irimbiliyam	IN	14	27	
+Irimbo	MX	1c	17	
+Irindékoro	CI	2c	14	=irindekoro
+Irineópolis	BR	2n	22	=irineopolis
+Iringal	IN	14	27	
+Iringappuram	IN	14	23	
+Irinjālakuda	IN	14	27	=irinjalakuda
+Irino	JP	k5	22	
+Iriona	HN	ns	26	
+Irirum	PH	3z	18	
+Irishtown-Summerside	CA	c6	12	=irishtown summerside
+Irituia	BR	68	28	
+Irivēri	IN	14	25	=iriveri
+Irkliiv	UA	9i	14	
+Irkliyevskaya	RU	3q	16	
+Irlam	GB	0	25	
+Irlbach	DE	1	12	
+Irmaksırtı	TR	jx	11	=irmaksirti
+Irmino	UA	6k	22	
+Irmo	US	3i	23	
+Irmstett	FR	e	11	
+Irobo	CI	31	20	
+Irodouër	FR	s	13	=irodouer
+Irogogoua	CI	1u	15	
+Irolo	MX	1s	14	
+Iron Mountain	US	1k	22	
+Iron River	US	1k	16	
+Ironbridge	GB	0	13	
+Irondale	US	2r	23	
+Irondale	US	25	21	
+Irondequoit	US	c	30	
+Irongmara	IN	3x	21	
+Ironton	US	r	23	
+Ironton	US	27	14	
+Ironwood	US	1k	19	
+Iroopara	IN	14	26	
+Iroquois Falls	CA	2g	18	
+Iroquois Point	US	4x	18	
+Irosin	PH	22	25	
+Irpa Irpa	BO	ov	16	
+Irpin	UA	83	31	
+Irrel	DE	q	12	
+Irricana	CA	7b	12	
+Irrigon	US	47	14	
+Irrsdorf	AT	8c	11	
+Irsch	DE	q	15	
+Irsch	DE	q	13	
+Irshava	UA	2s	23	=irschawa
+Irschenberg	DE	1	16	
+Irsee	DE	1	12	
+Irsha	RU	9p	13	
+Irshansk	UA	do	20	
+Irshava	UA	2s	23	
+Irsina	IT	8u	19	
+Irsta	SE	q0	16	
+Irsta	SE	jq	15	
+Irthlingborough	GB	0	21	
+Irtyshsk	KZ	xl	22	
+Irtyshskiy	RU	ib	18	
+Irtyshskiy	RU	hr	17	
+Irugūr	IN	4	27	=irugur
+Irun	ES	94	31	
+Irupi	BR	au	24	
+Irura	ES	94	12	
+Iruya	AR	dd	15	
+Irvillac	FR	s	11	
+Irvine	GB	16	29	
+Irvine	US	3g	16	
+Irvinestown	GB	7v	14	
+Irvington	US	x	31	
+Irvington	US	c	20	
+Irvington	US	3g	12	
+Irwin	US	5	17	
+Irwin	US	3i	13	
+Irwindale	US	6	13	
+Irsha	RU	9p	13	=irxa
+Irxleben	DE	2b	15	
+Iryango	UG	cn	25	
+Irymple	AU	4w	21	
+Irzniq	XK	u4	15	
+Is	RU	6h	18	
+Is-sur-Tille	FR	1j	18	=is sur tille
+Isa	JP	ec	27	
+Iza	UA	2s	19	=isa
+Madīnat ‘Īsá	BH	1qj	28	=isa town
+Isaac Arriaga (Santa Ana Mancera)	MX	1c	15	=isaac arriaga santa ana mancera
+Isabang	PH	1w	17	
+Isabel	PH	3m	21	
+Isabel Segunda	PR	272	26	
+Isabela	PR	21k	27	
+Isabela	PH	1h	24	
+Isabela de Sagua	CU	q1	17	
+İsabeyli	TR	a9	18	=isabeyli
+Isaccea	RO	d5	20	
+Ísafjörður	IS	2nt	20	=isafjordur
+Isāgarh	IN	1b	23	=isagarh
+Isahakyan	AM	hu	11	
+Isaías Coelho	BR	48	21	=isaias coelho
+Isaka	TZ	15y	26	
+Isakly	RU	cx	18	
+Isakogorka	RU	de	27	
+Isale	BI	1mi	25	
+Işalniţa	RO	6x	19	=isalnita
+Isamba	CD	1iz	21	
+Isangel	VU	2m3	17	
+Isanlu-Itedoijowa	NG	t8	24	=isanlu itedoijowa
+Isanti	US	2a	19	
+Īsāpur	IN	w	22	=isapur
+Isara	NG	o2	22	
+Isasani	IN	w	18	
+Isaszeg	HU	6r	23	
+Isawa	JP	ku	27	
+Isayeve	UA	2p	13	
+Isbergues	FR	b	22	
+Izborsk	RU	la	11	=isborsk
+Isca Marina	IT	2k	12	
+Iscar	ES	3e	20	
+İscehisar	TR	go	24	=iscehisar
+Ischgl	AT	5b	12	
+Ischia di Castro	IT	2h	15	
+Ischia Porto	IT	17	25	
+Ishim	RU	ib	31	=ischim
+Ischitella	IT	2u	17	
+Iscroni	RO	bx	14	
+Iscuandé	CO	cv	20	=iscuande
+Isebania	KE	1b6	26	
+Iselin	US	x	25	
+Isen	JP	ec	20	
+Isen	DE	1	19	
+Isenbüttel	DE	j	20	=isenbuttel
+Iseo	IT	2	19	
+Iserlohn	DE	1a	33	
+Isernhagen-Süd	DE	j	16	=isernhagen
+Isernhagen Farster Bauerschaft	DE	j	26	
+Isernhagen-Süd	DE	j	16	=isernhagen sud
+Isernia	IT	ft	26	
+Iset’	RU	6h	17	=iset
+Isetskoye	RU	ib	20	
+‘Isfiyā	IL	g1	23	=isfiya
+İşgören	TR	bq	11	=isgoren
+Ishaka	UG	cn	29	
+İshaklı	TR	9n	12	=ishakli
+Ishcherskaya	RU	b1	19	
+Ishëm	AL	yi	19	=ishem
+Isheyevka	RU	h5	22	
+Ishigaki	JP	hd	30	
+Ishigami	JP	av	27	
+Ishige	JP	e9	26	
+Ishii	JP	ml	26	
+Ishikari	JP	59	31	
+Ishikawa	JP	hd	26	
+Ishikawa	JP	dh	25	
+Ishiki	JP	dw	26	
+Ishim	RU	ib	31	
+Ishimbay	RU	8m	31	
+Ishinari	JP	pw	24	
+Ishioka	JP	e9	33	
+Ishitsuka	JP	e9	25	
+Ishkhoy-Yurt	RU	b1	16	=ishkhoy yurt
+Ishley	RU	lg	16	
+Ishnya	RU	j1	17	
+Ishøj	DK	ab	26	=ishoj
+Ishpeming	US	1k	20	
+Ishqoshim	TJ	1dz	28	
+Ishtixon Shahri	UZ	xo	24	
+Ishun’	UA	30	16	=ishun
+Ishwardi	BD	tg	32	
+Isidoro Noblía	UY	1df	15	=isidoro noblia
+Isieke	NG	1ib	32	
+Isières	BE	g	12	=isieres
+Isigny-le-Buat	FR	12	16	=isigny le buat
+Isigny-sur-Mer	FR	12	16	=isigny sur mer
+Işıklar	TR	go	20	=isiklar
+Işıklar	TR	m7	13	=isiklar
+Işıklar	TR	jy	12	=isiklar
+Işıklı	TR	a9	19	=isikli
+Işıklı	TR	gi	16	=isikli
+Işıklı	TR	c5	13	=isikli
+Isili	IT	37	16	
+Isil’kul’	RU	hr	25	=isilkul
+Ishim	RU	ib	31	=isim
+Isineti	KE	u9	18	
+Isingiro	UG	cn	29	
+Isinya	KE	u9	24	
+Ishim	RU	ib	31	=isjim
+Izyum	UA	79	30	=isjum
+Iskandar	UZ	pe	27	
+Iskar	BG	xm	18	
+Iskateley	RU	1p5	20	
+İskilip	TR	14l	26	=iskilip
+Iskitim	RU	ed	31	
+Iskrivka	UA	a0	12	
+Iskushuban	SO	16t	19	
+Iskushuban	SO	16t	19	=iskusuban
+Isla	MX	l	28	
+Isla	PH	2y	15	
+Isla Aguada	MX	bk	20	
+Isla Bastimentos	PA	wn	13	
+Isla Cristina	ES	y	26	
+Isla de Cañas	AR	dd	13	=isla de canas
+Fehmarn	DE	1x	23	=isla de fehmarn
+Isla de Maipo	CL	nl	23	
+Taquile	PE	lp	14	=isla de taquili
+Isla del Bosque	MX	45	19	
+Isola del Giglio	IT	29	13	=isla del giglio
+Favignana	IT	1r	15	=isla favignana
+Isla Holbox	MX	dc	13	
+Yavaros	MX	6d	17	=isla las viejas
+25 de Mayo	UY	k	14	=isla mala
+Isla Mujeres	MX	dc	23	
+Isla Pucú	PY	wr	13	=isla pucu
+Isla Soyaltepec	MX	11	21	
+Tarama	JP	hd	12	=isla tarama
+Isla Verde	AR	5g	18	
+Isla Vista	US	6	26	
+Islām Chumgar	AF	1d2	19	=islam chumgar
+Islamey	RU	ea	22	
+Islamgarh	PK	q3	24	
+Islamkot	PK	72	23	
+Islāmnagar	IN	13	27	=islamnagar
+Islamorada	US	k	20	
+Islāmpur	IN	4f	30	=islampur
+Islāmpur	IN	3a	28	=islampur
+Islāmpur	IN	2m	22	=islampur
+Islāmpur	IN	4f	21	=islampur
+Island City	US	47	11	
+Island Harbourview	HK	sr	20	
+Island Heights	US	x	13	
+Island Lake	US	n	21	
+Island Park	US	c	18	
+Island Resort	HK	dr	22	
+Island View Heights	CA	5v	12	
+Island Walk	US	k	16	
+Islandia	US	c	17	
+Islantilla	ES	y	12	
+Islas Agrarias Grupo A	MX	91	14	
+Islas Agrarias Grupo B	MX	91	11	
+Islay (Matarani)	PE	kw	19	=islay
+Islay (Matarani)	PE	kw	19	=islay matarani
+Islaz	RO	6o	21	
+Islaz	RO	ch	12	
+Isle	FR	a	21	
+L'Isle-d'Abeau	FR	3	23	=isle dabeau
+Isle of Arran	GB	16	19	
+Isle of Bute	GB	16	20	
+Isle of Cumbrae	GB	16	13	
+Isle of Hope	US	25	15	
+Isle of Islay	GB	16	17	
+Isle of Lewis	GB	16	25	
+Isle Of Mull	GB	16	16	
+Isle of Normandy	US	k	21	
+Isle of North Uist	GB	16	12	
+Isle of Palms	US	3i	18	
+Isle of South Uist	GB	16	14	
+Isleham	GB	0	15	
+Isles of Scilly	GB	0	15	
+Isleworth	GB	0	26	
+Islington	ZA	4m	18	
+Islington	JM	18v	16	
+Islip	US	c	25	
+Islip Terrace	US	c	19	
+Islita	MX	6d	14	
+Izluchinsk	RU	fg	25	=islutschinsk
+Islyam-Terek	UA	30	21	=islyam terek
+Ismāilābād	IN	5t	24	=ismailabad
+Izmayil	UA	2p	31	=ismajil
+Ismaning	DE	1	24	
+Ismayilli	AZ	21l	31	
+Isnapuram	IN	57	21	
+Isneauville	FR	12	15	
+Isnello	IT	1r	12	
+Isniq	XK	u4	19	
+Isnos	CO	i8	26	
+Isny	DE	8	24	
+Isny	DE	8	24	=isny im allgau
+Isogo	JP	f0	24	
+Isojoki	FI	n6	14	
+Isoka	ZM	1jl	28	
+Isokyrö	FI	n6	18	=isokyro
+Isola D'Arbia	IT	29	11	=isola darbia
+Isola d'Asti	IT	15	14	=isola dasti
+Isola del Giglio	IT	29	13	
+Isola del Gran Sasso d'Italia	IT	61	15	=isola del gran sasso ditalia
+Isola del Liri	IT	2h	22	
+Isola della Scala	IT	o	21	
+Isola delle Femmine	IT	1r	20	
+Isola di Capo Rizzuto	IT	2k	22	
+Pag	HR	n8	16	=isola di pago
+Sullivans Island	US	3i	14	=isola di sullivan
+Unalaska	US	bi	18	=isola di unalaska
+Izola	SI	23i	27	=isola distria
+Isola Dovarese	IT	2	12	
+Isola Rizza	IT	o	15	
+L'Île-Rousse	FR	f7	16	=isola rossa
+Isola Vicentina	IT	o	18	
+Isolaccia	IT	2	12	
+Isorella	IT	2	17	
+Isoverde	IT	77	11	
+Ispas	UA	3s	19	
+Isperih	BG	1bs	22	
+Ispica	IT	1r	24	
+İspir	TR	ox	24	=ispir
+Ispra	IT	2	18	
+Ispravnaya	RU	k4	18	
+Ispringen	DE	8	20	
+Isques	FR	b	12	
+Israelândia	BR	3j	15	=israelandia
+Isri	IN	3r	22	
+Issa	RU	fw	19	
+Issad	RU	7o	11	
+Issaguen	MA	i4	16	
+Isayeve	UA	2p	13	=issaieve
+Issaquah	US	1y	28	
+Issé	FR	t	14	=isse
+Isselburg	DE	1a	23	
+Issenheim	FR	e	17	
+Issenye	TZ	ta	21	
+Isshōchi	JP	fa	15	=isshochi
+Issia	CI	1u	31	
+Issikro	CI	3c	11	
+Issogne	IT	m5	12	
+Issoire	FR	3	24	
+Issoneu	CI	10	12	
+Issou	FR	p	18	
+Issoudun	FR	1d	24	
+Issum	DE	1a	19	
+Issy-les-Moulineaux	FR	p	31	=issy les moulineaux
+Istālif	AF	1ny	30	=istalif
+Istán	ES	y	13	=istan
+Istaro	MX	1c	13	
+Istead Rise	GB	0	17	
+Istebna	PL	2w	19	
+Īstgāh-e Rāh Āhan-e Garmsār	IR	qp	30	=istgah e rah ahan e garmsar
+Isthmía	GR	8g	16	=isthmia
+Istia D'Ombrone-Le Stiacciole	IT	29	13	=istia dombrone le stiacciole
+Istiaía	GR	92	18	=istiaia
+Istiaía	GR	92	18	=istiea
+Istiqlol	TJ	ks	25	
+Istmina	CO	oc	25	
+Istok	XK	1fk	30	
+Istok	RU	6h	19	
+Istok	RU	dg	16	
+Istra	RU	2v	28	
+Istrana	IT	o	17	
+Istres	FR	1m	29	=istre
+Istres	FR	1m	29	
+Istria	RO	a1	17	
+Isugod	PH	3z	17	
+Isumi	JP	bo	29	
+Isverna	RO	ax	16	
+Izvaryne	UA	6k	13	=iswaryne
+Iswepe	ZA	4m	17	
+Isyangulovo	RU	8m	21	
+Ít Ong	VN	1ks	25	=it ong
+Itá	PY	t0	25	=ita
+Itá	BR	2n	20	=ita
+Itä-Hakkila	FI	6v	16	=ita hakkila
+Itá Ibaté	AR	fn	18	=ita ibate
+Itä-Pasila	FI	6v	17	=ita pasila
+Itaara	BR	18	19	
+Itabaiana	BR	42	26	
+Itabaianinha	BR	b6	29	
+Itabela	BR	1o	27	
+Itaberá	BR	u	25	=itabera
+Itaberaba	BR	1o	31	
+Itaberaí	BR	3j	29	=itaberai
+Itabi	BR	b6	18	
+Itabirinha	BR	f	22	
+Itabirito	BR	f	30	
+Itacajá	BR	6y	20	=itacaja
+Itacambira	BR	f	18	
+Itacarambi	BR	f	25	
+Itacaré	BR	1o	27	=itacare
+Itacorubi	BR	2n	23	
+Itacuruba	BR	52	18	
+Itacurubi	BR	18	16	
+Itacurubí de la Cordillera	PY	wr	17	=itacurubi de la cordillera
+Itacurubí del Rosario	PY	ze	17	=itacurubi del rosario
+Itaeté	BR	1o	24	=itaete
+Itagi	BR	1o	23	
+Itagimirim	BR	1o	20	=itagi
+Itagibá	BR	1o	24	=itagiba
+Itagimirim	BR	1o	20	
+Itaguaçu	BR	au	23	=itaguacu
+Itaguaçu da Bahia	BR	1o	23	=itaguacu da bahia
+Itaguajé	BR	1v	18	=itaguaje
+Itaguara	BR	f	24	
+Itaguari	BR	3j	19	
+Itaguaru	BR	3j	19	
+Itaguatins	BR	6y	19	
+Īṭahari̇̄	NP	yx	29	=itahari
+Itahāri	IN	3a	17	=itahari
+Itaí	BR	u	26	=itai
+Itaíba	BR	52	28	=itaiba
+Itaiçaba	BR	4y	21	=itaicaba
+Itainópolis	BR	48	23	=itainopolis
+Itaiópolis	BR	2n	26	=itaiopolis
+Itaipé	BR	f	22	=itaipe
+Itaipulândia	BR	1v	23	=itaipulandia
+Itaitinga	BR	4y	28	
+Itajá	BR	5a	20	=itaja
+Itajá	BR	3j	18	=itaja
+Itajobi	BR	u	25	
+Itaju	BR	u	17	
+Itaju do Colônia	BR	1o	20	=itaju do colonia
+Itajubá	BR	f	33	=itajuba
+Itajuípe	BR	1o	25	=itajuipe
+Itako	JP	e9	28	
+Itakura	JP	hj	24	
+Itakyry	PY	11k	16	
+Italó	AR	5g	12	=italo
+Italva	BR	7t	24	
+Italy	US	9	14	
+Itamar	PS	2d	12	
+Itamaraju	BR	1o	31	
+Itamarandiba	BR	f	28	
+Itamarati	BR	bc	21	
+Itamarati de Minas	BR	f	17	
+Itamari	BR	1o	20	
+Itāmāti	IN	41	22	=itamati
+Itambacuri	BR	f	26	
+Itambaracá	BR	1v	19	=itambaraca
+Itambé	BR	52	28	=itambe
+Itambé	BR	1o	26	=itambe
+Itambé	BR	1v	20	=itambe
+Itambé do Mato Dentro	BR	f	15	=itambe do mato dentro
+Itamogi	BR	f	22	
+Itamonte	BR	f	24	
+Itampolo	MG	zz	28	
+Itanagra	BR	1o	19	
+Itancourt	FR	b	11	
+Itanhandu	BR	f	24	
+Itanhém	BR	1o	25	=itanhem
+Itanhomi	BR	f	23	
+Itaobim	BR	f	25	
+Itaoca	BR	u	17	
+Itaocara	BR	7t	26	
+Itapaci	BR	3j	26	
+Itapagé	BR	4y	30	=itapage
+Itapagipe	BR	f	24	
+Itaparica	BR	1o	25	
+Itapé	BR	1o	21	=itape
+Itapé	PY	17m	13	=itape
+Itapebi	BR	1o	22	
+Itapecerica	BR	f	26	
+Itapecuru Mirim	BR	44	31	
+Itapejara d’Oeste	BR	1v	23	=itapejara doeste
+Itapema	BR	2n	32	
+Itapemirim	BR	au	28	
+Itaperuçu	BR	1v	27	=itaperucu
+Itapetim	BR	52	24	
+Itapetinga	BR	1o	32	
+Itapeva	BR	u	32	
+Itapeva	BR	f	23	
+Itapicuru	BR	1o	28	
+Itapira	BR	u	31	
+Itapiranga	BR	2n	24	
+Itapiranga	BR	bc	22	
+Itapirapuã	BR	3j	21	=itapirapua
+Itapirapuã Paulista	BR	u	18	=itapirapua paulista
+Itapiratins	BR	6y	17	
+Fernandes Tourinho	BR	f	16	=itapiruna
+Itapissuma	BR	52	27	
+Itapitanga	BR	1o	22	
+Itapiúna	BR	4y	25	=itapiuna
+Itapoã	BR	kz	31	=itapoa
+Itapoá	BR	2n	26	=itapoa
+Itápolis	BR	u	29	=itapolis
+Itaporã	BR	aw	26	=itapora
+Itaporã do Tocantins	BR	6y	15	=itapora do tocantins
+Itaporanga	BR	42	26	
+Itaporanga	BR	u	24	
+Itaporanga d'Ajuda	BR	b6	28	=itaporanga dajuda
+Itapororoca	BR	42	25	
+Itapuã do Oeste	BR	ex	21	=itapua do oeste
+Itapuca	BR	18	14	
+Itapuí	BR	u	23	=itapui
+Itapura	BR	u	18	
+Itapuranga	BR	3j	27	
+Itaquara	BR	1o	21	
+Itaqui	BR	18	28	
+Itaquiraí	BR	aw	25	=itaquirai
+Itaquitinga	BR	52	25	
+Itarana	BR	au	22	
+Itarantim	BR	1o	25	
+Itararé	BR	u	29	=itarare
+Itarema	BR	4y	29	
+Itariri	BR	u	24	
+Itarumã	BR	3j	20	=itaruma
+Itasca	US	n	21	
+Itasca	US	9	13	
+Itatí	AR	fn	22	=itati
+Itati	BR	18	16	
+Itatiaia	BR	7t	28	
+Itatiaiuçu	BR	f	23	=itatiaiucu
+Itatiba do Sul	BR	18	17	
+Itatim	BR	1o	24	
+Itatinga	BR	u	25	
+Itatira	BR	4y	25	
+Itatskiy	RU	bz	18	
+Itatuba	BR	42	22	
+Itaú	BR	5a	19	=itau
+Itaú de Minas	BR	f	24	=itau de minas
+Itaúba	BR	6l	19	=itauba
+Itaubal	BR	rz	19	
+Itauçu	BR	3j	21	=itaucu
+Itaueira	BR	48	22	
+Itauguá	PY	t0	31	=itaugua
+Itaúna	BR	f	33	=itauna
+Itaúna do Sul	BR	1v	17	=itauna do sul
+Itaunja	IN	13	20	
+Itaverava	BR	f	19	
+Ītāy al Bārūd	EG	q5	32	=itay al barud
+Itayanagi	JP	gq	23	
+Itbayat	PH	43	16	
+Itéa	GR	92	20	=itea
+Itéa	GR	ah	12	=itea
+Itegem	BE	d	19	
+Itekeng	ZA	e2	20	
+Iten	KE	20t	33	
+Iteuil	FR	a	16	
+Īteya	ET	an	27	=iteya
+Itezhi-Tezhi	ZM	c1	26	=itezhi tezhi
+Ithaca	US	c	28	
+Ithaca	US	1k	17	
+Itháki	GR	l2	14	=ithaki
+Itigi	TZ	tn	26	
+Itinga	BR	f	24	
+Itinga do Maranhão	BR	44	26	=itinga do maranhao
+Itingen	CH	gs	14	
+Itiquira	BR	6l	23	
+Itirapina	BR	u	24	
+Itirapuã	BR	u	19	=itirapua
+Itiruçu	BR	1o	23	=itirucu
+Itiúba	BR	1o	28	=itiuba
+Itō	JP	g5	32	=ito
+Itobi	BR	u	21	
+Itogawa	JP	kg	26	
+Itogon	PH	bp	31	
+Itoigawa	JP	h2	30	
+Itoman	JP	hd	32	
+Itororó	BR	1o	25	=itororo
+Itoshima	JP	cb	34	
+Ítrabo	ES	y	11	=itrabo
+Itri	IT	2h	21	
+Iţsā	EG	1a2	32	=itsa
+Itsandra	KM	g6	16	
+Itsandra	KM	g6	16	=itsandra mdjini
+Itsandzéni	KM	g6	13	=itsandzeni
+Itxassou	FR	a	14	=itsasu
+Itsoseng	ZA	e2	26	
+Itsukaichi	JP	8r	26	
+Itta Bena	US	4k	14	
+Ittenheim	FR	e	15	
+Itter	AT	5b	12	
+Itterbeck	DE	j	14	
+Itterbeek	BE	d	19	
+Itteville	FR	p	19	
+Ittigen	CH	5z	23	
+Ittiri	IT	37	21	
+Ittlingen	DE	8	15	
+Ittre	BE	g	20	
+Itu	NG	19k	29	
+Ituaçu	BR	1o	25	=ituacu
+Ituango	CO	7p	27	
+Ituberá	BR	1o	27	=itubera
+Itueta	BR	f	20	
+Itum-Kali	RU	b1	16	=itum kali
+Itumba	TZ	1qf	23	
+Itumirim	BR	f	20	
+Itupeva	BR	u	25	
+Itupiranga	BR	68	30	
+Ituporanga	BR	2n	26	
+Iturama	BR	f	28	
+Iturbe	PY	17m	18	
+Agustín de Iturbide	MX	v	15	=iturbide
+Iturbide	MX	97	15	
+Itutinga	BR	f	18	
+Ituverava	BR	u	28	
+Itxassou	FR	a	14	
+Ity	CI	10	13	
+Itzamatitlán	MX	5m	12	=itzamatitlan
+Itzehoe	DE	1x	28	
+Itzer	MA	gu	20	
+Itzig	LU	p4	15	
+Paseos de Itzincab	MX	4t	19	=itzincab palomeque
+Itzoteno	MX	m	12	
+Itzstedt	DE	1x	15	
+Yubileyny	RU	2v	28	=iubileini
+Yug	RU	a3	15	=iug
+Iugani	RO	5q	14	
+Iuiu	BR	1o	22	
+Yuzhno-Kurilsk	RU	ht	21	=iujno kurilsk
+Iuka	US	4k	17	
+Iúna	BR	au	27	=iuna
+Iva	US	3i	12	
+Ivashkiv	UA	2p	12	=ivachkiv
+Ivaí	BR	1v	24	=ivai
+Ivaylovgrad	BG	12e	18	=ivailovgrad
+Ivaiporã	BR	1v	28	=ivaipora
+Ivalo	FI	nw	18	
+Iván	HU	g0	12	=ivan
+Ivana	PH	43	13	
+Ivančice	CZ	46	22	=ivancice
+Ivančna Gorica	SI	23h	19	=ivancna gorica
+Iváncsa	HU	ds	16	=ivancsa
+Īvand	IR	5c	11	=ivand
+Ivanec	HR	pf	20	
+Ivănești	RO	8j	13	=ivanesti
+Ivangorod	RU	7o	22	
+Ivanhoe	US	6	18	
+Ivanić-Grad	HR	fe	22	=ivanic grad
+Ivanino	RU	i9	15	
+Ivanishchi	RU	dn	15	
+Ivaniv	UA	az	18	
+Ivanivka	UA	6k	21	
+Ivanivka	UA	7n	19	
+Ivanivka	UA	2p	16	
+Ivanivka	UA	7x	15	
+Ivanivka	UA	7z	14	
+Ivanivka	UA	d9	13	
+Ivanivka	UA	63	12	
+Ivanivka	UA	5h	11	
+Ivanivske	UA	6k	16	
+Ivanivs'ke	UA	4q	14	=ivanivske
+Ivanivtsi	UA	3s	17	
+Ivanivtsi	UA	2s	12	
+Ivanja Reka	HR	rw	14	
+Ivanka pri Dunaji	SK	bn	20	
+Ivanka pri Nitre	SK	7s	16	
+Ivankiv	UA	83	23	
+Ivankivtsi	UA	3s	13	
+Ivankovci	MK	1xs	11	
+Ivankovo	HR	kf	20	
+Ivano-Frankove	UA	71	20	=ivano frankove
+Ivanopil	UA	do	16	
+Ivanopil	UA	do	14	
+Ivanopillya	UA	4q	13	
+Ivanovac	HR	ii	13	
+Ivanovce	SK	a7	11	
+Ivanove	UA	2p	13	
+Ivanovec	HR	l9	14	
+Ivanovice	CZ	46	14	
+Ivanovice na Hané	CZ	46	16	=ivanovice na hane
+Ivanovka	KG	11z	26	
+Ivanovka	RU	9k	15	
+Ivanovka	UA	30	14	
+Ivanovka	RU	dp	12	
+Ivanovo	BY	j6	25	
+Ivanovo	BG	18t	12	
+Ivanovskaya	RU	3q	22	
+Ivanovskoye	RU	7i	20	
+Ivanteyevka	RU	2v	30	
+Ivanteyevka	RU	d3	20	
+Īvāowghlī	IR	ae	17	=ivaowghli
+Ivashkiv	UA	2p	12	
+Ivaté	BR	1v	20	=ivate
+Ivato	MG	q2	30	
+Ivato	MG	1d1	21	
+Ivatsevichi	BY	j6	27	
+Ivatuba	BR	1v	16	
+Ivaylovgrad	BG	12e	18	
+Ivdel’	RU	6h	25	=ivdel
+Iver	GB	0	21	
+Iver Heath	GB	0	21	
+Iverske	UA	4q	13	
+Ives Estates	US	k	25	
+Iveşti	RO	9w	23	=ivesti
+Iveşti	RO	8j	19	=ivesti
+Ivinghoe	GB	0	16	
+Ivington	GB	0	16	
+Ivins	US	5i	21	
+Ivisan	PH	1h	19	
+Ivnya	RU	gt	21	
+Ivohibe	MG	1tj	26	
+Ivolândia	BR	3j	16	=ivolandia
+Ivolginsk	RU	dg	20	
+Ivorá	BR	18	14	=ivora
+Ivot	RU	dp	20	
+Ivoti	BR	18	26	
+Ivouani	KM	g6	12	
+Ivoz-Ramet	BE	g	19	=ivoz ramet
+Ivrea	IT	15	26	
+Ivrea	IT	15	26	=ivree
+İvrindi	TR	kj	21	=ivrindi
+Ivry-la-Bataille	FR	12	16	=ivry la bataille
+Ivry-sur-Seine	FR	p	30	=ivry sobre sena
+Ivry-sur-Seine	FR	p	30	=ivry sur seine
+Ivy City	US	ev	19	
+Ivyanyets	BY	9x	18	
+Ivybridge	GB	0	23	
+Ivyland	US	5	11	
+Iwade	JP	kg	31	
+Iwade	GB	0	16	
+Iwado	JP	hj	13	
+Iwai	JP	e9	29	
+Iwai	JP	8r	25	
+Iwai	JP	qx	22	
+Iwaizumi	JP	ji	21	
+Iwakura	JP	dw	30	
+Iwamizawa	JP	59	33	
+Iwanai	JP	59	23	
+Ivangorod	RU	7o	22	=iwangorod
+Ivanino	RU	i9	15	=iwanino
+Iwaniska	PL	ay	12	
+Ivanivka	UA	2p	16	=iwaniwka
+Ivanivs'ke	UA	4q	14	=iwaniwske
+Ivankiv	UA	83	23	=iwankiv
+Ivano-Frankove	UA	71	20	=iwano frankowe
+Ivanopil	UA	do	16	=iwanopil
+Ivanivka	UA	7n	19	=iwanowka
+Ivanteyevka	RU	2v	30	=iwantejewka
+Iwanuma	JP	i1	30	
+Iwase	JP	e9	29	
+Iwashita	JP	fa	22	
+Iwkowa	PL	28	16	
+Iwŏn-ŭp	KP	113	27	=iwon up
+Iwonicz-Zdrój	PL	3l	14	=iwonicz zdroj
+Iwuy	FR	b	16	
+Iwye	BY	js	20	
+Ixcamilpa	MX	m	13	
+Ixcapa	MX	11	12	
+Ixcapantla	MX	l	11	
+Ixcateopan	MX	1l	13	
+Ixcateopan de Cuauhtémoc	MX	1l	15	=ixcateopan de cuauhtemoc
+Ixcatepec	MX	l	18	
+Ixcatla	MX	1l	13	
+Ixcatla	MX	l	12	
+San Pedro Ixcatlán	MX	11	17	=ixcatlan
+Ixcatlán	MX	1s	14	=ixcatlan
+Ixchiguán	GT	mj	16	=ixchiguan
+Ixcuinquitlapilco	MX	1s	15	
+Ixelles	BE	r1	32	
+Ixelles	BE	r1	32	=ixelles elsene
+Ixhuacán de los Reyes	MX	l	17	=ixhuacan de los reyes
+Ixhuapán	MX	l	15	=ixhuapan
+Ixhuapan	MX	l	12	
+San Francisco Ixhuatan	MX	11	19	=ixhuatan
+Ixhuatán	MX	v	18	=ixhuatan
+Ixhuatlán de Madero	MX	l	13	=ixhuatlan de madero
+Ixhuatlán del Café	MX	l	21	=ixhuatlan del cafe
+Ixhuatlán del Sureste	MX	l	23	=ixhuatlan del sureste
+Ixhuatlancillo	MX	l	20	
+Ixiamas	BO	ep	19	
+Ixil	MX	4t	18	
+Ishim	RU	ib	31	=ixim
+Ixmiquilpan	MX	1s	29	
+Ixonia	US	1q	13	
+Ixopo	ZA	6z	25	
+Ixpila	MX	l	13	
+Ixtacapa el Chico	MX	l	13	
+Ixtacomitán	MX	v	20	=ixtacomitan
+Ixtaczoquitlán	MX	l	28	=ixtaczoquitlan
+Ixtahuacán	GT	lt	18	=ixtahuacan
+Ixtahuiata (La Legua)	MX	m	12	=ixtahuiata la legua
+Ixtapa	MX	1t	27	
+Ixtapa	MX	1l	21	
+Ixtapa	MX	v	21	
+Ixtapa	MX	m	17	
+Ixtapa de la Concepción	MX	7d	13	=ixtapa de la concepcion
+Ixtapa-Zihuatanejo	MX	1l	31	=ixtapa zihuatanejo
+Ixtapan de la Sal	MX	7	26	
+Ixtapangajoya	MX	v	13	
+San Juan Ixtayopan	MX	kp	26	=ixtayopan
+Ixtenco	MX	5k	21	
+Ixtepec	MX	11	27	
+Ixtepec	MX	m	18	
+Ixticpan	MX	m	13	
+Ixtlahuaco	MX	1s	12	=ixtlahuaca
+Ixtlahuaca	MX	m	11	
+Ixtlahuaca Barrio	MX	m	16	
+Ixtlahuaca de Cuauhtémoc	MX	7	17	=ixtlahuaca de cuauhtemoc
+Ixtlahuaca de Rayón	MX	7	20	=ixtlahuaca de rayon
+Ixtlahuacán	MX	ip	17	=ixtlahuacan
+Ixtlahuacán de los Membrillos	MX	1t	21	=ixtlahuacan de los membrillos
+Ixtlahuacán del Río	MX	1t	21	=ixtlahuacan del rio
+Ixtlahuaco	MX	1s	12	
+Ixtlán de Juárez	MX	11	16	=ixtlan de juarez
+Ixtlán de los Hervores	MX	1c	19	=ixtlan de los hervores
+Ixtlán del Río	MX	7d	27	=ixtlan del rio
+Ixtlilco el Chico	MX	5m	12	
+Ixtolco de Morelos	MX	m	11	
+Ixworth	GB	0	15	
+Iyaba	CI	10	12	
+Iyesi	NG	o2	25	
+İyidere	TR	1bu	20	=iyidere
+Iyo	JP	nt	29	
+Iza	UA	2s	19	
+Iža	SK	7s	14	=iza
+Izabelin	PL	3t	16	
+Izabelin C	PL	3t	13	
+Izačić	BA	5p	18	=izacic
+Īzad Khvāst	IR	5l	19	=izad khvast
+Īzad Shahr	IR	64	21	=izad shahr
+Izalco	SV	192	25	
+Izamal	MX	4t	24	
+Izambré	CI	32	16	=izambre
+Izano	IT	2	14	
+Izazi	TZ	1ac	25	
+‘Izbat al Burj	EG	po	28	=izbat al burj
+‘Izbat ‘Alī as Sayyid	EG	q5	30	=izbat ali as sayyid
+Izberbash	RU	6c	29	
+Izbica	PL	6u	14	
+Izbica Kujawska	PL	8o	16	
+Izbiceni	RO	6a	19	
+Izbicko	PL	9r	11	
+Izbište	RS	4e	15	=izbiste
+Izborsk	RU	la	11	
+Izboskan	UZ	s0	20	
+Izdebnik	PL	28	14	
+Izeaux	FR	3	14	
+Izegem	BE	d	27	
+Izel	BE	g	14	
+Izena	JP	hd	13	
+Izernore	FR	3	14	
+Izhevskoye	RU	gj	17	
+Izhma	RU	fs	17	
+Izhmorskiy	RU	bz	20	
+Iziaslav	UA	f9	25	
+Izimșa	RO	ax	12	=izimsa
+Izyum	UA	79	30	=izioum
+Izyum	UA	79	30	=izjum
+Izkī	OM	19i	28	=izki
+Izky	UA	2s	12	
+Izlake	SI	1v7	12	
+Izluchinsk	RU	fg	25	
+Izmayil	UA	2p	31	=izmail
+Izmalkovo	RU	l8	18	
+Izmayil	UA	2p	31	
+Izmaylovo	RU	h5	16	
+Izmaylovo	RU	2v	13	
+Iznájar	ES	y	19	=iznajar
+Iznalloz	ES	y	20	
+Iznatoraf	ES	y	12	
+İznik	TR	gv	27	=iznik
+Iznoski	RU	fq	14	
+Izobilne	UA	30	15	
+Izobil’nyy	RU	7i	29	=izobilnyy
+Izola	SI	23i	27	
+Izon	FR	a	18	
+Izoplit	RU	d6	18	
+Izotepec	MX	1l	12	
+‘Izrā	JO	10l	26	=izra
+Izra‘	SY	r4	25	=izra
+Izsák	HU	9b	20	=izsak
+Izsófalva	HU	9c	13	=izsofalva
+Iztacapa	MX	4u	12	
+Iztapa	GT	yl	19	
+Izu	JP	g5	28	
+Izúcar de Matamoros	MX	m	30	=izucar
+Izúcar de Matamoros	MX	m	30	=izucar de matamoros
+Izumi	JP	ec	31	
+Izumiōtsu	JP	fk	33	=izumiotsu
+Izumizaki	JP	dh	20	
+Izumozaki	JP	h2	18	
+Izumrud	RU	6h	12	
+Izumrudne	UA	30	14	
+Izunokuni	JP	g5	31	
+Izvaryne	UA	6k	13	=izvarine
+Izvaryne	UA	6k	13	
+Izvestkovyy	RU	u7	15	
+Izvin	RO	7w	13	
+Izvoare	RO	6x	16	
+Izvoare	RO	75	13	
+Izvoare	RO	75	12	
+Izvoarele	RO	5s	20	
+Izvoarele	RO	93	19	
+Izvoarele	RO	d5	18	
+Izvoarele	RO	6a	18	
+Izvoarele	RO	6o	17	
+Izvoarele	RO	5d	16	
+Izvoarele	RO	90	14	
+Izvoarele	RO	93	14	
+Izvoarele	RO	5q	13	
+Izvoarele	RO	ax	12	
+Izvoarele Sucevei	RO	5o	16	
+Izvor	MK	1ay	11	
+Izvoru	RO	66	17	
+Izvoru Bârzii	RO	ax	16	=izvoru barzii
+Izvoru Berheciului	RO	65	15	
+Izvoru Crişului	RO	9g	14	=izvoru crisului
+Izvoru de Sus	RO	66	16	
+Izvoru Dulce	RO	78	11	
+Izyum	UA	79	30	
+Izyumovka	UA	30	12	
+İzzettin	TR	9n	12	=izzettin
+J. Jesús González Ortega (San Mateo)	MX	55	11	=j jesus gonzalez ortega san mateo
+Ja Ela	LK	cf	28	
+Ja‘farābād	IR	h8	20	=ja farabad
+Ja‘farābād-e Akhavān	IR	6s	14	=ja farabad e akhavan
+Ja‘farīyeh	IR	1fu	22	=ja fariyeh
+Jaala	FI	10p	14	
+Jääli	FI	h3	19	=jaali
+Jaba‘	PS	2d	21	=jaba
+Jabā	SY	1px	19	=jaba
+Jaba‘	PS	2d	17	=jaba
+Jabal os Saraj	AF	1vy	24	
+Jabalquinto	ES	y	15	
+Jābān	IR	6s	15	=jaban
+Jabbeke	BE	d	23	
+Jabenița	RO	7q	12	=jabenita
+Jabera	IN	1b	20	
+Jabicunda	GW		23	
+Jabiru	AU	ri	13	
+Jablah	SY	1u7	32	
+Jablanica	BA	5p	20	
+Jablanovec	HR	fe	12	
+Jablah	SY	1u7	32	=jable
+Jabłoń	PL	6u	12	=jablon
+Jabłoń Dąbrowa	PL	cd	18	=jablon dabrowa
+Jablonec	SK	bn	11	
+Jablonec nad Jizerou	CZ	dt	14	
+Jablonec nad Nisou	CZ	dt	29	
+Jablonica	SK	8s	15	
+Jabłonica Polska	PL	3l	11	=jablonica polska
+Jabłonka	PL	28	18	=jablonka
+Jabłonka	PL	3l	11	=jablonka
+Jabłonna	PL	3t	20	=jablonna
+Jabłonna	PL	6u	14	=jablonna
+Jabłonna	PL	4a	11	=jablonna
+Jabłonna Lacka	PL	3t	13	=jablonna lacka
+Jablonné nad Orlicí	CZ	bd	16	=jablonne nad orlici
+Jablonné v Podještědí	CZ	dt	17	=jablonne v podjestedi
+Jablonové	SK	bn	12	=jablonove
+Yablonovskiy	RU	o9	28	=jablonovski
+Yablonovskiy	RU	o9	28	=jablonovskij
+Jabłonowo Pomorskie	PL	8o	17	=jablonowo pomorskie
+Yablonovskiy	RU	o9	28	=jablonowski
+Yabluniv	UA	9o	14	=jabluniw
+Jablůnka	CZ	8k	14	=jablunka
+Jablunkov	CZ	5x	19	
+Jaboncillo	MX	80	12	
+Jabonga	PH	6m	17	
+Jabor	MH	2da	16	
+Jaborá	BR	2n	18	=jabora
+Jaborandi	BR	1o	22	
+Jaborandi	BR	u	20	
+Jaboti	BR	1v	19	
+Jaboticaba	BR	18	17	
+Jaboticabal	BR	u	32	
+Jaboticatubas	BR	f	25	
+Jabrayil	AZ	2d9	26	
+Jabugo	ES	y	15	
+Jābūz	IR	7k	17	=jabuz
+Jaca	ES	82	23	
+Jacala	MX	1s	18	
+Jacaleapa	HN	ma	16	
+Jacaltenango	GT	lt	29	
+Jaçanã	BR	5a	21	=jacana
+Jacaraci	BR	1o	24	
+Jacarandas	MX	l	21	
+Jacaraú	BR	42	24	=jacarau
+Jacaré dos Homens	BR	8l	19	=jacare dos homens
+Jacareacanga	BR	68	26	
+Jacarezinho	BR	1v	29	
+Jacarilla	ES	2t	14	
+Santa María Jacatepec	MX	11	12	=jacatepec
+Zhashkiv	UA	9i	24	=jachkiv
+Jáchymov	CZ	gc	15	=jachymov
+Jaci	BR	u	21	
+Jaciara	BR	6l	27	
+Jacinto	BR	f	22	
+Jacinto Aráuz	AR	hz	16	=jacinto arauz
+Jacinto Machado	BR	2n	22	
+Jack	US	2r	13	
+Jackpot	US	cw	12	
+Jacks Hill	AG	1bx	12	
+Jack's Point	NZ	lo	18	=jacks point
+Jacksboro	US	9	19	
+Jacksboro	US	2z	15	
+Jackson	US	2z	32	
+Jackson	US	x	30	
+Jackson	US	1k	29	
+Jackson	US	27	25	
+Jackson	US	e5	23	
+Jackson	US	r	21	
+Jackson	US	1q	20	
+Jackson	US	25	20	
+Jackson	US	2r	19	
+Jackson	US	6	19	
+Jackson	US	2a	18	
+Jackson	US	35	17	
+Jackson	US	3g	16	
+Jackson	US	3g	15	
+Jackson	US	3i	14	
+Jackson Center	US	r	13	
+Jacksonville	US	1i	32	
+Jacksonville	US	49	27	
+Jacksonville	US	n	26	
+Jacksonville	US	9	24	
+Jacksonville	US	2r	23	
+Jacksonville	US	47	16	
+Jacksonville Beach	US	k	26	
+Jacksonwald	US	5	17	
+Jaclupan	PH	23	22	
+Jacó	CR	w1	19	=jaco
+Jacob-Bellecombette	FR	3	17	=jacob bellecombette
+Jacobina	BR	1o	32	
+Jacobo Hunter	PE	kw	29	
+Jacobsdal	ZA	aa	22	
+Jacobsdorf	DE	3y	14	
+Jacobus	US	5	14	
+Jacou	FR	h	19	=jacon
+Jacona de Plancarte	MX	1c	30	
+Jacou	FR	h	19	
+Jacqueville	CI	31	24	
+Jacuí	BR	f	21	=jacui
+Jacuípe	BR	8l	19	=jacuipe
+Jacuizinho	BR	18	14	
+Jacundá	BR	68	31	=jacunda
+Jacupiranga	BR	u	24	
+Jacutinga	BR	f	26	
+Jacutinga	BR	18	17	
+Jadcherla	IN	57	25	
+Jadder Cemetery	YE	1yj	22	
+Jade	DE	j	20	
+Zhadovka	RU	h5	15	=jadovka
+Jadów	PL	3t	12	=jadow
+Jadowniki	PL	28	19	
+Jadowniki Mokre	PL	28	11	
+Jadranovo	HR	g4	11	
+Jadranska Lešnica	RS	67	15	=jadranska lesnica
+Jadraque	ES	36	13	
+Jādū	LY	ys	23	=jadu
+Jadugora	IN	3r	25	
+Jadval-e Torkī	IR	5l	13	=jadval e torki
+Khadyzhensk	RU	3q	26	=jadyzhensk
+Jægerspris	DK	ab	18	=jaegerspris
+Jaén	PE	14d	30	=jaen
+Jaen	PH	1n	29	
+Jaena	PH	1h	18	
+Jāfarābād	IN	21	27	=jafarabad
+Jafaro	MG	16o	26	
+Jāfarpur Kalān	IN	87	20	=jafarpur kalan
+Jaffrabad	IN	4	21	
+Jaffrey	US	5e	16	
+Jagadāpatnam	IN	4	20	=jagadapatnam
+Jagalūr	IN	26	25	=jagalur
+Jagannāthpur	IN	3r	21	=jagannathpur
+Jagatballabhpur	IN	4f	20	
+Jagatsinghapur	IN	41	28	
+Jagdīshpur	IN	13	27	=jagdishpur
+Jagdīspur	IN	3a	28	=jagdispur
+Krnov	CZ	5x	26	=jagerndorf
+Jagersfontein	ZA	aa	20	
+Jaggaiahpet	IN	3d	30	
+Jaggayyapeta	IN	3d	29	
+Jagiełła	PL	3l	12	=jagiella
+Jagiroad	IN	3x	25	
+Jaglot	PK	1a6	27	
+Jagna	PH	23	28	
+Jagnair	IN	13	22	
+Jagodina	RS	67	29	
+Jagodje	SI	23i	15	
+Jagodno	PL	4j	22	
+Jagraon	IN	z	31	
+Jagstfeld	DE	8	18	
+Jagsthausen	DE	8	13	
+Jagstzell	DE	8	15	
+Jagual	PR	25u	13	
+Jaguapitã	BR	1v	24	=jaguapita
+Jaguaquara	BR	1o	30	
+Jaguaraçu	BR	f	16	=jaguaracu
+Jaguarão	BR	18	27	=jaguarao
+Jaguarari	BR	1o	28	
+Jaguaré	BR	au	27	=jaguare
+Jaguaretama	BR	4y	25	
+Jaguari	BR	18	22	
+Jaguariaíva	BR	1v	28	=jaguariaiva
+Jaguaribara	BR	4y	23	
+Jaguaribe	BR	4y	28	
+Jaguaripe	BR	1o	25	
+Jaguariúna	BR	u	31	=jaguariuna
+Jaguaruana	BR	4y	28	
+Jaguaruna	BR	2n	25	
+Jagüey Blanco	MX	1s	12	=jaguey blanco
+Jagüey de Téllez (Estación Téllez)	MX	1s	17	=jaguey de tellez estacion tellez
+Jagüey Grande	CU	rf	31	=jaguey grande
+Jaguimitan	PH	1h	15	
+Jagupit	PH	6m	15	
+Yagur	IL	g1	13	=jagur
+Jahādābād	IR	5u	12	=jahadabad
+Jahādābād	IR	5l	12	=jahadabad
+Jahānābād	IN	13	23	=jahanabad
+Jahānābād	IR	fl	11	=jahanabad
+Jahangira	PK	cc	30	
+Jahāngīrābād	IN	13	30	=jahangirabad
+Jahāngīrpur	IN	13	22	=jahangirpur
+Jahanian	PK	z	30	
+Jahanian Shah	PK	z	27	
+Jahāzpur	IN	2m	25	=jahazpur
+Jahedpur	BD	160	16	
+Jahnatal	DE	1f	18	
+Jahnsdorf	DE	1f	20	
+Jahri	AZ	ui	22	
+Balassagyarmat	HU	k8	25	=jahrmarkt
+Jaíba	BR	f	28	=jaiba
+Jaibón	DO	16d	19	=jaibon
+Jaicós	BR	48	25	=jaicos
+Jaijepur	IN	4s	21	
+Jainagar	IN	3a	26	
+Jainagar	IN	3r	19	
+Jā’īnak	IR	bj	15	=jainak
+Jainpur	IN	13	23	
+Jais	IN	13	27	
+Jaisalmer	IN	2m	31	
+Jaisinghnagar	IN	1b	21	
+Jaisingpur	IN	w	30	
+Jaitāran	IN	2m	26	=jaitaran
+Jaithari	IN	1b	21	
+Jaithāri	IN	1b	21	=jaithari
+Jaito	IN	z	28	
+Jaitpur	IN	5t	31	
+Jaitwāri	IN	1b	22	=jaitwari
+Yaya	RU	bz	23	=jaja
+Jājang	IN	41	21	=jajang
+Jājarm	IR	sj	26	=jajarm
+Jajce	BA	5p	22	
+Jajinci	RS	67	11	
+Jājpur	IN	41	29	=jajpur
+Ják	HU	rv	15	=jak
+Jakabszállás	HU	9b	16	=jakabszallas
+Jakar	BT	1zo	24	
+Jakartovice	CZ	5x	11	
+Jakdān	IR	am	12	=jakdan
+Jākhal	IN	5t	21	=jakhal
+Jakhaly	GM	pm	14	
+Jākhri	IN	bw	18	=jakhri
+Jakimovo	MK	1r8	11	
+Jakiri	CM	nf	19	
+Iacobeni	RO	5o	18	=jakobeny
+Jakobsberg	SE	bb	27	
+Jakobstad	FI	oj	25	
+Jakomäki	FI	6v	19	=jakomaki
+Jakovlje	HR	fe	16	
+Jakovo	RS	67	18	
+Jakšić	HR	15r	14	=jaksic
+Jakubov	SK	bn	14	
+Jal	US	69	15	
+Jala	MX	7d	20	
+Halaç	TM	ny	25	=jalach
+Jalacingo	MX	l	24	
+Jalah	IN	3x	20	
+Jalajala	PH	1w	28	
+Jalakandapuram	IN	4	24	
+Jalālābād	IN	z	29	=jalalabad
+Jalālābād	IN	13	28	=jalalabad
+Jalālābad	IN	13	26	=jalalabad
+Jalālābād	IR	5u	18	=jalalabad
+Jalalaqsi	SO	1tf	22	
+Jalālgarh	IN	3a	21	=jalalgarh
+Jalālī	IN	13	25	=jalali
+Jalalpore	IN	21	25	
+Jalālpur	IN	13	27	=jalalpur
+Jalandhar Cantonment	IN	z	29	
+Jalapa	NI	18m	27	
+Jalapa	MX	3w	20	
+Jalapa	MX	1l	13	
+San Felipe Jalapa de Díaz	MX	11	20	=jalapa de diaz
+Jalapilla	MX	l	21	
+Jalapita	MX	3w	11	
+Jalārpet	IN	4	29	=jalarpet
+Jalasjärvi	FI	n6	21	=jalasjarvi
+Jalaud	PH	1h	16	
+Jalaud	PH	1h	15	
+Jālaun	IN	13	30	=jalaun
+Jalāyer	IR	di	12	=jalayer
+Jalbūn	PS	2d	15	=jalbun
+Jalcocotán	MX	7d	18	=jalcocotan
+Jalcomulco	MX	l	17	
+Jalda	IN	41	24	
+Jaleaca de Catalán	MX	1l	15	=jaleaca de catalan
+Jales	BR	u	30	
+Jalesar	IN	13	28	
+Jaleshwar	IN	41	27	
+Jaleshwar	NP	185	26	
+Jalgaon Jamod	IN	w	27	=jalgaon
+Jalgaon	IN	w	19	
+Jalgaon Jamod	IN	w	27	
+Jalhay	BE	g	21	
+Jāli	IN	26	22	=jali
+Jali	GM	sh	11	
+Jalilabad	AZ	21n	32	
+Jalipa	MX	ip	15	
+Jalisco	MX	v	14	
+Jaljūlya	IL	7u	22	=jaljulia
+Jaljūlya	IL	7u	22	=jaljulija
+Jaljūlya	IL	7u	22	=jaljulya
+Jalkovec	HR	pf	12	
+Jalladiampet	IN	4	25	
+Jallais	FR	t	16	
+Jallaram	IN	57	22	
+Jalmolonga (La Hacienda)	MX	7	11	=jalmolonga la hacienda
+Jalochi	IN	w	25	
+Jalolquduq	UZ	s0	26	
+Jalón	ES	2t	16	=jalon
+Jalor	IN	2m	30	
+Jalostotitlán	MX	1t	27	=jalostotitlan
+Jaloxtoc	MX	5m	17	
+Jalpa	MX	55	25	
+Jalpa	MX	1s	12	
+Jalpa de los Baños	MX	7	16	=jalpa de los banos
+Jalpa de Méndez	MX	3w	25	=jalpa de mendez
+Jalpan de Serra	MX	4n	23	=jalpan
+Jalpan de Serra	MX	4n	23	
+Jalpatagua	GT	sc	28	
+Jalpilla	MX	4u	15	
+Jalpilla	MX	19	14	
+Jālq	IR	bu	25	=jalq
+Jalqamūs	PS	2d	14	=jalqamus
+Jalqani	SD	15x	22	
+Yalta	UA	30	33	=jalta
+Yalta	UA	4q	19	=jalta
+Jaltenango de la Paz	MX	v	23	
+Jaltenco	MX	7	23	
+Jaltepec	MX	1s	20	
+Jaltepec	MX	7	19	
+Jaltepec de Candoyoc	MX	11	14	=jaltepec de candayoc
+Jaltepec de Candoyoc	MX	11	14	
+Jaltiche de Arriba	MX	9a	12	
+Jáltipan de Morelos	MX	l	29	=jaltipan de morelos
+Jaltocán	MX	1s	20	=jaltocan
+Jaltocan	MX	m	11	
+Jaltomate	MX	9a	15	
+Jālū	LY	1cw	23	=jalu
+Jalubí	CZ	8k	14	=jalubi
+Jaluco	MX	1t	16	
+Jalukie	IN	oh	21	
+Jalupa	MX	3w	18	
+Jalžabet	HR	pf	12	=jalzabet
+Jam	IR	bj	28	
+Jām	IN	57	20	=jam
+Jām Khāneh	IR	64	19	=jam khaneh
+Jām Sāhib	PK	72	20	=jam sahib
+Jamaame	SO	1jb	29	
+Jamaat Shaim	MA	fj	23	
+Jamabalod	PH	1h	16	
+Jāmadoba	IN	3r	28	=jamadoba
+Jāmai	IN	1b	26	=jamai
+Jamaica	CU	yz	24	
+Jamaica	MX	19	12	
+Jamaica	MX	1c	12	
+Jamaica	US	as	11	
+Jamaica Beach	US	9	11	
+Jamalteca	HN	ih	11	
+Jasaan	PH	3u	24	=jaman
+Jamao al Norte	DO	17h	15	
+Jamapa	MX	l	19	
+Jamay	MX	1t	26	
+Jamba	AO	206	23	
+Jāmbai	IN	4	24	=jambai
+Jambaló	CO	if	15	=jambalo
+Jambanjali	GM	er	20	
+Jambeiro	BR	u	20	
+Jambes	BE	g	25	
+Jambusar	IN	21	29	
+Jameln	DE	j	11	
+James Calata	ZA	6t	19	
+James City	US	1i	19	
+James Craik	AR	5g	18	
+James Island	US	3i	20	
+Jamesburg	US	x	20	
+Jamesport	US	c	14	
+Jamestown	US	c	27	
+Jamestown	US	du	25	
+Jamestown	US	fc	19	
+Jamestown	US	1i	17	
+Jamestown	US	6	17	
+Jamestown	US	2z	15	
+Jamestown	US	3g	15	
+Jamestown	US	r	14	
+Jamestown	AU	7y	13	
+Jamestown West	US	c	15	
+Jamgah	PK	z	22	
+Jämijärvi	FI	mk	13	=jamijarvi
+Jamilena	ES	y	17	
+Jamindan	PH	1h	15	
+Jamioulx	BE	g	13	
+Jāmirdia	BD	tb	32	=jamirdia
+Jamisa	GM	er	22	
+Jamjamāl	IQ	13s	30	=jamjamal
+Jämjö	SE	s2	16	=jamjo
+Jamjodhpur	IN	21	27	
+Jamkhandi	IN	26	31	
+Jāmkhed	IN	w	28	=jamkhed
+Jammā‘īn	PS	2d	20	=jamma in
+Jammālah	PS	2d	13	=jammalah
+Jammalamadugu	IN	3d	29	
+Jammu Cantonment	IN	6n	27	
+Jāmner	IN	w	29	=jamner
+Jemnice	CZ	cl	18	=jamnitz
+Yamnytsia	UA	9o	17	=jamnyzja
+Jamoigne	BE	g	13	
+Jampang	PH	23	15	
+Jampruca	BR	f	18	
+Jamrud	PK	cc	30	
+Jämsä	FI	ls	25	=jamsa
+Jämsänkoski	FI	ls	21	=jamsankoski
+Jämshög	SE	s2	13	=jamshog
+Jāmtāra	IN	3r	27	=jamtara
+Jamu Mare	RO	7w	18	
+Jamūī	IN	3a	32	=jamui
+Jāmul	IN	4s	27	=jamul
+Jamul	US	6	20	
+Jamunāmukh	IN	3x	21	=jamunamukh
+Jamundí	CO	gn	30	=jamundi
+Jamwa Rāmgarh	IN	2m	21	=jamwa ramgarh
+Janjanbureh	GM	pm	22	=jan jan bureh
+Jan Kempdorp	ZA	e2	23	
+Jan-Phyl Village	US	k	19	=jan phyl village
+Janagdong	PH	1w	19	
+Janahyr	TM	id	17	
+Janakkala	FI	se	24	
+Janambo	MX	1c	12	
+Janamuato	MX	1c	14	
+Jānān Lū	IR	5c	14	=janan lu
+Janaúba	BR	f	31	=janauba
+Jand	PK	z	25	
+Jandaia	BR	3j	20	
+Jandaia do Sul	BR	1v	26	
+Jandaíra	BR	1o	22	=jandaira
+Jandaíra	BR	5a	20	=jandaira
+Jandelsbrunn	DE	1	17	
+Jandiāla	IN	z	26	=jandiala
+Jandiāla Gurū	IN	z	27	=jandiala guru
+Jandiala Sher Khan	PK	z	22	
+Jāndli	IN	5t	24	=jandli
+Jandowae	AU	4c	11	
+Jandrain-Jandrenouille	BE	g	12	=jandrain jandrenouille
+Janduís	BR	5a	18	=janduis
+Janela	CV	24o	12	
+Janeng	BW	1c7	24	
+Janesville	US	1q	32	
+Janesville	US	2a	15	
+Janesville	US	6	13	
+Janfida	AM	9y	17	
+Jangada	BR	6l	21	
+Jangalpur	IN	3r	21	
+Jangaon	IN	57	31	
+Jangheung	KR	r6	29	
+Yangiobod	UZ	pe	26	=jangiabad
+Jangipur	IN	4f	32	
+Jangīyeh	IR	9d	18	=jangiyeh
+Jangseong	KR	r6	30	
+Janikowo	PL	8o	22	
+Janīn	PS	2d	28	=janin
+Yanino-1	RU	7o	18	=janino 1
+Janiópolis	BR	1v	19	=janiopolis
+Janitzio	MX	1c	15	
+Janiuay	PH	1h	23	
+Janja	BA	9u	19	
+Janjanbureh	GM	pm	22	
+Jānjgīr	IN	4s	28	=janjgir
+Jankomir	HR	rw	19	
+Jankovec	MK	1q3	12	
+Janków Przygodzki	PL	4a	14	=jankow przygodzki
+Jankowice	PL	2w	16	
+Jankowice Rybnickie	PL	2w	17	
+Jannat Makān	IR	9d	19	=jannat makan
+Jannat Shahr	IR	5l	23	
+Jannātah	PS	2d	19	=jannatah
+Janneyrias	FR	3	12	
+Janopol	PH	1w	19	
+Janos	MX	7m	17	
+Yanoshi	UA	2s	14	=janoschi
+Jánoshalma	HU	9b	23	=janoshalma
+Jánosháza	HU	rv	16	=janoshaza
+Jánoshida	HU	g3	16	=janoshida
+Janošik	RS	4e	13	=janosik
+Jánossomorja	HU	g0	20	=janossomorja
+Janov nad Nisou	CZ	dt	13	
+Janovice	CZ	5x	14	
+Janovice nad Úhlavou	CZ	9s	15	=janovice nad uhlavou
+Janów Lubelski	PL	6u	24	=janow lubelski
+Janów Podlaski	PL	6u	16	=janow podlaski
+Janowice	PL	2w	14	
+Janowice	PL	28	12	
+Janowice Wielkie	PL	4j	15	
+Janowiec	PL	6u	11	
+Janowiec Wielkopolski	PL	8o	19	
+Jānpur	IN	3a	22	=janpur
+Jānqūr	IR	5c	15	=janqur
+Jans	FR	t	11	
+Jānsath	IN	13	25	=jansath
+Jänschwalde	DE	3y	14	=janschwalde
+Jansenville	ZA	6t	20	
+Jantetelco	MX	5m	19	
+Jantianon	PH	23	15	
+Januária	BR	f	31	=januaria
+Janūb as Surrah	KW	1yf	25	=janub as surrah
+Januszkowice	PL	9r	11	
+Janville	FR	1d	14	
+Janville-sur-Juine	FR	p	14	=janville sur juine
+Janzé	FR	s	20	=janze
+Jaora	IN	1b	32	
+Japan	ID	b2	22	
+Japan	ID	a5	17	
+Japaraíba	BR	f	18	=japaraiba
+Japaratinga	BR	8l	22	
+Japaratuba	BR	b6	25	
+Japekrom	GH	19t	34	
+Japi	BR	5a	19	
+Japira	BR	1v	19	
+Japitan	PH	23	17	
+Japitan	PH	1h	16	
+Japoatã	BR	b6	23	=japoata
+Japonvar	BR	f	21	
+Japorã	BR	aw	21	=japora
+Jäppilä	FI	qs	13	=jappila
+Japurá	BR	bc	22	=japura
+Japurá	BR	1v	22	=japura
+Jaqué	PA	1dn	13	=jaque
+Jaqueira	BR	52	22	
+Jaquimeyes	DO	v3	16	
+Jaquirana	BR	18	17	
+Jar	IN	13	16	
+Jarabacoa	DO	1au	27	
+Kharabali	RU	i6	25	=jarabali
+Jarābulus	SY	rx	27	=jarabulus
+Jarácuaro	MX	1c	16	=jaracuaro
+Jaraczewo	PL	4a	13	
+Jaraguá	BR	3j	29	=jaragua
+Jaraguari	BR	aw	20	
+Jaraíz de la Vera	ES	56	20	=jaraiz de la vera
+Jarājūs	EG	zb	25	=jarajus
+Jarak	RS	4e	15	
+Jaral del Progreso	MX	19	26	
+Jarales	US	69	15	
+Jaramānā	SY	ok	33	=jaramana
+Jaramataia	BR	8l	19	
+Jarandilla de la Vera	ES	56	16	
+Jarash	JO	17r	31	
+Järbo	SE	li	14	=jarbo
+Jard-sur-Mer	FR	t	15	=jard sur mer
+Járdánháza	HU	9c	13	=jardanhaza
+Jardas al ‘Abīd	LY	1gy	20	=jardas al abid
+Jardim	BR	4y	27	
+Jardim	BR	aw	26	
+Jardim	BR	4y	20	
+Jardim Alegre	BR	1v	23	
+Jardim Botânico	BR	kz	32	=jardim botanico
+Jardim de Angicos	BR	5a	15	
+Jardim de Piranhas	BR	5a	24	
+Jardim do Mulato	BR	48	18	
+Jardim do Seridó	BR	5a	23	=jardim do serido
+Jardim Olinda	BR	1v	12	
+Jardín	CO	7p	22	=jardin
+Jardin	FR	3	14	
+Jardín América	AR	b9	26	=jardin america
+Jardines de la Silla	MX	97	30	
+Jardines de San Sebastián	MX	1t	17	=jardines de san sebastian
+Jardines del Edén	MX	1t	14	=jardines del eden
+Jardínes del Grijalva	MX	v	16	=jardines del grijalva
+Jardine's Lookout	HK	1ra	24	=jardines lookout
+Jardinópolis	BR	u	29	=jardinopolis
+Jardinópolis	BR	2n	14	=jardinopolis
+Jarebice	RS	67	13	
+Jaren	NO	jh	20	
+Jaresqān	IR	5l	13	=jaresqan
+Jargalant	MN	1z6	20	
+Jargalant	MN	24e	17	
+Jargeau	FR	1d	18	
+Jarhi	IN	4s	20	
+Jari	BR	18	17	
+Jāridih	IN	3r	28	=jaridih
+Jarigue	PH	1h	15	
+Jarikaba	SR	1qd	20	
+Jarillas	MX	9a	11	
+Jarinu	BR	u	28	
+Jaripeo	MX	1c	12	
+Jariştea	RO	8z	19	=jaristea
+Jarjapupeta	IN	3d	19	
+Jarkovac	RS	4e	15	
+Jarmen	DE	3n	17	
+Jarmina	HR	kf	15	
+al-Yarmūk	SY	20b	33	=jarmuk
+Järna	SE	bb	20	=jarna
+Järna	SE	iq	14	=jarna
+Jarnac	FR	a	18	
+Jarny	FR	e	21	
+Jaro	PH	3m	21	
+Jarocin	PL	4a	26	
+Jarocin	PL	3l	12	
+Jarod	IN	21	20	
+Jarok	SK	7s	14	
+Jaroměř	CZ	b3	23	=jaromer
+Jaroměřice	CZ	bd	12	=jaromerice
+Jaroměřice nad Rokytnou	CZ	cl	18	=jaromerice nad rokytnou
+Jarosław	PL	3l	28	=jaroslau
+Jaroslavice	CZ	46	12	
+Jarosław	PL	3l	28	=jaroslaw
+Jarošov nad Nežárkou	CZ	8t	11	=jarosov nad nezarkou
+Jaroszowice	PL	28	14	
+Jaroszowiec	PL	28	14	
+Jarovce	SK	bn	16	
+Jarovnice	SK	ci	20	
+Järpen	SE	x2	14	=jarpen
+Jarplund-Weding	DE	1x	18	=jarplund weding
+Jarrell	US	9	12	
+Jarreng	GM	pm	16	
+Jarrettsville	US	24	16	
+Jarrie	FR	3	18	
+Jarrow	GB	0	27	
+Jaru	BR	ex	30	
+Jaruco	CU	yz	26	
+Järva-Jaani	EE	1iu	12	=jarva jaani
+Järvakandi	EE	1k7	14	=jarvakandi
+Järveküla	EE	kl	16	=jarvekula
+Järvenpää	FI	6v	29	=jarvenpaa
+Järvenperä	FI	6v	18	=jarvenpera
+Jarville-la-Malgrange	FR	e	22	=jarville la malgrange
+Jarvis	CA	2g	11	
+Järvsö	SE	li	13	=jarvso
+Jarwal	IN	13	25	
+Jarzé	FR	t	13	=jarze
+Jaša Tomić	RS	4e	17	=jasa tomic
+Jasaan	PH	3u	24	
+Jasai	IN	w	21	
+Yashkino	RU	bz	24	=jaschkino
+Jasdan	IN	21	30	
+Jashpur Nagar	IN	4s	27	
+Khashuri	GE	18z	27	=jashuri
+Jasidih	IN	3r	24	
+Jasień	PL	b5	18	=jasien
+Jasień	PL	28	16	=jasien
+Jasienica	PL	2w	19	
+Jasienica	PL	3t	14	
+Jasienica	PL	28	13	
+Jasienica Rosielna	PL	3l	15	
+Jasieniec	PL	3t	11	
+Jāsim	SY	r4	27	=jasim
+Yasynuvata	UA	4q	29	=jasinoevata
+Jasionów	PL	3l	12	=jasionow
+Yashkino	RU	bz	24	=jasjkino
+Jask	IR	am	25	
+Jāsk-e Kohneh	IR	am	12	=jask e kohneh
+Yashkino	RU	bz	24	=jaskino
+Yasky	UA	2p	18	=jasky
+Jasło	PL	3l	29	=jaslo
+Jaslovské Bohunice	SK	8s	15	=jaslovske bohunice
+Jasmine Estates	US	k	25	
+Jasonville	US	2e	15	
+Jasov	SK	fh	17	
+Jasper	US	2e	25	
+Jasper	US	2r	25	
+Jasper	US	9	22	
+Jasper	US	k	19	
+Jasper	CA	7b	18	
+Jasper	US	25	18	
+Jasper	US	2z	18	
+Jasper Park Lodge	CA	7b	18	
+Jaspur	IN	ek	29	
+Jasrāna	IN	13	22	=jasrana
+Jasrāsar	IN	2m	21	=jasrasar
+Jassans-Riottier	FR	3	19	=jassans riottier
+Jászberény	HU	g3	28	=jassbring
+Jasseron	FR	3	13	
+Yasynuvata	UA	4q	29	=jassynuwata
+Jastarnia	PL	6f	18	
+Jastrebarsko	HR	fe	20	
+Jastrowie	PL	4a	21	=jastrow
+Jastrowie	PL	4a	21	
+Jastrząb	PL	2w	12	=jastrzab
+Jastrzębia	PL	28	13	=jastrzebia
+Jastrzębia	PL	3t	11	=jastrzebia
+Jastrzębia Góra	PL	6f	11	=jastrzebia gora
+Jastrzębie Zdrój	PL	2w	34	=jastrzebie zdroj
+Jaswantnagar	IN	13	27	
+Jaswantpura	IN	2m	19	
+Yasynuvata	UA	4q	29	=jasynuvata
+Jászalsószentgyörgy	HU	g3	17	=jaszalsoszentgyorgy
+Jászapáti	HU	g3	22	=jaszapati
+Jászárokszállás	HU	g3	21	=jaszarokszallas
+Jászberény	HU	g3	28	=jaszbereny
+Jászdózsa	HU	g3	15	=jaszdozsa
+Jászfelsőszentgyörgy	HU	g3	14	=jaszfelsoszentgyorgy
+Jászjákóhalma	HU	g3	16	=jaszjakohalma
+Jászkarajenő	HU	6r	16	=jaszkarajeno
+Jászkisér	HU	g3	19	=jaszkiser
+Jászladány	HU	g3	20	=jaszladany
+Jászszentandrás	HU	g3	16	=jaszszentandras
+Jászszentlászló	HU	9b	16	=jaszszentlaszlo
+Jat Min Chuen	HK	ol	22	
+Jataizinho	BR	1v	23	
+Jatani	IN	41	31	
+Jatāra	IN	1b	25	=jatara
+Jataúba	BR	52	24	=jatauba
+Jāteh	IR	9d	12	=jateh
+Jateí	BR	aw	17	=jatei
+Jaten	ID	a5	28	
+Jati	PK	72	22	
+Jati	BR	4y	21	
+Jatibarang	ID	cm	31	
+Jatibonico	CU	110	26	
+Jatiroto	ID	a5	30	
+Xàtiva	ES	2t	27	=jativa
+Jatiwangi	ID	cm	30	
+Jatobá	BR	52	24	=jatoba
+Jatobá	BR	44	21	=jatoba
+Jatobá do Piauí	BR	48	18	=jatoba do piaui
+Jatoi Shimali	PK	z	29	
+Jatt	IL	g1	23	
+Yaţţā	PS	2d	29	=jatta
+Jatun Orcochiri	PE	kw	18	
+Jatznick	DE	3n	15	
+Jaú do Tocantins	BR	6y	17	=jau do tocantins
+Jauca	PR	1g0	14	
+Jauche	BE	g	14	
+Jawor	PL	4j	26	=jauer
+Javorník	CZ	7a	15	=jauernig
+Jauja	PE	lj	26	
+Jauja	MX	73	11	
+Jaujac	FR	3	12	
+Jaula de Abajo	MX	55	12	
+Jaumave	MX	98	20	
+Jaunaglona	LV	24w	11	
+Jaunay-Clan	FR	a	20	=jaunay clan
+Jaunciems	LV	1q5	15	
+Jaunjelgava	LV	1cr	18	
+Jaunmārupe	LV	1ul	17	=jaunmarupe
+Jaunpils	LV	1r0	15	
+Jaupaci	BR	3j	16	
+Jáuregui	MX	19	13	=jauregui
+Jauriān	IN	6n	18	=jaurian
+Jauru	BR	6l	21	
+Jausiers	FR	1m	11	=jausier
+Jausiers	FR	1m	11	
+Jaux	FR	b	15	
+Javādīyeh	IR	6s	19	=javadiyeh
+Javalera	PH	1w	17	
+Javalí Nuevo	ES	ad	17	=javali nuevo
+Javalí Viejo	ES	ad	13	=javali viejo
+Javānmardī	IR	at	15	=javanmardi
+Javānrūd	IR	qf	31	=javanrud
+Jāvarsīān	IR	di	19	=javarsian
+Yavas	RU	ja	21	=javas
+Javené	FR	s	13	=javene
+Jävenitz	DE	2b	12	=javenitz
+Jāverseyān	IR	di	19	=javerseyan
+Javier	PH	6m	15	
+Javier Rojo Gómez	MX	1s	20	=javier rojo gomez
+Javier Rojo Gómez	MX	dc	16	=javier rojo gomez
+Javier Rojo Gómez	MX	45	13	=javier rojo gomez
+Javorník	CZ	7a	15	=javornik
+Yavornytske	UA	7z	21	=javornyzke
+Yavoriv	UA	71	24	=javorov
+Javron-les-Chapelles	FR	t	13	=javron les chapelles
+Jāwā	JO	143	22	=jawa
+Jāwad	IN	1b	25	=jawad
+Jawhar	SO	1us	33	=jawahar
+Jawaharnagar	IN	57	29	
+Jawaharnagar	IN	21	17	
+Jowai	IN	rg	27	=jawai
+Jawāla Mukhi	IN	bw	19	=jawala mukhi
+Jawf al Maqbābah	YE	1ri	24	=jawf al maqbabah
+Jawhar	SO	1us	33	
+Jawhār	IN	w	23	=jawhar
+Jawi	MY	ew	28	
+Yavné	IL	7u	29	=jawne
+Jawor	PL	4j	26	
+Yavoriv	UA	71	24	=jaworiw
+Jawornik	PL	28	16	
+Jawornik	PL	3l	12	
+Jawornik Polski	PL	3l	12	
+Jaworze	PL	2w	20	
+Jaworzno	PL	2w	34	
+Jaworzyna Śląska	PL	4j	19	=jaworzyna slaska
+Jaworzynka	PL	2w	16	
+Jay	US	3f	19	
+Jay	US	3k	16	
+San Juan Bautista Jayacatlán	MX	11	14	=jayacatlan
+Jayamkondacholapuram	IN	4	28	
+Jayanca	PE	nv	20	
+Jāydasht	IR	5l	19	=jaydasht
+Jayena	ES	y	12	
+Jaynagar Majilpur	IN	4f	27	
+Jayobamba	PE	gf	17	
+Jayrūd	SY	ok	28	=jayrud
+Jayubó	PH	1h	17	=jayubo
+Jayune	PE	kw	18	
+Jayuya	PR	2db	21	
+Jayyūs	PS	2d	17	=jayyus
+Jazan	IR	qp	14	
+Jazīreh-ye Shīf	IR	bj	18	=jazireh ye shif
+Jazovo	RS	4e	12	
+Zhdeniyevo	UA	2s	11	=jdeniievo
+Jean Lafitte	US	35	14	
+Jean-Rabel	HT	12z	19	=jean rabel
+Jeanerette	US	35	19	
+Jeanménil	FR	e	12	=jeanmenil
+Jeannette	US	5	22	
+Jebba	NG	xc	26	
+Jebel	TM	id	24	
+Jebel	RO	7w	20	
+Jebel Tiskaouine	MA	m9	12	
+Jebha	MA	i4	18	
+Jebilat	KE	1k0	19	
+Jabrayil	AZ	2d9	26	=jebrail
+Jebsheim	FR	e	11	
+Jeceaba	BR	f	20	
+Yeghegnadzor	AM	uu	24	=jechegnadzor
+Jecopaco	MX	6d	12	
+Jedburgh	GB	16	17	
+Jedburgh	GB	16	17	=jedburgo
+Jedeïda	TN	188	29	=jedeida
+Jedelienne	TN	10n	18	
+Jedlicze	PL	3l	19	
+Jedlina-Zdrój	PL	4j	19	=jedlina zdroj
+Jedlińsk	PL	3t	14	=jedlinsk
+Jedlnia-Letnisko	PL	3t	17	=jedlnia letnisko
+Jedlová	CZ	bd	11	=jedlova
+Jednorożec	PL	3t	14	=jednorozec
+Jedovnice	CZ	46	16	
+Jędrzejów	PL	ay	25	=jedrzejow
+Jedwabne	PL	cd	15	
+Jedwabno	PL	a8	12	
+Jefferson	US	35	23	
+Jefferson	US	25	23	
+Jefferson	US	1q	22	
+Jefferson	US	34	19	
+Jefferson	US	25	18	
+Jefferson	US	47	17	
+Jefferson	US	r	17	
+Jefferson	US	3f	15	
+Jefferson	US	24	15	
+Jefferson	US	9	15	
+Jefferson	US	1i	14	
+Jefferson	US	5e	11	
+Jefferson City	US	27	33	
+Jefferson City	US	2z	21	
+Jefferson Heights	US	c	11	
+Jefferson Hills	US	5	23	
+Jefferson Valley-Yorktown	US	c	24	=jefferson valley yorktown
+Jeffersontown	US	3g	27	
+Jeffersonville	US	2e	30	
+Jeffersonville	US	3g	14	
+Jeffersonville	US	r	12	
+Jeffersonville	US	25	12	
+Jeffreys Bay	ZA	6t	28	
+Jeffries Point	US	1g	21	
+Jega	NG	r9	33	
+Jegălia	RO	aq	19	=jegalia
+Jegenstorf	CH	5z	18	
+Yeghegnadzor	AM	uu	24	=jeghegnadsor
+Yeghvard	AM	g9	23	=jeghward
+Yegor’yevsk	RU	2v	32	=jegorjewsk
+Jegun	FR	h	11	
+Jegunovce	MK	21o	25	
+Jahangira	PK	cc	30	=jehangira
+Jehay	BE	g	13	
+Jehnice	CZ	46	12	
+Yehud Monosson	IL	7u	26	=jehud
+Budajenő	HU	6r	13	=jeine
+Yeysk	RU	3q	33	=jeisk
+Jejkowice	PL	2w	17	
+Jejūri	IN	w	24	=jejuri
+Jēkabpils	LV	1nv	30	=jekabpils
+Yekaterinovka	RU	d3	20	=jekaterinowka
+Jekulo	ID	a5	28	
+Yelabuga	RU	dm	31	=jelaboega
+Yelabuga	RU	dm	31	=jelabuga
+Jelah	BA	5p	19	
+Jelcz Laskowice	PL	4j	24	
+Jelenča	RS	67	14	=jelenca
+Jelenec	SK	7s	15	
+Jelenia Góra	PL	4j	32	=jelenia gora
+Jeleśnia	PL	2w	18	=jelesnia
+Jelilyüzi	CN	5j	28	=jelilyuzi
+Jelīn	IR	cq	21	=jelin
+Jelisavac	HR	ii	11	
+Yelizavetinka	RU	f2	13	=jelisawetinka
+Jelka	SK	8s	18	
+Jellico	US	2z	15	
+Jelling	DK	85	18	
+Jelsa	HR	ck	15	
+Jelšava	SK	fz	17	=jelsava
+Jelsi	IT	ft	12	
+Jelutong	MY	ew	31	
+Yelyzavethradka	UA	a0	12	=jelysawethradka
+Yemanzhelinsk	RU	ag	27	=jemanschelinsk
+Jemappes	BE	g	22	
+Jem’at Oulad ’Abbou	MA	gd	23	=jemat oulad abbou
+Embi	KZ	wj	25	=jembi
+Jembke	DE	j	14	
+Jemelle	BE	g	14	
+Jemeppe-sur-Meuse	BE	g	23	=jemeppe sur meuse
+Jemeppe-sur-Sambre	BE	g	20	=jemeppe sur sambre
+Jemez Pueblo	US	69	14	
+Jemgum	DE	j	17	
+Jemielnica	PL	9r	17	
+Yemilchyne	UA	do	21	=jemiltschyne
+Khemis Sahel	MA	i4	20	=jemis del sahel
+Jemison	US	2r	16	
+Jemna	TN	1e8	20	
+Jemnice	CZ	cl	18	
+Yemtsa	RU	de	13	=jemza
+Jena	IN	3r	21	
+Jena	US	35	18	
+Jenāḩ	IR	am	20	=jenah
+Jenāqerd	IR	h8	15	=jenaqerd
+Jenaz	CH	ha	12	
+Jenbach	AT	5b	20	
+Jeneč	CZ	3p	12	=jenec
+Jenesano	CO	ak	13	
+San Genesio Atesino	IT	4v	12	=jenesien
+Jengen	DE	1	15	
+Janīn	PS	2d	28	=jenin
+Jenin	PL	b5	11	
+Janīn	PS	2d	28	=jenine
+Jenipapo de Minas	BR	f	20	
+Jenipapo dos Vieiras	BR	44	25	
+Yeniseysk	RU	9p	25	=jenisejsk
+Jenison	US	1k	24	
+Yeniseysk	RU	9p	25	=jenisseisk
+Jenjarum	MY	9l	26	
+Jenkins	US	3g	15	
+Jenkintown	US	5	18	
+Jenks	US	3k	25	
+Jenlain	FR	b	12	
+Jennersdorf	AT	9m	16	
+Jennings	US	27	24	
+Jennings	US	35	23	
+Jennings Lodge	US	47	21	
+Jenoi	GM	sh	12	
+Jensen Beach	US	k	23	
+Jenštejn	CZ	3p	14	=jenstejn
+Jenzan	KR	qa	25	
+Jepelacio	PE	pc	20	
+Jequeri	BR	f	23	
+Jequiá da Praia	BR	8l	22	=jequia da praia
+Jequitaí	BR	f	20	=jequitai
+Jequitibá	BR	f	19	=jequitiba
+Jequitinhonha	BR	f	26	
+Jerada	MA	ga	29	
+Jerago Con Orago	IT	2	19	
+Jerantut	MY	fb	28	
+Jarash	JO	17r	31	=jerash
+Jerécuaro	MX	19	22	=jerecuaro
+Jereh	IR	5l	13	
+Jeremoabo	BR	1o	28	
+Xeresa	ES	2t	14	=jeresa
+Jerez	GT	sc	19	
+Jerez de García Salinas	MX	55	30	=jerez de garcia salinas
+Jerez de los Caballeros	ES	56	22	
+Jérez del Marquesado	ES	y	11	=jerez del marquesado
+Jérica	ES	2t	13	=jerica
+Jericho	PS	2d	29	
+Jericho	US	c	23	
+Jericho	US	as	12	
+Jerichow	DE	2b	15	
+Jericho	PS	2d	29	=jerico
+Jericó	CO	7p	22	=jerico
+Jericó	BR	42	21	=jerico
+Jericó	MX	v	15	=jerico
+Jericó	HN	ns	15	=jerico
+Jerilderie	AU	2j	11	
+Jeriquara	BR	u	17	
+Jerissa	TN	yw	22	
+Yerky	UA	9i	17	=jerky
+Jermenovci	RS	4e	13	
+Jermuk	AM	uu	18	
+Jermyn	US	5	15	
+Yeroẖam	IL	9e	22	=jerocham
+Yerofey Pavlovich	RU	gp	19	=jerofei pawlowitsch
+Yerofey Pavlovich	RU	gp	19	=jerofej pavlovitsj
+Yeroẖam	IL	9e	22	=jeroham
+Jerome	US	9j	24	
+Jerome	US	n	13	
+Jerome	US	5	11	
+Jerônimo Monteiro	BR	au	23	=jeronimo monteiro
+Jerrishoe	DE	1x	11	
+Jersbek	DE	1x	14	
+Jersey Farm	GB	0	17	
+Jersey Shore	US	5	18	
+Jersey Village	US	9	21	
+Jerseyville	US	n	22	
+Jerte	ES	56	12	
+Jertih	MY	rs	23	
+Jerumenha	BR	48	18	
+Jerusalem	NZ	qh	12	
+Jerusalén	MX	v	12	=jerusalen
+Jerxheim	DE	j	12	
+Yertsevo	RU	de	17	=jerzewo
+Jerzmanowice	PL	28	15	
+Jerzmanowo-Jarnołtów-Strachowice-Osiniec	PL	4j	15	=jerzmanowo jarnoltow strachowice osiniec
+Jerzu	IT	37	16	
+Jesberg	DE	1z	16	
+Jesenice	SI	1ow	27	
+Jesenice	CZ	3p	22	
+Jesenice	HR	ck	14	
+Jesenice	CZ	3p	13	
+Jeseník	CZ	7a	22	=jesenik
+Jeseník nad Odrou	CZ	5x	14	=jesenik nad odrou
+Jesenwang	DE	1	13	
+Jesewitz	DE	1f	17	
+Jesi	IT	4r	28	
+Iesolo	IT	o	21	=jesolo
+Jessen	DE	2b	22	
+Yessentuki	RU	7i	32	=jessentuki
+Jessheim	NO	hw	24	
+Esik	KZ	wk	28	=jessik
+Jeßnitz	DE	2b	17	=jessnitz
+Jessore Cantonment	BD	fr	25	
+Jessup	US	24	20	
+Jessup	US	5	18	
+Jesteburg	DE	j	20	
+Jestetten	DE	8	19	
+Jesuânia	BR	f	19	=jesuania
+Jesuítas	BR	1v	21	=jesuitas
+Jesup	US	25	22	
+Jesup	US	34	16	
+Yezupil	UA	9o	16	=jesupil
+Jesúpolis	BR	3j	15	=jesupolis
+Jesús	PY	p0	15	=jesus
+Jesús Carranza	MX	l	19	=jesus carranza
+Jesús Carranza (Rancho de Jesús)	MX	7	13	=jesus carranza rancho de jesus
+Jesús de Otoro	HN	17p	20	=jesus de otoro
+Jesús del Monte	MX	7	26	=jesus del monte
+Jesús del Monte	MX	1c	18	=jesus del monte
+Jesús del Monte	MX	19	12	=jesus del monte
+Jesús Gómez Portugal	MX	9a	21	=jesus gomez portugal
+Jesús Gómez Portugal (Margaritas)	MX	9a	23	=jesus gomez portugal margaritas
+Jesús Huitznahuac	MX	5k	12	=jesus huitznahuac
+Jesus Maria	PE	jl	31	
+Jesús María	MX	9a	30	=jesus maria
+Jesús María	AR	5g	29	=jesus maria
+Jesús María	MX	1t	22	=jesus maria
+Jesús María	MX	7d	17	=jesus maria
+Jesús María	MX	4n	16	=jesus maria
+Jesús María	MX	45	15	=jesus maria
+Jesús María	MX	4u	14	=jesus maria
+Jesús María	MX	7	14	=jesus maria
+Jesús María Garza	MX	v	20	=jesus maria garza
+Jesús Menéndez	CU	1av	31	=jesus menendez
+Jesús Nazareno	MX	m	16	=jesus nazareno
+Jesús Tepactepec	MX	5k	11	=jesus tepactepec
+Jetafe	PH	23	28	
+Jetalsar	IN	21	24	
+Jeti	IN	13	15	
+Jetibá	BR	au	19	=jetiba
+Jetpur	IN	21	21	
+Jette	BE	r1	30	
+Jettingen-Scheppach	DE	1	20	=jettingen scheppach
+Jetūţ	IR	bj	12	=jetut
+Jetzendorf	DE	1	16	
+Jeuk	BE	d	13	
+Jeumont	FR	b	22	
+Jevargi	IN	26	27	
+Jevenstedt	DE	1x	17	
+Jever	DE	j	24	
+Jevíčko	CZ	bd	16	=jevicko
+Jevišovice	CZ	46	12	=jevisovice
+Jevnaker	NO	hw	19	
+Jevremovac	RS	67	14	
+Jewar	IN	13	27	
+Jewell	US	34	12	
+Jewett	US	9	12	
+Jewett City	US	4z	17	
+Jeypore	IN	41	32	
+Jeyranbatan	AZ	wh	22	
+Ježdovec	HR	rw	14	=jezdovec
+Jezero	BA	9u	12	
+Jezerski	BA	5p	18	
+Jeżewo	PL	8o	14	=jezewo
+Jeziorany	PL	a8	17	
+Jeżów	PL	8b	13	=jezow
+Jeżów Sudecki	PL	4j	14	=jezow sudecki
+Jeżowe	PL	3l	19	=jezowe
+Jhāb	IN	2m	18	=jhab
+Jhābua	IN	1b	28	=jhabua
+Jhadeshwar	IN	21	27	
+Jhagarwas	IN	2m	19	
+Jhagra Pt.III	IN	3x	21	=jhagra pt iii
+Jhagrakhand	IN	4s	21	
+Jhahura	IN	3a	17	
+Jhajha	IN	3a	29	
+Jhajjar	IN	5t	30	
+Jhakal Mandi	IN	5t	21	
+Jhālāwār	IN	2m	31	=jhalawar
+Jhalidā	IN	4f	25	=jhalida
+Jhālod	IN	21	27	=jhalod
+Jhālrapātan	IN	2m	28	=jhalrapatan
+Jhālu	IN	13	25	=jhalu
+Jhanjhārpur	IN	3a	27	=jhanjharpur
+Jhārgrām	IN	4f	31	=jhargram
+Jharia	IN	3r	32	
+Jharoda Kalān	IN	87	25	=jharoda kalan
+Jharoda Mazra Burāri	IN	87	26	=jharoda mazra burari
+Jharsuguda	IN	41	34	
+Jhawarian	PK	z	27	
+Jhingergācha	BD	fr	29	=jhingergacha
+Jhinghipahari	IN	3r	18	
+Jhingra	IN	4f	13	
+Jhīnjhak	IN	13	26	=jhinjhak
+Jhinjhāna	IN	13	25	=jhinjhana
+Jhinkpani	IN	3r	23	
+Jhol	PK	72	25	
+Jhompra	IN	41	20	
+Jhulasan	IN	21	21	
+Jhumri Telaiya	IN	3r	32	
+Jhundpura	IN	1b	22	
+Jhūsi	IN	13	24	=jhusi
+Jiabong	PH	3m	18	
+Jiachuan	CN	be	28	
+Jiachuan	CN	20	22	
+Jiagao	CN	i	26	
+Jiahanbage	CN	5j	26	
+Jiahe	CN	20	21	
+Jiajinlong	CN	4i	22	
+Jialing	CN	20	22	
+Jiamaying	CN	54	14	
+Ji’an	CN	eo	31	=jian
+Ji’an	CN	i	26	=jian
+Jīān	IR	5l	14	=jian
+Jiana Veche	RO	ax	19	
+Jiang’an	CN	be	31	=jiangan
+Jiangbei	CN	i	31	
+Jiangbian	CN	4i	16	
+Jiangchi	CN	i	23	
+Jiangfang	CN	7e	12	
+Jiangjia	CN	i	24	
+Jiangkou	CN	7c	31	
+Jiangkou	CN	i	26	
+Jiangkou	CN	20	21	
+Jiangkouxu	CN	7e	13	
+Jiangluo	CN	20	25	
+Jiangnan	CN	i	26	
+Jiangpan	CN	20	19	
+Jiangping	CN	f8	29	
+Jiangshan	CN	54	32	
+Jiangshi	CN	7e	13	
+Jiangtai	CN	20	20	
+Jianguang	CN	l4	31	
+Jiangwakou	CN	7f	14	
+Jiangxi	CN	20	27	
+Jiangyan	CN	5w	31	
+Jiangzhuang	CN	54	31	
+Jiangzhuang	CN	5w	28	
+Jiangzi	CN	oo	22	
+Jianjiang	CN	7c	19	
+Jianlong	CN	i	25	
+Jian’ou	CN	7c	30	=jianou
+Jianping	CN	i	22	
+Jianshan	CN	i	25	
+Jianshan	CN	20	18	
+Jiaogong	CN	20	25	
+Jiaoshi	CN	i	26	
+Jiaping	CN	i	25	
+Jiasi	CN	i	27	
+Jiawa Airikecun	CN	5j	18	
+Jiawang Zhen	CN	5w	30	
+Jiayi	CN	5j	25	
+Jiayue	CN	54	33	
+Jiazhou	CN	4i	20	
+Jibao-an	PH	1h	16	=jibao an
+Jıbek joly	KZ	wk	23	=jibek joly
+Jibert	RO	c3	16	
+Jibia	NG	qe	25	
+Jibou	RO	bl	24	
+Jicaltepec Autopan	MX	7	19	
+Jicaltepec Cuexcontitlán	MX	7	18	=jicaltepec cuexcontitlan
+Las Jícamas	MX	19	13	=jicamas
+Jicang	CN	20	18	
+Jicarero	MX	5m	12	
+Jícaro Galán	HN	wc	13	=jicaro galan
+Jicayán de Tovar	MX	1l	13	=jicayan de tovar
+Jichişu de Jos	RO	9g	12	=jichisu de jos
+Jičín	CZ	b3	24	=jicin
+Jicolapa	MX	m	16	
+Jicomé	DO	16d	14	=jicome
+Jidd Ḩafş	BH	1oj	31	=jidd hafs
+Jidong	CN	ac	30	
+Jidoștița	RO	ax	11	=jidostita
+Jidvei	RO	90	13	
+Jiegan	CN	20	20	
+Jiehu	CN	54	31	
+Jielong	CN	i	29	
+Jielong	CN	i	18	
+Jieni	RO	6a	12	
+Jieshi	CN	i	29	
+Jieshoucun	TW	7c	21	
+Jietou	CN	76	31	
+Jieznas	LT	pr	11	
+Jifarong	GM	sh	11	
+Jifeng	CN	20	24	
+Jifnā	PS	2d	14	=jifna
+Jigani	IN	26	25	
+Jiguaní	CU	yo	30	=jiguani
+Jijia	CN	i	22	
+Jijila	RO	d5	20	
+Jijoca de Jericoacoara	BR	4y	25	
+Xixona	ES	2t	20	=jijona
+Jikamshi	NG	qe	20	
+Jilādiguda	IN	57	27	=jiladiguda
+Jilava	RO	ch	24	
+Jilavele	RO	b4	18	
+Jilemnice	CZ	dt	19	
+Jilib	SO	1on	29	
+Jilikŭl	TJ	ko	20	=jilikul
+Jilma	TN	13k	19	
+Khilok	RU	bv	22	=jilok
+Jilong	CN	i	21	
+Jilotepec	MX	l	18	
+Jilotepec de Molina Enríquez	MX	7	23	=jilotepec de molina enriquez
+Jilotlán de los Dolores	MX	1t	14	=jilotlan de los dolores
+Jilotzingo	MX	7	21	
+Jilotzingo	MX	m	13	
+Jílové	CZ	9h	19	=jilove
+Jílové u Prahy	CZ	3p	19	=jilove u prahy
+Jim Brown	ZA	4m	15	
+Jim Thorpe	US	5	19	
+Jima Abajo	DO	1au	20	
+Jimaguayú	CU	104	27	=jimaguayu
+Jimalalud	PH	23	17	
+Jimaní	DO	1ab	24	=jimani
+Jimbolia	RO	7w	23	
+Jimena	ES	y	13	
+Jimena de la Frontera	ES	y	20	
+Jimenez	PH	3u	20	
+Jiménez	MX	3w	14	=jimenez
+Jiménez	MX	73	13	=jimenez
+Jiménez	MX	80	13	=jimenez
+Jimenez	PH	3u	20	=jimenez de misamis
+Jiménez del Teul	MX	55	14	=jimenez del teul
+Jiménez	MX	73	13	=jimenez uno
+Jiming	CN	i	17	
+Jimo	CN	54	31	
+Jimramov	CZ	cl	12	
+Jina	RO	bt	19	
+Jinan-gun	KR	x3	27	=jinan gun
+Jince	CZ	3p	15	
+Jincheng	TW	7c	32	
+Jindabyne	AU	2j	20	
+Jindai	CN	i	23	
+Jindaoxia	CN	i	24	
+Jindayris	SY	rx	23	
+Jindera	AU	2j	15	

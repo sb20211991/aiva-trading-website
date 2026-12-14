@@ -1,6 +1,8 @@
 /* Aiva Holidays: package holidays worldwide, from cheap sun breaks to 5-star luxury.
    The traveller describes the trip once (where, from which UK airport, when, how long, who, budget and board) and
-   Aiva lists trusted UK holiday sellers that fit that budget. Each one opens its own live search in a new tab:
+   Aiva lists trusted UK holiday sellers that fit that budget. "Where to?" suggests any country, holiday island, coast,
+   region or resort, and any city or town in the world, from the first letter (aiva-destinations.js); any other text
+   can still be searched as typed. Each seller opens its own live search in a new tab:
    Expedia opens with the trip already filled in (adults-only trips, through its public package search link), the
    others open their holiday search page and the trip can be copied across.
    Aiva never builds, prices or sells a package. Selling flight-inclusive packages itself would make Aiva the package
@@ -41,16 +43,6 @@
     ['City breaks', ['Paris', 'Rome', 'Barcelona', 'Prague', 'Istanbul', 'Amsterdam', 'New York', 'Tokyo']],
     ['Long haul and luxury', ['Dubai', 'Maldives', 'Mauritius', 'Bali', 'Thailand', 'Cancun', 'Barbados', 'Orlando']]
   ];
-  const PLACES = ['Abu Dhabi', 'Agadir', 'Albania', 'Algarve', 'Amsterdam', 'Antalya', 'Antigua', 'Athens', 'Bali',
-    'Bangkok', 'Barbados', 'Barcelona', 'Benidorm', 'Berlin', 'Bodrum', 'Budapest', 'Cancun', 'Cape Town', 'Cape Verde',
-    'Corfu', 'Costa Blanca', 'Costa del Sol', 'Costa Rica', 'Crete', 'Cuba', 'Cyprus', 'Dalaman', 'Dominican Republic',
-    'Dubai', 'Dubrovnik', 'Florence', 'Fuerteventura', 'Goa', 'Gran Canaria', 'Hurghada', 'Ibiza', 'Istanbul', 'Jamaica',
-    'Kenya', 'Kos', 'Krakow', 'Lake Garda', 'Lanzarote', 'Las Vegas', 'Lisbon', 'Los Angeles', 'Madeira', 'Majorca',
-    'Malaga', 'Maldives', 'Malta', 'Marrakech', 'Mauritius', 'Menorca', 'Mexico', 'Miami', 'Montenegro', 'Mykonos',
-    'New York', 'Orlando', 'Paphos', 'Paris', 'Phuket', 'Porto', 'Prague', 'Ras Al Khaimah', 'Reykjavik', 'Rhodes',
-    'Rome', 'Santorini', 'Seville', 'Seychelles', 'Sharm El Sheikh', 'Sicily', 'Singapore', 'Sorrento', 'Split',
-    'Sri Lanka', 'St Lucia', 'Sunny Beach', 'Sydney', 'Tenerife', 'Thailand', 'Tokyo', 'Tunisia', 'Venice', 'Vienna',
-    'Vietnam', 'Zante', 'Zanzibar'];
 
   /* Expedia's public package search opens with the trip filled in. It needs children's ages, which this form does
      not ask for, so trips with children (and larger groups or far-off dates) open Expedia's holiday search instead. */
@@ -134,7 +126,21 @@
   #travel #asHolidays .hol-seller-head{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
   #travel #asHolidays .hol-badge{font-size:12px;font-weight:650;padding:3px 9px;border-radius:999px;background:#fff;border:1px solid #cde8db;color:#285749}
   #travel #asHolidays .hol-note{color:#536765;font-size:13px;line-height:1.5;margin:10px 0 0}
-  @media(max-width:560px){#travel #asHolidays .hol-tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}`;
+  @media(max-width:560px){#travel #asHolidays .hol-tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  #travel #asHolidays .hol-where{position:relative;min-width:0;scroll-margin-top:12px}
+  #travel #asHolidays .hol-sugg{position:absolute;left:0;right:0;top:100%;margin-top:4px;z-index:30;background:#fff;border:1px solid #c4d6d1;border-radius:12px;box-shadow:0 12px 28px #0d2c2633;max-height:min(360px,55vh);overflow-y:auto;overscroll-behavior:contain;padding:4px}
+  #travel #asHolidays .hol-sugg[hidden]{display:none}
+  #travel #asHolidays .hol-opt{display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 10px;border-radius:9px;cursor:pointer;color:#153d37;-webkit-tap-highlight-color:transparent}
+  #travel #asHolidays .hol-opt[aria-selected="true"]{background:#e7f6ef;box-shadow:inset 0 0 0 1px #9fcfbd}
+  @media(hover:hover){#travel #asHolidays .hol-opt:hover{background:#f1f8f5}}
+  #travel #asHolidays .hol-flag{font-size:21px;line-height:1;flex:none;width:28px;text-align:center}
+  #travel #asHolidays .hol-opt-text{display:grid;min-width:0;flex:1;line-height:1.3}
+  #travel #asHolidays .hol-opt-text b{font-weight:650;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #travel #asHolidays .hol-opt-text small{font-size:12.5px;color:#50665e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #travel #asHolidays .hol-kind{flex:none;font-size:11.5px;font-weight:650;color:#285749;background:#f1f8f5;border:1px solid #cde8db;border-radius:999px;padding:2px 8px}
+  #travel #asHolidays .hol-sugg-msg{margin:0;padding:9px 11px;font-size:13px;color:#536765}
+  #travel #asHolidays .hol-sugg-msg:empty{display:none}
+  #travel #asHolidays .hol-sugg-src{margin:0;padding:2px 11px 6px;font-size:11px;color:#6b7f7a}`;
   if (!document.getElementById('aiva-holidays-v1')) {
     const style = document.createElement('style');
     style.id = 'aiva-holidays-v1';
@@ -146,7 +152,15 @@
   body.innerHTML = `<form class="tk-form hol-form" id="holForm" autocomplete="off" novalidate>
     <p class="hol-lead">Choose your trip, then compare trusted UK holiday sellers, from budget breaks to 5★ resorts. Each shows live prices and availability, and you book directly with them.</p>
     <div class="hol-grid">
-      <label class="hol-wide">Where to?<input id="holDest" list="holPlaces" maxlength="80" placeholder="Anywhere: Tenerife, Dubai, Maldives…" enterkeyhint="search"></label>
+      <div class="hol-wide hol-where" id="holWhere">
+        <label>Where to?<input id="holDest" maxlength="80" placeholder="Any city, town, island or country" enterkeyhint="search"
+          role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="holSugg" autocapitalize="words" spellcheck="false"></label>
+        <div class="hol-sugg" id="holSuggBox" hidden>
+          <div id="holSugg" role="listbox" aria-label="Suggested destinations"></div>
+          <p class="hol-sugg-msg" id="holSuggMsg" aria-live="polite"></p>
+          <p class="hol-sugg-src">Places: GeoNames · OpenStreetMap contributors</p>
+        </div>
+      </div>
       <label>Flying from<select id="holFrom">${options(AIRPORTS, 'LON')}</select></label>
       <label>Departure date<input id="holDate" type="date" min="${today()}" value="${start}"></label>
       <label>Nights<select id="holNights">${options([2, 3, 4, 5, 7, 10, 14, 21].map(n => [String(n), `${n} nights`]), '7')}</select></label>
@@ -160,7 +174,6 @@
     <div class="tk-actions"><button type="submit" class="hol-go">Find holidays</button></div>
     <div class="hol-ideas">${IDEAS.map(([title, list]) => `<h4>${esc(title)}</h4><div class="hol-chips">${list.map(p =>
       `<button type="button" data-hol-idea="${esc(p)}">${esc(p)}</button>`).join('')}</div>`).join('')}</div>
-    <datalist id="holPlaces">${PLACES.map(p => `<option value="${esc(p)}"></option>`).join('')}</datalist>
   </form>
   <div id="holResults" aria-live="polite"></div>`;
 
@@ -241,6 +254,144 @@
     const done = ok => { button.textContent = ok ? 'Copied' : 'Select and copy the trip text'; };
     try { navigator.clipboard.writeText(describe(last)).then(() => done(true), () => done(false)); } catch { done(false); }
   });
+
+  /* "Where to?" suggestions from the first letter: every country, holiday island/coast/region/resort and city or town
+     in the world, from aiva-destinations.js (its world list is fetched on first use, smaller towns by the letters
+     typed). Villages and resorts it does not know are looked up online after a pause, from three letters on. Any
+     text can still be searched as typed: the suggestions only help to find and spell the place. */
+  const dest = $('holDest'), wrap = $('holWhere'), box = $('holSuggBox'), list = $('holSugg'), note = $('holSuggMsg');
+  let places = null, ready = null, items = [], local = [], active = -1, seq = 0, onlineTimer = 0, revealed = false, chosen = '';
+  const loadPlaces = () => (places ||= import('./aiva-destinations.js')
+    .then(m => m.loadDestinations().then(world => (ready = { m, world })))
+    .catch(err => { places = null; throw err; }));
+  const STATES = new Set(['US', 'CA', 'AU']);
+  const textKey = s => String(s || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const flagOf = cc => (/^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(...[...cc].map(c => 0x1f1e6 + c.charCodeAt(0) - 65)) : '📍');
+  const noMatch = q => `No match for “${q}” yet. Keep typing, or tap Find holidays to search it as written.`;
+
+  function setActive(i) {
+    active = i;
+    list.querySelectorAll('[role="option"]').forEach((o, n) => o.setAttribute('aria-selected', String(n === i)));
+    const o = i >= 0 ? $(`holOpt${i}`) : null;
+    if (o) { dest.setAttribute('aria-activedescendant', o.id); o.scrollIntoView({ block: 'nearest' }); }
+    else dest.removeAttribute('aria-activedescendant');
+  }
+  function close() {
+    seq++; clearTimeout(onlineTimer); items = []; active = -1;
+    box.hidden = true; list.innerHTML = ''; note.textContent = '';
+    dest.setAttribute('aria-expanded', 'false'); dest.removeAttribute('aria-activedescendant');
+  }
+  /* On a phone the keyboard covers the lower half of the screen: bring the box up once so the list has room. */
+  function reveal() {
+    if (revealed) return;
+    revealed = true;
+    const view = window.visualViewport?.height || window.innerHeight, top = wrap.getBoundingClientRect().top;
+    if (window.matchMedia?.('(max-width: 700px)').matches && (top < 0 || top > view * 0.4)) wrap.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
+  function show(found, message = '') {
+    items = found; active = -1;
+    list.innerHTML = found.map((r, i) => {
+      const sub = r.more ? r.sub : [r.area, r.kind === 'country' ? '' : r.country].filter(Boolean).join(', ');
+      const tag = r.more ? '' : r.kind === 'country' ? 'Country' : r.label || '';
+      return `<div class="hol-opt" role="option" id="holOpt${i}" data-i="${i}" aria-selected="false"><span class="hol-flag" aria-hidden="true">${esc(r.flag || '📍')}</span>`
+        + `<span class="hol-opt-text"><b>${esc(r.name)}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span>${tag ? `<span class="hol-kind">${esc(tag)}</span>` : ''}</div>`;
+    }).join('');
+    note.textContent = message;
+    box.hidden = !found.length && !message;
+    dest.setAttribute('aria-expanded', String(!box.hidden));
+    dest.removeAttribute('aria-activedescendant');
+    if (!box.hidden) reveal();
+  }
+  function choose(r, keyboard) {
+    if (!r) return;
+    if (r.more) { const my = ++seq; show(local, 'Searching all places…'); online(r.q, my, true); return; }
+    dest.value = chosen = r.value;
+    close();
+    $('holMsg').textContent = '';
+    if (!keyboard) dest.blur();
+    if (last) search(false);
+  }
+
+  /* Online lookup for what the world list does not have (small villages and resorts), merged under its results.
+     While typing it may only use the search-as-you-type service; if that finds nothing or is down, a last row offers
+     "Search all places", which the traveller taps to run one full search (`asked`). */
+  const moreRow = q => ({ more: true, q, name: `Search all places for “${q}”`, sub: 'Villages and small resorts, from OpenStreetMap', flag: '🔎' });
+  async function online(q, my, asked = false) {
+    let data = null;
+    try {
+      const res = await fetch(`/api/travel/destinations?q=${encodeURIComponent(q)}${asked ? '&search=1' : ''}`);
+      data = res.ok ? await res.json() : null;
+    } catch { /* offline or blocked: handled below */ }
+    if (my !== seq) return;
+    if (!Array.isArray(data?.results)) {
+      if (!asked) show([...local, moreRow(q)]);
+      else show(local, 'Place search is not available right now. You can still tap Find holidays to search it as written.');
+      return;
+    }
+    const seen = new Set(local.map(r => `${textKey(r.name)}|${r.cc}`));
+    const more = data.results.filter(r => r && typeof r.name === 'string' && r.name).map(r => {
+      const cc = String(r.cc || '').toUpperCase().slice(0, 2), country = r.kind === 'Country' ? '' : String(r.country || '');
+      return { name: r.name, cc, country, area: String(r.area || ''), label: String(r.kind || ''), kind: r.kind === 'Country' ? 'country' : 'online',
+        flag: flagOf(cc), value: [r.name, STATES.has(cc) ? r.area : '', country].filter(Boolean).join(', ') };
+    }).filter(r => !seen.has(`${textKey(r.name)}|${r.cc}`));
+    const merged = [...local, ...more].slice(0, 8);
+    if (!asked && !more.length && merged.length < 5) show([...merged, moreRow(q)]);
+    else show(merged, merged.length ? '' : `Nothing found for “${q}”. You can still tap Find holidays to search it as written.`);
+  }
+
+  async function suggest() {
+    /* "Paris, France" is matched on "Paris"; the online lookup gets all of it. */
+    const raw = dest.value.trim().replace(/\s+/g, ' '), q = raw.split(',')[0].trim() || raw;
+    clearTimeout(onlineTimer);
+    if (!q) { close(); return; }
+    const my = ++seq;
+    let offline = false;
+    local = [];
+    try {
+      if (!ready) show([], 'Finding places…');
+      const { m, world } = await loadPlaces();
+      if (my !== seq) return;
+      local = m.searchDestinations(world, q, { limit: 8 });
+      show(local);
+      /* Smaller towns, from the second letter: only the slice of the alphabet being typed is fetched. */
+      if (textKey(q).length > 1) {
+        const towns = await m.loadTowns(q).catch(() => []);
+        if (my !== seq) return;
+        if (towns.length) { local = m.searchDestinations([world, ...towns], q, { limit: 8 }); show(local); }
+      }
+    } catch {
+      if (my !== seq) return;
+      offline = true;
+    }
+    if (textKey(q).replace(/\s/g, '').length >= 3 && local.length < 5) {
+      if (!local.length) show([], 'Searching more places…');
+      onlineTimer = setTimeout(() => online(raw, my), 400);
+    } else if (!local.length) {
+      show([], offline ? 'Place suggestions could not load. You can still tap Find holidays to search it as written.' : noMatch(raw));
+    }
+  }
+
+  dest.addEventListener('input', suggest);
+  dest.addEventListener('focus', () => {
+    revealed = false;
+    loadPlaces().catch(() => {});
+    if (dest.value.trim() && dest.value !== chosen && box.hidden) suggest();
+  });
+  dest.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      if (box.hidden || !items.length) { if (e.key === 'ArrowDown' && dest.value.trim()) suggest(); return; }
+      e.preventDefault();
+      setActive(e.key === 'ArrowDown' ? (active + 1) % items.length : (active - 1 + items.length) % items.length);
+    } else if (e.key === 'Enter') {
+      if (!box.hidden && active >= 0) { e.preventDefault(); choose(items[active], true); } else close();
+    } else if (e.key === 'Escape') {
+      if (!box.hidden) { e.preventDefault(); close(); }
+    } else if (e.key === 'Tab') close();
+  });
+  /* Mouse: keep the focus in the box while choosing. Touch: a tap on an option chooses it. */
+  box.addEventListener('mousedown', e => e.preventDefault());
+  list.addEventListener('click', e => { const o = e.target.closest('[data-i]'); if (o) choose(items[Number(o.dataset.i)], false); });
+  document.addEventListener('pointerdown', e => { if (!box.hidden && !wrap.contains(e.target)) close(); });
 
   const ctl = typeof AbortController === 'function' ? new AbortController() : null;
   const timer = setTimeout(() => ctl?.abort(), 6000);
