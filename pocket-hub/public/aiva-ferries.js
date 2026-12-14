@@ -61,8 +61,21 @@
     const from = $('ferryFrom'), to = $('ferryTo'), trip = $('ferryTrip');
     const out = $('ferryOut'), back = $('ferryBack'), form = $('ferryForm');
     const box = $('ferryResults'), message = $('ferryMessage');
-    let config = {}, pending = false, controller;
+    let config = {}, optionsRequest, controller;
+    // Only apply the UK portal's homepage parameters to our fixed route paths.
+    function bookingUrl(path) {
+      if (!config.affiliate) return base + path;
+      const affiliate = new URL(config.affiliate);
+      if (!path || affiliate.origin + affiliate.pathname !== base ||
+          !affiliate.searchParams.has('dfpid') || !affiliate.searchParams.has('affid') ||
+          affiliate.searchParams.get('rurl') !== '') return config.affiliate;
+      return base + path + affiliate.search;
+    }
     function seller() {
+      if (optionsRequest && !config) {
+        $('ferrySeller').textContent = 'Loading Direct Ferries booking options…';
+        return;
+      }
       const a = port(from.value), b = port(to.value), path = routePath(a, b);
       const route = path ? `${a} → ${b}` : '';
       const ad = config.affiliate || config.widget;
@@ -72,8 +85,8 @@
         <div class="tk-actions">
           ${config.widget ? '<button type="button" class="tk-primary" id="ferryShowWidget" aria-controls="ferryWidget">Open booking search</button>' : ''}
           ${config.affiliate ? link(config.affiliate, 'Compare prices & book', true) : ''}
-          ${path ? link(base + path, route + ' tickets') : config.affiliate ? '' : link(base, 'Compare prices & book')}
-          ${link(base + 'routes.htm', 'All ferry routes')}
+          ${path ? link(bookingUrl(path), route + ' tickets', !!config.affiliate) : config.affiliate ? '' : link(base, 'Compare prices & book')}
+          ${link(bookingUrl('routes.htm'), 'All ferry routes', !!config.affiliate)}
         </div>
         <p>Links open in a new tab. Enter your trip details on Direct Ferries to check the total and book.</p>`;
       if ($('ferryShowWidget')) {
@@ -98,15 +111,22 @@
       }
     }
     seller();
-    $('travel').addEventListener('aiva-category', async e => {
-      if (e.detail !== 'ferries' || pending) return;
-      pending = true;
+    async function loadOptions() {
       try {
         const res = await fetch('/api/travel/ferry-options', { signal: AbortSignal.timeout(6000) });
         if (!res.ok) throw new Error();
         config = await res.json();
-        if (config.affiliate || config.widget) seller();
-      } catch { pending = false; }
+      } catch {
+        config = {};
+        optionsRequest = null;
+      }
+      seller();
+    }
+    $('travel').addEventListener('aiva-category', e => {
+      if (e.detail !== 'ferries' || optionsRequest) return;
+      config = null;
+      optionsRequest = loadOptions();
+      seller();
     });
 
     function reset() {
@@ -150,7 +170,7 @@
     }
     function sailing(route, low, a, b, day) {
       const path = routePath(a, b), fare = route.fare;
-      const url = config.affiliate || base + path;
+      const url = bookingUrl(path);
       const price = fare ? new Intl.NumberFormat('en-GB', { style: 'currency', currency: fare.currency }).format(fare.amount) : '';
       return `<article class="tk-crossing"><div><strong>${esc(asDur(route.minutes))} · ${route.steps.length === 1 ? 'Direct' : 'With changes'}</strong>
         ${route.steps.map(s => `<div><b>${esc(s.departs)} → ${esc(s.arrives)}${s.arrivalDay && s.arrivalDay !== day ? ' ' + esc(format(s.arrivalDay)) : ''}</b> · ${esc(s.from)} → ${esc(s.to)}</div>
@@ -190,7 +210,7 @@
         times.textContent = 'Aiva could not load these sailing times. Try a nearby port or check with Direct Ferries.';
       }
       if (!times.querySelector('.tk-crossing')) {
-        const url = config.affiliate || base + routePath(a, b);
+        const url = bookingUrl(routePath(a, b));
         times.insertAdjacentHTML('beforeend', `<div class="tk-actions">${link(url, config.affiliate ? 'Ad · Check Direct Ferries' : 'Check Direct Ferries', !!config.affiliate)}</div>`);
       }
     }
@@ -213,6 +233,8 @@
         if (!Number.isFinite(p.lat) || !Number.isFinite(p.lon)) throw new Error();
         return { point: p.lat + ',' + p.lon, cc: p.countryCode || '' };
       };
+      if (!config) await optionsRequest;
+      if (signal.aborted) return;
       const places = Promise.all([lookup(a), lookup(b)]);
       const legs = [leg(a, b, out, 'Outbound', places, signal)];
       if (!back.disabled) legs.push(leg(b, a, back, 'Return', places.then(([p, q]) => [q, p]), signal));

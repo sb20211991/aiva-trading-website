@@ -18,6 +18,9 @@ binding = "AI"
 # Production only: real Nuitee bookings and card payments. Previews keep the sandbox key, which never charges.
 # Pages does not inherit top-level [vars] into env sections, so WEBSITE_ORIGIN is repeated.
 [env.production.vars]
+# Public booking destinations generated for Aiva Pocket Hub in Direct Ferries Connect.
+DIRECT_FERRIES_AFFILIATE_URL = "https://www.directferries.co.uk/?dfpid=7845&affid=9076&rurl="
+DIRECT_FERRIES_WIDGET_URL = "https://wiz.directferries.com/partners/deal_finder_iframe.aspx?stdc=F9076&cult=en-GB&btn=47a347&btnh=168b16&btnt=FFFFFF&tclr=000001&lclr=000001&lbld=400&pclr=64b6e6&sclr=64b6e6&targ=0"
 WEBSITE_ORIGIN = "https://aiva-trading.pages.dev"
 HOTEL_BOOKING_LIVE = "true"
 FLIGHT_BOOKING_LIVE = "true"
