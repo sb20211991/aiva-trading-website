@@ -1,5 +1,7 @@
 /* Direct Ferries handles availability, options, payment and fulfilment. The public
-   route shortcuts and independent timetable still work without a partner widget. */
+   route shortcuts and independent timetable still work without a partner widget.
+   Refunds: Direct Ferries took the payment, so only Direct Ferries (or the ferry company, for a direct
+   booking) can cancel and refund. The refund card shows the steps and opens Direct Ferries' Manage booking. */
 (() => {
   const { esc, link, results } = window.AivaTickets;
   const base = 'https://www.directferries.co.uk/';
@@ -38,6 +40,23 @@
     section.setAttribute('aria-label', 'Ferry tickets');
     section.innerHTML = `<div class="tk-provider" id="ferrySeller"></div>
       <div id="ferryWidget"></div>
+      <section class="tk-refund" id="ferryRefund" aria-labelledby="ferryRefundTitle">
+        <div class="tk-refund-head"><div><h3 id="ferryRefundTitle">Cancel or refund a ferry ticket</h3>
+          <p>Plans changed? Cancel your booking and get your refund online.</p></div>
+          <button type="button" class="tk-refund-open" id="ferryRefundOpen" aria-expanded="false" aria-controls="ferryRefundBody">Request a refund</button></div>
+        <div class="tk-refund-body" id="ferryRefundBody" hidden>
+          <h4>Booked with Direct Ferries</h4>
+          <ol><li>Find your booking reference in your Direct Ferries confirmation email. It starts with DFP.</li>
+            <li>Open Manage booking and sign in with that reference and the email you booked with.</li>
+            <li>Choose Manage my booking, then Cancel booking. Direct Ferries shows the exact refund before you confirm.</li></ol>
+          <p>What you get back depends on your ticket type and the ferry company's terms, minus any cancellation fee. Cancelling online costs less than using Direct Ferries' contact form, and Direct Ferries cannot cancel a booking by email.</p>
+          <div class="tk-actions">${link(base + 'myaccount.htm', 'Manage booking & refund')}
+            ${link('https://help.directferries.com/hc/en-gb/articles/19678471411858-Fees-for-cancelling-your-booking', 'Cancellation fees')}
+            <a href="mailto:Aivatradingltd2026@gmail.com?subject=Ferry%20ticket%20refund">Ask Aiva for help</a></div>
+          <h4>Booked directly with a ferry company</h4>
+          <p>Cancel through that company's website or app, using the details in your confirmation.</p>
+        </div>
+      </section>
       <form id="ferryForm" class="tk-form">
         <div class="tk-title"><h3>Find sailing times</h3>
           <select aria-label="Ferry trip type" id="ferryTrip"><option value="single">One way</option><option value="return">Return</option></select></div>
@@ -62,6 +81,12 @@
     const out = $('ferryOut'), back = $('ferryBack'), form = $('ferryForm');
     const box = $('ferryResults'), message = $('ferryMessage');
     let config = {}, pending = false, controller;
+    $('ferryRefundOpen').onclick = () => {
+      const button = $('ferryRefundOpen'), body = $('ferryRefundBody'), open = body.hidden;
+      body.hidden = !open;
+      button.setAttribute('aria-expanded', String(open));
+      button.textContent = open ? 'Close' : 'Request a refund';
+    };
     function seller() {
       const a = port(from.value), b = port(to.value), path = routePath(a, b);
       const route = path ? `${a} → ${b}` : '';

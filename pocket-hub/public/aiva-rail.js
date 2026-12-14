@@ -202,6 +202,7 @@
       </div>` : ''}
     </form>
     <div id="rail${key}Seller"></div>
+    <div id="rail${key}Refund"></div>
     <div class="rail-nearby" id="rail${key}Nearby" hidden></div>
     <div class="rail-msg" id="rail${key}Msg" role="status" aria-live="polite" hidden></div>
     <div class="rail-results" id="rail${key}Results"><div class="rail-summary"><span>Search a route to see live ${noun} times.</span></div></div>
@@ -220,7 +221,47 @@
     st.el.date.value = today();
     st.el.time.value = soon();
     const seller = $('rail' + key + 'Seller');
-    const { railPanel, results } = window.AivaTickets;
+    const { railPanel, results, link } = window.AivaTickets;
+
+    /* Cancel or refund. A ticket bought in Aiva is refunded on the ticket itself, under My tickets, through the
+       distributor that sold it. A ticket bought from a seller can only be refunded by that seller, so the card
+       says where to go. Opening the card contacts nobody. */
+    const refundBox = $('rail' + key + 'Refund');
+    const supportLink = (ref, text = 'contact Aiva') => `<a href="mailto:Aivatradingltd2026@gmail.com?subject=${encodeURIComponent(`${key} ticket refund ${ref || ''}`.trim())}">${esc(text)}</a>`;
+    function refundHelp() {
+      if (!refundBox) return;
+      const open = refundBox.querySelector('.tk-refund-body')?.hidden === false;
+      const mine = readTickets().some((t) => t.mode === mode && t.orderId);
+      const inApp = mine ? `<h4>Bought in Aiva</h4><p>Choose <b>Request refund</b> on the ticket under My ${noun} tickets. Aiva shows what you get back before anything is cancelled.</p>
+        <div class="tk-actions"><button type="button" data-rail-show-tickets>Show my ${noun} tickets</button></div>` : '';
+      const body = train ? `${inApp}
+        <h4>Bought on Trainline</h4>
+        <ol><li>Open My Bookings on the Trainline website, or My Tickets in the Trainline app. No account? Use Manage booking in your confirmation email.</li>
+          <li>Choose your journey, then Refund tickets.</li></ol>
+        <h4>Bought from a train company, a station or another retailer</h4>
+        <p>Ask the company you bought from: only the original retailer can refund a ticket.</p>
+        <p>What you get back depends on the ticket. In Great Britain, if your train is delayed or cancelled and you decide not to travel, the retailer refunds your unused ticket with no fee. Advance tickets are otherwise non-refundable.</p>
+        <div class="tk-actions">${link('https://support.thetrainline.com/hc/en-gb/articles/5118073689247-Refunding-a-UK-Train-Ticket', 'Trainline refund help')}${link('https://www.nationalrail.co.uk/help-and-assistance/compensation-and-refunds/', 'National Rail refund rules')}${supportLink('', 'Ask Aiva for help')}</div>`
+        : `${inApp}<p>Tram tickets and passes are refunded by the operator or ticket app you bought them from. Use the network link above or the contact details on your ticket.</p>
+        <div class="tk-actions">${supportLink('', 'Ask Aiva for help')}</div>`;
+      refundBox.innerHTML = `<section class="tk-refund" aria-labelledby="rail${key}RefundTitle">
+        <div class="tk-refund-head"><div><h3 id="rail${key}RefundTitle">Cancel or refund a ${noun} ticket</h3>
+          <p>Plans changed? See how to get your money back.</p></div>
+          <button type="button" class="tk-refund-open" aria-expanded="${open}" aria-controls="rail${key}RefundBody">${open ? 'Close' : 'Request a refund'}</button></div>
+        <div class="tk-refund-body" id="rail${key}RefundBody"${open ? '' : ' hidden'}>${body}</div></section>`;
+    }
+    refundBox?.addEventListener('click', (e) => {
+      const toggle = e.target.closest('.tk-refund-open');
+      if (toggle) {
+        const panel = refundBox.querySelector('.tk-refund-body'), open = panel.hidden;
+        panel.hidden = !open;
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.textContent = open ? 'Close' : 'Request a refund';
+      } else if (e.target.closest('[data-rail-show-tickets]') && !el.tickets.hidden) {
+        el.tickets.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        el.tickets.querySelector('[data-rail-refund]')?.focus({ preventScroll: true });
+      }
+    });
     function routeNames() {
       const names = [el.from, el.to].map(input => {
         const value = input.value.trim();
@@ -729,7 +770,7 @@
       try {
         const token = await payWithDistributor(fare);
         const d = await apiOrder({ action: 'order', quoteId: fare.quoteId, paymentToken: token, passengers: [{ firstName: first, lastName: last, email: mail }] });
-        const ticket = { ...d, mode, savedAt: new Date().toISOString(), summary: `${it.legs[0]?.from || ''} → ${it.legs[it.legs.length - 1]?.to || ''}`, leg: it.legs.find((l) => l.kind !== 'walk')?.line || '', departs: it.departs };
+        const ticket = { ...d, mode, email: mail, savedAt: new Date().toISOString(), summary: `${it.legs[0]?.from || ''} → ${it.legs[it.legs.length - 1]?.to || ''}`, leg: it.legs.find((l) => l.kind !== 'walk')?.line || '', departs: it.departs };
         const list = readTickets();
         list.unshift(ticket);
         writeTickets(list);
@@ -746,11 +787,14 @@
       } finally { pay.disabled = false; }
     });
 
-    async function apiOrder(body) {
-      const res = await fetch('/api/rail/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(45000) });
+    async function apiOrder(body, fallback = 'We could not verify the ticket. Contact Aiva before paying again.') {
+      let res;
+      try {
+        res = await fetch('/api/rail/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(45000) });
+      } catch { throw new Error(fallback); }
       let data = {};
       try { data = await res.json(); } catch { /* non-JSON reply */ }
-      if (!res.ok) throw new Error(data.error || 'We could not verify the ticket. Contact Aiva before paying again.');
+      if (!res.ok) throw new Error(data.error || fallback);
       return data;
     }
 
@@ -779,22 +823,123 @@
       return issued && (order.ticket?.qrPayload || order.ticket?.barcode) || '';
     }
 
+    /* A refunded ticket, or one whose refund is on its way, is cancelled: its barcode is no longer shown. */
+    const cancelled = (t) => ['REFUNDED', 'REFUND_PENDING'].includes(t.refund?.status);
     function renderTickets() {
       const list = readTickets().filter((t) => t.mode === mode);
+      refundHelp();
       if (!list.length) { el.tickets.hidden = true; return; }
       el.tickets.hidden = false;
       el.tickets.innerHTML = `<h4>${SVG.ticket}My ${noun} tickets</h4>` + list.map((t) => {
-        const payload = issuedPayload(t);
+        const payload = cancelled(t) ? '' : issuedPayload(t);
         const qr = payload ? qrSVG(payload) : '';
         return `<div class="rail-ticket">${qr ? '<div class="qr">' + qr + '</div>' : ''}<div>
           <b>${esc(t.from || '')} → ${esc(t.to || '')}</b>
           <small>${esc(t.operator || '')}${t.leg ? ' · ' + esc(t.leg) : ''} · ${esc(t.depart || '')}${t.arrive ? '–' + esc(t.arrive) : ''}</small>
           <small>Order reference <span class="pnr">${esc(payload ? (t.pnr || t.orderId || '') : (t.orderId || t.pnr || ''))}</span>${t.fare?.amount != null ? ' · ' + money(t.fare.amount, t.fare.currency) : ''}</small>
-          ${payload ? '' : '<small>Ticket unavailable · Distributor status: ' + esc(t.status || 'Unknown') + '</small>'}
+          ${payload || cancelled(t) ? '' : '<small>Ticket unavailable · Distributor status: ' + esc(t.status || 'Unknown') + '</small>'}
           ${t.testMode ? '<small>Test booking — not a valid travel ticket.</small>' : ''}
+          ${refundRow(t)}
         </div></div>`;
       }).join('');
     }
+
+    /* Refund state on each ticket. Only the device that bought a ticket holds its refund token; any other ticket
+       is refunded through Aiva support. */
+    function refundRow(t) {
+      const r = t.refund || {}, ref = t.orderId || t.pnr || '';
+      const back = r.amount != null && r.currency ? esc(money(r.amount, r.currency)) : '';
+      const reference = r.reference ? ` · refund reference ${esc(r.reference)}` : '';
+      if (r.status === 'REFUNDED') return `<p class="rail-refund-state ok">Ticket cancelled · ${back ? back + ' refunded' : 'refunded'}${reference}</p>`;
+      if (r.status === 'REFUND_PENDING') return `<p class="rail-refund-state ok">Ticket cancelled · refund${back ? ' of ' + back : ''} on its way${reference}</p>`;
+      const note = r.status === 'REJECTED' ? `<p class="rail-refund-state">Refund declined${r.reason ? ': ' + esc(r.reason) : ''}. Your ticket is still valid.</p>`
+        : r.status === 'UNKNOWN' ? `<p class="rail-refund-state warn">The distributor did not confirm your last refund request. Please ${supportLink(ref)} before you travel or ask again.</p>` : '';
+      if (!t.orderId || !t.refundToken || !t.email) return `${note}<p class="rail-refund-state">To cancel or refund this ticket, ${supportLink(ref)} with order reference ${esc(ref)}.</p>`;
+      return `${note}<div class="rail-refund-row"><button type="button" class="rail-refund-btn" data-rail-refund="${esc(t.orderId)}">Request refund</button></div>
+        <div class="rail-refund" hidden></div>`;
+    }
+
+    const quotes = new Map();
+    const ticketOf = (orderId) => readTickets().find((t) => t.mode === mode && t.orderId === orderId);
+    const until = (iso) => {
+      const t = Date.parse(iso);
+      return Number.isFinite(t) ? new Date(t).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+    };
+    function saveRefund(orderId, refund) {
+      const list = readTickets(), t = list.find((x) => x.mode === mode && x.orderId === orderId);
+      if (!t) return;
+      t.refund = refund;
+      writeTickets(list);
+    }
+
+    /* Step 1: ask the distributor what this ticket refunds. Nothing is cancelled. */
+    async function checkRefund(button) {
+      const orderId = button.dataset.railRefund, t = ticketOf(orderId);
+      const panel = button.closest('.rail-ticket')?.querySelector('.rail-refund');
+      if (!t || !panel) return;
+      button.disabled = true;
+      panel.hidden = false;
+      panel.innerHTML = '<p class="rail-note" role="status">Checking what this ticket refunds. Nothing is cancelled yet…</p>';
+      try {
+        const q = await apiOrder({ action: 'refundQuote', orderId, email: t.email, token: t.refundToken }, 'Aiva could not check the refund. Nothing was changed.');
+        if (!q.refundable) {
+          quotes.delete(orderId);
+          panel.innerHTML = `<div class="rail-note warn" role="status"><b>${q.unconfirmed ? 'The distributor did not confirm a refund amount.' : 'This ticket cannot be refunded under its fare conditions.'}</b>
+            ${q.conditions ? '<br>' + esc(q.conditions) : ''}<br>Nothing was changed and your ticket is still valid. If your ${noun} was cancelled or delayed, ${supportLink(orderId)}.</div>`;
+          return;
+        }
+        quotes.set(orderId, q);
+        const back = esc(money(q.amount, q.currency));
+        panel.innerHTML = `<div class="rail-note" role="status"><b>You get back ${back}</b>${q.fee ? ' · fee ' + esc(money(q.fee, q.currency)) : ''}${q.provider ? ' · refunded by ' + esc(q.provider) : ''}
+          ${q.conditions ? '<br>' + esc(q.conditions) : ''}${until(q.expires) ? '<br>This refund offer is valid until ' + esc(until(q.expires)) + '.' : ''}
+          <br>Confirming cancels the ticket. It cannot be used after that.</div>
+          <div class="rail-refund-row"><button type="button" class="rail-refund-confirm" data-rail-refund-confirm="${esc(orderId)}">Cancel ticket and refund ${back}</button>
+            <button type="button" class="rail-refund-keep" data-rail-refund-keep>Keep my ticket</button></div>
+          <p class="rail-refund-state warn" role="alert" data-refund-error hidden></p>`;
+      } catch (err) {
+        panel.innerHTML = `<div class="rail-note warn" role="status">${esc(err.message)}</div>`;
+      } finally { button.disabled = false; }
+    }
+
+    /* Step 2: only after the traveller confirms the quoted amount. */
+    async function confirmRefund(button) {
+      const orderId = button.dataset.railRefundConfirm, t = ticketOf(orderId), q = quotes.get(orderId);
+      const panel = button.closest('.rail-refund');
+      if (!t || !q?.quoteId || !panel) return;
+      const label = button.textContent;
+      panel.querySelector('[data-refund-error]')?.setAttribute('hidden', '');
+      panel.querySelectorAll('button').forEach((b) => { b.disabled = true; });
+      button.textContent = 'Cancelling your ticket…';
+      try {
+        const r = await apiOrder({ action: 'refund', orderId, email: t.email, token: t.refundToken, quoteId: q.quoteId },
+          'Aiva could not confirm the refund. Check your ticket before trying again.');
+        const amount = r.amount ?? q.amount, currency = r.currency || q.currency;
+        saveRefund(orderId, { status: r.status || 'UNKNOWN', amount, currency, reference: r.reference || '', reason: r.reason || '', at: new Date().toISOString() });
+        quotes.delete(orderId);
+        renderTickets();
+        const back = amount != null && currency ? money(amount, currency) : '';
+        if (r.status === 'REFUNDED') say(`Refund confirmed${back ? ': ' + back : ''}. Your ticket is cancelled.`, 'ok');
+        else if (r.status === 'REFUND_PENDING') say(`Refund requested${back ? ' (' + back + ')' : ''}. Your ticket is cancelled and the money is on its way.`, 'ok');
+        else if (r.status === 'REJECTED') say(`The refund was declined${r.reason ? ': ' + r.reason : ''}. Your ticket is still valid.`, 'err');
+        else say('The distributor did not confirm the refund. Contact Aiva before you travel or ask again.', 'err');
+      } catch (err) {
+        panel.querySelectorAll('button').forEach((b) => { b.disabled = false; });
+        button.textContent = label;
+        const slot = panel.querySelector('[data-refund-error]');
+        if (slot) { slot.textContent = err.message; slot.hidden = false; }
+      }
+    }
+
+    el.tickets.addEventListener('click', (e) => {
+      const ask = e.target.closest('[data-rail-refund]'), yes = e.target.closest('[data-rail-refund-confirm]');
+      if (ask) checkRefund(ask);
+      else if (yes) confirmRefund(yes);
+      else if (e.target.closest('[data-rail-refund-keep]')) {
+        const panel = e.target.closest('.rail-refund');
+        panel.hidden = true;
+        panel.replaceChildren();
+      }
+    });
 
     /* QR codes are drawn locally from the distributor's ticket payload (never fetched from a third-party
        image service), so a ticket still opens without a connection once it is on the device. */
