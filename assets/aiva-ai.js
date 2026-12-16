@@ -92,7 +92,7 @@
   // ---------- UI ----------
   var root = el('div', 'aai-root');
   root.setAttribute('data-aiva-ai', '');
-  var launch = el('button', 'aai-launch', '<span class="aai-mark" aria-hidden="true">A</span><span class="aai-dot" aria-hidden="true"></span><span class="aai-sr">Ask Aiva AI</span>');
+  var launch = el('button', 'aai-launch', '<span class="aai-top-orb" aria-hidden="true">' + ICON.spark + '</span><span class="aai-dot" aria-hidden="true"></span><span class="aai-sr">Ask Aiva AI</span>');
   launch.type = 'button';
   launch.title = 'Ask Aiva AI';
   launch.setAttribute('aria-haspopup', 'dialog');
@@ -331,7 +331,7 @@
     var response = signal
       ? await fetch(ACCOUNTS, Object.assign(options, { signal: signal }))
       : await timeoutFetch(ACCOUNTS, options, 15000);
-    var data = await response.json();
+    var data = await response.json().catch(function () { return {}; });
     if (!response.ok || data.error) {
       var err = new Error('Aiva account request failed');
       err.code = data.code;
@@ -554,7 +554,7 @@
       var url = new URL(target, 'https://aivatrading.uk/');
       if (url.protocol !== 'https:' || url.username || url.password || url.port || url.search) return false;
       if (url.hostname === 'app.aivatrading.uk' && url.pathname === '/' && APP_SECTIONS.indexOf(url.hash.slice(1)) >= 0) return navigate(url.hash);
-      if (url.hostname !== 'aivatrading.uk' || !/^\/(?:index\.html|shop\.html|company\.html|buying-guide\.html|weather\.html|privacy\.html)?$/.test(url.pathname) || (url.hash && url.hash !== '#enquiry')) return false;
+      if (url.hostname !== 'aivatrading.uk' || !/^\/(?:index\.html|shop\.html|company\.html|buying-guide\.html|weather\.html|privacy\.html|pay(?:\.html)?)?$/.test(url.pathname) || (url.hash && !/^#(?:enquiry|suppliers|products)$/.test(url.hash))) return false;
       location.assign(url.pathname + url.hash);
       close();
       return true;
@@ -775,7 +775,7 @@
       }
     } catch (e) {
       var aborted = controller.signal.aborted;
-      result = { text: '', detail: !aborted ? e : null, error: aborted ? 'stopped' : 'server' };
+      result = { text: '', detail: !aborted ? e : null, error: aborted ? (controller.signal.reason === 'timeout' ? 'timeout' : 'stopped') : 'server' };
     } finally {
       clearTimeout(timeout);
       controller = null;
@@ -824,6 +824,23 @@
     } else if (result.error === 'stopped') {
       if (confirmationId) bubble.textContent = 'I could not verify whether the confirmed action completed. Check the connected service before submitting it again.';
       else bubble.parentNode.remove();
+    } else if (text && (result.error === 'network' || result.error === 'timeout')) {
+      bubble.parentNode.classList.add('aai-error');
+      bubble.innerHTML = render(text + '\n\n_(Connection interrupted. Tap Try again if you need the rest.)_');
+      if (!confirmationId) {
+        var latestPartial = messages[messages.length - 1];
+        var retryPartial = el('button', 'aai-chip');
+        retryPartial.type = 'button';
+        retryPartial.textContent = 'Try again';
+        retryPartial.addEventListener('click', function () {
+          if (busy || messages[messages.length - 1] !== latestPartial) return;
+          bubble.parentNode.remove();
+          run();
+        });
+        bubble.appendChild(retryPartial);
+      }
+      if (result.error === 'network') setAvailability('down');
+      ok = true;
     } else {
       var kind = result.error || 'server';
       bubble.parentNode.classList.add('aai-error');

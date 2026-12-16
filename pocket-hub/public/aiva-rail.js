@@ -10,6 +10,7 @@
     close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
     train: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.8" width="14" height="14.2" rx="3.2"/><path d="M5 10.2h14"/><circle cx="9" cy="13.6" r="1.15" fill="currentColor" stroke="none"/><circle cx="15" cy="13.6" r="1.15" fill="currentColor" stroke="none"/><path d="M8.6 20.8l1.9-3.8M15.4 20.8l-1.9-3.8M7.4 20.8h9.2"/></svg>',
     tram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.6V9.4A3.4 3.4 0 0 1 7.4 6h9.2A3.4 3.4 0 0 1 20 9.4v7.2"/><path d="M4 12.6h16"/><path d="M9 6V3.6h6V6M12 3.6V1.8"/><circle cx="8" cy="17.8" r="1.5"/><circle cx="16" cy="17.8" r="1.5"/><path d="M4 16.6h16M9.4 9.4h1.8M12.8 9.4H14.6"/></svg>',
+    metro: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="14" rx="4"/><path d="M4 11h16"/><circle cx="8.5" cy="14.2" r="1.15" fill="currentColor" stroke="none"/><circle cx="15.5" cy="14.2" r="1.15" fill="currentColor" stroke="none"/><path d="M7.5 21l2.2-3.5M16.5 21l-2.2-3.5"/></svg>',
     walk: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4" r="1.8"/><path d="M11.5 21l1.6-5.2-2.4-2.1.7-4.3 3 2.1 2.2 1.3M9.4 10.4L8 14l2.3 1.6"/><path d="M13.1 15.8l1.9 5.2"/></svg>',
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>',
     swap: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 4L4 7M7 4l3 3M17 20V4M17 20l3-3M17 20l-3-3"/></svg>',
@@ -181,7 +182,7 @@
       </div>
     </div>`;
     body.innerHTML = `<form class="rail-form" id="rail${key}Form" autocomplete="off" novalidate>
-      ${train ? '<p class="rail-hint">Try a city name like London, Londres or لندن.</p>' : ''}
+      ${train ? '<p class="rail-hint">Try a city name like London, Londres or لندن.</p>' : `<div class="rail-modes" role="group" aria-label="Urban rail mode" style="display:flex;gap:6px;flex-wrap:wrap"><button type="button" class="rail-chip active" data-rail-submode="tram" aria-pressed="true">Tram</button><button type="button" class="rail-chip" data-rail-submode="metro" aria-pressed="false">Metro</button><button type="button" class="rail-chip" data-rail-submode="urban" aria-pressed="false">Tram &amp; Metro</button></div>`}
       <div class="rail-row rail-ends">
         ${field('From', 'From', 'City or station, e.g. London')}
         <button type="button" class="rail-swap" data-rail-swap aria-label="Swap starting point and destination">${SVG.swap}</button>
@@ -217,6 +218,31 @@
       tickets: $('rail' + key + 'Tickets'), tag: $('rail' + key + 'Tag')
     };
     const st = { mode, key, el, from: null, to: null, active: '', timer: null, seq: 0, list: [], cursor: -1, data: null, selected: -1, busy: false };
+    const activeMode = () => st.mode;
+    const activeNoun = () => ({ tram: 'tram', metro: 'metro', urban: 'tram & metro', train: 'train' }[st.mode] || noun);
+    const activeIcon = () => SVG[st.mode] || SVG.tram;
+    if (!train) {
+      el.form.querySelectorAll('[data-rail-submode]').forEach((btn) => {
+        btn.style.cssText = 'border:1px solid #dbe1ee;background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;font-weight:700;color:#22304d;cursor:pointer';
+        if (btn.classList.contains('active')) { btn.style.background = '#e8f6ef'; btn.style.borderColor = '#1d7a6c'; btn.style.color = '#0d3f47'; }
+        btn.addEventListener('click', () => {
+          const next = btn.dataset.railSubmode;
+          if (!next || st.mode === next) return;
+          st.mode = next;
+          el.form.querySelectorAll('[data-rail-submode]').forEach((b) => {
+            const on = b.dataset.railSubmode === next;
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-pressed', String(on));
+            b.style.background = on ? '#e8f6ef' : '#fff';
+            b.style.borderColor = on ? '#1d7a6c' : '#dbe1ee';
+            b.style.color = on ? '#0d3f47' : '#22304d';
+          });
+          el.go.innerHTML = `${SVG.search}Search ${activeNoun()}s`;
+          st.from = st.to = null;
+          changed();
+        });
+      });
+    }
     st.el.date.value = today();
     st.el.time.value = soon();
     const seller = $('rail' + key + 'Seller');
@@ -232,7 +258,7 @@
       return route.includes('London') && route.includes('Paris') ? route : names;
     }
     function refresh(city = '') {
-      railPanel(seller, mode, ...routeNames(), [], city);
+      railPanel(seller, activeMode(), ...routeNames(), [], city);
     }
     function changed(event) {
       st.version++;
@@ -287,7 +313,7 @@
     }
 
     async function remotePlaces(text) {
-      const found = await api(`/api/rail/stations?q=${encodeURIComponent(text)}&mode=${mode}&limit=8`, 12000);
+      const found = await api(`/api/rail/stations?q=${encodeURIComponent(text)}&mode=${activeMode()}&limit=8`, 12000);
       return [...(found.stations || []), ...(found.places || [])];
     }
 
@@ -426,22 +452,28 @@
       navigator.geolocation.getCurrentPosition(async (pos) => {
         try {
           const { latitude: lat, longitude: lon } = pos.coords;
-          const d = await api(`/api/rail/stations?lat=${lat.toFixed(5)}&lon=${lon.toFixed(5)}&radius=${mode === 'tram' ? 5000 : 6000}&mode=${mode}&limit=5`);
+          const d = await api(`/api/rail/stations?lat=${lat.toFixed(5)}&lon=${lon.toFixed(5)}&radius=${activeMode() === 'train' ? 6000 : 5000}&mode=${activeMode()}&limit=5`);
           const list = d.stations || [];
-          if (!list.length) { say(`No ${noun} station was found within a few kilometres. Search by station name instead.`, 'err'); return; }
+          if (!list.length) { say(`No ${activeNoun()} station was found within a few kilometres. Search by station name instead.`, 'err'); return; }
           st.from = list[0];
           el.from.value = list[0].name;
           changed();
           el.nearby.hidden = false;
-          el.nearby.innerHTML = list.map((s, i) => `<button type="button" data-rail-near="${i}">${SVG[mode]}${esc(s.name)}${s.distance != null ? ' · ' + dist(s.distance) : ''}</button>`).join('');
+          el.nearby.innerHTML = list.map((s, i) => `<button type="button" data-rail-near="${i}">${activeIcon()}${esc(s.name)}${s.distance != null ? ' · ' + dist(s.distance) : ''}</button>`).join('');
           st.near = list;
-          say(`Nearest ${noun} station: ${list[0].name}${list[0].distance != null ? ', ' + dist(list[0].distance) + ' away' : ''}.`, 'ok');
+          say(`Nearest ${activeNoun()} station: ${list[0].name}${list[0].distance != null ? ', ' + dist(list[0].distance) + ' away' : ''}.`, 'ok');
           board(list[0]);
         } catch (err) { say(err.message, 'err'); }
       }, () => say('Location permission was refused. Type a station, hotel or address instead.', 'err'), { timeout: 12000, maximumAge: 60000 });
     });
 
     el.nearby.addEventListener('click', (e) => {
+      const bb = e.target.closest('[data-rail-board]');
+      if (bb) {
+        const s = st.boardStops?.[Number(bb.dataset.railBoard)];
+        if (s) board(s, { keepResults: true });
+        return;
+      }
       const b = e.target.closest('[data-rail-near]');
       if (!b) return;
       const s = st.near?.[Number(b.dataset.railNear)];
@@ -453,28 +485,31 @@
       board(s);
     });
 
-    async function board(station) {
-      if (station?.kind !== 'station') return;
+    async function board(station, { keepResults = false } = {}) {
+      if (station?.kind !== 'station' && !station?.id) return;
       try {
         let id = station.id;
         if (!id && places) {
           const rows = await remotePlaces(station.name);
-          if (st.from !== station) return;
+          if (!keepResults && st.from !== station) return;
           id = rows.find(s => s.kind === 'station' && places.railText(s.name) === places.railText(station.name)
             && Math.hypot(s.lat - station.lat, s.lon - station.lon) < 0.01)?.id;
         }
         if (!id) return;
-        const d = await api(`/api/rail/departures?stopId=${encodeURIComponent(id)}&mode=${mode}&n=8`, 25000);
-        if (st.from !== station) return;
+        const d = await api(`/api/rail/departures?stopId=${encodeURIComponent(id)}&mode=${activeMode()}&n=8`, 25000);
+        if (!keepResults && st.from !== station) return;
         const rows = d.departures || [];
-        if (!rows.length) return;
+        el.results.querySelector('.rail-board')?.remove();
+        if (!rows.length) {
+          if (keepResults) say(`No upcoming ${activeNoun()} departures at ${d.stop?.name || station.name}.`, '');
+          return;
+        }
         setTag(d.live ? 'Live now' : 'Live board');
         const strip = document.createElement('div');
         strip.className = 'rail-board';
-        strip.innerHTML = `<h4>${SVG[mode]}Departures now · ${esc(d.stop?.name || station.name)}${d.live ? ' · live' : ''}</h4>` + rows.slice(0, 5).map((r) => `<div class="rail-board-row"><b>${esc(r.minutes === 0 ? 'now' : r.minutes + ' min')}</b>
+        strip.innerHTML = `<h4>${activeIcon()}Departures now · ${esc(d.stop?.name || station.name)}${d.live ? ' · live' : ''}</h4>` + rows.slice(0, 5).map((r) => `<div class="rail-board-row"><b>${esc(r.minutes === 0 ? 'now' : r.minutes + ' min')}</b>
           <span>${esc(r.line)} → ${esc(r.direction)}${r.platform ? ' · plat. ' + esc(r.platform) : ''}${r.operator ? ' · ' + esc(r.operator) : ''}</span>
           <span class="${r.cancelled ? 'cancelled' : r.delay > 0 ? 'late' : ''}">${r.cancelled ? 'Cancelled' : r.delay > 0 ? '+' + r.delay + ' min' : r.realtime ? 'on time' : 'timetabled'}</span></div>`).join('');
-        el.results.querySelector('.rail-board')?.remove();
         el.results.prepend(strip);
       } catch { /* the board is an extra: its failure must not disturb the search */ }
     }
@@ -520,9 +555,9 @@
       el.results.replaceChildren();
       st.requested = routeNames();
       st.city = seller.querySelector('select')?.value || '';
-      railPanel(seller, mode, ...st.requested, [], st.city);
+      railPanel(seller, activeMode(), ...st.requested, [], st.city);
       el.go.disabled = true;
-      say('Finding live ' + noun + ' journeys…');
+      say('Finding live ' + activeNoun() + ' journeys…');
       try {
         await ready;
         if (version !== st.version) return;
@@ -536,7 +571,7 @@
         const at = new Date(`${date}T${time}:00`);
         if (!Number.isFinite(at.getTime())) throw new Error('Choose a travel date and time.');
         const qs = new URLSearchParams({
-          from: `${from.lat},${from.lon}`, to: `${to.lat},${to.lon}`, mode,
+          from: `${from.lat},${from.lon}`, to: `${to.lat},${to.lon}`, mode: activeMode(),
           fromName: from.name, toName: to.name, pax: el.pax.value, time: at.toISOString()
         });
         if ($('rail' + key + 'When').value === 'arrive') qs.set('arriveBy', '1');
@@ -603,8 +638,14 @@
     function render() {
       const d = st.data, list = d.itineraries || [];
       const version = st.version;
-      const currentMode = d.mode || mode;
+      const currentMode = d.mode || activeMode();
       railPanel(seller, currentMode, ...st.requested, list.flatMap(it => it.legs), st.city);
+      const stops = [...(d.stations?.from || []), ...(d.stations?.to || [])].filter((s, idx, arr) => s.id && arr.findIndex(x => x.id === s.id) === idx).slice(0, 6);
+      if (stops.length) {
+        st.boardStops = stops;
+        el.nearby.hidden = false;
+        el.nearby.innerHTML = stops.map((s, i) => `<button type="button" data-rail-board="${i}">${SVG[s.modes?.[0]] || activeIcon()}${esc(s.name)}${s.distance != null ? ' · ' + dist(s.distance) : ''}</button>`).join('');
+      }
       const fromName = st.points?.[0].name || st.from?.name || d.stations?.from?.[0]?.name || 'your starting point';
       const toName = st.points?.[1].name || st.to?.name || d.stations?.to?.[0]?.name || 'your destination';
       setTag(list.some((i) => i.realtime) ? 'Live times' : 'Live timetables', false);

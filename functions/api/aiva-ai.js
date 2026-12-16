@@ -5,7 +5,7 @@
 import { readLimitedText, BodyTooLarge } from '../_lib/body.js';
 import { LIMITS, cleanMessages, loadKnowledge, providerFor, startStream, systemPrompt } from '../_lib/aiva-ai.js';
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
-import { assistantAction } from '../../pocket-hub/functions/_lib/assistant-actions.js';
+import { assistantAction } from '../_lib/assistant-actions.js';
 
 const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body), {
   status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra }

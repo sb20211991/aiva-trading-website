@@ -96,7 +96,7 @@
   // ---------- UI ----------
   var root = el('div', 'aai-root');
   root.setAttribute('data-aiva-ai', '');
-  var launch = el('button', 'aai-launch', '<span class="aai-orb">' + ICON.spark + '</span><span class="aai-dot" aria-hidden="true"></span><span class="aai-label">Ask Aiva AI</span>');
+  var launch = el('button', 'aai-launch', '<span class="aai-top-orb" aria-hidden="true">' + ICON.spark + '</span><span class="aai-dot" aria-hidden="true"></span><span class="aai-sr">Ask Aiva AI</span>');
   launch.setAttribute('aria-label', 'Open Aiva AI assistant');
   launch.title = 'Ask Aiva AI';
   launch.type = 'button';
@@ -336,7 +336,7 @@
     var response = signal
       ? await fetch(ACCOUNTS, Object.assign(options, { signal: signal }))
       : await timeoutFetch(ACCOUNTS, options, 15000);
-    var data = await response.json();
+    var data = await response.json().catch(function () { return {}; });
     if (!response.ok || data.error) {
       var err = new Error('Aiva account request failed');
       err.code = data.code;
@@ -786,7 +786,7 @@
       }
     } catch (e) {
       var aborted = controller.signal.aborted;
-      result = { text: '', detail: !aborted ? e : null, error: aborted ? 'stopped' : 'server' };
+      result = { text: '', detail: !aborted ? e : null, error: aborted ? (controller.signal.reason === 'timeout' ? 'timeout' : 'stopped') : 'server' };
     } finally {
       clearTimeout(timeout);
       controller = null;
@@ -835,6 +835,23 @@
     } else if (result.error === 'stopped') {
       if (confirmationId) bubble.textContent = 'I could not verify whether the confirmed action completed. Check the connected service before submitting it again.';
       else bubble.parentNode.remove();
+    } else if (text && (result.error === 'network' || result.error === 'timeout')) {
+      bubble.parentNode.classList.add('aai-error');
+      bubble.innerHTML = render(text + '\n\n_(Connection interrupted. Tap Try again if you need the rest.)_');
+      if (!confirmationId) {
+        var latestPartial = messages[messages.length - 1];
+        var retryPartial = el('button', 'aai-chip');
+        retryPartial.type = 'button';
+        retryPartial.textContent = 'Try again';
+        retryPartial.addEventListener('click', function () {
+          if (busy || messages[messages.length - 1] !== latestPartial) return;
+          bubble.parentNode.remove();
+          run();
+        });
+        bubble.appendChild(retryPartial);
+      }
+      if (result.error === 'network') setAvailability('down');
+      ok = true;
     } else {
       var kind = result.error || 'server';
       bubble.parentNode.classList.add('aai-error');

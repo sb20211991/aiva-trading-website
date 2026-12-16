@@ -114,9 +114,26 @@ export function providerFor(env) {
   return null;
 }
 
-async function firstText(provider, deltas) {
-  const first = await deltas.next();
-  if (first.done) throw new Error(provider + ' returned no text');
+function withTimeout(promise, ms, label) {
+  let timer;
+  return Promise.race([
+    promise,
+    new Promise((_, reject) => { timer = setTimeout(() => reject(new Error(label + ' timed out')), ms); })
+  ]).finally(() => clearTimeout(timer));
+}
+
+async function firstText(provider, deltas, timeoutMs = 20000) {
+  let first;
+  try {
+    first = await withTimeout(deltas.next(), timeoutMs, provider);
+  } catch (err) {
+    deltas.return?.().catch(() => {});
+    throw err;
+  }
+  if (first.done) {
+    deltas.return?.().catch(() => {});
+    throw new Error(provider + ' returned no text');
+  }
   // Keep return() connected even when a health probe closes before consuming the first chunk.
   let pending = true;
   return { provider, deltas: {
@@ -152,9 +169,9 @@ export async function startStream(env, system, messages) {
   }
   if (env.AI && typeof env.AI.run === 'function') {
     try {
-      const stream = await env.AI.run(env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL, {
+      const stream = await withTimeout(env.AI.run(env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL, {
         messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: LIMITS.outputTokens, temperature: 0.3
-      });
+      }), 20000, 'workers-ai');
       return await firstText('workers-ai', (async function* () {
         for await (const ev of sse(stream)) if (typeof ev.response === 'string' && ev.response) yield ev.response;
       })());

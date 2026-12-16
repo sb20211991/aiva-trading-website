@@ -107,4 +107,12 @@ assert.match(sw, /'\.\/aiva-ai\.css'/);
   assert.equal(t.split('\n\n').filter(Boolean).map((l) => JSON.parse(l.slice(6)).delta || '').join(''), 'Call 999 or 112');
 }
 
+// App assistant must stay independent of the website root and preserve the circular green-and-gold icon.
+for (const file of ['../functions/api/aiva-ai.js', '../functions/_lib/aiva-ai.js', '../functions/_lib/aiva-ai-fallback.js', '../functions/_lib/assistant-actions.js', '../public/aiva-ai.js']) {
+  const src = readFileSync(new URL(file, import.meta.url), 'utf8');
+  assert.doesNotMatch(src, /from\s+['"]\.\.\/\.\.\/\.\.\//, `${file} must stay self-contained inside pocket-hub/`);
+}
+const appCss = readFileSync(new URL('../public/aiva-ai.css', import.meta.url), 'utf8');
+assert.match(appCss, /\.aai-top,\.aai-launch\{border-radius:50%!important;border:2px solid #c09649!important;.*#102e29/);
+
 console.log('aiva-ai tests passed');
