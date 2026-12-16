@@ -38,7 +38,7 @@
     ['Hong Kong', 'MTR & HK Tramways', /\b(hong kong|mtr|hk tramways)\b/, 'https://www.mtr.com.hk/en/customer/tickets/'],
     ['Istanbul', 'Metro Istanbul', /\b(istanbul|iett|metro istanbul)\b/, 'https://www.metro.istanbul/en/'],
     ['Lisbon', 'Carris & Metro Lisboa', /\b(lisbon|lisboa|carris|metropolitano de lisboa)\b/, 'https://www.metrolisboa.pt/en/buy/'],
-    ['London', 'TfL', /\b(london|tfl|croydon|wimbledon|tramlink|london underground)\b/, 'https://tfl.gov.uk/how-to-pay/check-travel-costs/bus-and-tram-fares?intcmp=79996'],
+    ['London', 'TfL', /\b(london|tfl|croydon|wimbledon|tramlink|london underground)\b/, 'https://tfl.gov.uk/how-to-pay/check-travel-costs/bus-and-tram-fares?intcmp=79996', 'https://tfl.gov.uk/fares/'],
     ['Lyon', 'TCL', /\b(lyon|tcl|sytral)\b/, 'https://www.tcl.fr/en/fares'],
     ['Madrid', 'Metro de Madrid', /\b(madrid|metro de madrid|metro ligero)\b/, 'https://www.metromadrid.es/en/travel-in-the-metro/fares-and-tickets'],
     ['Manchester', 'Bee Network', /\b(manchester|salford|tfgm|bee network|metrolink|altrincham|rochdale)\b/, 'https://tfgm.com/tickets-and-passes/find-a-ticket'],
@@ -49,11 +49,12 @@
     ['New York', 'MTA', /\b(new york|nyc|mta|manhattan|brooklyn)\b/, 'https://new.mta.info/fares'],
     ['Nottingham', 'Nottingham Express Transit', /\b(nottingham|nottingham express transit)\b/, 'https://www.thetram.net/how-to-buy-tickets'],
     ['Oslo', 'Ruter', /\b(oslo|ruter|sporveien)\b/, 'https://ruter.no/en/buying-tickets/tickets-and-fares/'],
-    ['Paris', 'RATP', /\b(paris|ratp|ile-de-france mobilites)\b/, 'https://www.ratp.fr/en/titres-et-tarifs/ticket-bus-tram'],
+    ['Paris', 'RATP', /\b(paris|ratp|ile-de-france mobilites)\b/, 'https://www.ratp.fr/en/titres-et-tarifs/ticket-bus-tram', 'https://www.ratp.fr/en/titres-et-tarifs'],
     ['Prague', 'DPP', /\b(prague|praha|dpp|pid)\b/, 'https://www.dpp.cz/en/fares/fare-pricelist'],
     ['Rome', 'ATAC', /\b(rome|roma|atac)\b/, 'https://www.atac.roma.it/en/tickets-and-passes'],
     ['Rotterdam', 'RET', /\b(rotterdam|ret)\b/, 'https://www.ret.nl/en/home/travel-products.html'],
-    ['San Francisco', 'Muni & BART', /\b(san francisco|sfmta|muni|bart)\b/, 'https://www.sfmta.com/fares'],
+    ['San Francisco (BART)', 'BART', /\bbart\b/, 'https://www.bart.gov/tickets'],
+    ['San Francisco (Muni)', 'SFMTA Muni', /\b(san francisco|sfmta|muni)\b/, 'https://www.sfmta.com/fares'],
     ['Seoul', 'Seoul Metro', /\b(seoul|seoul metro|korail)\b/, 'https://www.seoulmetro.co.kr/en/index.do'],
     ['Sheffield', 'Supertram', /\b(sheffield|supertram|rotherham)\b/, 'https://www.travelsouthyorkshire.com/en-GB/supertram/tickets-fares'],
     ['Singapore', 'SimplyGo', /\b(singapore|smrt|sbs transit|simplygo)\b/, 'https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/fares_and_payment.html'],
@@ -84,7 +85,8 @@
     select.value = city || (matches.length === 1 ? matches[0][0] : '');
     const update = () => {
       const chosen = trams.find(([name]) => name === select.value);
-      panel.querySelector('[data-tram-link]').innerHTML = chosen ? link(chosen[3], chosen[1] + ' tickets') : '';
+      const href = chosen ? ((mode === 'metro' || mode === 'urban') && chosen[4] ? chosen[4] : chosen[3]) : '';
+      panel.querySelector('[data-tram-link]').innerHTML = chosen ? link(href, chosen[1] + ' tickets') : '';
     };
     select.onchange = update;
     update();
