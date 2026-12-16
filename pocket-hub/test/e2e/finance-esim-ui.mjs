@@ -24,7 +24,9 @@ const page = await ctx.newPage();
 const errors = []; page.on('pageerror', (e) => errors.push(String(e).slice(0, 300)));
 let checkoutBody = null, orderCalls = 0;
 await page.route(/^https:\/\/.*/, (r) => r.abort());
-await page.route('**/api/finance/crypto**', (r) => r.fulfill(j({ currency: 'GBP', coins: coins(), source: 'CoinGecko' })));
+let searchQ = null;
+await page.route('**/api/finance/crypto-search**', (r) => { searchQ = new URL(r.request().url()).searchParams.get('q'); r.fulfill(j({ query: searchQ, currency: 'GBP', source: 'CoinGecko', coins: [{ id: 'pudgy-penguins', symbol: 'PENGU', name: 'Pudgy Penguins', rank: 120, price: 0.0241, change1h: 0.2, change24h: -3.2, change7d: 5, marketCap: 1.5e9, updated: new Date().toISOString() }] })); });
+await page.route(/\/api\/finance\/crypto\?/, (r) => r.fulfill(j({ currency: 'GBP', coins: coins(), source: 'CoinGecko' })));
 await page.route('**/api/finance/fx?**', (r) => r.fulfill(j({ base: 'GBP', rates: { GBP: 1, USD: 1.25 + tick * 0.01, EUR: 1.17, JPY: 190, XAU: 0.0005, XAG: 0.04, BTC: 0.000014 }, sources: { USD: 'live', EUR: 'live', JPY: 'live', XAU: 'live', XAG: 'live', BTC: 'live' }, kinds: { GBP: 'fiat', USD: 'fiat', EUR: 'fiat', JPY: 'fiat', XAU: 'metal', XAG: 'metal', BTC: 'crypto' }, names: { USD: 'US dollar', EUR: 'Euro', JPY: 'Japanese yen', GBP: 'British pound', XAU: 'Gold (troy ounce)', XAG: 'Silver (troy ounce)', BTC: 'Bitcoin' }, live: new Date().toISOString(), counts: { fiat: 4, metal: 2, crypto: 1 } })));
 await page.route('**/api/finance/fxchange**', (r) => r.fulfill(j({ base: 'GBP', from: '2026-11-27', to: '2026-11-30', change: { USD: -0.8, EUR: 0.4, JPY: 1.1 } })));
 await page.route('**/api/finance/chart**', (r) => { const now = Date.now(); r.fulfill(j({ points: [[now - 86400e3, 68000], [now - 43200e3, 69500], [now - 60e3, 70150]], source: 'CoinGecko', interval: '5 minutes' })); });
@@ -74,6 +76,14 @@ try {
   tick = 3; await page.evaluate(() => window.dispatchEvent(new Event('online'))); await page.waitForTimeout(600);
   const fired = await S(() => document.querySelector('.mk-banner')?.textContent || '');
   log('price alert fires and is removed', alerts === 1 && /BTC is above/.test(fired) && (await S(() => AivaMarkets._state.alerts.length)) === 0, { fired });
+  /* Search beyond the top 100: CoinGecko's full coin list through the server, priced in the display currency. */
+  await page.fill('#mkQ', 'pengu'); await page.waitForSelector('#mkList [data-key="crypto:pudgy-penguins"]', { timeout: 8000 });
+  const found = await S(() => document.querySelector('#mkList [data-key="crypto:pudgy-penguins"]')?.innerText.replace(/\s+/g, ' '));
+  log('search finds coins beyond the top 100, with price and 24h change', searchQ === 'pengu' && /PENGU.*Pudgy Penguins.*£0\.0241.*3\.20%/.test(found || ''), { found });
+  await page.click('#mkList [data-key="crypto:pudgy-penguins"] .mk-name'); await page.waitForSelector('#mkChart svg', { timeout: 8000 });
+  log('a searched coin opens its chart', true); await page.click('#mkDlg [data-close]');
+  await page.fill('#mkQ', ''); await page.waitForTimeout(100);
+  log('search results leave the ranked list when cleared', (await S(() => document.querySelectorAll('#mkList .mk-row').length)) === 100);
   await ctx.setOffline(true); await page.evaluate(() => window.dispatchEvent(new Event('offline'))); await page.waitForTimeout(200);
   log('offline: last saved prices labelled Offline', /Offline/.test(await S(() => document.getElementById('mkState').textContent)) && /Offline: showing the last prices/.test(await S(() => document.getElementById('mkSrc').innerText)));
   await ctx.setOffline(false);

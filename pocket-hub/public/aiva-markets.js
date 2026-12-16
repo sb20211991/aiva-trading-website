@@ -1,4 +1,5 @@
-/* Aiva Finance: live markets board. Up to 100 cryptocurrencies (CoinGecko, refreshed every 30 seconds, 24/7),
+/* Aiva Finance: live markets board. Up to 100 cryptocurrencies (CoinGecko, refreshed every 30 seconds, 24/7), plus a
+   search of every coin CoinGecko lists,
    world currencies (live Coinbase mid-market rates every 2 minutes; ECB day-on-day change) and precious metals
    (gold, silver, platinum, palladium from the same live feed). Green and red show real moves between refreshes and
    over 1 hour / 24 hours / 7 days; charts for 1H, 1D, 1W, 1M and 1Y; rankings, top gainers and losers, favourites
@@ -10,7 +11,7 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const store = { get(k, d) { try { const v = localStorage.getItem('aiva-mk-' + k); return v == null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem('aiva-mk-' + k, JSON.stringify(v)); } catch {} } };
   const CRYPTO_MS = 30000, FX_MS = 120000;
-  const M = { tab: 'crypto', q: '', crypto: store.get('crypto', null), fx: store.get('fx', null), day: null, prev: {}, flash: {}, favs: new Set(store.get('favs', ['crypto:bitcoin', 'crypto:ethereum', 'fx:USD', 'fx:EUR', 'metal:XAU'])), alerts: store.get('alerts', []), err: {}, at: store.get('at', {}) };
+  const M = { tab: 'crypto', q: '', crypto: store.get('crypto', null), fx: store.get('fx', null), day: null, prev: {}, flash: {}, found: null, favs: new Set(store.get('favs', ['crypto:bitcoin', 'crypto:ethereum', 'fx:USD', 'fx:EUR', 'metal:XAU'])), alerts: store.get('alerts', []), err: {}, at: store.get('at', {}) };
   const pref = () => { try { return localStorage.getItem('aiva-display-currency') || 'GBP'; } catch { return 'GBP'; } };
   const money = (n, c) => { if (!Number.isFinite(n)) return '–'; const d = n >= 1000 ? 2 : n >= 1 ? 4 : n >= 0.01 ? 5 : 8; try { return new Intl.NumberFormat('en-GB', { style: 'currency', currency: c, maximumFractionDigits: d, minimumFractionDigits: Math.min(2, d) }).format(n); } catch { return `${n.toFixed(d)} ${c}`; } };
   const pct = (v) => (Number.isFinite(v) ? `<span class="mk-ch ${v > 0 ? 'up' : v < 0 ? 'down' : ''}">${v > 0 ? '▲' : v < 0 ? '▼' : '•'} ${Math.abs(v).toFixed(2)}%</span>` : '<span class="mk-ch">–</span>');
@@ -54,12 +55,18 @@
     } catch (e) { M.err.fx = e.message; }
     if (!M.day || M.day.base !== pref()) { try { M.day = await get(`/api/finance/fxchange?base=${encodeURIComponent(pref())}`); } catch {} }
   }
+  /* Search every coin CoinGecko lists through /api/finance/crypto-search (the key stays on the server). */
+  async function search(q) {
+    M.searching = true; draw();
+    try { const d = await get(`/api/finance/crypto-search?q=${encodeURIComponent(q)}&currency=${encodeURIComponent(pref())}`); if (q === M.q) M.found = d; }
+    catch {} finally { M.searching = false; if (q === M.q) { if (M.tab !== 'crypto' && M.found?.coins?.length) { M.tab = 'crypto'; document.querySelectorAll('#mkCard [data-tab]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.tab === 'crypto'))); } draw(); } }
+  }
   /* Live: refreshed on schedule. Delayed: the last refresh failed or the provider's own time is old. Offline: no connection, prices saved on this phone. */
   function state(kind) {
     if (!navigator.onLine) return ['offline', 'Offline'];
     const at = M.at[kind], every = kind === 'crypto' ? CRYPTO_MS : FX_MS;
     if (!at) return ['delayed', 'Loading'];
-    if (M.err[kind] || Date.now() - at > every * 2.5) return ['delayed', 'Delayed'];
+    if (M.err[kind] || Date.now() - at > every * 2.5 || (kind === 'crypto' && (M.crypto?.stale || M.crypto?.rateLimited))) return ['delayed', 'Delayed'];
     if (kind === 'crypto') { const newest = Math.max(...(M.crypto?.coins || []).map((c) => Date.parse(c.updated) || 0)); if (newest && Date.now() - newest > 10 * 60000) return ['delayed', 'Delayed']; }
     return ['live', 'Live'];
   }
@@ -67,7 +74,10 @@
   /* ---------- Rows ---------- */
   function rows() {
     const cur = pref(), out = [];
-    for (const c of M.crypto?.coins || []) out.push({ key: 'crypto:' + c.id, kind: 'crypto', id: c.id, sym: c.symbol, name: c.name, img: c.image, price: c.price, cur: M.crypto.currency, rank: c.rank, ch1h: c.change1h, ch24: c.change24h, ch7d: c.change7d, cap: c.marketCap, vol: c.volume, hi: c.high24h, lo: c.low24h, updated: c.updated, src: M.crypto.source });
+    const coinRow = (c, d, found) => ({ key: 'crypto:' + c.id, kind: 'crypto', id: c.id, sym: c.symbol, name: c.name, img: c.image, price: c.price, cur: d.currency, rank: c.rank, ch1h: c.change1h, ch24: c.change24h, ch7d: c.change7d, cap: c.marketCap, vol: c.volume, hi: c.high24h, lo: c.low24h, updated: c.updated, src: d.source, conv: d.converted || null, found });
+    for (const c of M.crypto?.coins || []) out.push(coinRow(c, M.crypto, false));
+    /* Coins found by the CoinGecko search (any listed coin, not only the top 100), priced in the same currency. */
+    if (M.found && M.found.currency === M.crypto?.currency && Array.isArray(M.found.coins)) for (const c of M.found.coins) if (Number.isFinite(c.price) && !out.some((r) => r.key === 'crypto:' + c.id)) out.push(coinRow(c, M.found, true));
     const fx = M.fx;
     if (fx) for (const [c, r] of Object.entries(fx.rates || {})) {
       if (c === fx.base || !(r > 0)) continue;
@@ -78,9 +88,9 @@
     return out;
   }
   function view() {
-    const all = rows(), q = M.q.toLowerCase(), match = (r) => !q || r.sym.toLowerCase().includes(q) || r.name.toLowerCase().includes(q);
+    const all = rows(), q = M.q.toLowerCase(), match = (r) => !q || r.sym.toLowerCase().includes(q) || r.name.toLowerCase().includes(q) || (r.found && String(M.found?.query || '').toLowerCase() === q);
     let list;
-    if (M.tab === 'crypto') list = all.filter((r) => r.kind === 'crypto').sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9));
+    if (M.tab === 'crypto') list = all.filter((r) => r.kind === 'crypto' && (!r.found || q)).sort((a, b) => (a.rank || 1e9) - (b.rank || 1e9));
     else if (M.tab === 'fx') { const top = ['USD', 'EUR', 'GBP', 'CNY', 'JPY', 'AED', 'SAR', 'TRY', 'IQD', 'INR', 'CHF', 'CAD', 'AUD']; list = all.filter((r) => r.kind === 'fx').sort((a, b) => ((top.indexOf(a.id) + 1 || 99) - (top.indexOf(b.id) + 1 || 99)) || a.id.localeCompare(b.id)); }
     else if (M.tab === 'metal') list = all.filter((r) => r.kind === 'metal');
     else if (M.tab === 'fav') list = all.filter((r) => M.favs.has(r.key));
@@ -98,7 +108,7 @@
       <div class="mk-px"><b class="${M.flash[r.key] ? 'flash-' + M.flash[r.key] : ''}">${money(r.price, r.cur)}</b>${r.kind === 'crypto' ? `${pct(r.ch1h)} ${pct(r.ch24)}` : pct(r.ch24)}</div></div>`).join('')
       : `<div class="empty">${M.tab === 'fav' ? 'Tap ★ on any coin, currency or metal to keep it here.' : M.err[kind] ? `Prices could not be loaded: ${esc(M.err[kind])}` : 'Loading…'}</div>`;
     setTimeout(() => { M.flash = {}; box.querySelectorAll('.flash-up,.flash-down').forEach((b) => b.classList.remove('flash-up', 'flash-down')); }, 1400);
-    const src = kind === 'crypto' ? `Crypto: ${esc(M.crypto?.source || 'CoinGecko')} market data, refreshed every 30 seconds, 24/7. ▲▼ show 1-hour and 24-hour change.` : `Currencies and metals: live Coinbase mid-market rates refreshed every 2 minutes; 24-hour change from European Central Bank reference rates (${esc(M.day ? `${M.day.from} → ${M.day.to}` : 'loading')}). Metals: price of one troy ounce.`;
+    const src = kind === 'crypto' ? `Crypto: ${esc(M.crypto?.source || 'CoinGecko')} market data, refreshed every 30 seconds, 24/7. ▲▼ show 1-hour and 24-hour change.${M.crypto?.stale ? ` <b>The price service is busy: showing prices from ${esc(time(M.crypto.staleSince))}.</b>` : M.crypto?.rateLimited ? ' <b>CoinGecko is busy: main coins only, from Coinbase, until it is back.</b>' : ''}${M.crypto?.converted ? ' ' + esc(M.crypto.converted.note) : ''}${M.searching ? ' Searching every listed coin…' : ''}` : `Currencies and metals: live Coinbase mid-market rates refreshed every 2 minutes; 24-hour change from European Central Bank reference rates (${esc(M.day ? `${M.day.from} → ${M.day.to}` : 'loading')}). Metals: price of one troy ounce.`;
     $('mkSrc').innerHTML = `${src} Prices in ${esc(M.crypto?.currency || M.fx?.base || pref())}; change it under Display currency.${cls === 'offline' ? ' <b>Offline: showing the last prices saved on this phone.</b>' : ''} Indicative only; Aiva does not buy, sell or hold cryptocurrency or currency.`;
   }
 
@@ -139,7 +149,7 @@
       <div class="mk-stats">${stats.map(([k, v]) => `<div><span>${esc(k)}</span><br><b>${v}</b></div>`).join('')}</div>
       <h4 style="margin:12px 0 6px">🔔 Price alert</h4><form class="mk-alert" id="mkAlertForm"><select name="dir"><option value="above">Rises above</option><option value="below">Falls below</option></select><input name="value" type="number" step="any" min="0" required value="${(r.price * 1.05).toPrecision(6)}" aria-label="Price in ${esc(cur)}"><span class="mini">${esc(cur)}</span><button class="btn gold" type="submit">Set alert</button></form>
       <div id="mkAlerts">${al.map((a) => `<div class="item row"><span>${a.dir === 'above' ? 'Above' : 'Below'} ${esc(money(a.value, a.cur))}</span><button type="button" class="btn light" data-rm-alert="${esc(a.id)}">Remove</button></div>`).join('')}</div>
-      <div class="mk-src">Alerts are checked on this phone while Aiva is open (crypto every 30 seconds, currencies every 2 minutes). Last update ${esc(time(r.updated))}. Source: ${esc(r.src)}.</div>`;
+      <div class="mk-src">Alerts are checked on this phone while Aiva is open (crypto every 30 seconds, currencies every 2 minutes). Last update ${esc(time(r.updated))}. Source: ${esc(r.src)}.${r.conv ? ' ' + esc(r.conv.note) : ''}</div>`;
     dlg.hidden = false;
     $('mkRanges').onclick = (e) => { const b = e.target.closest('[data-range]'); if (b) chart(r, b.dataset.range); };
     chart(r, r.kind === 'crypto' ? '1d' : '30d');
@@ -176,7 +186,7 @@
     const first = fin.querySelector('#afPrefCard') || fin.querySelector('.card');
     fin.insertBefore(card, first || null);
     card.querySelector('.mk-tabs').onclick = (e) => { const b = e.target.closest('[data-tab]'); if (!b) return; M.tab = b.dataset.tab; card.querySelectorAll('[data-tab]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); draw(); };
-    $('mkQ').oninput = (e) => { M.q = e.target.value.trim(); draw(); };
+    $('mkQ').oninput = (e) => { M.q = e.target.value.trim(); draw(); clearTimeout(M.st); if (M.q.length >= 2 && M.tab !== 'fx' && M.tab !== 'metal') M.st = setTimeout(() => search(M.q), 450); };
     $('mkList').onclick = (e) => {
       const f = e.target.closest('[data-fav]'); if (f) { e.stopPropagation(); const k = f.dataset.fav; M.favs.has(k) ? M.favs.delete(k) : M.favs.add(k); store.set('favs', [...M.favs]); draw(); return; }
       const row = e.target.closest('[data-key]'); if (row) detail(row.dataset.key);
@@ -192,7 +202,7 @@
     setInterval(() => { if (visible() || M.alerts.some((a) => a.key.startsWith('crypto:'))) tickCrypto(); }, CRYPTO_MS);
     setInterval(() => { if (visible() || M.alerts.some((a) => !a.key.startsWith('crypto:'))) tickFx(); }, FX_MS);
     setInterval(() => { if (visible()) draw(); }, 15000);
-    document.addEventListener('aiva:currency', () => { M.crypto = null; M.fx = null; M.day = null; draw(); tickCrypto(); tickFx(); });
+    document.addEventListener('aiva:currency', () => { M.crypto = null; M.fx = null; M.day = null; M.found = null; draw(); tickCrypto(); tickFx(); if (M.q.length >= 2) search(M.q); });
     window.addEventListener('online', () => { tickCrypto(); tickFx(); });
     window.addEventListener('offline', draw);
   }
