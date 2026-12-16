@@ -499,15 +499,17 @@
         const d = await api(`/api/rail/departures?stopId=${encodeURIComponent(id)}&mode=${activeMode()}&n=8`, 25000);
         if (!keepResults && st.from !== station) return;
         const rows = d.departures || [];
-        if (!rows.length) return;
-        setTag(d.live ? 'Live now' : 'Live board');
         el.results.querySelector('.rail-board')?.remove();
+        if (!rows.length) {
+          if (keepResults) say(`No upcoming ${activeNoun()} departures at ${d.stop?.name || station.name}.`, '');
+          return;
+        }
+        setTag(d.live ? 'Live now' : 'Live board');
         const strip = document.createElement('div');
         strip.className = 'rail-board';
         strip.innerHTML = `<h4>${activeIcon()}Departures now · ${esc(d.stop?.name || station.name)}${d.live ? ' · live' : ''}</h4>` + rows.slice(0, 5).map((r) => `<div class="rail-board-row"><b>${esc(r.minutes === 0 ? 'now' : r.minutes + ' min')}</b>
           <span>${esc(r.line)} → ${esc(r.direction)}${r.platform ? ' · plat. ' + esc(r.platform) : ''}${r.operator ? ' · ' + esc(r.operator) : ''}</span>
           <span class="${r.cancelled ? 'cancelled' : r.delay > 0 ? 'late' : ''}">${r.cancelled ? 'Cancelled' : r.delay > 0 ? '+' + r.delay + ' min' : r.realtime ? 'on time' : 'timetabled'}</span></div>`).join('');
-        el.results.querySelector('.rail-board')?.remove();
         el.results.prepend(strip);
       } catch { /* the board is an extra: its failure must not disturb the search */ }
     }
