@@ -123,8 +123,17 @@ function withTimeout(promise, ms, label) {
 }
 
 async function firstText(provider, deltas, timeoutMs = 20000) {
-  const first = await withTimeout(deltas.next(), timeoutMs, provider);
-  if (first.done) throw new Error(provider + ' returned no text');
+  let first;
+  try {
+    first = await withTimeout(deltas.next(), timeoutMs, provider);
+  } catch (err) {
+    deltas.return?.().catch(() => {});
+    throw err;
+  }
+  if (first.done) {
+    deltas.return?.().catch(() => {});
+    throw new Error(provider + ' returned no text');
+  }
   // Keep return() connected even when a health probe closes before consuming the first chunk.
   let pending = true;
   return { provider, deltas: {
