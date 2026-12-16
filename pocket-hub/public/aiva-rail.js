@@ -468,6 +468,12 @@
     });
 
     el.nearby.addEventListener('click', (e) => {
+      const bb = e.target.closest('[data-rail-board]');
+      if (bb) {
+        const s = st.boardStops?.[Number(bb.dataset.railBoard)];
+        if (s) board(s, { keepResults: true });
+        return;
+      }
       const b = e.target.closest('[data-rail-near]');
       if (!b) return;
       const s = st.near?.[Number(b.dataset.railNear)];
@@ -479,22 +485,23 @@
       board(s);
     });
 
-    async function board(station) {
-      if (station?.kind !== 'station') return;
+    async function board(station, { keepResults = false } = {}) {
+      if (station?.kind !== 'station' && !station?.id) return;
       try {
         let id = station.id;
         if (!id && places) {
           const rows = await remotePlaces(station.name);
-          if (st.from !== station) return;
+          if (!keepResults && st.from !== station) return;
           id = rows.find(s => s.kind === 'station' && places.railText(s.name) === places.railText(station.name)
             && Math.hypot(s.lat - station.lat, s.lon - station.lon) < 0.01)?.id;
         }
         if (!id) return;
         const d = await api(`/api/rail/departures?stopId=${encodeURIComponent(id)}&mode=${activeMode()}&n=8`, 25000);
-        if (st.from !== station) return;
+        if (!keepResults && st.from !== station) return;
         const rows = d.departures || [];
         if (!rows.length) return;
         setTag(d.live ? 'Live now' : 'Live board');
+        el.results.querySelector('.rail-board')?.remove();
         const strip = document.createElement('div');
         strip.className = 'rail-board';
         strip.innerHTML = `<h4>${activeIcon()}Departures now · ${esc(d.stop?.name || station.name)}${d.live ? ' · live' : ''}</h4>` + rows.slice(0, 5).map((r) => `<div class="rail-board-row"><b>${esc(r.minutes === 0 ? 'now' : r.minutes + ' min')}</b>
@@ -633,9 +640,9 @@
       railPanel(seller, currentMode, ...st.requested, list.flatMap(it => it.legs), st.city);
       const stops = [...(d.stations?.from || []), ...(d.stations?.to || [])].filter((s, idx, arr) => s.id && arr.findIndex(x => x.id === s.id) === idx).slice(0, 6);
       if (stops.length) {
-        st.near = stops;
+        st.boardStops = stops;
         el.nearby.hidden = false;
-        el.nearby.innerHTML = stops.map((s, i) => `<button type="button" data-rail-near="${i}">${SVG[s.modes?.[0]] || activeIcon()}${esc(s.name)}${s.distance != null ? ' · ' + dist(s.distance) : ''}</button>`).join('');
+        el.nearby.innerHTML = stops.map((s, i) => `<button type="button" data-rail-board="${i}">${SVG[s.modes?.[0]] || activeIcon()}${esc(s.name)}${s.distance != null ? ' · ' + dist(s.distance) : ''}</button>`).join('');
       }
       const fromName = st.points?.[0].name || st.from?.name || d.stations?.from?.[0]?.name || 'your starting point';
       const toName = st.points?.[1].name || st.to?.name || d.stations?.to?.[0]?.name || 'your destination';
