@@ -166,6 +166,8 @@ async function* sse(stream) {
 
 export function providerFor(env) {
   if (env.OPENAI_API_KEY && env.AIVA_AI_MODEL) return 'openai';
+  if (env.ANTHROPIC_API_KEY) return 'anthropic';
+  if (env.GEMINI_API_KEY) return 'gemini';
   if (env.AI && typeof env.AI.run === 'function') return 'workers-ai';
   return null;
 }
@@ -206,7 +208,7 @@ async function firstText(provider, deltas, timeoutMs = 20000) {
   } };
 }
 
-/** Returns an async iterator of text deltas from the configured provider (OpenAI first, Workers AI fallback). */
+/** Returns an async iterator of text deltas from the configured provider (OpenAI, Anthropic, Gemini, Workers AI). */
 export async function startStream(env, system, messages) {
   const errors = [];
   if (env.OPENAI_API_KEY && env.AIVA_AI_MODEL) {
@@ -221,6 +223,45 @@ export async function startStream(env, system, messages) {
       if (!res.ok || !res.body) throw new Error(`openai ${res.status}`);
       return await firstText('openai', (async function* () {
         for await (const ev of sse(res.body)) if (ev.type === 'response.output_text.delta' && typeof ev.delta === 'string') yield ev.delta;
+      })());
+    } catch (e) { errors.push(String(e?.message || e)); }
+  }
+  if (env.ANTHROPIC_API_KEY) {
+    try {
+      const res = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
+        body: JSON.stringify({ model: env.AIVA_AI_ANTHROPIC_MODEL || 'claude-sonnet-4-20250514', system, messages,
+          max_tokens: LIMITS.outputTokens, stream: true }),
+        signal: AbortSignal.timeout(45000)
+      });
+      if (!res.ok || !res.body) throw new Error(`anthropic ${res.status}`);
+      return await firstText('anthropic', (async function* () {
+        for await (const ev of sse(res.body)) {
+          if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta' && typeof ev.delta.text === 'string') yield ev.delta.text;
+        }
+      })());
+    } catch (e) { errors.push(String(e?.message || e)); }
+  }
+  if (env.GEMINI_API_KEY) {
+    try {
+      const model = env.AIVA_AI_GEMINI_MODEL || 'gemini-2.5-flash';
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:streamGenerateContent?alt=sse`, {
+        method: 'POST',
+        headers: { 'x-goog-api-key': env.GEMINI_API_KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: system }] },
+          contents: messages.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })),
+          generationConfig: { maxOutputTokens: LIMITS.outputTokens, temperature: 0.3 }
+        }),
+        signal: AbortSignal.timeout(45000)
+      });
+      if (!res.ok || !res.body) throw new Error(`gemini ${res.status}`);
+      return await firstText('gemini', (async function* () {
+        for await (const ev of sse(res.body)) {
+          const parts = ev.candidates?.[0]?.content?.parts || [];
+          for (const p of parts) if (typeof p?.text === 'string' && p.text) yield p.text;
+        }
       })());
     } catch (e) { errors.push(String(e?.message || e)); }
   }

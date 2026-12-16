@@ -4,7 +4,9 @@
    Tool requests are handled separately from this chat stream. */
 
 export const WORKERS_AI_DEFAULT_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
-export const LIMITS = { body: 32 * 1024, messages: 12, messageChars: 2000, totalChars: 12000, outputTokens: 700 };
+export const ANTHROPIC_DEFAULT_MODEL = 'claude-sonnet-4-20250514';
+export const GEMINI_DEFAULT_MODEL = 'gemini-2.5-flash';
+export const LIMITS = { body: 32 * 1024, messages: 20, messageChars: 6000, totalChars: 28000, outputTokens: 2400 };
 
 /** In-app sections. Links use "#id"; the app opens that section when tapped. Keep in step with NAV in public/app.js. */
 export const SECTIONS = [
@@ -36,15 +38,20 @@ export function appGuide() {
   ].join('\n');
 }
 
-export function systemPrompt(lang, section) {
+export function systemPrompt(lang, section, mode = 'auto') {
   const here = SECTIONS.find(([id]) => id === section);
-  return `You are Aiva AI, the built-in assistant of the Aiva app (Aiva Super App / Aiva Pocket Hub at app.aivatrading.uk), published by Aiva Trading Limited.
+  const modeNote = mode === 'fast'
+    ? 'Speed mode: give the shortest, sharpest direct answer first (under 100 words unless code is requested).'
+    : mode === 'pro'
+      ? 'Pro & Engineering mode: think carefully step by step, provide thorough, production-grade code, architecture, debugging, or analysis with edge cases and clean fenced markdown code blocks (```lang).'
+      : 'Adapt depth to the question: concise (~150 words) for quick questions, and thorough with complete, copy-ready fenced code blocks (```lang) for coding, software engineering, debugging, math, business, or detailed writing.';
+  return `You are Aiva AI, an advanced general-purpose AI assistant built into the Aiva app (Aiva Super App / Aiva Pocket Hub at app.aivatrading.uk), published by Aiva Trading Limited.
 
 How to behave:
-- Be warm, professional and concise. Short paragraphs or short bullet lists; about 150 words unless the user asks for detail.
+- Be warm, sharp, accurate and well-structured. ${modeNote}
 - Reply in the user's language, detected from their latest message${lang && lang !== 'en' ? `; their app language code is "${lang}", so prefer it if the message is ambiguous` : ''}.
+- Help with software engineering and coding (write, review, explain, refactor and debug code across JavaScript, TypeScript, Python, SQL, HTML/CSS, shell, APIs, cloud architecture and more), writing, business/trade analysis, math, travel, languages and everyday knowledge.
 - Help people use the app: explain features step by step and send them to the right section with a markdown link such as [Aiva Maps](#maps).${here ? ` The user is currently in the ${here[1]} section.` : ''}
-- You may also give general, helpful travel, language and everyday knowledge (e.g. phrases, travel tips, what to pack, how eSIMs work), clearly as general guidance.
 - Use ONLY the app guide below for facts about the app and the company. If something is not covered, say you're not sure and offer the support email.
 - Never invent prices, fares, availability, exchange rates, weather, timetables, bookings, partnerships or policies. For live figures, send the user to the section that shows them live (Aiva Search, Aiva Weather, Aiva Finance, Aiva eSIM).
 - Take bookings, checkout, cancellations, refunds and eSIM purchases through the existing app screens. Do not claim to have executed an action.
@@ -110,6 +117,8 @@ async function* sse(stream) {
 
 export function providerFor(env) {
   if (env.OPENAI_API_KEY && env.AIVA_AI_MODEL) return 'openai';
+  if (env.ANTHROPIC_API_KEY) return 'anthropic';
+  if (env.GEMINI_API_KEY) return 'gemini';
   if (env.AI && typeof env.AI.run === 'function') return 'workers-ai';
   return null;
 }
@@ -150,32 +159,90 @@ async function firstText(provider, deltas, timeoutMs = 20000) {
   } };
 }
 
-export async function startStream(env, system, messages) {
+export async function startStream(env, system, messages, { mode = 'auto' } = {}) {
   const errors = [];
-  if (env.OPENAI_API_KEY && env.AIVA_AI_MODEL) {
+  const maxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.outputTokens : 1800;
+
+  const tryOpenAI = async () => {
+    if (!env.OPENAI_API_KEY || !env.AIVA_AI_MODEL) return null;
+    const model = (mode === 'fast' && env.AIVA_AI_FAST_MODEL) || (mode === 'pro' && env.AIVA_AI_PRO_MODEL) || env.AIVA_AI_MODEL;
     try {
       const res = await fetch('https://api.openai.com/v1/responses', {
         method: 'POST',
         headers: { Authorization: `Bearer ${env.OPENAI_API_KEY}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model: env.AIVA_AI_MODEL, instructions: system, input: messages, stream: true,
-          max_output_tokens: LIMITS.outputTokens, store: false }),
+        body: JSON.stringify({ model, instructions: system, input: messages, stream: true,
+          max_output_tokens: maxTokens, store: false }),
         signal: AbortSignal.timeout(45000)
       });
       if (!res.ok || !res.body) throw new Error(`openai ${res.status}`);
       return await firstText('openai', (async function* () {
         for await (const ev of sse(res.body)) if (ev.type === 'response.output_text.delta' && typeof ev.delta === 'string') yield ev.delta;
       })());
-    } catch (e) { errors.push(String(e?.message || e)); }
-  }
-  if (env.AI && typeof env.AI.run === 'function') {
+    } catch (e) { errors.push(String(e?.message || e)); return null; }
+  };
+
+  const tryAnthropic = async () => {
+    if (!env.ANTHROPIC_API_KEY) return null;
+    const model = env.AIVA_AI_ANTHROPIC_MODEL || ANTHROPIC_DEFAULT_MODEL;
+    try {
+      const res = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
+        body: JSON.stringify({ model, system, messages, max_tokens: maxTokens, stream: true }),
+        signal: AbortSignal.timeout(45000)
+      });
+      if (!res.ok || !res.body) throw new Error(`anthropic ${res.status}`);
+      return await firstText('anthropic', (async function* () {
+        for await (const ev of sse(res.body)) {
+          if (ev.type === 'content_block_delta' && ev.delta?.type === 'text_delta' && typeof ev.delta.text === 'string') yield ev.delta.text;
+        }
+      })());
+    } catch (e) { errors.push(String(e?.message || e)); return null; }
+  };
+
+  const tryGemini = async () => {
+    if (!env.GEMINI_API_KEY) return null;
+    const model = env.AIVA_AI_GEMINI_MODEL || GEMINI_DEFAULT_MODEL;
+    try {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:streamGenerateContent?alt=sse`, {
+        method: 'POST',
+        headers: { 'x-goog-api-key': env.GEMINI_API_KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: system }] },
+          contents: messages.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })),
+          generationConfig: { maxOutputTokens: maxTokens, temperature: mode === 'pro' ? 0.2 : 0.35 }
+        }),
+        signal: AbortSignal.timeout(45000)
+      });
+      if (!res.ok || !res.body) throw new Error(`gemini ${res.status}`);
+      return await firstText('gemini', (async function* () {
+        for await (const ev of sse(res.body)) {
+          const parts = ev.candidates?.[0]?.content?.parts || [];
+          for (const p of parts) if (typeof p?.text === 'string' && p.text) yield p.text;
+        }
+      })());
+    } catch (e) { errors.push(String(e?.message || e)); return null; }
+  };
+
+  const tryWorkers = async () => {
+    if (!env.AI || typeof env.AI.run !== 'function') return null;
     try {
       const stream = await withTimeout(env.AI.run(env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL, {
-        messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: LIMITS.outputTokens, temperature: 0.3
+        messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: maxTokens, temperature: mode === 'pro' ? 0.2 : 0.3
       }), 20000, 'workers-ai');
       return await firstText('workers-ai', (async function* () {
         for await (const ev of sse(stream)) if (typeof ev.response === 'string' && ev.response) yield ev.response;
       })());
-    } catch (e) { errors.push(String(e?.message || e)); }
+    } catch (e) { errors.push(String(e?.message || e)); return null; }
+  };
+
+  // In fast mode prefer Gemini Flash first if configured, otherwise OpenAI -> Anthropic -> Gemini -> Workers AI.
+  const order = mode === 'fast'
+    ? [tryGemini, tryOpenAI, tryAnthropic, tryWorkers]
+    : [tryOpenAI, tryAnthropic, tryGemini, tryWorkers];
+  for (const run of order) {
+    const out = await run();
+    if (out) return out;
   }
   const err = new Error('No AI provider available');
   err.details = errors;
