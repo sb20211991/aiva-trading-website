@@ -573,10 +573,16 @@
     var id = target.replace(/^\/?#/, '');
     if (SECTIONS.indexOf(id) >= 0) {
       var button = document.querySelector('[data-go="' + id + '"]');
-      if (!button) return false;
-      button.click();
-      close();
-      return true;
+      if (button) {
+        button.click();
+        close();
+        return true;
+      }
+      if (root.classList.contains('aai-standalone')) {
+        location.assign('./#' + id);
+        return true;
+      }
+      return false;
     }
     try {
       var url = new URL(target, 'https://aivatrading.uk/');
@@ -1097,6 +1103,10 @@
     var a = e.target.closest('a.aai-go');
     if (!a) return;
     e.preventDefault();
+    if (root.classList.contains('aai-standalone')) {
+      navigate('#' + (a.dataset.go || ''));
+      return;
+    }
     if (window.matchMedia('(max-width:800px)').matches || view.size === 'full') setTimeout(close, 0);
   });
   form.addEventListener('submit', function (e) {
