@@ -6,7 +6,7 @@
 
 export const QUICK_NOTE = '_Quick-answer mode: our AI service is busy, so this is a standard answer from our website. For anything else, our team will reply by email._';
 
-const CONTACT = 'You can reach the Aiva Trading team by email at [Aivatradingltd2026@gmail.com](mailto:Aivatradingltd2026@gmail.com), by phone on [+44 7833 013040](tel:+447833013040), or on WhatsApp at the same number. You can also prepare a request with the [sourcing brief planner](/#enquiry).';
+const CONTACT = 'You can reach the Aiva Trading team by email at [chia@aivatrading.uk](mailto:chia@aivatrading.uk), by phone on [+44 7833 013040](tel:+447833013040), or on WhatsApp at the same number. You can also prepare a request with the [sourcing brief planner](/#enquiry).';
 
 const TOPICS = [
   {
@@ -26,7 +26,7 @@ const TOPICS = [
       '- Minimum order quantity, unit price, currency and trade terms',
       '- Sample availability, lead time and guarantee terms',
       '',
-      'If the offer fits, the next conversation covers samples, documentation and delivery terms before any order is agreed. You can also email [Aivatradingltd2026@gmail.com](mailto:Aivatradingltd2026@gmail.com?subject=Supplier%20introduction).'
+      'If the offer fits, the next conversation covers samples, documentation and delivery terms before any order is agreed. You can also email [chia@aivatrading.uk](mailto:chia@aivatrading.uk?subject=Supplier%20introduction).'
     ].join('\n')
   },
   {
@@ -37,7 +37,7 @@ const TOPICS = [
       if (k.delivery) lines.push(`**Delivery:** ${k.delivery}`);
       if (k.returns) lines.push(`**Returns:** ${k.returns}`);
       if (!lines.length) lines.push('Delivery cost and timescale are shown at checkout and confirmed by email.');
-      lines.push('', 'For a specific order, please email [Aivatradingltd2026@gmail.com](mailto:Aivatradingltd2026@gmail.com) with your order reference. For sourcing orders, delivery and warranty terms are agreed in writing before you order.');
+      lines.push('', 'For a specific order, please email [chia@aivatrading.uk](mailto:chia@aivatrading.uk) with your order reference. For sourcing orders, delivery and warranty terms are agreed in writing before you order.');
       return lines.join('\n');
     }
   },
@@ -129,7 +129,7 @@ export function fallbackReply(messages, knowledge = '') {
   const body = hits.length
     ? hits.map((t) => t.answer(facts)).join('\n\n')
     : `I can help with our [product ranges](/#products), [sourcing enquiries](/#enquiry), delivery and returns, [payments](/pay), and [supplier partnerships](/#suppliers).\n\n${CONTACT}`;
-  const contactTail = hits.some((t) => t.id === 'contact') ? '' : '\n\nNeed more help? Email [Aivatradingltd2026@gmail.com](mailto:Aivatradingltd2026@gmail.com).';
+  const contactTail = hits.some((t) => t.id === 'contact') ? '' : '\n\nNeed more help? Email [chia@aivatrading.uk](mailto:chia@aivatrading.uk).';
   return `${QUICK_NOTE}\n\n${body}${contactTail}`;
 }
 
