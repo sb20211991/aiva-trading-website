@@ -175,13 +175,9 @@
     }
   });
 
-  /* Train and tram journeys are never sold through an external tab. They hand over to Aiva Train or
-     Aiva Tram, which run the real search inside Aiva. Any carrier booking link the planner returns for
-     those two modes is dropped here and never rendered. */
-  const HANDOFF = ['train', 'tram'];
-  /* Train, tram and metro are shown entirely inside Aiva. The rail modes hand over to Aiva Train and Aiva
-     Tram; metro is planned here. None of the three ever offers an outbound carrier or map link. */
-  const NO_OUTBOUND = [...HANDOFF, 'metro'];
+  /* Train, tram and metro journeys hand over to Aiva Train or Aiva Tram/Metro inside Aiva. */
+  const HANDOFF = ['train', 'tram', 'metro'];
+  const NO_OUTBOUND = [...HANDOFF];
   let ends = { from: '', to: '' };
 
   function bookings(it, links) {
@@ -238,7 +234,7 @@
       + '<details><summary>Journey details</summary>' + it.legs.map(leg).join('') + '</details>'
       + (rail || ferry || books.length || dirs ? `<div class="as-plan-links">`
         + `${ferry ? `<button type="button" class="as-btn" data-ticket-tab="ferries" data-port-day="${esc(sailingDay(ferry))}" data-port-from="${esc(ferry.from)}" data-port-to="${esc(ferry.to)}">Find ferry tickets</button>` : ''}`
-        + `${rail ? `<button type="button" class="as-btn" data-aiva-rail="${rail}">${rail === 'train' ? '🚆' : '🚊'} Search in Aiva ${rail === 'train' ? 'Train' : 'Tram'}</button>` : ''}`
+        + `${rail ? `<button type="button" class="as-btn" data-aiva-rail="${rail}">${rail === 'train' ? '🚆' : rail === 'metro' ? '🚇' : '🚊'} Search in Aiva ${rail === 'train' ? 'Train' : rail === 'metro' ? 'Metro' : 'Tram'}</button>` : ''}`
         + `${books.map((l) => `<a class="as-btn" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`).join('')}`
         + `${dirs ? `<a class="as-btn ghost" href="${esc(dirs.url)}" target="_blank" rel="noopener noreferrer">Walking &amp; station directions ↗</a>` : ''}</div>` : '')
       + `</div>`;
@@ -249,7 +245,7 @@
      A city name is not a station — “Lyon” matches Gare de Lyon in Paris — so each end is matched to a
      station by name and then by distance from the point the planner geocoded. */
   async function railGo(mode, from, to) {
-    const key = mode === 'tram' ? 'Tram' : 'Train';
+    const key = mode === 'train' ? 'Train' : 'Tram';
     const cardEl = document.getElementById('asRail' + key);
     const railForm = document.getElementById('rail' + key + 'Form');
     const fromEl = document.getElementById('rail' + key + 'From');
@@ -257,6 +253,9 @@
     if (!cardEl || !railForm || !fromEl || !toEl) {
       status(`Aiva ${key} is not on this page. Open Aiva ${key} in Aiva Search and search there.`, true);
       return;
+    }
+    if (mode === 'tram' || mode === 'metro') {
+      railForm.querySelector(`[data-rail-submode="${mode}"]`)?.click();
     }
     const dateEl = document.getElementById('rail' + key + 'Date');
     const timeEl = document.getElementById('rail' + key + 'Time');

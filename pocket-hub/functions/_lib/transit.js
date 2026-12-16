@@ -48,7 +48,7 @@ export async function entur(origin, radius, fetcher, now = Date.now()) {
   });
 }
 
-const SWISS_MODE = { train: 'train', tram: 'tram', bus: 'bus', ship: 'ferry', cableway: 'train' };
+const SWISS_MODE = { train: 'train', tram: 'tram', metro: 'metro', subway: 'metro', bus: 'bus', ship: 'ferry', cableway: 'train' };
 export async function swiss(origin, radius, fetcher, now = Date.now()) {
   const loc = await fetchJSON(`${SWISS}/locations?x=${origin.lat}&y=${origin.lon}&type=station`, {}, fetcher);
   const stations = (loc?.stations || []).filter(s => s.id && s.name && (s.distance ?? 0) <= radius).slice(0, 5);

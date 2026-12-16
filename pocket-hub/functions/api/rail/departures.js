@@ -8,7 +8,7 @@ export async function onRequestGet({ request }, fetcher = fetch) {
   const u = new URL(request.url).searchParams;
   const stopId = String(u.get('stopId') || '').trim();
   if (!/^[A-Za-z0-9_:.-]{3,200}$/.test(stopId)) return json({ error: 'Choose a station first.' }, 400);
-  const mode = ['tram', 'metro', 'train'].includes(u.get('mode')) ? u.get('mode') : '';
+  const mode = ['tram', 'metro', 'urban', 'train'].includes(u.get('mode')) ? u.get('mode') : '';
   const n = Math.min(20, Math.max(3, Number(u.get('n')) || 10));
   try {
     const board = await cached(`rail-board-${stopId}-${mode}-${n}`, 20, () => stopBoard(stopId, { fetcher, n, mode }));

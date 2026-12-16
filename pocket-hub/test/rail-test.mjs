@@ -132,6 +132,11 @@ const itin = (id, mode) => ({ id, duration: 7500, startTime: '2026-12-02T08:00:0
   // Tram search keeps only tram itineraries.
   d = await (await search({ request: new Request(url('/api/rail/search?from=53.4774,-2.2309&to=53.3874,-2.3477&mode=tram&time=2026-12-02T09:00:00Z')), env: {} }, router([['/plan?', plan([itin('t', 'TRAM'), itin('r', 'REGIONAL_RAIL')])], ['/map/stops', [place('m1', 'Piccadilly (Manchester Metrolink)', 53.4774, -2.2309)]]]))).json();
   assert.equal(d.mode, 'tram'); assert.deepEqual(d.itineraries.map((i) => i.id), ['t']); assert.equal(d.itineraries[0].legs[1].operator, 'Metrolink');
+  assert.equal(d.sales.available, false);
+
+  // Combined tram & metro (urban) search keeps both tram and metro itineraries, and drops bus/rail.
+  d = await (await search({ request: new Request(url('/api/rail/search?from=48.2082,16.3738&to=48.185,16.312&mode=urban&time=2026-12-02T09:00:00Z')), env: {} }, router([['/plan?', plan([itin('t', 'TRAM'), itin('u', 'SUBWAY'), itin('b', 'BUS')])], ['/map/stops', [place('v1', 'Stephansplatz', 48.2082, 16.3738, ['SUBWAY', 'TRAM'])]]]))).json();
+  assert.equal(d.mode, 'urban'); assert.deepEqual(d.itineraries.map((i) => i.id), ['t', 'u']); assert.equal(d.sales.available, false);
 
   // Nothing found: an empty list with the feed-horizon note, never an invented journey.
   d = await (await search({ request: new Request(url('/api/rail/search?from=51.5308,-0.1238&to=48.8809,2.3553&time=2026-12-02T08:00:00Z')), env: {} }, router([['/plan?', plan([])], ['/map/stops', []]]))).json();

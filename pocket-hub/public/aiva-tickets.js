@@ -18,33 +18,64 @@
       <p>Opens a new tab. Confirm your stations, dates, passengers, railcards and return or flexible tickets with the seller.</p>`;
   }
 
-  // Only match unambiguous network names or cities. Leave the city picker available at all times.
+  // Official worldwide tram and metro operator ticket links. Only match unambiguous network names or cities; leave the city picker available at all times.
   const trams = [
     ['Amsterdam', 'GVB', /\b(amsterdam|gvb)\b/, 'https://gvb.nl/en/travel-products/travel-occasionally'],
+    ['Athens', 'OASA', /\b(athens|oasa|stasy)\b/, 'https://www.oasa.gr/en/tickets/'],
+    ['Barcelona', 'TMB', /\b(barcelona|tmb|trambaix|trambesos)\b/, 'https://www.tmb.cat/en/barcelona-fares-metro-bus'],
     ['Berlin', 'BVG', /\b(berlin|bvg)\b/, 'https://www.bvg.de/en/tourists/tickets'],
     ['Birmingham', 'West Midlands Metro', /\b(birmingham|wolverhampton|west midlands metro)\b/, 'https://www.westmidlandsmetro.com/tickets/'],
     ['Blackpool', 'Blackpool Transport', /\b(blackpool|fleetwood)\b/, 'https://www.blackpooltransport.com/ways-to-pay'],
+    ['Brussels', 'STIB-MIVB', /\b(brussels|bruxelles|brussel|stib|mivb)\b/, 'https://www.stib-mivb.be/buy/tickets'],
+    ['Budapest', 'BKK', /\b(budapest|bkk)\b/, 'https://bkk.hu/en/tickets-and-passes/'],
+    ['Dubai', 'RTA', /\b(dubai|rta)\b/, 'https://www.rta.ae/wps/portal/rta/ae/public-transport/nol/choose-nol'],
     ['Dublin', 'Luas', /\b(dublin|luas)\b/, 'https://www.luas.ie/single-and-return-tickets'],
     ['Edinburgh', 'Edinburgh Trams', /\bedinburgh\b/, 'https://tickets.edinburghtrams.com/tickets'],
-    ['London', 'TfL', /\b(london|tfl|croydon|wimbledon|tramlink)\b/, 'https://tfl.gov.uk/how-to-pay/check-travel-costs/bus-and-tram-fares?intcmp=79996'],
-    ['Manchester', 'Bee Network', /\b(manchester|salford|tfgm|bee network|altrincham|rochdale)\b/, 'https://tfgm.com/tickets-and-passes/find-a-ticket'],
+    ['Frankfurt', 'RMV', /\b(frankfurt|rmv|vgf)\b/, 'https://www.rmv.de/c/en/tickets'],
+    ['Geneva', 'TPG', /\b(geneva|geneve|tpg)\b/, 'https://www.tpg.ch/en/fares'],
+    ['Gothenburg', 'Västtrafik', /\b(gothenburg|goteborg|vasttrafik)\b/, 'https://www.vasttrafik.se/en/tickets/'],
+    ['Helsinki', 'HSL', /\b(helsinki|hsl|espoo|vantaa)\b/, 'https://www.hsl.fi/en/tickets-and-fares'],
+    ['Hong Kong', 'MTR & HK Tramways', /\b(hong kong|mtr|hk tramways)\b/, 'https://www.mtr.com.hk/en/customer/tickets/'],
+    ['Istanbul', 'Metro Istanbul', /\b(istanbul|iett|metro istanbul)\b/, 'https://www.metro.istanbul/en/'],
+    ['Lisbon', 'Carris & Metro Lisboa', /\b(lisbon|lisboa|carris|metropolitano de lisboa)\b/, 'https://www.metrolisboa.pt/en/buy/'],
+    ['London', 'TfL', /\b(london|tfl|croydon|wimbledon|tramlink|london underground)\b/, 'https://tfl.gov.uk/how-to-pay/check-travel-costs/bus-and-tram-fares?intcmp=79996'],
+    ['Lyon', 'TCL', /\b(lyon|tcl|sytral)\b/, 'https://www.tcl.fr/en/fares'],
+    ['Madrid', 'Metro de Madrid', /\b(madrid|metro de madrid|metro ligero)\b/, 'https://www.metromadrid.es/en/travel-in-the-metro/fares-and-tickets'],
+    ['Manchester', 'Bee Network', /\b(manchester|salford|tfgm|bee network|metrolink|altrincham|rochdale)\b/, 'https://tfgm.com/tickets-and-passes/find-a-ticket'],
+    ['Marseille', 'RTM', /\b(marseille|rtm)\b/, 'https://www.rtm.fr/en/fares'],
+    ['Melbourne', 'PTV & Yarra Trams', /\b(melbourne|yarra trams|ptv|myki)\b/, 'https://www.ptv.vic.gov.au/tickets/'],
+    ['Milan', 'ATM', /\b(milan|milano|atm milano)\b/, 'https://www.atm.it/en/ViaggiaConNoi/Biglietti/Pages/Tipologie.aspx'],
+    ['Munich', 'MVV', /\b(munich|munchen|mvv|mvg)\b/, 'https://www.mvv-muenchen.de/en/tickets-and-fares/index.html'],
+    ['New York', 'MTA', /\b(new york|nyc|mta|manhattan|brooklyn)\b/, 'https://new.mta.info/fares'],
     ['Nottingham', 'Nottingham Express Transit', /\b(nottingham|nottingham express transit)\b/, 'https://www.thetram.net/how-to-buy-tickets'],
-    ['Paris', 'RATP', /\b(paris|ratp)\b/, 'https://www.ratp.fr/en/titres-et-tarifs/ticket-bus-tram'],
-    ['Sheffield', 'Supertram', /\b(sheffield|supertram|rotherham)\b/, 'https://www.travelsouthyorkshire.com/en-GB/supertram/tickets-fares']
+    ['Oslo', 'Ruter', /\b(oslo|ruter|sporveien)\b/, 'https://ruter.no/en/buying-tickets/tickets-and-fares/'],
+    ['Paris', 'RATP', /\b(paris|ratp|ile-de-france mobilites)\b/, 'https://www.ratp.fr/en/titres-et-tarifs/ticket-bus-tram'],
+    ['Prague', 'DPP', /\b(prague|praha|dpp|pid)\b/, 'https://www.dpp.cz/en/fares/fare-pricelist'],
+    ['Rome', 'ATAC', /\b(rome|roma|atac)\b/, 'https://www.atac.roma.it/en/tickets-and-passes'],
+    ['Rotterdam', 'RET', /\b(rotterdam|ret)\b/, 'https://www.ret.nl/en/home/travel-products.html'],
+    ['San Francisco', 'Muni & BART', /\b(san francisco|sfmta|muni|bart)\b/, 'https://www.sfmta.com/fares'],
+    ['Seoul', 'Seoul Metro', /\b(seoul|seoul metro|korail)\b/, 'https://www.seoulmetro.co.kr/en/index.do'],
+    ['Sheffield', 'Supertram', /\b(sheffield|supertram|rotherham)\b/, 'https://www.travelsouthyorkshire.com/en-GB/supertram/tickets-fares'],
+    ['Singapore', 'SimplyGo', /\b(singapore|smrt|sbs transit|simplygo)\b/, 'https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/fares_and_payment.html'],
+    ['Stockholm', 'SL', /\b(stockholm|sl)\b/, 'https://sl.se/en/in-english/fares--tickets/'],
+    ['Sydney', 'Transport for NSW', /\b(sydney|nsw|opal|sydney light rail|sydney metro)\b/, 'https://transportnsw.info/tickets-opal'],
+    ['The Hague', 'HTM', /\b(the hague|den haag|htm)\b/, 'https://www.htm.nl/en/tickets'],
+    ['Tokyo', 'Tokyo Metro', /\b(tokyo|tokyo metro|toei|suica|pasmo)\b/, 'https://www.tokyometro.jp/en/ticket/index.html'],
+    ['Toronto', 'TTC', /\b(toronto|ttc)\b/, 'https://www.ttc.ca/Fares-and-passes'],
+    ['Vienna', 'Wiener Linien', /\b(vienna|wien|wiener linien)\b/, 'https://www.wienerlinien.at/web/wl-en/tickets'],
+    ['Warsaw', 'WTP', /\b(warsaw|warszawa|wtp|ztm)\b/, 'https://www.wtp.waw.pl/en/ticket-tariff/'],
+    ['Zurich', 'VBZ / ZVV', /\b(zurich|zuerich|vbz|zvv)\b/, 'https://www.zvv.ch/zvv/en/travelcards-and-tickets/tickets.html']
   ];
   function railPanel(panel, mode, from, to, legs = [], city = '') {
     panel.classList.add('tk-provider');
-    if (mode === 'metro') {
-      panel.innerHTML = '<strong>Metro fares</strong><p>Check tickets with the metro operator listed for your journey.</p>';
-      return;
-    }
     if (mode === 'train') {
       panel.innerHTML = trainLinks(from, to);
       return;
     }
     const description = clean(legs.map(l => [l.operator, l.from, l.to].join(' ')).join(' ') + ' ' + from + ' ' + to);
     const matches = trams.filter(t => t[2].test(description));
-    panel.innerHTML = `<strong>Tram tickets</strong>
+    const heading = mode === 'metro' ? 'Metro tickets' : mode === 'urban' ? 'Tram & metro tickets' : 'Tram tickets';
+    panel.innerHTML = `<strong>${heading}</strong>
       <div class="tk-actions"><label>Network<select data-tram-city><option value="">Choose a city</option>
         ${trams.map(([name, operator]) => `<option value="${name}">${name} · ${operator}</option>`).join('')}
       </select></label><span data-tram-link></span></div>

@@ -52,4 +52,7 @@ assert.ok(seen.some((u) => /SUBWAY/.test(decodeURIComponent(u))), 'metro plans w
 r = await railSearch({ request: new Request('https://app.aivatrading.uk/api/rail/search?from=48.86,2.35&to=48.85,2.30&mode=tram&bike=1&time=2026-12-12T08:02:00Z'), env: {} }, fx);
 d = await r.json(); assert.match(d.note, /bikes are allowed/, 'the bike explanation still wins when bike is ticked');
 assert.match(readFileSync(new URL('../public/aiva-rail.js', import.meta.url), 'utf8'), /data-rail-alt=/);
+assert.match(readFileSync(new URL('../public/aiva-rail.js', import.meta.url), 'utf8'), /data-rail-submode="urban"/);
+const ticketsJs = readFileSync(new URL('../public/aiva-tickets.js', import.meta.url), 'utf8');
+assert.match(ticketsJs, /Wiener Linien/); assert.match(ticketsJs, /Tokyo Metro/); assert.match(ticketsJs, /Yarra Trams/); assert.match(ticketsJs, /MTA/);
 console.log('TRAM AND METRO COVERAGE CHECKS PASSED');
