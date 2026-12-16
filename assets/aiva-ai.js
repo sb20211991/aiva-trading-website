@@ -840,6 +840,7 @@
         bubble.appendChild(retryPartial);
       }
       if (result.error === 'network') setAvailability('down');
+      ok = true;
     } else {
       var kind = result.error || 'server';
       bubble.parentNode.classList.add('aai-error');
