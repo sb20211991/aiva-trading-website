@@ -180,3 +180,18 @@
 .aai-results li+li{margin-top:6px}
 .aai-results li div{white-space:pre-wrap}
 .aai-confirm p{white-space:pre-wrap}
+
+/* Code blocks, headings, speed/pro mode bar, and standalone full-screen mode */
+.aai-bubble h4{margin:10px 0 4px;font-size:.95em;font-weight:700;color:var(--aai-ink)}
+.aai-bubble code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:.88em;background:#edf1f5;color:#102e29;padding:1px 5px;border-radius:5px}
+.aai-code{margin:8px 0;border-radius:10px;overflow:hidden;border:1px solid #1d4a3d;background:#0f201d;color:#eef6f3}
+.aai-code-head{display:flex;align-items:center;justify-content:space-between;padding:5px 10px;background:#16332d;font:600 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;color:#f6e4b6;text-transform:uppercase;letter-spacing:.04em}
+.aai-code-copy{border:1px solid rgba(246,228,182,.45);background:transparent;color:#f6e4b6;border-radius:6px;padding:2px 8px;font:600 11px/1.3 inherit;cursor:pointer}
+.aai-code-copy:hover{background:#c09649;color:#102e29;border-color:#c09649}
+.aai-code pre{margin:0;padding:10px 12px;overflow-x:auto;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+.aai-code pre code{background:transparent;color:inherit;padding:0;border-radius:0;font-size:inherit}
+.aai-modes{display:flex;gap:4px;align-items:center;padding:3px 0}
+.aai-mode{border:1px solid var(--aai-line);background:#fff;color:var(--aai-ink);border-radius:999px;padding:3px 9px;font:600 11.5px/1.2 inherit;cursor:pointer;white-space:nowrap}
+.aai-mode[aria-pressed=true]{background:#102e29;color:#f6e4b6;border-color:#c09649}
+.aai-root.aai-standalone .aai-launch,.aai-root.aai-standalone .aai-close,.aai-root.aai-standalone .aai-sizer,.aai-root.aai-standalone .aai-grip,.aai-root.aai-standalone .aai-bar{display:none!important}
+.aai-root.aai-standalone .aai-panel{position:fixed;inset:0;width:100%!important;height:100dvh!important;max-height:none!important;border-radius:0!important;border:0!important}

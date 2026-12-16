@@ -115,4 +115,63 @@ for (const file of ['../functions/api/aiva-ai.js', '../functions/_lib/aiva-ai.js
 const appCss = readFileSync(new URL('../public/aiva-ai.css', import.meta.url), 'utf8');
 assert.match(appCss, /\.aai-top,\.aai-launch\{border-radius:50%!important;border:2px solid #c09649!important;.*#102e29/);
 
+// Multi-provider frontier routing (Anthropic Claude, Google Gemini, Fast/Pro modes) and standalone page.
+{
+  const { providerFor } = await import('../functions/_lib/aiva-ai.js');
+  assert.equal(providerFor({ ANTHROPIC_API_KEY: 'sk-ant-test' }), 'anthropic');
+  assert.equal(providerFor({ GEMINI_API_KEY: 'gm-test' }), 'gemini');
+  assert.equal(providerFor({ OPENAI_API_KEY: 'sk-test', AIVA_AI_MODEL: 'gpt-4.1', ANTHROPIC_API_KEY: 'sk-ant-test' }), 'openai');
+
+  const origFetch = globalThis.fetch;
+  try {
+    // Anthropic Claude SSE streaming
+    resetRateLimit();
+    globalThis.fetch = async (url, init) => {
+      assert.equal(url, 'https://api.anthropic.com/v1/messages');
+      assert.equal(init.headers['x-api-key'], 'sk-ant-test');
+      const body = JSON.parse(init.body);
+      assert.equal(body.max_tokens, 2400);
+      return new Response(new ReadableStream({
+        start(c) {
+          c.enqueue(new TextEncoder().encode('data: {"type":"content_block_delta","delta":{"type":"text_delta","text":"Claude "}}\n\ndata: {"type":"content_block_delta","delta":{"type":"text_delta","text":"code"}}\n\n'));
+          c.close();
+        }
+      }), { status: 200 });
+    };
+    const aRes = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'write code' }], mode: 'pro' }), env: { ANTHROPIC_API_KEY: 'sk-ant-test' } });
+    const aTxt = (await aRes.text()).split('\n\n').filter(Boolean).map((l) => JSON.parse(l.slice(6)).delta || '').join('');
+    assert.equal(aTxt, 'Claude code');
+
+    // Google Gemini SSE streaming (and fast mode prefers Gemini first when configured)
+    resetRateLimit();
+    globalThis.fetch = async (url, init) => {
+      assert.match(String(url), /generativelanguage\.googleapis\.com\/v1beta\/models\/gemini-2\.5-flash:streamGenerateContent\?alt=sse$/);
+      assert.equal(init.headers['x-goog-api-key'], 'gm-test');
+      const body = JSON.parse(init.body);
+      assert.equal(body.generationConfig.maxOutputTokens, 700);
+      return new Response(new ReadableStream({
+        start(c) {
+          c.enqueue(new TextEncoder().encode('data: {"candidates":[{"content":{"parts":[{"text":"Fast "}]}}]}\n\ndata: {"candidates":[{"content":{"parts":[{"text":"Gemini"}]}}]}\n\n'));
+          c.close();
+        }
+      }), { status: 200 });
+    };
+    const gRes = await onRequestPost({
+      request: post({ messages: [{ role: 'user', content: 'quick answer' }], mode: 'fast' }),
+      env: { OPENAI_API_KEY: 'sk-test', AIVA_AI_MODEL: 'gpt-4.1', GEMINI_API_KEY: 'gm-test' }
+    });
+    const gTxt = (await gRes.text()).split('\n\n').filter(Boolean).map((l) => JSON.parse(l.slice(6)).delta || '').join('');
+    assert.equal(gTxt, 'Fast Gemini');
+  } finally {
+    globalThis.fetch = origFetch;
+  }
+
+  // Standalone entry page and code block copy UI
+  const standalone = readFileSync(new URL('../public/assistant.html', import.meta.url), 'utf8');
+  assert.match(standalone, /data-aiva-standalone/);
+  assert.match(standalone, /aiva-ai\.js/);
+  assert.match(widget, /aai-code-copy/);
+  assert.match(widget, /aai-mode/);
+}
+
 console.log('aiva-ai tests passed');

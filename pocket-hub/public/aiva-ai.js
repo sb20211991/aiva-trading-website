@@ -13,8 +13,8 @@
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-app-ai-chat-v1';
   var TEAM_EMAIL = 'chia@aivatrading.uk';
-  var WELCOME = "Hello, I'm **Aiva AI**, your assistant in the Aiva app. Ask me anything: how to book flights and hotels, translate, use offline maps, get an eSIM, check weather or currencies, or stay safe abroad. I reply in your language.";
-  var CHIPS = ['What can this app do?', 'How do I book a flight or hotel?', 'How do I download offline maps?', 'Which eSIM should I get for travel?'];
+  var WELCOME = "Hello, I'm **Aiva AI**, your advanced assistant in the Aiva app. Ask me anything: software engineering & coding, writing, business, flights and hotels, translation, offline maps, eSIMs, weather, or Gmail. I reply in your language.";
+  var CHIPS = ['Write or debug code', 'How do I book a flight or hotel?', 'What can this app do?', 'Connect or search my Gmail'];
   var SECTIONS = ['home', 'translate', 'trade', 'calculator', 'travel', 'weather', 'maps', 'esim', 'finance', 'emergency', 'website', 'settings'];
   var ICON = {
     spark: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" fill="currentColor"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z" fill="currentColor" opacity=".7"/></svg>',
@@ -32,12 +32,14 @@
   var PREFS = 'aiva-app-ai-view-v1';
   var SIZES = { s: 'Small', m: 'Medium', l: 'Large', full: 'Full screen' };
   var ZOOMS = [0.9, 1, 1.15, 1.3, 1.5];
+  var MODES = { auto: 'Auto', fast: 'Fast', pro: 'Code & Pro' };
   var view = loadView();
   function loadView() {
-    var v = { size: 's', zoom: 1, w: 0, h: 0, mh: 0 };
+    var v = { size: 's', zoom: 1, w: 0, h: 0, mh: 0, mode: 'auto' };
     try { var o = JSON.parse(localStorage.getItem(PREFS) || '{}'); for (var k in v) if (o[k] != null) v[k] = o[k]; } catch (e) {}
     if (!SIZES[v.size] && v.size !== 'custom') v.size = 's';
     if (ZOOMS.indexOf(v.zoom) < 0) v.zoom = 1;
+    if (!MODES[v.mode]) v.mode = 'auto';
     return v;
   }
   function saveView() { try { localStorage.setItem(PREFS, JSON.stringify(view)); } catch (e) {} }
@@ -72,24 +74,41 @@
       return '<a href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + text + '</a>';
     });
     s = s.replace(/([\w.+-]+@[\w-]+\.[\w.-]+\w)(?![^<]*<\/a>)/g, '<a href="mailto:$1">$1</a>');
+    s = s.replace(/`([^`\n]+)`/g, '<code>$1</code>');
     s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
     return s;
   }
   function render(md) {
-    var out = [], list = null;
+    var out = [], list = null, code = null;
+    function closeList() { if (list) { out.push('</' + list.type + '>'); list = null; } }
+    function flushCode() {
+      if (!code) return;
+      var lang = code.lang ? esc(code.lang) : 'code';
+      out.push('<div class="aai-code"><div class="aai-code-head"><span>' + lang + '</span><button type="button" class="aai-code-copy">Copy</button></div><pre><code>' + esc(code.lines.join('\n')) + '</code></pre></div>');
+      code = null;
+    }
     String(md).split(/\n/).forEach(function (line) {
+      var fence = line.match(/^\s*```([a-zA-Z0-9_+.#-]*)\s*$/);
+      if (fence) {
+        if (code) flushCode();
+        else { closeList(); code = { lang: fence[1] || '', lines: [] }; }
+        return;
+      }
+      if (code) { code.lines.push(line); return; }
       var b = line.match(/^\s*(?:[-*•]|(\d+)[.)])\s+(.*)$/);
       if (b) {
         var type = b[1] ? 'ol' : 'ul';
-        if (!list || list.type !== type) { if (list) out.push('</' + list.type + '>'); list = { type: type }; out.push('<' + type + '>'); }
+        if (!list || list.type !== type) { closeList(); list = { type: type }; out.push('<' + type + '>'); }
         out.push('<li>' + inline(b[2]) + '</li>');
         return;
       }
-      if (list) { out.push('</' + list.type + '>'); list = null; }
-      var h = line.replace(/^#{1,6}\s+/, '');
-      if (h.trim()) out.push('<p>' + inline(h) + '</p>');
+      closeList();
+      var hm = line.match(/^#{1,6}\s+(.*)$/);
+      if (hm) { if (hm[1].trim()) out.push('<h4>' + inline(hm[1]) + '</h4>'); return; }
+      if (line.trim()) out.push('<p>' + inline(line) + '</p>');
     });
-    if (list) out.push('</' + list.type + '>');
+    flushCode();
+    closeList();
     return out.join('');
   }
 
@@ -122,7 +141,9 @@
     '<button type="button" class="aai-bar" aria-label="Drag to resize the chat" title="Drag to resize"></button>' +
     '<div class="aai-log" role="log" aria-live="polite" aria-relevant="additions" translate="no"></div>' +
     '<div class="aai-foot">' +
-    '<div class="aai-options"><details class="aai-help aai-connections"><summary>Connected accounts</summary><div class="aai-help-body aai-accounts" aria-live="polite"></div></details>' +
+    '<div class="aai-options"><div class="aai-modes" role="group" aria-label="Assistant mode">' +
+    Object.keys(MODES).map(function (k) { return '<button type="button" class="aai-mode" data-mode="' + k + '" aria-pressed="' + (view.mode === k ? 'true' : 'false') + '">' + MODES[k] + '</button>'; }).join('') +
+    '</div><details class="aai-help aai-connections"><summary>Connected accounts</summary><div class="aai-help-body aai-accounts" aria-live="polite"></div></details>' +
     '<details class="aai-help aai-language-choice"><summary>Language and voice</summary><div class="aai-help-body">' +
     '<label>Assistant language <select class="aai-lang"></select></label>' +
     '<label class="aai-voice-mode" hidden><input type="checkbox"> Voice conversation</label></div></details>' +
@@ -133,7 +154,7 @@
     '<p><strong>YouTube won’t load</strong> Try a private window, then check the connection or try another browser.</p>' +
     '</div></details></div><form class="aai-form" novalidate>' +
     '<label class="aai-sr" for="aai-input">Message Aiva AI</label>' +
-    '<textarea id="aai-input" class="aai-input" dir="auto" rows="1" maxlength="2000" placeholder="Ask anything, in any language…" autocomplete="off"></textarea>' +
+    '<textarea id="aai-input" class="aai-input" dir="auto" rows="1" maxlength="6000" placeholder="Ask anything, paste code, or speak in any language…" autocomplete="off"></textarea>' +
     '<button type="button" class="aai-mic" aria-label="Speak your message" title="Speak your message" hidden>' + ICON_MIC + '</button>' +
     '<button type="submit" class="aai-send" aria-label="Send message" disabled>' + ICON.send + '</button></form>' +
     '<p class="aai-note">Aiva AI can make mistakes; check important details. In an emergency call the local emergency number. Never share card or bank details in chat. <a href="https://aivatrading.uk/privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a></p></div>';
@@ -552,10 +573,16 @@
     var id = target.replace(/^\/?#/, '');
     if (SECTIONS.indexOf(id) >= 0) {
       var button = document.querySelector('[data-go="' + id + '"]');
-      if (!button) return false;
-      button.click();
-      close();
-      return true;
+      if (button) {
+        button.click();
+        close();
+        return true;
+      }
+      if (root.classList.contains('aai-standalone')) {
+        location.assign('./#' + id);
+        return true;
+      }
+      return false;
     }
     try {
       var url = new URL(target, 'https://aivatrading.uk/');
@@ -672,8 +699,8 @@
     return 'mailto:' + TEAM_EMAIL + '?subject=' + encodeURIComponent('Help request from Aiva AI');
   }
 
-  // Recent turns that always fit the server limits (12 messages, 2,000 characters each, 12,000 in total),
-  // so long conversations never block a follow-up question.
+  // Recent turns that always fit the server limits (20 messages, 6,000 chars each, <= 26 KiB UTF-8 JSON),
+  // so long or multilingual conversations never exceed the 32 KiB API body limit.
   function keepAccountRequestPrivate(provider) {
     var message = messages[messages.length - 1];
     if (message && message.role === 'user') {
@@ -681,16 +708,22 @@
       message.accountContext = provider === 'gmail' ? 'Gmail connection' : '';
     }
   }
+  function utf8Bytes(str) {
+    try { return new TextEncoder().encode(str).length; } catch (e) { return str.length * 3; }
+  }
   function history() {
-    var out = [], total = 0, sentContext = false;
-    for (var i = messages.length - 1; i >= 0 && out.length < 12; i--) {
+    var out = [], totalChars = 0, totalBytes = 0, sentContext = false;
+    for (var i = messages.length - 1; i >= 0 && out.length < 20; i--) {
       var message = messages[i];
       if (message.private && (!message.accountContext || sentContext)) continue;
-      var c = message.private ? message.accountContext : String(message.content || '').slice(0, 2000);
+      var c = message.private ? message.accountContext : String(message.content || '').slice(0, 6000);
       if (message.accountContext) sentContext = true;
-      if (total + c.length > 12000) break;
-      total += c.length;
-      out.unshift({ role: messages[i].role, content: c });
+      var item = { role: messages[i].role, content: c };
+      var bytes = utf8Bytes(JSON.stringify(item)) + 2;
+      if (out.length && (totalChars + c.length > 24000 || totalBytes + bytes > 26000)) break;
+      totalChars += c.length;
+      totalBytes += bytes;
+      out.unshift(item);
     }
     while (out.length && out[0].role !== 'user') out.shift();
     return out;
@@ -716,7 +749,7 @@
     try {
       var res = await fetch(API, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: signal,
-        body: JSON.stringify({ messages: history(), lang: lang(), section: section() })
+        body: JSON.stringify({ messages: history(), lang: lang(), section: section(), mode: view.mode || 'auto' })
       });
       if (!res.ok) {
         var info = {};
@@ -900,8 +933,8 @@
     clearOldRegenerate(true);
     var c = log.querySelector('.aai-chips');
     if (c) c.remove();
-    messages.push({ role: 'user', content: text.slice(0, 2000) });
-    userRow(text.slice(0, 2000));
+    messages.push({ role: 'user', content: text.slice(0, 6000) });
+    userRow(text.slice(0, 6000));
     input.value = '';
     grow();
     run();
@@ -1070,6 +1103,10 @@
     var a = e.target.closest('a.aai-go');
     if (!a) return;
     e.preventDefault();
+    if (root.classList.contains('aai-standalone')) {
+      navigate('#' + (a.dataset.go || ''));
+      return;
+    }
     if (window.matchMedia('(max-width:800px)').matches || view.size === 'full') setTimeout(close, 0);
   });
   form.addEventListener('submit', function (e) {
@@ -1130,9 +1167,35 @@
       document.head.appendChild(css);
     }
     document.body.appendChild(root);
-    mountTop();
-    placeLauncher();
-    window.addEventListener('resize', placeLauncher, { passive: true });
+    panel.addEventListener('click', function (e) {
+      var mb = e.target.closest('.aai-mode');
+      if (mb && MODES[mb.dataset.mode]) {
+        view.mode = mb.dataset.mode;
+        saveView();
+        panel.querySelectorAll('.aai-mode').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.mode === view.mode ? 'true' : 'false'); });
+        return;
+      }
+      var cb = e.target.closest('.aai-code-copy');
+      if (cb) {
+        var pre = cb.closest('.aai-code') && cb.closest('.aai-code').querySelector('pre code');
+        if (pre && navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(pre.textContent || '').then(function () {
+            cb.textContent = 'Copied';
+            setTimeout(function () { cb.textContent = 'Copy'; }, 1500);
+          }).catch(function () {});
+        }
+      }
+    });
+    if (document.body.hasAttribute('data-aiva-standalone')) {
+      root.classList.add('aai-standalone');
+      view.size = 'full';
+      applyView();
+      open();
+    } else {
+      mountTop();
+      placeLauncher();
+      window.addEventListener('resize', placeLauncher, { passive: true });
+    }
     checkAvailability();
     var params = new URL(location.href);
     if (params.searchParams.has('aiva-ai') || location.hash === '#aiva-ai') open();
