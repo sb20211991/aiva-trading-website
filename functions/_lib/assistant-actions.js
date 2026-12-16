@@ -17,8 +17,11 @@ const TARGETS = {
 };
 const normalize = (value) => value.normalize('NFKC').trim().toLocaleLowerCase().replace(/\s+/g, ' ');
 const EXTRA_LANGUAGES = [
-  ['en', 'English'], ['zh-CN', 'Chinese'], ['zh-CN', 'Chinese Mandarin'], ['ckb', 'Kurdish Sorani'],
-  ['ku', 'Kurdish Kurmanji'], ['tl', 'Tagalog'], ['iw', 'he']
+  ['en', 'English'], ['en-US', 'English (US)'], ['en-GB', 'English (UK)'],
+  ['zh-CN', 'Chinese'], ['zh-CN', 'Chinese Mandarin'], ['ckb', 'Kurdish Sorani'],
+  ['ku', 'Kurdish Kurmanji'], ['tl', 'Tagalog'], ['iw', 'he'],
+  ['pt-BR', 'Portuguese (Brazil)'], ['fr-CA', 'French (Canada)'], ['es-MX', 'Spanish (Mexico)'],
+  ['ar-IQ', 'Arabic (Iraq)'], ['ar-EG', 'Arabic (Egypt)'], ['ar-AE', 'Arabic (Gulf)']
 ];
 const languageCodes = new Map([...LANGUAGES, ...EXTRA_LANGUAGES].flatMap(([code, name]) => (
   [[normalize(code), code], [normalize(name), code]]
