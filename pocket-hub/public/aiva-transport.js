@@ -265,7 +265,8 @@
     if (whenEl) whenEl.value = ends.when;
     cardEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
     if (/^my location$/i.test(from)) {
-      /* The origin is the device's position, not a name: let Aiva ${key} use the same location. */
+      /* The origin is the device's position, not a name: preserve the destination and let Aiva ${key} use geolocation. */
+      if (to) { toEl.value = to; toEl.dispatchEvent(new Event('input', { bubbles: true })); }
       status(`Using your current location. Pick the nearest ${key.toLowerCase()} station, then search.`);
       cardEl.querySelector('[data-rail-geo]')?.click();
       return;
