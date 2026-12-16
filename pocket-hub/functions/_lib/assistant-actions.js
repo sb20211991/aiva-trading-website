@@ -141,6 +141,14 @@ function command(input) {
 
 const PLANNER = 'Classify only an explicit request for an Aiva tool. Output one JSON object only. For a question, ambiguous, negated, hypothetical, quoted or unsupported request return {"kind":"none"}. Never invent missing values or dates. Latest user message only. Tools: navigate {target:home,maps,travel,translate,esim,finance,weather,trade,calculator,emergency,settings,website,shop,company,buying,enquiry}; translate {text,target (BCP47 code)}; flights {from,to,depart (YYYY-MM-DD),returnDate (optional),adults}; hotels {place,checkin,checkout,adults}; shop {query}; diagnose {}; external {action:gmail.search|youtube.search|youtube.channels|facebook.pages|facebook.posts,args:{query or pageId where applicable}}. For incomplete explicit flight/hotel requests choose the corresponding kind with empty missing fields. Do not plan external writes.';
 
+function withTimeout(promise, ms) {
+  let timer;
+  return Promise.race([
+    promise,
+    new Promise((_, reject) => { timer = setTimeout(() => reject(new Error('timeout')), ms); })
+  ]).finally(() => clearTimeout(timer));
+}
+
 async function classify(input, env, mode) {
   // Non-English commands and more flexible phrasing can use the configured model.
   // Mail text, recipient addresses and mutation requests stay out of this classifier.
@@ -148,10 +156,10 @@ async function classify(input, env, mode) {
   const looksLikeCommand = /^(?:please\s+)?(?:open|go to|take me|navigate|translate|find|search|show|list|check|test|run|book|look for|can you)\b/i.test(input);
   if (!looksLikeCommand && mode === 'en' && /^[\x00-\x7F]*$/.test(input)) return null;
   try {
-    const out = await env.AI.run(env.AIVA_AI_WORKERS_MODEL || '@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
+    const out = await withTimeout(env.AI.run(env.AIVA_AI_WORKERS_MODEL || '@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
       messages: [{ role: 'system', content: PLANNER }, { role: 'user', content: input }],
       response_format: { type: 'json_object' }, max_tokens: 280, temperature: 0
-    });
+    }), 6000);
     return typeof out?.response === 'string' ? JSON.parse(out.response) : out?.response;
   } catch { return null; }
 }
@@ -170,7 +178,7 @@ async function loadJson(path, host, fetcher, params, body) {
     signal: AbortSignal.timeout(22000),
     ...(body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {})
   });
-  const data = await res.json();
+  const data = await res.json().catch(() => ({ error: 'The service returned an unreadable response.' }));
   return res.ok ? data : { error: data.error || 'The service could not complete the request.' };
 }
 
