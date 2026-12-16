@@ -11,7 +11,7 @@
   var ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-ai-chat-v1';
-  var TEAM_EMAIL = 'Aivatradingltd2026@gmail.com';
+  var TEAM_EMAIL = 'chia@aivatrading.uk';
   var WELCOME = "Hello, I'm **Aiva AI**, the assistant for Aiva Trading Limited. I can help with products, ordering, delivery and returns, trade enquiries, and partnerships for manufacturers and suppliers. How can I help you today?";
   var CHIPS = ['What products do you offer?', 'How do delivery and returns work?', "I'm a manufacturer. How can we partner?", 'How do I contact the team?'];
   var ICON = {

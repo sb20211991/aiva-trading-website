@@ -32,7 +32,7 @@ export function appGuide() {
     '- There is no account or login. Trade records, saved bookings and settings are stored only on this device; use Settings > Export backup before changing phone.',
     '- Bookings: flights and hotels are booked and paid inside Aiva Search. Confirmation goes to the email entered at booking; booking references appear under My bookings in Aiva Search. Eligible hotel bookings can be cancelled in My bookings (Aiva Search), which shows any refund due; for flights, other changes or refund questions the customer emails the team with the booking reference.',
     '- Payments are processed by the secure payment page shown at checkout. Aiva AI never sees or takes card details.',
-    '- Publisher: Aiva Trading Limited, a UK company (Company No. 17485509, England & Wales). Website: https://aivatrading.uk. Support email: Aivatradingltd2026@gmail.com.'
+    '- Publisher: Aiva Trading Limited, a UK company (Company No. 17485509, England & Wales). Website: https://aivatrading.uk. Support email: chia@aivatrading.uk.'
   ].join('\n');
 }
 

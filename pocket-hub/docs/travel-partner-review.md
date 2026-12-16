@@ -1,7 +1,7 @@
 # Aiva Pocket Hub partner introduction
 25 November 2026 · Prepared for commercial discussions
 
-Aiva Trading Limited operates Aiva Pocket Hub at https://app.aivatrading.uk. Aiva Search is designed for individual travellers who want to compare a journey and book in the same app. The initial rail use case is UK journeys, with expansion to European routes subject to supplier coverage. Commercial contact: Aivatradingltd2026@gmail.com.
+Aiva Trading Limited operates Aiva Pocket Hub at https://app.aivatrading.uk. Aiva Search is designed for individual travellers who want to compare a journey and book in the same app. The initial rail use case is UK journeys, with expansion to European routes subject to supplier coverage. Commercial contact: chia@aivatrading.uk.
 
 ## Nuitee Flights request
 We are integrating Nuitee Connect Flights API into our own checkout. We verified a London Heathrow to Paris Charles de Gaulle fare through the deployed app. Please confirm the production entitlements already active for our account, the carriers and fulfilment methods covered, and the evidence you require for booking, cancellation, refund and payment reconciliation. We can provide a redacted sandbox booking record once our end-to-end test is complete.

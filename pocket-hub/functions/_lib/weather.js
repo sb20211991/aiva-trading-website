@@ -21,7 +21,7 @@
    API keys are only read from Pages secrets on the server and are never sent to the browser. */
 import { json, fetchJSON, cached, distanceM, countryTz, validTz, NOMINATIM } from './emergency.js';
 
-export const WEATHER_UA = 'AivaWeather/1.0 (+https://app.aivatrading.uk; aivatradingltd2026@gmail.com)';
+export const WEATHER_UA = 'AivaWeather/1.0 (+https://app.aivatrading.uk; chia@aivatrading.uk)';
 export const OPEN_METEO = 'https://customer-api.open-meteo.com/v1/forecast';
 export const OPEN_METEO_AQ = 'https://customer-air-quality-api.open-meteo.com/v1/air-quality';
 export const OPEN_METEO_GEO = 'https://customer-geocoding-api.open-meteo.com/v1/search';
