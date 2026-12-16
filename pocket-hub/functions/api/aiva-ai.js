@@ -29,9 +29,11 @@ export function allowedOrigin(request) {
   } catch { return false; }
 }
 
+// Unlimited by default; set Pages variable AIVA_AI_RATE_LIMIT to a positive number to cap messages per 10 minutes.
 const WINDOW_MS = 10 * 60 * 1000;
 const hits = new Map();
-export function rateLimited(ip, max = 20, now = Date.now()) {
+export function rateLimited(ip, max = 0, now = Date.now()) {
+  if (!Number.isFinite(max) || max <= 0) return false;
   const list = (hits.get(ip) || []).filter((t) => now - t < WINDOW_MS);
   if (list.length >= max) { hits.set(ip, list); return true; }
   list.push(now);
@@ -79,7 +81,8 @@ export async function onRequestPost(context) {
   if (!allowedOrigin(request)) return json({ error: 'Origin not allowed' }, 403);
   if (!enabled(env)) return json({ error: 'Aiva AI is switched off', unavailable: true }, 503);
   const ip = request.headers.get('CF-Connecting-IP') || 'local';
-  if (rateLimited(ip, Number(env.AIVA_AI_RATE_LIMIT) || 20)) return json({ error: 'Too many messages. Please wait a few minutes.' }, 429, { 'Retry-After': '300' });
+  const maxRequests = Number(env.AIVA_AI_RATE_LIMIT);
+  if (maxRequests > 0 && rateLimited(ip, maxRequests)) return json({ error: 'Too many messages. Please wait a few minutes.' }, 429, { 'Retry-After': '300' });
 
   const raw = await readBody(request);
   if (raw.tooLarge) return json({ error: 'Request too large' }, 413);

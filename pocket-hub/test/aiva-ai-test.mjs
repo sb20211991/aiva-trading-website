@@ -69,10 +69,18 @@ assert.match(fallbackReply([{ role: 'user', content: 'Which eSIM for Turkey?' }]
 assert.match(fallbackReply([{ role: 'user', content: 'card 4111 1111 1111 1111' }]), /don't share card/);
 resetRateLimit();
 
-// Rate limit
+// Rate limit: unlimited by default, optional when AIVA_AI_RATE_LIMIT is set to a positive number.
 resetRateLimit();
-for (let i = 0; i < 20; i++) assert.equal(rateLimited('9.9.9.9'), false);
-assert.equal(rateLimited('9.9.9.9'), true);
+for (let i = 0; i < 30; i++) assert.equal(rateLimited('8.8.8.8'), false);
+for (let i = 0; i < 25; i++) {
+  const r = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }, 'https://app.aivatrading.uk', '8.8.8.8'), env });
+  assert.equal(r.status, 200);
+}
+for (let i = 0; i < 20; i++) assert.equal(rateLimited('9.9.9.9', 20), false);
+assert.equal(rateLimited('9.9.9.9', 20), true);
+resetRateLimit();
+assert.equal((await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }, 'https://app.aivatrading.uk', '7.7.7.7'), env: { ...env, AIVA_AI_RATE_LIMIT: '1' } })).status, 200);
+assert.equal((await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }, 'https://app.aivatrading.uk', '7.7.7.7'), env: { ...env, AIVA_AI_RATE_LIMIT: '1' } })).status, 429);
 resetRateLimit();
 
 // Messages and prompt rules
