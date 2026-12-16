@@ -141,6 +141,17 @@ for (const f of readdirSync('merchant-tools').filter((n) => n.endsWith('.html'))
   assert.doesNotMatch(readFileSync('merchant-tools/' + f, 'utf8'), /aiva-ai\.js/, 'Merchant tools must not load the public assistant');
 }
 assert.match(readFileSync('wrangler.toml', 'utf8'), /\[ai\]\s*\nbinding = "AI"/);
+
+// Website assistant must remain completely independent of pocket-hub/, and keep the circular green-and-gold icon.
+for (const file of ['functions/api/aiva-ai.js', 'functions/_lib/aiva-ai.js', 'functions/_lib/aiva-ai-fallback.js', 'functions/_lib/assistant-actions.js', 'assets/aiva-ai.js']) {
+  assert.doesNotMatch(readFileSync(file, 'utf8'), /from\s+['"][^'"]*pocket-hub/, `${file} must not import from pocket-hub/`);
+}
+const siteCss = readFileSync('assets/aiva-ai.css', 'utf8');
+assert.match(siteCss, /\.aai-top,\.aai-launch\{border-radius:50%!important;border:2px solid #c09649!important;.*#102e29/);
+// Website action planner works independently (e.g. catalogue search and navigation).
+resetRateLimit();
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'Open Shop' }], lang: 'en' }), env: env() });
+assert.deepEqual((await read(res))[0], { action: { type: 'navigate', target: '/shop.html' } });
 console.log('AIVA AI TESTS PASSED');
 
 // Workers AI sends number-only tokens as JSON numbers; every digit must reach the customer (company no. 17485509).
