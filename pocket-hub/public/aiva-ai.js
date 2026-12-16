@@ -693,8 +693,8 @@
     return 'mailto:' + TEAM_EMAIL + '?subject=' + encodeURIComponent('Help request from Aiva AI');
   }
 
-  // Recent turns that always fit the server limits (12 messages, 2,000 characters each, 12,000 in total),
-  // so long conversations never block a follow-up question.
+  // Recent turns that always fit the server limits (20 messages, 6,000 chars each, <= 26 KiB UTF-8 JSON),
+  // so long or multilingual conversations never exceed the 32 KiB API body limit.
   function keepAccountRequestPrivate(provider) {
     var message = messages[messages.length - 1];
     if (message && message.role === 'user') {
@@ -702,16 +702,22 @@
       message.accountContext = provider === 'gmail' ? 'Gmail connection' : '';
     }
   }
+  function utf8Bytes(str) {
+    try { return new TextEncoder().encode(str).length; } catch (e) { return str.length * 3; }
+  }
   function history() {
-    var out = [], total = 0, sentContext = false;
-    for (var i = messages.length - 1; i >= 0 && out.length < 12; i--) {
+    var out = [], totalChars = 0, totalBytes = 0, sentContext = false;
+    for (var i = messages.length - 1; i >= 0 && out.length < 20; i--) {
       var message = messages[i];
       if (message.private && (!message.accountContext || sentContext)) continue;
-      var c = message.private ? message.accountContext : String(message.content || '').slice(0, 2000);
+      var c = message.private ? message.accountContext : String(message.content || '').slice(0, 6000);
       if (message.accountContext) sentContext = true;
-      if (total + c.length > 24000) break;
-      total += c.length;
-      out.unshift({ role: messages[i].role, content: c });
+      var item = { role: messages[i].role, content: c };
+      var bytes = utf8Bytes(JSON.stringify(item)) + 2;
+      if (out.length && (totalChars + c.length > 24000 || totalBytes + bytes > 26000)) break;
+      totalChars += c.length;
+      totalBytes += bytes;
+      out.unshift(item);
     }
     while (out.length && out[0].role !== 'user') out.shift();
     return out;
@@ -921,8 +927,8 @@
     clearOldRegenerate(true);
     var c = log.querySelector('.aai-chips');
     if (c) c.remove();
-    messages.push({ role: 'user', content: text.slice(0, 2000) });
-    userRow(text.slice(0, 2000));
+    messages.push({ role: 'user', content: text.slice(0, 6000) });
+    userRow(text.slice(0, 6000));
     input.value = '';
     grow();
     run();
