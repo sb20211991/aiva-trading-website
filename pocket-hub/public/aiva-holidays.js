@@ -30,11 +30,11 @@
     ['NQY', 'Newquay'], ['CWL', 'Cardiff'], ['GLA', 'Glasgow'], ['PIK', 'Glasgow Prestwick'], ['EDI', 'Edinburgh'],
     ['ABZ', 'Aberdeen'], ['INV', 'Inverness'], ['BFS', 'Belfast International'], ['BHD', 'Belfast City']
   ];
-  const BOARDS = [['any', 'Any board'], ['ai', 'All inclusive'], ['hb', 'Half board'], ['bb', 'Bed & breakfast'],
+  const BOARDS = [['any', 'Any board (compare all)'], ['ai', 'All inclusive (meals & drinks)'], ['fb', 'Full board (all meals)'], ['hb', 'Half board (breakfast & dinner)'], ['bb', 'Bed & breakfast'],
     ['sc', 'Self catering'], ['ro', 'Room only']];
   const TIERS = {
-    cheap: { label: 'Cheapest', hint: 'Deals and 2–3★ hotels', sellers: ['expedia', 'jet2', 'easyjet', 'lastminute', 'tripcom'] },
-    value: { label: 'Great value', hint: '3–4★ hotels', sellers: ['expedia', 'tripcom', 'tui', 'jet2', 'easyjet'] },
+    cheap: { label: 'Cheapest', hint: 'Lowest price first · deals & 2–3★', sellers: ['expedia', 'jet2', 'easyjet', 'lastminute', 'tui', 'tripcom'] },
+    value: { label: 'Great value', hint: '3–4★ hotels · low to high', sellers: ['expedia', 'jet2', 'easyjet', 'tui', 'tripcom'] },
     premium: { label: 'Premium', hint: '4–5★ hotels', sellers: ['expedia', 'tui', 'ba', 'tripcom'] },
     luxury: { label: 'Luxury', hint: '5★ and tailor-made', sellers: ['kuoni', 'ba', 'expedia', 'tripcom'] }
   };
@@ -47,10 +47,13 @@
   /* Expedia's public package search opens with the trip filled in. It needs children's ages, which this form does
      not ask for, so trips with children (and larger groups or far-off dates) open Expedia's holiday search instead. */
   const EXPEDIA_HOME = 'https://www.expedia.co.uk/Holidays';
+  const EXPEDIA_BOARD = { ai: 'ALL_INCLUSIVE', fb: 'FULL_BOARD', hb: 'HALF_BOARD', bb: 'FREE_BREAKFAST' };
   function expediaUrl(t) {
     if (!t.dest || t.kids > 0 || t.adults > 4 || daysAhead(t.date) > 330) return EXPEDIA_HOME;
-    const q = [['FromAirport', t.from], ['Destination', t.dest], ['NumRoom', '1'], ['NumAdult', String(t.adults)],
-      ['NumChild', '0'], ['paandie', 'true']].map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
+    const params = [['FromAirport', t.from], ['Destination', t.dest], ['NumRoom', '1'], ['NumAdult', String(t.adults)],
+      ['NumChild', '0'], ['paandie', 'true'], ['sort', 'PRICE_LOW_TO_HIGH']];
+    if (EXPEDIA_BOARD[t.board]) params.push(['mealPlan', EXPEDIA_BOARD[t.board]]);
+    const q = params.map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
     return `https://www.expedia.co.uk/go/package/search/FlightHotel/${t.date}/${addDays(t.date, t.nights)}/?${q}`;
   }
   const SELLERS = {
@@ -59,8 +62,9 @@
     tripcom: { name: 'Trip.com', tag: 'Worldwide', host: /(^|\.)trip\.com$/,
       about: 'Flight + hotel packages worldwide on Trip.com UK.', url: () => 'https://uk.trip.com/packages' },
     jet2: { name: 'Jet2holidays', tag: 'Low cost', host: /(^|\.)jet2holidays\.com$/,
-      about: 'Low-cost package holidays from UK airports.',
-      url: t => (t.tier === 'cheap' ? 'https://www.jet2holidays.com/cheap-holidays' : 'https://www.jet2holidays.com/') },
+      about: 'Low-cost flight + hotel and all-inclusive package holidays from UK airports.',
+      url: t => (t.board === 'ai' ? 'https://www.jet2holidays.com/all-inclusive'
+        : t.tier === 'cheap' ? 'https://www.jet2holidays.com/cheap-holidays' : 'https://www.jet2holidays.com/') },
     easyjet: { name: 'easyJet holidays', tag: 'Europe & North Africa', host: /(^|\.)easyjet\.com$/,
       about: 'Beach and city holidays across Europe and North Africa.',
       url: t => (t.board === 'ai' ? 'https://www.easyjet.com/en/holidays/deals/all-inclusive-deals' : 'https://www.easyjet.com/en/holidays') },
@@ -169,7 +173,7 @@
       <label>Children (2–17)<select id="holKids">${numbers(0, 6, 0)}</select></label>
     </div>
     <fieldset class="hol-tiers"><legend>Budget</legend>${Object.entries(TIERS).map(([id, t]) =>
-      `<label class="hol-tier"><input type="radio" name="holTier" value="${id}"${id === 'value' ? ' checked' : ''}><span><b>${esc(t.label)}</b><small>${esc(t.hint)}</small></span></label>`).join('')}</fieldset>
+      `<label class="hol-tier"><input type="radio" name="holTier" value="${id}"${id === 'cheap' ? ' checked' : ''}><span><b>${esc(t.label)}</b><small>${esc(t.hint)}</small></span></label>`).join('')}</fieldset>
     <p class="hol-msg" id="holMsg" role="alert"></p>
     <div class="tk-actions"><button type="submit" class="hol-go">Find holidays</button></div>
     <div class="hol-ideas">${IDEAS.map(([title, list]) => `<h4>${esc(title)}</h4><div class="hol-chips">${list.map(p =>
@@ -191,7 +195,7 @@
       board: $('holBoard').value,
       adults: Number($('holAdults').value) || 2,
       kids: Number($('holKids').value) || 0,
-      tier: form.querySelector('input[name="holTier"]:checked')?.value || 'value'
+      tier: form.querySelector('input[name="holTier"]:checked')?.value || 'cheap'
     };
   }
 

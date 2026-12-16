@@ -79,6 +79,8 @@ for (const url of script.match(/https:\/\/[^'`\s)]+/g)) {
 }
 assert.match(script, /https:\/\/www\.expedia\.co\.uk\/go\/package\/search\/FlightHotel\/\$\{t\.date\}\/\$\{addDays\(t\.date, t\.nights\)\}\/\?\$\{q\}/);
 assert.match(script, /\['FromAirport', t\.from\], \['Destination', t\.dest\], \['NumRoom', '1'\], \['NumAdult', String\(t\.adults\)\],\s*\['NumChild', '0'\]/);
+assert.match(script, /\['sort', 'PRICE_LOW_TO_HIGH'\]/);
+assert.match(script, /id === 'cheap' \? ' checked' : ''/);
 
 // ---- "Where to?": every country, holiday area, city and town in the world, suggested from the first letter.
 {
