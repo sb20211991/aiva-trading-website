@@ -19,7 +19,7 @@ export async function onRequestGet({ request, env }, fetcher = fetch) {
   const from = point(u.get('from')), to = point(u.get('to'));
   if (!from || !to) return json({ error: 'Choose a starting point and a destination.' }, 400);
   if (Math.abs(from.lat - to.lat) < 1e-5 && Math.abs(from.lon - to.lon) < 1e-5) return json({ error: 'Starting point and destination are the same.' }, 400);
-  const mode = ['tram', 'metro'].includes(u.get('mode')) ? u.get('mode') : 'train';
+  const mode = ['tram', 'metro', 'urban'].includes(u.get('mode')) ? u.get('mode') : 'train';
   const arriveBy = u.get('arriveBy') === '1' || u.get('arriveBy') === 'true';
   const pax = Math.min(9, Math.max(1, Number(u.get('pax')) || 1));
   const bike = u.get('bike') === '1';
@@ -53,7 +53,7 @@ export async function onRequestGet({ request, env }, fetcher = fetch) {
     });
     return json({ ...result, live: result.itineraries.some((i) => i.realtime) }, 200, 20);
   } catch (e) {
-    return json({ error: `${{ tram: 'Tram', metro: 'Metro', train: 'Train' }[mode]} search is temporarily unavailable for this route.`, upstream: e?.status || e?.name || 'error' }, 503);
+    return json({ error: `${{ tram: 'Tram', metro: 'Metro', urban: 'Tram and metro', train: 'Train' }[mode]} search is temporarily unavailable for this route.`, upstream: e?.status || e?.name || 'error' }, 503);
   }
 }
 export const onRequest = () => json({ error: 'Method not allowed' }, 405);

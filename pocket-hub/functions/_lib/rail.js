@@ -11,7 +11,8 @@ import { railText, trainPlaces } from '../../public/aiva-rail-places.js';
 export const RAIL_MODES = ['RAIL', 'HIGHSPEED_RAIL', 'LONG_DISTANCE', 'NIGHT_RAIL', 'REGIONAL_FAST_RAIL', 'REGIONAL_RAIL', 'SUBURBAN'];
 export const TRAM_MODES = ['TRAM'];
 export const METRO_MODES = ['SUBWAY', 'METRO'];
-export const MODE_GROUPS = { train: RAIL_MODES, tram: TRAM_MODES, metro: METRO_MODES };
+export const URBAN_MODES = [...TRAM_MODES, ...METRO_MODES];
+export const MODE_GROUPS = { train: RAIL_MODES, tram: TRAM_MODES, metro: METRO_MODES, urban: URBAN_MODES };
 export const SOURCE = 'Timetables: Transitous (MOTIS) · open GTFS and GTFS-real-time feeds · © OpenStreetMap contributors';
 
 /* MOTIS stop modes -> the names Aiva uses. An unknown mode is dropped rather than guessed. */
@@ -32,7 +33,9 @@ export function stationShape(s = {}) {
   };
 }
 const usable = (s) => !!s.name && Number.isFinite(s.lat) && Number.isFinite(s.lon) && Math.abs(s.lat) <= 90 && Math.abs(s.lon) <= 180;
-export const fitsMode = (s, mode) => !MODE_GROUPS[mode] || (s.modes || []).includes(mode);
+export const fitsMode = (s, mode) => !MODE_GROUPS[mode] || (mode === 'urban'
+  ? (s.modes || []).some((m) => m === 'tram' || m === 'metro')
+  : (s.modes || []).includes(mode));
 
 /* Stations matching a name, or the nearest stations around a point. A mode filter is applied only when the
    caller asked for one, so a tram section never offers a bus stop as its boarding point. */
@@ -52,7 +55,7 @@ export async function findStations({ q, near, radius = 3000, mode = '', limit = 
       const name = railText(s.name);
       const score = name === needle ? 0 : name.startsWith(needle) ? 1 : name.includes(needle) ? 2 : 3;
       const modes = -s.modes.length;
-      return want === 'train' ? [score, modes, name.length] : [modes, score, name.length];
+      return want ? [score, modes, name.length] : [modes, score, name.length];
     };
     const byRank = (x, y) => {
       const a = rank(x), b = rank(y);
@@ -110,10 +113,11 @@ export async function findPlaces({ q, near, mode = '', limit = 4, fetcher = fetc
 /* Rail-only or tram-only journeys: MOTIS is asked for the mode group, then any itinerary that does not
    actually use that mode is dropped (for example a replacement bus on a rail request). */
 export async function planRail({ from, to, mode, time, arriveBy = false, fetcher = fetch, results = 5, requireBikes = false } = {}) {
+  const planModes = mode === 'urban' ? ['tram', 'metro'] : [mode];
   const list = await motisPlan(from, to, {
-    fetcher, time, arriveBy, requireBikes, modes: [mode], numItineraries: Math.min(8, Math.max(2, results + 3)), maxTransfers: 3
+    fetcher, time, arriveBy, requireBikes, modes: planModes, numItineraries: Math.min(8, Math.max(2, results + 3)), maxTransfers: 3
   });
-  return list.filter((i) => i.legs.some((l) => l.kind === mode && !(l.cancelled))).slice(0, Math.max(1, results));
+  return list.filter((i) => i.legs.some((l) => planModes.includes(l.kind) && !(l.cancelled))).slice(0, Math.max(1, results));
 }
 
 const iso = (v) => { const t = Date.parse(v); return Number.isFinite(t) ? new Date(t).toISOString() : ''; };
@@ -133,7 +137,7 @@ export async function stopBoard(stopId, { fetcher = fetch, n = 10, mode = '', no
       expected: iso(when), minutes: Number.isFinite(when) ? Math.max(0, Math.round((when - now) / 60000)) : NaN,
       realtime: !!t.realTime, cancelled, delay
     };
-  }).filter((d) => Number.isFinite(d.minutes) && (!mode || d.mode === mode)).sort((a, b) => a.minutes - b.minutes).slice(0, 12);
+  }).filter((d) => Number.isFinite(d.minutes) && (!mode || (mode === 'urban' ? (d.mode === 'tram' || d.mode === 'metro') : d.mode === mode))).sort((a, b) => a.minutes - b.minutes).slice(0, 12);
   const place = data?.place || {};
   return { stop: { id: stopId, name: String(place.name || '').slice(0, 120), tz: validTz(place.tz) ? place.tz : '' }, departures };
 }
@@ -163,9 +167,20 @@ export async function networkCoverage(from, to, { fetcher = fetch, radius = NETW
 }
 /* Plain-language reason for an empty tram or metro search. `stations` are the GTFS stations of that mode near each end. */
 export function coverageNote(mode, net, stations, names = {}) {
-  if (!net || !['tram', 'metro'].includes(mode)) return null;
-  const word = mode === 'tram' ? 'tram' : 'metro', other = mode === 'tram' ? 'metro' : 'tram';
+  if (!net || !['tram', 'metro', 'urban'].includes(mode)) return null;
   const at = { from: names.from || 'your starting point', to: names.to || 'your destination' };
+  if (mode === 'urban') {
+    const has = (end) => net.tram[end] || net.metro[end];
+    const state = (end) => (!has(end) ? 'none' : (stations?.[end]?.length ? 'ok' : 'no-data'));
+    const s = { from: state('from'), to: state('to') };
+    let text;
+    if (s.from === 'none' && s.to === 'none') text = `There is no tram or metro network near ${at.from} or ${at.to}.`;
+    else if (s.from === 'none' || s.to === 'none') text = `There is no tram or metro network near ${s.from === 'none' ? at.from : at.to}, so no tram or metro journey can be made between these places.`;
+    else if (s.from === 'no-data' || s.to === 'no-data') text = `There is a tram or metro network near ${s.from === 'no-data' ? at.from : at.to}, but its operator does not publish open timetables, so Aiva cannot show its routes or times yet.`;
+    else text = 'Both places have tram or metro stops with open timetables, but no tram or metro journey connects them at this time. They may be on separate networks, or the service may not run at this hour.';
+    return { from: s.from, to: s.to, suggest: '', text };
+  }
+  const word = mode === 'tram' ? 'tram' : 'metro', other = mode === 'tram' ? 'metro' : 'tram';
   const state = (end) => (!net[mode][end] ? 'none' : (stations?.[end]?.length ? 'ok' : 'no-data'));
   const s = { from: state('from'), to: state('to') };
   const both = (x) => s.from === x && s.to === x;

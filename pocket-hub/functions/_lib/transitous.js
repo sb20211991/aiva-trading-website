@@ -37,7 +37,7 @@ export async function transitousStops(origin, radius, fetcher, now = Date.now())
   const dLat = radius / 111320, dLon = dLat / Math.max(0.2, Math.cos(origin.lat * Math.PI / 180));
   const bbox = `min=${(origin.lat - dLat).toFixed(5)},${(origin.lon - dLon).toFixed(5)}&max=${(origin.lat + dLat).toFixed(5)},${(origin.lon + dLon).toFixed(5)}`;
   const near = await fetchJSON(`${TRANSITOUS}/map/stops?${bbox}&limit=60`, {}, fetcher);
-  const stations = nearestStations(near, origin, radius, 3);
+  const stations = nearestStations(near, origin, radius, 6);
   if (!stations.length) return { stops: [], upstream: [] };
 
   const upstream = new Set();
