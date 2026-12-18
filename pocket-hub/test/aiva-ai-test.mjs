@@ -139,6 +139,7 @@ assert.match(appCss, /\.aai-top,\.aai-launch\{border-radius:50%!important;border
       assert.equal(init.headers['x-api-key'], 'sk-ant-test');
       const body = JSON.parse(init.body);
       assert.equal(body.max_tokens, 2400);
+      assert.equal(body.model, 'claude-sonnet-5-5', 'Default Claude model must be a current (not retired) model ID');
       return new Response(new ReadableStream({
         start(c) {
           c.enqueue(new TextEncoder().encode('data: {"type":"content_block_delta","delta":{"type":"text_delta","text":"Claude "}}\n\ndata: {"type":"content_block_delta","delta":{"type":"text_delta","text":"code"}}\n\n'));
@@ -153,7 +154,7 @@ assert.match(appCss, /\.aai-top,\.aai-launch\{border-radius:50%!important;border
     // Google Gemini SSE streaming (and fast mode prefers Gemini first when configured)
     resetRateLimit();
     globalThis.fetch = async (url, init) => {
-      assert.match(String(url), /generativelanguage\.googleapis\.com\/v1beta\/models\/gemini-2\.5-flash:streamGenerateContent\?alt=sse$/);
+      assert.match(String(url), /generativelanguage\.googleapis\.com\/v1beta\/models\/gemini-3\.8-flash:streamGenerateContent\?alt=sse$/);
       assert.equal(init.headers['x-goog-api-key'], 'gm-test');
       const body = JSON.parse(init.body);
       assert.equal(body.generationConfig.maxOutputTokens, 700);
@@ -180,6 +181,27 @@ assert.match(appCss, /\.aai-top,\.aai-launch\{border-radius:50%!important;border
   assert.match(standalone, /aiva-ai\.js/);
   assert.match(widget, /aai-code-copy/);
   assert.match(widget, /aai-mode/);
+
+  // Retired provider model IDs fail on every request, so they must never come back as defaults.
+  const lib = readFileSync(new URL('../functions/_lib/aiva-ai.js', import.meta.url), 'utf8');
+  assert.doesNotMatch(lib, /=\s*'claude-(?:sonnet|opus)-4-20250514'|=\s*'gemini-2\.5-flash'/, 'No retired model IDs as defaults');
+  // A model override still wins over the defaults.
+  const origFetch2 = globalThis.fetch;
+  try {
+    let seen = null;
+    globalThis.fetch = async (url, init) => {
+      seen = JSON.parse(init.body).model;
+      return new Response(new ReadableStream({ start(c) {
+        c.enqueue(new TextEncoder().encode('data: {"type":"content_block_delta","delta":{"type":"text_delta","text":"ok"}}\n\n')); c.close();
+      } }), { status: 200 });
+    };
+    resetRateLimit();
+    await (await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }),
+      env: { ANTHROPIC_API_KEY: 'sk-ant-test', AIVA_AI_ANTHROPIC_MODEL: 'claude-opus-5-5' } })).text();
+    assert.equal(seen, 'claude-opus-5-5');
+  } finally {
+    globalThis.fetch = origFetch2;
+  }
 }
 
 console.log('aiva-ai tests passed');

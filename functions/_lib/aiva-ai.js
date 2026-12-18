@@ -1,9 +1,15 @@
 /* Aiva AI — website assistant core for aivatrading.uk.
    Knowledge is read live from the site's own published pages and public catalogue (no separate copy to keep
-   up to date). Providers: OpenAI Responses API when OPENAI_API_KEY and AIVA_AI_MODEL are set, otherwise
-   Cloudflare Workers AI through the AI binding. Tool requests are handled separately from this chat stream. */
+   up to date). Providers, first configured wins, with automatic failover: OpenAI (OPENAI_API_KEY + AIVA_AI_MODEL),
+   Anthropic Claude (ANTHROPIC_API_KEY), Google Gemini (GEMINI_API_KEY), then Cloudflare Workers AI through the AI
+   binding. Tool requests are handled separately from this chat stream.
+   Default model IDs must be current: retired IDs fail on every request (claude-sonnet-4-20250514 was retired on
+   15 June 2026, and gemini-2.5-flash is no longer offered to new Gemini API keys). Override with AIVA_AI_ANTHROPIC_MODEL
+   or AIVA_AI_GEMINI_MODEL. Kept separate from the app's copy so the two assistants stay independent. */
 
 export const WORKERS_AI_DEFAULT_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+export const ANTHROPIC_DEFAULT_MODEL = 'claude-sonnet-5-5';
+export const GEMINI_DEFAULT_MODEL = 'gemini-3.8-flash';
 export const LIMITS = { body: 32 * 1024, messages: 12, messageChars: 2000, totalChars: 12000, outputTokens: 700 };
 
 const PAGES = [
@@ -231,7 +237,7 @@ export async function startStream(env, system, messages) {
       const res = await fetch('https://api.anthropic.com/v1/messages', {
         method: 'POST',
         headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model: env.AIVA_AI_ANTHROPIC_MODEL || 'claude-sonnet-4-20250514', system, messages,
+        body: JSON.stringify({ model: env.AIVA_AI_ANTHROPIC_MODEL || ANTHROPIC_DEFAULT_MODEL, system, messages,
           max_tokens: LIMITS.outputTokens, stream: true }),
         signal: AbortSignal.timeout(45000)
       });
@@ -245,7 +251,7 @@ export async function startStream(env, system, messages) {
   }
   if (env.GEMINI_API_KEY) {
     try {
-      const model = env.AIVA_AI_GEMINI_MODEL || 'gemini-2.5-flash';
+      const model = env.AIVA_AI_GEMINI_MODEL || GEMINI_DEFAULT_MODEL;
       const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:streamGenerateContent?alt=sse`, {
         method: 'POST',
         headers: { 'x-goog-api-key': env.GEMINI_API_KEY, 'Content-Type': 'application/json' },

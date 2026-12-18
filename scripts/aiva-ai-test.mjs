@@ -120,6 +120,33 @@ globalThis.fetch = async () => new Response('data: [DONE]\n\n', {
 });
 res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ OPENAI_API_KEY: 'k', AIVA_AI_MODEL: 'test-model' }) });
 assert.equal((await read(res)).map((e) => e.delta || '').join(''), 'Hello from Aiva', 'Falls back if the preferred provider returns an empty stream');
+
+// Claude and Gemini use current model IDs by default (retired IDs fail on every request); overrides still win.
+let seenModel = null;
+globalThis.fetch = async (url, init) => {
+  assert.equal(url, 'https://api.anthropic.com/v1/messages');
+  seenModel = JSON.parse(init.body).model;
+  return new Response(new ReadableStream({ start(c) {
+    c.enqueue(new TextEncoder().encode('data: {"type":"content_block_delta","delta":{"type":"text_delta","text":"Hi from Claude"}}\n\n')); c.close();
+  } }), { status: 200 });
+};
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ ANTHROPIC_API_KEY: 'k' }) });
+assert.equal((await read(res)).map((e) => e.delta || '').join(''), 'Hi from Claude');
+assert.equal(seenModel, 'claude-sonnet-5-5');
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ ANTHROPIC_API_KEY: 'k', AIVA_AI_ANTHROPIC_MODEL: 'claude-haiku-5-5' }) });
+await read(res);
+assert.equal(seenModel, 'claude-haiku-5-5');
+let seenUrl = null;
+globalThis.fetch = async (url) => {
+  seenUrl = String(url);
+  return new Response(new ReadableStream({ start(c) {
+    c.enqueue(new TextEncoder().encode('data: {"candidates":[{"content":{"parts":[{"text":"Hi from Gemini"}]}}]}\n\n')); c.close();
+  } }), { status: 200 });
+};
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ GEMINI_API_KEY: 'k' }) });
+assert.equal((await read(res)).map((e) => e.delta || '').join(''), 'Hi from Gemini');
+assert.match(seenUrl, /\/v1beta\/models\/gemini-3\.8-flash:streamGenerateContent\?alt=sse$/);
+assert.doesNotMatch(readFileSync('functions/_lib/aiva-ai.js', 'utf8'), /'claude-(?:sonnet|opus)-4-20250514'|'gemini-2\.5-flash'/, 'No retired model IDs');
 globalThis.fetch = realFetch;
 
 // Rate limit: unlimited by default, optional when AIVA_AI_RATE_LIMIT is set to a positive number.
