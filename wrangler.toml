@@ -23,8 +23,9 @@ SQUARE_WEBHOOK_NOTIFICATION_URL = "https://app.aivatrading.uk/api/square-webhook
 MERCHANT_SUPPORT_EMAIL = "chia@aivatrading.uk"
 AIVA_AI_ENABLED = "true"
 
-# Aiva AI website assistant (/api/aiva-ai). Workers AI is used unless OPENAI_API_KEY and AIVA_AI_MODEL are set
-# as Pages secrets/variables. Set AIVA_AI_ENABLED = "false" to switch the assistant off instantly.
+# Aiva AI website assistant (/api/aiva-ai). Workers AI is used unless a stronger provider is configured: the
+# ANTHROPIC_API_KEY or GEMINI_API_KEY repository secret (applied by deploy-production.yml), or OPENAI_API_KEY with
+# AIVA_AI_MODEL. Set AIVA_AI_ENABLED = "false" to switch the assistant off instantly.
 [ai]
 binding = "AI"
 

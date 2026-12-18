@@ -1,11 +1,14 @@
 /* Aiva AI — in-app assistant for the Aiva Super App (Aiva Pocket Hub, app.aivatrading.uk).
-   Self-contained (Pocket Hub is its own Pages project). Providers: OpenAI Responses API when OPENAI_API_KEY and
-   AIVA_AI_MODEL are set, otherwise Cloudflare Workers AI through the existing AI binding.
-   Tool requests are handled separately from this chat stream. */
+   Self-contained (Pocket Hub is its own Pages project). Providers, first configured wins, with automatic failover:
+   OpenAI (OPENAI_API_KEY + AIVA_AI_MODEL), Anthropic Claude (ANTHROPIC_API_KEY), Google Gemini (GEMINI_API_KEY),
+   then Cloudflare Workers AI through the existing AI binding. Tool requests are handled separately from this chat stream.
+   Default model IDs must be current: retired IDs fail on every request (claude-sonnet-4-20250514 was retired on
+   15 June 2026, and gemini-2.5-flash is no longer offered to new Gemini API keys). Override with AIVA_AI_ANTHROPIC_MODEL
+   or AIVA_AI_GEMINI_MODEL. */
 
 export const WORKERS_AI_DEFAULT_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
-export const ANTHROPIC_DEFAULT_MODEL = 'claude-sonnet-4-20250514';
-export const GEMINI_DEFAULT_MODEL = 'gemini-2.5-flash';
+export const ANTHROPIC_DEFAULT_MODEL = 'claude-sonnet-5-5';
+export const GEMINI_DEFAULT_MODEL = 'gemini-3.8-flash';
 export const LIMITS = { body: 32 * 1024, messages: 20, messageChars: 6000, totalChars: 28000, outputTokens: 2400 };
 
 /** In-app sections. Links use "#id"; the app opens that section when tapped. Keep in step with NAV in public/app.js. */

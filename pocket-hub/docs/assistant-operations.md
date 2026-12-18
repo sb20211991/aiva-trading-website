@@ -10,6 +10,15 @@ The website and Pocket Hub keep their own chat interfaces and share the action p
 4. If the Pages encryption secret is missing, the deployment generates a 32-byte random key and stores it directly in Cloudflare Pages. You can supply your own key on first setup via the base64-encoded GitHub secret `AIVA_ACCOUNT_ENCRYPTION_KEY`. Repeat deployments reuse the existing Pages secret. A separate manual key rotation invalidates encrypted connections and pending confirmations.
 5. Open Aiva, choose **Connected accounts**, and authorize each provider as a designated test user. Complete the applicable Google or Meta approval and disclosure steps before enabling connections for the general public.
 
+## Choose the AI model (optional)
+
+Without extra keys both assistants answer with Cloudflare Workers AI (Llama 3.3 70B), and with built-in answers if that is unavailable. To use a stronger model, add one of these GitHub Actions repository secrets. The next deployment of the website and the app applies it to both Pages projects.
+
+- `ANTHROPIC_API_KEY`: Anthropic Claude, default model `claude-sonnet-5-5`.
+- `GEMINI_API_KEY`: Google Gemini, default model `gemini-3.8-flash`. The app's Fast mode tries Gemini first.
+
+If more than one provider is configured, Aiva tries OpenAI (only when `AIVA_AI_MODEL` is also set), then Claude, then Gemini, then Workers AI, and moves to the next one if a provider fails. These keys are billed by the provider. Usage is unlimited by default. To cap messages per visitor, add `AIVA_AI_RATE_LIMIT = "60"` (messages per 10 minutes) under `[vars]` in `wrangler.toml` for the website, and under `[env.production.vars]` in `pocket-hub/wrangler.toml` for the app. Variables set only in the Cloudflare dashboard are replaced by the next deployment. Other models are chosen the same way with `AIVA_AI_ANTHROPIC_MODEL` or `AIVA_AI_GEMINI_MODEL`. Never use a retired model ID, because every request to it fails.
+
 ## Verify the deployed assistant
 
 From both production domains, send `Translate "Good morning" into French`. Check that Aiva returns the translation. Run `Open Aiva Maps`, `Run browser diagnostics`, and `Search the Aiva catalogue for charger`. Test microphone input and spoken reply in a browser with microphone access.
