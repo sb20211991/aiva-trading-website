@@ -70,7 +70,9 @@ export async function handleTapCheck(request, env) {
   if (!r.ok || !order || order.id !== id) return respond({ found: false }, r.status === 404 ? 404 : 200);
   const total = order.total_money || {};
   const tenders = Array.isArray(order.tenders) ? order.tenders : [];
-  const paid = order.state === 'COMPLETED' || (tenders.length > 0 && order.state !== 'CANCELED');
+  const paid = order.state === 'COMPLETED' && total.currency === 'GBP' &&
+    Number.isSafeInteger(total.amount) && total.amount > 0 &&
+    tenders.some(t => t.type === 'CARD' && (!t.card_details?.status || t.card_details.status === 'CAPTURED'));
   return respond({
     found: true,
     paid,
