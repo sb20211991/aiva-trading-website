@@ -16,6 +16,14 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><a class="brand" href="../index.html"><span class="brand-wordmark">AIVA</span><span class="brand-caption">TRADING LIMITED</span></a><nav><a href="payments.html">Payments dashboard</a><a href="../pay">Aiva Pay</a></nav></header>
+<main class="aiva-pay tap-page" id="tap-lock" hidden>
+<form class="ap-card tap-card" id="unlock">
+<h1>Unlock Tap to Pay</h1>
+<label class="ap-field">Merchant admin key<input type="password" required id="key" autocomplete="off"></label>
+<button class="ap-btn" type="submit">Unlock for one hour</button>
+<p role="status" id="feedback"></p>
+</form></main>
+<template id="till">
 <main id="main" class="aiva-pay tap-page">
 <section class="ap-card tap-card" aria-labelledby="tap-title">
 <p class="eyebrow">AIVA TAP TO PAY</p>
@@ -41,7 +49,8 @@
 </ol>
 <p class="tap-note">Tip: add this page to your home screen, so Tap to Pay is one tap away.</p>
 </details>
-</main>
-<script defer src="../assets/aiva-tap.js?v=1"></script>
+<button class="ap-btn2" id="lock-now">Lock Tap to Pay</button>
+</main></template>
+<script defer src="../assets/tap-lock.js" data-script="../assets/aiva-tap.js?v=1"></script>
 </body>
 </html>
