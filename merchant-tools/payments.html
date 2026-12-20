@@ -7,7 +7,7 @@
 <title>Aiva Pay dashboard | Aiva Trading Limited</title>
 <link rel="icon" href="../assets/mark.svg">
 <link rel="stylesheet" href="../assets/style.css?v=trade-10">
-<link rel="stylesheet" href="../assets/aiva-pay.css?v=2">
+<link rel="stylesheet" href="../assets/aiva-pay.css?v=3">
 <style>
 .dash{max-width:1300px}.dash table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
 .dash th,.dash td{padding:9px 10px;border-bottom:1px solid #e3e9e4;text-align:left;vertical-align:top}.dash th{background:#f2f5f1;font-size:12px;letter-spacing:.4px;text-transform:uppercase;color:#4b625a;position:sticky;top:0}
@@ -45,12 +45,13 @@
     <div class="kpis" id="kpis"></div>
     <div class="row">
       <label class="ap-field">Status<select id="f-status"><option value="">All</option><option value="paid">Completed</option><option value="pending">Pending</option><option value="failed">Failed / expired</option><option value="refunded">Refunded</option></select></label>
-      <label class="ap-field">Provider<select id="f-provider"><option value="">All</option><option>square</option><option>stripe</option><option>paypal</option><option>bitpay</option><option>shopify</option></select></label>
+      <label class="ap-field">Provider<select id="f-provider"><option value="">All</option><option value="bank">bank transfer</option><option>square</option><option>stripe</option><option>paypal</option><option>bitpay</option><option>shopify</option></select></label>
       <label class="ap-field">Search<input id="f-q" placeholder="Reference, email, ID"></label>
       <button type="button" class="ap-btn2" id="reload">Refresh</button><button type="button" class="ap-btn2" id="csv">Export CSV</button>
     </div>
     <div class="tbl"><table><thead><tr><th>Date</th><th>Status</th><th>Amount</th><th>Provider / method</th><th>Reference</th><th>Customer</th><th>Payment ID</th><th>Notes</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
     <p class="small">Refund buttons work for Square, Stripe and PayPal payments (full or partial). Cryptocurrency refunds need the customer’s wallet address, so they are made in the BitPay dashboard. Refunds made in any provider dashboard are recorded here automatically through verified webhooks.</p>
+    <p class="small"><b>Bank transfers:</b> when a transfer with the shown <b>AIVA…</b> reference is in your bank account, press <b>Mark received</b> — the customer’s receipt then shows Paid. Refund a bank transfer from your banking app first, then press <b>Record refund</b>.</p>
   </section>
 
   <section id="tab-requests" hidden>
@@ -70,6 +71,7 @@
   <section id="tab-providers" hidden>
     <h2>Payment providers</h2>
     <p class="small">After a provider approves your account and its key is saved in Cloudflare, press <b>Connect &amp; go live</b>. Aiva checks the account with the provider, creates the webhook automatically and shows only the payment methods the provider reports as active.</p>
+    <p class="small"><b>Bank transfer</b> needs no provider: type your business account details below (exactly as your bank shows them) and they appear on aivatrading.uk/pay with a unique reference for every payment. No fees, any UK bank.</p>
     <div id="prov-cards" class="kpis" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))"></div>
   </section>
 </div>
@@ -91,11 +93,15 @@
     if (!res.ok) throw new Error(data.error || 'Request failed (' + res.status + ')');
     return data;
   }
+  const PURPOSE = { haircut: 'Haircut', aiva_app: 'Aiva Super App', online_work: 'Online job', physical_work: 'Physical job', order: 'Order or invoice', other: 'Other' };
+  const isBank = (o) => o.provider === 'bank';
   function info(o) {
     let items = [];
     try { items = JSON.parse(o.line_items_json || '[]'); } catch { items = []; }
     const p = items.find((i) => i && i.kind === 'aiva-pay');
-    return p ? { kind: 'Aiva Pay', method: p.method, reference: p.reference || p.requestId || '' } : { kind: 'Shop order', method: 'checkout', reference: items.map((i) => i.sku + '×' + i.quantity).join(', ') };
+    if (!p) return { kind: 'Shop order', method: 'checkout', reference: items.map((i) => i.sku + '×' + i.quantity).join(', ') };
+    const kind = p.part === 'emergency' ? 'Emergency payment' : p.purpose && PURPOSE[p.purpose] ? 'Customer · ' + PURPOSE[p.purpose] : 'Aiva Pay';
+    return { kind, method: p.method, reference: [p.reference || p.requestId || '', isBank(o) ? o.provider_order_ref : ''].filter(Boolean).join(' · ') };
   }
   function statusOf(o) {
     if (o.payment_status === 'failed' && /expired/.test(o.review_reason || '')) return 'expired';
@@ -113,29 +119,50 @@
     const sum = (st) => orders.filter((o) => o.payment_status === st);
     const paid = sum('paid').concat(sum('refunded'));
     const k = [['Completed', sum('paid').length], ['Received (gross)', money(paid.reduce((n, o) => n + (o.amount_total || 0), 0))],
-      ['Refunded', money(orders.reduce((n, o) => n + (o.refunded_total || 0), 0))], ['Pending', sum('pending').length], ['Failed / expired', sum('failed').length], ['Refunded payments', sum('refunded').length]];
+      ['Refunded', money(orders.reduce((n, o) => n + (o.refunded_total || 0), 0))], ['Pending', sum('pending').length],
+      ['Bank transfers to check', sum('pending').filter(isBank).length], ['Failed / expired', sum('failed').length], ['Refunded payments', sum('refunded').length]];
     $('#kpis').replaceChildren(...k.map(([a, b]) => { const d = el('div', null, 'kpi'); d.append(el('b', b), el('span', a)); return d; }));
     for (const o of list) {
       const i = info(o), tr = document.createElement('tr'), st = statusOf(o);
       const badge = el('span', st, 'ap-status'); badge.dataset.s = st;
       const td = (x, cls) => { const c = el('td', null, cls); if (x instanceof Node) c.append(x); else c.textContent = x ?? ''; return c; };
       const act = el('td');
+      /* Bank transfers: the owner confirms arrival after checking the bank account for the AIVA… reference. */
+      if (isBank(o) && (o.payment_status === 'pending' || o.payment_status === 'failed')) {
+        const ok = el('button', 'Mark received', 'ap-btn2'); ok.type = 'button'; ok.style.margin = '2px';
+        ok.onclick = async () => {
+          if (!confirm('Only confirm when ' + money(o.amount_total) + ' with reference ' + o.provider_order_ref + ' is in your bank account.\n\nMark this bank transfer as received?')) return;
+          try { await api('/api/admin-bank-transfer', { orderId: o.orderId, action: 'received' }); out.textContent = 'Bank transfer ' + o.provider_order_ref + ' marked received. The customer’s receipt now shows Paid.'; out.removeAttribute('data-kind'); loadHistory(); }
+          catch (e) { out.textContent = e.message; out.dataset.kind = 'error'; }
+        };
+        act.append(ok);
+        if (o.payment_status === 'pending') {
+          const no = el('button', 'Not received', 'ap-btn2'); no.type = 'button'; no.style.margin = '2px';
+          no.onclick = async () => {
+            if (!confirm('Close bank transfer ' + o.provider_order_ref + ' as not received? You can still mark it received later if it arrives.')) return;
+            try { await api('/api/admin-bank-transfer', { orderId: o.orderId, action: 'not_received' }); loadHistory(); }
+            catch (e) { out.textContent = e.message; out.dataset.kind = 'error'; }
+          };
+          act.append(no);
+        }
+      }
       if (o.payment_status === 'paid' && o.payment_id && (o.provider || 'square') !== 'bitpay' && (o.provider || 'square') !== 'shopify') {
-        const rb = el('button', 'Refund', 'ap-btn2'); rb.type = 'button';
+        const rb = el('button', isBank(o) ? 'Record refund' : 'Refund', 'ap-btn2'); rb.type = 'button';
         rb.onclick = async () => {
           const left = (o.amount_total || 0) - (o.refunded_total || 0);
-          const v = prompt('Refund amount in £ (maximum ' + (left / 100).toFixed(2) + '):', (left / 100).toFixed(2));
+          const v = prompt((isBank(o) ? 'First send the refund from your banking app (the payer is on your bank statement).\n\nAmount you refunded in £' : 'Refund amount in £') +
+            ' (maximum ' + (left / 100).toFixed(2) + '):', (left / 100).toFixed(2));
           if (!v) return;
-          if (!/^\d{1,6}(\.\d{1,2})?$/.test(v.trim())) { alert('Enter an amount like 12.50'); return; }
-          if (!confirm('Refund ' + money(Math.round(Number(v) * 100)) + ' to the customer? This cannot be undone.')) return;
-          try { await api('/api/pay-refund', { orderId: o.orderId, amountPence: Math.round(Number(v) * 100), reason: 'Customer refund' }); out.textContent = 'Refund submitted.'; out.removeAttribute('data-kind'); loadHistory(); }
+          if (!/^\d{1,7}(\.\d{1,2})?$/.test(v.trim())) { alert('Enter an amount like 12.50'); return; }
+          if (!confirm((isBank(o) ? 'Record a refund of ' : 'Refund ') + money(Math.round(Number(v) * 100)) + ' to the customer? This cannot be undone.')) return;
+          try { await api('/api/pay-refund', { orderId: o.orderId, amountPence: Math.round(Number(v) * 100), reason: 'Customer refund' }); out.textContent = isBank(o) ? 'Refund recorded.' : 'Refund submitted.'; out.removeAttribute('data-kind'); loadHistory(); }
           catch (e) { out.textContent = e.message; out.dataset.kind = 'error'; }
         };
         act.append(rb);
       }
       tr.append(td(when(o.paid_at || o.created_at)), td(badge), td(money(o.amount_total) + (o.refunded_total ? ' (−' + money(o.refunded_total) + ')' : '')),
         td((o.provider || 'square') + ' · ' + i.method + (o.mode === 'test' || o.test_order ? ' · TEST' : '')), td(i.kind + (i.reference ? ': ' + i.reference : '')),
-        td([o.customer_name, o.customer_email].filter(Boolean).join(' · ')), td(o.payment_id || o.orderId, 'mono'), td(o.review_reason || ''), act);
+        td([o.customer_name, o.customer_email].filter(Boolean).join(' · ')), td(o.payment_id || o.orderId, 'mono'), td(o.review_reason === 'not_received' ? 'Not received' : o.review_reason || ''), act);
       tb.append(tr);
     }
     if (!list.length) { const tr = document.createElement('tr'); const c = el('td', 'No payments match.'); c.colSpan = 9; tr.append(c); tb.append(tr); }
@@ -147,7 +174,7 @@
   }
   async function loadProviders() {
     const m = await fetch('/api/pay-methods', { cache: 'no-store' }).then((r) => r.json()).catch(() => ({ methods: [] }));
-    const names = { card: 'Cards' + (m.wallets && m.wallets.length ? ' + Apple Pay / Google Pay' : ''), afterpay_clearpay: 'Clearpay', alipay: 'Alipay', wechat_pay: 'WeChat Pay', klarna: 'Klarna', pay_by_bank: 'Pay by bank', paypal: 'PayPal', crypto: 'Crypto (' + (m.cryptoCurrencies || []).join(', ') + ')' };
+    const names = { bank_transfer: 'Bank transfer (free, any UK bank)', card: 'Cards' + (m.wallets && m.wallets.length ? ' + Apple Pay / Google Pay' : ''), afterpay_clearpay: 'Clearpay', alipay: 'Alipay', wechat_pay: 'WeChat Pay', klarna: 'Klarna', pay_by_bank: 'Pay by bank', paypal: 'PayPal', crypto: 'Crypto (' + (m.cryptoCurrencies || []).join(', ') + ')' };
     const box = $('#providers'); box.replaceChildren();
     if (!m.methods || !m.methods.length) { const s = el('span', 'No payment method is active'); box.append(s); }
     for (const x of m.methods || []) { const s = el('span', names[x.id] || x.id); s.dataset.on = x.test ? 'test' : 'live'; box.append(s); }
@@ -203,14 +230,46 @@
     return d;
   }
   const btn = (t, f) => { const b = el('button', t, 'ap-btn2'); b.type = 'button'; b.style.margin = '3px'; b.onclick = f; return b; };
+  const BANK_DONE = { save: 'Bank details saved. Bank transfer now shows on aivatrading.uk/pay.', activate: 'Bank transfer is on.', deactivate: 'Bank transfer is off.' };
   async function act(body) {
-    out.textContent = 'Contacting ' + body.provider + '…'; out.removeAttribute('data-kind');
-    try { const d = await api('/api/admin-pay-setup', body); out.textContent = 'Done: ' + body.provider + ' ' + body.action + (d.methods ? ' — active methods: ' + d.methods.join(', ') : '') + '.'; renderSetup(d.report); loadProviders(); }
+    out.textContent = body.provider === 'bank' ? 'Saving…' : 'Contacting ' + body.provider + '…'; out.removeAttribute('data-kind');
+    try {
+      const d = await api('/api/admin-pay-setup', body);
+      out.textContent = body.provider === 'bank' ? BANK_DONE[body.action] : 'Done: ' + body.provider + ' ' + body.action + (d.methods ? ' — active methods: ' + d.methods.join(', ') : '') + '.';
+      renderSetup(d.report); loadProviders();
+    }
     catch (e) { out.textContent = e.message; out.dataset.kind = 'error'; loadSetup(); }
+  }
+  /* Bank transfer: details are typed here by the owner and stored server-side; only the last 4 digits come back. */
+  function bankCard(b) {
+    const lines = [b.configured ? b.accountName + ' · sort code ' + b.sortCode + ' · account ending ' + b.accountEnding : 'No bank details saved yet.',
+      'Free for you and your customers. Every payment gets its own AIVA… reference; mark it received in Payment history when it arrives.'];
+    if (b.lockedByCloudflare) lines.push('These details are set as Cloudflare variables, which take precedence over this form.');
+    if (b.updatedAt) lines.push('Details last changed ' + when(b.updatedAt) + '.');
+    const d = card('Bank transfer (any UK bank)', b.mode, lines,
+      b.configured ? [btn(b.mode === 'live' ? 'Turn off' : 'Turn on', () => act({ provider: 'bank', action: b.mode === 'live' ? 'deactivate' : 'activate' }))] : []);
+    if (!b.lockedByCloudflare) {
+      const f = document.createElement('form'); f.autocomplete = 'off'; f.style.marginTop = '10px';
+      const field = (label, name, attrs) => { const l = el('label', label, 'ap-field'); const i = document.createElement('input'); i.name = name; i.required = true; Object.assign(i, attrs); l.append(i); return l; };
+      f.append(field('Account name (exactly as your bank shows it)', 'accountName', { maxLength: 70, value: b.accountName || '' }),
+        field('Sort code', 'sortCode', { inputMode: 'numeric', maxLength: 8, placeholder: '12-34-56' }),
+        field('Account number', 'accountNumber', { inputMode: 'numeric', maxLength: 8, placeholder: '8 digits' }));
+      const save = el('button', b.configured ? 'Replace bank details' : 'Save and show on Aiva Pay', 'ap-btn2'); save.type = 'submit'; f.append(save);
+      f.onsubmit = (e) => {
+        e.preventDefault();
+        const v = Object.fromEntries(new FormData(f));
+        if (!confirm('Customers will be asked to pay:\n\n' + v.accountName + '\nSort code ' + v.sortCode + '\nAccount ' + v.accountNumber + '\n\nCheck these against your banking app. Save?')) return;
+        act({ provider: 'bank', action: 'save', accountName: v.accountName, sortCode: v.sortCode, accountNumber: v.accountNumber });
+        f.reset();
+      };
+      d.append(f);
+    }
+    return d;
   }
   function renderSetup(r) {
     const yesno = (v) => v ? '✓' : '✗';
     const c = $('#prov-cards'); c.replaceChildren(
+      ...(r.bank ? [bankCard(r.bank)] : []),
       card('Square', r.square.mode, ['Cards (Visa, Mastercard, Amex), Apple Pay, Google Pay', 'Credentials ' + yesno(r.square.credentials), 'Clearpay via Square: ' + (r.square.clearpay ? 'on' : 'off')],
         [btn(r.square.clearpay ? 'Turn Clearpay off' : 'Turn Clearpay on', () => { if (r.square.clearpay || confirm('Only turn this on if Square Dashboard → Settings → Payments shows Clearpay as enabled for your account. Continue?')) act({ provider: 'square', action: 'clearpay', enabled: !r.square.clearpay }); })]),
       card('Stripe', r.stripe.mode, ['Alipay, WeChat Pay, Klarna, Clearpay, Pay by Bank (+ cards)', 'Live key ' + yesno(r.stripe.credentials) + ' · webhook ' + yesno(r.stripe.webhook),

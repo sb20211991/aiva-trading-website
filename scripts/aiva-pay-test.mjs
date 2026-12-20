@@ -147,7 +147,9 @@ assert.equal((await checkout({ method: 'paypal', amountPence: 1000, key: key() }
 
 /* 2. Customer-entered amount through Square, double-click protection, verified webhook. */
 assert.equal((await checkout({ method: 'card', amountPence: 50, key: key() })).status, 400, 'below minimum');
-assert.equal((await checkout({ method: 'card', amountPence: 1000001, key: key() })).status, 400, 'above maximum');
+assert.equal((await checkout({ method: 'card', amountPence: 100000001, key: key() })).status, 400, 'above the £1,000,000 maximum');
+assert.equal((await call(pay.handlePayMethods, '/api/pay-methods')).data.maxPence, 100000000, 'no £10,000 Aiva cap on cards any more (owner request)');
+assert.equal(pay.maxPence({ AIVA_PAY_MAX_PENCE: '1000000' }), 1000000, 'a Cloudflare variable can still set a lower limit');
 assert.equal((await call(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', body: { method: 'card', amountPence: 1000, key: key() }, headers: { Origin: 'https://evil.example' } })).status, 403);
 const k1 = key();
 let r = await checkout({ method: 'card', amountPence: 2500, reference: 'INV-1001 <x>', key: k1 });
@@ -328,5 +330,133 @@ let lr = live.ORDERS_DB.raw.prepare('SELECT payment_status, refunded_total FROM 
 assert.deepEqual({ ...lr }, { payment_status: 'refunded', refunded_total: 5000 });
 r = await callL(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers: admin, body: { provider: 'stripe', action: 'deactivate' } });
 assert.deepEqual((await callL(pay.handlePayMethods, '/api/pay-methods')).data.methods.map((m) => m.id), ['card', 'paypal'], 'deactivation hides Stripe methods immediately');
+r = await callL(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers: admin, body: { provider: 'stripe', action: 'activate' } });
+r = await callL(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers: admin, body: { provider: 'stripe', action: 'deactivate' } });
+assert.equal(r.data.report.stripe.mode, 'disabled', 'the report after a change shows the saved state');
 
-console.log(`Aiva Pay tests passed: Square, Stripe (Alipay/WeChat), PayPal, BitPay, requests, webhooks, refunds (${calls.length} mocked API calls).`);
+/* 8. Free bank transfer from any UK bank: owner-entered details, unique reference, owner-confirmed arrival, two parts of /pay. */
+const callingBank = (e) => async (handler, pathq, opts = {}) => {
+  const req = new Request(base + pathq, { method: opts.method || 'GET', headers: { ...(opts.body ? { 'Content-Type': 'application/json' } : {}), ...(opts.headers || {}) },
+    body: opts.body ? JSON.stringify(opts.body) : undefined });
+  const res = await handler(req, e, commerce.handleCreateRefund);
+  return { status: res.status, data: await res.json() };
+};
+const bankEnv = { ASSETS: env.ASSETS, ORDERS_DB: d1(), MERCHANT_ADMIN_KEY: ADMIN };
+const callB = callingBank(bankEnv);
+const bankSetup = (body, headers = admin) => callB(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers, body: { provider: 'bank', ...body } });
+const bankPay = (body) => callB(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', headers: { Origin: base },
+  body: { method: 'bank_transfer', confirmed: true, confirmedAmountPence: body.amountPence, ...body } });
+const bankStatus = async (id) => (await callB(pay.handlePayStatus, '/api/pay-status?id=' + id)).data;
+const bankMark = (orderId, action, headers = admin) => callB(pay.handleAdminBankTransfer, '/api/admin-bank-transfer', { method: 'POST', headers, body: { orderId, action } });
+const DETAILS = { accountName: 'Aiva Trading Limited', sortCode: '12-34-56', accountNumber: '12345678' };
+
+let bm = (await callB(pay.handlePayMethods, '/api/pay-methods')).data;
+assert.deepEqual(bm.methods, [], 'bank transfer is never offered before the owner saves details');
+assert.equal(bm.bankMaxPence, undefined);
+assert.equal((await bankPay({ amountPence: 1000, key: key() })).status, 400, 'inactive bank transfer refused');
+assert.equal((await bankSetup({ action: 'save', ...DETAILS }, {})).status, 401, 'only the merchant can set bank details');
+r = await bankSetup({ action: 'save', ...DETAILS, sortCode: '12-34-5' });
+assert.equal(r.status, 409); assert.match(r.data.error, /sort code/i);
+r = await bankSetup({ action: 'save', ...DETAILS, accountNumber: '1234567' });
+assert.equal(r.status, 409); assert.match(r.data.error, /8 digits/);
+assert.equal((await bankSetup({ action: 'activate' })).status, 409, 'cannot switch on without details');
+r = await bankSetup({ action: 'save', ...DETAILS, sortCode: '12 34 56' });
+assert.equal(r.status, 200, JSON.stringify(r.data));
+assert.deepEqual({ ...r.data.report.bank, updatedAt: !!r.data.report.bank.updatedAt },
+  { mode: 'live', configured: true, accountName: 'Aiva Trading Limited', sortCode: '12-34-56', accountEnding: '5678', updatedAt: true, lockedByCloudflare: false });
+assert.ok(!JSON.stringify(r.data.report).includes('12345678'), 'the full account number is never sent back to the dashboard');
+bm = (await callB(pay.handlePayMethods, '/api/pay-methods')).data;
+assert.deepEqual(bm.methods.map((m) => m.id), ['bank_transfer']);
+assert.equal(bm.ready, true);
+assert.equal(bm.bankMaxPence, 999999999, 'no Aiva maximum for bank transfers: the payer’s bank applies its own limit');
+
+/* Part 2 (emergency): anyone, any amount — far above the £10,000 card limit, and as small as £1. */
+assert.equal((await bankPay({ amountPence: 99, key: key() })).status, 400, 'below £1 refused');
+assert.equal((await bankPay({ amountPence: 2500000, key: key(), confirmedAmountPence: 1 })).status, 422, 'amount must be confirmed exactly');
+const bk1 = key();
+r = await bankPay({ amountPence: 2500000, reference: 'Sam <b>', part: 'emergency', key: bk1 });
+assert.equal(r.status, 200, JSON.stringify(r.data));
+const bankOrder = r.data.orderId;
+const ref1 = r.data.bank.reference;
+assert.match(ref1, /^AIVA[A-HJ-NP-Z2-9]{6}$/);
+assert.deepEqual({ ...r.data.bank, reference: 'x' }, { accountName: 'Aiva Trading Limited', sortCode: '12-34-56', accountNumber: '12345678', reference: 'x', amountPence: 2500000 });
+assert.equal(r.data.url, `${base}/pay-receipt.html?id=${bankOrder}`);
+r = await bankPay({ amountPence: 2500000, reference: 'Sam', part: 'emergency', key: bk1 });
+assert.equal(r.data.orderId, bankOrder, 'pressing pay again shows the same transfer');
+assert.equal(r.data.bank.reference, ref1, 'and the same reference: one transfer, never two');
+assert.equal(r.data.reused, true);
+assert.equal(bankEnv.ORDERS_DB.raw.prepare("SELECT COUNT(*) n FROM orders WHERE provider='bank'").get().n, 1);
+let bs = await bankStatus(bankOrder);
+assert.equal(bs.status, 'pending');
+assert.equal(bs.part, 'emergency');
+assert.equal(bs.reference, 'Sam b');
+assert.equal(bs.bank.reference, ref1, 'unpaid transfer: the receipt page shows the details again');
+assert.equal(bs.bank.sortCode, '12-34-56');
+const bankRow = bankEnv.ORDERS_DB.raw.prepare('SELECT * FROM orders WHERE session_id=?').get(bankOrder);
+assert.deepEqual({ provider: bankRow.provider, mode: bankRow.mode, status: bankRow.payment_status, ref: bankRow.provider_order_ref }, { provider: 'bank', mode: 'live', status: 'pending', ref: ref1 });
+assert.equal(JSON.parse(bankRow.line_items_json)[0].part, 'emergency');
+
+/* The owner confirms arrival in the dashboard; nothing else can mark it paid. */
+assert.equal((await bankMark(bankOrder, 'received', {})).status, 401, 'customers cannot mark their own transfer paid');
+assert.equal((await bankMark(sqOrder, 'received')).status, 404, 'only bank transfers can be confirmed this way');
+r = await bankMark(bankOrder, 'received');
+assert.equal(r.status, 200, JSON.stringify(r.data));
+assert.equal(r.data.paid, true);
+assert.equal((await bankMark(bankOrder, 'received')).status, 409, 'a transfer is counted once');
+bs = await bankStatus(bankOrder);
+assert.equal(bs.status, 'paid');
+assert.equal(bs.bank, undefined, 'paid transfers no longer show the account details');
+assert.ok(bs.paidAt > 0);
+
+/* Part 1 (customer): what the payment is for, order reference; refunds are sent from the banking app and recorded here. */
+r = await bankPay({ amountPence: 4250, reference: 'INV-2001', part: 'customer', purpose: 'haircut', key: key() });
+const bankOrder2 = r.data.orderId;
+assert.notEqual(r.data.bank.reference, ref1, 'every transfer gets its own reference');
+assert.deepEqual([(await bankStatus(bankOrder2)).part, (await bankStatus(bankOrder2)).purpose], ['customer', 'haircut']);
+assert.match(JSON.parse(bankEnv.ORDERS_DB.raw.prepare('SELECT line_items_json j FROM orders WHERE session_id=?').get(bankOrder2).j)[0].name, /Haircut — INV-2001/);
+assert.equal((await bankStatus(bankOrder)).purpose, null, 'emergency payments carry no purpose');
+r = await bankPay({ amountPence: 700, purpose: '<script>', key: key() });
+assert.equal((await bankStatus(r.data.orderId)).purpose, null, 'only the listed purposes are accepted');
+assert.equal((await bankMark(r.data.orderId, 'not_received')).status, 200);
+assert.equal((await bankMark(bankOrder2, 'received')).status, 200);
+r = await callB(pay.handlePayRefund, '/api/pay-refund', { method: 'POST', headers: admin, body: { orderId: bankOrder2, amountPence: 1000 } });
+assert.equal(r.status, 200, JSON.stringify(r.data));
+assert.equal(r.data.recorded, true);
+bs = await bankStatus(bankOrder2);
+assert.deepEqual([bs.status, bs.refundedPence], ['paid', 1000]);
+r = await callB(pay.handlePayRefund, '/api/pay-refund', { method: 'POST', headers: admin, body: { orderId: bankOrder2 } });
+assert.equal(r.data.amountPence, 3250);
+assert.equal((await bankStatus(bankOrder2)).status, 'refunded');
+
+/* A transfer that never arrives can be closed, and reopened as received if it turns up late. */
+r = await bankPay({ amountPence: 1500, key: key() });
+const bankOrder3 = r.data.orderId;
+assert.equal((await bankMark(bankOrder3, 'not_received')).status, 200);
+assert.equal((await bankStatus(bankOrder3)).status, 'failed');
+assert.equal((await bankMark(bankOrder3, 'received')).status, 200, 'late arrival can still be confirmed');
+assert.equal((await bankStatus(bankOrder3)).status, 'paid');
+
+/* Payment requests keep their fixed amount and stay in part 1. */
+r = await callB(pay.handleAdminPayRequests, '/api/admin-pay-requests', { method: 'POST', headers: admin, body: { amountPence: 9900, reference: 'ORDER-88' } });
+const bankReq = r.data.request.id;
+r = await bankPay({ amountPence: 100, confirmedAmountPence: 9900, requestId: bankReq, part: 'emergency', key: key() });
+assert.equal(r.status, 200, JSON.stringify(r.data));
+assert.equal(r.data.bank.amountPence, 9900, 'request amount wins');
+assert.equal((await bankStatus(r.data.orderId)).part, 'customer');
+assert.equal((await bankMark(r.data.orderId, 'received')).status, 200);
+assert.equal((await callB(pay.handlePayRequest, '/api/pay-request?id=' + bankReq)).data.status, 'paid', 'single-use request closed by a bank transfer');
+
+/* Switching off hides the method at once; Cloudflare variables, when set, lock the details. */
+assert.equal((await bankSetup({ action: 'deactivate' })).data.report.bank.mode, 'disabled');
+assert.deepEqual((await callB(pay.handlePayMethods, '/api/pay-methods')).data.methods, []);
+assert.equal((await bankSetup({ action: 'activate' })).data.report.bank.mode, 'live');
+const lockedEnv = { ...bankEnv, AIVA_BANK_ACCOUNT_NAME: 'Aiva Trading Ltd', AIVA_BANK_SORT_CODE: '654321', AIVA_BANK_ACCOUNT_NUMBER: '87654321' };
+r = await callingBank(lockedEnv)(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers: admin, body: { provider: 'bank', action: 'save', ...DETAILS } });
+assert.equal(r.status, 409); assert.match(r.data.error, /Cloudflare/);
+assert.equal(r.data.report.bank.lockedByCloudflare, true);
+assert.equal(r.data.report.bank.sortCode, '65-43-21', 'Cloudflare details win as one complete set');
+assert.equal(r.data.report.bank.accountEnding, '4321');
+const bankHist = (await callB(commerce.handleAdminOrders, '/api/admin-orders?limit=200', { headers: admin })).data.orders;
+assert.ok(bankHist.some((o) => o.provider === 'bank' && o.provider_order_ref === ref1), 'bank transfers appear in the payment history with their reference');
+
+console.log(`Aiva Pay tests passed: Square, Stripe (Alipay/WeChat), PayPal, BitPay, bank transfer, requests, webhooks, refunds (${calls.length} mocked API calls).`);

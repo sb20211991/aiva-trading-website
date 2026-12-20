@@ -4,6 +4,8 @@
      Stripe  — cards, Alipay, WeChat Pay, Klarna, Clearpay, Pay by Bank (only the methods the owner lists)
      PayPal  — PayPal wallet (Orders v2, hosted approval)
      BitPay  — Bitcoin, Ethereum, USDC and other BitPay currencies, GBP settlement
+     Bank    — free bank transfer from any UK bank: the customer copies Aiva's details and a unique reference into
+               their own banking app; the owner confirms arrival in the merchant dashboard (no provider, no fee)
    A provider is offered only when its credentials, webhook verification and go-live approval are all present.
    Amounts are always decided on the server (payment request record or validated customer entry).
    Every payment is one row in the shared `orders` table, so one history covers all providers.
@@ -18,7 +20,14 @@ import { readLimitedText, BodyTooLarge } from './body.js';
 const str = (x) => (typeof x === 'string' ? x.trim() : '');
 const now = () => Math.floor(Date.now() / 1000);
 const MIN_PENCE = 100;
-const DEFAULT_MAX_PENCE = 1000000; // £10,000 unless AIVA_PAY_MAX_PENCE says otherwise
+/* The owner asked for no Aiva maximum (20 Dec 2026): cards default to £1,000,000, the highest AIVA_PAY_MAX_PENCE allows;
+   the provider (Square/Stripe/PayPal/BitPay) and the customer's bank still apply their own limits and checks. */
+const DEFAULT_MAX_PENCE = 100000000;
+/* What a part-1 customer payment is for (shown in the dashboard and on the provider's checkout line). */
+const PURPOSES = { haircut: 'Haircut', aiva_app: 'Aiva Super App', online_work: 'Online job', physical_work: 'Physical job', order: 'Order or invoice', other: 'Other' };
+/* Bank transfers have no Aiva limit: the payer's own bank applies its limits. This bound only keeps input sane (7 digits of pounds). */
+const BANK_MAX_PENCE = 999999999;
+const BANK_REF = /^AIVA[A-HJ-NP-Z2-9]{6}$/;
 const ORDER_ID = /^[A-Za-z0-9_-]{8,191}$/;
 const REQUEST_ID = /^AP[A-Z0-9]{10}$/;
 const CLIENT_KEY = /^[A-Za-z0-9-]{16,64}$/;
@@ -98,16 +107,38 @@ export function bitpayState(env) {
   return yes(env.AIVA_PAY_TEST_MODE) ? { mode: 'test', token, base: 'https://test.bitpay.com', currencies } : { mode: 'disabled' };
 }
 
+/* Bank transfer — free, from any UK bank. The customer pays in their own banking app using Aiva's account details and a
+   unique reference shown on /pay, so no provider is involved and no fee is charged. Offered only when the owner has saved
+   valid UK details (merchant dashboard, or Cloudflare variables which take precedence) and switched it on. A transfer is
+   marked paid only when the owner confirms in the dashboard that it has arrived in the account. */
+const digitsOf = (v) => str(v).replace(/[\s-]/g, '');
+export function bankDetails(env) {
+  const accountName = cleanText(env.AIVA_BANK_ACCOUNT_NAME, 70);
+  const sort = digitsOf(env.AIVA_BANK_SORT_CODE), accountNumber = digitsOf(env.AIVA_BANK_ACCOUNT_NUMBER);
+  if (accountName.length < 2 || !/^\d{6}$/.test(sort) || !/^\d{8}$/.test(accountNumber)) return null;
+  return { accountName, sortCode: sort.replace(/^(\d{2})(\d{2})(\d{2})$/, '$1-$2-$3'), accountNumber };
+}
+export function bankState(env) {
+  const details = bankDetails(env);
+  return { mode: details && yes(env.AIVA_BANK_TRANSFER_ENABLED) ? 'live' : 'disabled', details };
+}
+function newBankReference() {
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // no I, O, 0 or 1: easy to read and type
+  const bytes = crypto.getRandomValues(new Uint8Array(6));
+  return 'AIVA' + Array.from(bytes, (b) => alphabet[b % alphabet.length]).join('');
+}
+
 /* Which payment methods /pay may show, and which provider takes each one. Square keeps cards and wallets
-   (the existing, working integration); Stripe adds the methods Square does not offer. */
+   (the existing, working integration); Stripe adds the methods Square does not offer. Free bank transfer is listed first. */
 export async function activeMethods(env) {
   const sq = await squareState(env);
-  const st = stripeState(env), pp = paypalState(env), bp = bitpayState(env);
+  const st = stripeState(env), pp = paypalState(env), bp = bitpayState(env), bk = bankState(env);
   const methods = [];
   const add = (id, provider, mode) => {
     if (mode !== 'disabled' && !methods.some((m) => m.id === id)) methods.push({ id, provider, mode });
   };
   const sMethods = st.mode !== 'disabled' ? stripeMethods(env) : [];
+  add('bank_transfer', 'bank', bk.mode);
   add('card', 'square', sq.mode);
   if (sq.mode !== 'disabled' && yes(env.SQUARE_CLEARPAY_ENABLED)) add('afterpay_clearpay', 'square', sq.mode);
   for (const m of sMethods) {
@@ -121,7 +152,7 @@ export async function activeMethods(env) {
     methods,
     wallets: wallets ? ['apple_pay', 'google_pay'] : [],
     cryptoCurrencies: bp.mode !== 'disabled' ? bp.currencies : [],
-    states: { square: sq.mode, stripe: st.mode, paypal: pp.mode, bitpay: bp.mode }
+    states: { square: sq.mode, stripe: st.mode, paypal: pp.mode, bitpay: bp.mode, bank: bk.mode }
   };
 }
 
@@ -144,15 +175,24 @@ async function ensurePaySchema(env) {
 
 /* Settings written by the merchant dashboard (webhook ids/secrets created through the provider APIs, go-live switches,
    methods confirmed active on the provider account). Cloudflare variables, when set, always take precedence. */
+const BANK_DETAIL_KEYS = ['AIVA_BANK_ACCOUNT_NAME', 'AIVA_BANK_SORT_CODE', 'AIVA_BANK_ACCOUNT_NUMBER'];
 const STORED_KEYS = ['STRIPE_LIVE_WEBHOOK_SECRET', 'STRIPE_PAY_METHODS', 'STRIPE_LIVE_PAYMENTS_APPROVED', 'PAYPAL_WEBHOOK_ID',
-  'PAYPAL_LIVE_PAYMENTS_APPROVED', 'BITPAY_LIVE_PAYMENTS_APPROVED', 'BITPAY_CURRENCIES', 'SQUARE_CLEARPAY_ENABLED'];
+  'PAYPAL_LIVE_PAYMENTS_APPROVED', 'BITPAY_LIVE_PAYMENTS_APPROVED', 'BITPAY_CURRENCIES', 'SQUARE_CLEARPAY_ENABLED',
+  ...BANK_DETAIL_KEYS, 'AIVA_BANK_TRANSFER_ENABLED', 'AIVA_BANK_UPDATED_AT'];
+const bankDetailsFromCloudflare = (env) => BANK_DETAIL_KEYS.some((k) => str(env[k]));
 export async function payEnv(env) {
   if (!hasDb(env)) return env;
   try {
     await ensurePaySchema(env);
     const { results } = await env.ORDERS_DB.prepare('SELECT key, value FROM pay_config').all();
     const out = { ...env };
-    for (const r of results || []) if (STORED_KEYS.includes(r.key) && !str(env[r.key])) out[r.key] = r.value;
+    /* Bank details come as one set: if any of them is a Cloudflare variable, none is taken from the dashboard store. */
+    const bankLocked = bankDetailsFromCloudflare(env);
+    for (const r of results || []) {
+      if (!STORED_KEYS.includes(r.key) || str(env[r.key])) continue;
+      if (bankLocked && BANK_DETAIL_KEYS.includes(r.key)) continue;
+      out[r.key] = r.value;
+    }
     return out;
   } catch (e) {
     console.error('pay config', String(e));
@@ -239,6 +279,7 @@ export async function handlePayMethods(request, env) {
     const a = await activeMethods(env);
     return respond({
       ready: a.methods.length > 0, currency: 'GBP', minPence: MIN_PENCE, maxPence: maxPence(env),
+      ...(a.states.bank !== 'disabled' ? { bankMaxPence: BANK_MAX_PENCE } : {}),
       methods: a.methods.map(({ id, mode }) => ({ id, test: mode === 'test' })), wallets: a.wallets, cryptoCurrencies: a.cryptoCurrencies
     });
   } catch (e) {
@@ -421,6 +462,25 @@ async function createBitpay(env, ctx) {
   return { orderId: ctx.orderId, url: d.url, linkId: null, providerRef: str(d.id) };
 }
 
+/* Bank transfer: nothing is sent to any provider. A unique reference lets the owner match the transfer in their account. */
+async function createBank(env, db, ctx) {
+  const bk = bankState(env);
+  if (bk.mode === 'disabled') return null;
+  for (let i = 0; i < 5; i++) {
+    const ref = newBankReference();
+    if (!(await db.prepare(`SELECT 1 FROM orders WHERE provider='bank' AND provider_order_ref=?`).bind(ref).first())) {
+      return { orderId: ctx.orderId, url: `${ctx.origin}/pay-receipt.html?id=${ctx.orderId}`, linkId: null, providerRef: ref, bank: bk.details };
+    }
+  }
+  return null;
+}
+async function bankPayload(env, db, orderId) {
+  const row = await db.prepare('SELECT provider_order_ref, expected_total FROM orders WHERE session_id=?').bind(orderId).first();
+  const d = bankDetails(env);
+  return d && row && BANK_REF.test(str(row.provider_order_ref))
+    ? { bank: { ...d, reference: row.provider_order_ref, amountPence: Number(row.expected_total) } } : {};
+}
+
 export async function handlePayCheckout(request, env) {
   env = await payEnv(env);
   if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
@@ -458,9 +518,13 @@ export async function handlePayCheckout(request, env) {
       if (paid) return respond({ error: 'This payment request has already been paid.' }, 409);
     }
   }
-  if (!Number.isSafeInteger(amount) || amount < MIN_PENCE || amount > maxPence(env)) {
-    return respond({ error: `Enter an amount between £${pounds(MIN_PENCE)} and £${pounds(maxPence(env))}.` }, 400);
+  const limit = chosen.provider === 'bank' ? BANK_MAX_PENCE : maxPence(env);
+  if (!Number.isSafeInteger(amount) || amount < MIN_PENCE || amount > limit) {
+    return respond({ error: `Enter an amount between £${pounds(MIN_PENCE)} and £${pounds(limit)}.` }, 400);
   }
+  /* Part 1 of /pay is for customers (haircuts, Aiva app, online and physical jobs, orders); part 2 lets anyone pay any amount in an emergency. */
+  const part = str(data?.part) === 'emergency' && !requestId ? 'emergency' : 'customer';
+  const purpose = part === 'customer' && Object.hasOwn(PURPOSES, str(data?.purpose)) ? str(data.purpose) : null;
   /* The customer must explicitly confirm the exact amount and payee before a checkout is created. */
   if (data?.confirmed !== true || data?.confirmedAmountPence !== amount) {
     return respond({ error: `Please confirm that you are paying £${pounds(amount)} to Aiva Trading Limited.`, confirmAmountPence: amount }, 422);
@@ -472,14 +536,18 @@ export async function handlePayCheckout(request, env) {
   const existing = await db.prepare('SELECT s.*, o.payment_status FROM pay_sessions s LEFT JOIN orders o ON o.session_id=s.order_id WHERE s.client_key=?').bind(key).first();
   if (existing) {
     if (existing.payment_status === 'paid' || existing.payment_status === 'refunded') return respond({ error: 'This payment is already complete.', orderId: existing.order_id, paid: true }, 409);
-    if (existing.method === method && existing.amount === amount && existing.payment_status === 'pending' && now() - existing.created_at < 1800) {
-      return respond({ url: existing.url, orderId: existing.order_id, reused: true });
+    /* A bank transfer keeps its reference until it arrives, so it is shown again rather than issued twice. */
+    const reusable = existing.method === method && existing.amount === amount && existing.payment_status === 'pending' &&
+      (method === 'bank_transfer' || now() - existing.created_at < 1800);
+    if (reusable) {
+      return respond({ url: existing.url, orderId: existing.order_id, reused: true, ...(method === 'bank_transfer' ? await bankPayload(env, db, existing.order_id) : {}) });
     }
     return respond({ error: 'Payment details changed. Reload the page to start again.' }, 409);
   }
 
   const orderId = 'ap_' + crypto.randomUUID().replace(/-/g, '');
-  const itemName = 'Aiva Pay' + (reference ? ' — ' + reference : '') + (description ? ' — ' + description : '');
+  const label = part === 'emergency' ? 'Emergency payment' : purpose ? PURPOSES[purpose] : '';
+  const itemName = 'Aiva Pay' + (label ? ' — ' + label : '') + (reference ? ' — ' + reference : '') + (description ? ' — ' + description : '');
   const ctx = { origin: site.origin, amount, reference, description, requestId, email, method, key, orderId, itemName };
   let made = null;
   try {
@@ -487,13 +555,14 @@ export async function handlePayCheckout(request, env) {
     else if (chosen.provider === 'stripe') made = await createStripe(env, ctx);
     else if (chosen.provider === 'paypal') made = await createPaypal(env, ctx);
     else if (chosen.provider === 'bitpay') made = await createBitpay(env, ctx);
+    else if (chosen.provider === 'bank') made = await createBank(env, db, ctx);
   } catch (e) {
     console.error('pay provider error', chosen.provider, String(e));
   }
   if (!made) return respond({ error: 'The secure payment page could not be opened. Please try again or choose another method.' }, 502);
   const t = now();
 
-  const items = [{ kind: 'aiva-pay', name: itemName, reference, requestId, method, quantity: 1, unitPence: amount,
+  const items = [{ kind: 'aiva-pay', name: itemName, reference, requestId, method, part, purpose, quantity: 1, unitPence: amount,
     amountSource: requestId && amount === (await db.prepare('SELECT amount FROM pay_requests WHERE id=?').bind(requestId).first())?.amount ? 'payment_request' : 'customer_entered',
     customerConfirmedAt: t }];
   await db.batch([
@@ -502,7 +571,8 @@ export async function handlePayCheckout(request, env) {
       made.linkId, chosen.mode, chosen.provider, made.providerRef, chosen.mode === 'test' ? 1 : 0, t, t),
     db.prepare('INSERT OR IGNORE INTO pay_sessions (client_key, order_id, method, amount, url, created_at) VALUES (?,?,?,?,?,?)').bind(key, made.orderId, method, amount, made.url, t)
   ]);
-  return respond({ url: made.url, orderId: made.orderId, provider: chosen.provider, test: chosen.mode === 'test' });
+  return respond({ url: made.url, orderId: made.orderId, provider: chosen.provider, test: chosen.mode === 'test',
+    ...(made.bank ? { bank: { ...made.bank, reference: made.providerRef, amountPence: amount } } : {}) });
 }
 
 /* ---------------- Shared settlement ---------------- */
@@ -797,10 +867,14 @@ export async function handlePayStatus(request, env) {
   let status = row.payment_status;
   if (status === 'failed' && /expired/.test(reason)) status = 'expired';
   if (status === 'pending' && (confirming || /^awaiting|pending_review/.test(reason))) status = 'confirming';
+  /* An unpaid bank transfer shows the details again, so the customer can still send it from this page. */
+  const bankInfo = row.provider === 'bank' && status === 'pending' && BANK_REF.test(str(row.provider_order_ref)) ? bankDetails(env) : null;
   return respond({
     id: row.session_id, status, provider: row.provider, method: pay.method, reference: pay.reference || '', requestId: pay.requestId || null,
+    part: pay.part || null, purpose: pay.purpose || null,
     amountPence: Number(row.expected_total), currency: 'GBP', refundedPence: Number(row.refunded_total) || 0, test: row.mode === 'test',
-    createdAt: row.created_at, paidAt: row.paid_at || null, crypto: /crypto:|awaiting_confirmations:/.test(reason) ? reason.split(':')[1] : null
+    createdAt: row.created_at, paidAt: row.paid_at || null, crypto: /crypto:|awaiting_confirmations:/.test(reason) ? reason.split(':')[1] : null,
+    ...(bankInfo ? { bank: { ...bankInfo, reference: row.provider_order_ref, amountPence: Number(row.expected_total) } } : {})
   });
 }
 
@@ -828,9 +902,14 @@ async function stripeAccountCheck(key) {
     country: r.data.country, methods, pending: Object.entries(STRIPE_CAPS).filter(([c]) => caps[c] && caps[c] !== 'active').map(([c, m]) => `${m}:${caps[c]}`) };
 }
 
-async function providerReport(env, origin) {
+async function providerReport(env, origin, raw = env) {
   const sq = await squareState(env);
+  const bk = bankState(env);
   const out = {
+    /* The full account number is never sent back to the browser: the owner sees the last four digits. */
+    bank: { mode: bk.mode, configured: !!bk.details, accountName: bk.details?.accountName || '', sortCode: bk.details?.sortCode || '',
+      accountEnding: bk.details ? bk.details.accountNumber.slice(-4) : '', updatedAt: Number(env.AIVA_BANK_UPDATED_AT) || null,
+      lockedByCloudflare: bankDetailsFromCloudflare(raw) },
     square: { mode: sq.mode, credentials: squareConfigured(withSquareCredentials(env)), clearpay: yes(env.SQUARE_CLEARPAY_ENABLED) },
     stripe: { mode: stripeState(env).mode, credentials: !!stripeLiveKey(env), webhook: str(env.STRIPE_LIVE_WEBHOOK_SECRET).startsWith('whsec_'),
       approved: yes(env.STRIPE_LIVE_PAYMENTS_APPROVED), methods: csv(env.STRIPE_PAY_METHODS) },
@@ -894,12 +973,28 @@ async function checkBitpay(env, origin) {
   return { ok: true };
 }
 
+/* Bank details are typed by the owner into the merchant dashboard (never sent through chat or committed to the repository). */
+async function saveBank(env, raw, data) {
+  if (bankDetailsFromCloudflare(raw)) {
+    return { ok: false, error: 'Your bank details are set as Cloudflare variables, which take precedence. Change them in Cloudflare, or delete those variables to manage them here.' };
+  }
+  const accountName = cleanText(data?.accountName, 70);
+  const sort = digitsOf(data?.sortCode), accountNumber = digitsOf(data?.accountNumber);
+  if (accountName.length < 2) return { ok: false, error: 'Enter the account name exactly as your bank shows it.' };
+  if (!/^\d{6}$/.test(sort)) return { ok: false, error: 'The sort code must be 6 digits, for example 12-34-56.' };
+  if (!/^\d{8}$/.test(accountNumber)) return { ok: false, error: 'The account number must be 8 digits.' };
+  await setConfig(env, { AIVA_BANK_ACCOUNT_NAME: accountName, AIVA_BANK_SORT_CODE: sort, AIVA_BANK_ACCOUNT_NUMBER: accountNumber,
+    AIVA_BANK_TRANSFER_ENABLED: 'true', AIVA_BANK_UPDATED_AT: String(now()) });
+  return { ok: true };
+}
+
 export async function handleAdminPaySetup(request, env) {
   if (!merchantAuthorised(request, env)) return respond({ error: 'Unauthorized.' }, 401);
   if (!hasDb(env)) return respond({ error: 'Order database not configured.' }, 503);
   const origin = new URL(request.url).origin;
+  const raw = env;
   env = await payEnv(env);
-  if (request.method === 'GET') return respond(await providerReport(env, origin));
+  if (request.method === 'GET') return respond(await providerReport(env, origin, raw));
   if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
   let data;
   try { data = JSON.parse(await readLimitedText(request, 2048)); } catch { return respond({ error: 'Invalid JSON.' }, 400); }
@@ -908,6 +1003,14 @@ export async function handleAdminPaySetup(request, env) {
   try {
     if (provider === 'square' && action === 'clearpay') {
       await setConfig(env, { SQUARE_CLEARPAY_ENABLED: data.enabled === true ? 'true' : 'false' });
+      result = { ok: true };
+    } else if (provider === 'bank' && action === 'save') {
+      result = await saveBank(env, raw, data);
+    } else if (provider === 'bank' && action === 'activate') {
+      result = bankDetails(env) ? { ok: true } : { ok: false, error: 'Save your bank details first.' };
+      if (result.ok) await setConfig(env, { AIVA_BANK_TRANSFER_ENABLED: 'true' });
+    } else if (provider === 'bank' && action === 'deactivate') {
+      await setConfig(env, { AIVA_BANK_TRANSFER_ENABLED: 'false' });
       result = { ok: true };
     } else if (action === 'deactivate' && ['stripe', 'paypal', 'bitpay'].includes(provider)) {
       await setConfig(env, { [provider.toUpperCase() + '_LIVE_PAYMENTS_APPROVED']: 'false' });
@@ -928,8 +1031,36 @@ export async function handleAdminPaySetup(request, env) {
     console.error('pay setup', provider, String(e));
     result = { ok: false, error: 'The provider could not be reached. Try again.' };
   }
-  const report = await providerReport(await payEnv(env), origin);
+  /* Re-read the stored settings from the original environment so the report shows exactly what is now saved. */
+  const report = await providerReport(await payEnv(raw), origin, raw);
   return respond({ ...result, report }, result.ok ? 200 : 409);
+}
+
+/* ---------------- Bank transfers: the owner confirms arrival from the merchant dashboard ---------------- */
+
+export async function handleAdminBankTransfer(request, env) {
+  if (request.method !== 'POST') return respond({ error: 'Method not allowed.' }, 405);
+  if (!merchantAuthorised(request, env)) return respond({ error: 'Unauthorized.' }, 401);
+  if (!hasDb(env)) return respond({ error: 'Order database not configured.' }, 503);
+  let data;
+  try { data = JSON.parse(await readLimitedText(request, 2048)); } catch { return respond({ error: 'Invalid JSON.' }, 400); }
+  const orderId = str(data?.orderId), action = str(data?.action);
+  if (!ORDER_ID.test(orderId)) return respond({ error: 'A valid orderId is required.' }, 400);
+  await ensurePaySchema(env);
+  const row = await env.ORDERS_DB.prepare('SELECT provider, provider_order_ref, expected_total, payment_status FROM orders WHERE session_id=?').bind(orderId).first();
+  if (!row || row.provider !== 'bank' || !BANK_REF.test(str(row.provider_order_ref))) return respond({ error: 'Unknown bank transfer.' }, 404);
+  if (action === 'received') {
+    if (row.payment_status !== 'pending' && row.payment_status !== 'failed') return respond({ error: `This transfer is already ${row.payment_status}.` }, 409);
+    const r = await markPaid(env, orderId, { provider: 'bank', amount: Number(row.expected_total), currency: 'GBP',
+      paymentId: 'bank_' + row.provider_order_ref, providerRef: row.provider_order_ref, eventId: 'bank_received_' + orderId });
+    return respond({ ok: !!r.paid, ...r }, r.paid ? 200 : 409);
+  }
+  if (action === 'not_received') {
+    if (row.payment_status !== 'pending') return respond({ error: `This transfer is already ${row.payment_status}.` }, 409);
+    await markFailed(env, orderId, 'bank', 'not_received', 'bank_not_received_' + orderId);
+    return respond({ ok: true });
+  }
+  return respond({ error: 'Unknown action.' }, 400);
 }
 
 /* ---------------- Refunds from the merchant dashboard ---------------- */
@@ -974,6 +1105,12 @@ export async function handlePayRefund(request, env, squareRefund) {
     if (!r.ok || !r.data?.id) return respond({ error: 'PayPal refund failed: ' + (r.data?.details?.[0]?.issue || r.data?.message || r.status) }, 502);
     await recordRefund(env.ORDERS_DB, 'paypal_' + str(r.data.id), row.payment_id, amount, r.data.status === 'COMPLETED' ? 'COMPLETED' : 'PENDING', true);
     return respond({ ok: true, refundId: r.data.id, status: r.data.status, amountPence: amount });
+  }
+  if (prov === 'bank') {
+    /* A bank transfer is refunded by the owner from their banking app (the payer's details are on the bank statement).
+       This records the refund the owner has already sent, so the history and receipt stay correct. */
+    await recordRefund(env.ORDERS_DB, idem.replace('aivarefund_', 'bank_refund_'), row.payment_id, amount, 'COMPLETED', false);
+    return respond({ ok: true, recorded: true, status: 'COMPLETED', amountPence: amount });
   }
   return respond({ error: 'Cryptocurrency refunds need the customer’s wallet address, so they are made in the BitPay dashboard (Payments → select invoice → Refund).' }, 409);
 }

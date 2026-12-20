@@ -14,7 +14,8 @@ Universal checkout for Aiva Trading Limited. **Never put secret values in this f
 
 | Purpose | URL |
 |---|---|
-| Universal QR destination | `https://aivatrading.uk/pay` |
+| Universal QR destination (opens part 1, Customer payment) | `https://aivatrading.uk/pay` |
+| Part 2, Emergency payment (anyone, any amount) | `https://aivatrading.uk/pay#emergency` or `/pay?part=emergency` |
 | Payment request (order/invoice, amount fixed on server) | `https://aivatrading.uk/pay?r=APXXXXXXXXXX` |
 | Receipt / status | `https://aivatrading.uk/pay-receipt.html?id=…` (receipt only for confirmed payments) |
 | Merchant dashboard | `https://aivatrading.uk/merchant-tools/payments.html` (merchant admin key) |
@@ -42,8 +43,31 @@ A method is shown on /pay only when its provider is configured, its webhook is v
 | Stripe | Alipay, WeChat Pay, Klarna, Clearpay, Pay by Bank (+ cards if Square is off) | Stripe account capabilities that are `active` (checked on activation) |
 | PayPal | PayPal wallet | Live REST app + webhook created on activation |
 | BitPay | BTC, ETH, USDC (`BITPAY_CURRENCIES`), GBP settlement | POS token proven by a non-payable £1 test invoice |
+| Bank transfer (no provider) | Any UK bank, no fees, listed first | Owner saves account name, sort code and account number in the dashboard (Payment providers → Bank transfer) and it is switched on |
 
 Currency: GBP only. No conversion or settlement claims beyond the provider’s own invoice.
+
+### Two parts of /pay
+
+1. **Customer payment** — optional “What is this payment for?” (haircut, Aiva Super App, online job, physical job, order or invoice, other), agreed amount, order/invoice reference.
+2. **Emergency payment** — anyone pays any amount, with an optional name or note.
+
+The part and purpose are stored with the payment (`line_items_json`), shown in the dashboard history and on the receipt, and added to the provider’s checkout line (e.g. “Aiva Pay — Haircut — INV-7”).
+
+### Bank transfer (free, any UK bank)
+
+- The customer confirms the amount, then sees Aiva’s account name, sort code, account number, the amount and a unique reference
+  `AIVAXXXXXX` with copy buttons, and pays in their own banking app (their bank runs Confirmation of Payee on the name).
+- Pressing pay again in the same browser session shows the same transfer and reference, so one payment never gets two references.
+- The owner checks the bank account and presses **Mark received** (or **Not received**) in Payment history; only then does
+  the receipt show Paid. A transfer marked not received can still be marked received if it arrives late.
+- Refunds are sent from the banking app, then recorded with **Record refund**.
+- No Aiva maximum: the payer’s bank applies its own limits (input is bounded at £9,999,999.99).
+- Details are typed by the owner into the merchant dashboard (stored in D1 `pay_config`; only the last 4 digits are shown back).
+  Cloudflare variables `AIVA_BANK_ACCOUNT_NAME`, `AIVA_BANK_SORT_CODE`, `AIVA_BANK_ACCOUNT_NUMBER` (plus `AIVA_BANK_TRANSFER_ENABLED=true`),
+  if set, take precedence as one complete set and lock the dashboard form.
+
+Local end-to-end check (real handlers, in-memory database, real browser): `python3 scripts/aiva-pay-bank-e2e.py [screenshot-dir]`.
 
 ## Environment variable NAMES (Cloudflare → Workers & Pages → aiva-trading → Settings → Variables and Secrets)
 
@@ -59,7 +83,7 @@ Created automatically by **Connect & go live** in the dashboard (stored server-s
 variable of the same name, if set, overrides it): `STRIPE_LIVE_WEBHOOK_SECRET`, `STRIPE_PAY_METHODS`, `PAYPAL_WEBHOOK_ID`,
 `STRIPE_LIVE_PAYMENTS_APPROVED`, `PAYPAL_LIVE_PAYMENTS_APPROVED`, `BITPAY_LIVE_PAYMENTS_APPROVED`, `SQUARE_CLEARPAY_ENABLED`.
 
-Optional plain variables: `AIVA_PAY_MAX_PENCE` (default 1000000 = £10,000), `BITPAY_CURRENCIES` (default `BTC,ETH,USDC`),
+Optional plain variables: `AIVA_PAY_MAX_PENCE` (default 100000000 = £1,000,000, the highest allowed — the owner asked for no Aiva cap on 20 Dec 2026; set a lower value to reintroduce one), `BITPAY_CURRENCIES` (default `BTC,ETH,USDC`),
 `PAYPAL_ENVIRONMENT` (default `live`), `BITPAY_ENVIRONMENT` (default `prod`).
 
 Sandbox/test (preview only, never production): `AIVA_PAY_TEST_MODE=true`, `STRIPE_SECRET_KEY` (sk_test_…), `STRIPE_WEBHOOK_SECRET`,

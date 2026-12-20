@@ -26,7 +26,10 @@ async def main():
     srv = serve()
     base = f"http://127.0.0.1:{srv.server_address[1]}"
     async with async_playwright() as p:
-        b = await p.chromium.launch()
+        try:
+            b = await p.chromium.launch()
+        except Exception:  # no bundled Chromium: use the system Google Chrome
+            b = await p.chromium.launch(executable_path="/usr/bin/google-chrome")
         for width, height in ((390, 844), (1360, 900)):
             pg = await b.new_page(viewport={"width": width, "height": height})
             errors, posts = [], []
