@@ -139,41 +139,45 @@
 
     function showResult(cb) {
       var att = findAttempt(cb.state);
-      var kind = cb.ok ? 'paid' : CANCELLED[cb.code] ? 'cancelled' : 'error';
+      var kind = cb.ok ? 'pending' : CANCELLED[cb.code] ? 'cancelled' : 'error';
       var box = el('div', 'tap-res');
       box.setAttribute('data-kind', kind);
-      box.append(el('div', 'tap-res-icon', kind === 'paid' ? '✓' : kind === 'cancelled' ? '–' : '!'));
-      box.append(el('h2', null, kind === 'paid' ? 'Paid' : kind === 'cancelled' ? 'Cancelled' : 'Not paid'));
+      var icon = el('div', 'tap-res-icon', cb.ok ? '…' : kind === 'cancelled' ? '–' : '!');
+      var heading = el('h2', null, cb.ok ? 'Payment unconfirmed' : kind === 'cancelled' ? 'Cancelled' : 'Not paid');
+      box.append(icon, heading);
       var amount = el('p', 'tap-res-amount', att ? gbp(att.pence) : '');
       box.append(amount, el('p', 'tap-res-note', att && att.note ? att.note : ''));
-      var detail = el('p', 'tap-res-detail', kind === 'paid'
-        ? (cb.transactionId ? 'Checking with Square…' : 'Square accepted the payment. It confirms it as soon as this phone is back online.')
+      var detail = el('p', 'tap-res-detail', kind === 'pending'
+        ? (cb.transactionId ? 'Checking with Square…' : 'Check this sale in Square before handing over goods or charging again.')
         : kind === 'cancelled' ? 'Nothing was charged.' : explain(cb.code));
       box.append(detail, el('p', 'tap-res-ref', cb.transactionId ? 'Square ref ' + cb.transactionId : ''));
-      var again = el('button', 'ap-pay-btn', kind === 'paid' ? 'Take another payment' : 'Try again');
+      var again = el('button', 'ap-pay-btn', kind === 'pending' ? 'Take another payment' : 'Try again');
       again.type = 'button';
       again.addEventListener('click', function () {
         result.hidden = true; result.textContent = '';
-        if (kind !== 'paid' && att) amountEl.value = (att.pence / 100).toFixed(2);
+        if (kind !== 'pending' && att) amountEl.value = (att.pence / 100).toFixed(2);
         refresh(); amountEl.focus();
       });
       box.append(again);
       result.textContent = ''; result.append(box); result.hidden = false;
       try { result.focus({ preventScroll: true }); window.scrollTo(0, 0); } catch (e) { /* ignore */ }
       if (kind === 'error' && /step 3/.test(detail.textContent) && setup) setup.open = true;
-      if (kind === 'paid' && cb.transactionId) {
+      if (kind === 'pending' && cb.transactionId) {
         fetch('/api/tap-check?id=' + encodeURIComponent(cb.transactionId), { cache: 'no-store' })
           .then(function (r) { return r.json(); })
           .then(function (d) {
-            if (d.found && d.paid) {
+            if (d.found && d.paid && att && d.amountPence === att.pence && d.currency === 'GBP') {
+              box.setAttribute('data-kind', 'paid');
+              icon.textContent = '✓';
+              heading.textContent = 'Paid';
               if (d.amountPence) amount.textContent = gbp(d.amountPence);
               detail.textContent = 'Confirmed by Square. The money goes to your Square account.';
             } else if (d.found) {
-              detail.textContent = 'Square has this sale but has not marked it paid yet. Check the Square app.';
+              detail.textContent = 'Check the amount and payment status in Square before continuing.';
             } else {
-              detail.textContent = 'Square finished the payment. You can see it in the Square app.';
+              detail.textContent = 'Check this sale in Square before handing over goods or charging again.';
             }
-          }, function () { detail.textContent = 'Square finished the payment. You can see it in the Square app.'; });
+          }, function () { detail.textContent = 'Check this sale in Square before handing over goods or charging again.'; });
       }
     }
 
