@@ -14,8 +14,8 @@ Universal checkout for Aiva Trading Limited. **Never put secret values in this f
 
 | Purpose | URL |
 |---|---|
-| Universal QR destination (opens part 1, Customer payment) | `https://aivatrading.uk/pay` |
-| Part 2, Emergency payment (anyone, any amount) | `https://aivatrading.uk/pay#emergency` or `/pay?part=emergency` |
+| Universal QR destination (public, unchanged original page) | `https://aivatrading.uk/pay` |
+| Owner’s private page (two parts + bank transfer), only via the private QR | `https://aivatrading.uk/pay-private?k=…` (dashboard → **My private QR**) |
 | Payment request (order/invoice, amount fixed on server) | `https://aivatrading.uk/pay?r=APXXXXXXXXXX` |
 | Receipt / status | `https://aivatrading.uk/pay-receipt.html?id=…` (receipt only for confirmed payments) |
 | Merchant dashboard | `https://aivatrading.uk/merchant-tools/payments.html` (merchant admin key) |
@@ -43,25 +43,34 @@ A method is shown on /pay only when its provider is configured, its webhook is v
 | Stripe | Alipay, WeChat Pay, Klarna, Clearpay, Pay by Bank (+ cards if Square is off) | Stripe account capabilities that are `active` (checked on activation) |
 | PayPal | PayPal wallet | Live REST app + webhook created on activation |
 | BitPay | BTC, ETH, USDC (`BITPAY_CURRENCIES`), GBP settlement | POS token proven by a non-payable £1 test invoice |
-| Bank transfer (no provider) | Any UK bank, no fees, listed first — **private QR only** | Owner saves account name, sort code and account number in the dashboard (Payment providers → Bank transfer); shown only to people who open the owner’s private link |
+| Bank transfer (no provider) | Any UK bank, no fees — **private page only** | Owner saves account name, sort code and account number in the dashboard (Payment providers → Bank transfer); shown only on /pay-private |
 
 Currency: GBP only. No conversion or settlement claims beyond the provider’s own invoice.
 
-### Two parts of /pay
+### The owner’s private page (/pay-private) — two parts
+
+The public `/pay`, its QR code, `pay-receipt.html`, `assets/aiva-pay.js` and `assets/aiva-pay.css` are the original files,
+unchanged (owner’s instruction, 20 Dec 2026: “keep it as it is 100%”). The new page is separate and private:
+`pay-private.html` + `assets/aiva-pay-private.js` + `assets/aiva-pay-private.css`, receipts on `pay-private-receipt.html`
+(card payments return to the usual `pay-receipt.html`). It is `noindex` and not linked anywhere.
 
 1. **Customer payment** — optional “What is this payment for?” (haircut, Aiva Super App, online job, physical job, order or invoice, other), agreed amount, order/invoice reference.
 2. **Emergency payment** — anyone pays any amount, with an optional name or note.
 
-The part and purpose are stored with the payment (`line_items_json`), shown in the dashboard history and on the receipt, and added to the provider’s checkout line (e.g. “Aiva Pay — Haircut — INV-7”).
+Part and purpose are stored only for payments from the private page (`line_items_json`), shown in the dashboard history and on
+the private receipt, and added to the provider’s checkout line (e.g. “Aiva Pay — Haircut — INV-7”). Card payments keep the
+same £10,000 limit as `/pay`; bank transfer has no Aiva limit.
 
-### Bank transfer (free, any UK bank) — private QR only
+**Private access:** the page opens only with the owner’s key `/pay-private?k=…` (22 random characters, `AIVA_PRIVATE_PAY_KEY`).
+Without it, or with an old key, it shows only “This payment page is private”. Dashboard → **My private QR** (merchant key):
+**Create my private QR**, **Show to customer** (full screen, keeps the screen awake), **Download QR (PNG)**, **Copy private link**,
+**Make a new private QR** (the old QR and link stop working at once). The page removes the key from the address bar after
+loading (kept for that browser tab only). The server checks the key on `/api/pay-methods?k=` (returns `private: true|false`
+only when `k` is sent) and on `/api/pay-checkout` (`privateKey`).
 
-- **Private by the owner’s choice:** the public `/pay` (website, printed sign) never shows bank transfer or the account details.
-  It appears only on the owner’s private link `/pay?k=…` (22 random characters, `AIVA_PRIVATE_PAY_KEY`, created when the details
-  are first saved). The dashboard shows it as a QR with **Show to customer** (full screen, keeps the screen awake), **Download QR (PNG)**,
-  **Copy private link** and **Make a new private QR** (the old QR and link stop working at once). `/pay` removes the key from the
-  address bar after loading (kept for that browser tab only), so a customer copying the page address does not pass it on.
-  The server checks the key on both `/api/pay-methods?k=` and `/api/pay-checkout` (`privateKey`).
+### Bank transfer (free, any UK bank) — private page only
+
+- Shown only on the owner’s private page; the public `/pay` never shows bank transfer or the account details.
 - The customer confirms the amount, then sees Aiva’s account name, sort code, account number, the amount and a unique reference
   `AIVAXXXXXX` with copy buttons, and pays in their own banking app (their bank runs Confirmation of Payee on the name).
 - Pressing pay again in the same browser session shows the same transfer and reference, so one payment never gets two references.

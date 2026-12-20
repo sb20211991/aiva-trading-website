@@ -109,9 +109,9 @@ export function bitpayState(env) {
    unique reference shown on /pay, so no provider is involved and no fee is charged. Offered only when the owner has saved
    valid UK details (merchant dashboard, or Cloudflare variables which take precedence) and switched it on. A transfer is
    marked paid only when the owner confirms in the dashboard that it has arrived in the account.
-   Private by the owner's choice (20 Dec 2026): bank transfer and the account details are never shown on the public /pay.
-   They appear only on the owner's private link (/pay?k=…, shown as a QR from the merchant dashboard), which the owner
-   shows to customers in person; a new private QR can be made at any time, which stops the old one working. */
+   Private by the owner's choice (20 Dec 2026): the public /pay is unchanged and never shows bank transfer or the account
+   details. They appear only on the owner's private page (/pay-private?k=…, shown as a QR from the merchant dashboard's
+   "My private QR" tab), which the owner shows to customers in person; a new private QR stops the old one working. */
 const digitsOf = (v) => str(v).replace(/[\s-]/g, '');
 export function bankDetails(env) {
   const accountName = cleanText(env.AIVA_BANK_ACCOUNT_NAME, 70);
@@ -292,9 +292,12 @@ export async function handlePayMethods(request, env) {
   env = await payEnv(env);
   if (request.method !== 'GET') return respond({ error: 'Method not allowed.' }, 405);
   try {
-    const a = await activeMethods(env, { privateKey: new URL(request.url).searchParams.get('k') });
+    const k = new URL(request.url).searchParams.get('k');
+    const a = await activeMethods(env, { privateKey: k });
     return respond({
       ready: a.methods.length > 0, currency: 'GBP', minPence: MIN_PENCE, maxPence: maxPence(env),
+      /* Only the private page sends ?k=: it learns whether the owner's QR is current. The public /pay never sends it. */
+      ...(k != null ? { private: privateAccess(env, k) } : {}),
       ...(a.methods.some((m) => m.id === 'bank_transfer') ? { bankMaxPence: BANK_MAX_PENCE } : {}),
       methods: a.methods.map(({ id, mode }) => ({ id, test: mode === 'test' })), wallets: a.wallets, cryptoCurrencies: a.cryptoCurrencies
     });
@@ -485,7 +488,7 @@ async function createBank(env, db, ctx) {
   for (let i = 0; i < 5; i++) {
     const ref = newBankReference();
     if (!(await db.prepare(`SELECT 1 FROM orders WHERE provider='bank' AND provider_order_ref=?`).bind(ref).first())) {
-      return { orderId: ctx.orderId, url: `${ctx.origin}/pay-receipt.html?id=${ctx.orderId}`, linkId: null, providerRef: ref, bank: bk.details };
+      return { orderId: ctx.orderId, url: `${ctx.origin}/pay-private-receipt.html?id=${ctx.orderId}`, linkId: null, providerRef: ref, bank: bk.details };
     }
   }
   return null;
@@ -929,7 +932,7 @@ async function providerReport(env, origin, raw = env) {
       accountEnding: bk.details ? bk.details.accountNumber.slice(-4) : '', updatedAt: Number(env.AIVA_BANK_UPDATED_AT) || null,
       lockedByCloudflare: bankDetailsFromCloudflare(raw),
       /* The owner's private link: the only place bank transfer appears. Sent only to the merchant dashboard. */
-      privateLink: PRIVATE_KEY.test(str(env.AIVA_PRIVATE_PAY_KEY)) ? `${origin}/pay?k=${env.AIVA_PRIVATE_PAY_KEY}` : null },
+      privateLink: PRIVATE_KEY.test(str(env.AIVA_PRIVATE_PAY_KEY)) ? `${origin}/pay-private?k=${env.AIVA_PRIVATE_PAY_KEY}` : null },
     square: { mode: sq.mode, credentials: squareConfigured(withSquareCredentials(env)), clearpay: yes(env.SQUARE_CLEARPAY_ENABLED) },
     stripe: { mode: stripeState(env).mode, credentials: !!stripeLiveKey(env), webhook: str(env.STRIPE_LIVE_WEBHOOK_SECRET).startsWith('whsec_'),
       approved: yes(env.STRIPE_LIVE_PAYMENTS_APPROVED), methods: csv(env.STRIPE_PAY_METHODS) },

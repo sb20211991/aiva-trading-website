@@ -364,7 +364,7 @@ assert.equal((await bankSetup({ action: 'activate' })).status, 409, 'cannot swit
 r = await bankSetup({ action: 'save', ...DETAILS, sortCode: '12 34 56' });
 assert.equal(r.status, 200, JSON.stringify(r.data));
 const link1 = r.data.report.bank.privateLink;
-assert.match(link1, /^https:\/\/aivatrading\.uk\/pay\?k=[a-z2-9]{22}$/, 'saving details creates the owner’s private link');
+assert.match(link1, /^https:\/\/aivatrading\.uk\/pay-private\?k=[a-z2-9]{22}$/, 'saving details creates the owner’s private link');
 PK = link1.split('k=')[1];
 assert.deepEqual({ ...r.data.report.bank, updatedAt: !!r.data.report.bank.updatedAt, privateLink: !!r.data.report.bank.privateLink },
   { mode: 'live', configured: true, accountName: 'Aiva Trading Limited', sortCode: '12-34-56', accountEnding: '5678', updatedAt: true, lockedByCloudflare: false, privateLink: true });
@@ -373,6 +373,9 @@ assert.ok(!JSON.stringify(r.data.report).includes('12345678'), 'the full account
 /* Private: the public /pay never shows bank transfer; only the owner's private link does. */
 bm = await bankMethods();
 assert.deepEqual(bm.methods, [], 'public /pay: no bank transfer, no account details');
+assert.equal('private' in bm, false, 'the public /pay response is unchanged');
+assert.equal((await bankMethods('a'.repeat(22))).private, false);
+assert.equal((await bankMethods(PK)).private, true, 'the private page learns its QR is current');
 assert.equal(bm.bankMaxPence, undefined);
 assert.deepEqual((await bankMethods('a'.repeat(22))).methods, [], 'a wrong key shows nothing');
 assert.deepEqual((await bankMethods(PK.toUpperCase())).methods, [], 'the key must match exactly');
@@ -396,7 +399,7 @@ const bankOrder = r.data.orderId;
 const ref1 = r.data.bank.reference;
 assert.match(ref1, /^AIVA[A-HJ-NP-Z2-9]{6}$/);
 assert.deepEqual({ ...r.data.bank, reference: 'x' }, { accountName: 'Aiva Trading Limited', sortCode: '12-34-56', accountNumber: '12345678', reference: 'x', amountPence: 2500000 });
-assert.equal(r.data.url, `${base}/pay-receipt.html?id=${bankOrder}`);
+assert.equal(r.data.url, `${base}/pay-private-receipt.html?id=${bankOrder}`);
 r = await bankPay({ amountPence: 2500000, reference: 'Sam', part: 'emergency', key: bk1 });
 assert.equal(r.data.orderId, bankOrder, 'pressing pay again shows the same transfer');
 assert.equal(r.data.bank.reference, ref1, 'and the same reference: one transfer, never two');
