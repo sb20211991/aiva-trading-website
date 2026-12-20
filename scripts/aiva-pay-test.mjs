@@ -344,8 +344,10 @@ const callingBank = (e) => async (handler, pathq, opts = {}) => {
 const bankEnv = { ASSETS: env.ASSETS, ORDERS_DB: d1(), MERCHANT_ADMIN_KEY: ADMIN };
 const callB = callingBank(bankEnv);
 const bankSetup = (body, headers = admin) => callB(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers, body: { provider: 'bank', ...body } });
+let PK = ''; // the owner's private key, read from the dashboard report below
 const bankPay = (body) => callB(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', headers: { Origin: base },
-  body: { method: 'bank_transfer', confirmed: true, confirmedAmountPence: body.amountPence, ...body } });
+  body: { method: 'bank_transfer', confirmed: true, confirmedAmountPence: body.amountPence, privateKey: PK, ...body } });
+const bankMethods = async (k) => (await callB(pay.handlePayMethods, '/api/pay-methods' + (k === undefined ? '' : '?k=' + encodeURIComponent(k)))).data;
 const bankStatus = async (id) => (await callB(pay.handlePayStatus, '/api/pay-status?id=' + id)).data;
 const bankMark = (orderId, action, headers = admin) => callB(pay.handleAdminBankTransfer, '/api/admin-bank-transfer', { method: 'POST', headers, body: { orderId, action } });
 const DETAILS = { accountName: 'Aiva Trading Limited', sortCode: '12-34-56', accountNumber: '12345678' };
@@ -362,13 +364,28 @@ assert.equal(r.status, 409); assert.match(r.data.error, /8 digits/);
 assert.equal((await bankSetup({ action: 'activate' })).status, 409, 'cannot switch on without details');
 r = await bankSetup({ action: 'save', ...DETAILS, sortCode: '12 34 56' });
 assert.equal(r.status, 200, JSON.stringify(r.data));
-assert.deepEqual({ ...r.data.report.bank, updatedAt: !!r.data.report.bank.updatedAt },
-  { mode: 'live', configured: true, accountName: 'Aiva Trading Limited', sortCode: '12-34-56', accountEnding: '5678', updatedAt: true, lockedByCloudflare: false });
+const link1 = r.data.report.bank.privateLink;
+assert.match(link1, /^https:\/\/aivatrading\.uk\/pay\?k=[a-z2-9]{22}$/, 'saving details creates the owner’s private link');
+PK = link1.split('k=')[1];
+assert.deepEqual({ ...r.data.report.bank, updatedAt: !!r.data.report.bank.updatedAt, privateLink: !!r.data.report.bank.privateLink },
+  { mode: 'live', configured: true, accountName: 'Aiva Trading Limited', sortCode: '12-34-56', accountEnding: '5678', updatedAt: true, lockedByCloudflare: false, privateLink: true });
 assert.ok(!JSON.stringify(r.data.report).includes('12345678'), 'the full account number is never sent back to the dashboard');
-bm = (await callB(pay.handlePayMethods, '/api/pay-methods')).data;
-assert.deepEqual(bm.methods.map((m) => m.id), ['bank_transfer']);
+
+/* Private: the public /pay never shows bank transfer; only the owner's private link does. */
+bm = await bankMethods();
+assert.deepEqual(bm.methods, [], 'public /pay: no bank transfer, no account details');
+assert.equal(bm.bankMaxPence, undefined);
+assert.deepEqual((await bankMethods('a'.repeat(22))).methods, [], 'a wrong key shows nothing');
+assert.deepEqual((await bankMethods(PK.toUpperCase())).methods, [], 'the key must match exactly');
+assert.equal((await bankPay({ amountPence: 1000, key: key(), privateKey: undefined })).status, 400, 'checkout without the private key refused');
+assert.equal((await bankPay({ amountPence: 1000, key: key(), privateKey: 'b'.repeat(22) })).status, 400);
+bm = await bankMethods(PK);
+assert.deepEqual(bm.methods.map((m) => m.id), ['bank_transfer'], 'private link shows bank transfer');
 assert.equal(bm.ready, true);
 assert.equal(bm.bankMaxPence, 999999999, 'no Aiva maximum for bank transfers: the payer’s bank applies its own limit');
+r = await bankSetup({ action: 'save', ...DETAILS, accountName: 'Aiva Trading Ltd' });
+assert.equal(r.data.report.bank.privateLink, link1, 'changing bank details keeps the same private QR');
+r = await bankSetup({ action: 'save', ...DETAILS });
 
 /* Part 2 (emergency): anyone, any amount — far above the £10,000 card limit, and as small as £1. */
 assert.equal((await bankPay({ amountPence: 99, key: key() })).status, 400, 'below £1 refused');
@@ -446,10 +463,25 @@ assert.equal((await bankStatus(r.data.orderId)).part, 'customer');
 assert.equal((await bankMark(r.data.orderId, 'received')).status, 200);
 assert.equal((await callB(pay.handlePayRequest, '/api/pay-request?id=' + bankReq)).data.status, 'paid', 'single-use request closed by a bank transfer');
 
-/* Switching off hides the method at once; Cloudflare variables, when set, lock the details. */
+/* A new private QR stops the old one at once; a pending transfer keeps its receipt. */
+r = await bankPay({ amountPence: 1200, key: key() });
+const pendingBeforeRotate = r.data.orderId;
+assert.equal((await bankSetup({ action: 'new_private_link' }, {})).status, 401, 'only the merchant can make a new private QR');
+r = await bankSetup({ action: 'new_private_link' });
+assert.equal(r.status, 200);
+const link2 = r.data.report.bank.privateLink;
+assert.notEqual(link2, link1);
+assert.deepEqual((await bankMethods(PK)).methods, [], 'old private QR no longer shows bank transfer');
+assert.equal((await bankPay({ amountPence: 1000, key: key() })).status, 400, 'old private key refused at checkout');
+PK = link2.split('k=')[1];
+assert.deepEqual((await bankMethods(PK)).methods.map((m) => m.id), ['bank_transfer'], 'new private QR works');
+assert.equal((await bankStatus(pendingBeforeRotate)).bank.reference.length, 10, 'a transfer already started still shows its details');
+
+/* Switching off hides the method at once, even on the private link; Cloudflare variables, when set, lock the details. */
 assert.equal((await bankSetup({ action: 'deactivate' })).data.report.bank.mode, 'disabled');
-assert.deepEqual((await callB(pay.handlePayMethods, '/api/pay-methods')).data.methods, []);
+assert.deepEqual((await bankMethods(PK)).methods, []);
 assert.equal((await bankSetup({ action: 'activate' })).data.report.bank.mode, 'live');
+assert.equal((await bankSetup({ action: 'activate' })).data.report.bank.privateLink, link2, 'switching back on keeps the private QR');
 const lockedEnv = { ...bankEnv, AIVA_BANK_ACCOUNT_NAME: 'Aiva Trading Ltd', AIVA_BANK_SORT_CODE: '654321', AIVA_BANK_ACCOUNT_NUMBER: '87654321' };
 r = await callingBank(lockedEnv)(pay.handleAdminPaySetup, '/api/admin-pay-setup', { method: 'POST', headers: admin, body: { provider: 'bank', action: 'save', ...DETAILS } });
 assert.equal(r.status, 409); assert.match(r.data.error, /Cloudflare/);

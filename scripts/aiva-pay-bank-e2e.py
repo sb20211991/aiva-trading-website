@@ -71,10 +71,28 @@ async def main():
             await dash.wait_for_function("document.querySelector('#out').textContent.includes('Bank details saved')")
             card = await dash.locator('#prov-cards .kpi').first.inner_text()
             assert 'account ending 5678' in card and '12345678' not in card, card
+            assert await dash.locator('#prov-cards .private-qr-code svg').count() == 1, 'private QR shown to the owner'
+            await dash.locator('#prov-cards button', has_text='Copy private link').click()
+            await dash.wait_for_function("document.querySelector('#out').textContent.includes('Private link copied')")
+            private = await dash.evaluate('navigator.clipboard.readText()')
+            assert re.match(r'^' + re.escape(base) + r'/pay\?k=[a-z2-9]{22}$', private), private
+            await dash.locator('#prov-cards button', has_text='Show to customer').click()
+            await dash.wait_for_selector('.show-qr .sq-code svg')
+            await shot(dash, 'dashboard-show-to-customer')
+            await dash.locator('.show-qr button', has_text='Close').click()
+            assert await dash.locator('.show-qr').count() == 0
             await shot(dash, 'dashboard-bank-setup', '#prov-cards .kpi')
 
-            # 3. Part 2 on a phone: anyone pays any amount (far above the card limit) by bank transfer.
-            await pg.goto(base + '/pay?part=emergency', wait_until='networkidle')
+            # 3. Private: the public /pay still shows no bank transfer and no account details.
+            public = await ctx.new_page()
+            await public.goto(base + '/pay?part=emergency', wait_until='networkidle')
+            assert await public.locator('#ap-unavailable').is_visible() and await public.locator('input[name=method]').count() == 0
+            assert '12345678' not in await public.content()
+            await public.close()
+
+            # 4. Part 2 on a phone via the owner's private QR: anyone pays any amount (far above the card limit) by bank transfer.
+            await pg.goto(private + '&part=emergency', wait_until='networkidle')
+            assert pg.url == base + '/pay?part=emergency', 'the private key is removed from the address bar: ' + pg.url
             assert await pg.get_attribute('.ap-part[data-part=emergency]', 'aria-pressed') == 'true'
             assert await pg.locator('#ap-purpose-field').is_hidden()
             assert await pg.text_content('#ap-ref-label') == 'Your name or a short note'
@@ -151,9 +169,24 @@ async def main():
 
             await dash.click('#reload')
             await shot(dash, 'dashboard-history', '#tab-history')
+
+            # 9. A new private QR stops the old one at once (new tabs, so nothing is remembered).
+            await dash.click('.tabs button[data-tab=providers]')
+            await dash.locator('#prov-cards button', has_text='Make a new private QR').click()
+            await dash.wait_for_function("document.querySelector('#out').textContent.includes('New private QR made')")
+            await dash.locator('#prov-cards button', has_text='Copy private link').click()
+            fresh = await dash.evaluate('navigator.clipboard.readText()')
+            assert fresh != private and '/pay?k=' in fresh
+            old_tab = await ctx.new_page()
+            await old_tab.goto(private, wait_until='networkidle')
+            assert await old_tab.locator('input[name=method]').count() == 0, 'old private QR shows no bank transfer'
+            new_tab = await ctx.new_page()
+            await new_tab.goto(fresh, wait_until='networkidle')
+            assert await new_tab.locator('input[name=method][value=bank_transfer]').count() == 1, 'new private QR works'
             assert not errors, errors
             await browser.close()
-        print('AIVA PAY BANK TRANSFER END-TO-END PASSED: dashboard setup, part 1 + part 2, copy buttons, one reference per transfer, owner confirmation, receipt')
+        print('AIVA PAY BANK TRANSFER END-TO-END PASSED: private QR only (public /pay hides it), dashboard setup, part 1 + part 2, copy buttons, '
+              'one reference per transfer, owner confirmation, receipt, new private QR')
     finally:
         srv.terminate()
 

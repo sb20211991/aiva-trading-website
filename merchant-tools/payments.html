@@ -22,6 +22,13 @@
 .small{font-size:12.5px;color:#4b625a}.mono{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;word-break:break-all}
 .methods-state{display:flex;flex-wrap:wrap;gap:8px}.methods-state span{border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;background:#fdecea;color:#7d2a17}
 .methods-state span[data-on=live]{background:#e3f4e8;color:#14532d}.methods-state span[data-on=test]{background:#fff6e0;color:#7a5410}
+.private-qr{margin-top:14px;padding:14px;border:2px solid #b08a47;border-radius:14px;background:#fffdf7}.private-qr b{font-size:17px!important}
+.private-qr-code{width:200px;max-width:100%;margin:10px 0;padding:6px;background:#fff;border:1px solid #d5ddd5;border-radius:10px}.private-qr-code svg{display:block;width:100%}
+.show-qr{position:fixed;inset:0;z-index:9999;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center}
+.show-qr .sq-brand{margin:0;font-weight:800;letter-spacing:5px;color:#102d25;font-size:20px}
+.show-qr .sq-title{margin:0;font-size:24px;font-weight:800;color:#102d25}
+.show-qr .sq-code{width:min(86vw,64vh);padding:12px;border:4px solid #b08a47;border-radius:22px;background:#fff}.show-qr .sq-code svg{display:block;width:100%}
+.show-qr .sq-sub{margin:0;color:#4b625a;font-size:15px}.show-qr button{min-width:160px}
 </style>
 </head>
 <body>
@@ -71,7 +78,7 @@
   <section id="tab-providers" hidden>
     <h2>Payment providers</h2>
     <p class="small">After a provider approves your account and its key is saved in Cloudflare, press <b>Connect &amp; go live</b>. Aiva checks the account with the provider, creates the webhook automatically and shows only the payment methods the provider reports as active.</p>
-    <p class="small"><b>Bank transfer</b> needs no provider: type your business account details below (exactly as your bank shows them) and they appear on aivatrading.uk/pay with a unique reference for every payment. No fees, any UK bank.</p>
+    <p class="small"><b>Bank transfer</b> needs no provider: type your business account details below (exactly as your bank shows them). They are never shown on the public aivatrading.uk/pay — only customers you show your <b>private QR</b> to can pay by bank transfer, with a unique reference for every payment. No fees, any UK bank.</p>
     <div id="prov-cards" class="kpis" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))"></div>
   </section>
 </div>
@@ -230,7 +237,21 @@
     return d;
   }
   const btn = (t, f) => { const b = el('button', t, 'ap-btn2'); b.type = 'button'; b.style.margin = '3px'; b.onclick = f; return b; };
-  const BANK_DONE = { save: 'Bank details saved. Bank transfer now shows on aivatrading.uk/pay.', activate: 'Bank transfer is on.', deactivate: 'Bank transfer is off.' };
+  const BANK_DONE = { save: 'Bank details saved. Your private QR is ready in the Bank transfer card.', activate: 'Bank transfer is on (private QR only).', deactivate: 'Bank transfer is off.',
+    new_private_link: 'New private QR made. The old one no longer works.' };
+  /* Full-screen private QR for the customer to scan from the owner's phone. Keeps the screen awake while open. */
+  async function showToCustomer(link) {
+    const o = el('div', null, 'show-qr'); o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Private Aiva Pay QR code');
+    o.innerHTML = '<p class="sq-brand">AIVA PAY</p><p class="sq-title">Scan to pay Aiva Trading Limited</p><div class="sq-code"></div>' +
+      '<p class="sq-sub">Bank transfer from any UK bank · no fees · no app to download</p>';
+    o.querySelector('.sq-code').innerHTML = window.AivaQR.svg(link, { label: 'Private Aiva Pay QR code' });
+    let lock = null;
+    const close = el('button', 'Close', 'ap-btn2'); close.type = 'button';
+    close.onclick = () => { try { if (lock) lock.release(); if (document.fullscreenElement) document.exitFullscreen(); } catch {} o.remove(); };
+    o.append(close); document.body.append(o); close.focus();
+    try { if (o.requestFullscreen) await o.requestFullscreen(); } catch {}
+    try { if (navigator.wakeLock) lock = await navigator.wakeLock.request('screen'); } catch {}
+  }
   async function act(body) {
     out.textContent = body.provider === 'bank' ? 'Saving…' : 'Contacting ' + body.provider + '…'; out.removeAttribute('data-kind');
     try {
@@ -243,22 +264,38 @@
   /* Bank transfer: details are typed here by the owner and stored server-side; only the last 4 digits come back. */
   function bankCard(b) {
     const lines = [b.configured ? b.accountName + ' · sort code ' + b.sortCode + ' · account ending ' + b.accountEnding : 'No bank details saved yet.',
+      'Private: only customers you show your private QR to can pay by bank transfer. Visitors to aivatrading.uk/pay never see it or your account details.',
       'Free for you and your customers. Every payment gets its own AIVA… reference; mark it received in Payment history when it arrives.'];
     if (b.lockedByCloudflare) lines.push('These details are set as Cloudflare variables, which take precedence over this form.');
     if (b.updatedAt) lines.push('Details last changed ' + when(b.updatedAt) + '.');
     const d = card('Bank transfer (any UK bank)', b.mode, lines,
       b.configured ? [btn(b.mode === 'live' ? 'Turn off' : 'Turn on', () => act({ provider: 'bank', action: b.mode === 'live' ? 'deactivate' : 'activate' }))] : []);
+    /* The owner's private QR (shown first): the only way customers reach bank transfer. */
+    if (b.privateLink && b.mode === 'live') {
+      const box = el('div', null, 'private-qr');
+      box.append(el('b', 'Your private bank-transfer QR'), el('div', 'Show it to customers from your phone, or save it to your photos. Anyone who scans it can pay you by bank transfer.', 'small'));
+      const code = el('div', null, 'private-qr-code'); code.innerHTML = window.AivaQR.svg(b.privateLink, { label: 'Private Aiva Pay QR code' });
+      const row = el('div');
+      row.append(btn('Show to customer', () => showToCustomer(b.privateLink)),
+        btn('Download QR (PNG)', () => window.AivaQR.png(b.privateLink, 1200).then((blob) => window.AivaQR.download(blob, 'aiva-pay-private-qr.png'))),
+        btn('Copy private link', () => (navigator.clipboard ? navigator.clipboard.writeText(b.privateLink) : Promise.reject()).then(
+          () => { out.textContent = 'Private link copied. Only share it with customers you choose.'; out.removeAttribute('data-kind'); },
+          () => prompt('Your private link (only share it with customers you choose):', b.privateLink))),
+        btn('Make a new private QR', () => { if (confirm('Your current private QR and link will stop working straight away, including saved or printed copies. Make a new one?')) act({ provider: 'bank', action: 'new_private_link' }); }));
+      box.append(code, row);
+      d.append(box);
+    }
     if (!b.lockedByCloudflare) {
       const f = document.createElement('form'); f.autocomplete = 'off'; f.style.marginTop = '10px';
       const field = (label, name, attrs) => { const l = el('label', label, 'ap-field'); const i = document.createElement('input'); i.name = name; i.required = true; Object.assign(i, attrs); l.append(i); return l; };
       f.append(field('Account name (exactly as your bank shows it)', 'accountName', { maxLength: 70, value: b.accountName || '' }),
         field('Sort code', 'sortCode', { inputMode: 'numeric', maxLength: 8, placeholder: '12-34-56' }),
         field('Account number', 'accountNumber', { inputMode: 'numeric', maxLength: 8, placeholder: '8 digits' }));
-      const save = el('button', b.configured ? 'Replace bank details' : 'Save and show on Aiva Pay', 'ap-btn2'); save.type = 'submit'; f.append(save);
+      const save = el('button', b.configured ? 'Replace bank details' : 'Save bank details', 'ap-btn2'); save.type = 'submit'; f.append(save);
       f.onsubmit = (e) => {
         e.preventDefault();
         const v = Object.fromEntries(new FormData(f));
-        if (!confirm('Customers will be asked to pay:\n\n' + v.accountName + '\nSort code ' + v.sortCode + '\nAccount ' + v.accountNumber + '\n\nCheck these against your banking app. Save?')) return;
+        if (!confirm('Customers you show your private QR to will be asked to pay:\n\n' + v.accountName + '\nSort code ' + v.sortCode + '\nAccount ' + v.accountNumber + '\n\nCheck these against your banking app. Save?')) return;
         act({ provider: 'bank', action: 'save', accountName: v.accountName, sortCode: v.sortCode, accountNumber: v.accountNumber });
         f.reset();
       };

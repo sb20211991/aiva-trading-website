@@ -111,6 +111,17 @@
   /* ---------- /pay ---------- */
   function initPay() {
     var q = new URLSearchParams(location.search);
+    /* The owner's private QR (/pay?k=…) unlocks bank transfer. The key is kept for this tab only and removed from the
+       address bar, so a customer who copies or shares the page address does not pass the private link on. */
+    var privateKey = '';
+    if (/^[a-z2-9]{22,64}$/.test(q.get('k') || '')) {
+      privateKey = q.get('k');
+      try { sessionStorage.setItem('aiva-pay-private', privateKey); } catch (e) { /* private mode */ }
+      q.delete('k');
+      try { history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q.toString() : '') + location.hash); } catch (e) { /* ignore */ }
+    } else {
+      try { privateKey = sessionStorage.getItem('aiva-pay-private') || ''; } catch (e) { privateKey = ''; }
+    }
     var requestId = (q.get('r') || '').toUpperCase();
     var fixedPence = null, requestRef = '';
     var amountEl = $('#ap-amount'), refEl = $('#ap-ref'), emailEl = $('#ap-email'), form = $('#ap-form'), btn = $('#ap-pay');
@@ -237,7 +248,7 @@
     }) : Promise.resolve();
     setPart(part);
 
-    Promise.all([getJSON('/api/pay-methods'), loadRequest]).then(function (res) { renderMethods(res[0]); },
+    Promise.all([getJSON('/api/pay-methods' + (privateKey ? '?k=' + encodeURIComponent(privateKey) : '')), loadRequest]).then(function (res) { renderMethods(res[0]); },
       function () { msg('Payment options could not be loaded. Check your connection and reload.', 'error'); });
 
     function sessionKey(sig) {
@@ -275,7 +286,7 @@
       if (!confirmEl.checked) { msg('Please tick the box to confirm the amount and payee.', 'error'); confirmEl.focus(); return; }
       var purpose = part === 'customer' && !requestId && purposeEl ? purposeEl.value : '';
       var body = { method: sel.value, amountPence: p, reference: refEl.value.trim(), email: emailEl.value.trim(), requestId: requestId || undefined,
-        part: part, purpose: purpose || undefined, confirmed: true, confirmedAmountPence: p };
+        part: part, purpose: purpose || undefined, privateKey: sel.value === 'bank_transfer' ? privateKey : undefined, confirmed: true, confirmedAmountPence: p };
       body.key = sessionKey([body.method, p, body.reference, requestId, body.email, part, purpose].join('|'));
       btn.disabled = true; msg(sel.value === 'bank_transfer' ? 'Preparing your bank transfer details…' : 'Opening the secure payment page…');
       fetch('/api/pay-checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })

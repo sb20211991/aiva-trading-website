@@ -43,7 +43,7 @@ A method is shown on /pay only when its provider is configured, its webhook is v
 | Stripe | Alipay, WeChat Pay, Klarna, Clearpay, Pay by Bank (+ cards if Square is off) | Stripe account capabilities that are `active` (checked on activation) |
 | PayPal | PayPal wallet | Live REST app + webhook created on activation |
 | BitPay | BTC, ETH, USDC (`BITPAY_CURRENCIES`), GBP settlement | POS token proven by a non-payable £1 test invoice |
-| Bank transfer (no provider) | Any UK bank, no fees, listed first | Owner saves account name, sort code and account number in the dashboard (Payment providers → Bank transfer) and it is switched on |
+| Bank transfer (no provider) | Any UK bank, no fees, listed first — **private QR only** | Owner saves account name, sort code and account number in the dashboard (Payment providers → Bank transfer); shown only to people who open the owner’s private link |
 
 Currency: GBP only. No conversion or settlement claims beyond the provider’s own invoice.
 
@@ -54,8 +54,14 @@ Currency: GBP only. No conversion or settlement claims beyond the provider’s o
 
 The part and purpose are stored with the payment (`line_items_json`), shown in the dashboard history and on the receipt, and added to the provider’s checkout line (e.g. “Aiva Pay — Haircut — INV-7”).
 
-### Bank transfer (free, any UK bank)
+### Bank transfer (free, any UK bank) — private QR only
 
+- **Private by the owner’s choice:** the public `/pay` (website, printed sign) never shows bank transfer or the account details.
+  It appears only on the owner’s private link `/pay?k=…` (22 random characters, `AIVA_PRIVATE_PAY_KEY`, created when the details
+  are first saved). The dashboard shows it as a QR with **Show to customer** (full screen, keeps the screen awake), **Download QR (PNG)**,
+  **Copy private link** and **Make a new private QR** (the old QR and link stop working at once). `/pay` removes the key from the
+  address bar after loading (kept for that browser tab only), so a customer copying the page address does not pass it on.
+  The server checks the key on both `/api/pay-methods?k=` and `/api/pay-checkout` (`privateKey`).
 - The customer confirms the amount, then sees Aiva’s account name, sort code, account number, the amount and a unique reference
   `AIVAXXXXXX` with copy buttons, and pays in their own banking app (their bank runs Confirmation of Payee on the name).
 - Pressing pay again in the same browser session shows the same transfer and reference, so one payment never gets two references.

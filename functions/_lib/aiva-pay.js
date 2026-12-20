@@ -110,7 +110,10 @@ export function bitpayState(env) {
 /* Bank transfer — free, from any UK bank. The customer pays in their own banking app using Aiva's account details and a
    unique reference shown on /pay, so no provider is involved and no fee is charged. Offered only when the owner has saved
    valid UK details (merchant dashboard, or Cloudflare variables which take precedence) and switched it on. A transfer is
-   marked paid only when the owner confirms in the dashboard that it has arrived in the account. */
+   marked paid only when the owner confirms in the dashboard that it has arrived in the account.
+   Private by the owner's choice (20 Dec 2026): bank transfer and the account details are never shown on the public /pay.
+   They appear only on the owner's private link (/pay?k=…, shown as a QR from the merchant dashboard), which the owner
+   shows to customers in person; a new private QR can be made at any time, which stops the old one working. */
 const digitsOf = (v) => str(v).replace(/[\s-]/g, '');
 export function bankDetails(env) {
   const accountName = cleanText(env.AIVA_BANK_ACCOUNT_NAME, 70);
@@ -127,10 +130,25 @@ function newBankReference() {
   const bytes = crypto.getRandomValues(new Uint8Array(6));
   return 'AIVA' + Array.from(bytes, (b) => alphabet[b % alphabet.length]).join('');
 }
+const PRIVATE_KEY = /^[a-z2-9]{22,64}$/;
+function newPrivateKey() {
+  const alphabet = 'abcdefghijkmnpqrstuvwxyz23456789'; // 32 symbols, no l, o, 0 or 1; 22 symbols = 110 random bits
+  const bytes = crypto.getRandomValues(new Uint8Array(22));
+  return Array.from(bytes, (b) => alphabet[b % alphabet.length]).join('');
+}
+/* True only for the owner's current private key (compared in constant time). */
+export function privateAccess(env, key) {
+  const want = str(env.AIVA_PRIVATE_PAY_KEY), got = str(key);
+  if (!PRIVATE_KEY.test(want) || got.length !== want.length) return false;
+  let diff = 0;
+  for (let i = 0; i < want.length; i++) diff |= want.charCodeAt(i) ^ got.charCodeAt(i);
+  return diff === 0;
+}
 
 /* Which payment methods /pay may show, and which provider takes each one. Square keeps cards and wallets
-   (the existing, working integration); Stripe adds the methods Square does not offer. Free bank transfer is listed first. */
-export async function activeMethods(env) {
+   (the existing, working integration); Stripe adds the methods Square does not offer. Free bank transfer is listed first,
+   and only for someone who opened the owner's private link (opts.privateKey). */
+export async function activeMethods(env, opts = {}) {
   const sq = await squareState(env);
   const st = stripeState(env), pp = paypalState(env), bp = bitpayState(env), bk = bankState(env);
   const methods = [];
@@ -138,7 +156,7 @@ export async function activeMethods(env) {
     if (mode !== 'disabled' && !methods.some((m) => m.id === id)) methods.push({ id, provider, mode });
   };
   const sMethods = st.mode !== 'disabled' ? stripeMethods(env) : [];
-  add('bank_transfer', 'bank', bk.mode);
+  if (privateAccess(env, opts.privateKey)) add('bank_transfer', 'bank', bk.mode);
   add('card', 'square', sq.mode);
   if (sq.mode !== 'disabled' && yes(env.SQUARE_CLEARPAY_ENABLED)) add('afterpay_clearpay', 'square', sq.mode);
   for (const m of sMethods) {
@@ -178,7 +196,7 @@ async function ensurePaySchema(env) {
 const BANK_DETAIL_KEYS = ['AIVA_BANK_ACCOUNT_NAME', 'AIVA_BANK_SORT_CODE', 'AIVA_BANK_ACCOUNT_NUMBER'];
 const STORED_KEYS = ['STRIPE_LIVE_WEBHOOK_SECRET', 'STRIPE_PAY_METHODS', 'STRIPE_LIVE_PAYMENTS_APPROVED', 'PAYPAL_WEBHOOK_ID',
   'PAYPAL_LIVE_PAYMENTS_APPROVED', 'BITPAY_LIVE_PAYMENTS_APPROVED', 'BITPAY_CURRENCIES', 'SQUARE_CLEARPAY_ENABLED',
-  ...BANK_DETAIL_KEYS, 'AIVA_BANK_TRANSFER_ENABLED', 'AIVA_BANK_UPDATED_AT'];
+  ...BANK_DETAIL_KEYS, 'AIVA_BANK_TRANSFER_ENABLED', 'AIVA_BANK_UPDATED_AT', 'AIVA_PRIVATE_PAY_KEY'];
 const bankDetailsFromCloudflare = (env) => BANK_DETAIL_KEYS.some((k) => str(env[k]));
 export async function payEnv(env) {
   if (!hasDb(env)) return env;
@@ -276,10 +294,10 @@ export async function handlePayMethods(request, env) {
   env = await payEnv(env);
   if (request.method !== 'GET') return respond({ error: 'Method not allowed.' }, 405);
   try {
-    const a = await activeMethods(env);
+    const a = await activeMethods(env, { privateKey: new URL(request.url).searchParams.get('k') });
     return respond({
       ready: a.methods.length > 0, currency: 'GBP', minPence: MIN_PENCE, maxPence: maxPence(env),
-      ...(a.states.bank !== 'disabled' ? { bankMaxPence: BANK_MAX_PENCE } : {}),
+      ...(a.methods.some((m) => m.id === 'bank_transfer') ? { bankMaxPence: BANK_MAX_PENCE } : {}),
       methods: a.methods.map(({ id, mode }) => ({ id, test: mode === 'test' })), wallets: a.wallets, cryptoCurrencies: a.cryptoCurrencies
     });
   } catch (e) {
@@ -496,7 +514,7 @@ export async function handlePayCheckout(request, env) {
   const method = str(data?.method);
   const key = str(data?.key);
   if (!CLIENT_KEY.test(key)) return respond({ error: 'Invalid payment session. Reload the page.' }, 400);
-  const active = await activeMethods(env);
+  const active = await activeMethods(env, { privateKey: data?.privateKey });
   const chosen = active.methods.find((m) => m.id === method);
   if (!chosen) return respond({ error: 'This payment method is not available.' }, 400);
   await ensurePaySchema(env);
@@ -909,7 +927,9 @@ async function providerReport(env, origin, raw = env) {
     /* The full account number is never sent back to the browser: the owner sees the last four digits. */
     bank: { mode: bk.mode, configured: !!bk.details, accountName: bk.details?.accountName || '', sortCode: bk.details?.sortCode || '',
       accountEnding: bk.details ? bk.details.accountNumber.slice(-4) : '', updatedAt: Number(env.AIVA_BANK_UPDATED_AT) || null,
-      lockedByCloudflare: bankDetailsFromCloudflare(raw) },
+      lockedByCloudflare: bankDetailsFromCloudflare(raw),
+      /* The owner's private link: the only place bank transfer appears. Sent only to the merchant dashboard. */
+      privateLink: PRIVATE_KEY.test(str(env.AIVA_PRIVATE_PAY_KEY)) ? `${origin}/pay?k=${env.AIVA_PRIVATE_PAY_KEY}` : null },
     square: { mode: sq.mode, credentials: squareConfigured(withSquareCredentials(env)), clearpay: yes(env.SQUARE_CLEARPAY_ENABLED) },
     stripe: { mode: stripeState(env).mode, credentials: !!stripeLiveKey(env), webhook: str(env.STRIPE_LIVE_WEBHOOK_SECRET).startsWith('whsec_'),
       approved: yes(env.STRIPE_LIVE_PAYMENTS_APPROVED), methods: csv(env.STRIPE_PAY_METHODS) },
@@ -984,7 +1004,8 @@ async function saveBank(env, raw, data) {
   if (!/^\d{6}$/.test(sort)) return { ok: false, error: 'The sort code must be 6 digits, for example 12-34-56.' };
   if (!/^\d{8}$/.test(accountNumber)) return { ok: false, error: 'The account number must be 8 digits.' };
   await setConfig(env, { AIVA_BANK_ACCOUNT_NAME: accountName, AIVA_BANK_SORT_CODE: sort, AIVA_BANK_ACCOUNT_NUMBER: accountNumber,
-    AIVA_BANK_TRANSFER_ENABLED: 'true', AIVA_BANK_UPDATED_AT: String(now()) });
+    AIVA_BANK_TRANSFER_ENABLED: 'true', AIVA_BANK_UPDATED_AT: String(now()),
+    ...(PRIVATE_KEY.test(str(env.AIVA_PRIVATE_PAY_KEY)) ? {} : { AIVA_PRIVATE_PAY_KEY: newPrivateKey() }) });
   return { ok: true };
 }
 
@@ -1008,7 +1029,11 @@ export async function handleAdminPaySetup(request, env) {
       result = await saveBank(env, raw, data);
     } else if (provider === 'bank' && action === 'activate') {
       result = bankDetails(env) ? { ok: true } : { ok: false, error: 'Save your bank details first.' };
-      if (result.ok) await setConfig(env, { AIVA_BANK_TRANSFER_ENABLED: 'true' });
+      if (result.ok) await setConfig(env, { AIVA_BANK_TRANSFER_ENABLED: 'true', ...(PRIVATE_KEY.test(str(env.AIVA_PRIVATE_PAY_KEY)) ? {} : { AIVA_PRIVATE_PAY_KEY: newPrivateKey() }) });
+    } else if (provider === 'bank' && action === 'new_private_link') {
+      /* A new private QR: the old link stops showing bank transfer at once. */
+      if (str(raw.AIVA_PRIVATE_PAY_KEY)) result = { ok: false, error: 'The private key is set as a Cloudflare variable (AIVA_PRIVATE_PAY_KEY). Change it there.' };
+      else { await setConfig(env, { AIVA_PRIVATE_PAY_KEY: newPrivateKey() }); result = { ok: true }; }
     } else if (provider === 'bank' && action === 'deactivate') {
       await setConfig(env, { AIVA_BANK_TRANSFER_ENABLED: 'false' });
       result = { ok: true };
