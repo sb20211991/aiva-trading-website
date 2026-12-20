@@ -89,7 +89,7 @@ Created automatically by **Connect & go live** in the dashboard (stored server-s
 variable of the same name, if set, overrides it): `STRIPE_LIVE_WEBHOOK_SECRET`, `STRIPE_PAY_METHODS`, `PAYPAL_WEBHOOK_ID`,
 `STRIPE_LIVE_PAYMENTS_APPROVED`, `PAYPAL_LIVE_PAYMENTS_APPROVED`, `BITPAY_LIVE_PAYMENTS_APPROVED`, `SQUARE_CLEARPAY_ENABLED`.
 
-Optional plain variables: `AIVA_PAY_MAX_PENCE` (default 100000000 = £1,000,000, the highest allowed — the owner asked for no Aiva cap on 20 Dec 2026; set a lower value to reintroduce one), `BITPAY_CURRENCIES` (default `BTC,ETH,USDC`),
+Optional plain variables: `AIVA_PAY_MAX_PENCE` (default 1000000 = £10,000), `BITPAY_CURRENCIES` (default `BTC,ETH,USDC`),
 `PAYPAL_ENVIRONMENT` (default `live`), `BITPAY_ENVIRONMENT` (default `prod`).
 
 Sandbox/test (preview only, never production): `AIVA_PAY_TEST_MODE=true`, `STRIPE_SECRET_KEY` (sk_test_…), `STRIPE_WEBHOOK_SECRET`,

@@ -61,39 +61,3 @@
 .ap-print-only{display:none}
 .ap-confirm{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;padding:12px 14px;border:1.5px solid var(--gold);border-radius:12px;background:#fffdf7;font-weight:650;font-size:15px;cursor:pointer}
 .ap-confirm input{width:22px;height:22px;flex:0 0 22px;margin:0;accent-color:#173d33}
-/* Two parts: 1 Customer payment, 2 Emergency payment */
-.ap-parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:2px 0 18px}
-.ap-parts[hidden]{display:none}
-.ap-part{display:flex;gap:11px;align-items:flex-start;text-align:left;padding:13px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);font:inherit;cursor:pointer;min-height:86px;transition:border-color .15s,box-shadow .15s}
-.ap-part:hover{border-color:#9db4a8}
-.ap-part b{flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#edf2ee;color:var(--ink);font-size:15px}
-.ap-part strong{display:block;font-size:16px;line-height:1.25}
-.ap-part small{display:block;margin-top:3px;color:var(--muted);font-size:12.5px;line-height:1.35;font-weight:400}
-.ap-part[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,138,71,.22);background:#fffdf7}
-.ap-part[aria-pressed=true] b{background:var(--ink);color:#e9d8ad}
-.ap-part:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.ap-field select{min-height:50px;border:1px solid #a9bbb3;border-radius:12px;padding:10px 14px;font-size:17px;color:var(--deep);background:#fff;width:100%;font-weight:400}
-.ap-field select:focus{outline:3px solid rgba(176,138,71,.45);border-color:var(--gold)}
-.ap-field[hidden]{display:none}
-/* Bank transfer details (any UK bank, no fees) */
-.ap-bank{margin:2px 0 0;padding:18px;border:2px solid var(--gold);border-radius:18px;background:#fffdf7;outline:0}
-.ap-bank[hidden]{display:none}
-.ap-receipt .ap-bank{margin:16px 0 0}
-.ap-bank-head{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0 0 8px}
-.ap-bank-head strong{font-size:23px;letter-spacing:-.4px;line-height:1.15;color:var(--deep)}
-.ap-bank>p,.ap-bank p{margin:0 0 12px;color:var(--muted)}
-.ap-bank-list{display:grid;gap:8px;margin:0 0 10px}
-.ap-bank-list div{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"dt btn" "dd btn";align-items:center;gap:2px 12px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:12px}
-.ap-bank-list dt{grid-area:dt;margin:0;font-size:12.5px;color:var(--muted)}
-.ap-bank-list dd{grid-area:dd;margin:0;font:700 19px/1.3 ui-monospace,Menlo,Consolas,monospace;color:var(--deep);overflow-wrap:anywhere}
-.ap-bank-list dd.ap-name{font-family:inherit;font-size:18px;letter-spacing:-.2px}
-.ap-copy{grid-area:btn;min-height:44px;min-width:74px;border:1px solid #a9bbb3;border-radius:10px;background:#fff;color:var(--ink);font-weight:700;font-size:14px;cursor:pointer}
-.ap-copy:hover,.ap-copy-all:hover{border-color:var(--gold)}
-.ap-copy.done,.ap-copy-all.done{background:#e3f4e8;border-color:#9cc9a8;color:#14532d}
-.ap-copy-all{width:100%;margin:0 0 4px}
-.ap-bank .ap-steps{margin:12px 0 0}
-.ap-sent{margin:16px 0 0;text-decoration:none}
-.ap-bank-warn{font-size:13px;margin:14px 0 0!important}
-.ap-back{width:100%;margin:10px 0 0}
-@media (max-width:420px){.ap-part{padding:12px;gap:9px}.ap-part strong{font-size:15px}.ap-bank{padding:14px}.ap-bank-list dd{font-size:17px}}
-@media (max-width:340px){.ap-parts{grid-template-columns:1fr}}

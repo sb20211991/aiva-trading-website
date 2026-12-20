@@ -20,9 +20,7 @@ import { readLimitedText, BodyTooLarge } from './body.js';
 const str = (x) => (typeof x === 'string' ? x.trim() : '');
 const now = () => Math.floor(Date.now() / 1000);
 const MIN_PENCE = 100;
-/* The owner asked for no Aiva maximum (20 Dec 2026): cards default to £1,000,000, the highest AIVA_PAY_MAX_PENCE allows;
-   the provider (Square/Stripe/PayPal/BitPay) and the customer's bank still apply their own limits and checks. */
-const DEFAULT_MAX_PENCE = 100000000;
+const DEFAULT_MAX_PENCE = 1000000; // £10,000 unless AIVA_PAY_MAX_PENCE says otherwise (unchanged: the owner keeps the original /pay exactly as it was)
 /* What a part-1 customer payment is for (shown in the dashboard and on the provider's checkout line). */
 const PURPOSES = { haircut: 'Haircut', aiva_app: 'Aiva Super App', online_work: 'Online job', physical_work: 'Physical job', order: 'Order or invoice', other: 'Other' };
 /* Bank transfers have no Aiva limit: the payer's own bank applies its limits. This bound only keeps input sane (7 digits of pounds). */
@@ -540,9 +538,11 @@ export async function handlePayCheckout(request, env) {
   if (!Number.isSafeInteger(amount) || amount < MIN_PENCE || amount > limit) {
     return respond({ error: `Enter an amount between £${pounds(MIN_PENCE)} and £${pounds(limit)}.` }, 400);
   }
-  /* Part 1 of /pay is for customers (haircuts, Aiva app, online and physical jobs, orders); part 2 lets anyone pay any amount in an emergency. */
+  /* The owner's private page (/pay-private) has two parts: 1 customer payments (haircuts, Aiva app, online and physical jobs,
+     orders) and 2 emergency payments (anyone, any amount). Only that page sends `part`; the public /pay is unchanged. */
+  const fromPrivatePage = ['customer', 'emergency'].includes(str(data?.part));
   const part = str(data?.part) === 'emergency' && !requestId ? 'emergency' : 'customer';
-  const purpose = part === 'customer' && Object.hasOwn(PURPOSES, str(data?.purpose)) ? str(data.purpose) : null;
+  const purpose = fromPrivatePage && part === 'customer' && Object.hasOwn(PURPOSES, str(data?.purpose)) ? str(data.purpose) : null;
   /* The customer must explicitly confirm the exact amount and payee before a checkout is created. */
   if (data?.confirmed !== true || data?.confirmedAmountPence !== amount) {
     return respond({ error: `Please confirm that you are paying £${pounds(amount)} to Aiva Trading Limited.`, confirmAmountPence: amount }, 422);
@@ -580,7 +580,7 @@ export async function handlePayCheckout(request, env) {
   if (!made) return respond({ error: 'The secure payment page could not be opened. Please try again or choose another method.' }, 502);
   const t = now();
 
-  const items = [{ kind: 'aiva-pay', name: itemName, reference, requestId, method, part, purpose, quantity: 1, unitPence: amount,
+  const items = [{ kind: 'aiva-pay', name: itemName, reference, requestId, method, ...(fromPrivatePage ? { part, purpose } : {}), quantity: 1, unitPence: amount,
     amountSource: requestId && amount === (await db.prepare('SELECT amount FROM pay_requests WHERE id=?').bind(requestId).first())?.amount ? 'payment_request' : 'customer_entered',
     customerConfirmedAt: t }];
   await db.batch([
@@ -889,7 +889,7 @@ export async function handlePayStatus(request, env) {
   const bankInfo = row.provider === 'bank' && status === 'pending' && BANK_REF.test(str(row.provider_order_ref)) ? bankDetails(env) : null;
   return respond({
     id: row.session_id, status, provider: row.provider, method: pay.method, reference: pay.reference || '', requestId: pay.requestId || null,
-    part: pay.part || null, purpose: pay.purpose || null,
+    ...(pay.part ? { part: pay.part, purpose: pay.purpose || null } : {}),
     amountPence: Number(row.expected_total), currency: 'GBP', refundedPence: Number(row.refunded_total) || 0, test: row.mode === 'test',
     createdAt: row.created_at, paidAt: row.paid_at || null, crypto: /crypto:|awaiting_confirmations:/.test(reason) ? reason.split(':')[1] : null,
     ...(bankInfo ? { bank: { ...bankInfo, reference: row.provider_order_ref, amountPence: Number(row.expected_total) } } : {})

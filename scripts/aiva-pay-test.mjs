@@ -147,9 +147,8 @@ assert.equal((await checkout({ method: 'paypal', amountPence: 1000, key: key() }
 
 /* 2. Customer-entered amount through Square, double-click protection, verified webhook. */
 assert.equal((await checkout({ method: 'card', amountPence: 50, key: key() })).status, 400, 'below minimum');
-assert.equal((await checkout({ method: 'card', amountPence: 100000001, key: key() })).status, 400, 'above the £1,000,000 maximum');
-assert.equal((await call(pay.handlePayMethods, '/api/pay-methods')).data.maxPence, 100000000, 'no £10,000 Aiva cap on cards any more (owner request)');
-assert.equal(pay.maxPence({ AIVA_PAY_MAX_PENCE: '1000000' }), 1000000, 'a Cloudflare variable can still set a lower limit');
+assert.equal((await checkout({ method: 'card', amountPence: 1000001, key: key() })).status, 400, 'above maximum');
+assert.equal((await call(pay.handlePayMethods, '/api/pay-methods')).data.maxPence, 1000000, 'the original £10,000 card limit is unchanged');
 assert.equal((await call(pay.handlePayCheckout, '/api/pay-checkout', { method: 'POST', body: { method: 'card', amountPence: 1000, key: key() }, headers: { Origin: 'https://evil.example' } })).status, 403);
 const k1 = key();
 let r = await checkout({ method: 'card', amountPence: 2500, reference: 'INV-1001 <x>', key: k1 });
@@ -432,8 +431,13 @@ assert.notEqual(r.data.bank.reference, ref1, 'every transfer gets its own refere
 assert.deepEqual([(await bankStatus(bankOrder2)).part, (await bankStatus(bankOrder2)).purpose], ['customer', 'haircut']);
 assert.match(JSON.parse(bankEnv.ORDERS_DB.raw.prepare('SELECT line_items_json j FROM orders WHERE session_id=?').get(bankOrder2).j)[0].name, /Haircut — INV-2001/);
 assert.equal((await bankStatus(bankOrder)).purpose, null, 'emergency payments carry no purpose');
-r = await bankPay({ amountPence: 700, purpose: '<script>', key: key() });
+r = await bankPay({ amountPence: 700, part: 'customer', purpose: '<script>', key: key() });
 assert.equal((await bankStatus(r.data.orderId)).purpose, null, 'only the listed purposes are accepted');
+assert.equal((await bankMark(r.data.orderId, 'not_received')).status, 200);
+r = await bankPay({ amountPence: 800, purpose: 'haircut', key: key() });
+const plain = await bankStatus(r.data.orderId);
+assert.ok(!('part' in plain) && !('purpose' in plain), 'requests without a part (the public /pay) are stored exactly as before');
+assert.ok(!('part' in JSON.parse(bankEnv.ORDERS_DB.raw.prepare('SELECT line_items_json j FROM orders WHERE session_id=?').get(r.data.orderId).j)[0]));
 assert.equal((await bankMark(r.data.orderId, 'not_received')).status, 200);
 assert.equal((await bankMark(bankOrder2, 'received')).status, 200);
 r = await callB(pay.handlePayRefund, '/api/pay-refund', { method: 'POST', headers: admin, body: { orderId: bankOrder2, amountPence: 1000 } });
