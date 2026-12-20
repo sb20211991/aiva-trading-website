@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-GB" data-aiva-tap="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-title" content="Aiva Tap">
+<meta name="theme-color" content="#173d33">
+<title>Aiva Tap to Pay | Aiva Trading Limited</title>
+<link rel="icon" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/style.css?v=trade-10">
+<link rel="stylesheet" href="../assets/aiva-pay.css?v=3">
+<link rel="stylesheet" href="../assets/aiva-tap.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="../index.html"><span class="brand-wordmark">AIVA</span><span class="brand-caption">TRADING LIMITED</span></a><nav><a href="payments.html">Payments dashboard</a><a href="../pay">Aiva Pay</a></nav></header>
+<main id="main" class="aiva-pay tap-page">
+<section class="ap-card tap-card" aria-labelledby="tap-title">
+<p class="eyebrow">AIVA TAP TO PAY</p>
+<h1 id="tap-title">Take a contactless payment</h1>
+<div id="tap-result" class="tap-result" hidden tabindex="-1" aria-live="polite"></div>
+<form id="tap-form" autocomplete="off" novalidate>
+<label class="tap-label" for="tap-amount">Amount</label>
+<div class="tap-amount"><span aria-hidden="true">£</span><input id="tap-amount" name="amount" inputmode="decimal" placeholder="0.00" enterkeyhint="go" autocomplete="off" maxlength="10" aria-describedby="tap-help"></div>
+<div class="tap-for" id="tap-for" role="group" aria-label="What is it for? (optional)">
+<button type="button" data-for="Haircut" aria-pressed="false">Haircut</button><button type="button" data-for="Aiva app" aria-pressed="false">Aiva app</button><button type="button" data-for="Online job" aria-pressed="false">Online job</button><button type="button" data-for="Physical job" aria-pressed="false">Physical job</button><button type="button" data-for="Order" aria-pressed="false">Order</button>
+</div>
+<button id="tap-go" class="ap-pay-btn tap-go" type="submit" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8.5 7.5a6 6 0 0 1 0 9M12 5a9.5 9.5 0 0 1 0 14M15.5 2.5a13 13 0 0 1 0 19"/></svg><span id="tap-go-text">Tap to Pay</span></button>
+<p id="tap-help" class="tap-help">Opens Square on this phone. Your customer taps their card, phone or watch on your phone, and the money goes to your Square account.</p>
+<p id="tap-msg" class="ap-msg" role="status" aria-live="polite"></p>
+</form>
+</section>
+<details class="ap-card tap-setup" id="tap-setup">
+<summary>First time on this phone? Three steps</summary>
+<ol class="tap-steps">
+<li><b>Get Square.</b> Install the free <b>Square Point of Sale</b> app (<a href="https://apps.apple.com/gb/app/square-point-of-sale-pos/id335393788" rel="noopener noreferrer">iPhone</a> · <a href="https://play.google.com/store/apps/details?id=com.squareup" rel="noopener noreferrer">Android</a>) and sign in with your Square account.</li>
+<li><b>Turn on Tap to Pay</b> in the Square app's settings. It needs an iPhone XS or newer with the latest iOS, or an Android phone with NFC on Android 9 or newer.</li>
+<li><b>Link this page to Square, once.</b> In the <a href="https://developer.squareup.com/apps" rel="noopener noreferrer">Square Developer Console</a>, open the app <code id="tap-appid" translate="no">…</code>, choose <b>Point of Sale API</b>, put <code translate="no">https://aivatrading.uk/merchant-tools/tap</code> in <b>Web callback URL</b> and press <b>Save</b>. <button type="button" class="ap-btn2 tap-copy" id="tap-copy">Copy the address</button></li>
+</ol>
+<p class="tap-note">Tip: add this page to your home screen, so Tap to Pay is one tap away.</p>
+</details>
+</main>
+<script defer src="../assets/aiva-tap.js?v=1"></script>
+</body>
+</html>
