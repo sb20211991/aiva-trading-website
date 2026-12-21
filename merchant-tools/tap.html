@@ -16,6 +16,16 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><a class="brand" href="../index.html"><span class="brand-wordmark">AIVA</span><span class="brand-caption">TRADING LIMITED</span></a><nav><a href="payments.html">Payments dashboard</a><a href="../pay">Aiva Pay</a></nav></header>
+<div id="tap-browser" hidden>
+<section class="aiva-pay tap-page" aria-labelledby="tap-browser-title">
+<div class="ap-card tap-card">
+<h1 id="tap-browser-title"></h1>
+<p id="tap-browser-help" class="tap-help"></p>
+<button class="ap-pay-btn" id="tap-browser-copy" type="button"></button>
+<p class="tap-note">If you already tried to pay, check Transactions in Square before trying again.</p>
+</div>
+</section>
+</div>
 <main class="aiva-pay tap-page" id="tap-lock" hidden>
 <form class="ap-card tap-card" id="unlock">
 <h1>Unlock Tap to Pay</h1>
@@ -51,6 +61,6 @@
 </details>
 <button class="ap-btn2" id="lock-now">Lock Tap to Pay</button>
 </main></template>
-<script defer src="../assets/tap-lock.js" data-script="../assets/aiva-tap.js?v=1"></script>
+<script defer src="../assets/tap-lock.js?v=2" data-script="../assets/aiva-tap.js?v=2"></script>
 </body>
 </html>

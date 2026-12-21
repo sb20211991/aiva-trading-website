@@ -215,7 +215,7 @@
       refresh();
     }, function () { msg('Could not load. Check the internet connection and reload.', 'error'); });
 
-    /* 4. Tap to Pay: open Square with the amount. If the page is still showing 2.5 s later, Square did not open. */
+    /* 4. Tap to Pay: open Square with the amount. Visibility changes are hints only. */
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var p = parsePence(amountEl.value);
@@ -225,15 +225,22 @@
       saveAttempt({ state: state, pence: p, note: forText, at: Date.now() });
       busy = true; refresh(); msg('Opening Square…');
       var left = false;
+      var onLeave = function () { left = true; };
+      window.addEventListener('pagehide', onLeave);
       var onHide = function () { if (document.visibilityState === 'hidden') left = true; };
       document.addEventListener('visibilitychange', onHide);
       setTimeout(function () {
         document.removeEventListener('visibilitychange', onHide);
+        window.removeEventListener('pagehide', onLeave);
         busy = false; refresh();
-        if (left) { msg(''); return; }
-        msg('Square did not open. Install the Square Point of Sale app and sign in (step 1 below), then try again.', 'error');
-        if (setup) setup.open = true;
-      }, 2500);
+        if (left || document.hidden) { msg('Check Transactions in Square before charging again.'); return; }
+        msg('If Square did not open, accept the Open prompt and check that you are signed in to Square Point of Sale on this phone. Check Transactions before retrying.');
+        var guide = $('#tap-browser');
+        if (guide) {
+          form.appendChild(guide);
+          guide.hidden = false;
+        }
+      }, 6000);
       location.href = plat === 'ios' ? iosUrl(cfg, p, note, state) : androidUrl(cfg, p, note, state);
     });
     window.addEventListener('pageshow', function (ev) { if (ev.persisted) { busy = false; refresh(); } });
