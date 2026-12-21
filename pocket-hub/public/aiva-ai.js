@@ -814,7 +814,7 @@
       { title: 'Connection', detail: navigator.onLine ? 'The browser reports it is connected.' : 'The browser reports it is offline.' },
       { title: 'Aiva server', detail: status && status.enabled ? 'The assistant endpoint responded.' : 'The assistant endpoint did not report availability.' },
       { title: 'Microphone', detail: microphone },
-      { title: 'Voice', detail: !SR ? 'Speech recognition is unavailable in this browser.' : canSpeak ? 'Speech recognition and playback are supported.' : 'Speech recognition is supported. Voice playback is unavailable.' }
+      { title: 'Voice', detail: !SR ? (canRecord ? 'This browser has no speech recognition, so voice input uses Aiva’s own speech recogniser.' : 'Voice input is unavailable in this browser.') + (canSpeak ? ' Voice playback is supported.' : ' Voice playback is unavailable.') : canSpeak ? 'Speech recognition and playback are supported.' : 'Speech recognition is supported. Voice playback is unavailable.' }
     ] };
   }
   function navigate(target) {
