@@ -51,16 +51,21 @@ export async function onRequestGet(context, fetcher = fetch) {
       // A busy search service answers 200 with an "error" object: that is not the same as finding nothing.
       let data;
       for (let i = 0; !data; i++) {
+        if (i === 3) { // topic categories do not depend on the search service
+          for (const k of ['gsrnamespace', 'gsrlimit', 'gsrsearch']) search.delete(k);
+          for (const [k, v] of [['generator', 'categorymembers'], ['gcmtitle', `Category:${q}`], ['gcmtype', 'file'], ['gcmlimit', '20']]) search.set(k, v);
+        }
         const res = await fetcher(`${COMMONS}?${search}`, { signal: AbortSignal.timeout(6000), headers: { 'User-Agent': 'AivaAssistant/1.0 (https://aivatrading.uk)' } });
         const body = res.ok ? await res.json() : { error: { code: res.status } };
         if (!body.error) data = body;
         else {
           console.log('live-media commons', String(body.error.code).slice(0, 60));
-          if (i) return json({ error: 'The picture library is busy just now.', code: String(body.error.code).slice(0, 60) }, 502);
-          await new Promise((r) => setTimeout(r, 700));
+          if (i === 3) return json({ error: 'The picture library is busy just now.', code: String(body.error.code).slice(0, 60) }, 502);
+          await new Promise((r) => setTimeout(r, 300 * (i + 1)));
         }
       }
       const items = commonsItems(data, kind === 'video');
+      if (!items.length && search.has('gcmtitle')) return json({ error: 'The picture library is busy just now.' }, 502);
       response = json({ items }, 200, items.length ? { 'Cache-Control': 'public, max-age=86400' } : {});
       if (!items.length) return response;
     }
