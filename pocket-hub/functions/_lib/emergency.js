@@ -28,7 +28,7 @@ export function distanceM(a, b) {
 
 export async function fetchJSON(url, init = {}, fetcher = fetch, timeout = 12000) {
   const res = await fetcher(url, { ...init, headers: { 'User-Agent': UA, Accept: 'application/json', ...(init.headers || {}) }, signal: AbortSignal.timeout(timeout) });
-  if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
+  if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status, retryAfter: Number(res.headers.get('retry-after')) || 0 });
   return res.json();
 }
 

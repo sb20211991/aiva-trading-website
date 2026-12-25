@@ -273,7 +273,8 @@ export async function handleShopStatus(request, env) {
       publishedProducts: cat.products.filter(isBuyable).length,
       shopEnabled: cat.shopEnabled === true,
       stock: Object.fromEntries(cat.products.filter((p) => validSku(p.sku)).map((p) => [p.sku, validStock(p.stock) ? p.stock : 0])),
-      envFlags: {
+      /* Which secrets are configured: diagnosis only, so the public live shop does not list them. */
+      ...(mode === 'live' && !merchantAuthorised(request, env) ? {} : { envFlags: {
         checkoutProvider: provider(env),
         hasShopifyStoreDomain: !!shopDomain(env),
         hasShopifyStorefrontToken: str(env.SHOPIFY_STOREFRONT_TOKEN).length > 0,
@@ -284,7 +285,7 @@ export async function handleShopStatus(request, env) {
         hasWebhookSignatureKey: str(env.SQUARE_WEBHOOK_SIGNATURE_KEY).length >= 16,
         hasOrdersDb: hasDb(env),
         hasMerchantKey: str(env.MERCHANT_ADMIN_KEY || env.MERCHANT_REFUND_SECRET).length >= 24
-      }
+      } })
     });
   } catch {
     return respond({ ready: false, mode: 'disabled', provider: null, publishedProducts: 0, shopEnabled: false });

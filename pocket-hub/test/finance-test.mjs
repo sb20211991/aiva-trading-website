@@ -228,4 +228,12 @@ assert.match(readFileSync(new URL('../public/service-worker.js', import.meta.url
     for (const p of walk(pub).filter((x) => /\.(js|html|json|webmanifest)$/.test(x))) assert.ok(!/COINGECKO_API_KEY|x-cg-(demo|pro)-api-key/.test(readFileSync(p, 'utf8')), p);
   }
 }
+{
+  // Withdrawn currencies are not offered, and every code the runtime cannot name has a real name.
+  const f = stub([['exchange-rates', reply({}, 503)], ['frankfurter', reply({}, 503)], ['er-api', reply({ result: 'success', rates: { GBP: 1, USD: 1.3, HRK: 9, SLL: 9, ZWL: 9, XDR: 0.9, GGP: 1, SLE: 30 } })]]);
+  const g = await ratesFor('GBP', f);
+  assert.deepEqual(Object.keys(g.rates).sort(), ['GBP', 'GGP', 'SLE', 'USD']);
+  assert.equal(currencyName('GGP'), 'Guernsey pound'); assert.equal(currencyName('XCG'), 'Caribbean guilder');
+  assert.equal((await fxHandler(req('/api/finance/fx?base=HRK'), f, false)).status, 400);
+}
 console.log('FINANCE CHECKS PASSED');

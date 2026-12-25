@@ -1,6 +1,6 @@
 """Aiva Search health check: fails (non-zero exit) when a travel endpoint errors or returns no results.
 Providers without credentials are warnings; a configured provider that errors or returns nothing fails. U = base URL to check."""
-import json, os, sys, urllib.request, datetime
+import json, os, re, sys, time, urllib.request, datetime
 
 U = os.environ.get('U', 'https://app.aivatrading.uk').rstrip('/')
 d = (datetime.date.today() + datetime.timedelta(days=30)).isoformat()
@@ -13,12 +13,21 @@ def get(path, timeout=90):
         return json.load(res)
 
 def check(name, path, test):
-    try:
-        out = test(get(path))
-        print(f'OK   {name}: {out}')
-    except Exception as e:
-        fail.append(f'{name}: {e}')
-        print(f'FAIL {name}: {e}')
+    # Free providers rate-limit or drop the odd request. Such a failure is checked again after a pause, and counts only
+    # when it is still there; any other failure (wrong data, no results) is reported at once.
+    for wait in (30, 60, None):
+        try:
+            out = test(get(path))
+            print(f'OK   {name}: {out}')
+            return
+        except Exception as e:
+            if wait and re.search(r'429|50[0234]|timed? ?out|timeout', str(e), re.I):
+                print(f'WAIT {name}: {e}; checking again in {wait} s')
+                time.sleep(wait)
+                continue
+            fail.append(f'{name}: {e}')
+            print(f'FAIL {name}: {e}')
+            return
 
 def place(j):
     iatas = {a['iata'] for a in j.get('airports') or []}

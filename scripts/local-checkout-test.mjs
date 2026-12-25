@@ -95,6 +95,7 @@ st = await (await m.handleShopStatus(new Request(base + '/api/shop-status'), { .
   SQUARE_PRODUCTION_ACCESS_TOKEN: 'prod-token', SQUARE_PRODUCTION_LOCATION_ID: 'LOC_PROD', SQUARE_PRODUCTION_WEBHOOK_SIGNATURE_KEY: 'prod-signature-key-123456' })).json();
 assert.equal(st.envFlags.hasSquareAccessToken, true); assert.equal(st.envFlags.hasWebhookSignatureKey, true); assert.equal(st.mode, 'disabled');
 console.log('ok production uses SQUARE_PRODUCTION_* credentials only');
+assert.match(readFileSync(new URL('../functions/_lib/commerce.js', import.meta.url), 'utf8'), /mode === 'live' && !merchantAuthorised\(request, env\) \? \{\} : \{ envFlags/, 'the live shop does not list its configuration publicly');
 
 // Server-side pricing: browser-supplied price is ignored
 let r = await checkout([{ sku: 'AIVA-TEST-1GBP', quantity: 1, pricePence: 1 }]);

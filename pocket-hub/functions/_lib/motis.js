@@ -3,7 +3,7 @@
    Great Britain, Poland, Czechia and more). Keyless and official-friendly.
    Everything returned here comes from those feeds: real departure and arrival times, real-time delays,
    platforms, agencies and walking legs. No fare is invented — MOTIS does not publish ticket prices. */
-import { fetchJSON, validTz } from './emergency.js';
+import { fetchJSON, validTz, json } from './emergency.js';
 
 export const TRANSITOUS = 'https://api.transitous.org/api/v1';
 
@@ -83,9 +83,33 @@ export async function planWithRetry(url, fetcher, wait = (ms) => new Promise((r)
     return await fetchJSON(url, {}, fetcher, 10000);
   } catch (e) {
     if (!transientError(e)) throw e;
-    await wait(600);
+    /* A rate limit needs a real pause: as long as the service asks (up to 5 s), spread out so that the parallel
+       searches of one page do not come back at the same instant. Other blips retry quickly. */
+    await wait(e?.status === 429 ? Math.min(5000, Math.max(1500, (e.retryAfter || 0) * 1000)) + Math.random() * 700 : 600);
     return fetchJSON(url, {}, fetcher, 12000);
   }
+}
+
+/* Edge cache for journey plans, so the same search (by one traveller or many) reaches Transitous once.
+   A plan leaving in more than two hours is timetable data: reused for 10 minutes, and kept for 6 hours to answer when
+   Transitous is rate limited or down. A plan leaving sooner carries live delays: reused for 30 seconds only and never
+   served late. Real answers such as a bad request are always passed on. */
+const SOON_MS = 2 * 3600e3, KEEP_S = 6 * 3600;
+export async function cachedPlan(url, departs, produce, { cache = globalThis.caches?.default, now = Date.now() } = {}) {
+  if (!cache) return produce();
+  const timetable = Number.isFinite(departs) && departs - now > SOON_MS;
+  const key = new Request('https://aiva-transit-cache.internal/v1?u=' + encodeURIComponent(url));
+  let held = null;
+  try { held = await (await cache.match(key))?.json(); } catch { /* unreadable entry: plan again */ }
+  const age = held ? now - held.at : Infinity;
+  if (held && age < (timetable ? 600e3 : 30e3)) return held.data;
+  let data;
+  try { data = await produce(); } catch (e) {
+    if (timetable && held && age < KEEP_S * 1000 && transientError(e)) return held.data;
+    throw e;
+  }
+  if (!data?.error) { try { await cache.put(key, json({ at: now, data }, 200, timetable ? KEEP_S : 30)); } catch { /* cache unavailable */ } }
+  return data;
 }
 
 export async function motisPlan(from, to, { fetcher = fetch, time, arriveBy = false, modes = [], numItineraries = 5, maxTransfers = 4, directOnly = false, requireBikes = false } = {}) {
@@ -102,7 +126,8 @@ export async function motisPlan(from, to, { fetcher = fetch, time, arriveBy = fa
   /* Walking-only request: an empty transitModes tells MOTIS to consider no transit at all, so the whole
      journey is walked. Without it MOTIS falls back to every mode and returns train/bus itineraries. */
   else { q.set('transitModes', ''); q.set('directModes', 'WALK'); }
-  const data = await planWithRetry(`${TRANSITOUS}/plan?${q}`, fetcher);
+  const url = `${TRANSITOUS}/plan?${q}`;
+  const data = await cachedPlan(url, t, () => planWithRetry(url, fetcher));
   if (data?.error) throw Object.assign(new Error(String(data.error).slice(0, 140)), { status: 'motis-error' });
   const raw = [...(data?.itineraries || []), ...(transit.length ? [] : data?.direct || [])];
   return raw.map(normalise).filter((i) => i.legs.length).sort((a, b) => Date.parse(a.departs) - Date.parse(b.departs));

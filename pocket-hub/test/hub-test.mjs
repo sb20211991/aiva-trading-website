@@ -542,3 +542,17 @@ console.log('AIVA SEARCH CHECKS PASSED');
   assert.match(app, /function asBookHTML/); assert.match(app, /body\+=asBookHTML\(m\)/); assert.match(app, /asMapModes\(\)/); assert.match(app, /return;asTabs\(b\.dataset\.asMapmode\)/); assert.match(html, /id="asMapModes"/);
 }
 console.log('TRANSPORT BOOKING CHECKS PASSED');
+{
+  // Nuitee returns the airline reference only as airlineLocators[].airlinePnr: the traveller must still see it.
+  const { shapeFlightBooking, shapeServices, paxType } = await import('../functions/api/travel/flight-book.js');
+  assert.equal(shapeFlightBooking({ booking: { bookingId: 'BK7777', status: 'CONFIRMED', airlineLocators: [{ airlineCode: 'BA', airlinePnr: 'ABC123' }] } }).pnr, 'ABC123');
+  assert.equal(shapeFlightBooking({ pnr: 'OWN111', airlineLocators: [{ airlinePnr: 'ABC123' }] }).pnr, 'OWN111');
+  // Traveller types in any of Nuitee's forms reach the seat and bag picker as ADT / CHD / INF.
+  assert.deepEqual(['ADULT', 'adt', 0, 'CHILD', 1, 'INFANT', '2', undefined, 'SENIOR'].map(paxType), ['ADT', 'ADT', 'ADT', 'CHD', 'CHD', 'INF', 'INF', '', '']);
+  const s = shapeServices({ groups: [{ type: 'baggage', services: [{ serviceId: 'BAG12345', passengerType: 'ADULT', name: 'Checked bag 23 kg', pricing: { display: { amount: 30, currency: 'GBP' } } }] }] });
+  assert.deepEqual([s.bags.length, s.bags[0].passengerType], [1, 'ADT']);
+  // The confirmation card's Refresh status button works: the handler is not limited to the My bookings list.
+  const app = readFileSync(new URL('../public/app.js', import.meta.url), 'utf8');
+  assert.match(app, /document\.addEventListener\('click',async e=>\{const b=e\.target\.closest\('\[data-fstatus\]'\)/);
+}
+console.log('FLIGHT LOCATOR, TRAVELLER TYPES AND STATUS BUTTON PASSED');

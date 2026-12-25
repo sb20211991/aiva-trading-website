@@ -18,7 +18,12 @@ export const COINBASE = 'https://api.coinbase.com/v2';
 let DN = null;
 try { DN = new Intl.DisplayNames(['en'], { type: 'currency' }); } catch {}
 const dn = (c) => { try { return DN ? DN.of(c) : ''; } catch { return ''; } };
-export const currencyName = (c) => CURRENCIES[c] || dn(c) || c;
+/* Codes the runtime's Intl data leaves unnamed (territorial pounds, offshore yuan, newer codes). */
+const EXTRA_NAMES = { CNH: 'Chinese yuan (offshore)', GGP: 'Guernsey pound', IMP: 'Manx pound', JEP: 'Jersey pound', FOK: 'Faroese króna',
+  KID: 'Kiribati dollar', TVD: 'Tuvaluan dollar', SLE: 'Sierra Leonean leone', XCG: 'Caribbean guilder', ZWG: 'Zimbabwe Gold', CLF: 'Chilean unit of account (UF)' };
+/* Withdrawn currencies some feeds still list: Croatian kuna (euro since 2023), old leone and old Zimbabwe dollar. */
+const WITHDRAWN = new Set(['HRK', 'SLL', 'ZWL']);
+export const currencyName = (c) => CURRENCIES[c] || EXTRA_NAMES[c] || dn(c) || c;
 export const unitName = (c, kind) => kind === 'metal' ? METALS[c] || c
   : kind === 'crypto' ? `${COINS.find((x) => x.symbol === c)?.name || c} (cryptocurrency)` : currencyName(c);
 let ISO = null;
@@ -106,7 +111,7 @@ export async function ratesFor(base, fetcher = fetch) {
   if (lr) {
     for (const [c, v] of Object.entries(lr)) {
       const r = Number(v);
-      if (finite(r) && (known.has(c) || (!known.size && isFiat(c))) && isFiat(c)) { out.rates[c] = r; out.sources[c] = 'live'; }
+      if (finite(r) && !WITHDRAWN.has(c) && (known.has(c) || (!known.size && isFiat(c))) && isFiat(c)) { out.rates[c] = r; out.sources[c] = 'live'; }
     }
     if (Object.keys(out.rates).length) out.live = new Date().toISOString();
   }
@@ -116,7 +121,7 @@ export async function ratesFor(base, fetcher = fetch) {
   }
   if (erOk) {
     out.updated = er.time_last_update_utc || null;
-    for (const [c, r] of Object.entries(er.rates)) if (finite(r) && !(c in out.rates)) { out.rates[c] = r; out.sources[c] = 'er'; }
+    for (const [c, r] of Object.entries(er.rates)) if (finite(r) && !(c in out.rates) && !WITHDRAWN.has(c) && c !== 'XDR') { out.rates[c] = r; out.sources[c] = 'er'; }
   }
   if (!Object.keys(out.rates).length) throw Object.assign(new Error(`No exchange rates are available for ${base} right now`), { status: 502 });
   out.rates[base] = 1; out.sources[base] = 'base';
@@ -143,6 +148,7 @@ export async function fxHandler(request, fetcher = fetch, useCache = true) {
   const url = new URL(request.url);
   const base = (url.searchParams.get('base') || 'GBP').toUpperCase();
   if (!isCurrency(base)) return json({ error: 'Choose a three-letter currency code, for example GBP' }, 400);
+  if (WITHDRAWN.has(base) || base === 'XDR') return json({ error: `${base} is not a current national currency. Choose another, for example GBP`, withdrawn: true }, 400);
   const symbols = (url.searchParams.get('symbols') || '').toUpperCase().split(',').filter(isUnit);
   try {
     const all = useCache ? await cached(`aiva-fx-v3-${base}`, 60, () => ratesFor(base, fetcher)) : await ratesFor(base, fetcher);

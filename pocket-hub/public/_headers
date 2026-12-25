@@ -1,5 +1,8 @@
 /*
   X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: microphone=(self), geolocation=(self), camera=(self)
 /service-worker.js

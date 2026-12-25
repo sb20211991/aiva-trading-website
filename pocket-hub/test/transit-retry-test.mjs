@@ -25,3 +25,28 @@ await assert.rejects(planWithRetry('u', async () => { calls++; throw new TypeErr
 assert.equal(calls, 2);
 assert.equal(transientError({ status: 429 }), true); assert.equal(transientError({ status: 404 }), false); assert.equal(transientError(new Error('x')), true);
 console.log('transit-retry-test: all passed');
+
+// A rate limit waits as long as the service asks (within reason), and at least 1.5 s; other blips retry quickly.
+{
+  const waits = [], wait = async (ms) => { waits.push(ms); };
+  const limited = (after) => { let n = 0; return async () => (n++ === 0 ? new Response('', { status: 429, headers: after ? { 'Retry-After': after } : {} }) : ok({ itineraries: [] })); };
+  await planWithRetry('u', limited('3'), wait); await planWithRetry('u', limited(''), wait); await planWithRetry('u', limited('600'), wait);
+  assert.ok(waits[0] >= 3000 && waits[0] < 3700, 'Retry-After honoured'); assert.ok(waits[1] >= 1500 && waits[1] < 2200); assert.ok(waits[2] <= 5700, 'never waits minutes');
+}
+// Plans are shared through the edge cache, and a timetable plan still answers while Transitous is rate limited.
+{
+  const { cachedPlan } = await import('../functions/_lib/motis.js');
+  const store = new Map(), cache = { match: async (r) => store.get(r.url)?.clone(), put: async (r, v) => { store.set(r.url, v); } };
+  const now = Date.parse('2026-12-25T10:00:00Z'), later = now + 48 * 3600e3, soon = now + 600e3;
+  let made = 0;
+  const good = async () => ({ itineraries: [++made] }), limited = async () => { throw Object.assign(new Error('HTTP 429'), { status: 429 }); };
+  await cachedPlan('a', later, good, { cache, now });
+  assert.deepEqual((await cachedPlan('a', later, good, { cache, now: now + 300e3 })).itineraries, [1], 'reused within 10 minutes');
+  assert.deepEqual((await cachedPlan('a', later, limited, { cache, now: now + 3600e3 })).itineraries, [1], 'kept timetable answers during a rate limit');
+  assert.deepEqual((await cachedPlan('a', later, good, { cache, now: now + 3600e3 })).itineraries, [2], 'refreshed when the service answers');
+  await assert.rejects(cachedPlan('a', later, async () => { throw Object.assign(new Error('HTTP 400'), { status: 400 }); }, { cache, now: now + 9000e3 }), (e) => e.status === 400);
+  await assert.rejects(cachedPlan('a', later, limited, { cache, now: now + 12 * 3600e3 }), (e) => e.status === 429, 'nothing older than 6 hours');
+  await cachedPlan('b', soon, good, { cache, now });
+  await assert.rejects(cachedPlan('b', soon, limited, { cache, now: now + 60e3 }), (e) => e.status === 429, 'live departures are never served late');
+}
+console.log('transit-retry-test: rate limits and shared plans passed');

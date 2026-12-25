@@ -44,7 +44,7 @@ export function bookedServices(b) {
 }
 export const shapeFlightBooking = (raw) => {
   const b = raw?.booking || raw || {}, p = b.journey?.pricing?.display || b.pricing?.display || {};
-  return { bookingId: b.bookingId || '', bookingRef: b.bookingRef || '', status: b.status || '', pnr: b.pnr || findKey(b, 'pnr'),
+  return { bookingId: b.bookingId || '', bookingRef: b.bookingRef || '', status: b.status || '', pnr: b.pnr || findKey(b, 'pnr') || findKey(b, 'airlinePnr'),
     price: Number(p.total ?? b.price), currency: p.currency || b.currency || '', segments: segs(b.journey), paymentScheduledAt: b.paymentScheduledAt || '',
     services: bookedServices(b), ticketedAt: b.ticketData?.ticketedAt || '', ticketId: b.ticketData?.confirmationId || '' };
 };
@@ -73,6 +73,9 @@ export function servicesShape(raw) {
   const keys = (o) => (o && typeof o === 'object' ? Object.keys(o).slice(0, 30) : []);
   return { group: keys(g), service: keys(sv), metadata: keys(sv?.metadata), baggage: keys(sv?.metadata?.baggage), segment: keys(g?.segment || sv?.segment) };
 }
+/* Nuitee may label a traveller type ADT/CHD/INF, ADULT/CHILD/INFANT or 0/1/2. The picker matches one form, so an
+   unrecognised label would hide seats and bags the airline does offer: unknown types are left blank (any traveller). */
+export const paxType = (v) => { const t = String(v ?? '').trim().toUpperCase(); return /^(ADT|ADULT|0)$/.test(t) ? 'ADT' : /^(CHD|CNN|CHILD|1)$/.test(t) ? 'CHD' : /^(INF|INFANT|2)$/.test(t) ? 'INF' : ''; };
 const money = (pr) => { const d = pr?.display || pr || {}; const a = Number(d.amount ?? d.total ?? d.price); return Number.isFinite(a) && a >= 0 ? { amount: a, currency: String(d.currency || '').slice(0, 3) } : null; };
 export function shapeServices(raw) {
   const groups = Array.isArray(raw?.groups) ? raw.groups : Array.isArray(raw) ? raw : [];
@@ -83,7 +86,7 @@ export function shapeServices(raw) {
       const serviceId = id(String(sv?.serviceId || sv?.id || ''));
       if (!serviceId) continue;
       const cat = String(sv?.category || sv?.type || kind).toLowerCase(), price = money(sv?.pricing || sv?.price);
-      const segmentKey = clean(sv?.segmentKey || g?.segmentKey || '', 80), passengerType = clean(sv?.passengerType || '', 8), segment = segmentOf(sv, g);
+      const segmentKey = clean(sv?.segmentKey || g?.segmentKey || '', 80), passengerType = paxType(sv?.passengerType ?? sv?.passenger?.type), segment = segmentOf(sv, g);
       if (cat.includes('seat')) {
         const m = sv?.metadata?.seat || sv?.seat || {};
         const row = Number(m.seatRow), col = clean(m.seatColumn || '', 2).toUpperCase();
@@ -266,6 +269,8 @@ export async function onRequestPost({ request, env }, fetcher = fetch) {
     return json({ error: 'Unknown action' }, 400);
   } catch (e) {
     const timeout = e.name === 'TimeoutError';
+    /* The failing stage and upstream status only: never the request, traveller details or key. */
+    console.error(`flight-book stage=${['verify', 'prebook', 'services', 'book', 'status', 'cancelQuote', 'cancel'].includes(body?.action) ? body.action : 'unknown'} upstream=${e.status || (timeout ? 'timeout' : 'error')}`);
     return json({ error: timeout ? 'The airline took too long to answer. Check "My bookings" before trying again.' : (e.message || 'Booking failed.'),
       upstream: e.status || (timeout ? 'timeout' : 'error') }, e.status >= 400 && e.status < 500 ? 409 : 503);
   }

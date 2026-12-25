@@ -308,7 +308,9 @@ jobs:
           sys.exit(0 if (not main) or (d['keyConfigured'] and d['keyAccepted'] and d['connected']) else 1)
           PYCG
           }
-          retry 'coingecko connection' 4 cg_status
+          # A CoinGecko outage or rate limit is reported but does not block a release; a key in a reply does.
+          retry 'coingecko connection' 4 cg_status || echo '::warning::CoinGecko is not connected right now: crypto prices fall back to cached or Coinbase prices.'
+          if [ -n "${CG_KEY:-}" ] && grep -qF -- "$CG_KEY" "$RUNNER_TEMP/cg.json"; then echo '::error::The CoinGecko key appears in a public reply'; exit 1; fi
           for cur in GBP USD EUR IQD; do
             curl -s -m 30 -o "$RUNNER_TEMP/c.json" "$U/api/finance/crypto?currency=$cur&limit=10"
             python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d.get('coins') or [{}];b=next((x for x in c if x.get('symbol')=='BTC'),c[0]);print('crypto',sys.argv[2],'| source',d.get('source'),'| BTC',b.get('price'),'| 24h',b.get('change24h'),'| converted',bool(d.get('converted')),'| stale',d.get('stale',False))" "$RUNNER_TEMP/c.json" "$cur" || true
@@ -317,7 +319,7 @@ jobs:
             curl -sf -m 30 -o "$RUNNER_TEMP/cs.json" "$U/api/finance/crypto-search?q=pepe&currency=GBP" || return 1
             python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d['coins'];print('crypto search pepe:',[(x['symbol'],x.get('price')) for x in c[:4]],'source',d['source']);sys.exit(0 if any(x['symbol']=='PEPE' for x in c) else 1)" "$RUNNER_TEMP/cs.json"
           }
-          retry 'crypto search api' 3 search_api
+          retry 'crypto search api' 3 search_api || echo '::warning::Crypto search could not reach CoinGecko right now.'
           # Aiva eSIM and Finance additions: API, indexable pages and sitemap answer on the deployment.
           for p in /api/esim/status /api/esim/countries /api/finance/crypto-status "/api/finance/chart?kind=crypto&id=bitcoin&currency=GBP&range=1d" /esim /esim/japan /currency/usd /sitemap.xml /aiva-esim.js /aiva-markets.js; do
             # New routes can take a minute to reach every Cloudflare location after a deploy: retry before failing.
@@ -398,7 +400,7 @@ jobs:
                   vals = re.findall(r'<Value>([^<]+)</Value>', blk)
                   print('gibs layer', ident.group(1), tms, 'latest', vals[-1][-60:] if vals else None)
           PY
-                    U="$U" python3 ../scripts/pocket-hub-health.py
+          U="$U" python3 ../scripts/pocket-hub-health.py
       - name: Verify the Aiva Maps packs API
         run: |
           set -euo pipefail
