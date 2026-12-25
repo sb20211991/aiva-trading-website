@@ -22,6 +22,10 @@ SHOPIFY_TEST_GATEWAY_CONFIRMED = "false"
 SQUARE_WEBHOOK_NOTIFICATION_URL = "https://app.aivatrading.uk/api/square-webhook"
 MERCHANT_SUPPORT_EMAIL = "chia@aivatrading.uk"
 AIVA_AI_ENABLED = "true"
+# Live Voice premium British voice (Deepgram Aura-2 on Workers AI, commercially licensed, $0.03 per 1,000 characters).
+# Off until the owner approves the Workers Paid plan: on the free plan about four minutes of it would use up the whole
+# day's AI allowance (10,000 neurons) and the chat would stop. While off, Live Voice uses the standard British voice.
+AIVA_PREMIUM_VOICE = "false"
 
 # Aiva AI website assistant (/api/aiva-ai). Workers AI is used unless a stronger provider is configured: the
 # ANTHROPIC_API_KEY or GEMINI_API_KEY repository secret (applied by deploy-production.yml), or OPENAI_API_KEY with

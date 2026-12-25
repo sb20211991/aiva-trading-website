@@ -8,6 +8,10 @@
       language, Kurdish Sorani and Persian included.
    Nothing is charged by either until the owner adds its key.
    3. Google's keyless neural voice (the same engine family as the translation endpoint) for the languages it voices.
+   Live Voice adds &voice=<id> (English): "pandora" and "draco" are Deepgram Aura-2 British voices on Cloudflare
+   Workers AI, commercially licensed and metered ($0.03 per 1,000 characters). They are used only while the owner has
+   set AIVA_PREMIUM_VOICE = "true", because on the free Workers plan they would use up the daily AI allowance that the
+   chat needs. "british" asks the other providers for a British accent. Without &voice nothing changes.
    Languages neither provider can voice answer 404 {fallback:'device'}, and the app uses the best voice on the device.
    Keys never reach the browser. Replies are cached at the edge so a repeated phrase is not generated twice. */
 import { TARGETS, CORE_CODES, LANGUAGES, WHISPER, STATUS, engineCode } from '../_lib/languages.js';
@@ -36,6 +40,9 @@ export const CLOUD_VOICES = { en: 'en-GB', ar: 'ar-XA', tr: 'tr-TR', fr: 'fr-FR'
   te: 'te-IN', th: 'th-TH', uk: 'uk-UA', ur: 'ur-IN', vi: 'vi-VN', yue: 'yue-HK', 'zh-TW': 'cmn-TW', 'pt-PT': 'pt-PT',
   'fr-CA': 'fr-CA' };
 const CHIRP = 'Chirp3-HD-Aoede';
+
+export const AURA_VOICES = { pandora: 'Pandora · British, calm and refined', draco: 'Draco · British, warm and trustworthy' };
+const auraOn = (env) => String(env.AIVA_PREMIUM_VOICE || '').toLowerCase() === 'true' && typeof env.AI?.run === 'function';
 
 const json = (body, status = 200) => new Response(JSON.stringify(body), {
   status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
@@ -71,6 +78,16 @@ export function chunkText(text, max = 190) {
   }
   if (rest) out.push(rest);
   return out.filter(Boolean);
+}
+
+async function auraSpeech(text, speaker, env) {
+  let timer;
+  const late = new Promise((_, reject) => { timer = setTimeout(() => reject(new Error('aura timed out')), 8000); });
+  try {
+    const out = await Promise.race([env.AI.run('@cf/deepgram/aura-2-en', { text, speaker, encoding: 'mp3' }), late]);
+    if (typeof out?.audio === 'string') return Uint8Array.from(atob(out.audio), (c) => c.charCodeAt(0));
+    return new Uint8Array(await Promise.race([new Response(out instanceof Response ? out.body : out).arrayBuffer(), late]));
+  } finally { clearTimeout(timer); }
 }
 
 async function openaiSpeech(text, lang, env, fetcher) {
@@ -126,7 +143,7 @@ export async function onRequestGet(context, fetcher = fetch) {
   const chain = (code) => { const l = engineCode(code); return [cloud && CLOUD_VOICES[l] ? 'google-cloud' : '', openai && OPENAI_VOICES.has(l) ? 'openai' : '', KEYLESS.has(l) ? 'google' : ''].filter(Boolean); };
   if (url.searchParams.has('info')) {
     const voices = [...TARGETS].filter((l) => chain(l).length);
-    return json({ premium, providers: Object.fromEntries(voices.map((l) => [l, chain(l)])), voices,
+    return json({ live: auraOn(env) ? Object.entries(AURA_VOICES).map(([id, name]) => ({ id, name })) : [], premium, providers: Object.fromEntries(voices.map((l) => [l, chain(l)])), voices,
       premiumVoices: voices.filter((l) => chain(l)[0] !== 'google') });
   }
   const asked = url.searchParams.get('lang') || '';
@@ -135,17 +152,19 @@ export async function onRequestGet(context, fetcher = fetch) {
   if (!TARGETS.has(asked)) return json({ error: 'Unsupported language' }, 400);
   if (!text) return json({ error: 'Nothing to read' }, 400);
   if (text.length > MAX_CHARS) return json({ error: `Text is too long (max ${MAX_CHARS} characters)` }, 413);
-  const order = chain(asked);
+  const voice = lang === 'en' ? url.searchParams.get('voice') || '' : '';
+  const order = [Object.hasOwn(AURA_VOICES, voice) && auraOn(env) ? 'aura' : '', ...chain(asked)].filter(Boolean);
   if (!order.length) return json({ error: 'No natural voice for this language yet', fallback: 'device' }, 404);
 
   const cache = typeof caches !== 'undefined' ? caches.default : null;
-  const cacheKey = new Request(`https://aiva-tts.cache/${CACHE_VERSION}/${order[0]}/${encodeURIComponent(lang)}?t=${encodeURIComponent(text)}`);
+  const cacheKey = new Request(`https://aiva-tts.cache/${CACHE_VERSION}/${order[0]}/${encodeURIComponent(lang)}?v=${encodeURIComponent(Object.hasOwn(AURA_VOICES, voice) ? voice : voice ? 'british' : '')}&t=${encodeURIComponent(text)}`);
   if (cache) {
     try { const hit = await cache.match(cacheKey); if (hit) return hit; } catch {}
   }
 
   let audio = null, provider = '';
-  const run = { 'google-cloud': () => cloudSpeech(text, lang, env, fetcher), openai: () => openaiSpeech(text, lang, env, fetcher), google: () => googleSpeech(text, lang, fetcher) };
+  const run = { 'google-cloud': () => cloudSpeech(text, lang, env, fetcher), openai: () => openaiSpeech(text, lang, env, fetcher), google: () => googleSpeech(text, voice ? 'en-GB' : lang, fetcher),
+    aura: () => auraSpeech(text, voice, env) };
   for (const name of order) {
     try { audio = await run[name](); provider = name; break; } catch {}
   }
@@ -155,7 +174,8 @@ export async function onRequestGet(context, fetcher = fetch) {
     'Content-Type': 'audio/mpeg', 'Cache-Control': 'public, max-age=86400', 'X-Aiva-Voice': provider,
     'Content-Length': String(audio.byteLength)
   } });
-  if (cache) {
+  // A fallback clip is never stored under the premium British voice's name.
+  if (cache && !(order[0] === 'aura' && provider !== 'aura')) {
     const put = cache.put(cacheKey, response.clone()).catch(() => {});
     if (typeof context.waitUntil === 'function') context.waitUntil(put);
   }

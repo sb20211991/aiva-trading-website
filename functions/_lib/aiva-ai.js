@@ -10,7 +10,7 @@
 export const WORKERS_AI_DEFAULT_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 export const ANTHROPIC_DEFAULT_MODEL = 'claude-sonnet-5-5';
 export const GEMINI_DEFAULT_MODEL = 'gemini-3.8-flash';
-export const LIMITS = { body: 32 * 1024, messages: 12, messageChars: 2000, totalChars: 12000, outputTokens: 700 };
+export const LIMITS = { body: 160 * 1024, messages: 12, messageChars: 30000, totalChars: 42000, outputTokens: 700 };
 
 const PAGES = [
   ['/', 'Home', 9000],
@@ -100,7 +100,20 @@ export async function loadKnowledge(env, origin) {
   return text;
 }
 
-export function systemPrompt(knowledge, lang) {
+/** Extra rules while the reply is spoken aloud in Live Voice. */
+export const VOICE_NOTE = `
+
+LIVE VOICE: this is a spoken conversation and your reply is read aloud as you write it.
+- Open with the answer itself in one short sentence, then add at most two or three more unless the user asks for detail. Sound like a warm, assured, thoughtful person: natural rhythm, contractions, varied openings. In English use refined British English.
+- Plain sentences only: no headings, bullet points, tables, emoji, web addresses or markdown emphasis. Say numbers, dates and units the way a person would. Links to sections are the one exception, as [Name](path).
+- The text you receive comes from speech recognition: read past small mishearings, and ask one short question if the meaning is unclear. Never repeat the question back and never reuse a stock phrase.
+- Follow the user when they switch language. When asked to translate or interpret, say only the translation, and keep interpreting later turns until told to stop.
+- If code is needed, put it in a file block as described below (shown on screen, not read aloud) and describe it in a sentence or two.
+- The screen shows your words as a chat, plus anything extra you add. Add an item only when the user asks to see or have something, or a picture clearly helps, each on its own line, and mention it naturally ("I've put it on your screen"):
+  [[photo: search words in English]] for a real photograph; [[video: search words in English]] for a video; [[draw: detailed description in English]] for a new illustration (never of a real, named person, and nothing sexual or gory).
+  For a document, letter, list, table or file, write the complete contents in a fenced block that starts with \`\`\`file:name.ext on its own line and ends with \`\`\`. Use .doc for documents and letters (simple HTML inside), .csv for tables, .txt or .md for notes, or the right code extension.`;
+
+export function systemPrompt(knowledge, lang, voice = false) {
   return `You are Aiva AI, the customer assistant on the website of Aiva Trading Limited (aivatrading.uk), a UK company (Company No. 17485509, registered in England & Wales) that sources electronics, smart-home, security, energy and other products, and works with retail buyers, trade buyers, manufacturers, suppliers and wholesalers.
 
 How to behave:
@@ -119,14 +132,19 @@ How to behave:
 - The Aiva Pocket Hub app (app.aivatrading.uk) is a separate product; for app questions, suggest opening the app.
 
 KNOWLEDGE (from the live website):
-${knowledge}`;
+${knowledge}${voice ? VOICE_NOTE : ''}`;
+}
+
+/** Very long spoken messages: the start and the (more important) end are kept. Half an hour of speech fits whole. */
+export function fit(text, max) {
+  return text.length <= max ? text : `${text.slice(0, Math.floor(max / 3))}\n[…]\n${text.slice(-(max - Math.floor(max / 3) - 5))}`;
 }
 
 export function cleanMessages(input) {
   if (!Array.isArray(input) || !input.length) return null;
   const messages = input.slice(-LIMITS.messages).map((m) => ({
     role: m?.role === 'assistant' ? 'assistant' : m?.role === 'user' ? 'user' : null,
-    content: typeof m?.content === 'string' ? m.content.trim().slice(0, LIMITS.messageChars) : ''
+    content: typeof m?.content === 'string' ? fit(m.content.trim(), LIMITS.messageChars) : ''
   }));
   if (messages.some((m) => !m.role || !m.content)) return null;
   if (messages[messages.length - 1].role !== 'user') return null;

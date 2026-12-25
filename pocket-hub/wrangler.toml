@@ -8,6 +8,10 @@ pages_build_output_dir = "public"
 [vars]
 # Website API paths that still arrive on app.aivatrading.uk (e.g. the Square webhook) are forwarded here.
 WEBSITE_ORIGIN = "https://aiva-trading.pages.dev"
+# Live Voice premium British voice (Deepgram Aura-2 on Workers AI, commercially licensed, $0.03 per 1,000 characters).
+# Off until the owner approves the Workers Paid plan: on the free plan about four minutes of it would use up the whole
+# day's AI allowance (10,000 neurons) and the chat would stop. While off, Live Voice uses the standard British voice.
+AIVA_PREMIUM_VOICE = "false"
 
 # Aiva Translate video and live speech recognition: OpenAI Whisper large-v3-turbo on Cloudflare Workers AI.
 # Usage is metered by Cloudflare (free daily allocation, then about $0.0005 per audio minute on a paid Workers plan).
@@ -29,6 +33,8 @@ FLIGHT_EXTRAS_LIVE = "true"
 # Aiva Pay (card, Apple Pay, Google Pay, Alipay, WeChat Pay via Stripe; crypto via BitPay): live keys take real payments
 # only here. Preview deployments never set this, so a live key there stays closed.
 AIVA_PAY_LIVE = "true"
+# Repeated from [vars] above: see there before turning it on.
+AIVA_PREMIUM_VOICE = "false"
 
 [env.production.ai]
 binding = "AI"

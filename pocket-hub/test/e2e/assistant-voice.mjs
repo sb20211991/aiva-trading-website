@@ -83,33 +83,34 @@ async function run(browser, mode) {
     await mic.click();
     if (mode === 'refused') assert.ok(await page.evaluate(() => window.controls.made) >= 1);
     await page.waitForFunction(() => document.querySelector('.aai-mic').getAttribute('aria-label') === 'Stop listening');
-    await page.waitForTimeout(1500); // the fake microphone plays a tone
+    await page.waitForTimeout(1800); // the fake microphone beeps once a second: two separate sounds
     await mic.click();
     await box.evaluate((el) => new Promise((resolve) => {
-      const check = () => (el.value ? resolve() : setTimeout(check, 50));
+      const check = () => (/Paris/.test(el.value) ? resolve() : setTimeout(check, 50));
       check();
     }));
-    assert.equal(await box.inputValue(), 'Find me a train to Paris');
-    assert.equal(clips.length, 1);
+    assert.match(await box.inputValue(), /^Find me a train to Paris/);
+    assert.ok(clips.length >= 1, 'a clip per natural pause is sent while listening continues');
     const [clip] = clips;
     assert.equal(clip.type, 'audio/wav');
     assert.equal(clip.body.subarray(0, 4).toString(), 'RIFF');
     assert.equal(clip.body.readUInt32LE(24), 16000, '16 kHz');
     assert.equal(clip.body.readUInt16LE(22), 1, 'mono');
     const seconds = (clip.body.length - 44) / 32000;
-    assert.ok(seconds > 1 && seconds < 3, `about 1.5 s of audio, got ${seconds}`);
-    assert.equal(clip.lang, 'en');
+    assert.ok(seconds > 0.1 && seconds < 2, `one short sound, got ${seconds}`);
+    assert.equal(clip.lang, 'auto', 'the spoken language is detected unless one was chosen');
     assert.equal(await mic.getAttribute('aria-label'), 'Speak your message');
     if (mode === 'refused') {
       // The refusal is remembered in this tab: the next tap goes straight to Aiva's recogniser.
       const made = await page.evaluate(() => window.controls.made);
+      const first = clips.length;
       await box.fill('');
       await mic.click();
-      await page.waitForTimeout(800);
+      await page.waitForTimeout(1200);
       await mic.click();
       await box.evaluate((el) => new Promise((resolve) => { const check = () => (el.value ? resolve() : setTimeout(check, 50)); check(); }));
       assert.equal(await page.evaluate(() => window.controls.made), made);
-      assert.equal(clips.length, 2);
+      assert.ok(clips.length > first);
     }
   }
   assert.deepEqual(errors, []);

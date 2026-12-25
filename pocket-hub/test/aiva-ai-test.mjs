@@ -49,7 +49,7 @@ assert.equal(seenRun.input.messages.at(-1).content, 'How do offline maps work?')
 // Bad input, switch-off, provider failure
 assert.equal((await onRequestPost({ request: post('{bad'), env })).status, 400);
 assert.equal((await onRequestPost({ request: post({ messages: [{ role: 'assistant', content: 'x' }] }), env })).status, 400);
-assert.equal((await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'x'.repeat(40000) }] }), env })).status, 413);
+assert.equal((await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'x'.repeat(200000) }] }), env })).status, 413);
 assert.equal((await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: { ...env, AIVA_AI_ENABLED: 'false' } })).status, 503);
 const broken = { AI: { run: async () => { throw new Error('down'); } } };
 // AI allowance used up / outage / no provider → still answers from the app guide, never "unavailable".

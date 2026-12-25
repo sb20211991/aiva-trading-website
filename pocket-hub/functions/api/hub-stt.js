@@ -7,10 +7,14 @@
    Providers, tried in order, each falling through to the next:
    1. OpenAI Whisper large-v3-turbo on Cloudflare Workers AI (AI binding in wrangler.toml).
    2. OpenAI's own transcription API (whisper-1) when the OPENAI_API_KEY Pages secret is set.
+   Whisper does not know Kurdish. With the GEMINI_API_KEY Pages secret, Sorani and Kurmanji (chosen explicitly) are
+   transcribed by Google Gemini instead; without it the endpoint answers 400 for them.
+   ?prefer=<code> (with lang=auto): when the detected language is uncertain, the clip is heard again in that language.
    With neither, the endpoint says so (available:false) and the app keeps video translation closed: nothing is invented.
    Audio is processed in memory only: it is never cached, stored or logged by Aiva. AIVA_STT_ENABLED="false" turns
    the endpoint off. */
 import { LANGUAGES, WHISPER, engineCode, TARGETS } from '../_lib/languages.js';
+import { GEMINI_DEFAULT_MODEL } from '../_lib/aiva-ai.js';
 
 export const MAX_AUDIO_BYTES = 2 * 1024 * 1024; // 45 s of 16 kHz 16-bit mono WAV is ~1.4 MB
 const MODEL = '@cf/openai/whisper-large-v3-turbo';
@@ -82,10 +86,28 @@ async function openai(audio, hint, env, fetcher) {
     segments: clean(d?.segments).length ? clean(d.segments) : (text ? [{ start: 0, end: Number(d?.duration) || 0, text }] : []) };
 }
 
+/* Languages Whisper cannot hear, transcribed by Gemini when its key is set. */
+const GEMINI_ONLY = { ckb: 'Central Kurdish (Sorani), written in the Kurdish Arabic script', ku: 'Northern Kurdish (Kurmanji), written in the Kurdish Latin script' };
+async function gemini(audio, code, env, fetcher) {
+  const model = env.AIVA_STT_GEMINI_MODEL || env.AIVA_AI_GEMINI_MODEL || GEMINI_DEFAULT_MODEL;
+  const res = await fetcher(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+    method: 'POST', signal: AbortSignal.timeout(30000),
+    headers: { 'x-goog-api-key': env.GEMINI_API_KEY, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ contents: [{ role: 'user', parts: [
+      { inlineData: { mimeType: 'audio/wav', data: toBase64(audio) } },
+      { text: `Transcribe this recording exactly. The speech is ${GEMINI_ONLY[code]}. Reply with the transcript only, or with nothing if there is no speech.` }
+    ] }], generationConfig: { temperature: 0 } })
+  });
+  if (!res.ok) throw new Error(`gemini ${res.status}`);
+  const d = await res.json();
+  const text = (d?.candidates?.[0]?.content?.parts || []).map((p) => (typeof p?.text === 'string' ? p.text : '')).join('').trim();
+  return { text, language: code, probability: null, segments: text ? [{ start: 0, end: 0, text }] : [] };
+}
+
 export async function onRequestGet({ request, env = {} }) {
   if (!allowed(request)) return json({ error: 'Origin not allowed' }, 403);
   const list = providers(env);
-  return json({ available: list.length > 0, providers: list, languages: RECOGNISED, maxSeconds: 45 });
+  return json({ available: list.length > 0, providers: list, languages: env.GEMINI_API_KEY && list.length ? [...RECOGNISED, ...Object.keys(GEMINI_ONLY)] : RECOGNISED, maxSeconds: 45 });
 }
 
 export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
@@ -95,7 +117,8 @@ export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
   const url = new URL(request.url);
   const asked = url.searchParams.get('lang') || 'auto';
   let hint = '';
-  if (asked !== 'auto') {
+  const kurdish = Object.hasOwn(GEMINI_ONLY, engineCode(asked) || '') && env.GEMINI_API_KEY ? engineCode(asked) : '';
+  if (!kurdish && asked !== 'auto') {
     hint = TO_WHISPER[engineCode(asked)] || '';
     if (!hint) return json({ error: 'This language cannot be recognised from speech yet. Choose "Detect automatically" or another language.' }, 400);
   }
@@ -104,9 +127,16 @@ export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
   if (audio.byteLength > MAX_AUDIO_BYTES) return json({ error: 'Audio clip is too long' }, 413);
   if (audio.byteLength < 1000) return json({ error: 'No audio was received' }, 400);
 
+  if (kurdish) {
+    try { return json({ ...await gemini(audio, kurdish, env, fetcher), provider: 'gemini' }); }
+    catch { return json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502); }
+  }
+  const prefer = asked === 'auto' ? TO_WHISPER[engineCode(url.searchParams.get('prefer') || '')] || '' : '';
   for (const name of list) {
     try {
-      const out = name === 'workers-ai' ? await workersAI(audio, hint, env) : await openai(audio, hint, env, fetcher);
+      const hear = (h) => (name === 'workers-ai' ? workersAI(audio, h, env) : openai(audio, h, env, fetcher));
+      let out = await hear(hint);
+      if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== WHISPER[prefer]) out = await hear(prefer);
       return json({ ...out, provider: name });
     } catch {}
   }

@@ -1,0 +1,91 @@
+/* Live Voice: website speech endpoints, and the text logic of both independent browser engines. No network. */
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import * as stt from '../functions/api/live-stt.js';
+import * as tts from '../functions/api/live-tts.js';
+import { systemPrompt } from '../functions/_lib/aiva-ai.js';
+
+const site = 'https://aivatrading.uk';
+const clip = new Uint8Array(4000);
+const post = (query, { env, headers = {}, body = clip } = {}) => stt.onRequestPost({ env,
+  request: new Request(`${site}/api/live-stt?${query}`, { method: 'POST', body, headers: { Origin: site, ...headers } }) });
+const calls = [];
+const ai = (replies) => ({ AI: { run: async (model, input) => { calls.push({ model, input }); return replies.shift(); } } });
+const said = (text, language, language_probability) => ({ text, transcription_info: { language, language_probability } });
+
+let res = await post('lang=auto', { env: ai([said(' Hello ', 'en', 0.99)]) });
+assert.deepEqual(await res.json(), { text: 'Hello', language: 'en', probability: 0.99, provider: 'workers-ai' });
+res = await post('lang=auto&prefer=tr', { env: ai([said('?', 'az', 0.3), said('Merhaba', 'tr', 1)]) });
+assert.equal((await res.json()).text, 'Merhaba');
+assert.equal(calls.at(-1).input.language, 'tr');
+res = await post('lang=zh-CN', { env: ai([said('你好', 'zh', 1)]) });
+assert.equal((await res.json()).language, 'zh-CN');
+assert.equal((await post('lang=ckb', { env: ai([]) })).status, 400, 'Kurdish is refused honestly, never guessed');
+assert.equal((await post('lang=en', { env: {} })).status, 503);
+assert.equal((await post('lang=en', { env: ai([]), headers: { Origin: 'https://evil.example' } })).status, 403);
+assert.equal((await post('lang=en', { env: ai([]), body: new Uint8Array(2 * 1024 * 1024 + 1) })).status, 413);
+assert.equal((await post('lang=en', { env: { AI: { run: async () => { throw new Error('busy'); } } } })).status, 502);
+
+const get = (query, env = {}, fetcher = async () => { throw new Error('offline'); }, headers = {}) => tts.onRequestGet({ env, waitUntil() {}, request: new Request(`${site}/api/live-tts?${query}`, { headers }) }, fetcher);
+const urls = [];
+const google = async (u) => { urls.push(String(u)); return new Response(new Uint8Array(50)); };
+res = await get('lang=en&voice=draco&text=Hello', {}, google);
+assert.equal(res.headers.get('X-Aiva-Voice'), 'google', 'premium stays off until the owner approves it');
+assert.match(urls.at(-1), /tl=en-GB/, 'English is British');
+const premium = { AIVA_PREMIUM_VOICE: 'true', AI: { run: async (model, input) => { calls.push({ model, input }); return new Response(new Uint8Array(60)).body; } } };
+res = await get('lang=en&voice=draco&text=Hello', premium, google);
+assert.equal(res.headers.get('X-Aiva-Voice'), 'aura');
+assert.deepEqual([calls.at(-1).model, calls.at(-1).input.speaker], ['@cf/deepgram/aura-2-en', 'draco']);
+res = await get('lang=en&voice=draco&text=Hello', { AIVA_PREMIUM_VOICE: 'true', AI: { run: async () => { throw new Error('quota'); } } }, google);
+assert.equal(res.headers.get('X-Aiva-Voice'), 'google', 'falls back when the premium voice fails');
+assert.equal((await get('lang=fa&text=x', {}, google)).status, 404);
+assert.equal((await get('lang=en&text=x')).status, 502);
+assert.equal((await get('lang=en&text=x', {}, google, { 'Sec-Fetch-Site': 'cross-site' })).status, 403);
+assert.match(systemPrompt('K', 'en', true), /LIVE VOICE/);
+assert.doesNotMatch(systemPrompt('K', 'en'), /LIVE VOICE/);
+
+for (const media of [await import('../functions/api/live-media.js'), await import('../pocket-hub/functions/api/live-media.js')]) {
+  const page = (index, mime, url, Artist = '<a href="x">Jo &amp; Co</a>') => ({ index, title: 'File:Big_Ben.jpg', imageinfo: [{ mime, url, thumburl: url, descriptionurl: 'https://commons.wikimedia.org/wiki/File:Big_Ben.jpg', extmetadata: { Artist: { value: Artist }, LicenseShortName: { value: 'CC0' } } }] });
+  const data = { query: { pages: { 1: page(2, 'image/jpeg', 'https://upload.wikimedia.org/b.jpg'), 2: page(1, 'image/svg+xml', 'https://upload.wikimedia.org/a.svg'), 3: page(3, 'image/png', 'https://evil.example/c.png') } } };
+  const ask = (q, env = {}, f = async () => Response.json(data)) => media.onRequestGet({ env, waitUntil() {}, request: new Request(`${site}/api/live-media?${q}`) }, f);
+  assert.deepEqual((await (await ask('kind=photo&q=big+ben')).json()).items, [{ url: 'https://upload.wikimedia.org/b.jpg', page: 'https://commons.wikimedia.org/wiki/File:Big_Ben.jpg', title: 'Big Ben', credit: 'Jo & Co', licence: 'CC0' }]);
+  assert.deepEqual((await (await ask('kind=video&q=x')).json()).items, [], 'nothing found is reported, not invented');
+  assert.equal((await ask('kind=photo&q=x', {}, async () => { throw new Error('down'); })).status, 502);
+  assert.equal((await ask('kind=page&q=x')).status, 400);
+  assert.equal((await ask('kind=draw&q=robot', { AI: { run: async () => ({ image: btoa('jpeg') }) } })).headers.get('Content-Type'), 'image/jpeg');
+}
+
+for (const file of ['../assets/aiva-live.js', '../pocket-hub/public/aiva-live.js']) {
+  const src = fs.readFileSync(new URL(file, import.meta.url), 'utf8');
+  const window = {};
+  vm.runInNewContext(src, { window, navigator: { userAgent: 'test' }, localStorage: { getItem: () => null }, Intl, setTimeout, Promise });
+  const { Chunker, detect, patience, spoken, NOD, tidy } = window.AivaLive._test;
+  const stream = (text) => { // delivered in small pieces, like a model writing
+    const out = [], c = Chunker((s) => out.push(s));
+    for (let i = 3; i < text.length; i += 3) c.feed(text.slice(0, i), false);
+    c.feed(text, true);
+    return out;
+  };
+  const eq = (a, b) => assert.equal(JSON.stringify(a), JSON.stringify(b));
+  eq(stream('Hello there. Dr. Smith paid 3.5 pounds for it yesterday. Lovely!'), ['Hello there.', 'Dr. Smith paid 3.5 pounds for it yesterday.', 'Lovely!']);
+  eq(stream('Here you go.\n```js\nlet a = 1. ;\n```\nThat sets the value.'), ['Here you go.', 'That sets the value.']);
+  eq(stream('你好。今天天气很好。'), ['你好。', '今天天气很好。']);
+  eq(stream('Open [Aiva Maps](#maps) and **search** there.'), ['Open Aiva Maps and search there.']);
+  const long = stream('word '.repeat(300));
+  assert.ok(long.every((s) => s.length <= 210) && long.join(' ').split(' ').length === 300, 'long text is split without losing words');
+  for (const [text, now, lang] of [['The weather is lovely today.', 'en', 'en'], ['Das ist nicht weit von hier.', 'en', 'de'], ['Le train est dans une heure.', 'en', 'fr'],
+    ['El tren sale en una hora por la tarde.', 'en', 'es'], ['Bu akşam hava çok güzel olacak.', 'en', 'tr'], ['Ez baş im, tu çawa yî? Ez ji te re dibêjim.', 'en', 'ku'],
+    ['سڵاو، چۆنیت؟', 'en', 'ckb'], ['حال شما چطور است؟ پایتخت', 'en', 'fa'], ['ما هي عاصمة العراق؟', 'en', 'ar'], ['明天天气怎么样', 'en', 'zh-CN'], ['Sure.', 'en', 'en'], ['Bonjour !', 'fr', 'fr']]) {
+    assert.equal(detect(text, now), lang, text);
+  }
+  assert.ok(patience('I would like to book a flight and') > patience('I would like to book a flight.'), 'an unfinished thought is given more time');
+  eq(stream('Here it is.\n[[photo: Big Ben, London. At night]]\nLovely.'), ['Here it is.', 'Lovely.']);
+  eq(stream('Done.\n```file:a.doc\nDear Sir. Hello.\n```\nBye.'), ['Done.', 'Bye.']);
+  assert.equal(tidy('Look [[photo: Big').trim(), 'Look');
+  for (const t of ['Yeah, okay.', 'Mm-hmm.', 'نعم', 'Evet.']) assert.ok(NOD.test(t), t);
+  for (const t of ['Stop.', 'Yes, but what about Rome?', 'No.', 'Wait']) assert.ok(!NOD.test(t), t);
+  assert.equal(spoken('- **Hi** 😀 https://x.y/z'), 'Hi');
+  assert.match(src, /echoCancellation: true, noiseSuppression: true, autoGainControl: true/);
+}
+console.log('Live Voice checks passed: website speech endpoints, premium gate and fallback, sentence streaming, voice language choice.');

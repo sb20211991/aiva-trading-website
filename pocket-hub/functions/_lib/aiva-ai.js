@@ -9,7 +9,7 @@
 export const WORKERS_AI_DEFAULT_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 export const ANTHROPIC_DEFAULT_MODEL = 'claude-sonnet-5-5';
 export const GEMINI_DEFAULT_MODEL = 'gemini-3.8-flash';
-export const LIMITS = { body: 32 * 1024, messages: 20, messageChars: 6000, totalChars: 28000, outputTokens: 2400 };
+export const LIMITS = { body: 160 * 1024, messages: 20, messageChars: 30000, totalChars: 56000, outputTokens: 2400 };
 
 /** In-app sections. Links use "#id"; the app opens that section when tapped. Keep in step with NAV in public/app.js. */
 export const SECTIONS = [
@@ -41,7 +41,20 @@ export function appGuide() {
   ].join('\n');
 }
 
-export function systemPrompt(lang, section, mode = 'auto') {
+/** Extra rules while the reply is spoken aloud in Live Voice. */
+export const VOICE_NOTE = `
+
+LIVE VOICE: this is a spoken conversation and your reply is read aloud as you write it.
+- Open with the answer itself in one short sentence, then add at most two or three more unless the user asks for detail. Sound like a warm, assured, thoughtful person: natural rhythm, contractions, varied openings. In English use refined British English.
+- Plain sentences only: no headings, bullet points, tables, emoji, web addresses or markdown emphasis. Say numbers, dates and units the way a person would. Links to sections are the one exception, as [Name](path).
+- The text you receive comes from speech recognition: read past small mishearings, and ask one short question if the meaning is unclear. Never repeat the question back and never reuse a stock phrase.
+- Follow the user when they switch language. When asked to translate or interpret, say only the translation, and keep interpreting later turns until told to stop.
+- If code is needed, put it in one fenced code block (shown on screen, not read aloud) and describe it in a sentence or two.
+- The screen shows your words as a chat, plus anything extra you add. Add an item only when the user asks to see or have something, or a picture clearly helps, each on its own line, and mention it naturally ("I've put it on your screen"):
+  [[photo: search words in English]] for a real photograph; [[video: search words in English]] for a video; [[draw: detailed description in English]] for a new illustration (never of a real, named person, and nothing sexual or gory).
+  For a document, letter, list, table or file, write the complete contents in a fenced block that starts with \`\`\`file:name.ext on its own line and ends with \`\`\`. Use .doc for documents and letters (simple HTML inside), .csv for tables, .txt or .md for notes, or the right code extension.`;
+
+export function systemPrompt(lang, section, mode = 'auto', voice = false) {
   const here = SECTIONS.find(([id]) => id === section);
   const modeNote = mode === 'fast'
     ? 'Speed mode: give the shortest, sharpest direct answer first (under 100 words unless code is requested).'
@@ -67,14 +80,19 @@ How to behave:
 - Only link to app sections (#id), https://aivatrading.uk, or the support email.
 
 APP GUIDE:
-${appGuide()}`;
+${appGuide()}${voice ? VOICE_NOTE : ''}`;
+}
+
+/** Very long spoken messages: the start and the (more important) end are kept. Half an hour of speech fits whole. */
+export function fit(text, max) {
+  return text.length <= max ? text : `${text.slice(0, Math.floor(max / 3))}\n[…]\n${text.slice(-(max - Math.floor(max / 3) - 5))}`;
 }
 
 export function cleanMessages(input) {
   if (!Array.isArray(input) || !input.length) return null;
   const messages = input.slice(-LIMITS.messages).map((m) => ({
     role: m?.role === 'assistant' ? 'assistant' : m?.role === 'user' ? 'user' : null,
-    content: typeof m?.content === 'string' ? m.content.trim().slice(0, LIMITS.messageChars) : ''
+    content: typeof m?.content === 'string' ? fit(m.content.trim(), LIMITS.messageChars) : ''
   }));
   if (messages.some((m) => !m.role || !m.content)) return null;
   if (messages[messages.length - 1].role !== 'user') return null;
@@ -229,14 +247,22 @@ export async function startStream(env, system, messages, { mode = 'auto' } = {})
 
   const tryWorkers = async () => {
     if (!env.AI || typeof env.AI.run !== 'function') return null;
-    try {
-      const stream = await withTimeout(env.AI.run(env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL, {
+    // Code & Pro can use a stronger Workers AI model (AIVA_AI_PRO_WORKERS_MODEL; most need the Workers Paid plan).
+    // If it cannot answer, the standard model does.
+    const standard = env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL;
+    const models = mode === 'pro' && env.AIVA_AI_PRO_WORKERS_MODEL ? [env.AIVA_AI_PRO_WORKERS_MODEL, standard] : [standard];
+    for (const model of models) try {
+      const stream = await withTimeout(env.AI.run(model, {
         messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: maxTokens, temperature: mode === 'pro' ? 0.2 : 0.3
       }), 20000, 'workers-ai');
       return await firstText('workers-ai', (async function* () {
-        for await (const ev of sse(stream)) if (typeof ev.response === 'string' && ev.response) yield ev.response;
+        for await (const ev of sse(stream)) {
+          const text = typeof ev.response === 'string' ? ev.response : ev.choices?.[0]?.delta?.content; // newer models
+          if (typeof text === 'string' && text) yield text;
+        }
       })());
-    } catch (e) { errors.push(String(e?.message || e)); return null; }
+    } catch (e) { errors.push(String(e?.message || e)); }
+    return null;
   };
 
   // In fast mode prefer Gemini Flash first if configured, otherwise OpenAI -> Anthropic -> Gemini -> Workers AI.

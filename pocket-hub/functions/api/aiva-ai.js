@@ -93,6 +93,7 @@ export async function onRequestPost(context) {
   const lang = typeof body?.lang === 'string' && /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/.test(body.lang) ? body.lang : 'en';
   const section = SECTIONS.some(([id]) => id === body?.section) ? body.section : '';
   const mode = body?.mode === 'fast' || body?.mode === 'pro' ? body.mode : 'auto';
+  const voice = body?.voice === true;
   const action = await assistantAction(messages, {
     env, lang, surface: 'app',
     fetcher: (url, init) => {
@@ -105,7 +106,7 @@ export async function onRequestPost(context) {
   // If no AI provider can start a reply, answer from the app guide instead of failing.
   let stream = null;
   if (providerFor(env)) {
-    try { stream = await startStream(env, systemPrompt(lang, section, mode), messages, { mode }); } catch (e) {
+    try { stream = await startStream(env, systemPrompt(lang, section, mode, voice), messages, { mode }); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
     }
   }

@@ -58,7 +58,7 @@ for (const excluded of ['.github', '.git', 'deploy', '.dev.vars', '.env', '_arch
 }
 for (const required of ['index.html', 'shop.html', 'assets/aiva-commerce.js',
   'functions/api/shop-status.js', 'functions/_lib/commerce.js', 'i18n/source.json', 'functions/api/translate.js',
-  'weather.html', 'assets/aiva-weather.js', 'pay.html', 'pay-receipt.html', 'assets/aiva-pay.js', 'assets/aiva-qr.js',
+  'weather.html', 'assets/aiva-weather.js', 'assets/aiva-live.js', 'functions/api/live-stt.js', 'functions/api/live-tts.js', 'functions/api/live-media.js', 'pay.html', 'pay-receipt.html', 'assets/aiva-pay.js', 'assets/aiva-qr.js',
   'assets/aiva-pay-qr.svg', 'assets/aiva-pay-qr.png', 'functions/_lib/aiva-pay.js', 'functions/api/pay-checkout.js', 'functions/api/admin-pay-setup.js', 'functions/api/pay-refund.js', 'merchant-tools/payments.html',
   'merchant-tools/tap.html', 'assets/aiva-tap.js', 'assets/aiva-tap.css', 'functions/_lib/tap-to-pay.js', 'functions/api/tap-config.js', 'functions/api/tap-check.js']) {
   assert.ok(existsSync(join(output, required)), 'Missing deployment file: ' + required);

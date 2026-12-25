@@ -9,6 +9,9 @@
   var PROVIDERS = { gmail: 'Gmail', youtube: 'YouTube', facebook: 'Facebook' };
   var LANGUAGES = 'ar bg bn ca ckb cs da de el en en-GB en-US es fa fi fil fr he hi hr hu id is it ja ko ku lt lv ms nl no pa pl pt pt-BR ro ru sk sl sr sv sw ta th tr uk ur vi yue zh-CN zh-TW'.split(' ');
   var ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  var ICON_LIVE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>';
+  var SELF = document.currentScript && document.currentScript.src || '';
+  var LIVE_SRC = SELF ? new URL('aiva-live.js?v=1', SELF).href : '/assets/aiva-live.js?v=1';
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-ai-chat-v1';
   var TEAM_EMAIL = 'chia@aivatrading.uk';
@@ -128,8 +131,9 @@
     '<p><strong>YouTube won’t load</strong> Try a private window, then check the connection or try another browser.</p>' +
     '</div></details></div><form class="aai-form" novalidate>' +
     '<label class="aai-sr" for="aai-input">Message Aiva AI</label>' +
-    '<textarea id="aai-input" class="aai-input" dir="auto" rows="1" maxlength="2000" placeholder="Ask anything, in any language…" autocomplete="off"></textarea>' +
+    '<textarea id="aai-input" class="aai-input" dir="auto" rows="1" maxlength="30000" placeholder="Ask anything, in any language…" autocomplete="off"></textarea>' +
     '<button type="button" class="aai-mic" aria-label="Speak your message" title="Speak your message" hidden>' + ICON_MIC + '</button>' +
+    '<button type="button" class="aai-live-btn" aria-label="Start Live Voice" title="Live Voice: talk with Aiva" hidden>' + ICON_LIVE + '</button>' +
     '<button type="submit" class="aai-send" aria-label="Send message" disabled>' + ICON.send + '</button></form>' +
     '<p class="aai-note">Aiva AI can make mistakes; please confirm important details with our team. Never share card or bank details in chat. <a href="/privacy.html">Privacy</a></p></div>';
   root.appendChild(launch);
@@ -213,78 +217,285 @@
     });
   }
 
-  // ---------- Voice: speak a question (where the browser supports it) and listen to answers ----------
+  // ---------- Voice: speak a question and listen to answers ----------
+  // Two ways to listen, chosen automatically:
+  // 1. The browser's own speech recognition. It stays open through natural pauses and ends after a short silence once
+  //    something was heard, when the microphone is tapped again. There is no time limit.
+  // 2. Where the browser has no speech recognition or its speech service is unavailable (an iPhone Home Screen app,
+  //    Siri & Dictation turned off, in-app browsers, Firefox, or a language the device cannot recognise), Aiva records
+  //    the microphone itself and the app's own speech recogniser writes down what was said. Aiva does not store the audio.
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var AudioCtx = window.AudioContext || window.webkitAudioContext;
   var micBtn = panel.querySelector('.aai-mic');
-  var rec = null, listening = false;
+  var canRecord = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && AudioCtx);
+  var listener = null, listening = false;
+  var QUIET_MS = 2000, WAIT_MS = 9000;
+  var SERVER_VOICE = 'aiva-app-ai-server-voice';
+  // Speech languages (or '*' for every language) that this tab hears through Aiva's recogniser instead of the browser's.
+  var serverVoice = {};
+  try { serverVoice = JSON.parse(sessionStorage.getItem(SERVER_VOICE) || '{}') || {}; } catch (e) { serverVoice = {}; }
   var canSpeak = !!(window.speechSynthesis && window.SpeechSynthesisUtterance);
-  voiceOption.hidden = !SR || !canSpeak;
+  voiceOption.hidden = !(SR || canRecord) || !canSpeak;
   function speechLang() {
     var l = lang();
     if (l === 'en') return /^en\b/i.test(navigator.language || '') ? navigator.language : 'en-GB';
     return { zh: 'zh-CN', yue: 'yue-Hant-HK', ckb: 'ckb-IQ', ku: 'ku-TR', fil: 'fil-PH' }[l] || l;
   }
   function voiceNote(text) { var b = botRow(render(text)); b.parentNode.classList.add('aai-error'); scrollDown(); }
-  function setMic(on) {
-    listening = on;
-    micBtn.classList.toggle('aai-listening', on);
-    micBtn.setAttribute('aria-label', on ? 'Stop listening' : 'Speak your message');
-    micBtn.setAttribute('aria-pressed', String(on));
+  // state: false (idle), true (listening) or 'working' (writing down what was said)
+  function setMic(state) {
+    listening = state === true;
+    var label = state === true ? 'Stop listening' : state === 'working' ? 'Writing down what you said' : 'Speak your message';
+    micBtn.classList.toggle('aai-listening', state === true);
+    micBtn.classList.toggle('aai-working', state === 'working');
+    micBtn.setAttribute('aria-label', label);
+    micBtn.title = label;
+    micBtn.setAttribute('aria-pressed', String(state === true));
+    micBtn.setAttribute('aria-busy', String(state === 'working'));
   }
+  function useServerVoice() { return !SR || !!serverVoice['*'] || !!serverVoice[speechLang()]; }
+  function preferServerVoice(key) {
+    serverVoice[key] = 1;
+    try { sessionStorage.setItem(SERVER_VOICE, JSON.stringify(serverVoice)); } catch (e) {}
+  }
+  function joinText() {
+    return Array.prototype.slice.call(arguments).map(function (p) { return String(p || '').trim(); }).filter(Boolean).join(' ');
+  }
+  function baseText() { return input.value ? input.value.replace(/\s+$/, '') + ' ' : ''; }
+  function showHeard(base, text) {
+    input.value = base + text;
+    grow();
+    sendBtn.disabled = !input.value.trim();
+  }
+  // Listening has ended with text: a voice conversation sends it, otherwise it waits in the box to be checked.
+  function heardAll(base, text) {
+    if (voiceMode && text.trim()) ask(base + text);
+    else if (root.classList.contains('aai-open') && !voiceMode) input.focus();
+  }
+  function nothingHeard() { voiceNote('I didn’t hear anything. Tap the microphone and speak, or type your message.'); }
   function cancelListening() {
-    var old = rec;
-    rec = null;
-    if (old) { try { old.abort(); } catch (e) {} }
+    var old = listener;
+    listener = null;
+    if (old) old.cancel();
     setMic(false);
   }
   function startListening() {
-    if (!SR || rec || busy || pendingConfirmation || !root.classList.contains('aai-open')) return;
-    stopSpeaking();
-    try {
-      var current = new SR();
-      rec = current;
-      var base = input.value ? input.value.replace(/\s+$/, '') + ' ' : '';
-      var finalText = '';
-      current.lang = speechLang();
-      current.interimResults = true;
-      current.continuous = false;
-      current.maxAlternatives = 1;
-      current.onresult = function (e) {
-        if (rec !== current) return;
-        var t = '';
-        for (var i = 0; i < e.results.length; i++) {
-          t += e.results[i][0].transcript;
-          if (e.results[i].isFinal) finalText = t;
-        }
-        input.value = base + t;
-        grow();
-        sendBtn.disabled = !input.value.trim();
-      };
-      current.onerror = function (e) {
-        if (rec !== current) return;
-        cancelListening();
-        if (e.error === 'not-allowed' || e.error === 'service-not-allowed') voiceNote('Allow microphone access in your browser to use voice input.');
-        else if (e.error === 'language-not-supported') voiceNote('Speech recognition is unavailable in this language on your device.');
-        else if (e.error !== 'aborted' && e.error !== 'no-speech') voiceNote('Voice input stopped. Try again or type your message.');
-      };
-      current.onend = function () {
-        if (rec !== current) return;
-        rec = null;
-        setMic(false);
-        if (voiceMode && finalText.trim()) ask(base + finalText);
-        else if (root.classList.contains('aai-open') && !voiceMode) input.focus();
-      };
-      current.start();
-      setMic(true);
-    } catch (e) { cancelListening(); voiceNote('Voice input is unavailable on this device.'); }
+    if (listener || busy || pendingConfirmation || !root.classList.contains('aai-open')) return;
+    if (!useServerVoice()) { listenOnDevice(); return; }
+    if (canRecord) recordForServer();
+    else voiceNote('Voice input is not available in this browser. Type your message, or use the microphone key on your keyboard.');
   }
-  if (SR) {
-    micBtn.hidden = false;
-    micBtn.addEventListener('click', function () {
-      if (rec) { try { rec.stop(); } catch (e) { cancelListening(); } }
-      else startListening();
+
+  // 1. The browser's speech recognition, restarted quietly when the browser ends a session on a pause.
+  function listenOnDevice() {
+    stopSpeaking();
+    var base = baseText(), committed = '', fin = '', interim = '', heard = false, failure = '';
+    var t0 = Date.now(), restarts = [], timer = null, safety = null, stopping = false, ended = false, current = null;
+    var self = { cancel: function () { end(true); }, stop: function () { stop(); }, working: function () { return false; } };
+    listener = self;
+    setMic(true);
+    function said() { return joinText(committed, fin, interim); }
+    function arm() {
+      clearTimeout(timer);
+      timer = setTimeout(stop, heard ? QUIET_MS : WAIT_MS);
+    }
+    function end(cancelled) {
+      if (ended) return;
+      ended = true;
+      clearTimeout(timer); clearTimeout(safety);
+      var r = current;
+      current = null;
+      if (r) { r.onresult = r.onerror = r.onend = null; try { r.abort(); } catch (e) {} }
+      if (listener === self) { listener = null; setMic(false); }
+      if (cancelled) return;
+      var text = said();
+      if (!text) { nothingHeard(); return; }
+      showHeard(base, text);
+      heardAll(base, text);
+    }
+    function stop() {
+      if (ended || stopping) return;
+      stopping = true;
+      clearTimeout(timer);
+      if (!current) { end(false); return; }
+      try { current.stop(); } catch (e) { end(false); return; }
+      safety = setTimeout(function () { end(false); }, 2500);
+    }
+    function fail(code) {
+      var text = said();
+      end(true);
+      if (text) showHeard(base, text);
+      if (code === 'audio-capture') {
+        voiceNote('No microphone is available. It may be in use by another app. Close that app and tap the microphone again.');
+        return;
+      }
+      // The browser's speech service is missing, switched off or doesn't know this language: Aiva listens itself.
+      if (canRecord) {
+        // A denied permission is tried once only; a missing service or language is remembered for this tab.
+        if (code !== 'not-allowed') preferServerVoice(code === 'language-not-supported' ? speechLang() : '*');
+        recordForServer(text ? base + text + ' ' : base);
+        return;
+      }
+      voiceNote({
+        'not-allowed': 'Allow the microphone for Aiva in your browser settings, then tap the microphone again.',
+        'service-not-allowed': 'Speech recognition is turned off here. Turn on dictation in your device settings, or type your message.',
+        'language-not-supported': 'Voice input in this language is not available on this device. Choose another language under Language and voice, or type your message.',
+        network: 'Voice input needs an internet connection. Check your connection and tap the microphone again.'
+      }[code] || 'Voice input stopped. Tap the microphone to try again, or type your message.');
+    }
+    function session() {
+      var r = new SR();
+      current = r;
+      r.lang = speechLang();
+      r.continuous = true;
+      r.interimResults = true;
+      r.maxAlternatives = 1;
+      r.onresult = function (e) {
+        if (current !== r) return;
+        var f = '', i2 = '';
+        for (var i = 0; i < e.results.length; i++) {
+          var t = String(e.results[i][0] && e.results[i][0].transcript || '').trim();
+          if (!t) continue;
+          // Android Chrome repeats the whole utterance in each new final result in continuous mode.
+          if (e.results[i].isFinal) f = f && t.toLowerCase().indexOf(f.toLowerCase()) === 0 ? t : joinText(f, t);
+          else i2 = joinText(i2, t);
+        }
+        fin = f; interim = i2;
+        if (said()) heard = true;
+        showHeard(base, said());
+        if (!stopping) arm();
+      };
+      r.onerror = function (e) {
+        if (current !== r) return;
+        var code = e.error || 'unknown';
+        if (code === 'no-speech' || code === 'aborted') return; // a pause: the session restarts when it ends
+        failure = code;
+      };
+      r.onend = function () {
+        if (current !== r) return;
+        committed = joinText(committed, fin, interim);
+        fin = interim = '';
+        current = null;
+        if (failure && !(failure === 'network' && committed && restarts.length < 3)) { fail(failure); return; }
+        failure = '';
+        if (stopping) { end(false); return; }
+        var now = Date.now();
+        restarts = restarts.filter(function (t) { return now - t < 10000; });
+        restarts.push(now);
+        if (restarts.length > 8) { end(false); return; }
+        setTimeout(function () {
+          if (ended) return;
+          if (stopping || listener !== self) end(false);
+          else begin();
+        }, 80);
+      };
+      return r;
+    }
+    function begin() {
+      var r = session();
+      try { r.start(); } catch (e) { current = null; fail(e && e.name === 'NotAllowedError' ? 'not-allowed' : 'start-failed'); }
+    }
+    arm();
+    begin();
+  }
+
+  // 2. Aiva's own recogniser (aiva-live.js): the microphone is cut at natural pauses and each part is written down while
+  //    the user keeps speaking, for as long as they like.
+  function recordForServer(startText) {
+    if (listener || busy || pendingConfirmation || !root.classList.contains('aai-open')) return;
+    if (!window.AivaLive) { loadLive().then(function () { recordForServer(startText); }, function () { voiceNote('Voice input could not load. Check your connection and try again.'); }); return; }
+    stopSpeaking();
+    var base = startText != null ? startText : baseText(), hint = String(lang() || '').split('-')[0] === 'zh' ? 'zh-CN' : String(lang() || '').toLowerCase().split('-')[0];
+    var self = { cancel: function () { take.cancel(); }, stop: function () { setMic('working'); take.finish(); }, working: function () { return take.busy(); } };
+    listener = self;
+    setMic(true);
+    var take = window.AivaLive.dictate({
+      lang: function () { return languageChoice.value ? hint : 'auto'; }, prefer: function () { return hint; }, quietMs: QUIET_MS,
+      onPartial: function (text) { if (listener === self) showHeard(base, text); },
+      onEnd: function (text, problem) {
+        if (listener !== self) return; // cancelled meanwhile: a new chat, a closed window or a typed message
+        listener = null;
+        setMic(false);
+        if (text) { showHeard(base, text); heardAll(base, text); }
+        else if (problem) voiceNote(problem + ' You can still type your message.');
+        else nothingHeard();
+      }
     });
   }
+
+  // ---------- Live Voice: a hands-free spoken conversation (aiva-live.js) ----------
+  var live = null, liveLoading = null;
+  function loadLive() {
+    if (window.AivaLive) return Promise.resolve();
+    if (!liveLoading) {
+      liveLoading = new Promise(function (resolve, reject) {
+        var script = document.createElement('script');
+        script.src = LIVE_SRC;
+        script.onload = resolve;
+        script.onerror = function () { liveLoading = null; script.remove(); reject(new Error('live voice')); };
+        document.head.appendChild(script);
+      });
+    }
+    return liveLoading;
+  }
+  function settled() { return new Promise(function (resolve) { (function look() { if (busy) setTimeout(look, 25); else resolve(); })(); }); }
+  function pendingSummary() { return pendingConfirmation && pendingConfirmation.summary || ''; }
+  function startLive() {
+    if (live || !canRecord) return;
+    if (!window.AivaLive) { loadLive().then(startLive, function () { voiceNote('Live Voice could not load. Check your connection and try again.'); }); return; }
+    if (controller) controller.abort();
+    cancelListening();
+    stopSpeaking();
+    voiceMode = voiceToggle.checked = false;
+    dismissConfirmation();
+    live = { onText: null, result: null };
+    if (!window.AivaLive.open({
+      icon: ICON.spark, mount: root, lang: lang,
+      // Runs through the normal chat, so Gmail, travel, weather, translation and navigation work by voice, every
+      // change still needs its own approval, and the conversation is in the chat afterwards.
+      ask: async function (text, options) {
+        if (busy && controller) controller.abort();
+        await settled();
+        if (!live) return { error: 'stopped' };
+        if (options.replace) dropLastTurn();
+        live.onText = options.onText; live.result = {};
+        ask(text);
+        await settled();
+        return live ? Object.assign({ confirm: pendingSummary() }, live.result) : { error: 'stopped' };
+      },
+      abort: function () { if (busy && controller) controller.abort(); },
+      confirm: async function (yes) {
+        var row = pendingConfirmation && pendingConfirmation.row;
+        if (!row) return {};
+        live.onText = null; live.result = {};
+        row.querySelectorAll('button')[yes ? 0 : 1].click();
+        await settled();
+        return live ? live.result : {};
+      },
+      render: render,
+      results: function (items) { var holder = el('div'); addResult(holder, { items: items }); return holder.firstChild; },
+      closed: function () {
+        live = null;
+        if (busy && controller) controller.abort();
+        settled().then(function () { if (!pendingConfirmation && messages.some(function (m) { return m.role === 'assistant' && window.AivaLive.isRich(m.content); })) drawAll(); scrollDown(); });
+      }
+    })) live = null;
+  }
+  // The user carried on speaking, or the connection dropped: the unfinished exchange is replaced, not repeated.
+  function dropLastTurn() {
+    if (messages.length && messages[messages.length - 1].role === 'assistant') messages.pop();
+    if (messages.length && messages[messages.length - 1].role === 'user') messages.pop();
+    save();
+    drawAll();
+  }
+  var liveBtn = panel.querySelector('.aai-live-btn');
+  liveBtn.hidden = !canRecord;
+  activate(liveBtn, startLive);
+  micBtn.hidden = !(SR || canRecord);
+  micBtn.addEventListener('click', function () {
+    if (!listener) { startListening(); return; }
+    if (!listener.working()) listener.stop();
+  });
   voiceToggle.addEventListener('change', function () {
     voiceMode = voiceToggle.checked;
     if (voiceMode) {
@@ -477,7 +688,7 @@
     cancel.textContent = 'Cancel';
     row.appendChild(cancel);
     bubble.appendChild(row);
-    pendingConfirmation = { row: row };
+    pendingConfirmation = { row: row, summary: confirmation.summary };
     confirm.addEventListener('click', function () {
       if (busy || !pendingConfirmation || pendingConfirmation.row !== row) return;
       dismissConfirmation();
@@ -612,13 +823,19 @@
     });
     log.appendChild(wrap);
   }
+  // Photos, videos, drawings and documents from a Live Voice conversation stay in the chat afterwards.
+  function fill(bubble, text) {
+    if (!window.AivaLive || !window.AivaLive.isRich(text)) { bubble.innerHTML = render(text); return; }
+    if (live) bubble.innerHTML = render(window.AivaLive.tidy(text)); // shown on the Live screen now, in the chat when it closes
+    else bubble.replaceChildren(window.AivaLive.rich(text, render));
+  }
   function drawAll() {
     log.innerHTML = '';
     botRow(render(WELCOME));
     if (!messages.length) chips();
     messages.forEach(function (m, i) {
       if (m.role === 'user') userRow(m.content);
-      else { botRow(render(m.content)); actionsRow(m.content, i === messages.length - 1 && !m.action, m.locale); }
+      else { fill(botRow(''), m.content); actionsRow(m.content, i === messages.length - 1 && !m.action, m.locale); }
     });
     scrollDown();
   }
@@ -670,14 +887,20 @@
       message.accountContext = provider === 'gmail' ? 'Gmail connection' : '';
     }
   }
+  // The latest message may be a long spoken one; earlier ones are shortened so a request stays quick.
+  function trimmed(text, max) {
+    text = String(text || '');
+    var head = Math.floor(max / 3);
+    return text.length <= max ? text : text.slice(0, head) + '\n[…]\n' + text.slice(-(max - head - 5));
+  }
   function history() {
     var out = [], total = 0, sentContext = false;
     for (var i = messages.length - 1; i >= 0 && out.length < 12; i--) {
       var message = messages[i];
       if (message.private && (!message.accountContext || sentContext)) continue;
-      var c = message.private ? message.accountContext : String(message.content || '').slice(0, 2000);
+      var c = message.private ? message.accountContext : trimmed(message.content, out.length ? 4000 : 30000);
       if (message.accountContext) sentContext = true;
-      if (total + c.length > 12000) break;
+      if (out.length && total + c.length > 12000) break;
       total += c.length;
       out.unshift({ role: messages[i].role, content: c });
     }
@@ -696,7 +919,7 @@
       try { ev = JSON.parse(lines.map(function (line) { return line.slice(5).trim(); }).join('\n')); }
       catch (e) { return; }
       if (!ev || typeof ev !== 'object') return;
-      if (typeof ev.delta === 'string') { text += ev.delta; bubble.innerHTML = render(text); scrollDown(); }
+      if (typeof ev.delta === 'string') { text += ev.delta; bubble.innerHTML = render(window.AivaLive ? window.AivaLive.tidy(text) : text); scrollDown(); if (live && live.onText && !signal.aborted) live.onText(text); }
       if (ev.action) action = ev.action;
       if (ev.result) result = ev.result;
       if (ev.error) failed = 'server';
@@ -705,7 +928,7 @@
     try {
       var res = await fetch(API, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: signal,
-        body: JSON.stringify({ messages: history(), lang: lang(), page: location.pathname })
+        body: JSON.stringify(Object.assign({ messages: history(), lang: lang(), page: location.pathname }, live ? { voice: true } : {}))
       });
       if (!res.ok) {
         var info = {};
@@ -788,7 +1011,7 @@
       var action = !!(result.action || result.result || result.external);
       if (text) {
         if (result.external) bubble.textContent = text;
-        else bubble.innerHTML = render(text);
+        else fill(bubble, text);
         if (!result.external) {
           messages.push({ role: 'assistant', content: text, action: action, locale: locale });
           save();
@@ -869,6 +1092,7 @@
       }
       if (kind === 'unavailable' || kind === 'network') setAvailability('down');
     }
+    if (live) live.result = { spoken: spoken, items: result.items || result.result && result.result.items || null, error: ok ? '' : result.error || 'server', message: result.detail && result.detail.publicMessage || '' };
     setBusy(false);
     if (spoken && voiceMode && root.classList.contains('aai-open')) speak(spoken, null, true, locale);
     scrollDown();
@@ -889,8 +1113,8 @@
     clearOldRegenerate(true);
     var c = log.querySelector('.aai-chips');
     if (c) c.remove();
-    messages.push({ role: 'user', content: text.slice(0, 2000) });
-    userRow(text.slice(0, 2000));
+    messages.push({ role: 'user', content: text.slice(0, 60000) });
+    userRow(text.slice(0, 60000));
     input.value = '';
     grow();
     run();
@@ -923,11 +1147,13 @@
     }, 60);
     lockScroll();
     checkAvailability();
+    if (canRecord) loadLive().then(function () { if (!busy && !live && !pendingConfirmation && messages.some(function (m) { return m.role === 'assistant' && window.AivaLive.isRich(m.content); })) drawAll(); }, function () {}); // ready before the first tap, only for people who open the assistant
   }
   function close() {
     stopSpeaking();
     voiceMode = false;
     voiceToggle.checked = false;
+    if (live) window.AivaLive.close();
     cancelListening();
     root.classList.remove('aai-open');
     launch.setAttribute('aria-expanded', 'false');
@@ -1137,6 +1363,6 @@
       connections.open = true;
     }
   }
-  window.AivaAI = { open: open, close: close, size: function (k) { if (SIZES[k]) { view.size = k; saveView(); applyView(); } }, ask: function (t) { open(); ask(t); } };
+  window.AivaAI = { live: function () { open(); startLive(); }, open: open, close: close, size: function (k) { if (SIZES[k]) { view.size = k; saveView(); applyView(); } }, ask: function (t) { open(); ask(t); } };
   if (document.body) mount(); else document.addEventListener('DOMContentLoaded', mount);
 })();

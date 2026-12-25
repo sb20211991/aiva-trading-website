@@ -1,6 +1,6 @@
 name: Deploy Aiva Pocket Hub (app.aivatrading.uk)
 # Deploys pocket-hub/public to the aiva-pocket-hub Pages project only. Never touches the aiva-trading website project.
-# Pull requests: preview deploy. main: production deploy, then move app.aivatrading.uk (only) to Pocket Hub with rollback.
+# Pull requests, and manual runs on any branch other than main: preview deploy. main: production deploy, then move app.aivatrading.uk (only) to Pocket Hub with rollback.
 on:
   workflow_dispatch:
   pull_request:
@@ -75,6 +75,12 @@ jobs:
           (cd public && python3 -m http.server 8766 >/dev/null 2>&1 &)
           sleep 2
           PW_DIR="$RUNNER_TEMP/pwf/node_modules" node test/e2e/finance-esim-ui.mjs http://127.0.0.1:8766
+      # Aiva AI on the app and the website: dictation, and Live Voice turns, interruptions, recovery, approvals and media.
+      - name: Aiva AI microphone and Live Voice in a browser
+        run: |
+          export PW_DIR="$RUNNER_TEMP/pwf/node_modules"
+          node test/e2e/assistant-voice.mjs
+          node test/e2e/assistant-live.mjs
       # Aiva Holidays "Where to?": worldwide suggestions from the first letter, choosing by tap and keyboard, smaller towns,
       # the online village lookup (answered by a fixture) and the trip sent to the seller, on a phone-sized page.
       - name: Aiva Holidays destination search in a browser
@@ -233,7 +239,7 @@ jobs:
         id: deploy
         run: |
           set -euo pipefail
-          if [ "${{ github.event_name }}" = "pull_request" ]; then BRANCH="pr-${{ github.event.pull_request.number }}"; else BRANCH=main; fi
+          if [ "${{ github.event_name }}" = "pull_request" ]; then BRANCH="pr-${{ github.event.pull_request.number }}"; elif [ "$GITHUB_REF" = refs/heads/main ]; then BRANCH=main; else BRANCH="branch-preview"; fi
           npx --yes wrangler@4 pages deploy public --project-name="$PROJECT" --branch="$BRANCH" \
             --commit-hash="$GITHUB_SHA" --commit-message="Pocket Hub ${GITHUB_SHA::7}" --commit-dirty=true | tee "$RUNNER_TEMP/deploy.log"
           echo "url=$(grep -oE 'https://[a-z0-9.-]+\.pages\.dev' "$RUNNER_TEMP/deploy.log" | tail -1)" >> "$GITHUB_OUTPUT"
@@ -243,7 +249,7 @@ jobs:
       - name: Verify deployment
         run: |
           set -euo pipefail
-          U="${{ steps.deploy.outputs.url }}"; [ "${{ github.event_name }}" = "pull_request" ] || U="https://$PROJECT.pages.dev"
+          U="${{ steps.deploy.outputs.url }}"; [ "$GITHUB_REF" != refs/heads/main ] || U="https://$PROJECT.pages.dev"
           echo "== $U"
           retry() { # retry <description> <attempts> <command...>
             local what="$1" n="$2"; shift 2
@@ -320,7 +326,7 @@ jobs:
           curl -s -m 90 "$U/api/travel/transfers?from=60.1652,24.9551&to=59.4442,24.7658&day=$D&ferry=1" | python3 -c "import json,sys;d=json.load(sys.stdin)['modes']['ferry'];print('ferry:',d.get('available'),len(d.get('routes',[])),'crossings',[s.get('operator') for r in d.get('routes',[]) for s in r['steps'] if s['kind']=='ferry'][:3])" || echo 'ferry check could not reach the open feeds'
           # Aiva Translate world languages: the list endpoint, the new scripts and the speech recogniser state.
           curl -sf -m 30 -o "$RUNNER_TEMP/langs.json" "$U/api/hub-languages" && python3 -c "import json,sys;d=json.load(open(sys.argv[1]));c=d['counts'];print('languages:',c,'providers',d['providers'],'verified',d['verifiedAt']);sys.exit(0 if c['text']>=14 and not d['signLanguage'] else 1)" "$RUNNER_TEMP/langs.json"
-          for p in /aiva-langs.js /aiva-video.js; do code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U$p"); printf '%s %s\n' "$p" "$code"; [ "$code" = '200' ] || exit 1; done
+          for p in /aiva-langs.js /aiva-video.js /aiva-live.js; do code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U$p"); printf '%s %s\n' "$p" "$code"; [ "$code" = '200' ] || exit 1; done
           curl -sf -m 30 "$U/api/hub-stt?info=1" | head -c 300; echo
           # Aiva Weather: the module is served and real provider replies come back through the deployed functions (London,
           # Erbil, New York). Values are printed as evidence; a provider outage is reported, never replaced by invented data.
@@ -374,7 +380,7 @@ jobs:
       - name: Verify the Aiva Maps packs API
         run: |
           set -euo pipefail
-          U="${{ steps.deploy.outputs.url }}"; [ "${{ github.event_name }}" = "pull_request" ] || U="https://$PROJECT.pages.dev"
+          U="${{ steps.deploy.outputs.url }}"; [ "$GITHUB_REF" != refs/heads/main ] || U="https://$PROJECT.pages.dev"
           code=$(curl -s -m 20 -o /dev/null -w '%{http_code}' "$U/aiva-maps-packs.js"); echo "/aiva-maps-packs.js $code"; [ "$code" = '200' ] || exit 1
           for i in 1 2 3 4 5; do curl -sf -m 30 -o "$RUNNER_TEMP/packs.json" "$U/api/maps/packs" && break; sleep 6; done
           python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('packs api: configured',d['configured'],'packs',[(p['id'],p['version'],round(p['bytes']/1048576),'MB') for p in d['packs']]);sys.exit(0 if 'configured' in d else 1)" "$RUNNER_TEMP/packs.json"
@@ -398,12 +404,12 @@ jobs:
       # skipped without a Stripe key, and never fails the release.
       # Nuitee SANDBOX run of flight baggage / seats / services on the preview (sandbox key: test bookings, never charged).
       - name: Flight extras sandbox run (preview only)
-        if: github.event_name == 'pull_request'
+        if: github.ref != 'refs/heads/main'
         continue-on-error: true
         run: node scripts/flight-extras-sandbox.mjs "${{ steps.deploy.outputs.url }}"
       # Aiva Maps against the real map, search and routing services, including an offline (airplane-mode) reload.
       - name: Aiva Maps live browser test (preview only)
-        if: github.event_name == 'pull_request'
+        if: github.ref != 'refs/heads/main'
         continue-on-error: true
         timeout-minutes: 15
         run: |
@@ -411,7 +417,7 @@ jobs:
           (cd "$RUNNER_TEMP/pw" && npx playwright install --with-deps chromium >/dev/null)
           PW_DIR="$RUNNER_TEMP/pw/node_modules" node test/e2e/maps-live.mjs "${{ steps.deploy.outputs.url }}"
       - name: Register app.aivatrading.uk for Apple Pay with Stripe
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env:
           STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
         run: |
@@ -426,5 +432,5 @@ jobs:
           curl "${A[@]}" -X POST "https://api.stripe.com/v1/payment_method_domains/$id/validate" | python3 -c "import json,sys;d=json.load(sys.stdin);print('Apple Pay domain:',d.get('domain_name'),(d.get('apple_pay') or {}).get('status'),(d.get('apple_pay') or {}).get('status_details') or '');print('Google Pay:',(d.get('google_pay') or {}).get('status'))"
           exit 0
       - name: Move app.aivatrading.uk to Pocket Hub (with rollback)
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: python3 scripts/move-app-domain.py

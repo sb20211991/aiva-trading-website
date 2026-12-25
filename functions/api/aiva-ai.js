@@ -73,7 +73,7 @@ export async function onRequestPost({ request, env }) {
   // If no AI provider can start a reply, answer from the website instead of failing.
   let stream = null;
   if (providerFor(env)) {
-    try { stream = await startStream(env, systemPrompt(knowledge, lang), messages); } catch (e) {
+    try { stream = await startStream(env, systemPrompt(knowledge, lang, body?.voice === true), messages); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
     }
   }
