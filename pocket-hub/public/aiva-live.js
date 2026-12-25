@@ -366,13 +366,26 @@
       text: text, alive: function () { return ok && !broken; }
     };
   }
+  // Recognition usually takes about a second. When it stalls, a second request is sent and the first good answer wins.
+  function race(ask) {
+    return new Promise(function (resolve, reject) {
+      var waiting = 1, timer = setTimeout(again, 1700);
+      function again() { waiting++; go(); }
+      function done(r, e) {
+        waiting--;
+        if (r && r.ok || waiting <= 0) { clearTimeout(timer); if (r) resolve(r); else reject(e); }
+      }
+      function go() { ask().then(function (r) { done(r); }, function (e) { done(null, e); }); }
+      go();
+    });
+  }
   async function transcribe(blob, lang, prefer, state) {
     var url = STT + '?lang=' + encodeURIComponent(lang || 'auto') + (prefer && (!lang || lang === 'auto') ? '&prefer=' + encodeURIComponent(prefer) : '');
     var last = null;
     for (var i = 0; i < 4; i++) {
       if (i) { state && state('reconnecting'); await wait([0, 400, 1200, 3000][i]); await online(20000); }
       var abort = new AbortController(), timer = setTimeout(function () { abort.abort(); }, 20000), r = null;
-      try { r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'audio/wav' }, body: blob, cache: 'no-store', signal: abort.signal }); }
+      try { r = await race(function () { return fetch(url, { method: 'POST', headers: { 'Content-Type': 'audio/wav' }, body: blob, cache: 'no-store', signal: abort.signal }); }); }
       catch (e) { last = new Error('Aiva could not reach its speech service. Check your connection.'); }
       clearTimeout(timer);
       if (!r) continue;

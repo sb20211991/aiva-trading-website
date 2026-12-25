@@ -69,7 +69,9 @@ export async function onRequestPost({ request, env }) {
   });
   if (action) return action;
 
-  const knowledge = await loadKnowledge(env, new URL(request.url).origin);
+  let knowledge = await loadKnowledge(env, new URL(request.url).origin);
+  // A very long message needs the model's room more than the page texts at the end of the knowledge do.
+  if (messages.reduce((n, m) => n + m.content.length, 0) > 12000) knowledge = knowledge.slice(0, 6000);
   // If no AI provider can start a reply, answer from the website instead of failing.
   let stream = null;
   if (providerFor(env)) {

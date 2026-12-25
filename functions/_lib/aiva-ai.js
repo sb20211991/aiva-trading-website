@@ -135,6 +135,9 @@ KNOWLEDGE (from the live website):
 ${knowledge}${voice ? VOICE_NOTE : ''}`;
 }
 
+// Requests that share the same instructions reuse them when they reach the same model instance. Contains no user data.
+const CACHE = { extraHeaders: { 'x-session-affinity': 'aiva-web-instructions' } };
+
 /** Very long spoken messages: the start and the (more important) end are kept. Half an hour of speech fits whole. */
 export function fit(text, max) {
   return text.length <= max ? text : `${text.slice(0, Math.floor(max / 3))}\n[…]\n${text.slice(-(max - Math.floor(max / 3) - 5))}`;
@@ -293,7 +296,7 @@ export async function startStream(env, system, messages) {
     try {
       const stream = await withTimeout(env.AI.run(env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL, {
         messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: LIMITS.outputTokens, temperature: 0.3
-      }), 20000, 'workers-ai');
+      }, CACHE), 20000, 'workers-ai');
       return await firstText('workers-ai', (async function* () {
         for await (const ev of sse(stream)) if (typeof ev.response === 'string' && ev.response) yield ev.response;
       })());

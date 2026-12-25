@@ -83,6 +83,9 @@ APP GUIDE:
 ${appGuide()}${voice ? VOICE_NOTE : ''}`;
 }
 
+// Requests that share the same instructions reuse them when they reach the same model instance. Contains no user data.
+const CACHE = { extraHeaders: { 'x-session-affinity': 'aiva-app-instructions' } };
+
 /** Very long spoken messages: the start and the (more important) end are kept. Half an hour of speech fits whole. */
 export function fit(text, max) {
   return text.length <= max ? text : `${text.slice(0, Math.floor(max / 3))}\n[…]\n${text.slice(-(max - Math.floor(max / 3) - 5))}`;
@@ -254,7 +257,7 @@ export async function startStream(env, system, messages, { mode = 'auto' } = {})
     for (const model of models) try {
       const stream = await withTimeout(env.AI.run(model, {
         messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: maxTokens, temperature: mode === 'pro' ? 0.2 : 0.3
-      }), 20000, 'workers-ai');
+      }, CACHE), 20000, 'workers-ai');
       return await firstText('workers-ai', (async function* () {
         for await (const ev of sse(stream)) {
           const text = typeof ev.response === 'string' ? ev.response : ev.choices?.[0]?.delta?.content; // newer models
