@@ -20,8 +20,10 @@
                    omitting it offers card only.
      POST /orders  {quoteId, passengers:[{firstName,lastName,email}], paymentToken} -> {orderId, pnr, status,
                    operator, from, to, depart, arrive, fare, ticket:{barcode, qrPayload}, testMode}
+     POST /orders/{orderId}/refund-quote and POST /orders/{orderId}/refunds  -> see ticket-refunds.js
    Card, Apple Pay and Google Pay are offered by the distributor's payment session (sdkUrl), mounted inside
    Aiva — never by an external checkout page, and never by Aiva storing card data. */
+import { shapeRefundQuote, shapeRefund } from './ticket-refunds.js';
 export const DISTRIBUTORS = [
   { name: 'Trainline Partner Solutions', product: 'Global API', scope: '270+ carriers across Europe and the UK, booking and aftersales', url: 'https://tps.thetrainline.com/our-products/global-api/' },
   { name: 'Distribusion', product: 'Rail and coach distribution API', scope: 'Multi-carrier ground transport ticketing', url: 'https://www.distribusion.com/' }
@@ -110,4 +112,12 @@ export async function createOrder(env, { quoteId, passengers, paymentToken }, fe
     fare: { amount: num(data.fare?.amount), currency: String(data.fare?.currency || '').toUpperCase().slice(0, 3) },
     ticket: { barcode, qrPayload: payload || barcode }, testMode: data.testMode === true
   };
+}
+
+/* Aftersales: what the fare conditions refund (nothing changes yet), then the refund the traveller confirmed. */
+export async function refundQuote(env, { orderId, email }, fetcher = fetch) {
+  return shapeRefundQuote(await post(env, `/orders/${encodeURIComponent(orderId)}/refund-quote`, { email }, fetcher));
+}
+export async function requestRefund(env, { orderId, email, quoteId }, fetcher = fetch) {
+  return shapeRefund(await post(env, `/orders/${encodeURIComponent(orderId)}/refunds`, { email, quoteId: clean(quoteId, 200) }, fetcher, 40000));
 }
