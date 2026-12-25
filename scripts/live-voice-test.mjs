@@ -45,6 +45,12 @@ assert.equal((await get('lang=en&text=x', {}, google, { 'Sec-Fetch-Site': 'cross
 assert.match(systemPrompt('K', 'en', true), /LIVE VOICE/);
 assert.doesNotMatch(systemPrompt('K', 'en'), /LIVE VOICE/);
 
+for (const [stt, path] of [[await import('../functions/api/live-stt.js'), 'live-stt'], [await import('../pocket-hub/functions/api/hub-stt.js'), 'hub-stt']]) {
+  const res = await stt.onRequestPost({ env: { AI: { run: async () => { throw new Error('4006: you have used up your daily free allocation of 10,000 neurons'); } } },
+    request: new Request(`${site}/api/${path}?lang=auto`, { method: 'POST', headers: { Origin: site, 'Content-Type': 'audio/wav' }, body: new Uint8Array(4000) }) });
+  assert.equal(res.status, 429, path); assert.equal((await res.json()).code, 'daily-limit', path);
+}
+
 const { voiceKnowledge } = await import('../functions/_lib/aiva-ai.js');
 const all = ['Website pages', 'Shop catalogue (live)', 'Home (/)', 'Privacy information'].map((t) => `### ${t}\ntext`).join('\n\n');
 const say = (content) => voiceKnowledge(all, [{ role: 'user', content }]);

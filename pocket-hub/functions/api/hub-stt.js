@@ -110,6 +110,10 @@ export async function onRequestGet({ request, env = {} }) {
   return json({ available: list.length > 0, providers: list, languages: env.GEMINI_API_KEY && list.length ? [...RECOGNISED, ...Object.keys(GEMINI_ONLY)] : RECOGNISED, maxSeconds: 45 });
 }
 
+/** Cloudflare's daily free allowance is shared by every AI feature and returns at 00:00 UTC. Retrying cannot help. */
+export const usedUp = (e) => /\b4006\b|neurons|daily free/i.test(String(e?.message || e));
+const LIMIT = { error: 'Aiva has used its AI allowance for today. Voice returns after midnight UTC.', code: 'daily-limit' };
+
 export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
   if (!allowed(request)) return json({ error: 'Origin not allowed' }, 403);
   const list = providers(env);
@@ -132,15 +136,19 @@ export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
     catch { return json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502); }
   }
   const prefer = asked === 'auto' ? TO_WHISPER[engineCode(url.searchParams.get('prefer') || '')] || '' : '';
+  let limited = false;
   for (const name of list) {
     try {
       const hear = (h) => (name === 'workers-ai' ? workersAI(audio, h, env) : openai(audio, h, env, fetcher));
       let out = await hear(hint);
       if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== WHISPER[prefer]) out = await hear(prefer);
       return json({ ...out, provider: name });
-    } catch {}
+    } catch (e) {
+      console.log('hub-stt', name, String(e?.message || e).slice(0, 200));
+      limited ||= usedUp(e);
+    }
   }
-  return json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502);
+  return limited ? json(LIMIT, 429) : json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502);
 }
 
 export function onRequest() {

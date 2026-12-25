@@ -396,6 +396,7 @@
       if (!r) continue;
       var d = await r.json().catch(function () { return {}; });
       if (r.ok) { if (i && state) state('ok'); return d; }
+      if (d.code === 'daily-limit') { if (state) state('ok'); throw new Error(d.error); }
       if (r.status === 400 && lang && lang !== 'auto') throw new Error('Aiva cannot recognise spoken ' + langName(lang) + ' yet.');
       last = new Error(r.status === 503 ? 'Voice input is not switched on for Aiva yet.' : 'Aiva’s speech service is busy.');
       if (r.status < 500 && r.status !== 429) throw last;

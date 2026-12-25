@@ -12,6 +12,10 @@ export async function onRequestGet({ request, env = {} }) {
   return json({ available: on(env), languages: [...new Set(HEARD.map(siteCode))], maxSeconds: 45 });
 }
 
+/** Cloudflare's daily free allowance is shared by every AI feature and returns at 00:00 UTC. Retrying cannot help. */
+export const usedUp = (e) => /\b4006\b|neurons|daily free/i.test(String(e?.message || e));
+const LIMIT = { error: 'Aiva has used its AI allowance for today. Voice returns after midnight UTC.', code: 'daily-limit' };
+
 export async function onRequestPost({ request, env = {} }) {
   if (!allowed(request)) return json({ error: 'Origin not allowed' }, 403);
   if (!on(env)) return json({ error: 'Speech recognition is not switched on.', available: false }, 503);
@@ -28,7 +32,10 @@ export async function onRequestPost({ request, env = {} }) {
     const prefer = hint ? '' : whisperCode(url.searchParams.get('prefer'));
     if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== siteCode(prefer)) out = await hear(audio, prefer, env);
     return json({ ...out, provider: 'workers-ai' });
-  } catch { return json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502); }
+  } catch (e) {
+    console.log('live-stt', String(e?.message || e).slice(0, 200));
+    return usedUp(e) ? json(LIMIT, 429) : json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502);
+  }
 }
 
 export function onRequest() { return json({ error: 'Method not allowed' }, 405); }
