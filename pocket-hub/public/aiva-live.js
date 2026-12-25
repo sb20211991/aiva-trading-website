@@ -798,9 +798,9 @@
   }
 
   // ---------- Photos, videos, drawings and documents inside a reply ----------
-  var FILE = /^[ \t]*```file:[ \t]*([^\n`]{1,120})\n([\s\S]*?)(?:\n[ \t]*```|$)/m;
+  var FILE = /^[ \t]*```(?:file|doc|document):[ \t]*([^\n`]{1,120})\n([\s\S]*?)(?:\n[ \t]*```|$)/m;
   // While a reply is still being written: markers and file contents wait until they are complete.
-  function tidy(t) { return t.replace(MARK, '').replace(/\[\[[^\]]*$/, '').replace(/^[ \t]*```file:[\s\S]*?(?:\n[ \t]*```|$)/gm, '\n_Writing your document…_\n'); }
+  function tidy(t) { return t.replace(MARK, '').replace(/\[\[[^\]]*$/, '').replace(/^[ \t]*```(?:file|doc|document):[\s\S]*?(?:\n[ \t]*```|$)/gm, '\n_Writing your document…_\n'); }
   function isRich(t) { MARK.lastIndex = 0; return MARK.test(t) || FILE.test(t); }
   function make(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
   function rich(text, render) {
@@ -811,6 +811,21 @@
     while ((m = FILE.exec(rest))) { marks(rest.slice(0, m.index)); out.appendChild(fileCard(m[1].trim(), m[2])); rest = rest.slice(m.index + m[0].length); }
     marks(rest);
     return out;
+  }
+  // Wikimedia Commons is asked by this browser directly: Aiva's server shares its address with others and can be rate-limited.
+  function commons(kind, q) {
+    var ctl = new AbortController(), timer = setTimeout(function () { ctl.abort(); }, 7000);
+    function plain(html, max) { return new DOMParser().parseFromString(String(html || ''), 'text/html').body.textContent.replace(/\s+/g, ' ').trim().slice(0, max); }
+    return fetch('https://commons.wikimedia.org/w/api.php?origin=*&action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url%7Cmime%7Cextmetadata&iiurlwidth=960&iiextmetadatafilter=Artist%7CLicenseShortName&gsrsearch=' + encodeURIComponent(q + ' filetype:' + (kind === 'video' ? 'video' : 'bitmap')), { signal: ctl.signal, credentials: 'omit' })
+      .then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) {
+        var pages = d.query && d.query.pages || {};
+        return Object.keys(pages).map(function (k) { return pages[k]; }).sort(function (a, b) { return a.index - b.index; }).map(function (p) {
+          var i = (p.imageinfo || [])[0] || {}, m = i.extmetadata || {};
+          if (!(kind === 'video' ? /^video\// : /^image\/(?:jpeg|png|webp)$/).test(i.mime || '')) return null;
+          return { url: kind === 'video' ? i.url : i.thumburl || i.url, page: i.descriptionurl, title: String(p.title).replace(/^File:/, '').replace(/\.\w{2,5}$/, '').slice(0, 200),
+            credit: plain(m.Artist && m.Artist.value, 80) || 'Wikimedia Commons', licence: plain(m.LicenseShortName && m.LicenseShortName.value, 40) };
+        }).filter(Boolean).slice(0, 4);
+      }).catch(function () { return []; }).finally(function () { clearTimeout(timer); });
   }
   function mediaCard(kind, q) {
     var card = make('figure', 'avc'), status = make('figcaption', '', kind === 'draw' ? 'Drawing…' : 'Finding a ' + kind + '…');
@@ -824,8 +839,8 @@
       pic.onerror = failed;
       return card;
     }
-    fetch(url).then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) {
-      var items = (d.items || []).filter(function (i) { return /^https:\/\/upload\.wikimedia\.org\//.test(i.url) && /^https:\/\/commons\.wikimedia\.org\//.test(i.page); }), n = 0;
+    commons(kind, q).then(function (list) { return list.length ? { items: list } : fetch(url).then(function (r) { return r.ok ? r.json() : {}; }); }).then(function (d) {
+      var items = (d.items || []).filter(function (i) { return /^https:\/\/(?:[\w-]+\.)?wikimedia\.org\//.test(i.url) && /^https:\/\/commons\.wikimedia\.org\//.test(i.page); }), n = 0;
       (function show() {
         var i = items[n++], media;
         if (!i) { if (media) media.remove(); failed(); return; }

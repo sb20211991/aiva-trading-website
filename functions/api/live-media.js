@@ -22,7 +22,7 @@ export function commonsItems(data, video) {
     const i = p.imageinfo?.[0] || {}, m = i.extmetadata || {}, mime = String(i.mime || '');
     if (video ? !/^video\//.test(mime) : !/^image\/(?:jpeg|png|webp)$/.test(mime)) return null;
     const url = video ? i.url : i.thumburl || i.url;
-    if (!/^https:\/\/upload\.wikimedia\.org\//.test(url || '') || !/^https:\/\/commons\.wikimedia\.org\//.test(i.descriptionurl || '')) return null;
+    if (!/^https:\/\/(?:[\w-]+\.)?wikimedia\.org\//.test(url || '') || !/^https:\/\/commons\.wikimedia\.org\//.test(i.descriptionurl || '')) return null;
     return { url, page: i.descriptionurl, title: plain(p.title, 200).replace(/^File:/, '').replace(/\.\w{2,5}$/, '').replace(/_/g, ' '),
       credit: plain(m.Artist?.value, 80) || 'Wikimedia Commons', licence: plain(m.LicenseShortName?.value, 40) };
   }).filter(Boolean).slice(0, 4);

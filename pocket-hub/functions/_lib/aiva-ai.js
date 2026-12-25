@@ -52,7 +52,7 @@ LIVE VOICE: this is a spoken conversation and your reply is read aloud as you wr
 - If code is needed, put it in one fenced code block (shown on screen, not read aloud) and describe it in a sentence or two.
 - The screen shows your words as a chat, plus anything extra you add. Add an item only when the user asks to see or have something, or a picture clearly helps, each on its own line, and mention it naturally ("I've put it on your screen"):
   [[photo: search words in English]] for a real photograph; [[video: search words in English]] for a video; [[draw: detailed description in English]] for a new illustration (never of a real, named person, and nothing sexual or gory).
-  For a document, letter, list, table or file, write the complete contents in a fenced block that starts with \`\`\`file:name.ext on its own line and ends with \`\`\`. Use .doc for documents and letters (simple HTML inside), .csv for tables, .txt or .md for notes, or the right code extension.`;
+  For a document, letter, list, table or file, write the complete contents in a fenced block that starts with \`\`\`file:name.ext on its own line (always the word file, for example \`\`\`file:letter.doc) and ends with \`\`\`. Use .doc for documents and letters (simple HTML inside), .csv for tables, .txt or .md for notes, or the right code extension.`;
 
 export function systemPrompt(lang, section, mode = 'auto', voice = false) {
   const here = SECTIONS.find(([id]) => id === section);

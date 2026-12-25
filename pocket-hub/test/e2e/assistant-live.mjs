@@ -47,6 +47,11 @@ async function session(browser, app) {
   await context.route('**/*', async (route) => {
     const req = route.request(), url = new URL(req.url());
     if (url.hostname === 'upload.wikimedia.org') return route.fulfill({ contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" width="4" height="4"/>' });
+    if (url.hostname === 'commons.wikimedia.org') {
+      if (!app) return route.fulfill({ status: 429, body: 'Too many requests' }); // the website falls back to Aiva's server
+      s.media.push('direct:' + url.searchParams.get('gsrsearch'));
+      return route.fulfill({ headers: { 'Access-Control-Allow-Origin': '*' }, json: { query: { pages: { 7: { index: 1, title: 'File:Big Ben.jpg', imageinfo: [{ mime: 'image/jpeg', url: 'https://upload.wikimedia.org/y.jpg', thumburl: 'https://upload.wikimedia.org/x.png', descriptionurl: 'https://commons.wikimedia.org/wiki/File:X.png', extmetadata: { Artist: { value: '&lt;b&gt;A. Person&lt;/b&gt;' }, LicenseShortName: { value: 'CC0' } } }] } } } } });
+    }
     if (url.origin !== origin && url.pathname !== '/api/aiva-accounts') return route.fulfill({ status: 204 });
     if (url.pathname === sttPath) {
       if (req.method() === 'GET') return route.fulfill({ json: { available: true, languages: ['en', 'ar', 'tr', 'fa', 'de', 'fr', 'es', 'zh-CN'] } });
