@@ -53,7 +53,7 @@ export async function onRequestGet(context, fetcher = fetch) {
       for (let i = 0; !data; i++) {
         if (i === 3) { // topic categories do not depend on the search service
           for (const k of ['gsrnamespace', 'gsrlimit', 'gsrsearch']) search.delete(k);
-          for (const [k, v] of [['generator', 'categorymembers'], ['gcmtitle', `Category:${q}`], ['gcmtype', 'file'], ['gcmlimit', '20']]) search.set(k, v);
+          for (const [k, v] of [['generator', 'categorymembers'], ['gcmtitle', `Category:${kind === 'video' ? 'Videos of ' : ''}${q}`], ['gcmtype', 'file'], ['gcmlimit', '20']]) search.set(k, v);
         }
         const res = await fetcher(`${COMMONS}?${search}`, { signal: AbortSignal.timeout(6000), headers: { 'User-Agent': 'AivaAssistant/1.0 (https://aivatrading.uk)' } });
         const body = res.ok ? await res.json() : { error: { code: res.status } };
