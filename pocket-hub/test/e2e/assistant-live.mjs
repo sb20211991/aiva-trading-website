@@ -137,16 +137,16 @@ const scenarios = {
   },
   async 'interruption, noise and a pause mid-sentence'(s) {
     s.clip = 6;
-    s.heard = ['Tell me a story.', 'Stop. What is two plus two?'];
+    s.heard = ['Tell me a story.', 'Stop, please.', 'What is two plus two?'];
     await s.start(); await s.speak(1); await s.state('speaking');
     await s.page.waitForTimeout(500);
-    await s.speak(1.2); await s.state('hearing'); await until(() => s.asks.length === 2, 'interruption answered');
-    assert.equal(last(s), 'Stop. What is two plus two?');
+    await s.speak(0.6); await s.page.waitForTimeout(1060); await s.speak(1, 0.06); await until(() => s.asks.length === 2, 'interruption answered');
+    assert.equal(last(s), 'Stop, please. What is two plus two?', 'softer words after a short pause are not lost');
     await s.state('speaking'); await s.page.waitForTimeout(500);
     const changes = () => s.page.evaluate(() => { window.states = []; const box = document.querySelector('.avl'); new MutationObserver(() => window.states.push(box.dataset.state)).observe(box, { attributes: true, attributeFilter: ['data-state'] }); });
     await changes(); s.heard = ['', 'Yeah, okay.'];
-    await s.speak(0.4); await until(() => s.stt.length >= 3, 'cough checked'); await s.page.waitForTimeout(700);
-    await s.speak(0.5); await until(() => s.stt.length >= 4, 'nod checked'); await s.page.waitForTimeout(900);
+    await s.speak(0.4); await until(() => s.stt.length >= 4, 'cough checked'); await s.page.waitForTimeout(700);
+    await s.speak(0.5); await until(() => s.stt.length >= 5, 'nod checked'); await s.page.waitForTimeout(900);
     assert.deepEqual(await s.page.evaluate(() => window.states), [], 'a cough or "yeah, okay" never interrupts Aiva');
     assert.equal(s.asks.length, 2);
     await s.live.locator('[data-a=tap]').click(); await s.state('listening');

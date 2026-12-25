@@ -151,7 +151,7 @@
   function Ear(o) {
     var stream = null, source = null, filter = null, node = null, dead = false, muted = false, held = false, generation = 0;
     var rate = 48000, carry = [], lastFrame = 0, watchdog = null, retry = 0, opening = false;
-    var recent = [], pre = [], preMs = 0, run = 0, echo = 0;
+    var recent = [], pre = [], preMs = 0, run = 0, echo = 0, calm = 0, risen = 0;
     var speaking = false, open = false, firm = false, clip = [], clipLen = 0, clipVoiced = 0, quiet = 0, silence = 0, turnMs = 0, idle = 0;
     var parts = [], early = null, lang = '', endedAt = 0, finishing = false, turnId = 0, failed = false;
     var fast = o.fast ? Fast(o) : null;
@@ -215,12 +215,15 @@
       // While Aiva speaks, what is left of its own voice after echo cancellation sets a higher bar.
       if (playing) { bar = Math.max(bar * 1.7, echo * 2.2); if (!speaking) { var pace = level > bar ? 0.015 : 0.1; echo = echo ? echo * (1 - pace) + level * pace : Math.min(level, 0.05); } } else echo = 0;
       var loud = level > bar;
+      if (!loud) calm = echo;
       run = loud ? run + ms : Math.max(0, run - ms * 0.7);
       if (open) { turnMs += ms; idle = 0; } else idle += ms;
       if (!speaking) {
         pre.push(f); preMs += ms;
-        while (preMs > 420 && pre.length > 1) preMs -= pre.shift().length / 16;
-        if (run >= (playing ? 230 : 90)) {
+        while (preMs > 600 && pre.length > 1) preMs -= pre.shift().length / 16;
+        if (run >= (playing && !open ? 230 : 90)) {
+          // Until proved otherwise this is the user, not Aiva's echo, so their voice must not raise the bar.
+          if (playing) { risen = Math.max(risen, echo); echo = calm; }
           var started = !open;
           speaking = open = true; firm = false; quiet = 0; silence = 0;
           clip = pre; clipLen = pre.reduce(function (n, x) { return n + x.length; }, 0); clipVoiced = run; pre = []; preMs = 0;
@@ -238,6 +241,8 @@
         else if (clipLen / 16 > CLIP_MS + (quiet > 120 ? 0 : 5000)) cut();
       }
     }
+    // What was heard turned out to be Aiva's own voice or noise: that level is expected from now on.
+    function wasEcho() { echo = Math.min(0.05, Math.max(echo, risen) * 1.2); risen = 0; }
     function finish() {
       if (!open) { if (o.once) { resetTurn(); o.onTurn('', { failed: false }); } return; }
       finishing = true; speaking = false; cut(); settle();
@@ -323,7 +328,7 @@
         watchdog = setInterval(check, 1500);
         document.addEventListener('visibilitychange', visible);
       },
-      finish: finish,
+      wasEcho: wasEcho, finish: finish,
       busy: function () { return finishing || pending(); },
       speaking: function () { return open; },
       drop: function () { resetTurn(); if (fast) fast.reset(); },
@@ -606,6 +611,7 @@
       var over = phase === 'speaking' || barged; // Aiva is, or was, in the middle of a reply
       if (!text || confirming || (over && (prefs.barge === 'tap' || NOD.test(text) || echoed(text)))) {
         player.gate(false); player.duck(false);
+        if (over && (!text || echoed(text))) ear.wasEcho();
         if (hearing) { hearing.remove(); hearing = null; }
         if (over) { var held = phase === 'hearing'; barged = false; if (phase !== 'listening' && player.busy()) { to('speaking'); if (held) player.resume(); } else to('listening'); } else if (!wasThinking) to('listening');
         show();
