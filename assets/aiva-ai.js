@@ -565,7 +565,7 @@
   function gmailDisclosure(id) {
     var disclosure = el('p', 'aai-gmail-disclosure');
     disclosure.id = id;
-    disclosure.textContent = 'Aiva reads matching Gmail message details to search your mailbox and organizes or sends messages after your confirmation. It stores encrypted authorization so you can reuse the connection. Gmail results stay outside the AI model.';
+    disclosure.textContent = 'Aiva reads matching Gmail messages when you ask, and organizes, drafts, replies to or sends messages only after your confirmation. It stores encrypted authorization so you can reuse the connection. Gmail results stay outside the AI model.';
     var privacy = el('a');
     privacy.href = 'https://aivatrading.uk/privacy.html#assistant-privacy';
     privacy.target = '_blank';
@@ -1010,7 +1010,7 @@
       if (result.error === 'stopped') text += ' …';
       var action = !!(result.action || result.result || result.external);
       if (text) {
-        if (result.external) bubble.textContent = text;
+        if (result.external) { bubble.style.whiteSpace = 'pre-wrap'; bubble.textContent = text; }
         else fill(bubble, text);
         if (!result.external) {
           messages.push({ role: 'assistant', content: text, action: action, locale: locale });

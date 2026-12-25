@@ -49,6 +49,65 @@ function withTimeout(promise, ms) {
   ]).finally(() => clearTimeout(timer));
 }
 
+/* Everyday Gmail requests. They are understood here, without an AI model, so mail stays private. Every change is
+   previewed and confirmed by the user before it happens. */
+function mailQuery(object, exact) {
+  const m = /^(?:(?:all|my|the|any|of|every|a|an)\s+)*(?:(latest|last|newest|recent|new|unread|promotions?|promotional|marketing|social|starred|today['’]s)\s+)?(?:gmail\s+)?(?:e-?mails?|messages?|mail|inbox)(?:\s+(from|about|matching|with (?:the )?subject)\s+(.+))?$/i.exec(object.trim());
+  if (!m || (!m[1] && !m[2])) return '';
+  const kind = (m[1] || '').toLowerCase(), parts = [];
+  if (/^(?:latest|last|newest|recent|new)$/.test(kind)) { if (exact) return ''; if (!m[2]) parts.push('in:inbox'); }
+  else if (kind === 'unread') parts.push('is:unread');
+  else if (kind === 'starred') parts.push('is:starred');
+  else if (kind === 'social') parts.push('category:social');
+  else if (/^today/.test(kind)) parts.push('newer_than:1d');
+  else if (kind) parts.push('category:promotions');
+  if (m[2]) {
+    const value = m[3].replace(/[.!?]+$/, '').replace(/["“”(){}]/g, '').trim();
+    if (!value) return '';
+    if (/^from$/i.test(m[2])) {
+      const sender = dictatedAddress(value);
+      if (/^[^\s<>@]+@[^\s<>@]+\.[A-Za-z]{2,}$/.test(sender)) parts.push('from:' + sender);
+      // A name such as Amazon is fine; "from last week" or "from everyone I don't like" needs a question first.
+      else if (value.length > 40 || /\b(?:last|yesterday|today|week|month|year|everyone|anyone|people|and|or|not|don['’]?t|before|after|that|who)\b/i.test(value)) return '';
+      else parts.push('from:"' + value + '"');
+    } else if (/^with/i.test(m[2])) parts.push('subject:"' + value + '"');
+    else parts.push(/^matching$/i.test(m[2]) ? m[3].trim() : '"' + value + '"');
+  }
+  return parts.join(' ');
+}
+function mailCommand(text) {
+  const act = (action, args) => ({ kind: 'external', action: 'gmail.' + action, args });
+  const address = (value) => { const a = dictatedAddress(value); return /^[^\s<>@]+@[^\s<>@]+\.[A-Za-z]{2,}$/.test(a) ? a : ''; };
+  const title = (body) => { const words = body.replace(/\s+/g, ' ').trim().split(' '); return words.slice(0, 8).join(' ').slice(0, 70) + (words.length > 8 ? '…' : ''); };
+  let m = /^(?:(send|write|draft|compose|create|prepare)\s+)?(?:(?:a|an|the)\s+)?(?:(draft)\s+)?(?:gmail\s+)?(?:e-?mail|message|draft|gmail)\s+(?:to\s+)?(\S+@\S+|\S+ at \S+(?: dot \S+)+)[,\s]+(?:(?:with\s+)?subject(?:\s*:\s*|\s+)([^\n]+?)[,\s]+(?:body|message)(?:\s*:\s*|\s+)|(?:saying|to say|that says|and say)(?:\s*:\s*|\s+))([\s\S]+)$/i.exec(text);
+  if (m && address(m[3])) {
+    const draft = m[2] || /^(?:draft|compose|write|prepare|create)$/i.test(m[1] || '') || /^(?:a\s+)?draft\b/i.test(text);
+    return act(draft ? 'draft' : 'send', { to: address(m[3]), subject: m[4] || title(m[5]), body: m[5] });
+  }
+  if ((m = /^reply\s+to\s+(.+?)\s+(?:saying|to say|and say|with the message)(?:\s*:\s*|\s+)([\s\S]+)$/i.exec(text))) {
+    const query = mailQuery(m[1]) || (address(m[1]) ? 'from:' + address(m[1]) : '');
+    if (query) return act('reply', { query, body: m[2] });
+  }
+  if ((m = /^(?:create|make|add)\s+(?:a\s+)?(?:new\s+)?(?:gmail\s+)?label\s+(?:called\s+|named\s+)?["“]?([^"“”\n]{1,100}?)["”]?[.!]?$/i.exec(text))) return act('newlabel', { label: m[1] });
+  if ((m = /^mark\s+(.+?)\s+as\s+(read|unread)[.!]?$/i.exec(text))) {
+    const query = mailQuery(m[1], true); if (query) return act(/^read$/i.test(m[2]) ? 'markread' : 'markunread', { query });
+  }
+  if ((m = /^(?:restore|recover|undelete)\s+(.+?)(?:\s+from\s+(?:the\s+)?(?:trash|bin))?[.!]?$/i.exec(text))) {
+    const query = mailQuery(m[1], true); if (query) return act('restore', { query });
+  }
+  if ((m = /^(star|unstar|archive|delete|trash|remove|move)\s+(.+?)(\s+to\s+(?:the\s+)?(?:trash|bin))?[.!]?$/i.exec(text)) && (!/^move$/i.test(m[1]) || m[3])) {
+    const query = mailQuery(m[2], true), verb = m[1].toLowerCase();
+    if (query) return act(/^(?:star|unstar|archive)$/.test(verb) ? verb : 'trash', { query });
+  }
+  if ((m = /^(?:read|open)\s+(?:me\s+|out\s+)?(.+?)(?:\s+(?:to me|out loud|aloud))?[.!?]*$/i.exec(text))) {
+    const query = mailQuery(m[1]); if (query) return act('read', { query });
+  }
+  if ((m = /^(?:show|list|find|check|get|search|what are|do i have)\s+(?:me\s+|for\s+)?(.+?)[.!?]*$/i.exec(text))) {
+    const query = mailQuery(m[1]); if (query) return act('search', { query });
+  }
+  return null;
+}
+
 function gmailCommand(messages) {
   const input = requestText(messages.at(-1).content);
   const gmail = /(?<![\w@.])gmail\b(?!\.)/i;
@@ -69,14 +128,17 @@ function gmailCommand(messages) {
     return { kind: 'external', action: 'gmail.search', args: { query } };
   }
   if ((m = /^(move|trash|delete|remove|archive)\s+(?:(?:all|my|the)\s+)*(?:gmail\s+)?(?:e-?mails?|messages?)\s+(matching|from|with (?:the )?subject)\s+(.+)$/i.exec(text))) {
-    const destination = /\s+to\s+(?:the\s+)?trash[.!]?$/i;
+    const destination = /\s+to\s+(?:the\s+)?(?:trash|bin)[.!]?$/i;
     if (/^move$/i.test(m[1]) && !destination.test(m[3])) return null;
     const match = m[3].replace(destination, '').replace(/^["“]|["”]$/g, '').trim();
     const intent = /^archive$/i.test(m[1]) ? 'archive' : 'trash';
     let query = match;
     if (/^from$/i.test(m[2])) {
       const sender = dictatedAddress(match.replace(/[.!?]$/, ''));
-      if (!/^[^\s<>@]+@[^\s<>@]+\.[A-Za-z]{2,}$/.test(sender)) return panel(intent);
+      if (!/^[^\s<>@]+@[^\s<>@]+\.[A-Za-z]{2,}$/.test(sender)) {
+        const named = mailQuery('emails from ' + match, true);
+        return named ? { kind: 'external', action: 'gmail.' + intent, args: { query: named } } : panel(intent);
+      }
       query = 'from:' + sender;
     } else if (/^with /i.test(m[2])) {
       query = 'subject:"' + match.replace(/["“”]/g, '') + '"';
@@ -90,12 +152,15 @@ function gmailCommand(messages) {
     return { kind: 'external', action: 'gmail.send', args: { to: dictatedAddress(m[1]), subject: m[2], body: m[3] } };
   }
 
+  const everyday = mailCommand(text);
+  if (everyday) return everyday;
+
   const mailbox = hasGmail || /\b(?:e-?mails?|mailbox|inbox)\b/i.test(input);
   if (mailbox) {
     if (/\b(?:trash|delete|remove|clear|clean up)\b/i.test(input)) return panel('trash');
     if (/\barchive\b/i.test(input)) return panel('archive');
     if (/\b(?:label|organize|organise|sort)\b/i.test(input)) return panel('label');
-    if (/\b(?:send|draft|compose)\b/i.test(input)) return panel('send');
+    if (/\b(?:send|draft|compose|reply)\b/i.test(input)) return panel('send');
     if (/\b(?:search|find|show|look for|read)\b/i.test(input)) return panel('search');
     if (hasGmail && /\b(?:access|connect|sign in|log in|password|authorization|permission)\b/i.test(input)) return panel();
   }
@@ -239,7 +304,10 @@ async function travel(plan, fetcher) {
 
 const externalArgs = {
   'gmail.search': { query: 500 }, 'gmail.archive': { query: 500 }, 'gmail.trash': { query: 500 },
-  'gmail.label': { query: 500, label: 100 }, 'gmail.send': { to: 254, subject: 160, body: 1600 },
+  'gmail.label': { query: 500, label: 100 }, 'gmail.send': { to: 254, subject: 160, body: 4000 },
+  'gmail.draft': { to: 254, subject: 160, body: 4000 }, 'gmail.reply': { query: 500, body: 4000 }, 'gmail.newlabel': { label: 100 },
+  'gmail.read': { query: 500 }, 'gmail.markread': { query: 500 }, 'gmail.markunread': { query: 500 },
+  'gmail.star': { query: 500 }, 'gmail.unstar': { query: 500 }, 'gmail.restore': { query: 500 },
   'youtube.search': { query: 150 }, 'youtube.channels': {},
   'facebook.pages': {}, 'facebook.posts': { pageId: 32 }
 };

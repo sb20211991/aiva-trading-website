@@ -15,7 +15,16 @@ const MAX_MESSAGES = 20;
 const messageId = /^[a-zA-Z0-9_-]{1,128}$/;
 const emailAddress = /^[A-Za-z0-9.!#$%&'*+/=?^_{|}~-]{1,64}@[A-Za-z0-9](?:[A-Za-z0-9.-]{0,250}[A-Za-z0-9])?\.[A-Za-z]{2,63}$/;
 const encoder = new TextEncoder();
-export const GMAIL_ACTIONS = new Set(['gmail.search', 'gmail.archive', 'gmail.label', 'gmail.trash', 'gmail.send']);
+export const GMAIL_ACTIONS = new Set(['gmail.search', 'gmail.archive', 'gmail.label', 'gmail.trash', 'gmail.send',
+  'gmail.read', 'gmail.reply', 'gmail.draft', 'gmail.markread', 'gmail.markunread', 'gmail.star', 'gmail.unstar', 'gmail.restore', 'gmail.newlabel']);
+// Actions that only change labels, applied together in one request.
+const LABEL_CHANGES = {
+  'gmail.archive': { ask: 'Archive', done: 'archived', change: { removeLabelIds: ['INBOX'] } },
+  'gmail.markread': { ask: 'Mark as read:', done: 'marked as read', change: { removeLabelIds: ['UNREAD'] } },
+  'gmail.markunread': { ask: 'Mark as unread:', done: 'marked as unread', change: { addLabelIds: ['UNREAD'] } },
+  'gmail.star': { ask: 'Star', done: 'starred', change: { addLabelIds: ['STARRED'] } },
+  'gmail.unstar': { ask: 'Remove the star from', done: 'removed the star from', change: { removeLabelIds: ['STARRED'] } }
+};
 
 function gmailError(status, code, message) {
   return new AccountError(status, code, message, 'gmail');
@@ -110,7 +119,12 @@ function input(value, max) {
 }
 
 export function validateGmailAction(action, args) {
-  if (action === 'gmail.send') {
+  if (action === 'gmail.newlabel') {
+    const label = input(args.label, 100);
+    if (!label || /[\u0000-\u001f\u007f]/.test(label)) throw gmailError(400, 'invalid_action', 'Give the new Gmail label a name.');
+    return { label };
+  }
+  if (action === 'gmail.send' || action === 'gmail.draft') {
     const to = input(args.to, 254);
     const subject = input(args.subject, 200);
     const body = input(args.body, 4000);
@@ -122,6 +136,11 @@ export function validateGmailAction(action, args) {
   const query = input(args.query, 300);
   if (!query || !/[\p{L}\p{N}]/u.test(query) || /[\u0000-\u001f\u007f]/.test(query)) {
     throw gmailError(400, 'invalid_action', 'Provide a Gmail search, such as from:sender@example.com.');
+  }
+  if (action === 'gmail.reply') {
+    const body = input(args.body, 4000);
+    if (!body || /\u0000/.test(body)) throw gmailError(400, 'invalid_action', 'Tell me what the reply should say.');
+    return { query, body };
   }
   if (action === 'gmail.label') {
     const label = input(args.label, 100);
@@ -141,11 +160,11 @@ async function processBatches(items, handle, size = 5) {
   return results;
 }
 
-async function searchMessages(token, query, writable) {
+async function searchMessages(token, query, writable, folder) {
   const listing = await gmailFetch(token, '/messages', {
-    q: writable ? '(' + query + ') -in:trash -in:spam' : query,
+    q: folder ? '(' + query + ') in:' + folder : writable ? '(' + query + ') -in:trash -in:spam' : query,
     maxResults: String(MAX_MESSAGES), fields: 'messages(id),nextPageToken',
-    includeSpamTrash: String(!writable && /\bin:(?:trash|spam|anywhere)\b/i.test(query))
+    includeSpamTrash: String(!!folder || !writable && /\bin:(?:trash|spam|anywhere)\b/i.test(query))
   });
   const ids = [...new Set((listing.messages || []).map((item) => item?.id)
     .filter((id) => typeof id === 'string' && messageId.test(id)))];
@@ -154,7 +173,7 @@ async function searchMessages(token, query, writable) {
       ['format', 'metadata'], ['metadataHeaders', 'From'], ['metadataHeaders', 'Subject'],
       ['fields', 'labelIds,internalDate,payload(headers)']
     ]);
-    if (writable && item.labelIds?.some((label) => label === 'TRASH' || label === 'SPAM')) return null;
+    if (writable && !folder && item.labelIds?.some((label) => label === 'TRASH' || label === 'SPAM')) return null;
     const read = (name) => String(item.payload?.headers?.find((header) => header.name?.toLowerCase() === name)?.value || '').slice(0, 400);
     const received = Number(item.internalDate);
     return { id, from: read('from'), subject: read('subject'),
@@ -166,15 +185,64 @@ async function searchMessages(token, query, writable) {
     more: !!listing.nextPageToken };
 }
 
+function messageText(payload) {
+  const found = { 'text/plain': '', 'text/html': '' };
+  (function walk(part, depth) {
+    if (!part || depth > 8) return;
+    if (Object.hasOwn(found, part.mimeType) && !found[part.mimeType] && !part.filename && part.body?.data) {
+      try {
+        found[part.mimeType] = new TextDecoder().decode(Uint8Array.from(atob(part.body.data.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0)));
+      } catch {}
+    }
+    for (const child of part.parts || []) walk(child, depth + 1);
+  })(payload, 0);
+  const text = found['text/plain'] || found['text/html'].replace(/<(style|script|head)\b[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<(?:br|\/p|\/div|\/tr|\/h[1-6]|\/li)\b[^>]*>/gi, '\n').replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+  return text.replace(/\r/g, '').replace(/[ \t\u200b\u200c\u034f]+/g, ' ').replace(/ ?\n ?/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+
+/** The newest matching message in full, for reading or replying. */
+async function newest(token, query) {
+  const listing = await gmailFetch(token, '/messages', { q: '(' + query + ') -in:trash -in:spam -in:drafts', maxResults: '1', fields: 'messages(id)' });
+  const id = listing.messages?.[0]?.id;
+  if (typeof id !== 'string' || !messageId.test(id)) return null;
+  const item = await gmailFetch(token, '/messages/' + id, { format: 'full', fields: 'threadId,internalDate,payload' });
+  const read = (name) => String(item.payload?.headers?.find((h) => h.name?.toLowerCase() === name)?.value || '').replace(/[\u0000-\u001f\u007f]+/g, ' ').trim();
+  return { id, threadId: item.threadId, read, date: Number(item.internalDate), text: messageText(item.payload) };
+}
+
 export async function prepareGmailAction(tokens, action, args) {
   const email = tokens.accountLabel;
+  if (action === 'gmail.newlabel') return { summary: 'Create the Gmail label “' + args.label + '” in ' + email + '?', plan: { action, ...args } };
+  if (action === 'gmail.draft') {
+    return { summary: 'Save this draft in ' + email + '? It will not be sent.\nTo: ' + args.to + '\nSubject: ' + args.subject + '\n\n' + args.body, plan: { action, ...args } };
+  }
+  if (action === 'gmail.read' || action === 'gmail.reply') {
+    const mail = await newest(tokens.accessToken, args.query);
+    if (!mail) return { summary: 'Gmail found no matching messages.', items: [] };
+    const subject = mail.read('subject').slice(0, 200) || '(No subject)';
+    if (action === 'gmail.read') {
+      const when = mail.date > 0 ? '\nDate: ' + new Date(mail.date).toUTCString().slice(0, 22) : '';
+      const text = mail.text || 'This message has no readable text. Open it in Gmail.';
+      return { summary: 'From: ' + mail.read('from').slice(0, 300) + when + '\nSubject: ' + subject + '\n\n'
+        + (text.length > 6000 ? text.slice(0, 6000) + '…\n\nOpen Gmail for the rest.' : text) };
+    }
+    const sender = mail.read('reply-to') || mail.read('from');
+    const to = (/<([^<>]+)>\s*$/.exec(sender)?.[1] || sender).trim();
+    if (!emailAddress.test(to)) throw gmailError(400, 'invalid_action', 'That message has no single address to reply to.');
+    const reference = /^<[^<>\s]{1,300}>$/.test(mail.read('message-id')) ? mail.read('message-id') : '';
+    const title = (/^re:/i.test(subject) ? subject : 'Re: ' + subject).slice(0, 200);
+    return { summary: 'Reply from ' + email + ' to ' + to + '\nSubject: ' + title + '\n\n' + args.body,
+      plan: { action, to, subject: title, body: args.body, threadId: mail.threadId, reference } };
+  }
   if (action === 'gmail.send') {
     return {
       summary: 'Send from ' + email + ' to ' + args.to + '\nSubject: ' + args.subject + '\n\n' + args.body,
       plan: { action, ...args }
     };
   }
-  const { items, more } = await searchMessages(tokens.accessToken, args.query, action !== 'gmail.search');
+  const { items, more } = await searchMessages(tokens.accessToken, args.query, action !== 'gmail.search', action === 'gmail.restore' ? 'trash' : '');
   if (!items.length) return { summary: 'Gmail found no matching messages.', items };
   if (action === 'gmail.search') return { summary: 'Gmail found ' + (more ? 'at least ' : '') + items.length + ' matching messages.', items };
 
@@ -182,7 +250,7 @@ export async function prepareGmailAction(tokens, action, args) {
   const targets = items.length + (more ? ' listed' : ' matching') + name + ' in ' + email;
   const plan = { action, ids: items.map(({ id }) => id) };
   const descriptions = {
-    'gmail.archive': 'Archive ' + targets + '?',
+    'gmail.restore': 'Restore ' + targets + ' from Trash?',
     'gmail.trash': 'Move ' + targets + ' to Trash?'
   };
   if (action === 'gmail.label') {
@@ -192,7 +260,7 @@ export async function prepareGmailAction(tokens, action, args) {
     if (!label?.id) throw gmailError(404, 'label_not_found', 'Gmail could not find that label.');
     return { summary: 'Apply the Gmail label “' + label.name + '” to ' + targets + '?', plan: { ...plan, labelId: label.id }, items };
   }
-  return { summary: descriptions[action], plan, items };
+  return { summary: descriptions[action] || LABEL_CHANGES[action].ask + ' ' + targets + '?', plan, items };
 }
 
 function rawMail(plan) {
@@ -209,36 +277,47 @@ function rawMail(plan) {
   const body = base64(encoder.encode(plan.body.replace(/\r\n|\r|\n/g, '\r\n'))).match(/.{1,76}/g).join('\r\n');
   const message = [
     'To: ' + plan.to, 'Subject: ' + encodedSubject.join('\r\n '), 'MIME-Version: 1.0',
+    ...(plan.reference ? ['In-Reply-To: ' + plan.reference, 'References: ' + plan.reference] : []),
     'Content-Type: text/plain; charset=utf-8', 'Content-Transfer-Encoding: base64', '', body
   ].join('\r\n');
   return base64url(encoder.encode(message));
 }
 
 export async function executeGmailAction(token, plan) {
-  if (plan.action === 'gmail.send') {
-    const result = await gmailFetch(token, '/messages/send', { fields: 'id' }, { raw: rawMail(plan) });
+  if (plan.action === 'gmail.newlabel') {
+    const result = await gmailFetch(token, '/labels', { fields: 'id' }, { name: plan.label, labelListVisibility: 'labelShow', messageListVisibility: 'show' });
+    if (!result.id) throw gmailError(502, 'outcome_unknown', 'Gmail did not confirm the new label.');
+    return { summary: 'Gmail created the label “' + plan.label + '”.' };
+  }
+  if (plan.action === 'gmail.draft') {
+    const result = await gmailFetch(token, '/drafts', { fields: 'id' }, { message: { raw: rawMail(plan) } });
+    if (!result.id) throw gmailError(502, 'outcome_unknown', 'Gmail did not confirm the draft. Check Drafts before trying again.');
+    return { summary: 'The draft to ' + plan.to + ' is saved in Gmail. Nothing was sent.' };
+  }
+  if (plan.action === 'gmail.send' || plan.action === 'gmail.reply') {
+    const result = await gmailFetch(token, '/messages/send', { fields: 'id' }, { raw: rawMail(plan), ...(plan.threadId ? { threadId: plan.threadId } : {}) });
     if (!result.id) throw gmailError(502, 'outcome_unknown', 'Gmail did not confirm the send. Check Sent before trying again.');
     return { summary: 'Gmail sent the message to ' + plan.to + '.' };
   }
-  if (plan.action === 'gmail.trash') {
+  if (plan.action === 'gmail.trash' || plan.action === 'gmail.restore') {
+    const trash = plan.action === 'gmail.trash', where = trash ? 'moved to Trash' : 'restored';
     const results = await processBatches(plan.ids, async (id) => {
-      const result = await gmailFetch(token, '/messages/' + id + '/trash', { fields: 'id,labelIds' }, null);
-      if (result.id !== id || !result.labelIds?.includes('TRASH')) {
-        throw gmailError(502, 'outcome_unknown', 'Gmail did not confirm Trash.');
+      const result = await gmailFetch(token, '/messages/' + id + (trash ? '/trash' : '/untrash'), { fields: 'id,labelIds' }, null);
+      if (result.id !== id || !!result.labelIds?.includes('TRASH') !== trash) {
+        throw gmailError(502, 'outcome_unknown', 'Gmail did not confirm the change.');
       }
     });
     const completed = results.filter((item) => item.status === 'fulfilled').length;
     if (!completed && results.every((item) => item.reason?.code === 'reconnect_required')) throw results[0].reason;
     return {
       summary: completed === results.length
-        ? 'Gmail moved ' + completed + (completed === 1 ? ' message' : ' messages') + ' to Trash.'
-        : 'Gmail confirmed ' + completed + ' of ' + results.length + ' messages moved to Trash. Check Gmail for the rest before retrying.',
+        ? trash ? 'Gmail moved ' + completed + (completed === 1 ? ' message' : ' messages') + ' to Trash.'
+          : 'Gmail restored ' + completed + (completed === 1 ? ' message.' : ' messages.')
+        : 'Gmail confirmed ' + completed + ' of ' + results.length + ' messages ' + where + '. Check Gmail for the rest before retrying.',
       completed, requested: results.length
     };
   }
-  const pick = plan.action === 'gmail.archive' ? { removeLabelIds: ['INBOX'] } : { addLabelIds: [plan.labelId] };
-  await gmailFetch(token, '/messages/batchModify', {}, { ids: plan.ids, ...pick });
-  return { summary: plan.action === 'gmail.archive'
-    ? 'Gmail archived ' + plan.ids.length + (plan.ids.length === 1 ? ' message.' : ' messages.')
-    : 'Gmail applied the label to ' + plan.ids.length + (plan.ids.length === 1 ? ' message.' : ' messages.') };
+  const known = LABEL_CHANGES[plan.action];
+  await gmailFetch(token, '/messages/batchModify', {}, { ids: plan.ids, ...(known ? known.change : { addLabelIds: [plan.labelId] }) });
+  return { summary: 'Gmail ' + (known ? known.done : 'applied the label to') + ' ' + plan.ids.length + (plan.ids.length === 1 ? ' message.' : ' messages.') };
 }

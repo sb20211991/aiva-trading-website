@@ -28,6 +28,30 @@ const details = (await streamEvents(await run('Could you delete all the emails f
 assert.deepEqual(details, { type: 'external', action: 'gmail.trash', args: { query: 'from:promotions@example.com' } });
 const subject = (await streamEvents(await run('I want you to delete emails with the subject “Daily update” from Gmail.', { env: noModel })))[0].action;
 assert.equal(subject.args.query, 'subject:"Daily update"');
+const web = (await import('../../functions/_lib/assistant-actions.js')).assistantAction;
+const plan = async (text) => {
+  const both = await Promise.all([assistantAction, web].map(async (f) => { const r = await f([{ role: 'user', content: text }], { env: noModel, lang: 'en', surface: 'app' }); return r && (await streamEvents(r))[0].action; }));
+  assert.deepEqual(both[0], both[1], text);
+  return both[0]?.type === 'external' ? [both[0].action, both[0].args] : both[0]?.type;
+};
+for (const [text, action, args] of [
+  ['Read my latest email', 'gmail.read', { query: 'in:inbox' }],
+  ['Can you read me the last email from Amazon?', 'gmail.read', { query: 'from:"Amazon"' }],
+  ['Show me my unread emails', 'gmail.search', { query: 'is:unread' }],
+  ['Delete all emails from Amazon', 'gmail.trash', { query: 'from:"Amazon"' }],
+  ['Delete all my promotional emails', 'gmail.trash', { query: 'category:promotions' }],
+  ['Move emails from Amazon to the bin', 'gmail.trash', { query: 'from:"Amazon"' }],
+  ['Restore emails from Amazon from trash', 'gmail.restore', { query: 'from:"Amazon"' }],
+  ['Mark all my unread emails as read', 'gmail.markread', { query: 'is:unread' }],
+  ['Star the emails about invoice 42', 'gmail.star', { query: '"invoice 42"' }],
+  ['Create a label called Suppliers', 'gmail.newlabel', { label: 'Suppliers' }],
+  ['Send an email to person@example.com saying I will be late today', 'gmail.send', { to: 'person@example.com', subject: 'I will be late today', body: 'I will be late today' }],
+  ['Draft an email to person at example dot com saying Thank you', 'gmail.draft', { to: 'person@example.com', subject: 'Thank you', body: 'Thank you' }],
+  ['Reply to the latest email from Amazon saying Thank you, received.', 'gmail.reply', { query: 'from:"Amazon"', body: 'Thank you, received.' }]
+]) assert.deepEqual(await plan(text), [action, args], text);
+// Anything vague asks first and never selects mail by guesswork.
+for (const text of ['Delete my last email', 'Delete all my emails', 'Delete emails from last week', 'Delete emails from everyone I don’t like', 'Archive my emails']) assert.equal(await plan(text), 'connect', text);
+
 const linked = await assistantAction([
   { role: 'user', content: 'Can you delete emails from Gmail for me?' },
   { role: 'assistant', content: 'Open Connected accounts to set up Gmail.' },

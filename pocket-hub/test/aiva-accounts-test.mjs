@@ -50,7 +50,7 @@ const action = (name, args, options) => request('POST', { operation: 'action', a
 const confirm = (id, options) => request('POST', { operation: 'confirm', confirmationId: id }, options);
 const getJson = (body, status = 200) => Response.json(body, { status });
 const writes = [];
-let expectedChallenge = '';
+let expectedChallenge = '', lastQuery = '';
 let matches = ['test-1', 'test-2'];
 let tokenCount = 0;
 let pauseExchange;
@@ -86,9 +86,12 @@ globalThis.fetch = async (input, options) => {
   assert.equal(options.headers.Authorization, 'Bearer private-access-token-' + tokenCount);
   const path = url.pathname.replace('/gmail/v1/users/me', '');
   if (path === '/profile') return getJson({ emailAddress: 'owner@example.com' });
+  if (path === '/labels' && options.method === 'POST') { writes.push({ path, body: JSON.parse(options.body) }); return getJson({ id: 'Label_2' }); }
+  if (path === '/drafts') { writes.push({ path, body: JSON.parse(options.body) }); return getJson({ id: 'draft-1' }); }
   if (path === '/labels') return getJson({ labels: [{ id: 'Label_1', type: 'user', name: 'Recipes' }] });
   if (path === '/messages') {
-    assert.equal(url.searchParams.get('maxResults'), '20');
+    lastQuery = url.searchParams.get('q');
+    if (url.searchParams.get('maxResults') !== '1') assert.equal(url.searchParams.get('maxResults'), '20');
     return getJson({ messages: matches.map((id) => ({ id })) });
   }
   if (path === '/messages/batchModify') {
@@ -98,6 +101,12 @@ globalThis.fetch = async (input, options) => {
   if (path === '/messages/send') {
     writes.push({ path, body: JSON.parse(options.body) });
     return getJson({ id: 'sent-one' });
+  }
+  if (path.endsWith('/untrash')) { writes.push({ path }); return getJson({ id: path.split('/')[2], labelIds: ['INBOX'] }); }
+  if (url.searchParams.get('format') === 'full') {
+    return getJson({ threadId: 'thread-9', internalDate: '1796420000000', payload: { mimeType: 'multipart/alternative', headers: [
+      { name: 'From', value: 'Shop <sender@example.com>' }, { name: 'Subject', value: 'Order' }, { name: 'Message-ID', value: '<abc@example.com>' }
+    ], parts: [{ mimeType: 'text/html', body: { data: Buffer.from('<style>x{}</style><p>Hello <b>Şîrîn</b></p><p>Tom &amp; Co</p>').toString('base64url') } }] } });
   }
   if (path.endsWith('/trash')) {
     assert.equal(options.method, 'POST');
@@ -180,6 +189,21 @@ try {
   const raw = Buffer.from(writes.at(-1).body.raw, 'base64url').toString();
   assert.match(raw, /^To: friend@example\.com\r\nSubject: =\?UTF-8\?B\?/);
   assert.equal(Buffer.from(raw.split('\r\n\r\n')[1], 'base64').toString(), 'Bonjour\r\nÇa va ?');
+  const mail = await (await action('read', { query: 'from:sender@example.com' })).json();
+  assert.match(mail.summary, /From: Shop <sender@example\.com>[\s\S]*Subject: Order\n\nHello Şîrîn\nTom & Co$/);
+  assert.equal(mail.confirmation, undefined);
+  const before = writes.length;
+  const approved = async (name, args) => { const c = (await (await action(name, args)).json()).confirmation; assert.equal(writes.length, before + done, name + ' waits for approval'); assert.equal((await confirm(c.id)).status, 200); done++; return [c.summary, writes.at(-1)]; };
+  let done = 0;
+  const [replySummary, reply] = await approved('reply', { query: 'from:sender@example.com', body: 'Thanks' });
+  assert.match(replySummary, /to sender@example\.com\nSubject: Re: Order/); assert.equal(reply.body.threadId, 'thread-9');
+  assert.match(Buffer.from(reply.body.raw, 'base64url').toString(), /In-Reply-To: <abc@example\.com>/);
+  assert.equal((await approved('draft', { to: 'a@example.com', subject: 'S', body: 'B' }))[1].path, '/drafts');
+  assert.deepEqual((await approved('markread', { query: 'is:unread' }))[1].body, { ids: ['new-message'], removeLabelIds: ['UNREAD'] });
+  assert.deepEqual((await approved('star', { query: 'is:unread' }))[1].body, { ids: ['new-message'], addLabelIds: ['STARRED'] });
+  assert.equal((await approved('newlabel', { label: 'Suppliers' }))[1].body.name, 'Suppliers');
+  assert.equal((await approved('restore', { query: 'from:a@example.com' }))[1].path, '/messages/new-message/untrash');
+  assert.equal(lastQuery, '(from:a@example.com) in:trash');
   response = await action('send', { to: 'friend@example.com\r\nBcc: hidden@example.com', subject: 'Hello', body: 'Text' });
   assert.equal(response.status, 400);
 
