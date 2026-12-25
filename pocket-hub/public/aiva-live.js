@@ -197,7 +197,7 @@
       if (fast && heard) { parts = [{ text: heard, sent: true }]; lang = base(o.lang()); }
       else if (parts.some(function (p) { return !p.sent; })) { parts.forEach(function (p) { if (!p.sent) recognise(p, turnId); }); return; }
       var t = text(), problem = failed;
-      if (!finishing && silence < (t ? Math.max(o.quietMs || 0, patience(t) * (turnMs > 15000 ? 1.8 : 1)) : Math.min(o.quietMs || 600, 600))) return;
+      if (!finishing && silence < (t ? Math.max(o.quietMs || 0, patience(t) * (turnMs < 15000 ? 1 : /[?؟？]\s*$/.test(t) ? 1.3 : 2.4)) : Math.min(o.quietMs || 600, 600))) return;
       var meta = { lang: lang, endedAt: endedAt, failed: problem };
       resetTurn();
       if (fast) fast.reset();
