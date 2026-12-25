@@ -24,6 +24,22 @@ calls = 0;
 await assert.rejects(planWithRetry('u', async () => { calls++; throw new TypeError('network'); }, noWait));
 assert.equal(calls, 2);
 assert.equal(transientError({ status: 429 }), true); assert.equal(transientError({ status: 404 }), false); assert.equal(transientError(new Error('x')), true);
+{
+  /* Every mode Aiva asks the planner for must come back as the group it was asked for. LONG_DISTANCE once fell through
+     to "bus", so train searches threw away direct intercity trains (London to Manchester showed no journeys). */
+  const { GROUPS, kindOf } = await import('../functions/_lib/motis.js');
+  const { modeOf: boardMode } = await import('../functions/_lib/transitous.js');
+  const { modeOf: railMode, planRail } = await import('../functions/_lib/rail.js');
+  for (const [group, modes] of Object.entries(GROUPS)) for (const m of modes) {
+    assert.equal(kindOf(m), group, `planner ${m}`); assert.equal(boardMode(m), group, `stop board ${m}`); assert.equal(railMode(m), group, `station board ${m}`);
+  }
+  const at = '2027-01-06T09:12:00Z', to = '2027-01-06T11:20:00Z';
+  const leg = { mode: 'LONG_DISTANCE', duration: 7680, routeShortName: 'Avanti', agencyName: 'Avanti West Coast', startTime: at, endTime: to,
+    from: { name: 'London Euston', lat: 51.528, lon: -0.134, departure: at }, to: { name: 'Manchester Piccadilly', lat: 53.477, lon: -2.231, arrival: to } };
+  const found = await planRail({ from: { lat: 51.528, lon: -0.134 }, to: { lat: 53.477, lon: -2.231 }, mode: 'train', time: at,
+    fetcher: async () => new Response(JSON.stringify({ itineraries: [{ startTime: at, endTime: to, duration: 7680, transfers: 0, legs: [leg] }] })) });
+  assert.equal(found.length, 1); assert.equal(found[0].legs[0].kind, 'train');
+}
 console.log('transit-retry-test: all passed');
 
 // A rate limit waits as long as the service asks (within reason), and at least 1.5 s; other blips retry quickly.

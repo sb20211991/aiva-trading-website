@@ -130,6 +130,18 @@ for (const id of ['langFrom', 'langTo', 'swapLang', 'sourceText', 'openTranslate
   assert.match(d.stops[0].label, /^Live · next 12 in [34] min$/);
   assert.equal(d.stops[1].lines[0].reason, 'Weekdays only');
   assert.equal(lineState(9), 'disrupted'); assert.equal(lineState(7), 'disrupted'); assert.equal(lineState(10), 'ok'); assert.equal(lineState(20), 'closed'); assert.equal(lineState(6), 'disrupted');
+  // London with TfL rate limited: timetabled departures from the open feeds, never labelled live, before the bare stop list.
+  const londonStop = [/map\/stops/, [{ stopId: 'gb_1', name: 'Charing Cross', lat: 51.508, lon: -0.1247, modes: ['BUS'] }]];
+  const osmLondon = [/overpass/, { elements: [{ type: 'node', id: 9, lat: 51.508, lon: -0.1247, tags: { railway: 'station', name: 'Charing Cross' } }] }];
+  r = await transport(req('transport?lat=51.5074&lon=-0.1278'), fake([[/api\.tfl/, 429], londonStop,
+    [/stoptimes/, { stopTimes: [{ mode: 'BUS', routeShortName: '12', headsign: 'Dulwich', realTime: false, place: { departure: soon, scheduledDeparture: soon } }] }], osmLondon]));
+  d = await r.json();
+  assert.equal(d.provider, 'transitous'); assert.equal(d.requestedProvider, 'tfl'); assert.deepEqual(d.upstreamErrors, [429]);
+  assert.equal(d.live, false); assert.equal(d.stops[0].departures[0].line, '12'); assert.match(d.stops[0].label, /^Timetabled times only/);
+  r = await transport(req('transport?lat=51.5074&lon=-0.1278'), fake([[/api\.tfl/, 429], londonStop, [/stoptimes/, { stopTimes: [] }], osmLondon]));
+  d = await r.json();
+  assert.equal(d.provider, 'osm'); assert.equal(d.requestedProvider, 'tfl');
+
   // Outside London: OSM stops, never presented as live; official National Rail link from the CRS code.
   r = await transport(req('transport?lat=53.4774&lon=-2.2309'), fake([[/overpass/, { elements: [
     { type: 'node', id: 5, lat: 53.4774, lon: -2.2309, tags: { railway: 'station', name: 'Manchester Piccadilly', 'ref:crs': 'MAN' } }] }]]));

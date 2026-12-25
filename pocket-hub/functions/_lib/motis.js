@@ -22,7 +22,7 @@ const KIND = {
   FUNICULAR: 'train', CABLE_CAR: 'train', AERIAL_LIFT: 'train', FERRY: 'ferry', AIRPLANE: 'flight',
   WALK: 'walk', BIKE: 'bike', RENTAL: 'bike', CAR: 'car'
 };
-export const kindOf = (m) => KIND[m] || (/RAIL|SUBURBAN/i.test(String(m || '')) ? 'train' : 'bus');
+export const kindOf = (m) => KIND[m] || (/RAIL|SUBURBAN|LONG_DISTANCE/i.test(String(m || '')) ? 'train' : 'bus');
 
 const name = (n) => (!n || n === 'START' ? 'Start' : n === 'END' ? 'Destination' : String(n));
 const iso = (v) => { const t = Date.parse(v); return Number.isFinite(t) ? new Date(t).toISOString() : ''; };

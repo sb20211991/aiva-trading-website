@@ -143,10 +143,14 @@ export async function onRequestGet({ request, env }, fetcher = fetch) {
       fail({ name: `${provider}-no-stops` });
     } catch (e) { fail(e); }
   }
-  if (provider === 'transitous') {
+  /* Also the second choice for London: when TfL is rate limited, timetabled departures from the open feeds are far
+     more use to a traveller than a list of stops without times, and much faster than waiting for OpenStreetMap. */
+  if (provider === 'transitous' || provider === 'tfl') {
     try {
       const { stops, upstream } = await cached(`transitous-${key}`, 30, () => transitousStops(origin, radius, fetcher));
-      if (stops.length) return json({ provider, live: live(stops), stops, upstreamErrors: upstream, source: SOURCE.transitous, retrieved: now() });
+      /* For London a board without a single departure is no better than the OpenStreetMap list, which has official links. */
+      if (stops.length && (provider !== 'tfl' || stops.some(s => s.departures.length))) return json({ provider: 'transitous', ...(provider === 'tfl' ? { requestedProvider: 'tfl' } : {}), live: live(stops), stops,
+        upstreamErrors: [...upstreamErrors, ...upstream], source: SOURCE.transitous, retrieved: now() });
       fail({ name: 'transitous-no-stops' });
     } catch (e) { fail(e); }
   }

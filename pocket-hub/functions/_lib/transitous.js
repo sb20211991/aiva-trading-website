@@ -14,7 +14,7 @@ const MODE = {
   REGIONAL_RAIL: 'train', REGIONAL_FAST_RAIL: 'train', LONG_DISTANCE: 'train', HIGHSPEED_RAIL: 'train',
   NIGHT_RAIL: 'train', FERRY: 'ferry', AIRPLANE: 'flight'
 };
-const modeOf = m => MODE[m] || (/RAIL/i.test(String(m)) ? 'train' : 'bus');
+export const modeOf = m => MODE[m] || (/RAIL|SUBURBAN/i.test(String(m)) ? 'train' : 'bus');
 const parentOf = s => String(s.parentId || s.stopId).replace(/::\d+$/, '');
 
 /* Nearest stops inside the search radius, one per station (a station has several platform-level ids). */
