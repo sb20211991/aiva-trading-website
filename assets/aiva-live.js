@@ -851,15 +851,15 @@
     var card = make('figure', 'avc'), status = make('figcaption', '', kind === 'draw' ? 'Drawing…' : 'Finding a ' + kind + '…');
     card.appendChild(status);
     var url = '/api/live-media?kind=' + kind + '&q=' + encodeURIComponent(q);
-    function failed() { status.textContent = kind === 'draw' ? 'The drawing could not be made just now.' : 'No freely licensed ' + kind + ' of “' + q + '” was found.'; if (kind !== 'draw') { status.append(' '); status.appendChild(link(kind === 'video' ? 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q) : 'https://commons.wikimedia.org/w/index.php?ns6=1&search=' + encodeURIComponent(q), kind === 'video' ? 'Search YouTube' : 'Search photos')); } }
+    function failed(busy) { status.textContent = kind === 'draw' ? 'The drawing could not be made just now.' : busy === true ? 'The picture library is busy just now.' : 'No freely licensed ' + kind + ' of “' + q + '” was found.'; if (kind !== 'draw') { status.append(' '); status.appendChild(link(kind === 'video' ? 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q) : 'https://commons.wikimedia.org/w/index.php?ns6=1&search=' + encodeURIComponent(q), kind === 'video' ? 'Search YouTube' : 'Search photos')); } }
     function link(href, text) { var a = make('a', '', text); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; }
     if (kind === 'draw') {
       var pic = make('img'); pic.alt = q; pic.src = url;
       pic.onload = function () { card.insertBefore(pic, status); status.textContent = 'Drawn by Aiva AI · '; var save = make('a', '', 'Download'); save.href = url; save.download = 'aiva-drawing.jpg'; status.appendChild(save); };
-      pic.onerror = failed;
+      pic.onerror = function () { failed(); };
       return card;
     }
-    commons(kind, q).then(function (list) { return list.length ? { items: list } : fetch(url).then(function (r) { return r.ok ? r.json() : {}; }); }).then(function (d) {
+    commons(kind, q).then(function (list) { return list.length ? { items: list } : fetch(url).then(function (r) { if (!r.ok) throw new Error('busy'); return r.json(); }); }).then(function (d) {
       var items = (d.items || []).filter(function (i) { return /^https:\/\/(?:[\w-]+\.)?wikimedia\.org\//.test(i.url) && /^https:\/\/commons\.wikimedia\.org\//.test(i.page); }), n = 0;
       (function show() {
         var i = items[n++], media;
@@ -870,7 +870,7 @@
         status.textContent = ''; status.appendChild(link(i.page, i.title)); status.append(' · ' + i.credit + (i.licence ? ' · ' + i.licence : ''));
         if (kind === 'video') { status.append(' · '); status.appendChild(link('https://www.youtube.com/results?search_query=' + encodeURIComponent(q), 'More on YouTube')); }
       })();
-    }).catch(failed);
+    }).catch(function () { failed(true); });
     return card;
   }
   // Code arrives with only its language: ```python

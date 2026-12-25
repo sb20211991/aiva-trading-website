@@ -48,9 +48,19 @@ export async function onRequestGet(context, fetcher = fetch) {
     } else {
       const search = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrnamespace: '6', gsrlimit: '8',
         gsrsearch: `${q} filetype:${kind === 'video' ? 'video' : 'bitmap'}`, prop: 'imageinfo', iiprop: 'url|mime|extmetadata', iiurlwidth: '960', iiextmetadatafilter: 'Artist|LicenseShortName' });
-      const res = await fetcher(`${COMMONS}?${search}`, { signal: AbortSignal.timeout(9000), headers: { 'User-Agent': 'AivaAssistant/1.0 (https://aivatrading.uk)' } });
-      if (!res.ok) throw new Error(`commons ${res.status}`);
-      const items = commonsItems(await res.json(), kind === 'video');
+      // A busy search service answers 200 with an "error" object: that is not the same as finding nothing.
+      let data;
+      for (let i = 0; !data; i++) {
+        const res = await fetcher(`${COMMONS}?${search}`, { signal: AbortSignal.timeout(6000), headers: { 'User-Agent': 'AivaAssistant/1.0 (https://aivatrading.uk)' } });
+        const body = res.ok ? await res.json() : { error: { code: res.status } };
+        if (!body.error) data = body;
+        else {
+          console.log('live-media commons', String(body.error.code).slice(0, 60));
+          if (i) return json({ error: 'The picture library is busy just now.', code: String(body.error.code).slice(0, 60) }, 502);
+          await new Promise((r) => setTimeout(r, 700));
+        }
+      }
+      const items = commonsItems(data, kind === 'video');
       response = json({ items }, 200, items.length ? { 'Cache-Control': 'public, max-age=86400' } : {});
       if (!items.length) return response;
     }

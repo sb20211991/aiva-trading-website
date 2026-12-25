@@ -58,6 +58,10 @@ for (const media of [await import('../functions/api/live-media.js'), await impor
   assert.deepEqual((await (await ask('kind=photo&q=big+ben')).json()).items, [{ url: 'https://upload.wikimedia.org/b.jpg', page: 'https://commons.wikimedia.org/wiki/File:Big_Ben.jpg', title: 'Big Ben', credit: 'Jo & Co', licence: 'CC0' }]);
   assert.deepEqual((await (await ask('kind=video&q=x')).json()).items, [], 'nothing found is reported, not invented');
   assert.equal((await ask('kind=photo&q=x', {}, async () => { throw new Error('down'); })).status, 502);
+  let tries = 0;
+  const flaky = async () => Response.json(tries++ ? data : { error: { code: 'cirrussearch-too-busy-error' } });
+  assert.equal((await (await ask('kind=photo&q=y', {}, flaky)).json()).items.length, 1, 'a busy search is tried again');
+  assert.equal((await ask('kind=photo&q=z', {}, async () => Response.json({ error: { code: 'busy' } }))).status, 502, 'busy is not reported as "nothing found"');
   assert.equal((await ask('kind=page&q=x')).status, 400);
   assert.equal((await ask('kind=draw&q=robot', { AI: { run: async () => ({ image: btoa('jpeg') }) } })).headers.get('Content-Type'), 'image/jpeg');
 }
