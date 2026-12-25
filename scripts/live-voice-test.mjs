@@ -45,6 +45,12 @@ assert.equal((await get('lang=en&text=x', {}, google, { 'Sec-Fetch-Site': 'cross
 assert.match(systemPrompt('K', 'en', true), /LIVE VOICE/);
 assert.doesNotMatch(systemPrompt('K', 'en'), /LIVE VOICE/);
 
+const { voiceKnowledge } = await import('../functions/_lib/aiva-ai.js');
+const all = ['Website pages', 'Shop catalogue (live)', 'Home (/)', 'Privacy information'].map((t) => `### ${t}\ntext`).join('\n\n');
+const say = (content) => voiceKnowledge(all, [{ role: 'user', content }]);
+assert.doesNotMatch(say('What is a black hole?'), /Home|Privacy/); assert.match(say('What is a black hole?'), /Shop catalogue/);
+for (const q of ['What does Aiva sell?', 'Can I return an order?', 'Welche Firma ist das?', 'سياسة الخصوصية وشركتكم؟', '你们公司在哪里？']) assert.equal(say(q), all, q);
+
 for (const media of [await import('../functions/api/live-media.js'), await import('../pocket-hub/functions/api/live-media.js')]) {
   const page = (index, mime, url, Artist = '<a href="x">Jo &amp; Co</a>') => ({ index, title: 'File:Big_Ben.jpg', imageinfo: [{ mime, url, thumburl: url, descriptionurl: 'https://commons.wikimedia.org/wiki/File:Big_Ben.jpg', extmetadata: { Artist: { value: Artist }, LicenseShortName: { value: 'CC0' } } }] });
   const data = { query: { pages: { 1: page(2, 'image/jpeg', 'https://upload.wikimedia.org/b.jpg'), 2: page(1, 'image/svg+xml', 'https://upload.wikimedia.org/a.svg'), 3: page(3, 'image/png', 'https://evil.example/c.png') } } };

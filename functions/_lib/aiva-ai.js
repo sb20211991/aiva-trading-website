@@ -113,6 +113,17 @@ LIVE VOICE: this is a spoken conversation and your reply is read aloud as you wr
   [[photo: search words in English]] for a real photograph; [[video: search words in English]] for a video; [[draw: detailed description in English]] for a new illustration (never of a real, named person, and nothing sexual or gory).
   For a document, letter, list, table or file, write the complete contents in a fenced block that starts with \`\`\`file:name.ext on its own line (always the word file, for example \`\`\`file:letter.doc) and ends with \`\`\`. Use .doc for documents and letters (simple HTML inside), .csv for tables, .txt or .md for notes, or the right code extension.`;
 
+// Words that suggest a question about Aiva Trading itself, in the languages Live Voice supports best.
+const ABOUT_AIVA = new RegExp(['aiva|\\byours?\\b|\\byou (?:sell|offer|do|have|make|accept)\\b|compan|\\bshop|\\bstore|\\border|suppl|manufactur|wholesale|partner|deliver|shipping|return|refund|privacy|sourc|catalog|enquir|inquir|contact|payment|invoice|warrant|sample',
+  'firma|unternehmen|liefer|bestell|rückgabe|datenschutz|entreprise|société|livraison|commande|fourniss|boutique|empresa|envío|pedido|proveedor|tienda|devoluci|şirket|teslimat|sipariş|tedarik|mağaza|iade|gizlilik|şîrket|kargo|firoş|siparîş',
+  'شرك|شرکت|متجر|توصيل|طلبي|مورد|إرجاع|خصوصية|فروشگاه|سفارش|تحویل|تأمین|کۆمپانیا|فرۆشگا|داواکاری|گەیاندن|دابینکەر|گەڕاندنەوە|公司|商店|订单|订购|供应|配送|退货|批发|隐私'].join('|'), 'i');
+
+/** Spoken general questions get a short briefing, so the first word comes sooner; questions about Aiva get everything. */
+export function voiceKnowledge(knowledge, messages) {
+  if (messages.filter((m) => m.role === 'user').slice(-3).some((m) => ABOUT_AIVA.test(m.content))) return knowledge;
+  return knowledge.split(/\n\n(?=### )/).filter((s) => /^### (?:Website pages|Shop catalogue|Company profile)/.test(s)).join('\n\n');
+}
+
 export function systemPrompt(knowledge, lang, voice = false) {
   return `You are Aiva AI, the customer assistant on the website of Aiva Trading Limited (aivatrading.uk), a UK company (Company No. 17485509, registered in England & Wales) that sources electronics, smart-home, security, energy and other products, and works with retail buyers, trade buyers, manufacturers, suppliers and wholesalers.
 

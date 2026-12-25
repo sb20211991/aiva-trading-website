@@ -3,7 +3,7 @@
    Website chat plus the shared Aiva action planner.
    Switch off at any time with the Pages variable AIVA_AI_ENABLED = "false". */
 import { readLimitedText, BodyTooLarge } from '../_lib/body.js';
-import { LIMITS, cleanMessages, loadKnowledge, providerFor, startStream, systemPrompt } from '../_lib/aiva-ai.js';
+import { LIMITS, cleanMessages, loadKnowledge, providerFor, startStream, systemPrompt, voiceKnowledge } from '../_lib/aiva-ai.js';
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
 import { assistantAction } from '../_lib/assistant-actions.js';
 
@@ -67,12 +67,13 @@ export async function onRequestPost({ request, env }) {
   let knowledge = '';
   const prepare = async () => {
     knowledge = await loadKnowledge(env, new URL(request.url).origin);
+    const briefing = body?.voice === true ? voiceKnowledge(knowledge, messages) : knowledge;
     // A very long message needs the model's room more than the page texts at the end of the knowledge do.
-    if (messages.reduce((n, m) => n + m.content.length, 0) > 12000) knowledge = knowledge.slice(0, 6000);
+    const room = messages.reduce((n, m) => n + m.content.length, 0) > 12000 ? briefing.slice(0, 6000) : briefing;
     const t = Date.now();
     timing.push(`knowledge;dur=${t - t0}`);
     if (!providerFor(env)) return null;
-    try { return await startStream(env, systemPrompt(knowledge, lang, body?.voice === true), messages); } catch (e) {
+    try { return await startStream(env, systemPrompt(room, lang, body?.voice === true), messages); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
       return null;
     } finally { timing.push(`model;dur=${Date.now() - t}`); }
