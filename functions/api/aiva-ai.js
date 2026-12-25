@@ -62,23 +62,32 @@ export async function onRequestPost({ request, env }) {
   const messages = cleanMessages(body?.messages);
   if (!messages) return json({ error: 'Invalid messages' }, 400);
   const lang = typeof body?.lang === 'string' && /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/.test(body.lang) ? body.lang : 'en';
+  // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
+  const t0 = Date.now(), timing = [];
+  let knowledge = '';
+  const prepare = async () => {
+    knowledge = await loadKnowledge(env, new URL(request.url).origin);
+    // A very long message needs the model's room more than the page texts at the end of the knowledge do.
+    if (messages.reduce((n, m) => n + m.content.length, 0) > 12000) knowledge = knowledge.slice(0, 6000);
+    const t = Date.now();
+    timing.push(`knowledge;dur=${t - t0}`);
+    if (!providerFor(env)) return null;
+    try { return await startStream(env, systemPrompt(knowledge, lang, body?.voice === true), messages); } catch (e) {
+      console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
+      return null;
+    } finally { timing.push(`model;dur=${Date.now() - t}`); }
+  };
+  let preparing = null;
   const action = await assistantAction(messages, {
-    env, lang, surface: 'website',
+    env, lang, surface: 'website', onClassify: () => { preparing = prepare(); },
     fetcher: (url, init) => url.hostname === 'aivatrading.uk' && env.ASSETS?.fetch
       ? env.ASSETS.fetch(new Request(new URL(url.pathname, request.url), init)) : fetch(url, init)
   });
-  if (action) return action;
+  timing.push(`actions;dur=${Date.now() - t0}`);
+  if (action) { preparing?.then((s) => s?.deltas.return()).catch(() => {}); return action; }
 
-  let knowledge = await loadKnowledge(env, new URL(request.url).origin);
-  // A very long message needs the model's room more than the page texts at the end of the knowledge do.
-  if (messages.reduce((n, m) => n + m.content.length, 0) > 12000) knowledge = knowledge.slice(0, 6000);
   // If no AI provider can start a reply, answer from the website instead of failing.
-  let stream = null;
-  if (providerFor(env)) {
-    try { stream = await startStream(env, systemPrompt(knowledge, lang, body?.voice === true), messages); } catch (e) {
-      console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
-    }
-  }
+  const stream = await (preparing || prepare());
   lastAi = { at: Date.now(), ok: !!stream };
 
   const encoder = new TextEncoder();
@@ -101,6 +110,6 @@ export async function onRequestPost({ request, env }) {
     }
   });
   return new Response(out, { headers: {
-    'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff'
+    'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Server-Timing': timing.join(', ')
   } });
 }

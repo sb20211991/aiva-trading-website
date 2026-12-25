@@ -94,22 +94,29 @@ export async function onRequestPost(context) {
   const section = SECTIONS.some(([id]) => id === body?.section) ? body.section : '';
   const mode = body?.mode === 'fast' || body?.mode === 'pro' ? body.mode : 'auto';
   const voice = body?.voice === true;
+  // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
+  const t0 = Date.now(), timing = [];
+  const prepare = async () => {
+    if (!providerFor(env)) return null;
+    const t = Date.now();
+    try { return await startStream(env, systemPrompt(lang, section, mode, voice), messages, { mode }); } catch (e) {
+      console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
+      return null;
+    } finally { timing.push(`model;dur=${Date.now() - t}`); }
+  };
+  let preparing = null;
   const action = await assistantAction(messages, {
-    env, lang, surface: 'app',
+    env, lang, surface: 'app', onClassify: () => { preparing = prepare(); },
     fetcher: (url, init) => {
       const handler = url.hostname === 'app.aivatrading.uk' && actionRoutes.get(url.pathname);
       return handler ? handler({ ...context, request: new Request(url, init) }) : fetch(url, init);
     }
   });
-  if (action) return action;
+  timing.push(`actions;dur=${Date.now() - t0}`);
+  if (action) { preparing?.then((s) => s?.deltas.return()).catch(() => {}); return action; }
 
   // If no AI provider can start a reply, answer from the app guide instead of failing.
-  let stream = null;
-  if (providerFor(env)) {
-    try { stream = await startStream(env, systemPrompt(lang, section, mode, voice), messages, { mode }); } catch (e) {
-      console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
-    }
-  }
+  const stream = await (preparing || prepare());
   lastAi = { at: Date.now(), ok: !!stream };
 
   const encoder = new TextEncoder();
@@ -131,6 +138,6 @@ export async function onRequestPost(context) {
     }
   });
   return new Response(out, { headers: {
-    'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff'
+    'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Server-Timing': timing.join(', ')
   } });
 }

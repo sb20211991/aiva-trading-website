@@ -149,12 +149,13 @@ function withTimeout(promise, ms) {
   ]).finally(() => clearTimeout(timer));
 }
 
-async function classify(input, env, mode) {
+async function classify(input, env, mode, onClassify) {
   // Non-English commands and more flexible phrasing can use the configured model.
   // Mail text, recipient addresses and mutation requests stay out of this classifier.
   if (!env.AI?.run || /\b(?:e-?mail|mail|send|forward|reply|subject|body|enviar|envoyer)\b|@|[\w.-]+\.[a-z]{2,}\b/i.test(input)) return null;
   const looksLikeCommand = /^(?:please\s+)?(?:open|go to|take me|navigate|translate|find|search|show|list|check|test|run|book|look for|can you)\b/i.test(input);
   if (!looksLikeCommand && mode === 'en' && /^[\x00-\x7F]*$/.test(input)) return null;
+  onClassify?.();
   try {
     const out = await withTimeout(env.AI.run(env.AIVA_AI_WORKERS_MODEL || '@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
       messages: [{ role: 'system', content: PLANNER }, { role: 'user', content: input }],
@@ -237,10 +238,10 @@ const externalArgs = {
   'facebook.pages': {}, 'facebook.posts': { pageId: 32 }
 };
 
-export async function assistantAction(messages, { env, lang, surface, fetcher = fetch }) {
+export async function assistantAction(messages, { env, lang, surface, onClassify, fetcher = fetch }) {
   const input = messages.at(-1).content;
   const localPlan = command(input) || gmailCommand(messages);
-  const plan = localPlan || await classify(input, env, lang);
+  const plan = localPlan || await classify(input, env, lang, onClassify);
   if (!plan || typeof plan !== 'object') return null;
   try {
     if (plan.kind === 'navigate' && Object.hasOwn(TARGETS, plan.target)) {
