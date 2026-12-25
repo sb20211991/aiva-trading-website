@@ -112,7 +112,7 @@ async function authorizationCallback(request, env, url) {
   stateId, session, Date.now()).first();
   if (!saved) return json('', { error: 'This connection request has expired or was already used.' }, 400);
   const destination = parseReturnTo(saved.return_to);
-  let result = 'failed';
+  let result = 'failed', reason = url.searchParams.get('error') === 'access_denied' ? 'denied' : '';
   const config = providerFor(env, saved.provider);
   if (config && code && code.length <= 4096 && !url.searchParams.has('error')) {
     try {
@@ -121,13 +121,16 @@ async function authorizationCallback(request, env, url) {
       if (tokens?.accessToken && await saveConnection(store, session, saved.provider, tokens, stateId)) {
         result = 'connected';
       }
-    } catch {
-      // OAuth responses can contain private data. The browser receives only the outcome.
+    } catch (error) {
+      // OAuth responses can contain private data. The browser and the log receive only a known reason.
+      reason = ['setup', 'expired', 'permission', 'api'].includes(error?.reason) ? error.reason : 'other';
+      console.log('aiva-accounts connect failed', saved.provider, reason, String(error?.code || error?.name || '').slice(0, 40));
     }
   }
   if (result !== 'connected') await store.sql('DELETE FROM aiva_assistant_oauth WHERE id = ? AND session_id = ?', stateId, session).run();
   destination.searchParams.set('aiva_connection', result);
   destination.searchParams.set('aiva_provider', saved.provider);
+  if (reason && result !== 'connected') destination.searchParams.set('aiva_reason', reason);
   return new Response(null, { status: 303, headers: { ...headers(''), Location: destination.href } });
 }
 

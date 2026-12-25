@@ -1428,8 +1428,15 @@
     if (params.searchParams.has('aiva_connection')) {
       var provider = PROVIDERS[params.searchParams.get('aiva_provider')] || 'Account';
       var success = params.searchParams.get('aiva_connection') === 'connected';
-      connectionStatus = provider + (success ? ' connected.' : ' connection was unsuccessful. Try again.');
-      ['aiva-ai', 'aiva_connection', 'aiva_provider'].forEach(function (key) { params.searchParams.delete(key); });
+      var why = {
+        denied: ' was not connected because access was not allowed. Tap Connect, choose your account and tap Allow.',
+        permission: ' was not connected because the access box was not ticked. Tap Connect and tick every box on Google’s screen.',
+        expired: ' sign-in took too long or was used twice. Tap Connect to start again.',
+        setup: ' could not be connected: the provider did not accept Aiva’s app details. The Aiva owner needs to check them.',
+        api: ' could not be connected: its API is switched off in Aiva’s developer project. The Aiva owner needs to switch it on.'
+      }[params.searchParams.get('aiva_reason')];
+      connectionStatus = provider + (success ? ' connected.' : why || ' connection was unsuccessful. Try again.');
+      ['aiva-ai', 'aiva_connection', 'aiva_provider', 'aiva_reason'].forEach(function (key) { params.searchParams.delete(key); });
       window.history.replaceState(null, '', params.pathname + params.search + params.hash);
       open();
       connections.open = true;

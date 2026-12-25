@@ -22,12 +22,16 @@ async function providerJson(url, options, provider) {
   let response;
   let data;
   try {
-    response = await fetch(url, { ...options, redirect: 'error', signal: AbortSignal.timeout(9000) });
+    response = await fetch(url, { ...options, redirect: 'manual', signal: AbortSignal.timeout(9000) });
     data = await response.json();
   } catch {
     throw new SocialError('provider_unavailable', `${provider} is temporarily unavailable.`, 502);
   }
   if (response.ok && data && !data.error) return data;
+  const fail = (why, error) => Object.assign(error, { reason: why });
+  if (data?.error === 'invalid_client' || data?.error === 'unauthorized_client') throw fail('setup', new SocialError('provider_unavailable', `${provider} did not accept Aiva’s app details.`, 502));
+  if (data?.error === 'invalid_grant') throw fail('expired', reconnect(provider));
+  if (/accessNotConfigured|SERVICE_DISABLED/.test(JSON.stringify(data?.error || ''))) throw fail('api', new SocialError('provider_unavailable', `The ${provider} API is switched off in Aiva’s developer project.`, 503));
   if (response.status === 401 || data?.error?.code === 190 || data?.error === 'invalid_grant') {
     throw reconnect(provider);
   }

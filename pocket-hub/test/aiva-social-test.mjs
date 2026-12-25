@@ -13,7 +13,7 @@ function mock(...steps) {
   let index = 0;
   globalThis.fetch = async (url, options) => {
     assert.ok(index < steps.length, `Unexpected call ${url}`);
-    assert.equal(options.redirect, 'error');
+    assert.equal(options.redirect, 'manual');
     return steps[index++](new URL(url), options);
   };
   return () => assert.equal(index, steps.length, 'All expected provider requests ran');

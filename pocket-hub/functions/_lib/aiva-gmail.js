@@ -30,9 +30,10 @@ function gmailError(status, code, message) {
   return new AccountError(status, code, message, 'gmail');
 }
 
+// Cloudflare refuses redirect: 'error'. With 'manual' a redirect is never followed and fails the res.ok checks.
 async function googleToken(params, { refresh = false } = {}) {
   const res = await fetch('https://oauth2.googleapis.com/token', {
-    method: 'POST', body: new URLSearchParams(params), redirect: 'error',
+    method: 'POST', body: new URLSearchParams(params), redirect: 'manual',
     signal: AbortSignal.timeout(8000)
   });
   const data = await res.json().catch(() => ({}));
@@ -41,10 +42,14 @@ async function googleToken(params, { refresh = false } = {}) {
   }
   if (!res.ok || typeof data.access_token !== 'string' || !data.access_token
     || !Number.isFinite(Number(data.expires_in)) || Number(data.expires_in) <= 0) {
-    throw gmailError(502, 'provider_error', 'Google could not authorize Gmail.');
+    const failure = gmailError(502, 'provider_error', 'Google could not authorize Gmail.');
+    failure.reason = /^(?:invalid_client|unauthorized_client)$/.test(data.error) ? 'setup' : data.error === 'invalid_grant' ? 'expired' : '';
+    throw failure;
   }
   if ((data.scope || !refresh) && !String(data.scope || '').split(/\s+/).includes(SCOPE)) {
-    throw gmailError(401, 'reconnect_required', 'Allow Gmail access when connecting this account.');
+    const failure = gmailError(401, 'reconnect_required', 'Allow Gmail access when connecting this account.');
+    failure.reason = 'permission';
+    throw failure;
   }
   return {
     accessToken: data.access_token,
@@ -92,12 +97,21 @@ async function gmailFetch(token, path, params = {}, body) {
   try {
     res = await fetch(url, {
       method: body === undefined ? 'GET' : 'POST', headers,
-      body: body == null ? undefined : JSON.stringify(body), redirect: 'error',
+      body: body == null ? undefined : JSON.stringify(body), redirect: 'manual',
       signal: AbortSignal.timeout(10000)
     });
   } catch {
     throw gmailError(502, body === undefined ? 'provider_error' : 'outcome_unknown',
       body === undefined ? 'Gmail did not respond.' : 'Gmail did not confirm the action. Check Gmail before trying it again.');
+  }
+  if (res.status === 403) {
+    const detail = await res.text().catch(() => '');
+    if (/SERVICE_DISABLED|accessNotConfigured/.test(detail)) {
+      const failure = gmailError(503, 'provider_unavailable', 'The Gmail API is switched off in Aiva’s Google Cloud project.');
+      failure.reason = 'api';
+      throw failure;
+    }
+    if (/rateLimitExceeded|userRateLimitExceeded/i.test(detail)) throw gmailError(429, 'rate_limit', 'Gmail is limiting requests. Try again later.');
   }
   if (res.status === 401 || res.status === 403) throw gmailError(401, 'reconnect_required', 'Reconnect Gmail to continue.');
   if (res.status === 404) throw gmailError(404, 'not_found', 'Gmail no longer has that item.');

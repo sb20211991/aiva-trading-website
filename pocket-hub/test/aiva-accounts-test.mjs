@@ -58,6 +58,8 @@ let exchangeStarted;
 const originalFetch = globalThis.fetch;
 const originalClock = Date.now;
 globalThis.fetch = async (input, options) => {
+  // Cloudflare's own rule: anything else throws before the request leaves.
+  assert.ok(['follow', 'manual', undefined].includes(options?.redirect), `Cloudflare rejects redirect: ${options?.redirect}`);
   const url = new URL(input);
   if (url.href === 'https://oauth2.googleapis.com/token') {
     tokenCount++;
