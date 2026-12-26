@@ -36,7 +36,7 @@ const requestText = (value) => value.trim().replace(pattern, '');
 /* Everyday Gmail requests. They are understood here, without an AI model, so mail stays private. Every change is
    previewed and confirmed by the user before it happens. */
 function mailQuery(object, exact) {
-  const m = /^(?:(?:all|my|the|any|of|every|a|an)\s+)*(?:(latest|last|newest|recent|new|unread|sent|drafts?|spam|junk|trash|bin|important|promotions?|promotional|marketing|social|starred|today['’]s)\s+)?(?:gmail\s+)?(?:e-?mails?|messages?|mail|inbox|drafts?|spam|junk|trash)(?:\s+(with\s+attachments?))?(?:\s+(from|about|matching|with (?:the )?subject)\s+(.+))?$/i.exec(object.trim());
+  const m = /^(?:(?:all|my|the|any|of|every|a|an)\s+)*(?:(latest|last|newest|recent|new|unread|sent|drafts?|spam|junk|trash|bin|important|promotions?|promotional|marketing|social|starred|today['’]s)\s+)?(?:gmail\s+)?(?:e-?mails?|messages?|mail|inbox)(?:\s+(with\s+attachments?))?(?:\s+(from|about|matching|with (?:the )?subject)\s+(.+))?$/i.exec(object.trim());
   if (!m || (!m[1] && !m[2] && !m[3])) {
     if (exact) return '';
     const folder = /^(?:(?:all|my|the)\s+)*(?:gmail\s+)?(drafts?|spam|junk|trash|bin)$/i.exec(object.trim());

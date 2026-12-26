@@ -82,6 +82,7 @@ for (const [text, want, before] of [
   ['Show my drafts', ['gmail.search', { query: 'in:drafts' }]],
   ['Check my spam', ['gmail.search', { query: 'in:spam' }]],
   ['Show my emails with attachments', ['gmail.search', { query: 'has:attachment' }]],
+  ['Delete spam with attachments', null],
   ['Connect my email', 'connect'],
   ['Can you access my email?', 'connect'],
   ['Watch Python tutorial on YouTube', ['youtube.search', { query: 'Python tutorial' }]],
