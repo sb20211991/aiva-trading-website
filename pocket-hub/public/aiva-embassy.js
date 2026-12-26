@@ -16,7 +16,7 @@
   const get = async (u, ms) => { const r = await fetch(u, { signal: AbortSignal.timeout(ms) }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
   let seq = 0, here = null;
 
-  const fromRow = ([type, city, lat, lon, phone, email, web, q, osm, name], host) => ({ type, city, lat: lat ?? NaN, lon: lon ?? NaN, phones: split(phone), emergency: [], emails: email ? [email] : [], web, q, osm: osm ? [osm] : [], name, host, address: '', hours: '' });
+  const fromRow = ([type, city, lat, lon, phone, email, web, q, osm, name, address, emergency, hours], host) => ({ type, city, lat: lat ?? NaN, lon: lon ?? NaN, phones: split(phone), emergency: split(emergency), emails: email ? [email] : [], web, q, osm: osm ? [osm] : [], name, host, address: address || '', hours: hours || '' });
   function absorb(m, x) {
     m.phones = uniq([...(x.phones || []), ...m.phones], (p) => p.replace(/\D/g, '').slice(-8)); m.emergency = uniq([...(x.emergency || []), ...m.emergency], (p) => p.replace(/\D/g, '').slice(-8));
     m.emails = uniq([...(x.emails || []), ...m.emails], (e) => e.toLowerCase()); m.web = m.web || x.web || ''; m.osm = [...new Set([...m.osm, ...(x.osm || [])])];

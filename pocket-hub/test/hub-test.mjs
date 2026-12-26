@@ -488,7 +488,7 @@ console.log('POCKET HUB CHECKS PASSED');
   assert.ok(Object.keys(index).length >= 190);
   for (const c of ['IQ', 'GB', 'US', 'FR', 'IN', 'NG', 'BR', 'UA', 'PS', 'XK', 'TW']) assert.ok(index[c] > 5, c);
   for (const c of Object.keys(index)) { const f = JSON.parse(readFileSync(pub(`embassies/${c}.json`), 'utf8'));
-    for (const [h, list] of Object.entries(f.missions)) { assert.notEqual(h, c); for (const m of list) { assert.equal(m.length, 10); if (m[5]) assert.ok(cleanEmail(m[5]), `${c} ${h} ${m[5]}`); if (m[6]) assert.match(m[6], /^https?:/); } } }
+    for (const [h, list] of Object.entries(f.missions)) { assert.notEqual(h, c); for (const m of list) { assert.equal(m.length, 13); if (m[5]) assert.ok(cleanEmail(m[5]), `${c} ${h} ${m[5]}`); if (m[6]) assert.match(m[6], /^https?:/); } } }
   assert.equal(namesOther('Paraguay Büyükelçiliği', 'IQ', 'TR'), 'PY'); assert.equal(namesOther('Embassy of Iraq', 'IQ', 'GB'), ''); assert.equal(namesOther('Embassy of Nigeria', 'NE', 'GB'), 'NG');
   assert.equal(namesOther('Embassy of the Democratic Republic of the Congo', 'CD', 'US'), ''); assert.equal(namesOther('Ambassade de la République du Congo', 'CD', 'FR'), 'CG'); assert.equal(namesOther('U.S. Embassy in Grenada', 'US', 'BB'), '');
   const req = (q) => ({ request: new Request('https://app.aivatrading.uk/api/emergency/embassies?' + q) }), reply = (b) => new Response(JSON.stringify(b), { headers: { 'Content-Type': 'application/json' } });
