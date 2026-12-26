@@ -24,6 +24,11 @@
       natLbl: 'Your passport', hostLbl: 'Country you are in now',
       natOpt: 'Choose your nationality', hostOpt: 'Choose a country',
       findBtn: 'Find my embassy', locateBtn: '📍 Use my location',
+      quickTitle: 'Quick help if you lost your passport',
+      quick: { police: '👮 Police stations', numbers: '🆘 Local emergency numbers', pharmacy: '💊 Pharmacies', health: '🏥 Hospitals & A&E', stay: '🛏️ Emergency stay', essentials: '🏧 Cash & food', photo: '📸 Passport photo & print', translate: '🗣️ Translate "I lost my passport"', share: '📤 Share my location' },
+      shareCopied: 'Location link copied to clipboard.',
+      shareNeedLoc: 'Finding your location to share…',
+      translatePhrase: 'I have lost my passport. Please help me find the nearest police station or my embassy.',
       stepsTitle: 'What to do when your passport is lost or stolen',
       steps: [
         'If you are in danger, call the local emergency number first.',
@@ -73,6 +78,11 @@
       natLbl: 'جواز سفرك (الجنسية)', hostLbl: 'البلد الذي تتواجد فيه الآن',
       natOpt: 'اختر جنسيتك', hostOpt: 'اختر البلد',
       findBtn: 'ابحث عن سفارتي', locateBtn: '📍 استخدم موقعي',
+      quickTitle: 'مساعدة سريعة عند فقدان جواز السفر',
+      quick: { police: '👮 مراكز الشرطة القريبة', numbers: '🆘 أرقام الطوارئ المحلية', pharmacy: '💊 صيدليات قريبة', health: '🏥 مستشفيات وطوارئ', stay: '🛏️ سكن وفنادق طارئة', essentials: '🏧 صراف آلي وطعام', photo: '📸 صور جواز وطباعة', translate: '🗣️ ترجمة "فقدت جواز سفري"', share: '📤 مشاركة موقعي' },
+      shareCopied: 'تم نسخ رابط موقعك.',
+      shareNeedLoc: 'جارٍ تحديد موقعك للمشاركة…',
+      translatePhrase: 'I have lost my passport. Please help me find the nearest police station or my embassy.',
       stepsTitle: 'ماذا تفعل عند فقدان أو سرقة جواز سفرك',
       steps: [
         'إذا كنت في خطر، اتصل برقم الطوارئ المحلي أولاً.',
@@ -122,6 +132,11 @@
       natLbl: 'پاسپۆرتەکەت (ڕەگەزنامە)', hostLbl: 'ئەو وڵاتەی ئێستا تێیدایت',
       natOpt: 'ڕەگەزنامەکەت هەڵبژێرە', hostOpt: 'وڵاتێک هەڵبژێرە',
       findBtn: 'باڵیۆزخانەکەم بدۆزەرەوە', locateBtn: '📍 شوێنەکەم بەکاربهێنە',
+      quickTitle: 'یارمەتی خێرا کاتێک پاسپۆرتەکەت ون دەبێت',
+      quick: { police: '👮 بنکەکانی پۆلیسی نزیک', numbers: '🆘 ژمارەکانی فریاکەوتنی ناوخۆیی', pharmacy: '💊 دەرمانخانە نزیکەکان', health: '🏥 نەخۆشخانە و فریاکەوتن', stay: '🛏️ هۆتێل و مانەوەی فریاکەوتن', essentials: '🏧 پارە، ATM و خواردن', photo: '📸 وێنەی پاسپۆرت و چاپ', translate: '🗣️ وەرگێڕانی "پاسپۆرتەکەم ون بووە"', share: '📤 هاوبەشکردنی شوێنەکەم' },
+      shareCopied: 'بەستەری شوێنەکەت کۆپی کرا.',
+      shareNeedLoc: 'دۆزینەوەی شوێنەکەت بۆ هاوبەشکردن…',
+      translatePhrase: 'I have lost my passport. Please help me find the nearest police station or my embassy.',
       stepsTitle: 'چی بکەیت کاتێک پاسپۆرتەکەت ون دەبێت یان دەدزرێت',
       steps: [
         'ئەگەر لە مەترسیدایت، سەرەتا پەیوەندی بە ژمارەی فریاکەوتنی ناوخۆییەوە بکە.',
@@ -221,6 +236,8 @@
     if (el('embHostLbl')) el('embHostLbl').textContent = t.hostLbl;
     if (el('embFind')) el('embFind').textContent = t.findBtn;
     if (el('embLocate')) el('embLocate').textContent = t.locateBtn;
+    if (el('embQuickTitle')) el('embQuickTitle').textContent = t.quickTitle;
+    el('embQuickActions')?.querySelectorAll('[data-emb-act]').forEach((b) => { if (t.quick?.[b.dataset.embAct]) b.textContent = t.quick[b.dataset.embAct]; });
     if (el('embStepsTitle')) el('embStepsTitle').textContent = t.stepsTitle;
     if (el('embStepsList')) el('embStepsList').innerHTML = t.steps.map((s) => `<li>${s}</li>`).join('');
     if (EM_DB?.countries) {
@@ -328,11 +345,51 @@
     const noteFn = () => tr().noOfficeNear(nameOf(nat), nameOf(host), near.length > 0);
     show(near, nat, host, noteFn(), stateFn(), noteFn, stateFn);
   }
+  function openNearby(cat) {
+    const chip = document.querySelector(`[data-em-cat="${cat}"]`);
+    if (chip) chip.click();
+    const box = el('emPlaces');
+    if (box) box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (!em?.place && typeof emLocate === 'function') emLocate();
+  }
+  async function runQuick(act) {
+    if (['police', 'pharmacy', 'health', 'stay', 'essentials'].includes(act)) return openNearby(act);
+    if (act === 'numbers') {
+      const host = el('embHost')?.value || here?.cc || '', sel = el('emCountry');
+      if (sel && host && sel.querySelector(`option[value="${host}"]`)) { sel.value = host; sel.dispatchEvent(new Event('change')); }
+      (el('emCountryNums') || sel)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    if (act === 'photo') {
+      const host = el('embHost')?.value || here?.cc || '';
+      const q = here && Number.isFinite(here.lat) ? `passport photo print shop near ${here.lat.toFixed(4)},${here.lon.toFixed(4)}` : `passport photo print shop ${EM_DB?.countries?.[host]?.name || ''}`.trim();
+      window.open(`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`, '_blank', 'noopener,noreferrer');
+      return;
+    }
+    if (act === 'translate') {
+      if (typeof go === 'function') go('translate');
+      const box = el('sourceText');
+      if (box) { box.value = tr().translatePhrase; box.focus(); }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    if (act === 'share') {
+      const p = here && Number.isFinite(here.lat) ? here : (em?.place && Number.isFinite(em.place.lat) ? em.place : null);
+      if (!p) { el('embStatus').textContent = tr().shareNeedLoc; if (typeof emLocate === 'function') emLocate(); return; }
+      const url = `${location.origin}/?aivaMap=${p.lat},${p.lon}`;
+      try {
+        if (navigator.share) { await navigator.share({ title: 'My location (Aiva Emergency)', text: 'My current location:', url }); return; }
+        await navigator.clipboard.writeText(url);
+        el('embStatus').textContent = tr().shareCopied;
+      } catch {}
+    }
+  }
   async function setup() {
     if (!el('embassyCard')) return;
     el('embFind').onclick = find; el('embLocate').onclick = () => { el('embStatus').textContent = tr().locating; emLocate(); };
     el('embJump').onclick = (e) => { e.preventDefault(); el('embassyCard').scrollIntoView({ behavior: 'smooth' }); };
     el('embLangBar')?.addEventListener('click', (e) => { const btn = e.target.closest('[data-emb-lang]'); if (btn) applyLang(btn.dataset.embLang); });
+    el('embQuickActions')?.addEventListener('click', (e) => { const btn = e.target.closest('[data-emb-act]'); if (btn) runQuick(btn.dataset.embAct); });
     applyLang(lang);
     await emLoadNumbers(); if (!EM_DB) { el('embStatus').textContent = tr().countryFail; return; }
     let nat = ''; try { nat = localStorage.getItem('aiva-emb-nat') || ''; } catch {}

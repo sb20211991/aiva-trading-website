@@ -482,7 +482,7 @@ console.log('POCKET HUB CHECKS PASSED');
 {
   const { onRequestGet: embassies, namesOther, cleanEmail, isMultilateralOnly } = await import('../functions/api/emergency/embassies.js');
   const html = readFileSync(pub('index.html'), 'utf8');
-  for (const id of ['embassyCard', 'embLangBar', 'embNat', 'embHost', 'embFind', 'embLocate', 'embStatus', 'embList', 'embSource']) assert.match(html, new RegExp(`id="${id}"`));
+  for (const id of ['embassyCard', 'embLangBar', 'embQuickActions', 'embNat', 'embHost', 'embFind', 'embLocate', 'embStatus', 'embList', 'embSource']) assert.match(html, new RegExp(`id="${id}"`));
   assert.equal(isMultilateralOnly('Permanent Mission of Iraq to the United Nations'), true);
   assert.equal(isMultilateralOnly('Embassy & Permanent Mission of Afghanistan'), false);
   assert.equal(isMultilateralOnly('Embassy of Iraq'), false);
