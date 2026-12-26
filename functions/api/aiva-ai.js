@@ -45,7 +45,7 @@ let lastAi = { at: 0, ok: true };
 export function resetAiState() { lastAi = { at: 0, ok: true }; }
 
 export async function onRequestGet({ env }) {
-  return json(enabled(env) ? { enabled: true, ai: lastAi.ok } : { enabled: false });
+  return json(enabled(env) ? { enabled: true, ai: lastAi.ok, ...(lastAi.reason ? { reason: lastAi.reason } : {}) } : { enabled: false });
 }
 
 export async function onRequestPost({ request, env }) {
@@ -62,9 +62,10 @@ export async function onRequestPost({ request, env }) {
   const messages = cleanMessages(body?.messages);
   if (!messages) return json({ error: 'Invalid messages' }, 400);
   const lang = typeof body?.lang === 'string' && /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/.test(body.lang) ? body.lang : 'en';
+  const mode = body?.mode === 'fast' || body?.mode === 'pro' ? body.mode : 'auto';
   // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
   const t0 = Date.now(), timing = [];
-  let knowledge = '';
+  let knowledge = '', reason = '';
   const prepare = async () => {
     knowledge = await loadKnowledge(env, new URL(request.url).origin);
     const briefing = body?.voice === true ? voiceKnowledge(knowledge, messages) : knowledge;
@@ -73,8 +74,9 @@ export async function onRequestPost({ request, env }) {
     const t = Date.now();
     timing.push(`knowledge;dur=${t - t0}`);
     if (!providerFor(env)) return null;
-    try { return await startStream(env, systemPrompt(room, lang, body?.voice === true), messages); } catch (e) {
+    try { return await startStream(env, systemPrompt(room, lang, body?.voice === true, mode), messages, { mode }); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
+      reason = e.reason || 'service';
       return null;
     } finally { timing.push(`model;dur=${Date.now() - t}`); }
   };
@@ -89,13 +91,13 @@ export async function onRequestPost({ request, env }) {
 
   // If no AI provider can start a reply, answer from the website instead of failing.
   const stream = await (preparing || prepare());
-  lastAi = { at: Date.now(), ok: !!stream };
+  lastAi = { at: Date.now(), ok: !!stream, reason };
 
   const encoder = new TextEncoder();
   const out = new ReadableStream({
     async start(controller) {
       const send = (obj) => controller.enqueue(encoder.encode(`data: ${JSON.stringify(obj)}\n\n`));
-      const builtIn = () => { for (const c of chunks(fallbackReply(messages, knowledge))) send({ delta: c }); };
+      const builtIn = () => { for (const c of chunks(fallbackReply(messages, knowledge, reason))) send({ delta: c }); };
       let any = false;
       if (stream) {
         try {
@@ -105,8 +107,8 @@ export async function onRequestPost({ request, env }) {
           if (any) send({ delta: '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
         }
       }
-      if (!any) { lastAi = { at: Date.now(), ok: false }; builtIn(); }
-      send({ done: true });
+      if (!any) { lastAi = { at: Date.now(), ok: false, reason }; builtIn(); }
+      send({ done: true, ...(any || !reason ? {} : { reason }) });
       controller.close();
     }
   });

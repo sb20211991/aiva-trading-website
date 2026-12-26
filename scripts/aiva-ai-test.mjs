@@ -81,7 +81,7 @@ reply = evs.map((e) => e.delta || '').join('');
 assert.ok(evs.at(-1).done);
 assert.match(reply, /Smart home & security/); assert.match(reply, /sourcing brief planner/);
 assert.doesNotMatch(reply, /4006|neurons|allocation/);
-assert.deepEqual(await (await onRequestGet({ env: env() })).json(), { enabled: true, ai: false }, 'Monitoring sees the AI outage');
+assert.deepEqual(await (await onRequestGet({ env: env() })).json(), { enabled: true, ai: false, reason: 'daily-limit' }, 'Monitoring sees the AI daily-limit outage');
 // Empty AI stream → built-in answer, not an empty bubble.
 res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'I am a manufacturer' }] }), env: env({ AI: { run: async () => sseOf([]) } }) });
 assert.match((await read(res)).map((e) => e.delta || '').join(''), /supplier offer form/);
@@ -121,6 +121,37 @@ globalThis.fetch = async () => new Response('data: [DONE]\n\n', {
 });
 res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ OPENAI_API_KEY: 'k', AIVA_AI_MODEL: 'test-model' }) });
 assert.equal((await read(res)).map((e) => e.delta || '').join(''), 'Hello from Aiva', 'Falls back if the preferred provider returns an empty stream');
+
+// OpenAI works with OPENAI_API_KEY alone (no AIVA_AI_MODEL required) and uses gpt-5.2 by default.
+let seenOpenAiModel = null, seenOpenAiTokens = null;
+globalThis.fetch = async (url, init) => {
+  assert.equal(url, 'https://api.openai.com/v1/responses');
+  const body = JSON.parse(init.body);
+  seenOpenAiModel = body.model;
+  seenOpenAiTokens = body.max_output_tokens;
+  const s = new ReadableStream({ start(c) {
+    c.enqueue(new TextEncoder().encode('event: response.output_text.delta\ndata: {"type":"response.output_text.delta","delta":"GPT reply"}\n\n'));
+    c.close();
+  } });
+  return new Response(s, { status: 200 });
+};
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'Write a JS parser' }], mode: 'pro' }), env: env({ OPENAI_API_KEY: 'k' }) });
+assert.equal((await read(res)).map((e) => e.delta || '').join(''), 'GPT reply');
+assert.equal(seenOpenAiModel, 'gpt-5.2', 'OpenAI works out of the box without AIVA_AI_MODEL');
+assert.equal(seenOpenAiTokens, 4096, 'Pro mode gives external frontier models 4096 output tokens');
+
+// Workers AI tries Gemma 4 first and falls back to Llama 3.3 70B on non-quota error.
+const triedWorkers = [];
+const failoverAi = {
+  run: async (model) => {
+    triedWorkers.push(model);
+    if (triedWorkers.length === 1) throw new Error('503 model busy');
+    return sseOf(['Backup reply']);
+  }
+};
+res = await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }), env: env({ AI: failoverAi }) });
+assert.equal((await read(res)).map((e) => e.delta || '').join(''), 'Backup reply');
+assert.deepEqual(triedWorkers, ['@cf/google/gemma-4-26b-a4b-it', '@cf/meta/llama-3.3-70b-instruct-fp8-fast']);
 
 // Claude and Gemini use current model IDs by default (retired IDs fail on every request); overrides still win.
 let seenModel = null;

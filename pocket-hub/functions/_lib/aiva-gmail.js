@@ -273,8 +273,14 @@ function messageText(payload) {
 }
 
 /** The newest matching message in full, for reading or replying. */
-async function newest(token, query) {
-  const listing = await gmailFetch(token, '/messages', { q: '(' + query + ') -in:trash -in:spam -in:drafts', maxResults: '1', fields: 'messages(id)' });
+async function newest(token, query, allowSpecial = false) {
+  const has = (folder) => allowSpecial && new RegExp(`(?:^|[\\s(])in:(?:${folder}|anywhere)\\b`, 'i').test(query);
+  const exclude = ['trash', 'spam', 'drafts'].filter((f) => !has(f)).map((f) => '-in:' + f).join(' ');
+  const listing = await gmailFetch(token, '/messages', {
+    q: exclude ? '(' + query + ') ' + exclude : query,
+    maxResults: '1', fields: 'messages(id)',
+    ...(has('trash') || has('spam') ? { includeSpamTrash: 'true' } : {})
+  });
   const id = listing.messages?.[0]?.id;
   if (typeof id !== 'string' || !messageId.test(id)) return null;
   const item = await gmailFetch(token, '/messages/' + id, { format: 'full', fields: 'threadId,internalDate,payload' });
@@ -290,7 +296,7 @@ export async function prepareGmailAction(tokens, action, args) {
     return { summary: 'Save this draft in ' + email + '? It will not be sent.\nTo: ' + args.to + '\nSubject: ' + args.subject + '\n\n' + args.body, plan: { action, ...args } };
   }
   if (action === 'gmail.read' || action === 'gmail.reply') {
-    const mail = await newest(tokens.accessToken, args.query);
+    const mail = await newest(tokens.accessToken, args.query, action === 'gmail.read');
     if (!mail) return { summary: 'Gmail found no matching messages.', items: [] };
     const subject = mail.read('subject').slice(0, 200) || '(No subject)';
     if (action === 'gmail.read') {

@@ -5,6 +5,7 @@
    Keep these in step with the website text; never add prices, stock or promises that the website does not state. */
 
 export const QUICK_NOTE = '_Quick-answer mode: our AI service is busy, so this is a standard answer from our website. For anything else, our team will reply by email._';
+export const DAILY_LIMIT_NOTE = '_Quick-answer mode: Aiva’s free daily AI allowance has been reached and resets at 00:00 UTC. Gmail, YouTube, and website tools still work normally._';
 
 const CONTACT = 'You can reach the Aiva Trading team by email at [chia@aivatrading.uk](mailto:chia@aivatrading.uk), by phone on [+44 7833 013040](tel:+447833013040), or on WhatsApp at the same number. You can also prepare a request with the [sourcing brief planner](/#enquiry).';
 
@@ -119,18 +120,19 @@ export function knowledgeFacts(knowledge) {
 }
 
 /** Best built-in answer for the customer's latest message (English; the AI replies in other languages when available). */
-export function fallbackReply(messages, knowledge = '') {
+export function fallbackReply(messages, knowledge = '', reason = '') {
+  const note = reason === 'daily-limit' ? DAILY_LIMIT_NOTE : QUICK_NOTE;
   const last = [...(messages || [])].reverse().find((m) => m.role === 'user')?.content || '';
   const facts = knowledgeFacts(knowledge);
   if (/\b(\d{4}[ -]?){3}\d{4}\b|\bcvv\b|\bpin\b|password/i.test(last)) {
-    return `${QUICK_NOTE}\n\nPlease don't share card numbers, PINs, passwords or bank details in this chat. Our team will never ask for them here.\n\n${CONTACT}`;
+    return `${note}\n\nPlease don't share card numbers, PINs, passwords or bank details in this chat. Our team will never ask for them here.\n\n${CONTACT}`;
   }
   const hits = TOPICS.filter((t) => t.re.test(last)).slice(0, 2);
   const body = hits.length
     ? hits.map((t) => t.answer(facts)).join('\n\n')
     : `I can help with our [product ranges](/#products), [sourcing enquiries](/#enquiry), delivery and returns, [payments](/pay), and [supplier partnerships](/#suppliers).\n\n${CONTACT}`;
   const contactTail = hits.some((t) => t.id === 'contact') ? '' : '\n\nNeed more help? Email [chia@aivatrading.uk](mailto:chia@aivatrading.uk).';
-  return `${QUICK_NOTE}\n\n${body}${contactTail}`;
+  return `${note}\n\n${body}${contactTail}`;
 }
 
 /** Splits a reply into small chunks so it streams like an AI reply. */
