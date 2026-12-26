@@ -85,6 +85,7 @@ for (const [text, want, before] of [
   ['Delete spam with attachments', null],
   ['Connect my email', 'connect'],
   ['Can you access my email?', 'connect'],
+  ['Why can’t I access my Outlook inbox?', null],
   ['Watch Python tutorial on YouTube', ['youtube.search', { query: 'Python tutorial' }]],
   ['Can you access YouTube?', 'connect']
 ]) assert.deepEqual(await appPlan(text, before), want, text);

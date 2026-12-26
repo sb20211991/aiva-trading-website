@@ -183,7 +183,7 @@ function gmailCommand(messages) {
     if (/\b(?:label|organize|organise|sort)\b/i.test(input)) return panel('label');
     if (/\b(?:send|draft|compose|reply)\b/i.test(input)) return panel('send');
     if (/\b(?:search|find|show|look for|read)\b/i.test(input)) return panel('search');
-    if (/\b(?:access|connect|sign in|log in|password|authorization|permission)\b/i.test(input)) return panel();
+    if (hasGmail && /\b(?:access|connect|sign in|log in|password|authorization|permission)\b/i.test(input)) return panel();
   }
 
   const recentGmail = messages.slice(-4, -1).some(({ content }) => gmail.test(content));
