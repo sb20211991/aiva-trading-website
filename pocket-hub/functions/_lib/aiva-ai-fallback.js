@@ -12,6 +12,8 @@ const about = (id) => (SECTIONS.find(([x]) => x === id) || [])[2] || '';
 const TOPICS = [
   { id: 'emergency', re: /\b(emergency|danger|urgent|police|ambulance|fire|accident|hurt|injur\w*|unsafe|lost passport)\b/i,
     answer: () => `If anyone may be in danger, **call the local emergency number now**: 112 works in the EU and from most mobiles, 999 in the UK, 911 in the US and Canada.\n\nThen open ${link('emergency')} for the local numbers of any country, nearby help and travel safety.` },
+  { id: 'gmail', re: /\b(g-?mail|e-?mails|inbox|mailbox)\b/i,
+    answer: () => 'I can work with your Gmail in this chat once it is connected under **Connected accounts**. Try:\n- **Clean up my Gmail** to see who fills your inbox\n- **Delete 100 emails from SpareRoom**\n- **Delete emails older than 1 year**\n- **Read my latest email**\n\nNothing is changed until you confirm.' },
   { id: 'travel', re: /\b(flights?|fly|plane|airport|hotels?|room|stay|book\w*|train|tram|metro|ferry|bus|taxi|car hire|rental|trip|transfer)\b/i,
     answer: () => [
       `Flights, hotels and transport are in ${link('travel')}:`,

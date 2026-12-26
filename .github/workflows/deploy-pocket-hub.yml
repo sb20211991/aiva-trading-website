@@ -81,6 +81,7 @@ jobs:
           export PW_DIR="$RUNNER_TEMP/pwf/node_modules"
           node test/e2e/assistant-voice.mjs
           node test/e2e/assistant-live.mjs
+          node test/e2e/assistant-gmail-cleanup.mjs
       # Aiva Holidays "Where to?": worldwide suggestions from the first letter, choosing by tap and keyboard, smaller towns,
       # the online village lookup (answered by a fixture) and the trip sent to the seller, on a phone-sized page.
       - name: Aiva Holidays destination search in a browser
