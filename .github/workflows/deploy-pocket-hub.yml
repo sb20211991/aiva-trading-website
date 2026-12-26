@@ -246,6 +246,12 @@ jobs:
       # A freshly uploaded Pages deployment can answer 404 or serve the previous build for a few seconds while the
       # project alias catches up, so probes retry with a cap. Files are fetched to disk rather than piped into
       # grep -q: under pipefail, grep closing the pipe early makes curl exit 23 and would fail a passing check.
+      # Real embassy contacts through the deployed app. Informational: the saved list still works when the open data services are down.
+      - name: Embassy finder live check
+        continue-on-error: true
+        env:
+          PREVIEW: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || (github.ref != 'refs/heads/main' && 'branch-preview' || '') }}
+        run: node scripts/embassy-live-check.mjs "https://${PREVIEW:+$PREVIEW.}$PROJECT.pages.dev"
       - name: Verify deployment
         run: |
           set -euo pipefail
