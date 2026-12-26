@@ -14,7 +14,8 @@
   const split = (v) => String(v || '').split(/[;\/]|,(?=\s*[+(0])/).map((s) => s.trim()).filter((s) => s.replace(/\D/g, '').length >= 5);
   const uniq = (list, key) => { const seen = new Set(); return list.filter((x) => { const k = key(x); return k && !seen.has(k) && seen.add(k); }); };
   const get = async (u, ms) => { const r = await fetch(u, { signal: AbortSignal.timeout(ms) }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
-  let seq = 0, here = null;
+  let seq = 0, here = null, listDate = '';
+  fetch('/embassies/index.json').then((r) => r.json()).then((d) => { if (d.osmDate) listDate = new Date(d.osmDate).toLocaleDateString([], { dateStyle: 'medium' }); }).catch(() => {});
 
   const fromRow = ([type, city, lat, lon, phone, email, web, q, osm, name, address, emergency, hours], host) => ({ type, city, lat: lat ?? NaN, lon: lon ?? NaN, phones: split(phone), emergency: split(emergency), emails: email ? [email] : [], web, q, osm: osm ? [osm] : [], name, host, address: address || '', hours: hours || '' });
   function absorb(m, x) {
@@ -81,7 +82,7 @@
     let d = null; try { d = await get(`/api/emergency/embassies?nat=${nat}&in=${host}&q=${own.map((m) => m.q).filter(Boolean).join(',')}`, 45000); } catch {}
     if (me !== seq) return;
     const checked = !!(d && (d.live?.osm || d.live?.wikidata)), list = checked ? fold(merge(own, d, host)) : own;
-    const state = checked ? `Checked ${new Date(d.retrieved).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}.` : 'Saved list; the live check is not available right now.';
+    const state = d?.live?.osm ? `Checked ${new Date(d.retrieved).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}.` : `Saved list${listDate ? ' from ' + listDate : ''}; the live check is not available right now.`;
     if (list.length) { if (checked) try { localStorage.setItem(key, JSON.stringify({ at: d.retrieved, list })); } catch {} return show(list, nat, host, count(list), state); }
     /* No office here: the ones recorded as responsible for this country, otherwise the nearest abroad. */
     const cover = (file.covers[host] || []).flatMap(rows).filter((m) => group(m.type) === 'e');
