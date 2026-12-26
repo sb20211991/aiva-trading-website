@@ -1,21 +1,236 @@
 /* Lost passport: the traveller's own embassies and consulates in the country they are in (Emergency section).
    Saved list: /embassies/<nationality>.json (see scripts/build-embassies.mjs). Current contacts: /api/emergency/embassies.
-   Values are shown only when a source publishes them; a missing phone number is said to be missing, never guessed. */
+   Values are shown only when a source publishes them; a missing phone or email is said to be missing, never guessed. */
 (() => {
   const el = (id) => document.getElementById(id), esc = (s) => escapeHTML(String(s ?? ''));
   /* Territories whose passports are issued by another state. */
   const STATE = {}; Object.entries({ GB: 'AI BM IO KY FK GI GG IM JE MS PN SH GS TC VG', US: 'AS GU MP PR UM VI', NL: 'AW CW SX BQ', FR: 'GP MQ GF RE YT NC PF PM WF BL MF TF', DK: 'GL FO', AU: 'NF CX CC HM', NZ: 'TK NU CK', CN: 'HK MO', FI: 'AX', NO: 'SJ BV' })
     .forEach(([s, l]) => l.split(' ').forEach((c) => { STATE[c] = s; }));
-  const FINDER = { GB: 'https://www.gov.uk/world/embassies' };
-  const TYPE = { embassy: 'Embassy', 'high commission': 'High Commission', 'apostolic nunciature': 'Apostolic Nunciature', 'consulate general': 'Consulate General', consulate: 'Consulate', 'honorary consulate': 'Honorary Consulate', 'representative office': 'Representative office' };
-  const ORDER = Object.keys(TYPE), group = (t) => (/consul/.test(t) ? 'c' : 'e');
-  const nameOf = (c) => EM_DB?.countries?.[c]?.name || c, dist = (a, b) => emGc(a, b);
+  const FINDER = {
+    GB: 'https://www.gov.uk/world/embassies',
+    US: 'https://www.usembassy.gov/',
+    IQ: 'https://mofa.gov.iq/',
+    TR: 'https://www.mfa.gov.tr/turkish-representations.en.mfa',
+    DE: 'https://www.auswaertiges-amt.de/en/about-us/auslandsvertretungen',
+    FR: 'https://www.diplomatie.gouv.fr/en/the-ministry-and-its-network/representations-abroad/',
+    IN: 'https://www.mea.gov.in/indian-missions-abroad-new.htm',
+    CN: 'https://www.fmprc.gov.cn/eng/wjb_663304/zwjg_665342/'
+  };
+  const I18N = {
+    en: {
+      dir: 'ltr',
+      title: '🛂 Lost passport: contact your embassy',
+      desc: "Choose your nationality and the country you are in. Aiva lists your country's embassies and consulates there, with phone, email, website and directions where they are published.",
+      natLbl: 'Your passport', hostLbl: 'Country you are in now',
+      natOpt: 'Choose your nationality', hostOpt: 'Choose a country',
+      findBtn: 'Find my embassy', locateBtn: '📍 Use my location',
+      stepsTitle: 'What to do when your passport is lost or stolen',
+      steps: [
+        'If you are in danger, call the local emergency number first.',
+        'Report it to the local police and ask for a written report or reference number. Many embassies and insurers ask for it.',
+        'Contact your embassy or consulate, report the passport lost, and ask for an <b>emergency passport or travel document</b>. Say when you need to travel.',
+        'Ask what to bring, the fee and whether you need an appointment. Usually: passport photos, any ID or passport copy, the police report and your travel booking.',
+        'Before you fly, check that your airline and every country on your route accept the emergency document, and whether you need a new visa or exit permit.'
+      ],
+      types: { embassy: 'Embassy', 'high commission': 'High Commission', 'apostolic nunciature': 'Apostolic Nunciature', 'consulate general': 'Consulate General', consulate: 'Consulate', 'honorary consulate': 'Honorary Consulate', 'representative office': 'Representative office' },
+      of: (t, n) => `${t} of ${n}`,
+      away: (d) => `${d} away`,
+      listedAs: (n) => `Listed as: ${n}`,
+      hours: (h) => `Listed hours: ${h}`,
+      emergency: (p) => `🆘 Emergency ${p}`,
+      officialWeb: 'Official website',
+      map: '🗺️ Map',
+      searchOfficial: '🔎 Search official contact',
+      noPhone: 'Phone number not published in the open data. Check the official website.',
+      noEmail: 'Email address not published in the open data.',
+      notConfirmed: 'Not confirmed by the latest check. It may have moved or closed.',
+      honorary: 'Honorary consulates often cannot issue passports. Call first.',
+      officialFinder: (n) => `Official ${n} embassy finder`,
+      searchMinistry: '🔎 Search your foreign ministry',
+      chooseBoth: 'Choose your passport and the country you are in.',
+      ownCountry: (h) => `You are in ${h}, where your own passport office can help. Embassies are only for travellers abroad.`,
+      finding: 'Finding your embassy…',
+      locating: 'Finding your location…',
+      noCountry: 'Your country could not be identified. Choose it from the list.',
+      locatedIn: (h) => `You are in ${h}. Now choose your nationality.`,
+      offlineSaved: 'You are offline. This is the list saved on your phone.',
+      savedOn: (d) => `Saved ${d}.`,
+      loadFail: 'The embassy list could not be loaded. Check your connection and try again.',
+      countryFail: 'The country list could not be loaded. Reload Aiva and try again.',
+      count: (n, nat, host) => `${n} ${n === 1 ? 'office' : 'offices'} of ${nat} in ${host}.`,
+      checking: 'Checking for the latest phone numbers…',
+      savedState: 'Saved list.',
+      checkedAt: (t) => `Checked ${t}.`,
+      savedUnavailable: (d) => `Saved list${d ? ' from ' + d : ''}; the live check is not available right now.`,
+      noOfficeCovers: (nat, host) => `No office of ${nat} is listed in ${host}. These embassies are recorded as responsible for it.`,
+      noOfficeNear: (nat, host, hasNear) => `No office of ${nat} is listed in ${host}.` + (hasNear ? ' These are the nearest in other countries. Ask them who can help you.' : ' Contact your foreign ministry.'),
+      sourceTail: 'Sources: Wikidata and © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL). Confirm details with the embassy before you travel there.'
+    },
+    ar: {
+      dir: 'rtl',
+      title: '🛂 فقدان جواز السفر: تواصل مع سفارتك',
+      desc: 'اختر جنسيتك والبلد الذي تتواجد فيه الآن. تعرض آيفا سفارات وقنصليات بلدك مع الهاتف والبريد الإلكتروني والموقع الرسمي والاتجاهات عند توفرها.',
+      natLbl: 'جواز سفرك (الجنسية)', hostLbl: 'البلد الذي تتواجد فيه الآن',
+      natOpt: 'اختر جنسيتك', hostOpt: 'اختر البلد',
+      findBtn: 'ابحث عن سفارتي', locateBtn: '📍 استخدم موقعي',
+      stepsTitle: 'ماذا تفعل عند فقدان أو سرقة جواز سفرك',
+      steps: [
+        'إذا كنت في خطر، اتصل برقم الطوارئ المحلي أولاً.',
+        'أبلغ الشرطة المحلية واطلب محضراً مكتوباً أو رقم بلاغ، فمعظم السفارات وشركات التأمين تطلبه.',
+        'تواصل مع سفارتك أو قنصليتك وأبلغ عن فقدان الجواز واطلب <b>جواز سفر طارئ أو وثيقة سفر</b> وحدد موعد سفرك.',
+        'اسأل عن المستندات المطلوبة والرسوم وهل تحتاج إلى موعد. عادةً: صور شخصية، أي هوية أو نسخة من الجواز، بلاغ الشرطة وحجز السفر.',
+        'قبل السفر، تأكد أن شركة الطيران وكل دولة في مسارك تقبل وثيقة السفر الطارئة، وهل تحتاج إلى تأشيرة جديدة أو تصريح خروج.'
+      ],
+      types: { embassy: 'سفارة', 'high commission': 'مفوضية عليا', 'apostolic nunciature': 'سفارة بابوية', 'consulate general': 'قنصلية عامة', consulate: 'قنصلية', 'honorary consulate': 'قنصلية فخرية', 'representative office': 'مكتب تمثيل' },
+      of: (t, n) => `${t} ${n}`,
+      away: (d) => `يبعد ${d}`,
+      listedAs: (n) => `الاسم المسجل: ${n}`,
+      hours: (h) => `ساعات العمل المسجلة: ${h}`,
+      emergency: (p) => `🆘 طوارئ ${p}`,
+      officialWeb: 'الموقع الرسمي',
+      map: '🗺️ الخريطة',
+      searchOfficial: '🔎 ابحث عن بيانات الاتصال الرسمية',
+      noPhone: 'رقم الهاتف غير منشور في البيانات المفتوحة. راجع الموقع الرسمي.',
+      noEmail: 'البريد الإلكتروني غير منشور في البيانات المفتوحة.',
+      notConfirmed: 'لم يتم تأكيده في الفحص الأخير. ربما انتقل أو أُغلق.',
+      honorary: 'القنصليات الفخرية غالباً لا تصدر جوازات سفر. اتصل أولاً.',
+      officialFinder: (n) => `دليل سفارات ${n} الرسمي`,
+      searchMinistry: '🔎 ابحث في وزارة خارجية بلدك',
+      chooseBoth: 'اختر جنسيتك والبلد الذي تتواجد فيه.',
+      ownCountry: (h) => `أنت في ${h}، حيث يمكن لمكتب الجوازات المحلي مساعدتك. السفارات للمسافرين في الخارج فقط.`,
+      finding: 'جارٍ البحث عن سفارتك…',
+      locating: 'جارٍ تحديد موقعك…',
+      noCountry: 'تعذر تحديد البلد تلقائياً. اختره من القائمة.',
+      locatedIn: (h) => `أنت في ${h}. اختر جنسيتك الآن.`,
+      offlineSaved: 'أنت غير متصل بالإنترنت. هذه القائمة المحفوظة على هاتفك.',
+      savedOn: (d) => `محفوظة بتاريخ ${d}.`,
+      loadFail: 'تعذر تحميل قائمة السفارات. تحقق من الاتصال وحاول مجدداً.',
+      countryFail: 'تعذر تحميل قائمة الدول. أعد تحميل آيفا وحاول مجدداً.',
+      count: (n, nat, host) => `${n} ${n === 1 ? 'مكتب' : 'مكاتب'} لـ ${nat} في ${host}.`,
+      checking: 'جارٍ التحقق من أحدث أرقام الهاتف…',
+      savedState: 'القائمة المحفوظة.',
+      checkedAt: (t) => `آخر فحص: ${t}.`,
+      savedUnavailable: (d) => `القائمة المحفوظة${d ? ' بتاريخ ' + d : ''}؛ الفحص المباشر غير متاح حالياً.`,
+      noOfficeCovers: (nat, host) => `لا يوجد مكتب مسجل لـ ${nat} في ${host}. هذه السفارات مسؤولة عن هذا البلد.`,
+      noOfficeNear: (nat, host, hasNear) => `لا يوجد مكتب مسجل لـ ${nat} في ${host}.` + (hasNear ? ' هذه أقرب المكاتب في دول مجاورة. تواصل معهم لمعرفة الجهة المختصة.' : ' تواصل مع وزارة خارجية بلدك.'),
+      sourceTail: 'المصادر: ويكي بيانات و © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">مساهمو OpenStreetMap</a> (ODbL). تأكد من البيانات مع السفارة قبل التوجه إليها.'
+    },
+    ckb: {
+      dir: 'rtl',
+      title: '🛂 ونبوونی پاسپۆرت: پەیوەندی بە باڵیۆزخانەکەتەوە بکە',
+      desc: 'ڕەگەزنامەکەت و ئەو وڵاتە هەڵبژێرە کە ئێستا تێیدایت. ئایڤا باڵیۆزخانە و کونسوڵخانەکانی وڵاتەکەت پیشان دەدات لەگەڵ ژمارەی تەلەفۆن و ئیمەیڵ و ماڵپەڕی فەرمی و ڕێنمایی ڕێگا کاتێک بڵاوکرابنەوە.',
+      natLbl: 'پاسپۆرتەکەت (ڕەگەزنامە)', hostLbl: 'ئەو وڵاتەی ئێستا تێیدایت',
+      natOpt: 'ڕەگەزنامەکەت هەڵبژێرە', hostOpt: 'وڵاتێک هەڵبژێرە',
+      findBtn: 'باڵیۆزخانەکەم بدۆزەرەوە', locateBtn: '📍 شوێنەکەم بەکاربهێنە',
+      stepsTitle: 'چی بکەیت کاتێک پاسپۆرتەکەت ون دەبێت یان دەدزرێت',
+      steps: [
+        'ئەگەر لە مەترسیدایت، سەرەتا پەیوەندی بە ژمارەی فریاکەوتنی ناوخۆییەوە بکە.',
+        'پۆلیسی ناوخۆیی ئاگادار بکەرەوە و داوای ڕاپۆرتی نووسراو یان ژمارەی سکاڵا بکە. زۆربەی باڵیۆزخانە و بیمەکان داوای دەکەن.',
+        'پەیوەندی بە باڵیۆزخانە یان کونسوڵخانەکەتەوە بکە، ونبوونی پاسپۆرتەکە ڕابگەیەنە و داوای <b>پاسپۆرتی فریاکەوتن یان بەڵگەنامەی گەشت</b> بکە و کاتی گەشتەکەت بڵێ.',
+        'بپرسە چی لەگەڵ خۆت ببەیت، تێچووەکەی چەندە و ئایا پێویستت بە کاتگرتن هەیە. بە گشتی: وێنەی پاسپۆرت، هەر ناسنامەیەک یان کۆپیی پاسپۆرت، ڕاپۆرتی پۆلیس و بلیتی گەشت.',
+        'پێش فڕین دڵنیابە هێڵی ئاسمانی و هەموو وڵاتانی سەر ڕێگاکەت بەڵگەنامە فریاکەوتنەکە قبووڵ دەکەن و ئایا پێویستت بە ڤیزای نوێ یان مۆڵەتی دەرچوون هەیە.'
+      ],
+      types: { embassy: 'باڵیۆزخانە', 'high commission': 'کۆمیسیۆنی باڵا', 'apostolic nunciature': 'باڵیۆزخانەی ڤاتیکان', 'consulate general': 'کونسوڵخانەی گشتی', consulate: 'کونسوڵخانە', 'honorary consulate': 'کونسوڵخانەی فەخری', 'representative office': 'نووسینگەی نوێنەرایەتی' },
+      of: (t, n) => `${t}ی ${n}`,
+      away: (d) => `${d} دوورە`,
+      listedAs: (n) => `ناوی تۆمارکراو: ${n}`,
+      hours: (h) => `کاتی دەوام: ${h}`,
+      emergency: (p) => `🆘 فریاکەوتن ${p}`,
+      officialWeb: 'ماڵپەڕی فەرمی',
+      map: '🗺️ نەخشە',
+      searchOfficial: '🔎 گەڕان بۆ پەیوەندی فەرمی',
+      noPhone: 'ژمارەی تەلەفۆن لە داتا کراوەکاندا بڵاونەکراوەتەوە. سەیری ماڵپەڕی فەرمی بکە.',
+      noEmail: 'ئیمەیڵ لە داتا کراوەکاندا بڵاونەکراوەتەوە.',
+      notConfirmed: 'لە دوایین پشکنیندا پشتڕاست نەکرایەوە. ڕەنگە شوێنەکەی گۆڕابێت یان داخرابێت.',
+      honorary: 'کونسوڵخانە فەخرییەکان زۆرجار ناتوانن پاسپۆرت دەربکەن. سەرەتا تەلەفۆن بکە.',
+      officialFinder: (n) => `ڕێبەری فەرمی باڵیۆزخانەکانی ${n}`,
+      searchMinistry: '🔎 گەڕان لە وەزارەتی دەرەوەی وڵاتەکەت',
+      chooseBoth: 'ڕەگەزنامەکەت و ئەو وڵاتە هەڵبژێرە کە تێیدایت.',
+      ownCountry: (h) => `تۆ لە ${h}یت، لەوێ فەرمانگەی پاسپۆرتی خۆت دەتوانێت یارمەتیت بدات. باڵیۆزخانەکان تەنها بۆ گەشتیارانی دەرەوەن.`,
+      finding: 'گەڕان بۆ باڵیۆزخانەکەت…',
+      locating: 'دۆزینەوەی شوێنەکەت…',
+      noCountry: 'وڵاتەکەت بە خۆکار نەناسرایەوە. لە لیستەکەوە هەڵیبژێرە.',
+      locatedIn: (h) => `تۆ لە ${h}یت. ئێستا ڕەگەزنامەکەت هەڵبژێرە.`,
+      offlineSaved: 'تۆ ئۆفلاینیت. ئەمە لیستە پاشەکەوتکراوەکەی ناو مۆبایلەکەتە.',
+      savedOn: (d) => `پاشەکەوتکراوە لە ${d}.`,
+      loadFail: 'لیستی باڵیۆزخانەکان بارنەبوو. پەیوەندی ئینتەرنێتەکەت بپشکنە و دووبارە هەوڵبدەرەوە.',
+      countryFail: 'لیستی وڵاتان بارنەبوو. ئایڤا دووبارە باربکەرەوە و هەوڵبدەرەوە.',
+      count: (n, nat, host) => `${n} نووسینگەی ${nat} لە ${host}.`,
+      checking: 'پشکنینی نوێترین ژمارە تەلەفۆنەکان…',
+      savedState: 'لیستی پاشەکەوتکراو.',
+      checkedAt: (t) => `دوایین پشکنین: ${t}.`,
+      savedUnavailable: (d) => `لیستی پاشەکەوتکراو${d ? ' لە ' + d : ''}؛ پشکنینی ڕاستەوخۆ ئێستا بەردەست نییە.`,
+      noOfficeCovers: (nat, host) => `هیچ نووسینگەیەکی ${nat} لە ${host} تۆمار نەکراوە. ئەم باڵیۆزخانانە بەرپرسیارن لەم وڵاتە.`,
+      noOfficeNear: (nat, host, hasNear) => `هیچ نووسینگەیەکی ${nat} لە ${host} تۆمار نەکراوە.` + (hasNear ? ' ئەمانە نزیکترین نووسینگەکانن لە وڵاتانی تردا. لێیان بپرسە کێ دەتوانێت یارمەتیت بدات.' : ' پەیوەندی بە وەزارەتی دەرەوەی وڵاتەکەتەوە بکە.'),
+      sourceTail: 'سەرچاوەکان: ویکیداتا و © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">بەشداربووانی OpenStreetMap</a> (ODbL). پێش چوون بۆ باڵیۆزخانە زانیارییەکان لەگەڵیان پشتڕاست بکەرەوە.'
+    }
+  };
+  let lang = 'en';
+  try { const saved = localStorage.getItem('aiva-emb-lang'); if (I18N[saved]) lang = saved; } catch {}
+  const tr = () => I18N[lang] || I18N.en;
+  const CKB_COUNTRIES = { IQ: 'عێراق', GB: 'شانشینی یەکگرتوو', US: 'ویلایەتە یەکگرتووەکان', TR: 'تورکیا', DE: 'ئەڵمانیا', FR: 'فەڕەنسا', IN: 'هیندستان', CN: 'چین', AE: 'ئیمارات', JO: 'ئوردن', IR: 'ئێران', SY: 'سووریا', SA: 'سعوودیە', EG: 'میسر', ES: 'ئیسپانیا', IT: 'ئیتاڵیا', NL: 'هۆڵەندا', SE: 'سوید', CA: 'کەنەدا', AU: 'ئوسترالیا', JP: 'ژاپۆن', QA: 'قەتەر', KW: 'کوەیت', LB: 'لوبنان', BE: 'بەلجیکا', AT: 'نەمسا', CH: 'سویسرا', GR: 'یۆنان', RU: 'ڕووسیا', PK: 'پاکستان', AF: 'ئەفغانستان' };
+  const dnCache = {};
+  const regionName = (c) => {
+    const fallback = EM_DB?.countries?.[c]?.name || c;
+    if (lang === 'en') return fallback;
+    if (lang === 'ckb' && CKB_COUNTRIES[c]) return CKB_COUNTRIES[c];
+    try {
+      dnCache[lang] ||= new Intl.DisplayNames([lang], { type: 'region' });
+      const localized = dnCache[lang].of(c);
+      return localized && localized !== c && localized !== fallback ? localized : fallback;
+    } catch { return fallback; }
+  };
+
+  const ORDER = ['embassy', 'high commission', 'apostolic nunciature', 'consulate general', 'consulate', 'honorary consulate', 'representative office'];
+  const group = (t) => (/consul/.test(t) ? 'c' : 'e');
+  const nameOf = (c) => regionName(c), dist = (a, b) => emGc(a, b);
   const has = (m) => Number.isFinite(m.lat) && Number.isFinite(m.lon);
   const split = (v) => String(v || '').split(/[;\/]|,(?=\s*[+(0])/).map((s) => s.trim()).filter((s) => s.replace(/\D/g, '').length >= 5);
   const uniq = (list, key) => { const seen = new Set(); return list.filter((x) => { const k = key(x); return k && !seen.has(k) && seen.add(k); }); };
   const get = async (u, ms) => { const r = await fetch(u, { signal: AbortSignal.timeout(ms) }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
-  let seq = 0, here = null, listDate = '';
-  fetch('/embassies/index.json').then((r) => r.json()).then((d) => { if (d.osmDate) listDate = new Date(d.osmDate).toLocaleDateString([], { dateStyle: 'medium' }); }).catch(() => {});
+  let seq = 0, here = null, listDateISO = '', lastRender = null;
+  const formatDate = (iso, withTime = false) => {
+    if (!iso) return '';
+    try {
+      const loc = lang === 'ckb' ? 'ckb' : lang === 'ar' ? 'ar' : [];
+      return withTime ? new Date(iso).toLocaleString(loc, { dateStyle: 'medium', timeStyle: 'short' }) : new Date(iso).toLocaleDateString(loc, { dateStyle: 'medium' });
+    } catch { return new Date(iso).toLocaleDateString(); }
+  };
+  fetch('/embassies/index.json').then((r) => r.json()).then((d) => { if (d.osmDate) listDateISO = d.osmDate; }).catch(() => {});
+
+  function countryOptions(selected, placeholder) {
+    if (!EM_DB?.countries) return `<option value="">${esc(placeholder)}</option>`;
+    const entries = Object.keys(EM_DB.countries).map((c) => [c, regionName(c)]).sort((a, b) => a[1].localeCompare(b[1], lang));
+    return `<option value="">${esc(placeholder)}</option>` + entries.map(([c, n]) => `<option value="${esc(c)}"${c === selected ? ' selected' : ''}>${esc(n)}</option>`).join('');
+  }
+
+  function applyLang(next) {
+    if (next && I18N[next]) { lang = next; try { localStorage.setItem('aiva-emb-lang', lang); } catch {} }
+    const t = tr(), cardEl = el('embassyCard');
+    if (!cardEl) return;
+    cardEl.setAttribute('dir', t.dir);
+    cardEl.setAttribute('lang', lang);
+    el('embLangBar')?.querySelectorAll('[data-emb-lang]').forEach((b) => {
+      const on = b.dataset.embLang === lang;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (el('embTitle')) el('embTitle').textContent = t.title;
+    if (el('embDesc')) el('embDesc').textContent = t.desc;
+    if (el('embNatLbl')) el('embNatLbl').textContent = t.natLbl;
+    if (el('embHostLbl')) el('embHostLbl').textContent = t.hostLbl;
+    if (el('embFind')) el('embFind').textContent = t.findBtn;
+    if (el('embLocate')) el('embLocate').textContent = t.locateBtn;
+    if (el('embStepsTitle')) el('embStepsTitle').textContent = t.stepsTitle;
+    if (el('embStepsList')) el('embStepsList').innerHTML = t.steps.map((s) => `<li>${s}</li>`).join('');
+    if (EM_DB?.countries) {
+      const curNat = el('embNat')?.value || '', curHost = el('embHost')?.value || '';
+      el('embNat').innerHTML = countryOptions(curNat, t.natOpt);
+      el('embHost').innerHTML = countryOptions(curHost, t.hostOpt);
+      for (const c of ['AQ', 'IO']) el('embNat').querySelector(`option[value="${c}"]`)?.remove();
+    }
+    if (lastRender) show(lastRender.list, lastRender.nat, lastRender.host, lastRender.noteFn(), lastRender.stateFn(), lastRender.noteFn, lastRender.stateFn);
+  }
 
   const fromRow = ([type, city, lat, lon, phone, email, web, q, osm, name, address, emergency, hours], host) => ({ type, city, lat: lat ?? NaN, lon: lon ?? NaN, phones: split(phone), emergency: split(emergency), emails: email ? [email] : [], web, q, osm: osm ? [osm] : [], name, host, address: address || '', hours: hours || '' });
   function absorb(m, x) {
@@ -41,66 +256,89 @@
   const sort = (list, from) => list.sort((a, b) => !!a.old - !!b.old || (from ? (has(a) ? dist(from, a) : 1e9) - (has(b) ? dist(from, b) : 1e9) : 0) || (group(a.type) < group(b.type)) - (group(a.type) > group(b.type)) || !!(b.phones.length + b.emails.length) - !!(a.phones.length + a.emails.length) || ORDER.indexOf(a.type) - ORDER.indexOf(b.type));
 
   function mail(m, nat) {
-    const body = `Hello,\n\nI have lost my ${nameOf(nat)} passport and I need an emergency passport or travel document.\n\nFull name:\nDate of birth:\nWhere I am now:\nPhone number:\nDate I need to travel:\nPolice report number (if any):\n\nPlease tell me what to bring, the fee and the earliest appointment.\n\nThank you.`;
+    const enName = EM_DB?.countries?.[nat]?.name || nat;
+    const body = `Hello,\n\nI have lost my ${enName} passport and I need an emergency passport or travel document.\n\nFull name:\nDate of birth:\nWhere I am now:\nPhone number:\nDate I need to travel:\nPolice report number (if any):\n\nPlease tell me what to bring, the fee and the earliest appointment.\n\nThank you.`;
     return `mailto:${encodeURIComponent(m.emails[0]).replace('%40', '@')}?subject=${encodeURIComponent('Lost passport: emergency travel document needed')}&body=${encodeURIComponent(body)}`;
   }
   function card(m, nat, from) {
-    const title = `${TYPE[m.type]} of ${nameOf(nat)}`, place = [m.city, nameOf(m.host)].filter(Boolean).join(', ');
-    const find = `https://www.google.com/search?q=${encodeURIComponent(`${title} ${place} official website phone email lost passport`)}`;
-    const links = [...m.emergency.map((p) => `<a class="btn call" href="${esc(emTel(p))}">🆘 Emergency ${esc(p)}</a>`), ...m.phones.slice(0, 3).map((p) => `<a class="btn" href="${esc(emTel(p))}">📞 ${esc(p)}</a>`)];
-    if (m.emails[0]) links.push(`<a class="btn light" href="${esc(mail(m, nat))}">✉️ ${esc(m.emails[0])}</a>`);
-    if (/^https?:\/\//.test(m.web || '')) links.push(emLink(m.web, 'Official website'));
-    if (has(m)) links.push(aivaDirectionsButton({ name: title, lat: m.lat, lon: m.lon }, em.place) || emLink(`https://www.google.com/maps/search/?api=1&query=${m.lat},${m.lon}`, '🗺️ Map'));
-    if (!m.phones.length || !m.emails.length || !m.web) links.push(emLink(find, '🔎 Search official contact'));
-    return `<div class="item"><i class="em-dot grey"></i><div class="em-body"><div class="item-title">${esc(title)}</div><div class="mini">${esc(place)}${from && has(m) ? ' · ' + emDist(Math.round(dist(from, m))) + ' away' : ''}</div>${m.name ? `<div class="mini">Listed as: ${esc(m.name)}</div>` : ''}${m.address ? `<div class="mini">📍 ${esc(m.address)}</div>` : ''}${m.hours ? `<div class="mini">🕐 Listed hours: ${esc(m.hours)}</div>` : ''}${m.phones.length || m.emergency.length ? '' : '<div class="mini"><b>Phone number not listed in the open data.</b></div>'}${m.old ? '<div class="mini">Not confirmed by the latest check. It may have moved or closed.</div>' : ''}${m.type === 'honorary consulate' ? '<div class="mini">Honorary consulates often cannot issue passports. Call first.</div>' : ''}<div class="em-links">${links.join('')}</div></div></div>`;
+    const t = tr();
+    const title = t.of(t.types[m.type] || m.type, nameOf(nat)), place = [m.city, nameOf(m.host)].filter(Boolean).join(', ');
+    const enTitle = `${I18N.en.types[m.type] || m.type} of ${EM_DB?.countries?.[nat]?.name || nat}`;
+    const enPlace = [m.city, EM_DB?.countries?.[m.host]?.name || m.host].filter(Boolean).join(', ');
+    const find = `https://www.google.com/search?q=${encodeURIComponent(`${enTitle} ${enPlace} official website phone email lost passport`)}`;
+    const links = [...m.emergency.map((p) => `<a class="btn call" dir="ltr" href="${esc(emTel(p))}">${esc(t.emergency(p))}</a>`), ...m.phones.slice(0, 3).map((p) => `<a class="btn" dir="ltr" href="${esc(emTel(p))}">📞 ${esc(p)}</a>`)];
+    if (m.emails[0]) links.push(`<a class="btn light" dir="ltr" href="${esc(mail(m, nat))}">✉️ ${esc(m.emails[0])}</a>`);
+    if (/^https?:\/\//.test(m.web || '')) links.push(emLink(m.web, esc(t.officialWeb)));
+    if (has(m)) links.push(aivaDirectionsButton({ name: title, lat: m.lat, lon: m.lon }, em.place) || emLink(`https://www.google.com/maps/search/?api=1&query=${m.lat},${m.lon}`, esc(t.map)));
+    if (!m.phones.length || !m.emails.length || !m.web) links.push(emLink(find, esc(t.searchOfficial)));
+    const hasPhone = m.phones.length > 0 || m.emergency.length > 0;
+    return `<div class="item"><i class="em-dot grey"></i><div class="em-body"><div class="item-title">${esc(title)}</div><div class="mini">${esc(place)}${from && has(m) ? ' · ' + esc(t.away(emDist(Math.round(dist(from, m))))) : ''}</div>${m.name ? `<div class="mini">${esc(t.listedAs(m.name))}</div>` : ''}${m.address ? `<div class="mini">📍 <span dir="auto">${esc(m.address)}</span></div>` : ''}${m.hours ? `<div class="mini">🕐 ${esc(t.hours(m.hours))}</div>` : ''}${hasPhone ? '' : `<div class="mini"><b>${esc(t.noPhone)}</b></div>`}${m.emails.length ? '' : `<div class="mini">${esc(t.noEmail)}</div>`}${m.old ? `<div class="mini">${esc(t.notConfirmed)}</div>` : ''}${m.type === 'honorary consulate' ? `<div class="mini">${esc(t.honorary)}</div>` : ''}<div class="em-links">${links.join('')}</div></div></div>`;
   }
-  function show(list, nat, host, note, state) {
-    const from = here && here.cc === host ? here : null; list = sort(list, from);
+  function show(list, nat, host, note, state, noteFn, stateFn) {
+    const t = tr(), from = here && here.cc === host ? here : null; list = sort(list, from);
+    lastRender = { list, nat, host, noteFn: noteFn || (() => note), stateFn: stateFn || (() => state) };
     el('embStatus').textContent = note;
     el('embList').innerHTML = list.slice(0, 40).map((m) => card(m, nat, from || (here && m.host !== host ? here : null))).join('') +
-      (FINDER[nat] ? `<div class="em-links" style="margin-top:10px">${emLink(FINDER[nat], `Official ${esc(nameOf(nat))} embassy finder`)}</div>` : '') +
-      (list.length ? '' : `<div class="em-links">${emLink(`https://www.google.com/search?q=${encodeURIComponent(`${nameOf(nat)} foreign ministry embassy responsible for ${nameOf(host)} emergency contact`)}`, '🔎 Search your foreign ministry')}</div>`);
-    el('embSource').innerHTML = `${esc(state)} Sources: Wikidata and © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL). Numbers can change: confirm on the official website before you travel there.`;
+      (FINDER[nat] ? `<div class="em-links" style="margin-top:10px">${emLink(FINDER[nat], esc(t.officialFinder(nameOf(nat))))}</div>` : '') +
+      (list.length ? '' : `<div class="em-links">${emLink(`https://www.google.com/search?q=${encodeURIComponent(`${EM_DB?.countries?.[nat]?.name || nat} foreign ministry embassy responsible for ${EM_DB?.countries?.[host]?.name || host} emergency contact`)}`, esc(t.searchMinistry))}</div>`);
+    el('embSource').innerHTML = `${esc(state)} ${t.sourceTail}`;
   }
   async function find() {
     const nat0 = el('embNat').value, host = el('embHost').value, me = ++seq, nat = STATE[nat0] || nat0;
-    if (!nat0 || !host) { el('embStatus').textContent = 'Choose your passport and the country you are in.'; return; }
+    lastRender = null;
+    if (!nat0 || !host) { el('embStatus').textContent = tr().chooseBoth; return; }
     try { localStorage.setItem('aiva-emb-nat', nat0); } catch {}
     el('embList').innerHTML = ''; el('embSource').textContent = '';
-    if (nat === host || STATE[host] === nat) { el('embStatus').textContent = `You are in ${nameOf(host)}, where your own passport office can help. Embassies are only for travellers abroad.`; return; }
-    el('embStatus').textContent = 'Finding your embassy…';
+    if (nat === host || STATE[host] === nat) { el('embStatus').textContent = tr().ownCountry(nameOf(host)); return; }
+    el('embStatus').textContent = tr().finding;
     const key = `aiva-emb-${nat}-${host}`; let file;
     try { file = await get(`/embassies/${nat}.json`, 20000); } catch {
       let kept = null; try { kept = JSON.parse(localStorage.getItem(key)); } catch {}
       if (me !== seq) return;
-      if (kept?.list?.length) return show(kept.list.map((m) => ({ ...m, lat: m.lat ?? NaN, lon: m.lon ?? NaN })), nat, host, 'You are offline. This is the list saved on your phone.', `Saved ${new Date(kept.at).toLocaleDateString()}.`);
-      el('embStatus').textContent = 'The embassy list could not be loaded. Check your connection and try again.'; return;
+      if (kept?.list?.length) {
+        const noteFn = () => tr().offlineSaved, stateFn = () => tr().savedOn(formatDate(kept.at));
+        return show(kept.list.map((m) => ({ ...m, lat: m.lat ?? NaN, lon: m.lon ?? NaN })), nat, host, noteFn(), stateFn(), noteFn, stateFn);
+      }
+      el('embStatus').textContent = tr().loadFail; return;
     }
     if (me !== seq) return;
-    const rows = (h) => (file.missions[h] || []).map((r) => fromRow(r, h)), own = fold(rows(host)), count = (l) => `${l.length} ${l.length === 1 ? 'office' : 'offices'} of ${nameOf(nat)} in ${nameOf(host)}.`;
-    if (own.length) show(own, nat, host, count(own) + ' Checking for the latest phone numbers…', 'Saved list.');
+    const rows = (h) => (file.missions[h] || []).map((r) => fromRow(r, h)), own = fold(rows(host));
+    if (own.length) {
+      const noteFn = () => tr().count(own.length, nameOf(nat), nameOf(host)) + ' ' + tr().checking, stateFn = () => tr().savedState;
+      show(own, nat, host, noteFn(), stateFn(), noteFn, stateFn);
+    }
     let d = null; try { d = await get(`/api/emergency/embassies?nat=${nat}&in=${host}&q=${own.map((m) => m.q).filter(Boolean).join(',')}`, 45000); } catch {}
     if (me !== seq) return;
     const checked = !!(d && (d.live?.osm || d.live?.wikidata)), list = checked ? fold(merge(own, d, host)) : own;
-    const state = d?.live?.osm ? `Checked ${new Date(d.retrieved).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })}.` : `Saved list${listDate ? ' from ' + listDate : ''}; the live check is not available right now.`;
-    if (list.length) { if (checked) try { localStorage.setItem(key, JSON.stringify({ at: d.retrieved, list })); } catch {} return show(list, nat, host, count(list), state); }
+    const stateFn = () => (checked ? tr().checkedAt(formatDate(d.retrieved, true)) : tr().savedUnavailable(formatDate(listDateISO)));
+    if (list.length) {
+      if (checked) try { localStorage.setItem(key, JSON.stringify({ at: d.retrieved, list })); } catch {}
+      const noteFn = () => tr().count(list.length, nameOf(nat), nameOf(host));
+      return show(list, nat, host, noteFn(), stateFn(), noteFn, stateFn);
+    }
     /* No office here: the ones recorded as responsible for this country, otherwise the nearest abroad. */
     const cover = (file.covers[host] || []).flatMap(rows).filter((m) => group(m.type) === 'e');
-    if (cover.length) return show(fold(cover), nat, host, `No office of ${nameOf(nat)} is listed in ${nameOf(host)}. These embassies are recorded as responsible for it.`, state);
-    let at = here && here.cc === host ? here : null; if (!at) try { at = await get(`/api/emergency/geocode?q=${encodeURIComponent(nameOf(host))}`, 20000); } catch {}
+    if (cover.length) {
+      const noteFn = () => tr().noOfficeCovers(nameOf(nat), nameOf(host));
+      return show(fold(cover), nat, host, noteFn(), stateFn(), noteFn, stateFn);
+    }
+    let at = here && here.cc === host ? here : null; if (!at) try { at = await get(`/api/emergency/geocode?q=${encodeURIComponent(EM_DB?.countries?.[host]?.name || host)}`, 20000); } catch {}
     if (me !== seq) return;
     const near = at ? fold(Object.keys(file.missions).flatMap(rows).filter((m) => has(m) && m.type !== 'honorary consulate')).sort((a, b) => dist(at, a) - dist(at, b)).slice(0, 5) : [];
-    show(near, nat, host, `No office of ${nameOf(nat)} is listed in ${nameOf(host)}.` + (near.length ? ' These are the nearest in other countries. Ask them who can help you.' : ' Contact your foreign ministry.'), state);
+    const noteFn = () => tr().noOfficeNear(nameOf(nat), nameOf(host), near.length > 0);
+    show(near, nat, host, noteFn(), stateFn(), noteFn, stateFn);
   }
   async function setup() {
     if (!el('embassyCard')) return;
-    el('embFind').onclick = find; el('embLocate').onclick = () => { el('embStatus').textContent = 'Finding your location…'; emLocate(); };
+    el('embFind').onclick = find; el('embLocate').onclick = () => { el('embStatus').textContent = tr().locating; emLocate(); };
     el('embJump').onclick = (e) => { e.preventDefault(); el('embassyCard').scrollIntoView({ behavior: 'smooth' }); };
-    await emLoadNumbers(); if (!EM_DB) { el('embStatus').textContent = 'The country list could not be loaded. Reload Aiva and try again.'; return; }
+    el('embLangBar')?.addEventListener('click', (e) => { const btn = e.target.closest('[data-emb-lang]'); if (btn) applyLang(btn.dataset.embLang); });
+    applyLang(lang);
+    await emLoadNumbers(); if (!EM_DB) { el('embStatus').textContent = tr().countryFail; return; }
     let nat = ''; try { nat = localStorage.getItem('aiva-emb-nat') || ''; } catch {}
-    el('embNat').innerHTML = emCountryOpts(nat, 'Choose your nationality'); el('embHost').innerHTML = emCountryOpts(here?.cc || '', 'Choose a country');
+    el('embNat').innerHTML = countryOptions(nat, tr().natOpt); el('embHost').innerHTML = countryOptions(here?.cc || '', tr().hostOpt);
     for (const c of ['AQ', 'IO']) el('embNat').querySelector(`option[value="${c}"]`)?.remove();
   }
-  window.aivaEmbassy = { find, place(p) { here = { lat: p.lat, lon: p.lon, cc: String(p.countryCode || '').toUpperCase() }; if (!here.cc) { if (/Finding your location/.test(el('embStatus').textContent)) el('embStatus').textContent = 'Your country could not be identified. Choose it from the list.'; return; } el('embHost').value = here.cc; if (el('embNat').value) find(); else el('embStatus').textContent = `You are in ${nameOf(here.cc)}. Now choose your nationality.`; } };
+  window.aivaEmbassy = { find, setLang: applyLang, place(p) { here = { lat: p.lat, lon: p.lon, cc: String(p.countryCode || '').toUpperCase() }; if (!here.cc) { if (el('embStatus').textContent === tr().locating) el('embStatus').textContent = tr().noCountry; return; } el('embHost').value = here.cc; if (el('embNat').value) find(); else el('embStatus').textContent = tr().locatedIn(nameOf(here.cc)); } };
   setup();
 })();

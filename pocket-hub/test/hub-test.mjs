@@ -480,9 +480,12 @@ console.log('POCKET HUB CHECKS PASSED');
 }
 // Lost passport: embassies and consulates for every nationality, saved list plus live contacts. All upstream calls are mocked.
 {
-  const { onRequestGet: embassies, namesOther, cleanEmail } = await import('../functions/api/emergency/embassies.js');
+  const { onRequestGet: embassies, namesOther, cleanEmail, isMultilateralOnly } = await import('../functions/api/emergency/embassies.js');
   const html = readFileSync(pub('index.html'), 'utf8');
-  for (const id of ['embassyCard', 'embNat', 'embHost', 'embFind', 'embLocate', 'embStatus', 'embList', 'embSource']) assert.match(html, new RegExp(`id="${id}"`));
+  for (const id of ['embassyCard', 'embLangBar', 'embNat', 'embHost', 'embFind', 'embLocate', 'embStatus', 'embList', 'embSource']) assert.match(html, new RegExp(`id="${id}"`));
+  assert.equal(isMultilateralOnly('Permanent Mission of Iraq to the United Nations'), true);
+  assert.equal(isMultilateralOnly('Embassy & Permanent Mission of Afghanistan'), false);
+  assert.equal(isMultilateralOnly('Embassy of Iraq'), false);
   assert.match(html, /aiva-embassy\.js/); assert.match(readFileSync(pub('service-worker.js'), 'utf8'), /aiva-embassy\.js/);
   const index = JSON.parse(readFileSync(pub('embassies/index.json'), 'utf8')).nationalities;
   assert.ok(Object.keys(index).length >= 190);

@@ -31,16 +31,20 @@ export function namesOther(name, nat, host) {
 
 export function missionType(t) {
   const d = String(t.diplomatic || ''), c = String(t.consulate || ''), e = String(t.embassy || '');
-  if (/residence/.test(d + c + e) || /non_diplomatic/.test(d)) return '';
+  if (/residence/.test(d + c + e) || /non_diplomatic|delegation/.test(d)) return '';
   if (/honorary/.test(c + d)) return 'honorary consulate';
   if (/consulate/.test(d) && !/embassy/.test(d)) return c === 'consulate_general' ? 'consulate general' : 'consulate';
   if (/embassy/.test(d) || t.amenity === 'embassy') return e === 'high_commission' ? 'high commission' : e === 'nunciature' ? 'apostolic nunciature' : 'embassy';
   return 'representative office';
 }
+const MULTILATERAL = /permanent mission|permanent delegation|permanent representation|to the united nations|to the un\b|to unesco|to nato|to the oecd|to the osce|to the european union|to the council of europe|to the oas|mission.*united nations|vertretung.*vereinten nationen|repr[eé]sentation permanente|mission permanente|science & technology section/i;
+const BILATERAL = /embassy|botschaft|ambassade|embajada|ambasciata|consulat|high commission/i;
+export const isMultilateralOnly = (name) => MULTILATERAL.test(String(name || '')) && !BILATERAL.test(String(name || ''));
 export function fromOSM(el) {
   const t = el.tags || {}, type = missionType(t), lat = el.lat ?? el.center?.lat, lon = el.lon ?? el.center?.lon;
-  if (!type || !Number.isFinite(lat) || !Number.isFinite(lon)) return null;
-  return { osm: el.id, type, name: text(t['name:en'] || t.name), city: text(t['addr:city']), lat, lon,
+  const name = text(t['name:en'] || t.name);
+  if (!type || !Number.isFinite(lat) || !Number.isFinite(lon) || isMultilateralOnly(name)) return null;
+  return { osm: el.id, type, name, city: text(t['addr:city']), lat, lon,
     address: [[t['addr:housenumber'], t['addr:street']].filter(Boolean).join(' '), t['addr:postcode'], t['addr:city']].filter(Boolean).join(', '),
     phone: text(t.phone || t['contact:phone']), emergency: text(t['emergency:phone'] || t['phone:emergency']), email: cleanEmail(t.email || t['contact:email']),
     web: web(t.website || t['contact:website'] || t.url || ''), hours: text(t.opening_hours) };
