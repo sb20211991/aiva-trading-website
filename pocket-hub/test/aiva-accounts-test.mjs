@@ -214,6 +214,10 @@ try {
   assert.equal((await approved('newlabel', { label: 'Suppliers' }))[1].body.name, 'Suppliers');
   assert.equal((await approved('restore', { query: 'from:a@example.com' }))[1].path, '/messages/new-message/untrash');
   assert.equal(lastQuery, '(from:a@example.com) in:trash');
+  assert.match((await (await action('read', { query: 'in:spam' })).json()).summary, /From:/);
+  assert.equal(lastQuery, 'in:spam');
+  assert.match((await (await action('read', { query: 'in:drafts' })).json()).summary, /From:/);
+  assert.equal(lastQuery, 'in:drafts');
   // Large clean-ups: the inbox by sender, then one confirmed change for every match.
   matches = Array.from({ length: 120 }, (_, n) => 'm-' + n);
   const quiet = writes.length;
