@@ -1,0 +1,37 @@
+name: Refresh embassy contacts (Aiva Emergency)
+# Downloads every embassy and consulate from OpenStreetMap and rebuilds pocket-hub/public/embassies on the branch it runs on.
+# Never commits to main: run it on a branch, look at the change, then merge.
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/emergency-embassies]
+    paths: ['.github/workflows/refresh-embassies.yml', 'pocket-hub/scripts/build-embassies.mjs']
+permissions:
+  contents: write
+jobs:
+  refresh:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Download the open data
+        run: |
+          set -euo pipefail
+          git clone -q --depth 1 https://github.com/database-of-embassies/database-of-embassies "$RUNNER_TEMP/wd"
+          Q='[out:json][timeout:180];nwr["office"="diplomatic"];out center tags;'
+          for n in 1 2 3; do for h in overpass-api.de overpass.kumi.systems overpass.private.coffee; do
+            curl -sf -m 240 -A 'AivaPocketHub/1.1 (+https://app.aivatrading.uk; embassy refresh)' --data-urlencode "data=$Q" "https://$h/api/interpreter" -o "$RUNNER_TEMP/osm.json" || { echo "$h failed"; continue; }
+            if node -e 'const d=JSON.parse(require("fs").readFileSync(process.argv[1]));console.log(d.elements.length,d.osm3s?.timestamp_osm_base,d.remark||"");process.exit(d.elements.length>12000&&!d.remark?0:1)' "$RUNNER_TEMP/osm.json"; then exit 0; fi
+          done; sleep 60; done
+          echo "OpenStreetMap did not answer"; exit 1
+      - name: Rebuild
+        run: node pocket-hub/scripts/build-embassies.mjs "$RUNNER_TEMP/wd/database_of_embassies.csv" "$RUNNER_TEMP/osm.json" && node pocket-hub/test/hub-test.mjs | tail -1
+      - name: Commit to this branch
+        run: |
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add pocket-hub/public/embassies; git diff --cached --quiet && exit 0
+          git commit -qm 'Refresh embassy contacts from OpenStreetMap'; git push

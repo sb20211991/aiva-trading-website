@@ -478,6 +478,34 @@ console.log('POCKET HUB CHECKS PASSED');
   for (const [c, v] of Object.entries(em.countries)) for (const n of [...v.police, ...v.ambulance, ...v.fire]) assert.match(n, /^[#*]?\d[\d ]{0,10}\d$/, `${c} ${n}`);
   assert.match(readFileSync(pub('service-worker.js'), 'utf8'), /emergency-numbers\.json/);
 }
+// Lost passport: embassies and consulates for every nationality, saved list plus live contacts. All upstream calls are mocked.
+{
+  const { onRequestGet: embassies, namesOther, cleanEmail, isMultilateralOnly } = await import('../functions/api/emergency/embassies.js');
+  const html = readFileSync(pub('index.html'), 'utf8');
+  for (const id of ['embassyCard', 'embLangBar', 'embQuickActions', 'embNat', 'embHost', 'embFind', 'embLocate', 'embStatus', 'embList', 'embSource']) assert.match(html, new RegExp(`id="${id}"`));
+  assert.equal(isMultilateralOnly('Permanent Mission of Iraq to the United Nations'), true);
+  assert.equal(isMultilateralOnly('Embassy & Permanent Mission of Afghanistan'), false);
+  assert.equal(isMultilateralOnly('Embassy of Iraq'), false);
+  assert.match(html, /aiva-embassy\.js/); assert.match(readFileSync(pub('service-worker.js'), 'utf8'), /aiva-embassy\.js/);
+  const index = JSON.parse(readFileSync(pub('embassies/index.json'), 'utf8')).nationalities;
+  assert.ok(Object.keys(index).length >= 190);
+  for (const c of ['IQ', 'GB', 'US', 'FR', 'IN', 'NG', 'BR', 'UA', 'PS', 'XK', 'TW']) assert.ok(index[c] > 5, c);
+  for (const c of Object.keys(index)) { const f = JSON.parse(readFileSync(pub(`embassies/${c}.json`), 'utf8'));
+    for (const [h, list] of Object.entries(f.missions)) { assert.notEqual(h, c); for (const m of list) { assert.equal(m.length, 13); if (m[5]) assert.ok(cleanEmail(m[5]), `${c} ${h} ${m[5]}`); if (m[6]) assert.match(m[6], /^https?:/); } } }
+  { let phones = 0; for (const c of Object.keys(index)) for (const l of Object.values(JSON.parse(readFileSync(pub(`embassies/${c}.json`), 'utf8')).missions)) phones += l.filter((m) => m[4]).length; assert.ok(phones > 5000, `embassy phone numbers: ${phones}`); }
+  assert.equal(namesOther('Paraguay Büyükelçiliği', 'IQ', 'TR'), 'PY'); assert.equal(namesOther('Embassy of Iraq', 'IQ', 'GB'), ''); assert.equal(namesOther('Embassy of Nigeria', 'NE', 'GB'), 'NG');
+  assert.equal(namesOther('Embassy of the Democratic Republic of the Congo', 'CD', 'US'), ''); assert.equal(namesOther('Ambassade de la République du Congo', 'CD', 'FR'), 'CG'); assert.equal(namesOther('U.S. Embassy in Grenada', 'US', 'BB'), '');
+  const req = (q) => ({ request: new Request('https://app.aivatrading.uk/api/emergency/embassies?' + q) }), reply = (b) => new Response(JSON.stringify(b), { headers: { 'Content-Type': 'application/json' } });
+  const el = (id, tags) => ({ type: 'node', id, lat: 51.5, lon: -0.18, tags: { office: 'diplomatic', country: 'IQ', ...tags } });
+  const up = async (u) => (/overpass/.test(u) ? reply({ elements: [el(1, { diplomatic: 'embassy', 'name:en': 'Embassy of Iraq', phone: '+44 20 0000 0000', email: 'mailto:a@example.org', website: 'javascript:alert(1)' }), el(2, { diplomatic: 'embassy', name: 'Embassy of Paraguay' }), el(3, { diplomatic: 'consulate', consulate: 'residence', name: 'Residence' })] })
+    : reply({ entities: { Q5: { claims: { P1329: [{ rank: 'normal', mainsnak: { datavalue: { value: '+44-1' } } }], P968: [{ rank: 'normal', mainsnak: { datavalue: { value: 'mailto:b@example.org' } } }], P576: [{ rank: 'normal', mainsnak: { datavalue: { value: { time: '+2020' } } } }] } } } }));
+  let d = await (await embassies(req('nat=IQ&in=GB&q=Q5,bad'), up)).json();
+  assert.deepEqual(d.osm.map((m) => [m.osm, m.type, m.phone, m.email, m.web]), [[1, 'embassy', '+44 20 0000 0000', 'a@example.org', '']]);
+  assert.deepEqual(d.wikidata, [{ q: 'Q5', phone: '+44-1', email: 'b@example.org', web: '', closed: true }]); assert.deepEqual(d.live, { osm: true, wikidata: true });
+  d = await (await embassies(req('nat=IQ&in=GB&q=Q5'), async () => { throw new Error('down'); })).json();
+  assert.deepEqual([d.osm, d.wikidata, d.live], [[], [], { osm: false, wikidata: false }]);
+  assert.equal((await embassies(req('nat=IQ"&in=GB'), up)).status, 400);
+}
 // Keyless open planners: tram-only connections count as local transport; an empty planner reply is not timetable coverage.
 {
   const { onRequestGet: tf } = await import('../functions/api/travel/transfers.js');
