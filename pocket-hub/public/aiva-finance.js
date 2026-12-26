@@ -104,8 +104,10 @@
   function drawCrypto() {
     const el = $('afCrypto'), d = F.crypto; if (!el || !d) return;
     const q = ($('afCryptoSearch')?.value || '').trim().toLowerCase();
-    const list = d.coins.filter((c) => !q || c.symbol.toLowerCase().includes(q) || c.name.toLowerCase().includes(q));
-    el.innerHTML = `<div class="results" style="max-height:420px;overflow:auto">${list.map((c) => `<div class="item row"><span>${c.rank ? `<span class="mini">#${c.rank}</span> ` : ''}<b>${esc(c.symbol)}</b> ${esc(c.name)}</span><span><b>${money(c.price, d.currency)}</b>${Number.isFinite(c.change24h) ? ` <span class="mini" style="color:${c.change24h >= 0 ? 'var(--ok)' : '#b42318'}">${c.change24h >= 0 ? '▲' : '▼'} ${Math.abs(c.change24h).toFixed(2)}% 24h</span>` : ''}</span></div>`).join('') || '<div class="empty">No coin matches.</div>'}</div><p class="mini">${d.coins.length} coins · Source: ${esc(d.source)}${d.coins[0]?.updated ? ' · ' + esc(new Date(d.coins[0].updated).toLocaleString('en-GB')) : ''}. ${esc(d.note || '')}</p>`;
+    let list = d.coins.filter((c) => !q || c.symbol.toLowerCase().includes(q) || c.name.toLowerCase().includes(q));
+    /* Coins beyond the leading 50 come from the CoinGecko search (server side), in the same currency. */
+    const f = F.found; if (q && f && Array.isArray(f.coins) && String(f.query || '').toLowerCase() === q && f.currency === d.currency) list = list.concat(f.coins.filter((c) => Number.isFinite(c.price) && !list.some((x) => x.id === c.id)));
+    el.innerHTML = `<div class="results" style="max-height:420px;overflow:auto">${list.map((c) => `<div class="item row"><span>${c.rank ? `<span class="mini">#${c.rank}</span> ` : ''}<b>${esc(c.symbol)}</b> ${esc(c.name)}</span><span><b>${money(c.price, d.currency)}</b>${Number.isFinite(c.change24h) ? ` <span class="mini" style="color:${c.change24h >= 0 ? 'var(--ok)' : '#b42318'}">${c.change24h >= 0 ? '▲' : '▼'} ${Math.abs(c.change24h).toFixed(2)}% 24h</span>` : ''}</span></div>`).join('') || '<div class="empty">No coin matches.</div>'}</div><p class="mini">${d.coins.length} coins · Source: ${esc(d.source)}${d.coins[0]?.updated ? ' · ' + esc(new Date(d.coins[0].updated).toLocaleString('en-GB')) : ''}.${d.stale ? ' The price service is busy, so these are the latest saved prices.' : ''}${d.converted ? ' ' + esc(d.converted.note) : ''} ${esc(d.note || '')}</p>`;
   }
   function fillCryptoSelects() {
     const d = F.crypto; if (!d) return;
@@ -159,7 +161,11 @@
     $('fxOutput').style.whiteSpace = 'pre-line';
     $('afPref').onchange = (e) => setPref(e.target.value);
     $('afCryptoRefresh').onclick = loadCrypto;
-    $('afCryptoSearch').oninput = drawCrypto;
+    $('afCryptoSearch').oninput = () => {
+      drawCrypto(); clearTimeout(F.st);
+      const q = $('afCryptoSearch').value.trim();
+      if (q.length >= 2) F.st = setTimeout(async () => { try { const d = await get(`/api/finance/crypto-search?q=${encodeURIComponent(q)}&currency=${encodeURIComponent(F.pref)}`); if ($('afCryptoSearch').value.trim() === q) { F.found = d; drawCrypto(); } } catch {} }, 450);
+    };
     for (const id of ['afCcFrom', 'afCcTo', 'afCcAmount']) $(id).addEventListener('input', cryptoConvert);
     $('afCcSwap').onclick = () => { const a = $('afCcFrom'), b = $('afCcTo'), v = a.value; a.value = b.value; b.value = v; cryptoConvert(); };
     const btn = $('fxFetch'); if (btn) { btn.textContent = 'Convert'; btn.onclick = convert; }

@@ -121,4 +121,111 @@ assert.match(readFileSync(new URL('../public/service-worker.js', import.meta.url
   const one = await (await fxHandler(req('/api/finance/fx?base=GBP&symbols=USDT,XAU'), f, false)).json();
   assert.deepEqual(Object.keys(one.rates).sort(), ['USDT', 'XAU']);
 }
+// ---------- CoinGecko: key handling, plans, rate limits, conversion, search, status ----------
+{
+  const { cg, cachedStale, newCgState } = await import('../functions/_lib/coingecko.js');
+  const { cryptoSearchHandler, cryptoStatusHandler, chartHandler } = await import('../functions/_lib/finance.js');
+  const SECRET = 'CG-test-secret-123';
+  // A Pro key on the Demo root (error 10010) switches to pro-api with the pro header; the plan is remembered.
+  {
+    const st = newCgState(), seen = [];
+    const f = async (u, init) => { seen.push([String(u), { ...init.headers }]); return String(u).startsWith('https://pro-api') ? reply({ gecko_says: '(V3) To the Moon!' }) : reply({ status: { error_code: 10010, error_message: 'If you are using Pro API key, please change your root URL from api.coingecko.com to pro-api.coingecko.com' } }, 400); };
+    assert.ok((await cg('/ping', { COINGECKO_API_KEY: SECRET }, f, { state: st })).gecko_says);
+    assert.equal(seen[0][1]['x-cg-demo-api-key'], SECRET); assert.equal(seen[1][1]['x-cg-pro-api-key'], SECRET);
+    assert.equal(st.plan, 'pro');
+    await cg('/ping', { COINGECKO_API_KEY: SECRET }, f, { state: st });
+    assert.equal(seen.length, 3); assert.ok(seen[2][0].startsWith('https://pro-api.coingecko.com/api/v3/ping'));
+    assert.ok(seen.every(([u]) => !u.includes(SECRET)), 'key never in a URL');
+    // A pinned plan is used directly.
+    const s2 = []; await cg('/ping', { COINGECKO_API_KEY: SECRET, COINGECKO_API_PLAN: 'pro' }, async (u, i) => { s2.push(String(u)); return reply({ gecko_says: 'ok' }); }, { state: newCgState() });
+    assert.ok(s2[0].startsWith('https://pro-api'));
+  }
+  // 429: a cool-down starts and CoinGecko is not called again until it ends; monthly exhaustion pauses an hour.
+  {
+    const st = newCgState(); let calls = 0;
+    const f = async () => { calls++; return new Response(JSON.stringify({ status: { error_code: 429, error_message: "You've exceeded the Rate Limit" } }), { status: 429, headers: { 'retry-after': '30' } }); };
+    await assert.rejects(cg('/coins/markets?vs_currency=gbp', {}, f, { state: st }), (e) => e.status === 429);
+    assert.ok(st.cooldownUntil - Date.now() > 55e3);
+    await assert.rejects(cg('/ping', {}, f, { state: st }), (e) => e.cooldown);
+    assert.equal(calls, 1);
+    const m = newCgState();
+    await assert.rejects(cg('/ping', {}, async () => reply({ status: { error_message: 'monthly rate limit exceeded' } }, 429), { state: m }));
+    assert.ok(m.cooldownUntil - Date.now() > 3500e3); assert.match(m.cooldownReason, /monthly/);
+    // A short Retry-After is waited out once and the call succeeds.
+    let n = 0; const s3 = newCgState();
+    const g = async () => (++n === 1 ? new Response('{}', { status: 429, headers: { 'retry-after': '1' } }) : reply({ gecko_says: 'ok' }));
+    assert.equal((await cg('/ping', {}, g, { state: s3 })).gecko_says, 'ok'); assert.equal(s3.cooldownUntil, 0);
+    // Identical requests in flight share one upstream call.
+    let k = 0; const s4 = newCgState();
+    const slow = async () => { k++; await new Promise((r) => setTimeout(r, 30)); return reply({ ok: 1 }); };
+    await Promise.all([cg('/x', {}, slow, { state: s4 }), cg('/x', {}, slow, { state: s4 }), cg('/x', {}, slow, { state: s4 })]);
+    assert.equal(k, 1);
+  }
+  // A failed refresh serves the last good reply, marked stale; with nothing cached the error is honest.
+  {
+    const st = newCgState();
+    assert.deepEqual(await cachedStale('k', 60, 3600, async () => ({ v: 1 }), { state: st }), { v: 1 });
+    st.mem.get('k').at -= 120e3;
+    const d = await cachedStale('k', 60, 3600, async () => { throw Object.assign(new Error('x'), { status: 429 }); }, { state: st });
+    assert.equal(d.v, 1); assert.equal(d.stale, true); assert.equal(d.staleReason, 'rate limited');
+    await assert.rejects(cachedStale('none', 60, 3600, async () => { throw new Error('down'); }, { state: st }));
+  }
+  // IQD is not quoted by CoinGecko: US dollar prices converted at the live USD rate, labelled; money fields convert, % do not.
+  {
+    const mk = [{ id: 'bitcoin', symbol: 'btc', name: 'Bitcoin', current_price: 100000, market_cap: 2e12, high_24h: 101000, low_24h: 99000, total_volume: 5e10, market_cap_rank: 1, price_change_percentage_24h: 2.5, price_change_percentage_1h_in_currency: 0.1 }];
+    const asked = [];
+    const f = stub([['supported_vs_currencies', reply(['usd', 'gbp', 'eur', 'btc', 'try', 'aed'])],
+      ['coins/markets', (u) => { asked.push(String(u)); return reply(mk); }],
+      ['exchange-rates?currency=USD', reply({ data: { currency: 'USD', rates: { IQD: '1310', GBP: '0.79' } } })],
+      ['frankfurter', reply({ base: 'USD', rates: { GBP: 0.79 } })], ['open.er-api', reply({ result: 'success', rates: { IQD: 1309, GBP: 0.79 } })]]);
+    const d = await (await cryptoHandler(req('/api/finance/crypto?currency=IQD'), f, false)).json();
+    assert.equal(d.source, 'CoinGecko'); assert.equal(d.currency, 'IQD');
+    assert.ok(asked[0].includes('vs_currency=usd'));
+    assert.equal(d.coins[0].price, 100000 * 1310); assert.equal(d.coins[0].marketCap, 2e12 * 1310); assert.equal(d.coins[0].change24h, 2.5);
+    assert.equal(d.converted.from, 'USD'); assert.equal(d.converted.rate, 1310); assert.match(d.converted.note, /IQD/);
+    // GBP, USD and EUR are quoted natively.
+    asked.length = 0;
+    for (const c of ['GBP', 'USD', 'EUR']) { const x = await (await cryptoHandler(req('/api/finance/crypto?currency=' + c), f, false)).json(); assert.equal(x.converted, undefined); }
+    assert.deepEqual(asked.map((u) => u.match(/vs_currency=(\w+)/)[1]), ['gbp', 'usd', 'eur']);
+    // Charts convert the same way.
+    const g = stub([['supported_vs_currencies', reply(['usd', 'gbp'])], ['market_chart', reply({ prices: [[Date.now() - 7200e3, 100], [Date.now() - 60e3, 110]] })],
+      ['exchange-rates?currency=USD', reply({ data: { currency: 'USD', rates: { IQD: '1310' } } })], ['frankfurter', reply({}, 500)], ['open.er-api', reply({}, 500)]]);
+    const ch = await (await chartHandler(req('/api/finance/chart?kind=crypto&id=bitcoin&currency=IQD&range=1d'), g, false)).json();
+    assert.deepEqual(ch.points.map((p) => p[1]), [131000, 144100]); assert.match(ch.source, /converted to IQD/);
+  }
+  // Search finds coins beyond the top 100 and prices them in the chosen currency; bad input is refused.
+  {
+    const f = stub([['/search?query=pengu', reply({ coins: [{ id: 'pudgy-penguins', symbol: 'PENGU', name: 'Pudgy Penguins', market_cap_rank: 120, large: 'https://coin-images.coingecko.com/coins/images/1/large/p.png' }, { id: 'pengu-x', symbol: 'PX', name: 'Pengu X', market_cap_rank: null, large: 'https://evil.example/x.png' }] })],
+      ['supported_vs_currencies', reply(['usd', 'gbp', 'eur'])],
+      ['ids=pudgy-penguins', reply([{ id: 'pudgy-penguins', symbol: 'pengu', name: 'Pudgy Penguins', current_price: 0.031, price_change_percentage_24h: -3.2, market_cap_rank: 120 }])]]);
+    const r = await cryptoSearchHandler(req('/api/finance/crypto-search?q=pengu&currency=EUR'), f, false, { COINGECKO_API_KEY: SECRET });
+    const d = await r.json(); assert.equal(r.status, 200);
+    assert.deepEqual(d.coins.map((c) => [c.symbol, c.price]), [['PENGU', 0.031], ['PX', null]]);
+    assert.equal(d.coins[0].change24h, -3.2); assert.equal(d.coins[1].image, null);
+    assert.ok(!JSON.stringify(d).includes(SECRET));
+    assert.equal((await cryptoSearchHandler(req('/api/finance/crypto-search?q=&currency=GBP'), f, false)).status, 400);
+    assert.equal((await cryptoSearchHandler(req('/api/finance/crypto-search?q=btc&currency=pounds'), f, false)).status, 400);
+    // CoinGecko down: the built-in leading coins are searched instead, priced from the fallback feeds.
+    const down = stub([['coingecko', reply({}, 503)], ['exchange-rates?currency=GBP', reply({ data: { currency: 'GBP', rates: { BTC: '0.00002', ETH: '0.0005', SOL: '0.01' } } })]]);
+    const l = await (await cryptoSearchHandler(req('/api/finance/crypto-search?q=sol&currency=GBP'), down, false)).json();
+    assert.equal(l.limited, true); assert.equal(l.coins[0].symbol, 'SOL'); assert.equal(Math.round(l.coins[0].price), 100);
+  }
+  // Status: reports configuration, plan and connection, and never the key itself.
+  {
+    const f = stub([['/ping', reply({ gecko_says: '(V3) To the Moon!' })], ['supported_vs_currencies', reply(['usd', 'gbp', 'eur', 'btc', 'jpy', 'try', 'aed', 'sar', 'inr', 'cny', 'xau'])]]);
+    const r = await cryptoStatusHandler(req('/api/finance/crypto-status'), f, false, { COINGECKO_API_KEY: SECRET });
+    const txt = await r.text(), d = JSON.parse(txt);
+    assert.equal(d.keyConfigured, true); assert.equal(d.connected, true); assert.equal(d.plan, 'demo'); assert.equal(d.currencies.coingecko, 9);
+    assert.ok(!txt.includes(SECRET) && !txt.includes('CG-'), 'key never in a reply');
+    const n = await (await cryptoStatusHandler(req('/api/finance/crypto-status'), f, false, {})).json();
+    assert.equal(n.keyConfigured, false); assert.equal(n.plan, 'keyless');
+  }
+  // The key is never shipped to the browser: no public file mentions it.
+  {
+    const { readdirSync, statSync } = await import('node:fs');
+    const walk = (d) => readdirSync(d).flatMap((n) => { const p = d + '/' + n; return statSync(p).isDirectory() ? walk(p) : [p]; });
+    const pub = new URL('../public', import.meta.url).pathname;
+    for (const p of walk(pub).filter((x) => /\.(js|html|json|webmanifest)$/.test(x))) assert.ok(!/COINGECKO_API_KEY|x-cg-(demo|pro)-api-key/.test(readFileSync(p, 'utf8')), p);
+  }
+}
 console.log('FINANCE CHECKS PASSED');
