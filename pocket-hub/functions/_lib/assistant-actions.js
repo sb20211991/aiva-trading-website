@@ -53,7 +53,11 @@ function mailQuery(object, exact) {
       if (/^[^\s<>@]+@[^\s<>@]+\.[A-Za-z]{2,}$/.test(sender)) parts.push('from:' + sender);
       // A name such as Amazon is fine; "from last week" or "from everyone I don't like" needs a question first.
       else if (value.length > 40 || /\b(?:last|yesterday|today|week|month|year|everyone|anyone|people|and|or|not|don['’]?t|before|after|that|who)\b/i.test(value)) return '';
-      else parts.push('from:"' + value + '"');
+      else {
+        // Senders often join their name: "spare room" is SpareRoom <...@spareroom.co.uk>, which Gmail treats as one word.
+        const joined = value.replace(/[^\p{L}\p{N}]/gu, '').toLowerCase();
+        parts.push(/\s/.test(value) && joined ? '{from:"' + value + '" from:' + joined + '}' : 'from:"' + value + '"');
+      }
     } else if (/^with/i.test(m[2])) parts.push('subject:"' + value + '"');
     else parts.push(/^matching$/i.test(m[2]) ? m[3].trim() : '"' + value + '"');
   }
@@ -92,7 +96,76 @@ function mailCommand(text) {
   return null;
 }
 
+/* Clean-up requests in everyday or dictated words: "delete 100 emails from my Gmail like spare room", "clear the
+   SpareRoom emails", "delete emails older than 1 year". Returns a plain sentence for the rules below, plus the number
+   and age asked for. Which mail is meant is never guessed: anything unclear lists the inbox by sender instead. */
+const VAGUE = /^(?:old|unwanted|useless|junk|spam|unnecessary|unneeded|some|any|these|those|few|many|other|more|important|big|large|duplicate|read|extra|random|all|my|the|a|an|of|gmail|bulk|\d+)$/i;
+function tidyCleanup(value, recentGmail) {
+  let text = value.replace(/[.!?]+$/, '').replace(/^(?:erase|clear(?: out)?|clean(?: up| out)?|get rid of|bin)\s+/i, 'delete ');
+  if (!/^(?:delete|trash|remove|move|archive)\s/i.test(text)) return { text: value };
+  if (recentGmail) text = text.replace(/\s+ones$/i, ' emails');
+  let limit, age = '', newest = false;
+  text = text.replace(/\s+(?:that (?:are|is) |which are )?older than\s+(\d{1,3}|an?|one)\s+(day|week|month|year)s?\b/i, (all, n, unit) => {
+    const count = Number(n) || 1;
+    age = 'older_than:' + (/week/i.test(unit) ? count * 7 + 'd' : count + unit[0].toLowerCase());
+    return '';
+  });
+  text = text.replace(/^(\w+\s+(?:(?:all|my|the|about|around|up to|another)\s+)*)(?:(last|latest|newest|recent)\s+)?(\d{1,5})\s+(?:of\s+)?/i, (all, verb, recent, n) => {
+    limit = Number(n); newest = !!recent;
+    return verb;
+  });
+  if (!limit) text = text.replace(/^(\w+\s+(?:(?:my|the)\s+)*)(?:last|latest|newest)\s+(?=(?:gmail\s+)?(?:e-?mail|message)\b)/i, (all, verb) => { limit = 1; newest = true; return verb; });
+  text = text.replace(/\s+(?:in|from|on)\s+(?:my\s+)?(?:g-?mail|inbox|mailbox)(?:\s+account)?$/i, '')
+    .replace(/\s+(?:from|in|on)\s+my\s+\S+(?:\s+account)?\s+(?:like|such as|for example|from)\s+/i, ' from ')
+    .replace(/\b(e-?mails?|messages?)\s+(?:like|such as|by)\s+/i, '$1 from ')
+    .replace(/(\sfrom\s.+?)\s+(?:g-?mails?|e-?mails?|messages?)$/i, '$1').replace(/(\sfrom\s)the\s+/i, '$1');
+  const bare = /^(\w+)\s+(?:(?:all|my|the|of)\s+)*(?:gmail\s+)?(?:e-?mails?|messages?)(?:\s+to\s+(?:the\s+)?(?:trash|bin))?$/i.exec(text);
+  if (bare && (newest || age)) return { query: ['in:inbox', age].filter(Boolean).join(' '), limit, archive: /^archive$/i.test(bare[1]) };
+  const named = /^(\w+)\s+(?:(?:all|my|the|of)\s+)*(.{2,40}?)\s+(?:gmail\s+)?(?:e-?mails|messages)((?:\s+to\s+(?:the\s+)?(?:trash|bin))?)$/i.exec(text);
+  if (named && !bare && !mailQuery(named[2] + ' emails', true) && !named[2].split(/\s+/).some((word) => VAGUE.test(word))) {
+    text = named[1] + ' emails from ' + named[2] + named[3];
+  }
+  return { text, limit, age };
+}
+
+const overview = { kind: 'external', action: 'gmail.overview', args: {} };
 function gmailCommand(messages) {
+  const original = messages.at(-1).content;
+  // Mail is left alone when told so, and "delete my Gmail account" is not a request to clear mail.
+  if (/\b(?:do not|don['’]?t|never)\s+(?:delete|remove|trash|clear|archive)\b/i.test(original)
+    || /\b(?:delete|remove|close)\s+(?:my\s+)?(?:gmail|google|e-?mail)\s+account\b/i.test(original)) return null;
+  const recentGmail = messages.slice(-4, -1).some(({ content }) => /(?<![\w@.])gmail\b(?!\.)/i.test(content));
+  const said = requestText(original).replace(/^(?:(?:ok(?:ay)?|yes|and|now|then)[,\s]+)+/i, '')
+    .replace(/^(?:(?:can|could|would|will) you(?: please)?|i (?:want|need) you to|i['’]d like you to)\s+/i, '').replace(/\s+(?:please|for me)[.!?]*$/i, '');
+  const tidy = tidyCleanup(said, recentGmail);
+  const amount = tidy.limit ? { limit: Math.min(tidy.limit, 500) } : {};
+  if (tidy.query) return { kind: 'external', action: tidy.archive ? 'gmail.archive' : 'gmail.trash', args: { query: tidy.query, ...amount } };
+  const plan = mailRules(tidy.text === said ? messages : [...messages.slice(0, -1), { role: 'user', content: tidy.text }], recentGmail)
+    || followUp(messages);
+  if (plan?.kind === 'connect' && plan.intent === 'trash') return overview;
+  if (/^gmail\.(?:trash|archive)$/.test(plan?.action)) {
+    return { ...plan, args: { ...plan.args, query: [plan.args.query, tidy.age].filter(Boolean).join(' '), ...plan.args.limit ? {} : amount } };
+  }
+  return plan;
+}
+
+/* The answer to "which emails?": a name on its own, or "you check it yourself". */
+function followUp(messages) {
+  const intent = /^Gmail criteria for (trash|archive|search)$/.exec(messages.at(-2)?.content || '')?.[1];
+  if (!intent) return null;
+  const input = requestText(messages.at(-1).content).replace(/[.!]+$/, '');
+  if (/\?$/.test(input) || /^(?:no|nope|nothing|cancel|stop|never\s?mind|thanks?|thank you|hi|hello|hey|ok|okay|yes|what|why|how|when|where|who|which|is|are|can|could|do|does|open|show|translate|find|book|tell|write)\b/i.test(input)
+    && !/\b(?:check|look|access|yourself|your self)\b/i.test(input)) return null;
+  if (intent === 'trash' && /\b(?:you|yourself|your self|check|look|access|anything|everything|all of (?:it|them)|junk|spam|whatever|unwanted|old)\b/i.test(input)) return overview;
+  const count = /^(?:(?:the|last|newest)\s+)*(\d{1,5})\s+/.exec(input);
+  const name = input.slice(count ? count[0].length : 0).replace(/^(?:(?:just|only|all|the|e-?mails?|messages?|from|like)\s+)+/i, '')
+    .replace(/\s+(?:g-?mails?|e-?mails?|messages?|ones?)$/i, '').trim();
+  if (!/^[\p{L}\p{N}][\p{L}\p{N}&.'’ -]{1,39}$/u.test(name) || name.split(/\s+/).length > 3) return null;
+  const query = mailQuery('emails from ' + name, true);
+  return query ? { kind: 'external', action: 'gmail.' + intent, args: { query, ...count && Number(count[1]) && intent !== 'search' ? { limit: Math.min(Number(count[1]), 500) } : {} } } : null;
+}
+
+function mailRules(messages, recentGmail) {
   const input = requestText(messages.at(-1).content);
   const gmail = /(?<![\w@.])gmail\b(?!\.)/i;
   const hasGmail = gmail.test(input);
@@ -149,7 +222,6 @@ function gmailCommand(messages) {
     if (hasGmail && /\b(?:access|connect|sign in|log in|password|authorization|permission)\b/i.test(input)) return panel();
   }
 
-  const recentGmail = messages.slice(-4, -1).some(({ content }) => gmail.test(content));
   if (recentGmail && /\b(?:access|permission|authorize|authorise)\b/i.test(input)
     && /^(?:ok(?:ay)?|yes|sure|i (?:can|will)|how do i|give|grant|connect|authorize|authorise)\b/i.test(input)) return panel();
 
@@ -297,7 +369,7 @@ async function travel(plan, fetcher) {
 }
 
 const externalArgs = {
-  'gmail.search': { query: 500 }, 'gmail.archive': { query: 500 }, 'gmail.trash': { query: 500 },
+  'gmail.overview': {}, 'gmail.search': { query: 500 }, 'gmail.archive': { query: 500 }, 'gmail.trash': { query: 500 },
   'gmail.label': { query: 500, label: 100 }, 'gmail.send': { to: 254, subject: 160, body: 4000 },
   'gmail.draft': { to: 254, subject: 160, body: 4000 }, 'gmail.reply': { query: 500, body: 4000 }, 'gmail.newlabel': { label: 100 },
   'gmail.read': { query: 500 }, 'gmail.markread': { query: 500 }, 'gmail.markunread': { query: 500 },
@@ -327,6 +399,7 @@ export async function assistantAction(messages, { env, lang, surface, onClassify
       const spec = Object.entries(externalArgs[plan.action]).filter(([key]) => key !== 'pageId' || plan.args?.pageId);
       const args = Object.fromEntries(spec.map(([key, max]) => [key, bounded(plan.args?.[key], max)]));
       if (Object.values(args).some((value) => !value)) return response('The request needs a more specific search or the full message details.');
+      if (localPlan?.args?.limit && /^gmail\.(?:trash|archive)$/.test(plan.action)) args.limit = localPlan.args.limit;
       return response('', { action: { type: 'external', action: plan.action, args } });
     }
     if (plan.kind === 'translate') {

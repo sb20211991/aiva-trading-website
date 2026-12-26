@@ -11,11 +11,13 @@ export class AccountError extends Error {
 
 const SCOPE = 'https://www.googleapis.com/auth/gmail.modify';
 const GMAIL_URL = 'https://gmail.googleapis.com/gmail/v1/users/me';
-const MAX_MESSAGES = 20;
+const MAX_MESSAGES = 20; // shown in a preview
+const MAX_CHANGE = 500; // changed after one confirmation
+const INBOX_SCAN = 200, SCAN_BATCH = 50, TOP_SENDERS = 12;
 const messageId = /^[a-zA-Z0-9_-]{1,128}$/;
 const emailAddress = /^[A-Za-z0-9.!#$%&'*+/=?^_{|}~-]{1,64}@[A-Za-z0-9](?:[A-Za-z0-9.-]{0,250}[A-Za-z0-9])?\.[A-Za-z]{2,63}$/;
 const encoder = new TextEncoder();
-export const GMAIL_ACTIONS = new Set(['gmail.search', 'gmail.archive', 'gmail.label', 'gmail.trash', 'gmail.send',
+export const GMAIL_ACTIONS = new Set(['gmail.search', 'gmail.overview', 'gmail.archive', 'gmail.label', 'gmail.trash', 'gmail.send',
   'gmail.read', 'gmail.reply', 'gmail.draft', 'gmail.markread', 'gmail.markunread', 'gmail.star', 'gmail.unstar', 'gmail.restore', 'gmail.newlabel']);
 // Actions that only change labels, applied together in one request.
 const LABEL_CHANGES = {
@@ -133,6 +135,7 @@ function input(value, max) {
 }
 
 export function validateGmailAction(action, args) {
+  if (action === 'gmail.overview') return {};
   if (action === 'gmail.newlabel') {
     const label = input(args.label, 100);
     if (!label || /[\u0000-\u001f\u007f]/.test(label)) throw gmailError(400, 'invalid_action', 'Give the new Gmail label a name.');
@@ -163,6 +166,10 @@ export function validateGmailAction(action, args) {
     }
     return { query, label };
   }
+  if (args.limit !== undefined) {
+    if (!Number.isInteger(args.limit) || args.limit < 1) throw gmailError(400, 'invalid_action', 'Say how many messages, from 1 to ' + MAX_CHANGE + '.');
+    return { query, limit: Math.min(args.limit, MAX_CHANGE) };
+  }
   return { query };
 }
 
@@ -174,15 +181,15 @@ async function processBatches(items, handle, size = 5) {
   return results;
 }
 
-async function searchMessages(token, query, writable, folder) {
+async function searchMessages(token, query, writable, folder, limit) {
   const listing = await gmailFetch(token, '/messages', {
     q: folder ? '(' + query + ') in:' + folder : writable ? '(' + query + ') -in:trash -in:spam' : query,
-    maxResults: String(MAX_MESSAGES), fields: 'messages(id),nextPageToken',
+    maxResults: String(writable ? limit || MAX_CHANGE : MAX_MESSAGES), fields: 'messages(id),nextPageToken',
     includeSpamTrash: String(!!folder || !writable && /\bin:(?:trash|spam|anywhere)\b/i.test(query))
   });
   const ids = [...new Set((listing.messages || []).map((item) => item?.id)
     .filter((id) => typeof id === 'string' && messageId.test(id)))];
-  const found = await processBatches(ids, async (id) => {
+  const found = await processBatches(ids.slice(0, MAX_MESSAGES), async (id) => {
     const item = await gmailFetch(token, '/messages/' + id, [
       ['format', 'metadata'], ['metadataHeaders', 'From'], ['metadataHeaders', 'Subject'],
       ['fields', 'labelIds,internalDate,payload(headers)']
@@ -195,8 +202,57 @@ async function searchMessages(token, query, writable, folder) {
   });
   const failed = found.find((result) => result.status === 'rejected' && result.reason.status !== 404);
   if (failed) throw failed.reason;
-  return { items: found.flatMap((result) => result.status === 'fulfilled' && result.value ? [result.value] : []),
-    more: !!listing.nextPageToken };
+  const items = found.flatMap((result) => result.status === 'fulfilled' && result.value ? [result.value] : []);
+  // Every listed message is changed; only the newest are shown. One that vanished or was already binned is left out.
+  return { items, ids: [...items.map(({ id }) => id), ...ids.slice(MAX_MESSAGES)], more: !!listing.nextPageToken };
+}
+
+/** Gmail's batch endpoint: many metadata reads in one request (Cloudflare limits requests per visit). */
+async function batchSenders(token, ids) {
+  const boundary = 'aiva_batch';
+  const fields = 'fields=id,payload(headers)&format=metadata&metadataHeaders=From';
+  let res;
+  try {
+    res = await fetch('https://gmail.googleapis.com/batch/gmail/v1', {
+      method: 'POST', redirect: 'manual', signal: AbortSignal.timeout(10000),
+      headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'multipart/mixed; boundary=' + boundary },
+      body: ids.map((id) => '--' + boundary + '\r\nContent-Type: application/http\r\n\r\nGET /gmail/v1/users/me/messages/' + id + '?' + fields + '\r\n\r\n').join('') + '--' + boundary + '--\r\n'
+    });
+  } catch { throw gmailError(502, 'provider_error', 'Gmail did not respond.'); }
+  if (res.status === 401) throw gmailError(401, 'reconnect_required', 'Reconnect Gmail to continue.');
+  if (res.status === 429) throw gmailError(429, 'rate_limit', 'Gmail is limiting requests. Try again later.');
+  const mark = /boundary="?([^";]+)"?/i.exec(res.headers.get('Content-Type') || '')?.[1];
+  if (!res.ok || !mark) throw gmailError(502, 'provider_error', 'Gmail could not complete the request.');
+  return (await res.text()).split('--' + mark).flatMap((part) => {
+    if (!/^HTTP\/[\d.]+ 200\b/m.test(part)) return [];
+    try {
+      const item = JSON.parse(part.slice(part.indexOf('{'), part.lastIndexOf('}') + 1));
+      return [String(item.payload?.headers?.find((header) => header.name?.toLowerCase() === 'from')?.value || '')];
+    } catch { return []; }
+  });
+}
+
+/** Who fills the inbox: the newest inbox messages grouped by sender. Reads senders only and changes nothing. */
+async function inboxOverview(token, email) {
+  const listing = await gmailFetch(token, '/messages', { q: 'in:inbox', maxResults: String(INBOX_SCAN), fields: 'messages(id)' });
+  const ids = (listing.messages || []).map((item) => item?.id).filter((id) => typeof id === 'string' && messageId.test(id));
+  if (!ids.length) return { summary: 'The inbox of ' + email + ' is empty.', items: [] };
+  const senders = [];
+  for (let at = 0; at < ids.length; at += SCAN_BATCH) senders.push(...await batchSenders(token, ids.slice(at, at + SCAN_BATCH)));
+  if (!senders.length) throw gmailError(429, 'rate_limit', 'Gmail is limiting requests. Try again in a minute.');
+  const groups = new Map();
+  for (const from of senders) {
+    const address = (/<([^<>]+)>\s*$/.exec(from)?.[1] || from).trim().toLowerCase();
+    if (!emailAddress.test(address)) continue;
+    const group = groups.get(address) || { name: from.replace(/<[^<>]*>\s*$/, '').replace(/["\u0000-\u001f\u007f]/g, '').trim().slice(0, 80) || address, count: 0 };
+    group.count++;
+    groups.set(address, group);
+  }
+  const items = [...groups].sort((a, b) => b[1].count - a[1].count).slice(0, TOP_SENDERS).map(([address, { name, count }]) => ({
+    title: name, detail: count + (count === 1 ? ' email' : ' emails') + ' · ' + address, sender: address
+  }));
+  return { summary: 'I checked the newest ' + senders.length + ' emails in the inbox of ' + email + '. These senders have the most. '
+    + 'Choose one to clear, or tell me a name. Nothing moves to Trash until you confirm.', items };
 }
 
 function messageText(payload) {
@@ -228,6 +284,7 @@ async function newest(token, query) {
 
 export async function prepareGmailAction(tokens, action, args) {
   const email = tokens.accountLabel;
+  if (action === 'gmail.overview') return inboxOverview(tokens.accessToken, email);
   if (action === 'gmail.newlabel') return { summary: 'Create the Gmail label “' + args.label + '” in ' + email + '?', plan: { action, ...args } };
   if (action === 'gmail.draft') {
     return { summary: 'Save this draft in ' + email + '? It will not be sent.\nTo: ' + args.to + '\nSubject: ' + args.subject + '\n\n' + args.body, plan: { action, ...args } };
@@ -256,25 +313,26 @@ export async function prepareGmailAction(tokens, action, args) {
       plan: { action, ...args }
     };
   }
-  const { items, more } = await searchMessages(tokens.accessToken, args.query, action !== 'gmail.search', action === 'gmail.restore' ? 'trash' : '');
-  if (!items.length) return { summary: 'Gmail found no matching messages.', items };
+  const { items, ids, more } = await searchMessages(tokens.accessToken, args.query, action !== 'gmail.search', action === 'gmail.restore' ? 'trash' : '', args.limit);
+  if (!ids.length) return { summary: 'Gmail found no matching messages in ' + email + '. If they are in another Gmail account, connect that one under Connected accounts.', items };
   if (action === 'gmail.search') return { summary: 'Gmail found ' + (more ? 'at least ' : '') + items.length + ' matching messages.', items };
 
-  const name = items.length === 1 ? ' message' : ' messages';
-  const targets = items.length + (more ? ' listed' : ' matching') + name + ' in ' + email;
-  const plan = { action, ids: items.map(({ id }) => id) };
+  const targets = (more ? 'the newest ' : '') + ids.length + ' matching' + (ids.length === 1 ? ' message' : ' messages') + ' in ' + email;
+  const plan = { action, ids };
+  const note = (ids.length > items.length ? '\nThe newest ' + items.length + ' are listed here.' : '')
+    + (more && !args.limit ? '\nThere are more than ' + ids.length + '. Ask again afterwards for the rest.' : '');
   const descriptions = {
     'gmail.restore': 'Restore ' + targets + ' from Trash?',
-    'gmail.trash': 'Move ' + targets + ' to Trash?'
+    'gmail.trash': 'Move ' + targets + ' to Trash? Gmail deletes them for good after 30 days.'
   };
   if (action === 'gmail.label') {
     const { labels = [] } = await gmailFetch(tokens.accessToken, '/labels', { fields: 'labels(id,name,type)' });
     const label = labels.find((candidate) => candidate.type === 'user' && candidate.name === args.label)
       || labels.find((candidate) => candidate.type === 'user' && candidate.name?.toLowerCase() === args.label.toLowerCase());
     if (!label?.id) throw gmailError(404, 'label_not_found', 'Gmail could not find that label.');
-    return { summary: 'Apply the Gmail label “' + label.name + '” to ' + targets + '?', plan: { ...plan, labelId: label.id }, items };
+    return { summary: 'Apply the Gmail label “' + label.name + '” to ' + targets + '?' + note, plan: { ...plan, labelId: label.id }, items };
   }
-  return { summary: descriptions[action] || LABEL_CHANGES[action].ask + ' ' + targets + '?', plan, items };
+  return { summary: (descriptions[action] || LABEL_CHANGES[action].ask + ' ' + targets + '?') + note, plan, items };
 }
 
 function rawMail(plan) {
@@ -315,6 +373,10 @@ export async function executeGmailAction(token, plan) {
   }
   if (plan.action === 'gmail.trash' || plan.action === 'gmail.restore') {
     const trash = plan.action === 'gmail.trash', where = trash ? 'moved to Trash' : 'restored';
+    if (plan.ids.length > MAX_MESSAGES) {
+      await gmailFetch(token, '/messages/batchModify', {}, { ids: plan.ids, [trash ? 'addLabelIds' : 'removeLabelIds']: ['TRASH'] });
+      return { summary: 'Gmail ' + where.split(' ')[0] + ' ' + plan.ids.length + ' messages' + (trash ? ' to Trash.' : '.'), completed: plan.ids.length, requested: plan.ids.length };
+    }
     const results = await processBatches(plan.ids, async (id) => {
       const result = await gmailFetch(token, '/messages/' + id + (trash ? '/trash' : '/untrash'), { fields: 'id,labelIds' }, null);
       if (result.id !== id || !!result.labelIds?.includes('TRASH') !== trash) {

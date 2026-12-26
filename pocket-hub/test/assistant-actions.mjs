@@ -23,7 +23,7 @@ const dictated = (await streamEvents(await run('Send an email to person at examp
 assert.deepEqual(dictated.args, send.args);
 const noModel = { AI: { run: async () => { assert.fail('Gmail requests must use the account flow'); } } };
 const emailHelp = (await streamEvents(await run('Can you access my Gmail and delete the emails I don’t want?', { env: noModel })))[0].action;
-assert.deepEqual(emailHelp, { type: 'connect', provider: 'gmail', intent: 'trash' });
+assert.deepEqual(emailHelp, { type: 'external', action: 'gmail.overview', args: {} });
 const details = (await streamEvents(await run('Could you delete all the emails from promotions@example.com in Gmail?', { env: noModel })))[0].action;
 assert.deepEqual(details, { type: 'external', action: 'gmail.trash', args: { query: 'from:promotions@example.com' } });
 const subject = (await streamEvents(await run('I want you to delete emails with the subject “Daily update” from Gmail.', { env: noModel })))[0].action;
@@ -49,8 +49,35 @@ for (const [text, action, args] of [
   ['Draft an email to person at example dot com saying Thank you', 'gmail.draft', { to: 'person@example.com', subject: 'Thank you', body: 'Thank you' }],
   ['Reply to the latest email from Amazon saying Thank you, received.', 'gmail.reply', { query: 'from:"Amazon"', body: 'Thank you, received.' }]
 ]) assert.deepEqual(await plan(text), [action, args], text);
-// Anything vague asks first and never selects mail by guesswork.
-for (const text of ['Delete my last email', 'Delete all my emails', 'Delete emails from last week', 'Delete emails from everyone I don’t like', 'Archive my emails']) assert.equal(await plan(text), 'connect', text);
+// App only: clean-up in everyday or dictated words. The website keeps its own, simpler rules.
+const appPlan = async (text, before = []) => {
+  const r = await assistantAction([...before.map((content) => ({ role: 'user', content })), { role: 'user', content: text }], { env: noModel, lang: 'en', surface: 'app' });
+  const a = r && (await streamEvents(r))[0].action;
+  return a?.type === 'external' ? [a.action, a.args] : a?.type ?? null;
+};
+const spare = '{from:"spare room" from:spareroom}', trashAsked = ['Gmail criteria for trash'], look = ['gmail.overview', {}];
+for (const [text, want, before] of [
+  ['Can you delete 100 emails from my final like spare room gmail', ['gmail.trash', { query: spare, limit: 100 }]],
+  ['Delete 100 emails from spare room', ['gmail.trash', { query: spare, limit: 100 }]],
+  ['Please delete all the SpareRoom emails', ['gmail.trash', { query: 'from:"SpareRoom"' }]],
+  ['Get rid of emails from Amazon older than 2 years', ['gmail.trash', { query: 'from:"Amazon" older_than:2y' }]],
+  ['Delete emails older than 6 months', ['gmail.trash', { query: 'in:inbox older_than:6m' }]],
+  ['Delete my last 10 emails', ['gmail.trash', { query: 'in:inbox', limit: 10 }]],
+  ['Delete my last email', ['gmail.trash', { query: 'in:inbox', limit: 1 }]],
+  ['Delete 9000 promotional emails', ['gmail.trash', { query: 'category:promotions', limit: 500 }]],
+  ['Archive 50 emails from Amazon', ['gmail.archive', { query: 'from:"Amazon"', limit: 50 }]],
+  ['Move 30 emails from Amazon to the bin', ['gmail.trash', { query: 'from:"Amazon"', limit: 30 }]],
+  ['Delete all emails from no-reply+x@mail.example.co.uk', ['gmail.trash', { query: 'from:no-reply+x@mail.example.co.uk' }]],
+  ['You check the Gmail your self you have acces on my Gmail', look, trashAsked],
+  ['spare room', ['gmail.trash', { query: spare }], trashAsked],
+  ['100 from Amazon', ['gmail.trash', { query: 'from:"Amazon"', limit: 100 }], trashAsked],
+  ['Now delete the Facebook ones', ['gmail.trash', { query: 'from:"Facebook"' }], ['Gmail connection']],
+  ['no thanks', null, trashAsked], ['Bonjour?', null, trashAsked],
+  ['Don’t delete my emails', null], ['How do I delete my Gmail account?', null],
+  ['Archive my emails', 'connect']
+]) assert.deepEqual(await appPlan(text, before), want, text);
+// Anything vague lists the inbox by sender and never selects mail by guesswork.
+for (const text of ['Delete all my emails', 'Delete 100 emails', 'Delete old emails', 'Clean up my Gmail', 'Delete junk emails', 'Delete emails from last week', 'Delete emails from everyone I don’t like']) assert.deepEqual(await appPlan(text), look, text);
 
 const linked = await assistantAction([
   { role: 'user', content: 'Can you delete emails from Gmail for me?' },
