@@ -7,7 +7,7 @@ name: Aiva Maps region packs (build and publish)
 # (Apache-2.0) in the OpenMapTiles schema that Aiva Maps already renders and routes on. Nothing is downloaded from
 # public OpenStreetMap or OpenFreeMap tile servers. Every pack is cross-checked against Protomaps' own pmtiles CLI.
 #
-# Needs (see pocket-hub/docs/aiva-maps-offline.md): repository variable MAP_PACKS_BUCKET, and secrets
+# Needs (see pocket-hub/docs/aiva-maps-offline.md): repository variable MAP_PACKS_BUCKET (MAP_PACK_BUCKET is accepted as a fallback), and secrets
 # R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY (an R2 API token with Object Read & Write on that bucket) plus the existing
 # CLOUDFLARE_ACCOUNT_ID. Select build-only to verify packs without storage credentials.
 on:
@@ -122,7 +122,7 @@ jobs:
       - name: Upload the pack to Aiva's storage (R2)
         if: inputs.publish
         env:
-          BUCKET: ${{ vars.MAP_PACKS_BUCKET }}
+          BUCKET: ${{ vars.MAP_PACKS_BUCKET || vars.MAP_PACK_BUCKET }}
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           AWS_DEFAULT_REGION: auto
@@ -133,7 +133,7 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "${BUCKET:-}" ] || [ -z "${AWS_ACCESS_KEY_ID:-}" ] || [ -z "${AWS_SECRET_ACCESS_KEY:-}" ] || [ "$R2_ENDPOINT" = "https://.r2.cloudflarestorage.com" ]; then
-            echo "::error::Set MAP_PACKS_BUCKET and the R2 and Cloudflare account secrets before requesting publication."
+            echo "::error::Set MAP_PACKS_BUCKET (or MAP_PACK_BUCKET) and the R2 and Cloudflare account secrets before requesting publication."
             exit 1
           fi
           E="$RUNNER_TEMP/out/$ID.entry.json"
@@ -185,7 +185,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      BUCKET: ${{ vars.MAP_PACKS_BUCKET }}
+      BUCKET: ${{ vars.MAP_PACKS_BUCKET || vars.MAP_PACK_BUCKET }}
       AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       AWS_DEFAULT_REGION: auto
