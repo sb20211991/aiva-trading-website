@@ -274,11 +274,12 @@ function messageText(payload) {
 
 /** The newest matching message in full, for reading or replying. */
 async function newest(token, query, allowSpecial = false) {
-  const wantsSpecial = allowSpecial && /\bin:(?:trash|spam|drafts|anywhere)\b/i.test(query);
+  const has = (folder) => allowSpecial && new RegExp(`(?:^|[\\s(])in:(?:${folder}|anywhere)\\b`, 'i').test(query);
+  const exclude = ['trash', 'spam', 'drafts'].filter((f) => !has(f)).map((f) => '-in:' + f).join(' ');
   const listing = await gmailFetch(token, '/messages', {
-    q: wantsSpecial ? query : '(' + query + ') -in:trash -in:spam -in:drafts',
+    q: exclude ? '(' + query + ') ' + exclude : query,
     maxResults: '1', fields: 'messages(id)',
-    ...(wantsSpecial && /\bin:(?:trash|spam|anywhere)\b/i.test(query) ? { includeSpamTrash: 'true' } : {})
+    ...(has('trash') || has('spam') ? { includeSpamTrash: 'true' } : {})
   });
   const id = listing.messages?.[0]?.id;
   if (typeof id !== 'string' || !messageId.test(id)) return null;

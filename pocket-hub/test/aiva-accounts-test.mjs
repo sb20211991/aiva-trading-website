@@ -215,9 +215,11 @@ try {
   assert.equal((await approved('restore', { query: 'from:a@example.com' }))[1].path, '/messages/new-message/untrash');
   assert.equal(lastQuery, '(from:a@example.com) in:trash');
   assert.match((await (await action('read', { query: 'in:spam' })).json()).summary, /From:/);
-  assert.equal(lastQuery, 'in:spam');
+  assert.equal(lastQuery, '(in:spam) -in:trash -in:drafts');
   assert.match((await (await action('read', { query: 'in:drafts' })).json()).summary, /From:/);
-  assert.equal(lastQuery, 'in:drafts');
+  assert.equal(lastQuery, '(in:drafts) -in:trash -in:spam');
+  assert.match((await (await action('read', { query: '-in:spam' })).json()).summary, /From:/);
+  assert.equal(lastQuery, '(-in:spam) -in:trash -in:spam -in:drafts');
   // Large clean-ups: the inbox by sender, then one confirmed change for every match.
   matches = Array.from({ length: 120 }, (_, n) => 'm-' + n);
   const quiet = writes.length;
