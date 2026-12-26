@@ -12,12 +12,14 @@ export class AccountError extends Error {
 const SCOPE = 'https://www.googleapis.com/auth/gmail.modify';
 const GMAIL_URL = 'https://gmail.googleapis.com/gmail/v1/users/me';
 const MAX_MESSAGES = 20; // shown in a preview
-const MAX_CHANGE = 500; // changed after one confirmation
-const INBOX_SCAN = 200, SCAN_BATCH = 50, TOP_SENDERS = 12;
+const MAX_CHANGE = 5000; // changed after one confirmation
+const PAGE = 500, MODIFY = 1000; // Gmail's own limits per request
+// Together these stay under Cloudflare's 50 outside requests per visit.
+const INBOX_SCAN = 500, SCAN_BATCH = 50, TOP_SENDERS = 12;
 const messageId = /^[a-zA-Z0-9_-]{1,128}$/;
 const emailAddress = /^[A-Za-z0-9.!#$%&'*+/=?^_{|}~-]{1,64}@[A-Za-z0-9](?:[A-Za-z0-9.-]{0,250}[A-Za-z0-9])?\.[A-Za-z]{2,63}$/;
 const encoder = new TextEncoder();
-export const GMAIL_ACTIONS = new Set(['gmail.search', 'gmail.overview', 'gmail.archive', 'gmail.label', 'gmail.trash', 'gmail.send',
+export const GMAIL_ACTIONS = new Set(['gmail.search', 'gmail.overview', 'gmail.count', 'gmail.archive', 'gmail.label', 'gmail.trash', 'gmail.send',
   'gmail.read', 'gmail.reply', 'gmail.draft', 'gmail.markread', 'gmail.markunread', 'gmail.star', 'gmail.unstar', 'gmail.restore', 'gmail.newlabel']);
 // Actions that only change labels, applied together in one request.
 const LABEL_CHANGES = {
@@ -182,13 +184,16 @@ async function processBatches(items, handle, size = 5) {
 }
 
 async function searchMessages(token, query, writable, folder, limit) {
-  const listing = await gmailFetch(token, '/messages', {
-    q: folder ? '(' + query + ') in:' + folder : writable ? '(' + query + ') -in:trash -in:spam' : query,
-    maxResults: String(writable ? limit || MAX_CHANGE : MAX_MESSAGES), fields: 'messages(id),nextPageToken',
-    includeSpamTrash: String(!!folder || !writable && /\bin:(?:trash|spam|anywhere)\b/i.test(query))
-  });
-  const ids = [...new Set((listing.messages || []).map((item) => item?.id)
-    .filter((id) => typeof id === 'string' && messageId.test(id)))];
+  let ids, more;
+  if (writable) ({ ids, more } = await listIds(token, query, limit || MAX_CHANGE, folder));
+  else {
+    const listing = await gmailFetch(token, '/messages', {
+      q: query, maxResults: String(MAX_MESSAGES), fields: 'messages(id),nextPageToken',
+      includeSpamTrash: String(/\bin:(?:trash|spam|anywhere)\b/i.test(query))
+    });
+    ids = [...new Set((listing.messages || []).map((item) => item?.id).filter((id) => typeof id === 'string' && messageId.test(id)))];
+    more = !!listing.nextPageToken;
+  }
   const found = await processBatches(ids.slice(0, MAX_MESSAGES), async (id) => {
     const item = await gmailFetch(token, '/messages/' + id, [
       ['format', 'metadata'], ['metadataHeaders', 'From'], ['metadataHeaders', 'Subject'],
@@ -204,7 +209,7 @@ async function searchMessages(token, query, writable, folder, limit) {
   if (failed) throw failed.reason;
   const items = found.flatMap((result) => result.status === 'fulfilled' && result.value ? [result.value] : []);
   // Every listed message is changed; only the newest are shown. One that vanished or was already binned is left out.
-  return { items, ids: [...items.map(({ id }) => id), ...ids.slice(MAX_MESSAGES)], more: !!listing.nextPageToken };
+  return { items, ids: [...items.map(({ id }) => id), ...ids.slice(MAX_MESSAGES)], more };
 }
 
 /** Gmail's batch endpoint: many metadata reads in one request (Cloudflare limits requests per visit). */
@@ -232,27 +237,66 @@ async function batchSenders(token, ids) {
   });
 }
 
-/** Who fills the inbox: the newest inbox messages grouped by sender. Reads senders only and changes nothing. */
+const SECOND_LEVEL = /^(?:co|com|org|net|gov|ac|edu)$/;
+const PERSONAL = /^(?:gmail|googlemail|outlook|hotmail|live|msn|yahoo|ymail|icloud|me|mac|aol|proton|protonmail|gmx|btinternet|sky|mail|qq|163)\./;
+/** A company writes from many addresses (alert@indeed.com, no-reply@match.indeed.com): its domain covers them all.
+    People on shared mail services stay separate. */
+export function senderKey(address) {
+  const domain = address.split('@')[1], labels = domain.split('.');
+  const size = labels.length > 2 && labels.at(-1).length === 2 && SECOND_LEVEL.test(labels.at(-2)) ? 3 : 2;
+  const company = labels.slice(-size).join('.');
+  return PERSONAL.test(company) ? address : company;
+}
+
+const outsideBin = (query) => '(' + query + ') -in:trash -in:spam';
+/** Ids of every match, newest first, up to `max`, exactly as a clean-up would select them. */
+async function listIds(token, query, max, folder) {
+  const ids = new Set();
+  let page = '';
+  do {
+    const listing = await gmailFetch(token, '/messages', {
+      q: folder ? '(' + query + ') in:' + folder : outsideBin(query), maxResults: String(Math.min(PAGE, max - ids.size)),
+      fields: 'messages(id),nextPageToken', includeSpamTrash: String(!!folder), ...(page ? { pageToken: page } : {})
+    });
+    for (const item of listing.messages || []) if (typeof item?.id === 'string' && messageId.test(item.id)) ids.add(item.id);
+    page = typeof listing.nextPageToken === 'string' && listing.messages?.length ? listing.nextPageToken : '';
+  } while (page && ids.size < max);
+  return { ids: [...ids].slice(0, max), more: !!page };
+}
+const number = (n) => n.toLocaleString('en-GB');
+const amount = ({ ids, more }) => (more ? 'more than ' : '') + number(ids.length);
+const emails = (n) => (n === 1 ? ' email' : ' emails');
+
+/** How much mail there is and who it is from: inbox, adverts and social totals, then the biggest senders with their
+    full totals. Reads senders only and changes nothing. */
 async function inboxOverview(token, email) {
-  const listing = await gmailFetch(token, '/messages', { q: 'in:inbox', maxResults: String(INBOX_SCAN), fields: 'messages(id)' });
-  const ids = (listing.messages || []).map((item) => item?.id).filter((id) => typeof id === 'string' && messageId.test(id));
-  if (!ids.length) return { summary: 'The inbox of ' + email + ' is empty.', items: [] };
-  const senders = [];
+  const [inbox, adverts, social, recent] = await Promise.all([
+    gmailFetch(token, '/labels/INBOX', { fields: 'messagesTotal,messagesUnread' }),
+    listIds(token, 'category:promotions', 2000), listIds(token, 'category:social', 1000), listIds(token, 'in:inbox', INBOX_SCAN)
+  ]);
+  const ids = recent.ids, senders = [];
   for (let at = 0; at < ids.length; at += SCAN_BATCH) senders.push(...await batchSenders(token, ids.slice(at, at + SCAN_BATCH)));
-  if (!senders.length) throw gmailError(429, 'rate_limit', 'Gmail is limiting requests. Try again in a minute.');
+  if (ids.length && !senders.length) throw gmailError(429, 'rate_limit', 'Gmail is limiting requests. Try again in a minute.');
   const groups = new Map();
   for (const from of senders) {
     const address = (/<([^<>]+)>\s*$/.exec(from)?.[1] || from).trim().toLowerCase();
     if (!emailAddress.test(address)) continue;
-    const group = groups.get(address) || { name: from.replace(/<[^<>]*>\s*$/, '').replace(/["\u0000-\u001f\u007f]/g, '').trim().slice(0, 80) || address, count: 0 };
+    const key = senderKey(address), group = groups.get(key) || { name: from.replace(/<[^<>]*>\s*$/, '').replace(/["\u0000-\u001f\u007f]/g, '').trim().slice(0, 80) || key, count: 0 };
     group.count++;
-    groups.set(address, group);
+    groups.set(key, group);
   }
-  const items = [...groups].sort((a, b) => b[1].count - a[1].count).slice(0, TOP_SENDERS).map(([address, { name, count }]) => ({
-    title: name, detail: count + (count === 1 ? ' email' : ' emails') + ' · ' + address, sender: address
-  }));
-  return { summary: 'I checked the newest ' + senders.length + ' emails in the inbox of ' + email + '. These senders have the most. '
-    + 'Choose one to clear, or tell me a name. Nothing moves to Trash until you confirm.', items };
+  const top = [...groups].sort((a, b) => b[1].count - a[1].count).slice(0, TOP_SENDERS);
+  const totals = await processBatches(top, ([key]) => listIds(token, 'from:' + key, PAGE), 4);
+  const items = [];
+  if (adverts.ids.length) items.push({ title: 'Adverts (Gmail’s Promotions)', detail: amount(adverts) + emails(adverts.ids.length), clear: 'promotions' });
+  if (social.ids.length) items.push({ title: 'Social (Facebook, LinkedIn and similar)', detail: amount(social) + emails(social.ids.length), clear: 'social' });
+  items.push(...top.map(([key, { name, count }], n) => ({
+    n: totals[n].value?.ids.length || count, title: name, sender: key,
+    detail: (totals[n].value ? amount(totals[n].value) + emails(totals[n].value.ids.length) : number(count) + ' or more emails') + ' · ' + key
+  })).sort((a, b) => b.n - a.n).map(({ n, ...item }) => item));
+  return { summary: email + '\nInbox: ' + number(Number(inbox.messagesTotal) || 0) + ' emails, ' + number(Number(inbox.messagesUnread) || 0) + ' unread'
+    + '\nAdverts: ' + amount(adverts) + '\nSocial: ' + amount(social)
+    + (items.length ? '\n\nThe biggest senders are below, with all their emails counted (inbox and archive). Choose one to clear, or tell me a name. Nothing moves to Trash until you confirm.' : ''), items };
 }
 
 function messageText(payload) {
@@ -315,12 +359,13 @@ export async function prepareGmailAction(tokens, action, args) {
   }
   const { items, ids, more } = await searchMessages(tokens.accessToken, args.query, action !== 'gmail.search', action === 'gmail.restore' ? 'trash' : '', args.limit);
   if (!ids.length) return { summary: 'Gmail found no matching messages in ' + email + '. If they are in another Gmail account, connect that one under Connected accounts.', items };
+  if (action === 'gmail.count') return { summary: email + ' has ' + amount({ ids, more }) + ' matching' + emails(ids.length) + ' (inbox and archive).' + (ids.length > items.length ? ' The newest ' + items.length + ' are listed here.' : ''), items };
   if (action === 'gmail.search') return { summary: 'Gmail found ' + (more ? 'at least ' : '') + items.length + ' matching messages.', items };
 
-  const targets = (more ? 'the newest ' : '') + ids.length + ' matching' + (ids.length === 1 ? ' message' : ' messages') + ' in ' + email;
+  const targets = (more ? 'the newest ' : '') + number(ids.length) + ' matching' + (ids.length === 1 ? ' message' : ' messages') + ' in ' + email;
   const plan = { action, ids };
   const note = (ids.length > items.length ? '\nThe newest ' + items.length + ' are listed here.' : '')
-    + (more && !args.limit ? '\nThere are more than ' + ids.length + '. Ask again afterwards for the rest.' : '');
+    + (more && !args.limit ? '\nThere are more than ' + number(ids.length) + '. Ask again afterwards for the rest.' : '');
   const descriptions = {
     'gmail.restore': 'Restore ' + targets + ' from Trash?',
     'gmail.trash': 'Move ' + targets + ' to Trash? Gmail deletes them for good after 30 days.'
@@ -355,6 +400,18 @@ function rawMail(plan) {
   return base64url(encoder.encode(message));
 }
 
+/** Gmail changes at most 1,000 messages per request. If a later part fails, the finished part is still reported. */
+async function modifyAll(token, ids, change, report) {
+  let completed = 0;
+  try {
+    for (; completed < ids.length; completed += MODIFY) await gmailFetch(token, '/messages/batchModify', {}, { ids: ids.slice(completed, completed + MODIFY), ...change });
+  } catch (error) {
+    if (!completed) throw error;
+    return { summary: report(completed) + ' It stopped before the other ' + number(ids.length - completed) + '. Ask again to finish them.', completed, requested: ids.length };
+  }
+  return { summary: report(ids.length), completed: ids.length, requested: ids.length };
+}
+
 export async function executeGmailAction(token, plan) {
   if (plan.action === 'gmail.newlabel') {
     const result = await gmailFetch(token, '/labels', { fields: 'id' }, { name: plan.label, labelListVisibility: 'labelShow', messageListVisibility: 'show' });
@@ -374,8 +431,7 @@ export async function executeGmailAction(token, plan) {
   if (plan.action === 'gmail.trash' || plan.action === 'gmail.restore') {
     const trash = plan.action === 'gmail.trash', where = trash ? 'moved to Trash' : 'restored';
     if (plan.ids.length > MAX_MESSAGES) {
-      await gmailFetch(token, '/messages/batchModify', {}, { ids: plan.ids, [trash ? 'addLabelIds' : 'removeLabelIds']: ['TRASH'] });
-      return { summary: 'Gmail ' + where.split(' ')[0] + ' ' + plan.ids.length + ' messages' + (trash ? ' to Trash.' : '.'), completed: plan.ids.length, requested: plan.ids.length };
+      return modifyAll(token, plan.ids, { [trash ? 'addLabelIds' : 'removeLabelIds']: ['TRASH'] }, (n) => 'Gmail ' + where.split(' ')[0] + ' ' + number(n) + ' messages' + (trash ? ' to Trash.' : '.'));
     }
     const results = await processBatches(plan.ids, async (id) => {
       const result = await gmailFetch(token, '/messages/' + id + (trash ? '/trash' : '/untrash'), { fields: 'id,labelIds' }, null);
@@ -394,6 +450,6 @@ export async function executeGmailAction(token, plan) {
     };
   }
   const known = LABEL_CHANGES[plan.action];
-  await gmailFetch(token, '/messages/batchModify', {}, { ids: plan.ids, ...(known ? known.change : { addLabelIds: [plan.labelId] }) });
-  return { summary: 'Gmail ' + (known ? known.done : 'applied the label to') + ' ' + plan.ids.length + (plan.ids.length === 1 ? ' message.' : ' messages.') };
+  return modifyAll(token, plan.ids, known ? known.change : { addLabelIds: [plan.labelId] },
+    (n) => 'Gmail ' + (known ? known.done : 'applied the label to') + ' ' + number(n) + (n === 1 ? ' message.' : ' messages.'));
 }

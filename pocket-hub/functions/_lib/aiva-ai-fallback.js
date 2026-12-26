@@ -4,7 +4,10 @@
    the app guide (SECTIONS), so people can still find and use every feature. Independent of the website's copy. */
 import { SECTIONS } from './aiva-ai.js';
 
-export const QUICK_NOTE = '_Quick-answer mode: our AI service is busy, so this is a standard answer from the app guide. Ask again later for a full AI reply._';
+/** Says plainly that this is not an answer, and why. An app guide is never presented as a reply to the question. */
+export const note = (reason) => reason === 'daily-limit'
+  ? 'I can’t answer this right now. Aiva’s AI has reached its limit for today and comes back at 00:00 UTC.'
+  : 'I can’t answer this right now, because Aiva’s AI service isn’t responding. Please try again in a few minutes.';
 const SUPPORT = 'Need more help? Email [chia@aivatrading.uk](mailto:chia@aivatrading.uk).';
 const link = (id) => { const s = SECTIONS.find(([x]) => x === id); return s ? `[${s[1]}](#${id})` : ''; };
 const about = (id) => (SECTIONS.find(([x]) => x === id) || [])[2] || '';
@@ -48,15 +51,18 @@ function overview() {
     .map(([id, name, a]) => `- [${name}](#${id}): ${a}`)].join('\n');
 }
 
-/** Best built-in answer for the latest message (English; the AI replies in other languages when available). */
-export function fallbackReply(messages) {
+/** Reply when no AI can answer (English; the AI replies in other languages when available). */
+export function fallbackReply(messages, reason = '') {
   const last = [...(messages || [])].reverse().find((m) => m.role === 'user')?.content || '';
   if (/\b(\d{4}[ -]?){3}\d{4}\b|\bcvv\b|\bpin\b/i.test(last)) {
-    return `${QUICK_NOTE}\n\nPlease don't share card numbers, PINs, passwords or bank details in this chat. Aiva will never ask for them here.\n\n${SUPPORT}`;
+    return `Please don't share card numbers, PINs, passwords or bank details in this chat. Aiva will never ask for them here.\n\n${SUPPORT}`;
   }
+  // The app guide really does answer these.
+  if (/\bwhat can (?:you|i|aiva|this app|the app)\b|\b(?:app|aiva)(?:'s)? features\b/i.test(last)) return overview();
   const hits = TOPICS.filter((t) => t.re.test(last)).slice(0, 2);
-  const body = hits.length ? hits.map((t) => t.answer()).join('\n\n') : overview();
-  return `${QUICK_NOTE}\n\n${body}\n\n${SUPPORT}`;
+  if (hits[0]?.id === 'emergency') return `${hits[0].answer()}\n\n${note(reason)}`;
+  return `${note(reason)}\n\n${hits.length ? `From the app guide, this may help:\n\n${hits.map((t) => t.answer()).join('\n\n')}`
+    : 'The rest of the app still works, and so do Gmail requests here, such as **Clean up my Gmail**.'}\n\n${SUPPORT}`;
 }
 
 export function chunks(text, size = 40) {

@@ -759,12 +759,15 @@
       li.appendChild(label);
       if (typeof detail === 'string' && detail) li.appendChild(el('div')).textContent = detail.slice(0, 1500);
       // Inbox overview: asks for this sender's emails, which then shows the usual preview to confirm.
-      if (!live && typeof item.sender === 'string' && /^[\w.+-]{1,64}@[a-z0-9.-]+\.[a-z]{2,}$/i.test(item.sender)) {
+      var group = item.clear === 'promotions' ? 'promotional' : item.clear === 'social' ? 'social' : '';
+      var sender = typeof item.sender === 'string' && /^(?:[\w.+-]{1,64}@)?[a-z0-9.-]+\.[a-z]{2,}$/i.test(item.sender) ? item.sender : '';
+      if (!live && (group || sender)) {
         var clear = el('button', 'aai-chip');
         clear.type = 'button';
         clear.textContent = 'Move to Trash';
-        clear.setAttribute('aria-label', 'Move emails from ' + item.sender + ' to Trash');
-        clear.addEventListener('click', function () { ask('Delete all emails from ' + item.sender); });
+        clear.setAttribute('aria-label', group ? 'Move ' + group + ' emails to Trash' : 'Move emails from ' + sender + ' to Trash');
+        clear.dataset.request = group ? 'Delete all ' + group + ' emails' : 'Delete all emails from ' + sender;
+        clear.addEventListener('click', function () { ask(this.dataset.request); });
         li.appendChild(clear);
       }
       list.appendChild(li);
