@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { onRequest } from '../functions/api/aiva-accounts.js';
+import { senderKey } from '../functions/_lib/aiva-gmail.js';
 import { digest } from '../functions/_lib/aiva-account-store.js';
 
 const sqlite = new DatabaseSync(':memory:');
@@ -98,11 +99,14 @@ globalThis.fetch = async (input, options) => {
   if (path === '/profile') return getJson({ emailAddress: 'owner@example.com' });
   if (path === '/labels' && options.method === 'POST') { writes.push({ path, body: JSON.parse(options.body) }); return getJson({ id: 'Label_2' }); }
   if (path === '/drafts') { writes.push({ path, body: JSON.parse(options.body) }); return getJson({ id: 'draft-1' }); }
+  if (path === '/labels/INBOX') return getJson({ messagesTotal: 1234, messagesUnread: 56 });
   if (path === '/labels') return getJson({ labels: [{ id: 'Label_1', type: 'user', name: 'Recipes' }] });
   if (path === '/messages') {
     lastQuery = url.searchParams.get('q');
     lastMax = Number(url.searchParams.get('maxResults'));
-    return getJson({ messages: matches.slice(0, lastMax).map((id) => ({ id })), ...(matches.length > lastMax ? { nextPageToken: 'next' } : {}) });
+    assert.ok(lastMax >= 1 && lastMax <= 500);
+    const at = Number(url.searchParams.get('pageToken') || 0), all = /promotions/.test(lastQuery) ? matches.slice(0, 7) : /social/.test(lastQuery) ? [] : matches;
+    return getJson({ messages: all.slice(at, at + lastMax).map((id) => ({ id })), ...(all.length > at + lastMax ? { nextPageToken: String(at + lastMax) } : {}) });
   }
   if (path === '/messages/batchModify') {
     writes.push({ path, body: JSON.parse(options.body) });
@@ -219,8 +223,11 @@ try {
   const quiet = writes.length;
   const inbox = await (await action('overview', {})).json();
   assert.deepEqual(batches, [50, 50, 20]);
-  assert.match(inbox.summary, /newest 119 emails in the inbox of owner@example\.com/);
-  assert.deepEqual(inbox.items[0], { title: 'SpareRoom', detail: '80 emails · alerts@spareroom.co.uk', sender: 'alerts@spareroom.co.uk' });
+  assert.match(inbox.summary, /^owner@example\.com\nInbox: 1,234 emails, 56 unread\nAdverts: 7\nSocial: 0\n/);
+  assert.deepEqual(inbox.items[0], { title: 'Adverts (Gmail’s Promotions)', detail: '7 emails', clear: 'promotions' });
+  assert.deepEqual(inbox.items[1], { title: 'SpareRoom', detail: '120 emails · spareroom.co.uk', sender: 'spareroom.co.uk' });
+  assert.equal((await (await action('count', { query: 'from:indeed' })).json()).summary, 'owner@example.com has 120 matching emails (inbox and archive). The newest 20 are listed here.');
+  for (const [address, key] of [['alert@indeed.com', 'indeed.com'], ['no-reply@match.indeed.com', 'indeed.com'], ['a@mail.shop.co.uk', 'shop.co.uk'], ['me@gmail.com', 'me@gmail.com'], ['x@yahoo.co.uk', 'x@yahoo.co.uk']]) assert.equal(senderKey(address), key);
   assert.equal(inbox.confirmation, undefined);
   const hundred = await (await action('trash', { query: 'from:spareroom', limit: 100 })).json();
   assert.match(hundred.confirmation.summary, /^Move the newest 100 matching messages in owner@example\.com to Trash\?[\s\S]*newest 20 are listed/);
@@ -230,6 +237,13 @@ try {
   assert.deepEqual(writes.at(-1), { path: '/messages/batchModify', body: { ids: matches.slice(0, 100), addLabelIds: ['TRASH'] } });
   assert.match((await (await action('trash', { query: 'from:spareroom' })).json()).confirmation.summary, /^Move 120 matching messages/);
   assert.equal((await action('trash', { query: 'from:spareroom', limit: -1 })).status, 400);
+  // More than one page, and more than Gmail changes in one request.
+  matches = Array.from({ length: 2300 }, (_, n) => 'm-' + n);
+  const many = (await (await action('trash', { query: 'from:indeed' })).json()).confirmation;
+  assert.match(many.summary, /^Move 2,300 matching messages/);
+  const start2 = writes.length;
+  assert.equal((await (await confirm(many.id)).json()).summary, 'Gmail moved 2,300 messages to Trash.');
+  assert.deepEqual(writes.slice(start2).map((w) => w.body.ids.length), [1000, 1000, 300]);
   matches = [];
   assert.match((await (await action('trash', { query: 'from:nobody' })).json()).summary, /no matching messages in owner@example\.com/);
   matches = ['new-message'];

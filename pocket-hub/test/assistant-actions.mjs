@@ -64,7 +64,7 @@ for (const [text, want, before] of [
   ['Delete emails older than 6 months', ['gmail.trash', { query: 'in:inbox older_than:6m' }]],
   ['Delete my last 10 emails', ['gmail.trash', { query: 'in:inbox', limit: 10 }]],
   ['Delete my last email', ['gmail.trash', { query: 'in:inbox', limit: 1 }]],
-  ['Delete 9000 promotional emails', ['gmail.trash', { query: 'category:promotions', limit: 500 }]],
+  ['Delete 9000 promotional emails', ['gmail.trash', { query: 'category:promotions', limit: 5000 }]],
   ['Archive 50 emails from Amazon', ['gmail.archive', { query: 'from:"Amazon"', limit: 50 }]],
   ['Move 30 emails from Amazon to the bin', ['gmail.trash', { query: 'from:"Amazon"', limit: 30 }]],
   ['Delete all emails from no-reply+x@mail.example.co.uk', ['gmail.trash', { query: 'from:no-reply+x@mail.example.co.uk' }]],
@@ -74,6 +74,17 @@ for (const [text, want, before] of [
   ['Now delete the Facebook ones', ['gmail.trash', { query: 'from:"Facebook"' }], ['Gmail connection']],
   ['no thanks', null, trashAsked], ['Bonjour?', null, trashAsked],
   ['Don’t delete my emails', null], ['How do I delete my Gmail account?', null],
+  ['Can you clean and remove some Indeed Gmail', ['gmail.trash', { query: 'from:"Indeed"' }]],
+  ['Delete all my Indeed gmails', ['gmail.trash', { query: 'from:"Indeed"' }]],
+  ['Delete all emails from indeed.com', ['gmail.trash', { query: 'from:"indeed.com"' }]],
+  ['Delete all social emails', ['gmail.trash', { query: 'category:social' }]],
+  ['Delete all the advertising emails', ['gmail.trash', { query: 'category:promotions' }]],
+  ['How many emails do I have?', look], ['How many Gmail do I have', look], ['How many adverts are in my Gmail?', look],
+  ['How many Gmail and how many advertised Gmail are on my Gmail', look],
+  ['How many Indeed emails do I have?', ['gmail.count', { query: 'from:"Indeed"' }]],
+  ['How many unread emails do I have?', ['gmail.count', { query: 'is:unread' }]],
+  ['How many emails from Amazon', ['gmail.count', { query: 'from:"Amazon"' }]],
+  ['How many people live in London?', null],
   ['Archive my emails', 'connect']
 ]) assert.deepEqual(await appPlan(text, before), want, text);
 // Anything vague lists the inbox by sender and never selects mail by guesswork.

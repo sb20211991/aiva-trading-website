@@ -57,10 +57,21 @@ const reply = async (res) => (await res.text()).split('\n\n').filter(Boolean).ma
 resetRateLimit();
 let evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'How do I book a hotel?' }] }), env: broken }));
 let said = evs.map((e) => e.delta || '').join('');
-assert.match(said, /Quick-answer mode/); assert.match(said, /\(#travel\)/); assert.ok(evs.at(-1).done);
+assert.match(said, /^I can’t answer this right now, because Aiva’s AI service isn’t responding/); assert.match(said, /\(#travel\)/); assert.ok(evs.at(-1).done);
 assert.doesNotMatch(said, /down/);
-assert.deepEqual(await (await onRequestGet({ env })).json(), { enabled: true, ai: false });
-evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hello' }] }), env: {} }));
+assert.deepEqual(await (await onRequestGet({ env })).json(), { enabled: true, ai: false, reason: 'service' });
+// The daily allowance is named as the reason, only one model is tried, and no guide is passed off as an answer.
+let tried = 0;
+const spent = { AI: { run: async () => { tried++; throw new Error('4006: you have used up your daily free allocation of 10,000 neurons'); } } };
+evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'Suggest a name for my coffee shop' }] }), env: spent }));
+said = evs.map((e) => e.delta || '').join('');
+assert.match(said, /reached its limit for today and comes back at 00:00 UTC/); assert.doesNotMatch(said, /\(#/); assert.equal(tried, 1);
+assert.equal(evs.at(-1).reason, 'daily-limit');
+// A model that stops working is replaced by the backup.
+const used = [];
+evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'Suggest a name for my coffee shop' }] }), env: { AI: { run: async (model) => { used.push(model); if (/gemma/.test(model)) throw new Error('5028: deprecated'); return sseBody([{ response: 'Bean' }]); } } } }));
+assert.equal(evs[0].delta, 'Bean'); assert.equal(used.length, 2);
+evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'What can this app do?' }] }), env: {} }));
 assert.match(evs.map((e) => e.delta || '').join(''), /\(#maps\)[\s\S]*\(#esim\)/, 'No provider → overview of the app');
 evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'maps?' }] }), env: { AI: { run: async () => sseBody([]) } } }));
 assert.match(evs.map((e) => e.delta || '').join(''), /Offline maps/, 'Empty AI stream → built-in answer');

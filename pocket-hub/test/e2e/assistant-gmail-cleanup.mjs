@@ -24,9 +24,10 @@ globalThis.fetch = async (input, options) => {
   if (url.pathname.endsWith('/messages')) {
     const q = url.searchParams.get('q'), max = +url.searchParams.get('maxResults');
     queries.push(q);
-    const hits = mail.filter((m) => q === 'in:inbox' || /spareroom/.test(q) && /spareroom/.test(m.from));
+    const hits = mail.filter((m) => /in:inbox/.test(q) || /spareroom/.test(q) && /spareroom/.test(m.from) || /promotions/.test(q) && /offers/.test(m.from));
     return Response.json({ messages: hits.slice(0, max).map(({ id }) => ({ id })), ...(hits.length > max ? { nextPageToken: 'n' } : {}) });
   }
+  if (url.pathname.endsWith('/labels/INBOX')) return Response.json({ messagesTotal: 200, messagesUnread: 41 });
   return Response.json({ labelIds: ['INBOX'], internalDate: '1796420000000', payload: { headers: [{ name: 'From', value: from(+url.pathname.split('m-')[1]) }, { name: 'Subject', value: 'New rooms near you' }] } });
 };
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined });
@@ -73,20 +74,26 @@ try {
   assert.deepEqual(moved[0].addLabelIds, ['TRASH']);
 
   await say('Can you delete emails from my Gmail');
-  await last.getByText(/I checked the newest 200 emails/).waitFor();
+  await last.getByText(/Inbox: 200 emails/).waitFor();
   await say('You check the Gmail your self you have acces on my Gmail');
-  await last.getByText(/I checked the newest 200 emails/).waitFor();
-  await last.getByText('130 emails · alerts@spareroom.co.uk').waitFor();
+  await last.getByText(/Inbox: 200 emails/).waitFor();
+  await last.getByText('130 emails · spareroom.co.uk').waitFor();
   await page.waitForTimeout(900);
   await shot('2-check-yourself');
-  await last.getByRole('button', { name: 'Move emails from alerts@spareroom.co.uk to Trash' }).click();
+  await last.getByRole('button', { name: 'Move emails from spareroom.co.uk to Trash' }).click();
   await last.getByText(/Move 130 matching messages/).waitFor();
   assert.equal(moved.length, 1);
   await last.getByRole('button', { name: 'Cancel' }).click();
   assert.equal(moved.length, 1);
 
+  await say('How many Gmail and how many adverts are on my Gmail');
+  await last.getByText(/Adverts: 40/).waitFor();
+  await last.getByRole('button', { name: 'Move promotional emails to Trash' }).click();
+  await last.getByText(/Move 40 matching messages/).waitFor();
+  assert.equal(moved.length, 1);
+
   await say('Can you delete emails from my Gmail');
-  await last.getByText(/I checked the newest 200 emails/).waitFor();
+  await last.getByText(/Inbox: 200 emails/).waitFor();
   await say('spare room');
   await last.getByText(/Move 130 matching messages/).waitFor();
   const width = await page.evaluate(() => [document.documentElement.scrollWidth, innerWidth, document.querySelector('.aai-panel').getBoundingClientRect().right]);
