@@ -17,7 +17,7 @@ const find = async (nat, host) => { await page.selectOption('#embNat', nat); awa
 await page.goto(BASE + '/'); await page.evaluate(() => go('emergency')); await page.waitForFunction(() => document.querySelectorAll('#embNat option').length > 200);
 let [s, l] = await find('IQ', 'GB');
 ok('live phone and email', /\+44 20 0000 0000/.test(l) && /test@example\.org/.test(l), s);
-ok('call and mail links', await page.locator('#embList a[href^="tel:"]').count() === 1 && await page.locator('#embList a[href^="mailto:test@example.org?subject=Lost"]').count() === 1);
+ok('call and mail links', await page.locator('#embList a[href="tel:%2B442000000000"]').count() === 1 && await page.locator('#embList a[href^="mailto:test@example.org?subject=Lost"]').count() === 1);
 ok('map or directions on every office', await page.locator('#embList .item').count() === await page.locator('#embList .item').filter({ hasText: /Map|Directions/i }).count());
 if (SHOTS) await page.locator('#embassyCard').screenshot({ path: SHOTS + '/embassy-live.png' });
 mode = 'down'; [s, l] = await find('AF', 'BE'); ok('saved list when live check is down', /live check is not available/.test(await page.textContent('#embSource')) && /Afghanistan/.test(l), s);

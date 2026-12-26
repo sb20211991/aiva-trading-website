@@ -38,7 +38,7 @@
     }
     return list;
   }
-  const sort = (list, from) => list.sort((a, b) => !!a.old - !!b.old || (from ? (has(a) ? dist(from, a) : 1e9) - (has(b) ? dist(from, b) : 1e9) : 0) || ORDER.indexOf(a.type) - ORDER.indexOf(b.type) || (b.phones.length - a.phones.length));
+  const sort = (list, from) => list.sort((a, b) => !!a.old - !!b.old || (from ? (has(a) ? dist(from, a) : 1e9) - (has(b) ? dist(from, b) : 1e9) : 0) || (group(a.type) < group(b.type)) - (group(a.type) > group(b.type)) || !!(b.phones.length + b.emails.length) - !!(a.phones.length + a.emails.length) || ORDER.indexOf(a.type) - ORDER.indexOf(b.type));
 
   function mail(m, nat) {
     const body = `Hello,\n\nI have lost my ${nameOf(nat)} passport and I need an emergency passport or travel document.\n\nFull name:\nDate of birth:\nWhere I am now:\nPhone number:\nDate I need to travel:\nPolice report number (if any):\n\nPlease tell me what to bring, the fee and the earliest appointment.\n\nThank you.`;
