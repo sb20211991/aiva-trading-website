@@ -591,7 +591,7 @@
   function gmailDisclosure(id) {
     var disclosure = el('p', 'aai-gmail-disclosure');
     disclosure.id = id;
-    disclosure.textContent = 'Aiva reads matching Gmail messages when you ask, and organizes, drafts, replies to or sends messages only after your confirmation. It stores encrypted authorization so you can reuse the connection. Gmail results stay outside the AI model.';
+    disclosure.textContent = 'Aiva reads matching Gmail messages, or who the emails in your inbox are from, when you ask, and organizes, drafts, replies to or sends messages only after your confirmation. It stores encrypted authorization so you can reuse the connection. Gmail results stay outside the AI model.';
     var privacy = el('a');
     privacy.href = 'https://aivatrading.uk/privacy.html#assistant-privacy';
     privacy.target = '_blank';
@@ -758,6 +758,15 @@
       if (url) { label.href = url; label.target = '_blank'; label.rel = 'noopener noreferrer'; }
       li.appendChild(label);
       if (typeof detail === 'string' && detail) li.appendChild(el('div')).textContent = detail.slice(0, 1500);
+      // Inbox overview: asks for this sender's emails, which then shows the usual preview to confirm.
+      if (!live && typeof item.sender === 'string' && /^[\w.+-]{1,64}@[a-z0-9.-]+\.[a-z]{2,}$/i.test(item.sender)) {
+        var clear = el('button', 'aai-chip');
+        clear.type = 'button';
+        clear.textContent = 'Move to Trash';
+        clear.setAttribute('aria-label', 'Move emails from ' + item.sender + ' to Trash');
+        clear.addEventListener('click', function () { ask('Delete all emails from ' + item.sender); });
+        li.appendChild(clear);
+      }
       list.appendChild(li);
     });
     bubble.appendChild(list);
@@ -1027,6 +1036,11 @@
         if (!result.error && result.action && result.action.type === 'external') {
           keepAccountRequestPrivate(String(result.action.action).split('.')[0]);
           var payload = await accountRequest({ operation: 'action', action: result.action.action, args: result.action.args }, controller.signal);
+          // After the inbox overview, or when nothing matched, the next message can simply name a sender.
+          if (result.action.action === 'gmail.overview' || result.action.action === 'gmail.trash' && !payload.confirmation) {
+            var asked = messages[messages.length - 1];
+            if (asked && asked.accountContext) asked.accountContext = 'Gmail criteria for trash';
+          }
           result = { text: payload.summary, items: payload.items, confirmation: payload.confirmation, external: true };
         } else if (!result.error && result.action && result.action.type === 'connect'
             && Object.prototype.hasOwnProperty.call(PROVIDERS, result.action.provider)) {
@@ -1063,11 +1077,13 @@
         }
         spoken = text;
       } else bubble.replaceChildren();
+      // The list comes first, so the question and its buttons are what is on screen after scrolling down.
+      if (result.items && result.confirmation) addResult(bubble, { items: result.items });
       if (result.confirmation) {
         showConfirmation(bubble, result.confirmation);
         spoken = result.confirmation.summary || spoken;
       }
-      if (result.items) addResult(bubble, { items: result.items });
+      if (result.items && !result.confirmation) addResult(bubble, { items: result.items });
       if (result.result) {
         addResult(bubble, result.result);
         spoken = spoken || result.result.title || '';
@@ -1140,6 +1156,8 @@
     setBusy(false);
     if (spoken && voiceMode && root.classList.contains('aai-open')) speak(spoken, null, true, locale);
     scrollDown();
+    // The inbox overview starts with the biggest senders: show its top.
+    if (result.items && result.items.some(function (item) { return item && item.sender; })) log.scrollTo({ top: log.scrollTop + bubble.getBoundingClientRect().top - log.getBoundingClientRect().top - 8, behavior: 'auto' });
     return ok;
   }
   function clearOldRegenerate(action) {

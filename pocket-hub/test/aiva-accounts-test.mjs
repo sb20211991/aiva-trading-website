@@ -49,8 +49,8 @@ const connect = () => request('POST', { operation: 'connect', provider: 'gmail',
 const action = (name, args, options) => request('POST', { operation: 'action', action: 'gmail.' + name, args }, options);
 const confirm = (id, options) => request('POST', { operation: 'confirm', confirmationId: id }, options);
 const getJson = (body, status = 200) => Response.json(body, { status });
-const writes = [];
-let expectedChallenge = '', lastQuery = '';
+const writes = [], batches = [];
+let expectedChallenge = '', lastQuery = '', lastMax = 0;
 let matches = ['test-1', 'test-2'];
 let tokenCount = 0;
 let pauseExchange;
@@ -86,6 +86,14 @@ globalThis.fetch = async (input, options) => {
   }
   assert.equal(url.origin, 'https://gmail.googleapis.com');
   assert.equal(options.headers.Authorization, 'Bearer private-access-token-' + tokenCount);
+  if (url.pathname === '/batch/gmail/v1') {
+    const asked = [...options.body.matchAll(/^GET \/gmail\/v1\/users\/me\/messages\/([\w-]+)\?/gm)].map((m) => m[1]);
+    assert.ok(asked.length > 0 && asked.length <= 50);
+    batches.push(asked.length);
+    const parts = asked.map((id, n) => '--b_1\r\nContent-Type: application/http\r\n\r\n' + (id === 'm-3' ? 'HTTP/1.1 429 Too Many Requests\r\n\r\n{"error":{}}'
+      : 'HTTP/1.1 200 OK\r\nContent-Type: application/json\r\n\r\n' + JSON.stringify({ id, payload: { headers: [{ name: 'From', value: Number(id.slice(2)) % 3 ? '"SpareRoom" <Alerts@spareroom.co.uk>' : 'Shop <shop@example.com>' }] } })) + '\r\n');
+    return new Response(parts.join('') + '--b_1--', { headers: { 'Content-Type': 'multipart/mixed; boundary=b_1' } });
+  }
   const path = url.pathname.replace('/gmail/v1/users/me', '');
   if (path === '/profile') return getJson({ emailAddress: 'owner@example.com' });
   if (path === '/labels' && options.method === 'POST') { writes.push({ path, body: JSON.parse(options.body) }); return getJson({ id: 'Label_2' }); }
@@ -93,8 +101,8 @@ globalThis.fetch = async (input, options) => {
   if (path === '/labels') return getJson({ labels: [{ id: 'Label_1', type: 'user', name: 'Recipes' }] });
   if (path === '/messages') {
     lastQuery = url.searchParams.get('q');
-    if (url.searchParams.get('maxResults') !== '1') assert.equal(url.searchParams.get('maxResults'), '20');
-    return getJson({ messages: matches.map((id) => ({ id })) });
+    lastMax = Number(url.searchParams.get('maxResults'));
+    return getJson({ messages: matches.slice(0, lastMax).map((id) => ({ id })), ...(matches.length > lastMax ? { nextPageToken: 'next' } : {}) });
   }
   if (path === '/messages/batchModify') {
     writes.push({ path, body: JSON.parse(options.body) });
@@ -206,6 +214,25 @@ try {
   assert.equal((await approved('newlabel', { label: 'Suppliers' }))[1].body.name, 'Suppliers');
   assert.equal((await approved('restore', { query: 'from:a@example.com' }))[1].path, '/messages/new-message/untrash');
   assert.equal(lastQuery, '(from:a@example.com) in:trash');
+  // Large clean-ups: the inbox by sender, then one confirmed change for every match.
+  matches = Array.from({ length: 120 }, (_, n) => 'm-' + n);
+  const quiet = writes.length;
+  const inbox = await (await action('overview', {})).json();
+  assert.deepEqual(batches, [50, 50, 20]);
+  assert.match(inbox.summary, /newest 119 emails in the inbox of owner@example\.com/);
+  assert.deepEqual(inbox.items[0], { title: 'SpareRoom', detail: '80 emails · alerts@spareroom.co.uk', sender: 'alerts@spareroom.co.uk' });
+  assert.equal(inbox.confirmation, undefined);
+  const hundred = await (await action('trash', { query: 'from:spareroom', limit: 100 })).json();
+  assert.match(hundred.confirmation.summary, /^Move the newest 100 matching messages in owner@example\.com to Trash\?[\s\S]*newest 20 are listed/);
+  assert.equal(hundred.items.length, 20);
+  assert.equal(writes.length, quiet);
+  assert.equal((await (await confirm(hundred.confirmation.id)).json()).summary, 'Gmail moved 100 messages to Trash.');
+  assert.deepEqual(writes.at(-1), { path: '/messages/batchModify', body: { ids: matches.slice(0, 100), addLabelIds: ['TRASH'] } });
+  assert.match((await (await action('trash', { query: 'from:spareroom' })).json()).confirmation.summary, /^Move 120 matching messages/);
+  assert.equal((await action('trash', { query: 'from:spareroom', limit: -1 })).status, 400);
+  matches = [];
+  assert.match((await (await action('trash', { query: 'from:nobody' })).json()).summary, /no matching messages in owner@example\.com/);
+  matches = ['new-message'];
   response = await action('send', { to: 'friend@example.com\r\nBcc: hidden@example.com', subject: 'Hello', body: 'Text' });
   assert.equal(response.status, 400);
 
