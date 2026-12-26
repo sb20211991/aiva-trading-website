@@ -52,26 +52,43 @@ function withTimeout(promise, ms) {
 /* Everyday Gmail requests. They are understood here, without an AI model, so mail stays private. Every change is
    previewed and confirmed by the user before it happens. */
 function mailQuery(object, exact) {
-  const m = /^(?:(?:all|my|the|any|of|every|a|an)\s+)*(?:(latest|last|newest|recent|new|unread|promotions?|promotional|marketing|social|starred|today['’]s)\s+)?(?:gmail\s+)?(?:e-?mails?|messages?|mail|inbox)(?:\s+(from|about|matching|with (?:the )?subject)\s+(.+))?$/i.exec(object.trim());
-  if (!m || (!m[1] && !m[2])) return '';
+  const m = /^(?:(?:all|my|the|any|of|every|a|an)\s+)*(?:(latest|last|newest|recent|new|unread|sent|drafts?|spam|junk|trash|bin|important|promotions?|promotional|marketing|social|starred|today['’]s)\s+)?(?:gmail\s+)?(?:e-?mails?|messages?|mail|inbox|drafts?|spam|junk|trash)(?:\s+(with\s+attachments?))?(?:\s+(from|about|matching|with (?:the )?subject)\s+(.+))?$/i.exec(object.trim());
+  if (!m || (!m[1] && !m[2] && !m[3])) {
+    if (exact) return '';
+    const folder = /^(?:(?:all|my|the)\s+)*(?:gmail\s+)?(drafts?|spam|junk|trash|bin)$/i.exec(object.trim());
+    if (folder) {
+      const f = folder[1].toLowerCase();
+      return /^draft/.test(f) ? 'in:drafts' : /^(?:spam|junk)$/.test(f) ? 'in:spam' : 'in:trash';
+    }
+    return '';
+  }
   const kind = (m[1] || '').toLowerCase(), parts = [];
-  if (/^(?:latest|last|newest|recent|new)$/.test(kind)) { if (exact) return ''; if (!m[2]) parts.push('in:inbox'); }
+  if (/^(?:latest|last|newest|recent|new)$/.test(kind)) { if (exact) return ''; if (!m[2] && !m[3]) parts.push('in:inbox'); }
   else if (kind === 'unread') parts.push('is:unread');
+  else if (kind === 'sent') { if (exact) return ''; parts.push('in:sent'); }
+  else if (/^draft/.test(kind)) { if (exact) return ''; parts.push('in:drafts'); }
+  else if (/^(?:spam|junk)$/.test(kind)) { if (exact) return ''; parts.push('in:spam'); }
+  else if (/^(?:trash|bin)$/.test(kind)) { if (exact) return ''; parts.push('in:trash'); }
+  else if (kind === 'important') { if (exact) return ''; parts.push('is:important'); }
   else if (kind === 'starred') parts.push('is:starred');
   else if (kind === 'social') parts.push('category:social');
   else if (/^today/.test(kind)) parts.push('newer_than:1d');
   else if (kind) parts.push('category:promotions');
-  if (m[2]) {
-    const value = m[3].replace(/[.!?]+$/, '').replace(/["“”(){}]/g, '').trim();
+  if (m[2]) parts.push('has:attachment');
+  if (m[3]) {
+    const value = m[4].replace(/[.!?]+$/, '').replace(/["“”(){}]/g, '').trim();
     if (!value) return '';
-    if (/^from$/i.test(m[2])) {
+    if (/^from$/i.test(m[3])) {
       const sender = dictatedAddress(value);
       if (/^[^\s<>@]+@[^\s<>@]+\.[A-Za-z]{2,}$/.test(sender)) parts.push('from:' + sender);
       // A name such as Amazon is fine; "from last week" or "from everyone I don't like" needs a question first.
       else if (value.length > 40 || /\b(?:last|yesterday|today|week|month|year|everyone|anyone|people|and|or|not|don['’]?t|before|after|that|who)\b/i.test(value)) return '';
-      else parts.push('from:"' + value + '"');
-    } else if (/^with/i.test(m[2])) parts.push('subject:"' + value + '"');
-    else parts.push(/^matching$/i.test(m[2]) ? m[3].trim() : '"' + value + '"');
+      else {
+        const joined = value.replace(/[^\p{L}\p{N}]/gu, '').toLowerCase();
+        parts.push(/\s/.test(value) && joined ? '{from:"' + value + '" from:' + joined + '}' : 'from:"' + value + '"');
+      }
+    } else if (/^with/i.test(m[3])) parts.push('subject:"' + value + '"');
+    else parts.push(/^matching$/i.test(m[3]) ? m[4].trim() : '"' + value + '"');
   }
   return parts.join(' ');
 }
@@ -105,6 +122,10 @@ function mailCommand(text) {
   if ((m = /^(?:show|list|find|check|get|search|what are|do i have)\s+(?:me\s+|for\s+)?(.+?)[.!?]*$/i.exec(text))) {
     const query = mailQuery(m[1]); if (query) return act('search', { query });
   }
+  if (/^(?:check|show|list|open)\s+(?:me\s+)?(?:my\s+)?(?:gmail|e-?mails?|inbox|mailbox)[.!?]*$/i.test(text)
+    || /^what\s+(?:g-?mail\s+)?e-?mails?\s+do\s+i\s+have[.!?]*$/i.test(text)) {
+    return act('search', { query: 'in:inbox' });
+  }
   return null;
 }
 
@@ -117,7 +138,7 @@ function gmailCommand(messages) {
     .replace(/^(?:access|open|connect to) (?:my )?gmail(?: account)? and\s+/i, '')
     .replace(/\s+(?:in|from|on) (?:my )?gmail(?: account)?[.!?]*$/i, '');
   const panel = (intent) => ({ kind: 'connect', provider: 'gmail', intent });
-  if (/^(?:connect|link|access|open|give (?:you|aiva) access to)\s+(?:(?:my|to)\s+)?gmail(?: account)?[.!?]*$/i.test(text)) {
+  if (/^(?:connect|link|access|open|give (?:you|aiva) access to)\s+(?:(?:my|to)\s+)?(?:gmail|e-?mail)(?:\s+account)?[.!?]*$/i.test(text)) {
     return panel();
   }
 
@@ -162,7 +183,7 @@ function gmailCommand(messages) {
     if (/\b(?:label|organize|organise|sort)\b/i.test(input)) return panel('label');
     if (/\b(?:send|draft|compose|reply)\b/i.test(input)) return panel('send');
     if (/\b(?:search|find|show|look for|read)\b/i.test(input)) return panel('search');
-    if (hasGmail && /\b(?:access|connect|sign in|log in|password|authorization|permission)\b/i.test(input)) return panel();
+    if (/\b(?:access|connect|sign in|log in|password|authorization|permission)\b/i.test(input)) return panel();
   }
 
   const recentGmail = messages.slice(-4, -1).some(({ content }) => gmail.test(content));
@@ -208,15 +229,18 @@ function command(input) {
   if ((m = /^(?:search(?:\s+the)?\s+(?:aiva\s+)?(?:shop|catalogue|catalog)\s+for|find(?:\s+me)?\s+(?:products|items)\s+for)\s+(.+)$/i.exec(text))) {
     return { kind: 'shop', query: m[1] };
   }
-  if ((m = /^(?:search\s+youtube\s+for|find\s+(?:videos?\s+)?on\s+youtube\s+(?:about|for))\s+(.+)$/i.exec(text))) {
-    return { kind: 'external', action: 'youtube.search', args: { query: m[1] } };
+  if ((m = /^(?:search\s+youtube\s+(?:for\s+)?|youtube\s+search\s+(?:for\s+)?|find\s+(?:videos?\s+)?on\s+youtube\s+(?:about|for)\s+)(.+)$/i.exec(text))) {
+    return { kind: 'external', action: 'youtube.search', args: { query: m[1].trim() } };
+  }
+  if ((m = /^(?:watch|play|find)\s+(.+?)\s+on\s+youtube[.!?]*$/i.exec(text))) {
+    return { kind: 'external', action: 'youtube.search', args: { query: m[1].trim() } };
   }
   if (/^(?:show|list|find)\s+(?:me\s+)?(?:my\s+)?youtube\s+channels?[.!?]?$/i.test(text)) return { kind: 'external', action: 'youtube.channels', args: {} };
   if (/^(?:show|list|find)\s+(?:me\s+)?(?:my\s+)?facebook\s+pages?[.!?]?$/i.test(text)) return { kind: 'external', action: 'facebook.pages', args: {} };
   if ((m = /^(?:show|list|find)\s+(?:me\s+)?(?:recent\s+)?facebook\s+(?:page\s+)?posts(?:\s+(?:on|for|from)\s+(?:page\s+)?(\d{1,30}))?[.!?]?$/i.exec(text))) {
     return { kind: 'external', action: 'facebook.posts', args: m[1] ? { pageId: m[1] } : {} };
   }
-  if ((m = /^connect\s+(?:(?:my|to)\s+)?(gmail|youtube|facebook)(?:\s+account)?[.!?]?$/i.exec(text))) return { kind: 'connect', provider: m[1].toLowerCase() };
+  if ((m = /^(?:(?:can|could|would|will) you(?: please)?\s+)?(?:connect|link|access|open|give (?:you|aiva) access to)\s+(?:(?:my|to)\s+)?(gmail|youtube|facebook)(?:\s+account)?[.!?]?$/i.exec(text))) return { kind: 'connect', provider: m[1].toLowerCase() };
   return null;
 }
 
@@ -228,7 +252,7 @@ async function classify(input, env, mode, onClassify) {
   if (!looksLikeCommand && mode === 'en' && /^[\x00-\x7F]*$/.test(input)) return null;
   onClassify?.();
   try {
-    const out = await withTimeout(env.AI.run(env.AIVA_AI_WORKERS_MODEL || '@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
+    const out = await withTimeout(env.AI.run(env.AIVA_AI_WORKERS_MODEL || '@cf/google/gemma-4-26b-a4b-it', {
       messages: [{ role: 'system', content: PLANNER }, { role: 'user', content: input }],
       response_format: { type: 'json_object' }, max_tokens: 280, temperature: 0
     }), 6000);
@@ -303,7 +327,7 @@ async function travel(plan, fetcher) {
 }
 
 const externalArgs = {
-  'gmail.search': { query: 500 }, 'gmail.archive': { query: 500 }, 'gmail.trash': { query: 500 },
+  'gmail.overview': {}, 'gmail.search': { query: 500 }, 'gmail.archive': { query: 500 }, 'gmail.trash': { query: 500 },
   'gmail.label': { query: 500, label: 100 }, 'gmail.send': { to: 254, subject: 160, body: 4000 },
   'gmail.draft': { to: 254, subject: 160, body: 4000 }, 'gmail.reply': { query: 500, body: 4000 }, 'gmail.newlabel': { label: 100 },
   'gmail.read': { query: 500 }, 'gmail.markread': { query: 500 }, 'gmail.markunread': { query: 500 },

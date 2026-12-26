@@ -5,6 +5,7 @@
 import { SECTIONS } from './aiva-ai.js';
 
 export const QUICK_NOTE = '_Quick-answer mode: our AI service is busy, so this is a standard answer from the app guide. Ask again later for a full AI reply._';
+export const DAILY_LIMIT_NOTE = '_Quick-answer mode: Aiva’s free daily AI allowance has been reached and resets at 00:00 UTC. Gmail, YouTube, and all app tools still work normally._';
 const SUPPORT = 'Need more help? Email [chia@aivatrading.uk](mailto:chia@aivatrading.uk).';
 const link = (id) => { const s = SECTIONS.find(([x]) => x === id); return s ? `[${s[1]}](#${id})` : ''; };
 const about = (id) => (SECTIONS.find(([x]) => x === id) || [])[2] || '';
@@ -49,14 +50,15 @@ function overview() {
 }
 
 /** Best built-in answer for the latest message (English; the AI replies in other languages when available). */
-export function fallbackReply(messages) {
+export function fallbackReply(messages, reason = '') {
+  const note = reason === 'daily-limit' ? DAILY_LIMIT_NOTE : QUICK_NOTE;
   const last = [...(messages || [])].reverse().find((m) => m.role === 'user')?.content || '';
   if (/\b(\d{4}[ -]?){3}\d{4}\b|\bcvv\b|\bpin\b/i.test(last)) {
-    return `${QUICK_NOTE}\n\nPlease don't share card numbers, PINs, passwords or bank details in this chat. Aiva will never ask for them here.\n\n${SUPPORT}`;
+    return `${note}\n\nPlease don't share card numbers, PINs, passwords or bank details in this chat. Aiva will never ask for them here.\n\n${SUPPORT}`;
   }
   const hits = TOPICS.filter((t) => t.re.test(last)).slice(0, 2);
   const body = hits.length ? hits.map((t) => t.answer()).join('\n\n') : overview();
-  return `${QUICK_NOTE}\n\n${body}\n\n${SUPPORT}`;
+  return `${note}\n\n${body}\n\n${SUPPORT}`;
 }
 
 export function chunks(text, size = 40) {
