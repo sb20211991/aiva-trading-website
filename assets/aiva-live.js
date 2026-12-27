@@ -108,7 +108,7 @@
   function patience(text) {
     var t = text.trim(), open = t.replace(/[.。]$/, ''); // the recogniser ends every clip with a full stop
     if (/(?:\b(?:and|or|but|so|because|if|that|the|a|an|to|of|with|for|um|uh|er|und|oder|et|ou|mais|y|pero|ve|ama)|[,،，…]|\.\.)$/i.test(open)) return 2000;
-    return /[.!?؟。！？]$/.test(t) ? 750 : 1400;
+    return /[.!?؟。！？]$/.test(t) ? 600 : 1050;
   }
   var GHOST = /^(?:you|bye|thanks? (?:you )?for watching|please subscribe|subtitles by .*|sous-titr.*|untertitel.*|altyaz.*|ترجمة .*|字幕.*|请不吝.*|[^\p{L}\p{N}]*)[.!。]*$/iu;
 
@@ -198,7 +198,7 @@
       if (fast && heard) { parts = [{ text: heard, sent: true }]; lang = base(o.lang()); }
       else if (parts.some(function (p) { return !p.sent; })) { parts.forEach(function (p) { if (!p.sent) recognise(p, turnId); }); return; }
       var t = text(), problem = failed;
-      if (!finishing && silence < (t ? Math.max(o.quietMs || 0, patience(t) * (turnMs < 15000 ? 1 : /[?؟？]\s*$/.test(t) ? 1.3 : 2.4)) : Math.min(o.quietMs || 600, 600))) return;
+      if (!finishing && silence < (t ? Math.max(o.quietMs || 0, patience(t) * (turnMs < 15000 ? 1 : /[?؟？]\s*$/.test(t) ? 1.6 : 3)) : Math.min(o.quietMs || 600, 600))) return;
       var meta = { lang: lang, endedAt: endedAt, failed: problem };
       resetTurn();
       if (fast) fast.reset();

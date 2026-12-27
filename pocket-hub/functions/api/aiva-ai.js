@@ -100,7 +100,7 @@ export async function onRequestPost(context) {
   const prepare = async () => {
     if (!providerFor(env)) return null;
     const t = Date.now();
-    try { return await startStream(env, systemPrompt(lang, section, mode, voice), messages, { mode }); } catch (e) {
+    try { return await startStream(env, systemPrompt(lang, section, mode, voice), messages, { mode, voice: body?.voice === true }); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
       reason = e.reason || 'service';
       return null;
@@ -108,7 +108,7 @@ export async function onRequestPost(context) {
   };
   let preparing = null;
   const action = await assistantAction(messages, {
-    env, lang, surface: 'app', onClassify: () => { preparing = prepare(); },
+    env, lang, voice: body?.voice === true, surface: 'app', onClassify: () => { preparing = prepare(); },
     fetcher: (url, init) => {
       const handler = url.hostname === 'app.aivatrading.uk' && actionRoutes.get(url.pathname);
       return handler ? handler({ ...context, request: new Request(url, init) }) : fetch(url, init);
@@ -119,6 +119,7 @@ export async function onRequestPost(context) {
 
   // If no AI provider can start a reply, answer from the app guide instead of failing.
   const stream = await (preparing || prepare());
+  if (stream?.model) timing.push(`ai;desc="${stream.model.split('/').pop()}"`);
   lastAi = { at: Date.now(), ok: !!stream, reason };
 
   const encoder = new TextEncoder();
