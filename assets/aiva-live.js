@@ -2,10 +2,12 @@
    Separate from the app's copy in pocket-hub/public so the two products stay independent.
    Hearing   The microphone (echo cancellation, noise suppression, automatic gain) is cut into clips at natural pauses.
              Each clip is recognised while the user is still speaking, so a long message is ready when they stop.
+             The words of the clip being spoken are shown about once a second; the finished clip replaces them.
              There is no limit on how long someone can speak.
    Replying  The assistant's reply is read aloud sentence by sentence while the rest is still being written.
-   Asking    Aiva answers only when asked: after a tap on its icon, or when someone says its name. Other talk and noise
-             are discarded, never shown and never answered. "Whenever I speak" can be chosen in the settings.
+   Asking    Fully automatic: Aiva listens, answers and listens again, with no tapping. For noisy places the settings also
+             offer "When I tap or say Aiva" (then it listens FOLLOW_MS longer after each answer) and "One question at a
+             time". In those two, other talk and noise are discarded, never shown and never answered.
    Barge-in  A tap, or "stop", ends a reply. In "Whenever I speak" mode, speaking over Aiva pauses it at once.
    Recovery  Lost microphones, Bluetooth changes, sleeping tabs and dropped connections are retried automatically.
    Audio is never stored. Voice, speed, language and microphone choices are kept on this device. */
@@ -14,7 +16,7 @@
   if (window.AivaLive) return;
   var STT = '/api/live-stt', TTS = '/api/live-tts', PREFS = 'aiva-web-live-v1';
 
-  var CLIP_MS = 25000, GAP_MS = 400, EARLY_MS = 230;
+  var CLIP_MS = 25000, GAP_MS = 400, EARLY_MS = 160, PEEK_MS = 1000, PEEK_MAX_MS = 12000, FOLLOW_MS = 15000;
   var AudioCtx = window.AudioContext || window.webkitAudioContext;
   var supported = !!(AudioCtx && navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
   var UA = navigator.userAgent || '';
@@ -22,8 +24,10 @@
   var PRIORITY = ['en', 'ckb', 'ku', 'ar', 'tr', 'fa', 'de', 'fr', 'es', 'zh-CN'];
   var NAMES = { ckb: 'Kurdish Sorani', ku: 'Kurdish Kurmanji', 'zh-CN': 'Chinese', yue: 'Cantonese', iw: 'Hebrew', jw: 'Javanese' };
   var LOCALE = { en: 'en-GB', ckb: 'ckb-IQ', ku: 'ku-TR', ar: 'ar-SA', tr: 'tr-TR', fa: 'fa-IR', de: 'de-DE', fr: 'fr-FR', es: 'es-ES', 'zh-CN': 'zh-CN' };
-  var prefs = { lang: 'auto', voice: 'auto', rate: 1, mic: '', barge: 'on', ask: 'asked' };
+  var prefs = { lang: 'auto', voice: 'auto', rate: 1, mic: '', barge: 'auto', ask: 'open' };
   try { Object.assign(prefs, JSON.parse(localStorage.getItem(PREFS) || '{}')); } catch (e) {}
+  // Earlier defaults were stored with every other choice, so they are replaced once by today's: a fully automatic conversation.
+  if (prefs.v !== 3) { if (prefs.barge === 'on') prefs.barge = 'auto'; prefs.ask = 'open'; prefs.v = 3; }
   if (!(prefs.rate >= 0.7 && prefs.rate <= 1.5)) prefs.rate = 1;
   function savePrefs() { try { localStorage.setItem(PREFS, JSON.stringify(prefs)); } catch (e) {} }
   function base(code) { var c = String(code || ''); return /^zh/i.test(c) ? 'zh-CN' : /^he\b/i.test(c) ? 'iw' : c.toLowerCase().split('-')[0]; }
@@ -55,7 +59,7 @@
         if (m[0] === '.' && (ABBREV.test(s.slice(0, e)) || /^\s*\d+\.$/.test(s.slice(0, e)))) continue;
         if (e >= 2 && (e >= 24 || /[^\x00-\u024f]/.test(s.slice(0, e)) || /\n/.test(m[0]) || first)) return e;
       }
-      if (first && s.length > 70) { m = /^[\s\S]{25,}?[,،;:—](?=\s)/.exec(s); if (m) return m[0].length; }
+      if (first && s.length > 48) { m = /^[\s\S]{22,}?[,،;:—](?=\s)/.exec(s); if (m) return m[0].length; }
       if (s.length > 200) { var c = Math.max(s.lastIndexOf(', ', 200), s.lastIndexOf('، ', 200), s.lastIndexOf('，', 200)); return (c > 60 ? c : s.lastIndexOf(' ', 200) > 60 ? s.lastIndexOf(' ', 200) : 199) + 1; }
       return end ? s.length : 0;
     }
@@ -110,9 +114,26 @@
   function patience(text) {
     var t = text.trim(), open = t.replace(/[.。]$/, ''); // the recogniser ends every clip with a full stop
     if (/(?:\b(?:and|or|but|so|because|if|that|the|a|an|to|of|with|for|um|uh|er|und|oder|et|ou|mais|y|pero|ve|ama)|[,،，…]|\.\.)$/i.test(open)) return 2000;
-    return /[.!?؟。！？]$/.test(t) ? 600 : 1050;
+    return /[.!?؟。！？]$/.test(t) ? 600 : 850;
   }
   var GHOST = /^(?:you|bye|thanks? (?:you )?for watching|please subscribe|subtitles by .*|sous-titr.*|untertitel.*|altyaz.*|ترجمة .*|字幕.*|请不吝.*|[^\p{L}\p{N}]*)[.!。]*$/iu;
+
+  // Removes Aiva's own words, picked up by the microphone, from what was heard. `own` is what Aiva has just said aloud.
+  // Returns '' when nothing else was said.
+  function withoutEcho(heard, own) {
+    function split(t) { return String(t).toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean); }
+    var mine = split(heard), said = split(own), line = ' ' + said.join(' ') + ' ', n = mine.length;
+    if (!n || !said.length) return heard;
+    if (n < 3) return line.indexOf(' ' + mine.join(' ') + ' ') >= 0 ? '' : heard;
+    if (mine.filter(function (w) { return said.indexOf(w) >= 0; }).length / n > 0.75) return '';
+    for (var k = n - 1; k >= 4; k--) { // Aiva's last words, then the user's
+      if (line.indexOf(' ' + mine.slice(0, k).join(' ') + ' ') < 0) continue;
+      var re = /[\p{L}\p{N}]+/gu, m;
+      for (var i = 0; i <= k; i++) m = re.exec(heard);
+      return m ? heard.slice(m.index) : heard;
+    }
+    return heard;
+  }
 
   var NOD = /^(?:m+h?m*|mm-?hmm?|uh-?huh|a?ha|h?m+|yeah|yep|yes|ok(?:ay)?|right|sure|wow|nice|cool|great|really|i see|good|haha|ja|oui|sí|evet|tamam|erê|نعم|آره|بله|باشه|بەڵێ|باشە|嗯|好的?|对)(?:[ ,.!?]+(?:yeah|yes|ok(?:ay)?|right|sure))*[.!?。,…\s]*$/i;
 
@@ -131,6 +152,8 @@
   var THANKS = /^(?:(?:ok(?:ay)?[\s,]+)?(?:thank you|thanks)(?: (?:very much|so much|a lot|for (?:that|this|watching|listening)))*[\s.,!]*)+$/i;
 
   // ---------- Hearing ----------
+  // iPhone and iPad: one steady audio mode for the whole conversation, so the volume does not change between turns.
+  function audioSession(type) { try { if (navigator.audioSession) navigator.audioSession.type = type; } catch (e) {} }
   var ctx = null;
   function audioContext() {
     if (!ctx || ctx.state === 'closed') { try { ctx = new AudioCtx({ latencyHint: 'interactive' }); } catch (e) { ctx = new AudioCtx(); } }
@@ -147,11 +170,12 @@
     }
     return workletReady.get(c);
   }
-  function wav(frames, length) {
+  function wav(frames, length, hz) {
+    hz = hz || 16000;
     var buffer = new ArrayBuffer(44 + length * 2), v = new DataView(buffer), at = 44;
     function w(o, s) { for (var i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); }
     w(0, 'RIFF'); v.setUint32(4, 36 + length * 2, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true);
-    v.setUint16(22, 1, true); v.setUint32(24, 16000, true); v.setUint32(28, 32000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+    v.setUint16(22, 1, true); v.setUint32(24, hz, true); v.setUint32(28, hz * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
     w(36, 'data'); v.setUint32(40, length * 2, true);
     frames.forEach(function (f) { for (var i = 0; i < f.length; i++, at += 2) { var x = Math.max(-1, Math.min(1, f[i])); v.setInt16(at, x < 0 ? x * 0x8000 : x * 0x7fff, true); } });
     return new Blob([buffer], { type: 'audio/wav' });
@@ -170,10 +194,23 @@
     var rate = 48000, carry = [], lastFrame = 0, watchdog = null, retry = 0, opening = false;
     var recent = [], pre = [], preMs = 0, run = 0, echo = 0, calm = 0, risen = 0;
     var speaking = false, open = false, firm = false, clip = [], clipLen = 0, clipVoiced = 0, quiet = 0, silence = 0, turnMs = 0, idle = 0;
-    var parts = [], early = null, lang = '', endedAt = 0, finishing = false, turnId = 0, failed = false, unclear = false;
+    var parts = [], early = null, lang = '', endedAt = 0, finishing = false, turnId = 0, failed = false, unclear = false, peek = null, peeked = 0, overlap = false, playedAt = 0, deaf = false, sure = false;
     var fast = o.fast ? Fast(o) : null;
 
+    function wanted() { return !o.wanted || o.wanted(); } // speech that may be answered is recognised faster and shown live
+    function noPeek() { if (peek) peek.abort(); peek = null; peeked = 0; }
+    // Shows the words so far while the user is still speaking. A guess for the screen only: never sent, never retried.
+    function look() {
+      var mine = peek = new AbortController(), id = turnId, timer = setTimeout(function () { mine.abort(); }, 4000);
+      peeked = clipLen;
+      fetch(sttUrl(o.lang(), o.prefer ? o.prefer() : '') + '&peek=1', { method: 'POST', headers: { 'Content-Type': 'audio/wav' }, body: wav(clip, clipLen), cache: 'no-store', signal: mine.signal })
+        .then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) {
+          var t = String(d.text || '').trim();
+          if (peek === mine && id === turnId && !dead && t && !GHOST.test(t) && o.onPartial) o.onPartial((text() + ' ' + t).trim());
+        }).catch(function () {}).finally(function () { clearTimeout(timer); if (peek === mine) peek = null; });
+    }
     function resetTurn() {
+      noPeek();
       turnId++; speaking = false; open = false; clip = []; clipLen = 0; clipVoiced = 0; quiet = 0; silence = 0; turnMs = 0; idle = 0; run = 0;
       parts = []; early = null; lang = ''; finishing = false; failed = false; unclear = false; pre = []; preMs = 0;
     }
@@ -183,13 +220,13 @@
     async function recognise(part, id) {
       part.sent = true;
       try {
-        var out = await transcribe(part.blob, o.lang(), o.prefer ? o.prefer() : '', function (s) { if (!dead && id === turnId) o.onState && o.onState(s); });
+        var out = await transcribe(part.blob, o.lang(), o.prefer ? o.prefer() : '', function (s) { if (!dead && id === turnId) o.onState && o.onState(s); }, wanted());
         if (id !== turnId || part.dropped) return;
         var t = String(out.text || '').trim();
-        if (GHOST.test(t) && part.voiced < 1200) t = '';
+        if (out.doubt || GHOST.test(t) && part.voiced < 1200) t = ''; // noise that merely resembles words
         part.text = t;
         if (t && out.language) lang = out.language;
-        if (out.unclear) unclear = true;
+        if (out.unclear || out.doubt) unclear = true;
       } catch (e) {
         if (id !== turnId || part.dropped) return;
         failed = e && e.message || true;
@@ -201,6 +238,7 @@
     }
     function take() { return { blob: wav(clip, clipLen), text: '', voiced: clipVoiced, sent: false, done: false }; }
     function cut() {
+      noPeek();
       if (early) { parts.push(early); if (early.text) o.onPartial && o.onPartial(text()); early = null; }
       else if (clipVoiced >= 140) {
         var part = take();
@@ -216,20 +254,24 @@
       else if (parts.some(function (p) { return !p.sent; })) { parts.forEach(function (p) { if (!p.sent) recognise(p, turnId); }); return; }
       var t = text(), problem = failed;
       if (!finishing && silence < (t ? Math.max(o.quietMs || 0, patience(t) * (turnMs < 15000 ? 1 : /[?؟？]\s*$/.test(t) ? 1.6 : 3)) : Math.min(o.quietMs || 600, 600))) return;
-      var meta = { lang: lang, endedAt: endedAt, failed: problem, unclear: unclear };
+      var meta = { lang: lang, endedAt: endedAt, failed: problem, unclear: unclear, overlap: overlap };
       resetTurn();
       if (fast) fast.reset();
       o.onTurn(t, meta);
     }
     function frame(f) {
       if (dead || muted || held) return;
+      // On a phone's own loudspeaker nothing is listened to while Aiva talks, so it can never hear and answer itself.
+      if (o.deaf && o.deaf()) { playedAt = Date.now(); if (!deaf) { deaf = true; resetTurn(); } o.onLevel && o.onLevel(0); return; }
+      if (deaf) { deaf = false; recent = []; echo = 0; carry = []; if (fast) fast.reset(); }
       var ms = f.length / 16, sum = 0, i;
       for (i = 0; i < f.length; i++) sum += f[i] * f[i];
       var level = Math.sqrt(sum / f.length);
       o.onLevel && o.onLevel(level);
       recent.push(level); if (recent.length > 60) recent.shift();
       var floor = Math.min.apply(null, recent), playing = !!(o.playing && o.playing());
-      var bar = Math.max(0.0035, Math.min(floor, 0.03) * 2.6 + 0.0015);
+      if (playing) playedAt = Date.now();
+      var bar = Math.max(0.005, Math.min(floor, 0.03) * 2.6 + 0.0015);
       // While Aiva speaks, what is left of its own voice after echo cancellation sets a higher bar.
       if (playing) { bar = Math.max(bar * 1.7, echo * 2.2); if (!speaking) { var pace = level > bar ? 0.015 : 0.1; echo = echo ? echo * (1 - pace) + level * pace : Math.min(level, 0.05); } } else echo = 0;
       var loud = level > bar;
@@ -243,18 +285,20 @@
           // Until proved otherwise this is the user, not Aiva's echo, so their voice must not raise the bar.
           if (playing) { risen = Math.max(risen, echo); echo = calm; }
           var started = !open;
-          speaking = open = true; firm = false; quiet = 0; silence = 0;
+          speaking = open = true; firm = false; if (started) sure = false; quiet = 0; silence = 0;
           clip = pre; clipLen = pre.reduce(function (n, x) { return n + x.length; }, 0); clipVoiced = run; pre = []; preMs = 0;
-          if (started) turnMs = clipLen / 16;
+          if (started) { turnMs = clipLen / 16; overlap = Date.now() - playedAt < 900; } // may be Aiva's own voice, or its last words
           o.onSpeech && o.onSpeech(started);
         } else if (open) { silence += ms; settle(); }
         else if (o.waitMs && idle > o.waitMs) { resetTurn(); o.onTurn('', { failed: false }); return; }
       } else {
         clip.push(f); clipLen += f.length;
-        if (!firm && clipVoiced > 650) { firm = true; o.onFirm && o.onFirm(); }
+        if (!sure && clipVoiced > 260) { sure = true; o.onSure && o.onSure(); }
+        if (!firm && clipVoiced > (overlap ? 900 : 650)) { firm = true; o.onFirm && o.onFirm(); }
         if (loud) { clipVoiced += ms; quiet = 0; endedAt = Date.now(); if (early) { early.dropped = true; early = null; } } else quiet += ms;
         // Recognition starts as soon as the voice falls quiet; if the speaker carries on, that early copy is discarded.
-        if (!early && quiet >= EARLY_MS && clipVoiced >= 140 && !(fast && fast.alive())) { early = take(); recognise(early, turnId); }
+        if (!early && quiet >= EARLY_MS && clipVoiced >= 140 && !(fast && fast.alive())) { if (peek) { peek.abort(); peek = null; } early = take(); recognise(early, turnId); }
+        else if (o.onPartial && wanted() && !early && !peek && !quiet && !(fast && fast.alive()) && clipVoiced >= 500 && clipLen - peeked >= PEEK_MS * 16 && clipLen <= PEEK_MAX_MS * 16) look();
         if (quiet >= GAP_MS) { speaking = false; run = 0; silence = quiet; cut(); settle(); }
         else if (clipLen / 16 > CLIP_MS + (quiet > 120 ? 0 : 5000)) cut();
       }
@@ -392,7 +436,7 @@
   // Recognition usually takes about a second. When it stalls, a second request is sent and the first good answer wins.
   function race(ask) {
     return new Promise(function (resolve, reject) {
-      var waiting = 1, timer = setTimeout(again, 1700);
+      var waiting = 1, timer = setTimeout(again, 2600); // the server has its own backup for a stalled recogniser
       function again() { waiting++; go(); }
       function done(r, e) {
         waiting--;
@@ -402,8 +446,9 @@
       go();
     });
   }
-  async function transcribe(blob, lang, prefer, state) {
-    var url = STT + '?live=1&lang=' + encodeURIComponent(lang || 'auto') + (prefer && (!lang || lang === 'auto') ? '&prefer=' + encodeURIComponent(prefer) : '');
+  function sttUrl(lang, prefer) { return STT + '?lang=' + encodeURIComponent(lang || 'auto') + (prefer && (!lang || lang === 'auto') ? '&prefer=' + encodeURIComponent(prefer) : ''); }
+  async function transcribe(blob, lang, prefer, state, rush) {
+    var url = sttUrl(lang, prefer) + '&live=1' + (rush ? '&rush=1' : '');
     var last = null;
     for (var i = 0; i < 4; i++) {
       if (i) { state && state('reconnecting'); await wait([0, 400, 1200, 3000][i]); await online(20000); }
@@ -448,8 +493,36 @@
   // One silent sound inside the tap lets phones play every later reply without another tap.
   var SILENCE = 'data:audio/wav;base64,UklGRkQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
 
+  // Where the voice starts and ends in a clip. Each clip arrives with about a quarter of a second of silence at both ends,
+  // which delays the first word and leaves a halting gap between sentences.
+  function edges(d, hz) {
+    var a = 0, b = d.length - 1;
+    while (a < d.length && Math.abs(d[a]) < 0.008) a++;
+    if (a === d.length) return null;
+    while (b > a && Math.abs(d[b]) < 0.008) b--;
+    return [Math.max(0, a - Math.round(hz * 0.02)), Math.min(d.length, b + Math.round(hz * 0.11))];
+  }
+  // Phones play quietly while the microphone is open, so the voice is raised to one full, even level. Peaks are rounded
+  // off softly instead of being clipped, which keeps it clear.
+  function louder(d) {
+    var sum = 0, n = 0, i, v;
+    for (i = 0; i < d.length; i++) { v = d[i]; if (v > 0.02 || v < -0.02) { sum += v * v; n++; } }
+    var gain = n ? Math.max(1, Math.min(4, 0.26 / Math.sqrt(sum / n))) : 1, out = new Float32Array(d.length);
+    for (i = 0; i < d.length; i++) { v = d[i] * gain; var a = Math.abs(v); out[i] = a <= 0.7 ? v : (v < 0 ? -1 : 1) * (0.7 + 0.28 * Math.tanh((a - 0.7) / 0.28)); }
+    return out;
+  }
+  function tighten(blob) {
+    var work = blob.arrayBuffer().then(function (data) { return audioContext().decodeAudioData(data); }).then(function (clip) {
+      var d = clip.getChannelData(0), e = edges(d, clip.sampleRate);
+      return e ? wav([louder(d.subarray(e[0], e[1]))], e[1] - e[0], clip.sampleRate) : blob;
+    });
+    return Promise.race([work, wait(500).then(function () { return blob; })]).catch(function () { return blob; });
+  }
+  // The standard voice reads at about 140 words a minute; people talk at about 160. A little under that stays clear.
+  var PACE = 1.1;
+
   function Player(o) {
-    var audio = new Audio(), queue = [], current = null, paused = false, ended = true, gate = false, soft = false, dead = false;
+    var audio = new Audio(), queue = [], current = null, paused = false, ended = true, gate = false, dead = false;
     audio.preload = 'auto'; audio.setAttribute('playsinline', '');
     function unlock() { audio.src = SILENCE; var p = audio.play(); if (p) p.catch(function () {}); }
     function fetchClip(item) {
@@ -460,7 +533,7 @@
       if (device || info.voices.indexOf(item.lang) < 0) { item.device = device || bestDevice(item.lang); item.ready = Promise.resolve(null); return; }
       var url = TTS + '?lang=' + encodeURIComponent(item.lang) + '&voice=' + encodeURIComponent(/^device:/.test(prefs.voice) || prefs.voice === 'auto' ? (info.live[0] ? info.live[0].id : 'british') : prefs.voice) + '&text=' + encodeURIComponent(item.text);
       var abort = item.abort = new AbortController(), timer = setTimeout(function () { abort.abort(); }, 9000);
-      item.ready = fetch(url, { signal: abort.signal }).then(function (r) { if (!r.ok) throw new Error('voice ' + r.status); return r.blob(); })
+      item.ready = fetch(url, { signal: abort.signal }).then(function (r) { if (!r.ok) throw new Error('voice ' + r.status); if (r.headers.get('X-Aiva-Voice') === 'google') item.pace = PACE; return r.blob(); }).then(tighten)
         .then(function (b) { item.url = URL.createObjectURL(b); return item.url; })
         .catch(function () { item.device = bestDevice(item.lang); return null; }).finally(function () { clearTimeout(timer); });
     }
@@ -481,7 +554,7 @@
         audio.onended = function () { done(item); };
         audio.onerror = function () { if (current === item) { item.device = bestDevice(item.lang); drop(item); speakDevice(item, began); } };
         audio.onplaying = began;
-        audio.src = url; audio.defaultPlaybackRate = audio.playbackRate = prefs.rate; audio.preservesPitch = true;
+        audio.src = url; audio.defaultPlaybackRate = audio.playbackRate = prefs.rate * (item.pace || 1); audio.preservesPitch = true;
         var p = audio.play();
         if (p) p.catch(function (e) { if (current === item && e.name === 'NotAllowedError') { o.onBlocked(); done(item); } });
       } else speakDevice(item, began);
@@ -508,8 +581,6 @@
       say: function (text, lang) { var item = { text: text, lang: lang }; queue.push(item); if (queue.length <= 2) fetchClip(item); next(); },
       open: function () { ended = false; },          // a reply is on its way: running out of sentences is not the end
       end: function () { ended = true; next(); },     // the reply is complete
-      // Something was heard: Aiva speaks more softly until it is clear whether the user really wants to speak.
-      duck: function (on) { soft = on; try { audio.volume = on ? 0.3 : 1; } catch (e) {} },
       gate: function (on) { gate = on; if (!on) next(); },
       active: function () { return !!(current && current.began) && !paused; },
       busy: function () { return !!current || queue.length > 0 || !ended; },
@@ -523,8 +594,8 @@
         if (!paused) return; paused = false;
         if (current) { var p = audio.play(); if (p) p.catch(function () { var c = current; if (c) done(c); }); } else next();
       },
-      stop: function () { halt(); if (current) drop(current); queue.forEach(drop); queue = []; current = null; paused = gate = false; ended = false; this.duck(false); },
-      rate: function () { audio.playbackRate = prefs.rate; },
+      stop: function () { halt(); if (current) drop(current); queue.forEach(drop); queue = []; current = null; paused = gate = false; ended = false; },
+      rate: function () { audio.playbackRate = prefs.rate * (current && current.pace || 1); },
       close: function () { this.stop(); dead = true; audio.removeAttribute('src'); }
     };
   }
@@ -563,7 +634,7 @@
       + '<div class="avl-feed" role="log" aria-label="Conversation" tabindex="0"></div><div class="avl-ask" hidden><button type="button" class="go" data-a="yes">Confirm action</button><button type="button" data-a="no">Cancel</button></div>'
       + '<form class="avl-type" hidden><input type="text" dir="auto" maxlength="2000" aria-label="Message Aiva" placeholder="Type to Aiva…"><button class="avl-round" aria-label="Send" style="flex:0 0 46px">' + I.play + '</button></form>'
       + '<div class="avl-bar"><div><button type="button" class="avl-round" data-a="mute" aria-pressed="false">' + I.mic + '</button><span>Mute</span></div><div><button type="button" class="avl-round" data-a="pause">' + I.pause + '</button><span>Pause</span></div><div><button type="button" class="avl-round end" data-a="end">' + I.end + '</button><span>End</span></div></div>'
-      + '<div class="avl-set" hidden><label>Language<select data-p="lang"></select></label><p class="avl-can"></p><label>Voice<select data-p="voice"></select></label><label>Speaking speed <output></output><input type="range" data-p="rate" min="0.7" max="1.5" step="0.05"></label><label>When Aiva answers<select data-p="ask"><option value="asked">Only when I tap or say “Aiva”</option><option value="open">Whenever I speak (quiet places)</option></select></label><label class="avl-barge">Interrupting Aiva<select data-p="barge"><option value="on">Just start speaking</option><option value="tap">Only when I tap (noisy places)</option></select></label><label>Microphone<select data-p="mic"></select></label><p>Aiva uses echo cancellation, noise suppression and automatic volume. Recordings are not stored.</p></div>';
+      + '<div class="avl-set" hidden><label>Language<select data-p="lang"></select></label><p class="avl-can"></p><label>Voice<select data-p="voice"></select></label><label>Speaking speed <output></output><input type="range" data-p="rate" min="0.7" max="1.5" step="0.05"></label><label>When Aiva answers<select data-p="ask"><option value="open">Automatic conversation (recommended)</option><option value="asked">When I tap or say “Aiva” (noisy places)</option><option value="once">One question at a time</option></select></label><label class="avl-barge">Interrupting Aiva<select data-p="barge"><option value="auto">Automatic (recommended)</option><option value="on">Just start speaking (best with headphones)</option><option value="tap">Only when I tap (noisy places)</option></select></label><label>Microphone<select data-p="mic"></select></label><p>Aiva uses echo cancellation, noise suppression and automatic volume. Recordings are not stored.</p></div>';
     (host.mount || document.body).appendChild(box);
     var q = function (s) { return box.querySelector(s); };
     var ui = { state: q('.avl-state'), note: q('.avl-note'), feed: q('.avl-feed'), meta: q('.avl-meta'), ask: q('.avl-ask'), set: q('.avl-set'), type: q('.avl-type'), canvas: q('canvas') };
@@ -572,13 +643,13 @@
     var turn = 0, last = '', replyStarted = false, barged = false, endedAt = 0, tongue = base(host.lang()) || 'en', level = 0, noteTimer = null, wake = null, quietSince = Date.now(), spokeAgain = 0, sentAt = 0;
     var before = document.activeElement;
     var HINT = 'Tap the icon and speak, or say “Aiva” and your question.';
-    var armed = false, armTimer = null, quietAt = 0;
+    var armed = false, armTimer = null, quietAt = 0, followUntil = 0; // followUntil: when listening for a follow-up question ends
     function onlyAsked() { return prefs.ask !== 'open'; }
     function invited() { return !onlyAsked() || armed; } // may what is heard now be answered?
     function follows() { return phase === 'thinking' && !replyStarted && !!last && Date.now() - sentAt < 2500; } // still finishing the question
-    function arm(on) {
-      clearTimeout(armTimer); armed = on;
-      if (on) armTimer = setTimeout(function () { if (armed && phase === 'listening') arm(false); }, 10000);
+    function arm(on, follow) {
+      clearTimeout(armTimer); armed = on; followUntil = on && follow ? Date.now() + follow : 0;
+      if (on) armTimer = setTimeout(function () { if (armed && phase === 'listening') arm(false); }, follow || 10000);
       show();
     }
 
@@ -590,36 +661,52 @@
     function to(p) { phase = p; if (p === 'listening') quietSince = Date.now(); show(); }
     function note(t, keep) { clearTimeout(noteTimer); ui.note.textContent = t || ''; if (t && !keep) noteTimer = setTimeout(function () { ui.note.textContent = ''; show(); }, 7000); }
 
+    var aloud = []; // what Aiva has said in the last moments
     var player = Player({
-      onStart: function () {
+      onStart: function (line) {
+        aloud.push({ text: line, at: Date.now() }); if (aloud.length > 12) aloud.shift();
         if (!replyStarted) {
           replyStarted = true;
           if (endedAt) { var ms = Date.now() - endedAt; metrics.push(ms); ui.meta.textContent = 'Replied in ' + (ms / 1000).toFixed(1) + ' s'; endedAt = 0; }
         }
         to('speaking');
+        if (!told && tapOnly()) { told = true; note('Tap the icon to interrupt me.'); }
       },
-      onIdle: function () { quietAt = Date.now(); if (!closed && phase !== 'hearing') { to('listening'); } },
+      onIdle: function () {
+        quietAt = Date.now();
+        if (closed || phase === 'hearing') return;
+        if (prefs.ask === 'asked' && !confirming && !muted && !paused) arm(true, FOLLOW_MS); // the next question needs no tap
+        to('listening');
+      },
       onBlocked: function () { note('Tap the Aiva icon to allow sound.', true); },
       onNoVoice: function (l) { note('No ' + langName(l) + ' voice is available here, so this reply is shown as text.', true); }
     });
-    var ear = null;
+    var ear = null, spokeAt = 0, told = false;
+    // Interrupting by voice needs headphones, or a computer's better echo cancellation, unless the user chooses it.
+    function tapOnly() {
+      if (prefs.barge !== 'auto') return prefs.barge === 'tap';
+      var t = mobile && ear && ear.track();
+      return mobile && !/airpods|headphone|headset|earphone|earbud|buds|bluetooth|hands-?free/i.test(t && t.label || '');
+    }
     function makeEar() {
       var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
       return Ear({
         lang: function () { return prefs.lang; }, prefer: function () { return tongue; },
         fast: prefs.lang !== 'auto' && !mobile && /Chrome\//.test(UA) && !!SR && !!LOCALE[prefs.lang] && !/^(ckb|ku)$/.test(prefs.lang),
         playing: function () { return player.active(); },
+        deaf: function () { if (!tapOnly()) return false; if (phase === 'speaking') { spokeAt = Date.now(); return true; } return Date.now() - spokeAt < 350; },
         onLevel: function (l) { level = Math.max(l, level * 0.82); },
         onSpeech: function (first) {
           if (first) spokeAgain = Date.now();
           if (confirming || paused) return;
           if (onlyAsked() && !(armed && phase === 'listening' || phase === 'hearing' || follows())) return; // not spoken to (yet): nothing changes
-          if (phase === 'speaking') { if (prefs.barge === 'tap') return; barged = true; player.duck(true); return; } // a cough or "mm-hm" never cuts Aiva off
-          else if (phase === 'thinking') player.gate(true); // still talking: the reply waits
+          if (phase === 'speaking') { if (tapOnly()) return; barged = true; return; } // a cough or "mm-hm" never cuts Aiva off or changes its volume
           if (phase !== 'thinking') to('hearing');
           quietSince = Date.now();
         },
+        onSure: function () { if (phase === 'thinking' && !confirming && !paused && (!onlyAsked() || follows())) player.gate(true); }, // still talking, not just a noise: the reply waits
         onFirm: function () { if (!onlyAsked() && barged && phase === 'speaking' && !confirming && !paused) { player.pause(); to('hearing'); } },
+        wanted: function () { return invited() || follows(); },
         onPartial: function (t) {
           if (phase === 'thinking' || phase === 'speaking' || !invited()) return;
           hearRow(t, true);
@@ -630,21 +717,19 @@
         onFail: function (m) { failed = true; show(); note(m, true); }
       });
     }
-    function echoed(text) { // Aiva's own voice picked up by the microphone
-      var own = player.line().toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean), mine = text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-      return mine.length > 2 && mine.filter(function (w) { return own.indexOf(w) >= 0; }).length / mine.length > 0.75;
-    }
     function heard(text, meta) {
       if (closed) return;
       trouble = false;
       if (meta.failed && !text && invited()) note(meta.failed === true ? 'I missed that. Please say it again.' : meta.failed, true);
       var wasThinking = phase === 'thinking';
+      // Heard while Aiva was speaking, or just after: its own voice is never answered.
+      if (text && meta.overlap) text = withoutEcho(text, aloud.filter(function (a) { return Date.now() - a.at < 30000; }).map(function (a) { return a.text; }).join(' '));
       if (text && THANKS.test(text)) text = '';
       if (onlyAsked() && !confirming) {
         var question = text ? called(text) : null, carryOn = wasThinking && !replyStarted && last && spokeAgain - sentAt < 2500;
         if (phase === 'speaking' || wasThinking && !carryOn) { // only "stop" or a tap ends a reply
           player.gate(false);
-          if (STOP.test(question || text)) interrupt();
+          if (STOP.test(question || text)) interrupt(true);
           return;
         }
         if (!wasThinking && !armed) {
@@ -654,18 +739,23 @@
           text = question;
         } else if (question) text = question;
         else if (question === '') text = '';
-        if (!text && armed) { if (meta.unclear) note('I couldn’t hear that clearly. Please say it again.'); arm(true); }
+        if (!wasThinking && followUntil) {
+          // Between questions: "okay" is not one, unless Aiva has just asked something, and "stop" ends the conversation.
+          if (STOP.test(text)) { text = ''; followUntil = 1; }
+          else if (NOD.test(text) && !/[?؟？]["'”’)]*\s*$/.test(aloud.length ? aloud[aloud.length - 1].text : '')) text = '';
+          if (!text) { if (followUntil - Date.now() > 500) arm(true, followUntil - Date.now()); else arm(false); }
+        } else if (!text && armed) { if (meta.unclear) note('I couldn’t hear that clearly. Please say it again.'); arm(true); }
       }
       var over = phase === 'speaking' || barged; // Aiva is, or was, in the middle of a reply
-      if (!text || confirming || (over && (prefs.barge === 'tap' || NOD.test(text) || echoed(text)))) {
-        player.gate(false); player.duck(false);
-        if (over && (!text || echoed(text))) ear.wasEcho();
+      if (!text || confirming || (over && (tapOnly() || NOD.test(text)))) {
+        player.gate(false);
+        if ((over || meta.overlap) && !text) ear.wasEcho();
         if (hearing) { hearing.remove(); hearing = null; }
         if (over) { var held = phase === 'hearing'; barged = false; if (phase !== 'listening' && player.busy()) { to('speaking'); if (held) player.resume(); } else to('listening'); } else if (!wasThinking) to('listening');
         show();
         return;
       }
-      barged = false; player.duck(false);
+      barged = false;
       if (meta.lang) tongue = meta.lang;
       endedAt = meta.endedAt || Date.now();
       // Carrying on before Aiva has said anything continues the same thought.
@@ -696,11 +786,12 @@
     async function send(text, replace) {
       var id = ++turn, attempt = 0, chunk;
       player.stop(); player.open(); replyStarted = false; last = text; sentAt = Date.now();
-      clearTimeout(armTimer); armed = false;
+      clearTimeout(armTimer); armed = false; followUntil = 0;
       hearRow(text, false, replace); reply = null; ui.ask.hidden = true; confirming = false;
       note(''); to('thinking');
       for (;;) {
-        chunk = Chunker(function (s) { if (id !== turn || closed) return; player.say(s, detect(s, detect(text, tongue))); });
+        // The whole reply decides the voice of a short sentence, so English is never read with a foreign accent.
+        chunk = Chunker(function (s) { if (id !== turn || closed) return; player.say(s, detect(s, detect(got || s, detect(text, tongue)))); });
         var got = '', out;
         try {
           out = await host.ask(text, { replace: replace || attempt > 0, onText: function (full) {
@@ -742,12 +833,12 @@
       if (out && out.items && out.items.length) { var list = host.results(out.items); if (list) row('', '').appendChild(list); }
       player.say(spoken(t).slice(0, 210), detect(t, 'en')); player.end();
     }
-    function interrupt() {
+    function interrupt(quiet) { // quiet: told to stop, so nothing more is expected
       if (failed) { retryMic(); return; }
       if (paused) { act.pause(); return; }
       if (phase === 'hearing') { ear.finish(); return; }
       if (state === 'waiting') { audioContext(); player.unlock(); ear.drop(); note(''); arm(true); return; }
-      if (phase === 'speaking' || phase === 'thinking') { turn++; player.stop(); host.abort(); barged = false; quietAt = Date.now(); arm(false); to('listening'); }
+      if (phase === 'speaking' || phase === 'thinking') { turn++; player.stop(); host.abort(); barged = false; quietAt = Date.now(); if (quiet !== true && prefs.ask === 'asked') { ear.drop(); arm(true, FOLLOW_MS); } else arm(false); to('listening'); }
       audioContext(); player.unlock();
     }
     async function retryMic() {
@@ -820,8 +911,8 @@
     function shown() { if (!document.hidden) { wake = null; if (!paused) awake(true); draw(); } }
     window.addEventListener('online', net); window.addEventListener('offline', net); document.addEventListener('visibilitychange', shown);
     if (navigator.mediaDevices.addEventListener) navigator.mediaDevices.addEventListener('devicechange', devices);
-    // Saves battery and data: after ten quiet minutes the microphone is switched off until Resume.
-    var idleTimer = setInterval(function () { if (!paused && phase === 'listening' && Date.now() - quietSince > 600000) { act.pause(); note('Paused after ten quiet minutes. Tap Resume to carry on.', true); } }, 15000);
+    // Saves battery and data: after an hour of quiet the microphone is switched off until Resume.
+    var idleTimer = setInterval(function () { if (!paused && phase === 'listening' && Date.now() - quietSince > 3600000) { act.pause(); note('Paused after an hour of quiet. Tap Resume to carry on.', true); } }, 15000);
 
     // Waveform ring: follows the microphone while listening and moves gently while Aiva thinks or speaks.
     var g = ui.canvas.getContext('2d'), drawing = false, lastDraw = 0, bars = new Float32Array(56), still = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -853,12 +944,12 @@
       window.removeEventListener('online', net); window.removeEventListener('offline', net); document.removeEventListener('visibilitychange', shown);
       if (navigator.mediaDevices.removeEventListener) navigator.mediaDevices.removeEventListener('devicechange', devices);
       if (ctx && ctx.suspend) ctx.suspend().catch(function () {});
-      box.remove(); host.closed();
+      audioSession('auto'); box.remove(); host.closed();
       if (before && before.focus) before.focus();
     }
     session = { close: close, state: function () { return state; } };
     // Everything that needs the tap happens now, before any waiting.
-    audioContext(); player.unlock(); to('connecting'); draw(); awake(true);
+    audioSession('play-and-record'); audioContext(); player.unlock(); to('connecting'); draw(); awake(true);
     if (prefs.lang !== 'auto') tongue = prefs.lang;
     voiceInfo().then(function (v) { if (!closed && prefs.lang !== 'auto') ability(v); });
     ear = makeEar();
@@ -959,6 +1050,6 @@
   window.AivaLive = {
     supported: supported, open: open, close: function () { if (session) session.close(); }, active: function () { return !!session; },
     state: function () { return session ? session.state() : 'closed'; }, dictate: dictate, isRich: isRich, rich: rich, tidy: tidy, metrics: function () { return metrics.slice(); },
-    _test: { Chunker: Chunker, detect: detect, patience: patience, spoken: spoken, tidy: tidy, isRich: isRich, NOD: NOD, called: called, THANKS: THANKS, STOP: STOP }
+    _test: { withoutEcho: withoutEcho, edges: edges, louder: louder, Chunker: Chunker, detect: detect, patience: patience, spoken: spoken, tidy: tidy, isRich: isRich, NOD: NOD, called: called, THANKS: THANKS, STOP: STOP }
   };
 })();

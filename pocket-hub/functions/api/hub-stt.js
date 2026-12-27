@@ -9,7 +9,7 @@
    2. OpenAI's own transcription API (whisper-1) when the OPENAI_API_KEY Pages secret is set.
    Whisper does not know Kurdish. With the GEMINI_API_KEY Pages secret, Sorani and Kurmanji (chosen explicitly) are
    transcribed by Google Gemini instead; without it the endpoint answers 400 for them.
-   ?live=1: a live conversation. Parts the recogniser doubts are left out (unclear:true) instead of guessed.
+   ?live=1: a live conversation (&rush=1: speech meant for Aiva, answered as fast as possible). Parts the recogniser doubts are left out (unclear:true) instead of guessed.
    ?prefer=<code> (with lang=auto): when the detected language is uncertain, the clip is heard again in that language.
    With neither, the endpoint says so (available:false) and the app keeps video translation closed: nothing is invented.
    Audio is processed in memory only: it is never cached, stored or logged by Aiva. AIVA_STT_ENABLED="false" turns
@@ -71,14 +71,43 @@ export function sure(out) {
   return { text: kept.map((p) => String(p.text).trim()).join(' '), unclear: true };
 }
 
-async function workersAI(audio, hint, env, live) {
+/* The recogniser answers in anything from half a second to six, at random. Live conversation asks several times at once and
+   takes the first answer (measured: 2.2 s typical and 6.2 s worst for one, 0.9 s and 1.4 s for three). Anything else gets a
+   second attempt after `ms`; 0 means none. */
+export function steady(run, ms, copies = 1) {
+  return new Promise((resolve, reject) => {
+    let running = 0, timer;
+    const go = () => {
+      running++;
+      run().then((v) => { clearTimeout(timer); resolve(v); }, (e) => { if (!--running) { clearTimeout(timer); reject(e); } });
+    };
+    if (ms) timer = setTimeout(go, ms);
+    for (let i = 0; i < copies; i++) go();
+  });
+}
+/* 16 kHz 16-bit mono is 32,000 bytes a second: longer clips are given a little longer. */
+export const copiesFor = (bytes) => (bytes <= 12 * 32000 ? 3 : 2); // each attempt is paid for: fewer for long clips
+export const backupAfter = (bytes) => 700 + Math.round(bytes / 32000) * 40;
+
+/* Whisper's own confidence: true when the words were probably made up from noise or a distorted echo. Greetings and
+   thanks are what it invents most, so they need better evidence. */
+export function doubtful(text, segments) {
+  const list = (Array.isArray(segments) ? segments : []).filter((s) => Number.isFinite(s?.avg_logprob) && Number.isFinite(s?.no_speech_prob));
+  if (!text || !list.length) return false;
+  const sure = Math.max(...list.map((s) => s.avg_logprob)), silent = Math.min(...list.map((s) => s.no_speech_prob));
+  const invented = /^(?:(?:hello|hi|hey|bye|bye-bye|goodbye|thank you|thanks|you|okay|ok|so|oh)[\s.,!?]*)+$/i.test(text);
+  return invented ? sure < -0.8 || silent > 0.5 : sure < -1.1 || (silent > 0.6 && sure < -0.7);
+}
+
+/* `effort`: 'rush' asks several times at once, 'once' asks a single time, otherwise a stalled request gets a backup. */
+async function workersAI(audio, hint, env, live, effort) {
   const input = { audio: toBase64(audio), vad_filter: true };
   if (live) input.condition_on_previous_text = false;
   if (hint) input.language = hint;
-  const out = await env.AI.run(MODEL, input);
+  const out = await steady(async () => env.AI.run(MODEL, input), effort ? 0 : backupAfter(audio.byteLength), effort === 'rush' ? copiesFor(audio.byteLength) : 1);
   const { text, unclear } = live ? sure(out) : { text: String(out?.text || '').trim() };
   const info = out?.transcription_info || {};
-  return { text, ...(unclear ? { unclear } : {}), language: languageFromWhisper(info.language) || (hint ? WHISPER[hint] : ''), probability: Number(info.language_probability) || null,
+  return { text, ...(unclear ? { unclear } : {}), ...(live && doubtful(text, out?.segments) ? { doubt: true } : {}), language: languageFromWhisper(info.language) || (hint ? WHISPER[hint] : ''), probability: Number(info.language_probability) || null,
     segments: clean(out?.segments).length ? clean(out.segments) : (text ? [{ start: 0, end: Number(info.duration) || 0, text }] : []) };
 }
 
@@ -147,12 +176,15 @@ export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
     try { return json({ ...await gemini(audio, kurdish, env, fetcher), provider: 'gemini' }); }
     catch { return json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502); }
   }
-  const prefer = asked === 'auto' ? TO_WHISPER[engineCode(url.searchParams.get('prefer') || '')] || '' : '';
+  const peek = url.searchParams.has('peek'); // the words so far, for the screen only: one quick attempt, no second hearing
+  const prefer = asked === 'auto' && !peek ? TO_WHISPER[engineCode(url.searchParams.get('prefer') || '')] || '' : '';
   const live = url.searchParams.get('live') === '1';
+  // Speech meant for Aiva is rushed. Room talk that is only checked for Aiva's name is asked once, to save the allowance.
+  const effort = peek ? 'once' : live ? (url.searchParams.get('rush') === '1' ? 'rush' : 'once') : '';
   let limited = false;
   for (const name of list) {
     try {
-      const hear = (h) => (name === 'workers-ai' ? workersAI(audio, h, env, live) : openai(audio, h, env, fetcher, live));
+      const hear = (h, e = effort) => (name === 'workers-ai' ? workersAI(audio, h, env, live, e) : openai(audio, h, env, fetcher, live));
       let out = await hear(hint);
       if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== WHISPER[prefer]) out = await hear(prefer);
       return json({ ...out, provider: name });

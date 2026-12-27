@@ -23,6 +23,33 @@ res = await post('lang=zh-CN', { env: ai([said('你好', 'zh', 1)]) });
 assert.equal((await res.json()).language, 'zh-CN');
 assert.equal((await post('lang=ckb', { env: ai([]) })).status, 400, 'Kurdish is refused honestly, never guessed');
 assert.equal((await post('lang=en', { env: {} })).status, 503);
+{ // live conversation: the quickest of three wins, one failure does not matter
+  let n = 0;
+  const mixed = { AI: { run: async () => { const k = n++; if (k === 0) throw new Error('busy'); if (k === 1) return new Promise(() => {}); return said('Fast', 'en', 1); } } };
+  assert.equal((await (await post('lang=en&live=1&rush=1', { env: mixed })).json()).text, 'Fast');
+  assert.equal(n, 3);
+  n = 0; assert.equal((await post('lang=en&live=1&rush=1', { env: { AI: { run: async () => { n++; throw new Error('busy'); } } } })).status, 502); assert.equal(n, 3);
+  n = 0; assert.equal((await post('lang=en&live=1', { env: { AI: { run: async () => { n++; return said('Room talk', 'en', 1); } } } })).status, 200); assert.equal(n, 1, 'talk that is not for Aiva is asked once');
+  const hub = await import('../pocket-hub/functions/api/hub-stt.js');
+  for (const [q, times] of [['live=1&rush=1&lang=en', 3], ['live=1&lang=en', 1]]) {
+    n = 0; await hub.onRequestPost({ env: { AI: { run: async () => { n++; return said('Hi there', 'en', 1); } } }, request: new Request(`https://app.aivatrading.uk/api/hub-stt?${q}`, { method: 'POST', body: clip }) }); assert.equal(n, times, q);
+  }
+}
+{ // words invented from noise are marked, real ones are not
+  const heardAs = async (text, avg_logprob, no_speech_prob) => (await (await post('lang=en&live=1', { env: ai([{ ...said(text, 'en', 1), segments: [{ avg_logprob, no_speech_prob }] }]) })).json()).doubt === true;
+  assert.deepEqual([await heardAs('Hello. Bye-bye.', -0.9, 0.2), await heardAs('Hello?', -0.4, 0.7), await heardAs('Hello.', -0.4, 0.05), await heardAs('What is the weather?', -0.6, 0.1), await heardAs('What is it', -1.3, 0.1)], [true, true, false, false, true]);
+}
+{ // a stalled recogniser is overtaken by a second attempt; a glimpse for the screen never doubles the cost
+  let n = 0;
+  const stalling = { AI: { run: () => (n++ ? Promise.resolve(said('Quick', 'en', 1)) : new Promise(() => {})) } };
+  const t = Date.now();
+  assert.equal((await (await post('lang=en', { env: stalling })).json()).text, 'Quick');
+  assert.ok(n === 2 && Date.now() - t < 1500);
+  n = 0;
+  const slow = { AI: { run: async () => { n++; await new Promise((r) => setTimeout(r, 1100)); return said('One', 'xx', 0.1); } } };
+  assert.equal((await (await post('lang=auto&prefer=tr&peek=1', { env: slow })).json()).text, 'One');
+  assert.equal(n, 1);
+}
 assert.equal((await post('lang=en', { env: ai([]), headers: { Origin: 'https://evil.example' } })).status, 403);
 assert.equal((await post('lang=en', { env: ai([]), body: new Uint8Array(2 * 1024 * 1024 + 1) })).status, 413);
 assert.equal((await post('lang=en', { env: { AI: { run: async () => { throw new Error('busy'); } } } })).status, 502);
@@ -84,6 +111,28 @@ for (const file of ['../assets/aiva-live.js', '../pocket-hub/public/aiva-live.js
   const src = fs.readFileSync(new URL(file, import.meta.url), 'utf8');
   const window = {};
   vm.runInNewContext(src, { window, navigator: { userAgent: 'test' }, localStorage: { getItem: () => null }, Intl, setTimeout, Promise });
+  { // Aiva never answers its own voice, and never loses the user's words
+    const { withoutEcho } = window.AivaLive._test, own = "I'm doing very well, thank you for asking. How can I help you today?";
+    assert.equal(withoutEcho("I'm doing very well. Thank you for asking.", own), '');
+    assert.equal(withoutEcho('How can I help you today?', own), '');
+    assert.equal(withoutEcho('today', own), '');
+    assert.equal(withoutEcho('How can I help you today? What is the weather in London?', own), 'What is the weather in London?');
+    assert.equal(withoutEcho('What is the weather in London?', own), 'What is the weather in London?');
+    assert.equal(withoutEcho('Stop.', own), 'Stop.');
+  }
+  { // silence around a spoken clip is trimmed, the words are not; a silent clip is left alone
+    const d = new Float32Array(24000), { edges } = window.AivaLive._test;
+    d.fill(0.2, 6000, 18000);
+    const [a, b] = edges(d, 24000);
+    assert.ok(a <= 6000 && a > 5000 && b >= 18000 && b < 21000);
+    assert.equal(edges(new Float32Array(100), 24000), null);
+    const { louder } = window.AivaLive._test, rms = (x) => Math.sqrt(x.reduce((n, v) => n + v * v, 0) / x.length);
+    const quiet = Float32Array.from({ length: 24000 }, (_, i) => 0.12 * Math.sin(i / 9)), up = louder(quiet);
+    assert.ok(rms(up) > rms(quiet) * 2.5, 'a quiet voice is made louder');
+    assert.ok(Math.max(...louder(Float32Array.from(quiet, (v) => v * 8))) < 1, 'and never clips');
+    const reply = 'Certainly. The best way to travel is the train, and it is quick.';
+    assert.equal(window.AivaLive._test.detect('Certainly.', window.AivaLive._test.detect(reply, 'tr')), 'en', 'English is never read by a Turkish voice');
+  }
   const { Chunker, detect, patience, spoken, NOD, tidy, called, THANKS, STOP } = window.AivaLive._test;
   const stream = (text) => { // delivered in small pieces, like a model writing
     const out = [], c = Chunker((s) => out.push(s));

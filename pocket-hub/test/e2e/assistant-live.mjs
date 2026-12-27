@@ -17,12 +17,18 @@ function tone(seconds) { // the spoken reply
   return b;
 }
 
-async function session(browser, app, ask = 'open') {
+function padded() { // half a second of sound with a quarter of a second of silence on both sides
+  const b = tone(1);
+  for (let i = 2000; i < 6000; i++) b[44 + i] = 128 + Math.round(60 * Math.sin(i / 3));
+  return b;
+}
+
+async function session(browser, app, ask = 'open', phone = false) {
   const origin = app ? 'https://app.aivatrading.uk' : 'https://aivatrading.uk';
   const sttPath = app ? '/api/hub-stt' : '/api/live-stt', ttsPath = app ? '/api/hub-tts' : '/api/live-tts';
-  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, ...(phone ? { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/143.0 Mobile/15E148 Safari/604.1' } : {}), serviceWorkers: 'block' });
   const s = { heard: [], stt: [], asks: [], voiced: [], media: [], faults: [], sttFail: 0, askFail: 0, confirmed: 0, clip: 1.2, reply: () => ({ delta: 'Certainly. Here is the answer.' }) };
-  if (ask === 'open') await context.addInitScript((k) => { if (!localStorage.getItem(k)) localStorage.setItem(k, '{"ask":"open"}'); }, app ? 'aiva-app-live-v1' : 'aiva-web-live-v1');
+  if (ask !== 'open') await context.addInitScript(([k, v]) => { if (!localStorage.getItem(k)) localStorage.setItem(k, JSON.stringify({ ask: v, v: 3 })); }, [app ? 'aiva-app-live-v1' : 'aiva-web-live-v1', ask]);
   await context.addInitScript(() => {
     // A microphone the test can speak into: voice-like syllables, or a short knock.
     const lab = window.lab = { opened: 0, live: null };
@@ -56,6 +62,7 @@ async function session(browser, app, ask = 'open') {
     if (url.origin !== origin && url.pathname !== '/api/aiva-accounts') return route.fulfill({ status: 204 });
     if (url.pathname === sttPath) {
       if (req.method() === 'GET') return route.fulfill({ json: { available: true, languages: ['en', 'ar', 'tr', 'fa', 'de', 'fr', 'es', 'zh-CN'] } });
+      if (url.searchParams.has('peek')) { s.peeks = (s.peeks || 0) + 1; return route.fulfill({ json: { text: s.peekText || '', language: 'en' } }); }
       s.stt.push({ query: url.search, bytes: req.postDataBuffer().length });
       if (s.sttFail > 0) { s.sttFail--; return route.fulfill({ status: 502, json: { error: 'busy' } }); }
       const text = typeof s.heard[0] === 'function' ? s.heard[0]() : s.heard.shift() ?? '';
@@ -64,7 +71,7 @@ async function session(browser, app, ask = 'open') {
     if (url.pathname === ttsPath) {
       if (url.searchParams.has('info')) return route.fulfill({ json: { voices: ['en', 'ar', 'de', 'fr'], live: [] } });
       s.voiced.push([url.searchParams.get('lang'), url.searchParams.get('text')]);
-      return route.fulfill({ contentType: 'audio/wav', body: tone(s.clip) });
+      return route.fulfill({ contentType: s.speech ? 'audio/mpeg' : 'audio/wav', headers: { 'X-Aiva-Voice': 'google' }, body: s.speech || tone(s.clip) });
     }
     if (url.pathname === '/api/live-media') {
       s.media.push(url.searchParams.get('kind') + ':' + url.searchParams.get('q'));
@@ -108,8 +115,32 @@ async function session(browser, app, ask = 'open') {
 const last = (s) => s.asks.at(-1).messages.at(-1).content;
 const until = async (test, what) => { for (let i = 0; i < 160; i++) { if (await test()) return; await new Promise((r) => setTimeout(r, 50)); } assert.fail(`timed out: ${what}`); };
 
+async function conversation(s) {
+  const orb = s.live.locator('[data-a=tap]'), ask = async (text, n) => { s.heard = [text]; await s.speak(1); await until(() => s.asks.length === n, `question ${n}`); assert.equal(last(s), text); await s.state('speaking'); await s.state('listening'); };
+  const ignored = async (text) => { const n = s.stt.length, asked = s.asks.length; s.heard = [text]; await s.speak(1); await until(() => s.stt.length > n, 'recognised: ' + text); await s.page.waitForTimeout(1500); assert.equal(s.asks.length, asked, 'ignored: ' + text); };
+  await s.page.locator('.aai-live-btn').click(); await s.state('waiting');
+  await ignored('Can you pass me the scissors?');
+  assert.ok(!/rush/.test(s.stt.at(-1).query), 'room talk is checked once only');
+  await orb.click(); await s.state('listening');
+  await ask('What is the capital of France?', 1);
+  assert.ok(s.stt.some((x) => /rush=1/.test(x.query)), 'a question is recognised at full speed');
+  for (let n = 2; n <= 5; n++) await ask(`Follow-up question number ${n}?`, n); // no tap, no name
+  assert.equal(s.asks[4].messages.length, 9, 'the conversation is remembered');
+  await ignored('Okay.'); await s.state('listening');
+  s.reply = () => ({ delta: 'I can. Shall I go on?' });
+  await ask('Can you tell me more?', 6);
+  await ask('Yes.', 7); // an answer to Aiva's own question
+  await s.page.waitForTimeout(15500); await s.state('waiting');
+  await ignored('Somebody else is talking here.');
+  await orb.click(); await ask('Are you still there?', 8);
+  s.clip = 8; s.heard = ['Tell me a story.']; await s.speak(1); await until(() => s.asks.length === 9, 'story'); await s.state('speaking'); await s.page.waitForTimeout(500);
+  await orb.click(); await s.state('listening'); s.clip = 1.2; // one tap interrupts, and the next question can follow at once
+  await ask('What is two plus two?', 10);
+  await ignored('Stop.'); await s.state('waiting');
+}
+
 const scenarios = {
-  // The default: Aiva stays silent and writes nothing until it is tapped or called by name.
+  // "One question at a time": Aiva stays silent and writes nothing until it is tapped or called by name.
   async 'answers only when asked'(s) {
     const orb = s.live.locator('[data-a=tap]'), rows = () => s.live.locator('.avl-row').count();
     const heard = async (text, sec = 1) => { const n = s.stt.length; s.heard = [text]; await s.speak(sec); await until(() => s.stt.length > n, 'recognised: ' + text); await s.page.waitForTimeout(1700); };
@@ -132,6 +163,22 @@ const scenarios = {
     await orb.click(); await s.state('listening'); await s.page.waitForTimeout(10500); await s.state('waiting'); // a tap without a question lapses
     if (process.env.SHOT) await s.page.screenshot({ path: `${process.env.SHOT}-ask-${s.app ? 'app' : 'web'}.png` });
     assert.equal(s.asks.length, 3);
+  },
+  // "When I tap or say Aiva": one tap starts a conversation that carries on by itself, and room talk is ignored once it has lapsed.
+  async 'keeps the conversation going'(s) { await conversation(s); },
+  async 'keeps the conversation going on a phone'(s) { await conversation(s); },
+  // The default, also for people whose phone stored the earlier tap-to-ask setting: no taps between questions.
+  async 'fully automatic conversation'(s) {
+    await s.page.evaluate((k) => localStorage.setItem(k, '{"ask":"asked","barge":"on","rate":1}'), s.app ? 'aiva-app-live-v1' : 'aiva-web-live-v1');
+    await s.page.reload({ waitUntil: 'domcontentloaded' });
+    if (!s.app) await s.page.locator('.aai-top, .aai-launch').first().click();
+    await s.page.waitForFunction(() => window.AivaLive);
+    await s.start();
+    for (let n = 1; n <= 6; n++) {
+      s.heard = [`Question number ${n}?`]; await s.speak(1); await until(() => s.asks.length === n, `question ${n}`);
+      await s.state('speaking'); await s.state('listening');
+      if (n === 3) { await s.page.waitForTimeout(17000); assert.equal(await s.page.evaluate(() => window.AivaLive.state()), 'listening', 'still listening after a long silence'); }
+    }
   },
   async 'hands-free turns, context and controls'(s) {
     s.heard = ['What is the capital of France?', 'And how many people live there?'];
@@ -251,6 +298,48 @@ const scenarios = {
     await until(() => s.asks.length === 1, 'long message sent');
     assert.match(last(s), /^Part 1 of my long story\. Part 2/);
   },
+  async 'a brisk voice without gaps between sentences'(s) {
+    s.speech = padded(); s.heard = ['Hello there.'];
+    await s.page.evaluate(() => { window.plays = []; const play = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { if (/^blob:/.test(this.src)) this.addEventListener('playing', () => window.plays.push([this.duration, this.playbackRate]), { once: true }); return play.call(this); }; });
+    await s.start(); await s.speak(1); await s.state('speaking'); await s.state('listening');
+    const plays = await s.page.evaluate(() => window.plays);
+    assert.equal(plays.length, 2);
+    for (const [seconds, rate] of plays) { assert.ok(seconds > 0.55 && seconds < 0.7, `silence trimmed: ${seconds}`); assert.equal(rate, 1.1); }
+  },
+  async 'Aiva never answers itself and keeps one volume'(s) {
+    s.clip = 3; s.reply = () => ({ delta: 'I am doing very well, thank you. How can I help you today?' });
+    s.heard = ['Hello there.'];
+    await s.page.evaluate(() => { window.volumes = []; const v = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'volume'); Object.defineProperty(HTMLMediaElement.prototype, 'volume', { ...v, set(x) { window.volumes.push(x); v.set.call(this, x); } }); });
+    await s.start(); await s.speak(1); await s.state('speaking'); await s.page.waitForTimeout(3300);
+    s.heard = ['I am doing very well, thank you.']; // the sentence before the one now playing
+    const n = s.stt.length; await s.speak(0.6); await until(() => s.stt.length > n, 'echo heard');
+    await s.state('listening');
+    s.heard = ['How can I help you today?']; await s.speak(0.8); await s.page.waitForTimeout(2200); // its last words, as it stops
+    assert.equal(s.asks.length, 1, 'its own voice is not a question');
+    s.heard = ['What is the weather?']; await s.speak(1); await until(() => s.asks.length === 2, 'the user is still heard');
+    assert.equal(last(s), 'What is the weather?');
+    assert.deepEqual(await s.page.evaluate(() => window.volumes.filter((x) => x !== 1)), []);
+  },
+  async 'phone speaker: the microphone is closed while Aiva talks'(s) {
+    s.clip = 2.5; s.heard = ['Hello there.'];
+    await s.start(); await s.speak(1); await s.state('speaking'); await s.live.getByText('Tap the icon to interrupt me.').waitFor();
+    const n = s.stt.length, p = s.peeks || 0; s.heard = ['Hello. Bye-bye.'];
+    await s.speak(4.6, 0.3); await s.state('listening'); await s.page.waitForTimeout(1500);
+    assert.deepEqual([s.stt.length, s.peeks || 0, s.asks.length], [n, p, 1], 'nothing was heard, sent or answered');
+    s.heard = ['What is the weather?']; await s.speak(1); await until(() => s.asks.length === 2, 'the user is heard straight afterwards');
+    await s.state('speaking'); await s.live.locator('[data-a=tap]').click(); await s.state('listening');
+    s.heard = ['And tomorrow?']; await s.speak(1); await until(() => s.asks.length === 3, 'heard after a tap');
+    assert.equal(last(s), 'And tomorrow?');
+  },
+  async 'words appear while the user is still speaking'(s) {
+    s.peekText = 'Could you tell me'; s.heard = ['Could you tell me the time?'];
+    await s.start(); await s.speak(4);
+    await s.live.locator('.avl-row.you.now').getByText('Could you tell me', { exact: true }).waitFor({ timeout: 3500 });
+    assert.equal(s.asks.length, 0, 'a guess is never sent');
+    await until(() => s.asks.length === 1, 'sent'); assert.equal(last(s), 'Could you tell me the time?');
+    assert.equal(await s.live.locator('.avl-row.you').count(), 1);
+    assert.ok(s.peeks >= 1 && s.peeks <= 4, `about once a second: ${s.peeks}`);
+  },
   async 'blocked microphone and dictation'(s) {
     await s.page.evaluate(() => { window.lab.deny = true; });
     await s.page.locator('.aai-live-btn').click(); await s.state('failed');
@@ -264,8 +353,12 @@ const scenarios = {
 
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--autoplay-policy=no-user-gesture-required'] });
 try {
-  const results = await Promise.allSettled([true, false].flatMap((app) => Object.entries(scenarios).map(async ([name, run]) => {
-    const s = await session(browser, app, name === 'answers only when asked' ? 'asked' : 'open');
+  const results = [];
+  // A few at a time: too many sessions at once starve the audio on a small machine.
+  const names = Object.entries(scenarios), groups = [];
+  for (let i = 0; i < names.length; i += 4) groups.push(names.slice(i, i + 4));
+  for (const app of [true, false]) for (const group of groups) results.push(...await Promise.allSettled(group.map(async ([name, run]) => {
+    const s = await session(browser, app, /^answers only/.test(name) ? 'once' : /^keeps/.test(name) ? 'asked' : 'open', /^phone|phone$/.test(name));
     try { await run(s); await s.done(); }
     catch (e) { const state = await s.page.evaluate(() => [window.AivaLive?.state(), document.querySelector('.avl-note')?.textContent]).catch(() => []); throw new Error(`${app ? 'App' : 'Website'}: ${name}: ${e.message} [${state}] asks ${JSON.stringify(s.asks.map((a) => a.messages.at(-1).content))} faults ${s.faults}`); }
     console.log(`${app ? 'App' : 'Website'}: ${name}: passed`);
