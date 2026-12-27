@@ -8,12 +8,15 @@
       language, Kurdish Sorani and Persian included.
    Nothing is charged by either until the owner adds its key.
    3. Google's keyless neural voice (the same engine family as the translation endpoint) for the languages it voices.
+   4. Sorani, Kurmanji and Persian, which none of the free voices read: kurdishtts.com (KURDISH_TTS_KEY) and Google Gemini
+      (GEMINI_API_KEY), see _lib/world-speech.js.
    Live Voice adds &voice=<id> (English): "pandora" and "draco" are Deepgram Aura-2 British voices on Cloudflare
    Workers AI, commercially licensed and metered ($0.03 per 1,000 characters). They are used only while the owner has
    set AIVA_PREMIUM_VOICE = "true", because on the free Workers plan they would use up the daily AI allowance that the
    chat needs. "british" asks the other providers for a British accent. Without &voice nothing changes.
    Languages neither provider can voice answer 404 {fallback:'device'}, and the app uses the best voice on the device.
    Keys never reach the browser. Replies are cached at the edge so a repeated phrase is not generated twice. */
+import { audioType, worldSpeak, worldVoices } from '../_lib/world-speech.js';
 import { TARGETS, CORE_CODES, LANGUAGES, WHISPER, STATUS, engineCode } from '../_lib/languages.js';
 
 export const MAX_CHARS = 600;
@@ -140,16 +143,16 @@ export async function onRequestGet(context, fetcher = fetch) {
   if (!allowed(request)) return json({ error: 'Origin not allowed' }, 403);
   const url = new URL(request.url);
   const cloud = Boolean(env.GOOGLE_TTS_API_KEY), openai = Boolean(env.OPENAI_API_KEY), premium = cloud || openai;
-  const chain = (code) => { const l = engineCode(code); return [cloud && CLOUD_VOICES[l] ? 'google-cloud' : '', openai && OPENAI_VOICES.has(l) ? 'openai' : '', KEYLESS.has(l) ? 'google' : ''].filter(Boolean); };
+  const chain = (code) => { const l = engineCode(code); return [cloud && CLOUD_VOICES[l] ? 'google-cloud' : '', ...worldVoices(l, env), openai && OPENAI_VOICES.has(l) ? 'openai' : '', KEYLESS.has(l) ? 'google' : ''].filter(Boolean); };
   if (url.searchParams.has('info')) {
-    const voices = [...TARGETS].filter((l) => chain(l).length);
+    const voices = [...new Set([...TARGETS, 'ckb', 'ku', 'fa'])].filter((l) => chain(l).length);
     return json({ live: auraOn(env) ? Object.entries(AURA_VOICES).map(([id, name]) => ({ id, name })) : [], premium, providers: Object.fromEntries(voices.map((l) => [l, chain(l)])), voices,
       premiumVoices: voices.filter((l) => chain(l)[0] !== 'google') });
   }
   const asked = url.searchParams.get('lang') || '';
   const lang = engineCode(asked);
   const text = (url.searchParams.get('text') || '').replace(/\s+/g, ' ').trim();
-  if (!TARGETS.has(asked)) return json({ error: 'Unsupported language' }, 400);
+  if (!TARGETS.has(asked) && !worldVoices(lang, env).length) return json({ error: 'Unsupported language' }, 400);
   if (!text) return json({ error: 'Nothing to read' }, 400);
   if (text.length > MAX_CHARS) return json({ error: `Text is too long (max ${MAX_CHARS} characters)` }, 413);
   const voice = lang === 'en' ? url.searchParams.get('voice') || '' : '';
@@ -164,14 +167,14 @@ export async function onRequestGet(context, fetcher = fetch) {
 
   let audio = null, provider = '';
   const run = { 'google-cloud': () => cloudSpeech(text, lang, env, fetcher), openai: () => openaiSpeech(text, lang, env, fetcher), google: () => googleSpeech(text, voice ? 'en-GB' : lang, fetcher),
-    aura: () => auraSpeech(text, voice, env) };
+    aura: () => auraSpeech(text, voice, env), kurdishtts: () => worldSpeak('kurdishtts', text, lang, env, fetcher), gemini: () => worldSpeak('gemini', text, lang, env, fetcher) };
   for (const name of order) {
     try { audio = await run[name](); provider = name; break; } catch {}
   }
   if (!audio || !audio.byteLength) return json({ error: 'The voice service is busy. Using the device voice instead.', fallback: 'device' }, 502);
 
   const response = new Response(audio, { headers: {
-    'Content-Type': 'audio/mpeg', 'Cache-Control': 'public, max-age=86400', 'X-Aiva-Voice': provider,
+    'Content-Type': audioType(audio), 'Cache-Control': 'public, max-age=86400', 'X-Aiva-Voice': provider,
     'Content-Length': String(audio.byteLength)
   } });
   // A fallback clip is never stored under the premium British voice's name.

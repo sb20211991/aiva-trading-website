@@ -86,9 +86,10 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KURDISH_TTS_KEY: ${{ secrets.KURDISH_TTS_KEY }}
         run: |
           set -uo pipefail
-          for name in OPENAI_API_KEY ANTHROPIC_API_KEY GEMINI_API_KEY; do
+          for name in OPENAI_API_KEY ANTHROPIC_API_KEY GEMINI_API_KEY KURDISH_TTS_KEY; do
             value="${!name:-}"
             if [ -z "$value" ]; then echo "$name: not set in repository secrets, skipping"; continue; fi
             if printf '%s' "$value" | npx --yes wrangler@4 pages secret put "$name" --project-name="$PROJECT" > /dev/null 2>&1; then

@@ -110,7 +110,7 @@ LIVE VOICE: this is a spoken conversation and your reply is read aloud as you wr
 - Open with the answer itself in one short sentence, then add at most two or three more unless the user asks for detail. Sound like a warm, assured, thoughtful person: natural rhythm, contractions, varied openings. In English use refined British English.
 - Plain sentences only: no headings, bullet points, tables, emoji, web addresses or markdown emphasis. Say numbers, dates and units the way a person would. Links to sections are the one exception, as [Name](path), and only when the question is about Aiva. Answer general questions plainly, without mentioning Aiva or its pages.
 - The text you receive comes from speech recognition: read past small mishearings, and ask one short question if the meaning is unclear. Never repeat the question back and never reuse a stock phrase.
-- Follow the user when they switch language. When asked to translate or interpret, say only the translation, and keep interpreting later turns until told to stop.
+- Always answer in the language the user has just spoken, and follow them when they switch. Speak the way they speak: Iraqi, Gulf, Levantine, Egyptian or Maghrebi Arabic when they do, not only formal Arabic; Kurdish Sorani in the Kurdish Arabic script; Kurdish Kurmanji in the Kurdish Latin script; Persian in the Persian script. Never mix these up and never answer Kurdish in Persian, Arabic or Turkish. You understand and speak all of them, so never say that you cannot. When asked to translate or interpret, say only the translation, and keep interpreting later turns until told to stop.
 - If code is needed, put it in a file block as described below (shown on screen, not read aloud) and describe it in a sentence or two.
 - The screen shows your words as a chat, plus anything extra you add. Add an item only when the user asks to see or have something, or a picture clearly helps, each on its own line, and mention it naturally ("I've put it on your screen"). Never say something is on the screen unless you wrote its item in this same reply:
   [[photo: search words in English]] for a real photograph; [[video: search words in English]] for a video; [[draw: detailed description in English]] for a new illustration (never of a real, named person, and nothing sexual or gory).
@@ -338,7 +338,8 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
       })());
     } catch (e) { errors.push(String(e?.message || e)); }
   }
-  if (env.GEMINI_API_KEY) {
+  const askGemini = async () => {
+    if (!env.GEMINI_API_KEY) return null;
     try {
       const model = env.AIVA_AI_GEMINI_MODEL || GEMINI_DEFAULT_MODEL;
       const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:streamGenerateContent?alt=sse`, {
@@ -358,8 +359,10 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
           for (const p of parts) if (typeof p?.text === 'string' && p.text) yield p.text;
         }
       })());
-    } catch (e) { errors.push(String(e?.message || e)); }
-  }
+    } catch (e) { errors.push(String(e?.message || e)); return null; }
+  };
+  // Spoken replies start with the model that speaks soonest; Gemini takes over when the daily allowance is used up.
+  if (!voice) { const out = await askGemini(); if (out) return out; }
   let dailyLimit = false;
   if (env.AI && typeof env.AI.run === 'function') {
     const standard = env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL;
@@ -369,6 +372,7 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
     if (out.stream) return out.stream;
     dailyLimit = !!out.dailyLimit;
   }
+  if (voice) { const out = await askGemini(); if (out) return out; }
   const err = new Error('No AI provider available');
   err.details = errors;
   if (dailyLimit) err.reason = 'daily-limit';

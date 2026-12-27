@@ -90,7 +90,7 @@
   // Which voice should read this sentence: script first, then common words, then the language in use.
   function detect(text, current) {
     var t = ' ' + String(text).toLowerCase() + ' ';
-    if (/[\u0600-\u06ff]/.test(t)) return /[ڕڵێۆ]/.test(t) ? 'ckb' : /[ٹڈڑےں]/.test(t) ? 'ur' : /[پچژگکی]/.test(t) ? (current === 'ur' ? 'ur' : 'fa') : /^(fa|ur|ckb)$/.test(current) ? current : 'ar';
+    if (/[\u0600-\u06ff]/.test(t)) return /[ڕڵێۆڤ]|ە/.test(t) && current !== 'ug' ? 'ckb' : /[ٹڈڑےں]/.test(t) ? 'ur' : /[پچژگکی]/.test(t) ? (current === 'ur' ? 'ur' : 'fa') : /^(fa|ur|ckb)$/.test(current) ? current : 'ar';
     if (/[\u3040-\u30ff]/.test(t)) return 'ja';
     if (/[\uac00-\ud7af]/.test(t)) return 'ko';
     if (/[\u4e00-\u9fff]/.test(t)) return /^(ja|yue)$/.test(current) ? current : 'zh-CN';
@@ -476,6 +476,12 @@
         .then(function (r) { info = { voices: r[0].voices || [], live: r[0].live || [], hears: r[1].languages || [] }; if (!info.voices.length) infoAsked = null; return info; });
     }
     return infoAsked;
+  }
+  // The first question used to wait while each service woke up. Opening Live Voice wakes them, with a moment of silence.
+  function warm() {
+    fetch(STT + '?live=1&warm=1&lang=en', { method: 'POST', headers: { 'Content-Type': 'audio/wav' }, body: wav([new Float32Array(4800)], 4800), cache: 'no-store' }).catch(function () {});
+    fetch('/api/aiva-ai', { cache: 'no-store' }).catch(function () {});
+    fetch(TTS + '?lang=en&voice=british&text=Hello.').catch(function () {});
   }
   function deviceVoices(lang) {
     var s = window.speechSynthesis;
@@ -889,7 +895,7 @@
       options(pick('mic'), [['', 'Automatic (follows your headphones)']].concat(mics.filter(function (d) { return d.kind === 'audioinput' && d.deviceId && !/^(default|communications)$/.test(d.deviceId); }).map(function (d, i) { return [d.deviceId, d.label || 'Microphone ' + (i + 1)]; })), prefs.mic);
     }
     function ability(v) {
-      if (prefs.lang === 'auto') { q('.avl-can').textContent = 'Aiva detects the language you speak and replies in it. Spoken Kurdish needs to be chosen here.'; return; }
+      if (prefs.lang === 'auto') { q('.avl-can').textContent = v.hears.indexOf('ckb') >= 0 ? 'Aiva detects the language you speak, Kurdish included, and replies in it.' : 'Aiva detects the language you speak and replies in it. Spoken Kurdish is not switched on yet; you can type it.'; return; }
       var hears = v.hears.indexOf(prefs.lang) >= 0, says = v.voices.indexOf(prefs.lang) >= 0 ? 'natural voice' : bestDevice(prefs.lang) ? 'device voice' : '';
       q('.avl-can').textContent = langName(prefs.lang) + ': ' + (hears ? 'speech recognition available' : 'speech recognition is not available yet, so type your message') + '; ' + (says ? 'replies use a ' + says : 'no voice on this device, so replies are shown as text') + '.';
       if (!hears) { note('Aiva cannot recognise spoken ' + langName(prefs.lang) + ' yet. Type your message and Aiva will answer in ' + langName(prefs.lang) + '.', true); ui.type.hidden = false; }
@@ -952,6 +958,7 @@
     audioSession('play-and-record'); audioContext(); player.unlock(); to('connecting'); draw(); awake(true);
     if (prefs.lang !== 'auto') tongue = prefs.lang;
     voiceInfo().then(function (v) { if (!closed && prefs.lang !== 'auto') ability(v); });
+    warm();
     ear = makeEar();
     ear.start().then(function () { if (!closed) to('listening'); }, function (e) { if (!closed) { failed = true; show(); note(micMessage(e), true); } });
     q('[data-a=end]').focus({ preventScroll: true });

@@ -8,14 +8,16 @@
    1. OpenAI Whisper large-v3-turbo on Cloudflare Workers AI (AI binding in wrangler.toml).
    2. OpenAI's own transcription API (whisper-1) when the OPENAI_API_KEY Pages secret is set.
    Whisper does not know Kurdish. With the GEMINI_API_KEY Pages secret, Sorani and Kurmanji (chosen explicitly) are
-   transcribed by Google Gemini instead; without it the endpoint answers 400 for them.
+   transcribed by Google Gemini instead (_lib/world-speech.js); without it the endpoint answers 400 for them.
+   With that key, a live conversation in lang=auto also recognises Kurdish by itself: whenever Whisper is unsure or names a
+   neighbouring language, the clip is heard again by Gemini, and once the conversation is in Kurdish it goes there first.
    ?live=1: a live conversation (&rush=1: speech meant for Aiva, answered as fast as possible). Parts the recogniser doubts are left out (unclear:true) instead of guessed.
    ?prefer=<code> (with lang=auto): when the detected language is uncertain, the clip is heard again in that language.
    With neither, the endpoint says so (available:false) and the app keeps video translation closed: nothing is invented.
    Audio is processed in memory only: it is never cached, stored or logged by Aiva. AIVA_STT_ENABLED="false" turns
    the endpoint off. */
 import { LANGUAGES, WHISPER, engineCode, TARGETS } from '../_lib/languages.js';
-import { GEMINI_DEFAULT_MODEL } from '../_lib/aiva-ai.js';
+import { KURDISH, mayBeKurdish, worldHear } from '../_lib/world-speech.js';
 
 export const MAX_AUDIO_BYTES = 2 * 1024 * 1024; // 45 s of 16 kHz 16-bit mono WAV is ~1.4 MB
 const MODEL = '@cf/openai/whisper-large-v3-turbo';
@@ -127,28 +129,12 @@ async function openai(audio, hint, env, fetcher, live) {
     segments: clean(d?.segments).length ? clean(d.segments) : (text ? [{ start: 0, end: Number(d?.duration) || 0, text }] : []) };
 }
 
-/* Languages Whisper cannot hear, transcribed by Gemini when its key is set. */
-const GEMINI_ONLY = { ckb: 'Central Kurdish (Sorani), written in the Kurdish Arabic script', ku: 'Northern Kurdish (Kurmanji), written in the Kurdish Latin script' };
-async function gemini(audio, code, env, fetcher) {
-  const model = env.AIVA_STT_GEMINI_MODEL || env.AIVA_AI_GEMINI_MODEL || GEMINI_DEFAULT_MODEL;
-  const res = await fetcher(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
-    method: 'POST', signal: AbortSignal.timeout(30000),
-    headers: { 'x-goog-api-key': env.GEMINI_API_KEY, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ contents: [{ role: 'user', parts: [
-      { inlineData: { mimeType: 'audio/wav', data: toBase64(audio) } },
-      { text: `Transcribe this recording exactly. The speech is ${GEMINI_ONLY[code]}. Reply with the transcript only, or with nothing if there is no speech.` }
-    ] }], generationConfig: { temperature: 0 } })
-  });
-  if (!res.ok) throw new Error(`gemini ${res.status}`);
-  const d = await res.json();
-  const text = (d?.candidates?.[0]?.content?.parts || []).map((p) => (typeof p?.text === 'string' ? p.text : '')).join('').trim();
-  return { text, language: code, probability: null, segments: text ? [{ start: 0, end: 0, text }] : [] };
-}
+const world = ({ text, language }) => ({ text, language, probability: null, segments: text ? [{ start: 0, end: 0, text }] : [] });
 
 export async function onRequestGet({ request, env = {} }) {
   if (!allowed(request)) return json({ error: 'Origin not allowed' }, 403);
   const list = providers(env);
-  return json({ available: list.length > 0, providers: list, languages: env.GEMINI_API_KEY && list.length ? [...RECOGNISED, ...Object.keys(GEMINI_ONLY)] : RECOGNISED, maxSeconds: 45 });
+  return json({ available: list.length > 0, providers: list, languages: env.GEMINI_API_KEY && list.length ? [...RECOGNISED, ...Object.keys(KURDISH)] : RECOGNISED, maxSeconds: 45 });
 }
 
 /** Cloudflare's daily free allowance is shared by every AI feature and returns at 00:00 UTC. Retrying cannot help. */
@@ -162,7 +148,7 @@ export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
   const url = new URL(request.url);
   const asked = url.searchParams.get('lang') || 'auto';
   let hint = '';
-  const kurdish = Object.hasOwn(GEMINI_ONLY, engineCode(asked) || '') && env.GEMINI_API_KEY ? engineCode(asked) : '';
+  const kurdish = Object.hasOwn(KURDISH, engineCode(asked) || '') && env.GEMINI_API_KEY ? engineCode(asked) : '';
   if (!kurdish && asked !== 'auto') {
     hint = TO_WHISPER[engineCode(asked)] || '';
     if (!hint) return json({ error: 'This language cannot be recognised from speech yet. Choose "Detect automatically" or another language.' }, 400);
@@ -173,7 +159,7 @@ export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
   if (audio.byteLength < 1000) return json({ error: 'No audio was received' }, 400);
 
   if (kurdish) {
-    try { return json({ ...await gemini(audio, kurdish, env, fetcher), provider: 'gemini' }); }
+    try { return json({ ...world(await worldHear(audio, kurdish, env, fetcher)), provider: 'gemini' }); }
     catch { return json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502); }
   }
   const peek = url.searchParams.has('peek'); // the words so far, for the screen only: one quick attempt, no second hearing
@@ -181,17 +167,27 @@ export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
   const live = url.searchParams.get('live') === '1';
   // Speech meant for Aiva is rushed. Room talk that is only checked for Aiva's name is asked once, to save the allowance.
   const effort = peek ? 'once' : live ? (url.searchParams.get('rush') === '1' ? 'rush' : 'once') : '';
+  const everyone = asked === 'auto' && live && effort === 'rush' && Boolean(env.GEMINI_API_KEY); // any language, Kurdish included
+  if (everyone && Object.hasOwn(KURDISH, engineCode(url.searchParams.get('prefer') || '') || '')) {
+    try { return json({ ...world(await worldHear(audio, '', env, fetcher)), provider: 'gemini' }); } catch (e) { console.log('hub-stt gemini', String(e?.message || e).slice(0, 200)); }
+  }
   let limited = false;
   for (const name of list) {
     try {
       const hear = (h, e = effort) => (name === 'workers-ai' ? workersAI(audio, h, env, live, e) : openai(audio, h, env, fetcher, live));
       let out = await hear(hint);
+      if (everyone && mayBeKurdish(out)) {
+        try { return json({ ...world(await worldHear(audio, '', env, fetcher)), provider: 'gemini' }); } catch (e) { console.log('hub-stt gemini', String(e?.message || e).slice(0, 200)); }
+      }
       if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== WHISPER[prefer]) out = await hear(prefer);
       return json({ ...out, provider: name });
     } catch (e) {
       console.log('hub-stt', name, String(e?.message || e).slice(0, 200));
       limited ||= usedUp(e);
     }
+  }
+  if (live && env.GEMINI_API_KEY) { // the free allowance is used up, or the recogniser is down
+    try { return json({ ...world(await worldHear(audio, asked === 'auto' ? '' : engineCode(asked), env, fetcher)), provider: 'gemini' }); } catch {}
   }
   return limited ? json(LIMIT, 429) : json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502);
 }
