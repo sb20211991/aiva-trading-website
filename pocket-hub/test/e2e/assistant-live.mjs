@@ -26,7 +26,7 @@ function padded() { // half a second of sound with a quarter of a second of sile
 async function session(browser, app, ask = 'open', phone = false) {
   const origin = app ? 'https://app.aivatrading.uk' : 'https://aivatrading.uk';
   const sttPath = app ? '/api/hub-stt' : '/api/live-stt', ttsPath = app ? '/api/hub-tts' : '/api/live-tts';
-  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, ...(phone ? { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.1 (KHTML, like Gecko) CriOS/143.0 Mobile/15E148 Safari/604.1' } : {}), serviceWorkers: 'block' });
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, ...(phone ? { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/143.0 Mobile/15E148 Safari/604.1' } : {}), serviceWorkers: 'block' });
   const s = { heard: [], stt: [], asks: [], voiced: [], media: [], faults: [], sttFail: 0, askFail: 0, confirmed: 0, clip: 1.2, reply: () => ({ delta: 'Certainly. Here is the answer.' }) };
   if (ask !== 'open') await context.addInitScript(([k, v]) => { if (!localStorage.getItem(k)) localStorage.setItem(k, JSON.stringify({ ask: v, v: 3 })); }, [app ? 'aiva-app-live-v1' : 'aiva-web-live-v1', ask]);
   await context.addInitScript(() => {
