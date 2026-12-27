@@ -5,14 +5,14 @@ on:
   workflow_dispatch:
   push:
     branches: [feature/emergency-embassies]
-    paths: ['.github/workflows/refresh-embassies.yml', 'pocket-hub/scripts/build-embassies.mjs']
+    paths: ['.github/workflows/refresh-embassies.yml', 'pocket-hub/scripts/build-embassies.mjs', 'pocket-hub/scripts/enrich-embassies.mjs']
 permissions:
   contents: write
 jobs:
   refresh:
     if: github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,9 +29,11 @@ jobs:
           done; sleep 60; done
           echo "OpenStreetMap did not answer"; exit 1
       - name: Rebuild
-        run: node pocket-hub/scripts/build-embassies.mjs "$RUNNER_TEMP/wd/database_of_embassies.csv" "$RUNNER_TEMP/osm.json" && node pocket-hub/test/hub-test.mjs | tail -1
+        run: node pocket-hub/scripts/build-embassies.mjs "$RUNNER_TEMP/wd/database_of_embassies.csv" "$RUNNER_TEMP/osm.json"
+      - name: Fill missing phone numbers and emails from official embassy websites
+        run: node pocket-hub/scripts/enrich-embassies.mjs && node pocket-hub/test/hub-test.mjs
       - name: Commit to this branch
         run: |
           git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add pocket-hub/public/embassies; git diff --cached --quiet && exit 0
-          git commit -qm 'Refresh embassy contacts from OpenStreetMap'; git push
+          git commit -qm 'Refresh embassy contacts from OpenStreetMap, Wikidata and official embassy websites'; git push
