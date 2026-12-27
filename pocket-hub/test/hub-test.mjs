@@ -493,6 +493,11 @@ console.log('POCKET HUB CHECKS PASSED');
   for (const c of Object.keys(index)) { const f = JSON.parse(readFileSync(pub(`embassies/${c}.json`), 'utf8'));
     for (const [h, list] of Object.entries(f.missions)) { assert.notEqual(h, c); for (const m of list) { assert.ok(m.length === 13 || m.length === 14); if (m[13]) assert.match(m[13], /^https?:/); if (m[5]) assert.ok(cleanEmail(m[5]), `${c} ${h} ${m[5]}`); if (m[6]) assert.match(m[6], /^https?:/); } } }
   { let phones = 0; for (const c of Object.keys(index)) for (const l of Object.values(JSON.parse(readFileSync(pub(`embassies/${c}.json`), 'utf8')).missions)) phones += l.filter((m) => m[4]).length; assert.ok(phones > 5000, `embassy phone numbers: ${phones}`); }
+  { const { extract, toPhone, sameSite } = await import('../scripts/enrich-embassies.mjs');
+    const x = extract('<title>Embassy of X</title><p>Tel: +49 30 123 987-0</p><p>Fax: +49 30 123 987-9</p><p>Emergency phone (24h): +49 170 555 66 77</p><a href="mailto:webmaster@x.gov">w</a> riga@x.gov <a href="mailto:consular.berlin@x.gov?subject=a">c</a> design@agency.com <a href="/en/contact">Contact us</a>', 'https://berlin.x.gov/en', 'DE', (l) => l === 'riga');
+    assert.deepEqual([x.phones, x.emergency, x.email, x.contact], [['+49 30 123 987-0'], ['+49 170 555 66 77'], 'consular.berlin@x.gov', ['https://berlin.x.gov/en/contact']]);
+    assert.equal(extract('<title>Casino</title>+49 30 1234 9870', 'https://a.example/', 'DE'), null);
+    assert.equal(toPhone('020 7590 7650', 'GB'), '+44 20 7590 7650'); assert.equal(toPhone('+44 20 7590 7650', 'FR'), ''); assert.equal(sameSite('https://a.gov.xx/embassy-london', 'https://a.gov.xx/'), false); }
   assert.equal(namesOther('Paraguay Büyükelçiliği', 'IQ', 'TR'), 'PY'); assert.equal(namesOther('Embassy of Iraq', 'IQ', 'GB'), ''); assert.equal(namesOther('Embassy of Nigeria', 'NE', 'GB'), 'NG');
   assert.equal(namesOther('Embassy of the Democratic Republic of the Congo', 'CD', 'US'), ''); assert.equal(namesOther('Ambassade de la République du Congo', 'CD', 'FR'), 'CG'); assert.equal(namesOther('U.S. Embassy in Grenada', 'US', 'BB'), '');
   const req = (q) => ({ request: new Request('https://app.aivatrading.uk/api/emergency/embassies?' + q) }), reply = (b) => new Response(JSON.stringify(b), { headers: { 'Content-Type': 'application/json' } });

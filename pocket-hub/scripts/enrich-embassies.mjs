@@ -29,16 +29,17 @@ export function toPhone(raw, cc) {
 }
 const entities = (s) => s.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(Math.min(parseInt(h, 16), 0x10ffff))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Math.min(+n, 0x10ffff))).replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&commat;/g, '@').replace(/&period;/g, '.').replace(/&plus;/g, '+');
 const cf = (h) => { let o = ''; const k = parseInt(h.slice(0, 2), 16); for (let i = 2; i < h.length; i += 2) o += String.fromCharCode(parseInt(h.slice(i, i + 2), 16) ^ k); return o; };
-const BAD_MAIL = /^(web(master|admin|team)?|no-?reply|press|presse|prensa|media|jobs?|hr|recruit|careers?|privacy|dpo|gdpr|cookies?|support|abuse|postmaster|trade|commerc|cultur|kultur|tender|procure|example|name|user|your|test|scholar|educa|visa)/i;
+const BAD_MAIL = /^(web(master|admin|team)?|no-?reply|press|presse|prensa|imprensa|stampa|media|feedback|semplific|inform\b|complain|reclam|jobs?|hr|recruit|careers?|privacy|dpo|gdpr|cookies?|support|abuse|postmaster|trade|commerc|cultur|kultur|tender|procure|example|name|user|your|test|scholar|educa|visa)/i;
 const rank = (e) => (/emergen|passport|citizen|consul|konsul|assist|protec/i.test(e.split('@')[0]) ? 0 : /emb|amb|info|contact|mail|office|botsch|mission|post/i.test(e.split('@')[0]) ? 1 : 2);
 
-export function extract(html, pageUrl, cc) {
+/* `wrongPlace(localPart)` says the address names a city where this office is not (rigaconsulate@ on the page of the embassy in Mexico). */
+export function extract(html, pageUrl, cc, wrongPlace = () => false) {
   const src = entities(html.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<(script|style|noscript|svg)\b[\s\S]*?<\/\1>/gi, ' '));
   const text = src.replace(/<\/(p|div|li|tr|td|h\d|dd|dt)>|<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, ' ').replace(/[ \t]+/g, ' ');
   if (!OFFICE_WORD.test(text) && !OFFICE_WORD.test(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '')) return null;
   const site = base(host(pageUrl)), mails = new Set(), ph = [], em = [];
   const addMail = (v) => { let e; try { e = cleanEmail(decodeURIComponent(v).split('?')[0]).toLowerCase(); } catch { return; } const dom = e.split('@')[1] || '';
-    if (e && !BAD_MAIL.test(e) && !/\.(png|jpe?g|gif|webp|svg)$/.test(e) && (base(dom) === site || GOVERNMENT.test(dom) || /(emb|amb|consul|konsul|mission)/.test(e.split('@')[0]))) mails.add(e); };
+    if (e && !BAD_MAIL.test(e) && !/honorary|honorar|honcons/i.test(e) && !wrongPlace(e.split('@')[0]) && !/\.(png|jpe?g|gif|webp|svg)$/.test(e) && (base(dom) === site || GOVERNMENT.test(dom) || (/(emb|amb|consul|konsul|mission)/.test(e.split('@')[0]) && /^(gmail|yahoo|hotmail|outlook|live|aol|icloud|protonmail|libero|virgilio|orange|wanadoo|t-online|gmx|web|mail)\./.test(dom)))) mails.add(e); };
   for (const m of src.matchAll(/mailto:([^"'>\s]+)/gi)) addMail(m[1]);
   for (const m of src.matchAll(/data-cfemail="([0-9a-f]+)"/gi)) addMail(cf(m[1]));
   for (const m of text.matchAll(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g)) addMail(m[0].replace(/\.$/, ''));
@@ -67,8 +68,10 @@ export function contactLinks(src, pageUrl) {
   return out.sort((a, b) => a[0] - b[0]).map((x) => x[1]).slice(0, 2);
 }
 
-async function page(u) {
+const wait = (ms) => new Promise((f) => setTimeout(f, ms));
+async function page(u, again = 2) {
   const r = await fetch(u, { headers: { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml', 'Accept-Language': 'en,*;q=0.5' }, signal: AbortSignal.timeout(15000), redirect: 'follow' });
+  if (r.status === 429 && again) { await r.body?.cancel(); await wait(Math.min(60, Number(r.headers.get('retry-after')) || 15) * 1000); return page(u, again - 1); }
   if (!r.ok || !/html/.test(r.headers.get('content-type') || 'html')) { await r.body?.cancel(); throw new Error('HTTP ' + r.status); }
   const b = Buffer.from(await r.arrayBuffer()).subarray(0, 1500000), cs = /charset=["']?([\w-]+)/i.exec((r.headers.get('content-type') || '') + b.subarray(0, 2000).toString('latin1'))?.[1];
   let t; try { t = new TextDecoder(cs || 'utf-8').decode(b); } catch { t = b.toString('utf8'); }
@@ -102,6 +105,13 @@ async function main() {
     const heads = list.filter((x) => !/consul/.test(x.r[0])), pick = list.length === 1 ? list : heads.length === 1 ? heads : [];
     if (pick.length && (!(pick[0].r[4] || pick[0].r[11]) || !pick[0].r[5])) jobs.push(pick[0]);
   }
+  const fold = (v) => String(v || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, ''), places = new Map(), en = new Intl.DisplayNames(['en'], { type: 'region' });
+  const place = (v, cc) => { v = fold(v); if (v.length >= 4 && v !== 'info' && v !== 'embassy') { if (!places.has(v)) places.set(v, new Set()); places.get(v).add(cc); } };
+  for (const { cc, r } of rows) place(r[1], cc); for (const cc of Object.keys(DIAL)) place(en.of(cc), cc);
+  const elsewhere = (cc, city) => (local) => { const l = fold(local), mine = fold(city); if (mine.length >= 4 && l.includes(mine)) return false; const hits = [...places].filter(([v]) => l.includes(v)); return hits.length > 0 && !hits.some(([, s]) => s.has(cc)); };
+  // Hostnames that belong to one office only: when its saved page is gone, the home page is still that office's.
+  const hostRows = new Map(); for (const x of rows) if (x.r[6]) { const h = host(x.r[6]); hostRows.set(h, (hostRows.get(h) || new Set()).add(x.nat + x.cc)); }
+  const errors = {};
   // One request at a time per website, many websites at once.
   const queues = new Map(); for (const j of jobs) { const h = base(host(j.r[6])); if (!queues.has(h)) queues.set(h, []); queues.get(h).push(j); }
   const work = [...queues.values()].sort((a, b) => b.length - a.length), st = { pages: 0, error: 0, moved: 0, notOffice: 0, directory: 0, skippedLate: 0 }, sample = [];
@@ -109,18 +119,21 @@ async function main() {
   await Promise.all(Array.from({ length: 48 }, async () => { let q; while ((q = work.shift())) { let bad = 0; for (const { nat, cc, r } of q) {
     if (late() || bad >= 6) { st.skippedLate++; continue; }
     try {
-      const p = await page(r[6]); bad = 0; st.pages++; if (!sameSite(r[6], p.url)) { st.moved++; continue; }
-      const x = extract(p.html, p.url, cc); if (!x) { st.notOffice++; continue; }
+      const wrong = elsewhere(cc, r[1]); await wait(300); let p;
+      try { p = await page(r[6]); } catch (e) { const u = new URL(r[6]); if (/HTTP 4(04|10)/.test(e.message) && u.pathname.length > 1 && hostRows.get(u.hostname)?.size === 1) p = await page(u.origin + '/'); else throw e; }
+      bad = 0; st.pages++; if (!sameSite(r[6], p.url)) { st.moved++; continue; }
+      const x = extract(p.html, p.url, cc, wrong); if (!x) { st.notOffice++; continue; }
       const got = { phones: x.phones, emergency: x.emergency, email: x.email }; if (x.directory) st.directory++;
       let contact = '';
       for (const u of x.contact) { if (got.phones.length + got.emergency.length && got.email) break;
-        try { const c = await page(u); st.pages++; const y = sameSite(p.url, c.url) && extract(c.html, c.url, cc); if (!y) continue; contact ||= c.url; if (!got.phones.length) got.phones = y.phones; if (!got.emergency.length) got.emergency = y.emergency; got.email ||= y.email; } catch {} }
-      if (!r[4] && !r[11]) r[4] = got.phones.join('; '); if (!r[11] && got.emergency.length) r[11] = got.emergency[0]; if (!r[5]) r[5] = got.email;
+        try { const c = await page(u); st.pages++; const y = sameSite(p.url, c.url) && extract(c.html, c.url, cc, wrong); if (!y) continue; contact ||= c.url; if (!got.phones.length) got.phones = y.phones; if (!got.emergency.length) got.emergency = y.emergency; got.email ||= y.email; } catch {} }
+      if (!r[4] && !r[11]) r[4] = got.phones.join('; '); if (!r[11] && got.emergency.length && !digits(r[4]).includes(digits(got.emergency[0]).slice(-8))) r[11] = got.emergency[0]; if (!r[5]) r[5] = got.email;
       if (!(r[4] || r[11]) || !r[5]) { if (contact && contact !== r[6]) r[13] = contact; }
       if (got.phones.length || got.email) sample.push(`${nat} in ${cc} ${r[0]} ${r[1]} | ${r[4]} | ${r[11]} | ${r[5]} | ${r[6]}`);
-    } catch { bad++; st.error++; }
+    } catch (e) { const why = /HTTP/.test(e.message) ? e.message : e.name === 'TimeoutError' ? 'timeout' : e.cause?.code || e.name; if (!/HTTP 4(04|10)/.test(why)) bad++; st.error++; const k = `${base(host(r[6]))} ${why}`; errors[k] = (errors[k] || 0) + 1; }
   } } }));
   console.log('sites', count(), st, Math.round((Date.now() - t0) / 1000) + 's');
+  console.log('errors', Object.entries(errors).sort((a, b) => b[1] - a[1]).slice(0, 45).map((x) => x.join(' x')).join(' | '));
   for (let i = 0; i < sample.length; i += Math.max(1, Math.floor(sample.length / 120))) console.log(sample[i]);
   // The same email or phone on offices of different nationalities means a shared supplier or a taken-over site, not an embassy: report it.
   const owner = new Map(); for (const { nat, r } of rows) if (r[5]) { if (!owner.has(r[5])) owner.set(r[5], new Set()); owner.get(r[5]).add(nat); }

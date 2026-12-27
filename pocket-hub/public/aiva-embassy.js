@@ -44,6 +44,7 @@
       hours: (h) => `Listed hours: ${h}`,
       emergency: (p) => `🆘 Emergency ${p}`,
       officialWeb: 'Official website',
+      contactPage: '📇 Official contact page',
       map: '🗺️ Map',
       searchOfficial: '🔎 Search official contact',
       noPhone: 'Phone number not published in the open data. Check the official website.',
@@ -69,7 +70,7 @@
       savedUnavailable: (d) => `Saved list${d ? ' from ' + d : ''}; the live check is not available right now.`,
       noOfficeCovers: (nat, host) => `No office of ${nat} is listed in ${host}. These embassies are recorded as responsible for it.`,
       noOfficeNear: (nat, host, hasNear) => `No office of ${nat} is listed in ${host}.` + (hasNear ? ' These are the nearest in other countries. Ask them who can help you.' : ' Contact your foreign ministry.'),
-      sourceTail: 'Sources: Wikidata and © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL). Confirm details with the embassy before you travel there.'
+      sourceTail: 'Sources: official embassy websites, Wikidata and © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL). Confirm details with the embassy before you travel there.'
     },
     ar: {
       dir: 'rtl',
@@ -98,6 +99,7 @@
       hours: (h) => `ساعات العمل المسجلة: ${h}`,
       emergency: (p) => `🆘 طوارئ ${p}`,
       officialWeb: 'الموقع الرسمي',
+      contactPage: '📇 صفحة الاتصال الرسمية',
       map: '🗺️ الخريطة',
       searchOfficial: '🔎 ابحث عن بيانات الاتصال الرسمية',
       noPhone: 'رقم الهاتف غير منشور في البيانات المفتوحة. راجع الموقع الرسمي.',
@@ -123,7 +125,7 @@
       savedUnavailable: (d) => `القائمة المحفوظة${d ? ' بتاريخ ' + d : ''}؛ الفحص المباشر غير متاح حالياً.`,
       noOfficeCovers: (nat, host) => `لا يوجد مكتب مسجل لـ ${nat} في ${host}. هذه السفارات مسؤولة عن هذا البلد.`,
       noOfficeNear: (nat, host, hasNear) => `لا يوجد مكتب مسجل لـ ${nat} في ${host}.` + (hasNear ? ' هذه أقرب المكاتب في دول مجاورة. تواصل معهم لمعرفة الجهة المختصة.' : ' تواصل مع وزارة خارجية بلدك.'),
-      sourceTail: 'المصادر: ويكي بيانات و © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">مساهمو OpenStreetMap</a> (ODbL). تأكد من البيانات مع السفارة قبل التوجه إليها.'
+      sourceTail: 'المصادر: مواقع السفارات الرسمية وويكي بيانات و © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">مساهمو OpenStreetMap</a> (ODbL). تأكد من البيانات مع السفارة قبل التوجه إليها.'
     },
     ckb: {
       dir: 'rtl',
@@ -152,6 +154,7 @@
       hours: (h) => `کاتی دەوام: ${h}`,
       emergency: (p) => `🆘 فریاکەوتن ${p}`,
       officialWeb: 'ماڵپەڕی فەرمی',
+      contactPage: '📇 پەڕەی پەیوەندی فەرمی',
       map: '🗺️ نەخشە',
       searchOfficial: '🔎 گەڕان بۆ پەیوەندی فەرمی',
       noPhone: 'ژمارەی تەلەفۆن لە داتا کراوەکاندا بڵاونەکراوەتەوە. سەیری ماڵپەڕی فەرمی بکە.',
@@ -177,7 +180,7 @@
       savedUnavailable: (d) => `لیستی پاشەکەوتکراو${d ? ' لە ' + d : ''}؛ پشکنینی ڕاستەوخۆ ئێستا بەردەست نییە.`,
       noOfficeCovers: (nat, host) => `هیچ نووسینگەیەکی ${nat} لە ${host} تۆمار نەکراوە. ئەم باڵیۆزخانانە بەرپرسیارن لەم وڵاتە.`,
       noOfficeNear: (nat, host, hasNear) => `هیچ نووسینگەیەکی ${nat} لە ${host} تۆمار نەکراوە.` + (hasNear ? ' ئەمانە نزیکترین نووسینگەکانن لە وڵاتانی تردا. لێیان بپرسە کێ دەتوانێت یارمەتیت بدات.' : ' پەیوەندی بە وەزارەتی دەرەوەی وڵاتەکەتەوە بکە.'),
-      sourceTail: 'سەرچاوەکان: ویکیداتا و © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">بەشداربووانی OpenStreetMap</a> (ODbL). پێش چوون بۆ باڵیۆزخانە زانیارییەکان لەگەڵیان پشتڕاست بکەرەوە.'
+      sourceTail: 'سەرچاوەکان: ماڵپەڕە فەرمییەکانی باڵیۆزخانەکان، ویکیداتا و © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">بەشداربووانی OpenStreetMap</a> (ODbL). پێش چوون بۆ باڵیۆزخانە زانیارییەکان لەگەڵیان پشتڕاست بکەرەوە.'
     }
   };
   let lang = 'en';
@@ -200,7 +203,8 @@
   const group = (t) => (/consul/.test(t) ? 'c' : 'e');
   const nameOf = (c) => regionName(c), dist = (a, b) => emGc(a, b);
   const has = (m) => Number.isFinite(m.lat) && Number.isFinite(m.lon);
-  const split = (v) => String(v || '').split(/[;\/]|,(?=\s*[+(0])/).map((s) => s.trim()).filter((s) => s.replace(/\D/g, '').length >= 5);
+  /* "+44 (0)20" is dialled +44 20; Italy keeps its zero. */
+  const split = (v) => String(v || '').replace(/(\+\d{1,3})\s*\(0\)\s*/g, (m, c) => (c === '+39' ? '+39 0' : c + ' ')).split(/[;\/]|,(?=\s*[+(0])/).map((s) => s.trim()).filter((s) => s.replace(/\D/g, '').length >= 5);
   const uniq = (list, key) => { const seen = new Set(); return list.filter((x) => { const k = key(x); return k && !seen.has(k) && seen.add(k); }); };
   const get = async (u, ms) => { const r = await fetch(u, { signal: AbortSignal.timeout(ms) }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
   let seq = 0, here = null, listDateISO = '', lastRender = null;
@@ -249,11 +253,11 @@
     if (lastRender) show(lastRender.list, lastRender.nat, lastRender.host, lastRender.noteFn(), lastRender.stateFn(), lastRender.noteFn, lastRender.stateFn);
   }
 
-  const fromRow = ([type, city, lat, lon, phone, email, web, q, osm, name, address, emergency, hours], host) => ({ type, city, lat: lat ?? NaN, lon: lon ?? NaN, phones: split(phone), emergency: split(emergency), emails: email ? [email] : [], web, q, osm: osm ? [osm] : [], name, host, address: address || '', hours: hours || '' });
+  const fromRow = ([type, city, lat, lon, phone, email, web, q, osm, name, address, emergency, hours, contact], host) => ({ type, city, lat: lat ?? NaN, lon: lon ?? NaN, phones: split(phone), emergency: split(emergency), emails: email ? [email] : [], web, q, osm: osm ? [osm] : [], name, host, address: address || '', hours: hours || '', contact: contact || '' });
   function absorb(m, x) {
     m.phones = uniq([...(x.phones || []), ...m.phones], (p) => p.replace(/\D/g, '').slice(-8)); m.emergency = uniq([...(x.emergency || []), ...m.emergency], (p) => p.replace(/\D/g, '').slice(-8));
     m.emails = uniq([...(x.emails || []), ...m.emails], (e) => e.toLowerCase()); m.web = m.web || x.web || ''; m.osm = [...new Set([...m.osm, ...(x.osm || [])])];
-    for (const k of ['name', 'city', 'address', 'hours', 'q']) if (!m[k] && x[k]) m[k] = x[k];
+    for (const k of ['name', 'city', 'address', 'hours', 'q', 'contact']) if (!m[k] && x[k]) m[k] = x[k];
     if (!has(m) && has(x)) { m.lat = x.lat; m.lon = x.lon; } return m;
   }
   /* One office mapped twice (building and entrance) becomes one entry. */
@@ -286,6 +290,7 @@
     const links = [...m.emergency.map((p) => `<a class="btn call" dir="ltr" href="${esc(emTel(p))}">${esc(t.emergency(p))}</a>`), ...m.phones.slice(0, 3).map((p) => `<a class="btn" dir="ltr" href="${esc(emTel(p))}">📞 ${esc(p)}</a>`)];
     if (m.emails[0]) links.push(`<a class="btn light" dir="ltr" href="${esc(mail(m, nat))}">✉️ ${esc(m.emails[0])}</a>`);
     if (/^https?:\/\//.test(m.web || '')) links.push(emLink(m.web, esc(t.officialWeb)));
+    if (/^https?:\/\//.test(m.contact || '') && (!m.phones.length && !m.emergency.length || !m.emails.length)) links.push(emLink(m.contact, esc(t.contactPage)));
     if (has(m)) links.push(aivaDirectionsButton({ name: title, lat: m.lat, lon: m.lon }, em.place) || emLink(`https://www.google.com/maps/search/?api=1&query=${m.lat},${m.lon}`, esc(t.map)));
     if (!m.phones.length || !m.emails.length || !m.web) links.push(emLink(find, esc(t.searchOfficial)));
     const hasPhone = m.phones.length > 0 || m.emergency.length > 0;
