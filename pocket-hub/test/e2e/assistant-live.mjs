@@ -61,6 +61,7 @@ async function session(browser, app, ask = 'open', phone = false) {
     }
     if (url.origin !== origin && url.pathname !== '/api/aiva-accounts') return route.fulfill({ status: 204 });
     if (url.pathname === sttPath) {
+      if (url.searchParams.has('warm')) { s.warmed = true; return route.fulfill({ json: { text: '' } }); }
       if (req.method() === 'GET') return route.fulfill({ json: { available: true, languages: ['en', 'ar', 'tr', 'fa', 'de', 'fr', 'es', 'zh-CN'] } });
       if (url.searchParams.has('peek')) { s.peeks = (s.peeks || 0) + 1; return route.fulfill({ json: { text: s.peekText || '', language: 'en' } }); }
       s.stt.push({ query: url.search, bytes: req.postDataBuffer().length });
@@ -70,6 +71,7 @@ async function session(browser, app, ask = 'open', phone = false) {
     }
     if (url.pathname === ttsPath) {
       if (url.searchParams.has('info')) return route.fulfill({ json: { voices: ['en', 'ar', 'de', 'fr'], live: [] } });
+      if (url.searchParams.get('text') === 'Hello.') return route.fulfill({ contentType: 'audio/wav', body: tone(0.5) }); // waking up
       s.voiced.push([url.searchParams.get('lang'), url.searchParams.get('text')]);
       return route.fulfill({ contentType: s.speech ? 'audio/mpeg' : 'audio/wav', headers: { 'X-Aiva-Voice': 'google' }, body: s.speech || tone(s.clip) });
     }

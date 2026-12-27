@@ -23,6 +23,44 @@ res = await post('lang=zh-CN', { env: ai([said('你好', 'zh', 1)]) });
 assert.equal((await res.json()).language, 'zh-CN');
 assert.equal((await post('lang=ckb', { env: ai([]) })).status, 400, 'Kurdish is refused honestly, never guessed');
 assert.equal((await post('lang=en', { env: {} })).status, 503);
+{ // With the owner's keys, Kurdish is heard (chosen or detected) and Kurdish and Persian are spoken, on both products
+  const hubStt = await import('../pocket-hub/functions/api/hub-stt.js'), hubTts = await import('../pocket-hub/functions/api/hub-tts.js');
+  const real = globalThis.fetch, seen = [];
+  let heardAs = { language: 'ckb', text: 'سڵاو، چۆنی؟' }, down = false;
+  globalThis.fetch = async (u, init) => {
+    u = String(u); seen.push({ u, body: init?.body ? JSON.parse(init.body) : null });
+    if (down) return new Response('no', { status: 500 });
+    if (/generateContent/.test(u)) return Response.json({ candidates: [{ content: { parts: [{ text: JSON.stringify(heardAs) }] } }] });
+    if (/interactions/.test(u)) return Response.json({ steps: [{ type: 'model_output', content: [{ type: 'audio', data: btoa('RIFFxxxxWAVE') }] }] });
+    if (/kurdishtts/.test(u)) return new Response(new Uint8Array(40));
+    throw new Error('unexpected ' + u);
+  };
+  const whisper = (text, lang, p) => ({ GEMINI_API_KEY: 'g', AI: { run: async () => said(text, lang, p) } });
+  const both = [(q, env) => post(q, { env }), (q, env) => hubStt.onRequestPost({ env, request: new Request(`https://app.aivatrading.uk/api/hub-stt?${q}`, { method: 'POST', body: clip }) })];
+  for (const ask of both) {
+    const get = async (q, env) => (await ask(q, env)).json(), auto = 'live=1&rush=1&lang=auto';
+    let d = await get('live=1&lang=ckb', whisper('x', 'fa', 1)); assert.deepEqual([d.text, d.language, d.provider], ['سڵاو، چۆنی؟', 'ckb', 'gemini'], 'chosen');
+    d = await get(auto, whisper('سلام چونی', 'fa', 0.8)); assert.equal(d.language, 'ckb', 'Sorani mistaken for Persian is recognised');
+    d = await get(auto, whisper('Slav tu cawa yi', 'tr', 0.6)); assert.equal(d.provider, 'gemini');
+    seen.length = 0;
+    d = await get(auto, whisper('شلونك اليوم', 'ar', 0.98)); assert.deepEqual([d.language, seen.length], ['ar', 0], 'clear Arabic stays on the free engine');
+    d = await get(auto, whisper('Hello there', 'en', 0.97)); assert.deepEqual([d.language, seen.length], ['en', 0]);
+    await get('live=1&lang=auto', whisper('سلام', 'fa', 0.8)); assert.equal(seen.length, 0, 'room talk is never sent on');
+    d = await get(auto + '&prefer=ckb', whisper('never used', 'en', 1)); assert.equal(d.language, 'ckb', 'a Kurdish conversation goes straight there');
+    down = true; d = await get(auto, whisper('سلام', 'fa', 0.8)); assert.deepEqual([d.text, d.language], ['سلام', 'fa'], 'the free result is kept when Gemini is down'); down = false;
+    d = await get(auto, { GEMINI_API_KEY: 'g', AI: { run: async () => { throw new Error('4006: daily free allocation'); } } }); assert.equal(d.provider, 'gemini', 'voice carries on when the allowance is used up');
+  }
+  const say = [(q, env) => tts.onRequestGet({ env, waitUntil() {}, request: new Request(`${site}/api/live-tts?${q}`) }), (q, env) => hubTts.onRequestGet({ env, waitUntil() {}, request: new Request(`https://app.aivatrading.uk/api/hub-tts?${q}`) })];
+  for (const ask of say) {
+    let r = await ask('lang=ckb&text=x', { GEMINI_API_KEY: 'g' }); assert.deepEqual([r.status, r.headers.get('X-Aiva-Voice'), r.headers.get('Content-Type')], [200, 'gemini', 'audio/wav']);
+    r = await ask('lang=fa&text=x', { GEMINI_API_KEY: 'g' }); assert.equal(r.headers.get('X-Aiva-Voice'), 'gemini');
+    r = await ask('lang=ku&text=x', { GEMINI_API_KEY: 'g' }); assert.ok(r.status === 404 || r.status === 400, 'Kurmanji is not read by a voice that does not list it');
+    r = await ask('lang=ku&text=x', { KURDISH_TTS_KEY: 'k' }); assert.deepEqual([r.headers.get('X-Aiva-Voice'), r.headers.get('Content-Type')], ['kurdishtts', 'audio/mpeg']);
+    const v = async (env) => (await (await ask('info=1', env)).json()).voices.filter((l) => /^(?:ckb|ku|fa)$/.test(l)).sort();
+    assert.deepEqual([await v({}), await v({ GEMINI_API_KEY: 'g' }), await v({ GEMINI_API_KEY: 'g', KURDISH_TTS_KEY: 'k' })], [[], ['ckb', 'fa'], ['ckb', 'fa', 'ku']], 'only what works is offered');
+  }
+  globalThis.fetch = real;
+}
 { // live conversation: the quickest of three wins, one failure does not matter
   let n = 0;
   const mixed = { AI: { run: async () => { const k = n++; if (k === 0) throw new Error('busy'); if (k === 1) return new Promise(() => {}); return said('Fast', 'en', 1); } } };

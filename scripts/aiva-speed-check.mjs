@@ -4,7 +4,12 @@ const ASK = [
   ['en', 'easy', 'Hi, how are you today?'],
   ['en', 'hard', 'Why do central banks raise interest rates when inflation is high, and what are the risks?'],
   ['ckb', 'easy', 'سڵاو، چۆنی؟ ئەمڕۆ چی دەکەیت؟'],
-  ['ckb', 'hard', 'بۆچی نرخی زێڕ بەرز دەبێتەوە کاتێک ئابووری خراپ دەبێت؟']
+  ['ckb', 'hard', 'بۆچی نرخی زێڕ بەرز دەبێتەوە کاتێک ئابووری خراپ دەبێت؟'],
+  ['ku', 'Kurmanji', 'Silav, tu çawa yî? Paytexta Fransayê kîjan e?'],
+  ['fa', 'Persian', 'سلام، حالت چطوره؟ پایتخت فرانسه کجاست؟'],
+  ['ar', 'Iraqi', 'شلونك؟ شنو أحسن وقت أسافر لأربيل؟'],
+  ['ar', 'Egyptian', 'إزيك؟ عايز أعرف عاصمة فرنسا إيه؟'],
+  ['ar', 'Moroccan', 'لاباس عليك؟ شنو هي العاصمة ديال فرنسا؟']
 ];
 for (const base of process.argv.slice(2)) for (const [lang, kind, q] of ASK) {
   const t = Date.now(), ms = () => Date.now() - t;

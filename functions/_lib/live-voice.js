@@ -2,6 +2,9 @@
    Independent of the app's /api/hub-stt and /api/hub-tts so neither product can break the other.
    Audio is handled in memory only: never stored, cached with a visitor's identity, or logged. */
 
+/* Kurdish and Persian speech is maintained once, in pocket-hub/functions/_lib/world-speech.js. */
+export { KURDISH, audioType, mayBeKurdish, worldHear, worldSpeak, worldVoices } from '../../pocket-hub/functions/_lib/world-speech.js';
+
 /* Whisper language code -> the site's language code. Whisper does not know Kurdish (Sorani or Kurmanji). */
 const ALIAS = { zh: 'zh-CN', he: 'iw', nn: 'no', fil: 'tl' };
 export const HEARD = ('af am ar as az ba be bg bn bo br bs ca cs cy da de el en es et eu fa fi fo fr gl gu ha haw he hi hr ht hu hy id is it ja jw ka kk km kn ko la lb ln lo lt lv mg mi mk ml mn mr ms mt my ne nl nn no oc pa pl ps pt ro ru sa sd si sk sl sn so sq sr su sv sw ta te tg th tk tl tr tt uk ur uz vi yi yo yue zh').split(' ');
@@ -15,6 +18,7 @@ export function whisperCode(code) {
 }
 
 /* Languages with a keyless neural voice, from the app's live engine check. Persian and Kurdish have none. */
+export const kurdishCode = (code) => ({ ckb: 'ckb', ku: 'ku', kmr: 'ku' })[String(code || '').toLowerCase().split('-')[0]] || '';
 export const SPOKEN = ('en ar tr fr de es it zh-CN pt ru ja hi zh-TW yue ur bn ko sq eu bs bg ca hr cs da nl et fi gl el hu is lv lt no pl ro sr sk sv uk cy gu iw id jw kn km la ms ml mr my ne pa si su ta te th tl vi af am ha sw').split(' ');
 export const AURA_VOICES = { pandora: 'Pandora · British, calm and refined', draco: 'Draco · British, warm and trustworthy' };
 export const auraOn = (env) => String(env.AIVA_PREMIUM_VOICE || '').toLowerCase() === 'true' && typeof env.AI?.run === 'function';

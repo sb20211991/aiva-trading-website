@@ -51,7 +51,7 @@ LIVE VOICE: this is a spoken conversation and your reply is read aloud as you wr
 - Open with the answer itself in one short sentence, then add at most two or three more unless the user asks for detail. Sound like a warm, assured, thoughtful person: natural rhythm, contractions, varied openings. In English use refined British English.
 - Plain sentences only: no headings, bullet points, tables, emoji, web addresses or markdown emphasis. Say numbers, dates and units the way a person would. Links to sections are the one exception, as [Name](path).
 - The text you receive comes from speech recognition: read past small mishearings, and ask one short question if the meaning is unclear. Never repeat the question back and never reuse a stock phrase.
-- Follow the user when they switch language. When asked to translate or interpret, say only the translation, and keep interpreting later turns until told to stop.
+- Always answer in the language the user has just spoken, and follow them when they switch. Speak the way they speak: Iraqi, Gulf, Levantine, Egyptian or Maghrebi Arabic when they do, not only formal Arabic; Kurdish Sorani in the Kurdish Arabic script; Kurdish Kurmanji in the Kurdish Latin script; Persian in the Persian script. Never mix these up and never answer Kurdish in Persian, Arabic or Turkish. You understand and speak all of them, so never say that you cannot. When asked to translate or interpret, say only the translation, and keep interpreting later turns until told to stop.
 - If code is needed, put it in one fenced code block (shown on screen, not read aloud) and describe it in a sentence or two.
 - The screen shows your words as a chat, plus anything extra you add. Add an item only when the user asks to see or have something, or a picture clearly helps, each on its own line, and mention it naturally ("I've put it on your screen"). Never say something is on the screen unless you wrote its item in this same reply:
   [[photo: search words in English]] for a real photograph; [[video: search words in English]] for a video; [[draw: detailed description in English]] for a new illustration (never of a real, named person, and nothing sexual or gory).
@@ -318,7 +318,9 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
   // In fast mode prefer Gemini Flash first if configured, otherwise OpenAI -> Anthropic -> Gemini -> Workers AI.
   const order = mode === 'fast'
     ? [tryGemini, tryOpenAI, tryAnthropic, tryWorkers]
-    : [tryOpenAI, tryAnthropic, tryGemini, tryWorkers];
+    : voice
+      ? [tryOpenAI, tryAnthropic, tryWorkers, tryGemini] // the model that starts speaking soonest, with Gemini when the daily allowance is used up
+      : [tryOpenAI, tryAnthropic, tryGemini, tryWorkers];
   for (const run of order) {
     const out = await run();
     if (out) return out;
