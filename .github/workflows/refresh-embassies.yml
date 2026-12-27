@@ -3,9 +3,6 @@ name: Refresh embassy contacts (Aiva Emergency)
 # Never commits to main: run it on a branch, look at the change, then merge.
 on:
   workflow_dispatch:
-  push:
-    branches: [feature/emergency-embassies]
-    paths: ['.github/workflows/refresh-embassies.yml', 'pocket-hub/scripts/build-embassies.mjs', 'pocket-hub/scripts/enrich-embassies.mjs']
 permissions:
   contents: write
 jobs:

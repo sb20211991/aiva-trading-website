@@ -287,7 +287,8 @@
     const enTitle = `${I18N.en.types[m.type] || m.type} of ${EM_DB?.countries?.[nat]?.name || nat}`;
     const enPlace = [m.city, EM_DB?.countries?.[m.host]?.name || m.host].filter(Boolean).join(', ');
     const find = `https://www.google.com/search?q=${encodeURIComponent(`${enTitle} ${enPlace} official website phone email lost passport`)}`;
-    const links = [...m.emergency.map((p) => `<a class="btn call" dir="ltr" href="${esc(emTel(p))}">${esc(t.emergency(p))}</a>`), ...m.phones.slice(0, 3).map((p) => `<a class="btn" dir="ltr" href="${esc(emTel(p))}">📞 ${esc(p)}</a>`)];
+    const same = (a, b) => a.replace(/\D/g, '').slice(-8) === b.replace(/\D/g, '').slice(-8), emergency = m.emergency.filter((p) => !m.phones.some((q) => same(p, q)));
+    const links = [...emergency.map((p) => `<a class="btn call" dir="ltr" href="${esc(emTel(p))}">${esc(t.emergency(p))}</a>`), ...m.phones.slice(0, 3).map((p) => `<a class="btn" dir="ltr" href="${esc(emTel(p))}">📞 ${esc(p)}</a>`)];
     if (m.emails[0]) links.push(`<a class="btn light" dir="ltr" href="${esc(mail(m, nat))}">✉️ ${esc(m.emails[0])}</a>`);
     if (/^https?:\/\//.test(m.web || '')) links.push(emLink(m.web, esc(t.officialWeb)));
     if (/^https?:\/\//.test(m.contact || '') && (!m.phones.length && !m.emergency.length || !m.emails.length)) links.push(emLink(m.contact, esc(t.contactPage)));
@@ -301,6 +302,7 @@
     lastRender = { list, nat, host, noteFn: noteFn || (() => note), stateFn: stateFn || (() => state) };
     el('embStatus').textContent = note;
     el('embList').innerHTML = list.slice(0, 40).map((m) => card(m, nat, from || (here && m.host !== host ? here : null))).join('') +
+      (nat === 'GB' ? `<div class="em-links" style="margin-top:10px">${emLink('https://www.gov.uk/emergency-travel-document', '🛂 GOV.UK: emergency travel document')}</div>` : '') +
       (FINDER[nat] ? `<div class="em-links" style="margin-top:10px">${emLink(FINDER[nat], esc(t.officialFinder(nameOf(nat))))}</div>` : '') +
       (list.length ? '' : `<div class="em-links">${emLink(`https://www.google.com/search?q=${encodeURIComponent(`${EM_DB?.countries?.[nat]?.name || nat} foreign ministry embassy responsible for ${EM_DB?.countries?.[host]?.name || host} emergency contact`)}`, esc(t.searchMinistry))}</div>`);
     el('embSource').innerHTML = `${esc(state)} ${t.sourceTail}`;

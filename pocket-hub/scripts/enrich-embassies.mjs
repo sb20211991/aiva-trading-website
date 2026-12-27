@@ -84,6 +84,22 @@ async function page(u, again = 2) {
 /* Redirected to another organisation's site, or from an office page to a bare home page: not this office any more. */
 export const sameSite = (from, to) => { const a = new URL(from), b = new URL(to); return !(a.pathname.length > 4 && b.pathname.length <= 1 && a.hostname === b.hostname) && (base(a.hostname) === base(b.hostname) || (GOVERNMENT.test(b.hostname) && b.pathname.length > 1)); };
 
+/* Contacts read by hand from official pages, for offices whose own site does not open to the script. [nationality, host, type, city, {phone, email}] */
+const CHECKED = [
+  // consular-protection.ec.europa.eu (European Commission), 27 Dec 2026
+  // mofa.gov.iq/london/en/contact-us, 27 Dec 2026
+  ['IQ', 'GB', 'consulate', 'London', { phone: '+44 20 7590 9220', email: '' }],
+  ['RO', 'GB', 'embassy', 'South Kensington', { phone: '+44 20 7937 9666', email: 'londra@mae.ro' }],
+];
+/* Last pass: visa-only or webmaster addresses, visa contact pages and general help pages do not help someone who lost a passport. */
+export function tidy(files) {
+  for (const f of Object.values(files)) for (const l of Object.values(f.missions)) for (const r of l) {
+    if (/^[^@]*visa|^w*admin@/i.test(r[5]) && !/visas?.*(consul|passport)/i.test(r[5])) r[5] = '';
+    if (r[13] && /visa|ukvi|gov\.uk\/contact/i.test(r[13])) r.length = 13;
+  }
+  for (const [nat, cc, type, city, c] of CHECKED) for (const r of files[nat]?.missions[cc] || []) if (r[0] === type && r[1] === city) { r[4] ||= c.phone; r[5] ||= c.email; }
+}
+
 async function main() {
   const DIR = new URL('../public/embassies/', import.meta.url), files = {};
   for (const f of readdirSync(DIR)) if (/^[A-Z]{2}\.json$/.test(f)) files[f.slice(0, 2)] = JSON.parse(readFileSync(new URL(f, DIR), 'utf8'));
@@ -142,6 +158,7 @@ async function main() {
   // The same email or phone on offices of different nationalities means a shared supplier or a taken-over site, not an embassy: report it.
   const owner = new Map(); for (const { nat, r } of rows) if (r[5]) { if (!owner.has(r[5])) owner.set(r[5], new Set()); owner.get(r[5]).add(nat); }
   console.log('emails shared by nationalities:', [...owner].filter(([, s]) => s.size > 1).map(([e, s]) => `${e}(${[...s]})`).slice(0, 60).join(' '));
+  tidy(files);
   for (const [nat, f] of Object.entries(files)) writeFileSync(new URL(nat + '.json', DIR), JSON.stringify(f));
   const ix = new URL('index.json', DIR), d = JSON.parse(readFileSync(ix, 'utf8')); writeFileSync(ix, JSON.stringify({ ...d, sources: 'Wikidata, OpenStreetMap contributors and official embassy websites', contacts: count() }));
   process.exit(0);
