@@ -2,9 +2,6 @@ name: Aiva AI speed check
 # Times spoken replies on the live assistants (uses a little of the daily AI allowance). Changes nothing.
 on:
   workflow_dispatch:
-  push:
-    branches: [fix/live-voice-speed]
-    paths: ['scripts/aiva-speed-check.mjs', '.github/workflows/aiva-speed-check.yml']
 permissions:
   contents: read
 jobs:
@@ -16,4 +13,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node scripts/aiva-speed-check.mjs https://pr-125.aiva-pocket-hub.pages.dev https://gh-preview-fix-live-voice-sp.aiva-trading.pages.dev
+      - run: node scripts/aiva-speed-check.mjs https://app.aivatrading.uk https://aivatrading.uk
