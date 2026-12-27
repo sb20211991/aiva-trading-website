@@ -60,9 +60,10 @@ const clean = (segments) => (Array.isArray(segments) ? segments : [])
   .map((s) => ({ start: Math.max(0, Number(s.start) || 0), end: Math.max(0, Number(s.end) || 0), text: String(s.text || '').trim() }))
   .filter((s) => s.text && s.end >= s.start);
 
-/* Recognition usually takes about a second but sometimes stalls for several. A second attempt then starts and the first
-   answer wins. `ms` 0 means a single attempt. */
-export function steady(run, ms) {
+/* The recogniser answers in anything from half a second to six, at random. Live conversation asks several times at once and
+   takes the first answer (measured: 2.2 s typical and 6.2 s worst for one, 0.9 s and 1.4 s for three). Anything else gets a
+   second attempt after `ms`; 0 means none. */
+export function steady(run, ms, copies = 1) {
   return new Promise((resolve, reject) => {
     let running = 0, timer;
     const go = () => {
@@ -70,19 +71,30 @@ export function steady(run, ms) {
       run().then((v) => { clearTimeout(timer); resolve(v); }, (e) => { if (!--running) { clearTimeout(timer); reject(e); } });
     };
     if (ms) timer = setTimeout(go, ms);
-    go();
+    for (let i = 0; i < copies; i++) go();
   });
 }
 /* 16 kHz 16-bit mono is 32,000 bytes a second: longer clips are given a little longer. */
-export const backupAfter = (bytes) => 900 + Math.round(bytes / 32000) * 40;
+export const copiesFor = (bytes) => (bytes <= 12 * 32000 ? 3 : 2); // each attempt is paid for: fewer for long clips
+export const backupAfter = (bytes) => 700 + Math.round(bytes / 32000) * 40;
 
-async function workersAI(audio, hint, env, single) {
+/* Whisper's own confidence: true when the words were probably made up from noise or a distorted echo. Greetings and
+   thanks are what it invents most, so they need better evidence. */
+export function doubtful(text, segments) {
+  const list = (Array.isArray(segments) ? segments : []).filter((s) => Number.isFinite(s?.avg_logprob) && Number.isFinite(s?.no_speech_prob));
+  if (!text || !list.length) return false;
+  const sure = Math.max(...list.map((s) => s.avg_logprob)), silent = Math.min(...list.map((s) => s.no_speech_prob));
+  const invented = /^(?:(?:hello|hi|hey|bye|bye-bye|goodbye|thank you|thanks|you|okay|ok|so|oh)[\s.,!?]*)+$/i.test(text);
+  return invented ? sure < -0.8 || silent > 0.5 : sure < -1.1 || (silent > 0.6 && sure < -0.7);
+}
+
+async function workersAI(audio, hint, env, single, live) {
   const input = { audio: toBase64(audio), vad_filter: true };
   if (hint) input.language = hint;
-  const out = await steady(async () => env.AI.run(MODEL, input), single ? 0 : backupAfter(audio.byteLength));
+  const out = await steady(async () => env.AI.run(MODEL, input), single ? 0 : backupAfter(audio.byteLength), live && !single ? copiesFor(audio.byteLength) : 1);
   const text = String(out?.text || '').trim();
   const info = out?.transcription_info || {};
-  return { text, language: languageFromWhisper(info.language) || (hint ? WHISPER[hint] : ''), probability: Number(info.language_probability) || null,
+  return { ...(doubtful(text, out?.segments) ? { doubt: true } : {}), text, language: languageFromWhisper(info.language) || (hint ? WHISPER[hint] : ''), probability: Number(info.language_probability) || null,
     segments: clean(out?.segments).length ? clean(out.segments) : (text ? [{ start: 0, end: Number(info.duration) || 0, text }] : []) };
 }
 
@@ -156,7 +168,7 @@ export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
   let limited = false;
   for (const name of list) {
     try {
-      const hear = (h) => (name === 'workers-ai' ? workersAI(audio, h, env, peek) : openai(audio, h, env, fetcher));
+      const hear = (h) => (name === 'workers-ai' ? workersAI(audio, h, env, peek, url.searchParams.has('live')) : openai(audio, h, env, fetcher));
       let out = await hear(hint);
       if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== WHISPER[prefer]) out = await hear(prefer);
       return json({ ...out, provider: name });

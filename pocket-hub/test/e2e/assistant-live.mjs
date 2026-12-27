@@ -23,10 +23,10 @@ function padded() { // half a second of sound with a quarter of a second of sile
   return b;
 }
 
-async function session(browser, app) {
+async function session(browser, app, phone) {
   const origin = app ? 'https://app.aivatrading.uk' : 'https://aivatrading.uk';
   const sttPath = app ? '/api/hub-stt' : '/api/live-stt', ttsPath = app ? '/api/hub-tts' : '/api/live-tts';
-  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, ...(phone ? { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/143.0 Mobile/15E148 Safari/604.1' } : {}), serviceWorkers: 'block' });
   const s = { heard: [], stt: [], asks: [], voiced: [], media: [], faults: [], sttFail: 0, askFail: 0, confirmed: 0, clip: 1.2, reply: () => ({ delta: 'Certainly. Here is the answer.' }) };
   await context.addInitScript(() => {
     // A microphone the test can speak into: voice-like syllables, or a short knock.
@@ -255,6 +255,17 @@ const scenarios = {
     assert.equal(last(s), 'What is the weather?');
     assert.deepEqual(await s.page.evaluate(() => window.volumes.filter((x) => x !== 1)), []);
   },
+  async 'phone speaker: the microphone is closed while Aiva talks'(s) {
+    s.clip = 2.5; s.heard = ['Hello there.'];
+    await s.start(); await s.speak(1); await s.state('speaking'); await s.live.getByText('Tap the icon to interrupt me.').waitFor();
+    const n = s.stt.length, p = s.peeks || 0; s.heard = ['Hello. Bye-bye.'];
+    await s.speak(4.6, 0.3); await s.state('listening'); await s.page.waitForTimeout(1500);
+    assert.deepEqual([s.stt.length, s.peeks || 0, s.asks.length], [n, p, 1], 'nothing was heard, sent or answered');
+    s.heard = ['What is the weather?']; await s.speak(1); await until(() => s.asks.length === 2, 'the user is heard straight afterwards');
+    await s.state('speaking'); await s.live.locator('[data-a=tap]').click(); await s.state('listening');
+    s.heard = ['And tomorrow?']; await s.speak(1); await until(() => s.asks.length === 3, 'heard after a tap');
+    assert.equal(last(s), 'And tomorrow?');
+  },
   async 'words appear while the user is still speaking'(s) {
     s.peekText = 'Could you tell me'; s.heard = ['Could you tell me the time?'];
     await s.start(); await s.speak(4);
@@ -280,7 +291,7 @@ try {
   const results = [];
   // The app, then the website: too many sessions at once starve the audio on a small machine.
   for (const app of [true, false]) results.push(...await Promise.allSettled(Object.entries(scenarios).map(async ([name, run]) => {
-    const s = await session(browser, app);
+    const s = await session(browser, app, /^phone/.test(name));
     try { await run(s); await s.done(); }
     catch (e) { const state = await s.page.evaluate(() => [window.AivaLive?.state(), document.querySelector('.avl-note')?.textContent]).catch(() => []); throw new Error(`${app ? 'App' : 'Website'}: ${name}: ${e.message} [${state}] asks ${JSON.stringify(s.asks.map((a) => a.messages.at(-1).content))} faults ${s.faults}`); }
     console.log(`${app ? 'App' : 'Website'}: ${name}: passed`);

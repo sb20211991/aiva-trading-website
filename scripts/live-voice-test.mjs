@@ -23,6 +23,17 @@ res = await post('lang=zh-CN', { env: ai([said('你好', 'zh', 1)]) });
 assert.equal((await res.json()).language, 'zh-CN');
 assert.equal((await post('lang=ckb', { env: ai([]) })).status, 400, 'Kurdish is refused honestly, never guessed');
 assert.equal((await post('lang=en', { env: {} })).status, 503);
+{ // live conversation: the quickest of three wins, one failure does not matter
+  let n = 0;
+  const mixed = { AI: { run: async () => { const k = n++; if (k === 0) throw new Error('busy'); if (k === 1) return new Promise(() => {}); return said('Fast', 'en', 1); } } };
+  assert.equal((await (await post('lang=en&live=1', { env: mixed })).json()).text, 'Fast');
+  assert.equal(n, 3);
+  n = 0; assert.equal((await post('lang=en&live=1', { env: { AI: { run: async () => { n++; throw new Error('busy'); } } } })).status, 502); assert.equal(n, 3);
+}
+{ // words invented from noise are marked, real ones are not
+  const heardAs = async (text, avg_logprob, no_speech_prob) => (await (await post('lang=en', { env: ai([{ ...said(text, 'en', 1), segments: [{ avg_logprob, no_speech_prob }] }]) })).json()).doubt === true;
+  assert.deepEqual([await heardAs('Hello. Bye-bye.', -0.9, 0.2), await heardAs('Hello?', -0.4, 0.7), await heardAs('Hello.', -0.4, 0.05), await heardAs('What is the weather?', -0.6, 0.1), await heardAs('What is it', -1.3, 0.1)], [true, true, false, false, true]);
+}
 { // a stalled recogniser is overtaken by a second attempt; a glimpse for the screen never doubles the cost
   let n = 0;
   const stalling = { AI: { run: () => (n++ ? Promise.resolve(said('Quick', 'en', 1)) : new Promise(() => {})) } };

@@ -1,5 +1,6 @@
 /* POST /api/live-stt?lang=<code|auto>&prefer=<code>   body: 16 kHz mono WAV, at most 45 seconds
      -> {text, language, probability, provider}
+   &live=1: someone is waiting for a spoken reply, so several attempts race.
    &peek=1: the words so far, for the screen only while someone is still speaking. One quick attempt, no second hearing.
    GET  /api/live-stt?info=1 -> {available, languages}
    OpenAI Whisper large-v3-turbo on Cloudflare Workers AI. AIVA_STT_ENABLED = "false" turns it off. */
@@ -28,9 +29,9 @@ export async function onRequestPost({ request, env = {} }) {
   const audio = new Uint8Array(await request.arrayBuffer());
   if (audio.byteLength > MAX_AUDIO_BYTES) return json({ error: 'Audio clip is too long' }, 413);
   if (audio.byteLength < 1000) return json({ error: 'No audio was received' }, 400);
-  const peek = url.searchParams.has('peek');
+  const peek = url.searchParams.has('peek'), live = url.searchParams.has('live');
   try {
-    let out = await hear(audio, hint, env, peek);
+    let out = await hear(audio, hint, env, { single: peek, live });
     const prefer = hint || peek ? '' : whisperCode(url.searchParams.get('prefer'));
     if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== siteCode(prefer)) out = await hear(audio, prefer, env);
     return json({ ...out, provider: 'workers-ai' });
