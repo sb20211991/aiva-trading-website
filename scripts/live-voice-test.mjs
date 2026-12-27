@@ -27,6 +27,14 @@ assert.equal((await post('lang=en', { env: ai([]), headers: { Origin: 'https://e
 assert.equal((await post('lang=en', { env: ai([]), body: new Uint8Array(2 * 1024 * 1024 + 1) })).status, 413);
 assert.equal((await post('lang=en', { env: { AI: { run: async () => { throw new Error('busy'); } } } })).status, 502);
 
+// Whisper's own doubts: a phrase invented from noise is dropped, but only in a live conversation.
+const noise = () => ({ ...said(' Thank you.', 'en', 0.6), segments: [{ text: ' Thank you.', no_speech_prob: 0.85, avg_logprob: -0.8 }] });
+assert.equal((await (await post('lang=auto', { env: ai([noise()]) })).json()).text, 'Thank you.');
+{ const d = await (await post('live=1&lang=auto', { env: ai([noise()]) })).json(); assert.equal(d.text, ''); assert.equal(d.unclear, true); }
+{ const hub = await import('../pocket-hub/functions/api/hub-stt.js');
+  const r = await hub.onRequestPost({ env: ai([noise()]), request: new Request('https://app.aivatrading.uk/api/hub-stt?live=1&lang=auto', { method: 'POST', body: clip }) });
+  const d = await r.json(); assert.equal(d.text, ''); assert.equal(d.unclear, true); }
+
 const get = (query, env = {}, fetcher = async () => { throw new Error('offline'); }, headers = {}) => tts.onRequestGet({ env, waitUntil() {}, request: new Request(`${site}/api/live-tts?${query}`, { headers }) }, fetcher);
 const urls = [];
 const google = async (u) => { urls.push(String(u)); return new Response(new Uint8Array(50)); };
@@ -76,7 +84,7 @@ for (const file of ['../assets/aiva-live.js', '../pocket-hub/public/aiva-live.js
   const src = fs.readFileSync(new URL(file, import.meta.url), 'utf8');
   const window = {};
   vm.runInNewContext(src, { window, navigator: { userAgent: 'test' }, localStorage: { getItem: () => null }, Intl, setTimeout, Promise });
-  const { Chunker, detect, patience, spoken, NOD, tidy } = window.AivaLive._test;
+  const { Chunker, detect, patience, spoken, NOD, tidy, called, THANKS, STOP } = window.AivaLive._test;
   const stream = (text) => { // delivered in small pieces, like a model writing
     const out = [], c = Chunker((s) => out.push(s));
     for (let i = 3; i < text.length; i += 3) c.feed(text.slice(0, i), false);
@@ -101,6 +109,9 @@ for (const file of ['../assets/aiva-live.js', '../pocket-hub/public/aiva-live.js
   assert.equal(tidy('Look [[photo: Big').trim(), 'Look');
   for (const t of ['Yeah, okay.', 'Mm-hmm.', 'نعم', 'Evet.']) assert.ok(NOD.test(t), t);
   for (const t of ['Stop.', 'Yes, but what about Rome?', 'No.', 'Wait']) assert.ok(!NOD.test(t), t);
+  for (const [t, q] of [['Aiva, what is the time?', 'what is the time?'], ['Hey Eva. Book a taxi', 'Book a taxi'], ['Aiva.', ''], ['What is the time, Aiva?', 'What is the time'], ['Not much.', null], ['She said Aiva is an app.', null], ['Available now.', null], ['ئایڤا، کاتژمێر چەندە؟', 'کاتژمێر چەندە؟']]) assert.equal(called(t), q, t);
+  for (const t of ['Thank you for that. Thank you.', 'Thanks.', 'Thank you very much.']) assert.ok(THANKS.test(t), t);
+  assert.ok(!THANKS.test('Thank you, now tell me the time.')); assert.ok(STOP.test('Stop talking, please.')); assert.ok(!STOP.test('Stop at Rome'));
   assert.equal(spoken('- **Hi** 😀 https://x.y/z'), 'Hi');
   assert.match(src, /echoCancellation: true, noiseSuppression: true, autoGainControl: true/);
 }
