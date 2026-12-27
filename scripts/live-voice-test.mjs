@@ -87,6 +87,15 @@ for (const file of ['../assets/aiva-live.js', '../pocket-hub/public/aiva-live.js
   const src = fs.readFileSync(new URL(file, import.meta.url), 'utf8');
   const window = {};
   vm.runInNewContext(src, { window, navigator: { userAgent: 'test' }, localStorage: { getItem: () => null }, Intl, setTimeout, Promise });
+  { // Aiva never answers its own voice, and never loses the user's words
+    const { withoutEcho } = window.AivaLive._test, own = "I'm doing very well, thank you for asking. How can I help you today?";
+    assert.equal(withoutEcho("I'm doing very well. Thank you for asking.", own), '');
+    assert.equal(withoutEcho('How can I help you today?', own), '');
+    assert.equal(withoutEcho('today', own), '');
+    assert.equal(withoutEcho('How can I help you today? What is the weather in London?', own), 'What is the weather in London?');
+    assert.equal(withoutEcho('What is the weather in London?', own), 'What is the weather in London?');
+    assert.equal(withoutEcho('Stop.', own), 'Stop.');
+  }
   { // silence around a spoken clip is trimmed, the words are not; a silent clip is left alone
     const d = new Float32Array(24000), { edges } = window.AivaLive._test;
     d.fill(0.2, 6000, 18000);

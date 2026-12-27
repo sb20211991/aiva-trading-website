@@ -112,6 +112,23 @@
   }
   var GHOST = /^(?:you|bye|thanks? (?:you )?for watching|please subscribe|subtitles by .*|sous-titr.*|untertitel.*|altyaz.*|ترجمة .*|字幕.*|请不吝.*|[^\p{L}\p{N}]*)[.!。]*$/iu;
 
+  // Removes Aiva's own words, picked up by the microphone, from what was heard. `own` is what Aiva has just said aloud.
+  // Returns '' when nothing else was said.
+  function withoutEcho(heard, own) {
+    function split(t) { return String(t).toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean); }
+    var mine = split(heard), said = split(own), line = ' ' + said.join(' ') + ' ', n = mine.length;
+    if (!n || !said.length) return heard;
+    if (n < 3) return line.indexOf(' ' + mine.join(' ') + ' ') >= 0 ? '' : heard;
+    if (mine.filter(function (w) { return said.indexOf(w) >= 0; }).length / n > 0.75) return '';
+    for (var k = n - 1; k >= 4; k--) { // Aiva's last words, then the user's
+      if (line.indexOf(' ' + mine.slice(0, k).join(' ') + ' ') < 0) continue;
+      var re = /[\p{L}\p{N}]+/gu, m;
+      for (var i = 0; i <= k; i++) m = re.exec(heard);
+      return m ? heard.slice(m.index) : heard;
+    }
+    return heard;
+  }
+
   var NOD = /^(?:m+h?m*|mm-?hmm?|uh-?huh|a?ha|h?m+|yeah|yep|yes|ok(?:ay)?|right|sure|wow|nice|cool|great|really|i see|good|haha|ja|oui|sí|evet|tamam|erê|نعم|آره|بله|باشه|بەڵێ|باشە|嗯|好的?|对)(?:[ ,.!?]+(?:yeah|yes|ok(?:ay)?|right|sure))*[.!?。,…\s]*$/i;
 
   // ---------- Hearing ----------
@@ -155,7 +172,7 @@
     var rate = 48000, carry = [], lastFrame = 0, watchdog = null, retry = 0, opening = false;
     var recent = [], pre = [], preMs = 0, run = 0, echo = 0, calm = 0, risen = 0;
     var speaking = false, open = false, firm = false, clip = [], clipLen = 0, clipVoiced = 0, quiet = 0, silence = 0, turnMs = 0, idle = 0;
-    var parts = [], early = null, lang = '', endedAt = 0, finishing = false, turnId = 0, failed = false, peek = null, peeked = 0;
+    var parts = [], early = null, lang = '', endedAt = 0, finishing = false, turnId = 0, failed = false, peek = null, peeked = 0, overlap = false, playedAt = 0;
     var fast = o.fast ? Fast(o) : null;
 
     function noPeek() { if (peek) peek.abort(); peek = null; peeked = 0; }
@@ -213,7 +230,7 @@
       else if (parts.some(function (p) { return !p.sent; })) { parts.forEach(function (p) { if (!p.sent) recognise(p, turnId); }); return; }
       var t = text(), problem = failed;
       if (!finishing && silence < (t ? Math.max(o.quietMs || 0, patience(t) * (turnMs < 15000 ? 1 : /[?؟？]\s*$/.test(t) ? 1.6 : 3)) : Math.min(o.quietMs || 600, 600))) return;
-      var meta = { lang: lang, endedAt: endedAt, failed: problem };
+      var meta = { lang: lang, endedAt: endedAt, failed: problem, overlap: overlap };
       resetTurn();
       if (fast) fast.reset();
       o.onTurn(t, meta);
@@ -226,6 +243,7 @@
       o.onLevel && o.onLevel(level);
       recent.push(level); if (recent.length > 60) recent.shift();
       var floor = Math.min.apply(null, recent), playing = !!(o.playing && o.playing());
+      if (playing) playedAt = Date.now();
       var bar = Math.max(0.0035, Math.min(floor, 0.03) * 2.6 + 0.0015);
       // While Aiva speaks, what is left of its own voice after echo cancellation sets a higher bar.
       if (playing) { bar = Math.max(bar * 1.7, echo * 2.2); if (!speaking) { var pace = level > bar ? 0.015 : 0.1; echo = echo ? echo * (1 - pace) + level * pace : Math.min(level, 0.05); } } else echo = 0;
@@ -242,13 +260,13 @@
           var started = !open;
           speaking = open = true; firm = false; quiet = 0; silence = 0;
           clip = pre; clipLen = pre.reduce(function (n, x) { return n + x.length; }, 0); clipVoiced = run; pre = []; preMs = 0;
-          if (started) turnMs = clipLen / 16;
+          if (started) { turnMs = clipLen / 16; overlap = Date.now() - playedAt < 900; } // may be Aiva's own voice, or its last words
           o.onSpeech && o.onSpeech(started);
         } else if (open) { silence += ms; settle(); }
         else if (o.waitMs && idle > o.waitMs) { resetTurn(); o.onTurn('', { failed: false }); return; }
       } else {
         clip.push(f); clipLen += f.length;
-        if (!firm && clipVoiced > 650) { firm = true; o.onFirm && o.onFirm(); }
+        if (!firm && clipVoiced > (overlap ? 900 : 650)) { firm = true; o.onFirm && o.onFirm(); }
         if (loud) { clipVoiced += ms; quiet = 0; endedAt = Date.now(); if (early) { early.dropped = true; early = null; } } else quiet += ms;
         // Recognition starts as soon as the voice falls quiet; if the speaker carries on, that early copy is discarded.
         if (!early && quiet >= EARLY_MS && clipVoiced >= 140 && !(fast && fast.alive())) { if (peek) { peek.abort(); peek = null; } early = take(); recognise(early, turnId); }
@@ -467,7 +485,7 @@
   var PACE = 1.15;
 
   function Player(o) {
-    var audio = new Audio(), queue = [], current = null, paused = false, ended = true, gate = false, soft = false, dead = false;
+    var audio = new Audio(), queue = [], current = null, paused = false, ended = true, gate = false, dead = false;
     audio.preload = 'auto'; audio.setAttribute('playsinline', '');
     function unlock() { audio.src = SILENCE; var p = audio.play(); if (p) p.catch(function () {}); }
     function fetchClip(item) {
@@ -526,8 +544,6 @@
       say: function (text, lang) { var item = { text: text, lang: lang }; queue.push(item); if (queue.length <= 2) fetchClip(item); next(); },
       open: function () { ended = false; },          // a reply is on its way: running out of sentences is not the end
       end: function () { ended = true; next(); },     // the reply is complete
-      // Something was heard: Aiva speaks more softly until it is clear whether the user really wants to speak.
-      duck: function (on) { soft = on; try { audio.volume = on ? 0.3 : 1; } catch (e) {} },
       gate: function (on) { gate = on; if (!on) next(); },
       active: function () { return !!(current && current.began) && !paused; },
       busy: function () { return !!current || queue.length > 0 || !ended; },
@@ -541,7 +557,7 @@
         if (!paused) return; paused = false;
         if (current) { var p = audio.play(); if (p) p.catch(function () { var c = current; if (c) done(c); }); } else next();
       },
-      stop: function () { halt(); if (current) drop(current); queue.forEach(drop); queue = []; current = null; paused = gate = false; ended = false; this.duck(false); },
+      stop: function () { halt(); if (current) drop(current); queue.forEach(drop); queue = []; current = null; paused = gate = false; ended = false; },
       rate: function () { audio.playbackRate = prefs.rate * (current && current.pace || 1); },
       close: function () { this.stop(); dead = true; audio.removeAttribute('src'); }
     };
@@ -597,8 +613,10 @@
     function to(p) { phase = p; if (p === 'listening') quietSince = Date.now(); show(); }
     function note(t, keep) { clearTimeout(noteTimer); ui.note.textContent = t || ''; if (t && !keep) noteTimer = setTimeout(function () { ui.note.textContent = ''; }, 7000); }
 
+    var aloud = []; // what Aiva has said in the last moments
     var player = Player({
-      onStart: function () {
+      onStart: function (line) {
+        aloud.push({ text: line, at: Date.now() }); if (aloud.length > 12) aloud.shift();
         if (!replyStarted) {
           replyStarted = true;
           if (endedAt) { var ms = Date.now() - endedAt; metrics.push(ms); ui.meta.textContent = 'Replied in ' + (ms / 1000).toFixed(1) + ' s'; endedAt = 0; }
@@ -620,7 +638,7 @@
         onSpeech: function (first) {
           if (first) spokeAgain = Date.now();
           if (confirming || paused) return;
-          if (phase === 'speaking') { if (prefs.barge === 'tap') return; barged = true; player.duck(true); return; } // a cough or "mm-hm" never cuts Aiva off
+          if (phase === 'speaking') { if (prefs.barge === 'tap') return; barged = true; return; } // a cough or "mm-hm" never cuts Aiva off or changes its volume
           else if (phase === 'thinking') player.gate(true); // still talking: the reply waits
           if (phase !== 'thinking') to('hearing');
           quietSince = Date.now();
@@ -636,25 +654,26 @@
         onFail: function (m) { failed = true; show(); note(m, true); }
       });
     }
-    function echoed(text) { // Aiva's own voice picked up by the microphone
-      var own = player.line().toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean), mine = text.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-      return mine.length > 2 && mine.filter(function (w) { return own.indexOf(w) >= 0; }).length / mine.length > 0.75;
-    }
     function heard(text, meta) {
       if (closed) return;
       trouble = false;
       if (meta.failed && !text) note(meta.failed === true ? 'I missed that. Please say it again.' : meta.failed, true);
       var wasThinking = phase === 'thinking';
+      // Heard while Aiva was speaking, or just after: its own voice is never answered.
+      if (text && meta.overlap) {
+        var own = withoutEcho(text, aloud.filter(function (a) { return Date.now() - a.at < 30000; }).map(function (a) { return a.text; }).join(' '));
+        text = own;
+      }
       var over = phase === 'speaking' || barged; // Aiva is, or was, in the middle of a reply
-      if (!text || confirming || (over && (prefs.barge === 'tap' || NOD.test(text) || echoed(text)))) {
-        player.gate(false); player.duck(false);
-        if (over && (!text || echoed(text))) ear.wasEcho();
+      if (!text || confirming || (over && (prefs.barge === 'tap' || NOD.test(text)))) {
+        player.gate(false);
+        if ((over || meta.overlap) && !text) ear.wasEcho();
         if (hearing) { hearing.remove(); hearing = null; }
         if (over) { var held = phase === 'hearing'; barged = false; if (phase !== 'listening' && player.busy()) { to('speaking'); if (held) player.resume(); } else to('listening'); } else if (!wasThinking) to('listening');
         show();
         return;
       }
-      barged = false; player.duck(false);
+      barged = false;
       if (meta.lang) tongue = meta.lang;
       endedAt = meta.endedAt || Date.now();
       // Carrying on before Aiva has said anything continues the same thought.
@@ -944,6 +963,6 @@
   window.AivaLive = {
     supported: supported, open: open, close: function () { if (session) session.close(); }, active: function () { return !!session; },
     state: function () { return session ? session.state() : 'closed'; }, dictate: dictate, isRich: isRich, rich: rich, tidy: tidy, metrics: function () { return metrics.slice(); },
-    _test: { edges: edges, Chunker: Chunker, detect: detect, patience: patience, spoken: spoken, tidy: tidy, isRich: isRich, NOD: NOD }
+    _test: { withoutEcho: withoutEcho, edges: edges, Chunker: Chunker, detect: detect, patience: patience, spoken: spoken, tidy: tidy, isRich: isRich, NOD: NOD }
   };
 })();

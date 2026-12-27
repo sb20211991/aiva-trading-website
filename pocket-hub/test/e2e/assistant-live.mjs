@@ -241,6 +241,20 @@ const scenarios = {
     assert.equal(plays.length, 2);
     for (const [seconds, rate] of plays) { assert.ok(seconds > 0.55 && seconds < 0.7, `silence trimmed: ${seconds}`); assert.equal(rate, 1.15); }
   },
+  async 'Aiva never answers itself and keeps one volume'(s) {
+    s.clip = 3; s.reply = () => ({ delta: 'I am doing very well, thank you. How can I help you today?' });
+    s.heard = ['Hello there.'];
+    await s.page.evaluate(() => { window.volumes = []; const v = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'volume'); Object.defineProperty(HTMLMediaElement.prototype, 'volume', { ...v, set(x) { window.volumes.push(x); v.set.call(this, x); } }); });
+    await s.start(); await s.speak(1); await s.state('speaking'); await s.page.waitForTimeout(3300);
+    s.heard = ['I am doing very well, thank you.']; // the sentence before the one now playing
+    const n = s.stt.length; await s.speak(0.6); await until(() => s.stt.length > n, 'echo heard');
+    await s.state('listening');
+    s.heard = ['How can I help you today?']; await s.speak(0.8); await s.page.waitForTimeout(2200); // its last words, as it stops
+    assert.equal(s.asks.length, 1, 'its own voice is not a question');
+    s.heard = ['What is the weather?']; await s.speak(1); await until(() => s.asks.length === 2, 'the user is still heard');
+    assert.equal(last(s), 'What is the weather?');
+    assert.deepEqual(await s.page.evaluate(() => window.volumes.filter((x) => x !== 1)), []);
+  },
   async 'words appear while the user is still speaking'(s) {
     s.peekText = 'Could you tell me'; s.heard = ['Could you tell me the time?'];
     await s.start(); await s.speak(4);
