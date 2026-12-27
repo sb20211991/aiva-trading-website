@@ -234,3 +234,17 @@ console.log('AIVA AI TESTS PASSED');
   assert.equal((await read(r2)).map((e) => e.delta || '').join(''), 'Our number is 17485509, call +44 7833 or Q1');
   console.log('NUMBER TOKENS OK');
 }
+
+// A stalled first model must not hold a spoken reply back: the backup starts after a moment and the first words win.
+{
+  const { startStream, resetModelOrder } = await import('../functions/_lib/aiva-ai.js');
+  resetModelOrder();
+  const calls = [], words = (t) => new ReadableStream({ start(c) { c.enqueue(new TextEncoder().encode(`data: ${JSON.stringify({ response: t })}\n\n`)); c.close(); } });
+  const AI = { run: async (model, input) => { calls.push([model, input.chat_template_kwargs]); if (/gemma/.test(model)) return new ReadableStream({}); return words('Hello'); } };
+  const t = Date.now(), out = await startStream({ AI }, 'system', [{ role: 'user', content: 'Hi' }], { voice: true });
+  assert.ok(Date.now() - t < 3000, 'a stalled model costs about a second'); assert.match(out.model, /llama/); assert.equal((await out.deltas.next()).value, 'Hello');
+  assert.deepEqual(calls[0][1], { enable_thinking: false }); assert.equal(calls[1][1], undefined);
+  calls.length = 0; await startStream({ AI }, 'system', [{ role: 'user', content: 'Again' }], { voice: true });
+  assert.equal(calls.length, 1, 'the model that stalled is not tried first again'); assert.match(calls[0][0], /llama/);
+  resetModelOrder(); console.log('STALLED MODEL OK');
+}

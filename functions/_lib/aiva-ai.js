@@ -255,8 +255,51 @@ async function firstText(provider, deltas, timeoutMs = 20000) {
   } };
 }
 
+/* Workers AI models, the preferred one first. When it is silent for `hedgeMs`, the next one starts as well and the first
+   real words win, so a stalled model costs moments instead of its whole timeout. A model that lost goes last for a while. */
+const slowUntil = new Map();
+export function resetModelOrder() { slowUntil.clear(); }
+const noThinking = (model) => (/gemma-4/.test(model) ? { chat_template_kwargs: { enable_thinking: false } } : {}); // hidden reasoning delays the first word
+function workersRace(env, models, input, hedgeMs, errors) {
+  const now = Date.now(), slow = (m) => ((slowUntil.get(m) || 0) > now ? 1 : 0);
+  const queue = [...models].sort((a, b) => slow(a) - slow(b));
+  return new Promise((resolve) => {
+    let running = 0, settled = false, timer, limit = false;
+    const late = [];
+    const finish = (value) => { settled = true; clearTimeout(timer); resolve(value); };
+    const next = () => {
+      clearTimeout(timer);
+      if (settled || limit || !queue.length) return;
+      const model = queue.shift(); running++;
+      if (queue.length) timer = setTimeout(() => { late.push(model); next(); }, hedgeMs);
+      (async () => {
+        const stream = await withTimeout(env.AI.run(model, { ...input, ...noThinking(model) }, CACHE), 20000, 'workers-ai');
+        return firstText('workers-ai', (async function* () {
+          for await (const ev of sse(stream)) {
+            const text = typeof ev.response === 'string' ? ev.response : ev.choices?.[0]?.delta?.content; // newer models
+            if (typeof text === 'string' && text) yield text;
+          }
+        })());
+      })().then((out) => {
+        running--;
+        if (settled) { out.deltas.return().catch(() => {}); return; }
+        for (const m of late) if (m !== model) slowUntil.set(m, Date.now() + 600000);
+        finish({ stream: { ...out, model } });
+      }, (e) => {
+        running--;
+        errors.push(String(e?.message || e));
+        if (usedUp(e)) limit = true;
+        if (settled) return;
+        if (!limit && queue.length) next(); else if (!running) finish({ stream: null, dailyLimit: limit });
+      });
+    };
+    next();
+  });
+}
+const hedgeFor = (mode, voice) => (voice || mode === 'fast' ? 1200 : mode === 'pro' ? 6000 : 2500);
+
 /** Returns an async iterator of text deltas from the configured provider (OpenAI, Anthropic, Gemini, Workers AI). */
-export async function startStream(env, system, messages, { mode = 'auto' } = {}) {
+export async function startStream(env, system, messages, { mode = 'auto', voice = false } = {}) {
   const errors = [];
   const maxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.proOutputTokens : 1800;
   const workersMaxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.outputTokens : 1800;
@@ -319,22 +362,10 @@ export async function startStream(env, system, messages, { mode = 'auto' } = {})
   if (env.AI && typeof env.AI.run === 'function') {
     const standard = env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL;
     const models = [...new Set([standard, WORKERS_AI_BACKUP_MODEL])];
-    for (const model of models) {
-      try {
-        const stream = await withTimeout(env.AI.run(model, {
-          messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: workersMaxTokens, temperature: mode === 'pro' ? 0.2 : 0.3
-        }, CACHE), 20000, 'workers-ai');
-        return await firstText('workers-ai', (async function* () {
-          for await (const ev of sse(stream)) {
-            const text = typeof ev.response === 'string' ? ev.response : ev.choices?.[0]?.delta?.content;
-            if (typeof text === 'string' && text) yield text;
-          }
-        })());
-      } catch (e) {
-        errors.push(String(e?.message || e));
-        if (usedUp(e)) { dailyLimit = true; break; }
-      }
-    }
+    const out = await workersRace(env, models, { messages: [{ role: 'system', content: system }, ...messages], stream: true,
+      max_tokens: workersMaxTokens, temperature: mode === 'pro' ? 0.2 : 0.3 }, hedgeFor(mode, voice), errors);
+    if (out.stream) return out.stream;
+    dailyLimit = !!out.dailyLimit;
   }
   const err = new Error('No AI provider available');
   err.details = errors;
