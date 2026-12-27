@@ -54,10 +54,26 @@ export function toBase64(bytes) {
   return btoa(s);
 }
 
-export async function hear(audio, hint, env) {
+/* Recognition usually takes about a second but sometimes stalls for several. A second attempt then starts and the first
+   answer wins. `ms` 0 means a single attempt. */
+export function steady(run, ms) {
+  return new Promise((resolve, reject) => {
+    let running = 0, timer;
+    const go = () => {
+      running++;
+      run().then((v) => { clearTimeout(timer); resolve(v); }, (e) => { if (!--running) { clearTimeout(timer); reject(e); } });
+    };
+    if (ms) timer = setTimeout(go, ms);
+    go();
+  });
+}
+/* 16 kHz 16-bit mono is 32,000 bytes a second: longer clips are given a little longer. */
+export const backupAfter = (bytes) => 900 + Math.round(bytes / 32000) * 40;
+
+export async function hear(audio, hint, env, single = false) {
   const input = { audio: toBase64(audio), vad_filter: true };
   if (hint) input.language = hint;
-  const out = await env.AI.run('@cf/openai/whisper-large-v3-turbo', input);
+  const out = await steady(async () => env.AI.run('@cf/openai/whisper-large-v3-turbo', input), single ? 0 : backupAfter(audio.byteLength));
   const info = out?.transcription_info || {};
   const said = String(info.language || '').toLowerCase();
   return { text: String(out?.text || '').trim(), language: siteCode(NAMES[said] || said || hint || ''),

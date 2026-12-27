@@ -2,6 +2,7 @@
    Separate from the app's copy in pocket-hub/public so the two products stay independent.
    Hearing   The microphone (echo cancellation, noise suppression, automatic gain) is cut into clips at natural pauses.
              Each clip is recognised while the user is still speaking, so a long message is ready when they stop.
+             The words of the clip being spoken are shown about once a second; the finished clip replaces them.
              There is no limit on how long someone can speak.
    Replying  The assistant's reply is read aloud sentence by sentence while the rest is still being written.
    Barge-in  Speaking over Aiva pauses it at once. If nothing was really said (a cough, a door), it carries on.
@@ -12,7 +13,7 @@
   if (window.AivaLive) return;
   var STT = '/api/live-stt', TTS = '/api/live-tts', PREFS = 'aiva-web-live-v1';
 
-  var CLIP_MS = 25000, GAP_MS = 400, EARLY_MS = 230;
+  var CLIP_MS = 25000, GAP_MS = 400, EARLY_MS = 160, PEEK_MS = 1000, PEEK_MAX_MS = 12000;
   var AudioCtx = window.AudioContext || window.webkitAudioContext;
   var supported = !!(AudioCtx && navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
   var UA = navigator.userAgent || '';
@@ -53,7 +54,7 @@
         if (m[0] === '.' && (ABBREV.test(s.slice(0, e)) || /^\s*\d+\.$/.test(s.slice(0, e)))) continue;
         if (e >= 2 && (e >= 24 || /[^\x00-\u024f]/.test(s.slice(0, e)) || /\n/.test(m[0]) || first)) return e;
       }
-      if (first && s.length > 70) { m = /^[\s\S]{25,}?[,،;:—](?=\s)/.exec(s); if (m) return m[0].length; }
+      if (first && s.length > 36) { m = /^[\s\S]{14,}?[,،;:—](?=\s)/.exec(s); if (m) return m[0].length; }
       if (s.length > 200) { var c = Math.max(s.lastIndexOf(', ', 200), s.lastIndexOf('، ', 200), s.lastIndexOf('，', 200)); return (c > 60 ? c : s.lastIndexOf(' ', 200) > 60 ? s.lastIndexOf(' ', 200) : 199) + 1; }
       return end ? s.length : 0;
     }
@@ -108,7 +109,7 @@
   function patience(text) {
     var t = text.trim(), open = t.replace(/[.。]$/, ''); // the recogniser ends every clip with a full stop
     if (/(?:\b(?:and|or|but|so|because|if|that|the|a|an|to|of|with|for|um|uh|er|und|oder|et|ou|mais|y|pero|ve|ama)|[,،，…]|\.\.)$/i.test(open)) return 2000;
-    return /[.!?؟。！？]$/.test(t) ? 600 : 1050;
+    return /[.!?؟。！？]$/.test(t) ? 600 : 850;
   }
   var GHOST = /^(?:you|bye|thanks? (?:you )?for watching|please subscribe|subtitles by .*|sous-titr.*|untertitel.*|altyaz.*|ترجمة .*|字幕.*|请不吝.*|[^\p{L}\p{N}]*)[.!。]*$/iu;
 
@@ -154,10 +155,22 @@
     var rate = 48000, carry = [], lastFrame = 0, watchdog = null, retry = 0, opening = false;
     var recent = [], pre = [], preMs = 0, run = 0, echo = 0, calm = 0, risen = 0;
     var speaking = false, open = false, firm = false, clip = [], clipLen = 0, clipVoiced = 0, quiet = 0, silence = 0, turnMs = 0, idle = 0;
-    var parts = [], early = null, lang = '', endedAt = 0, finishing = false, turnId = 0, failed = false;
+    var parts = [], early = null, lang = '', endedAt = 0, finishing = false, turnId = 0, failed = false, peek = null, peeked = 0;
     var fast = o.fast ? Fast(o) : null;
 
+    function noPeek() { if (peek) peek.abort(); peek = null; peeked = 0; }
+    // Shows the words so far while the user is still speaking. A guess for the screen only: never sent, never retried.
+    function look() {
+      var mine = peek = new AbortController(), id = turnId, timer = setTimeout(function () { mine.abort(); }, 4000);
+      peeked = clipLen;
+      fetch(sttUrl(o.lang(), o.prefer ? o.prefer() : '') + '&peek=1', { method: 'POST', headers: { 'Content-Type': 'audio/wav' }, body: wav(clip, clipLen), cache: 'no-store', signal: mine.signal })
+        .then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) {
+          var t = String(d.text || '').trim();
+          if (peek === mine && id === turnId && !dead && t && !GHOST.test(t) && o.onPartial) o.onPartial((text() + ' ' + t).trim());
+        }).catch(function () {}).finally(function () { clearTimeout(timer); if (peek === mine) peek = null; });
+    }
     function resetTurn() {
+      noPeek();
       turnId++; speaking = false; open = false; clip = []; clipLen = 0; clipVoiced = 0; quiet = 0; silence = 0; turnMs = 0; idle = 0; run = 0;
       parts = []; early = null; lang = ''; finishing = false; failed = false; pre = []; preMs = 0;
     }
@@ -184,6 +197,7 @@
     }
     function take() { return { blob: wav(clip, clipLen), text: '', voiced: clipVoiced, sent: false, done: false }; }
     function cut() {
+      noPeek();
       if (early) { parts.push(early); if (early.text) o.onPartial && o.onPartial(text()); early = null; }
       else if (clipVoiced >= 140) {
         var part = take();
@@ -237,7 +251,8 @@
         if (!firm && clipVoiced > 650) { firm = true; o.onFirm && o.onFirm(); }
         if (loud) { clipVoiced += ms; quiet = 0; endedAt = Date.now(); if (early) { early.dropped = true; early = null; } } else quiet += ms;
         // Recognition starts as soon as the voice falls quiet; if the speaker carries on, that early copy is discarded.
-        if (!early && quiet >= EARLY_MS && clipVoiced >= 140 && !(fast && fast.alive())) { early = take(); recognise(early, turnId); }
+        if (!early && quiet >= EARLY_MS && clipVoiced >= 140 && !(fast && fast.alive())) { if (peek) { peek.abort(); peek = null; } early = take(); recognise(early, turnId); }
+        else if (o.onPartial && !early && !peek && !quiet && !(fast && fast.alive()) && clipVoiced >= 500 && clipLen - peeked >= PEEK_MS * 16 && clipLen <= PEEK_MAX_MS * 16) look();
         if (quiet >= GAP_MS) { speaking = false; run = 0; silence = quiet; cut(); settle(); }
         else if (clipLen / 16 > CLIP_MS + (quiet > 120 ? 0 : 5000)) cut();
       }
@@ -375,7 +390,7 @@
   // Recognition usually takes about a second. When it stalls, a second request is sent and the first good answer wins.
   function race(ask) {
     return new Promise(function (resolve, reject) {
-      var waiting = 1, timer = setTimeout(again, 1700);
+      var waiting = 1, timer = setTimeout(again, 2600); // the server has its own backup for a stalled recogniser
       function again() { waiting++; go(); }
       function done(r, e) {
         waiting--;
@@ -385,8 +400,9 @@
       go();
     });
   }
+  function sttUrl(lang, prefer) { return STT + '?lang=' + encodeURIComponent(lang || 'auto') + (prefer && (!lang || lang === 'auto') ? '&prefer=' + encodeURIComponent(prefer) : ''); }
   async function transcribe(blob, lang, prefer, state) {
-    var url = STT + '?lang=' + encodeURIComponent(lang || 'auto') + (prefer && (!lang || lang === 'auto') ? '&prefer=' + encodeURIComponent(prefer) : '');
+    var url = sttUrl(lang, prefer);
     var last = null;
     for (var i = 0; i < 4; i++) {
       if (i) { state && state('reconnecting'); await wait([0, 400, 1200, 3000][i]); await online(20000); }

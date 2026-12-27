@@ -23,6 +23,17 @@ res = await post('lang=zh-CN', { env: ai([said('你好', 'zh', 1)]) });
 assert.equal((await res.json()).language, 'zh-CN');
 assert.equal((await post('lang=ckb', { env: ai([]) })).status, 400, 'Kurdish is refused honestly, never guessed');
 assert.equal((await post('lang=en', { env: {} })).status, 503);
+{ // a stalled recogniser is overtaken by a second attempt; a glimpse for the screen never doubles the cost
+  let n = 0;
+  const stalling = { AI: { run: () => (n++ ? Promise.resolve(said('Quick', 'en', 1)) : new Promise(() => {})) } };
+  const t = Date.now();
+  assert.equal((await (await post('lang=en', { env: stalling })).json()).text, 'Quick');
+  assert.ok(n === 2 && Date.now() - t < 1500);
+  n = 0;
+  const slow = { AI: { run: async () => { n++; await new Promise((r) => setTimeout(r, 1100)); return said('One', 'xx', 0.1); } } };
+  assert.equal((await (await post('lang=auto&prefer=tr&peek=1', { env: slow })).json()).text, 'One');
+  assert.equal(n, 1);
+}
 assert.equal((await post('lang=en', { env: ai([]), headers: { Origin: 'https://evil.example' } })).status, 403);
 assert.equal((await post('lang=en', { env: ai([]), body: new Uint8Array(2 * 1024 * 1024 + 1) })).status, 413);
 assert.equal((await post('lang=en', { env: { AI: { run: async () => { throw new Error('busy'); } } } })).status, 502);

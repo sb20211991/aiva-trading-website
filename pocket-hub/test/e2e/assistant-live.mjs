@@ -55,6 +55,7 @@ async function session(browser, app) {
     if (url.origin !== origin && url.pathname !== '/api/aiva-accounts') return route.fulfill({ status: 204 });
     if (url.pathname === sttPath) {
       if (req.method() === 'GET') return route.fulfill({ json: { available: true, languages: ['en', 'ar', 'tr', 'fa', 'de', 'fr', 'es', 'zh-CN'] } });
+      if (url.searchParams.has('peek')) { s.peeks = (s.peeks || 0) + 1; return route.fulfill({ json: { text: s.peekText || '', language: 'en' } }); }
       s.stt.push({ query: url.search, bytes: req.postDataBuffer().length });
       if (s.sttFail > 0) { s.sttFail--; return route.fulfill({ status: 502, json: { error: 'busy' } }); }
       const text = typeof s.heard[0] === 'function' ? s.heard[0]() : s.heard.shift() ?? '';
@@ -225,6 +226,15 @@ const scenarios = {
     assert.equal(s.asks.length, 0, 'nothing is cut off while the user is speaking');
     await until(() => s.asks.length === 1, 'long message sent');
     assert.match(last(s), /^Part 1 of my long story\. Part 2/);
+  },
+  async 'words appear while the user is still speaking'(s) {
+    s.peekText = 'Could you tell me'; s.heard = ['Could you tell me the time?'];
+    await s.start(); await s.speak(4);
+    await s.live.locator('.avl-row.you.now').getByText('Could you tell me', { exact: true }).waitFor({ timeout: 3500 });
+    assert.equal(s.asks.length, 0, 'a guess is never sent');
+    await until(() => s.asks.length === 1, 'sent'); assert.equal(last(s), 'Could you tell me the time?');
+    assert.equal(await s.live.locator('.avl-row.you').count(), 1);
+    assert.ok(s.peeks >= 1 && s.peeks <= 4, `about once a second: ${s.peeks}`);
   },
   async 'blocked microphone and dictation'(s) {
     await s.page.evaluate(() => { window.lab.deny = true; });
