@@ -17,6 +17,12 @@ function tone(seconds) { // the spoken reply
   return b;
 }
 
+function padded() { // half a second of sound with a quarter of a second of silence on both sides
+  const b = tone(1);
+  for (let i = 2000; i < 6000; i++) b[44 + i] = 128 + Math.round(60 * Math.sin(i / 3));
+  return b;
+}
+
 async function session(browser, app) {
   const origin = app ? 'https://app.aivatrading.uk' : 'https://aivatrading.uk';
   const sttPath = app ? '/api/hub-stt' : '/api/live-stt', ttsPath = app ? '/api/hub-tts' : '/api/live-tts';
@@ -64,7 +70,7 @@ async function session(browser, app) {
     if (url.pathname === ttsPath) {
       if (url.searchParams.has('info')) return route.fulfill({ json: { voices: ['en', 'ar', 'de', 'fr'], live: [] } });
       s.voiced.push([url.searchParams.get('lang'), url.searchParams.get('text')]);
-      return route.fulfill({ contentType: 'audio/wav', body: tone(s.clip) });
+      return route.fulfill({ contentType: s.speech ? 'audio/mpeg' : 'audio/wav', headers: { 'X-Aiva-Voice': 'google' }, body: s.speech || tone(s.clip) });
     }
     if (url.pathname === '/api/live-media') {
       s.media.push(url.searchParams.get('kind') + ':' + url.searchParams.get('q'));
@@ -227,6 +233,14 @@ const scenarios = {
     await until(() => s.asks.length === 1, 'long message sent');
     assert.match(last(s), /^Part 1 of my long story\. Part 2/);
   },
+  async 'a brisk voice without gaps between sentences'(s) {
+    s.speech = padded(); s.heard = ['Hello there.'];
+    await s.page.evaluate(() => { window.plays = []; const play = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { if (/^blob:/.test(this.src)) this.addEventListener('playing', () => window.plays.push([this.duration, this.playbackRate]), { once: true }); return play.call(this); }; });
+    await s.start(); await s.speak(1); await s.state('speaking'); await s.state('listening');
+    const plays = await s.page.evaluate(() => window.plays);
+    assert.equal(plays.length, 2);
+    for (const [seconds, rate] of plays) { assert.ok(seconds > 0.55 && seconds < 0.7, `silence trimmed: ${seconds}`); assert.equal(rate, 1.15); }
+  },
   async 'words appear while the user is still speaking'(s) {
     s.peekText = 'Could you tell me'; s.heard = ['Could you tell me the time?'];
     await s.start(); await s.speak(4);
@@ -249,7 +263,9 @@ const scenarios = {
 
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--autoplay-policy=no-user-gesture-required'] });
 try {
-  const results = await Promise.allSettled([true, false].flatMap((app) => Object.entries(scenarios).map(async ([name, run]) => {
+  const results = [];
+  // The app, then the website: too many sessions at once starve the audio on a small machine.
+  for (const app of [true, false]) results.push(...await Promise.allSettled(Object.entries(scenarios).map(async ([name, run]) => {
     const s = await session(browser, app);
     try { await run(s); await s.done(); }
     catch (e) { const state = await s.page.evaluate(() => [window.AivaLive?.state(), document.querySelector('.avl-note')?.textContent]).catch(() => []); throw new Error(`${app ? 'App' : 'Website'}: ${name}: ${e.message} [${state}] asks ${JSON.stringify(s.asks.map((a) => a.messages.at(-1).content))} faults ${s.faults}`); }

@@ -87,6 +87,15 @@ for (const file of ['../assets/aiva-live.js', '../pocket-hub/public/aiva-live.js
   const src = fs.readFileSync(new URL(file, import.meta.url), 'utf8');
   const window = {};
   vm.runInNewContext(src, { window, navigator: { userAgent: 'test' }, localStorage: { getItem: () => null }, Intl, setTimeout, Promise });
+  { // silence around a spoken clip is trimmed, the words are not; a silent clip is left alone
+    const d = new Float32Array(24000), { edges } = window.AivaLive._test;
+    d.fill(0.2, 6000, 18000);
+    const [a, b] = edges(d, 24000);
+    assert.ok(a <= 6000 && a > 5000 && b >= 18000 && b < 21000);
+    assert.equal(edges(new Float32Array(100), 24000), null);
+    const reply = 'Certainly. The best way to travel is the train, and it is quick.';
+    assert.equal(window.AivaLive._test.detect('Certainly.', window.AivaLive._test.detect(reply, 'tr')), 'en', 'English is never read by a Turkish voice');
+  }
   const { Chunker, detect, patience, spoken, NOD, tidy } = window.AivaLive._test;
   const stream = (text) => { // delivered in small pieces, like a model writing
     const out = [], c = Chunker((s) => out.push(s));

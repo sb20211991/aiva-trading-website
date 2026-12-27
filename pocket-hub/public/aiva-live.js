@@ -53,7 +53,7 @@
         if (m[0] === '.' && (ABBREV.test(s.slice(0, e)) || /^\s*\d+\.$/.test(s.slice(0, e)))) continue;
         if (e >= 2 && (e >= 24 || /[^\x00-\u024f]/.test(s.slice(0, e)) || /\n/.test(m[0]) || first)) return e;
       }
-      if (first && s.length > 36) { m = /^[\s\S]{14,}?[,،;:—](?=\s)/.exec(s); if (m) return m[0].length; }
+      if (first && s.length > 48) { m = /^[\s\S]{22,}?[,،;:—](?=\s)/.exec(s); if (m) return m[0].length; }
       if (s.length > 200) { var c = Math.max(s.lastIndexOf(', ', 200), s.lastIndexOf('، ', 200), s.lastIndexOf('，', 200)); return (c > 60 ? c : s.lastIndexOf(' ', 200) > 60 ? s.lastIndexOf(' ', 200) : 199) + 1; }
       return end ? s.length : 0;
     }
@@ -131,11 +131,12 @@
     }
     return workletReady.get(c);
   }
-  function wav(frames, length) {
+  function wav(frames, length, hz) {
+    hz = hz || 16000;
     var buffer = new ArrayBuffer(44 + length * 2), v = new DataView(buffer), at = 44;
     function w(o, s) { for (var i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); }
     w(0, 'RIFF'); v.setUint32(4, 36 + length * 2, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true);
-    v.setUint16(22, 1, true); v.setUint32(24, 16000, true); v.setUint32(28, 32000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+    v.setUint16(22, 1, true); v.setUint32(24, hz, true); v.setUint32(28, hz * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
     w(36, 'data'); v.setUint32(40, length * 2, true);
     frames.forEach(function (f) { for (var i = 0; i < f.length; i++, at += 2) { var x = Math.max(-1, Math.min(1, f[i])); v.setInt16(at, x < 0 ? x * 0x8000 : x * 0x7fff, true); } });
     return new Blob([buffer], { type: 'audio/wav' });
@@ -446,6 +447,25 @@
   // One silent sound inside the tap lets phones play every later reply without another tap.
   var SILENCE = 'data:audio/wav;base64,UklGRkQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
 
+  // Where the voice starts and ends in a clip. Each clip arrives with about a quarter of a second of silence at both ends,
+  // which delays the first word and leaves a halting gap between sentences.
+  function edges(d, hz) {
+    var a = 0, b = d.length - 1;
+    while (a < d.length && Math.abs(d[a]) < 0.008) a++;
+    if (a === d.length) return null;
+    while (b > a && Math.abs(d[b]) < 0.008) b--;
+    return [Math.max(0, a - Math.round(hz * 0.02)), Math.min(d.length, b + Math.round(hz * 0.11))];
+  }
+  function tighten(blob) {
+    var work = blob.arrayBuffer().then(function (data) { return audioContext().decodeAudioData(data); }).then(function (clip) {
+      var d = clip.getChannelData(0), e = edges(d, clip.sampleRate);
+      return e ? wav([d.subarray(e[0], e[1])], e[1] - e[0], clip.sampleRate) : blob;
+    });
+    return Promise.race([work, wait(500).then(function () { return blob; })]).catch(function () { return blob; });
+  }
+  // The standard voice reads at about 140 words a minute; people talk at about 160.
+  var PACE = 1.15;
+
   function Player(o) {
     var audio = new Audio(), queue = [], current = null, paused = false, ended = true, gate = false, soft = false, dead = false;
     audio.preload = 'auto'; audio.setAttribute('playsinline', '');
@@ -458,7 +478,7 @@
       if (device || info.voices.indexOf(item.lang) < 0) { item.device = device || bestDevice(item.lang); item.ready = Promise.resolve(null); return; }
       var url = TTS + '?lang=' + encodeURIComponent(item.lang) + '&voice=' + encodeURIComponent(/^device:/.test(prefs.voice) || prefs.voice === 'auto' ? (info.live[0] ? info.live[0].id : 'british') : prefs.voice) + '&text=' + encodeURIComponent(item.text);
       var abort = item.abort = new AbortController(), timer = setTimeout(function () { abort.abort(); }, 9000);
-      item.ready = fetch(url, { signal: abort.signal }).then(function (r) { if (!r.ok) throw new Error('voice ' + r.status); return r.blob(); })
+      item.ready = fetch(url, { signal: abort.signal }).then(function (r) { if (!r.ok) throw new Error('voice ' + r.status); if (r.headers.get('X-Aiva-Voice') === 'google') item.pace = PACE; return r.blob(); }).then(tighten)
         .then(function (b) { item.url = URL.createObjectURL(b); return item.url; })
         .catch(function () { item.device = bestDevice(item.lang); return null; }).finally(function () { clearTimeout(timer); });
     }
@@ -479,7 +499,7 @@
         audio.onended = function () { done(item); };
         audio.onerror = function () { if (current === item) { item.device = bestDevice(item.lang); drop(item); speakDevice(item, began); } };
         audio.onplaying = began;
-        audio.src = url; audio.defaultPlaybackRate = audio.playbackRate = prefs.rate; audio.preservesPitch = true;
+        audio.src = url; audio.defaultPlaybackRate = audio.playbackRate = prefs.rate * (item.pace || 1); audio.preservesPitch = true;
         var p = audio.play();
         if (p) p.catch(function (e) { if (current === item && e.name === 'NotAllowedError') { o.onBlocked(); done(item); } });
       } else speakDevice(item, began);
@@ -522,7 +542,7 @@
         if (current) { var p = audio.play(); if (p) p.catch(function () { var c = current; if (c) done(c); }); } else next();
       },
       stop: function () { halt(); if (current) drop(current); queue.forEach(drop); queue = []; current = null; paused = gate = false; ended = false; this.duck(false); },
-      rate: function () { audio.playbackRate = prefs.rate; },
+      rate: function () { audio.playbackRate = prefs.rate * (current && current.pace || 1); },
       close: function () { this.stop(); dead = true; audio.removeAttribute('src'); }
     };
   }
@@ -668,7 +688,8 @@
       hearRow(text, false, replace); reply = null; ui.ask.hidden = true; confirming = false;
       note(''); to('thinking');
       for (;;) {
-        chunk = Chunker(function (s) { if (id !== turn || closed) return; player.say(s, detect(s, detect(text, tongue))); });
+        // The whole reply decides the voice of a short sentence, so English is never read with a foreign accent.
+        chunk = Chunker(function (s) { if (id !== turn || closed) return; player.say(s, detect(s, detect(got || s, detect(text, tongue)))); });
         var got = '', out;
         try {
           out = await host.ask(text, { replace: replace || attempt > 0, onText: function (full) {
@@ -923,6 +944,6 @@
   window.AivaLive = {
     supported: supported, open: open, close: function () { if (session) session.close(); }, active: function () { return !!session; },
     state: function () { return session ? session.state() : 'closed'; }, dictate: dictate, isRich: isRich, rich: rich, tidy: tidy, metrics: function () { return metrics.slice(); },
-    _test: { Chunker: Chunker, detect: detect, patience: patience, spoken: spoken, tidy: tidy, isRich: isRich, NOD: NOD }
+    _test: { edges: edges, Chunker: Chunker, detect: detect, patience: patience, spoken: spoken, tidy: tidy, isRich: isRich, NOD: NOD }
   };
 })();
