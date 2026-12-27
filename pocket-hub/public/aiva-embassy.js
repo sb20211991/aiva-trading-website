@@ -394,7 +394,7 @@
   async function setup() {
     if (!el('embassyCard')) return;
     el('embFind').onclick = find; el('embLocate').onclick = () => { el('embStatus').textContent = tr().locating; emLocate(); };
-    el('embJump').onclick = (e) => { e.preventDefault(); el('embassyCard').scrollIntoView({ behavior: 'smooth' }); };
+    el('embTile').onclick = (e) => { e.preventDefault(); el('embassyCard').scrollIntoView({ behavior: 'smooth' }); };
     el('embLangBar')?.addEventListener('click', (e) => { const btn = e.target.closest('[data-emb-lang]'); if (btn) applyLang(btn.dataset.embLang); });
     el('embQuickActions')?.addEventListener('click', (e) => { const btn = e.target.closest('[data-emb-act]'); if (btn) runQuick(btn.dataset.embAct); });
     applyLang(lang);
