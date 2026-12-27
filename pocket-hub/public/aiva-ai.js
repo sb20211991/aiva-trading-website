@@ -12,7 +12,7 @@
   var ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_LIVE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>';
   var SELF = document.currentScript && document.currentScript.src || '';
-  var LIVE_SRC = SELF ? new URL('aiva-live.js?v=3', SELF).href : 'aiva-live.js?v=3';
+  var LIVE_SRC = SELF ? new URL('aiva-live.js?v=4', SELF).href : 'aiva-live.js?v=4';
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-app-ai-chat-v1';
   var TEAM_EMAIL = 'chia@aivatrading.uk';
@@ -255,7 +255,7 @@
   var micBtn = panel.querySelector('.aai-mic');
   var canRecord = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && AudioCtx);
   var listener = null, listening = false;
-  var QUIET_MS = 2000, WAIT_MS = 9000;
+  var QUIET_MS = 1300, WAIT_MS = 9000;
   var SERVER_VOICE = 'aiva-app-ai-server-voice';
   // Speech languages (or '*' for every language) that this tab hears through Aiva's recogniser instead of the browser's.
   var serverVoice = {};

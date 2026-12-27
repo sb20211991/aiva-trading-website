@@ -1,5 +1,7 @@
 /* POST /api/live-stt?lang=<code|auto>&prefer=<code>   body: 16 kHz mono WAV, at most 45 seconds
      -> {text, language, probability, provider}
+   &live=1: someone is waiting for a spoken reply, so several attempts race.
+   &peek=1: the words so far, for the screen only while someone is still speaking. One quick attempt, no second hearing.
    GET  /api/live-stt?info=1 -> {available, languages}
    OpenAI Whisper large-v3-turbo on Cloudflare Workers AI. AIVA_STT_ENABLED = "false" turns it off. */
 import { HEARD, allowed, hear, json, siteCode, tooMany, whisperCode } from '../_lib/live-voice.js';
@@ -19,7 +21,7 @@ const LIMIT = { error: 'Aiva has used its AI allowance for today. Voice returns 
 export async function onRequestPost({ request, env = {} }) {
   if (!allowed(request)) return json({ error: 'Origin not allowed' }, 403);
   if (!on(env)) return json({ error: 'Speech recognition is not switched on.', available: false }, 503);
-  if (tooMany(request, 'stt:', 90)) return json({ error: 'Too many requests' }, 429, { 'Retry-After': '30' });
+  if (tooMany(request, 'stt:', 150)) return json({ error: 'Too many requests' }, 429, { 'Retry-After': '30' });
   const url = new URL(request.url), asked = url.searchParams.get('lang') || 'auto';
   const hint = asked === 'auto' ? '' : whisperCode(asked);
   if (asked !== 'auto' && !hint) return json({ error: 'This language cannot be recognised from speech yet.' }, 400);
@@ -27,11 +29,13 @@ export async function onRequestPost({ request, env = {} }) {
   const audio = new Uint8Array(await request.arrayBuffer());
   if (audio.byteLength > MAX_AUDIO_BYTES) return json({ error: 'Audio clip is too long' }, 413);
   if (audio.byteLength < 1000) return json({ error: 'No audio was received' }, 400);
+  const peek = url.searchParams.has('peek'), live = url.searchParams.get('live') === '1';
   try {
-    const live = url.searchParams.get('live') === '1';
-    let out = await hear(audio, hint, env, live);
-    const prefer = hint ? '' : whisperCode(url.searchParams.get('prefer'));
-    if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== siteCode(prefer)) out = await hear(audio, prefer, env, live);
+    // Speech meant for Aiva is rushed. Room talk that is only checked for Aiva's name is asked once, to save the allowance.
+    const effort = peek ? 'once' : live ? (url.searchParams.get('rush') === '1' ? 'rush' : 'once') : '';
+    let out = await hear(audio, hint, env, { live, effort });
+    const prefer = hint || peek ? '' : whisperCode(url.searchParams.get('prefer'));
+    if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== siteCode(prefer)) out = await hear(audio, prefer, env, { live, effort });
     return json({ ...out, provider: 'workers-ai' });
   } catch (e) {
     console.log('live-stt', String(e?.message || e).slice(0, 200));
