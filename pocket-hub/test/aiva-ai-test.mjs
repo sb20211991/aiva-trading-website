@@ -59,7 +59,7 @@ let evs = await reply(await onRequestPost({ request: post({ messages: [{ role: '
 let said = evs.map((e) => e.delta || '').join('');
 assert.match(said, /Quick-answer mode/); assert.match(said, /\(#travel\)/); assert.ok(evs.at(-1).done);
 assert.doesNotMatch(said, /down/);
-assert.deepEqual(await (await onRequestGet({ env })).json(), { enabled: true, ai: false });
+assert.deepEqual(await (await onRequestGet({ env })).json(), { enabled: true, ai: false, reason: 'service' });
 evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hello' }] }), env: {} }));
 assert.match(evs.map((e) => e.delta || '').join(''), /\(#maps\)[\s\S]*\(#esim\)/, 'No provider → overview of the app');
 evs = await reply(await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'maps?' }] }), env: { AI: { run: async () => sseBody([]) } } }));
@@ -138,7 +138,7 @@ assert.match(appCss, /\.aai-top,\.aai-launch\{border-radius:50%!important;border
       assert.equal(url, 'https://api.anthropic.com/v1/messages');
       assert.equal(init.headers['x-api-key'], 'sk-ant-test');
       const body = JSON.parse(init.body);
-      assert.equal(body.max_tokens, 2400);
+      assert.equal(body.max_tokens, 4096);
       assert.equal(body.model, 'claude-sonnet-5-5', 'Default Claude model must be a current (not retired) model ID');
       return new Response(new ReadableStream({
         start(c) {
@@ -199,6 +199,47 @@ assert.match(appCss, /\.aai-top,\.aai-launch\{border-radius:50%!important;border
     await (await onRequestPost({ request: post({ messages: [{ role: 'user', content: 'hi' }] }),
       env: { ANTHROPIC_API_KEY: 'sk-ant-test', AIVA_AI_ANTHROPIC_MODEL: 'claude-opus-5-5' } })).text();
     assert.equal(seen, 'claude-opus-5-5');
+
+    // OpenAI works out of the box with OPENAI_API_KEY alone (no AIVA_AI_MODEL required) and uses 4096 tokens in pro mode.
+    let seenOpenAiModel = null, seenOpenAiTokens = null;
+    globalThis.fetch = async (url, init) => {
+      assert.equal(url, 'https://api.openai.com/v1/responses');
+      const body = JSON.parse(init.body);
+      seenOpenAiModel = body.model;
+      seenOpenAiTokens = body.max_output_tokens;
+      return new Response(new ReadableStream({ start(c) {
+        c.enqueue(new TextEncoder().encode('data: {"type":"response.output_text.delta","delta":"GPT Pro"}\n\n')); c.close();
+      } }), { status: 200 });
+    };
+    resetRateLimit();
+    const openAiRes = await onRequestPost({
+      request: post({ messages: [{ role: 'user', content: 'Refactor this API' }], mode: 'pro' }),
+      env: { OPENAI_API_KEY: 'sk-test' }
+    });
+    assert.match(await openAiRes.text(), /GPT Pro/);
+    assert.equal(seenOpenAiModel, 'gpt-5.2', 'OpenAI uses default model when AIVA_AI_MODEL is not set');
+    assert.equal(seenOpenAiTokens, 4096, 'Pro mode uses 4096 output tokens on frontier providers');
+
+    // Workers AI tries Gemma 4 first, falls back to Llama 3.3 70B on non-quota error, and stops on 4006 daily limit.
+    const tried = [];
+    resetRateLimit();
+    const backupRes = await onRequestPost({
+      request: post({ messages: [{ role: 'user', content: 'hello' }] }),
+      env: { AI: { run: async (m) => { tried.push(m); if (tried.length === 1) throw new Error('503 busy'); return sseBody([{ response: 'From backup' }]); } } }
+    });
+    assert.match(await backupRes.text(), /From backup/);
+    assert.deepEqual(tried, ['@cf/google/gemma-4-26b-a4b-it', '@cf/meta/llama-3.3-70b-instruct-fp8-fast']);
+
+    let quotaCalls = 0;
+    resetRateLimit();
+    const quotaRes = await onRequestPost({
+      request: post({ messages: [{ role: 'user', content: 'hello' }] }),
+      env: { AI: { run: async () => { quotaCalls++; throw new Error('4006: daily free allocation of 10,000 neurons'); } } }
+    });
+    const quotaText = await quotaRes.text();
+    assert.equal(quotaCalls, 1, 'Stops immediately on daily neuron limit instead of retrying backup model');
+    assert.match(quotaText, /"reason":"daily-limit"/);
+    assert.deepEqual(await (await onRequestGet({ env: {} })).json(), { enabled: true, ai: false, reason: 'daily-limit' });
   } finally {
     globalThis.fetch = origFetch2;
   }

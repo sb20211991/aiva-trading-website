@@ -74,7 +74,20 @@ for (const [text, want, before] of [
   ['Now delete the Facebook ones', ['gmail.trash', { query: 'from:"Facebook"' }], ['Gmail connection']],
   ['no thanks', null, trashAsked], ['Bonjour?', null, trashAsked],
   ['Don’t delete my emails', null], ['How do I delete my Gmail account?', null],
-  ['Archive my emails', 'connect']
+  ['Archive my emails', 'connect'],
+  ['Check my Gmail', ['gmail.search', { query: 'in:inbox' }]],
+  ['Check my email', ['gmail.search', { query: 'in:inbox' }]],
+  ['Show my inbox', ['gmail.search', { query: 'in:inbox' }]],
+  ['Show my sent emails', ['gmail.search', { query: 'in:sent' }]],
+  ['Show my drafts', ['gmail.search', { query: 'in:drafts' }]],
+  ['Check my spam', ['gmail.search', { query: 'in:spam' }]],
+  ['Show my emails with attachments', ['gmail.search', { query: 'has:attachment' }]],
+  ['Delete spam with attachments', null],
+  ['Connect my email', 'connect'],
+  ['Can you access my email?', 'connect'],
+  ['Why can’t I access my Outlook inbox?', null],
+  ['Watch Python tutorial on YouTube', ['youtube.search', { query: 'Python tutorial' }]],
+  ['Can you access YouTube?', 'connect']
 ]) assert.deepEqual(await appPlan(text, before), want, text);
 // Anything vague lists the inbox by sender and never selects mail by guesswork.
 for (const text of ['Delete all my emails', 'Delete 100 emails', 'Delete old emails', 'Clean up my Gmail', 'Delete junk emails', 'Delete emails from last week', 'Delete emails from everyone I don’t like']) assert.deepEqual(await appPlan(text), look, text);

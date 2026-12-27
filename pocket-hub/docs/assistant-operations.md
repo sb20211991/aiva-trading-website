@@ -12,12 +12,13 @@ The website and Pocket Hub keep their own chat interfaces and share the action p
 
 ## Choose the AI model (optional)
 
-Without extra keys both assistants answer with Cloudflare Workers AI (Llama 3.3 70B), and with built-in answers if that is unavailable. To use a stronger model, add one of these GitHub Actions repository secrets. The next deployment of the website and the app applies it to both Pages projects.
+Without extra keys both assistants answer with Cloudflare Workers AI (Gemma 4 26B with Llama 3.3 70B backup), and with built-in answers if that is unavailable. To use a stronger model, add one of these GitHub Actions repository secrets. The next deployment of the website and the app applies it to both Pages projects.
 
+- `OPENAI_API_KEY`: OpenAI GPT, default model `gpt-5.2` (override with `AIVA_AI_MODEL`, `AIVA_AI_FAST_MODEL`, or `AIVA_AI_PRO_MODEL`).
 - `ANTHROPIC_API_KEY`: Anthropic Claude, default model `claude-sonnet-5-5`.
 - `GEMINI_API_KEY`: Google Gemini, default model `gemini-3.8-flash`. The app's Fast mode tries Gemini first.
 
-If more than one provider is configured, Aiva tries OpenAI (only when `AIVA_AI_MODEL` is also set), then Claude, then Gemini, then Workers AI, and moves to the next one if a provider fails. These keys are billed by the provider. Usage is unlimited by default. To cap messages per visitor, add `AIVA_AI_RATE_LIMIT = "60"` (messages per 10 minutes) under `[vars]` in `wrangler.toml` for the website, and under `[env.production.vars]` in `pocket-hub/wrangler.toml` for the app. Variables set only in the Cloudflare dashboard are replaced by the next deployment. Other models are chosen the same way with `AIVA_AI_ANTHROPIC_MODEL` or `AIVA_AI_GEMINI_MODEL`. Never use a retired model ID, because every request to it fails.
+If more than one provider is configured, Aiva tries OpenAI, then Claude, then Gemini, then Workers AI, and moves to the next one if a provider fails. These keys are billed by the provider. Usage is unlimited by default. To cap messages per visitor, add `AIVA_AI_RATE_LIMIT = "60"` (messages per 10 minutes) under `[vars]` in `wrangler.toml` for the website, and under `[env.production.vars]` in `pocket-hub/wrangler.toml` for the app. Variables set only in the Cloudflare dashboard are replaced by the next deployment. Other models are chosen the same way with `AIVA_AI_ANTHROPIC_MODEL` or `AIVA_AI_GEMINI_MODEL`. Never use a retired model ID, because every request to it fails.
 
 ## Verify the deployed assistant
 

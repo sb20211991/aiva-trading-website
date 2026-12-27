@@ -73,7 +73,7 @@ let lastAi = { at: 0, ok: true };
 export function resetAiState() { lastAi = { at: 0, ok: true }; }
 
 export async function onRequestGet({ env }) {
-  return json(enabled(env) ? { enabled: true, ai: lastAi.ok } : { enabled: false });
+  return json(enabled(env) ? { enabled: true, ai: lastAi.ok, ...(lastAi.reason ? { reason: lastAi.reason } : {}) } : { enabled: false });
 }
 
 export async function onRequestPost(context) {
@@ -96,11 +96,13 @@ export async function onRequestPost(context) {
   const voice = body?.voice === true;
   // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
   const t0 = Date.now(), timing = [];
+  let reason = '';
   const prepare = async () => {
     if (!providerFor(env)) return null;
     const t = Date.now();
     try { return await startStream(env, systemPrompt(lang, section, mode, voice), messages, { mode }); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
+      reason = e.reason || 'service';
       return null;
     } finally { timing.push(`model;dur=${Date.now() - t}`); }
   };
@@ -117,7 +119,7 @@ export async function onRequestPost(context) {
 
   // If no AI provider can start a reply, answer from the app guide instead of failing.
   const stream = await (preparing || prepare());
-  lastAi = { at: Date.now(), ok: !!stream };
+  lastAi = { at: Date.now(), ok: !!stream, reason };
 
   const encoder = new TextEncoder();
   const out = new ReadableStream({
@@ -132,8 +134,8 @@ export async function onRequestPost(context) {
           if (any) send({ delta: '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
         }
       }
-      if (!any) { lastAi = { at: Date.now(), ok: false }; for (const c of chunks(fallbackReply(messages))) send({ delta: c }); }
-      send({ done: true });
+      if (!any) { lastAi = { at: Date.now(), ok: false, reason }; for (const c of chunks(fallbackReply(messages, reason))) send({ delta: c }); }
+      send({ done: true, ...(any || !reason ? {} : { reason }) });
       controller.close();
     }
   });

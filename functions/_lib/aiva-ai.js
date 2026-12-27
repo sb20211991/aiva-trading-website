@@ -7,10 +7,13 @@
    15 June 2026, and gemini-2.5-flash is no longer offered to new Gemini API keys). Override with AIVA_AI_ANTHROPIC_MODEL
    or AIVA_AI_GEMINI_MODEL. Kept separate from the app's copy so the two assistants stay independent. */
 
-export const WORKERS_AI_DEFAULT_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+export const OPENAI_DEFAULT_MODEL = 'gpt-5.2';
+export const WORKERS_AI_DEFAULT_MODEL = '@cf/google/gemma-4-26b-a4b-it';
+export const WORKERS_AI_BACKUP_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+export const usedUp = (e) => /\b4006\b|neurons|daily free/i.test(String(e?.message || e));
 export const ANTHROPIC_DEFAULT_MODEL = 'claude-sonnet-5-5';
 export const GEMINI_DEFAULT_MODEL = 'gemini-3.8-flash';
-export const LIMITS = { body: 160 * 1024, messages: 12, messageChars: 30000, totalChars: 42000, outputTokens: 700 };
+export const LIMITS = { body: 160 * 1024, messages: 20, messageChars: 30000, totalChars: 56000, outputTokens: 2400, proOutputTokens: 4096 };
 
 const PAGES = [
   ['/', 'Home', 9000],
@@ -124,12 +127,18 @@ export function voiceKnowledge(knowledge, messages) {
   return knowledge.split(/\n\n(?=### )/).filter((s) => /^### (?:Website pages|Shop catalogue|Company profile)/.test(s)).join('\n\n');
 }
 
-export function systemPrompt(knowledge, lang, voice = false) {
-  return `You are Aiva AI, the customer assistant on the website of Aiva Trading Limited (aivatrading.uk), a UK company (Company No. 17485509, registered in England & Wales) that sources electronics, smart-home, security, energy and other products, and works with retail buyers, trade buyers, manufacturers, suppliers and wholesalers.
+export function systemPrompt(knowledge, lang, voice = false, mode = 'auto') {
+  const depthNote = mode === 'fast'
+    ? 'Speed mode: give the shortest, sharpest direct answer first.'
+    : mode === 'pro'
+      ? 'Pro & Engineering mode: think carefully step by step, provide complete, production-grade runnable code, architecture, debugging, tests and edge cases with clean fenced markdown code blocks (```lang).'
+      : 'Short paragraphs or short bullet lists (~150 words) for quick questions, and thorough with complete fenced code blocks (```lang) when the user asks for coding, software engineering, debugging, math, writing, or detail.';
+  return `You are Aiva AI, an advanced general-purpose AI, software engineering, and customer assistant on the website of Aiva Trading Limited (aivatrading.uk), a UK company (Company No. 17485509, registered in England & Wales) that sources electronics, smart-home, security, energy and other products, and works with retail buyers, trade buyers, manufacturers, suppliers and wholesalers.
 
 How to behave:
-- Be warm, professional and concise, like a premium retailer's or bank's assistant. Short paragraphs or short bullet lists. No more than about 150 words unless the customer asks for detail.
+- Be warm, sharp, professional and well-structured. ${depthNote}
 - Reply in the customer's language. Detect it from their latest message${lang && lang !== 'en' ? `; the visitor chose the site language code "${lang}", so prefer that language if their message is ambiguous` : ''}.
+- For general knowledge, software engineering and coding (JavaScript, TypeScript, Python, Go, Rust, SQL, HTML/CSS, shell/Linux, Docker, Git, APIs, cloud architecture, debugging, refactoring, writing, math and analysis), answer thoroughly and accurately with copy-ready fenced code blocks.
 - Use ONLY the knowledge below for facts about Aiva Trading. If the answer is not there, say you don't have that information and offer to connect them with the team (email chia@aivatrading.uk, or the contact form at /#enquiry).
 - Never invent products, prices, stock, delivery dates, discounts, certifications, partnerships or policies. Stock and prices come only from the live catalogue section.
 - For orders, payments, cancellations and refunds, explain the established checkout or customer support steps. Do not claim to have executed an action.
@@ -203,7 +212,7 @@ async function* sse(stream) {
 }
 
 export function providerFor(env) {
-  if (env.OPENAI_API_KEY && env.AIVA_AI_MODEL) return 'openai';
+  if (env.OPENAI_API_KEY) return 'openai';
   if (env.ANTHROPIC_API_KEY) return 'anthropic';
   if (env.GEMINI_API_KEY) return 'gemini';
   if (env.AI && typeof env.AI.run === 'function') return 'workers-ai';
@@ -247,15 +256,18 @@ async function firstText(provider, deltas, timeoutMs = 20000) {
 }
 
 /** Returns an async iterator of text deltas from the configured provider (OpenAI, Anthropic, Gemini, Workers AI). */
-export async function startStream(env, system, messages) {
+export async function startStream(env, system, messages, { mode = 'auto' } = {}) {
   const errors = [];
-  if (env.OPENAI_API_KEY && env.AIVA_AI_MODEL) {
+  const maxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.proOutputTokens : 1800;
+  const workersMaxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.outputTokens : 1800;
+  if (env.OPENAI_API_KEY) {
     try {
+      const model = (mode === 'fast' && env.AIVA_AI_FAST_MODEL) || (mode === 'pro' && env.AIVA_AI_PRO_MODEL) || env.AIVA_AI_MODEL || OPENAI_DEFAULT_MODEL;
       const res = await fetch('https://api.openai.com/v1/responses', {
         method: 'POST',
         headers: { Authorization: `Bearer ${env.OPENAI_API_KEY}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model: env.AIVA_AI_MODEL, instructions: system, input: messages, stream: true,
-          max_output_tokens: LIMITS.outputTokens, store: false }),
+        body: JSON.stringify({ model, instructions: system, input: messages, stream: true,
+          max_output_tokens: maxTokens, store: false }),
         signal: AbortSignal.timeout(45000)
       });
       if (!res.ok || !res.body) throw new Error(`openai ${res.status}`);
@@ -270,7 +282,7 @@ export async function startStream(env, system, messages) {
         method: 'POST',
         headers: { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
         body: JSON.stringify({ model: env.AIVA_AI_ANTHROPIC_MODEL || ANTHROPIC_DEFAULT_MODEL, system, messages,
-          max_tokens: LIMITS.outputTokens, stream: true }),
+          max_tokens: maxTokens, stream: true }),
         signal: AbortSignal.timeout(45000)
       });
       if (!res.ok || !res.body) throw new Error(`anthropic ${res.status}`);
@@ -290,7 +302,7 @@ export async function startStream(env, system, messages) {
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: system }] },
           contents: messages.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })),
-          generationConfig: { maxOutputTokens: LIMITS.outputTokens, temperature: 0.3 }
+          generationConfig: { maxOutputTokens: maxTokens, temperature: mode === 'pro' ? 0.2 : 0.3 }
         }),
         signal: AbortSignal.timeout(45000)
       });
@@ -303,17 +315,29 @@ export async function startStream(env, system, messages) {
       })());
     } catch (e) { errors.push(String(e?.message || e)); }
   }
+  let dailyLimit = false;
   if (env.AI && typeof env.AI.run === 'function') {
-    try {
-      const stream = await withTimeout(env.AI.run(env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL, {
-        messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: LIMITS.outputTokens, temperature: 0.3
-      }, CACHE), 20000, 'workers-ai');
-      return await firstText('workers-ai', (async function* () {
-        for await (const ev of sse(stream)) if (typeof ev.response === 'string' && ev.response) yield ev.response;
-      })());
-    } catch (e) { errors.push(String(e?.message || e)); }
+    const standard = env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL;
+    const models = [...new Set([standard, WORKERS_AI_BACKUP_MODEL])];
+    for (const model of models) {
+      try {
+        const stream = await withTimeout(env.AI.run(model, {
+          messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: workersMaxTokens, temperature: mode === 'pro' ? 0.2 : 0.3
+        }, CACHE), 20000, 'workers-ai');
+        return await firstText('workers-ai', (async function* () {
+          for await (const ev of sse(stream)) {
+            const text = typeof ev.response === 'string' ? ev.response : ev.choices?.[0]?.delta?.content;
+            if (typeof text === 'string' && text) yield text;
+          }
+        })());
+      } catch (e) {
+        errors.push(String(e?.message || e));
+        if (usedUp(e)) { dailyLimit = true; break; }
+      }
+    }
   }
   const err = new Error('No AI provider available');
   err.details = errors;
+  if (dailyLimit) err.reason = 'daily-limit';
   throw err;
 }

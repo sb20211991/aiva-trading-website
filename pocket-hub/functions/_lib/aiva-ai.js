@@ -6,10 +6,13 @@
    15 June 2026, and gemini-2.5-flash is no longer offered to new Gemini API keys). Override with AIVA_AI_ANTHROPIC_MODEL
    or AIVA_AI_GEMINI_MODEL. */
 
-export const WORKERS_AI_DEFAULT_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+export const OPENAI_DEFAULT_MODEL = 'gpt-5.2';
+export const WORKERS_AI_DEFAULT_MODEL = '@cf/google/gemma-4-26b-a4b-it';
+export const WORKERS_AI_BACKUP_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+export const usedUp = (e) => /\b4006\b|neurons|daily free/i.test(String(e?.message || e));
 export const ANTHROPIC_DEFAULT_MODEL = 'claude-sonnet-5-5';
 export const GEMINI_DEFAULT_MODEL = 'gemini-3.8-flash';
-export const LIMITS = { body: 160 * 1024, messages: 20, messageChars: 30000, totalChars: 56000, outputTokens: 2400 };
+export const LIMITS = { body: 160 * 1024, messages: 20, messageChars: 30000, totalChars: 56000, outputTokens: 2400, proOutputTokens: 4096 };
 
 /** In-app sections. Links use "#id"; the app opens that section when tapped. Keep in step with NAV in public/app.js. */
 export const SECTIONS = [
@@ -59,14 +62,14 @@ export function systemPrompt(lang, section, mode = 'auto', voice = false) {
   const modeNote = mode === 'fast'
     ? 'Speed mode: give the shortest, sharpest direct answer first (under 100 words unless code is requested).'
     : mode === 'pro'
-      ? 'Pro & Engineering mode: think carefully step by step, provide thorough, production-grade code, architecture, debugging, or analysis with edge cases and clean fenced markdown code blocks (```lang).'
+      ? 'Pro & Engineering mode: think carefully step by step, provide complete, production-grade runnable code, architecture, debugging, root-cause analysis, tests and edge-case handling with clean fenced markdown code blocks (```lang).'
       : 'Adapt depth to the question: concise (~150 words) for quick questions, and thorough with complete, copy-ready fenced code blocks (```lang) for coding, software engineering, debugging, math, business, or detailed writing.';
-  return `You are Aiva AI, an advanced general-purpose AI assistant built into the Aiva app (Aiva Super App / Aiva Pocket Hub at app.aivatrading.uk), published by Aiva Trading Limited.
+  return `You are Aiva AI, an advanced general-purpose AI and software engineering assistant built into the Aiva app (Aiva Super App / Aiva Pocket Hub at app.aivatrading.uk), published by Aiva Trading Limited.
 
 How to behave:
 - Be warm, sharp, accurate and well-structured. ${modeNote}
 - Reply in the user's language, detected from their latest message${lang && lang !== 'en' ? `; their app language code is "${lang}", so prefer it if the message is ambiguous` : ''}.
-- Help with software engineering and coding (write, review, explain, refactor and debug code across JavaScript, TypeScript, Python, SQL, HTML/CSS, shell, APIs, cloud architecture and more), writing, business/trade analysis, math, travel, languages and everyday knowledge.
+- Excel at software engineering and coding: write, review, explain, refactor, test and debug complete code across JavaScript, TypeScript, Python, Go, Rust, SQL, HTML/CSS, shell/Linux, Docker, Git, REST/GraphQL APIs, Cloudflare Workers, cloud architecture and security, plus writing, business/trade analysis, math, travel, languages and everyday knowledge.
 - Help people use the app: explain features step by step and send them to the right section with a markdown link such as [Aiva Maps](#maps).${here ? ` The user is currently in the ${here[1]} section.` : ''}
 - Use ONLY the app guide below for facts about the app and the company. If something is not covered, say you're not sure and offer the support email.
 - Never invent prices, fares, availability, exchange rates, weather, timetables, bookings, partnerships or policies. For live figures, send the user to the section that shows them live (Aiva Search, Aiva Weather, Aiva Finance, Aiva eSIM).
@@ -140,7 +143,7 @@ async function* sse(stream) {
 }
 
 export function providerFor(env) {
-  if (env.OPENAI_API_KEY && env.AIVA_AI_MODEL) return 'openai';
+  if (env.OPENAI_API_KEY) return 'openai';
   if (env.ANTHROPIC_API_KEY) return 'anthropic';
   if (env.GEMINI_API_KEY) return 'gemini';
   if (env.AI && typeof env.AI.run === 'function') return 'workers-ai';
@@ -185,11 +188,12 @@ async function firstText(provider, deltas, timeoutMs = 20000) {
 
 export async function startStream(env, system, messages, { mode = 'auto' } = {}) {
   const errors = [];
-  const maxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.outputTokens : 1800;
+  const maxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.proOutputTokens : 1800;
+  const workersMaxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.outputTokens : 1800;
 
   const tryOpenAI = async () => {
-    if (!env.OPENAI_API_KEY || !env.AIVA_AI_MODEL) return null;
-    const model = (mode === 'fast' && env.AIVA_AI_FAST_MODEL) || (mode === 'pro' && env.AIVA_AI_PRO_MODEL) || env.AIVA_AI_MODEL;
+    if (!env.OPENAI_API_KEY) return null;
+    const model = (mode === 'fast' && env.AIVA_AI_FAST_MODEL) || (mode === 'pro' && env.AIVA_AI_PRO_MODEL) || env.AIVA_AI_MODEL || OPENAI_DEFAULT_MODEL;
     try {
       const res = await fetch('https://api.openai.com/v1/responses', {
         method: 'POST',
@@ -248,15 +252,20 @@ export async function startStream(env, system, messages, { mode = 'auto' } = {})
     } catch (e) { errors.push(String(e?.message || e)); return null; }
   };
 
+  let dailyLimit = false;
   const tryWorkers = async () => {
     if (!env.AI || typeof env.AI.run !== 'function') return null;
     // Code & Pro can use a stronger Workers AI model (AIVA_AI_PRO_WORKERS_MODEL; most need the Workers Paid plan).
-    // If it cannot answer, the standard model does.
+    // Otherwise try Gemma 4 first (uses far fewer free daily neurons), then Llama 3.3 70B as backup.
     const standard = env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL;
-    const models = mode === 'pro' && env.AIVA_AI_PRO_WORKERS_MODEL ? [env.AIVA_AI_PRO_WORKERS_MODEL, standard] : [standard];
+    const models = [...new Set([
+      ...(mode === 'pro' && env.AIVA_AI_PRO_WORKERS_MODEL ? [env.AIVA_AI_PRO_WORKERS_MODEL] : []),
+      standard,
+      WORKERS_AI_BACKUP_MODEL
+    ])];
     for (const model of models) try {
       const stream = await withTimeout(env.AI.run(model, {
-        messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: maxTokens, temperature: mode === 'pro' ? 0.2 : 0.3
+        messages: [{ role: 'system', content: system }, ...messages], stream: true, max_tokens: workersMaxTokens, temperature: mode === 'pro' ? 0.2 : 0.3
       }, CACHE), 20000, 'workers-ai');
       return await firstText('workers-ai', (async function* () {
         for await (const ev of sse(stream)) {
@@ -264,7 +273,10 @@ export async function startStream(env, system, messages, { mode = 'auto' } = {})
           if (typeof text === 'string' && text) yield text;
         }
       })());
-    } catch (e) { errors.push(String(e?.message || e)); }
+    } catch (e) {
+      errors.push(String(e?.message || e));
+      if (usedUp(e)) { dailyLimit = true; break; }
+    }
     return null;
   };
 
@@ -278,5 +290,6 @@ export async function startStream(env, system, messages, { mode = 'auto' } = {})
   }
   const err = new Error('No AI provider available');
   err.details = errors;
+  if (dailyLimit) err.reason = 'daily-limit';
   throw err;
 }

@@ -191,3 +191,9 @@
 .aai-confirm p{white-space:pre-wrap}
 
 .aai-live-btn[hidden]{display:none}
+.aai-code{margin:8px 0;border-radius:10px;overflow:hidden;border:1px solid #1d4a3d;background:#0f201d;color:#eef6f3}
+.aai-code-bar{display:flex;align-items:center;justify-content:space-between;padding:5px 10px;background:#16332d;font:600 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;color:#f6e4b6;text-transform:uppercase;letter-spacing:.04em}
+.aai-code-copy{border:1px solid rgba(246,228,182,.45);background:transparent;color:#f6e4b6;border-radius:6px;padding:2px 8px;font:600 11px/1.3 inherit;cursor:pointer}
+.aai-code-copy:hover{background:#c09649;color:#102e29;border-color:#c09649}
+.aai-code pre{margin:0;padding:10px 12px;overflow-x:auto;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+.aai-code pre code{background:transparent;color:inherit;padding:0;border-radius:0;font-size:inherit}

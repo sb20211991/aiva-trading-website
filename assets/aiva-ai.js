@@ -75,8 +75,22 @@
     return s;
   }
   function render(md) {
-    var out = [], list = null;
+    var out = [], list = null, code = null;
+    function flushCode() {
+      if (!code) return;
+      var lang = code.lang ? '<span class="aai-code-lang">' + esc(code.lang) + '</span>' : '<span class="aai-code-lang">code</span>';
+      out.push('<div class="aai-code"><div class="aai-code-bar">' + lang +
+        '<button type="button" class="aai-code-copy">Copy</button></div><pre><code>' + esc(code.lines.join('\n')) + '</code></pre></div>');
+      code = null;
+    }
     String(md).split(/\n/).forEach(function (line) {
+      var fence = line.match(/^\s*```([A-Za-z0-9_+#.-]*)\s*$/);
+      if (fence) {
+        if (list) { out.push('</' + list.type + '>'); list = null; }
+        if (code) flushCode(); else code = { lang: fence[1] || '', lines: [] };
+        return;
+      }
+      if (code) { code.lines.push(line); return; }
       var b = line.match(/^\s*(?:[-*•]|(\d+)[.)])\s+(.*)$/);
       if (b) {
         var type = b[1] ? 'ol' : 'ul';
@@ -88,6 +102,7 @@
       var h = line.replace(/^#{1,6}\s+/, '');
       if (h.trim()) out.push('<p>' + inline(h) + '</p>');
     });
+    if (code) flushCode();
     if (list) out.push('</' + list.type + '>');
     return out.join('');
   }
@@ -1334,6 +1349,19 @@
 
   function mount() {
     document.body.appendChild(root);
+    log.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest && e.target.closest('.aai-code-copy');
+      if (!btn) return;
+      var block = btn.closest('.aai-code');
+      var codeEl = block && block.querySelector('code');
+      if (!codeEl) return;
+      try {
+        navigator.clipboard.writeText(codeEl.textContent || '').then(function () {
+          btn.textContent = 'Copied';
+          setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+        });
+      } catch (err) {}
+    });
     mountTop();
     var preview = document.querySelector('.aai-preview-form');
     if (preview) {

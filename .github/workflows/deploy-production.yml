@@ -79,15 +79,16 @@ jobs:
           print("handoff keys:", sorted(d))
           PY
           npx --yes wrangler@4 pages secret bulk "$RUNNER_TEMP/handoff.json" --project-name="$PROJECT" > /dev/null && echo "Pages production secrets installed (values not printed)."
-      # Aiva AI website assistant (optional): Anthropic Claude and Google Gemini keys from repository secrets. Missing keys
-      # are skipped and the assistant keeps using Workers AI. Never fails the deploy, never prints a value.
+      # Aiva AI website assistant (optional): OpenAI, Anthropic Claude and Google Gemini keys from repository secrets. Missing
+      # keys are skipped and the assistant keeps using Workers AI. Never fails the deploy, never prints a value.
       - name: Apply Aiva AI provider keys from repository secrets
         env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           set -uo pipefail
-          for name in ANTHROPIC_API_KEY GEMINI_API_KEY; do
+          for name in OPENAI_API_KEY ANTHROPIC_API_KEY GEMINI_API_KEY; do
             value="${!name:-}"
             if [ -z "$value" ]; then echo "$name: not set in repository secrets, skipping"; continue; fi
             if printf '%s' "$value" | npx --yes wrangler@4 pages secret put "$name" --project-name="$PROJECT" > /dev/null 2>&1; then
