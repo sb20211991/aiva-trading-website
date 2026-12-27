@@ -12,7 +12,7 @@
   var ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_LIVE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>';
   var SELF = document.currentScript && document.currentScript.src || '';
-  var LIVE_SRC = SELF ? new URL('aiva-live.js?v=2', SELF).href : 'aiva-live.js?v=2';
+  var LIVE_SRC = SELF ? new URL('aiva-live.js?v=3', SELF).href : 'aiva-live.js?v=3';
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-app-ai-chat-v1';
   var TEAM_EMAIL = 'chia@aivatrading.uk';
@@ -539,7 +539,7 @@
     }
     try { if (active && canSpeak) window.speechSynthesis.cancel(); } catch (e) {}
   }
-  function speak(text, btn, continueVoice, locale) {
+  function speak(text, btn, locale) {
     var toggle = btn && btn.classList.contains('aai-on');
     stopSpeaking();
     if (toggle || !canSpeak || !plain(text)) return;
@@ -551,7 +551,6 @@
       utterance.onend = utterance.onerror = function (event) {
         if (activeSpeech !== active) return;
         stopSpeaking();
-        if (event.type === 'end' && continueVoice && voiceMode && !pendingConfirmation) startListening();
       };
       if (btn) { btn.classList.add('aai-on'); btn.lastChild.textContent = 'Stop'; }
       window.speechSynthesis.speak(utterance);
@@ -1154,7 +1153,7 @@
     }
     if (live) live.result = { spoken: spoken, items: result.items || result.result && result.result.items || null, error: ok ? '' : result.error || 'server', message: result.detail && result.detail.publicMessage || '' };
     setBusy(false);
-    if (spoken && voiceMode && root.classList.contains('aai-open')) speak(spoken, null, true, locale);
+    if (spoken && voiceMode && root.classList.contains('aai-open')) speak(spoken, null, locale);
     scrollDown();
     // The inbox overview starts with the biggest senders: show its top.
     if (result.items && result.items.some(function (item) { return item && item.sender; })) log.scrollTo({ top: log.scrollTop + bubble.getBoundingClientRect().top - log.getBoundingClientRect().top - 8, behavior: 'auto' });

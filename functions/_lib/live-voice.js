@@ -54,13 +54,24 @@ export function toBase64(bytes) {
   return btoa(s);
 }
 
-export async function hear(audio, hint, env) {
+/* Whisper writes stock phrases ("Thank you.") for silence and noise. In a live conversation, parts it doubts itself are
+   left out, so nobody is answered for something they never said. Measures the service does not report are ignored. */
+export function sure(out) {
+  const parts = (Array.isArray(out?.segments) ? out.segments : []).filter((p) => String(p?.text || '').trim());
+  const over = (v, n) => typeof v === 'number' && v > n, under = (v, n) => typeof v === 'number' && v < n;
+  const kept = parts.filter((p) => !(over(p.no_speech_prob, 0.6) && under(p.avg_logprob, -0.5)) && !under(p.avg_logprob, -1.2) && !over(p.compression_ratio, 2.4));
+  if (kept.length === parts.length) return { text: String(out?.text || '').trim() };
+  return { text: kept.map((p) => String(p.text).trim()).join(' '), unclear: true };
+}
+
+export async function hear(audio, hint, env, live = false) {
   const input = { audio: toBase64(audio), vad_filter: true };
+  if (live) input.condition_on_previous_text = false;
   if (hint) input.language = hint;
   const out = await env.AI.run('@cf/openai/whisper-large-v3-turbo', input);
   const info = out?.transcription_info || {};
   const said = String(info.language || '').toLowerCase();
-  return { text: String(out?.text || '').trim(), language: siteCode(NAMES[said] || said || hint || ''),
+  return { ...(live ? sure(out) : { text: String(out?.text || '').trim() }), language: siteCode(NAMES[said] || said || hint || ''),
     probability: Number(info.language_probability) || null };
 }
 

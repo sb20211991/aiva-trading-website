@@ -9,6 +9,7 @@
    2. OpenAI's own transcription API (whisper-1) when the OPENAI_API_KEY Pages secret is set.
    Whisper does not know Kurdish. With the GEMINI_API_KEY Pages secret, Sorani and Kurmanji (chosen explicitly) are
    transcribed by Google Gemini instead; without it the endpoint answers 400 for them.
+   ?live=1: a live conversation. Parts the recogniser doubts are left out (unclear:true) instead of guessed.
    ?prefer=<code> (with lang=auto): when the detected language is uncertain, the clip is heard again in that language.
    With neither, the endpoint says so (available:false) and the app keeps video translation closed: nothing is invented.
    Audio is processed in memory only: it is never cached, stored or logged by Aiva. AIVA_STT_ENABLED="false" turns
@@ -60,17 +61,28 @@ const clean = (segments) => (Array.isArray(segments) ? segments : [])
   .map((s) => ({ start: Math.max(0, Number(s.start) || 0), end: Math.max(0, Number(s.end) || 0), text: String(s.text || '').trim() }))
   .filter((s) => s.text && s.end >= s.start);
 
-async function workersAI(audio, hint, env) {
+/* Whisper writes stock phrases ("Thank you.") for silence and noise. In a live conversation, parts it doubts itself are
+   left out, so nobody is answered for something they never said. Measures the service does not report are ignored. */
+export function sure(out) {
+  const parts = (Array.isArray(out?.segments) ? out.segments : []).filter((p) => String(p?.text || '').trim());
+  const over = (v, n) => typeof v === 'number' && v > n, under = (v, n) => typeof v === 'number' && v < n;
+  const kept = parts.filter((p) => !(over(p.no_speech_prob, 0.6) && under(p.avg_logprob, -0.5)) && !under(p.avg_logprob, -1.2) && !over(p.compression_ratio, 2.4));
+  if (kept.length === parts.length) return { text: String(out?.text || '').trim() };
+  return { text: kept.map((p) => String(p.text).trim()).join(' '), unclear: true };
+}
+
+async function workersAI(audio, hint, env, live) {
   const input = { audio: toBase64(audio), vad_filter: true };
+  if (live) input.condition_on_previous_text = false;
   if (hint) input.language = hint;
   const out = await env.AI.run(MODEL, input);
-  const text = String(out?.text || '').trim();
+  const { text, unclear } = live ? sure(out) : { text: String(out?.text || '').trim() };
   const info = out?.transcription_info || {};
-  return { text, language: languageFromWhisper(info.language) || (hint ? WHISPER[hint] : ''), probability: Number(info.language_probability) || null,
+  return { text, ...(unclear ? { unclear } : {}), language: languageFromWhisper(info.language) || (hint ? WHISPER[hint] : ''), probability: Number(info.language_probability) || null,
     segments: clean(out?.segments).length ? clean(out.segments) : (text ? [{ start: 0, end: Number(info.duration) || 0, text }] : []) };
 }
 
-async function openai(audio, hint, env, fetcher) {
+async function openai(audio, hint, env, fetcher, live) {
   const form = new FormData();
   form.append('file', new Blob([audio], { type: 'audio/wav' }), 'clip.wav');
   form.append('model', env.OPENAI_STT_MODEL || 'whisper-1');
@@ -81,8 +93,8 @@ async function openai(audio, hint, env, fetcher) {
   });
   if (!res.ok) throw new Error(`openai ${res.status}`);
   const d = await res.json();
-  const text = String(d?.text || '').trim();
-  return { text, language: languageFromWhisper(d?.language) || (hint ? WHISPER[hint] : ''), probability: null,
+  const { text, unclear } = live ? sure(d) : { text: String(d?.text || '').trim() };
+  return { text, ...(unclear ? { unclear } : {}), language: languageFromWhisper(d?.language) || (hint ? WHISPER[hint] : ''), probability: null,
     segments: clean(d?.segments).length ? clean(d.segments) : (text ? [{ start: 0, end: Number(d?.duration) || 0, text }] : []) };
 }
 
@@ -136,10 +148,11 @@ export async function onRequestPost({ request, env = {} }, fetcher = fetch) {
     catch { return json({ error: 'The speech recognition service is busy. Please try again shortly.' }, 502); }
   }
   const prefer = asked === 'auto' ? TO_WHISPER[engineCode(url.searchParams.get('prefer') || '')] || '' : '';
+  const live = url.searchParams.get('live') === '1';
   let limited = false;
   for (const name of list) {
     try {
-      const hear = (h) => (name === 'workers-ai' ? workersAI(audio, h, env) : openai(audio, h, env, fetcher));
+      const hear = (h) => (name === 'workers-ai' ? workersAI(audio, h, env, live) : openai(audio, h, env, fetcher, live));
       let out = await hear(hint);
       if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== WHISPER[prefer]) out = await hear(prefer);
       return json({ ...out, provider: name });

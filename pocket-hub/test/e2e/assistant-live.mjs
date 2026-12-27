@@ -17,11 +17,12 @@ function tone(seconds) { // the spoken reply
   return b;
 }
 
-async function session(browser, app) {
+async function session(browser, app, ask = 'open') {
   const origin = app ? 'https://app.aivatrading.uk' : 'https://aivatrading.uk';
   const sttPath = app ? '/api/hub-stt' : '/api/live-stt', ttsPath = app ? '/api/hub-tts' : '/api/live-tts';
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
   const s = { heard: [], stt: [], asks: [], voiced: [], media: [], faults: [], sttFail: 0, askFail: 0, confirmed: 0, clip: 1.2, reply: () => ({ delta: 'Certainly. Here is the answer.' }) };
+  if (ask === 'open') await context.addInitScript((k) => { if (!localStorage.getItem(k)) localStorage.setItem(k, '{"ask":"open"}'); }, app ? 'aiva-app-live-v1' : 'aiva-web-live-v1');
   await context.addInitScript(() => {
     // A microphone the test can speak into: voice-like syllables, or a short knock.
     const lab = window.lab = { opened: 0, live: null };
@@ -108,6 +109,30 @@ const last = (s) => s.asks.at(-1).messages.at(-1).content;
 const until = async (test, what) => { for (let i = 0; i < 160; i++) { if (await test()) return; await new Promise((r) => setTimeout(r, 50)); } assert.fail(`timed out: ${what}`); };
 
 const scenarios = {
+  // The default: Aiva stays silent and writes nothing until it is tapped or called by name.
+  async 'answers only when asked'(s) {
+    const orb = s.live.locator('[data-a=tap]'), rows = () => s.live.locator('.avl-row').count();
+    const heard = async (text, sec = 1) => { const n = s.stt.length; s.heard = [text]; await s.speak(sec); await until(() => s.stt.length > n, 'recognised: ' + text); await s.page.waitForTimeout(1700); };
+    await s.page.locator('.aai-live-btn').click(); await s.state('waiting');
+    for (const t of ['Not much.', 'Thank you for that. Thank you.', 'Can you pass me the scissors?', 'She said Aiva is an app.']) await heard(t);
+    assert.deepEqual([s.asks.length, await rows(), s.voiced.length], [0, 0, 0], 'talk that is not for Aiva is ignored');
+    await orb.click(); await s.state('listening');
+    await heard('Thank you.', 0.6);
+    assert.deepEqual([s.asks.length, await rows()], [0, 0], 'invented words are ignored even after a tap');
+    s.heard = ['What is the capital of France?']; await s.speak(1); await until(() => s.asks.length === 1, 'asked by tap');
+    assert.equal(last(s), 'What is the capital of France?');
+    await s.state('speaking'); await s.state('waiting');
+    await heard('And then we went home.'); assert.equal(s.asks.length, 1, 'nothing is answered after a reply');
+    s.heard = ['Hey Ava, what time is it in Rome?']; await s.speak(1); await until(() => s.asks.length === 2, 'asked by name');
+    assert.equal(last(s), 'what time is it in Rome?');
+    await s.state('speaking'); await s.state('waiting'); await s.page.waitForTimeout(800);
+    s.clip = 8; await orb.click(); s.heard = ['Tell me a story.']; await s.speak(1); await until(() => s.asks.length === 3, 'third'); await s.state('speaking'); await s.page.waitForTimeout(400);
+    await heard('Somebody else is talking here.', 1.2); assert.equal(await s.page.evaluate(() => window.AivaLive.state()), 'speaking', 'other voices do not interrupt'); assert.equal(s.asks.length, 3);
+    await orb.click(); await s.state('waiting');
+    await orb.click(); await s.state('listening'); await s.page.waitForTimeout(10500); await s.state('waiting'); // a tap without a question lapses
+    if (process.env.SHOT) await s.page.screenshot({ path: `${process.env.SHOT}-ask-${s.app ? 'app' : 'web'}.png` });
+    assert.equal(s.asks.length, 3);
+  },
   async 'hands-free turns, context and controls'(s) {
     s.heard = ['What is the capital of France?', 'And how many people live there?'];
     await s.start();
@@ -240,7 +265,7 @@ const scenarios = {
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--autoplay-policy=no-user-gesture-required'] });
 try {
   const results = await Promise.allSettled([true, false].flatMap((app) => Object.entries(scenarios).map(async ([name, run]) => {
-    const s = await session(browser, app);
+    const s = await session(browser, app, name === 'answers only when asked' ? 'asked' : 'open');
     try { await run(s); await s.done(); }
     catch (e) { const state = await s.page.evaluate(() => [window.AivaLive?.state(), document.querySelector('.avl-note')?.textContent]).catch(() => []); throw new Error(`${app ? 'App' : 'Website'}: ${name}: ${e.message} [${state}] asks ${JSON.stringify(s.asks.map((a) => a.messages.at(-1).content))} faults ${s.faults}`); }
     console.log(`${app ? 'App' : 'Website'}: ${name}: passed`);

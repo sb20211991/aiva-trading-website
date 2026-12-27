@@ -137,6 +137,8 @@ export function systemPrompt(knowledge, lang, voice = false, mode = 'auto') {
 
 How to behave:
 - Be warm, sharp, professional and well-structured. ${depthNote}
+- Accuracy comes first. State only what you are confident is correct. If you are not sure, or the answer depends on live or recent information you were not given, say so plainly and say where to check. Never guess a name, date, number, law, address or price, and never present a guess as fact.
+- Answer only what was asked. Do not suggest features, sections or next steps the user did not ask about.
 - Reply in the customer's language. Detect it from their latest message${lang && lang !== 'en' ? `; the visitor chose the site language code "${lang}", so prefer that language if their message is ambiguous` : ''}.
 - For general knowledge, software engineering and coding (JavaScript, TypeScript, Python, Go, Rust, SQL, HTML/CSS, shell/Linux, Docker, Git, APIs, cloud architecture, debugging, refactoring, writing, math and analysis), answer thoroughly and accurately with copy-ready fenced code blocks.
 - Use ONLY the knowledge below for facts about Aiva Trading. If the answer is not there, say you don't have that information and offer to connect them with the team (email chia@aivatrading.uk, or the contact form at /#enquiry).
@@ -345,7 +347,7 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: system }] },
           contents: messages.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })),
-          generationConfig: { maxOutputTokens: maxTokens, temperature: mode === 'pro' ? 0.2 : 0.3 }
+          generationConfig: { maxOutputTokens: maxTokens, temperature: mode === 'pro' || voice ? 0.2 : 0.3 }
         }),
         signal: AbortSignal.timeout(45000)
       });
@@ -363,7 +365,7 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
     const standard = env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL;
     const models = [...new Set([standard, WORKERS_AI_BACKUP_MODEL])];
     const out = await workersRace(env, models, { messages: [{ role: 'system', content: system }, ...messages], stream: true,
-      max_tokens: workersMaxTokens, temperature: mode === 'pro' ? 0.2 : 0.3 }, hedgeFor(mode, voice), errors);
+      max_tokens: workersMaxTokens, temperature: mode === 'pro' || voice ? 0.2 : 0.3 }, hedgeFor(mode, voice), errors);
     if (out.stream) return out.stream;
     dailyLimit = !!out.dailyLimit;
   }

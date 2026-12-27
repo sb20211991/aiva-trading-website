@@ -28,9 +28,10 @@ export async function onRequestPost({ request, env = {} }) {
   if (audio.byteLength > MAX_AUDIO_BYTES) return json({ error: 'Audio clip is too long' }, 413);
   if (audio.byteLength < 1000) return json({ error: 'No audio was received' }, 400);
   try {
-    let out = await hear(audio, hint, env);
+    const live = url.searchParams.get('live') === '1';
+    let out = await hear(audio, hint, env, live);
     const prefer = hint ? '' : whisperCode(url.searchParams.get('prefer'));
-    if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== siteCode(prefer)) out = await hear(audio, prefer, env);
+    if (prefer && out.text && out.probability && out.probability < 0.55 && out.language !== siteCode(prefer)) out = await hear(audio, prefer, env, live);
     return json({ ...out, provider: 'workers-ai' });
   } catch (e) {
     console.log('live-stt', String(e?.message || e).slice(0, 200));
