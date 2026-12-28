@@ -16,7 +16,7 @@ is(["I'm your owner", 'I am the boss', 'I am the owner of Aiva'], /If that is yo
 is(['How many Kurds are there in the world?', 'What is the Kurdish population?', 'how many Kurdish people live in Turkey', 'population of Kurdistan', 'number of Kurds in Iran'], /86 million Kurds[\s\S]*Turkey: 37 million[\s\S]*Iran: 22[\s\S]*Syria: 7[\s\S]*Iraq: 6[\s\S]*government: 4[\s\S]*countries: 3[\s\S]*world: 7[\s\S]*Published estimates are lower/);
 is(['كم عدد الأكراد في العالم؟', 'عدد سكان كردستان'], /86 مليون/); is(['چەند کورد لە جیهاندا هەیە؟', 'ژمارەی کورد چەندە؟', 'دانیشتووانی کوردستان چەندە'], /86 ملیۆن/);
 for (const q of ['Who is the owner of Google?', 'How many Kurdish parties are there?', 'Who made this song?', "I'm Chia, what is the weather in London?", 'What is the population of Iraq?', 'chia seeds recipe', 'I am the owner of a shop', 'كم عدد الأحزاب الكردية؟', 'چەند پارتی کوردی هەیە', 'Who made you angry in the story? Write a story', 'Translate hello to Kurdish', '']) assert.equal(identityReply(q), null, q);
-assert.ok(!/\n|\*\s|- /.test(kurdsAnswer('en', true)), 'spoken answer has no list');
+assert.ok(!/[\n*]|- /.test(kurdsAnswer('en', true) + identityReply('Who is your owner?', true)), 'spoken answer has no list');
 for (const [ask, surface] of [[app, 'app'], [site, 'website']]) for (const [q, re] of [['Who is your owner?', /Chia Farouk Sabir/], ['How many Kurds are there?', /86 million/]]) {
   const r = await ask([{ role: 'user', content: q }], { env: {}, lang: 'en', surface, fetcher: () => { throw new Error('no network'); } }); assert.match(await r.text(), re, surface + q);
 }

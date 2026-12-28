@@ -37,7 +37,7 @@ const T = {
 };
 export function kurdsAnswer(lang, voice = false) {
   const t = T[lang] || T.en, rows = ORDER.map((k) => `${t.places[k]}: ${t.million(KURDS[k])}`);
-  return voice ? `${t.lead} ${rows.join('. ')}. ${t.note}` : `${t.lead}\n\n${rows.map((r) => '- ' + r).join('\n')}\n\n${t.note}`;
+  return voice ? `${t.lead} ${rows.join('. ')}. ${t.note}`.replace(/\*\*/g, '') : `${t.lead}\n\n${rows.map((r) => '- ' + r).join('\n')}\n\n${t.note}`;
 }
 
 const AIVA = "(?:you(?=\\s*(?:$|[?.!,]|and\\b|then\\b|up\\b))|(?:the )?(?:aiva|ava)\\b[\\w' ]{0,30}|this (?:app|assistant|website|site|ai|company))";
@@ -51,6 +51,10 @@ const EN_OWNER = [
 const NAME = /\bchia\b|چیا|چيا/iu;
 /* A fixed reply, or null when the AI should answer. */
 export function identityReply(value, voice = false) {
+  const reply = match(value, voice);
+  return reply && voice ? reply.replace(/\*\*/g, '') : reply;
+}
+function match(value, voice) {
   const text = String(value || '').normalize('NFKC').replace(/[\u064B-\u0652\u0640\u200c\u200d]/g, '').replace(/[‘’]/g, "'").trim();
   if (!text || text.length > 200) return null;
   // How many Kurds?
