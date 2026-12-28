@@ -1,5 +1,6 @@
 /* Website-only Aiva AI action planner for aivatrading.uk.
    Independent of pocket-hub/ so changes to the app assistant cannot break the website assistant. */
+import { identityReply } from './aiva-identity.js';
 import { LANGUAGES } from './translate-languages.js';
 
 const APP = 'https://app.aivatrading.uk';
@@ -341,6 +342,8 @@ const externalArgs = {
 
 export async function assistantAction(messages, { env, lang, voice, onClassify, fetcher = fetch }) {
   const input = messages.at(-1).content;
+  const known = identityReply(input, voice);
+  if (known) return response(known);
   const localPlan = command(input) || gmailCommand(messages);
   const plan = localPlan || await classify(input, env, lang, onClassify, voice);
   if (!plan || typeof plan !== 'object') return null;

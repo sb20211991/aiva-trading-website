@@ -1,3 +1,4 @@
+import { identityReply } from './aiva-identity.js';
 import { CORE, WORLD, VARIANTS } from './language-catalog.js';
 
 const APP = 'https://app.aivatrading.uk';
@@ -417,6 +418,8 @@ const externalArgs = {
 
 export async function assistantAction(messages, { env, lang, surface, voice, onClassify, fetcher = fetch }) {
   const input = messages.at(-1).content;
+  const known = identityReply(input, voice);
+  if (known) return response(known);
   const localPlan = command(input) || gmailCommand(messages) || (surface === 'app' ? adsCommand(input) : null);
   const plan = localPlan || await classify(input, env, lang, onClassify, voice);
   if (!plan || typeof plan !== 'object') return null;
