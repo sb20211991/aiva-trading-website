@@ -500,9 +500,10 @@ console.log('POCKET HUB CHECKS PASSED');
     assert.equal(toPhone('020 7590 7650', 'GB'), '+44 20 7590 7650'); assert.equal(toPhone('+44 20 7590 7650', 'FR'), ''); assert.equal(sameSite('https://a.gov.xx/embassy-london', 'https://a.gov.xx/'), false); }
   // The answer sits directly under the search button on a phone, before the quick-help buttons; the lost wallet card moves no money itself.
   assert.ok(html.indexOf('id="embFind"') < html.indexOf('id="embStatus"') && html.indexOf('id="embList"') < html.indexOf('id="embQuickWrap"')); assert.match(html, /id="walletCard"/); assert.match(html, /id="walTile"/);
-  { const { parse, contacts } = await import('../scripts/uk-diplomatic-list.mjs');
+  { const { parse, contacts, notice } = await import('../scripts/uk-diplomatic-list.mjs');
     const l = parse('GREECE\nEmbassy of Greece\n1A Test Park W11 3TP\n020 7229 3850\nFax 020 7229 7221\nmain@mfa.gr\nConsular Section\nPhone: 020 7313 5600\nEmail: cons@mfa.gr\nHIS EXCELLENCY MR A B\n020 7000 1111\nKOREA (DEMOCRATIC PEOPLE’S REPUBLIC OF)\nFax: 020 8992 2053\n', ['GR', 'KP', 'KR']);
-    assert.deepEqual(contacts(l.GR), { main: { phone: '+44 20 7229 3850', email: 'main@mfa.gr' }, consular: { phone: '+44 20 7313 5600', email: 'cons@mfa.gr' } }); assert.ok(l.KP && !l.KR, 'the two Koreas are never mixed up'); assert.equal(contacts(l.KP).main.phone, ''); }
+    assert.deepEqual(contacts(l.GR), { main: { phone: '+44 20 7229 3850', email: 'main@mfa.gr' }, consular: { phone: '+44 20 7313 5600', email: 'cons@mfa.gr' } }); assert.ok(l.KP && !l.KR, 'the two Koreas are never mixed up'); assert.equal(contacts(l.KP).main.phone, '');
+    assert.match(notice(['(Temporarily closed)', 'Embassy of X'], 'December 2026'), /^Temporarily closed/); assert.match(notice(['Embassy of X (Non-Resident)'], 'December 2026'), /No office in the UK/); assert.equal(notice(['Embassy of X'], ''), ''); }
   assert.equal(namesOther('Paraguay Büyükelçiliği', 'IQ', 'TR'), 'PY'); assert.equal(namesOther('Embassy of Iraq', 'IQ', 'GB'), ''); assert.equal(namesOther('Embassy of Nigeria', 'NE', 'GB'), 'NG');
   assert.equal(namesOther('Embassy of the Democratic Republic of the Congo', 'CD', 'US'), ''); assert.equal(namesOther('Ambassade de la République du Congo', 'CD', 'FR'), 'CG'); assert.equal(namesOther('U.S. Embassy in Grenada', 'US', 'BB'), '');
   const req = (q) => ({ request: new Request('https://app.aivatrading.uk/api/emergency/embassies?' + q) }), reply = (b) => new Response(JSON.stringify(b), { headers: { 'Content-Type': 'application/json' } });

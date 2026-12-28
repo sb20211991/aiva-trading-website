@@ -31,10 +31,12 @@ export function contacts(lines) {
     if (!mail && !num) { if (OTHER.test(line)) block = 'other'; else if (CONSULAR.test(line)) block = 'consular'; continue; }
     const to = /consular|passport/i.test(line) ? 'consular' : /visa|defen[cs]e|commerc|press|trade/i.test(line) ? '' : block, box = out[to]; if (!box) continue;
     if (num && !/^\W*f(ax)?\b|fax/i.test(line.slice(0, line.indexOf(num)))) box.phone ||= toPhone(num, 'GB');
-    if (mail) box.email ||= cleanEmail(mail);
+    if (mail && !/^(dcm|charge|postmaster|webmaster|paoffice|press)/i.test(mail)) box.email ||= cleanEmail(mail);
   }
   return out;
 }
+/* Shown in the app as the listed hours, so nobody travels to a closed door. */
+export const notice = (lines, when) => { const top = lines.filter((l) => l.trim()).slice(0, 3).join(' '); return /temporarily closed/i.test(top) ? `Temporarily closed (UK government list, ${when})` : /non-?\s?resident/i.test(top) ? `No office in the UK, served from another country (UK government list, ${when})` : ''; };
 export function parse(text, codes) {
   const map = headings(codes), found = {}; let cur = '';
   for (const line of text.split('\n')) {
@@ -50,13 +52,14 @@ async function main() {
   const url = (await (await get(PAGE)).text()).match(/https:\/\/assets\.publishing\.service\.gov\.uk\/[^"'\s]*DIPLOMATIC_LIST[^"'\s]*\.odt/i)?.[0]; if (!url) throw new Error('The London Diplomatic List was not found on gov.uk');
   const file = join(mkdtempSync(join(tmpdir(), 'ldl-')), 'list.odt'); writeFileSync(file, Buffer.from(await (await get(url)).arrayBuffer()));
   const text = odtText(execFileSync('unzip', ['-p', file, 'content.xml'], { maxBuffer: 1e8 }).toString('utf8'));
+  const when = decodeURIComponent(url).match(/([A-Z][a-z]+|[A-Z]+)[_ -]+(20\d\d)/)?.slice(1).join(' ') || new Date().toISOString().slice(0, 10);
   const DIR = new URL('../public/embassies/', import.meta.url), codes = Object.keys(JSON.parse(readFileSync(new URL('index.json', DIR), 'utf8')).nationalities), list = parse(text, codes);
   console.log(url, 'countries', Object.keys(list).length); if (Object.keys(list).length < 120) throw new Error('The list could not be read');
   const none = [];
   for (const c of codes) {
     const path = new URL(c + '.json', DIR), f = JSON.parse(readFileSync(path, 'utf8')), rows = (f.missions.GB || []).filter((r) => !/honorary/.test(r[0]) && (r[2] == null ? /london|^$/i.test(r[1]) : r[2] > 51.2 && r[2] < 51.8 && r[3] > -0.6 && r[3] < 0.4));
-    if (!rows.some((r) => !(r[4] || r[11]) || !r[5])) continue;
-    const got = list[c] && contacts(list[c]); let changed = false;
+    const got = list[c] && contacts(list[c]), say = list[c] ? notice(list[c], when) : ''; let changed = false;
+    for (const r of rows) if (say ? r[12] !== say : /UK government list/.test(r[12])) { r[12] = say; changed = true; console.log(`${c} ${r[0]} ${say || 'open again'}`); }
     for (const r of rows) { if (!got) break; const [a, b] = /consul/.test(r[0]) ? [got.consular, got.main] : [got.main, got.consular], phone = a.phone || b.phone, email = a.email || b.email;
       if (!(r[4] || r[11]) && phone) { r[4] = phone; changed = true; console.log(`${c} ${r[0]} phone ${phone}`); } if (!r[5] && email) { r[5] = email; changed = true; console.log(`${c} ${r[0]} email ${email}`); } }
     if (changed) writeFileSync(path, JSON.stringify(f));
