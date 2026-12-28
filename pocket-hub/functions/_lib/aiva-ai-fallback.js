@@ -43,7 +43,7 @@ const TOPICS = [
   { id: 'install', re: /\b(install|download the app|home screen|iphone|android|update)\b/i,
     answer: () => 'Aiva works in any modern browser. To install it, open app.aivatrading.uk and choose **Add to Home Screen** (iPhone: Share button in Safari) or **Install app** (Android: browser menu).' },
   { id: 'company', re: /\b(company|aiva trading|website|who (made|are you)|contact|email|support)\b/i,
-    answer: () => `Aiva is published by Aiva Trading Limited, a UK company (Company No. 17485509, England & Wales). Website: [aivatrading.uk](https://aivatrading.uk). Support: [chia@aivatrading.uk](mailto:chia@aivatrading.uk).` }
+    answer: () => `Aiva is published by Aiva Trading Limited, a UK company (Company No. 17485509, England & Wales). Its owner is Chia Faruq Sabir. Website: [aivatrading.uk](https://aivatrading.uk). Support: [chia@aivatrading.uk](mailto:chia@aivatrading.uk).` }
 ];
 
 function overview() {
