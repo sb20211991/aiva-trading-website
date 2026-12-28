@@ -11,6 +11,8 @@ const link = (id) => { const s = SECTIONS.find(([x]) => x === id); return s ? `[
 const about = (id) => (SECTIONS.find(([x]) => x === id) || [])[2] || '';
 
 const TOPICS = [
+  { id: 'ads', re: /\b(ads|adverts?|advertis\w+|pop-?ups?)\b/i,
+    answer: () => 'Open [Stop ads](#stopads) for the steps to block most ads on your phone or computer, and to check that it worked.' },
   { id: 'emergency', re: /\b(emergency|danger|urgent|police|ambulance|fire|accident|hurt|injur\w*|unsafe|lost passport)\b/i,
     answer: () => `If anyone may be in danger, **call the local emergency number now**: 112 works in the EU and from most mobiles, 999 in the UK, 911 in the US and Canada.\n\nThen open ${link('emergency')} for the local numbers of any country, nearby help and travel safety.` },
   { id: 'gmail', re: /\b(g-?mail|e-?mails|inbox|mailbox)\b/i,
