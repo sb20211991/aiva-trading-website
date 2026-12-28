@@ -61,6 +61,7 @@ try {
     ok(`${dev}: Arabic and Kurdish`);
     await say('hello'); await last.locator('a.aai-stopads').click(); await last.locator('.aai-ads').waitFor(); ok(`${dev}: link in an AI answer opens it`);
     await chat.getByText('Device help', { exact: true }).click(); const n = await chat.locator('.aai-ads').count(); await chat.locator('.aai-ads-start').click(); await page.waitForFunction((k) => document.querySelectorAll('.aai-ads').length === k + 1, n); ok(`${dev}: Device help button`);
+    assert.ok(await page.evaluate(() => document.querySelector('.aai-log').clientHeight > 350), 'room to read the steps'); await chat.locator('.aai-close').click(); assert.ok(await page.evaluate(() => !document.querySelector('.aai-root').classList.contains('aai-size-full')), 'window size restored'); ok(`${dev}: full screen while reading, then back`);
     assert.deepEqual(errors, []); await context.close();
   }
 } finally { await browser.close(); server.close(); }

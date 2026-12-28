@@ -470,6 +470,13 @@
     }
     return adsLoading;
   }
+  // The steps need room on a phone: full screen until the chat is minimised. The chosen window size is kept.
+  var sizeBefore = '';
+  function adsRoom(bubble) {
+    if (!sizeBefore && !live && view.size !== 'full' && window.matchMedia('(max-width:800px)').matches) { sizeBefore = view.size; view.size = 'full'; applyView(); }
+    log.scrollTo({ top: log.scrollTop + bubble.getBoundingClientRect().top - log.getBoundingClientRect().top - 8, behavior: 'instant' });
+  }
+  function sizeBack() { if (!sizeBefore) return; if (view.size === 'full') { view.size = sizeBefore; applyView(); saveView(); } sizeBefore = ''; }
   // Opened from a button or a link: needs no AI, so it also works while the chat service is busy.
   async function showAds() {
     if (busy) return;
@@ -477,7 +484,7 @@
     var bubble = botRow('');
     try { await loadAds(); bubble.innerHTML = render(window.AivaAds.say(lang()).split('\n\n')[0]); bubble.appendChild(window.AivaAds.card(lang())); }
     catch (e) { bubble.innerHTML = render('This guide could not load. Check your connection and try again.'); }
-    log.scrollTo({ top: log.scrollTop + bubble.getBoundingClientRect().top - log.getBoundingClientRect().top - 8, behavior: 'auto' });
+    adsRoom(bubble);
   }
   function loadLive() {
     if (window.AivaLive) return Promise.resolve();
@@ -1187,7 +1194,7 @@
     setBusy(false);
     if (spoken && voiceMode && root.classList.contains('aai-open')) speak(spoken, null, locale);
     scrollDown();
-    if (result.action && result.action.type === 'ads' && bubble.isConnected) log.scrollTo({ top: log.scrollTop + bubble.getBoundingClientRect().top - log.getBoundingClientRect().top - 8, behavior: 'auto' });
+    if (result.action && result.action.type === 'ads' && bubble.isConnected) adsRoom(bubble);
     // The inbox overview starts with the biggest senders: show its top.
     if (result.items && result.items.some(function (item) { return item && item.sender; })) log.scrollTo({ top: log.scrollTop + bubble.getBoundingClientRect().top - log.getBoundingClientRect().top - 8, behavior: 'auto' });
     return ok;
@@ -1244,6 +1251,7 @@
     if (canRecord) loadLive().then(function () { if (!busy && !live && !pendingConfirmation && messages.some(function (m) { return m.role === 'assistant' && window.AivaLive.isRich(m.content); })) drawAll(); }, function () {}); // ready before the first tap, only for people who open the assistant
   }
   function close() {
+    sizeBack();
     stopSpeaking();
     voiceMode = false;
     voiceToggle.checked = false;
