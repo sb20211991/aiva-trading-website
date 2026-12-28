@@ -369,7 +369,7 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
     const standard = env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL;
     const models = [...new Set([standard, WORKERS_AI_BACKUP_MODEL])];
     const out = await workersRace(env, models, { messages: [{ role: 'system', content: system }, ...messages], stream: true,
-      max_tokens: workersMaxTokens, temperature: mode === 'pro' || voice ? 0.2 : 0.3 }, kurdish ? 6000 : hedgeFor(mode, voice), errors);
+      max_tokens: workersMaxTokens, temperature: kurdish ? 0.1 : mode === 'pro' || voice ? 0.2 : 0.3 }, kurdish ? 6000 : hedgeFor(mode, voice), errors);
     if (out.stream) return out.stream;
     dailyLimit = !!out.dailyLimit;
   }
