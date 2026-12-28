@@ -18,6 +18,7 @@ on:
       - '!pocket-hub/**'
       - pocket-hub/functions/_lib/assistant-actions.js
       - pocket-hub/functions/_lib/language-catalog.js
+      - pocket-hub/functions/_lib/world-speech.js
       - '!.github/workflows/deploy-pocket-hub.yml'
 permissions:
   contents: read

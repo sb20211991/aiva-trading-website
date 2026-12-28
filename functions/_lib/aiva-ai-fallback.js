@@ -4,6 +4,9 @@
    from these facts, which are taken from the published website, plus the live catalogue section of the knowledge.
    Keep these in step with the website text; never add prices, stock or promises that the website does not state. */
 
+import { kurdishIn, soraniFallback } from './kurdish.js';
+
+const SORANI_LINKS = [['/#products', 'بەرهەمەکان'], ['/shop.html', 'فرۆشگا'], ['/#enquiry', 'داواکردنی نرخ و پرسیاری بازرگانی'], ['/#suppliers', 'بۆ دابینکەران و بەرهەمهێنەران'], ['/pay', 'پارەدان'], ['/company.html', 'دەربارەی کۆمپانیا'], ['/privacy.html', 'پاراستنی زانیاری']];
 export const QUICK_NOTE = '_Quick-answer mode: our AI service is busy, so this is a standard answer from our website. For anything else, our team will reply by email._';
 export const DAILY_LIMIT_NOTE = '_Quick-answer mode: Aiva’s free daily AI allowance has been reached and resets at 00:00 UTC. Gmail, YouTube, and website tools still work normally._';
 
@@ -119,11 +122,12 @@ export function knowledgeFacts(knowledge) {
   };
 }
 
-/** Best built-in answer for the customer's latest message (English; the AI replies in other languages when available). */
+/** Best built-in answer for the customer's latest message (English or Sorani; the AI replies in other languages when available). */
 export function fallbackReply(messages, knowledge = '', reason = '') {
   const note = reason === 'daily-limit' ? DAILY_LIMIT_NOTE : QUICK_NOTE;
   const last = [...(messages || [])].reverse().find((m) => m.role === 'user')?.content || '';
   const facts = knowledgeFacts(knowledge);
+  if (kurdishIn(last) === 'ckb') return soraniFallback(SORANI_LINKS, reason, /\b(\d{4}[ -]?){3}\d{4}\b|\bcvv\b|\bpin\b|password/i.test(last));
   if (/\b(\d{4}[ -]?){3}\d{4}\b|\bcvv\b|\bpin\b|password/i.test(last)) {
     return `${note}\n\nPlease don't share card numbers, PINs, passwords or bank details in this chat. Our team will never ask for them here.\n\n${CONTACT}`;
   }

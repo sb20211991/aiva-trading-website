@@ -301,7 +301,7 @@ function workersRace(env, models, input, hedgeMs, errors) {
 const hedgeFor = (mode, voice) => (voice || mode === 'fast' ? 1200 : mode === 'pro' ? 6000 : 2500);
 
 /** Returns an async iterator of text deltas from the configured provider (OpenAI, Anthropic, Gemini, Workers AI). */
-export async function startStream(env, system, messages, { mode = 'auto', voice = false } = {}) {
+export async function startStream(env, system, messages, { mode = 'auto', voice = false, kurdish = false } = {}) {
   const errors = [];
   const maxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.proOutputTokens : 1800;
   const workersMaxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.outputTokens : 1800;
@@ -362,17 +362,18 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
     } catch (e) { errors.push(String(e?.message || e)); return null; }
   };
   // Spoken replies start with the model that speaks soonest; Gemini takes over when the daily allowance is used up.
-  if (!voice) { const out = await askGemini(); if (out) return out; }
+  // Kurdish always prefers Gemini, which knows it far better, and gives the main free model time: the backup one does not.
+  if (!voice || kurdish) { const out = await askGemini(); if (out) return out; }
   let dailyLimit = false;
   if (env.AI && typeof env.AI.run === 'function') {
     const standard = env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL;
     const models = [...new Set([standard, WORKERS_AI_BACKUP_MODEL])];
     const out = await workersRace(env, models, { messages: [{ role: 'system', content: system }, ...messages], stream: true,
-      max_tokens: workersMaxTokens, temperature: mode === 'pro' || voice ? 0.2 : 0.3 }, hedgeFor(mode, voice), errors);
+      max_tokens: workersMaxTokens, temperature: mode === 'pro' || voice ? 0.2 : 0.3 }, kurdish ? 6000 : hedgeFor(mode, voice), errors);
     if (out.stream) return out.stream;
     dailyLimit = !!out.dailyLimit;
   }
-  if (voice) { const out = await askGemini(); if (out) return out; }
+  if (voice && !kurdish) { const out = await askGemini(); if (out) return out; }
   const err = new Error('No AI provider available');
   err.details = errors;
   if (dailyLimit) err.reason = 'daily-limit';

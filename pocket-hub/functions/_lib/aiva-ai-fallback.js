@@ -3,7 +3,9 @@
    00:00 UTC), and any AI service can have an outage. Instead of showing "Offline", the assistant then answers from
    the app guide (SECTIONS), so people can still find and use every feature. Independent of the website's copy. */
 import { SECTIONS } from './aiva-ai.js';
+import { kurdishIn, soraniFallback } from './kurdish.js';
 
+const SORANI_LINKS = [['#travel', 'گەڕانی Aiva: گەشتی ئاسمانی، هوتێل و گواستنەوە'], ['#translate', 'وەرگێڕان و زمانەکان'], ['#maps', 'نەخشەکانی Aiva'], ['#weather', 'کەشوهەوا'], ['#esim', 'eSIM'], ['#finance', 'نرخی دراو و زێڕ'], ['#emergency', 'فریاکەوتن']];
 export const QUICK_NOTE = '_Quick-answer mode: our AI service is busy, so this is a standard answer from the app guide. Ask again later for a full AI reply._';
 export const DAILY_LIMIT_NOTE = '_Quick-answer mode: Aiva’s free daily AI allowance has been reached and resets at 00:00 UTC. Gmail, YouTube, and all app tools still work normally._';
 const SUPPORT = 'Need more help? Email [chia@aivatrading.uk](mailto:chia@aivatrading.uk).';
@@ -49,10 +51,11 @@ function overview() {
     .map(([id, name, a]) => `- [${name}](#${id}): ${a}`)].join('\n');
 }
 
-/** Best built-in answer for the latest message (English; the AI replies in other languages when available). */
+/** Best built-in answer for the latest message (English or Sorani; the AI replies in other languages when available). */
 export function fallbackReply(messages, reason = '') {
   const note = reason === 'daily-limit' ? DAILY_LIMIT_NOTE : QUICK_NOTE;
   const last = [...(messages || [])].reverse().find((m) => m.role === 'user')?.content || '';
+  if (kurdishIn(last) === 'ckb') return soraniFallback(SORANI_LINKS, reason, /\b(\d{4}[ -]?){3}\d{4}\b|\bcvv\b|\bpin\b/i.test(last));
   if (/\b(\d{4}[ -]?){3}\d{4}\b|\bcvv\b|\bpin\b/i.test(last)) {
     return `${note}\n\nPlease don't share card numbers, PINs, passwords or bank details in this chat. Aiva will never ask for them here.\n\n${SUPPORT}`;
   }

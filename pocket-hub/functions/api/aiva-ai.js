@@ -3,6 +3,7 @@
    Handled here (not forwarded to the website). Switch off at any time with the Pages variable AIVA_AI_ENABLED = "false". */
 import { LIMITS, cleanMessages, providerFor, startStream, systemPrompt, SECTIONS } from '../_lib/aiva-ai.js';
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
+import { CUT_SHORT, kurdishNeed, kurdishNote } from '../_lib/kurdish.js';
 import { assistantAction } from '../_lib/assistant-actions.js';
 import { onRequestPost as translate } from './hub-translate.js';
 import { onRequestGet as flights } from './travel/flights.js';
@@ -95,12 +96,12 @@ export async function onRequestPost(context) {
   const mode = body?.mode === 'fast' || body?.mode === 'pro' ? body.mode : 'auto';
   const voice = body?.voice === true;
   // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
-  const t0 = Date.now(), timing = [];
+  const t0 = Date.now(), timing = [], kurdish = kurdishNeed(messages, lang);
   let reason = '';
   const prepare = async () => {
     if (!providerFor(env)) return null;
     const t = Date.now();
-    try { return await startStream(env, systemPrompt(lang, section, mode, voice), messages, { mode, voice: body?.voice === true }); } catch (e) {
+    try { return await startStream(env, systemPrompt(lang, section, mode, voice) + kurdishNote(kurdish), messages, { mode, voice: body?.voice === true, kurdish: kurdish.wanted }); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
       reason = e.reason || 'service';
       return null;
@@ -132,7 +133,7 @@ export async function onRequestPost(context) {
           for await (const delta of stream.deltas) { any = true; send({ delta }); }
         } catch (e) {
           console.log('aiva-ai stream interrupted', String(e?.message || e).slice(0, 200));
-          if (any) send({ delta: '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
+          if (any) send({ delta: kurdish.writes === 'ckb' ? CUT_SHORT : '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
         }
       }
       if (!any) { lastAi = { at: Date.now(), ok: false, reason }; for (const c of chunks(fallbackReply(messages, reason))) send({ delta: c }); }

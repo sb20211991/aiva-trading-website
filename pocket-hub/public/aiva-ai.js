@@ -18,6 +18,8 @@
   var TEAM_EMAIL = 'chia@aivatrading.uk';
   var WELCOME = "Hello, I'm **Aiva AI**, your advanced assistant in the Aiva app. Ask me anything: software engineering & coding, writing, business, flights and hotels, translation, offline maps, eSIMs, weather, or Gmail. I reply in your language.";
   var CHIPS = ['Write or debug code', 'How do I book a flight or hotel?', 'What can this app do?', 'Connect or search my Gmail'];
+  var WELCOME_CKB = 'سڵاو! من **Aiva AI**م، یاریدەدەرت لە ئەپی Aiva. هەرچی دەتەوێت لێم بپرسە: نووسین، وەرگێڕان، پرۆگرامسازی، بازرگانی، گەشت و هوتێل، نەخشەی بێ ئینتەرنێت، eSIM، کەشوهەوا یان Gmail. بە زمانی خۆت وەڵامت دەدەمەوە.';
+  var CHIPS_CKB = ['یارمەتیم بدە نامەیەک بنووسم', 'چۆن گەشت یان هوتێل حجز بکەم؟', 'ئەم ئەپە چی دەکات؟', 'چۆن بەبێ ئینتەرنێت نەخشە بەکاربهێنم؟'];
   var SECTIONS = ['home', 'translate', 'trade', 'calculator', 'travel', 'weather', 'maps', 'esim', 'finance', 'emergency', 'website', 'settings'];
   var ICON = {
     spark: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" fill="currentColor"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z" fill="currentColor" opacity=".7"/></svg>',
@@ -856,7 +858,7 @@
   }
   function chips() {
     var wrap = el('div', 'aai-chips');
-    CHIPS.forEach(function (c) {
+    (sorani() ? CHIPS_CKB : CHIPS).forEach(function (c) {
       var b = el('button', 'aai-chip');
       b.type = 'button';
       b.textContent = c;
@@ -873,7 +875,7 @@
   }
   function drawAll() {
     log.innerHTML = '';
-    botRow(render(WELCOME));
+    botRow(render(sorani() ? WELCOME_CKB : WELCOME));
     if (!messages.length) chips();
     messages.forEach(function (m, i) {
       if (m.role === 'user') userRow(m.content);
@@ -911,8 +913,10 @@
       cancelListening();
       stopSpeaking();
       try { localStorage.setItem('aiva-assistant-language', languageChoice.value); } catch (e) {}
+      if (!messages.length) drawAll(); // the welcome follows the chosen language
     });
   }
+  function sorani() { return /^ckb\b/i.test(lang()); }
   function lang() {
     if (languageChoice.value) return languageChoice.value;
     var locale = navigator.language || 'en';

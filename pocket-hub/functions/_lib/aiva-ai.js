@@ -231,7 +231,7 @@ function workersRace(env, models, input, hedgeMs, errors) {
 }
 const hedgeFor = (mode, voice) => (voice || mode === 'fast' ? 1200 : mode === 'pro' ? 6000 : 2500);
 
-export async function startStream(env, system, messages, { mode = 'auto', voice = false } = {}) {
+export async function startStream(env, system, messages, { mode = 'auto', voice = false, kurdish = false } = {}) {
   const errors = [];
   const maxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.proOutputTokens : 1800;
   const workersMaxTokens = mode === 'fast' ? 700 : mode === 'pro' ? LIMITS.outputTokens : 1800;
@@ -309,7 +309,7 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
       WORKERS_AI_BACKUP_MODEL
     ])];
     const out = await workersRace(env, models, { messages: [{ role: 'system', content: system }, ...messages], stream: true,
-      max_tokens: workersMaxTokens, temperature: mode === 'pro' || voice ? 0.2 : 0.3 }, hedgeFor(mode, voice), errors);
+      max_tokens: workersMaxTokens, temperature: mode === 'pro' || voice ? 0.2 : 0.3 }, kurdish ? 6000 : hedgeFor(mode, voice), errors);
     if (out.stream) return out.stream;
     dailyLimit = !!out.dailyLimit;
     return null;
@@ -318,7 +318,7 @@ export async function startStream(env, system, messages, { mode = 'auto', voice 
   // In fast mode prefer Gemini Flash first if configured, otherwise OpenAI -> Anthropic -> Gemini -> Workers AI.
   const order = mode === 'fast'
     ? [tryGemini, tryOpenAI, tryAnthropic, tryWorkers]
-    : voice
+    : voice && !kurdish // Kurdish always prefers Gemini, which knows it far better, and gives the main free model time: the backup one does not
       ? [tryOpenAI, tryAnthropic, tryWorkers, tryGemini] // the model that starts speaking soonest, with Gemini when the daily allowance is used up
       : [tryOpenAI, tryAnthropic, tryGemini, tryWorkers];
   for (const run of order) {

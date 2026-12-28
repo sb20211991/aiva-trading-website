@@ -5,6 +5,7 @@
 import { readLimitedText, BodyTooLarge } from '../_lib/body.js';
 import { LIMITS, cleanMessages, loadKnowledge, providerFor, startStream, systemPrompt, voiceKnowledge } from '../_lib/aiva-ai.js';
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
+import { CUT_SHORT, kurdishNeed, kurdishNote } from '../_lib/kurdish.js';
 import { assistantAction } from '../_lib/assistant-actions.js';
 
 const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body), {
@@ -64,7 +65,7 @@ export async function onRequestPost({ request, env }) {
   const lang = typeof body?.lang === 'string' && /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/.test(body.lang) ? body.lang : 'en';
   const mode = body?.mode === 'fast' || body?.mode === 'pro' ? body.mode : 'auto';
   // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
-  const t0 = Date.now(), timing = [];
+  const t0 = Date.now(), timing = [], kurdish = kurdishNeed(messages, lang);
   let knowledge = '', reason = '';
   const prepare = async () => {
     knowledge = await loadKnowledge(env, new URL(request.url).origin);
@@ -74,7 +75,7 @@ export async function onRequestPost({ request, env }) {
     const t = Date.now();
     timing.push(`knowledge;dur=${t - t0}`);
     if (!providerFor(env)) return null;
-    try { return await startStream(env, systemPrompt(room, lang, body?.voice === true, mode), messages, { mode, voice: body?.voice === true }); } catch (e) {
+    try { return await startStream(env, systemPrompt(room, lang, body?.voice === true, mode) + kurdishNote(kurdish), messages, { mode, voice: body?.voice === true, kurdish: kurdish.wanted }); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
       reason = e.reason || 'service';
       return null;
@@ -105,7 +106,7 @@ export async function onRequestPost({ request, env }) {
           for await (const delta of stream.deltas) { any = true; send({ delta }); }
         } catch (e) {
           console.log('aiva-ai stream interrupted', String(e?.message || e).slice(0, 200));
-          if (any) send({ delta: '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
+          if (any) send({ delta: kurdish.writes === 'ckb' ? CUT_SHORT : '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
         }
       }
       if (!any) { lastAi = { at: Date.now(), ok: false, reason }; builtIn(); }
