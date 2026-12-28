@@ -60,7 +60,7 @@ jobs:
         run: |
           node scripts/verify-languages.mjs || echo "Language check unavailable, deploying with the original 14 languages"
       - name: Test
-        run: node test/esim-test.mjs && node test/maps-test.mjs && node test/map-packs-test.mjs && node test/map-router-test.mjs && node test/map-transit-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-cancel-test.mjs && node test/transit-coverage-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs && node test/aiva-ai-test.mjs && node test/holiday-test.mjs
+        run: node test/esim-test.mjs && node test/maps-test.mjs && node test/map-packs-test.mjs && node test/map-router-test.mjs && node test/map-transit-test.mjs && node test/flight-calendar-test.mjs && node test/translate-world-test.mjs && node test/hub-test.mjs && node test/ads-test.mjs && node test/transport-plan-test.mjs && node test/rail-test.mjs && node test/car-test.mjs && node test/car-middleware-test.mjs && node test/ferry-test.mjs && node test/bike-baggage-test.mjs && node test/flight-extras-test.mjs && node test/flight-cancel-test.mjs && node test/transit-coverage-test.mjs && node test/flight-baggage-ui-test.mjs && node test/finance-test.mjs && node test/pay-test.mjs && node test/voice-test.mjs && node test/transit-retry-test.mjs && node test/weather-test.mjs && node test/aiva-ai-test.mjs && node test/holiday-test.mjs
       - name: Verify assistant account connections and provider actions
         run: node --test test/aiva-accounts-test.mjs test/aiva-social-test.mjs test/assistant-provision-test.mjs
       # Aiva Maps whole-country packs in a real Chrome: verified piece downloads, pause/resume, a corrupted piece refused,
@@ -82,6 +82,19 @@ jobs:
           node test/e2e/assistant-voice.mjs
           node test/e2e/assistant-live.mjs
           node test/e2e/assistant-gmail-cleanup.mjs
+          CHROME="$(command -v google-chrome)" node test/e2e/assistant-stop-ads.mjs
+      # The guide's advice itself, for real: Chrome looks addresses up through AdGuard DNS (blocked) and normally (not blocked).
+      # It depends on other companies' servers, so a failure here is a warning and never stops a deployment.
+      - name: Stop ads against the real AdGuard DNS
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        run: |
+          export PW_DIR="$RUNNER_TEMP/pwf/node_modules" CHROME="$(command -v google-chrome)"
+          REAL_DNS=off node test/e2e/assistant-stop-ads.mjs
+          sudo mkdir -p /etc/opt/chrome/policies/managed
+          echo '{"DnsOverHttpsMode":"secure","DnsOverHttpsTemplates":"https://dns.adguard-dns.com/dns-query"}' | sudo tee /etc/opt/chrome/policies/managed/doh.json
+          REAL_DNS=on node test/e2e/assistant-stop-ads.mjs; code=$?
+          sudo rm -f /etc/opt/chrome/policies/managed/doh.json; exit $code
       # Aiva Holidays "Where to?": worldwide suggestions from the first letter, choosing by tap and keyboard, smaller towns,
       # the online village lookup (answered by a fixture) and the trip sent to the seller, on a phone-sized page.
       - name: Aiva Holidays destination search in a browser

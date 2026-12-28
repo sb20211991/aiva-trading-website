@@ -13,11 +13,12 @@
   var ICON_LIVE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>';
   var SELF = document.currentScript && document.currentScript.src || '';
   var LIVE_SRC = SELF ? new URL('aiva-live.js?v=5', SELF).href : 'aiva-live.js?v=5';
+  var ADS_SRC = SELF ? new URL('aiva-ads.js?v=1', SELF).href : 'aiva-ads.js?v=1';
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-app-ai-chat-v1';
   var TEAM_EMAIL = 'chia@aivatrading.uk';
   var WELCOME = "Hello, I'm **Aiva AI**, your advanced assistant in the Aiva app. Ask me anything: software engineering & coding, writing, business, flights and hotels, translation, offline maps, eSIMs, weather, or Gmail. I reply in your language.";
-  var CHIPS = ['Write or debug code', 'How do I book a flight or hotel?', 'What can this app do?', 'Connect or search my Gmail'];
+  var CHIPS = ['Write or debug code', 'How do I book a flight or hotel?', 'Stop ads on my phone', 'What can this app do?', 'Connect or search my Gmail'];
   var SECTIONS = ['home', 'translate', 'trade', 'calculator', 'travel', 'weather', 'maps', 'esim', 'finance', 'emergency', 'website', 'settings'];
   var ICON = {
     spark: '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" fill="currentColor"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z" fill="currentColor" opacity=".7"/></svg>',
@@ -61,6 +62,7 @@
 
   // Small, safe markdown: bold, italics, links (site paths, Companies House, mailto, tel), bullet and numbered lists.
   function safeHref(url) {
+    if (/^\/?#stopads$/.test(url)) return '#stopads';
     var sec = url.match(/^\/?#([a-z]+)$/);
     if (sec && SECTIONS.indexOf(sec[1]) >= 0) return '#' + sec[1];
     if (/^mailto:[^\s"<>]+$/i.test(url) || /^tel:\+?[\d\s()-]+$/i.test(url)) return url;
@@ -72,6 +74,7 @@
     s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, function (m, text, url) {
       var href = safeHref(url.replace(/&amp;/g, '&'));
       if (!href) return text;
+      if (href === '#stopads') return '<a href="#stopads" class="aai-go aai-stopads">' + text + '</a>';
       if (href.charAt(0) === '#') return '<a href="' + esc(href) + '" data-go="' + esc(href.slice(1)) + '" class="aai-go">' + text + '</a>';
       var ext = /^https:/.test(href) && !/^https:\/\/app\.aivatrading\.uk/.test(href);
       return '<a href="' + esc(href) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + text + '</a>';
@@ -153,6 +156,7 @@
     '<details class="aai-help"><summary>Device help</summary><div class="aai-help-body">' +
     '<p><strong>Microphone</strong> Check for a muted input, allow the microphone in this site’s browser permissions, and choose the correct input in your device settings.</p>' +
     '<button type="button" class="aai-mic-check">Check microphone access</button><p class="aai-mic-result" role="status"></p>' +
+    '<p><strong>Ads and pop-ups</strong> Block most ads on this device and check that it worked.</p><button type="button" class="aai-ads-start">Stop ads on this device</button>' +
     '<p><strong>Stuck or closed tab</strong> Reload the tab. To reopen a closed tab, press Ctrl+Shift+T (Windows/Linux) or Cmd+Shift+T (Mac).</p>' +
     '<p><strong>YouTube won’t load</strong> Try a private window, then check the connection or try another browser.</p>' +
     '</div></details></div><form class="aai-form" novalidate>' +
@@ -184,6 +188,7 @@
       if (details.open) panel.querySelectorAll('.aai-options details[open]').forEach(function (other) { if (other !== details) other.open = false; });
     });
   });
+  panel.querySelector('.aai-ads-start').addEventListener('click', showAds);
   micCheck.addEventListener('click', async function () {
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
       micResult.textContent = 'Microphone access is unavailable here. Open Aiva in a secure browser tab.';
@@ -451,6 +456,36 @@
 
   // ---------- Live Voice: a hands-free spoken conversation (aiva-live.js) ----------
   var live = null, liveLoading = null;
+  var adsLoading = null;
+  function loadAds() {
+    if (window.AivaAds) return Promise.resolve();
+    if (!adsLoading) {
+      adsLoading = new Promise(function (resolve, reject) {
+        var script = document.createElement('script');
+        script.src = ADS_SRC;
+        script.onload = resolve;
+        script.onerror = function () { adsLoading = null; script.remove(); reject(new Error('stop ads')); };
+        document.head.appendChild(script);
+      });
+    }
+    return adsLoading;
+  }
+  // The steps need room on a phone: full screen until the chat is minimised. The chosen window size is kept.
+  var sizeBefore = '';
+  function adsRoom(bubble) {
+    if (!sizeBefore && !live && view.size !== 'full' && window.matchMedia('(max-width:800px)').matches) { sizeBefore = view.size; view.size = 'full'; applyView(); }
+    log.scrollTo({ top: log.scrollTop + bubble.getBoundingClientRect().top - log.getBoundingClientRect().top - 8, behavior: 'instant' });
+  }
+  function sizeBack() { if (!sizeBefore) return; if (view.size === 'full') { view.size = sizeBefore; applyView(); saveView(); } sizeBefore = ''; }
+  // Opened from a button or a link: needs no AI, so it also works while the chat service is busy.
+  async function showAds() {
+    if (busy) return;
+    panel.querySelectorAll('.aai-options details[open]').forEach(function (detail) { detail.open = false; });
+    var bubble = botRow('');
+    try { await loadAds(); bubble.innerHTML = render(window.AivaAds.say(lang()).split('\n\n')[0]); bubble.appendChild(window.AivaAds.card(lang())); }
+    catch (e) { bubble.innerHTML = render('This guide could not load. Check your connection and try again.'); }
+    adsRoom(bubble);
+  }
   function loadLive() {
     if (window.AivaLive) return Promise.resolve();
     if (!liveLoading) {
@@ -1051,6 +1086,9 @@
             latest.accountContext = 'Gmail criteria for ' + result.action.intent;
           }
           result.external = true;
+        } else if (!result.error && result.action && result.action.type === 'ads') {
+          await loadAds();
+          result.text = window.AivaAds.say(result.action.lang);
         }
       }
     } catch (e) {
@@ -1096,6 +1134,7 @@
         addResult(bubble, diagnosis);
         spoken = diagnosis.title + '. ' + diagnosis.items.map(function (item) { return item.detail; }).join(' ');
       }
+      if (result.action && result.action.type === 'ads') bubble.appendChild(window.AivaAds.card(result.action.lang));
       if (result.action && result.action.type === 'navigate') {
         if (!navigate(result.action.target)) bubble.appendChild(el('p')).textContent = 'This destination is unavailable.';
       }
@@ -1155,6 +1194,7 @@
     setBusy(false);
     if (spoken && voiceMode && root.classList.contains('aai-open')) speak(spoken, null, locale);
     scrollDown();
+    if (result.action && result.action.type === 'ads' && bubble.isConnected) adsRoom(bubble);
     // The inbox overview starts with the biggest senders: show its top.
     if (result.items && result.items.some(function (item) { return item && item.sender; })) log.scrollTo({ top: log.scrollTop + bubble.getBoundingClientRect().top - log.getBoundingClientRect().top - 8, behavior: 'auto' });
     return ok;
@@ -1211,6 +1251,7 @@
     if (canRecord) loadLive().then(function () { if (!busy && !live && !pendingConfirmation && messages.some(function (m) { return m.role === 'assistant' && window.AivaLive.isRich(m.content); })) drawAll(); }, function () {}); // ready before the first tap, only for people who open the assistant
   }
   function close() {
+    sizeBack();
     stopSpeaking();
     voiceMode = false;
     voiceToggle.checked = false;
@@ -1346,6 +1387,7 @@
     var a = e.target.closest('a.aai-go');
     if (!a) return;
     e.preventDefault();
+    if (a.classList.contains('aai-stopads')) { showAds(); return; }
     if (root.classList.contains('aai-standalone')) {
       navigate('#' + (a.dataset.go || ''));
       return;
@@ -1406,7 +1448,7 @@
   function mount() {
     if (!document.querySelector('link[href^="aiva-ai.css"]')) {
       var css = document.createElement('link');
-      css.rel = 'stylesheet'; css.href = 'aiva-ai.css?v=7';
+      css.rel = 'stylesheet'; css.href = 'aiva-ai.css?v=8';
       document.head.appendChild(css);
     }
     document.body.appendChild(root);

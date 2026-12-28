@@ -198,3 +198,17 @@
 .aai-root.aai-standalone .aai-panel{position:fixed;inset:0;width:100%!important;height:100dvh!important;max-height:none!important;border-radius:0!important;border:0!important}
 
 .aai-live-btn[hidden]{display:none}
+
+/* "Stop ads" guide */
+.aai-ads{margin-top:8px}
+.aai-ads-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.aai-ads-steps{padding-inline-start:20px;margin:0 0 10px}
+.aai-ads-steps li{margin:0 0 10px}
+.aai-ads-steps p{margin:3px 0 6px}
+.aai-ads-host{display:inline-block;margin:0 0 6px;margin-inline-end:8px;user-select:all;font-weight:700}
+.aai-ads-open{display:inline-block;text-decoration:none}
+.aai-ads .aai-ads-check{background:var(--aai-ink);color:#fff;border-color:var(--aai-ink);padding:11px 16px;font-weight:700}
+.aai-ads-check[disabled]{opacity:.6}
+.aai-ads-result{font-weight:700;min-height:1.4em;margin:8px 0}
+.aai-ads-notes{font-size:.85em;color:var(--aai-muted);padding-inline-start:18px;margin:0}
+.aai-ads-notes li{margin:0 0 5px}
