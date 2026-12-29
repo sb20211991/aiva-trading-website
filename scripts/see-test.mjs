@@ -47,8 +47,14 @@ assert.deepEqual(r.sources.map((s) => s.title), ['First', 'Second', 'Big event']
 assert.ok(asked.every(([, i]) => !JSON.stringify(i.headers).includes('@')), 'no personal details are sent');
 r = await lookUp([u('news')], 'news', plan('{"wiki":"","news":"world"}'), 'm', web(), NOW);
 assert.match(r.note, /World events, Tuesday 29 December 2026/); assert.match(r.note, /A country elects someone as its new president after a long campaign\. \(BBC\)/); assert.doesNotMatch(r.note, /short\n/);
-r = await lookUp([u('x')], 'news', plan('{"wiki":"First","news":"event"}'), 'm', web({ newsDown: true }), NOW); assert.equal(r.found, 'wiki2-events0-news0', 'one source down does not lose the other');
+r = await lookUp([u('x')], 'news', plan('{"wiki":"First","news":"event"}'), 'm', web({ newsDown: true }), NOW); assert.match(r.found, /^wiki2-events0-news0 news:429/, 'one source down does not lose the other');
 r = await lookUp([u('x')], 'news', plan('{"wiki":"First","news":"event"}'), 'm', async () => { throw new Error('down'); }, NOW); assert.deepEqual(r.sources, []); assert.match(r.note, /could not check the latest/);
+// The news in general is recognised even when the search words fail; a missing yearly article falls back to the general one.
+for (const q of ["What's the latest world news today?", 'news', 'Tell me the news']) assert.match((await lookUp([u(q)], 'news', { AI: { run: async () => { throw new Error('busy'); } } }, 'm', web(), NOW)).found, /^wiki0-events2/, q);
+const yearly = async (url, init) => (/gsrsearch=.*2026/.test(String(url)) ? Response.json({}) : web()(url, init));
+assert.match((await lookUp([u("Who won the latest Ballon d'Or?")], 'news', plan(`{"wiki":"2026 Ballon d'Or","news":"Ballon d'Or"}`), 'm', yearly, NOW)).found, /^wiki2/);
+r = await lookUp([u('What about the election?')], 'news', plan('{"wiki":"","news":"country president"}'), 'm', web({ newsDown: true }), NOW); assert.match(r.found, /-events7-/, 'events about the subject when the news index is unavailable'); assert.ok(r.sources.length <= 4);
+asked.length = 0; await lookUp([u('x')], 'news', plan('{"wiki":"","news":"UK prime minister\'s plan of 2026"}'), 'm', web(), NOW); assert.match(decodeURIComponent(asked.find(([x]) => /gdelt/.test(x))[0]), /query=prime minister plan sourcelang/);
 asked.length = 0; r = await lookUp([u('hi')], '', plan('{}'), 'm', web(), NOW); assert.equal(asked.length, 0); assert.match(r.note, /TODAY is/);
 assert.deepEqual(eventLines(undefined), []);
 
