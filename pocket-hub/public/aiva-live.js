@@ -7,7 +7,7 @@
    Asking    Fully automatic: Aiva listens, answers and listens again, with no tapping. For noisy places the settings also
              offer "When I tap or say Aiva" (then it listens FOLLOW_MS longer after each answer) and "One question at a
              time". In those two, other talk and noise are discarded, never shown and never answered.
-   Barge-in  A tap, or "stop", ends a reply. In "Whenever I speak" mode, speaking over Aiva pauses it at once.
+   Barge-in  A tap, or "stop", ends a reply and gives the user time to finish; "bye" closes the assistant. In "Whenever I speak" mode, speaking over Aiva pauses it at once.
    Recovery  Lost microphones, Bluetooth changes, sleeping tabs and dropped connections are retried automatically.
    Audio is never stored. Voice, speed, language and microphone choices are kept on this device. */
 (function () {
@@ -112,8 +112,8 @@
   // How long a silence ends the turn: short after a finished sentence, longer when the thought sounds unfinished.
   function patience(text) {
     var t = text.trim(), open = t.replace(/[.。]$/, ''); // the recogniser ends every clip with a full stop
-    if (/(?:\b(?:and|or|but|so|because|if|that|the|a|an|to|of|with|for|um|uh|er|und|oder|et|ou|mais|y|pero|ve|ama)|[,،，…]|\.\.)$/i.test(open)) return 2000;
-    return /[.!?؟。！？]$/.test(t) ? 600 : 850;
+    if (/(?:\b(?:and|or|but|so|because|if|that|the|a|an|to|of|with|for|um|uh|er|about|from|in|on|my|is|are|und|oder|et|ou|mais|y|pero|ve|ama)|(?:^|\s)(?:و|وە|یان|بەڵام|چونکە|کە|ئەگەر|بۆ|لە|بە|لەگەڵ|أو|او|لكن|لأن|إذا|في|من|على|که|اما|چون|اگر|از|با)|[,،，…]|\.\.)$/i.test(open)) return 2400;
+    return /[?؟？]$/.test(t) ? 650 : /[.!。！]$/.test(t) ? 850 : 1200;
   }
   var GHOST = /^(?:you|bye|thanks? (?:you )?for watching|please subscribe|subtitles by .*|sous-titr.*|untertitel.*|altyaz.*|ترجمة .*|字幕.*|请不吝.*|[^\p{L}\p{N}]*)[.!。]*$/iu;
 
@@ -146,7 +146,20 @@
     if (CALL_FIRST.test(t)) return t.replace(CALL_FIRST, '').trim();
     return CALL_LAST.test(t) ? t.replace(CALL_LAST, '').trim() : null;
   }
-  var STOP = /^(?:(?:please|ok(?:ay)?)[\s,]+)?(?:stop|quiet|be quiet|shut up|enough|cancel)(?:[\s,]+(?:it|that|talking|please|now|stop|aiva))*[.!,\s]*$/i;
+  // "Stop", "wait", "let me talk"… and "bye", in the languages people speak to Aiva most. Whole sentences only, so
+  // "Stop at Rome" or "How do I say goodbye?" are ordinary questions.
+  var HUSH = '(?:stop|wait|hold on|hang on|be quiet|quiet|shut up|enough|cancel|(?:just )?(?:a|one) (?:second|sec|moment|minute)|let me (?:talk|speak|finish)(?: please)?|let me finish my sentence'
+    + '|بوەستە|ڕاوەستە|راوەستە|وەستە|بەسە|بێدەنگ(?: بە)?|لێم گەڕێ|با قسە بکەم|raweste|bisekine|bes e|توقفي?|قف|اسكتي?|كفى|انتظري?|لحظة|بس|صبر کن|بس کن|ساکت|وایسا|dur|bekle|yeter|sus|stopp|warte|halt|arrête|attends|stoppe|para|espera|detente|basta|стоп|подожди|停|等一下)';
+  var STOP = new RegExp('^(?:(?:please|ok(?:ay)?|no|aiva|تکایە)[\\s,،]+)*' + HUSH + '(?:[\\s,،.!]+(?:it|that|talking|please|now|there|aiva|تکایە|ئایڤا|من فضلك|lütfen|bitte|' + HUSH + '))*[.!,،。\\s]*$', 'iu');
+  // "Stop, what about trains?": the rest is what the user wants to say. Needs a pause after the word.
+  var STOP_THEN = new RegExp('^(?:(?:please|ok(?:ay)?|no|aiva)[\\s,،]+)*' + HUSH + '(?:[\\s,،]+(?:please|aiva|تکایە))*\\s*[.,!،。]+\\s*(?=[\\p{L}\\p{N}])', 'iu');
+  var BYE = new RegExp('^(?:(?:ok(?:ay)?|alright|all right|right|great|thanks|thank you(?: (?:so|very) much)?|that[\'’]?s (?:all|it|everything)|well|aiva|باشە|زۆر سوپاس|سوپاس|شكرا|tamam|teşekkürler|danke|merci|gracias)[\\s,،.!]+)*'
+    + '(?:(?:good)?[- ]?bye(?:[- ]?bye)?|see you(?: (?:later|soon|tomorrow|next time))?|talk to you (?:later|soon|tomorrow)|good ?night|that[\'’]?s all for (?:now|today)|close yourself|end (?:the |this )?(?:chat|call|conversation)'
+    + '|خوات لەگەڵ(?: بێت)?|خواحافیز|خوا حافیز|خودا حافیز|ماڵئاوا|ماڵ ئاوا|بای(?:[\\s-]?بای)?|شەو باش|شەوت باش|bi xatirê te|oxir be|مع السلامة|إلى اللقاء|الى اللقاء|وداعا|وداعاً|باي(?:[\\s-]?باي)?|تصبح على خير|خداحافظ|شب بخیر|hoşça ?kal|görüşürüz|güle güle|bay bay|iyi geceler|tschüss|auf wiedersehen|gute nacht|au revoir|à bientôt|bonne nuit|adi[oó]s|hasta luego|chao|ciao|пока|до свидания|再见|拜拜)'
+    + '(?:[\\s,،.!]+(?:aiva|ئایڤا|ئەیڤا|for now|now|then|everyone|thanks|thank you|see you(?: (?:later|soon|tomorrow))?|(?:good)?bye|سوپاس))*[.!,،。\\s]*$', 'iu');
+  var FAREWELL = { en: 'Goodbye! Talk to you soon.', ckb: 'خوات لەگەڵ! بەم زووانە قسە دەکەینەوە.', ku: 'Bi xatirê te!', ar: 'مع السلامة! إلى اللقاء.', fa: 'خداحافظ! به امید دیدار.', tr: 'Hoşça kal! Görüşürüz.', de: 'Tschüss! Bis bald.', fr: 'Au revoir ! À bientôt.', es: '¡Adiós! Hasta pronto.' };
+  // What Aiva says back when the user says goodbye, or '' when they have not.
+  function farewell(text, lang) { var t = String(text || '').trim(); return t.length < 80 && BYE.test(t) ? FAREWELL[detect(t, base(lang || '') || 'en')] || FAREWELL.en : ''; }
   // Recognisers write these when nobody spoke. A thank-you on its own needs no answer either.
   var THANKS = /^(?:(?:ok(?:ay)?[\s,]+)?(?:thank you|thanks)(?: (?:very much|so much|a lot|for (?:that|this|watching|listening)))*[\s.,!]*)+$/i;
 
@@ -222,7 +235,7 @@
         var out = await transcribe(part.blob, o.lang(), o.prefer ? o.prefer() : '', function (s) { if (!dead && id === turnId) o.onState && o.onState(s); }, wanted());
         if (id !== turnId || part.dropped) return;
         var t = String(out.text || '').trim();
-        if (out.doubt || GHOST.test(t) && part.voiced < 1200) t = ''; // noise that merely resembles words
+        if (out.doubt || GHOST.test(t) && part.voiced < (BYE.test(t) ? 280 : 1200)) t = ''; // noise that merely resembles words
         part.text = t;
         if (t && out.language) lang = out.language;
         if (out.unclear || out.doubt) unclear = true;
@@ -252,16 +265,38 @@
       if (fast && heard) { parts = [{ text: heard, sent: true }]; lang = base(o.lang()); }
       else if (parts.some(function (p) { return !p.sent; })) { parts.forEach(function (p) { if (!p.sent) recognise(p, turnId); }); return; }
       var t = text(), problem = failed;
-      if (!finishing && silence < (t ? Math.max(o.quietMs || 0, patience(t) * (turnMs < 15000 ? 1 : /[?؟？]\s*$/.test(t) ? 1.6 : 3)) : Math.min(o.quietMs || 600, 600))) return;
+      if (!finishing && silence < (t ? Math.max(o.quietMs || 0, o.least ? o.least() : 0, patience(t) * (turnMs < 15000 ? 1 : /[?؟？]\s*$/.test(t) ? 1.6 : 3)) : Math.min(o.quietMs || 600, 600))) return;
       var meta = { lang: lang, endedAt: endedAt, failed: problem, unclear: unclear, overlap: overlap };
       resetTurn();
       if (fast) fast.reset();
       o.onTurn(t, meta);
     }
+    /* On a phone's own loudspeaker, while Aiva talks: only a short call such as "stop" or "bye" that is clearly louder than
+       what is left of Aiva's voice is recognised, a few times per reply at most. Nothing else is kept or answered. */
+    var command = null, before = [], tries = 0, leak = 0;
+    function listenForCommand(f) {
+      if (!o.onCommand) return;
+      var ms = f.length / 16, sum = 0; for (var i = 0; i < f.length; i++) sum += f[i] * f[i];
+      var level = Math.sqrt(sum / f.length), loud = level > Math.max(0.018, leak * 2.5);
+      if (!command) {
+        leak = leak ? leak + (level - leak) * (loud ? 0.01 : 0.08) : Math.min(level, 0.05);
+        before.push(f); if (before.length > 8) before.shift();
+        if (loud) command = { clip: before, voiced: 0, quiet: 0 }; else return;
+        before = [];
+      } else command.clip.push(f);
+      if (loud) { command.voiced += ms; command.quiet = 0; } else command.quiet += ms;
+      var c = command, length = c.clip.reduce(function (n, x) { return n + x.length; }, 0);
+      if (length > 16000 * 4) { command.long = true; command.clip = []; }
+      if (c.quiet < 380) return;
+      command = null;
+      if (c.long || c.voiced < 180 || tries >= 6) return;
+      tries++;
+      transcribe(wav(c.clip, length), o.lang(), o.prefer ? o.prefer() : '', null, true).then(function (out) { if (!dead && !out.doubt && out.text) o.onCommand(String(out.text).trim(), out.language); }, function () {});
+    }
     function frame(f) {
       if (dead || muted || held) return;
       // On a phone's own loudspeaker nothing is listened to while Aiva talks, so it can never hear and answer itself.
-      if (o.deaf && o.deaf()) { playedAt = Date.now(); if (!deaf) { deaf = true; resetTurn(); } o.onLevel && o.onLevel(0); return; }
+      if (o.deaf && o.deaf()) { playedAt = Date.now(); if (!deaf) { deaf = true; resetTurn(); command = null; tries = 0; leak = 0; } listenForCommand(f); o.onLevel && o.onLevel(0); return; }
       if (deaf) { deaf = false; recent = []; echo = 0; carry = []; if (fast) fast.reset(); }
       var ms = f.length / 16, sum = 0, i;
       for (i = 0; i < f.length; i++) sum += f[i] * f[i];
@@ -612,11 +647,12 @@
     + '.avl-round{width:46px;height:46px;border-radius:50%;border:1px solid rgba(233,207,139,.35);background:rgba(255,255,255,.06);cursor:pointer;display:grid;place-items:center;padding:0}.avl-round:hover{background:rgba(255,255,255,.13)}.avl button:focus-visible,.avl select:focus-visible,.avl input:focus-visible{outline:3px solid #e9cf8b;outline-offset:2px}.avl svg{width:22px;height:22px}'
     + '.avl-stage{position:relative;flex:1 1 auto;min-height:150px;width:100%;max-width:420px;display:grid;place-items:center;border:0;background:none;padding:0;cursor:pointer}.avl-stage canvas{position:absolute;inset:0;width:100%;height:100%}'
     + '.avl-orb{position:relative;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;color:#102e29;background:radial-gradient(circle at 35% 28%,#fbeec4,#dcb75f 55%,#b98d36);box-shadow:0 0 50px rgba(233,207,139,.35)}.avl-orb svg{width:62px;height:62px}'
+    + '.avl-view{display:none;width:100%;justify-content:center}.avl.seeing .avl-view{display:flex;flex:1 1 38%;min-height:120px}.avl.seeing .avl-stage,.avl.seeing.chat .avl-stage{flex:0 0 84px;min-height:0}.avl.seeing .avl-orb{width:46px;height:46px}.avl.seeing .avl-orb svg{width:26px;height:26px}.avl.seeing.chat .avl-feed{flex:1 1 30%}'
     + '.avl-state{font-size:21px;font-weight:650;min-height:32px}.avl-note{color:#f3dca2;font-size:14px;min-height:21px;text-align:center;max-width:560px}'
     + '.avl-feed{width:100%;max-width:680px;flex:0 1 0;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:0 2px;overflow-wrap:anywhere;overscroll-behavior:contain}.avl.chat .avl-feed{flex:1 1 60%;padding:10px 2px;-webkit-mask-image:linear-gradient(#0000,#000 16px);mask-image:linear-gradient(#0000,#000 16px)}.avl.chat .avl-stage{flex:0 0 168px;min-height:0}.avl.chat .avl-orb{width:76px;height:76px}.avl.chat .avl-orb svg{width:42px;height:42px}'
     + '.avl-row{max-width:88%;padding:10px 14px;border-radius:18px;background:rgba(255,255,255,.08);align-self:flex-start;border-bottom-left-radius:5px}.avl-row.you{align-self:flex-end;background:#e9cf8b;color:#102e29;border-radius:18px 18px 5px 18px;white-space:pre-wrap}.avl-row.now{opacity:.7}.avl-row p{margin:0 0 8px}.avl-row :last-child{margin-bottom:0}.avl-row a{color:#f0d797}.avl-row ul,.avl-row ol{margin:0 0 8px;padding-left:20px}'
     + '.avl-ask{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:8px 0}.avl-ask button{border-radius:24px;border:1px solid #e9cf8b;padding:11px 20px;background:none;cursor:pointer}.avl-ask .go{background:#e9cf8b;color:#102e29;font-weight:650}'
-    + '.avl-bar{display:flex;gap:18px;justify-content:center;padding-top:12px}.avl-bar div{display:grid;justify-items:center;gap:5px;font-size:12px;color:#cfdcd6}.avl-bar .avl-round{width:60px;height:60px}.avl-bar .on{background:#e9cf8b;color:#102e29}.avl-bar .end{background:#b23a3a;border-color:#b23a3a;color:#fff}.avl-bar .end:hover{background:#c74848}'
+    + '.avl-bar{display:flex;gap:clamp(8px,4vw,18px);justify-content:center;padding-top:12px}.avl-bar div{display:grid;justify-items:center;gap:5px;font-size:12px;color:#cfdcd6}.avl-bar .avl-round{width:60px;height:60px}.avl-bar .on{background:#e9cf8b;color:#102e29}.avl-bar .end{background:#b23a3a;border-color:#b23a3a;color:#fff}.avl-bar .end:hover{background:#c74848}'
     + '.avl-set{position:absolute;right:14px;top:calc(70px + env(safe-area-inset-top));width:min(350px,calc(100% - 28px));max-height:calc(100% - 100px);overflow:auto;z-index:2;background:#0e2b26;border:1px solid rgba(233,207,139,.35);border-radius:18px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.45)}.avl-set label{display:block;font-size:13px;color:#cfdcd6;margin-bottom:12px}.avl-set select,.avl-type input{width:100%;margin-top:4px;padding:10px;border-radius:10px;border:1px solid rgba(233,207,139,.35);background:#143c35;font-size:16px}.avl-set input[type=range]{width:100%;accent-color:#e9cf8b}.avl-set p{font-size:12px;color:#b9cbc4;margin:0 0 12px}'
     + '.avl-type{display:flex;gap:8px;width:100%;max-width:520px;margin-top:6px}.avl-type input{margin:0}@media(max-height:560px){.avl-orb{width:74px;height:74px}.avl-orb svg{width:40px;height:40px}.avl-stage{min-height:90px}.avl-bar .avl-round{width:48px;height:48px}.avl.chat .avl-stage{flex-basis:92px}}@media(prefers-reduced-motion:reduce){.avl{animation:none}}';
   function svg(d) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; }
@@ -634,21 +670,22 @@
     var box = document.createElement('section');
     box.className = 'avl'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Aiva Live Voice'); box.setAttribute('translate', 'no');
     box.innerHTML = '<style>' + CSS + '</style><div class="avl-top"><button type="button" class="avl-round" data-a="type" aria-label="Type a message">' + I.type + '</button><div style="text-align:center"><strong>Aiva Live</strong><small class="avl-meta">Voice conversation</small></div><button type="button" class="avl-round" data-a="set" aria-label="Voice settings" aria-expanded="false">' + I.set + '</button></div>'
-      + '<button type="button" class="avl-stage" data-a="tap" aria-label="Ask Aiva, or stop its reply"><canvas aria-hidden="true"></canvas><span class="avl-orb">' + host.icon + '</span></button>'
+      + '<div class="avl-view"></div><button type="button" class="avl-stage" data-a="tap" aria-label="Ask Aiva, or stop its reply"><canvas aria-hidden="true"></canvas><span class="avl-orb">' + host.icon + '</span></button>'
       + '<div class="avl-state" role="status" aria-live="polite"></div><div class="avl-note" role="status"></div>'
       + '<div class="avl-feed" role="log" aria-label="Conversation" tabindex="0"></div><div class="avl-ask" hidden><button type="button" class="go" data-a="yes">Confirm action</button><button type="button" data-a="no">Cancel</button></div>'
       + '<form class="avl-type" hidden><input type="text" dir="auto" maxlength="2000" aria-label="Message Aiva" placeholder="Type to Aiva…"><button class="avl-round" aria-label="Send" style="flex:0 0 46px">' + I.play + '</button></form>'
-      + '<div class="avl-bar"><div><button type="button" class="avl-round" data-a="mute" aria-pressed="false">' + I.mic + '</button><span>Mute</span></div><div><button type="button" class="avl-round" data-a="pause">' + I.pause + '</button><span>Pause</span></div><div><button type="button" class="avl-round end" data-a="end">' + I.end + '</button><span>End</span></div></div>'
+      + '<div class="avl-bar"><div><button type="button" class="avl-round" data-a="mute" aria-pressed="false">' + I.mic + '</button><span>Mute</span></div><div><button type="button" class="avl-round" data-a="pause">' + I.pause + '</button><span>Pause</span></div>' + (host.camera ? '<div><button type="button" class="avl-round" data-a="see" aria-pressed="false">' + host.camera.icon + '</button><span>Camera</span></div>' : '') + '<div><button type="button" class="avl-round end" data-a="end">' + I.end + '</button><span>End</span></div></div>'
       + '<div class="avl-set" hidden><label>Language<select data-p="lang"></select></label><p class="avl-can"></p><label>Voice<select data-p="voice"></select></label><label>Speaking speed <output></output><input type="range" data-p="rate" min="0.7" max="1.5" step="0.05"></label><label>When Aiva answers<select data-p="ask"><option value="open">Automatic conversation (recommended)</option><option value="asked">When I tap or say “Aiva” (noisy places)</option><option value="once">One question at a time</option></select></label><label class="avl-barge">Interrupting Aiva<select data-p="barge"><option value="auto">Automatic (recommended)</option><option value="on">Just start speaking (best with headphones)</option><option value="tap">Only when I tap (noisy places)</option></select></label><label>Microphone<select data-p="mic"></select></label><p>Aiva uses echo cancellation, noise suppression and automatic volume. Recordings are not stored.</p></div>';
     (host.mount || document.body).appendChild(box);
     var q = function (s) { return box.querySelector(s); };
     var ui = { state: q('.avl-state'), note: q('.avl-note'), feed: q('.avl-feed'), meta: q('.avl-meta'), ask: q('.avl-ask'), set: q('.avl-set'), type: q('.avl-type'), canvas: q('canvas') };
-    ['mute', 'pause', 'end'].forEach(function (a) { var b = q('[data-a=' + a + ']'); b.setAttribute('aria-label', b.nextSibling.textContent); });
+    ['mute', 'pause', 'end'].concat(host.camera ? ['see'] : []).forEach(function (a) { var b = q('[data-a=' + a + ']'); b.setAttribute('aria-label', b.nextSibling.textContent); });
     var state = '', phase = 'connecting', trouble = false, muted = false, paused = false, confirming = false, failed = false, closed = false;
     var turn = 0, last = '', replyStarted = false, barged = false, endedAt = 0, tongue = base(host.lang()) || 'en', level = 0, noteTimer = null, wake = null, quietSince = Date.now(), spokeAgain = 0, sentAt = 0;
     var before = document.activeElement;
     var HINT = 'Tap the icon and speak, or say “Aiva” and your question.';
     var armed = false, armTimer = null, quietAt = 0, followUntil = 0; // followUntil: when listening for a follow-up question ends
+    var unfinished = '', patient = false, leaving = false; // told to stop: the user gets time to finish; said goodbye: closing
     function onlyAsked() { return prefs.ask !== 'open'; }
     function invited() { return !onlyAsked() || armed; } // may what is heard now be answered?
     function follows() { return phase === 'thinking' && !replyStarted && !!last && Date.now() - sentAt < 2500; } // still finishing the question
@@ -679,6 +716,7 @@
       },
       onIdle: function () {
         quietAt = Date.now();
+        if (leaving) { close(true); return; }
         if (closed || phase === 'hearing') return;
         if (prefs.ask === 'asked' && !confirming && !muted && !paused) arm(true, FOLLOW_MS); // the next question needs no tap
         to('listening');
@@ -699,6 +737,16 @@
         lang: function () { return prefs.lang; }, prefer: function () { return tongue; },
         fast: prefs.lang !== 'auto' && !mobile && /Chrome\//.test(UA) && !!SR && !!LOCALE[prefs.lang] && !/^(ckb|ku)$/.test(prefs.lang),
         playing: function () { return player.active(); },
+        least: function () { return patient ? 2200 : 0; },
+        onCommand: function (t, l) {
+          if (closed || leaving || paused || confirming || !/speaking|thinking/.test(phase)) return;
+          t = withoutEcho(t, recentWords()); var name = called(t); if (name) t = name;
+          // A distorted echo is easily taken for "bye", so on its own the bare word only stops Aiva here.
+          if (/^\W*bye(?:[- ]?bye)?\W*$/i.test(t) && !name) { hush(); note('Say bye once more to close, or carry on.', true); }
+          else if (BYE.test(t)) { if (l) tongue = l; leave(t); }
+          else if (STOP.test(t)) hush();
+          else if (STOP_THEN.test(t)) { hush(); if (l) tongue = l; endedAt = Date.now(); send(t.replace(STOP_THEN, ''), false); }
+        },
         deaf: function () { if (!tapOnly()) return false; if (phase === 'speaking') { spokeAt = Date.now(); return true; } return Date.now() - spokeAt < 350; },
         onLevel: function (l) { level = Math.max(l, level * 0.82); },
         onSpeech: function (first) {
@@ -722,14 +770,40 @@
         onFail: function (m) { failed = true; show(); note(m, true); }
       });
     }
+    function recentWords() { return aloud.filter(function (a) { return Date.now() - a.at < 30000; }).map(function (a) { return a.text; }).join(' '); }
+    // "Stop": Aiva is silent at once, remembers where it was, and lets the user finish without hurrying them.
+    function hush() {
+      if (hearing) { hearing.remove(); hearing = null; }
+      if (phase === 'hearing' && barged) phase = 'speaking'; // paused while the word was being said
+      unfinished = phase === 'thinking' && !replyStarted ? last : ''; // stopped before a word was said: the rest joins what was said so far
+      interrupt(true); patient = true;
+      if (invited()) note('I’m listening. Take your time.', true);
+    }
+    // "Bye": a short goodbye, then Live Voice and the assistant close.
+    function leave(text) {
+      leaving = true; turn++; host.abort(); player.stop(); player.open(); ear.drop(); ear.mute(true); clearTimeout(armTimer);
+      hearRow(text, false); var t = farewell(text, tongue) || FAREWELL.en; reply = null; sayRow(t, false); to('speaking');
+      player.say(t, detect(t, tongue)); player.end();
+      setTimeout(function () { close(true); }, 7000); // no voice, or no connection
+    }
     function heard(text, meta) {
-      if (closed) return;
+      if (closed || leaving) return;
       trouble = false;
       if (meta.failed && !text && invited()) note(meta.failed === true ? 'I missed that. Please say it again.' : meta.failed, true);
       var wasThinking = phase === 'thinking';
       // Heard while Aiva was speaking, or just after: its own voice is never answered.
-      if (text && meta.overlap) text = withoutEcho(text, aloud.filter(function (a) { return Date.now() - a.at < 30000; }).map(function (a) { return a.text; }).join(' '));
+      if (text && meta.overlap) text = withoutEcho(text, recentWords());
       if (text && THANKS.test(text)) text = '';
+      if (text && !confirming) {
+        var said = called(text);
+        // In a noisy place, a goodbye between other people is not meant for Aiva.
+        if (BYE.test(said || text) && (!onlyAsked() || armed || said || phase === 'speaking')) { if (meta.lang) tongue = meta.lang; leave(text); return; }
+        if (!onlyAsked()) {
+          var talking = phase === 'speaking' || barged || wasThinking;
+          if (STOP.test(said || text)) { if (talking) hush(); else { if (hearing) { hearing.remove(); hearing = null; } to('listening'); patient = true; } return; }
+          if (talking && STOP_THEN.test(text)) text = text.replace(STOP_THEN, '');
+        }
+      }
       if (onlyAsked() && !confirming) {
         var question = text ? called(text) : null, carryOn = wasThinking && !replyStarted && last && spokeAgain - sentAt < 2500;
         if (phase === 'speaking' || wasThinking && !carryOn) { // only "stop" or a tap ends a reply
@@ -764,7 +838,8 @@
       if (meta.lang) tongue = meta.lang;
       endedAt = meta.endedAt || Date.now();
       // Carrying on before Aiva has said anything continues the same thought.
-      if (wasThinking && !replyStarted && last && spokeAgain - sentAt < 2500) send(last + ' ' + text, true); else send(text, false);
+      if (unfinished) { var start = unfinished; unfinished = ''; send(start + ' ' + text, true); }
+      else if (wasThinking && !replyStarted && last && spokeAgain - sentAt < 2500) send(last + ' ' + text, true); else send(text, false);
     }
     // The conversation, on screen as it happens.
     var hearing = null, reply = null, mine = null;
@@ -788,8 +863,14 @@
       if (partial) reply.innerHTML = host.render(tidy(full)); else reply.replaceChildren(rich(full, host.render));
       if (near) down(); // reading back through the chat is never disturbed
     }
+    // Where Aiva was when the user stopped it or spoke over it, so the next answer keeps the thread.
+    var cutOff = '';
+    function lastLine() { return aloud.length ? aloud[aloud.length - 1].text.slice(0, 300) : ''; }
+    function spokeOver(replace) { return !replace && replyStarted && player.busy(); }
     async function send(text, replace) {
       var id = ++turn, attempt = 0, chunk;
+      var stopped = cutOff; cutOff = ''; patient = false;
+      if (!stopped && spokeOver(replace)) stopped = lastLine();
       player.stop(); player.open(); replyStarted = false; last = text; sentAt = Date.now();
       clearTimeout(armTimer); armed = false; followUntil = 0;
       hearRow(text, false, replace); reply = null; ui.ask.hidden = true; confirming = false;
@@ -799,7 +880,7 @@
         chunk = Chunker(function (s) { if (id !== turn || closed) return; player.say(s, detect(s, detect(got || s, detect(text, tongue)))); });
         var got = '', out;
         try {
-          out = await host.ask(text, { replace: replace || attempt > 0, onText: function (full) {
+          out = await host.ask(text, { replace: replace || attempt > 0, stopped: stopped, onText: function (full) {
             if (id !== turn || closed) return;
             got = full; sayRow(full, true); chunk.feed(full, false);
           } });
@@ -840,10 +921,11 @@
     }
     function interrupt(quiet) { // quiet: told to stop, so nothing more is expected
       if (failed) { retryMic(); return; }
+      if (leaving) { close(true); return; }
       if (paused) { act.pause(); return; }
       if (phase === 'hearing') { ear.finish(); return; }
       if (state === 'waiting') { audioContext(); player.unlock(); ear.drop(); note(''); arm(true); return; }
-      if (phase === 'speaking' || phase === 'thinking') { turn++; player.stop(); host.abort(); barged = false; quietAt = Date.now(); if (quiet !== true && prefs.ask === 'asked') { ear.drop(); arm(true, FOLLOW_MS); } else arm(false); to('listening'); }
+      if (phase === 'speaking' || phase === 'thinking') { if (replyStarted) cutOff = lastLine(); turn++; player.stop(); host.abort(); barged = false; quietAt = Date.now(); if (quiet !== true && prefs.ask === 'asked') { ear.drop(); arm(true, FOLLOW_MS); } else arm(false); to('listening'); }
       audioContext(); player.unlock();
     }
     async function retryMic() {
@@ -851,7 +933,13 @@
       try { ear.close(); ear = makeEar(); await ear.start(); to('listening'); note(''); if (info) ability(info); } catch (e) { failed = true; show(); note(micMessage(e), true); }
     }
     var act = {
-      tap: interrupt, end: close, yes: function () { decide(true); }, no: function () { decide(false); },
+      tap: interrupt, end: function () { close(); },
+      see: async function () {
+        var b = q('[data-a=see]'); if (b.disabled) return; b.disabled = true;
+        try { var on = await host.camera.toggle(q('.avl-view')); if (closed) return; box.classList.toggle('seeing', on); b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); note(on ? 'Aiva can see your camera. Show it something and ask.' : ''); }
+        catch (e) { note(e.message || 'The camera could not start.', true); }
+        b.disabled = false;
+      }, yes: function () { decide(true); }, no: function () { decide(false); },
       mute: function () { muted = !muted; arm(false); ear.mute(muted); var b = q('[data-a=mute]'); b.classList.toggle('on', muted); b.innerHTML = muted ? I.off : I.mic; b.setAttribute('aria-pressed', String(muted)); b.nextSibling.textContent = muted ? 'Unmute' : 'Mute'; b.setAttribute('aria-label', b.nextSibling.textContent); if (!muted && phase === 'hearing') to('listening'); show(); },
       pause: async function () {
         paused = !paused; arm(false);
@@ -876,7 +964,7 @@
     ui.type.addEventListener('submit', function (e) {
       e.preventDefault(); var i = ui.type.querySelector('input'), t = i.value.trim();
       if (!t || paused) return;
-      i.value = ''; player.unlock(); ear.drop(); barged = false; endedAt = Date.now(); send(t, false);
+      i.value = ''; player.unlock(); ear.drop(); barged = false; unfinished = ''; endedAt = Date.now(); send(t, false);
     });
 
     async function fill() {
@@ -942,14 +1030,14 @@
       }
       g.setTransform(1, 0, 0, 1, 0, 0);
     }
-    function close() {
+    function close(bye) {
       if (closed) return;
       closed = true; turn++; session = null;
       ear.close(); player.close(); awake(false); clearInterval(idleTimer); clearTimeout(noteTimer); clearTimeout(armTimer);
       window.removeEventListener('online', net); window.removeEventListener('offline', net); document.removeEventListener('visibilitychange', shown);
       if (navigator.mediaDevices.removeEventListener) navigator.mediaDevices.removeEventListener('devicechange', devices);
       if (ctx && ctx.suspend) ctx.suspend().catch(function () {});
-      audioSession('auto'); box.remove(); host.closed();
+      audioSession('auto'); box.remove(); host.closed(bye === true);
       if (before && before.focus) before.focus();
     }
     session = { close: close, state: function () { return state; } };
@@ -1053,7 +1141,7 @@
 
   window.AivaLive = {
     supported: supported, open: open, close: function () { if (session) session.close(); }, active: function () { return !!session; },
-    state: function () { return session ? session.state() : 'closed'; }, dictate: dictate, isRich: isRich, rich: rich, tidy: tidy, metrics: function () { return metrics.slice(); },
-    _test: { withoutEcho: withoutEcho, edges: edges, louder: louder, Chunker: Chunker, detect: detect, patience: patience, spoken: spoken, tidy: tidy, isRich: isRich, NOD: NOD, called: called, THANKS: THANKS, STOP: STOP }
+    state: function () { return session ? session.state() : 'closed'; }, dictate: dictate, isRich: isRich, rich: rich, farewell: farewell, tidy: tidy, metrics: function () { return metrics.slice(); },
+    _test: { withoutEcho: withoutEcho, edges: edges, louder: louder, Chunker: Chunker, detect: detect, patience: patience, spoken: spoken, tidy: tidy, isRich: isRich, NOD: NOD, called: called, THANKS: THANKS, STOP: STOP, STOP_THEN: STOP_THEN, BYE: BYE }
   };
 })();

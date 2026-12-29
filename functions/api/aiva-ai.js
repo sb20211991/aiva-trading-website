@@ -3,9 +3,11 @@
    Website chat plus the shared Aiva action planner.
    Switch off at any time with the Pages variable AIVA_AI_ENABLED = "false". */
 import { readLimitedText, BodyTooLarge } from '../_lib/body.js';
-import { LIMITS, cleanMessages, loadKnowledge, providerFor, startStream, systemPrompt, voiceKnowledge } from '../_lib/aiva-ai.js';
+import { LIMITS, WORKERS_AI_DEFAULT_MODEL, cleanMessages, loadKnowledge, providerFor, startStream, systemPrompt, voiceKnowledge } from '../_lib/aiva-ai.js';
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
 import { CUT_SHORT, kurdishNeed, kurdishNote } from '../_lib/kurdish.js';
+import { SEE, cannotSee, readSeen, seeNote, stoppedNote } from '../_lib/see.js';
+import { freshNeed, lookUp } from '../_lib/fresh.js';
 import { assistantAction } from '../_lib/assistant-actions.js';
 
 const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body), {
@@ -57,32 +59,41 @@ export async function onRequestPost({ request, env }) {
   if (maxRequests > 0 && rateLimited(ip, maxRequests)) return json({ error: 'Too many messages. Please wait a few minutes.' }, 429, { 'Retry-After': '300' });
 
   let body;
-  try { body = JSON.parse(await readLimitedText(request, LIMITS.body)); } catch (e) {
+  try {
+    const raw = await readLimitedText(request, SEE.body);
+    if (raw.length > LIMITS.body && !/"seen":\{/.test(raw)) throw new BodyTooLarge();
+    body = JSON.parse(raw);
+  } catch (e) {
     return json({ error: e instanceof BodyTooLarge ? 'Request too large' : 'Invalid JSON' }, e instanceof BodyTooLarge ? 413 : 400);
   }
   const messages = cleanMessages(body?.messages);
   if (!messages) return json({ error: 'Invalid messages' }, 400);
+  const seen = readSeen(body?.seen, messages);
+  if (seen === false) return json({ error: 'These pictures cannot be used' }, 400);
   const lang = typeof body?.lang === 'string' && /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/.test(body.lang) ? body.lang : 'en';
   const mode = body?.mode === 'fast' || body?.mode === 'pro' ? body.mode : 'auto';
   // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
   const t0 = Date.now(), timing = [], kurdish = kurdishNeed(messages, lang);
+  let facts = { note: '', sources: [], found: '' };
   let knowledge = '', reason = '';
   const prepare = async () => {
-    knowledge = await loadKnowledge(env, new URL(request.url).origin);
+    const need = seen && seen.at === messages.length - 1 ? '' : freshNeed(messages, { voice: body?.voice === true });
+    [knowledge, facts] = await Promise.all([loadKnowledge(env, new URL(request.url).origin), lookUp(messages, need, env, env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL)]);
+    if (facts.found) timing.push(`lookup;desc="${facts.found}";dur=${Date.now() - t0}`);
     const briefing = body?.voice === true ? voiceKnowledge(knowledge, messages) : knowledge;
     // A very long message needs the model's room more than the page texts at the end of the knowledge do.
     const room = messages.reduce((n, m) => n + m.content.length, 0) > 12000 ? briefing.slice(0, 6000) : briefing;
     const t = Date.now();
     timing.push(`knowledge;dur=${t - t0}`);
     if (!providerFor(env)) return null;
-    try { return await startStream(env, systemPrompt(room, lang, body?.voice === true, mode) + kurdishNote(kurdish), messages, { mode, voice: body?.voice === true, kurdish: kurdish.wanted }); } catch (e) {
+    try { return await startStream(env, systemPrompt(room, lang, body?.voice === true, mode) + facts.note + seeNote(seen) + stoppedNote(body?.stopped) + kurdishNote(kurdish), messages, { mode, voice: body?.voice === true, kurdish: kurdish.wanted, seen }); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
       reason = e.reason || 'service';
       return null;
     } finally { timing.push(`model;dur=${Date.now() - t}`); }
   };
   let preparing = null;
-  const action = await assistantAction(messages, {
+  const action = seen && seen.at === messages.length - 1 ? null : await assistantAction(messages, {
     env, lang, voice: body?.voice === true, surface: 'website', onClassify: () => { preparing = prepare(); },
     fetcher: (url, init) => url.hostname === 'aivatrading.uk' && env.ASSETS?.fetch
       ? env.ASSETS.fetch(new Request(new URL(url.pathname, request.url), init)) : fetch(url, init)
@@ -99,7 +110,7 @@ export async function onRequestPost({ request, env }) {
   const out = new ReadableStream({
     async start(controller) {
       const send = (obj) => controller.enqueue(encoder.encode(`data: ${JSON.stringify(obj)}\n\n`));
-      const builtIn = () => { for (const c of chunks(fallbackReply(messages, knowledge, reason))) send({ delta: c }); };
+      const builtIn = () => { for (const c of chunks(seen ? cannotSee(kurdish.writes) : fallbackReply(messages, knowledge, reason))) send({ delta: c }); };
       let any = false;
       if (stream) {
         try {
@@ -110,6 +121,7 @@ export async function onRequestPost({ request, env }) {
         }
       }
       if (!any) { lastAi = { at: Date.now(), ok: false, reason }; builtIn(); }
+      else if (facts.sources.length) send({ sources: facts.sources });
       send({ done: true, ...(any || !reason ? {} : { reason }) });
       controller.close();
     }

@@ -11,7 +11,8 @@
   var ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_LIVE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>';
   var SELF = document.currentScript && document.currentScript.src || '';
-  var LIVE_SRC = SELF ? new URL('aiva-live.js?v=5', SELF).href : '/assets/aiva-live.js?v=5';
+  var LIVE_SRC = SELF ? new URL('aiva-live.js?v=6', SELF).href : '/assets/aiva-live.js?v=6';
+  var SEE_SRC = SELF ? new URL('aiva-see.js?v=1', SELF).href : '/assets/aiva-see.js?v=1';
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-ai-chat-v1';
   var TEAM_EMAIL = 'chia@aivatrading.uk';
@@ -282,7 +283,7 @@
   function showHeard(base, text) {
     input.value = base + text;
     grow();
-    sendBtn.disabled = !input.value.trim();
+    sendBtn.disabled = !canSend();
   }
   // Listening has ended with text: a voice conversation sends it, otherwise it waits in the box to be checked.
   function heardAll(base, text) {
@@ -442,6 +443,33 @@
 
   // ---------- Live Voice: a hands-free spoken conversation (aiva-live.js) ----------
   var live = null, liveLoading = null;
+  // ---------- Showing Aiva photos, videos and the camera (aiva-see.js) ----------
+  // Pictures stay in this page's memory only, so a follow-up question about them works until the page closes.
+  var see = null, seeLoading = false, liveView = null, pictures = new WeakMap(), shown = null;
+  function canSend() { return !!input.value.trim() || !!see && see.ready(); }
+  function loadSee() {
+    if (see || seeLoading) return;
+    seeLoading = true;
+    var script = document.createElement('script');
+    script.src = SEE_SRC;
+    script.onload = function () { see = window.AivaSee.setup({ form: form, input: input, lang: lang, stt: '/api/live-stt', mount: root, note: voiceNote, changed: function () { if (!busy) sendBtn.disabled = !canSend(); } }); see.disable(busy); };
+    script.onerror = function () { seeLoading = false; script.remove(); };
+    document.head.appendChild(script);
+  }
+  function liveSeen() { var images = liveView.frames(); return images.length ? window.AivaSee.fit({ kind: 'camera', images: images }) : null; }
+  // Where current information came from. Only plain web links are shown.
+  function sourcesRow(bubble, sources) {
+    var list = (Array.isArray(sources) ? sources : []).filter(function (s) { return s && /^https?:\/\//i.test(s.url) && s.title; }).slice(0, 4);
+    if (!list.length || live) return;
+    var box = el('div', 'aai-sources');
+    box.appendChild(el('span')).textContent = sorani() ? 'سەرچاوەکان' : 'Looked up';
+    list.forEach(function (s) {
+      var a = el('a'); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer nofollow'; a.dir = 'auto';
+      a.textContent = String(s.title).slice(0, 90) + (s.from ? ' · ' + String(s.from).slice(0, 40) : '');
+      box.appendChild(a);
+    });
+    bubble.appendChild(box);
+  }
   function loadLive() {
     if (window.AivaLive) return Promise.resolve();
     if (!liveLoading) {
@@ -475,7 +503,7 @@
         await settled();
         if (!live) return { error: 'stopped' };
         if (options.replace) dropLastTurn();
-        live.onText = options.onText; live.result = {};
+        live.onText = options.onText; live.result = {}; live.stopped = options.stopped || '';
         ask(text);
         await settled();
         return live ? Object.assign({ confirm: pendingSummary() }, live.result) : { error: 'stopped' };
@@ -491,8 +519,18 @@
       },
       render: render,
       results: function (items) { var holder = el('div'); addResult(holder, { items: items }); return holder.firstChild; },
-      closed: function () {
+      // The camera shows Aiva what the user is talking about; its pictures go with each question while it is on.
+      camera: window.AivaSee && window.AivaSee.canCamera ? { icon: window.AivaSee.icon, toggle: async function (holder) {
+        if (liveView) { liveView.stop(); liveView = null; return false; }
+        var view = window.AivaSee.view(holder, lang());
+        await view.start();
+        if (!live) { view.stop(); return false; }
+        liveView = view; return true;
+      } } : null,
+      closed: function (bye) {
         live = null;
+        if (bye) close(); // the user said goodbye
+        if (liveView) { liveView.stop(); liveView = null; }
         if (busy && controller) controller.abort();
         settled().then(function () { if (!pendingConfirmation && messages.some(function (m) { return m.role === 'assistant' && window.AivaLive.isRich(m.content); })) drawAll(); scrollDown(); });
       }
@@ -798,11 +836,12 @@
     log.appendChild(row);
     return bubble;
   }
-  function userRow(text) {
+  function userRow(text, seen) {
     var row = el('div', 'aai-msg aai-user');
     var bubble = el('div', 'aai-bubble');
     bubble.dir = 'auto';
     bubble.textContent = text;
+    if (seen && window.AivaSee) bubble.prepend(window.AivaSee.sent(seen.images.slice(0, seen.kind === 'photo' ? 8 : 1)));
     row.appendChild(bubble);
     log.appendChild(row);
   }
@@ -850,8 +889,8 @@
     botRow(render(sorani() ? WELCOME_CKB : WELCOME));
     if (!messages.length) chips();
     messages.forEach(function (m, i) {
-      if (m.role === 'user') userRow(m.content);
-      else { fill(botRow(''), m.content); actionsRow(m.content, i === messages.length - 1 && !m.action, m.locale); }
+      if (m.role === 'user') userRow(m.content, pictures.get(m));
+      else { var row = botRow(''); fill(row, m.content); sourcesRow(row, m.sources); actionsRow(m.content, i === messages.length - 1 && !m.action, m.locale); }
     });
     scrollDown();
   }
@@ -860,7 +899,8 @@
     sendBtn.classList.toggle('aai-stop', on);
     sendBtn.innerHTML = on ? ICON.stop : ICON.send;
     sendBtn.setAttribute('aria-label', on ? 'Stop reply' : 'Send message');
-    sendBtn.disabled = !on && !input.value.trim();
+    sendBtn.disabled = !on && !canSend();
+    if (see) see.disable(on);
     micBtn.disabled = on;
   }
   function grow() { if (!input.value) { input.style.height = ''; return; } input.style.height = 'auto'; input.style.height = Math.min(input.scrollHeight, 120) + 'px'; input.classList.toggle('aai-scroll', input.scrollHeight > 120); }
@@ -913,6 +953,7 @@
   }
   function history() {
     var out = [], total = 0, sentContext = false;
+    shown = null;
     for (var i = messages.length - 1; i >= 0 && out.length < 12; i--) {
       var message = messages[i];
       if (message.private && (!message.accountContext || sentContext)) continue;
@@ -921,6 +962,9 @@
       if (out.length && total + c.length > 12000) break;
       total += c.length;
       out.unshift({ role: messages[i].role, content: c });
+      // The newest pictures in the last few messages go along, so follow-up questions about them work.
+      var seen = !shown && out.length <= (live ? 3 : 7) && pictures.get(messages[i]);
+      if (seen) shown = { kind: seen.kind, images: seen.images, sound: seen.sound || '', back: out.length - 1 };
     }
     while (out.length && out[0].role !== 'user') out.shift();
     return out;
@@ -929,7 +973,7 @@
   async function stream(bubble) {
     var signal = controller.signal;
     var text = '', failed = null, complete = false;
-    var action = null, result = null;
+    var action = null, result = null, sources = null;
     function consume(block) {
       var lines = block.split('\n').filter(function (line) { return line.indexOf('data:') === 0; });
       if (!lines.length) return;
@@ -940,13 +984,14 @@
       if (typeof ev.delta === 'string') { text += ev.delta; bubble.innerHTML = render(window.AivaLive ? window.AivaLive.tidy(text) : text); scrollDown(); if (live && live.onText && !signal.aborted) live.onText(text); }
       if (ev.action) action = ev.action;
       if (ev.result) result = ev.result;
+      if (Array.isArray(ev.sources)) sources = ev.sources;
       if (ev.error) failed = 'server';
       if (ev.done === true) complete = true;
     }
     try {
       var res = await fetch(API, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: signal,
-        body: JSON.stringify(Object.assign({ messages: history(), lang: lang(), page: location.pathname }, live ? { voice: true } : {}))
+        body: JSON.stringify(Object.assign({ messages: history(), seen: shown || undefined, lang: lang(), page: location.pathname }, live ? { voice: true, stopped: live.stopped || undefined } : {}))
       });
       if (!res.ok) {
         var info = {};
@@ -972,7 +1017,7 @@
     } catch (e) {
       failed = signal.reason === 'timeout' ? 'timeout' : signal.aborted ? 'stopped' : 'network';
     }
-    return { text: text, action: complete && !failed ? action : null, result: complete && !failed ? result : null, error: failed || (complete ? null : 'network') };
+    return { text: text, sources: sources, action: complete && !failed ? action : null, result: complete && !failed ? result : null, error: failed || (complete ? null : 'network') };
   }
 
   var ERRORS = {
@@ -1029,9 +1074,9 @@
       var action = !!(result.action || result.result || result.external);
       if (text) {
         if (result.external) { bubble.style.whiteSpace = 'pre-wrap'; bubble.textContent = text; }
-        else fill(bubble, text);
+        else { fill(bubble, text); sourcesRow(bubble, result.sources); }
         if (!result.external) {
-          messages.push({ role: 'assistant', content: text, action: action, locale: locale });
+          messages.push({ role: 'assistant', content: text, action: action, locale: locale, sources: result.sources || undefined });
           save();
           actionsRow(text, !action, locale);
         }
@@ -1123,7 +1168,17 @@
 
   function ask(text) {
     text = String(text || '').trim();
-    if (!text || busy) return;
+    if (busy || see && see.busy() && !live) return;
+    var seen = live ? liveView && liveSeen() : see && see.take();
+    if (!text && seen) text = see.question(seen);
+    if (!text) return;
+    // A typed or dictated goodbye closes the assistant too.
+    var goodbye = !live && !seen && window.AivaLive && window.AivaLive.farewell ? window.AivaLive.farewell(text, lang()) : '';
+    if (goodbye) {
+      input.value = ''; grow(); sendBtn.disabled = !canSend(); userRow(text); fill(botRow(''), goodbye); scrollDown();
+      setTimeout(function () { if (!busy && !live && !input.value) { close(); drawAll(); } }, 1600);
+      return;
+    }
     cancelListening();
     stopSpeaking();
     dismissConfirmation();
@@ -1132,7 +1187,8 @@
     var c = log.querySelector('.aai-chips');
     if (c) c.remove();
     messages.push({ role: 'user', content: text.slice(0, 60000) });
-    userRow(text.slice(0, 60000));
+    if (seen) pictures.set(messages[messages.length - 1], seen);
+    userRow(text.slice(0, 60000), seen);
     input.value = '';
     grow();
     run();
@@ -1165,6 +1221,7 @@
     }, 60);
     lockScroll();
     checkAvailability();
+    loadSee();
     if (canRecord) loadLive().then(function () { if (!busy && !live && !pendingConfirmation && messages.some(function (m) { return m.role === 'assistant' && window.AivaLive.isRich(m.content); })) drawAll(); }, function () {}); // ready before the first tap, only for people who open the assistant
   }
   function close() {
@@ -1286,7 +1343,7 @@
     dismissConfirmation();
     cancelListening();
     stopSpeaking();
-    messages = []; save(); drawAll(); input.focus();
+    messages = []; if (see) see.clear(); save(); drawAll(); input.focus();
   });
   panel.querySelector('.aai-mail').addEventListener('click', function () { location.href = teamLink(); });
   panel.addEventListener('keydown', function (e) {
@@ -1304,7 +1361,7 @@
     if (busy) { if (controller) controller.abort(); return; }
     ask(input.value);
   });
-  input.addEventListener('input', function () { grow(); if (!busy) sendBtn.disabled = !input.value.trim(); });
+  input.addEventListener('input', function () { grow(); if (!busy) sendBtn.disabled = !canSend(); });
   input.addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit', { cancelable: true })); }
   });

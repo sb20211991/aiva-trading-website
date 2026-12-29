@@ -93,6 +93,7 @@ async function session(browser, app, ask = 'open', phone = false) {
       if (req.method() === 'GET') return route.fulfill({ json: { enabled: true } });
       if (s.askFail > 0) { s.askFail--; return route.abort(); }
       const body = req.postDataJSON(); s.asks.push(body);
+      if (s.hold) await new Promise((r) => setTimeout(r, s.hold));
       const r = s.reply(body.messages.at(-1).content);
       return route.fulfill({ contentType: 'text/event-stream', body: `data: ${JSON.stringify(r)}\n\ndata: {"done":true}\n\n` });
     }
@@ -215,7 +216,8 @@ const scenarios = {
     await s.start(); await s.speak(1); await s.state('speaking');
     await s.page.waitForTimeout(500);
     await s.speak(0.6); await s.page.waitForTimeout(1060); await s.speak(1, 0.06); await until(() => s.asks.length === 2, 'interruption answered');
-    assert.equal(last(s), 'Stop, please. What is two plus two?', 'softer words after a short pause are not lost');
+    assert.equal(last(s), 'What is two plus two?', 'the question after "stop" is answered, softer words included');
+    assert.ok(s.asks[1].stopped, 'Aiva is told where it was stopped');
     await s.state('speaking'); await s.page.waitForTimeout(500);
     const changes = () => s.page.evaluate(() => { window.states = []; const box = document.querySelector('.avl'); new MutationObserver(() => window.states.push(box.dataset.state)).observe(box, { attributes: true, attributeFilter: ['data-state'] }); });
     await changes(); s.heard = ['', 'Yeah, okay.'];
@@ -322,7 +324,7 @@ const scenarios = {
     assert.equal(last(s), 'What is the weather?');
     assert.deepEqual(await s.page.evaluate(() => window.volumes.filter((x) => x !== 1)), []);
   },
-  async 'phone speaker: the microphone is closed while Aiva talks'(s) {
+  async 'phone speaker: Aiva never answers itself'(s) {
     s.clip = 2.5; s.heard = ['Hello there.'];
     await s.start(); await s.speak(1); await s.state('speaking'); await s.live.getByText('Tap the icon to interrupt me.').waitFor();
     const n = s.stt.length, p = s.peeks || 0; s.heard = ['Hello. Bye-bye.'];
@@ -341,6 +343,34 @@ const scenarios = {
     await until(() => s.asks.length === 1, 'sent'); assert.equal(last(s), 'Could you tell me the time?');
     assert.equal(await s.live.locator('.avl-row.you').count(), 1);
     assert.ok(s.peeks >= 1 && s.peeks <= 4, `about once a second: ${s.peeks}`);
+  },
+  async 'stop: silent at once, time to finish, and the topic is kept'(s) {
+    s.clip = 7; s.heard = ['Tell me about Erbil.', 'Stop.'];
+    await s.start(); await s.speak(1); await s.state('speaking'); await s.page.waitForTimeout(500);
+    await s.speak(0.6); await s.state('listening'); await s.live.getByText('Take your time').waitFor();
+    assert.equal(s.asks.length, 1, '"stop" is never sent as a question');
+    s.heard = ['I wanted to ask.', 'How old is the citadel?'];
+    await s.speak(1); await s.page.waitForTimeout(2300); await s.speak(1); await until(() => s.asks.length === 2, 'asked after a long pause');
+    assert.equal(last(s), 'I wanted to ask. How old is the citadel?', 'the user can finish');
+    assert.equal(s.asks[1].messages[0].content, 'Tell me about Erbil.'); assert.match(s.asks[1].stopped, /\w/);
+    await s.state('speaking'); await s.live.locator('[data-a=tap]').click(); await s.state('listening'); s.clip = 1.2;
+    s.hold = 6000; s.heard = ['I want to visit Rome.']; await s.speak(1); await s.state('thinking'); await s.page.waitForTimeout(3000);
+    s.heard = ['Stop.', 'And Paris in May.']; await s.speak(0.6); await s.live.getByText('Take your time').waitFor(); s.hold = 0;
+    await s.speak(1); await until(() => last(s) === 'I want to visit Rome. And Paris in May.', 'one whole statement'); await s.state('speaking'); await s.state('listening');
+    const asked = s.asks.length;
+    s.heard = ['How do I say goodbye in French?']; await s.speak(1); await until(() => s.asks.length === asked + 1, 'a question about goodbye is answered'); await s.state('speaking'); await s.state('listening');
+    s.heard = ['Okay, bye.']; await s.speak(0.8); await until(async () => await s.live.count() === 0, 'closed by "bye"');
+    assert.equal(s.asks.length, asked + 1); assert.ok(s.voiced.some(([, t]) => /Goodbye/.test(t)), 'says goodbye');
+    assert.equal(await s.page.locator('.aai-root.aai-open').count(), 0, 'the assistant closed too');
+    assert.equal(await s.page.evaluate(() => window.lab.track.readyState), 'ended');
+  },
+  async 'voice stop on a loudspeaker phone'(s) {
+    s.clip = 8; s.heard = ['Tell me a story.'];
+    await s.start(); await s.speak(1); await s.state('speaking'); await s.page.waitForTimeout(700);
+    const say = async (t) => { const n = s.stt.length; s.heard = [t]; await s.speak(0.7, 0.3); await until(() => s.stt.length > n, 'checked ' + t); await s.page.waitForTimeout(400); };
+    await say('What a day.'); assert.equal(await s.page.evaluate(() => window.AivaLive.state()), 'speaking', 'other words change nothing');
+    await say('Stop.'); await s.state('listening'); assert.equal(s.asks.length, 1);
+    s.heard = ['Make it shorter.']; await s.speak(1); await until(() => s.asks.length === 2, 'heard after stop'); assert.equal(last(s), 'Make it shorter.');
   },
   async 'blocked microphone and dictation'(s) {
     await s.page.evaluate(() => { window.lab.deny = true; });

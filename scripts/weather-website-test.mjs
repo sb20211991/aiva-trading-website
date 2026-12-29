@@ -18,7 +18,7 @@ assert.match(page, /<link rel="canonical" href="https:\/\/aivatrading\.uk\/weath
 assert.match(read('index.html'), /href="weather\.html"/);
 assert.match(read('sitemap.xml'), /weather\.html/);
 assert.match(read('_headers'), /geolocation=\(self\)/, 'my-location needs geolocation on our own origin');
-assert.match(read('_headers'), /camera=\(\)/, 'other permissions unchanged');
+assert.match(read('_headers'), /camera=\(self\)/, 'the assistant can open the camera; other sites cannot');
 
 for (const f of ['weather.html', 'assets/aiva-weather.js']) assert.ok(existsSync(join(out, f)), 'missing from upload: ' + f);
 assert.equal(readFileSync(join(out, 'assets/aiva-weather.js'), 'utf8'), read('pocket-hub/public/aiva-weather.js'), 'website and app must ship the same weather script');

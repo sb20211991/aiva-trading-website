@@ -1,9 +1,11 @@
 /* POST /api/aiva-ai — Aiva AI in-app assistant for the Aiva Super App (streamed reply, text/event-stream).
    GET  /api/aiva-ai — availability check for the chat button.
    Handled here (not forwarded to the website). Switch off at any time with the Pages variable AIVA_AI_ENABLED = "false". */
-import { LIMITS, cleanMessages, providerFor, startStream, systemPrompt, SECTIONS } from '../_lib/aiva-ai.js';
+import { LIMITS, WORKERS_AI_DEFAULT_MODEL, cleanMessages, providerFor, startStream, systemPrompt, SECTIONS } from '../_lib/aiva-ai.js';
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
 import { CUT_SHORT, kurdishNeed, kurdishNote } from '../_lib/kurdish.js';
+import { SEE, cannotSee, readSeen, seeNote, stoppedNote } from '../_lib/see.js';
+import { freshNeed, lookUp } from '../_lib/fresh.js';
 import { assistantAction } from '../_lib/assistant-actions.js';
 import { onRequestPost as translate } from './hub-translate.js';
 import { onRequestGet as flights } from './travel/flights.js';
@@ -48,7 +50,7 @@ const enabled = (env) => String(env.AIVA_AI_ENABLED ?? 'true').toLowerCase() !==
 
 async function readBody(request) {
   const declared = Number(request.headers.get('Content-Length') || 0);
-  if (declared > LIMITS.body) return { tooLarge: true };
+  if (declared > SEE.body) return { tooLarge: true };
   // Read in chunks and stop as soon as the limit is passed, so oversized bodies are never fully buffered.
   if (!request.body) return { text: '' };
   const reader = request.body.getReader();
@@ -58,7 +60,7 @@ async function readBody(request) {
     const { done, value } = await reader.read();
     if (done) break;
     size += value.byteLength;
-    if (size > LIMITS.body) { try { await reader.cancel(); } catch {} return { tooLarge: true }; }
+    if (size > SEE.body) { try { await reader.cancel(); } catch {} return { tooLarge: true }; }
     chunks.push(value);
   }
   const buf = new Uint8Array(size);
@@ -87,28 +89,35 @@ export async function onRequestPost(context) {
 
   const raw = await readBody(request);
   if (raw.tooLarge) return json({ error: 'Request too large' }, 413);
+  if (raw.text.length > LIMITS.body && !/"seen":\{/.test(raw.text)) return json({ error: 'Request too large' }, 413);
   let body;
   try { body = JSON.parse(raw.text); } catch { return json({ error: 'Invalid JSON' }, 400); }
   const messages = cleanMessages(body?.messages);
   if (!messages) return json({ error: 'Invalid messages' }, 400);
+  const seen = readSeen(body?.seen, messages);
+  if (seen === false) return json({ error: 'These pictures cannot be used' }, 400);
   const lang = typeof body?.lang === 'string' && /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/.test(body.lang) ? body.lang : 'en';
   const section = SECTIONS.some(([id]) => id === body?.section) ? body.section : '';
   const mode = body?.mode === 'fast' || body?.mode === 'pro' ? body.mode : 'auto';
   const voice = body?.voice === true;
   // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
   const t0 = Date.now(), timing = [], kurdish = kurdishNeed(messages, lang);
+  let facts = { note: '', sources: [], found: '' };
   let reason = '';
   const prepare = async () => {
     if (!providerFor(env)) return null;
+    const need = seen && seen.at === messages.length - 1 ? '' : freshNeed(messages, { voice: body?.voice === true });
+    facts = await lookUp(messages, need, env, env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL);
+    if (facts.found) timing.push(`lookup;desc="${facts.found}";dur=${Date.now() - t0}`);
     const t = Date.now();
-    try { return await startStream(env, systemPrompt(lang, section, mode, voice) + kurdishNote(kurdish), messages, { mode, voice: body?.voice === true, kurdish: kurdish.wanted }); } catch (e) {
+    try { return await startStream(env, systemPrompt(lang, section, mode, voice) + facts.note + seeNote(seen) + stoppedNote(body?.stopped) + kurdishNote(kurdish), messages, { mode, voice: body?.voice === true, kurdish: kurdish.wanted, seen }); } catch (e) {
       console.log('aiva-ai provider failure; using built-in answers', (e.details || []).join(' | ').slice(0, 300));
       reason = e.reason || 'service';
       return null;
     } finally { timing.push(`model;dur=${Date.now() - t}`); }
   };
   let preparing = null;
-  const action = await assistantAction(messages, {
+  const action = seen && seen.at === messages.length - 1 ? null : await assistantAction(messages, {
     env, lang, voice: body?.voice === true, surface: 'app', onClassify: () => { preparing = prepare(); },
     fetcher: (url, init) => {
       const handler = url.hostname === 'app.aivatrading.uk' && actionRoutes.get(url.pathname);
@@ -136,7 +145,8 @@ export async function onRequestPost(context) {
           if (any) send({ delta: kurdish.writes === 'ckb' ? CUT_SHORT : '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
         }
       }
-      if (!any) { lastAi = { at: Date.now(), ok: false, reason }; for (const c of chunks(fallbackReply(messages, reason))) send({ delta: c }); }
+      if (!any) { lastAi = { at: Date.now(), ok: false, reason }; for (const c of chunks(seen ? cannotSee(kurdish.writes) : fallbackReply(messages, reason))) send({ delta: c }); }
+      else if (facts.sources.length) send({ sources: facts.sources });
       send({ done: true, ...(any || !reason ? {} : { reason }) });
       controller.close();
     }
