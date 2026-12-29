@@ -197,3 +197,9 @@
 .aai-code-copy:hover{background:#c09649;color:#102e29;border-color:#c09649}
 .aai-code pre{margin:0;padding:10px 12px;overflow-x:auto;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
 .aai-code pre code{background:transparent;color:inherit;padding:0;border-radius:0;font-size:inherit}
+
+/* Where current information came from */
+.aai-sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:9px;border-top:1px solid var(--aai-line);font-size:12px;align-items:center}
+.aai-sources span{color:#5b6b64;font-weight:600}
+.aai-bubble .aai-sources a{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:4px 10px;border:1px solid var(--aai-line);border-radius:999px;font-weight:500;text-decoration:none}
+.aai-bubble .aai-sources a:hover{text-decoration:underline}

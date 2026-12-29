@@ -171,7 +171,7 @@ for (const file of ['../assets/aiva-live.js', '../pocket-hub/public/aiva-live.js
     const reply = 'Certainly. The best way to travel is the train, and it is quick.';
     assert.equal(window.AivaLive._test.detect('Certainly.', window.AivaLive._test.detect(reply, 'tr')), 'en', 'English is never read by a Turkish voice');
   }
-  const { Chunker, detect, patience, spoken, NOD, tidy, called, THANKS, STOP } = window.AivaLive._test;
+  const { Chunker, detect, patience, spoken, NOD, tidy, called, THANKS, STOP, STOP_THEN, BYE } = window.AivaLive._test;
   const stream = (text) => { // delivered in small pieces, like a model writing
     const out = [], c = Chunker((s) => out.push(s));
     for (let i = 3; i < text.length; i += 3) c.feed(text.slice(0, i), false);
@@ -199,6 +199,12 @@ for (const file of ['../assets/aiva-live.js', '../pocket-hub/public/aiva-live.js
   for (const [t, q] of [['Aiva, what is the time?', 'what is the time?'], ['Hey Eva. Book a taxi', 'Book a taxi'], ['Aiva.', ''], ['What is the time, Aiva?', 'What is the time'], ['Not much.', null], ['She said Aiva is an app.', null], ['Available now.', null], ['ئایڤا، کاتژمێر چەندە؟', 'کاتژمێر چەندە؟']]) assert.equal(called(t), q, t);
   for (const t of ['Thank you for that. Thank you.', 'Thanks.', 'Thank you very much.']) assert.ok(THANKS.test(t), t);
   assert.ok(!THANKS.test('Thank you, now tell me the time.')); assert.ok(STOP.test('Stop talking, please.')); assert.ok(!STOP.test('Stop at Rome'));
+  for (const t of ['Stop.', 'Wait, wait.', 'Hold on a second.', 'Okay, stop.', 'Let me finish my sentence.', 'بوەستە', 'ڕاوەستە تکایە', 'توقف', 'صبر کن', 'Dur.', 'Attends !'.replace(' !', '!')]) assert.ok(STOP.test(t), 'stops: ' + t);
+  for (const t of ['Wait times at Heathrow?', 'What is a stop sign?', 'Enough money for a week', 'Cancel my flight']) assert.ok(!STOP.test(t), 'a question: ' + t);
+  assert.equal('Stop, what about trains?'.replace(STOP_THEN, ''), 'what about trains?'); assert.ok(!STOP_THEN.test('Stop signs are red.'));
+  for (const t of ['Bye.', 'Bye-bye!', 'Okay, thank you, goodbye Aiva.', 'Goodbye.', 'See you later.', 'Good night.', 'خوات لەگەڵ', 'سوپاس، خواحافیز', 'مع السلامة', 'خداحافظ', 'Görüşürüz.', 'Tschüss!', 'Au revoir.']) { assert.ok(BYE.test(t), 'goodbye: ' + t); assert.ok(window.AivaLive.farewell(t, 'en')); }
+  for (const t of ['How do I say goodbye in French?', 'Buy.', 'Bye the way, what time is it?', 'What does bye mean?', 'Say goodbye to my friend for me', 'Hello.']) assert.ok(!BYE.test(t), 'not a goodbye: ' + t);
+  assert.match(window.AivaLive.farewell('خوات لەگەڵ', 'en'), /خوات لەگەڵ/);
   assert.equal(spoken('- **Hi** 😀 https://x.y/z'), 'Hi');
   assert.match(src, /echoCancellation: true, noiseSuppression: true, autoGainControl: true/);
 }

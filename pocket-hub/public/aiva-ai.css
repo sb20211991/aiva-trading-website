@@ -212,3 +212,9 @@
 .aai-ads-result{font-weight:700;min-height:1.4em;margin:8px 0}
 .aai-ads-notes{font-size:.85em;color:var(--aai-muted);padding-inline-start:18px;margin:0}
 .aai-ads-notes li{margin:0 0 5px}
+
+/* Where current information came from */
+.aai-sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:9px;border-top:1px solid var(--aai-line);font-size:12px;align-items:center}
+.aai-sources span{color:#5b6b64;font-weight:600}
+.aai-bubble .aai-sources a{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:4px 10px;border:1px solid var(--aai-line);border-radius:999px;font-weight:500;text-decoration:none}
+.aai-bubble .aai-sources a:hover{text-decoration:underline}
