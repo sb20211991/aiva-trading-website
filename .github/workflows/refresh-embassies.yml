@@ -3,6 +3,11 @@ name: Refresh embassy contacts (Aiva Emergency)
 # Never commits to main: run it on a branch, look at the change, then merge.
 on:
   workflow_dispatch:
+    inputs:
+      uk_only:
+        description: Only read the UK government's London Diplomatic List (quick)
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -16,6 +21,7 @@ jobs:
         with:
           node-version: '22'
       - name: Download the open data
+        if: ${{ !inputs.uk_only }}
         run: |
           set -euo pipefail
           git clone -q --depth 1 https://github.com/database-of-embassies/database-of-embassies "$RUNNER_TEMP/wd"
@@ -26,13 +32,17 @@ jobs:
           done; sleep 60; done
           echo "OpenStreetMap did not answer"; exit 1
       - name: Rebuild
+        if: ${{ !inputs.uk_only }}
         run: node pocket-hub/scripts/build-embassies.mjs "$RUNNER_TEMP/wd/database_of_embassies.csv" "$RUNNER_TEMP/osm.json"
       - name: Fill missing phone numbers and emails from official embassy websites
+        if: ${{ !inputs.uk_only }}
         env:
           UV_THREADPOOL_SIZE: '128'
         run: node pocket-hub/scripts/enrich-embassies.mjs && node pocket-hub/test/hub-test.mjs
+      - name: Fill missing London contacts from the UK government's London Diplomatic List
+        run: node pocket-hub/scripts/uk-diplomatic-list.mjs && node pocket-hub/test/hub-test.mjs
       - name: Commit to this branch
         run: |
           git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add pocket-hub/public/embassies; git diff --cached --quiet && exit 0
-          git commit -qm 'Refresh embassy contacts from OpenStreetMap, Wikidata and official embassy websites'; git push
+          git commit -qm 'Refresh embassy contacts from OpenStreetMap, Wikidata, official embassy websites and gov.uk'; git push

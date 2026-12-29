@@ -40,13 +40,19 @@ export function missionType(t) {
 const MULTILATERAL = /permanent mission|permanent delegation|permanent representation|to the united nations|to the un\b|to unesco|to nato|to the oecd|to the osce|to the european union|to the council of europe|to the oas|mission.*united nations|vertretung.*vereinten nationen|repr[eé]sentation permanente|mission permanente|science & technology section/i;
 const BILATERAL = /embassy|botschaft|ambassade|embajada|ambasciata|consulat|high commission/i;
 export const isMultilateralOnly = (name) => MULTILATERAL.test(String(name || '')) && !BILATERAL.test(String(name || ''));
+/* Offices that moved away but are still on the open map: Senegal left 39 Marloes Road, London, in 2024 (senegal-embassy.uk). */
+const GONE = new Set([825375392]);
+/* Fax numbers listed as phones on the open map: Albania's consulate in London (gov.uk London Diplomatic List). */
+const FAX = new Set(['442078288869']);
+const calls = (v) => { const all = text(v).split(';').map((x) => x.trim()).filter(Boolean), keep = all.filter((x) => !FAX.has(x.replace(/\D/g, ''))); return keep.length === all.length ? text(v) : keep.join(';'); };
 export function fromOSM(el) {
+  if (GONE.has(el.id)) return null;
   const t = el.tags || {}, type = missionType(t), lat = el.lat ?? el.center?.lat, lon = el.lon ?? el.center?.lon;
   const name = text(t['name:en'] || t.name);
   if (!type || !Number.isFinite(lat) || !Number.isFinite(lon) || isMultilateralOnly(name)) return null;
   return { osm: el.id, type, name, city: text(t['addr:city']), lat, lon,
     address: [[t['addr:housenumber'], t['addr:street']].filter(Boolean).join(' '), t['addr:postcode'], t['addr:city']].filter(Boolean).join(', '),
-    phone: text(t.phone || t['contact:phone']), emergency: text(t['emergency:phone'] || t['phone:emergency']), email: cleanEmail(t.email || t['contact:email']),
+    phone: calls(t.phone || t['contact:phone']), emergency: text(t['emergency:phone'] || t['phone:emergency']), email: cleanEmail(t.email || t['contact:email']),
     web: web(t.website || t['contact:website'] || t.url || ''), hours: text(t.opening_hours) };
 }
 export function fromWikidata(id, entity) {

@@ -86,7 +86,7 @@ const TOPICS = [
   {
     id: 'company',
     re: /\b(who are you|about|company|aiva trading|registered|registration|director|legit\w*|trust\w*|real|companies house|what (do|does) (you|aiva))\b/i,
-    answer: () => 'Aiva Trading Limited is a UK trading business (Company No. [17485509](https://find-and-update.company-information.service.gov.uk/company/17485509), registered in England & Wales) that develops product sourcing opportunities between China and the United Kingdom. The director is Chia Sabir. We work with retail and trade buyers, and with manufacturers and suppliers.\n\nMore on the [Company profile](/company.html) page.'
+    answer: () => 'Aiva Trading Limited is a UK trading business (Company No. [17485509](https://find-and-update.company-information.service.gov.uk/company/17485509), registered in England & Wales) that develops product sourcing opportunities between China and the United Kingdom. The owner and director is Chia Faruq Sabir. We work with retail and trade buyers, and with manufacturers and suppliers.\n\nMore on the [Company profile](/company.html) page.'
   },
   {
     id: 'privacy',

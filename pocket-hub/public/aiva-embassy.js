@@ -183,6 +183,57 @@
       sourceTail: 'سەرچاوەکان: ماڵپەڕە فەرمییەکانی باڵیۆزخانەکان، ویکیداتا و © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">بەشداربووانی OpenStreetMap</a> (ODbL). پێش چوون بۆ باڵیۆزخانە زانیارییەکان لەگەڵیان پشتڕاست بکەرەوە.'
     }
   };
+  /* Lost wallet: real ways to get cash. Aiva never holds, lends or sends the money (that needs a payment licence). */
+  const WALLET = {
+    en: {
+      title: '💳 Lost wallet: get emergency cash', tile: 'Lost wallet: get cash →',
+      desc: 'No cards, no cash? These are the usual ways to get money quickly, even without your passport.',
+      steps: [
+        '<b>Call your bank.</b> Freeze your cards and ask for emergency cash. Some banks can give you a code to take money from a cash machine without a card.',
+        '<b>Ask family or a friend to send cash</b> through a licensed money transfer company, for you to collect at a branch near you.',
+        '<b>Check the ID first.</b> Branches normally ask for photo ID. If your passport is lost, ask the branch what else it accepts before anyone pays.',
+        '<b>Call your travel insurer.</b> Many have a 24-hour line and some policies cover emergency cash.',
+        '<b>Contact your embassy.</b> Most do not give money, but they can tell you what help is available and issue an emergency travel document.'
+      ],
+      family: '✉️ Ask family for help', cash: '🏧 Cash machines near me', embassy: '🛂 Find my embassy', wu: 'Western Union', mg: 'MoneyGram',
+      copied: 'Message copied. Paste it to someone you trust.',
+      msg: 'I have lost my wallet and I need help getting some cash. Please call me first so you know it is really me. You could send money for cash collection with a licensed money transfer company. Before you pay, we need to check which ID the branch will accept from me.',
+      safe: 'Never share your PIN, password or bank codes, and never pay a fee to receive money.',
+      note: 'Aiva does not hold, lend or send money. Western Union and MoneyGram are separate companies with their own fees and rules.'
+    },
+    ar: {
+      title: '💳 فقدان المحفظة: احصل على نقود طارئة', tile: 'فقدت محفظتك؟ احصل على نقود ←',
+      desc: 'بلا بطاقات أو نقود؟ هذه هي الطرق المعتادة للحصول على المال بسرعة، حتى بدون جواز سفرك.',
+      steps: [
+        '<b>اتصل بالبنك.</b> أوقف بطاقاتك واطلب نقوداً طارئة. بعض البنوك تعطيك رمزاً لسحب المال من الصراف الآلي بدون بطاقة.',
+        '<b>اطلب من العائلة أو صديق إرسال نقود</b> عبر شركة تحويل أموال مرخصة لتستلمها من فرع قريب منك.',
+        '<b>تحقق من الهوية أولاً.</b> تطلب الفروع عادةً هوية بصورة. إذا فقدت جوازك، اسأل الفرع عما يقبله قبل أن يدفع أحد.',
+        '<b>اتصل بشركة تأمين السفر.</b> لدى كثير منها خط يعمل 24 ساعة، وبعض الوثائق تغطي النقود الطارئة.',
+        '<b>تواصل مع سفارتك.</b> معظم السفارات لا تعطي مالاً، لكنها توضح لك المساعدة المتاحة وتصدر وثيقة سفر طارئة.'
+      ],
+      family: '✉️ اطلب المساعدة من العائلة', cash: '🏧 صراف آلي قريب مني', embassy: '🛂 ابحث عن سفارتي', wu: 'Western Union', mg: 'MoneyGram',
+      copied: 'تم نسخ الرسالة. أرسلها إلى شخص تثق به.',
+      msg: 'فقدت محفظتي وأحتاج إلى مساعدة للحصول على بعض النقود. اتصل بي أولاً لتتأكد أنني أنا. يمكنك إرسال المال لأستلمه نقداً عبر شركة تحويل أموال مرخصة. قبل الدفع، علينا التأكد من الهوية التي يقبلها الفرع مني.',
+      safe: 'لا تشارك أبداً الرقم السري أو كلمة المرور أو رموز البنك، ولا تدفع رسوماً لاستلام المال.',
+      note: 'آيفا لا تحتفظ بالمال ولا تقرضه ولا ترسله. Western Union و MoneyGram شركتان مستقلتان لهما رسومهما وشروطهما.'
+    },
+    ckb: {
+      title: '💳 ونبوونی جزدان: پارەی فریاکەوتن بەدەست بهێنە', tile: 'جزدانت ون بووە؟ پارە بەدەست بهێنە ←',
+      desc: 'نە کارت و نە پارەت هەیە؟ ئەمانە ڕێگا ئاساییەکانن بۆ بەدەستهێنانی پارە بە خێرایی، تەنانەت بەبێ پاسپۆرتیش.',
+      steps: [
+        '<b>پەیوەندی بە بانکەکەتەوە بکە.</b> کارتەکانت ڕابگرە و داوای پارەی فریاکەوتن بکە. هەندێک بانک کۆدێکت دەدەنێ بۆ ڕاکێشانی پارە لە ATM بەبێ کارت.',
+        '<b>داوا لە خێزان یان هاوڕێیەک بکە پارەت بۆ بنێرێت</b> لە ڕێگەی کۆمپانیایەکی مۆڵەتپێدراوی گواستنەوەی پارە، بۆ ئەوەی لە لقێکی نزیکت وەریبگریت.',
+        '<b>سەرەتا لە ناسنامە دڵنیابە.</b> لقەکان بە گشتی داوای ناسنامەی وێنەدار دەکەن. ئەگەر پاسپۆرتەکەت ون بووە، پێش ئەوەی کەس پارە بدات لە لقەکە بپرسە چی تر قبووڵ دەکات.',
+        '<b>پەیوەندی بە بیمەی گەشتەکەتەوە بکە.</b> زۆریان هێڵی 24 کاتژمێرییان هەیە و هەندێک بیمە پارەی فریاکەوتن دەگرێتەوە.',
+        '<b>پەیوەندی بە باڵیۆزخانەکەتەوە بکە.</b> زۆربەیان پارە نادەن، بەڵام پێت دەڵێن چ یارمەتییەک هەیە و بەڵگەنامەی گەشتی فریاکەوتن دەردەکەن.'
+      ],
+      family: '✉️ داوای یارمەتی لە خێزان بکە', cash: '🏧 ATM ـی نزیک', embassy: '🛂 باڵیۆزخانەکەم بدۆزەرەوە', wu: 'Western Union', mg: 'MoneyGram',
+      copied: 'نامەکە کۆپی کرا. بۆ کەسێکی متمانەپێکراوی بنێرە.',
+      msg: 'جزدانەکەم ون کردووە و پێویستم بە یارمەتییە بۆ بەدەستهێنانی هەندێک پارە. تکایە سەرەتا پەیوەندیم پێوە بکە بۆ ئەوەی دڵنیابیت کە خۆمم. دەتوانیت لە ڕێگەی کۆمپانیایەکی مۆڵەتپێدراوی گواستنەوەی پارە پارەم بۆ بنێریت. پێش پارەدان، دەبێت بزانین لقەکە چ ناسنامەیەکم لێ قبووڵ دەکات.',
+      safe: 'هەرگیز ژمارەی نهێنی، وشەی نهێنی یان کۆدی بانک بە کەس مەدە، و هەرگیز کرێ مەدە بۆ وەرگرتنی پارە.',
+      note: 'ئایڤا پارە هەڵناگرێت، قەرز نادات و نانێرێت. Western Union و MoneyGram کۆمپانیای جیاوازن و کرێ و مەرجی خۆیان هەیە.'
+    }
+  };
   let lang = 'en';
   try { const saved = localStorage.getItem('aiva-emb-lang'); if (I18N[saved]) lang = saved; } catch {}
   const tr = () => I18N[lang] || I18N.en;
@@ -207,6 +258,9 @@
   const split = (v) => String(v || '').replace(/(\+\d{1,3})\s*\(0\)\s*/g, (m, c) => (c === '+39' ? '+39 0' : c + ' ')).split(/[;\/]|,(?=\s*[+(0])/).map((s) => s.trim()).filter((s) => s.replace(/\D/g, '').length >= 5);
   const uniq = (list, key) => { const seen = new Set(); return list.filter((x) => { const k = key(x); return k && !seen.has(k) && seen.add(k); }); };
   const get = async (u, ms) => { const r = await fetch(u, { signal: AbortSignal.timeout(ms) }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); };
+  /* Phones: bring the answer into view, only when the traveller asked for it here. */
+  const reveal = () => el('embStatus').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  let wantReveal = false;
   let seq = 0, here = null, listDateISO = '', lastRender = null;
   const formatDate = (iso, withTime = false) => {
     if (!iso) return '';
@@ -244,13 +298,34 @@
     el('embQuickActions')?.querySelectorAll('[data-emb-act]').forEach((b) => { if (t.quick?.[b.dataset.embAct]) b.textContent = t.quick[b.dataset.embAct]; });
     if (el('embStepsTitle')) el('embStepsTitle').textContent = t.stepsTitle;
     if (el('embStepsList')) el('embStepsList').innerHTML = t.steps.map((s) => `<li>${s}</li>`).join('');
+    renderWallet();
     if (EM_DB?.countries) {
       const curNat = el('embNat')?.value || '', curHost = el('embHost')?.value || '';
       el('embNat').innerHTML = countryOptions(curNat, t.natOpt);
       el('embHost').innerHTML = countryOptions(curHost, t.hostOpt);
       for (const c of ['AQ', 'IO']) el('embNat').querySelector(`option[value="${c}"]`)?.remove();
     }
-    if (lastRender) show(lastRender.list, lastRender.nat, lastRender.host, lastRender.noteFn(), lastRender.stateFn(), lastRender.noteFn, lastRender.stateFn);
+    if (lastRender) render(lastRender.list, lastRender.nat, lastRender.host, lastRender.noteFn(), lastRender.stateFn(), lastRender.noteFn, lastRender.stateFn);
+  }
+
+  function renderWallet() {
+    const w = WALLET[lang] || WALLET.en, box = el('walletCard'); if (!box) return;
+    box.setAttribute('dir', tr().dir); box.setAttribute('lang', lang);
+    el('walTitle').textContent = w.title; el('walDesc').textContent = w.desc; el('walSafe').textContent = w.safe; el('walNote').textContent = w.note; el('walStatus').textContent = '';
+    el('walSteps').innerHTML = w.steps.map((s) => `<li>${s}</li>`).join('');
+    const b = (act, label, cls = 'light') => `<button class="btn ${cls}" type="button" data-wal-act="${act}">${esc(label)}</button>`;
+    el('walActions').innerHTML = b('family', w.family, 'gold') + b('cash', w.cash) + b('embassy', w.embassy) + emLink('https://www.westernunion.com/', esc(w.wu)) + emLink('https://www.moneygram.com/', esc(w.mg));
+    if (el('walTile')) el('walTile').textContent = w.tile;
+  }
+  async function runWallet(act) {
+    if (act === 'cash') return openNearby('essentials');
+    if (act === 'embassy') return el('embassyCard').scrollIntoView({ behavior: 'smooth' });
+    if (act !== 'family') return;
+    const w = WALLET[lang] || WALLET.en;
+    try {
+      if (navigator.share) { await navigator.share({ text: w.msg }); return; }
+      await navigator.clipboard.writeText(w.msg); el('walStatus').textContent = w.copied;
+    } catch (e) { if (e?.name !== 'AbortError') el('walStatus').textContent = w.msg; }
   }
 
   const fromRow = ([type, city, lat, lon, phone, email, web, q, osm, name, address, emergency, hours, contact], host) => ({ type, city, lat: lat ?? NaN, lon: lon ?? NaN, phones: split(phone), emergency: split(emergency), emails: email ? [email] : [], web, q, osm: osm ? [osm] : [], name, host, address: address || '', hours: hours || '', contact: contact || '' });
@@ -260,8 +335,10 @@
     for (const k of ['name', 'city', 'address', 'hours', 'q', 'contact']) if (!m[k] && x[k]) m[k] = x[k];
     if (!has(m) && has(x)) { m.lat = x.lat; m.lon = x.lon; } return m;
   }
+  /* The same office saved twice, once without a place on the map: same kind, same country, same phone number. */
+  const twin = (o, m) => group(o.type) === group(m.type) && o.host === m.host && (!has(o) || !has(m)) && o.phones.some((p) => m.phones.some((q) => p.replace(/\D/g, '').slice(-8) === q.replace(/\D/g, '').slice(-8)));
   /* One office mapped twice (building and entrance) becomes one entry. */
-  function fold(list) { const out = []; for (const m of list) { const same = out.find((o) => group(o.type) === group(m.type) && has(o) && has(m) && dist(o, m) < 150); if (same) { same.old = same.old && m.old; absorb(same, m); } else out.push(m); } return out; }
+  function fold(list) { const out = []; for (const m of list) { const same = out.find((o) => group(o.type) === group(m.type) && has(o) && has(m) && dist(o, m) < 150) || out.find((o) => twin(o, m)); if (same) { same.old = same.old && m.old; absorb(same, m); } else out.push(m); } return out; }
   function merge(saved, d, host) {
     let list = saved.map((m) => ({ ...m }));
     for (const w of d.wikidata || []) { const m = list.find((x) => x.q === w.q); if (!m) continue; if (w.closed) { list = list.filter((x) => x !== m); continue; } if (w.web) m.web = w.web; absorb(m, { phones: split(w.phone), emails: w.email ? [w.email] : [] }); }
@@ -297,7 +374,7 @@
     const hasPhone = m.phones.length > 0 || m.emergency.length > 0;
     return `<div class="item"><i class="em-dot grey"></i><div class="em-body"><div class="item-title">${esc(title)}</div><div class="mini">${esc(place)}${from && has(m) ? ' · ' + esc(t.away(emDist(Math.round(dist(from, m))))) : ''}</div>${m.name ? `<div class="mini">${esc(t.listedAs(m.name))}</div>` : ''}${m.address ? `<div class="mini">📍 <span dir="auto">${esc(m.address)}</span></div>` : ''}${m.hours ? `<div class="mini">🕐 ${esc(t.hours(m.hours))}</div>` : ''}${hasPhone ? '' : `<div class="mini"><b>${esc(t.noPhone)}</b></div>`}${m.emails.length ? '' : `<div class="mini">${esc(t.noEmail)}</div>`}${m.old ? `<div class="mini">${esc(t.notConfirmed)}</div>` : ''}${m.type === 'honorary consulate' ? `<div class="mini">${esc(t.honorary)}</div>` : ''}<div class="em-links">${links.join('')}</div></div></div>`;
   }
-  function show(list, nat, host, note, state, noteFn, stateFn) {
+  function render(list, nat, host, note, state, noteFn, stateFn) {
     const t = tr(), from = here && here.cc === host ? here : null; list = sort(list, from);
     lastRender = { list, nat, host, noteFn: noteFn || (() => note), stateFn: stateFn || (() => state) };
     el('embStatus').textContent = note;
@@ -309,12 +386,13 @@
   }
   async function find() {
     const nat0 = el('embNat').value, host = el('embHost').value, me = ++seq, nat = STATE[nat0] || nat0;
-    lastRender = null;
+    const jump = wantReveal; wantReveal = false; lastRender = null;
     if (!nat0 || !host) { el('embStatus').textContent = tr().chooseBoth; return; }
     try { localStorage.setItem('aiva-emb-nat', nat0); } catch {}
     el('embList').innerHTML = ''; el('embSource').textContent = '';
     if (nat === host || STATE[host] === nat) { el('embStatus').textContent = tr().ownCountry(nameOf(host)); return; }
-    el('embStatus').textContent = tr().finding;
+    el('embStatus').textContent = tr().finding; let shown = false;
+    const show = (...a) => { render(...a); if (jump && !shown) { shown = true; reveal(); } };
     const key = `aiva-emb-${nat}-${host}`; let file;
     try { file = await get(`/embassies/${nat}.json`, 20000); } catch {
       let kept = null; try { kept = JSON.parse(localStorage.getItem(key)); } catch {}
@@ -393,10 +471,12 @@
   }
   async function setup() {
     if (!el('embassyCard')) return;
-    el('embFind').onclick = find; el('embLocate').onclick = () => { el('embStatus').textContent = tr().locating; emLocate(); };
+    el('embFind').onclick = () => { wantReveal = true; find(); }; el('embLocate').onclick = () => { wantReveal = true; el('embStatus').textContent = tr().locating; emLocate(); };
     el('embTile').onclick = (e) => { e.preventDefault(); el('embassyCard').scrollIntoView({ behavior: 'smooth' }); };
     el('embLangBar')?.addEventListener('click', (e) => { const btn = e.target.closest('[data-emb-lang]'); if (btn) applyLang(btn.dataset.embLang); });
     el('embQuickActions')?.addEventListener('click', (e) => { const btn = e.target.closest('[data-emb-act]'); if (btn) runQuick(btn.dataset.embAct); });
+    el('walActions')?.addEventListener('click', (e) => { const btn = e.target.closest('[data-wal-act]'); if (btn) runWallet(btn.dataset.walAct); });
+    el('walTile')?.addEventListener('click', (e) => { e.preventDefault(); el('walletCard').scrollIntoView({ behavior: 'smooth' }); });
     applyLang(lang);
     await emLoadNumbers(); if (!EM_DB) { el('embStatus').textContent = tr().countryFail; return; }
     let nat = ''; try { nat = localStorage.getItem('aiva-emb-nat') || ''; } catch {}

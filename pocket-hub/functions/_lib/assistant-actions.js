@@ -1,3 +1,4 @@
+import { identityReply } from './aiva-identity.js';
 import { CORE, WORLD, VARIANTS } from './language-catalog.js';
 
 const APP = 'https://app.aivatrading.uk';
@@ -76,6 +77,19 @@ function mailQuery(object, exact) {
     else parts.push(/^matching$/i.test(m[3]) ? m[4].trim() : '"' + value + '"');
   }
   return parts.join(' ');
+}
+/* "Remove the ads from my phone", typed or spoken, in English, Arabic or Kurdish. Marketing, coding and email requests are not this. */
+export function adsCommand(value) {
+  const text = String(value || '').normalize('NFKC').replace(/[\u064B-\u0652\u0640]/g, '').trim();
+  if (!text || text.length > 240) return null;
+  if (/ad-?\s?block|campaign|adsense|admob|ad ?words|google ads|my (?:own )?ad\b|budget|\b(?:code|css|html|function|script|e-?mails?|gmail|inbox|post|listing|customers?|business|create|make an?|write|design|translate|don['’]?t|do not|never)\b|حملة|بريد|ایمەیل|ئیمەیڵ/iu.test(text)) return null;
+  const AD = "(?:ads?|adds|adverts?|advertis\\w+|pop[- ]?ups?)";
+  if (new RegExp("\\b(?:remove|stop|block|delete|disable|hide|kill|clear|turn(?:ing)? off|get(?:ting)? rid of|removing|stopping|blocking)\\b[^.?!]{0,40}?\\b" + AD + "\\b", 'i').test(text)
+    || new RegExp("\\b(?:no more|too many|annoying|unwanted)\\s+" + AD + "\\b", 'i').test(text)
+    || new RegExp("\\b" + AD + "\\b[^.?!]{0,20}\\b(?:keep|keeps) (?:popping|coming|showing|appearing)", 'i').test(text)) return { kind: 'ads', lang: 'en' };
+  if (/(?:[أا]وقف|[إا]يقاف|وقف|احذف|حذف|امنع|منع|[أا]زل|[إا]زالة|احجب|حجب|تعطيل|شيل)[^.؟!]{0,30}[إا]علان/u.test(text)) return { kind: 'ads', lang: 'ar' };
+  if (/[رڕ][ێی]کلام[^.؟!]{0,50}(?:لا\s?ب|بوەست|ڕا\s?ب?گر|را\s?ب?گر|بس[ڕر]|نەه[ێی]|بلۆک|بکوژ|داب?خ)/u.test(text) || /(?:لاب|لابردن|وەستان|[ڕر]اگرتن|بلۆک|س[ڕر]ینەوە)[^.؟!]{0,30}[رڕ][ێی]کلام/u.test(text)) return { kind: 'ads', lang: 'ckb' };
+  return null;
 }
 function mailCommand(text) {
   const act = (action, args) => ({ kind: 'external', action: 'gmail.' + action, args });
@@ -404,7 +418,9 @@ const externalArgs = {
 
 export async function assistantAction(messages, { env, lang, surface, voice, onClassify, fetcher = fetch }) {
   const input = messages.at(-1).content;
-  const localPlan = command(input) || gmailCommand(messages);
+  const known = identityReply(input, voice);
+  if (known) return response(known);
+  const localPlan = command(input) || gmailCommand(messages) || (surface === 'app' ? adsCommand(input) : null);
   const plan = localPlan || await classify(input, env, lang, onClassify, voice);
   if (!plan || typeof plan !== 'object') return null;
   try {
@@ -414,6 +430,7 @@ export async function assistantAction(messages, { env, lang, surface, voice, onC
         : surface === 'app' && path.startsWith('/') ? SITE + path : path;
       return response('', { action: { type: 'navigate', target } });
     }
+    if (plan.kind === 'ads') return response('', { action: { type: 'ads', lang: plan.lang } });
     if (plan.kind === 'diagnose') return response('', { action: { type: 'diagnose' } });
     if (plan.kind === 'connect' && ['gmail', 'youtube', 'facebook'].includes(plan.provider)) {
       return response('', { action: { type: 'connect', provider: plan.provider, intent: localPlan?.intent } });

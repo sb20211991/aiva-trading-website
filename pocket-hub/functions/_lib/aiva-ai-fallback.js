@@ -13,6 +13,8 @@ const link = (id) => { const s = SECTIONS.find(([x]) => x === id); return s ? `[
 const about = (id) => (SECTIONS.find(([x]) => x === id) || [])[2] || '';
 
 const TOPICS = [
+  { id: 'ads', re: /\b(ads|adverts?|advertis\w+|pop-?ups?)\b/i,
+    answer: () => 'Open [Stop ads](#stopads) for the steps to block most ads on your phone or computer, and to check that it worked.' },
   { id: 'emergency', re: /\b(emergency|danger|urgent|police|ambulance|fire|accident|hurt|injur\w*|unsafe|lost passport)\b/i,
     answer: () => `If anyone may be in danger, **call the local emergency number now**: 112 works in the EU and from most mobiles, 999 in the UK, 911 in the US and Canada.\n\nThen open ${link('emergency')} for the local numbers of any country, nearby help and travel safety.` },
   { id: 'gmail', re: /\b(g-?mail|e-?mails|inbox|mailbox)\b/i,
@@ -43,7 +45,7 @@ const TOPICS = [
   { id: 'install', re: /\b(install|download the app|home screen|iphone|android|update)\b/i,
     answer: () => 'Aiva works in any modern browser. To install it, open app.aivatrading.uk and choose **Add to Home Screen** (iPhone: Share button in Safari) or **Install app** (Android: browser menu).' },
   { id: 'company', re: /\b(company|aiva trading|website|who (made|are you)|contact|email|support)\b/i,
-    answer: () => `Aiva is published by Aiva Trading Limited, a UK company (Company No. 17485509, England & Wales). Website: [aivatrading.uk](https://aivatrading.uk). Support: [chia@aivatrading.uk](mailto:chia@aivatrading.uk).` }
+    answer: () => `Aiva is published by Aiva Trading Limited, a UK company (Company No. 17485509, England & Wales). Its owner is Chia Faruq Sabir. Website: [aivatrading.uk](https://aivatrading.uk). Support: [chia@aivatrading.uk](mailto:chia@aivatrading.uk).` }
 ];
 
 function overview() {

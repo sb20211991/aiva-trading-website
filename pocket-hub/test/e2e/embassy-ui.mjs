@@ -19,6 +19,10 @@ let [s, l] = await find('IQ', 'GB');
 ok('live phone and email', /\+44 20 0000 0000/.test(l) && /test@example\.org/.test(l), s);
 ok('call and mail links', await page.locator('#embList a[href="tel:%2B442000000000"]').count() === 1 && await page.locator('#embList a[href^="mailto:test@example.org?subject=Lost"]').count() === 1);
 ok('map or directions on every office', await page.locator('#embList .item').count() === await page.locator('#embList .item').filter({ hasText: /Map|Directions/i }).count());
+await page.waitForTimeout(900);
+ok('answer is on screen after the search', await page.evaluate(() => { const r = document.getElementById('embStatus').getBoundingClientRect(), i = document.querySelector('#embList .item').getBoundingClientRect(); return r.top >= 0 && i.top < innerHeight - 200; }));
+ok('lost wallet card', await page.locator('#walSteps li').count() === 5 && await page.locator('#walActions .btn').count() === 5 && /does not hold, lend or send money/.test(await page.textContent('#walNote')));
+if (SHOTS) { await page.screenshot({ path: SHOTS + '/after-search.png' }); await page.locator('#walletCard').screenshot({ path: SHOTS + '/wallet-en.png' }); }
 if (SHOTS) await page.locator('#embassyCard').screenshot({ path: SHOTS + '/embassy-live-en.png' });
 // Arabic (RTL) on iPhone viewport
 await page.click('#embLangBar [data-emb-lang="ar"]');
