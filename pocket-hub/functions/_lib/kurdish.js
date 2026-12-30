@@ -56,7 +56,7 @@ const NOW = {
   ku: '\nThe latest message is in Kurmanji: write the whole reply in Kurmanji, in the Kurdish Latin script, unless it asks for another language.'
 };
 /** Added to the end of the instructions; empty when Kurdish is not involved. */
-export function kurdishNote({ writes, wanted }) { return wanted ? GUIDE + (NOW[writes] || '') : ''; }
+export function kurdishNote({ writes, wanted }) { return wanted ? GUIDE + '\n- Never write a table in Kurdish. Keep lists short, one simple line each, and never repeat an entry.' + (NOW[writes] || '') : ''; }
 
 export const CUT_SHORT = '\n\n_(وەڵامەکە بە ناتەواوی بڕا. تکایە ئەگەر زیاترت دەوێت، دووبارە بپرسەوە.)_';
 

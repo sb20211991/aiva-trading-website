@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { SEE, readSeen, seeNote, show, stoppedNote } from '../functions/_lib/see.js';
-import { eventLines, webLinks, freshNeed, lookUp, pageBlocks, bestParts, searchWords } from '../functions/_lib/fresh.js';
+import { eventLines, webLinks, freshNeed, lookUp, pageBlocks, bestParts, loops, searchWords } from '../functions/_lib/fresh.js';
 
 const file = (p) => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 for (const name of ['see', 'fresh']) assert.equal(file(`functions/_lib/${name}.js`), file(`pocket-hub/functions/_lib/${name}.js`), `${name}.js copies must be identical`);
@@ -42,7 +42,8 @@ const blocks = pageBlocks(PAGE), every = bestParts(blocks, "every Ballon d'Or wi
 for (let y = 1956; y <= 2026; y++) assert.ok(every.includes(`${y} | 1st | Winner${y}`) && every.includes(`${y} | 2nd | Second${y}`), 'complete list: ' + y);
 assert.match(every, /award & prize since 1956\./); assert.doesNotMatch(every, /reference text|Menu|edit|See also|\[1\]/);
 const short = bestParts(blocks, "who came second in the Ballon d'Or in 1995?", 2600); assert.match(short, /1995 \| 2nd \| Second1995/); assert.ok(short.length < 2900); assert.match(short, /Winner2026/);
-assert.deepEqual(pageBlocks(''), []); assert.deepEqual(pageBlocks('<table><tr><td>never closed'), []);
+assert.deepEqual(pageBlocks(''), []);
+assert.ok(loops('Winners: ' + 'Sweden and the north of Europe, '.repeat(4))); assert.ok(!loops('| 1973 | Johan Cruyff |\n| 1974 | Johan Cruyff |\n| 1975 | Oleg Blokhin |\n')); assert.ok(!loops('--------------------------------------------------------------')); assert.ok(!loops('ha ha ha ha')); assert.deepEqual(pageBlocks('<table><tr><td>never closed'), []);
 
 for (const [q, need, want] of [["Can you go to Google and check who won the World Cup?", 'news', ['Google: who won the World Cup', 'YouTube: who won the World Cup']], ['Find drone videos on YouTube', '', ['YouTube: drone videos', 'Google: drone videos']], ['Open Google', '', ['Open Google']], ['open youtube please', '', []], ['How are you?', '', []], ['Can you go checking Google if I ask you information?', '', []]]) {
   if (q !== 'open youtube please') assert.deepEqual(webLinks(q, need).map((l) => l.title), want, q);
@@ -72,6 +73,7 @@ for (const q of ["What's the latest world news today?", 'news', 'Tell me the new
 const yearly = async (url, init) => (/gsrsearch=.*2026/.test(String(url)) ? Response.json({}) : web()(url, init));
 assert.match((await lookUp([u("Who won the latest Ballon d'Or?")], 'news', plan(`{"wiki":"2026 Ballon d'Or","news":"Ballon d'Or"}`), 'm', yearly, NOW)).found, /^wiki2/);
 r = await lookUp([u('What about the election?')], 'news', plan('{"wiki":"","news":"country president"}'), 'm', web({ newsDown: true }), NOW); assert.match(r.found, /-events7-/, 'events about the subject when the news index is unavailable'); assert.ok(r.sources.length <= 4);
+assert.match((await lookUp([u('What are the newest movies on Netflix?')], 'news', plan('{"wiki":["List of Netflix original films"],"news":"world"}'), 'm', web(), NOW)).found, /^wiki2-/, 'a subject is never answered with the general news');
 asked.length = 0; await lookUp([u('x')], 'news', plan('{"wiki":"","news":"UK prime minister\'s plan of 2026"}'), 'm', web(), NOW); assert.match(decodeURIComponent(asked.find(([x]) => /gdelt/.test(x))[0]), /query=prime minister plan sourcelang/);
 asked.length = 0; r = await lookUp([u('hi')], '', plan('{}'), 'm', web(), NOW); assert.equal(asked.length, 0); assert.match(r.note, /TODAY is/);
 assert.deepEqual(eventLines(undefined), []);

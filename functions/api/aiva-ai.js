@@ -7,7 +7,7 @@ import { LIMITS, WORKERS_AI_DEFAULT_MODEL, cleanMessages, loadKnowledge, provide
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
 import { CUT_SHORT, kurdishNeed, kurdishNote } from '../_lib/kurdish.js';
 import { SEE, cannotSee, readSeen, seeNote, stoppedNote } from '../_lib/see.js';
-import { freshNeed, lookUp } from '../_lib/fresh.js';
+import { freshNeed, lookUp, loops } from '../_lib/fresh.js';
 import { assistantAction } from '../_lib/assistant-actions.js';
 
 const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body), {
@@ -114,7 +114,8 @@ export async function onRequestPost({ request, env }) {
       let any = false;
       if (stream) {
         try {
-          for await (const delta of stream.deltas) { any = true; send({ delta }); }
+          let said = '';
+          for await (const delta of stream.deltas) { any = true; send({ delta }); said = (said + delta).slice(-600); if (loops(said)) break; }
         } catch (e) {
           console.log('aiva-ai stream interrupted', String(e?.message || e).slice(0, 200));
           if (any) send({ delta: kurdish.writes === 'ckb' ? CUT_SHORT : '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
