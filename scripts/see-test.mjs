@@ -58,7 +58,7 @@ assert.equal(webLinks('news & more?', 'news', { wiki: ['A&B'] })[0].url, 'https:
 const NOW = Date.UTC(2026, 11, 29, 12), plan = (json) => ({ AI: { run: async () => ({ response: json }) } });
 assert.deepEqual(await searchWords([u('who won it')], 'news', plan('```json\n{"wiki":"2026 Ballon d\'Or","news":"Ballon d\'Or <script>"}\n```'), '@cf/google/gemma-4', NOW), { wiki: ["2026 Ballon d'Or"], news: "Ballon d'Or script" });
 assert.deepEqual(await searchWords([u('هەواڵ')], 'news', plan('no json'), 'm', NOW), { wiki: [], news: '' }, 'never searches for untranslated words');
-for (const [q, titles] of [['What are the biggest movies of 2026?', ['List of American films of 2026', '2026 in film']], ['newest movies on Netflix', ['List of Netflix original films (2026)']], ['What was the biggest film of 1994?', ['What was the biggest film of 1994?']]]) assert.deepEqual((await searchWords([u(q)], 'facts', plan('no json'), 'm', NOW)).wiki, titles, q);
+for (const [q, titles] of [['What are the biggest movies of 2026?', ['List of American films of 2026', '2026 in film']], ['newest movies on Netflix', ['List of Netflix original films (2026)']], ['What was the biggest film of 1994?', ['biggest film of 1994?']]]) assert.deepEqual((await searchWords([u(q)], 'facts', plan('no json'), 'm', NOW)).wiki, titles, q);
 const asked = [];
 const web = (extra = {}) => async (url, init) => { asked.push([String(url), init]); const x = String(url);
   if (/gdelt/.test(x)) { if (extra.newsDown) return new Response('Please limit requests', { status: 429 }); return Response.json({ articles: [{ url: 'https://bbc.co.uk/1', title: 'Big  event', domain: 'bbc.co.uk', seendate: '20261229T101500Z' }, { url: 'https://copy.example/1', title: 'big event', domain: 'copy.example' }, { url: 'javascript:alert(1)', title: 'bad' }] }); }
@@ -109,9 +109,18 @@ for (const [name, origin, dir] of [['website', 'https://aivatrading.uk', '../fun
   assert.match(out.events.map((e) => e.delta || '').join(''), /can’t look at that just now/, name);
   // The daily AI allowance is used up: the facts that were found are shown with their links; company questions keep the built-in answer.
   const spent = { AI: { run: async () => { throw new Error('4006: daily free allocation'); } } }, said = (o) => o.events.map((e) => e.delta || '').join('');
+  globalThis.fetch = async (url) => (/action=render/.test(String(url)) ? new Response(PAGE) : Response.json({ query: { pages: [{ index: 1, title: "Ballon d'Or", fullurl: "https://en.wikipedia.org/wiki/Ballon_d'Or", extract: 'Opening.' }] } }));
   out = await send({ messages: [u("Every Ballon d'Or winner?")] }, spent);
   assert.match(said(out), /daily AI allowance has been reached[\s\S]*annual football award[\s\S]*\| 1956 \| 1st \| Winner1956 \|/, name); assert.ok(out.events.find((e) => e.sources), name); assert.equal(out.events.at(-1).reason, 'daily-limit');
   for (const q of ['What is your delivery time?', 'Who can help me with an order?', 'What is 4111 1111 1111 1111?']) assert.doesNotMatch(said(await send({ messages: [u(q)] }, spent)), /annual football award/, name + q);
+}
+// Pages that only look alike are not shown as the answer when there is no AI to judge them.
+{
+  const page = (title) => async (url) => (/action=render/.test(String(url)) ? new Response(PAGE) : Response.json({ query: { pages: [{ index: 1, title, fullurl: 'https://en.wikipedia.org/wiki/X', extract: 'Opening words.' }] } })), none = { AI: { run: async () => { throw new Error('4006'); } } };
+  for (const [q, title, shown] of [['How do I book hotels?', 'I Do! I Do!', false], ['Tell me the history of the Ottoman Empire', 'History of Gaza', false], ['Tell me the history of the Ottoman Empire', 'Ottoman Empire', true], ['What happened in Halabja in 1988?', 'Halabja massacre', true], ['What are the biggest movies of 2026?', 'List of American films of 2026', true]])
+    assert.equal(!!(await lookUp([u(q)], 'facts', none, 'm', page(title), NOW)).plain, shown, `${q} -> ${title}`);
+  const odd = pageBlocks(`<table><tr><th>Title</th><th><span data-mw='{"x":"<b>a</b>"}'>Ref.</span></th></tr><tr><td>One</td><td>Two</td></tr></table><figure><figcaption>A caption that should not be read as text here</figcaption></figure>`);
+  assert.deepEqual(odd, [{ head: '', rows: ['Title | Ref.', 'One | Two'] }]);
 }
 globalThis.fetch = realFetch;
 assert.match((await lookUp([u('can you search google?')], '', {}, 'm', web(), NOW)).note, /say yes, you can look things up online/);
