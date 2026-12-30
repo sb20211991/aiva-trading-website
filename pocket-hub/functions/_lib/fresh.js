@@ -139,6 +139,7 @@ export function bestParts(blocks, question, room = 12000, now = Date.now()) {
   }
   return out.sort((x, y) => x.i - y.i).map((x) => x.t).join('\n');
 }
+const LISTS = /\b(?:every|all|list|complete|biggest|highest|newest|latest|top|most|winners|how many|which|capitals)\b/i;
 async function wholePage(article, question, room, fetcher, now) {
   const url = `https://en.wikipedia.org/w/index.php?action=render&title=${encodeURIComponent(article.title)}`;
   const res = await fetcher(url, { headers: { ...HEADERS, Accept: 'text/html' }, signal: AbortSignal.timeout(3500), cf: { cacheTtl: 1800, cacheEverything: true } });
@@ -147,8 +148,10 @@ async function wholePage(article, question, room, fetcher, now) {
   let html = '';
   while (html.length < 1300000) { const { done, value } = await reader.read(); if (done) break; html += decoder.decode(value, { stream: true }); }
   reader.cancel().catch(() => {});
-  const text = bestParts(pageBlocks(html), question, room, now);
-  return text.length > 200 ? { ...article, text } : article;
+  const blocks = pageBlocks(html), text = bestParts(blocks, question, room, now);
+  const opening = blocks.filter((b) => b.text).slice(0, 2).map((b) => b.text).join(' ');
+  const table = LISTS.test(question) ? bestParts(blocks.filter((b) => b.rows && b.rows.length > 3 && b.rows[0].split(' | ').length > 2), question, 1500, now).split(/\n(?=\[)/)[0].split('\n').filter((l) => l.includes(' | ')).slice(0, 12) : [];
+  return text.length > 200 ? { ...article, text, opening, table } : article;
 }
 /* The best article for each search, read in full with its tables, and the openings of the next ones. */
 async function pages(searches, question, fetcher, room, now, failed) {
@@ -227,7 +230,7 @@ NEVER GET STUCK: you can talk about every subject: history from ancient times un
     || need === 'news' && /^[^\p{L}]*(?:(?:hi|hello|aiva|what['’]?s|what is|what are|tell me|give me|show me|any|the|latest|newest|today['’]?s?|world|top|breaking|main|important|about|happening|in|on|right|now|is)[\s,]+)*(?:news|headlines|world)(?:[\s,]+(?:today|now|right now|this morning|please))*[\s?.!]*$/iu.test(last);
   const problems = [], none = (name) => (e) => { problems.push(`${name}:${String(e?.message || e).slice(0, 24).replace(/[^\w :-]/g, '')}`); return []; };
   const [wiki, world, news] = await Promise.all([
-    words.wiki.length && !general ? pages(words.wiki, last, fetcher, voice ? 8000 : 13000, now, none('wiki')).catch(none('wiki')) : [],
+    words.wiki.length && !general ? pages(words.wiki, last, fetcher, /\b(?:every|all|complete|full list|list of|each)\b/i.test(last) ? (voice ? 8000 : 13000) : LISTS.test(last) ? 8000 : 5500, now, none('wiki')).catch(none('wiki')) : [],
     general ? Promise.all([events(now, fetcher).catch(none('events')), inTheNews(now, fetcher).catch(none('featured'))]).then(([a, b]) => [...b, ...a]) : need === 'news' && words.news ? events(now, fetcher, words.news).catch(none('events')) : [],
     words.news && !general ? headlines(words.news, fetcher).catch(none('news')) : []
   ]);
@@ -242,7 +245,18 @@ ${[...world, ...wiki].map((s) => `## ${s.title} (${s.from})\n${s.text}`).join('\
 
 How to use it: you have just looked this up, so never say that you have no access to news or live information. For a round-up, give the four or five most important events in one short, simple sentence each, from the newest day given. Where it differs from what you remember, it is right and you are out of date. Give the answer first, with the date it refers to, and name the source in passing ("according to Wikipedia"). Headlines are only titles: report them as headlines and add no details that are not there. Rows of tables are written with | between the cells. Count and compare carefully, and use the newest rows for "latest". When the user asks for all of something, give the complete list. If the text does not hold the answer, answer from your own knowledge and say how recent that is; only if you do not know it either, say you did not find it. The search is done, so give the answer now and never ask whether you should look it up. Never answer that you have no information, no list or no access, and never send the user away to search for it themselves. ${voice ? 'This is spoken: no tables. For a long list, say the most interesting entries in two or three sentences and put the complete list on the screen in one block that starts with ```file:list.csv. Say that something is on the screen only when your reply really contains that block, with its rows written out; never write [[file:...]]. ' : ''}For the newest or latest releases and results, name the entries with the latest dates up to today; anything dated after today is not out yet and must be called upcoming. Do not print web addresses or a list of sources; the screen shows the links.${button(links)}`;
   const sources = [...world, ...wiki.slice(0, 2), ...news.slice(0, 3)].slice(0, 4).map(({ title, url, from }) => ({ title, url, from }));
-  return { note, sources, links, found };
+  return { note, sources, links, found, plain: SHOP.test(last) ? '' : plainFacts(wiki[0], world) };
+}
+// Questions the built-in company and app answers handle better than an encyclopedia does, and anything with a long number in it.
+const SHOP = /\b(?:you|your|yours|deliver(?:y|ies)?|shipping|returns?|refunds?|orders?|prices?|pay(?:ments?)?|products?|sourcing|suppliers?|contact|phone|address|aiva|this (?:app|site|website)|help|emergency|suicide|hurt)\b|(?:\d[ -]?){8,}/i;
+/* What was found, as it stands on the page: shown when no AI is available to put it into words. */
+function plainFacts(page, world) {
+  if (world.length) return world.slice(0, 2).map((w) => `**${w.title}**\n${w.text.slice(0, 1200).replace(/[^\n.]*$/, '')}`).join('\n\n');
+  const words = String(page?.opening || page?.text || '').slice(0, 900).replace(/([.!?])[^.!?]*$/, '$1').trim();
+  if (!words) return '';
+  const rows = page.table || [], wide = Math.max(0, ...rows.map((l) => l.split(' | ').length));
+  const line = (l) => { const c = l.split(' | '); while (c.length < wide) c.push(''); return `| ${c.join(' | ')} |`; };
+  return `**${page.title}** (from Wikipedia)\n\n${words}${rows.length > 2 ? `\n\n${line(rows[0])}\n|${' --- |'.repeat(wide)}\n${rows.slice(1).map(line).join('\n')}` : ''}`;
 }
 
 /** True when a reply has started to repeat the same words over and over, which small models sometimes do. */

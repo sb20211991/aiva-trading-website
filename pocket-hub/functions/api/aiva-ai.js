@@ -136,6 +136,8 @@ export async function onRequestPost(context) {
   const out = new ReadableStream({
     async start(controller) {
       const send = (obj) => controller.enqueue(encoder.encode(`data: ${JSON.stringify(obj)}\n\n`));
+      // The AI is used up or down: what was looked up is still shown, in English.
+      const plain = !seen && kurdish.writes !== 'ckb' && facts.plain || '';
       let any = false;
       if (stream) {
         try {
@@ -146,8 +148,8 @@ export async function onRequestPost(context) {
           if (any) send({ delta: kurdish.writes === 'ckb' ? CUT_SHORT : '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
         }
       }
-      if (!any) { lastAi = { at: Date.now(), ok: false, reason }; for (const c of chunks(seen ? cannotSee(kurdish.writes) : fallbackReply(messages, reason))) send({ delta: c }); }
-      if (stream && (facts.sources.length || facts.links.length)) send({ sources: [...facts.sources, ...facts.links] });
+      if (!any) { lastAi = { at: Date.now(), ok: false, reason }; for (const c of chunks(seen ? cannotSee(kurdish.writes) : plain ? (/^_[^\n]+_/.exec(fallbackReply(messages, reason)) || [''])[0] + '\n\n' + plain : fallbackReply(messages, reason))) send({ delta: c }); }
+      if ((stream || plain) && (facts.sources.length || facts.links.length)) send({ sources: [...facts.sources, ...facts.links] });
       send({ done: true, ...(any || !reason ? {} : { reason }) });
       controller.close();
     }
