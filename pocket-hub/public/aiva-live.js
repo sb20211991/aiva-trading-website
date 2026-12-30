@@ -674,7 +674,7 @@
       + '<div class="avl-state" role="status" aria-live="polite"></div><div class="avl-note" role="status"></div>'
       + '<div class="avl-feed" role="log" aria-label="Conversation" tabindex="0"></div><div class="avl-ask" hidden><button type="button" class="go" data-a="yes">Confirm action</button><button type="button" data-a="no">Cancel</button></div>'
       + '<form class="avl-type" hidden><input type="text" dir="auto" maxlength="2000" aria-label="Message Aiva" placeholder="Type to Aiva…"><button class="avl-round" aria-label="Send" style="flex:0 0 46px">' + I.play + '</button></form>'
-      + '<div class="avl-bar"><div><button type="button" class="avl-round" data-a="mute" aria-pressed="false">' + I.mic + '</button><span>Mute</span></div><div><button type="button" class="avl-round" data-a="pause">' + I.pause + '</button><span>Pause</span></div>' + (host.camera ? '<div><button type="button" class="avl-round" data-a="see" aria-pressed="false">' + host.camera.icon + '</button><span>Camera</span></div>' : '') + '<div><button type="button" class="avl-round end" data-a="end">' + I.end + '</button><span>End</span></div></div>'
+      + '<div class="avl-bar"><div><button type="button" class="avl-round" data-a="mute" aria-pressed="false">' + I.mic + '</button><span>Mute</span></div><div><button type="button" class="avl-round" data-a="pause">' + I.pause + '</button><span>Pause</span></div>' + (host.camera ? '<div><button type="button" class="avl-round" data-a="see" aria-pressed="false">' + host.camera.icon + '</button><span>Video</span></div>' : '') + '<div><button type="button" class="avl-round end" data-a="end">' + I.end + '</button><span>End</span></div></div>'
       + '<div class="avl-set" hidden><label>Language<select data-p="lang"></select></label><p class="avl-can"></p><label>Voice<select data-p="voice"></select></label><label>Speaking speed <output></output><input type="range" data-p="rate" min="0.7" max="1.5" step="0.05"></label><label>When Aiva answers<select data-p="ask"><option value="open">Automatic conversation (recommended)</option><option value="asked">When I tap or say “Aiva” (noisy places)</option><option value="once">One question at a time</option></select></label><label class="avl-barge">Interrupting Aiva<select data-p="barge"><option value="auto">Automatic (recommended)</option><option value="on">Just start speaking (best with headphones)</option><option value="tap">Only when I tap (noisy places)</option></select></label><label>Microphone<select data-p="mic"></select></label><p>Aiva uses echo cancellation, noise suppression and automatic volume. Recordings are not stored.</p></div>';
     (host.mount || document.body).appendChild(box);
     var q = function (s) { return box.querySelector(s); };
@@ -900,6 +900,7 @@
       }
       if (got) { sayRow(got, false); chunk.feed(got, true); }
       if (out.spoken && !got) { sayRow(out.spoken, false); chunk.feed(out.spoken, true); }
+      if (out.links && host.links) { var links = host.links(out.links); if (links) row('', '').appendChild(links); }
       if (out.items && out.items.length) { var list = host.results(out.items); if (list) row('', '').appendChild(list); }
       if (out.confirm) {
         confirming = true; ui.ask.hidden = false; ear.drop();
@@ -936,8 +937,11 @@
       tap: interrupt, end: function () { close(); },
       see: async function () {
         var b = q('[data-a=see]'); if (b.disabled) return; b.disabled = true;
+        var was = box.classList.contains('seeing');
+        // The picture must be visible before the camera starts: iPhones do not play a hidden one.
+        box.classList.add('seeing'); if (!was) note('Opening the camera…', true);
         try { var on = await host.camera.toggle(q('.avl-view')); if (closed) return; box.classList.toggle('seeing', on); b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); note(on ? 'Aiva can see your camera. Show it something and ask.' : ''); }
-        catch (e) { note(e.message || 'The camera could not start.', true); }
+        catch (e) { box.classList.remove('seeing'); note(e.message || 'The camera could not start.', true); }
         b.disabled = false;
       }, yes: function () { decide(true); }, no: function () { decide(false); },
       mute: function () { muted = !muted; arm(false); ear.mute(muted); var b = q('[data-a=mute]'); b.classList.toggle('on', muted); b.innerHTML = muted ? I.off : I.mic; b.setAttribute('aria-pressed', String(muted)); b.nextSibling.textContent = muted ? 'Unmute' : 'Mute'; b.setAttribute('aria-label', b.nextSibling.textContent); if (!muted && phase === 'hearing') to('listening'); show(); },
@@ -1047,7 +1051,8 @@
     voiceInfo().then(function (v) { if (!closed && prefs.lang !== 'auto') ability(v); });
     warm();
     ear = makeEar();
-    ear.start().then(function () { if (!closed) to('listening'); }, function (e) { if (!closed) { failed = true; show(); note(micMessage(e), true); } });
+    ear.start().then(function () { if (!closed) to('listening'); }, function (e) { if (!closed) { failed = true; show(); note(micMessage(e), true); } })
+      .then(function () { if (!closed && host.camera && host.camera.now) act.see(); }); // the camera waits for the microphone question
     q('[data-a=end]').focus({ preventScroll: true });
     return true;
   }

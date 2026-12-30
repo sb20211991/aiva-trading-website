@@ -12,8 +12,8 @@
   var ICON_MIC = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var ICON_LIVE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>';
   var SELF = document.currentScript && document.currentScript.src || '';
-  var LIVE_SRC = SELF ? new URL('aiva-live.js?v=6', SELF).href : 'aiva-live.js?v=6';
-  var SEE_SRC = SELF ? new URL('aiva-see.js?v=1', SELF).href : 'aiva-see.js?v=1';
+  var LIVE_SRC = SELF ? new URL('aiva-live.js?v=7', SELF).href : 'aiva-live.js?v=7';
+  var SEE_SRC = SELF ? new URL('aiva-see.js?v=2', SELF).href : 'aiva-see.js?v=2';
   var ADS_SRC = SELF ? new URL('aiva-ads.js?v=1', SELF).href : 'aiva-ads.js?v=1';
   var ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var STORE = 'aiva-app-ai-chat-v1';
@@ -498,15 +498,15 @@
     seeLoading = true;
     var script = document.createElement('script');
     script.src = SEE_SRC;
-    script.onload = function () { see = window.AivaSee.setup({ form: form, input: input, lang: lang, stt: '/api/hub-stt', mount: root, note: voiceNote, changed: function () { if (!busy) sendBtn.disabled = !canSend(); } }); see.disable(busy); };
+    script.onload = function () { see = window.AivaSee.setup({ form: form, input: input, lang: lang, stt: '/api/hub-stt', mount: root, note: voiceNote, live: canRecord ? function () { startLive(true); } : null, changed: function () { if (!busy) sendBtn.disabled = !canSend(); } }); see.disable(busy); };
     script.onerror = function () { seeLoading = false; script.remove(); };
     document.head.appendChild(script);
   }
   function liveSeen() { var images = liveView.frames(); return images.length ? window.AivaSee.fit({ kind: 'camera', images: images }) : null; }
   // Where current information came from. Only plain web links are shown.
-  function sourcesRow(bubble, sources) {
-    var list = (Array.isArray(sources) ? sources : []).filter(function (s) { return s && /^https?:\/\//i.test(s.url) && s.title; }).slice(0, 4);
-    if (!list.length || live) return;
+  function sourcesRow(bubble, sources, spoken) {
+    var list = (Array.isArray(sources) ? sources : []).filter(function (s) { return s && /^https?:\/\//i.test(s.url) && s.title; }).slice(0, 6);
+    if (!list.length || live && !spoken) return;
     var box = el('div', 'aai-sources');
     box.appendChild(el('span')).textContent = sorani() ? 'سەرچاوەکان' : 'Looked up';
     list.forEach(function (s) {
@@ -531,9 +531,10 @@
   }
   function settled() { return new Promise(function (resolve) { (function look() { if (busy) setTimeout(look, 25); else resolve(); })(); }); }
   function pendingSummary() { return pendingConfirmation && pendingConfirmation.summary || ''; }
-  function startLive() {
+  // show: open with the camera on, so the user can talk about what it sees.
+  function startLive(show) {
     if (live || !canRecord) return;
-    if (!window.AivaLive) { loadLive().then(startLive, function () { voiceNote('Live Voice could not load. Check your connection and try again.'); }); return; }
+    if (!window.AivaLive) { loadLive().then(function () { startLive(show); }, function () { voiceNote('Live Voice could not load. Check your connection and try again.'); }); return; }
     if (controller) controller.abort();
     cancelListening();
     stopSpeaking();
@@ -564,9 +565,10 @@
         return live ? live.result : {};
       },
       render: render,
+      links: function (list) { var holder = el('div'); sourcesRow(holder, list, true); return holder.firstChild; },
       results: function (items) { var holder = el('div'); addResult(holder, { items: items }); return holder.firstChild; },
       // The camera shows Aiva what the user is talking about; its pictures go with each question while it is on.
-      camera: window.AivaSee && window.AivaSee.canCamera ? { icon: window.AivaSee.icon, toggle: async function (holder) {
+      camera: window.AivaSee && window.AivaSee.canCamera ? { icon: window.AivaSee.icon, now: show === true, toggle: async function (holder) {
         if (liveView) { liveView.stop(); liveView = null; return false; }
         var view = window.AivaSee.view(holder, lang());
         await view.start();
@@ -807,7 +809,7 @@
       var url = new URL(value, location.origin);
       if (url.protocol !== 'https:' || url.username || url.password || url.port) return null;
       var path = url.pathname;
-      if (url.hostname === 'www.youtube.com' && (path === '/watch' || /^\/channel\/[\w-]+$/.test(path))) return url.href;
+      if (url.hostname === 'www.youtube.com' && (path === '/watch' || path === '/results' || /^\/channel\/[\w-]+$/.test(path))) return url.href;
       if (url.hostname === 'www.facebook.com' && /^\/[\w.]+(?:\/posts\/[\w.]+)?\/?$/.test(path)) return url.href;
       if (url.hostname === 'mail.google.com' && path.indexOf('/mail/') === 0) return url.href;
       if (/^(www\.)?aivatrading\.uk$/.test(url.hostname) && /^\/(?:shop\.html)?$/.test(path)) return url.href;
@@ -1118,7 +1120,13 @@
         result = await stream(bubble);
         if (!result.error && result.action && result.action.type === 'external') {
           keepAccountRequestPrivate(String(result.action.action).split('.')[0]);
-          var payload = await accountRequest({ operation: 'action', action: result.action.action, args: result.action.args }, controller.signal);
+          var payload;
+          try { payload = await accountRequest({ operation: 'action', action: result.action.action, args: result.action.args }, controller.signal); } catch (e) {
+            // Without a connected account, a YouTube search still opens on YouTube itself.
+            var wanted = result.action.action === 'youtube.search' && !controller.signal.aborted && result.action.args && String(result.action.args.query || '').slice(0, 150);
+            if (!wanted) throw e;
+            payload = { summary: 'Here is your YouTube search. Tap it to watch.', items: [{ title: 'YouTube: ' + wanted, url: 'https://www.youtube.com/results?search_query=' + encodeURIComponent(wanted) }] };
+          }
           // After the inbox overview, or when nothing matched, the next message can simply name a sender.
           if (result.action.action === 'gmail.overview' || result.action.action === 'gmail.trash' && !payload.confirmation) {
             var asked = messages[messages.length - 1];
@@ -1239,7 +1247,7 @@
       }
       if (kind === 'unavailable' || kind === 'network') setAvailability('down');
     }
-    if (live) live.result = { spoken: spoken, items: result.items || result.result && result.result.items || null, error: ok ? '' : result.error || 'server', message: result.detail && result.detail.publicMessage || '' };
+    if (live) live.result = { spoken: spoken, links: result.sources || null, items: result.items || result.result && result.result.items || null, error: ok ? '' : result.error || 'server', message: result.detail && result.detail.publicMessage || '' };
     setBusy(false);
     if (spoken && voiceMode && root.classList.contains('aai-open')) speak(spoken, null, locale);
     scrollDown();

@@ -74,7 +74,7 @@ export async function onRequestPost({ request, env }) {
   const mode = body?.mode === 'fast' || body?.mode === 'pro' ? body.mode : 'auto';
   // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
   const t0 = Date.now(), timing = [], kurdish = kurdishNeed(messages, lang);
-  let facts = { note: '', sources: [], found: '' };
+  let facts = { note: '', sources: [], links: [], found: '' };
   let knowledge = '', reason = '';
   const prepare = async () => {
     const need = seen && seen.at === messages.length - 1 ? '' : freshNeed(messages, { voice: body?.voice === true });
@@ -121,7 +121,7 @@ export async function onRequestPost({ request, env }) {
         }
       }
       if (!any) { lastAi = { at: Date.now(), ok: false, reason }; builtIn(); }
-      else if (facts.sources.length) send({ sources: facts.sources });
+      if (stream && (facts.sources.length || facts.links.length)) send({ sources: [...facts.sources, ...facts.links] });
       send({ done: true, ...(any || !reason ? {} : { reason }) });
       controller.close();
     }
