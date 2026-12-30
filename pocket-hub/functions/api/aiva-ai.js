@@ -102,7 +102,7 @@ export async function onRequestPost(context) {
   const voice = body?.voice === true;
   // While a model checks whether this is a command, the reply is already being prepared, so nobody waits for both in turn.
   const t0 = Date.now(), timing = [], kurdish = kurdishNeed(messages, lang);
-  let facts = { note: '', sources: [], found: '' };
+  let facts = { note: '', sources: [], links: [], found: '' };
   let reason = '';
   const prepare = async () => {
     if (!providerFor(env)) return null;
@@ -146,7 +146,7 @@ export async function onRequestPost(context) {
         }
       }
       if (!any) { lastAi = { at: Date.now(), ok: false, reason }; for (const c of chunks(seen ? cannotSee(kurdish.writes) : fallbackReply(messages, reason))) send({ delta: c }); }
-      else if (facts.sources.length) send({ sources: facts.sources });
+      if (stream && (facts.sources.length || facts.links.length)) send({ sources: [...facts.sources, ...facts.links] });
       send({ done: true, ...(any || !reason ? {} : { reason }) });
       controller.close();
     }

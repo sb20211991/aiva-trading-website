@@ -8,19 +8,19 @@
   var MAX = 8, SIDE = 1280, FRAME_SIDE = 768, BYTES = 3000000, CLIP_MS = 16000;
   var canCamera = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
   var TEXT = {
-    en: { add: 'Add a photo or video, or open the camera', pick: 'Photo or video', camera: 'Camera', what: 'What is this?', video: 'What happens in this video?', remove: 'Remove', close: 'Close the camera', flip: 'Turn the camera round', snap: 'Take a photo', rec: 'Record a short video', stop: 'Stop recording', reading: 'Preparing…',
-      hint: 'Take a photo, or record up to 15 seconds. Aiva sees a recording but does not hear it.', full: 'You can add up to 8 photos at a time.', type: 'Aiva can look at photos and videos only.', bad: 'This file could not be opened. Try a JPEG or PNG photo, or an MP4 video.', denied: 'The camera is blocked. Allow the camera for this site in your browser settings, then try again.', none: 'No camera was found on this device.', used: 'The camera could not start. Close other apps that use it and try again.' },
-    ckb: { add: 'وێنە یان ڤیدیۆ زیاد بکە، یان کامێرا بکەرەوە', pick: 'وێنە یان ڤیدیۆ', camera: 'کامێرا', what: 'ئەمە چییە؟', video: 'لەم ڤیدیۆیەدا چی ڕوودەدات؟', remove: 'لابردن', close: 'کامێرا دابخە', flip: 'کامێرا بگۆڕە', snap: 'وێنە بگرە', rec: 'ڤیدیۆیەکی کورت تۆمار بکە', stop: 'تۆمارکردن بوەستێنە', reading: 'ئامادە دەکرێت…',
-      hint: 'وێنەیەک بگرە، یان تا ١٥ چرکە تۆمار بکە. Aiva تۆمارەکە دەبینێت، بەڵام دەنگەکەی نابیستێت.', full: 'دەتوانیت لە یەک کاتدا تا ٨ وێنە زیاد بکەیت.', type: 'Aiva تەنها دەتوانێت سەیری وێنە و ڤیدیۆ بکات.', bad: 'ئەم فایلە نەکرایەوە. وێنەی JPEG یان PNG، یان ڤیدیۆی MP4 تاقی بکەرەوە.', denied: 'کامێرا ڕێگەپێدراو نییە. لە ڕێکخستنەکانی وێبگەڕەکەت ڕێگە بە کامێرا بدە و دووبارە هەوڵ بدەرەوە.', none: 'هیچ کامێرایەک لەم ئامێرەدا نەدۆزرایەوە.', used: 'کامێرا دەستی پێ نەکرد. ئەپەکانی تری کامێرا دابخە و دووبارە هەوڵ بدەرەوە.' }
+    en: { add: 'Add a photo or video, or open the camera', pick: 'Upload photo or video', camera: 'Take a photo', film: 'Record a video', live: 'Show Aiva live', what: 'What is this?', video: 'What happens in this video?', remove: 'Remove', close: 'Close the camera', flip: 'Turn the camera round', snap: 'Take a photo', rec: 'Record a short video', stop: 'Stop recording', reading: 'Preparing…',
+      hint: 'Press the white button to take a photo.', hintFilm: 'Press the red button and record up to 15 seconds. Aiva sees it but does not hear it.', opening: 'Opening the camera…', slow: 'The camera is not opening. Allow the camera for this site, then try again.', full: 'You can add up to 8 photos at a time.', type: 'Aiva can look at photos and videos only.', bad: 'This file could not be opened. Try a JPEG or PNG photo, or an MP4 video.', denied: 'The camera is blocked. Allow the camera for this site in your browser settings, then try again.', none: 'No camera was found on this device.', used: 'The camera could not start. Close other apps that use it and try again.' },
+    ckb: { add: 'وێنە یان ڤیدیۆ زیاد بکە، یان کامێرا بکەرەوە', pick: 'وێنە یان ڤیدیۆ هەڵبژێرە', camera: 'وێنە بگرە', film: 'ڤیدیۆ تۆمار بکە', live: 'ڕاستەوخۆ پیشانی Aiva بدە', what: 'ئەمە چییە؟', video: 'لەم ڤیدیۆیەدا چی ڕوودەدات؟', remove: 'لابردن', close: 'کامێرا دابخە', flip: 'کامێرا بگۆڕە', snap: 'وێنە بگرە', rec: 'ڤیدیۆیەکی کورت تۆمار بکە', stop: 'تۆمارکردن بوەستێنە', reading: 'ئامادە دەکرێت…',
+      hint: 'دوگمە سپییەکە دابگرە بۆ وێنەگرتن.', hintFilm: 'دوگمە سوورەکە دابگرە و تا ١٥ چرکە تۆمار بکە. Aiva دەیبینێت، بەڵام دەنگەکەی نابیستێت.', opening: 'کامێرا دەکرێتەوە…', slow: 'کامێرا ناکرێتەوە. ڕێگە بە کامێرا بدە و دووبارە هەوڵ بدەرەوە.', full: 'دەتوانیت لە یەک کاتدا تا ٨ وێنە زیاد بکەیت.', type: 'Aiva تەنها دەتوانێت سەیری وێنە و ڤیدیۆ بکات.', bad: 'ئەم فایلە نەکرایەوە. وێنەی JPEG یان PNG، یان ڤیدیۆی MP4 تاقی بکەرەوە.', denied: 'کامێرا ڕێگەپێدراو نییە. لە ڕێکخستنەکانی وێبگەڕەکەت ڕێگە بە کامێرا بدە و دووبارە هەوڵ بدەرەوە.', none: 'هیچ کامێرایەک لەم ئامێرەدا نەدۆزرایەوە.', used: 'کامێرا دەستی پێ نەکرد. ئەپەکانی تری کامێرا دابخە و دووبارە هەوڵ بدەرەوە.' }
   };
   function icon(d) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; }
-  var I = { plus: icon('<path d="M12 5v14M5 12h14"/>'), photo: icon('<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M4 18l5.5-5 4 3.5L17 13l4 4"/>'),
+  var I = { film: icon('<rect x="3" y="6" width="12" height="12" rx="3"/><path d="M15 11l6-3v8l-6-3"/>'), eye: icon('<path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'), plus: icon('<path d="M12 5v14M5 12h14"/>'), photo: icon('<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M4 18l5.5-5 4 3.5L17 13l4 4"/>'),
     camera: icon('<path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/>'), flip: icon('<path d="M4 11a8 8 0 0 1 14-4l2 2M20 13a8 8 0 0 1-14 4l-2-2M20 4v5h-5M4 20v-5h5"/>'), x: icon('<path d="M6 6l12 12M18 6L6 18"/>') };
   var CSS = '.avs-add{width:40px;height:40px;border:0;border-radius:12px;background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer;flex:none;padding:0;margin-left:-8px}.avs-add:hover{background:rgba(127,127,127,.16)}.avs-add svg{width:22px;height:22px}'
     + '.avs-menu{position:absolute;left:12px;bottom:100%;margin-bottom:6px;z-index:5;background:#fff;color:#102e29;border:1px solid #d9ded8;border-radius:14px;box-shadow:0 12px 34px rgba(16,46,41,.22);padding:6px;display:grid;min-width:190px}.avs-menu[hidden],.avs-strip[hidden]{display:none}.avs-menu button{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:0;border-radius:9px;background:none;color:inherit;font:inherit;font-size:15px;text-align:start;cursor:pointer}.avs-menu button:hover{background:#eef2ec}.avs-menu svg{width:20px;height:20px}'
     + '.avs-strip{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;align-items:center;font-size:13px}.avs-thumb{position:relative;flex:none;width:62px;height:62px;border-radius:12px;overflow:hidden;background:#dfe5de}.avs-thumb img{width:100%;height:100%;object-fit:cover;display:block}.avs-thumb i{position:absolute;left:4px;bottom:3px;font:600 11px/1.3 system-ui;color:#fff;background:rgba(0,0,0,.62);border-radius:6px;padding:0 5px}.avs-thumb button{position:absolute;right:0;top:0;width:28px;height:28px;border:0;border-radius:0 0 0 10px;background:rgba(0,0,0,.62);color:#fff;display:grid;place-items:center;padding:0;cursor:pointer}.avs-thumb button svg{width:14px;height:14px}'
     + '.avs-sent{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:7px}.avs-sent img{width:92px;height:92px;object-fit:cover;border-radius:10px;display:block}.avs-sent img:only-child{width:auto;max-width:100%;height:auto;max-height:210px}'
-    + '.avs-cam{position:fixed;inset:0;z-index:2147483600;background:#000;color:#fff;display:flex;flex-direction:column;font:16px/1.4 system-ui,sans-serif}.avs-cam video{flex:1;min-height:0;width:100%;object-fit:contain;background:#000}.avs-cam p{margin:0;padding:10px 16px 0;text-align:center;font-size:14px;color:#e8e8e8}.avs-row{display:flex;align-items:center;justify-content:space-evenly;padding:14px 12px calc(18px + env(safe-area-inset-bottom))}.avs-row button{width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;padding:0;cursor:pointer}.avs-row svg{width:24px;height:24px}.avs-row .snap{width:72px;height:72px;background:#fff;border:5px solid #e9cf8b}.avs-row .rec i{width:22px;height:22px;border-radius:50%;background:#e5484d}.avs-row .rec.on i{border-radius:5px}.avs-row button:disabled{opacity:.4}'
+    + '.avs-cam{position:fixed;inset:0;z-index:2147483600;background:#000;color:#fff;display:flex;flex-direction:column;font:16px/1.4 system-ui,sans-serif}.avs-cam video{flex:1;min-height:0;width:100%;object-fit:contain;background:#000}.avs-cam p{margin:0;padding:10px 16px 0;text-align:center;font-size:14px;color:#e8e8e8}.avs-row{display:flex;align-items:center;justify-content:space-evenly;padding:14px 12px calc(18px + env(safe-area-inset-bottom))}.avs-row button{width:54px;height:54px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;padding:0;cursor:pointer}.avs-row svg{width:24px;height:24px}.avs-row .snap{width:72px;height:72px;background:#fff;border:5px solid #e9cf8b}.avs-row .rec{width:72px;height:72px;border:5px solid #fff}.avs-row .rec i{width:34px;height:34px;border-radius:50%;background:#e5484d}.avs-row .rec.on i{border-radius:5px}.avs-row button:disabled{opacity:.4}'
     + '.avs-view{position:relative;width:100%;max-width:420px;flex:1 1 34%;min-height:120px;border-radius:20px;overflow:hidden;background:#000}.avs-view video{width:100%;height:100%;object-fit:cover;display:block}.avs-view button{position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;padding:0;cursor:pointer}'
     + '.avs-add:focus-visible,.avs-menu button:focus-visible,.avs-thumb button:focus-visible,.avs-row button:focus-visible,.avs-view button:focus-visible{outline:3px solid #c79a3f;outline-offset:2px}';
   function style() { if (document.getElementById('avs-css')) return; var s = document.createElement('style'); s.id = 'avs-css'; s.textContent = CSS; document.head.appendChild(s); }
@@ -87,15 +87,20 @@
   }
 
   // ---------- Camera ----------
-  function cameraProblem(e, t) { return e && /NotAllowed|Security/.test(e.name) ? t.denied : e && /NotFound|Overconstrained/.test(e.name) ? t.none : t.used; }
+  function cameraProblem(e, t) { return e && e.name === 'SlowCamera' ? t.slow : e && /NotAllowed|Security/.test(e.name) ? t.denied : e && /NotFound|Overconstrained/.test(e.name) ? t.none : t.used; }
   function Camera(el) {
     var stream = null, facing = 'environment', run = 0;
     function stop() { run++; if (stream) stream.getTracks().forEach(function (k) { k.stop(); }); stream = null; el.srcObject = null; }
     async function start() {
       stop(); var mine = run;
-      var s = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: facing }, width: { ideal: 1280 }, height: { ideal: 720 } } });
+      var s = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: facing }, width: { ideal: 1280 }, height: { ideal: 720 } } })
+        .catch(function (e) { if (/NotAllowed|Security|NotFound/.test(e && e.name)) throw e; return navigator.mediaDevices.getUserMedia({ audio: false, video: true }); }); // some phones refuse the wished size
       if (mine !== run) { s.getTracks().forEach(function (k) { k.stop(); }); return; }
-      stream = s; el.srcObject = s; await el.play().catch(function () {});
+      stream = s; el.srcObject = s;
+      // Safari may never answer play(), so the picture itself is what is waited for.
+      var played = el.play(); if (played && played.catch) played.catch(function () {});
+      for (var i = 0; i < 80 && mine === run && !el.videoWidth; i++) { if (i === 20 || i === 45) { var again = el.play(); if (again && again.catch) again.catch(function () {}); } await new Promise(function (ok) { setTimeout(ok, 100); }); }
+      if (mine === run && !el.videoWidth) { stop(); var slow = new Error('no picture'); slow.name = 'SlowCamera'; throw slow; }
     }
     el.muted = true; el.playsInline = true; el.setAttribute('playsinline', ''); el.autoplay = true;
     return { start: start, stop: stop, flip: function () { facing = facing === 'environment' ? 'user' : 'environment'; return start(); },
@@ -107,7 +112,7 @@
     var t = words(o.lang), before = document.activeElement, box = document.createElement('section'), v = document.createElement('video'), note = document.createElement('p'), bar = document.createElement('div');
     var cam = Camera(v), frames = null, tick = null, began = 0, closed = false;
     box.className = 'avs-cam'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', t.camera); box.setAttribute('translate', 'no');
-    note.setAttribute('role', 'status'); note.dir = 'auto'; note.textContent = t.hint; bar.className = 'avs-row';
+    note.setAttribute('role', 'status'); note.dir = 'auto'; note.textContent = t.opening; bar.className = 'avs-row';
     function close() { if (closed) return; closed = true; clearInterval(tick); cam.stop(); box.remove(); document.removeEventListener('keydown', key, true); document.removeEventListener('visibilitychange', hidden); if (before && before.focus) before.focus(); }
     function finish(kind, images) { close(); if (images.length) o.done({ kind: kind, images: images }); }
     function key(e) { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); } }
@@ -122,10 +127,10 @@
     });
     var flip = button('', I.flip, t.flip, function () { cam.flip().catch(fail); });
     function fail(e) { if (closed) return; note.textContent = cameraProblem(e, t); snap.disabled = rec.disabled = flip.disabled = true; }
-    [button('', I.x, t.close, close), rec, snap, flip].forEach(function (b) { bar.appendChild(b); });
+    (o.film ? [button('', I.x, t.close, close), rec, flip] : [button('', I.x, t.close, close), snap, flip]).forEach(function (b) { bar.appendChild(b); });
     box.append(v, note, bar); (o.mount || document.body).appendChild(box);
     document.addEventListener('keydown', key, true); document.addEventListener('visibilitychange', hidden);
-    snap.focus({ preventScroll: true }); cam.start().catch(fail);
+    (o.film ? rec : snap).focus({ preventScroll: true }); snap.disabled = rec.disabled = true; cam.start().then(function () { if (!closed) { snap.disabled = rec.disabled = false; note.textContent = o.film ? t.hintFilm : t.hint; } }, fail);
     return { close: close };
   }
   /* The camera inside Live Voice: keeps the last few seconds, so Aiva knows what was shown while the user was speaking. */
@@ -158,7 +163,12 @@
     function showMenu() {
       menu.textContent = '';
       var first = choice(I.photo, t().pick, function () { file.value = ''; file.click(); });
-      if (canCamera) choice(I.camera, t().camera, function () { openCamera({ lang: o.lang(), mount: o.mount, done: function (s) { put(s.kind === 'video' ? s : { kind: 'photo', images: s.images }); o.input.focus(); } }); });
+      if (canCamera) {
+        var shoot = function (film) { openCamera({ film: film, lang: o.lang(), mount: o.mount, done: function (s) { put(s); } }); };
+        choice(I.camera, t().camera, function () { shoot(false); });
+        choice(I.film, t().film, function () { shoot(true); });
+        if (o.live) choice(I.eye, t().live, o.live);
+      }
       menu.hidden = false; add.setAttribute('aria-expanded', 'true'); first.focus();
     }
     function put(item) {
@@ -217,5 +227,5 @@
     return Object.assign({}, seen, { images: images });
   }
   function sent(images) { style(); var d = document.createElement('div'); d.className = 'avs-sent'; images.forEach(function (src) { var i = new Image(); i.src = src; i.alt = ''; d.appendChild(i); }); return d; }
-  window.AivaSee = { setup: setup, view: view, camera: openCamera, sent: sent, fit: fit, icon: I.camera, canCamera: canCamera };
+  window.AivaSee = { setup: setup, view: view, camera: openCamera, sent: sent, fit: fit, icon: I.film, canCamera: canCamera };
 })();
