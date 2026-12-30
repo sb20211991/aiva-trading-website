@@ -37,7 +37,7 @@ for (const q of ["Who's win Ballon d'Or?", 'Can you check Google who won the Wor
 for (const q of ['Can you go checking Google if I ask you information?', 'Do you have access to the internet?', 'Can you search the web?']) assert.equal(freshNeed([u(q)], { voice: true }), '', q);
 assert.match(passages(['Ballon intro text that is long enough to be kept here.', 'Unrelated paragraph about something else entirely, quite long.', 'In 2026 the Ballon was won by Someone after a long season at the club.'].join('\n'), 'who won the ballon', 2026), /intro[\s\S]*won by Someone/);
 
-for (const [q, need, want] of [["Can you go to Google and check who won the World Cup?", 'news', ['Google: who won the World Cup', 'YouTube: who won the World Cup']], ['Find drone videos on YouTube', '', ['YouTube: drone videos', 'Google: drone videos']], ['Open Google', '', ['Open Google']], ['open youtube please', '', []], ['How are you?', '', []]]) {
+for (const [q, need, want] of [["Can you go to Google and check who won the World Cup?", 'news', ['Google: who won the World Cup', 'YouTube: who won the World Cup']], ['Find drone videos on YouTube', '', ['YouTube: drone videos', 'Google: drone videos']], ['Open Google', '', ['Open Google']], ['open youtube please', '', []], ['How are you?', '', []], ['Can you go checking Google if I ask you information?', '', []]]) {
   if (q !== 'open youtube please') assert.deepEqual(webLinks(q, need).map((l) => l.title), want, q);
 }
 assert.equal(webLinks('news & more?', 'news', { wiki: 'A&B' })[0].url, 'https://www.google.com/search?q=A%26B');

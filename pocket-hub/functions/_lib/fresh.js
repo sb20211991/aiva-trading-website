@@ -11,12 +11,14 @@ const FACTS = /^(?:(?:hi|hello|hey|ok|so|and|please|aiva)[\s,.!]+)*(?:who|what|w
 // Questions about the user, their things or Aiva itself, small talk and requests to write something need no search.
 const OWN = /\b(?:aiva|your (?:name|company|shop|products?|website|app)|my (?:order|account|email|gmail|photo|picture|booking)|how are you|who are you|what can you do|code|function|script|css|html|python|javascript|translate|write (?:me )?(?:a|an|the)|this (?:photo|picture|video|image))\b|کۆمپانیاکەت|چۆنی|كيف حالك/iu;
 
+const aboutAiva = (text) => /^(?:(?:hi|hello|hey|aiva|so|and|ok)[\s,]+)*(?:can|could|do|are|will) you\b[^,]*\b(?:google|internet|online|web|websites?)\b(?:\s+(?:if|when|for me|to (?:get|find) (?:information|things|answers)|information)\b[^,]*)?[\s?.!]*$/i.test(text.trim()) && !/\b(?:who|what|when|where|how|which|news|price|score)\b/i.test(text);
+
 /** 'news' (needs today's facts), 'facts' (worth checking) or ''. Spoken replies are only held up for today's facts. */
 export function freshNeed(messages, { voice = false } = {}) {
   const last = messages.at(-1)?.content || '';
   if (last.length > 600 || /```/.test(last) || OWN.test(last)) return '';
   // "Can you check Google?" with nothing to find yet is a question about Aiva.
-  if (/^(?:(?:hi|hello|hey|aiva|so|and|ok)[\s,]+)*(?:can|could|do|are|will) you\b[^,]*\b(?:google|internet|online|web|websites?)\b(?:\s+(?:if|when|for me|to (?:get|find) (?:information|things|answers)|information)\b[^,]*)?[\s?.!]*$/i.test(last.trim()) && !/\b(?:who|what|when|where|how|which|news|price|score)\b/i.test(last)) return '';
+  if (aboutAiva(last)) return '';
   if (NEWS.test(last)) return 'news';
   return !voice && last.length > 8 && FACTS.test(last.trim()) ? 'facts' : '';
 }
@@ -121,7 +123,7 @@ export function webLinks(last, need, words = {}) {
   const q = (words.wiki || (asked.length > 2 ? asked : '')).slice(0, 120);
   const opening = /^(?:(?:hi|hey|aiva|ok|please|can you|could you)[\s,]+)*(?:open|go to)\s+(?:google|you ?tube)[\s?.!]*$/i.test(last.trim());
   if (opening) return [google ? { title: 'Open Google', url: 'https://www.google.com/' } : { title: 'Open YouTube', url: 'https://www.youtube.com/' }];
-  if (!q || !(need === 'news' || google || youtube)) return [];
+  if (!q || aboutAiva(last) || !(need === 'news' || google || youtube)) return [];
   const g = { title: `Google: ${q}`, url: `https://www.google.com/search?q=${encodeURIComponent(q)}` }, y = { title: `YouTube: ${q}`, url: `https://www.youtube.com/results?search_query=${encodeURIComponent(q)}` };
   return youtube && !google ? [y, g] : [g, y];
 }
