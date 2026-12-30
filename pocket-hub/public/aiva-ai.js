@@ -96,14 +96,25 @@
       out.push('<div class="aai-code"><div class="aai-code-head"><span>' + lang + '</span><button type="button" class="aai-code-copy">Copy</button></div><pre><code>' + esc(code.lines.join('\n')) + '</code></pre></div>');
       code = null;
     }
+    var rows = null;
+    function flushRows() {
+      if (!rows) return;
+      var cells = rows.map(function (r) { return r.trim().replace(/^\||\|$/g, '').split('|'); });
+      rows = null;
+      if (cells[1] && cells[1].every(function (c) { return /^\s*:?-+:?\s*$/.test(c); })) cells.splice(1, 1);
+      out.push('<div class="aai-table" tabindex="0"><table>' + cells.map(function (r, i) { var tag = i ? 'td' : 'th'; return '<tr>' + r.map(function (c) { return '<' + tag + '>' + inline(c.trim()) + '</' + tag + '>'; }).join('') + '</tr>'; }).join('') + '</table></div>');
+    }
     String(md).split(/\n/).forEach(function (line) {
       var fence = line.match(/^\s*```([a-zA-Z0-9_+.#-]*)\s*$/);
       if (fence) {
+        flushRows();
         if (code) flushCode();
         else { closeList(); code = { lang: fence[1] || '', lines: [] }; }
         return;
       }
       if (code) { code.lines.push(line); return; }
+      if (/^\s*\|.*\|\s*$/.test(line)) { closeList(); (rows = rows || []).push(line); return; }
+      flushRows();
       var b = line.match(/^\s*(?:[-*•]|(\d+)[.)])\s+(.*)$/);
       if (b) {
         var type = b[1] ? 'ol' : 'ul';
@@ -116,6 +127,7 @@
       if (hm) { if (hm[1].trim()) out.push('<h4>' + inline(hm[1]) + '</h4>'); return; }
       if (line.trim()) out.push('<p>' + inline(line) + '</p>');
     });
+    flushRows();
     flushCode();
     closeList();
     return out.join('');
@@ -1517,7 +1529,7 @@
   function mount() {
     if (!document.querySelector('link[href^="aiva-ai.css"]')) {
       var css = document.createElement('link');
-      css.rel = 'stylesheet'; css.href = 'aiva-ai.css?v=8';
+      css.rel = 'stylesheet'; css.href = 'aiva-ai.css?v=10';
       document.head.appendChild(css);
     }
     document.body.appendChild(root);
