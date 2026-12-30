@@ -203,3 +203,7 @@
 .aai-sources span{color:#5b6b64;font-weight:600}
 .aai-bubble .aai-sources a{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:4px 10px;border:1px solid var(--aai-line);border-radius:999px;font-weight:500;text-decoration:none}
 .aai-bubble .aai-sources a:hover{text-decoration:underline}
+.aai-table{max-width:100%;overflow-x:auto;margin:8px 0;-webkit-overflow-scrolling:touch}
+.aai-table table{border-collapse:collapse;font-size:.93em}
+.aai-table th,.aai-table td{padding:6px 9px;border-bottom:1px solid rgba(128,140,150,.35);text-align:start;vertical-align:top;overflow-wrap:normal;word-break:normal}
+.aai-table th{font-weight:700}

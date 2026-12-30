@@ -38,6 +38,8 @@ export async function searchWords(messages, need, env, model, now = Date.now()) 
 - a person's goals, assists or life: the person's name, and "List of men's footballers with 500 or more goals" for all-time scorers
 - league tables and results now: "${season} Premier League" (seasons are written this way)
 - new films in cinemas: "List of American films of ${year}" and "${year} in film"; new on Netflix: "List of Netflix original films (since ${year})" and "List of Netflix exclusive international distribution films"; one film or series: its title
+- the biggest or highest-grossing films of a year: "List of American films of YEAR" first (it holds the box office table), then "YEAR in film"
+- how many people live in the world: "World population"
 - countries: "List of countries by population (United Nations)", "List of national capitals", "List of current heads of state and government", or the country itself
 - anything historical: the event, person, empire or period
 Resolve words like "it", "this" or "that" from the conversation, and read past speech recognition mistakes.
