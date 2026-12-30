@@ -30,7 +30,7 @@ export async function searchWords(messages, need, env, model, now = Date.now()) 
   // Used when the planner is busy: the usual film questions still open the right pages.
   const films = !/\b(?:films?|movies?|cinema|netflix)\b/i.test(last) || !/\b(?:newest|latest|new|recent|biggest|highest|top|best|now|this year)\b/i.test(last) || /\b(?:19|20)\d\d\b/.test(last.replaceAll(String(year), '')) ? null
     : /netflix/i.test(last) ? [`List of Netflix original films (${year})`] : [`List of American films of ${year}`, `${year} in film`];
-  const plain = films ? { wiki: films, news: '' } : latin ? { wiki: [last.slice(0, 200)], news: need === 'news' ? last.slice(0, 100) : '' } : { wiki: [], news: '' };
+  const plain = films ? { wiki: films, news: '', sure: true } : latin ? { wiki: [last.slice(0, 200).replace(/^(?:(?:hi|hello|hey|please|aiva|can you|could you|tell me|give me|show me|explain|about|everything|what(?:['’]s| is| are| was| were)|who(?:['’]s| is| are| was| were)|when was|where is|the)[\s,]+)+/i, '') || last.slice(0, 200)], news: need === 'news' ? last.slice(0, 100) : '' } : { wiki: [], news: '' };
   if (typeof env.AI?.run !== 'function') return plain;
   const season = day(now).getUTCMonth() >= 6 ? `${year}–${String(year + 1).slice(2)}` : `${year - 1}–${String(year).slice(2)}`;
   try {
@@ -66,6 +66,7 @@ const wikiApi = 'https://en.wikipedia.org/w/api.php?format=json&formatversion=2&
 
 const VOID = /^(?:br|img|hr|input|meta|link|wbr|source|col|area|base|embed|track)$/;
 const SKIP = /class="[^"]*\b(?:navbox|reference|reflist|mw-editsection|noprint|metadata|hatnote|toc|mw-references|thumb|gallery|sistersitebox|authority-control|ambox|mw-empty-elt|sortkey)\b|style="[^"]*display:\s*none/;
+const TAG = /<(?:[^>"']|"[^"]*"|'[^']*')*>/y;
 const ENTITY = { amp: '&', lt: '<', gt: '>', quot: '"', nbsp: ' ', ndash: '–', mdash: '—', apos: "'" };
 const decode = (t) => (t.includes('&') ? t.replace(/&(#x?[\da-f]+|\w+);/gi, (m, e) => (e[0] === '#' ? String.fromCodePoint(Math.min(0x10ffff, /^#x/i.test(e) ? parseInt(e.slice(2), 16) : +e.slice(1)) || 32) : ENTITY[e] ?? ' ')) : t);
 /** A Wikipedia page as blocks: {head, text} for writing and {head, rows} for tables, with merged year or country cells
@@ -82,8 +83,9 @@ export function pageBlocks(html) {
     if (open < 0) break;
     if (!skip && open > at) { const t = html.slice(at, open); if (heading) heading += t; else if (cell) cell.text += t; else if (!table) text += t; }
     if (html.startsWith('<!--', open)) { const e = html.indexOf('-->', open); at = e < 0 ? html.length : e + 3; continue; }
-    const close = html.indexOf('>', open);
+    let close = html.indexOf('>', open);
     if (close < 0) break;
+    if (html.slice(open, close).includes("='")) { TAG.lastIndex = open; const m = TAG.exec(html); if (m) close = open + m[0].length - 1; } // a > inside a quoted value
     at = close + 1;
     const end = html[open + 1] === '/', tag = html.slice(open + (end ? 2 : 1), close), name = /^[a-z0-9]*/i.exec(tag)[0].toLowerCase();
     if (name === 'style' || name === 'script') { if (!end) { const e = html.indexOf(`</${name}`, at); at = e < 0 ? html.length : e; } continue; }
@@ -94,7 +96,7 @@ export function pageBlocks(html) {
       if (up < 0) at = html.length; else at = down >= 0 && down < up ? down : up;
       continue;
     }
-    if (!end && !VOID.test(name) && tag.length > name.length && SKIP.test(tag)) { stack.push(name); skip = 1; continue; }
+    if (!end && !VOID.test(name) && (name === 'figure' || tag.length > name.length && SKIP.test(tag))) { stack.push(name); skip = 1; continue; }
     if (name === 'br') { if (cell) cell.text += ', '; else text += ' '; } else if (/^h[2-4]$/.test(name)) { if (!end) { flush(); heading = ' '; } else { head = decode(heading).trim(); heading = ''; } } else if (name === 'table') {
       if (!end) { if (table) table.depth++; else { flush(); table = { rows: [], carry: [], depth: 1 }; row = cell = null; } } else if (table && !--table.depth) { endRow(); if (table.rows.length > 1) blocks.push({ head, rows: table.rows }); table = null; }
     } else if (table && table.depth === 1) {
@@ -106,22 +108,23 @@ export function pageBlocks(html) {
 }
 const COMMON = /^(?:the|and|for|who|what|when|was|were|did|does|has|have|are|how|which|many|much|tell|me|about|latest|current|today|every|all|from|until|first|last|year|list|with|that|this|you|won|win|can)$/;
 /** The parts of a page that answer the question, within `room` characters: its opening, then the best matching parts. */
-export function bestParts(blocks, question, room = 12000, now = Date.now()) {
+export function bestParts(blocks, question, room = 12000, now = Date.now(), parts = 99) {
   const wanted = [...new Set(question.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2 && !COMMON.test(w)))].concat(/\b(?:biggest|highest|most successful|box office)\b/i.test(question) && /\b(?:films?|movies?|cinema)\b/i.test(question) ? ['grossing', 'gross', 'worldwide'] : []), stem = (w) => w.replace(/(?:ies|es|s)$/, '');
   const hits = (t) => { const low = t.toLowerCase(); return wanted.filter((w) => low.includes(stem(w))).length; };
   const listing = /\b(?:who|which|how many|every|all|list|top|most|winners?|won|win|newest|latest|table|population|capitals?|scorers?|goals|assists|films?|movies?|biggest|largest|president|leaders?)\b/i.test(question);
   // "newest" and "now": the rows of this month and the last one matter most
   const months = /\b(?:newest|latest|recent|new|now|current|right now|today|this (?:week|month)|just)\b/i.test(question) ? [0, 1].map((k) => { const d = day(now); return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - k, 1)).toLocaleString('en-GB', { month: 'long', timeZone: 'UTC' }).toLowerCase(); }) : [];
   const fresh = (t) => { const low = t.toLowerCase(), k = months.findIndex((m) => low.includes(m) || new RegExp(`\\b${m.slice(0, 3)}\\b`).test(low)); return k < 0 ? 0 : 2 - k; };
+  const box = wanted.includes('grossing');
   const refs = /^(?:references|notes|external links|further reading|see also|bibliography|sources|citations|works cited)$/i;
   const list = blocks.map((b, i) => ({ ...b, i })).filter((b) => !refs.test(b.head)).map((b) => {
     const body = b.rows ? b.rows.slice(0, 60).join(' ') : b.text;
-    return { ...b, n: hits(b.head) * 3 + hits(body) * (b.rows ? 1.5 : 1) + (b.rows && listing ? Math.min(3, b.rows.length / 8) : 0) + (i(b) < 4 ? 4 - i(b) : 0) + (b.rows && months.length ? 2 * Math.max(...b.rows.slice(-40).map(fresh), 0) : 0) };
+    return { ...b, n: hits(b.head) * 3 + hits(body) * (b.rows ? 1.5 : 1) + (b.rows && listing ? Math.min(3, b.rows.length / 8) : 0) + (i(b) < 4 ? 4 - i(b) : 0) + (box && b.rows && /gross/i.test(b.rows[0]) ? 9 : 0) + (b.rows && months.length ? 2 * Math.max(...b.rows.slice(-40).map(fresh), 0) : 0) };
   });
   function i(b) { return b.i; }
   const out = []; let left = room;
   for (const b of list.sort((x, y) => y.n - x.n || x.i - y.i)) {
-    if (left < 300 || b.n <= 0) break;
+    if (left < 300 || b.n <= 0 || out.length >= parts) break;
     let t = b.text;
     if (b.rows) {
       const size = (rows) => rows.reduce((n, r) => n + r.length + 1, 0), most = Math.min(left, Math.max(room * 0.75, 2500));
@@ -150,7 +153,7 @@ async function wholePage(article, question, room, fetcher, now) {
   reader.cancel().catch(() => {});
   const blocks = pageBlocks(html), text = bestParts(blocks, question, room, now);
   const opening = blocks.filter((b) => b.text).slice(0, 2).map((b) => b.text).join(' ');
-  const table = LISTS.test(question) ? bestParts(blocks.filter((b) => b.rows && b.rows.length > 3 && b.rows[0].split(' | ').length > 2), question, 1500, now).split(/\n(?=\[)/)[0].split('\n').filter((l) => l.includes(' | ')).slice(0, 12) : [];
+  const table = LISTS.test(question) ? bestParts(blocks.filter((b) => b.rows && b.rows.length > 3 && b.rows[0].split(' | ').length > 2), question, 1500, now, 1).split('\n').filter((l) => l.includes(' | ')).slice(0, 12) : [];
   return text.length > 200 ? { ...article, text, opening, table } : article;
 }
 /* The best article for each search, read in full with its tables, and the openings of the next ones. */
@@ -245,10 +248,15 @@ ${[...world, ...wiki].map((s) => `## ${s.title} (${s.from})\n${s.text}`).join('\
 
 How to use it: you have just looked this up, so never say that you have no access to news or live information. For a round-up, give the four or five most important events in one short, simple sentence each, from the newest day given. Where it differs from what you remember, it is right and you are out of date. Give the answer first, with the date it refers to, and name the source in passing ("according to Wikipedia"). Headlines are only titles: report them as headlines and add no details that are not there. Rows of tables are written with | between the cells. Count and compare carefully, and use the newest rows for "latest". When the user asks for all of something, give the complete list. If the text does not hold the answer, answer from your own knowledge and say how recent that is; only if you do not know it either, say you did not find it. The search is done, so give the answer now and never ask whether you should look it up. Never answer that you have no information, no list or no access, and never send the user away to search for it themselves. ${voice ? 'This is spoken: no tables. For a long list, say the most interesting entries in two or three sentences and put the complete list on the screen in one block that starts with ```file:list.csv. Say that something is on the screen only when your reply really contains that block, with its rows written out; never write [[file:...]]. ' : ''}For the newest or latest releases and results, name the entries with the latest dates up to today; anything dated after today is not out yet and must be called upcoming. Do not print web addresses or a list of sources; the screen shows the links.${button(links)}`;
   const sources = [...world, ...wiki.slice(0, 2), ...news.slice(0, 3)].slice(0, 4).map(({ title, url, from }) => ({ title, url, from }));
-  return { note, sources, links, found, plain: SHOP.test(last) ? '' : plainFacts(wiki[0], world) };
+  return { note, sources, links, found, plain: SHOP.test(last) ? '' : plainFacts(words.sure ? wiki[0] : wiki.find((w) => fits(w.title, last)), world) };
 }
 // Questions the built-in company and app answers handle better than an encyclopedia does, and anything with a long number in it.
-const SHOP = /\b(?:you|your|yours|deliver(?:y|ies)?|shipping|returns?|refunds?|orders?|prices?|pay(?:ments?)?|products?|sourcing|suppliers?|contact|phone|address|aiva|this (?:app|site|website)|help|emergency|suicide|hurt)\b|(?:\d[ -]?){8,}/i;
+const SHOP = /\b(?:you|your|yours|deliver(?:y|ies)?|shipping|returns?|refunds?|orders?|prices?|pay(?:ments?)?|products?|sourcing|suppliers?|contact|phone|address|aiva|this (?:app|site|website)|help|emergency|suicide|hurt|i|my|mine|we|our|book(?:ing)?|hotels?|flights?|tickets?|weather|translate|translation|maps?|directions?|calculator|calculate|currency|exchange|e-?sim|settings?|install|download|log ?in|sign ?in)\b|(?:\d[ -]?){8,}/i;
+/* Without an AI to judge, a page counts only when its name is really what was asked about. */
+function fits(title, question) {
+  const words = title.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2 && !COMMON.test(w) && !/^(?:history|list|film|album|song|band|novel|series)s?$/.test(w)), low = ' ' + question.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ') + ' ';
+  return words.length > 0 && words.filter((w) => low.includes(' ' + w.replace(/s$/, ''))).length * 2 >= words.length;
+}
 /* What was found, as it stands on the page: shown when no AI is available to put it into words. */
 function plainFacts(page, world) {
   if (world.length) return world.slice(0, 2).map((w) => `**${w.title}**\n${w.text.slice(0, 1200).replace(/[^\n.]*$/, '')}`).join('\n\n');
