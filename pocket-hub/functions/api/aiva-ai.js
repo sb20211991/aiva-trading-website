@@ -5,7 +5,7 @@ import { LIMITS, WORKERS_AI_DEFAULT_MODEL, cleanMessages, providerFor, startStre
 import { chunks, fallbackReply } from '../_lib/aiva-ai-fallback.js';
 import { CUT_SHORT, kurdishNeed, kurdishNote } from '../_lib/kurdish.js';
 import { SEE, cannotSee, readSeen, seeNote, stoppedNote } from '../_lib/see.js';
-import { freshNeed, lookUp } from '../_lib/fresh.js';
+import { freshNeed, lookUp, loops } from '../_lib/fresh.js';
 import { assistantAction } from '../_lib/assistant-actions.js';
 import { onRequestPost as translate } from './hub-translate.js';
 import { onRequestGet as flights } from './travel/flights.js';
@@ -106,8 +106,8 @@ export async function onRequestPost(context) {
   let reason = '';
   const prepare = async () => {
     if (!providerFor(env)) return null;
-    const need = seen && seen.at === messages.length - 1 ? '' : freshNeed(messages, { voice: body?.voice === true });
-    facts = await lookUp(messages, need, env, env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL);
+    const need = seen && seen.at === messages.length - 1 ? '' : freshNeed(messages);
+    facts = await lookUp(messages, need, env, env.AIVA_AI_WORKERS_MODEL || WORKERS_AI_DEFAULT_MODEL, fetch, Date.now(), body?.voice === true);
     if (facts.found) timing.push(`lookup;desc="${facts.found}";dur=${Date.now() - t0}`);
     const t = Date.now();
     try { return await startStream(env, systemPrompt(lang, section, mode, voice) + facts.note + seeNote(seen) + stoppedNote(body?.stopped) + kurdishNote(kurdish), messages, { mode, voice: body?.voice === true, kurdish: kurdish.wanted, seen }); } catch (e) {
@@ -139,7 +139,8 @@ export async function onRequestPost(context) {
       let any = false;
       if (stream) {
         try {
-          for await (const delta of stream.deltas) { any = true; send({ delta }); }
+          let said = '';
+          for await (const delta of stream.deltas) { any = true; send({ delta }); said = (said + delta).slice(-600); if (loops(said)) break; }
         } catch (e) {
           console.log('aiva-ai stream interrupted', String(e?.message || e).slice(0, 200));
           if (any) send({ delta: kurdish.writes === 'ckb' ? CUT_SHORT : '\n\n_(The reply was cut short. Please ask again if you need more.)_' });
