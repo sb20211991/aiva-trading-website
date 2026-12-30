@@ -58,6 +58,7 @@ assert.equal(webLinks('news & more?', 'news', { wiki: ['A&B'] })[0].url, 'https:
 const NOW = Date.UTC(2026, 11, 29, 12), plan = (json) => ({ AI: { run: async () => ({ response: json }) } });
 assert.deepEqual(await searchWords([u('who won it')], 'news', plan('```json\n{"wiki":"2026 Ballon d\'Or","news":"Ballon d\'Or <script>"}\n```'), '@cf/google/gemma-4', NOW), { wiki: ["2026 Ballon d'Or"], news: "Ballon d'Or script" });
 assert.deepEqual(await searchWords([u('هەواڵ')], 'news', plan('no json'), 'm', NOW), { wiki: [], news: '' }, 'never searches for untranslated words');
+for (const [q, titles] of [['What are the biggest movies of 2026?', ['List of American films of 2026', '2026 in film']], ['newest movies on Netflix', ['List of Netflix original films (2026)']], ['What was the biggest film of 1994?', ['What was the biggest film of 1994?']]]) assert.deepEqual((await searchWords([u(q)], 'facts', plan('no json'), 'm', NOW)).wiki, titles, q);
 const asked = [];
 const web = (extra = {}) => async (url, init) => { asked.push([String(url), init]); const x = String(url);
   if (/gdelt/.test(x)) { if (extra.newsDown) return new Response('Please limit requests', { status: 429 }); return Response.json({ articles: [{ url: 'https://bbc.co.uk/1', title: 'Big  event', domain: 'bbc.co.uk', seendate: '20261229T101500Z' }, { url: 'https://copy.example/1', title: 'big event', domain: 'copy.example' }, { url: 'javascript:alert(1)', title: 'bad' }] }); }
